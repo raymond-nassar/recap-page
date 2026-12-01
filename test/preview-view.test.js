@@ -144,7 +144,8 @@ test('Secret Empire Preview links to the separate Road and preserves both exact 
 
   for (const [entry, titleCount, positions, linkCount] of [
     [event, 20, [], 85],
-    [road, 14, Array.from({ length: 12 }, (_, index) => 18 + index), 67],
+    // #1594: Road keeps 36 comics, and both books it expands keep all six of theirs.
+    [road, 14, Array.from({ length: 12 }, (_, index) => 9 + index), 24],
   ]) {
     await view.open(entry);
     const book = all(nodes.body).find(({ dataset }) => dataset?.act === 'event-order' && dataset.key === 'book');
@@ -166,6 +167,23 @@ test('Secret Empire Preview links to the separate Road and preserves both exact 
       }
     }
   }
+
+  // #1594: the issue order says, without a link, where each run of moved comics is read instead.
+  await view.open(road);
+  const issueRows = nodes.body.children.find((child) => child.tag === 'ol').children;
+  const pointers = [];
+  issueRows.forEach(({ text, dataset }, index) => {
+    if (/^The next comics are in /.test(text ?? '')) {
+      const next = issueRows.slice(index).find((row) => row.dataset?.sectionalPosition);
+      pointers.push([next.dataset.sectionalPosition, text.slice('The next comics are in '.length, -1)]);
+      assert.equal(dataset?.act, undefined);
+    }
+  });
+  const [axis, standoff, civilWarII] = ['AXIS', 'Avengers: Standoff', 'Civil War II'];
+  assert.deepEqual(pointers, [
+    [2, axis], [2, standoff], [7, axis], [27, standoff],
+    [28, standoff], [28, civilWarII], [28, standoff], [28, civilWarII], [28, standoff], [31, civilWarII],
+  ]);
 });
 
 test('sectional Preview follows the exact part position and retains the current guide on failure', async (t) => {

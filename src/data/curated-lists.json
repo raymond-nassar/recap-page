@@ -521,7 +521,67 @@
       "sourceFile": "road-to-secret-empire.md",
       "out": "road_to_secret_empire.json",
       "coverIssueId": 56549,
-      "expect": 79,
+      "expect": 36,
+      "readElsewhere": [
+        {
+          "catalogId": "axis",
+          "positions": [
+            2,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "catalogId": "avengers-standoff",
+          "positions": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            36,
+            38,
+            39,
+            40,
+            41,
+            42,
+            59,
+            66
+          ]
+        },
+        {
+          "catalogId": "civil-war-ii",
+          "positions": [
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            70,
+            71,
+            72,
+            73
+          ]
+        }
+      ],
       "description": "Sam Wilson carries Steve Rogers' shield into a country divided over whether it belongs to him. Then Steve puts the uniform back on, and there are two Captain Americas. From Pleasant Hill through Civil War II, the two men wear the same star while making very different choices about whom it should protect.",
       "type": "era",
       "depth": "selected",
@@ -939,7 +999,7 @@
     {
       "id": "hickman-x-men",
       "name": "Jonathan Hickman's X-Men",
-      "description": "Jonathan Hickman's Krakoa-era X-Men story from House of X and Powers of X through Inferno, limited to issues he wrote or co-wrote.",
+      "description": "Jonathan Hickman's Krakoa-era X-Men story from House of X and Powers of X through Inferno, limited to issues he wrote or co-wrote. Start with House of X and Powers of X to read the Krakoa story from the beginning.",
       "type": "creator-run",
       "depth": "complete",
       "storyTypes": [
@@ -979,6 +1039,182 @@
       "expect": 54,
       "timeline": 2019,
       "coverIssueId": 72984
+    },
+    {
+      "id": "krakoa-house-of-x-powers-of-x",
+      "name": "Krakoa Era: House of X and Powers of X",
+      "description": "The Krakoa era begins as Charles Xavier, Magneto and Moira MacTaggert build a mutant nation on the living island of Krakoa.",
+      "type": "era",
+      "depth": "partial",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "krakoa-house-of-x-powers-of-x.md",
+      "sourcePage": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
+      "sourceSection": null,
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "out": "krakoa_house_of_x_powers_of_x.json",
+      "characters": [
+        "X-Men",
+        "Krakoa"
+      ],
+      "keywords": [
+        "Krakoa",
+        "House of X",
+        "Powers of X"
+      ],
+      "expect": 12,
+      "timeline": 2019,
+      "coverIssueId": 72984
+    },
+    {
+      "id": "krakoa-dawn-of-x",
+      "name": "Krakoa Era: Dawn of X",
+      "description": "Mutants settle into life on Krakoa across a new wave of X-Men books, leading up to X of Swords.",
+      "type": "era",
+      "depth": "partial",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "krakoa-dawn-of-x.md",
+      "sourcePage": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
+      "sourceSection": null,
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "out": "krakoa_dawn_of_x.json",
+      "characters": [
+        "X-Men",
+        "Krakoa"
+      ],
+      "keywords": [
+        "Krakoa",
+        "Dawn of X"
+      ],
+      "expect": 91,
+      "timeline": 2019,
+      "coverIssueId": 76803
+    },
+    {
+      "id": "krakoa-reign-of-x",
+      "name": "Krakoa Era: Reign of X",
+      "description": "Krakoa elects its own X-Men team and faces new threats on and off the island.",
+      "type": "era",
+      "depth": "partial",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "krakoa-reign-of-x.md",
+      "sourcePage": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
+      "sourceSection": null,
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "out": "krakoa_reign_of_x.json",
+      "characters": [
+        "X-Men",
+        "Krakoa"
+      ],
+      "keywords": [
+        "Krakoa",
+        "Reign of X"
+      ],
+      "expect": 136,
+      "timeline": 2021,
+      "coverIssueId": 90340
+    },
+    {
+      "id": "krakoa-destiny-of-x",
+      "name": "Krakoa Era: Destiny of X",
+      "description": "Mutantkind looks to its future through A.X.E.: Judgment Day and Sins of Sinister.",
+      "type": "era",
+      "depth": "partial",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "krakoa-destiny-of-x.md",
+      "sourcePage": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
+      "sourceSection": null,
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "out": "krakoa_destiny_of_x.json",
+      "characters": [
+        "X-Men",
+        "Krakoa"
+      ],
+      "keywords": [
+        "Krakoa",
+        "Destiny of X"
+      ],
+      "expect": 167,
+      "timeline": 2022,
+      "coverIssueId": 90145
+    },
+    {
+      "id": "krakoa-fall-of-x",
+      "name": "Krakoa Era: Fall of X",
+      "description": "Orchis attacks the Hellfire Gala and mutants fight to survive through the end of the Krakoa era.",
+      "type": "era",
+      "depth": "partial",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "krakoa-fall-of-x.md",
+      "sourcePage": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
+      "sourceSection": null,
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "out": "krakoa_fall_of_x.json",
+      "characters": [
+        "X-Men",
+        "Krakoa"
+      ],
+      "keywords": [
+        "Krakoa",
+        "Fall of X"
+      ],
+      "expect": 131,
+      "timeline": 2023,
+      "coverIssueId": 107204
     },
     {
       "id": "absolute-carnage",
@@ -7426,6 +7662,40 @@
       "coverIssueId": 69460
     },
     {
+      "id": "acts-of-vengeance",
+      "name": "Acts of Vengeance",
+      "description": "Loki talks villains into swapping enemies and taking on the Avengers. The order starts with Thor and ends with Avengers Annual, with Spider-Man, the X-Men and other heroes in between. Two comics from the source order aren't in the app's comic data yet, so they don't appear among this order's issues.",
+      "type": "event",
+      "depth": "partial",
+      "storyTypes": [
+        "adventure"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "acts-of-vengeance.md",
+      "sourcePage": "https://comicbookreadingorders.com/marvel/events/acts-of-vengeance-reading-order/",
+      "sourceSection": null,
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "out": "acts_of_vengeance.json",
+      "characters": [
+        "Avengers",
+        "Fantastic Four",
+        "Loki",
+        "Spider-Man",
+        "Thor",
+        "X-Men"
+      ],
+      "expect": 68,
+      "timeline": 1989,
+      "coverIssueId": 11738
+    },
+    {
       "id": "days-of-future-present",
       "name": "Days of Future Present",
       "description": "A visitor from the future unsettles the Fantastic Four and draws mutant teams into a mystery. Fantastic Four Annual begins the crossover, followed by New Mutants, X-Factor and X-Men annuals.",
@@ -9100,10 +9370,40 @@
       "timeline": 2004
     },
     {
+      "id": "avengers-disassembled-tie-ins",
+      "name": "Avengers Disassembled: Event and tie-ins",
+      "description": "The Avengers fall apart in a single terrible day. Read the whole story, including what happens to Thor, Iron Man, Captain America, Spider-Man and the Fantastic Four.",
+            "characters": [
+              "Avengers",
+              "Scarlet Witch",
+              "Wanda Maximoff",
+              "Vision",
+              "Hawkeye",
+              "Captain America",
+              "Iron Man",
+              "Doctor Strange"
+            ],
+      "type": "event",
+      "depth": "complete",
+      "beginner": false,
+      "coverIssueId": 532,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-2-disassembled/",
+      "sourceSection": "The Official Marvel Digital Comics Unlimited Event Reading Order",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "avengers_disassembled_tie_ins.json",
+      "expect": 34,
+      "timeline": 2004,
+      "sourceFile": "avengers-disassembled-tie-ins.md"
+    },
+    {
       "id": "civil-war-avengers",
       "storylines": true,
-      "name": "Civil War: Avengers and Aftermath Reading Order",
-      "description": "The Avengers grapple with superhuman registration as Civil War reaches their teammates and allies. Mark Millar's Civil War is paired with New Avengers, Young Avengers and Runaways, Warren Ellis's Thunderbolts, Mighty Avengers, the Initiative and the Illuminati.",
+      "name": "Civil War: The Avengers Side",
+      "description": "The Avengers grapple with superhuman registration as Civil War reaches their teammates and allies. Mark Millar's Civil War is paired with New Avengers, Young Avengers and Runaways.",
       "type": "event",
       "depth": "complete",
       "storyTypes": [
@@ -9115,7 +9415,7 @@
       "beginner": false,
       "group": "civil-war",
       "groupName": "Civil War",
-      "variant": "The Avengers path, through the war and past it",
+      "variant": "The Avengers path, through the war",
       "sourceFile": "civil-war-avengers.md",
       "sourcePage": "https://www.comicbookherald.com/where-do-i-start-with-avengers-trade-collections/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -9127,21 +9427,14 @@
         "Iron Man",
         "Spider-Man",
         "Luke Cage",
-        "Norman Osborn",
-        "Thunderbolts",
         "Young Avengers",
         "Runaways"
       ],
       "keywords": [
         "Civil War",
-        "The Initiative",
-        "Mighty Avengers",
-        "New Avengers",
-        "Illuminati",
-        "Thunderbolts",
-        "Warren Ellis"
+        "New Avengers"
       ],
-      "expect": 83,
+      "expect": 16,
       "timeline": 2006
     },
     {
@@ -9613,6 +9906,78 @@
       "expect": 107,
       "timeline": 2010,
       "coverIssueId": 30468
+    },
+    {
+      "id": "dark-reign-before-siege",
+      "name": "Dark Reign",
+      "description": "Norman Osborn is now the most powerful man in the country, with villains dressed as heroes at his side. Read how his rule grows, and how the heroes who refuse to serve him fight back, before he marches on Asgard.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "political",
+        "thriller"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "dark-reign-before-siege.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/blob/main/src/data/orders/dark-reign-before-siege.md",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Dark Reign and Siege guides",
+      "sourceLicense": null,
+      "sectionKind": "reading-blocks",
+      "out": "dark_reign_before_siege.json",
+      "characters": [
+        "Norman Osborn",
+        "Dark Avengers",
+        "Avengers",
+        "Thunderbolts",
+        "Deadpool"
+      ],
+      "keywords": [
+        "Dark Reign",
+        "Dark Avengers",
+        "New Avengers",
+        "Mighty Avengers",
+        "Avengers: The Initiative",
+        "Thunderbolts",
+        "Utopia",
+        "Deadpool"
+      ],
+      "expect": 78,
+      "timeline": 2010,
+      "coverIssueId": 23175
+    },
+    {
+      "id": "siege-tie-ins",
+      "name": "Siege: Event and tie-ins",
+      "description": "Norman Osborn leads his Dark Avengers against Asgard. Read the full battle along with every tie-in that ends the Dark Reign.",
+            "characters": [
+              "Avengers",
+              "Dark Avengers",
+              "Thunderbolts",
+              "Norman Osborn",
+              "Thor",
+              "Loki"
+            ],
+      "type": "event",
+      "depth": "partial",
+      "beginner": false,
+      "coverIssueId": 30468,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "siege_tie_ins.json",
+      "expect": 38,
+      "timeline": 2010,
+      "sourceFile": "siege-tie-ins.md"
     },
     {
       "id": "doomwar",
@@ -11715,6 +12080,547 @@
       "id": "civil-war-to-secret-invasion",
       "name": "Civil War to Secret Invasion",
       "year": 2007,
+      "retired": true,
+      "storylines": [
+        {
+          "catalogId": "planet-hulk",
+          "positions": [
+            [
+              1,
+              15
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-iron-man-and-captain-america-after-civil-war",
+          "name": "Iron Man and Captain America after Civil War",
+          "description": "Tony Stark runs S.H.I.E.L.D. while the world mourns Captain America.",
+          "positions": [
+            [
+              16,
+              19
+            ],
+            [
+              34,
+              58
+            ],
+            [
+              184,
+              189
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-avengers-after-civil-war",
+          "name": "The Avengers after Civil War",
+          "description": "The Mighty Avengers, the Initiative and the New Avengers go their separate ways.",
+          "positions": [
+            [
+              59,
+              72
+            ],
+            [
+              83,
+              92
+            ],
+            [
+              115,
+              139
+            ]
+          ],
+          "additions": [
+            {
+              "after": 69,
+              "issueId": 21001,
+              "from": {
+                "listId": "civil-war-avengers",
+                "position": 64
+              },
+              "detailsFrom": "nick-fury-reading-order"
+            }
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-spider-man-after-civil-war",
+          "name": "Spider-Man after Civil War",
+          "description": "Peter Parker deals with the fallout of revealing who he is.",
+          "positions": [
+            [
+              93,
+              114
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-street-level-heroes",
+          "name": "Street-level heroes",
+          "description": "The Punisher, Moon Knight, Ghost Rider and other street heroes face the new law.",
+          "positions": [
+            [
+              140,
+              147
+            ],
+            [
+              160,
+              168
+            ],
+            [
+              246,
+              251
+            ],
+            [
+              299,
+              305
+            ],
+            [
+              348,
+              353
+            ],
+            [
+              400,
+              414
+            ],
+            [
+              467,
+              473
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-new-heroes-and-teams",
+          "name": "New heroes and teams",
+          "description": "Ms. Marvel, the Runaways, She-Hulk and others find their place after the war.",
+          "positions": [
+            [
+              196,
+              234
+            ],
+            [
+              269,
+              274
+            ],
+            [
+              384,
+              399
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-other-worlds-and-futures",
+          "name": "Other worlds and futures",
+          "description": "Stories set in other realities and possible futures, from Spider-Girl to the Exiles.",
+          "positions": [
+            [
+              190,
+              195
+            ],
+            [
+              275,
+              298
+            ],
+            [
+              315,
+              347
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-x-men-after-civil-war",
+          "name": "X-Men after Civil War",
+          "description": "The X-Men and their students rebuild with only a handful of mutants left.",
+          "positions": [
+            [
+              172,
+              183
+            ],
+            [
+              235,
+              245
+            ],
+            [
+              252,
+              268
+            ],
+            [
+              306,
+              314
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-road-to-messiah-complex",
+          "name": "Road to Messiah Complex",
+          "description": "Wolverine, X-Factor and the X-Men head toward the birth of the first new mutant.",
+          "positions": [
+            [
+              415,
+              426
+            ],
+            [
+              431,
+              458
+            ],
+            [
+              499,
+              508
+            ]
+          ]
+        },
+        {
+          "catalogId": "messiah-complex",
+          "positions": [
+            [
+              459,
+              461
+            ],
+            [
+              509,
+              511
+            ]
+          ]
+        },
+        {
+          "catalogId": "x-men-divided-we-stand",
+          "positions": [
+            [
+              427,
+              430
+            ],
+            [
+              462,
+              466
+            ],
+            [
+              512,
+              521
+            ],
+            [
+              529,
+              533
+            ],
+            [
+              535,
+              545
+            ],
+            [
+              868,
+              868
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-x-men-after-messiah-complex",
+          "name": "X-Men after Messiah Complex",
+          "description": "The X-Men go their own ways, and the first class remembers the early days.",
+          "positions": [
+            [
+              522,
+              528
+            ],
+            [
+              534,
+              534
+            ],
+            [
+              695,
+              710
+            ]
+          ]
+        },
+        {
+          "catalogId": "silent-war",
+          "positions": [
+            [
+              479,
+              484
+            ]
+          ]
+        },
+        {
+          "catalogId": "world-war-hulk",
+          "positions": [
+            [
+              20,
+              21
+            ],
+            [
+              73,
+              74
+            ],
+            [
+              148,
+              148
+            ],
+            [
+              169,
+              169
+            ],
+            [
+              354,
+              355
+            ],
+            [
+              474,
+              478
+            ],
+            [
+              485,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-after-world-war-hulk",
+          "name": "After World War Hulk",
+          "description": "The series that paused for World War Hulk pick up where they left off.",
+          "positions": [
+            [
+              22,
+              33
+            ],
+            [
+              75,
+              82
+            ],
+            [
+              149,
+              159
+            ],
+            [
+              170,
+              171
+            ],
+            [
+              356,
+              383
+            ],
+            [
+              489,
+              489
+            ],
+            [
+              496,
+              498
+            ]
+          ]
+        },
+        {
+          "catalogId": "world-war-hulk-aftersmash",
+          "positions": [
+            [
+              486,
+              488
+            ],
+            [
+              490,
+              495
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-daredevil-iron-fist-and-penance",
+          "name": "Daredevil, Iron Fist and Penance",
+          "description": "Daredevil, Iron Fist and Penance each face their darkest days.",
+          "positions": [
+            [
+              546,
+              573
+            ],
+            [
+              586,
+              612
+            ],
+            [
+              790,
+              794
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-spider-man-brand-new-day",
+          "name": "Spider-Man: Brand New Day",
+          "description": "Spider-Man starts over with a fresh life and new enemies.",
+          "positions": [
+            [
+              613,
+              621
+            ],
+            [
+              640,
+              672
+            ],
+            [
+              691,
+              694
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-fantastic-four-black-panther-and-silver-surfer",
+          "name": "Fantastic Four, Black Panther and Silver Surfer",
+          "description": "The Fantastic Four and their closest allies after the war.",
+          "positions": [
+            [
+              622,
+              639
+            ],
+            [
+              673,
+              685
+            ],
+            [
+              711,
+              714
+            ],
+            [
+              819,
+              822
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-teams-and-legends",
+          "name": "Teams and legends",
+          "description": "Thor returns, and teams old and new step up.",
+          "positions": [
+            [
+              574,
+              585
+            ],
+            [
+              686,
+              690
+            ],
+            [
+              715,
+              745
+            ],
+            [
+              823,
+              827
+            ],
+            [
+              862,
+              867
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-cosmic-heroes",
+          "name": "Cosmic heroes",
+          "description": "Nova and his allies fight for the galaxy.",
+          "positions": [
+            [
+              746,
+              748
+            ],
+            [
+              758,
+              763
+            ],
+            [
+              785,
+              789
+            ]
+          ]
+        },
+        {
+          "catalogId": "annihilation-conquest",
+          "positions": [
+            [
+              749,
+              757
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-iron-man-and-captain-america-before-secret-invasion",
+          "name": "Iron Man and Captain America before Secret Invasion",
+          "description": "Iron Man and the new Captain America on the eve of the invasion.",
+          "positions": [
+            [
+              769,
+              774
+            ],
+            [
+              779,
+              784
+            ],
+            [
+              881,
+              887
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-other-worlds",
+          "name": "Other worlds",
+          "description": "Zombies, Exiles and other realities before the invasion.",
+          "positions": [
+            [
+              809,
+              818
+            ],
+            [
+              836,
+              861
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-odd-ones-out",
+          "name": "Odd ones out",
+          "description": "Smaller stories, from MODOK's heist to Howard the Duck.",
+          "positions": [
+            [
+              764,
+              768
+            ],
+            [
+              775,
+              778
+            ],
+            [
+              795,
+              808
+            ],
+            [
+              828,
+              835
+            ],
+            [
+              888,
+              898
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-avengers-before-secret-invasion",
+          "name": "The Avengers before Secret Invasion",
+          "description": "The Avengers and the Illuminati find the first signs of the Skrull invasion.",
+          "positions": [
+            [
+              869,
+              880
+            ],
+            [
+              899,
+              903
+            ]
+          ],
+          "additions": [
+            {
+              "after": 880,
+              "issueId": 3984,
+              "from": {
+                "listId": "civil-war-avengers",
+                "position": 78
+              },
+              "detailsFrom": "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide"
+            }
+          ]
+        }
+      ],
       "layout": {
         "guideId": "civil-war-to-secret-invasion",
         "positionCount": 903,

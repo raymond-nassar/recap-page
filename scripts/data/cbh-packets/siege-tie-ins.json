@@ -1,0 +1,642 @@
+{
+  "schemaVersion": 1,
+  "id": "siege-tie-ins",
+  "inventoryId": "siege",
+  "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
+  "sourceSection": "The Complete Issue by Issue Reading Order List",
+  "sourceRetrievedAt": "2026-11-30",
+  "sourceProvider": "comic-book-herald",
+  "sourceBoundary": "The exact 39 issue references under \"The Complete Issue by Issue Reading Order List\", in displayed order. Origins of the Siege #1 at position 3 is kept as an open published-metadata gap. The untitled Fallen entry at position 32 is resolved by an owner identity decision.",
+  "excludedSourceReferences": [
+    "Introductory prose",
+    "Siege trade reading order and its contents notes",
+    "Previous and Next links",
+    "Page support and reader interactions"
+  ],
+  "canonicalSourcePositions": true,
+  "sourceOccurrenceCount": 39,
+  "sourceGaps": [
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Origins of the Siege #1",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Origins of Siege",
+      "seriesYear": 2009,
+      "issueNumber": "1",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-11-30",
+      "auditBasis": "The source places Origins of the Siege #1 third, between Avengers: The Initiative #31 and Siege #1. The vendored series index has no Origins of Siege series. Provider searches for Origins of Siege, Origins Siege and Siege Prologue returned 0 results, and Siege 2009 returned 5 results (Siege #1 to #4 and Siege: Storming Asgard) without an Origins one-shot. An independent bibliographic record retrieved on 2026-11-30 identifies the comic as Origins of Siege (2009) #1, Marvel issue 29929 in series 9174, published 2009-12-30, but the provider detail endpoint returned HTTP 404 for issue 29929 on 2026-11-30, as it did for the nearby id 29832. Without provider metadata the row cannot be published, so the position stays an open metadata gap. This bounds only these queries, not publication, provider-wide metadata or subscription availability.",
+      "evidenceSources": [
+        {
+          "kind": "bibliographic-issue",
+          "url": "https://www.marvelcomicsdb.com/comics/29929",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "bibliographic-series",
+          "url": "https://www.marvelcomicsdb.com/series/9174",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/issues/29832",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/issues/29929",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Origins%20of%20Siege",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Origins%20Siege",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Siege%202009",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Siege%20Prologue",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1629",
+          "retrievedAt": "2026-11-30"
+        }
+      ],
+      "evidenceDigest": "fcd3119cfca63ce9dbefa44d3e8a89fb79dd4c9aed6334dbd2e1504f4ff33b34"
+    }
+  ],
+  "sourceGapResolutions": [
+    {
+      "sourcePosition": 32,
+      "previousSourceIssueReference": "Fallen (not official title at present)",
+      "previousSourceRangeReference": null,
+      "previousNormalizedSeriesTitle": "Fallen",
+      "previousSeriesYear": null,
+      "previousIssueNumber": "null",
+      "resolutionKind": "exact-issue",
+      "selectedIssueId": 35053,
+      "resolvedNormalizedSeriesTitle": "Sentry: Fallen Sun",
+      "resolvedSeriesYear": 2010,
+      "resolvedIssueNumber": "1",
+      "checkedAt": "2026-11-30",
+      "auditBasis": "Owner identity decision, not an inferred match. The source places an entry it labels \"Fallen (not official title at present)\" 32nd, between Dark Avengers #16 and Mighty Avengers #36, with no official title, series or issue number. Provider searches for Fallen Sun, Sentry Fallen and Fallen 2010 each returned one result, Sentry: Fallen Sun (2010) #1, issue 35053, whose provider detail record returned HTTP 200 with an on-sale date of 2010-05-12. A contemporary review published as \"The Fallen #1\" on 2010-05-12 carries an editor note that the full title is \"The Sentry: Fallen Sun\". The lane did not adopt that candidate on its own. On 2026-11-30 the owner, raymond-nassar, answering the 5.1.0 coordinator, chose to use Sentry: Fallen Sun (2010) #1 for this position, and that answer is recorded on the tracking Issue.",
+      "evidenceSources": [
+        {
+          "kind": "contemporary-listing-report",
+          "url": "https://www.cbr.com/the-fallen-1/",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/issues/35053",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Fallen%202010",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Fallen%20Sun",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Sentry%20Fallen",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "owner-gap-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1630",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "owner-identity-decision",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1630#issuecomment-7301319876",
+          "retrievedAt": "2026-11-30"
+        }
+      ],
+      "evidenceDigest": "ab59d71c9085b5c6967c72af119ae081b7f64a6e095533b7bcdbacebe88359c6"
+    }
+  ],
+  "expectedCount": 38,
+  "proposedManifest": {
+    "id": "siege-tie-ins",
+    "name": "Siege: Event and tie-ins",
+    "description": "Norman Osborn leads his Dark Avengers against Asgard. Read the full battle along with every tie-in that ends the Dark Reign.",
+    "characters": [
+      "Avengers",
+      "Dark Avengers",
+      "Thunderbolts",
+      "Norman Osborn",
+      "Thor",
+      "Loki"
+    ],
+    "type": "event",
+    "depth": "partial",
+    "beginner": false,
+    "coverIssueId": 30468,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
+    "sourceSection": "The Complete Issue by Issue Reading Order List",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "siege_tie_ins.json",
+    "expect": 38,
+    "timeline": 2010,
+    "sourceFile": "siege-tie-ins.md"
+  },
+  "insertionAnchor": {
+    "beforeId": "doomwar"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Siege: The Cabal",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege: The Cabal",
+      "seriesYear": 2010,
+      "issueNumber": "1",
+      "seriesId": 9057,
+      "candidateIssueId": 28078,
+      "manualSeriesSelectionApproved": true,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Avengers: The Initiative #31",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Avengers: The Initiative",
+      "seriesYear": 2007,
+      "issueNumber": "31",
+      "seriesId": 1945,
+      "candidateIssueId": 27548,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Siege #1",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege",
+      "seriesYear": 2009,
+      "issueNumber": "1",
+      "seriesId": 9178,
+      "candidateIssueId": 30468,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 5,
+      "sourceIssueReference": "Avengers: The Initiative #32",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Avengers: The Initiative",
+      "seriesYear": 2007,
+      "issueNumber": "32",
+      "seriesId": 1945,
+      "candidateIssueId": 27549,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 6,
+      "sourceIssueReference": "Dark Avengers #13",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Dark Avengers",
+      "seriesYear": 2009,
+      "issueNumber": "13",
+      "seriesId": 6599,
+      "candidateIssueId": 29594,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 7,
+      "sourceIssueReference": "Dark Wolverine #82",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Dark Wolverine",
+      "seriesYear": 2009,
+      "issueNumber": "82",
+      "seriesId": 7707,
+      "candidateIssueId": 24925,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 8,
+      "sourceIssueReference": "New Avengers #61",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "New Avengers",
+      "seriesYear": 2004,
+      "issueNumber": "61",
+      "seriesId": 753,
+      "candidateIssueId": 29016,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 9,
+      "sourceIssueReference": "Siege: Embedded #1",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege: Embedded",
+      "seriesYear": 2010,
+      "issueNumber": "1",
+      "seriesId": 9184,
+      "candidateIssueId": 30192,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 10,
+      "sourceIssueReference": "Siege: Storming Asgard – Heroes & Villains",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege: Storming Asgard - Heroes & Villains",
+      "seriesYear": 2009,
+      "issueNumber": "1",
+      "seriesId": 9195,
+      "candidateIssueId": 25887,
+      "manualSeriesSelectionApproved": true,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 11,
+      "sourceIssueReference": "Siege #2",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege",
+      "seriesYear": 2009,
+      "issueNumber": "2",
+      "seriesId": 9178,
+      "candidateIssueId": 30469,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "Avengers: The Initiative #33",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Avengers: The Initiative",
+      "seriesYear": 2007,
+      "issueNumber": "33",
+      "seriesId": 1945,
+      "candidateIssueId": 29816,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 13,
+      "sourceIssueReference": "Dark Avengers #14",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Dark Avengers",
+      "seriesYear": 2009,
+      "issueNumber": "14",
+      "seriesId": 6599,
+      "candidateIssueId": 29595,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 14,
+      "sourceIssueReference": "Dark Wolverine #83",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Dark Wolverine",
+      "seriesYear": 2009,
+      "issueNumber": "83",
+      "seriesId": 7707,
+      "candidateIssueId": 24926,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 15,
+      "sourceIssueReference": "New Avengers #62",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "New Avengers",
+      "seriesYear": 2004,
+      "issueNumber": "62",
+      "seriesId": 753,
+      "candidateIssueId": 29017,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 16,
+      "sourceIssueReference": "Siege: Embedded #2",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege: Embedded",
+      "seriesYear": 2010,
+      "issueNumber": "2",
+      "seriesId": 9184,
+      "candidateIssueId": 30193,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 17,
+      "sourceIssueReference": "Thor #607",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thor",
+      "seriesYear": 2007,
+      "issueNumber": "607",
+      "seriesId": 2473,
+      "candidateIssueId": 26694,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 18,
+      "sourceIssueReference": "Thunderbolts #141",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thunderbolts",
+      "seriesYear": 2006,
+      "issueNumber": "141",
+      "seriesId": 18527,
+      "candidateIssueId": 29834,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 19,
+      "sourceIssueReference": "Siege #3",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege",
+      "seriesYear": 2009,
+      "issueNumber": "3",
+      "seriesId": 9178,
+      "candidateIssueId": 30470,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 20,
+      "sourceIssueReference": "Avengers: The Initiative #34",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Avengers: The Initiative",
+      "seriesYear": 2007,
+      "issueNumber": "34",
+      "seriesId": 1945,
+      "candidateIssueId": 29817,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 21,
+      "sourceIssueReference": "Dark Avengers #15",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Dark Avengers",
+      "seriesYear": 2009,
+      "issueNumber": "15",
+      "seriesId": 6599,
+      "candidateIssueId": 29596,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 22,
+      "sourceIssueReference": "Dark Wolverine #84",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Dark Wolverine",
+      "seriesYear": 2009,
+      "issueNumber": "84",
+      "seriesId": 7707,
+      "candidateIssueId": 30384,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 23,
+      "sourceIssueReference": "Mighty Avengers #35",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "The Mighty Avengers",
+      "seriesYear": 2007,
+      "issueNumber": "35",
+      "seriesId": 1866,
+      "candidateIssueId": 29289,
+      "manualSeriesSelectionApproved": true,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 24,
+      "sourceIssueReference": "New Avengers #63",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "New Avengers",
+      "seriesYear": 2004,
+      "issueNumber": "63",
+      "seriesId": 753,
+      "candidateIssueId": 29018,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 25,
+      "sourceIssueReference": "New Mutants #11",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "New Mutants",
+      "seriesYear": 2009,
+      "issueNumber": "11",
+      "seriesId": 7455,
+      "candidateIssueId": 30484,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 26,
+      "sourceIssueReference": "Siege: Embedded #3",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege: Embedded",
+      "seriesYear": 2010,
+      "issueNumber": "3",
+      "seriesId": 9184,
+      "candidateIssueId": 30194,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 27,
+      "sourceIssueReference": "Thor #608",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thor",
+      "seriesYear": 2007,
+      "issueNumber": "608",
+      "seriesId": 2473,
+      "candidateIssueId": 30570,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 28,
+      "sourceIssueReference": "Thunderbolts #142",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thunderbolts",
+      "seriesYear": 2006,
+      "issueNumber": "142",
+      "seriesId": 18527,
+      "candidateIssueId": 29835,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 29,
+      "sourceIssueReference": "Siege #4",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege",
+      "seriesYear": 2009,
+      "issueNumber": "4",
+      "seriesId": 9178,
+      "candidateIssueId": 30471,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 30,
+      "sourceIssueReference": "Avengers: The Initiative #35",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Avengers: The Initiative",
+      "seriesYear": 2007,
+      "issueNumber": "35",
+      "seriesId": 1945,
+      "candidateIssueId": 29931,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 31,
+      "sourceIssueReference": "Dark Avengers #16",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Dark Avengers",
+      "seriesYear": 2009,
+      "issueNumber": "16",
+      "seriesId": 6599,
+      "candidateIssueId": 29933,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 32,
+      "sourceIssueReference": "Fallen (not official title at present)",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Sentry: Fallen Sun",
+      "seriesYear": 2010,
+      "issueNumber": "1",
+      "seriesId": 12348,
+      "candidateIssueId": 35053,
+      "manualSeriesSelectionApproved": true,
+      "selectionNote": "Owner identity decision: the source names only a placeholder, and the owner chose Sentry: Fallen Sun (2010) #1 for it."
+    },
+    {
+      "sourcePosition": 33,
+      "sourceIssueReference": "Mighty Avengers #36",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "The Mighty Avengers",
+      "seriesYear": 2007,
+      "issueNumber": "36",
+      "seriesId": 1866,
+      "candidateIssueId": 29939,
+      "manualSeriesSelectionApproved": true,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 34,
+      "sourceIssueReference": "New Avengers #64",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "New Avengers",
+      "seriesYear": 2004,
+      "issueNumber": "64",
+      "seriesId": 753,
+      "candidateIssueId": 29944,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 35,
+      "sourceIssueReference": "Siege: Embedded #4",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege: Embedded",
+      "seriesYear": 2010,
+      "issueNumber": "4",
+      "seriesId": 9184,
+      "candidateIssueId": 30195,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 36,
+      "sourceIssueReference": "Thor #609",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thor",
+      "seriesYear": 2007,
+      "issueNumber": "609",
+      "seriesId": 2473,
+      "candidateIssueId": 30571,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 37,
+      "sourceIssueReference": "Thor #610",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thor",
+      "seriesYear": 2007,
+      "issueNumber": "610",
+      "seriesId": 2473,
+      "candidateIssueId": 30572,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 38,
+      "sourceIssueReference": "Thunderbolts #143",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thunderbolts",
+      "seriesYear": 2006,
+      "issueNumber": "143",
+      "seriesId": 18527,
+      "candidateIssueId": 29862,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourcePosition": 39,
+      "sourceIssueReference": "New Avengers Finale One-Shot",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "New Avengers Finale",
+      "seriesYear": 2010,
+      "issueNumber": "1",
+      "seriesId": 9720,
+      "candidateIssueId": 31473,
+      "manualSeriesSelectionApproved": true,
+      "selectionNote": null
+    }
+  ],
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Independent stronger-model source review for Issue #1626 (Claude Opus 5.5, session 5226ce0d, record source-review-1626.md) re-read the checklist on 2026-11-30, confirmed 39 source positions as 38 exact rows and one open metadata gap (#1629), reproduced the gap audit, confirmed position 32 records the owner identity decision on #1630 rather than an inferred match, and accepted the packet with no blocking findings. This is a model review, not human approval.",
+    "reviewedAt": "2026-11-30"
+  },
+  "packetDigest": "7ec39092946d1111ec786ec8d931febd7603bceb5a03cdadf44217c06e065f72"
+}

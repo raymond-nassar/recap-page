@@ -476,10 +476,9 @@ export function createCatalogPresentation({
         const yearId = `${idPrefix}-year-${year}`;
         const grids = [el('div', { class: 'catalog-grid timeline-year-cards' })];
         let gridFilled = false;
-        for (const era of erasLeading.get(year) ?? []) {
-          grids[0].append(eraStop(era));
-          gridFilled = true;
-        }
+        // A stop leading the year follows the period marker that opens it, if one does, so a section
+        // heading stands directly over its own cards rather than above the period's name (#1594).
+        let leading = erasLeading.get(year) ?? [];
         for (const story of yearStories) {
           // A period that starts inside a year closes the grid and opens a new one under its own
           // heading, because the grid's equal row heights would stretch a spanning heading to a card.
@@ -494,6 +493,8 @@ export function createCatalogPresentation({
             if (!gridFilled) grids.pop();
             grids.push(marker, el('div', { class: 'catalog-grid timeline-year-cards' }));
           }
+          for (const era of leading) grids[grids.length - 1].append(eraStop(era));
+          leading = [];
           gridFilled = true;
           grids[grids.length - 1].append((story.placement ? placementCard : catalogCard)(story, {
             ...cardOptions,

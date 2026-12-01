@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "trims": [
+    {
+      "id": "civil-war-avengers",
+      "decision": "https://github.com/raymond-nassar/recap-page/issues/1594",
+      "decidedAt": "2026-11-30",
+      "keptCount": 16,
+      "priorIssueIdsSha256": "11e3c920816160dec57397adbdf61e8ebbfa9539abc63a65fc0ef5e499001897",
+      "editionLinksFrom": [
+        "civil-war-to-secret-invasion-avengers-after-civil-war"
+      ],
+      "removed": [
+        {
+          "position": 17,
+          "issueId": 5812
+        },
+        {
+          "position": 18,
+          "issueId": 5965
+        },
+        {
+          "position": 19,
+          "issueId": 6121
+        },
+        {
+          "position": 20,
+          "issueId": 6262
+        },
+        {
+          "position": 21,
+          "issueId": 13439
+        },
+        {
+          "position": 22,
+          "issueId": 15820
+        },
+        {
+          "position": 23,
+          "issueId": 16123
+        },
+        {
+          "position": 24,
+          "issueId": 16472
+        },
+        {
+          "position": 25,
+          "issueId": 16473
+        },
+        {
+          "position": 26,
+          "issueId": 17597
+        },
+        {
+          "position": 27,
+          "issueId": 20839
+        },
+        {
+          "position": 28,
+          "issueId": 21335
+        },
+        {
+          "position": 29,
+          "issueId": 5413
+        },
+        {
+          "position": 30,
+          "issueId": 5963
+        },
+        {
+          "position": 31,
+          "issueId": 6122
+        },
+        {
+          "position": 32,
+          "issueId": 6265
+        },
+        {
+          "position": 33,
+          "issueId": 13437
+        },
+        {
+          "position": 34,
+          "issueId": 15819
+        },
+        {
+          "position": 35,
+          "issueId": 6097
+        },
+        {
+          "position": 36,
+          "issueId": 6301
+        },
+        {
+          "position": 37,
+          "issueId": 13477
+        },
+        {
+          "position": 38,
+          "issueId": 15855
+        },
+        {
+          "position": 39,
+          "issueId": 15965
+        },
+        {
+          "position": 40,
+          "issueId": 16519
+        },
+        {
+          "position": 41,
+          "issueId": 21247
+        },
+        {
+          "position": 42,
+          "issueId": 21393
+        },
+        {
+          "position": 43,
+          "issueId": 21565
+        },
+        {
+          "position": 44,
+          "issueId": 21761
+        },
+        {
+          "position": 45,
+          "issueId": 22330
+        },
+        {
+          "position": 46,
+          "issueId": 22524
+        },
+        {
+          "position": 47,
+          "issueId": 22935
+        },
+        {
+          "position": 48,
+          "issueId": 23132
+        },
+        {
+          "position": 49,
+          "issueId": 24549
+        },
+        {
+          "position": 50,
+          "issueId": 23975
+        },
+        {
+          "position": 51,
+          "issueId": 24174
+        },
+        {
+          "position": 52,
+          "issueId": 24539
+        },
+        {
+          "position": 53,
+          "issueId": 6232
+        },
+        {
+          "position": 54,
+          "issueId": 13489
+        },
+        {
+          "position": 55,
+          "issueId": 15869
+        },
+        {
+          "position": 56,
+          "issueId": 15976
+        },
+        {
+          "position": 57,
+          "issueId": 16162
+        },
+        {
+          "position": 58,
+          "issueId": 16542
+        },
+        {
+          "position": 59,
+          "issueId": 17247
+        },
+        {
+          "position": 60,
+          "issueId": 17627
+        },
+        {
+          "position": 61,
+          "issueId": 20670
+        },
+        {
+          "position": 62,
+          "issueId": 20865
+        },
+        {
+          "position": 63,
+          "issueId": 20866
+        },
+        {
+          "position": 64,
+          "issueId": 21001
+        },
+        {
+          "position": 65,
+          "issueId": 16543
+        },
+        {
+          "position": 66,
+          "issueId": 17397
+        },
+        {
+          "position": 67,
+          "issueId": 17638
+        },
+        {
+          "position": 68,
+          "issueId": 20679
+        },
+        {
+          "position": 69,
+          "issueId": 20877
+        },
+        {
+          "position": 70,
+          "issueId": 21012
+        },
+        {
+          "position": 71,
+          "issueId": 21226
+        },
+        {
+          "position": 72,
+          "issueId": 15938
+        },
+        {
+          "position": 73,
+          "issueId": 16121
+        },
+        {
+          "position": 74,
+          "issueId": 16469
+        },
+        {
+          "position": 75,
+          "issueId": 16470
+        },
+        {
+          "position": 76,
+          "issueId": 17225
+        },
+        {
+          "position": 77,
+          "issueId": 17357
+        },
+        {
+          "position": 78,
+          "issueId": 3984
+        },
+        {
+          "position": 79,
+          "issueId": 5723
+        },
+        {
+          "position": 80,
+          "issueId": 5864
+        },
+        {
+          "position": 81,
+          "issueId": 13481
+        },
+        {
+          "position": 82,
+          "issueId": 15968
+        },
+        {
+          "position": 83,
+          "issueId": 17254
+        }
+      ]
+    }
+  ]
+}

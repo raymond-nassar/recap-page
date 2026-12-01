@@ -8,7 +8,10 @@ import {
   digestCanonicalJson, packetDigestFor, sourcePositionsForPacket,
 } from '../../scripts/lib/cbh-inventory.mjs';
 import { identityCorrections } from '../../src/data/identityCorrections.js';
-import { beforeSetupGuideDescriptionEntry, descriptionManifestAtReview } from './reading-list-correction-history.mjs';
+import {
+  beforeKrakoaPointerEntry, beforeSetupGuideDescriptionEntry, descriptionManifestAtReview,
+} from './reading-list-correction-history.mjs';
+import { beforeAvengersSideTrimEntry, beforeAvengersSideTrimOrders } from './avengers-side-history.mjs';
 import {
   beforeUltimateSelectionEntry, beforeUltimateSelectionOrders,
   beforeUltimateSelectionPayloadText, beforeUltimateSelectionCatalogEntry,
@@ -120,7 +123,7 @@ export function publishedBeforeXgoldIssueIds() {
 }
 
 export function beforeWolverineCorrectionEntry(entry) {
-  entry = beforeSetupGuideDescriptionEntry(beforeUltimateSelectionEntry(entry));
+  entry = beforeKrakoaPointerEntry(beforeSetupGuideDescriptionEntry(beforeUltimateSelectionEntry(entry)));
   if (entry.id !== ledger.id) return entry;
   const { originalIds, currentIds } = correctionHistory();
   assert.ok([originalIds.length, currentIds.length].includes(entry.expect));
@@ -148,11 +151,11 @@ export function beforeWolverineCorrectionOrders(orders) {
 }
 
 export function wolverineLibraryAtReview(manifest, orders, expectedDigest) {
-  const matches = (projected) => {
+  const matches = (projected, reviewed = manifest) => {
     const vectors = projected.map((order) => ({
       id: order.id ?? order.orderId, issueIds: order.issueIds.map(String),
     }));
-    return descriptionManifestAtReview(manifest, vectors, expectedDigest);
+    return descriptionManifestAtReview(reviewed, vectors, expectedDigest);
   };
   const current = (value) => value;
   if (matches(orders)) return { manifest, orders, projectOrders: current };
@@ -195,6 +198,14 @@ export function wolverineLibraryAtReview(manifest, orders, expectedDigest) {
   const intermediate = beforeSuccessor(published);
   if (matches(intermediate)) return { manifest, orders: intermediate,
     projectOrders: (value) => beforeSuccessor(beforeXgold(value)) };
+  // Every recorded review predates the Avengers Side trim, so one that saw the library after the
+  // Wolverine correction also saw that list whole. Only its exact recorded digest selects this.
+  const untrimmedManifest = { ...manifest, lists: manifest.lists.map(beforeAvengersSideTrimEntry) };
+  for (const project of [current, beforeXgold, (value) => beforeSuccessor(beforeXgold(value))]) {
+    const projectOrders = (value) => project(beforeAvengersSideTrimOrders(value));
+    const untrimmed = projectOrders(orders);
+    if (matches(untrimmed, untrimmedManifest)) return { manifest: untrimmedManifest, orders: untrimmed, projectOrders };
+  }
   return {
     manifest: beforeWolverineCorrectionManifest(manifest),
     orders: beforeWolverineCorrectionOrders(orders),

@@ -1,0 +1,1156 @@
+{
+  "id": "siege-tie-ins",
+  "name": "Siege: Event and tie-ins",
+  "description": "Norman Osborn leads his Dark Avengers against Asgard. Read the full battle along with every tie-in that ends the Dark Reign.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
+  "sourceSection": "The Complete Issue by Issue Reading Order List",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-01T07:35:13.421Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 38,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 28078,
+      "title": "Siege: The Cabal (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/28078/siege_the_cabal_2010_1",
+      "seriesId": 9057,
+      "seriesName": "Siege: The Cabal (2010)",
+      "onSale": "2009-12-03T00:00:00+0000",
+      "mu": "2011-04-01T00:00:00+0000",
+      "digitalId": 17360,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/517aed561bcd5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "David Finch",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Gaudiano",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Lark",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27548,
+      "title": "Avengers: The Initiative (2007) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/27548/avengers_the_initiative_2007_31",
+      "seriesId": 1945,
+      "seriesName": "Avengers: The Initiative (2007 - 2010)",
+      "onSale": "2009-12-23T00:00:00+0000",
+      "mu": "2010-11-16T00:00:00+0000",
+      "digitalId": 17393,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/4e95d72bcf5c8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roger Bonet",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Yardin",
+          "role": "penciler"
+        },
+        {
+          "name": "Rafa Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30468,
+      "title": "Siege (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/30468/siege_2009_1",
+      "seriesId": 9178,
+      "seriesName": "Siege (2009)",
+      "onSale": "2010-01-06T00:00:00+0000",
+      "mu": "2010-12-20T00:00:00+0000",
+      "digitalId": 13748,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/59c2d0c4a857a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27549,
+      "title": "Avengers: The Initiative (2007) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/27549/avengers_the_initiative_2007_32",
+      "seriesId": 1945,
+      "seriesName": "Avengers: The Initiative (2007 - 2010)",
+      "onSale": "2010-01-27T00:00:00+0000",
+      "mu": "2010-11-19T00:00:00+0000",
+      "digitalId": 17426,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/4e95daaf4146b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rebecca Buchman",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Yardin",
+          "role": "penciler"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29594,
+      "title": "Dark Avengers (2009) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/29594/dark_avengers_2009_13",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2010-01-20T00:00:00+0000",
+      "mu": "2010-09-14T00:00:00+0000",
+      "digitalId": 14682,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/52c5c387a0455",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24925,
+      "title": "Dark Wolverine (2009) #82",
+      "number": "82",
+      "url": "https://www.marvel.com/comics/issue/24925/dark_wolverine_2009_82",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2010-01-20T00:00:00+0000",
+      "mu": "2010-09-29T00:00:00+0000",
+      "digitalId": 14676,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/52c5cc98a2332",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29016,
+      "title": "New Avengers (2004) #61",
+      "number": "61",
+      "url": "https://www.marvel.com/comics/issue/29016/new_avengers_2004_61",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2010-01-27T00:00:00+0000",
+      "mu": "2011-06-06T00:00:00+0000",
+      "digitalId": 13721,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/5773e4eca07ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Serge Lapointe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30192,
+      "title": "Siege: Embedded (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/30192/siege_embedded_2010_1",
+      "seriesId": 9184,
+      "seriesName": "Siege: Embedded (2010)",
+      "onSale": "2010-01-06T00:00:00+0000",
+      "mu": "2011-04-07T00:00:00+0000",
+      "digitalId": 17974,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/59c41ea121297",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Reed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25887,
+      "title": "Siege: Storming Asgard - Heroes & Villains (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/25887/siege_storming_asgard_-_heroes_villains_2009_1",
+      "seriesId": 9195,
+      "seriesName": "Siege: Storming Asgard - Heroes & Villains (2009)",
+      "onSale": "2010-01-27T00:00:00+0000",
+      "mu": "2018-05-07T00:00:00+0000",
+      "digitalId": 18275,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/5aeb5c4f53e19",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Various",
+          "role": "penciler"
+        },
+        {
+          "name": "Dugan Trodglen",
+          "role": "writer"
+        },
+        {
+          "name": "Jess Harrold",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30469,
+      "title": "Siege (2009) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/30469/siege_2009_2",
+      "seriesId": 9178,
+      "seriesName": "Siege (2009)",
+      "onSale": "2010-02-03T00:00:00+0000",
+      "mu": "2011-04-01T00:00:00+0000",
+      "digitalId": 13786,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/517aede8d3af6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29816,
+      "title": "Avengers: The Initiative (2007) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/29816/avengers_the_initiative_2007_33",
+      "seriesId": 1945,
+      "seriesName": "Avengers: The Initiative (2007 - 2010)",
+      "onSale": "2010-02-24T00:00:00+0000",
+      "mu": "2010-11-23T00:00:00+0000",
+      "digitalId": 13912,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/4e95e011889e5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Yardin",
+          "role": "penciler"
+        },
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29595,
+      "title": "Dark Avengers (2009) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/29595/dark_avengers_2009_14",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2010-02-17T00:00:00+0000",
+      "mu": "2010-09-28T00:00:00+0000",
+      "digitalId": 13890,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/52c5c3460cac6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24926,
+      "title": "Dark Wolverine (2009) #83",
+      "number": "83",
+      "url": "https://www.marvel.com/comics/issue/24926/dark_wolverine_2009_83",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2010-02-24T00:00:00+0000",
+      "mu": "2010-09-30T00:00:00+0000",
+      "digitalId": 13915,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/52c5cc88c6f02",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29017,
+      "title": "New Avengers (2004) #62",
+      "number": "62",
+      "url": "https://www.marvel.com/comics/issue/29017/new_avengers_2004_62",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2010-02-24T00:00:00+0000",
+      "mu": "2010-11-23T00:00:00+0000",
+      "digitalId": 13931,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/5773e352f0f99",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30193,
+      "title": "Siege: Embedded (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/30193/siege_embedded_2010_2",
+      "seriesId": 9184,
+      "seriesName": "Siege: Embedded (2010)",
+      "onSale": "2010-02-03T00:00:00+0000",
+      "mu": "2011-04-08T00:00:00+0000",
+      "digitalId": 13750,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/517aef038ef93",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Reed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26694,
+      "title": "Thor (2007) #607",
+      "number": "607",
+      "url": "https://www.marvel.com/comics/issue/26694/thor_2007_607",
+      "seriesId": 2473,
+      "seriesName": "Thor (2007 - 2011)",
+      "onSale": "2010-02-24T00:00:00+0000",
+      "mu": "2010-12-09T00:00:00+0000",
+      "digitalId": 13919,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/56f2c769b23e4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Mico Suayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29834,
+      "title": "Thunderbolts (2006) #141",
+      "number": "141",
+      "url": "https://www.marvel.com/comics/issue/29834/thunderbolts_2006_141",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2010-02-24T00:00:00+0000",
+      "mu": "2010-12-06T00:00:00+0000",
+      "digitalId": 13922,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/5c25094617dd2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nelson Pereira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Miguel Angel Sepulveda",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30470,
+      "title": "Siege (2009) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/30470/siege_2009_3",
+      "seriesId": 9178,
+      "seriesName": "Siege (2009)",
+      "onSale": "2010-03-17T00:00:00+0000",
+      "mu": "2010-12-20T00:00:00+0000",
+      "digitalId": 14079,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/517ea96b73710",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29817,
+      "title": "Avengers: The Initiative (2007) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/29817/avengers_the_initiative_2007_34",
+      "seriesId": 1945,
+      "seriesName": "Avengers: The Initiative (2007 - 2010)",
+      "onSale": "2010-03-24T00:00:00+0000",
+      "mu": "2010-12-21T00:00:00+0000",
+      "digitalId": 14151,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/c0/4e95e67859f1e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Yardin",
+          "role": "penciler"
+        },
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29596,
+      "title": "Dark Avengers (2009) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/29596/dark_avengers_2009_15",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2010-03-17T00:00:00+0000",
+      "mu": "2010-12-14T00:00:00+0000",
+      "digitalId": 14081,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/52c5c33ae567f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30384,
+      "title": "Dark Wolverine (2009) #84",
+      "number": "84",
+      "url": "https://www.marvel.com/comics/issue/30384/dark_wolverine_2009_84",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2010-03-31T00:00:00+0000",
+      "mu": "2010-10-06T00:00:00+0000",
+      "digitalId": 14228,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/52c5cc7542466",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Guisseppe Cammuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29289,
+      "title": "The Mighty Avengers (2007) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/29289/the_mighty_avengers_2007_35",
+      "seriesId": 1866,
+      "seriesName": "The Mighty Avengers (2007 - 2010)",
+      "onSale": "2010-03-24T00:00:00+0000",
+      "mu": "2010-03-24T00:00:00+0000",
+      "digitalId": 14142,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/4f7c98968a421",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Khoi Pham",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29018,
+      "title": "New Avengers (2004) #63",
+      "number": "63",
+      "url": "https://www.marvel.com/comics/issue/29018/new_avengers_2004_63",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2010-03-24T00:00:00+0000",
+      "mu": "2010-12-21T00:00:00+0000",
+      "digitalId": 14138,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/5773e4164c917",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30484,
+      "title": "New Mutants (2009) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/30484/new_mutants_2009_11",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2010-03-31T00:00:00+0000",
+      "mu": "2010-12-01T00:00:00+0000",
+      "digitalId": 14233,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5155cbc8e381b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30194,
+      "title": "Siege: Embedded (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/30194/siege_embedded_2010_3",
+      "seriesId": 9184,
+      "seriesName": "Siege: Embedded (2010)",
+      "onSale": "2010-03-17T00:00:00+0000",
+      "mu": "2010-12-09T00:00:00+0000",
+      "digitalId": 14078,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/59c4205bf1c14",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 30570,
+      "title": "Thor (2007) #608",
+      "number": "608",
+      "url": "https://www.marvel.com/comics/issue/30570/thor_2007_608",
+      "seriesId": 2473,
+      "seriesName": "Thor (2007 - 2011)",
+      "onSale": "2010-03-24T00:00:00+0000",
+      "mu": "2010-12-16T00:00:00+0000",
+      "digitalId": 14145,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/56f2c73a7eb70",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Mico Suayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29835,
+      "title": "Thunderbolts (2006) #142",
+      "number": "142",
+      "url": "https://www.marvel.com/comics/issue/29835/thunderbolts_2006_142",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2010-03-24T00:00:00+0000",
+      "mu": "2010-12-07T00:00:00+0000",
+      "digitalId": 14146,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/587fd8059f17c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 30471,
+      "title": "Siege (2009) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/30471/siege_2009_4",
+      "seriesId": 9178,
+      "seriesName": "Siege (2009)",
+      "onSale": "2010-05-12T00:00:00+0000",
+      "mu": "2015-10-15T11:29:19+0000",
+      "digitalId": 14547,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/517aee0b2667b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Quesada",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29931,
+      "title": "Avengers: The Initiative (2007) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/29931/avengers_the_initiative_2007_35",
+      "seriesId": 1945,
+      "seriesName": "Avengers: The Initiative (2007 - 2010)",
+      "onSale": "2010-05-12T00:00:00+0000",
+      "mu": "2011-01-24T00:00:00+0000",
+      "digitalId": 14576,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/03/4e95e85964001",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Yardin",
+          "role": "penciler"
+        },
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29933,
+      "title": "Dark Avengers (2009) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/29933/dark_avengers_2009_16",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2010-05-12T00:00:00+0000",
+      "mu": "2011-01-28T00:00:00+0000",
+      "digitalId": 14609,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/52c5c336a94ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35053,
+      "title": "Sentry: Fallen Sun (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/35053/sentry_fallen_sun_2010_1",
+      "seriesId": 12348,
+      "seriesName": "Sentry: Fallen Sun (2010)",
+      "onSale": "2010-05-12T00:00:00+0000",
+      "mu": "2016-11-07T00:00:00+0000",
+      "digitalId": 14546,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/0/03/5970d13d36131",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Jenkins",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29939,
+      "title": "The Mighty Avengers (2007) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/29939/the_mighty_avengers_2007_36",
+      "seriesId": 1866,
+      "seriesName": "The Mighty Avengers (2007 - 2010)",
+      "onSale": "2010-04-28T00:00:00+0000",
+      "mu": "2010-12-28T00:00:00+0000",
+      "digitalId": 14433,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/4f7c98fe10d2f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Khoi Pham",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29944,
+      "title": "New Avengers (2004) #64",
+      "number": "64",
+      "url": "https://www.marvel.com/comics/issue/29944/new_avengers_2004_64",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2010-04-28T00:00:00+0000",
+      "mu": "2011-01-04T00:00:00+0000",
+      "digitalId": 14417,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/5773e19684c7e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30195,
+      "title": "Siege: Embedded (2010) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/30195/siege_embedded_2010_4",
+      "seriesId": 9184,
+      "seriesName": "Siege: Embedded (2010)",
+      "onSale": "2010-05-12T00:00:00+0000",
+      "mu": "2011-01-10T00:00:00+0000",
+      "digitalId": 14601,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/4bac5e0d40b9f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 30571,
+      "title": "Thor (2007) #609",
+      "number": "609",
+      "url": "https://www.marvel.com/comics/issue/30571/thor_2007_609",
+      "seriesId": 2473,
+      "seriesName": "Thor (2007 - 2011)",
+      "onSale": "2010-04-28T00:00:00+0000",
+      "mu": "2010-12-30T00:00:00+0000",
+      "digitalId": 14437,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/517e8200a4360",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Mico Suayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30572,
+      "title": "Thor (2007) #610",
+      "number": "610",
+      "url": "https://www.marvel.com/comics/issue/30572/thor_2007_610",
+      "seriesId": 2473,
+      "seriesName": "Thor (2007 - 2011)",
+      "onSale": "2010-05-26T00:00:00+0000",
+      "mu": "2011-01-20T00:00:00+0000",
+      "digitalId": 14750,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/517e8213d45a0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mico Suayan",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 29862,
+      "title": "Thunderbolts (2006) #143",
+      "number": "143",
+      "url": "https://www.marvel.com/comics/issue/29862/thunderbolts_2006_143",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2010-04-28T00:00:00+0000",
+      "mu": "2011-01-03T00:00:00+0000",
+      "digitalId": 14438,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/40/587fd87297785",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adi Granov",
+          "role": "penciler"
+        },
+        {
+          "name": "Miguel Angel Sepulveda",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31473,
+      "title": "New Avengers Finale (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/31473/new_avengers_finale_2010_1",
+      "seriesId": 9720,
+      "seriesName": "New Avengers Finale (2010)",
+      "onSale": "2010-05-12T00:00:00+0000",
+      "mu": "2011-01-25T00:00:00+0000",
+      "digitalId": 14569,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/80/5e611102e3dbd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 80,
+      "creators": [
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

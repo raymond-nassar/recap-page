@@ -147,7 +147,11 @@ export function ownerGuideScenario(contract, { savedCopyOnly = false } = {}) {
   const expectedDescription = descriptionRevisions.afterEntry({
     id: contract.id, description: afterMcuEditorialEntry(contract).description,
   }).description;
-  const inMarvelAges = contract.id === 'captain-america-2025-hells-angel';
+  // Approved off-timeline owner guides, written out rather than read from the app's exclusion set
+  // so a regression in that set cannot also rewrite what this check expects. Dooms Shadow left the
+  // Modern Timeline under #1627 and is found in the current era of Marvel Ages, as Hell's Angel is.
+  const offTimeline = ['captain-america-2025-hells-angel', 'captain-america-2025-dooms-shadow'];
+  const inMarvelAges = offTimeline.includes(contract.id);
   const event = contract.surface === 'modern-timeline' && !inMarvelAges;
   // Young readers' lists are found on Young readers, the one screen #897 gave them, by name among
   // that shelf's other lists.
@@ -310,6 +314,14 @@ export function ownerGuideScenario(contract, { savedCopyOnly = false } = {}) {
       };
       for (const width of [1280, 360]) {
         await page.setViewport({ width, height: 900 });
+        if (inMarvelAges && width === 1280) {
+          await page.goto(`${page.__origin}/?catalog=actual#/home`, { waitUntil: 'load' });
+          await page.waitForSelector('#home-primary-paths .home-path');
+          await click(page, '#view-home [data-category="timeline"]');
+          await page.waitForSelector('#catalog-results .catalog-card');
+          t.check('The approved off-timeline guide is absent from the Modern Timeline',
+            await page.$$eval(`#catalog-results [data-story="list:${contract.id}"]`, (nodes) => nodes.length) === 0);
+        }
         await page.goto(`${page.__origin}/?catalog=actual#/home`, { waitUntil: 'load' });
         await page.waitForSelector('#home-primary-paths .home-path');
         if (!event) await page.$eval('#home-more-paths', (node) => { node.open = true; });
@@ -358,7 +370,7 @@ export function ownerGuideScenario(contract, { savedCopyOnly = false } = {}) {
           }), contract.timeline);
           t.check(`Modern Timeline keeps the approved year and complete same-year sequence at ${width}px`,
             isDeepStrictEqual(placement.sameYear, contract.sameYearOrder.filter((id) =>
-              id !== 'captain-america-2025-hells-angel')), JSON.stringify(placement));
+              !offTimeline.includes(id))), JSON.stringify(placement));
         }
         const before = await readSaved(page);
         await click(page, `${selector} [data-act="preview"]`);

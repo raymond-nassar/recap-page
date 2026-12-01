@@ -1,6 +1,6 @@
 import test from 'node:test';
 import {
-  installmentIds, installmentPartIds, installmentSources, installmentVisibleIds,
+  installmentIds, installmentPartIds, installmentSources, installmentStorylineIds, installmentVisibleIds,
 } from './helpers/modern-timeline-installment-history.mjs';
 import assert from 'node:assert/strict';
 import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
@@ -33,16 +33,16 @@ test("the events remain in Genres, with Hell's Angel outside Timeline, MCU Prep 
   const otherAdditions = registeredYoungReaderContracts.length + registeredCuratedGuides.length;
   const newcomerGuides = registeredCuratedGuides.filter((entry) => entry.surface === 'new-to-comics').length;
   const creatorGuides = registeredCuratedGuides.filter((entry) => entry.surface === 'creators').length;
-  // Storylines keeps every era, including a timeline guide shipped as one.
+  // Storylines keeps every curated era, whatever surface it also appears on.
   const eraTypes = new Map((await json('src/data/catalog.json')).lists.map((list) => [list.id, list.type]));
-  const timelineEraGuides = registeredCuratedGuides
-    .filter((entry) => entry.surface === 'modern-timeline' && eraTypes.get(entry.id) === 'era').length;
+  const curatedEraGuides = registeredCuratedGuides.filter((entry) => eraTypes.get(entry.id) === 'era').length;
   assert.deepEqual([currentReadingCensus.sources, currentReadingCensus.visible, currentReadingCensus.allOrders],
     [224 + laterMcu + otherAdditions + installmentSources.length,
       301 + laterMcu + otherAdditions + installmentVisibleIds.length,
       302 + laterMcu + otherAdditions + installmentIds.size]);
   assert.deepEqual([currentReadingCensus.mcu, currentReadingCensus.storylines],
-    [19 + laterMcu, 50 + newcomerGuides + creatorGuides + timelineEraGuides + installmentPartIds.length]);
+    [19 + laterMcu, 49 + newcomerGuides + creatorGuides + curatedEraGuides + installmentPartIds.length
+      + installmentStorylineIds.length]);
   const catalog = parseCatalog(await json('src/data/catalog.json'));
   assert.equal(catalog.dropped, 0);
   const doomIndex = catalog.lists.findIndex((entry) => entry.id === 'one-world-under-doom');
@@ -64,9 +64,9 @@ test("the events remain in Genres, with Hell's Angel outside Timeline, MCU Prep 
   const timeline = modernTimelineLists(catalog.lists);
   assert.equal(timeline.length, currentReadingCensus.modernTimeline);
   assert.deepEqual(timeline.filter((entry) => entry.timeline === 2023).map((entry) => entry.id), legacyEventIds);
-  assert.deepEqual(timeline.slice(-4).map((entry) => [entry.id, entry.timeline]), [
+  assert.deepEqual(timeline.slice(-3).map((entry) => [entry.id, entry.timeline]), [
     ['captain-america-2025-our-secret-wars', 2025], ['one-world-under-doom', 2025],
-    ['captain-america-2025-dooms-shadow', 2025], ['avengers-armageddon', 2026],
+    ['avengers-armageddon', 2026],
   ]);
   assert.ok(legacyEventIds.every((id) => timeline.findIndex((entry) => entry.id === id)
     < timeline.findIndex((entry) => entry.id === 'fall-house-x-rise-powers-x')));

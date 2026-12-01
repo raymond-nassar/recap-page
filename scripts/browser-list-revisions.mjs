@@ -75,7 +75,10 @@ export const listRevisions = {
     const migrated = old.map((id) => corrected.get(id) ?? id);
     let initial = createList(createEmptyState(), { id: 'saved', name: 'Wolverine', catalogId: record.catalogId });
     initial = addIssuesToList(initial, 'saved', old.map((issueId) => byId.get(issueId) ?? { issueId, title: `Issue ${issueId}` })).state;
-    const retired = old.find((id) => !record.revisedOrder.includes(id));
+    // The first retired identity has since gained an identity correction, which moves its progress
+    // with it, so retained progress is proved on a retired identity that no correction touches.
+    const retired = old.find((id) => !record.revisedOrder.includes(id) && !corrected.has(id));
+    if (retired === undefined) throw new Error('List revision fixture needs an uncorrected retired identity');
     initial = markRead(initial, retired, true, 123);
     await page.setViewport(page.__revisionViewport ?? { width: 1280, height: 900 });
     await page.evaluateOnNewDocument((seed, key) => {

@@ -1,0 +1,2247 @@
+{
+  "id": "acts-of-vengeance",
+  "name": "Acts of Vengeance",
+  "description": "Loki talks villains into swapping enemies and taking on the Avengers. The order starts with Thor and ends with Avengers Annual, with Spider-Man, the X-Men and other heroes in between. Two comics from the source order aren't in the app's comic data yet, so they don't appear among this order's issues.",
+  "source": "https://comicbookreadingorders.com/marvel/events/acts-of-vengeance-reading-order/",
+  "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-01T01:37:51.752Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 68,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 11738,
+      "title": "Thor (1966) #410",
+      "number": "410",
+      "url": "https://www.marvel.com/comics/issue/11738/thor_1966_410",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1989-11-15T00:00:00+0000",
+      "mu": "1989-11-15T00:00:00+0000",
+      "digitalId": 22956,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/70/59ea287677661",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Herb Trimpe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Sinnott",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Frenz",
+          "role": "writer"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12269,
+      "title": "X-Factor (1986) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/12269/x-factor_1986_50",
+      "seriesId": 2098,
+      "seriesName": "X-Factor (1986 - 1998)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "2023-09-28T00:00:00+0000",
+      "digitalId": 45889,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/6514a415bec16",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Hilary Barta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rich Buckler",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Liefeld",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Shoemaker",
+          "role": "penciler"
+        },
+        {
+          "name": "Louise Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67808,
+      "title": "Avengers Spotlight (1989) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/67808/avengers_spotlight_1989_26",
+      "seriesId": 24456,
+      "seriesName": "Avengers Spotlight (1989 - 1991)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "2022-12-08T00:00:00+0000",
+      "digitalId": 48133,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/63911f029fcc3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Ivy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dwayne Turner",
+          "role": "penciler"
+        },
+        {
+          "name": "Dwayne Mcduffie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10426,
+      "title": "New Mutants (1983) #84",
+      "number": "84",
+      "url": "https://www.marvel.com/comics/issue/10426/new_mutants_1983_84",
+      "seriesId": 2055,
+      "seriesName": "New Mutants (1983 - 1991)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "1989-12-01T00:00:00+0000",
+      "digitalId": 47795,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/10/5a85eaf4a99c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Shoemaker",
+          "role": "penciler"
+        },
+        {
+          "name": "Louise Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10427,
+      "title": "New Mutants (1983) #85",
+      "number": "85",
+      "url": "https://www.marvel.com/comics/issue/10427/new_mutants_1983_85",
+      "seriesId": 2055,
+      "seriesName": "New Mutants (1983 - 1991)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "1990-01-01T00:00:00+0000",
+      "digitalId": 47796,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/5a85ea5e3a8f9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bret Blevins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geof Isherwood",
+          "role": "penciler"
+        },
+        {
+          "name": "Louise Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10428,
+      "title": "New Mutants (1983) #86",
+      "number": "86",
+      "url": "https://www.marvel.com/comics/issue/10428/new_mutants_1983_86",
+      "seriesId": 2055,
+      "seriesName": "New Mutants (1983 - 1991)",
+      "onSale": "1990-02-10T00:00:00+0000",
+      "mu": "2016-12-26T00:00:00+0000",
+      "digitalId": 25134,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/03/51880123953ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Bob Wiacek",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Mcfarlane",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rob Liefeld",
+          "role": "penciler"
+        },
+        {
+          "name": "Louise Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42738,
+      "title": "Damage Control (1989) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/42738/damage_control_1989_1",
+      "seriesId": 16297,
+      "seriesName": "Damage Control (1989 - 1990)",
+      "onSale": "1989-09-26T00:00:00+0000",
+      "mu": "2012-10-30T00:00:00+0000",
+      "digitalId": 25516,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/57cee22b5be04",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ernie Colon",
+          "role": "penciler"
+        },
+        {
+          "name": "Dwayne Mcduffie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7188,
+      "title": "Avengers (1963) #311",
+      "number": "311",
+      "url": "https://www.marvel.com/comics/issue/7188/avengers_1963_311",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "2012-07-19T00:00:00+0000",
+      "digitalId": 21869,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/588b583ed0523",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Ryan",
+          "role": "penciler"
+        },
+        {
+          "name": "John Byrne",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7746,
+      "title": "Captain America (1968) #365",
+      "number": "365",
+      "url": "https://www.marvel.com/comics/issue/7746/captain_america_1968_365",
+      "seriesId": 1996,
+      "seriesName": "Captain America (1968 - 1996)",
+      "onSale": "1989-12-15T00:00:00+0000",
+      "mu": "1989-12-15T00:00:00+0000",
+      "digitalId": 30090,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/03/5193a691817c0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danilo Bulanadi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Donald Hudson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kieron Dwyer",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Bright",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13155,
+      "title": "Fantastic Four (1961) #334",
+      "number": "334",
+      "url": "https://www.marvel.com/comics/issue/13155/fantastic_four_1961_334",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "1989-12-01T00:00:00+0000",
+      "digitalId": 3265,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5ac5260f67b1a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Romeo Tanghal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rich Buckler",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6734,
+      "title": "The Amazing Spider-Man (1963) #326",
+      "number": "326",
+      "url": "https://www.marvel.com/comics/issue/6734/the_amazing_spider-man_1963_326",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "1989-12-01T00:00:00+0000",
+      "digitalId": 21863,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/57c74c46b9b1f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andy Mushynsky",
+          "role": "cover artist"
+        },
+        {
+          "name": "Colleen Doran",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14607,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #158",
+      "number": "158",
+      "url": "https://www.marvel.com/comics/issue/14607/peter_parker_the_spectacular_spider-man_1976_158",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1989-12-10T00:00:00+0000",
+      "mu": "2017-01-30T00:00:00+0000",
+      "digitalId": 33145,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/58334fb5b58ce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Mike Esposito",
+          "role": "penciler"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14136,
+      "title": "Wolverine (1988) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/14136/wolverine_1988_19",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "1989-12-01T00:00:00+0000",
+      "digitalId": 7634,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/4bb79ddcb0578",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        },
+        {
+          "name": "Archie Goodwin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14138,
+      "title": "Wolverine (1988) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/14138/wolverine_1988_20",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "1990-01-01T00:00:00+0000",
+      "digitalId": 7636,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/4bb79dafc4f8f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        },
+        {
+          "name": "Archie Goodwin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69749,
+      "title": "The Mutant Misadventures of Cloak and Dagger (1988) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/69749/the_mutant_misadventures_of_cloak_and_dagger_1988_8",
+      "seriesId": 16368,
+      "seriesName": "The Mutant Misadventures of Cloak and Dagger (1988 - 1990)",
+      "onSale": "1989-11-01T00:00:00+0000",
+      "mu": "1989-11-01T00:00:00+0000",
+      "digitalId": 51798,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/5cf53193acd6d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Don Cameron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Vosburg",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Austin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69750,
+      "title": "The Mutant Misadventures of Cloak and Dagger (1988) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/69750/the_mutant_misadventures_of_cloak_and_dagger_1988_9",
+      "seriesId": 16368,
+      "seriesName": "The Mutant Misadventures of Cloak and Dagger (1988 - 1990)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "1989-12-01T00:00:00+0000",
+      "digitalId": 48139,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5cf531f4167c4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Don Cameron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Vosburg",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Austin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12057,
+      "title": "Web of Spider-Man (1985) #59",
+      "number": "59",
+      "url": "https://www.marvel.com/comics/issue/12057/web_of_spider-man_1985_59",
+      "seriesId": 2092,
+      "seriesName": "Web of Spider-Man (1985 - 1995)",
+      "onSale": "1989-12-15T00:00:00+0000",
+      "mu": "1989-12-15T00:00:00+0000",
+      "digitalId": 22885,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/5cbf619dd2b5b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Saviuk",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69322,
+      "title": "Power Pack (1984) #53",
+      "number": "53",
+      "url": "https://www.marvel.com/comics/issue/69322/power_pack_1984_53",
+      "seriesId": 15186,
+      "seriesName": "Power Pack (1984 - 1991)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "1990-01-01T00:00:00+0000",
+      "digitalId": 48152,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/5c9d1e529b774",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Ernie Colon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Austin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9174,
+      "title": "Incredible Hulk (1962) #363",
+      "number": "363",
+      "url": "https://www.marvel.com/comics/issue/9174/incredible_hulk_1962_363",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "2010-01-15T00:00:00+0000",
+      "digitalId": 6120,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5b90288ce9c7a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marie Severin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66176,
+      "title": "Marc Spector: Moon Knight (1989) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/66176/marc_spector_moon_knight_1989_8",
+      "seriesId": 23996,
+      "seriesName": "Marc Spector: Moon Knight (1989 - 1994)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "1989-12-01T00:00:00+0000",
+      "digitalId": 47405,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/c0/5a306f2a87a30",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Velluto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chuck Dixon",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66177,
+      "title": "Marc Spector: Moon Knight (1989) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/66177/marc_spector_moon_knight_1989_9",
+      "seriesId": 23996,
+      "seriesName": "Marc Spector: Moon Knight (1989 - 1994)",
+      "onSale": "1989-12-15T00:00:00+0000",
+      "mu": "1989-12-15T00:00:00+0000",
+      "digitalId": 47406,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/5a307066255d8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Velluto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chuck Dixon",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20170,
+      "title": "Doctor Strange, Sorcerer Supreme (1988) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/20170/doctor_strange_sorcerer_supreme_1988_11",
+      "seriesId": 3741,
+      "seriesName": "Doctor Strange, Sorcerer Supreme (1988 - 1996)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "1989-12-01T00:00:00+0000",
+      "digitalId": 46548,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/30/59e79cbe7e3b4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Day",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Day",
+          "role": "penciler"
+        },
+        {
+          "name": "Dann Thomas",
+          "role": "writer"
+        },
+        {
+          "name": "Jean-Marc Lofficier",
+          "role": "writer"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20171,
+      "title": "Doctor Strange, Sorcerer Supreme (1988) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/20171/doctor_strange_sorcerer_supreme_1988_12",
+      "seriesId": 3741,
+      "seriesName": "Doctor Strange, Sorcerer Supreme (1988 - 1996)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "1989-12-01T00:00:00+0000",
+      "digitalId": 46549,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/59e79d0ba0d80",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Day",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Day",
+          "role": "penciler"
+        },
+        {
+          "name": "Dann Thomas",
+          "role": "writer"
+        },
+        {
+          "name": "Jean-Marc Lofficier",
+          "role": "writer"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13156,
+      "title": "Fantastic Four (1961) #335",
+      "number": "335",
+      "url": "https://www.marvel.com/comics/issue/13156/fantastic_four_1961_335",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1989-12-15T00:00:00+0000",
+      "mu": "1989-12-15T00:00:00+0000",
+      "digitalId": 5930,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5ac620e43746d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Romeo Tanghal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rich Buckler",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13157,
+      "title": "Fantastic Four (1961) #336",
+      "number": "336",
+      "url": "https://www.marvel.com/comics/issue/13157/fantastic_four_1961_336",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "1990-01-01T00:00:00+0000",
+      "digitalId": 5931,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/5ac62f819cca5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Decarlo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6735,
+      "title": "The Amazing Spider-Man (1963) #327",
+      "number": "327",
+      "url": "https://www.marvel.com/comics/issue/6735/the_amazing_spider-man_1963_327",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1989-12-30T00:00:00+0000",
+      "mu": "1989-12-30T00:00:00+0000",
+      "digitalId": 21866,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/57c74ebfbb94e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Gordon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Erik Larsen",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14608,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #159",
+      "number": "159",
+      "url": "https://www.marvel.com/comics/issue/14608/peter_parker_the_spectacular_spider-man_1976_159",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1989-12-20T00:00:00+0000",
+      "mu": "2017-01-30T00:00:00+0000",
+      "digitalId": 33146,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/c0/583350805e683",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Mike Esposito",
+          "role": "penciler"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        },
+        {
+          "name": "Virtual Calligr",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12059,
+      "title": "Web of Spider-Man (1985) #60",
+      "number": "60",
+      "url": "https://www.marvel.com/comics/issue/12059/web_of_spider-man_1985_60",
+      "seriesId": 2092,
+      "seriesName": "Web of Spider-Man (1985 - 1995)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "1990-01-01T00:00:00+0000",
+      "digitalId": 22890,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/20/5cbf6c9269fc5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Saviuk",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20172,
+      "title": "Doctor Strange, Sorcerer Supreme (1988) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/20172/doctor_strange_sorcerer_supreme_1988_13",
+      "seriesId": 3741,
+      "seriesName": "Doctor Strange, Sorcerer Supreme (1988 - 1996)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "1990-01-01T00:00:00+0000",
+      "digitalId": 46550,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/70/59e79ce3b8518",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Day",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Day",
+          "role": "penciler"
+        },
+        {
+          "name": "Dann Thomas",
+          "role": "writer"
+        },
+        {
+          "name": "Jean-Marc Lofficier",
+          "role": "writer"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66178,
+      "title": "Marc Spector: Moon Knight (1989) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/66178/marc_spector_moon_knight_1989_10",
+      "seriesId": 23996,
+      "seriesName": "Marc Spector: Moon Knight (1989 - 1994)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "1990-01-01T00:00:00+0000",
+      "digitalId": 47407,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5a306f45e27c8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Velluto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chuck Dixon",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12744,
+      "title": "Alpha Flight (1983) #79",
+      "number": "79",
+      "url": "https://www.marvel.com/comics/issue/12744/alpha_flight_1983_79",
+      "seriesId": 2116,
+      "seriesName": "Alpha Flight (1983 - 1994)",
+      "onSale": "1989-12-02T00:00:00+0000",
+      "mu": "2020-01-23T13:50:00+0000",
+      "digitalId": 48131,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5e21e38f4590a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Manley",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Calimee",
+          "role": "penciler"
+        },
+        {
+          "name": "James D. Hudnall",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12746,
+      "title": "Alpha Flight (1983) #80",
+      "number": "80",
+      "url": "https://www.marvel.com/comics/issue/12746/alpha_flight_1983_80",
+      "seriesId": 2116,
+      "seriesName": "Alpha Flight (1983 - 1994)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "2020-01-23T13:50:00+0000",
+      "digitalId": 48132,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5e21e2d587ea5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Manley",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Calimee",
+          "role": "penciler"
+        },
+        {
+          "name": "James D. Hudnall",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8268,
+      "title": "Daredevil (1964) #275",
+      "number": "275",
+      "url": "https://www.marvel.com/comics/issue/8268/daredevil_1964_275",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1989-12-06T00:00:00+0000",
+      "mu": "2016-03-07T00:00:00+0000",
+      "digitalId": 39208,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/5b523cfe16701",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8269,
+      "title": "Daredevil (1964) #276",
+      "number": "276",
+      "url": "https://www.marvel.com/comics/issue/8269/daredevil_1964_276",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "1990-01-01T00:00:00+0000",
+      "digitalId": 39209,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/5b523e729bf4d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11739,
+      "title": "Thor (1966) #411",
+      "number": "411",
+      "url": "https://www.marvel.com/comics/issue/11739/thor_1966_411",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1989-12-10T00:00:00+0000",
+      "mu": "2013-07-29T00:00:00+0000",
+      "digitalId": 21596,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/50ad2607e9d7b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Joe Sinnott",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Decarlo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Frenz",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11740,
+      "title": "Thor (1966) #412",
+      "number": "412",
+      "url": "https://www.marvel.com/comics/issue/11740/thor_1966_412",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1989-12-20T00:00:00+0000",
+      "mu": "2013-07-29T00:00:00+0000",
+      "digitalId": 21599,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/50ad251266a6e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Joe Sinnott",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Decarlo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Frenz",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17795,
+      "title": "West Coast Avengers (1985) #53",
+      "number": "53",
+      "url": "https://www.marvel.com/comics/issue/17795/west_coast_avengers_1985_53",
+      "seriesId": 3630,
+      "seriesName": "West Coast Avengers (1985 - 1994)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "2009-10-09T00:00:00+0000",
+      "digitalId": 10935,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/5ca50a594da36",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 18939,
+      "title": "Quasar (1989) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/18939/quasar_1989_5",
+      "seriesId": 3695,
+      "seriesName": "Quasar (1989 - 1994)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "2023-02-09T00:00:00+0000",
+      "digitalId": 47639,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/63e463bcac7e8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danilo Bulanadi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Ryan",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67809,
+      "title": "Avengers Spotlight (1989) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/67809/avengers_spotlight_1989_27",
+      "seriesId": 24456,
+      "seriesName": "Avengers Spotlight (1989 - 1991)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "2022-12-08T00:00:00+0000",
+      "digitalId": 48134,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/03/63911f030f445",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Ivy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Don Heck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Al Milgrom",
+          "role": "penciler"
+        },
+        {
+          "name": "Dwayne Turner",
+          "role": "penciler"
+        },
+        {
+          "name": "Dwayne Mcduffie",
+          "role": "writer"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9496,
+      "title": "Iron Man (1968) #251",
+      "number": "251",
+      "url": "https://www.marvel.com/comics/issue/9496/iron_man_1968_251",
+      "seriesId": 2029,
+      "seriesName": "Iron Man (1968 - 1996)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "1989-12-01T00:00:00+0000",
+      "digitalId": 22230,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5a7b11888264a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Herb Trimpe",
+          "role": "penciler"
+        },
+        {
+          "name": "Dwayne Mcduffie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6736,
+      "title": "The Amazing Spider-Man (1963) #328",
+      "number": "328",
+      "url": "https://www.marvel.com/comics/issue/6736/the_amazing_spider-man_1963_328",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "1990-01-01T00:00:00+0000",
+      "digitalId": 5008,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/57f526b52e4c9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Todd Mcfarlane",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14610,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #160",
+      "number": "160",
+      "url": "https://www.marvel.com/comics/issue/14610/peter_parker_the_spectacular_spider-man_1976_160",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1990-01-10T00:00:00+0000",
+      "mu": "2017-01-30T00:00:00+0000",
+      "digitalId": 33147,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/5833510b8c05d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12060,
+      "title": "Web of Spider-Man (1985) #61",
+      "number": "61",
+      "url": "https://www.marvel.com/comics/issue/12060/web_of_spider-man_1985_61",
+      "seriesId": 2092,
+      "seriesName": "Web of Spider-Man (1985 - 1995)",
+      "onSale": "1990-02-01T00:00:00+0000",
+      "mu": "1990-02-01T00:00:00+0000",
+      "digitalId": 22897,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5cbf732fb9278",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Saviuk",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13797,
+      "title": "Uncanny X-Men (1963) #256",
+      "number": "256",
+      "url": "https://www.marvel.com/comics/issue/13797/uncanny_x-men_1963_256",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1989-12-13T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 7393,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/4c3638b98dead",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13798,
+      "title": "Uncanny X-Men (1963) #257",
+      "number": "257",
+      "url": "https://www.marvel.com/comics/issue/13798/uncanny_x-men_1963_257",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 7394,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/03/590b6704d5141",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7189,
+      "title": "Avengers (1963) #312",
+      "number": "312",
+      "url": "https://www.marvel.com/comics/issue/7189/avengers_1963_312",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1989-12-15T00:00:00+0000",
+      "mu": "2012-07-19T00:00:00+0000",
+      "digitalId": 21873,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/588b632100dab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Ryan",
+          "role": "penciler"
+        },
+        {
+          "name": "John Byrne",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69791,
+      "title": "The Punisher (1987) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/69791/the_punisher_1987_28",
+      "seriesId": 21468,
+      "seriesName": "The Punisher (1987 - 1995)",
+      "onSale": "1989-12-15T00:00:00+0000",
+      "mu": "1989-12-15T00:00:00+0000",
+      "digitalId": 48153,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5b6c4b464175b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bill Reinhold",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Baron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69792,
+      "title": "The Punisher (1987) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/69792/the_punisher_1987_29",
+      "seriesId": 21468,
+      "seriesName": "The Punisher (1987 - 1995)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "1990-01-01T00:00:00+0000",
+      "digitalId": 48154,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5b772ffc1913c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bill Reinhold",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Baron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22165,
+      "title": "Punisher War Journal (1988) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/22165/punisher_war_journal_1988_12",
+      "seriesId": 5860,
+      "seriesName": "Punisher War Journal (1988 - 1995)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "1989-12-01T00:00:00+0000",
+      "digitalId": 43121,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/60/5a0cab62d2aee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Donald Hudson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Carl Potts",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22166,
+      "title": "Punisher War Journal (1988) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/22166/punisher_war_journal_1988_13",
+      "seriesId": 5860,
+      "seriesName": "Punisher War Journal (1988 - 1995)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "1989-12-01T00:00:00+0000",
+      "digitalId": 43122,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/50/5a0caad3b136f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danilo Bulanadi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Carl Potts",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7747,
+      "title": "Captain America (1968) #366",
+      "number": "366",
+      "url": "https://www.marvel.com/comics/issue/7747/captain_america_1968_366",
+      "seriesId": 1996,
+      "seriesName": "Captain America (1968 - 1996)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "1990-01-01T00:00:00+0000",
+      "digitalId": 30091,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5193ac6d9c34d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danilo Bulanadi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Donald Hudson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9497,
+      "title": "Iron Man (1968) #252",
+      "number": "252",
+      "url": "https://www.marvel.com/comics/issue/9497/iron_man_1968_252",
+      "seriesId": 2029,
+      "seriesName": "Iron Man (1968 - 1996)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "1990-01-01T00:00:00+0000",
+      "digitalId": 22235,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/80/5a7b122c33a5d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Herb Trimpe",
+          "role": "penciler"
+        },
+        {
+          "name": "Dwayne Mcduffie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17796,
+      "title": "West Coast Avengers (1985) #54",
+      "number": "54",
+      "url": "https://www.marvel.com/comics/issue/17796/west_coast_avengers_1985_54",
+      "seriesId": 3630,
+      "seriesName": "West Coast Avengers (1985 - 1994)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "2009-10-09T00:00:00+0000",
+      "digitalId": 10936,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5ca5103dd9456",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Paul Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 18950,
+      "title": "Quasar (1989) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/18950/quasar_1989_6",
+      "seriesId": 3695,
+      "seriesName": "Quasar (1989 - 1994)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "2019-07-15T00:00:00+0000",
+      "digitalId": 47640,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/50/5d24995780564",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danilo Bulanadi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Ryan",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18952,
+      "title": "Quasar (1989) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/18952/quasar_1989_7",
+      "seriesId": 3695,
+      "seriesName": "Quasar (1989 - 1994)",
+      "onSale": "1990-02-01T00:00:00+0000",
+      "mu": "2019-06-24T15:37:00+0000",
+      "digitalId": 47641,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/63ed4c3297313",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danilo Bulanadi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Manley",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67810,
+      "title": "Avengers Spotlight (1989) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/67810/avengers_spotlight_1989_28",
+      "seriesId": 24456,
+      "seriesName": "Avengers Spotlight (1989 - 1991)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "2022-12-08T00:00:00+0000",
+      "digitalId": 48135,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/63911f032939c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Ivy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Don Heck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Al Milgrom",
+          "role": "penciler"
+        },
+        {
+          "name": "Dwayne Turner",
+          "role": "penciler"
+        },
+        {
+          "name": "Dwayne Mcduffie",
+          "role": "writer"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7190,
+      "title": "Avengers (1963) #313",
+      "number": "313",
+      "url": "https://www.marvel.com/comics/issue/7190/avengers_1963_313",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "2012-07-19T00:00:00+0000",
+      "digitalId": 21874,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/60/4e9496d04f378",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Ryan",
+          "role": "penciler"
+        },
+        {
+          "name": "John Byrne",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7748,
+      "title": "Captain America (1968) #367",
+      "number": "367",
+      "url": "https://www.marvel.com/comics/issue/7748/captain_america_1968_367",
+      "seriesId": 1996,
+      "seriesName": "Captain America (1968 - 1996)",
+      "onSale": "1990-02-01T00:00:00+0000",
+      "mu": "1990-02-01T00:00:00+0000",
+      "digitalId": 30092,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/90/5193b4a22a118",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danilo Bulanadi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Donald Hudson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kieron Dwyer",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67811,
+      "title": "Avengers Spotlight (1989) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/67811/avengers_spotlight_1989_29",
+      "seriesId": 24456,
+      "seriesName": "Avengers Spotlight (1989 - 1991)",
+      "onSale": "1990-02-01T00:00:00+0000",
+      "mu": "2022-12-08T00:00:00+0000",
+      "digitalId": 48136,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/63911f0336a23",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Ivy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roy Richardson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dwayne Turner",
+          "role": "penciler"
+        },
+        {
+          "name": "James Brock",
+          "role": "penciler"
+        },
+        {
+          "name": "Dwayne Mcduffie",
+          "role": "writer"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17797,
+      "title": "West Coast Avengers (1985) #55",
+      "number": "55",
+      "url": "https://www.marvel.com/comics/issue/17797/west_coast_avengers_1985_55",
+      "seriesId": 3630,
+      "seriesName": "West Coast Avengers (1985 - 1994)",
+      "onSale": "1990-02-01T00:00:00+0000",
+      "mu": "2009-10-09T00:00:00+0000",
+      "digitalId": 10937,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/5ca515a89778b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 13799,
+      "title": "Uncanny X-Men (1963) #258",
+      "number": "258",
+      "url": "https://www.marvel.com/comics/issue/13799/uncanny_x-men_1963_258",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1990-02-01T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 7395,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/590b6ff63932d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6737,
+      "title": "The Amazing Spider-Man (1963) #329",
+      "number": "329",
+      "url": "https://www.marvel.com/comics/issue/6737/the_amazing_spider-man_1963_329",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1990-02-01T00:00:00+0000",
+      "mu": "1990-02-01T00:00:00+0000",
+      "digitalId": 21868,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/57c83e5b41330",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andy Mushynsky",
+          "role": "cover artist"
+        },
+        {
+          "name": "Erik Larsen",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42740,
+      "title": "Damage Control (1989) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/42740/damage_control_1989_2",
+      "seriesId": 16297,
+      "seriesName": "Damage Control (1989 - 1990)",
+      "onSale": "1989-10-24T00:00:00+0000",
+      "mu": "2012-10-22T00:00:00+0000",
+      "digitalId": 25517,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/57cee3902b828",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ernie Colon",
+          "role": "penciler"
+        },
+        {
+          "name": "Dwayne Mcduffie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42741,
+      "title": "Damage Control (1989) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/42741/damage_control_1989_3",
+      "seriesId": 16297,
+      "seriesName": "Damage Control (1989 - 1990)",
+      "onSale": "1989-11-28T00:00:00+0000",
+      "mu": "2012-10-22T00:00:00+0000",
+      "digitalId": 25518,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/57cee49aece07",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ernie Colon",
+          "role": "penciler"
+        },
+        {
+          "name": "Dwayne Mcduffie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42742,
+      "title": "Damage Control (1989) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/42742/damage_control_1989_4",
+      "seriesId": 16297,
+      "seriesName": "Damage Control (1989 - 1990)",
+      "onSale": "1989-12-26T00:00:00+0000",
+      "mu": "2012-10-22T00:00:00+0000",
+      "digitalId": 25519,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/57ceea3d21f50",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ernie Colon",
+          "role": "penciler"
+        },
+        {
+          "name": "Dwayne Mcduffie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12063,
+      "title": "Web of Spider-Man (1985) #64",
+      "number": "64",
+      "url": "https://www.marvel.com/comics/issue/12063/web_of_spider-man_1985_64",
+      "seriesId": 2092,
+      "seriesName": "Web of Spider-Man (1985 - 1995)",
+      "onSale": "1990-05-01T00:00:00+0000",
+      "mu": "1990-05-01T00:00:00+0000",
+      "digitalId": 48165,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/5bb7a3e852e67",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Saviuk",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12064,
+      "title": "Web of Spider-Man (1985) #65",
+      "number": "65",
+      "url": "https://www.marvel.com/comics/issue/12064/web_of_spider-man_1985_65",
+      "seriesId": 2092,
+      "seriesName": "Web of Spider-Man (1985 - 1995)",
+      "onSale": "1990-06-01T00:00:00+0000",
+      "mu": "1990-06-01T00:00:00+0000",
+      "digitalId": 48166,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/5bb7a2782c4ef",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Saviuk",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6933,
+      "title": "Avengers Annual (1967) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/6933/avengers_annual_1967_19",
+      "seriesId": 1988,
+      "seriesName": "Avengers Annual (1967 - 1994)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "2022-02-10T00:00:00+0000",
+      "digitalId": 40217,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/52166c8d45dc4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andy Mushynsky",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Downs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Albrecht",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mickey Ritter",
+          "role": "cover artist"
+        },
+        {
+          "name": "Herb Trimpe",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Morgan",
+          "role": "penciler"
+        },
+        {
+          "name": "Dwayne Mcduffie",
+          "role": "writer"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

@@ -1,12 +1,12 @@
-import { eventReadingOrders } from '../../../data/eventReadingOrders.js';
+import { eventReadingOrders, retainedEventReadingOrders } from '../../../data/eventReadingOrders.js';
 import { READING_ORDERS } from '../../lib/readingOrderChoices.js';
 import { formatRoute, isPlainNavigation } from '../../lib/route.js';
 
 export function eventReadingLayout(catalogId, items) {
   if (!Object.hasOwn(eventReadingOrders, catalogId) || !Array.isArray(items)) return null;
-  const layout = eventReadingOrders[catalogId];
-  return layout.issueOrder.length === items.length
-    && items.every(({ issueId }, index) => issueId === layout.issueOrder[index]) ? layout : null;
+  const retained = Object.hasOwn(retainedEventReadingOrders, catalogId) ? retainedEventReadingOrders[catalogId] : [];
+  return [eventReadingOrders[catalogId], ...retained].find((layout) => layout.issueOrder.length === items.length
+    && items.every(({ issueId }, index) => issueId === layout.issueOrder[index])) ?? null;
 }
 
 export function eventOrderControls(el, mode, choose) {
@@ -21,11 +21,18 @@ export function eventOrderControls(el, mode, choose) {
 }
 
 export function eventBookRows(el, layout, items, {
-  catalogId, heading, groupClass, issueRow, openPosition,
+  catalogId, heading, groupClass, issueRow, openPosition, issueContext = null,
 }) {
   const titleRow = (title, tag = heading) => el('li', { class: groupClass }, [el(tag, { text: title })]);
+  // A retained layout numbers the comics of an older saved copy, so its positions no longer name
+  // the same comics in the current guide's Preview. Measured on the 79-comic Road copy, 66 of 67
+  // Preview addresses failed the reader: 23 opened a different comic and 43 fell past the end of
+  // the current Preview. Its links address the comic itself instead.
+  const current = layout === eventReadingOrders[catalogId];
   const positionLink = (position, label) => el('a', {
-    href: formatRoute({ view: 'new-to-comics', previewId: catalogId, previewPosition: position }),
+    href: current
+      ? formatRoute({ view: 'new-to-comics', previewId: catalogId, previewPosition: position })
+      : formatRoute({ view: 'issue', issueId: items[position - 1].issueId, context: issueContext }),
     dataset: { act: 'event-position', key: position },
     onclick: (event) => {
       if (!isPlainNavigation(event)) return;

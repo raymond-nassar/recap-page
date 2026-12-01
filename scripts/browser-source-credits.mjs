@@ -10,7 +10,8 @@ const cases = [
   ['catalog', 'catalog', 'one-world-under-doom', 'Comic Book Herald',
     'https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/one-world-under-doom/',
     'One World Under Doom Reading Order Checklist', 'Selected by raymond-nassar for Modern Timeline'],
-  ['catalog', 'catalog', 'siege-dark-reign-prelude', 'Comic Book Herald',
+  // Off the Modern Timeline since #1626, so it is found by its first genre on Genres.
+  ['genres', 'genres', 'siege-dark-reign-prelude', 'Comic Book Herald',
     'https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/',
     'The Complete Issue by Issue Reading Order List', "Project-curated selection from Comic Book Herald's Dark Reign and Siege guides"],
   ['marvel-on-screen', 'marvel-on-screen', 'mcu-prep-shang-chi-and-the-legend-of-the-ten-rings', 'Comic Book Herald',
@@ -53,6 +54,11 @@ export const sourceCredits = {
 
     for (const [route, surface, id, site, expectedUrl, expectedSection, expectedOrigin] of cases) {
       await page.goto(`${page.__origin}/#/${route}`, { waitUntil: 'load' });
+      const list = lists.find((entry) => entry.id === id);
+      if (route === 'genres') {
+        await page.waitForSelector(`#genres-type option[value="${list.storyTypes[0]}"]`);
+        await page.select('#genres-type', list.storyTypes[0]);
+      }
       const card = `#${surface}-results [data-story="list:${id}"]`;
       await page.waitForSelector(card, { visible: true });
       const source = await page.$eval(`${card} .result-source`, (node) => ({
@@ -61,7 +67,6 @@ export const sourceCredits = {
         visible: node.querySelector('a')?.checkVisibility(),
         disclosed: Boolean(node.querySelector('details')),
       }));
-      const list = lists.find((entry) => entry.id === id);
       t.check(`${surface}: concise source is visible without expanding, with the snapshot left to Preview`,
         source.visible && !source.disclosed && source.href === (expectedUrl ?? list.source)
         && source.text === `Source: ${site}`, JSON.stringify(source));
@@ -119,6 +124,8 @@ export const sourceCredits = {
 
     await page.goto(`${page.__origin}/#/catalog`, { waitUntil: 'load' });
     await page.waitForSelector('#catalog-results .catalog-card');
+    t.check('the approved off-timeline Siege prelude is absent from the Modern Timeline',
+      await page.$$eval('#catalog-results [data-story="list:siege-dark-reign-prelude"]', (nodes) => nodes.length) === 0);
     for (const width of [1280, 640, 360]) {
       await page.setViewport({ width, height: 900 });
       t.check(`${width}px: card source remains visible without horizontal clipping`,

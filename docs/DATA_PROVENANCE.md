@@ -310,9 +310,9 @@ cards use non-complete depth, name the omission in the checklist, and link to th
 The fifth continuation release adds 71 exact issue rows across The Evolutionary War, Inferno,
 Atlantis Attacks, and Days of Future Present. All four complete-library and selected-peer reports
 contain only `none` relationships. Days of Future Present includes exact issue 12360, clearing its
-earlier metadata blocker. Acts of Vengeance remains wholly blocked because Web of Spider-Man #62
-and #63 are absent from the configured series; all 70 source rows remain preserved in the batch
-evidence and none is replaced or silently omitted.
+earlier metadata blocker. At that release, Acts of Vengeance was blocked on Web of Spider-Man #62
+and #63. The later [supplemental checklist](#acts-of-vengeance) preserves all 70 source positions
+and publishes the exact matches without rewriting the historical batch.
 
 The sixth continuation release adds 46 exact issue rows across X-Tinction Agenda, Operation:
 Galactic Storm, Dead Man's Hand, and Rise of the Midnight Sons. All 496 current-library and
@@ -416,18 +416,18 @@ orders: **null means nobody granted anything for this file, not that the file is
 
 ### Reading orders, pinned
 
-There are 378 pinned reading-order payloads under
-[`src/data/`](../src/data): 372 active visible catalog files, two active internal parents,
+There are 406 pinned reading-order payloads under
+[`src/data/`](../src/data): 400 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
-discovery but stay readable for saved lists and offline copies. The 374 active files hold
-36,329 issue records covering 21,163 distinct tracked identities. The visible files hold 34,939 of those records;
+discovery but stay readable for saved lists and offline copies. The 402 active files hold
+37,784 issue records covering 21,460 distinct tracked identities. The visible files hold 36,394 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 374 active payloads, 29,667
-records carry a cover URL and 27,725 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 402 active payloads, 30,491
+records carry a cover URL and 28,527 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -976,7 +976,7 @@ conditions and two exclusions:
 - Build nothing from the Marvel Master Reading Order.
 - Build nothing from any reading order that site keeps behind its Patreon.
 
-Forty-three lists in this repository now come from that site. Each credits Comic Book Reading Orders
+Forty-nine lists in this repository now come from that site. Each credits Comic Book Reading Orders
 and links to the exact source page and section followed, which is the pattern the reply permitted.
 The site publishes no terms of use, which makes the reply the only statement of its position that
 exists.
@@ -1200,10 +1200,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:11661-11712`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:12026-12077`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:18967-19104`.
+`src/data/catalog.json:20130-20267`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -3113,12 +3113,12 @@ Hell's Angel remains in Marvel Ages, not Modern Timeline; its visible source cre
 [timeline decision](https://github.com/raymond-nassar/recap-page/issues/1543#issuecomment-7042912985). Original selection and approval records remain unchanged.
 
 The owner-guide contract requires a positive ID, exact matching owner-supplied Marvel URL, named
-confirming actor, confirmation date and linked repository comment (`scripts/lib/owner-guide.mjs:881-903`).
+confirming actor, confirmation date and linked repository comment (`scripts/lib/owner-guide.mjs:898-920`).
 The vendor excludes these entries from metadata lookup and passes an empty detail object to the
-item mapper (`scripts/vendor-orders.mjs:448-457`, `scripts/vendor-orders.mjs:843-851`).
+item mapper (`scripts/vendor-orders.mjs:451-460`, `scripts/vendor-orders.mjs:917-925`).
 Unless a row carries the external supplement described below, the published rows carry only their
 confirmed identity, issue ID, URL and refusal state; optional provider details and covers remain
-empty (`scripts/vendor-orders.mjs:476-521`). The ten One World Under Doom rows are of that kind.
+empty (`scripts/vendor-orders.mjs:479-524`). The ten One World Under Doom rows are of that kind.
 No comic image bytes are stored and no Unlimited availability is inferred.
 
 ### Owner-approved external supplement for owner-confirmed comics
@@ -4456,3 +4456,108 @@ description for this optional guide. The [copy revision](../scripts/data/setup-g
 keeps the previous and approved sentences and verifies that the rest of the reading list is unchanged.
 Earlier reviews can recover the exact copy they saw without changing their approval records.
 The title, all 21 comics and their order, and existing saved notes and reading progress stay the same.
+
+## Krakoa era
+
+[Issue #1619](https://github.com/raymond-nassar/recap-page/issues/1619) requests the full Krakoa era.
+The five phase lists follow the Single Issues panel of the
+[Comic Book Reading Orders Krakoa era guide](https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/),
+retrieved on 2026-11-30, in its displayed order. That panel has 544 positions. The owner decided on
+2026-11-30 to split them into five consecutive ranges of 12, 92, 136, 168 and 136 positions, one list
+per phase from House of X and Powers of X through Fall of X. The ranges are an editorial partition,
+not headings on the source page, and the 544 positions are not described as every Krakoa era comic.
+Each phase has a [factual ledger](../scripts/data/curated-source-ledgers/krakoa-dawn-of-x.json)
+and a local checklist that record every source position, label and failed lookup.
+
+Of the 544 positions, 537 resolve to exact provider issues and ship in source order. The other
+seven each match two provider records for the same issue, so neither record is chosen: Wolverine
+(2020) #1 at position 75, Fallen Friend: The Death of Ms. Marvel #1 at 402, X-Men: Hellfire Gala
+2023 #1 at 409 and Ms. Marvel: The New Mutant #1 to #4 at 433 to 436. They stay in the ledgers and
+checklists without a guessed comic or placeholder, and
+[Issue #1637](https://github.com/raymond-nassar/recap-page/issues/1637) tracks them. Dawn of X and
+Destiny of X each hold one of these positions and Fall of X holds five.
+
+Three neighboring events keep their own guides. The source includes the X of Swords lead-ins,
+Excalibur (2019) #12 and X-Men (2019) #12, nine lead-ins to A.X.E.: Judgment Day and Immortal
+X-Men #9 and #10 from Sins of Sinister, while the main issues of those events are read in their
+existing guides. The checklists name each of these as a crossover. The Jonathan Hickman's X-Men
+description now ends by pointing to House of X and Powers of X, through a sealed description
+revision, and its comics are unchanged.
+
+The complete-library content review compared 374 source orders for each phase. House of X and
+Powers of X is wholly contained in Jonathan Hickman's X-Men, Reign of X wholly contains X-Men:
+Inferno and Fall of X wholly contains Fall of the House of X and Rise of the Powers of X. Every
+other overlap is partial. Shared comics keep their original keys, so reading progress is shared
+rather than duplicated. Source viewer numbers are not provider identities. The same offline link
+refresh added 254 exact viewer links from the private export, so 535 of the 537 comics now have a
+shared verified app link. X-Men Unlimited: X-Men Green (2022) #1 and #2 had no exact match and use
+the app's normal website fallback. No source prose,
+provider description or image bytes were copied.
+
+## Acts of Vengeance
+
+[Issue #1616](https://github.com/raymond-nassar/recap-page/issues/1616) requests the
+[Comic Book Reading Orders event guide](https://comicbookreadingorders.com/marvel/events/acts-of-vengeance-reading-order/).
+The public Single Issues panel was retrieved on 2026-11-30. Its 70 positions match the historical
+batch-four resolution in order and issue identity. The current Cloak and Dagger labels use the
+expanded series title, and the first issue of the second Damage Control series shows its year
+separately. The [factual ledger](../scripts/data/curated-source-ledgers/acts-of-vengeance.json)
+records those aliases. Comic Book Herald's separate event guide includes additional selections
+and does not determine the sequence here.
+
+This supplemental checklist leaves the frozen historical program unchanged. All 68 historical
+provider matches were confirmed again by exact issue and series. Web of Spider-Man (1985) #62
+and #63 remain at source positions 63 and 64 in the ledger and checklist. The complete configured
+series lookup returned neither exact issue, so they are not shipped as guessed comics or
+placeholders. [Issue #1620](https://github.com/raymond-nassar/recap-page/issues/1620) records
+the failed lookup. The event stays after Atlantis Attacks and before Days of Future Present.
+The existing event classification makes it browsable through Genres and Copper Age, without
+changing the Modern Timeline cutoff. The historical source marks it main continuity; no new
+Universe association was added.
+
+The complete-library content review compared 374 visible or retained source orders and found
+16 partial overlaps, with no duplicate or subset. The shared comics keep their original keys and
+positions in both guides. The source shows a viewer number for all 70 rows, but those numbers
+are not provider identities. Of the 68 included comics, 59 have a shared verified app link: 37
+already existed and 22 were added by the offline link refresh run for this delivery, each an exact
+match from the private export and the same viewer the link sweep selected. The other nine use the
+app's normal website fallback, and
+[Issue #1624](https://github.com/raymond-nassar/recap-page/issues/1624) tracks their missing
+links. No link was written by hand, and no Marvel Unlimited access is claimed. No source prose,
+provider description or image bytes were copied.
+
+## Full Avengers Disassembled and Siege, and Dark Reign before Siege
+
+[Issue 1626](https://github.com/raymond-nassar/recap-page/issues/1626) adds complete readings of
+two events that the timeline previously offered only in shorter form. The owner supplied
+[Comic Book Herald's Avengers Disassembled guide](https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-2-disassembled/)
+and [Siege checklist](https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/),
+both retrieved on 2026-11-30. Each follows the Comic Book Herald packet route: the frozen packet,
+mapping and overlap report for each list sit under the packet, mapping and overlap folders in
+`scripts/data`, and the local checklists are generated from the reviewed mappings.
+
+The [Avengers Disassembled checklist](../src/data/orders/avengers-disassembled-tie-ins.md) accounts
+for all 34 source positions as 34 exact comics, with no repeat or gap. The
+[Siege checklist](../src/data/orders/siege-tie-ins.md) accounts for 39 source positions as 38 exact
+comics and one open metadata gap. Position 3, Origins of the Siege #1, has no record with the
+metadata provider, so it is not published; its failed lookups are recorded in the packet and in
+[Issue 1629](https://github.com/raymond-nassar/recap-page/issues/1629). Position 32 reads
+"Fallen (not official title at present)" in the source. The owner chose Sentry: Fallen Sun (2010)
+#1 for it, as recorded in [Issue 1630](https://github.com/raymond-nassar/recap-page/issues/1630);
+the packet records this as an owner identity decision, not a match inferred from the source.
+
+Source review and relationship review for both packets were model reviews by Claude Opus 5.5 on
+2026-11-30 and 2026-12-01, recorded with stronger-model authority, not as human review. Two of the
+relationship decisions rest on the owner's choices for the shorter lists; the rest are the model's
+judgments.
+
+The [Dark Reign checklist](../src/data/orders/dark-reign-before-siege.md) is a project-curated
+selection derived from the 107-comic Siege with a Dark Reign prelude checklist. It keeps that
+checklist's order and removes the 29 originals that the full Siege checklist contains, leaving 78
+distinct originals, so a reader of both new lists meets each comic once. Its source-occurrence
+numbers are positions in the 107-comic checklist. The owner approved its title, description and
+identifier, and its place immediately before Siege on the timeline.
+
+The five-comic Avengers Disassembled list and the 107-comic prelude stay in the catalog with their
+identifiers and contents unchanged; only their timeline places move to the new lists. Saved copies
+of either keep working, and no saved-data or backup format changes.

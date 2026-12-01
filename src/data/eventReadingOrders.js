@@ -169,6 +169,44 @@ export const eventReadingOrders = {
   },
   'road-to-secret-empire': {
     issueOrder: [
+      48588, 48583, 48584, 48585, 48586, 48587, 7661, 17550, 51053, 51238,
+      51240, 51243, 51245, 51246, 56549, 56554, 56557, 56558, 56559, 56560,
+      55351, 55354, 55356, 55357, 55358, 55359, 56563, -8000000000028340, -8000000000028341, -8000000000028345,
+      -8000000000028346, 56568, 56569, 56570, 60938, 60939,
+    ],
+    phases: [
+      { title: null, steps: [
+        { title: 'Captain America and the Falcon: Secret Empire' },
+        { title: 'Secret Empire Prelude' },
+        { title: 'Captain America Vol. 4: The Iron Nail' },
+        { title: 'Captain America Vol. 5: The Tomorrow Soldier' },
+        { title: 'All-New Captain America: Fear Him' },
+        { title: 'All-New Captain America Vol. 1: Hydra Ascendant', positions: [9, 10, 11, 12, 13, 14] },
+        { title: 'Captain America: Sam Wilson Vol. 1', positions: [15, 16, 17, 18, 19, 20] },
+        { title: 'All-New Avengers Vol. 1' },
+        { title: 'Captain America: Sam Wilson Vol. 2: Standoff' },
+        { title: 'Captain America: Steve Rogers Vol. 1: Hail Hydra' },
+        { title: 'Thunderbolts Vol. 1' },
+        { title: 'Civil War II' },
+        { title: 'Captain America: Sam Wilson Vol. 3: Civil War II' },
+        { title: 'Uncanny Avengers: Unity Vol. 3: Civil War II' },
+        { title: 'Captain America: Steve Rogers Vol. 2' },
+        { title: 'Captain America: Sam Wilson Vol. 4' },
+      ] },
+    ],
+    linked: [
+      1, 2, 3, 4, 5, 6, 7, 8, 21, 22,
+      23, 24, 25, 26, 27, 28, 29, 30, 31, 32,
+      33, 34, 35, 36,
+    ],
+  },
+};
+
+// #1594 moved 43 of Road to Secret Empire's comics to the lists that tell them. A copy saved
+// before that still holds all 79, and the layout is matched on the exact comics, so it keeps its own.
+export const retainedEventReadingOrders = {
+  'road-to-secret-empire': [{
+    issueOrder: [
       48588, 48592, 56562, 57833, 57861, 57864, 57866, 48583, 48584, 48585,
       48586, 48587, 48589, 48590, 48591, 7661, 17550, 51053, 51238, 51240,
       51243, 51245, 51246, 56549, 56554, 56557, 56558, 56559, 56560, 55351,
@@ -207,5 +245,5 @@ export const eventReadingOrders = {
       63, 64, 65, 66, 67, 68, 69, 70, 71, 72,
       73, 74, 75, 76, 77, 78, 79,
     ],
-  },
+  }],
 };

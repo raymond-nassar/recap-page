@@ -53,7 +53,8 @@ test('Civil War II distinguishes the supplied unnumbered FCBD label and viewer f
 test('the four early Modern Timeline guides preserve the reviewed payloads and reciprocal peer overlaps', async () => {
   const ids = ['avengers-standoff', 'civil-war-ii', 'road-to-secret-empire', 'secret-empire-event'];
   const reviewedOccurrences = [26, 154, 99, 85];
-  const emptyCounts = [3, 11, 8, 19];
+  // #1594 leaves 43 of Road's reviewed comics to the lists that tell them, 4 of them empty records.
+  const emptyCounts = [3, 11, 4, 19];
   const all = [...ids, 'wolverine-reading-order'];
   const evidence = new Map(await Promise.all(all.map(async (id) => [id, await guideEvidence(id)])));
   // These reviews saw the Wolverine mapping before issue 1257 resolved ten of its gaps; the shared
@@ -67,18 +68,31 @@ test('the four early Modern Timeline guides preserve the reviewed payloads and r
   await assert.rejects(selectPreparationGuides(['secret-empire']), /multiple frozen packets/);
 
   const { lists } = await readJson('src/data/catalog.json');
-  const vectors = new Map(await Promise.all(all.map(async (id) => {
+  const published = new Map(await Promise.all(all.map(async (id) => {
     const entry = lists.find((entry) => entry.id === id);
     const payload = await readJson(`src/data/${entry.file}`);
     return [id, payload.items.map(({ issueId }) => String(issueId))];
   })));
+  // The reviewed overlaps describe each source order, so they are compared on the source vector.
+  const vectors = new Map(all.map((id) => [id, selectedIssueIds(evidence.get(id).mapping)]));
+  const road = lists.find((entry) => entry.id === 'road-to-secret-empire').readElsewhere;
+  const elsewhere = new Map(road.groups.flatMap(({ catalogId, positions }) => positions.map((at) => [at, catalogId])));
+  assert.equal(elsewhere.size, 43);
+  const roadSource = vectors.get('road-to-secret-empire');
+  assert.deepEqual(published.get('road-to-secret-empire'), roadSource.filter((_, index) => !elsewhere.has(index + 1)));
+  assert.deepEqual(road.issueIds.map(String), published.get('road-to-secret-empire'));
+  for (const [at, catalogId] of elsewhere) {
+    const target = published.get(catalogId) ?? (await readJson(`src/data/${lists.find((entry) => entry.id === catalogId).file}`))
+      .items.map(({ issueId }) => String(issueId));
+    assert.ok(target.includes(roadSource[at - 1]), `Road position ${at} is in ${catalogId}`);
+  }
   for (const [index, id] of ids.entries()) {
     const { packet, mapping, report } = evidence.get(id);
     const peers = all.filter((peer) => peer !== id);
     const list = lists.find((entry) => entry.id === id);
     assert.equal(list.emptyRecordCount, emptyCounts[index]);
     assert.equal(list.placeholderCount, 0);
-    assert.deepEqual(vectors.get(id), selectedIssueIds(mapping));
+    if (id !== 'road-to-secret-empire') assert.deepEqual(published.get(id), vectors.get(id));
     assert.deepEqual(Object.keys(report.peerDigests).sort(), peers.sort());
     assertApprovedRelationshipReview({
       packet, mapping, report, currentLibraryDigest: report.libraryDigest,
@@ -221,7 +235,7 @@ test('both event checklists, payloads and timeline cards preserve the approved s
   const positions = ids.map((id) => selected.findIndex((entry) => entry.id === id));
   assert.ok(positions[0] >= 0);
   assert.equal(positions[1], positions[0] + 1);
-  assert.equal(selected[positions[1] + 1].id, 'siege-dark-reign-prelude');
+  assert.equal(selected[positions[1] + 1].id, 'dark-reign-before-siege');
   for (const id of ids) {
     const { packet, mapping } = await guideEvidence(id);
     const entry = manifest.lists.find((item) => item.id === id);

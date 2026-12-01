@@ -366,7 +366,7 @@ const CATALOG = {
     shelfEntry('young-readers-fixture', 'Young Readers Fixture', {
       type: 'character-run', spotlightKind: 'other', audience: 'young-readers', beginner: true,
     }),
-    shelfEntry('avengers-disassembled', 'Avengers Disassembled', { timeline: 2004, beginner: true }),
+    shelfEntry('avengers-disassembled-tie-ins', 'Avengers Disassembled', { timeline: 2004, beginner: true }),
     ...Array.from({ length: 9 }, (_, index) => shelfEntry(
       `browser-check-extra-${index + 1}`,
       `Fixture Event ${index + 1}`,
@@ -6236,7 +6236,8 @@ const SCENARIOS = [
       const { currentReadingCensus } = await import('../test/helpers/current-reading-library.mjs');
       const setupDescription = "See superheroes through a photographer's eyes in Marvels, then meet the Sentry in his first adventures.";
       const timelineCount = currentReadingCensus.modernTimeline;
-      const cardCount = timelineCount + 1;
+      // The bridge is a heading over its storyline cards now, so no chooser card is drawn (#1594).
+      const cardCount = timelineCount;
       const externalRequests = [];
       const browserErrors = [];
       page.on('console', (message) => {
@@ -6349,7 +6350,7 @@ const SCENARIOS = [
             '#modern-timeline-feature [data-story="list:setup-to-modern-timeline"]',
           ).length,
           operationCards: cards.filter((card) => card.dataset.story === 'list:operation-zero-tolerance').length,
-          avengersCards: cards.filter((card) => card.dataset.story === 'list:avengers-disassembled').length,
+          avengersCards: cards.filter((card) => card.dataset.story === 'list:avengers-disassembled-tie-ins').length,
           latestEra: {
             cards: [...(latestEra?.querySelectorAll('.catalog-card') ?? [])].map((card) => card.dataset.story),
           },
@@ -6384,8 +6385,8 @@ const SCENARIOS = [
         && timeline.oldPlainAction === false
         && timeline.setupCards === 1,
         JSON.stringify(timeline));
-      t.check('the timeline includes one bridge chooser and begins with the owner chapters',
-        timeline.cards === cardCount && timeline.bridgeChoosers === 1
+      t.check('the timeline draws no bridge chooser and begins with the owner chapters',
+        timeline.cards === cardCount && timeline.bridgeChoosers === 0
         && timeline.doom.count === 1
         && timeline.doom.title === 'One World Under Doom'
         && timeline.doom.year === 2025
@@ -6408,11 +6409,12 @@ const SCENARIOS = [
         })),
         menu: [...document.querySelectorAll('#catalog-section-jump option')].map((option) => option.textContent),
       }));
-      t.check('the real timeline names both family eras without dates, cards or jump options',
+      t.check('the real timeline names the bridge section and both family eras without dates, cards or jump options',
         JSON.stringify(familyEras.stops) === JSON.stringify([
+          { name: 'Civil War to Secret Invasion', after: null, before: 'list:planet-hulk', controls: 0 },
           { name: 'Reign of X', after: 'list:king-in-black', before: null, controls: 0 },
           { name: 'X-Men: Fall of X', after: null, before: 'list:the-death-of-ms-marvel', controls: 0 },
-        ]) && !familyEras.menu.some((name) => /Reign of X|Fall of X/.test(name)),
+        ]) && !familyEras.menu.some((name) => /Reign of X|Fall of X|Civil War to Secret Invasion/.test(name)),
         JSON.stringify(familyEras));
       t.check('the 2025 Doom event keeps its year among its Captain America peers without joining another surface',
         timeline.doom.count === 1
@@ -6439,7 +6441,7 @@ const SCENARIOS = [
       t.check("the Doom to Armageddon era shows the approved order without Hell's Angel",
         JSON.stringify(timeline.latestEra.cards) === JSON.stringify([
           'list:captain-america-2025-our-secret-wars', 'list:one-world-under-doom',
-          'list:captain-america-2025-dooms-shadow', 'list:avengers-armageddon',
+          'list:avengers-armageddon',
         ])
         && !timeline.hellsAngel,
         JSON.stringify(timeline.latestEra));
@@ -6598,7 +6600,7 @@ const SCENARIOS = [
         emptyMarkers: document.querySelectorAll('#catalog-results .timeline-year-marker.is-empty').length,
       }));
       t.check('search and facets rerender normal cards without removing or duplicating the feature',
-        searched.featureVisible && searched.title === 'Avengers Disassembled' && !searched.setupCard
+        searched.featureVisible && searched.title === 'Avengers Disassembled: Event and tie-ins' && !searched.setupCard
         && searched.emptyMarkers === 0
         && filtered.featureVisible && filtered.checked !== 'all' && !filtered.setupCard
         && filtered.emptyMarkers === 0,
@@ -7282,7 +7284,7 @@ const SCENARIOS = [
         };
       });
       t.check('completing the current story advances and announces without a cursor',
-        advanced.story === 'list:avengers-disassembled'
+        advanced.story === 'list:avengers-disassembled-tie-ins'
           && advanced.progress === '1 of 13 timeline stops complete'
           && advanced.announcement.includes('You are here: Avengers Disassembled')
           && advanced.unexpectedStateKeys.length === 0,
@@ -7291,7 +7293,7 @@ const SCENARIOS = [
       await page.reload({ waitUntil: 'load' });
       await page.waitForFunction(() => document.querySelector(
         '#catalog-results .catalog-card[aria-current="step"]',
-      )?.dataset.story === 'list:avengers-disassembled');
+      )?.dataset.story === 'list:avengers-disassembled-tie-ins');
       const reloaded = await page.evaluate(() => {
         const state = JSON.parse(localStorage.getItem('mrt.state.v2'));
         return {
@@ -7303,14 +7305,14 @@ const SCENARIOS = [
         };
       });
       t.check('reload reconstructs the same position from schema 2 progress',
-        reloaded.story === 'list:avengers-disassembled'
+        reloaded.story === 'list:avengers-disassembled-tie-ins'
           && reloaded.unexpectedStateKeys.length === 0,
         JSON.stringify(reloaded));
 
       await page.focus('#catalog-q');
       const beforeForeign = await page.evaluate(async () => {
         window.__mrtHeldPositionCard = document.querySelector(
-          '#catalog-results [data-story="list:avengers-disassembled"]',
+          '#catalog-results [data-story="list:avengers-disassembled-tie-ins"]',
         );
         window.scrollTo({ top: 300 });
         await new Promise((resolve) => requestAnimationFrame(resolve));
@@ -20850,15 +20852,15 @@ SCENARIOS.push(
           civilWar.every((id) => searched.includes(id)) && new Set(searched).size === searched.length,
           JSON.stringify(searched));
         if (!civilWar.every((id) => searched.includes(id))) return;
-        const actual = ACTUAL_CATALOG.lists.find((list) => list.id === 'civil-war-essential');
-        await click(page, '#genres-results [data-story="list:civil-war-essential"] [data-act="preview"]');
+        const actual = ACTUAL_CATALOG.lists.find((list) => list.id === 'civil-war');
+        await click(page, '#genres-results [data-story="list:civil-war"] [data-act="preview"]');
         await page.waitForFunction(() => document.querySelector('#preview')?.open === true);
         await click(page, '#preview-add [data-act="main"]');
         await page.waitForFunction(() => {
           const raw = localStorage.getItem('mrt.state.v2');
           if (raw === null) return false;
           return Object.values(JSON.parse(raw).lists)
-            .some((list) => list.catalogId === 'civil-war-essential');
+            .some((list) => list.catalogId === 'civil-war');
         });
         const savedId = await page.evaluate(() => {
           const dialog = document.querySelector('#preview');
@@ -20867,14 +20869,14 @@ SCENARIOS.push(
           dialog.addEventListener('close', observation.listener, { once: true });
           window.__ux08Close = observation;
           return Object.values(JSON.parse(localStorage.getItem('mrt.state.v2')).lists)
-            .find((list) => list.catalogId === 'civil-war-essential').id;
+            .find((list) => list.catalogId === 'civil-war').id;
         });
         const href = formatRoute({ view: 'read', listId: savedId });
         try {
           await click(page, '#preview-close');
           await page.waitForFunction((expected) => window.__ux08Close?.delivered
             && !document.querySelector('#preview')?.open
-            && document.querySelector('#genres-results a[data-key="civil-war-essential"]')?.getAttribute('href') === expected,
+            && document.querySelector('#genres-results a[data-key="civil-war"]')?.getAttribute('href') === expected,
           {}, href);
         } finally {
           await page.evaluate(() => {
@@ -20887,12 +20889,12 @@ SCENARIOS.push(
           const state = JSON.parse(localStorage.getItem('mrt.state.v2'));
           const saved = state.lists[id];
           return { catalogId: saved.catalogId, count: saved.itemIds.length,
-            href: document.querySelector('#genres-results a[data-key="civil-war-essential"]')?.getAttribute('href') };
+            href: document.querySelector('#genres-results a[data-key="civil-war"]')?.getAttribute('href') };
         }, savedId);
         t.check('Preview save preserves the original catalog ID/count and the actual saved native destination',
           identity.catalogId === actual.id && identity.count === actual.count && identity.href === href,
           JSON.stringify(identity));
-        await click(page, '#genres-results a[data-key="civil-war-essential"]');
+        await click(page, '#genres-results a[data-key="civil-war"]');
         await page.waitForFunction((expected) => location.hash === expected, {}, href);
         t.check('saved Open names the actual reading subject',
           (await page.title()).includes(actual.name), await page.title());
@@ -20912,11 +20914,11 @@ SCENARIOS.push(
         await page.waitForSelector('#catalog-results .catalog-card');
         const reused = await page.evaluate((id) => {
           const state = JSON.parse(localStorage.getItem('mrt.state.v2'));
-          const anchor = document.querySelector('#catalog-results a[data-key="civil-war-essential"]');
+          const anchor = document.querySelector('#catalog-results a[data-key="civil-war"]');
           return { href: anchor?.getAttribute('href') ?? null, savedId: state.lists[id]?.id,
             itemIds: state.lists[id]?.itemIds, read: state.read, listOrder: state.listOrder,
             catalogId: state.lists[id]?.catalogId,
-            copies: Object.values(state.lists).filter((list) => list.catalogId === 'civil-war-essential').length };
+            copies: Object.values(state.lists).filter((list) => list.catalogId === 'civil-war').length };
         }, savedId);
         t.check('canonical Timeline reuses the exact saved native destination without reimport or progress changes',
           reused.href === href && reused.savedId === savedId && reused.copies === 1
@@ -25584,6 +25586,116 @@ const { mcuPrepOrganization, mcuPrepOrganizationMutation } = await import('./bro
 SCENARIOS.push(mcuPrepOrganization);
 MUTATIONS.push(mcuPrepOrganizationMutation);
 SCENARIOS.push((await import('./browser-young-readers.mjs')).youngReadersActualData);
+SCENARIOS.push({
+  id: 'road-book-links',
+  title: 'Road to Secret Empire pointers and book links reach the comic they name',
+  async run(page, t) {
+    const { eventReadingOrders, retainedEventReadingOrders } = await import('../src/data/eventReadingOrders.js');
+    const catalogId = 'road-to-secret-empire';
+    const current = eventReadingOrders[catalogId].issueOrder;
+    const old = retainedEventReadingOrders[catalogId][0].issueOrder;
+    const saved = (order) => {
+      let state = createList(createEmptyState(), { id: 'road', name: 'Road', catalogId });
+      state = addIssuesToList(state, 'road', order.map((issueId, index) => ({
+        issueId, title: `Road comic ${issueId}`, number: String(index + 1), onSale: '2016-01-01',
+        seriesName: 'Road Check (2016)', source: 'curated', hydrated: true,
+      })), {}).state;
+      return { ...state, active: 'road' };
+    };
+    const seed = async (order) => {
+      await open(page, '/?catalog=actual');
+      await page.evaluate((state, key) => {
+        localStorage.setItem('mrt.state.v2', JSON.stringify(state));
+        localStorage.setItem('mrt.settings', JSON.stringify({ filter: 'all', covers: false, theme: 'system', apiBase: '' }));
+        localStorage.removeItem(key);
+      }, saved(order), HOME_UPDATES_SEEN_KEY);
+      await openFresh(page, '/?catalog=actual#/read/road');
+      await page.waitForSelector('#view-read:not([hidden])', { timeout: 15000 });
+      await openFullOrder(page);
+    };
+    const links = (scope) => page.evaluate((s) => [...document.querySelectorAll(`${s} [data-act="event-position"]`)]
+      .map((a) => ({ key: Number(a.dataset.key), href: a.getAttribute('href') })), scope);
+
+    await openFresh(page, `/?catalog=actual#/preview/${catalogId}`);
+    await page.waitForSelector('#preview[open] .preview-issue-link', { timeout: 15000 });
+    const preview = await page.evaluate(() => ({
+      comics: document.querySelectorAll('#preview-body .preview-issue-link').length,
+      pointers: [...document.querySelectorAll('#preview-body li.rail-hint')].map((li) => li.textContent.trim()),
+    }));
+    const { readElsewherePart } = await import('../src/js/lib/sectionalGuide.js');
+    const entry = ACTUAL_CATALOG.lists.find((list) => list.id === catalogId);
+    const pointers = readElsewherePart(entry.readElsewhere).steps
+      .filter((step) => step.kind === 'elsewhere').map((step) => step.title);
+    t.check('Preview lists the 36 kept comics with every pointer in source order',
+      preview.comics === 36 && pointers.length > 0 && JSON.stringify(preview.pointers) === JSON.stringify(pointers),
+      JSON.stringify({ preview, pointers }));
+    await click(page, '#preview-body [data-act="event-order"][data-key="book"]');
+    const previewLinks = await links('#preview-body');
+    t.check('every Preview book link names the current comic at its position',
+      previewLinks.length === 24 && previewLinks.every(({ key, href }) => {
+        const route = parseRoute(href);
+        return route?.previewId === catalogId && current[route.previewPosition - 1] === current[key - 1];
+      }), JSON.stringify(previewLinks.slice(0, 3)));
+
+    await seed(old);
+    await click(page, '#rows [data-act="event-order"][data-key="book"]');
+    const oldLinks = await links('#rows');
+    const misses = oldLinks.filter(({ key, href }) => {
+      const route = parseRoute(href);
+      return route?.view !== 'issue' || route.issueId !== old[key - 1]
+        || route.context?.kind !== 'list' || route.context.id !== 'road';
+    });
+    t.check('every book link in a 79-comic copy addresses the comic that copy holds there',
+      oldLinks.length === 67 && misses.length === 0, JSON.stringify({ count: oldLinks.length, misses: misses.slice(0, 3) }));
+    const second = oldLinks.find(({ key }) => key === 2);
+    const last = oldLinks.at(-1);
+    await click(page, `#rows [data-act="event-position"][data-key="${second.key}"]`);
+    const plain = await page.evaluate(() => ({
+      hash: location.hash,
+      focused: document.activeElement?.closest('[data-issue-id]')?.dataset.issueId ?? null,
+    }));
+    t.check('a plain click still opens the position in the saved list',
+      plain.hash.startsWith('#/read/road') && plain.focused === String(old[1]), JSON.stringify(plain));
+    await click(page, '#rows [data-act="event-order"][data-key="book"]');
+    const context = page.browserContext();
+    for (const link of [second, last]) {
+      const label = `Road comic ${old[link.key - 1]}`;
+      const before = new Set(context.targets());
+      const hashBefore = await page.evaluate(() => location.hash);
+      const target = context.waitForTarget((candidate) => !before.has(candidate) && candidate.type() === 'page',
+        { timeout: 15000 }).catch(() => null);
+      const anchor = await page.$(`#rows [data-act="event-position"][data-key="${link.key}"]`);
+      await anchor.scrollIntoView();
+      await page.keyboard.down('Control');
+      try {
+        await anchor.click();
+      } finally {
+        await page.keyboard.up('Control');
+      }
+      await anchor.dispose();
+      const opened = await (await target)?.page();
+      let shown = null;
+      let url = null;
+      if (opened) {
+        shown = await opened.waitForFunction((want) => {
+          const text = document.querySelector('#view-issue .breadcrumb [aria-current="page"]')?.textContent.trim();
+          return text === want && text;
+        }, { timeout: 15000 }, label).then((handle) => handle.jsonValue(), () => opened.evaluate(() =>
+          document.querySelector('#view-issue .breadcrumb [aria-current="page"]')?.textContent.trim() ?? null));
+        url = opened.url();
+        await opened.close();
+      }
+      const hashAfter = await page.evaluate(() => location.hash);
+      t.check(`a Ctrl-click on position ${link.key} opens that comic in a new tab and leaves the list in place`,
+        Boolean(opened) && shown === label && url?.endsWith(link.href) && hashAfter === hashBefore,
+        JSON.stringify({ opened: Boolean(opened), url, shown, label, hashBefore, hashAfter }));
+    }
+
+    await seed(old.slice(1));
+    const edited = await page.evaluate(() => document.querySelectorAll('#rows [data-act="event-order"]').length);
+    t.check('an edited copy offers no book view', edited === 0, String(edited));
+  },
+});
 const { hasDedicatedCbhOwnerScenario, ownerGuideScenario } = await import('./browser-owner-guide.mjs');
 const { readOwnerGuideRegistry } = await import('./lib/owner-guide-registry.mjs');
 for (const guide of readOwnerGuideRegistry().guides) {
@@ -25901,16 +26013,20 @@ async function runLongCollectionNavigation(page, t) {
     const linksAfter = await page.$$eval('#age-event-era-results .catalog-card', (cards) => cards.map((card) => ({
       id: card.dataset.story, links: [...card.querySelectorAll('a')].map((link) => ({ href: link.getAttribute('href'), key: link.dataset.key ?? null })),
     })));
+    // 66 since this release: the nineteen Civil War to Secret Invasion storylines (#1594), the
+    // Avengers Disassembled tie-ins and the two Dark Reign and Siege lists (#1626) join the era, and
+    // the one before Civil War moves each variant one place later.
     receipt('LC03', 'independent cards and exact chronology', expectedEvent, eventIds, {
-      cards44: eventIds.length === 44, fullOrder: isDeepStrictEqual(eventIds, expectedEvent),
-      variantsExact: eventIds[9] === 'list:civil-war' && eventIds[10] === 'list:civil-war-essential' && eventIds[12] === 'list:civil-war-avengers',
+      cards66: eventIds.length === 66, fullOrder: isDeepStrictEqual(eventIds, expectedEvent),
+      variantsExact: eventIds[10] === 'list:civil-war' && eventIds[11] === 'list:civil-war-essential' && eventIds[13] === 'list:civil-war-avengers',
       crossEra3: UX10_LONG.stops.filter((stop) => stop.year === 2004).every((stop) => eventIds.includes(`list:${stop.stepId}`)),
       linksAndActionKeysRetained: isDeepStrictEqual(linksBefore, linksAfter),
     });
 
     enter('LC04 reusable long leaves and small exclusion');
+    // The Krakoa phase lists (#1619) add two to Fresh Start and three to the current era.
     for (const [key, count, last] of [
-      ['fresh-start', 14, 'king-in-black'], ['current', 22, 'avengers-armageddon'],
+      ['fresh-start', 16, 'king-in-black'], ['current', 25, 'avengers-armageddon'],
       ['early-modern', 18, 'operation-zero-tolerance'],
     ]) {
       await ageReady(key);

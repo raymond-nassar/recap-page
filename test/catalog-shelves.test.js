@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import {
   CATALOG_SHELVES,
   HOME_CATEGORIES,
+  MODERN_TIMELINE_EXCLUDED_IDS,
   PUBLISHING_AGES,
   PUBLISHING_CATEGORIES,
   catalogEntries,
@@ -97,7 +98,9 @@ test('each issue breadcrumb resolves to an active browse screen', () => {
   for (const list of catalog.lists) {
     const shelf = catalogListShelf(catalog.lists, list.id);
     const expected = list.type === 'screen-companion' ? 'marvel-on-screen'
-      : shelf === 'lines' || (shelf === 'catalog' && !timeline.has(list.id)) ? 'genres' : shelf;
+      : list.timelineSection ? 'catalog'
+        : shelf === 'lines' || (shelf === 'catalog' && !timeline.has(list.id)) ? 'genres' : shelf;
+    if (list.timelineSection) assert.ok(timeline.has(list.id), `${list.id} leads back to a timeline it is not on`);
     const route = catalogListBrowseRoute(catalog.lists, list.id);
     assert.equal(route, expected, list.id);
     assert.ok(VIEWS.includes(route), `${list.id} names a retired screen`);
@@ -340,7 +343,9 @@ test('every bundled Reading List remains reachable without the retired Storyline
   for (const list of events) {
     assert.ok(genres.has(list.id), `${list.id} is missing from Genres`);
     if (list.timeline < 2004) assert.ok(ages.has(list.id), `${list.id} is missing from Marvel Ages`);
-    else assert.ok(timeline.has(list.id), `${list.id} is missing from Modern Timeline`);
+    else if (MODERN_TIMELINE_EXCLUDED_IDS.includes(list.id)) {
+      assert.equal(timeline.has(list.id), false, `${list.id} is kept off Modern Timeline (#1627)`);
+    } else assert.ok(timeline.has(list.id), `${list.id} is missing from Modern Timeline`);
   }
 });
 

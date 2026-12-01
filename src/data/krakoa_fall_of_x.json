@@ -1,0 +1,4345 @@
+{
+  "id": "krakoa-fall-of-x",
+  "name": "Krakoa Era: Fall of X",
+  "description": "Orchis attacks the Hellfire Gala and mutants fight to survive through the end of the Krakoa era.",
+  "source": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
+  "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-01T07:33:16.795Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 131,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 107204,
+      "title": "Free Comic Book Day 2023: Avengers/X-Men (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/107204/free_comic_book_day_2023_avengersx-men_2023_1",
+      "seriesId": 37007,
+      "seriesName": "Free Comic Book Day 2023: Avengers/X-Men (2023)",
+      "onSale": "2023-04-19T00:00:00+0000",
+      "mu": "2023-01-19T00:00:00+0000",
+      "digitalId": 62195,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/64511118923ee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102304,
+      "title": "X-Force (2019) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/102304/x-force_2019_43",
+      "seriesId": 27564,
+      "seriesName": "X-Force (2019 - Present)",
+      "onSale": "2023-08-23T00:00:00+0000",
+      "mu": "2023-08-14T08:32:00+0000",
+      "digitalId": 63202,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/64ecadf37f492",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Gill",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101536,
+      "title": "Invincible Iron Man (2022) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/101536/invincible_iron_man_2022_8",
+      "seriesId": 34717,
+      "seriesName": "Invincible Iron Man (2022 - Present)",
+      "onSale": "2023-07-26T00:00:00+0000",
+      "mu": "2023-06-16T11:45:00+0000",
+      "digitalId": 62998,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/64c2903f7698d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Frigeri",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101537,
+      "title": "Invincible Iron Man (2022) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/101537/invincible_iron_man_2022_9",
+      "seriesId": 34717,
+      "seriesName": "Invincible Iron Man (2022 - Present)",
+      "onSale": "2023-08-23T00:00:00+0000",
+      "mu": "2023-08-14T08:31:00+0000",
+      "digitalId": 63162,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/64ecae1306744",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Frigeri",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110810,
+      "title": "Marvel's Voices: X-Men (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/110810/marvels_voices_x-men_2023_1",
+      "seriesId": 37872,
+      "seriesName": "Marvel's Voices: X-Men (2023)",
+      "onSale": "2023-08-16T00:00:00+0000",
+      "mu": "2023-07-27T09:38:00+0000",
+      "digitalId": 63169,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/64ecae534c058",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Daniel Bayliss",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jethro Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jorge Corona",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bernard Chang",
+          "role": "penciler"
+        },
+        {
+          "name": "Wilton Santos",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Carolina Munhoz",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        },
+        {
+          "name": "Jay Edidin",
+          "role": "writer"
+        },
+        {
+          "name": "Raphael Draccon",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107698,
+      "title": "X-Men Red (2022) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/107698/x-men_red_2022_14",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2023-08-16T00:00:00+0000",
+      "mu": "2023-07-27T09:36:00+0000",
+      "digitalId": 63204,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/64ecae44e5ce8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107699,
+      "title": "X-Men Red (2022) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/107699/x-men_red_2022_15",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2023-09-13T00:00:00+0000",
+      "mu": "2023-08-30T09:36:00+0000",
+      "digitalId": 63704,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/652990af7f630",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107630,
+      "title": "Realm of X (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/107630/realm_of_x_2023_1",
+      "seriesId": 37093,
+      "seriesName": "Realm of X (2023 - Present)",
+      "onSale": "2023-08-23T00:00:00+0000",
+      "mu": "2023-08-14T08:31:00+0000",
+      "digitalId": 63175,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/64ecadf4ebc98",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Dio Neves",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Torunn Gronbekk",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107632,
+      "title": "Realm of X (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/107632/realm_of_x_2023_2",
+      "seriesId": 37093,
+      "seriesName": "Realm of X (2023 - Present)",
+      "onSale": "2023-09-27T00:00:00+0000",
+      "mu": "2023-09-14T13:13:00+0000",
+      "digitalId": 63675,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/65299025c821c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dio Neves",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Torunn Gronbekk",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105945,
+      "title": "Ghost Rider/Wolverine: Weapons of Vengeance Alpha (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/105945/ghost_riderwolverine_weapons_of_vengeance_alpha_2023_1",
+      "seriesId": 36640,
+      "seriesName": "Ghost Rider/Wolverine: Weapons of Vengeance Alpha (2023)",
+      "onSale": "2023-08-09T00:00:00+0000",
+      "mu": "2023-07-11T09:53:00+0000",
+      "digitalId": 63156,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/64d6453a0de6f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Geoff Shaw",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107218,
+      "title": "Ghost Rider (2022) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/107218/ghost_rider_2022_17",
+      "seriesId": 31224,
+      "seriesName": "Ghost Rider (2022 - Present)",
+      "onSale": "2023-08-16T00:00:00+0000",
+      "mu": "2023-07-27T09:37:00+0000",
+      "digitalId": 63155,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/b0/64ecae6a3c311",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Geoff Shaw",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102290,
+      "title": "Wolverine (2020) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/102290/wolverine_2020_36",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2023-08-30T00:00:00+0000",
+      "mu": "2023-08-29T09:39:00+0000",
+      "digitalId": 63201,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/03/652991533a0d0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Geoff Shaw",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 106449,
+      "title": "Ghost Rider/Wolverine: Weapons Of Vengeance Omega (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/106449/ghost_riderwolverine_weapons_of_vengeance_omega_2023_1",
+      "seriesId": 36741,
+      "seriesName": "Ghost Rider/Wolverine: Weapons Of Vengeance Omega (2023)",
+      "onSale": "2023-09-06T00:00:00+0000",
+      "mu": "2023-08-29T09:41:00+0000",
+      "digitalId": 63661,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/70/6529914543d11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Geoff Shaw",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102235,
+      "title": "X-Men (2021) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/102235/x-men_2021_25",
+      "seriesId": 31324,
+      "seriesName": "X-Men (2021 - Present)",
+      "onSale": "2023-08-02T00:00:00+0000",
+      "mu": "2023-07-11T09:45:00+0000",
+      "digitalId": 63203,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/20/64d129798606c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107618,
+      "title": "Uncanny Avengers (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/107618/uncanny_avengers_2023_1",
+      "seriesId": 37089,
+      "seriesName": "Uncanny Avengers (2023 - Present)",
+      "onSale": "2023-08-16T00:00:00+0000",
+      "mu": "2023-07-27T09:36:00+0000",
+      "digitalId": 63195,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/64ecae4a89ba7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107620,
+      "title": "Uncanny Avengers (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/107620/uncanny_avengers_2023_2",
+      "seriesId": 37089,
+      "seriesName": "Uncanny Avengers (2023 - Present)",
+      "onSale": "2023-09-20T00:00:00+0000",
+      "mu": "2023-09-07T10:31:00+0000",
+      "digitalId": 63694,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/6529906dd746a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107016,
+      "title": "Children of the Vault (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/107016/children_of_the_vault_2023_1",
+      "seriesId": 36896,
+      "seriesName": "Children of the Vault (2023 - Present)",
+      "onSale": "2023-08-09T00:00:00+0000",
+      "mu": "2023-07-11T09:53:00+0000",
+      "digitalId": 63138,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/64d6453b48b2d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Luca Maresca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Deniz Camp",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107018,
+      "title": "Children of the Vault (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/107018/children_of_the_vault_2023_2",
+      "seriesId": 36896,
+      "seriesName": "Children of the Vault (2023 - Present)",
+      "onSale": "2023-09-13T00:00:00+0000",
+      "mu": "2023-08-30T09:34:00+0000",
+      "digitalId": 63652,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/10/652990f7b6138",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luca Maresca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Deniz Camp",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107019,
+      "title": "Children of the Vault (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/107019/children_of_the_vault_2023_3",
+      "seriesId": 36896,
+      "seriesName": "Children of the Vault (2023 - Present)",
+      "onSale": "2023-10-18T00:00:00+0000",
+      "mu": "2023-10-03T09:49:00+0000",
+      "digitalId": 63816,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/b0/65298f688ffd0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luca Maresca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Deniz Camp",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107020,
+      "title": "Children of the Vault (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/107020/children_of_the_vault_2023_4",
+      "seriesId": 36896,
+      "seriesName": "Children of the Vault (2023 - Present)",
+      "onSale": "2023-11-15T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64086,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/654bb0864c9ad",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luca Maresca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Deniz Camp",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 113502,
+      "title": "Giant-Size X-Men (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/113502/giant-size_x-men_2024_1",
+      "seriesId": 38953,
+      "seriesName": "Giant-Size X-Men (2024 - Present)",
+      "onSale": "2024-05-08T00:00:00+0000",
+      "mu": "2024-04-24T00:00:00+0000",
+      "digitalId": 66612,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/10/663006434716b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Lee Ferguson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102236,
+      "title": "X-Men (2021) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/102236/x-men_2021_26",
+      "seriesId": 31324,
+      "seriesName": "X-Men (2021 - Present)",
+      "onSale": "2023-09-06T00:00:00+0000",
+      "mu": "2023-09-06T00:00:00+0000",
+      "digitalId": 63702,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/652991059da8f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "James Towe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Pina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lucas Werneck",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101538,
+      "title": "Invincible Iron Man (2022) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/101538/invincible_iron_man_2022_10",
+      "seriesId": 34717,
+      "seriesName": "Invincible Iron Man (2022 - Present)",
+      "onSale": "2023-09-27T00:00:00+0000",
+      "mu": "2023-09-14T13:13:00+0000",
+      "digitalId": 63666,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/65299042e7e0f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Juan Frigeri",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lucas Werneck",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101539,
+      "title": "Invincible Iron Man (2022) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/101539/invincible_iron_man_2022_11",
+      "seriesId": 34717,
+      "seriesName": "Invincible Iron Man (2022 - Present)",
+      "onSale": "2023-10-18T00:00:00+0000",
+      "mu": "2023-10-03T09:50:00+0000",
+      "digitalId": 63833,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/90/65298f4c9cc77",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrea DI Vito",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101540,
+      "title": "Invincible Iron Man (2022) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/101540/invincible_iron_man_2022_12",
+      "seriesId": 34717,
+      "seriesName": "Invincible Iron Man (2022 - Present)",
+      "onSale": "2023-11-22T00:00:00+0000",
+      "mu": "2023-11-08T00:00:00+0000",
+      "digitalId": 64100,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/654bb01317491",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ig Guara",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 106868,
+      "title": "Alpha Flight (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/106868/alpha_flight_2023_1",
+      "seriesId": 36873,
+      "seriesName": "Alpha Flight (2023)",
+      "onSale": "2023-08-16T00:00:00+0000",
+      "mu": "2023-07-11T09:57:00+0000",
+      "digitalId": 63127,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/64ecae8a41dd3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Godlewski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 106870,
+      "title": "Alpha Flight (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/106870/alpha_flight_2023_2",
+      "seriesId": 36873,
+      "seriesName": "Alpha Flight (2023)",
+      "onSale": "2023-09-20T00:00:00+0000",
+      "mu": "2023-09-07T10:29:00+0000",
+      "digitalId": 63641,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/652990a6b0683",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Godlewski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 106871,
+      "title": "Alpha Flight (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/106871/alpha_flight_2023_3",
+      "seriesId": 36873,
+      "seriesName": "Alpha Flight (2023)",
+      "onSale": "2023-10-25T00:00:00+0000",
+      "mu": "2023-10-05T09:48:00+0000",
+      "digitalId": 63803,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/654bb171e3f85",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Godlewski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 106872,
+      "title": "Alpha Flight (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/106872/alpha_flight_2023_4",
+      "seriesId": 36873,
+      "seriesName": "Alpha Flight (2023)",
+      "onSale": "2023-11-15T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64072,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/90/654bb0a49abbb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Godlewski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 106873,
+      "title": "Alpha Flight (2023) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/106873/alpha_flight_2023_5",
+      "seriesId": 36873,
+      "seriesName": "Alpha Flight (2023)",
+      "onSale": "2023-12-06T00:00:00+0000",
+      "mu": "2023-11-29T00:00:00+0000",
+      "digitalId": 64295,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/656f54548a9e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Godlewski",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Cutler",
+          "role": "penciler"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107150,
+      "title": "Dark X-Men (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/107150/dark_x-men_2023_1",
+      "seriesId": 36993,
+      "seriesName": "Dark X-Men (2023)",
+      "onSale": "2023-08-16T00:00:00+0000",
+      "mu": "2023-07-27T09:37:00+0000",
+      "digitalId": 63144,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/64ecae72b8069",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jonas Scharf",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nelson Daniel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107152,
+      "title": "Dark X-Men (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/107152/dark_x-men_2023_2",
+      "seriesId": 36993,
+      "seriesName": "Dark X-Men (2023)",
+      "onSale": "2023-09-20T00:00:00+0000",
+      "mu": "2023-09-07T10:30:00+0000",
+      "digitalId": 63656,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/6529909b4ceae",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jonas Scharf",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107153,
+      "title": "Dark X-Men (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/107153/dark_x-men_2023_3",
+      "seriesId": 36993,
+      "seriesName": "Dark X-Men (2023)",
+      "onSale": "2023-10-25T00:00:00+0000",
+      "mu": "2023-10-05T09:48:00+0000",
+      "digitalId": 63821,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/c0/654bb15caf40d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jonas Scharf",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102293,
+      "title": "Wolverine (2020) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/102293/wolverine_2020_37",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2023-09-20T00:00:00+0000",
+      "mu": "2023-09-07T10:31:00+0000",
+      "digitalId": 63700,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/60/652990617f639",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Juan Jose Ryp",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109761,
+      "title": "Wolverine (2020) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/109761/wolverine_2020_38",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2023-10-11T00:00:00+0000",
+      "mu": "2023-09-25T15:00:00+0000",
+      "digitalId": 63864,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/65298f6d4fbd2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Jose Ryp",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109762,
+      "title": "Wolverine (2020) #39",
+      "number": "39",
+      "url": "https://www.marvel.com/comics/issue/109762/wolverine_2020_39",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2023-11-22T00:00:00+0000",
+      "mu": "2023-11-08T00:00:00+0000",
+      "digitalId": 64144,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/654baff906b5d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Jose Ryp",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102305,
+      "title": "X-Force (2019) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/102305/x-force_2019_44",
+      "seriesId": 27564,
+      "seriesName": "X-Force (2019 - Present)",
+      "onSale": "2023-09-13T00:00:00+0000",
+      "mu": "2023-08-30T09:36:00+0000",
+      "digitalId": 63701,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/652990b99e41e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Gill",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109774,
+      "title": "X-Force (2019) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/109774/x-force_2019_45",
+      "seriesId": 27564,
+      "seriesName": "X-Force (2019 - Present)",
+      "onSale": "2023-10-04T00:00:00+0000",
+      "mu": "2023-09-21T09:13:00+0000",
+      "digitalId": 63865,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/65298fc74ff25",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Gill",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109775,
+      "title": "X-Force (2019) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/109775/x-force_2019_46",
+      "seriesId": 27564,
+      "seriesName": "X-Force (2019 - Present)",
+      "onSale": "2023-11-08T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64145,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/654bb0a714f07",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Gill",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109763,
+      "title": "Wolverine (2020) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/109763/wolverine_2020_40",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2023-12-20T00:00:00+0000",
+      "mu": "2023-12-07T00:00:00+0000",
+      "digitalId": 64357,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/6596e1e12bd98",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ibrahim Moustafa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102237,
+      "title": "X-Men (2021) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/102237/x-men_2021_27",
+      "seriesId": 31324,
+      "seriesName": "X-Men (2021 - Present)",
+      "onSale": "2023-10-04T00:00:00+0000",
+      "mu": "2023-09-21T09:13:00+0000",
+      "digitalId": 63866,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/65298fc5a0980",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109816,
+      "title": "X-Men (2021) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/109816/x-men_2021_28",
+      "seriesId": 31324,
+      "seriesName": "X-Men (2021 - Present)",
+      "onSale": "2023-11-01T00:00:00+0000",
+      "mu": "2023-11-01T00:00:00+0000",
+      "digitalId": 64146,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/654bb0fb42d6b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109817,
+      "title": "X-Men (2021) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/109817/x-men_2021_29",
+      "seriesId": 31324,
+      "seriesName": "X-Men (2021 - Present)",
+      "onSale": "2023-12-06T00:00:00+0000",
+      "mu": "2023-11-29T00:00:00+0000",
+      "digitalId": 64360,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/50/6596e28319716",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109819,
+      "title": "X-Men Red (2022) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/109819/x-men_red_2022_16",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2023-10-11T00:00:00+0000",
+      "mu": "2023-09-25T15:00:00+0000",
+      "digitalId": 63868,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/65298f6e13f6f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Marcelo Costa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Carolina Munhoz",
+          "role": "writer"
+        },
+        {
+          "name": "Raphael Draccon",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109820,
+      "title": "X-Men Red (2022) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/109820/x-men_red_2022_17",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2023-11-08T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64149,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/654bb0a6c3d15",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109821,
+      "title": "X-Men Red (2022) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/109821/x-men_red_2022_18",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2023-12-13T00:00:00+0000",
+      "mu": "2023-11-29T00:00:00+0000",
+      "digitalId": 64361,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/6596e240bd30a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109776,
+      "title": "X-Force (2019) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/109776/x-force_2019_47",
+      "seriesId": 27564,
+      "seriesName": "X-Force (2019 - Present)",
+      "onSale": "2023-12-27T00:00:00+0000",
+      "mu": "2023-12-08T00:00:00+0000",
+      "digitalId": 64359,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/50/6596e18f39fca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Picciotto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109777,
+      "title": "X-Force (2019) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/109777/x-force_2019_48",
+      "seriesId": 27564,
+      "seriesName": "X-Force (2019 - Present)",
+      "onSale": "2024-01-24T00:00:00+0000",
+      "mu": "2024-01-11T00:00:00+0000",
+      "digitalId": 64558,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/50/65a93b11e0111",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Gill",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109778,
+      "title": "X-Force (2019) #49",
+      "number": "49",
+      "url": "https://www.marvel.com/comics/issue/109778/x-force_2019_49",
+      "seriesId": 27564,
+      "seriesName": "X-Force (2019 - Present)",
+      "onSale": "2024-02-21T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 64835,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/65cccf988d0ea",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Gill",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109779,
+      "title": "X-Force (2019) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/109779/x-force_2019_50",
+      "seriesId": 27564,
+      "seriesName": "X-Force (2019 - Present)",
+      "onSale": "2024-03-27T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 65719,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/70/65f9a38967f2b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Gill",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109764,
+      "title": "Wolverine (2020) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/109764/wolverine_2020_41",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2024-01-10T00:00:00+0000",
+      "mu": "2024-01-04T00:00:00+0000",
+      "digitalId": 64556,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/6596e0f60d20a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Geoff Shaw",
+          "role": "cover artist"
+        },
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        },
+        {
+          "name": "Victor Lavalle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109765,
+      "title": "Wolverine (2020) #42",
+      "number": "42",
+      "url": "https://www.marvel.com/comics/issue/109765/wolverine_2020_42",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2024-01-31T00:00:00+0000",
+      "mu": "2024-01-31T00:00:00+0000",
+      "digitalId": 64557,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/50/65b2c8be66f89",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        },
+        {
+          "name": "Victor Lavalle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109766,
+      "title": "Wolverine (2020) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/109766/wolverine_2020_43",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2024-02-14T00:00:00+0000",
+      "mu": "2024-02-02T00:00:00+0000",
+      "digitalId": 64831,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/65b7df4ad6f0b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Geoff Shaw",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        },
+        {
+          "name": "Victor Lavalle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109767,
+      "title": "Wolverine (2020) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/109767/wolverine_2020_44",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2024-02-28T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 64832,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/65ca4d152ab27",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        },
+        {
+          "name": "Victor Lavalle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109768,
+      "title": "Wolverine (2020) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/109768/wolverine_2020_45",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2024-03-13T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 65715,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/a0/65e7393488ff3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Geoff Shaw",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        },
+        {
+          "name": "Victor Lavalle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109769,
+      "title": "Wolverine (2020) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/109769/wolverine_2020_46",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2024-03-27T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 65716,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/65f9a373853ed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        },
+        {
+          "name": "Victor Lavalle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109770,
+      "title": "Wolverine (2020) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/109770/wolverine_2020_47",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2024-04-10T00:00:00+0000",
+      "mu": "2024-03-27T00:00:00+0000",
+      "digitalId": 66140,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/661541726c2d9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Geoff Shaw",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        },
+        {
+          "name": "Victor Lavalle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109771,
+      "title": "Wolverine (2020) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/109771/wolverine_2020_48",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2024-04-24T00:00:00+0000",
+      "mu": "2024-04-12T00:00:00+0000",
+      "digitalId": 66141,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/03/661540c77b098",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        },
+        {
+          "name": "Victor Lavalle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109772,
+      "title": "Wolverine (2020) #49",
+      "number": "49",
+      "url": "https://www.marvel.com/comics/issue/109772/wolverine_2020_49",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2024-05-08T00:00:00+0000",
+      "mu": "2024-04-24T00:00:00+0000",
+      "digitalId": 66659,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/c0/6630062278397",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Geoff Shaw",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        },
+        {
+          "name": "Victor Lavalle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109773,
+      "title": "Wolverine (2020) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/109773/wolverine_2020_50",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2024-05-29T00:00:00+0000",
+      "mu": "2024-05-09T00:00:00+0000",
+      "digitalId": 66660,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/664b9dad6e90a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 64,
+      "creators": [
+        {
+          "name": "Daniel Picciotto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Fernandez",
+          "role": "cover artist"
+        },
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Geoff Shaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        },
+        {
+          "name": "Victor Lavalle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107252,
+      "title": "Astonishing Iceman (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/107252/astonishing_iceman_2023_1",
+      "seriesId": 37020,
+      "seriesName": "Astonishing Iceman (2023 - Present)",
+      "onSale": "2023-08-02T00:00:00+0000",
+      "mu": "2023-07-11T09:45:00+0000",
+      "digitalId": 63132,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/64d129b6f2a83",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Vincenzo Carratu",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jesus Saiz",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107254,
+      "title": "Astonishing Iceman (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/107254/astonishing_iceman_2023_2",
+      "seriesId": 37020,
+      "seriesName": "Astonishing Iceman (2023 - Present)",
+      "onSale": "2023-09-13T00:00:00+0000",
+      "mu": "2023-08-30T09:34:00+0000",
+      "digitalId": 63644,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/652990fd46bf1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Vincenzo Carratu",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jesus Saiz",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107624,
+      "title": "Uncanny Spider-Man (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/107624/uncanny_spider-man_2023_1",
+      "seriesId": 37091,
+      "seriesName": "Uncanny Spider-Man (2023 - Present)",
+      "onSale": "2023-09-20T00:00:00+0000",
+      "mu": "2023-09-07T10:31:00+0000",
+      "digitalId": 63695,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/e0/652990761930d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Lee Garbett",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tony Daniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107626,
+      "title": "Uncanny Spider-Man (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/107626/uncanny_spider-man_2023_2",
+      "seriesId": 37091,
+      "seriesName": "Uncanny Spider-Man (2023 - Present)",
+      "onSale": "2023-10-25T00:00:00+0000",
+      "mu": "2023-10-05T09:50:00+0000",
+      "digitalId": 63862,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/90/654bb11f2aa27",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Garbett",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tony Daniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107627,
+      "title": "Uncanny Spider-Man (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/107627/uncanny_spider-man_2023_3",
+      "seriesId": 37091,
+      "seriesName": "Uncanny Spider-Man (2023 - Present)",
+      "onSale": "2023-11-08T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64138,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/a0/654bb0b282503",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Pina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tony Daniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107154,
+      "title": "Dark X-Men (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/107154/dark_x-men_2023_4",
+      "seriesId": 36993,
+      "seriesName": "Dark X-Men (2023)",
+      "onSale": "2023-11-15T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64089,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/654bb089894e0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jonas Scharf",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107155,
+      "title": "Dark X-Men (2023) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/107155/dark_x-men_2023_5",
+      "seriesId": 36993,
+      "seriesName": "Dark X-Men (2023)",
+      "onSale": "2023-12-13T00:00:00+0000",
+      "mu": "2023-11-29T00:00:00+0000",
+      "digitalId": 64310,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/20/6596e27d8eaeb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jonas Scharf",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112140,
+      "title": "Invincible Iron Man (2022) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/112140/invincible_iron_man_2022_13",
+      "seriesId": 34717,
+      "seriesName": "Invincible Iron Man (2022 - Present)",
+      "onSale": "2023-12-06T00:00:00+0000",
+      "mu": "2023-11-29T00:00:00+0000",
+      "digitalId": 64321,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/6596e2a80456b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Frigeri",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107255,
+      "title": "Astonishing Iceman (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/107255/astonishing_iceman_2023_3",
+      "seriesId": 37020,
+      "seriesName": "Astonishing Iceman (2023 - Present)",
+      "onSale": "2023-10-18T00:00:00+0000",
+      "mu": "2023-10-03T09:49:00+0000",
+      "digitalId": 63806,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/65298f6cab095",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Vincenzo Carratu",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jesus Saiz",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107256,
+      "title": "Astonishing Iceman (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/107256/astonishing_iceman_2023_4",
+      "seriesId": 37020,
+      "seriesName": "Astonishing Iceman (2023 - Present)",
+      "onSale": "2023-11-15T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64076,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/654bb09533368",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Vincenzo Carratu",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jesus Saiz",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107257,
+      "title": "Astonishing Iceman (2023) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/107257/astonishing_iceman_2023_5",
+      "seriesId": 37020,
+      "seriesName": "Astonishing Iceman (2023 - Present)",
+      "onSale": "2023-12-20T00:00:00+0000",
+      "mu": "2023-12-07T00:00:00+0000",
+      "digitalId": 64298,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/6596e22c1f26c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Vincenzo Carratu",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jesus Saiz",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107628,
+      "title": "Uncanny Spider-Man (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/107628/uncanny_spider-man_2023_4",
+      "seriesId": 37091,
+      "seriesName": "Uncanny Spider-Man (2023 - Present)",
+      "onSale": "2023-11-22T00:00:00+0000",
+      "mu": "2023-11-08T00:00:00+0000",
+      "digitalId": 64139,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/654baff91203e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Garbett",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tony Daniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 111680,
+      "title": "X-Men Blue: Origins (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/111680/x-men_blue_origins_2023_1",
+      "seriesId": 38470,
+      "seriesName": "X-Men Blue: Origins (2023)",
+      "onSale": "2023-11-29T00:00:00+0000",
+      "mu": "2023-11-28T00:00:00+0000",
+      "digitalId": 64148,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/6553cca0b6e50",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Francis Manapul",
+          "role": "penciler"
+        },
+        {
+          "name": "Marcus to",
+          "role": "penciler"
+        },
+        {
+          "name": "Wilton Santos",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107629,
+      "title": "Uncanny Spider-Man (2023) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/107629/uncanny_spider-man_2023_5",
+      "seriesId": 37091,
+      "seriesName": "Uncanny Spider-Man (2023 - Present)",
+      "onSale": "2023-12-20T00:00:00+0000",
+      "mu": "2023-12-07T00:00:00+0000",
+      "digitalId": 64354,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/6596e1d6da356",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Garbett",
+          "role": "cover artist"
+        },
+        {
+          "name": "Simone Buonfantino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tony Daniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107621,
+      "title": "Uncanny Avengers (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/107621/uncanny_avengers_2023_3",
+      "seriesId": 37089,
+      "seriesName": "Uncanny Avengers (2023 - Present)",
+      "onSale": "2023-10-25T00:00:00+0000",
+      "mu": "2023-10-05T09:50:00+0000",
+      "digitalId": 63861,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/654bb13168ed5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Emilio Laiso",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Garron",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107622,
+      "title": "Uncanny Avengers (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/107622/uncanny_avengers_2023_4",
+      "seriesId": 37089,
+      "seriesName": "Uncanny Avengers (2023 - Present)",
+      "onSale": "2023-11-15T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64137,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/654bb033acf8f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107623,
+      "title": "Uncanny Avengers (2023) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/107623/uncanny_avengers_2023_5",
+      "seriesId": 37089,
+      "seriesName": "Uncanny Avengers (2023 - Present)",
+      "onSale": "2023-12-20T00:00:00+0000",
+      "mu": "2023-12-07T00:00:00+0000",
+      "digitalId": 64353,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/6596e1ea2b3d4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107633,
+      "title": "Realm of X (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/107633/realm_of_x_2023_3",
+      "seriesId": 37093,
+      "seriesName": "Realm of X (2023 - Present)",
+      "onSale": "2023-10-25T00:00:00+0000",
+      "mu": "2023-10-05T09:49:00+0000",
+      "digitalId": 63843,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/654bb139da34b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bruno Oliveira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Torunn Gronbekk",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107634,
+      "title": "Realm of X (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/107634/realm_of_x_2023_4",
+      "seriesId": 37093,
+      "seriesName": "Realm of X (2023 - Present)",
+      "onSale": "2023-11-29T00:00:00+0000",
+      "mu": "2023-11-28T00:00:00+0000",
+      "digitalId": 64114,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/6553cca0c1a95",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dio Neves",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rafael Pimentel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Torunn Gronbekk",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107264,
+      "title": "Immortal X-Men (2022) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/107264/immortal_x-men_2022_14",
+      "seriesId": 31375,
+      "seriesName": "Immortal X-Men (2022 - Present)",
+      "onSale": "2023-08-09T00:00:00+0000",
+      "mu": "2023-07-11T09:53:00+0000",
+      "digitalId": 63160,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/64d6453a4845b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107265,
+      "title": "Immortal X-Men (2022) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/107265/immortal_x-men_2022_15",
+      "seriesId": 31375,
+      "seriesName": "Immortal X-Men (2022 - Present)",
+      "onSale": "2023-09-06T00:00:00+0000",
+      "mu": "2023-08-29T09:41:00+0000",
+      "digitalId": 63664,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/65299136be7ea",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paco Medina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109786,
+      "title": "Immortal X-Men (2022) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/109786/immortal_x-men_2022_16",
+      "seriesId": 31375,
+      "seriesName": "Immortal X-Men (2022 - Present)",
+      "onSale": "2023-10-04T00:00:00+0000",
+      "mu": "2023-09-21T09:13:00+0000",
+      "digitalId": 63831,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/65298fe359e43",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107281,
+      "title": "Jean Grey (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/107281/jean_grey_2023_1",
+      "seriesId": 37025,
+      "seriesName": "Jean Grey (2023 - Present)",
+      "onSale": "2023-08-23T00:00:00+0000",
+      "mu": "2023-08-14T08:31:00+0000",
+      "digitalId": 63164,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/64ecae0f154b9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Bernard Chang",
+          "role": "cover artist"
+        },
+        {
+          "name": "Amy Reeder",
+          "role": "penciler"
+        },
+        {
+          "name": "Louise Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107283,
+      "title": "Jean Grey (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/107283/jean_grey_2023_2",
+      "seriesId": 37025,
+      "seriesName": "Jean Grey (2023 - Present)",
+      "onSale": "2023-09-27T00:00:00+0000",
+      "mu": "2023-09-14T13:13:00+0000",
+      "digitalId": 63667,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/a0/6529904390307",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bernard Chang",
+          "role": "cover artist"
+        },
+        {
+          "name": "Amy Reeder",
+          "role": "penciler"
+        },
+        {
+          "name": "Louise Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107284,
+      "title": "Jean Grey (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/107284/jean_grey_2023_3",
+      "seriesId": 37025,
+      "seriesName": "Jean Grey (2023 - Present)",
+      "onSale": "2023-10-25T00:00:00+0000",
+      "mu": "2023-10-05T09:49:00+0000",
+      "digitalId": 63834,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/654bb150c0477",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bernard Chang",
+          "role": "cover artist"
+        },
+        {
+          "name": "Amy Reeder",
+          "role": "penciler"
+        },
+        {
+          "name": "Louise Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107285,
+      "title": "Jean Grey (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/107285/jean_grey_2023_4",
+      "seriesId": 37025,
+      "seriesName": "Jean Grey (2023 - Present)",
+      "onSale": "2023-11-15T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64102,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/654bb067ab86f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bernard Chang",
+          "role": "cover artist"
+        },
+        {
+          "name": "Amy Reeder",
+          "role": "penciler"
+        },
+        {
+          "name": "Louise Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109787,
+      "title": "Immortal X-Men (2022) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/109787/immortal_x-men_2022_17",
+      "seriesId": 31375,
+      "seriesName": "Immortal X-Men (2022 - Present)",
+      "onSale": "2023-11-22T00:00:00+0000",
+      "mu": "2023-11-08T00:00:00+0000",
+      "digitalId": 64098,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/654bb013ed873",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Jose Ryp",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109788,
+      "title": "Immortal X-Men (2022) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/109788/immortal_x-men_2022_18",
+      "seriesId": 31375,
+      "seriesName": "Immortal X-Men (2022 - Present)",
+      "onSale": "2023-12-27T00:00:00+0000",
+      "mu": "2023-12-08T00:00:00+0000",
+      "digitalId": 64319,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/6596e1b06d64e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Jose Ryp",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112164,
+      "title": "Resurrection of Magneto (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/112164/resurrection_of_magneto_2024_1",
+      "seriesId": 38654,
+      "seriesName": "Resurrection of Magneto (2024 - Present)",
+      "onSale": "2024-01-24T00:00:00+0000",
+      "mu": "2024-01-11T00:00:00+0000",
+      "digitalId": 64530,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/65a93b12e38f1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Luciano Vecchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112165,
+      "title": "Resurrection of Magneto (2024) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/112165/resurrection_of_magneto_2024_2",
+      "seriesId": 38654,
+      "seriesName": "Resurrection of Magneto (2024 - Present)",
+      "onSale": "2024-02-28T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 64806,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/65ca4d2f5eaa2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luciano Vecchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112166,
+      "title": "Resurrection of Magneto (2024) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/112166/resurrection_of_magneto_2024_3",
+      "seriesId": 38654,
+      "seriesName": "Resurrection of Magneto (2024 - Present)",
+      "onSale": "2024-03-20T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 65687,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/65f0747c6c0bf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luciano Vecchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115100,
+      "title": "Ms. Marvel: Mutant Menace (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/115100/ms_marvel_mutant_menace_2024_1",
+      "seriesId": 39361,
+      "seriesName": "Ms. Marvel: Mutant Menace (2024 - Present)",
+      "onSale": "2024-03-06T00:00:00+0000",
+      "mu": "2024-02-22T00:00:00+0000",
+      "digitalId": 65683,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/65e885a7e1a34",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Scott Godlewski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Gomez",
+          "role": "penciler"
+        },
+        {
+          "name": "Iman Vellani",
+          "role": "writer"
+        },
+        {
+          "name": "Sabir Pirzada",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115101,
+      "title": "Ms. Marvel: Mutant Menace (2024) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/115101/ms_marvel_mutant_menace_2024_2",
+      "seriesId": 39361,
+      "seriesName": "Ms. Marvel: Mutant Menace (2024 - Present)",
+      "onSale": "2024-04-10T00:00:00+0000",
+      "mu": "2024-03-27T00:00:00+0000",
+      "digitalId": 66092,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/03/66154192229dc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rob DI Salvo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Gomez",
+          "role": "penciler"
+        },
+        {
+          "name": "Iman Vellani",
+          "role": "writer"
+        },
+        {
+          "name": "Sabir Pirzada",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115102,
+      "title": "Ms. Marvel: Mutant Menace (2024) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/115102/ms_marvel_mutant_menace_2024_3",
+      "seriesId": 39361,
+      "seriesName": "Ms. Marvel: Mutant Menace (2024 - Present)",
+      "onSale": "2024-05-15T00:00:00+0000",
+      "mu": "2024-05-01T00:00:00+0000",
+      "digitalId": 66623,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/663e5c7e449e3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Godlewski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Gomez",
+          "role": "penciler"
+        },
+        {
+          "name": "Iman Vellani",
+          "role": "writer"
+        },
+        {
+          "name": "Sabir Pirzada",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115103,
+      "title": "Ms. Marvel: Mutant Menace (2024) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/115103/ms_marvel_mutant_menace_2024_4",
+      "seriesId": 39361,
+      "seriesName": "Ms. Marvel: Mutant Menace (2024 - Present)",
+      "onSale": "2024-06-05T00:00:00+0000",
+      "mu": "2024-05-21T00:00:00+0000",
+      "digitalId": 67028,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/66634dc0eeb70",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Godlewski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Gomez",
+          "role": "penciler"
+        },
+        {
+          "name": "Iman Vellani",
+          "role": "writer"
+        },
+        {
+          "name": "Sabir Pirzada",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112184,
+      "title": "X-Men (2021) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/112184/x-men_2021_30",
+      "seriesId": 31324,
+      "seriesName": "X-Men (2021 - Present)",
+      "onSale": "2024-01-17T00:00:00+0000",
+      "mu": "2024-01-11T00:00:00+0000",
+      "digitalId": 64559,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/70/65a00c4ea190c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112141,
+      "title": "Invincible Iron Man (2022) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/112141/invincible_iron_man_2022_14",
+      "seriesId": 34717,
+      "seriesName": "Invincible Iron Man (2022 - Present)",
+      "onSale": "2024-01-17T00:00:00+0000",
+      "mu": "2024-01-11T00:00:00+0000",
+      "digitalId": 64513,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/65a00c69eace6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrea DI Vito",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112142,
+      "title": "Invincible Iron Man (2022) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/112142/invincible_iron_man_2022_15",
+      "seriesId": 34717,
+      "seriesName": "Invincible Iron Man (2022 - Present)",
+      "onSale": "2024-02-28T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 64796,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/65ca4d4db8144",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Creees Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Juan Frigeri",
+          "role": "penciler"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101524,
+      "title": "Avengers (2023) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/101524/avengers_2023_12",
+      "seriesId": 34716,
+      "seriesName": "Avengers (2023 - Present)",
+      "onSale": "2024-04-03T00:00:00+0000",
+      "mu": "2024-03-20T00:00:00+0000",
+      "digitalId": 66078,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/0/03/6601d35840e23",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mortarino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 113839,
+      "title": "Avengers (2023) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/113839/avengers_2023_13",
+      "seriesId": 34716,
+      "seriesName": "Avengers (2023 - Present)",
+      "onSale": "2024-04-24T00:00:00+0000",
+      "mu": "2024-04-12T00:00:00+0000",
+      "digitalId": 66079,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/661541162c60b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mortarino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 111661,
+      "title": "Fall of the House of X (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/111661/fall_of_the_house_of_x_2024_1",
+      "seriesId": 38458,
+      "seriesName": "Fall of the House of X (2024 - Present)",
+      "onSale": "2024-01-03T00:00:00+0000",
+      "mu": "2023-12-08T00:00:00+0000",
+      "digitalId": 64505,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/6596e15532aa4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112185,
+      "title": "X-Men (2021) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/112185/x-men_2021_31",
+      "seriesId": 31324,
+      "seriesName": "X-Men (2021 - Present)",
+      "onSale": "2024-02-07T00:00:00+0000",
+      "mu": "2024-01-25T00:00:00+0000",
+      "digitalId": 64836,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/65b7d77c370b1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 111662,
+      "title": "Fall of the House of X (2024) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/111662/fall_of_the_house_of_x_2024_2",
+      "seriesId": 38458,
+      "seriesName": "Fall of the House of X (2024 - Present)",
+      "onSale": "2024-02-14T00:00:00+0000",
+      "mu": "2024-02-02T00:00:00+0000",
+      "digitalId": 64789,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/65b7df6b5082d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112186,
+      "title": "X-Men (2021) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/112186/x-men_2021_32",
+      "seriesId": 31324,
+      "seriesName": "X-Men (2021 - Present)",
+      "onSale": "2024-03-06T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 65720,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/00/65e8858c9b77f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112143,
+      "title": "Invincible Iron Man (2022) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/112143/invincible_iron_man_2022_16",
+      "seriesId": 34717,
+      "seriesName": "Invincible Iron Man (2022 - Present)",
+      "onSale": "2024-03-20T00:00:00+0000",
+      "mu": "2024-03-01T00:00:00+0000",
+      "digitalId": 65679,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/65f0747aa8666",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Creees Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112167,
+      "title": "Resurrection of Magneto (2024) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/112167/resurrection_of_magneto_2024_4",
+      "seriesId": 38654,
+      "seriesName": "Resurrection of Magneto (2024 - Present)",
+      "onSale": "2024-04-10T00:00:00+0000",
+      "mu": "2024-03-27T00:00:00+0000",
+      "digitalId": 66124,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/6615419048410",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luciano Vecchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 111663,
+      "title": "Fall of the House of X (2024) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/111663/fall_of_the_house_of_x_2024_3",
+      "seriesId": 38458,
+      "seriesName": "Fall of the House of X (2024 - Present)",
+      "onSale": "2024-03-13T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 65672,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/65e7391a480da",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jethro Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112144,
+      "title": "Invincible Iron Man (2022) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/112144/invincible_iron_man_2022_17",
+      "seriesId": 34717,
+      "seriesName": "Invincible Iron Man (2022 - Present)",
+      "onSale": "2024-04-10T00:00:00+0000",
+      "mu": "2024-03-27T00:00:00+0000",
+      "digitalId": 66089,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/66154192d7df1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Patch Zircher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112145,
+      "title": "Invincible Iron Man (2022) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/112145/invincible_iron_man_2022_18",
+      "seriesId": 34717,
+      "seriesName": "Invincible Iron Man (2022 - Present)",
+      "onSale": "2024-05-01T00:00:00+0000",
+      "mu": "2024-04-17T00:00:00+0000",
+      "digitalId": 66617,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/65d739964d4c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Creees Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112187,
+      "title": "X-Men (2021) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/112187/x-men_2021_33",
+      "seriesId": 31324,
+      "seriesName": "X-Men (2021 - Present)",
+      "onSale": "2024-04-03T00:00:00+0000",
+      "mu": "2024-03-20T00:00:00+0000",
+      "digitalId": 66107,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/70/661541afac301",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112645,
+      "title": "Cable (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/112645/cable_2024_1",
+      "seriesId": 38735,
+      "seriesName": "Cable (2024 - Present)",
+      "onSale": "2024-01-17T00:00:00+0000",
+      "mu": "2024-01-11T00:00:00+0000",
+      "digitalId": 64494,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/65a00c8879f1f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Nava",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scot Eaton",
+          "role": "penciler"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112647,
+      "title": "Cable (2024) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/112647/cable_2024_2",
+      "seriesId": 38735,
+      "seriesName": "Cable (2024 - Present)",
+      "onSale": "2024-02-28T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 64778,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/65ca4d6603999",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Nava",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lan Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Scot Eaton",
+          "role": "penciler"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112648,
+      "title": "Cable (2024) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/112648/cable_2024_3",
+      "seriesId": 38735,
+      "seriesName": "Cable (2024 - Present)",
+      "onSale": "2024-03-27T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 65663,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/65f9a3c465fed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Nava",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lan Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Scot Eaton",
+          "role": "penciler"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112649,
+      "title": "Cable (2024) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/112649/cable_2024_4",
+      "seriesId": 38735,
+      "seriesName": "Cable (2024 - Present)",
+      "onSale": "2024-05-01T00:00:00+0000",
+      "mu": "2024-04-17T00:00:00+0000",
+      "digitalId": 66596,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/65d73a61404d8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jose Marzan Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lan Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Scot Eaton",
+          "role": "penciler"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 113490,
+      "title": "X-Men: Forever (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/113490/x-men_forever_2024_1",
+      "seriesId": 38947,
+      "seriesName": "X-Men: Forever (2024 - Present)",
+      "onSale": "2024-03-20T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 65722,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/65f0745e80bd8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Luca Maresca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 111682,
+      "title": "Rise of the Powers of X (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/111682/rise_of_the_powers_of_x_2024_1",
+      "seriesId": 38472,
+      "seriesName": "Rise of the Powers of X (2024 - Present)",
+      "onSale": "2024-01-10T00:00:00+0000",
+      "mu": "2024-01-04T00:00:00+0000",
+      "digitalId": 64531,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/03/6596e115b1313",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 111683,
+      "title": "Rise of the Powers of X (2024) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/111683/rise_of_the_powers_of_x_2024_2",
+      "seriesId": 38472,
+      "seriesName": "Rise of the Powers of X (2024 - Present)",
+      "onSale": "2024-02-21T00:00:00+0000",
+      "mu": "2024-02-21T00:00:00+0000",
+      "digitalId": 64807,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/65cccf7d07be7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112856,
+      "title": "Dead X-Men (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/112856/dead_x-men_2024_1",
+      "seriesId": 38790,
+      "seriesName": "Dead X-Men (2024 - Present)",
+      "onSale": "2024-01-31T00:00:00+0000",
+      "mu": "2024-01-31T00:00:00+0000",
+      "digitalId": 64502,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/a0/65ca4dca1dbaf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Bernard Chang",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jonas Scharf",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Vincenzo Carratu",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112858,
+      "title": "Dead X-Men (2024) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/112858/dead_x-men_2024_2",
+      "seriesId": 38790,
+      "seriesName": "Dead X-Men (2024 - Present)",
+      "onSale": "2024-02-28T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 64785,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/65ca4d50440b4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bernard Chang",
+          "role": "cover artist"
+        },
+        {
+          "name": "Guillermo Sanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Nguyen",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lucas Werneck",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112859,
+      "title": "Dead X-Men (2024) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/112859/dead_x-men_2024_3",
+      "seriesId": 38790,
+      "seriesName": "Dead X-Men (2024 - Present)",
+      "onSale": "2024-03-13T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 65669,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/65e7391a3b0fb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bernard Chang",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Baldeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Pina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lynne Yoshii",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lucas Werneck",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112860,
+      "title": "Dead X-Men (2024) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/112860/dead_x-men_2024_4",
+      "seriesId": 38790,
+      "seriesName": "Dead X-Men (2024 - Present)",
+      "onSale": "2024-04-17T00:00:00+0000",
+      "mu": "2024-04-03T00:00:00+0000",
+      "digitalId": 66084,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/10/66154152640c5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bernard Chang",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Baldeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Vincenzo Carratu",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lucas Werneck",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 111684,
+      "title": "Rise of the Powers of X (2024) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/111684/rise_of_the_powers_of_x_2024_3",
+      "seriesId": 38472,
+      "seriesName": "Rise of the Powers of X (2024 - Present)",
+      "onSale": "2024-03-27T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 65688,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/65f9a3a5061e2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 111685,
+      "title": "Rise of the Powers of X (2024) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/111685/rise_of_the_powers_of_x_2024_4",
+      "seriesId": 38472,
+      "seriesName": "Rise of the Powers of X (2024 - Present)",
+      "onSale": "2024-04-24T00:00:00+0000",
+      "mu": "2024-04-12T00:00:00+0000",
+      "digitalId": 66125,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/661540e33914d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 113491,
+      "title": "X-Men: Forever (2024) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/113491/x-men_forever_2024_2",
+      "seriesId": 38947,
+      "seriesName": "X-Men: Forever (2024 - Present)",
+      "onSale": "2024-04-24T00:00:00+0000",
+      "mu": "2024-04-12T00:00:00+0000",
+      "digitalId": 66109,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/661540c76d5f7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luca Maresca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 111664,
+      "title": "Fall of the House of X (2024) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/111664/fall_of_the_house_of_x_2024_4",
+      "seriesId": 38458,
+      "seriesName": "Fall of the House of X (2024 - Present)",
+      "onSale": "2024-04-17T00:00:00+0000",
+      "mu": "2024-04-03T00:00:00+0000",
+      "digitalId": 66118,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/6615414c565f0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jethro Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112188,
+      "title": "X-Men (2021) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/112188/x-men_2021_34",
+      "seriesId": 31324,
+      "seriesName": "X-Men (2021 - Present)",
+      "onSale": "2024-05-01T00:00:00+0000",
+      "mu": "2024-04-17T00:00:00+0000",
+      "digitalId": 66662,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/65fb17da22fee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 113492,
+      "title": "X-Men: Forever (2024) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/113492/x-men_forever_2024_3",
+      "seriesId": 38947,
+      "seriesName": "X-Men: Forever (2024 - Present)",
+      "onSale": "2024-05-08T00:00:00+0000",
+      "mu": "2024-04-24T00:00:00+0000",
+      "digitalId": 66664,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/6630061fec388",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luca Maresca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 113493,
+      "title": "X-Men: Forever (2024) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/113493/x-men_forever_2024_4",
+      "seriesId": 38947,
+      "seriesName": "X-Men: Forever (2024 - Present)",
+      "onSale": "2024-05-15T00:00:00+0000",
+      "mu": "2024-05-01T00:00:00+0000",
+      "digitalId": 66665,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/663e5c5bd8049",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luca Maresca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 111665,
+      "title": "Fall of the House of X (2024) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/111665/fall_of_the_house_of_x_2024_5",
+      "seriesId": 38458,
+      "seriesName": "Fall of the House of X (2024 - Present)",
+      "onSale": "2024-05-22T00:00:00+0000",
+      "mu": "2024-05-09T00:00:00+0000",
+      "digitalId": 66607,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/663e5c3f0510d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 111686,
+      "title": "Rise of the Powers of X (2024) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/111686/rise_of_the_powers_of_x_2024_5",
+      "seriesId": 38472,
+      "seriesName": "Rise of the Powers of X (2024 - Present)",
+      "onSale": "2024-05-29T00:00:00+0000",
+      "mu": "2024-05-09T00:00:00+0000",
+      "digitalId": 66628,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/664b9dcc6c946",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luciano Vecchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 112189,
+      "title": "X-Men (2021) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/112189/x-men_2021_35",
+      "seriesId": 31324,
+      "seriesName": "X-Men (2021 - Present)",
+      "onSale": "2024-06-05T00:00:00+0000",
+      "mu": "2024-05-21T00:00:00+0000",
+      "digitalId": 67059,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/66634df1c5b28",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 88,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Brooks",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

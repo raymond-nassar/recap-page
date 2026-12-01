@@ -217,6 +217,54 @@
       "rowCount": 79,
       "emptyRecordCount": 8,
       "surface": "modern-timeline"
+    },
+    {
+      "id": "krakoa-house-of-x-powers-of-x",
+      "insertionAnchor": { "beforeId": "absolute-carnage" },
+      "rowCount": 12
+    },
+    {
+      "id": "krakoa-dawn-of-x",
+      "insertionAnchor": { "beforeId": "absolute-carnage" },
+      "rowCount": 91
+    },
+    {
+      "id": "krakoa-reign-of-x",
+      "insertionAnchor": { "beforeId": "absolute-carnage" },
+      "rowCount": 136
+    },
+    {
+      "id": "krakoa-destiny-of-x",
+      "insertionAnchor": { "beforeId": "absolute-carnage" },
+      "rowCount": 167
+    },
+    {
+      "id": "krakoa-fall-of-x",
+      "insertionAnchor": { "beforeId": "absolute-carnage" },
+      "rowCount": 131
+    },
+    {
+      "id": "acts-of-vengeance",
+      "insertionAnchor": { "beforeId": "days-of-future-present" },
+      "rowCount": 68
+    },
+    {
+      "id": "avengers-disassembled-tie-ins",
+      "insertionAnchor": { "beforeId": "civil-war-avengers" },
+      "rowCount": 34,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "siege-tie-ins",
+      "insertionAnchor": { "beforeId": "doomwar" },
+      "rowCount": 38,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "dark-reign-before-siege",
+      "insertionAnchor": { "beforeId": "siege-tie-ins" },
+      "rowCount": 78,
+      "surface": "modern-timeline"
     }
   ]
 }

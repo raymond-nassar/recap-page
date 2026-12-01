@@ -5,13 +5,9 @@
     {
       "listId": "civil_war_avengers",
       "file": "src/data/civil_war_avengers.json",
-      "case": "Simple single-book event, plus a run split across two books.",
+      "case": "Simple single-book event.",
       "groups": [
-        { "label": "Civil War", "editions": ["civil-war-2007-tpb"] },
-        {
-          "label": "Thunderbolts by Warren Ellis and Mike Deodato",
-          "editions": ["thunderbolts-ellis-v1-faith-in-monsters", "thunderbolts-ellis-v2-caged-angels"]
-        }
+        { "label": "Civil War", "editions": ["civil-war-2007-tpb"] }
       ]
     },
     {

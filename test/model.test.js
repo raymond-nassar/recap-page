@@ -51,6 +51,7 @@ import {
 import { catalogCoverUrl } from '../src/js/lib/catalog.js';
 import { xmenEraPlaceholderDelta } from './helpers/xmen-era-history.mjs';
 import { currentReadingCensus, registeredCuratedEmptyRecords } from './helpers/current-reading-library.mjs';
+import { installmentStorylineEmpty } from './helpers/modern-timeline-installment-history.mjs';
 import { wolverineIssue1257Resolutions, xgoldCorrections } from './helpers/wolverine-correction-history.mjs';
 import { winterSoldierServiceRecords } from './helpers/winter-soldier-correction-history.mjs';
 
@@ -1333,7 +1334,7 @@ test('the bundled orders carry a gap the payload field never reported', () => {
   assert.equal(claimed, expectedPlaceholders, 'the payload placeholder total moved; re-derive the figures in the record');
   assert.equal(placeholders, expectedPlaceholders, 'the bundled unopenable-placeholder total moved; re-derive the figures in the record');
   assert.equal(empty, currentReadingCensus.emptyRecords);
-  assert.equal(affected, 26 + registeredCuratedEmptyRecords.entries);
+  assert.equal(affected, 26 + registeredCuratedEmptyRecords.entries + installmentStorylineEmpty.entries);
 });
 
 // Every check above passes with the import path reverted, because they all call the counter

@@ -132,6 +132,11 @@ const postCbroChronologyIds = Object.freeze([
   'ultimate-marvel-intro',
   'marvel-knights-to-planet-x',
 ]);
+const laterHistoricalAdditions = new Set([
+  'acts-of-vengeance',
+  'marvels-infinity-saga-gauntlet-wars-crusade-reading-order',
+  'the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order',
+]);
 const laterMcuCompanionIds = [
   'mcu-prep-thunderbolts', 'wandavision',
   'spider-man-far-from-home',
@@ -1531,9 +1536,7 @@ test('continuation reports bind 675 comparisons and one central subset approval'
 test('historical continuation authoring retains all chronological cards and 32 batch-one payload rows', async () => {
   const inventory = await readJson(path.join(root, 'scripts', 'data', 'cbro-historical-inventory.json'));
   const manifest = await readJson(path.join(dataDir, 'curated-lists.json'));
-  const historicalLists = manifest.lists.filter((entry) =>
-    entry.id !== 'marvels-infinity-saga-gauntlet-wars-crusade-reading-order'
-    && entry.id !== 'the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order');
+  const historicalLists = manifest.lists.filter(({ id }) => !laterHistoricalAdditions.has(id));
   const catalog = await readJson(path.join(dataDir, 'catalog.json'));
   const maximumSecurityIndex = historicalLists.findIndex((entry) => (
     entry.id === 'maximum-security'
@@ -1637,9 +1640,7 @@ test('batch two authoring ships five chronological cards and 35 exact payload ro
 test('batch three authoring ships three chronological cards and 48 exact payload rows', async () => {
   const inventory = await readJson(path.join(root, 'scripts', 'data', 'cbro-historical-inventory.json'));
   const manifest = await readJson(path.join(dataDir, 'curated-lists.json'));
-  const historicalLists = manifest.lists.filter((entry) =>
-    entry.id !== 'marvels-infinity-saga-gauntlet-wars-crusade-reading-order'
-    && entry.id !== 'the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order');
+  const historicalLists = manifest.lists.filter(({ id }) => !laterHistoricalAdditions.has(id));
   const catalog = await readJson(path.join(dataDir, 'catalog.json'));
   assert.equal(manifest.lists.length, currentReadingCensus.sources);
   assert.equal(catalog.lists.length, currentReadingCensus.visible);
@@ -1859,8 +1860,6 @@ test('batch five authority preserves six evaluated records and all 70 blocked so
     ['scripts', 'data', 'cbro-packets', 'acts-of-vengeance.json'],
     ['scripts', 'data', 'cbro-mappings', 'acts-of-vengeance.json'],
     ['scripts', 'data', 'cbro-overlaps', 'acts-of-vengeance.json'],
-    ['src', 'data', 'orders', 'acts-of-vengeance.md'],
-    ['src', 'data', 'acts_of_vengeance.json'],
   ]) {
     await assert.rejects(() => access(path.join(root, ...relativePath)), /ENOENT/);
   }
@@ -1988,9 +1987,7 @@ test('batch five reports bind 540 all-none comparisons and reject stale evidence
 test('batch five authoring ships four chronological cards and 71 exact payload rows', async () => {
   const inventory = await readJson(path.join(root, 'scripts', 'data', 'cbro-historical-inventory.json'));
   const manifest = await readJson(path.join(dataDir, 'curated-lists.json'));
-  const historicalLists = manifest.lists.filter((entry) =>
-    entry.id !== 'marvels-infinity-saga-gauntlet-wars-crusade-reading-order'
-    && entry.id !== 'the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order');
+  const historicalLists = manifest.lists.filter(({ id }) => !laterHistoricalAdditions.has(id));
   const catalog = await readJson(path.join(dataDir, 'catalog.json'));
   const resolution = await readJson(path.join(
     root,
@@ -2075,9 +2072,6 @@ test('batch five authoring ships four chronological cards and 71 exact payload r
       'not-applicable': 1,
     },
   );
-  assert.equal(manifest.lists.some((entry) => (
-    entry.id === 'acts-of-vengeance'
-  )), false);
 });
 
 test('batch six authority preserves six outcomes and both complete blocker records', async () => {
@@ -2385,9 +2379,7 @@ test('batch six reports bind 540 all-none comparisons and reject stale evidence'
 test('batch six authoring ships four chronological cards and 46 exact payload rows', async () => {
   const inventory = await readJson(path.join(root, 'scripts', 'data', 'cbro-historical-inventory.json'));
   const manifest = await readJson(path.join(dataDir, 'curated-lists.json'));
-  const historicalLists = manifest.lists.filter((entry) =>
-    entry.id !== 'marvels-infinity-saga-gauntlet-wars-crusade-reading-order'
-    && entry.id !== 'the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order');
+  const historicalLists = manifest.lists.filter(({ id }) => !laterHistoricalAdditions.has(id));
   const catalog = await readJson(path.join(dataDir, 'catalog.json'));
   const maximumSecurityIndex = historicalLists.findIndex((entry) => (
     entry.id === 'maximum-security'
@@ -2474,12 +2466,12 @@ test('batch six authoring ships four chronological cards and 46 exact payload ro
     },
   );
   assert.equal(manifest.lists.some((entry) => (
-    ['infinity-gauntlet', 'infinity-war', 'acts-of-vengeance']
+    ['infinity-gauntlet', 'infinity-war']
       .includes(entry.id)
   )), false);
   const provenance = await readFile(path.join(root, 'docs', 'DATA_PROVENANCE.md'), 'utf8');
   assert.match(provenance, /sixth continuation release adds 46 exact issue rows/i);
-  assert.match(provenance, /Forty-three lists in this repository now come from that site/);
+  assert.match(provenance, /Forty-nine lists in this repository now come from that site/);
   const maintaining = await readFile(path.join(root, 'docs', 'MAINTAINING.md'), 'utf8');
   assert.match(maintaining, /currently ships 39 guides/);
   assert.match(maintaining, /sequential.*source is exhausted/i);

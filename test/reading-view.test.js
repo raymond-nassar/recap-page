@@ -18,7 +18,8 @@ import {
 import { Store, KEY } from '../src/js/storage.js';
 import { DEFAULT_FILTER, READING_FILTERS } from '../src/js/lib/readingFilters.js';
 import { isLaunchable } from '../src/js/reader.js';
-import { eventReadingOrders } from '../src/data/eventReadingOrders.js';
+import { eventReadingOrders, retainedEventReadingOrders } from '../src/data/eventReadingOrders.js';
+import { parseRoute } from '../src/js/lib/route.js';
 import { createCatalogPresentation, PROJECT_HOME } from '../src/js/views/shared/catalog-presentation.js';
 import {
   createReadingView,
@@ -296,6 +297,47 @@ test('saved event book view opens the exact linked comic without saving or chang
     assert.equal(find((entry) => entry.dataset?.issueId === String(targetId)), undefined);
   } finally {
     h.restore();
+  }
+});
+
+test('a Road to Secret Empire copy saved before or after #1594 keeps its book view', () => {
+  const catalogId = 'road-to-secret-empire';
+  const [before] = retainedEventReadingOrders[catalogId];
+  for (const [{ issueOrder }, linkCount] of [[eventReadingOrders[catalogId], 24], [before, 67]]) {
+    let state = createList(createEmptyState(), { id: 'road', name: 'Road', catalogId });
+    state = addIssuesToList(state, 'road', issueOrder.map((id) => issue(id, `Comic ${id}`)), {}).state;
+    const h = harness({ state: setActive(state, 'road'), settings: { covers: true } });
+    try {
+      h.view.wire();
+      h.nodes.full.open = true;
+      h.view.render();
+      let book;
+      walk(h.nodes.rows, (entry) => {
+        if (!book && entry.dataset?.act === 'event-order' && entry.dataset.key === 'book') book = entry;
+      });
+      assert.ok(book, `a ${issueOrder.length}-comic copy has a book presentation`);
+      book.fire('click');
+      const links = [];
+      walk(h.nodes.rows, (entry) => { if (entry.dataset?.act === 'event-position') links.push(entry); });
+      assert.equal(links.length, linkCount);
+      // The address is what a new tab or a modified click opens, so it must name the comic the
+      // saved copy has at that position rather than whatever the current guide holds there.
+      const current = eventReadingOrders[catalogId].issueOrder;
+      for (const link of links) {
+        const target = issueOrder[link.dataset.key - 1];
+        const route = parseRoute(link.href);
+        const reached = route?.view === 'issue' ? route.issueId : current[(route?.previewPosition ?? 0) - 1];
+        assert.equal(reached, target, `${issueOrder.length}-comic copy, position ${link.dataset.key}: ${link.href}`);
+        if (route.view === 'issue') assert.deepEqual(route.context, { kind: 'list', id: 'road' });
+      }
+      let prevented = false;
+      links[0].fire('click', { button: 0, ctrlKey: true, preventDefault() { prevented = true; } });
+      assert.equal(prevented, false, 'a modified click is left to the browser');
+      links[0].fire('click', { button: 0, preventDefault() { prevented = true; } });
+      assert.equal(prevented, true, 'a plain click still opens the position in place');
+    } finally {
+      h.restore();
+    }
   }
 });
 

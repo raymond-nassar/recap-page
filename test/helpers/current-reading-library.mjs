@@ -15,7 +15,7 @@ import { tieInRevisions } from './mcu-tie-in-history.mjs';
 import { xmenEraItemDelta, xmenEraPlaceholderDelta, xmenEraReplacements } from './xmen-era-history.mjs';
 import {
   assertInstallmentVisibleRoster, installmentCompleteDelta, installmentIds, installmentItemDelta, installmentParentId,
-  installmentPartIds, installmentSources, installmentVisibleIds,
+  installmentPartIds, installmentSources, installmentStorylineEmpty, installmentStorylineIds, installmentVisibleIds,
 } from './modern-timeline-installment-history.mjs';
 
 const { captureSha256, ...baseline } = JSON.parse(readFileSync(
@@ -109,12 +109,16 @@ export const registeredCreatorGuides = registeredCuratedGuides
   .filter((guide) => guide.surface === 'creators');
 export const registeredYoungReaderContracts = registeredOwnerAdditionContracts
   .filter((contract) => contract.surface === 'young-readers');
-// The retained Storylines projection keeps every era, so a timeline guide shipped as an era joins it.
+// The retained Storylines projection keeps every era, so any curated guide shipped as an era joins it.
 const catalogTypes = new Map(JSON.parse(readFileSync(new URL('../../src/data/catalog.json', import.meta.url), 'utf8'))
   .lists.map((list) => [list.id, list.type]));
-export const registeredTimelineEraGuides = registeredCuratedGuides
-  .filter((guide) => guide.surface === 'modern-timeline' && catalogTypes.get(guide.id) === 'era');
+export const registeredCuratedEraGuides = registeredCuratedGuides
+  .filter((guide) => catalogTypes.get(guide.id) === 'era');
 const rosterAdditionCount = registeredOwnerAdditionIds.length + registeredCuratedGuides.length;
+// #1627 trims Civil War: The Avengers Side from 83 comics to the 16 the storylines do not already hold.
+const avengersSideTrim = 83 - 16;
+// #1594 leaves 43 of Road to Secret Empire's 79 comics to the lists that tell them, 4 of them empty records.
+const roadReadElsewhere = Object.freeze({ rows: 79 - 36, emptyRecords: 8 - 4 });
 export const currentReadingCensus = Object.freeze({
   sources: baseline.sourceIds.length + rosterAdditionCount - 1 + installmentSources.length,
   visible: baseline.catalogIds.length + rosterAdditionCount - 1 + installmentVisibleIds.length,
@@ -122,22 +126,29 @@ export const currentReadingCensus = Object.freeze({
   peers: new Set([...baseline.sourceIds, ...baseline.catalogIds]).size + rosterAdditionCount - 2 + installmentIds.size,
   mcu: baseline.mcuEntries.length + mcuContracts.length - 1,
   // Retained internal classification, not a browse screen; includes the four CBRO additions.
-  storylines: 50 + curatedNewcomerCount + registeredCreatorGuides.length + registeredTimelineEraGuides.length
-    + installmentPartIds.length,
-  modernTimeline: 148 + registeredEventContracts.length + curatedEventCount - 1 + 2,
-  modernTimelineStories: 144 + registeredEventContracts.length + curatedEventCount - 1 + 2,
+  storylines: 49 + curatedNewcomerCount + registeredCreatorGuides.length + registeredCuratedEraGuides.length
+    + installmentPartIds.length + installmentStorylineIds.length,
+  // #1627 takes four shorter readings off the timeline; only Doom's Shadow was a story of its own.
+  // #1626 takes two more, the short Avengers Disassembled and the Siege prelude, each its own story.
+  // #1594 draws the bridge's nineteen new storylines as timeline cards of their own.
+  modernTimeline: 148 + registeredEventContracts.length + curatedEventCount - 1 + 2 - 4 - 2
+    + installmentStorylineIds.length,
+  modernTimelineStories: 144 + registeredEventContracts.length + curatedEventCount - 1 + 2 - 1 - 2
+    + installmentStorylineIds.length,
   complete: baseline.payloadCounts.complete + addedRows - addedPlaceholderRows - registeredCuratedEmptyRecords.rows
     + spiderManSelectionItemDelta
     + amazingSpiderManSupplementDelta + wolverineCorrectionItemDelta + thorCorrectionItemDelta
     + ultimateSelectionDelta - ultimateSelectionEmptyDelta + xmenFirstClassDelta + ultimateIntroCorrectionDelta + tieInRows - 2
     + xmenEraItemDelta - xmenEraPlaceholderDelta + wolverineGapResolutions.length + wolverineIssue1257Resolutions.length
     + identityRevisions.guides.filter((entry) => entry.placeholderReplacement)
-      .reduce((total, entry) => total + entry.issueIds.length, 0) + installmentCompleteDelta,
-  emptyRecords: 229 + registeredCuratedEmptyRecords.rows + xgoldCorrections.length + winterSoldierServiceRecords.length,
+      .reduce((total, entry) => total + entry.issueIds.length, 0) + installmentCompleteDelta - avengersSideTrim
+      - (roadReadElsewhere.rows - roadReadElsewhere.emptyRecords),
+  emptyRecords: 229 + registeredCuratedEmptyRecords.rows + xgoldCorrections.length + installmentStorylineEmpty.rows
+    + winterSoldierServiceRecords.length - roadReadElsewhere.emptyRecords,
   totalItems: baseline.payloadCounts.total + addedRows + spiderManSelectionItemDelta
     + amazingSpiderManSupplementDelta + wolverineCorrectionItemDelta + thorCorrectionItemDelta
     + ultimateSelectionDelta + xmenFirstClassDelta + ultimateIntroCorrectionDelta + tieInRows - 2 + xmenEraItemDelta
-    + installmentItemDelta,
+    + installmentItemDelta - avengersSideTrim - roadReadElsewhere.rows,
   // The X-Men era guides replace the retired pair in discovery, but both retired payloads stay on
   // disk for saved lists, so each replacement adds an item file.
   itemFiles: 297 + rosterAdditionCount + xmenEraReplacements.size + installmentIds.size,
@@ -158,7 +169,7 @@ function expectedRosters(contracts, curatedGuides = registeredCuratedGuides) {
     expectedSources.splice(at, 0, contract.id);
   }
   const expectedVisible = expectedSources.flatMap((id) =>
-    id === installmentParentId ? installmentPartIds : baseline.families[id] ?? [id]);
+    id === installmentParentId ? [...installmentPartIds, ...installmentStorylineIds] : baseline.families[id] ?? [id]);
   return { expectedSources, expectedVisible };
 }
 

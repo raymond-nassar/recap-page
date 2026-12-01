@@ -30,7 +30,7 @@ import { eventReadingOrders } from '../src/data/eventReadingOrders.js';
 import { parseChecklist } from '../src/js/lib/markdown.js';
 import { taggedViewer, appViewerFromUrl } from '../src/js/lib/marvelComicsAppUrl.js';
 import { parseCatalog } from '../src/js/lib/catalog.js';
-import { sectionalReadingRows } from '../src/js/lib/sectionalGuide.js';
+import { readElsewherePart, sectionalReadingRows } from '../src/js/lib/sectionalGuide.js';
 import { parseManifest } from '../src/js/lib/curated.js';
 import { parseIssueNumber, reconcileIssueTitleNumber } from './lib/issue-number.mjs';
 import { RateLimiter } from '../src/js/lib/limiter.js';
@@ -52,7 +52,10 @@ import {
   validateChapterLedger,
   validateStorylinesChildren, chapterFile,
 } from './lib/chapter-orders.mjs';
-import { buildSectionalFamily, sectionalPartFile } from './lib/sectional-orders.mjs';
+import {
+  buildSectionalFamily, buildSectionalStorylines, checkReusedStorylines, sectionalPartFile,
+  sectionalStorylineFile, sectionalStorylinePositions,
+} from './lib/sectional-orders.mjs';
 import { sourceCreditRevisions } from './lib/source-credit-revisions.mjs';
 import {
   assertFindOnlySourcePositions, digestCanonicalJson, validateApprovalDigest, validateMappingDigest,
@@ -551,6 +554,58 @@ function catalogCover(order, payload) {
   return first ? { coverIssueId: first.issueId, cover: first.cover } : { coverIssueId: null, cover: null };
 }
 
+// The source positions a list leaves to the lists that tell them, keyed by position (#1594, C1).
+function readElsewhereDestinations(order) {
+  return new Map((order.readElsewhere ?? [])
+    .flatMap(({ catalogId, positions }) => positions.map((at) => [at, catalogId])));
+}
+
+// The catalog records the comics such a list keeps, in order, and where each other source position
+// is read, so a reader's copy can show where the rest went without loading another list.
+function readElsewhereEntry(order, payload) {
+  const record = {
+    issueIds: payload.items.map((item) => item.issueId),
+    groups: order.readElsewhere.map(({ catalogId, positions }) => ({ catalogId, positions: [...positions] })),
+  };
+  readElsewherePart(record);
+  return record;
+}
+
+async function parseSourceOrder(order) {
+  const md = await loadOrderText(order);
+  const mapping = await loadCbhMapping(order);
+  const parsedOrder = restoreFindOnlyEntries(
+    order.id,
+    legacyIdentityChecked(order.id, parseChecklist(md, { legacyIdentityKeys: true })),
+    mapping,
+  );
+  return { parsedOrder, mapping };
+}
+
+// A list read partly elsewhere keeps every other source position, in order, and each position it
+// leaves must be a comic the named list really holds, so no source position is ever dropped.
+async function checkReadElsewhere(order, payloadById) {
+  const { parsedOrder } = await parseSourceOrder(order);
+  const source = [
+    ...parsedOrder.entries.map((entry) => ({ at: entry.index, issueId: entry.issueId })),
+    ...parsedOrder.unresolved.map((line) => ({
+      at: line.index, issueId: placeholderId(order.id, legacyIdentityKeyFor(line) ?? line.title, line.sourceKey),
+    })),
+  ].sort((a, b) => a.at - b.at).map((row) => row.issueId);
+  const destinations = readElsewhereDestinations(order);
+  const kept = source.filter((_, index) => !destinations.has(index + 1));
+  const published = (payloadById.get(order.id)?.items ?? []).map((item) => item.issueId);
+  if (kept.length !== published.length || kept.some((issueId, index) => issueId !== published[index])) {
+    throw new Error(`${order.id} does not publish exactly the source positions it keeps`);
+  }
+  for (const [at, catalogId] of destinations) {
+    const held = (payloadById.get(catalogId)?.items ?? []).some((item) => item.issueId === source[at - 1]);
+    if (at > source.length || !held) {
+      throw new Error(`${order.id} position ${at} is not a comic in ${catalogId}`);
+    }
+  }
+}
+
 // The writers a list is mostly by, so a finished list can suggest another by the same writer
 // without the device loading every order to find out (#1060). Derived from the payload's own
 // credits, like the issue count, and kept to writers credited on at least a quarter of its issues:
@@ -657,6 +712,7 @@ function catalogEntry(order, payload) {
     // sees before importing must come from the file they will actually import. Orders that are
     // not divided into collected editions report 0, which the catalog renders as nothing.
     collections: Number.isInteger(payload.collections) ? payload.collections : 0,
+    ...(order.readElsewhere ? { readElsewhere: readElsewhereEntry(order, payload) } : {}),
     characters,
     keywords: order.keywords ?? [],
     group: order.group,
@@ -700,6 +756,13 @@ async function main() {
     for (const [index] of guide.parts.entries()) {
       childParents.set(`${id}-part-${index + 1}`, id);
       generatedFiles.push(sectionalPartFile(parent.out, index + 1));
+    }
+    if (guide.storylines !== undefined) {
+      for (const { listId, own } of sectionalStorylinePositions(guide)) {
+        if (!own) continue;
+        childParents.set(listId, id);
+        generatedFiles.push(sectionalStorylineFile(parent.out, id, listId));
+      }
     }
   }
   const allOrderFiles = [...orders.map((order) => order.out), ...generatedFiles];
@@ -746,13 +809,7 @@ async function main() {
 
   const parsed = [];
   for (const order of targets) {
-    const md = await loadOrderText(order);
-    const mapping = await loadCbhMapping(order);
-    const parsedOrder = restoreFindOnlyEntries(
-      order.id,
-      legacyIdentityChecked(order.id, parseChecklist(md, { legacyIdentityKeys: true })),
-      mapping,
-    );
+    const { parsedOrder, mapping } = await parseSourceOrder(order);
     const { entries, unresolved } = parsedOrder;
     console.log(`${order.id}: ${entries.length} issues, ${unresolved.length} unresolved`);
     parsed.push({ order, parsedOrder, mapping });
@@ -789,6 +846,19 @@ async function main() {
   const families = new Map();
   const outputs = [];
   const derivedPaths = new Set([join(DATA_DIR, RATED_GUIDE_INDEX_FILE)]);
+  const sectionalParents = new Map();
+  // A storyline's added comic copies its details from a pinned list that still holds it, so a
+  // storyline is rebuilt from committed files alone.
+  const storylineLenders = new Map();
+  for (const guide of sectionalGuides ?? []) {
+    for (const storyline of guide.storylines ?? []) {
+      for (const { detailsFrom } of storyline?.additions ?? []) {
+        const lender = orders.find((candidate) => candidate.id === detailsFrom);
+        if (!lender || storylineLenders.has(detailsFrom)) continue;
+        storylineLenders.set(detailsFrom, JSON.parse(await readFile(join(DATA_DIR, lender.out), 'utf8')));
+      }
+    }
+  }
   const addCatalogOutputs = (order, parsedOrder, payload, { writeChildren = true } = {}) => {
     const ledger = partitionLedgers.get(order.id);
     const sectional = sectionalById.get(order.id);
@@ -805,7 +875,11 @@ async function main() {
       existingPathIds: paths.map((entry) => entry.id),
     });
     if (family) families.set(order.id, family);
-    const children = family?.children ?? buildSectionalFamily({ order, parentPayload: payload, guide: sectional });
+    const children = family?.children ?? [
+      ...buildSectionalFamily({ order, parentPayload: payload, guide: sectional }),
+      ...buildSectionalStorylines({ order, parentPayload: payload, guide: sectional, lenders: storylineLenders }),
+    ];
+    if (sectional) sectionalParents.set(order.id, payload);
     for (const child of children) {
       if (writeChildren || sectional) {
         derivedPaths.add(join(DATA_DIR, child.order.out));
@@ -883,7 +957,14 @@ async function main() {
 
     // Reading order is the point of these files, so resolved and unresolved lines are merged
     // back into the sequence they were written in rather than appended in a lump.
-    const items = [...issueItems, ...placeholderItems].sort((a, b) => a.at - b.at).map((x) => x.item);
+    // A position read elsewhere is left out here and recorded in the catalog with the list that
+    // holds it. Only a resolved comic can be, since a title alone could not be found in another list.
+    const elsewhere = readElsewhereDestinations(order);
+    const merged = [...issueItems, ...placeholderItems].sort((a, b) => a.at - b.at);
+    if ([...elsewhere.keys()].some((at) => at > merged.length || merged[at - 1].item.placeholder)) {
+      throw new Error(`${order.id} reads a missing or unresolved source position elsewhere`);
+    }
+    const items = merged.filter((_, index) => !elsewhere.has(index + 1)).map((x) => x.item);
 
     // How many collected editions the order is divided into. Counted from the items rather
     // than from the headings, because a heading with no issues under it is not a book a reader
@@ -973,11 +1054,23 @@ async function main() {
   const catalogData = {
     lists: catalog,
     ...(sectionalGuides === undefined ? {} : {
-      sectionalGuides: sectionalGuides.map(({ id, name, year, layout, parts }) => ({
-        id, name, year, layout, parts: parts.map(({ first, last, issueIds }) => ({ first, last, issueIds })),
+      sectionalGuides: sectionalGuides.map(({ id, name, year, retired, storylines, layout, parts }) => ({
+        id, name, year,
+        // Written only on a retired guide, so a guide still shown in parts keeps its exact bytes.
+        ...(retired === true ? { retired: true } : {}),
+        ...(storylines === undefined ? {} : {
+          storylines: storylines.map((entry) => entry.id ?? entry.catalogId),
+        }),
+        layout, parts: parts.map(({ first, last, issueIds }) => ({ first, last, issueIds })),
       })),
     }),
   };
+  for (const guide of sectionalGuides ?? []) {
+    checkReusedStorylines({ guide, parentPayload: sectionalParents.get(guide.id), payloadById: payloadByCatalogId });
+  }
+  for (const order of orders.filter((candidate) => candidate.readElsewhere)) {
+    await checkReadElsewhere(order, payloadByCatalogId);
+  }
   validateVendoredCatalog(catalogData, payloadByCatalogId);
   const outputGeneratedAt = catalogOnly
     ? catalog.reduce((latest, entry) => (

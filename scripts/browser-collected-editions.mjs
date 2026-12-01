@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { createEmptyState, createList, addIssuesToList, exportBackup, migrate } from '../src/js/lib/model.js';
 import { editionEvidence } from '../src/js/lib/collectedEditions.js';
+import { avengersSideTrimId, beforeAvengersSideTrimPayloadText } from '../test/helpers/avengers-side-history.mjs';
 
 const catalog = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
 const ids = ['civil-war-essential', 'civil-war', 'civil-war-avengers', 'nebula-reading-order', 'avengers-doomsday-secret-wars', 'realm-of-kings',
@@ -10,15 +11,28 @@ const ids = ['civil-war-essential', 'civil-war', 'civil-war-avengers', 'nebula-r
   'siege-dark-reign-prelude', 'thor-best-of', 'loki-reading-order'];
 const lists = catalog.lists.filter((list) => ids.includes(list.id));
 if (lists.length !== ids.length) throw new Error('Collected-edition browser fixtures require the chosen pilot and timeline lists');
-const orders = Object.fromEntries(lists.map((list) => [list.file,
-  JSON.parse(readFileSync(new URL(`../src/data/${list.file}`, import.meta.url), 'utf8'))]));
-let state = createEmptyState();
-for (const list of lists) {
-  state = createList(state, { id: `edition-${list.id}`, name: list.name, catalogId: list.id });
-  state = addIssuesToList(state, `edition-${list.id}`, orders[list.file].items).state;
+const texts = Object.fromEntries(lists.map((list) => [list.file,
+  readFileSync(new URL(`../src/data/${list.file}`, import.meta.url), 'utf8')]));
+const orders = Object.fromEntries(lists.map((list) => [list.file, JSON.parse(texts[list.file])]));
+// Civil War: The Avengers Side (#1627) now publishes 16 of its earlier 83 comics. Preview shows the
+// trimmed list, while a copy saved before the trim keeps all 83 comics and so all 19 book labels.
+// Built on first use, because reading the earlier payload needs Git history and browser-check
+// imports every scenario at startup, including when it only refuses its arguments.
+let savedCopy = null;
+function savedFixture() {
+  if (savedCopy) return savedCopy;
+  const savedItems = Object.fromEntries(lists.map((list) => [list.id, list.id === avengersSideTrimId
+    ? JSON.parse(beforeAvengersSideTrimPayloadText(list.file, texts[list.file])).items
+    : orders[list.file].items]));
+  let state = createEmptyState();
+  for (const list of lists) {
+    state = createList(state, { id: `edition-${list.id}`, name: list.name, catalogId: list.id });
+    state = addIssuesToList(state, `edition-${list.id}`, savedItems[list.id]).state;
+  }
+  // Normalize headings truncated on a space before comparing saved-state snapshots.
+  savedCopy = { savedItems, state, seed: exportBackup(migrate(exportBackup(state))) };
+  return savedCopy;
 }
-// Normalize headings truncated on a space before comparing saved-state snapshots.
-const seed = exportBackup(migrate(exportBackup(state)));
 const click = (page, selector) => page.$eval(selector, (node) => node.click());
 const civilWarLinks = (page, selector) => page.$$eval(selector, (nodes) =>
   nodes.length === 7 && nodes.every((node) => node.textContent.includes('Collected in Civil War')
@@ -349,6 +363,7 @@ export const collectedEditions = {
     }
   },
   async exercise(page, t, monitor) {
+    const { savedItems, state, seed } = savedFixture();
     const external = [];
     page.on('request', (request) => {
       const url = new URL(request.url());
@@ -369,7 +384,18 @@ export const collectedEditions = {
     }, seed, lists, orders);
 
     for (const list of lists) {
-      const expected = editionEvidence.relations.filter((relation) => relation.catalogId === list.id);
+      const relations = editionEvidence.relations.filter((relation) => relation.catalogId === list.id);
+      const within = (items) => {
+        const issues = new Set(items.map((item) => item.issueId));
+        return relations.filter((relation) => issues.has(relation.issueId));
+      };
+      const expected = within(orders[list.file].items);
+      const expectedSaved = within(savedItems[list.id]);
+      if (list.id === avengersSideTrimId) {
+        t.check(`${list.id}: Preview expects the 7 trimmed labels and the earlier saved copy all 19`,
+          expected.length === 7 && expectedSaved.length === 19 && relations.length === 19,
+          JSON.stringify({ preview: expected.length, saved: expectedSaved.length, relations: relations.length }));
+      }
       const civilWarVariant = ['civil-war-essential', 'civil-war'].includes(list.id);
       await page.goto(`${page.__origin}/#/preview/${list.id}`, { waitUntil: 'load' });
       await page.waitForSelector('#preview[open] .preview-list li');
@@ -438,8 +464,8 @@ export const collectedEditions = {
       await page.evaluate(() => { document.querySelector('#full').open = true; });
       await page.waitForFunction((count) => document.querySelectorAll('#rows .row').length === count,
         {}, state.lists[`edition-${list.id}`].itemIds.length);
-      t.check(`${list.id}: saved list labels match Preview`,
-        await page.$$eval('#rows .collected-edition', (nodes) => nodes.length) === expected.length);
+      t.check(`${list.id}: saved list labels exactly its eligible saved comics`,
+        await page.$$eval('#rows .collected-edition', (nodes) => nodes.length) === expectedSaved.length);
       if (civilWarVariant) {
         t.check(`${list.id}: saved list names Civil War with both confirmed links on seven issues`,
           await civilWarLinks(page, '#rows .collected-edition'));
@@ -476,8 +502,8 @@ export const collectedEditions = {
           }));
       }
       t.check(`${list.id}: saved list has one shared credit, not a row of repeated links`,
-        await page.$$eval('#rows .edition-credit', (nodes) => nodes.length) === (expected.length ? 1 : 0));
-      if (expected.length) {
+        await page.$$eval('#rows .edition-credit', (nodes) => nodes.length) === (expectedSaved.length ? 1 : 0));
+      if (expectedSaved.length) {
         for (const index of [0, 1]) {
           const retained = await page.evaluate((index) => {
             const link = document.querySelectorAll('#rows .edition-credit a')[index];
@@ -540,13 +566,15 @@ export const collectedEditions = {
           };
         });
         const name = `${surface} ${profile.width}px forced=${profile.forced} large=${profile.large}`;
-        t.check(`${name}: all 19 labels wrap with their issues and only confirmed book links`,
-          result.count === 19 && result.fits && !result.unexpectedStops && result.issue && !result.bodyOverflow
-          && result.links.length === 26
+        // Preview shows the trimmed list; the saved copy predates the trim and keeps every label.
+        const want = surface === 'preview' ? { labels: 7, links: 14, later: 0 } : { labels: 19, links: 26, later: 6 };
+        t.check(`${name}: all ${want.labels} labels wrap with their issues and only confirmed book links`,
+          result.count === want.labels && result.fits && !result.unexpectedStops && result.issue && !result.bodyOverflow
+          && result.links.length === want.links
           && result.links.filter((link) => link === 'https://www.hoopladigital.com/title/12003677').length === 7
           && result.links.filter((link) => link === 'https://share.libbyapp.com/title/4455520').length === 7
-          && result.links.filter((link) => link === 'https://www.hoopladigital.com/title/15183607').length === 6
-          && result.links.filter((link) => link === 'https://share.libbyapp.com/title/9192151').length === 6,
+          && result.links.filter((link) => link === 'https://www.hoopladigital.com/title/15183607').length === want.later
+          && result.links.filter((link) => link === 'https://share.libbyapp.com/title/9192151').length === want.later,
           JSON.stringify(result));
         t.check(`${name}: required credit retains both licence/source links`, result.credit === 2);
         const ax = await cdp.send('Accessibility.getFullAXTree');
