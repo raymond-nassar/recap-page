@@ -27,7 +27,7 @@ async function setup(page) {
       if (url.pathname.endsWith('/search/issues')) {
         const q = url.searchParams.get('q');
         window.__importSearches.push(q);
-        if (q === 'Fixture (2021)') {
+        if (q === 'Fixture 2021') {
           const items = [{ id: 2093, title: 'Fixture (2021) #2', issueNumber: '2', seriesName: 'Fixture (2021)' }];
           const reply = () => new Response(JSON.stringify({ items }), { headers: { 'Content-Type': 'application/json' } });
           if (!window.__cblHold) return Promise.resolve(reply());
@@ -234,10 +234,10 @@ export function importScenarios({ preparePage }) {
         await click(page, '#import-report button[data-cbl-search]');
         await page.waitForSelector('#ask[open]');
         await click(page, '#ask-ok');
-        await page.waitForFunction(() => window.__importSearches.includes('Fixture (2021)'));
+        await page.waitForFunction(() => window.__importSearches.includes('Fixture 2021'));
         await page.waitForSelector('[data-cbl-progress] button');
         t.check('the search sends the series and year only, and offers Cancel search',
-          await page.evaluate(() => window.__importSearches.join() === 'Fixture (2021)'
+          await page.evaluate(() => window.__importSearches.join() === 'Fixture 2021'
             && document.querySelector('[data-cbl-progress] button').textContent === 'Cancel search'));
         await click(page, '[data-cbl-progress] button');
         await page.waitForFunction(() => !document.querySelector('[data-cbl-progress]'));
@@ -286,7 +286,7 @@ export function importScenarios({ preparePage }) {
         await page.waitForSelector('#ask[open]');
         await click(page, '#ask-ok');
         await page.waitForSelector('[data-cbl-progress] button');
-        await page.waitForFunction(() => window.__importSearches.includes('Fixture (2021)'));
+        await page.waitForFunction(() => window.__importSearches.includes('Fixture 2021'));
         t.check('the search is running while the reopened draft is still loading its catalog',
           await page.evaluate(() => window.__catalogWaiters.length > 0 && !document.querySelector('[data-cbl-choices]')));
         await page.evaluate(() => {
@@ -302,7 +302,7 @@ export function importScenarios({ preparePage }) {
         await page.waitForSelector('#import-report button[data-cbl-search]:not([disabled])');
         t.check('Cancel search stops the running search, saves no choice and enables Search again',
           !(await read(page)).draft.occurrences[0].choice
-          && await page.evaluate(() => window.__importSearches.filter((q) => q === 'Fixture (2021)').length === 1));
+          && await page.evaluate(() => window.__importSearches.filter((q) => q === 'Fixture 2021').length === 1));
         await page.evaluate(() => sessionStorage.removeItem('cblCatalogHold'));
       },
     },
