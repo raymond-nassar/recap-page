@@ -1,0 +1,5 @@
+{
+  "version": "5.1.0",
+  "locale": "en-us",
+  "text": "- Home's Explore cards make more room for larger text. MCU Prep has moved to Explore near the top of Home.\n- Read Acts of Vengeance, or follow the X-Men's Krakoa story through five new lists, starting with House of X and Powers of X. A few comics are missing while their details are checked.\n- Find fuller Avengers Disassembled and Siege lists on the timeline, alongside a new Dark Reign list. Saved copies of the earlier lists keep their comics and progress.\n- You can now bring in a reading list file (the kind that ends in .cbl, used by apps like ComicRack and Kavita). Recap Page reads the file on your device and helps you add comics to a new list in their original order. Any comics it could not find stay in the import so you can match them yourself.\n- If you choose to search for more comics, the service receives the series names and years needed for that search, not your file or saved progress. If you've turned on cloud backup, your imported list and unfinished import can be included in those backups. Your saved progress is not affected."
+}
