@@ -73,12 +73,16 @@ test('a late catalog load keeps a running CBL search cancellable and its Search 
   const started = new Promise((resolve) => { lookupStarted = resolve; });
   const realFetch = globalThis.fetch;
   globalThis.fetch = () => new Promise((resolve) => { finishCatalog = resolve; });
+  // Node 20 has no global navigator (Node 21 added it), so own the global when it is absent.
+  const oldNavigator = Object.getOwnPropertyDescriptor(globalThis, 'navigator');
+  if (!globalThis.navigator) Object.defineProperty(globalThis, 'navigator', { configurable: true, writable: true, value: {} });
   const nav = globalThis.navigator;
   const oldLocks = Object.getOwnPropertyDescriptor(nav, 'locks');
   Object.defineProperty(nav, 'locks', { configurable: true, value: { request: async (_key, _opts, fn) => fn({}) } });
   t.after(() => {
     globalThis.fetch = realFetch;
     if (oldLocks) Object.defineProperty(nav, 'locks', oldLocks); else delete nav.locks;
+    if (oldNavigator) Object.defineProperty(globalThis, 'navigator', oldNavigator); else delete globalThis.navigator;
   });
   const field = { value: '', readOnly: false };
   const box = new Node();
