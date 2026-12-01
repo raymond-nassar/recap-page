@@ -521,7 +521,67 @@
       "sourceFile": "road-to-secret-empire.md",
       "out": "road_to_secret_empire.json",
       "coverIssueId": 56549,
-      "expect": 79,
+      "expect": 36,
+      "readElsewhere": [
+        {
+          "catalogId": "axis",
+          "positions": [
+            2,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "catalogId": "avengers-standoff",
+          "positions": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            36,
+            38,
+            39,
+            40,
+            41,
+            42,
+            59,
+            66
+          ]
+        },
+        {
+          "catalogId": "civil-war-ii",
+          "positions": [
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            70,
+            71,
+            72,
+            73
+          ]
+        }
+      ],
       "description": "Sam Wilson carries Steve Rogers' shield into a country divided over whether it belongs to him. Then Steve puts the uniform back on, and there are two Captain Americas. From Pleasant Hill through Civil War II, the two men wear the same star while making very different choices about whom it should protect.",
       "type": "era",
       "depth": "selected",

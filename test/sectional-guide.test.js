@@ -2,8 +2,47 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   SECTIONAL_GUIDE_COPY, openLinkedGuide, sectionalCatalogGroups, sectionalGuideParts, sectionalGuideSteps,
-  sectionalPartDescription, sectionalPartName, sectionalReadingRows,
+  sectionalPartDescription, sectionalPartName, sectionalReadingRows, readElsewherePart,
 } from '../src/js/lib/sectionalGuide.js';
+import { readFileSync } from 'node:fs';
+import { parseCatalog } from '../src/js/lib/catalog.js';
+
+test('a list read partly elsewhere keeps one plain row per run of comics it leaves', () => {
+  const part = readElsewherePart({
+    issueIds: [11, 12, 13],
+    groups: [{ catalogId: 'axis', positions: [2, 3] }, { catalogId: 'civil-war-ii', positions: [4, 6] }],
+  });
+  assert.deepEqual(part.steps, [
+    { kind: 'position', position: 1, localPosition: 1 },
+    { kind: 'elsewhere', catalogId: 'axis', title: 'The next comics are in AXIS.' },
+    { kind: 'elsewhere', catalogId: 'civil-war-ii', title: 'The next comics are in Civil War II.' },
+    { kind: 'position', position: 5, localPosition: 2 },
+    { kind: 'elsewhere', catalogId: 'civil-war-ii', title: 'The next comics are in Civil War II.' },
+    { kind: 'position', position: 7, localPosition: 3 },
+  ]);
+  for (const record of [
+    { issueIds: [11], groups: [{ catalogId: 'axis', positions: [5] }] },
+    { issueIds: [11, 12], groups: [{ catalogId: 'axis', positions: [2] }, { catalogId: 'axis', positions: [2] }] },
+    { issueIds: [11, 11], groups: [{ catalogId: 'axis', positions: [2] }] },
+    { issueIds: [11], groups: [{ catalogId: 'secret-empire', positions: [2] }] },
+    { issueIds: [11], groups: [] },
+  ]) {
+    assert.throws(() => readElsewherePart(record), undefined, JSON.stringify(record));
+  }
+});
+
+test('the catalog drops a list whose read-elsewhere record does not match its comics', () => {
+  const raw = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
+  const road = raw.lists.find((entry) => entry.id === 'road-to-secret-empire');
+  assert.equal(parseCatalog(raw).lists.find((entry) => entry.id === road.id).readElsewherePart.issueIds.length, 36);
+  for (const readElsewhere of [
+    { ...road.readElsewhere, issueIds: road.readElsewhere.issueIds.slice(1) },
+    { ...road.readElsewhere, groups: [{ catalogId: 'unapproved', positions: [2] }] },
+  ]) {
+    const lists = raw.lists.map((entry) => (entry === road ? { ...entry, readElsewhere } : entry));
+    assert.equal(parseCatalog({ ...raw, lists }).lists.some((entry) => entry.id === road.id), false);
+  }
+});
 
 // Private authoring witness, not a shipped list: the coordinates the source owners pinned for the
 // whole Civil War to Secret Invasion page (903 positions). The owner asked for smaller guides, so

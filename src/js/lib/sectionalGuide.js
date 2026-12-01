@@ -12,6 +12,14 @@ export const SECTIONAL_GUIDE_COPY = Object.freeze({
   linkFailed: "This list couldn't be opened. You can keep reading this guide.",
 });
 
+// Owner-approved reader copy, 2026-11-30 (#1594, C1), keyed by the list that holds the comics.
+// Do not paraphrase.
+export const READ_ELSEWHERE_COPY = Object.freeze({
+  axis: 'The next comics are in AXIS.',
+  'avengers-standoff': 'The next comics are in Avengers: Standoff.',
+  'civil-war-ii': 'The next comics are in Civil War II.',
+});
+
 function position(value, count, label) {
   if (!Number.isInteger(value) || value < 1 || value > count) {
     throw new Error(`${label} must be a source position from 1 to ${count}`);
@@ -220,6 +228,49 @@ function storylineSection(id, name, year, storylines, byId) {
     return list;
   });
   return { key: id, name, year, lists: members };
+}
+
+// A list that leaves its shared comics to the lists that tell them keeps one plain row wherever a
+// run of them was, so its source order still reads whole (#1594, C1). Every source position is
+// either kept here, in order, or named with the list that holds it, and a row never links.
+export function readElsewherePart(record) {
+  const { issueIds, groups } = record ?? {};
+  if (!Array.isArray(issueIds) || !issueIds.length || !Array.isArray(groups) || !groups.length
+    || new Set(issueIds).size !== issueIds.length
+    || issueIds.some((key) => !Number.isSafeInteger(key) || key === 0)) {
+    throw new Error('A list read elsewhere needs its kept comics and where the rest are');
+  }
+  const destination = new Map();
+  for (const group of groups) {
+    const { catalogId, positions } = group ?? {};
+    if (!Object.hasOwn(READ_ELSEWHERE_COPY, catalogId) || !Array.isArray(positions) || !positions.length) {
+      throw new Error('A comic read elsewhere needs a list with approved copy');
+    }
+    for (const at of positions) {
+      if (!Number.isInteger(at) || at < 1 || destination.has(at)) {
+        throw new Error('Each source position is read elsewhere at most once');
+      }
+      destination.set(at, catalogId);
+    }
+  }
+  const count = issueIds.length + destination.size;
+  if ([...destination.keys()].some((at) => at > count)) {
+    throw new Error('A source position read elsewhere is past the end of the list');
+  }
+  const steps = [];
+  let local = 0;
+  let previous = null;
+  for (let at = 1; at <= count; at += 1) {
+    const elsewhere = destination.get(at) ?? null;
+    if (elsewhere === null) {
+      local += 1;
+      steps.push({ kind: 'position', position: at, localPosition: local });
+    } else if (elsewhere !== previous) {
+      steps.push({ kind: 'elsewhere', catalogId: elsewhere, title: READ_ELSEWHERE_COPY[elsewhere] });
+    }
+    previous = elsewhere;
+  }
+  return { issueIds: [...issueIds], steps };
 }
 
 // Only the exact source vector can carry its notes. A saved copy may have been rearranged or

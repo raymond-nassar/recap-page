@@ -116,6 +116,8 @@ export const registeredTimelineEraGuides = registeredCuratedGuides
 const rosterAdditionCount = registeredOwnerAdditionIds.length + registeredCuratedGuides.length;
 // #1627 trims Civil War: The Avengers Side from 83 comics to the 16 the storylines do not already hold.
 const avengersSideTrim = 83 - 16;
+// #1594 leaves 43 of Road to Secret Empire's 79 comics to the lists that tell them, 4 of them empty records.
+const roadReadElsewhere = Object.freeze({ rows: 79 - 36, emptyRecords: 8 - 4 });
 export const currentReadingCensus = Object.freeze({
   sources: baseline.sourceIds.length + rosterAdditionCount - 1 + installmentSources.length,
   visible: baseline.catalogIds.length + rosterAdditionCount - 1 + installmentVisibleIds.length,
@@ -136,12 +138,14 @@ export const currentReadingCensus = Object.freeze({
     + ultimateSelectionDelta - ultimateSelectionEmptyDelta + xmenFirstClassDelta + ultimateIntroCorrectionDelta + tieInRows - 2
     + xmenEraItemDelta - xmenEraPlaceholderDelta + wolverineGapResolutions.length
     + identityRevisions.guides.filter((entry) => entry.placeholderReplacement)
-      .reduce((total, entry) => total + entry.issueIds.length, 0) + installmentCompleteDelta - avengersSideTrim,
-  emptyRecords: 229 + registeredCuratedEmptyRecords.rows + xgoldCorrections.length + installmentStorylineEmpty.rows,
+      .reduce((total, entry) => total + entry.issueIds.length, 0) + installmentCompleteDelta - avengersSideTrim
+      - (roadReadElsewhere.rows - roadReadElsewhere.emptyRecords),
+  emptyRecords: 229 + registeredCuratedEmptyRecords.rows + xgoldCorrections.length + installmentStorylineEmpty.rows
+    - roadReadElsewhere.emptyRecords,
   totalItems: baseline.payloadCounts.total + addedRows + spiderManSelectionItemDelta
     + amazingSpiderManSupplementDelta + wolverineCorrectionItemDelta + thorCorrectionItemDelta
     + ultimateSelectionDelta + xmenFirstClassDelta + ultimateIntroCorrectionDelta + tieInRows - 2 + xmenEraItemDelta
-    + installmentItemDelta - avengersSideTrim,
+    + installmentItemDelta - avengersSideTrim - roadReadElsewhere.rows,
   // The X-Men era guides replace the retired pair in discovery, but both retired payloads stay on
   // disk for saved lists, so each replacement adds an item file.
   itemFiles: 297 + rosterAdditionCount + xmenEraReplacements.size + installmentIds.size,

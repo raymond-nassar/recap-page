@@ -269,6 +269,31 @@ test('an order can be authored in this repository instead of fetched', () => {
   assert.equal(entries[0].sourcePage, null);
 });
 
+test('a local list may leave source positions to an approved list it names', () => {
+  const axis = { ...valid, id: 'axis', name: 'AXIS', out: 'axis.json' };
+  const road = {
+    ...valid, id: 'road', name: 'Road', out: 'road.json', sourceUrl: undefined, sourcePage: undefined,
+    sourceFile: 'road.md', readElsewhere: [{ catalogId: 'axis', positions: [2, 13] }],
+  };
+  const { entries, errors } = parseManifest({ lists: [axis, road] });
+  assert.deepEqual(errors, []);
+  assert.deepEqual(entries[1].readElsewhere, [{ catalogId: 'axis', positions: [2, 13] }]);
+  assert.equal(entries[0].readElsewhere, undefined);
+  for (const readElsewhere of [
+    [{ catalogId: 'civil-war-ii', positions: [2] }],
+    [{ catalogId: 'axis', positions: [2, 2] }],
+    [{ catalogId: 'axis', positions: [0] }],
+    [{ catalogId: 'axis', positions: [] }],
+    [{ catalogId: 'unapproved', positions: [2] }],
+    [],
+  ]) {
+    assert.notDeepEqual(parseManifest({ lists: [axis, { ...road, readElsewhere }] }).errors, [],
+      JSON.stringify(readElsewhere));
+  }
+  assert.notDeepEqual(parseManifest({ lists: [axis, { ...valid, id: 'road', readElsewhere: road.readElsewhere }] })
+    .errors, [], 'a fetched list cannot leave positions');
+});
+
 test('a partition parent is local, explicit and excluded from the visible catalog', () => {
   const parent = {
     ...valid,

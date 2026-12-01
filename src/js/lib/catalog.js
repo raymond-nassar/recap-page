@@ -10,7 +10,7 @@ import { coverAddress, normalizeCover } from './model.js';
 import { copyUniverseListFields, universeListProblems } from './universeSchema.js';
 import { universeDefinitions } from '../../data/universeCatalog.js';
 import { filterStoriesByLinks } from './libraryLinks.js';
-import { sectionalCatalogGroups } from './sectionalGuide.js';
+import { readElsewherePart, sectionalCatalogGroups } from './sectionalGuide.js';
 
 export const LIST_TYPES = ['event', 'character-run', 'creator-run', 'era', 'screen-companion'];
 export const READING_DEPTHS = ['essential', 'complete', 'partial', 'tie-ins', 'selected'];
@@ -225,6 +225,17 @@ function normalizeEntry(raw) {
     ? Math.min(raw.ownerGcdSupplementedCount, ownerSupplementedCount) : 0;
   if (!id || !name || !file || count == null
     || placeholderCount == null || emptyRecordCount == null) return null;
+  // A list that names where its other comics are must say so exactly, or its rows would sit
+  // beside the wrong comics, so a malformed record drops the entry rather than its rows.
+  let readElsewhere = null;
+  if (raw.readElsewhere !== undefined) {
+    try {
+      readElsewhere = readElsewherePart(raw.readElsewhere);
+    } catch {
+      return null;
+    }
+    if (readElsewhere.issueIds.length !== count) return null;
+  }
 
   return {
     id,
@@ -285,6 +296,7 @@ function normalizeEntry(raw) {
     // The year this order's reading starts, or null when it ranges across the timeline rather
     // than sitting at a point on it. What the catalog is ordered by; see sortCatalog.
     timeline: Number.isInteger(raw.timeline) && raw.timeline >= 1939 ? raw.timeline : null,
+    ...(readElsewhere ? { readElsewherePart: readElsewhere } : {}),
   };
 }
 

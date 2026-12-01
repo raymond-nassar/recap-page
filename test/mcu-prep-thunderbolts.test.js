@@ -425,7 +425,7 @@ test('Thunderbolts preserves frozen approval and rechecks the complete current v
     .map((entry) => entry.orderId), [...laterIds].sort((left, right) => left.localeCompare(right)));
   // Later guides carry these partial relationships in their own approved reports; they do not join
   // the frozen Thunderbolts approval.
-  const laterGuidePartials = await Promise.all(['avengers-standoff', 'civil-war-ii', 'road-to-secret-empire']
+  const laterGuidePartials = await Promise.all(['avengers-standoff', 'civil-war-ii']
     .map(async (guide) => {
       const row = (await readJson(`scripts/data/cbh-overlaps/${guide}.json`)).comparisons
         .find((entry) => entry.orderId === id);
@@ -433,6 +433,14 @@ test('Thunderbolts preserves frozen approval and rechecks the complete current v
       assert.deepEqual(current.comparisons.find((entry) => entry.orderId === guide).sharedIds, row.sharedIds);
       return [guide, row.sharedCount];
     }));
+  // #1594: the Road's six reviewed Thunderbolts comics are read in Avengers: Standoff instead, which
+  // still shares every one of them.
+  const roadRow = (await readJson('scripts/data/cbh-overlaps/road-to-secret-empire.json')).comparisons
+    .find((entry) => entry.orderId === id);
+  assert.equal(roadRow.sharedCount, 6);
+  assert.equal(current.comparisons.find((entry) => entry.orderId === 'road-to-secret-empire').relationship, 'none');
+  const standoffShared = current.comparisons.find((entry) => entry.orderId === 'avengers-standoff').sharedIds;
+  assert.ok(roadRow.sharedIds.every((issueId) => standoffShared.includes(issueId)));
   const expectedCurrentPartialPeers = [
     ...expectedPartialPeers,
     ['jed-mackay-reading-list', 1],

@@ -354,7 +354,7 @@ export function createPreviewView({
     try {
       const order = preparedOrder ?? await loadOrder(list.file);
       if (loadToken !== token) return;
-      const sectional = sectionalReadingRows(list.sectionalPart, order.items);
+      const sectional = sectionalReadingRows(list.sectionalPart ?? list.readElsewherePart, order.items);
       const eventLayout = eventReadingLayout(list.id, order.items);
       if ((list.sectionalPart && !sectional)
         || (position !== undefined && (!(sectional || eventLayout) || position > order.items.length))) {
