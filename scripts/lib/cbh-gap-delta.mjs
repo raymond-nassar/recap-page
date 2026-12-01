@@ -96,7 +96,11 @@ export async function preparePublishedCbhGapDelta({
   const beforeRows = ordered(before);
   assertMaintainedBaseline(published, before, beforeRows);
 
-  const sourceRows = [...mapping.rows, ...mapping.sourceGaps].sort((a, b) => a.sourcePosition - b.sourcePosition);
+  // A guide whose every gap is resolved omits sourceGaps, because the inventory rejects a present
+  // empty list; absence is the only spelling of none, so a present value must still be a list.
+  const sourceGaps = Object.hasOwn(mapping, 'sourceGaps') ? mapping.sourceGaps : [];
+  assert.ok(Array.isArray(sourceGaps), 'Gap delta mapping sourceGaps must be a list when present');
+  const sourceRows = [...mapping.rows, ...sourceGaps].sort((a, b) => a.sourcePosition - b.sourcePosition);
   assert.equal(sourceRows.length, beforeRows.length, 'Gap delta mapping changes the published roster length');
   assert.equal(new Set(sourceRows.map((row) => row.sourcePosition)).size, sourceRows.length,
     'Gap delta mapping repeats a source position');

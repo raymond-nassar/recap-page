@@ -90,7 +90,6 @@ async function fixture(t, { serviceOnly = false } = {}) {
         marvelIssueUrl: 'https://www.marvel.com/comics/issue/20/kept_2',
       },
     ],
-    sourceGaps: [],
     sourceGapResolutions: [{
       sourcePosition: 1,
       resolutionKind: 'exact-issue',
