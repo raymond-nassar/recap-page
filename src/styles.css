@@ -1922,6 +1922,9 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
   }
   .timeline-year-marker.is-empty::after { top: .65rem; left: -1.9rem; }
   .timeline-year-list { gap: var(--space-5); }
+  /* One column gives the 38px family era a row as tall as the tallest card beside it in its year,
+     so at 393px Reign of X left 363px empty under it and Fall of X 354px before the next story. */
+  .timeline-year-cards:has(.timeline-family-era) { grid-auto-rows: auto; }
 }
 
 .catalog-grid {
