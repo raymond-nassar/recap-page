@@ -1156,7 +1156,7 @@ export function createReadingView({
       }
       if (bookMode) desired.push(...eventBookRows(el, eventLayout, all, {
         catalogId: list.catalogId, heading: 'h3', groupClass: 'row-group',
-        issueRow: (item) => eventRows.get(item.issueId),
+        issueRow: (item) => eventRows.get(item.issueId), issueContext: { kind: 'list', id },
         openPosition: (position) => chooseEventMode('issue', position),
       }));
       if (sectional) addSteps('after', sectional.after);
