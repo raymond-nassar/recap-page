@@ -584,6 +584,11 @@ node scripts/author-cbh-packet.mjs --only=winter-soldier-bucky-barnes-reading-or
 
 Its plan lives at `scripts/data/cbh-source-ledgers/winter-soldier-bucky-barnes-reading-order-identity-correction-v1/gap-delta-plan.json`.
 
+When a plan replaces a slot with a metadata provider issue rather than a service-only record, add
+`--metadata-cache=<directory>` naming the folder of retained provider receipts. The projector reads
+each replacement's receipt from it and refuses the run when a receipt is missing or its bytes
+differ from the plan. The option is refused on every other authoring route.
+
 A local source can be a partition parent. Give it a `partitionFile`, set `catalog` to `false`,
 and keep the checked ledger under `scripts/data`. Before writing anything, the vendor validates
 source-position coverage, the pinned parent issue vector, child metadata, derived years, path order

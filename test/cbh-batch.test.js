@@ -23,6 +23,7 @@ import {
   manifestEntryForMapping,
   mergePacketEntries,
   mergePublishedWolverineCorrection,
+  metadataCacheDirFromArgs,
   peerIdsFromArgs,
   wolverine18PeerEvidenceFromArgs,
   wolverine18PeerMappingPaths,
@@ -1696,6 +1697,19 @@ test('Wolverine gap delta rejects incomplete peer scope and cannot reuse the his
   await assert.rejects(authorPacket(['runaways-reading-order'], {
     wolverineGapDeltaDigest: digest, includeLater: true,
   }), /one reviewed gap-delta guide/);
+});
+
+test('gap delta CLI forwards one metadata cache and refuses it on any other route', async () => {
+  const cache = '--metadata-cache=provider-cache';
+  const flag = `--wolverine-gap-delta=${'a'.repeat(64)}`;
+  assert.equal(includeLaterFromArgs([flag, cache, '--include-later']), true);
+  assert.equal(metadataCacheDirFromArgs([flag, cache]), path.resolve('provider-cache'));
+  assert.equal(metadataCacheDirFromArgs([flag]), null);
+  assert.throws(() => metadataCacheDirFromArgs([cache, cache]), /once/);
+  assert.throws(() => metadataCacheDirFromArgs(['--metadata-cache=']), /once/);
+  await assert.rejects(authorPacket(['future-event'], {
+    metadataCacheDir: path.resolve('provider-cache'),
+  }), /only read by a reviewed gap delta/);
 });
 
 test('approved generic evidence stays current through named chronology insertion', () => {

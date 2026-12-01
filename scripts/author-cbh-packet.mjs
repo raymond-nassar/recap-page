@@ -628,6 +628,7 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
   peerIds = [],
   wolverine18PeerEvidence = false,
   wolverineGapDeltaDigest = null,
+  metadataCacheDir = null,
   generatedAt,
   includeLater = false,
   publicationRoot = ROOT,
@@ -657,6 +658,8 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
     assert(isDeepStrictEqual([...peerIds].sort(), [...gapDeltaRoute.peerIds].sort()),
       'Wolverine gap delta requires its exact approved successor peer set');
   }
+  assert(metadataCacheDir === null || wolverineGapDeltaDigest !== null,
+    'A metadata cache is only read by a reviewed gap delta');
   const peerEvidencePaths = wolverine18PeerEvidence
     ? wolverine18PeerMappingPaths(peerIds, { packetIds, root: publicationRoot })
     : new Map();
@@ -892,6 +895,7 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
       mapping: mappings[0].mapping,
       plan,
       reviewedPlanDigest: wolverineGapDeltaDigest,
+      ...(metadataCacheDir === null ? {} : { metadataCacheDir }),
       generatedAt: generatedAt ?? new Date().toISOString(),
     });
     outputs = [
@@ -962,6 +966,15 @@ export function wolverineGapDeltaDigestFromArgs(args) {
   return digest;
 }
 
+export function metadataCacheDirFromArgs(args) {
+  const flag = '--metadata-cache=';
+  const cacheArgs = args.filter((arg) => arg.startsWith(flag));
+  if (!cacheArgs.length) return null;
+  const value = cacheArgs[0].slice(flag.length);
+  if (cacheArgs.length !== 1 || !value) throw new Error('Use --metadata-cache=<directory> once');
+  return path.resolve(value);
+}
+
 export function wolverine18PeerMappingPaths(peerIds, {
   packetIds,
   root = ROOT,
@@ -988,6 +1001,7 @@ export function includeLaterFromArgs(args) {
     && arg !== '--wolverine-18-peer-evidence'
     && arg !== '--wolverine-gap-delta'
     && !arg.startsWith('--wolverine-gap-delta=')
+    && !arg.startsWith('--metadata-cache=')
     && !arg.startsWith('--only=')
     && !arg.startsWith('--peer=')
   ));
@@ -1002,6 +1016,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(thisFile))
     peerIds: peerIdsFromArgs(args),
     wolverine18PeerEvidence: wolverine18PeerEvidenceFromArgs(args),
     wolverineGapDeltaDigest: wolverineGapDeltaDigestFromArgs(args),
+    metadataCacheDir: metadataCacheDirFromArgs(args),
     includeLater: includeLaterFromArgs(args),
   }).then((summary) => {
     console.log(`Authored ${summary.guides} guides with ${summary.rows} rows; manifest now has ${summary.manifestEntries} entries.`);
