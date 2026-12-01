@@ -407,6 +407,7 @@ export function createCatalogPresentation({
   function renderTimelineSections(box, sections, {
     idPrefix = 'timeline',
     showEmptyYears,
+    sectionHead = true,
     sectionBlurb = true,
     sectionLevel = 'h2',
     yearLevel = 'h3',
@@ -452,10 +453,11 @@ export function createCatalogPresentation({
         flow.append(gap);
       }
       const sectionId = `${idPrefix}-era-${section.key}`;
-      const era = el('section', {
+      const era = el(sectionHead ? 'section' : 'div', {
         class: 'timeline-era',
-        'aria-labelledby': sectionId,
-      }, [
+        ...(sectionHead ? { 'aria-labelledby': sectionId } : {}),
+      });
+      if (sectionHead) era.append(
         el('div', { class: 'timeline-era-node', 'aria-hidden': 'true' }),
         shelfSectionHead(section, {
           className: 'shelf-section timeline-era-head',
@@ -463,7 +465,7 @@ export function createCatalogPresentation({
           blurb: sectionBlurb,
           headingId: sectionId,
         }),
-      ]);
+      );
       const yearList = el('div', { class: 'timeline-year-list' });
       for (const year of years) {
         const yearStories = byYear.get(year) ?? [];

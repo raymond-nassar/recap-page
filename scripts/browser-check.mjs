@@ -46,7 +46,7 @@ import {
   availablePublishingCategories, catalogEntries, eraSections, parseCatalog, publishingAgeGroups,
   shelfSections, firstSentence, updatedLabel, modernTimelineFeaturedCard,
   publishingCategoryStories, resolveReadingPaths, storyYear,
-  STORY_TYPES,
+  STORY_TYPES, timelineDrawOrder,
 } from '../src/js/lib/catalog.js';
 import { parseColour, ratio } from './check-palette.mjs';
 import { isDeepStrictEqual } from 'node:util';
@@ -1588,27 +1588,10 @@ const MUTATIONS = [
     ),
   },
   {
-    id: 'modern-timeline-stale-era-heading',
-    breaks: 'modern-timeline-actual-data',
-    why: 'the first era reverts to the historical heading that no longer describes its cards',
-    rewriteCatalog: (source) => source.replace(
-      "    heading: 'Marvel Knights to Planet X',",
-      "    heading: \"Reed Richards and Sue Storm's Wedding to Eighth Day\",",
-    ),
-  },
-  {
-    id: 'modern-timeline-prose-cap',
+    id: 'modern-timeline-old-dividers',
     breaks: 'modern-timeline-layout',
-    why: 'the era description is forced back under the shared prose measure instead of using its box',
-    script: () => {
-      addEventListener('load', () => {
-        const sheet = [...document.styleSheets].find((s) => s.href?.endsWith('styles.css'));
-        sheet.insertRule(
-          '#view-catalog .shelf-section-blurb { max-width: 64ch !important; }',
-          sheet.cssRules.length,
-        );
-      });
-    },
+    why: 'Modern Timeline opts back into the old boxed era headings and decorative nodes',
+    rewriteCatalogView: (source) => source.replace('sectionHead: false,', 'sectionHead: true,'),
   },
   {
     id: 'modern-timeline-position-follows-filter',
@@ -3070,33 +3053,17 @@ const SCENARIOS = [
 
       const shelf = await readShelf('#catalog-results');
       const heads = shelf.filter((x) => x.kind === 'head');
-      const expectedTimelineHeadings = FIXTURE_TIMELINE_SECTIONS.map((section) => section.heading);
-      const expectedTimelineHeading = FIXTURE_TIMELINE_SECTIONS[0]?.heading;
+      t.check('Modern Timeline omits the old boxed era headings and descriptions', heads.length === 0);
+      t.check('removing the era headings preserves the fixture card sequence',
+        JSON.stringify(shelf.filter((entry) => entry.kind === 'row').map((entry) => entry.title))
+        === JSON.stringify(timelineDrawOrder(FIXTURE_TIMELINE_SECTIONS).flatMap((story) =>
+          story.lists.map((list) => list.name))), JSON.stringify(shelf));
 
-      t.check('the Timeline draws the derived eras containing the fixture events',
-        heads.map((head) => head.heading).join('/') === expectedTimelineHeadings.join('/'),
-        heads.map((h) => h.heading).join(' / '));
-      t.check('the era says what its part of the timeline is for', heads[0]?.blurb.length > 40, JSON.stringify(heads[0]?.blurb));
-
-      // The view titles itself with an h1 and every card titles itself with an h3, so h2 is the level
-      // that makes the era navigable by heading instead of a skip a screen reader has to guess at.
-      t.check('the era is a real heading at the level between the view and its cards',
-        heads[0]?.level === 'H2', JSON.stringify(heads[0]?.level));
-
-      // The acceptance criterion, read off the page rather than off the model. A route whose steps
-      // straddle a heading is a route the heading is telling the reader not to follow.
-      let head = null;
       const mainPathTitles = new Set([
         'Browser Check Order', 'Second Stop', 'Third Stop: The Long Way', 'Third Stop: The Short Way',
       ]);
-      const under = new Map();
-      for (const x of shelf) {
-        if (x.kind === 'head') head = x.heading;
-        else if (mainPathTitles.has(x.title)) under.set(x.title, head);
-      }
-      t.check('all four guides for the three path stops are on the shelf', under.size === 4, JSON.stringify([...under]));
-      t.check('and every one of them sits under the same era',
-        [...under.values()].every((h) => h === expectedTimelineHeading), JSON.stringify([...under]));
+      const pathTitles = shelf.filter((entry) => mainPathTitles.has(entry.title)).map((entry) => entry.title);
+      t.check('all four guides for the three path stops are on the shelf', pathTitles.length === 4, JSON.stringify(pathTitles));
 
       const emptyYear = await page.$$eval('.timeline-year-marker.is-empty', (els) => {
         const el = els.find((candidate) => candidate.textContent.includes('2007'));
@@ -6328,8 +6295,7 @@ const SCENARIOS = [
         const chapterCards = cards.filter((card) => (
           /^list:marvel-knights-to-planet-x-\d{2}$/.test(card.dataset.story)
         ));
-        const latestEra = [...document.querySelectorAll('#catalog-results .timeline-era')]
-          .find((era) => era.querySelector('.shelf-section-title')?.textContent.trim() === 'From Doom to Armageddon');
+        const latestEra = [...document.querySelectorAll('#catalog-results .timeline-era')].at(-1);
         const spine = [...document.querySelectorAll('#catalog-results .timeline-year-marker')]
           .map((marker) => ({
             year: Number(
@@ -6376,11 +6342,7 @@ const SCENARIOS = [
               chapterCards.filter((card) => Number(card.dataset.year) === year).length,
             ]),
           ),
-          eras: [...document.querySelectorAll('#catalog-results .timeline-era-head')].slice(0, 2)
-            .map((head) => ({
-              heading: head.querySelector('.shelf-section-title')?.textContent.trim() ?? '',
-              copy: head.querySelector('.shelf-section-blurb')?.textContent.trim() ?? '',
-            })),
+          oldDividers: document.querySelectorAll('#catalog-results .timeline-era-head, #catalog-results .timeline-era-node').length,
           spine,
           setupCards: document.querySelectorAll(
             '#modern-timeline-feature [data-story="list:setup-to-modern-timeline"]',
@@ -6388,7 +6350,6 @@ const SCENARIOS = [
           operationCards: cards.filter((card) => card.dataset.story === 'list:operation-zero-tolerance').length,
           avengersCards: cards.filter((card) => card.dataset.story === 'list:avengers-disassembled').length,
           latestEra: {
-            copy: latestEra?.querySelector('.shelf-section-blurb')?.textContent.trim() ?? '',
             cards: [...(latestEra?.querySelectorAll('.catalog-card') ?? [])].map((card) => card.dataset.story),
           },
           hellsAngel: cards.some((card) => card.dataset.story === 'list:captain-america-2025-hells-angel'),
@@ -6470,18 +6431,14 @@ const SCENARIOS = [
           .filter((year) => year <= 2003)
           .join('/') === '1999',
         JSON.stringify(timeline.spine));
-      t.check('the first era names Marvel Knights and the 2004 era explains the Avengers handoff',
-        timeline.eras[0]?.heading === 'Marvel Knights to Planet X'
-        && timeline.eras[0]?.copy.includes('Dated 1998 to 2003.')
-        && timeline.eras[1]?.heading === 'Avengers Disassembled to Civil War'
-        && timeline.eras[1]?.copy.includes('final three Planet X bridge chapters share 2004')
+      t.check('the old dividers are absent without admitting an extra opening event',
+        timeline.oldDividers === 0
         && timeline.operationCards === 0 && timeline.avengersCards === 1,
         JSON.stringify(timeline));
       t.check("the Doom to Armageddon era shows the approved order without Hell's Angel",
-        timeline.latestEra.copy === "The road from Doctor Doom's rule to Armageddon, alongside other events of the time. Dated 2025 to 2026."
-        && JSON.stringify(timeline.latestEra.cards) === JSON.stringify([
+        JSON.stringify(timeline.latestEra.cards) === JSON.stringify([
           'list:captain-america-2025-our-secret-wars', 'list:one-world-under-doom',
-          'list:captain-america-2025-dooms-shadow', 'list:avengers-armageddon',
+          'list:avengers-armageddon',
         ])
         && !timeline.hellsAngel,
         JSON.stringify(timeline.latestEra));
@@ -7667,53 +7624,68 @@ const SCENARIOS = [
         window.__mrtBlockExternal = true;
       });
       await open(page, '/?catalog=actual#/catalog');
-      await page.waitForSelector('#catalog-results .shelf-section-blurb', { timeout: 15000 });
-      const wide = await page.$eval(
-        '#catalog-results .timeline-era-head',
-        (head) => {
-          const blurb = head.querySelector('.shelf-section-blurb');
-          const headRect = head.getBoundingClientRect();
-          const blurbRect = blurb.getBoundingClientRect();
-          const style = getComputedStyle(head);
-          const contentLeft = headRect.left
-            + Number.parseFloat(style.borderLeftWidth)
-            + Number.parseFloat(style.paddingLeft);
-          const contentRight = headRect.right
-            - Number.parseFloat(style.borderRightWidth)
-            - Number.parseFloat(style.paddingRight);
+      await page.waitForSelector('#catalog-results .catalog-card', { timeout: 15000 });
+      const before = await page.evaluate(() => ({
+        saved: localStorage.getItem('mrt.state.v2'),
+        cards: [...document.querySelectorAll('#catalog-results .catalog-card')].map((card) => card.dataset.story),
+      }));
+      for (const width of [1280, 320]) {
+        await page.setViewport({ width, height: 900 });
+        const layout = await page.$eval('#catalog-results .timeline-flow', (flow) => {
+          const rail = getComputedStyle(flow, '::before');
           return {
-            maxWidth: getComputedStyle(blurb).maxWidth,
-            leftGap: Math.round(blurbRect.left - contentLeft),
-            rightGap: Math.round(contentRight - blurbRect.right),
-            blurbWidth: Math.round(blurbRect.width),
+            oldDividers: flow.querySelectorAll('.timeline-era-head, .timeline-era-node, .shelf-section-blurb').length,
+            groups: [...flow.querySelectorAll('.timeline-era')].map((era) => ({
+              tag: era.tagName,
+              labelled: era.hasAttribute('aria-labelledby'),
+              children: era.children.length,
+              gap: era.querySelector('.timeline-year-list').getBoundingClientRect().top - era.getBoundingClientRect().top,
+            })),
+            rail: { content: rail.content, width: parseFloat(rail.width), top: parseFloat(rail.top), bottom: parseFloat(rail.bottom) },
+            height: flow.getBoundingClientRect().height,
           };
-        },
-      );
-      t.check('an era description uses the full content width inside its section box',
-        wide.maxWidth === 'none' && Math.abs(wide.leftGap) <= 1
-        && Math.abs(wide.rightGap) <= 1 && wide.blurbWidth > 700,
-        JSON.stringify(wide));
+        });
+        t.check(`${width}px: old era panels and nodes leave no empty header row or dangling label`,
+          layout.oldDividers === 0 && layout.groups.length > 1
+          && layout.groups.every((group) => group.tag === 'DIV' && !group.labelled
+            && group.children === 1 && Math.abs(group.gap) <= 1), JSON.stringify(layout));
+        t.check(`${width}px: one continuous rail still spans the remaining years`,
+          layout.rail.content !== 'none' && layout.rail.width === 2
+          && layout.height > layout.rail.top + layout.rail.bottom, JSON.stringify(layout.rail));
+        const jumps = await page.$$eval('#catalog-section-jump option', (options) =>
+          options.filter((option) => option.value).map((option) => option.value));
+        t.check(`${width}px: named section jump destinations remain present`, jumps.length > 1);
+        for (const value of jumps) {
+          await page.select('#catalog-section-jump', value);
+          await page.focus('#catalog-section-jump');
+          await page.keyboard.press('Tab');
+          await page.keyboard.press('Enter');
+          const target = await page.evaluate(() => ({
+            id: document.activeElement?.id,
+            checkpoint: document.activeElement?.classList.contains('timeline-checkpoint'),
+          }));
+          t.check(`${width}px: ${value} still receives keyboard jump focus`,
+            target.id === `timeline-section-${value.slice('entry:'.length)}` && target.checkpoint,
+            JSON.stringify(target));
+        }
+      }
+      const after = await page.evaluate(() => ({
+        saved: localStorage.getItem('mrt.state.v2'),
+        cards: [...document.querySelectorAll('#catalog-results .catalog-card')].map((card) => card.dataset.story),
+      }));
+      t.check('section jumps and reflow do not change card order or saved progress',
+        isDeepStrictEqual(before, after), JSON.stringify(after));
 
       await page.setViewport({ width: 320, height: 900 });
       await page.waitForFunction(() => matchMedia('(max-width: 700px)').matches);
       const narrow = await page.evaluate(() => {
-        const head = document.querySelector('#catalog-results .timeline-era-head');
         const feature = document.querySelector('#modern-timeline-feature');
         const card = feature.querySelector('.catalog-card');
         const actions = card.querySelector('.catalog-card-actions');
         const cardRect = card.getBoundingClientRect();
-        const blurb = head.querySelector('.shelf-section-blurb');
-        const headRect = head.getBoundingClientRect();
-        const blurbRect = blurb.getBoundingClientRect();
         return {
           viewport: innerWidth,
           documentWidth: document.documentElement.scrollWidth,
-          headLeft: Math.round(headRect.left),
-          headRight: Math.round(headRect.right),
-          blurbLeft: Math.round(blurbRect.left),
-          blurbRight: Math.round(blurbRect.right),
-          blurbScroll: blurb.scrollWidth,
-          blurbClient: blurb.clientWidth,
           cardLeft: Math.round(cardRect.left),
           cardRight: Math.round(cardRect.right),
           actionCount: actions.querySelectorAll('a, button').length,
@@ -7725,20 +7697,15 @@ const SCENARIOS = [
           ),
         };
       });
-      t.check('the era copy and setup card reflow without horizontal clipping at 320 pixels',
+      t.check('the timeline and setup card reflow without horizontal clipping at 320 pixels',
         narrow.documentWidth <= narrow.viewport
-        && narrow.headLeft >= 0 && narrow.headRight <= narrow.viewport
-        && narrow.blurbLeft >= narrow.headLeft && narrow.blurbRight <= narrow.headRight
-        && narrow.blurbScroll <= narrow.blurbClient
         && narrow.cardLeft >= 0 && narrow.cardRight <= narrow.viewport
         && narrow.actionCount === 1 && narrow.actionTargets && narrow.previewHeight >= 24,
         JSON.stringify(narrow));
 
       await page.setViewport({ width: 1280, height: 900 });
-      await page.evaluate(() => {
-        document.querySelector('#catalog-h').focus();
-      });
-      for (let press = 0; press < 20; press += 1) {
+      await page.focus('#modern-timeline-feature [data-act="preview"]');
+      for (let press = 0; press < 3; press += 1) {
         if (await page.evaluate(() => (
           document.activeElement?.dataset.key === 'setup-to-modern-timeline'
           && document.activeElement?.dataset.act === 'import'
@@ -7791,8 +7758,8 @@ const SCENARIOS = [
         ],
       });
       const forced = await page.$eval(
-        '#catalog-results .timeline-era-head',
-        (head) => {
+        '#catalog-results .timeline-checkpoint',
+        (checkpoint) => {
           const systemColor = (value) => {
             const probe = document.createElement('span');
             probe.style.color = value;
@@ -7801,27 +7768,20 @@ const SCENARIOS = [
             probe.remove();
             return color;
           };
-          const blurb = head.querySelector('.shelf-section-blurb');
           const feature = document.querySelector('#modern-timeline-feature');
           const card = feature.querySelector('.catalog-card');
-          const style = getComputedStyle(head);
           return {
             active: matchMedia('(forced-colors: active)').matches,
             canvasText: systemColor('CanvasText'),
-            highlight: systemColor('Highlight'),
-            headBorder: style.borderTopColor,
-            accentBorder: style.borderLeftColor,
-            blurbColor: getComputedStyle(blurb).color,
+            checkpointColor: getComputedStyle(checkpoint).color,
             featureBorder: getComputedStyle(card).borderTopColor,
             transitionDuration: getComputedStyle(card).transitionDuration,
             animationDuration: getComputedStyle(card).animationDuration,
           };
         },
       );
-      t.check('forced colors preserves system-colored era and featured-region boundaries and copy',
-        forced.active && forced.headBorder === forced.canvasText
-        && forced.accentBorder === forced.highlight
-        && forced.blurbColor === forced.canvasText
+      t.check('forced colors preserves the retained section names and featured-region boundaries',
+        forced.active && forced.checkpointColor === forced.canvasText
         && forced.featureBorder === forced.canvasText
         && forced.transitionDuration === '0s'
         && forced.animationDuration === '0s',
@@ -7957,9 +7917,9 @@ const SCENARIOS = [
         year: panel.querySelector('.timeline-year-label')?.tagName ?? null,
         card: panel.querySelector('.timeline-year-cards .catalog-card-title')?.tagName ?? null,
       }));
-      t.check('the shared renderer preserves the canonical h1 h2 h3 h4 hierarchy',
+      t.check('Modern Timeline removes only the old era level from its heading hierarchy',
         JSON.stringify(canonicalHeadings) === JSON.stringify({
-          view: 'H1', era: 'H2', year: 'H3', card: 'H4',
+          view: 'H1', era: null, year: 'H3', card: 'H4',
         }), JSON.stringify(canonicalHeadings));
 
       await open(page, '/#/age-modern');
@@ -8289,9 +8249,8 @@ const SCENARIOS = [
         browse[0].subtitle === null && browse[2].subtitle === null
         && browse[1].subtitle === 'Find a Reading List by the kind of story and the mood you want.',
         JSON.stringify(browse));
-      t.check('Timeline keeps era context while Genres avoids decade explanations',
-        browse[0].blurbs.length > 0 && browse[0].blurbs.every((text) => text.length > 40)
-        && browse[1].blurbs.length === 0,
+      t.check('Timeline omits old era explanations and Genres omits decade explanations',
+        browse[0].blurbs.length === 0 && browse[1].blurbs.length === 0,
         JSON.stringify(browse));
 
       const destinations = [];
@@ -20886,15 +20845,15 @@ SCENARIOS.push(
           civilWar.every((id) => searched.includes(id)) && new Set(searched).size === searched.length,
           JSON.stringify(searched));
         if (!civilWar.every((id) => searched.includes(id))) return;
-        const actual = ACTUAL_CATALOG.lists.find((list) => list.id === 'civil-war-essential');
-        await click(page, '#genres-results [data-story="list:civil-war-essential"] [data-act="preview"]');
+        const actual = ACTUAL_CATALOG.lists.find((list) => list.id === 'civil-war');
+        await click(page, '#genres-results [data-story="list:civil-war"] [data-act="preview"]');
         await page.waitForFunction(() => document.querySelector('#preview')?.open === true);
         await click(page, '#preview-add [data-act="main"]');
         await page.waitForFunction(() => {
           const raw = localStorage.getItem('mrt.state.v2');
           if (raw === null) return false;
           return Object.values(JSON.parse(raw).lists)
-            .some((list) => list.catalogId === 'civil-war-essential');
+            .some((list) => list.catalogId === 'civil-war');
         });
         const savedId = await page.evaluate(() => {
           const dialog = document.querySelector('#preview');
@@ -20903,14 +20862,14 @@ SCENARIOS.push(
           dialog.addEventListener('close', observation.listener, { once: true });
           window.__ux08Close = observation;
           return Object.values(JSON.parse(localStorage.getItem('mrt.state.v2')).lists)
-            .find((list) => list.catalogId === 'civil-war-essential').id;
+            .find((list) => list.catalogId === 'civil-war').id;
         });
         const href = formatRoute({ view: 'read', listId: savedId });
         try {
           await click(page, '#preview-close');
           await page.waitForFunction((expected) => window.__ux08Close?.delivered
             && !document.querySelector('#preview')?.open
-            && document.querySelector('#genres-results a[data-key="civil-war-essential"]')?.getAttribute('href') === expected,
+            && document.querySelector('#genres-results a[data-key="civil-war"]')?.getAttribute('href') === expected,
           {}, href);
         } finally {
           await page.evaluate(() => {
@@ -20923,12 +20882,12 @@ SCENARIOS.push(
           const state = JSON.parse(localStorage.getItem('mrt.state.v2'));
           const saved = state.lists[id];
           return { catalogId: saved.catalogId, count: saved.itemIds.length,
-            href: document.querySelector('#genres-results a[data-key="civil-war-essential"]')?.getAttribute('href') };
+            href: document.querySelector('#genres-results a[data-key="civil-war"]')?.getAttribute('href') };
         }, savedId);
         t.check('Preview save preserves the original catalog ID/count and the actual saved native destination',
           identity.catalogId === actual.id && identity.count === actual.count && identity.href === href,
           JSON.stringify(identity));
-        await click(page, '#genres-results a[data-key="civil-war-essential"]');
+        await click(page, '#genres-results a[data-key="civil-war"]');
         await page.waitForFunction((expected) => location.hash === expected, {}, href);
         t.check('saved Open names the actual reading subject',
           (await page.title()).includes(actual.name), await page.title());
@@ -20948,11 +20907,11 @@ SCENARIOS.push(
         await page.waitForSelector('#catalog-results .catalog-card');
         const reused = await page.evaluate((id) => {
           const state = JSON.parse(localStorage.getItem('mrt.state.v2'));
-          const anchor = document.querySelector('#catalog-results a[data-key="civil-war-essential"]');
+          const anchor = document.querySelector('#catalog-results a[data-key="civil-war"]');
           return { href: anchor?.getAttribute('href') ?? null, savedId: state.lists[id]?.id,
             itemIds: state.lists[id]?.itemIds, read: state.read, listOrder: state.listOrder,
             catalogId: state.lists[id]?.catalogId,
-            copies: Object.values(state.lists).filter((list) => list.catalogId === 'civil-war-essential').length };
+            copies: Object.values(state.lists).filter((list) => list.catalogId === 'civil-war').length };
         }, savedId);
         t.check('canonical Timeline reuses the exact saved native destination without reimport or progress changes',
           reused.href === href && reused.savedId === savedId && reused.copies === 1

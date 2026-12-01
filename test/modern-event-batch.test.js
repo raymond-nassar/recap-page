@@ -64,9 +64,9 @@ test("the events remain in Genres, with Hell's Angel outside Timeline, MCU Prep 
   const timeline = modernTimelineLists(catalog.lists);
   assert.equal(timeline.length, currentReadingCensus.modernTimeline);
   assert.deepEqual(timeline.filter((entry) => entry.timeline === 2023).map((entry) => entry.id), legacyEventIds);
-  assert.deepEqual(timeline.slice(-4).map((entry) => [entry.id, entry.timeline]), [
+  assert.deepEqual(timeline.slice(-3).map((entry) => [entry.id, entry.timeline]), [
     ['captain-america-2025-our-secret-wars', 2025], ['one-world-under-doom', 2025],
-    ['captain-america-2025-dooms-shadow', 2025], ['avengers-armageddon', 2026],
+    ['avengers-armageddon', 2026],
   ]);
   assert.ok(legacyEventIds.every((id) => timeline.findIndex((entry) => entry.id === id)
     < timeline.findIndex((entry) => entry.id === 'fall-house-x-rise-powers-x')));
