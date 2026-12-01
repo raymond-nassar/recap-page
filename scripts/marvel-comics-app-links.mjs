@@ -102,6 +102,7 @@ export function selectLinks(matches) {
     const entry = map.get(row.issueId) ?? { numbers: new Set(), pages: new Set() };
     for (const n of numbers) entry.numbers.add(n);
     if (!fromExport) entry.pages.add(row.pageUrl);
+    else if (row.match === 'details-slug') entry.match = row.match;
     map.set(row.issueId, entry);
   };
   for (const row of rows) {
@@ -122,7 +123,8 @@ export function selectLinks(matches) {
   for (const [issueId, entry] of exact) {
     if (conflicted.has(issueId)) { left.conflict += 1; continue; }
     if (entry.numbers.size !== 1) { left.severalNumbers += 1; continue; }
-    chosen.set(issueId, { issueId, viewer: [...entry.numbers][0], basis: 'exact', pages: entry.pages });
+    chosen.set(issueId, { issueId, viewer: [...entry.numbers][0], basis: 'exact', pages: entry.pages,
+      ...(entry.match ? { match: entry.match } : {}) });
   }
   for (const [issueId, entry] of shifted) {
     if (exact.has(issueId)) { left.shiftedWithExact += 1; continue; }
@@ -146,8 +148,8 @@ export function selectLinks(matches) {
   const index = new Map(pages.map((page, i) => [page, i]));
   return {
     pages,
-    links: links.map(({ issueId, viewer, basis, pages: from }) => ({
-      issueId, viewer, basis,
+    links: links.map(({ issueId, viewer, basis, pages: from, match }) => ({
+      issueId, viewer, basis, ...(match ? { match } : {}),
       ...(fromExport ? { source: EXPORT_SOURCE }
         : { pages: [...from].map((page) => index.get(page)).sort((a, b) => a - b) }),
     })),
@@ -213,11 +215,11 @@ export function mergeExportInput(input, matches) {
   return result;
 }
 
-export function verifiedExportRows(bytes, items) {
+export function verifiedExportRows(bytes, items, occurrences = items) {
   if (createHash('sha256').update(bytes).digest('hex') !== EXPORT_PROVENANCE.sha256) {
     throw new Error('Private export SHA-256 differs from the owner-approved source');
   }
-  return matchExportCsv(bytes.toString('utf8'), items);
+  return matchExportCsv(bytes.toString('utf8'), items, occurrences);
 }
 
 export function importNewCatalog(input, muInput, items, rows) {
@@ -234,6 +236,7 @@ export function importNewCatalog(input, muInput, items, rows) {
     rows: added.map((link) => ({
       issueId: link.issueId, status: 'exact',
       appLinks: [`https://www.marvelcomicsapp.com/viewer/${link.viewer}`],
+      ...(link.match ? { match: link.match } : {}),
     })),
   }) : input;
   // Keep the first import's accounting intact; each later selection already records its source.
@@ -282,6 +285,10 @@ export function validateInput(input) {
     const fromMaintainer = maintainerSource(link?.source);
     if (!(fromMaintainer ? ['maintainer-supplied'] : ['exact', 'cover-year-shift']).includes(link?.basis)) {
       problems.push(`comic ${link?.issueId} has an unknown basis`);
+    }
+    if (link?.match !== undefined
+      && (link.match !== 'details-slug' || link.source !== EXPORT_SOURCE || link.basis !== 'exact')) {
+      problems.push(`comic ${link?.issueId} has an invalid details-slug match`);
     }
     if (link?.source !== undefined) {
       if ((!fromMaintainer && (link.source !== EXPORT_SOURCE || link.basis !== 'exact'))
@@ -338,20 +345,24 @@ export function muIssueGroup(item, asOf) {
     ? 'recorded-unlimited' : 'unknown-unlimited';
 }
 
-export function catalogComics() {
+function* catalogOccurrences() {
   const catalog = JSON.parse(readFileSync(join(ROOT, 'src', 'data', 'catalog.json'), 'utf8'));
-  const comics = new Map();
   for (const file of new Set(catalog.lists.map((list) => list.file).filter(Boolean))) {
     const data = JSON.parse(readFileSync(join(ROOT, 'src', 'data', file), 'utf8'));
-    for (const item of data.items ?? []) {
-      if (!Number.isInteger(item.issueId)) continue;
-      const current = comics.get(item.issueId);
-      if (!current) comics.set(item.issueId, { ...item });
-      else {
-        if (!current.mu && item.mu) current.mu = item.mu;
-        if (current.digitalId == null && item.digitalId != null) current.digitalId = item.digitalId;
-        if (item.findOnly === true) current.findOnly = true;
-      }
+    yield* data.items ?? [];
+  }
+}
+
+export function catalogComics(occurrences = catalogOccurrences()) {
+  const comics = new Map();
+  for (const item of occurrences) {
+    if (!Number.isInteger(item.issueId)) continue;
+    const current = comics.get(item.issueId);
+    if (!current) comics.set(item.issueId, { ...item });
+    else {
+      if (!current.mu && item.mu) current.mu = item.mu;
+      if (current.digitalId == null && item.digitalId != null) current.digitalId = item.digitalId;
+      if (item.findOnly === true) current.findOnly = true;
     }
   }
   return [...comics.values()];
@@ -463,10 +474,11 @@ function main(args) {
     const from = args[at + 1];
     if (!from) throw new Error('--import needs the path of the offline match file');
     if (args.includes('--new-catalog')) {
-      const items = catalogComics();
+      const occurrences = [...catalogOccurrences()];
+      const items = catalogComics(occurrences);
       const result = importNewCatalog(
         JSON.parse(readFileSync(INPUT_PATH, 'utf8')), JSON.parse(readFileSync(MU_INPUT_PATH, 'utf8')),
-        items, verifiedExportRows(readFileSync(from), items),
+        items, verifiedExportRows(readFileSync(from), items, occurrences),
       );
       writeFileSync(INPUT_PATH, serializeInput(result.input));
       writeFileSync(MU_INPUT_PATH, `${JSON.stringify(result.muInput, null, 2)}\n`);

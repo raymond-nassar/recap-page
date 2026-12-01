@@ -5,10 +5,10 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  digestCanonicalJson, libraryDigestFor, packetDigestFor, sourcePositionsForPacket,
+  digestCanonicalJson, packetDigestFor, sourcePositionsForPacket,
 } from '../../scripts/lib/cbh-inventory.mjs';
-import { descriptionRevisions } from '../../scripts/lib/description-revisions.mjs';
 import { identityCorrections } from '../../src/data/identityCorrections.js';
+import { beforeSetupGuideDescriptionEntry, descriptionManifestAtReview } from './reading-list-correction-history.mjs';
 import {
   beforeUltimateSelectionEntry, beforeUltimateSelectionOrders,
   beforeUltimateSelectionPayloadText, beforeUltimateSelectionCatalogEntry,
@@ -99,7 +99,7 @@ export function publishedBeforeXgoldIssueIds() {
 }
 
 export function beforeWolverineCorrectionEntry(entry) {
-  entry = beforeUltimateSelectionEntry(entry);
+  entry = beforeSetupGuideDescriptionEntry(beforeUltimateSelectionEntry(entry));
   if (entry.id !== ledger.id) return entry;
   const { originalIds, currentIds } = correctionHistory();
   assert.ok([originalIds.length, currentIds.length].includes(entry.expect));
@@ -129,8 +129,7 @@ export function wolverineLibraryAtReview(manifest, orders, expectedDigest) {
     const vectors = projected.map((order) => ({
       id: order.id ?? order.orderId, issueIds: order.issueIds.map(String),
     }));
-    return [manifest, descriptionRevisions.undoManifest(manifest)]
-      .some((value) => libraryDigestFor(value, vectors) === expectedDigest);
+    return descriptionManifestAtReview(manifest, vectors, expectedDigest);
   };
   const current = (value) => value;
   if (matches(orders)) return { manifest, orders, projectOrders: current };
