@@ -12,6 +12,7 @@
 // This performs read-only GETs and stays well under the documented 60 req/min.
 
 import { readFileSync } from 'node:fs';
+import { cblSearchQuery } from '../src/js/lib/cblLookup.js';
 
 const args = process.argv.slice(2);
 const argOf = (name, fallback) => {
@@ -217,6 +218,30 @@ async function checkPageLimit() {
     `HTTP ${over.status}, expected 422`);
 }
 
+async function checkCblSearch() {
+  section('CBL lookup: service-safe series text followed by a bare year');
+  for (const [series, year, seriesId, count, firstId] of [
+    ['Secret Wars', '1984', 2063, 12, 10580],
+    ["Deadpool's Secret Secret Wars", '2015', 19390, 4, 51712],
+    ['A+X', '2012', 16450, 18, 43488],
+  ]) {
+    const query = cblSearchQuery(series, year);
+    const res = await get(`/search/issues?q=${encodeURIComponent(query)}&limit=200`);
+    check(`CBL query ${query} returns 200 with wildcard CORS`,
+      res.status === 200 && res.headers.get('access-control-allow-origin') === '*',
+      `HTTP ${res.status}, CORS ${res.headers.get('access-control-allow-origin') ?? '(absent)'}`);
+    const items = res.body?.items;
+    check(`CBL query ${query} returns the expected issues`,
+      Array.isArray(items) && items.length === count
+        && items.every((item) => item.seriesId === seriesId)
+        && items.some((item) => item.id === firstId)
+        && new Set(items.map((item) => String(item.issueNumber))).size === count
+        && Array.from({ length: count }, (_, i) => String(i + 1)).every((number) =>
+          items.some((item) => String(item.issueNumber) === number)),
+      `${items?.length ?? 0} items, expected ${count} from series ${seriesId}`);
+  }
+}
+
 async function checkListFieldsAreThin() {
   section('List endpoints stay thin: this is why lazy hydration exists');
   const res = await get('/search/issues?q=secret+wars&limit=5');
@@ -330,6 +355,7 @@ try {
   const issue = await checkIssueShape();
   await checkCoverUrl(issue);
   await checkEnvelopes();
+  await checkCblSearch();
   await checkPageLimit();
   await checkNameSearchStillMissing();
   await checkListFieldsAreThin();

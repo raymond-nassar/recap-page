@@ -5,6 +5,12 @@ const MAX_QUERIES = 100;
 const MAX_CANDIDATES = 2_000;
 const MAX_PER_POSITION = 8;
 
+export function cblSearchQuery(series, year) {
+  // The service rejects punctuation such as parentheses and apostrophes; A+X needs its plus.
+  const words = series.replace(/[^\p{L}\p{N}\s&+-]/gu, ' ').replace(/\s+/g, ' ').trim();
+  return `${words} ${year}`;
+}
+
 function lookupGroups(draft) {
   const { rows } = decodeCblSource(draft.rawText);
   const groups = new Map();
@@ -50,7 +56,7 @@ export async function runCblLookup(draft, {
       if (!current()) return empty('stale');
       try {
         dispatch.throwIfAborted();
-        const reply = await service.searchCblIssues(`${group.series} (${group.year})`, { signal: dispatch });
+        const reply = await service.searchCblIssues(cblSearchQuery(group.series, group.year), { signal: dispatch });
         if (!current()) return empty('stale');
         dispatch.throwIfAborted();
         partial ||= reply.partial;
