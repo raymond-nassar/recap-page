@@ -63,10 +63,14 @@ body .notice-act > .grow[data-horizontal-scroll] { min-height: var(--target-touc
    scaled font, so this minimum grows with the text: 20ch is 173px at normal size, where 14rem still
    decides and the row of three is unchanged, and 345px at 200%, where the cards take two columns of
    376px. Measured in Edge with Segoe UI standing in for Roboto. At 620px and below the shared
-   stylesheet stacks them in one column. The same minimum keeps "Recommended" whole in the primary row. */
+   stylesheet stacks them in one column. The same minimum keeps "Recommended" whole in the primary row.
+   Explore's four cards (#1617) also take at most two columns, since auto-fit alone left three and one. */
 @media (min-width: 621px) {
   [data-category-gateway] :is(.home-paths-primary, .home-paths-secondary) {
     grid-template-columns: repeat(auto-fit, minmax(min(100%, max(14rem, 20ch)), 1fr));
+  }
+  [data-category-gateway] .home-paths-primary {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, max(14rem, 20ch, calc((100% - var(--space-6)) / 2))), 1fr));
   }
 }
 #android-report[hidden] { display: none; }

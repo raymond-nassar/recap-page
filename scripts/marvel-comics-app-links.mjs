@@ -71,6 +71,10 @@ function validId(value) {
   return Number.isSafeInteger(value) && value > 0;
 }
 
+function maintainerSource(source) {
+  return /^maintainer-issue-[1-9][0-9]*$/.test(String(source));
+}
+
 // Owner decisions of 2026-11-17: every exact match, plus each comic the site dates one year from our
 // record when that comic has no exact link, one number, and no other kind of row. A comic with two
 // numbers is left out under one number per comic, and so is any number two comics would share.
@@ -198,6 +202,8 @@ export function mergeExportInput(input, matches) {
       ...input.counts,
       exact: links.filter((link) => link.basis === 'exact').length,
       coverYearShift: links.filter((link) => link.basis === 'cover-year-shift').length,
+      ...(input.counts.maintainerSupplied !== undefined
+        ? { maintainerSupplied: links.filter((link) => link.basis === 'maintainer-supplied').length } : {}),
       total: links.length,
     },
     links,
@@ -252,8 +258,15 @@ export function validateInput(input) {
     if (excludedPage(page)) problems.push(`page ${i} is excluded by the permission: ${page}`);
   });
   for (const [source, record] of Object.entries(input.sources ?? {})) {
-    if (source !== EXPORT_SOURCE || !record
-      || Object.entries(EXPORT_PROVENANCE).some(([key, value]) => record[key] !== value)) {
+    const valid = maintainerSource(source)
+      ? record?.kind === 'maintainer-supplied'
+        && record.issue === `https://github.com/raymond-nassar/recap-page/issues/${source.slice('maintainer-issue-'.length)}`
+        && /^\d{4}-\d{2}-\d{2}$/.test(record.receivedAt)
+        && Number.isFinite(Date.parse(record.receivedAt))
+        && new Date(record.receivedAt).toISOString().slice(0, 10) === record.receivedAt
+      : source === EXPORT_SOURCE && record
+        && Object.entries(EXPORT_PROVENANCE).every(([key, value]) => record[key] === value);
+    if (!valid) {
       problems.push(`unknown or invalid source ${source}`);
     }
   }
@@ -266,11 +279,14 @@ export function validateInput(input) {
     if (!validId(link?.viewer) || !VIEWER_LINK.test(`https://www.marvelcomicsapp.com/viewer/${link.viewer}`)) {
       problems.push(`comic ${link?.issueId} has an invalid viewer number`);
     }
-    if (!['exact', 'cover-year-shift'].includes(link?.basis)) problems.push(`comic ${link?.issueId} has an unknown basis`);
+    const fromMaintainer = maintainerSource(link?.source);
+    if (!(fromMaintainer ? ['maintainer-supplied'] : ['exact', 'cover-year-shift']).includes(link?.basis)) {
+      problems.push(`comic ${link?.issueId} has an unknown basis`);
+    }
     if (link?.source !== undefined) {
-      if (link.source !== EXPORT_SOURCE || !input.sources?.[EXPORT_SOURCE]
-        || link.basis !== 'exact' || link.pages !== undefined) {
-        problems.push(`comic ${link?.issueId} has invalid export provenance`);
+      if ((!fromMaintainer && (link.source !== EXPORT_SOURCE || link.basis !== 'exact'))
+        || !input.sources?.[link.source] || link.pages !== undefined) {
+        problems.push(`comic ${link?.issueId} has invalid source provenance`);
       }
     } else if (!Array.isArray(link?.pages) || !link.pages.length
       || link.pages.some((i) => !Number.isInteger(i) || i < 0 || i >= input.pages.length)) {

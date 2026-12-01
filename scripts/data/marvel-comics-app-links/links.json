@@ -4,7 +4,8 @@
   "counts": {
     "exact": 17959,
     "coverYearShift": 30,
-    "total": 17989,
+    "maintainerSupplied": 4,
+    "total": 17993,
     "leftOut": {
       "conflict": 0,
       "severalNumbers": 1,
@@ -295,6 +296,11 @@
       "sha256": "0477bb37c1e18906738c626340efd5f75e517db43b679852fc9c4fa86881a48a",
       "rows": 36985,
       "method": "Owner-reported issue ID replacement from emreparker API URLs to WEBTOON URLs"
+    },
+    "maintainer-issue-1618": {
+      "kind": "maintainer-supplied",
+      "issue": "https://github.com/raymond-nassar/recap-page/issues/1618",
+      "receivedAt": "2026-11-30"
     }
   },
   "exportSelection": {
@@ -9857,6 +9863,10 @@
     {"issueId":33560,"viewer":14397,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":33565,"viewer":13214,"basis":"exact","pages":[258]},
     {"issueId":33568,"viewer":13951,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
+    {"issueId":33576,"viewer":15215,"basis":"maintainer-supplied","source":"maintainer-issue-1618"},
+    {"issueId":33577,"viewer":15216,"basis":"maintainer-supplied","source":"maintainer-issue-1618"},
+    {"issueId":33578,"viewer":15218,"basis":"maintainer-supplied","source":"maintainer-issue-1618"},
+    {"issueId":33579,"viewer":15210,"basis":"maintainer-supplied","source":"maintainer-issue-1618"},
     {"issueId":33580,"viewer":15025,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":33581,"viewer":15027,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":33582,"viewer":15029,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
