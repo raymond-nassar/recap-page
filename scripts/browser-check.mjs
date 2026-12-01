@@ -898,7 +898,7 @@ const MUTATIONS = [
   {
     id: 'home-paths-stack-wide',
     breaks: 'home-category-gateway',
-    why: 'the three primary reading paths stack at desktop width instead of reading as equal choices',
+    why: 'the four Explore paths stack at desktop width instead of reading as equal choices',
     script: () => {
       addEventListener('load', () => {
         const sheet = [...document.styleSheets].find((s) => s.href?.endsWith('styles.css'));
@@ -4213,21 +4213,17 @@ const SCENARIOS = [
       t.check('the discovery tiers use concise action headings',
         JSON.stringify(context.sectionHeadings) === JSON.stringify(['Explore', 'Discover More']),
         JSON.stringify(context.sectionHeadings));
-      t.check('the three current paths carry compact labels and content counts',
+      // #1617: MCU Prep moved from Discover More into Explore, once, with its own words and count.
+      t.check('the four Explore paths carry compact labels and content counts',
         JSON.stringify(context.paths) === JSON.stringify([
           { key: 'timeline', label: 'Marvel Knights to Present Day', title: 'Modern Timeline', count: '14 Reading Lists' },
           { key: 'genres', label: 'Browse by genre and tone', title: 'Genres', count: '32 Reading Lists' },
           { key: 'character-spotlights', label: 'Browse heroes and teams', title: 'Character spotlights', count: '14 Reading Lists' },
+          { key: 'marvel-on-screen', label: 'Movies and streaming', title: 'MCU Prep', count: '5 Reading Lists' },
         ]),
         JSON.stringify(context.paths));
       t.check('the shared Marvel Ages gateway replaces peer age tiles',
         JSON.stringify(context.secondary) === JSON.stringify([
-          {
-            key: 'marvel-on-screen',
-            label: 'Movies and streaming',
-            title: 'MCU Prep',
-            count: '5 Reading Lists',
-          },
           {
             key: 'marvel-ages',
             label: 'Publication history',
@@ -4238,7 +4234,7 @@ const SCENARIOS = [
         ]),
         JSON.stringify(context.secondary));
       t.check('the primary paths remain equal choices on one desktop row',
-        context.tops.length === 3
+        context.tops.length === 4
         && new Set(context.tops).size === 1
         && Math.max(...context.heights) - Math.min(...context.heights) <= 1,
         JSON.stringify({ tops: context.tops, heights: context.heights }));
@@ -4254,12 +4250,34 @@ const SCENARIOS = [
             const { top, width, height } = node.getBoundingClientRect();
             return { top: Math.round(top), width, height };
           }));
-        t.check(`${width}px: Discover More keeps five equal cards ${width > 620 ? 'on one row' : 'in one column'}`,
-          cards.length === 5 && new Set(cards.map(({ top }) => top)).size === (width > 620 ? 1 : 5)
+        t.check(`${width}px: Discover More keeps four equal cards ${width > 620 ? 'on one row' : 'in one column'}`,
+          cards.length === 4 && new Set(cards.map(({ top }) => top)).size === (width > 620 ? 1 : 4)
           && Math.max(...cards.map(({ width }) => width)) - Math.min(...cards.map(({ width }) => width)) <= 1
           && Math.max(...cards.map(({ height }) => height)) - Math.min(...cards.map(({ height }) => height)) <= 1,
           JSON.stringify(cards));
       }
+      // #1617: Explore holds four cards, so it shows them four across, two by two or in one column,
+      // and never leaves one alone on a row (#1536). At 640px doubled text leaves too little room for two.
+      for (const width of [1440, 1280, 1024, 640, 620]) {
+        for (const text of ['100%', '200%']) {
+          await page.setViewport({ width, height: 900 });
+          await page.evaluate((size) => { document.documentElement.style.fontSize = size === '100%' ? '' : size; }, text);
+          await settleLayout();
+          const rows = await page.$$eval('#home-primary-paths .home-path', (nodes) => {
+            const counts = new Map();
+            for (const node of nodes) {
+              const top = Math.round(node.getBoundingClientRect().top);
+              counts.set(top, (counts.get(top) ?? 0) + 1);
+            }
+            return [...counts.values()];
+          });
+          const expected = width <= 620 || (width === 640 && text === '200%') ? [1, 1, 1, 1]
+            : width >= 1280 && text === '100%' ? [4] : [2, 2];
+          t.check(`${width}px at ${text} text: Explore lays its four cards out in rows of ${JSON.stringify(expected)}`,
+            JSON.stringify(rows) === JSON.stringify(expected), JSON.stringify(rows));
+        }
+      }
+      await page.evaluate(() => { document.documentElement.style.fontSize = ''; });
       await page.setViewport({ width: 1280, height: 900 });
       await settleLayout();
       t.check('the gateway has no standing tile paragraphs or retired catalog wall',
@@ -4391,7 +4409,7 @@ const SCENARIOS = [
         // #1536: 1024px measures all eight, because doubled text there pushed the three Explore
         // cards' icons and arrows 8.67px into their padding while Discover More stayed whole.
         const secondaryOnly = width === 1440;
-        const cardCount = secondaryOnly ? 5 : 8;
+        const cardCount = secondaryOnly ? 4 : 8;
         for (const text of ['100%', '200%']) {
           await page.evaluate((size) => { document.documentElement.style.fontSize = size === '100%' ? '' : size; }, text);
           const failures = [];
@@ -4442,7 +4460,17 @@ const SCENARIOS = [
         await page.waitForSelector('#home-primary-paths .home-path', { timeout: 15000 });
       }
 
-      await click(page, '[data-category="marvel-on-screen"]');
+      // #1617: MCU Prep follows Character spotlights in Explore's keyboard order and opens from Enter.
+      await page.focus('#home-primary-paths [data-category="character-spotlights"]');
+      await page.keyboard.press('Tab');
+      const tabbed = await page.evaluate(() => ({
+        key: document.activeElement?.dataset.category ?? null,
+        explore: Boolean(document.activeElement?.closest('#home-primary-paths')),
+        focusVisible: document.activeElement?.matches(':focus-visible') ?? false,
+      }));
+      t.check('Tab moves from Character spotlights to MCU Prep inside Explore with a visible focus',
+        tabbed.key === 'marvel-on-screen' && tabbed.explore && tabbed.focusVisible, JSON.stringify(tabbed));
+      await page.keyboard.press('Enter');
       await page.waitForSelector('#marvel-on-screen-results .catalog-card', { timeout: 15000 });
       const screen = await page.evaluate(() => ({
         hash: location.hash,
@@ -4499,8 +4527,8 @@ const SCENARIOS = [
         return { top: Math.round(box.top), width: Math.round(box.width) };
       }));
       t.check('a narrow window stacks full-width paths without horizontal clipping',
-        narrow.length === 3
-        && new Set(narrow.map(({ top }) => top)).size === 3
+        narrow.length === 4
+        && new Set(narrow.map(({ top }) => top)).size === 4
         && narrow.every(({ width }) => width > 400 && width < 620),
         JSON.stringify(narrow));
     },
@@ -14420,7 +14448,7 @@ const SCENARIOS = [
       }));
       t.check('Home leads to no retired page, and Young readers holds the place its card had',
         homeEntry.retired === 0
-        && homeEntry.secondary.join('|') === 'marvel-on-screen|marvel-ages|young-readers|universes|creators'
+        && homeEntry.secondary.join('|') === 'marvel-ages|young-readers|universes|creators'
         && homeEntry.title === 'Young readers' && homeEntry.count === '1 Reading List'
         && homeEntry.label === 'Stories for kids. Young readers. 1 Reading List.',
         JSON.stringify(homeEntry));
