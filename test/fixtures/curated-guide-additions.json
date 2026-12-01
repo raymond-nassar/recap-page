@@ -247,6 +247,24 @@
       "id": "acts-of-vengeance",
       "insertionAnchor": { "beforeId": "days-of-future-present" },
       "rowCount": 68
+    },
+    {
+      "id": "avengers-disassembled-tie-ins",
+      "insertionAnchor": { "beforeId": "civil-war-avengers" },
+      "rowCount": 34,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "dark-reign-before-siege",
+      "insertionAnchor": { "beforeId": "siege-tie-ins" },
+      "rowCount": 78,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "siege-tie-ins",
+      "insertionAnchor": { "beforeId": "doomwar" },
+      "rowCount": 38,
+      "surface": "modern-timeline"
     }
   ]
 }

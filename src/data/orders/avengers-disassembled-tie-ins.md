@@ -1,0 +1,41 @@
+# Avengers Disassembled: Event and tie-ins: Issue-by-Issue Reading Checklist
+
+Generated for this project by scripts/author-cbh-packet.mjs from the reviewed and frozen avengers-disassembled-tie-ins issue mapping.
+The mapping transcribes only issue-bearing references from Comic Book Herald's exact guide, expands its ranges, and preserves its source order.
+No source commentary or images are copied. Issue identities, titles, and exact links come from Marvel metadata or reviewed official Marvel issue pages after the packet resolution and overlap gates passed.
+See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permission boundary and review method.
+
+- [ ] [Thor (1998) #80 <!-- mrt:source-occurrence=1 -->](https://www.marvel.com/comics/issue/685/thor_1998_80)
+- [ ] [Thor (1998) #81 <!-- mrt:source-occurrence=2 -->](https://www.marvel.com/comics/issue/715/thor_1998_81)
+- [ ] [Thor (1998) #82 <!-- mrt:source-occurrence=3 -->](https://www.marvel.com/comics/issue/599/thor_1998_82)
+- [ ] [Thor (1998) #83 <!-- mrt:source-occurrence=4 -->](https://www.marvel.com/comics/issue/567/thor_1998_83)
+- [ ] [Thor (1998) #84 <!-- mrt:source-occurrence=5 -->](https://www.marvel.com/comics/issue/795/thor_1998_84)
+- [ ] [Thor (1998) #85 <!-- mrt:source-occurrence=6 -->](https://www.marvel.com/comics/issue/875/thor_1998_85)
+- [ ] [Iron Man (1998) #84 <!-- mrt:source-occurrence=7 -->](https://www.marvel.com/comics/issue/698/iron_man_1998_84)
+- [ ] [Iron Man (1998) #85 <!-- mrt:source-occurrence=8 -->](https://www.marvel.com/comics/issue/738/iron_man_1998_85)
+- [ ] [Spectacular Spider-Man (2003) #15 <!-- mrt:source-occurrence=9 -->](https://www.marvel.com/comics/issue/702/spectacular_spider-man_2003_15)
+- [ ] [Spectacular Spider-Man (2003) #16 <!-- mrt:source-occurrence=10 -->](https://www.marvel.com/comics/issue/741/spectacular_spider-man_2003_16)
+- [ ] [Spectacular Spider-Man (2003) #17 <!-- mrt:source-occurrence=11 -->](https://www.marvel.com/comics/issue/552/spectacular_spider-man_2003_17)
+- [ ] [Spectacular Spider-Man (2003) #18 <!-- mrt:source-occurrence=12 -->](https://www.marvel.com/comics/issue/587/spectacular_spider-man_2003_18)
+- [ ] [Spectacular Spider-Man (2003) #19 <!-- mrt:source-occurrence=13 -->](https://www.marvel.com/comics/issue/814/spectacular_spider-man_2003_19)
+- [ ] [Spectacular Spider-Man (2003) #20 <!-- mrt:source-occurrence=14 -->](https://www.marvel.com/comics/issue/885/spectacular_spider-man_2003_20)
+- [ ] [Captain America & the Falcon (2004) #5 <!-- mrt:source-occurrence=15 -->](https://www.marvel.com/comics/issue/605/captain_america_the_falcon_2004_5)
+- [ ] [Captain America & the Falcon (2004) #6 <!-- mrt:source-occurrence=16 -->](https://www.marvel.com/comics/issue/573/captain_america_the_falcon_2004_6)
+- [ ] [Captain America & the Falcon (2004) #7 <!-- mrt:source-occurrence=17 -->](https://www.marvel.com/comics/issue/784/captain_america_the_falcon_2004_7)
+- [ ] [Captain America (2002) #29 <!-- mrt:source-occurrence=18 -->](https://www.marvel.com/comics/issue/595/captain_america_2002_29)
+- [ ] [Avengers (1998) #500 <!-- mrt:source-occurrence=19 -->](https://www.marvel.com/comics/issue/532/avengers_1998_500)
+- [ ] [Iron Man (1998) #86 <!-- mrt:source-occurrence=20 -->](https://www.marvel.com/comics/issue/585/iron_man_1998_86)
+- [ ] [Avengers (1998) #501 <!-- mrt:source-occurrence=21 -->](https://www.marvel.com/comics/issue/767/avengers_1998_501)
+- [ ] [Avengers (1998) #502 <!-- mrt:source-occurrence=22 -->](https://www.marvel.com/comics/issue/845/avengers_1998_502)
+- [ ] [Captain America (2002) #30 <!-- mrt:source-occurrence=23 -->](https://www.marvel.com/comics/issue/514/captain_america_2002_30)
+- [ ] [Captain America (2002) #31 <!-- mrt:source-occurrence=24 -->](https://www.marvel.com/comics/issue/801/captain_america_2002_31)
+- [ ] [Captain America (2002) #32 <!-- mrt:source-occurrence=25 -->](https://www.marvel.com/comics/issue/893/captain_america_2002_32)
+- [ ] [Avengers (1998) #503 <!-- mrt:source-occurrence=26 -->](https://www.marvel.com/comics/issue/923/avengers_1998_503)
+- [ ] [Iron Man (1998) #87 <!-- mrt:source-occurrence=27 -->](https://www.marvel.com/comics/issue/557/iron_man_1998_87)
+- [ ] [Iron Man (1998) #88 <!-- mrt:source-occurrence=28 -->](https://www.marvel.com/comics/issue/816/iron_man_1998_88)
+- [ ] [Iron Man (1998) #89 <!-- mrt:source-occurrence=29 -->](https://www.marvel.com/comics/issue/896/iron_man_1998_89)
+- [ ] [AVENGERS FINALE 1 (2004) #1 <!-- mrt:source-occurrence=30 -->](https://www.marvel.com/comics/issue/90/avengers_finale_1_2004_1)
+- [ ] [Fantastic Four (1998) #517 <!-- mrt:source-occurrence=31 -->](https://www.marvel.com/comics/issue/748/fantastic_four_1998_517)
+- [ ] [Fantastic Four (1998) #518 <!-- mrt:source-occurrence=32 -->](https://www.marvel.com/comics/issue/826/fantastic_four_1998_518)
+- [ ] [Fantastic Four (1998) #519 <!-- mrt:source-occurrence=33 -->](https://www.marvel.com/comics/issue/912/fantastic_four_1998_519)
+- [ ] [Excalibur (2004) #8 <!-- mrt:source-occurrence=34 -->](https://www.marvel.com/comics/issue/1448/excalibur_2004_8)

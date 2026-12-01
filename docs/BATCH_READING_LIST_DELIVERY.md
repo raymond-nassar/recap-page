@@ -85,7 +85,9 @@ gap.
 
 For an ordinary addition, require genuine `event` classification and an integer `timeline` start
 year of at least 2004. Every variant in a story group must qualify. Hell's Angel is excluded from
-Modern Timeline by owner decision. These inclusion rules are in `src/js/lib/catalog.js:1002-1033`,
+Modern Timeline by owner decision, and so are the shorter readings of House of M, Civil War and
+Secret Invasion and Doom's Shadow (#1627), which leave their stories rather than taking the stories
+with them. These inclusion rules are in `src/js/lib/catalog.js:1002-1056`,
 not a classification to assign just to make a list appear.
 The fixed `marvel-knights-to-planet-x-01` through `-78` opening chapters have their own earlier
 boundary; do not reuse their IDs or the featured setup entry as exemptions.
@@ -137,7 +139,7 @@ a named release means that known complete set, not a new list assembled from arb
 ## Gate non-MCU regression compatibility early
 
 Before writing data, name the current roster, census and reciprocal relationship check owners in
-the actual delivery plan. `test/helpers/current-reading-library.mjs:20-143` retains the immutable
+the actual delivery plan. `test/helpers/current-reading-library.mjs:20-145` retains the immutable
 baseline, keeps owner deliveries distinct from local curated additions, and counts explicitly
 registered Modern Timeline events separately from MCU additions. Later owner-peer checks in
 `test/helpers/owner-delivery-contract.mjs:291-320` require registered contracts, current approval

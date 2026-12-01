@@ -123,8 +123,10 @@ export const currentReadingCensus = Object.freeze({
   // Retained internal classification, not a browse screen; includes the four CBRO additions.
   storylines: 49 + curatedNewcomerCount + registeredCreatorGuides.length + registeredCuratedEraGuides.length
     + installmentPartIds.length,
-  modernTimeline: 148 + registeredEventContracts.length + curatedEventCount - 1 + 2,
-  modernTimelineStories: 144 + registeredEventContracts.length + curatedEventCount - 1 + 2,
+  // #1627 takes four shorter readings off the timeline; only Doom's Shadow was a story of its own.
+  // #1626 takes two more, the short Avengers Disassembled and the Siege prelude, each its own story.
+  modernTimeline: 148 + registeredEventContracts.length + curatedEventCount - 1 + 2 - 4 - 2,
+  modernTimelineStories: 144 + registeredEventContracts.length + curatedEventCount - 1 + 2 - 1 - 2,
   complete: baseline.payloadCounts.complete + addedRows - addedPlaceholderRows - registeredCuratedEmptyRecords.rows
     + spiderManSelectionItemDelta
     + amazingSpiderManSupplementDelta + wolverineCorrectionItemDelta + thorCorrectionItemDelta

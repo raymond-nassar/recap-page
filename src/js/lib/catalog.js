@@ -1020,16 +1020,38 @@ const isModernTimelineList = (list) => list?.type === 'event'
     || list.timeline >= MODERN_TIMELINE_CONTINUATION_YEAR
   );
 
+// Shorter readings the owner took off the timeline on 2026-11-30 (#1627), because the timeline is
+// read by completionists and each event appears once in its full version. Each stays in the catalog,
+// Genres and search, and a saved copy keeps its catalog id. Doom's Shadow is wholly inside Avengers:
+// Armageddon, the way Hell's Angel is. The five-comic Avengers Disassembled and the 107-comic Siege
+// prelude left with #1626: the full Disassembled list replaces the first, and Dark Reign with Siege:
+// Event and tie-ins replaces the second without repeating a comic.
+export const MODERN_TIMELINE_EXCLUDED_IDS = Object.freeze([
+  'house-of-m-essential',
+  'civil-war-essential',
+  'secret-invasion-essential',
+  'captain-america-2025-dooms-shadow',
+  'avengers-disassembled',
+  'siege-dark-reign-prelude',
+]);
+const timelineExcluded = new Set(MODERN_TIMELINE_EXCLUDED_IDS);
+
 export function modernTimelineStories(stories) {
-  return (Array.isArray(stories) ? stories : []).filter((story) => {
+  return (Array.isArray(stories) ? stories : []).flatMap((story) => {
     const lists = Array.isArray(story?.lists) ? story.lists : [];
     // This independently addable guide precedes the event without becoming an event itself.
     if (lists.length === 1 && lists[0].id === 'road-to-secret-empire') {
       return shelfKey(story) === 'lines' && lists[0].type === 'era'
-        && lists[0].timeline === 2017 && !lists[0].sectionalPart;
+        && lists[0].timeline === 2017 && !lists[0].sectionalPart ? [story] : [];
     }
-    if (shelfKey(story) !== 'catalog') return false;
-    return lists.length > 0 && lists.every(isModernTimelineList);
+    if (shelfKey(story) !== 'catalog') return [];
+    // An excluded reading leaves its story rather than taking the story with it: a story qualifies
+    // only when every list does, so testing the excluded ids there would remove House of M, Civil
+    // War and Secret Invasion whole.
+    const kept = lists.filter((list) => !timelineExcluded.has(list?.id));
+    if (!kept.length || !kept.every(isModernTimelineList)) return [];
+    return [kept.length === lists.length ? story
+      : { ...story, lists: kept, ...(kept.length === 1 ? { name: null } : {}) }];
   });
 }
 
@@ -1042,52 +1064,11 @@ export function modernTimelineLists(lists) {
 }
 
 // The 2015 event-and-tie-ins reading, kept separate from the Hickman guide's two readings because
-// its contents differ from both of them rather than extending either.
+// its contents differ from both of them rather than extending either. It is an ordinary timeline
+// card: the owner chose on 2026-11-30 (#1627) that Secret Wars on the timeline offers this reading
+// only, so the Hickman saga and its fast track stay in Creators and Marvel Ages, where both already
+// appear, and the card that offered all three is gone.
 export const SECRET_WARS_2015_EVENT_ID = 'secret-wars-2015-event-tie-ins';
-
-// A timeline card for an event whose readings are dated elsewhere. The owner placed Secret Wars
-// (2015) at 2015 on 2026-11-24 and chose a card offering its readings rather than a new list: the
-// Hickman guide starts in 2012 and is a creator run, so the timeline never reached it. Readings are
-// named by id, never copied, so saved lists, the guide's own shelf and the path stop keep the
-// identities they already have. A saved MCU Prep copy of the fast track continues that option.
-export const MODERN_TIMELINE_PLACEMENTS = Object.freeze([
-  Object.freeze({
-    key: 'placement:secret-wars-2015',
-    name: 'Secret Wars (2015)',
-    year: 2015,
-    options: Object.freeze([
-      Object.freeze({ id: SECRET_WARS_2015_EVENT_ID, label: 'Event and tie-ins', savedAs: Object.freeze([]) }),
-      Object.freeze({ id: 'hickman-minimal', label: 'Fast track', savedAs: Object.freeze(['avengers-doomsday-secret-wars']) }),
-      Object.freeze({ id: 'hickman-full', label: 'Hickman saga', savedAs: Object.freeze([]) }),
-    ]),
-  }),
-]);
-
-// The placements whose readings this catalog holds, each option resolved to its list. An option
-// whose reading is absent is left out rather than shown as a dead choice, and a placement with no
-// reading left is not drawn at all.
-export function modernTimelinePlacements(lists) {
-  const byId = new Map((Array.isArray(lists) ? lists : [])
-    .filter((list) => typeof list?.id === 'string')
-    .map((list) => [list.id, list]));
-  return MODERN_TIMELINE_PLACEMENTS.flatMap((placement) => {
-    const options = placement.options
-      .filter((option) => byId.has(option.id))
-      .map((option) => ({
-        label: option.label,
-        list: byId.get(option.id),
-        savedAs: option.savedAs.map((id) => byId.get(id)).filter(Boolean),
-      }));
-    return options.length ? [{
-      key: placement.key,
-      name: placement.name,
-      year: placement.year,
-      placement: true,
-      options,
-      lists: options.map((option) => option.list),
-    }] : [];
-  });
-}
 
 // The periods "Jump to a section" offers, in Comic Book Herald's Earth-616 order (#1603). Each starts
 // at the first story the whole timeline draws for it, named by a reading id so a grouped story is
@@ -1097,7 +1078,7 @@ export function modernTimelinePlacements(lists) {
 // and Fresh Start ends where the 2025 stops begin, so neither period's marker can reach past them.
 export const MODERN_TIMELINE_CHECKPOINTS = Object.freeze([
   Object.freeze({ key: 'marvel-knights-to-planet-x', name: 'Marvel Knights to Planet X', year: 1998, start: 'marvel-knights-to-planet-x-01' }),
-  Object.freeze({ key: 'avengers-disassembled', name: 'Avengers Disassembled', year: 2004, start: 'avengers-disassembled' }),
+  Object.freeze({ key: 'avengers-disassembled', name: 'Avengers Disassembled', year: 2004, start: 'avengers-disassembled-tie-ins' }),
   Object.freeze({ key: 'civil-war', name: 'Civil War', year: 2006, start: 'civil-war' }),
   Object.freeze({ key: 'the-initiative', name: 'The Initiative', year: 2007, start: 'silent-war' }),
   Object.freeze({ key: 'secret-invasion', name: 'Secret Invasion', year: 2008, start: 'secret-invasion' }),
@@ -1225,8 +1206,8 @@ const FAMILY_EVENTS = Object.freeze({
   'Fantastic Four event': ['reckoning-war'],
 });
 const MAJOR_EVENTS = Object.freeze([
-  'avengers-disassembled', 'house-of-m', 'civil-war', 'world-war-hulk', 'secret-invasion',
-  'siege-dark-reign-prelude', 'chaos-war', 'axis', 'placement:secret-wars-2015', 'monsters-unleashed',
+  'avengers-disassembled', 'avengers-disassembled-tie-ins', 'house-of-m', 'civil-war', 'world-war-hulk',
+  'secret-invasion', 'siege-dark-reign-prelude', 'siege-tie-ins', 'chaos-war', 'axis', SECRET_WARS_2015_EVENT_ID, 'monsters-unleashed',
   'infinity-countdown-wars', 'war-of-the-realms', 'empyre', 'king-in-black', 'heroes-reborn-2021',
   'judgment-day', 'blood-hunt', 'one-world-under-doom', 'avengers-armageddon', 'civil-war-ii',
   'secret-empire-event',
