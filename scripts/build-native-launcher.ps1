@@ -3,6 +3,27 @@ param([switch]$IncludeProofTools)
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
+function Remove-Intermediate {
+  param(
+    [string]$Path,
+    [scriptblock]$Remover = { param($Path) Remove-Item -LiteralPath $Path -Recurse -Force }
+  )
+  for ($attempt = 1; $attempt -le 5; $attempt++) {
+    try {
+      if (Test-Path -LiteralPath $Path) { & $Remover $Path }
+      return
+    } catch {
+      if ($attempt -lt 5) { Start-Sleep -Milliseconds 1000 }
+    }
+  }
+  try {
+    Get-ChildItem -LiteralPath $Path -Recurse -Force -ErrorAction Stop | Write-Output
+  } catch {
+    Write-Warning "Could not list remaining native build files: $($_.Exception.Message)"
+  }
+  Write-Output "::warning::Could not remove native build temporary directory after 5 attempts: $Path"
+}
+
 $root = Split-Path -Parent $PSScriptRoot
 if ($env:GITHUB_ACTIONS -ne 'true' -or $env:RUNNER_OS -ne 'Windows') {
   throw 'Native builds belong on a controlled Windows Actions runner.'
@@ -122,7 +143,5 @@ try {
   & $node @arguments
   if ($LASTEXITCODE -ne 0) { throw 'The native artifact could not be recorded and verified.' }
 } finally {
-  if (Test-Path -LiteralPath $intermediate) {
-    Remove-Item -LiteralPath $intermediate -Recurse -Force
-  }
+  Remove-Intermediate -Path $intermediate
 }
