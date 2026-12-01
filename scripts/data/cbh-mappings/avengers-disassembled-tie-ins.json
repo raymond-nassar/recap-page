@@ -1319,24 +1319,17 @@
     "sourceFile": "avengers-disassembled-tie-ins.md"
   },
   "relationshipReview": {
-    "reportDigest": "a13cb53deb2d9dc01c8d26b2eee9dd69180c85a527a4b65707325f282822644d",
+    "reportDigest": "f9dfaecc124e420c0a881de70913f78b8e28c3cbf9d7b66cad29575a00f3e185",
     "packetDigest": "512e62476b01f2cfd90a4d754459906a3ade04ca46a986e1f3386e3e6a99aaa8",
     "mappingDigest": "ea9ed1a73aa363baade5198023c5f5b5bc8cb5d1be07c43a792dd130426398b1",
-    "libraryDigest": "ee0a3388dbfee1451c2c2080ac758156d37a42742db0de6cc0178c3472c0df03",
+    "libraryDigest": "0aae32db75b28a1fa29f8ac5e09a355cfe4ebd437b5631d99c3a5f18e9d967da",
     "peerDigests": {
       "siege-tie-ins": "013b1ab4612f2ae6efab7652e09f704f7351a3d1bf68f90053a92523fe657efe"
     },
-    "sourceCounts": {
-      "sourceOccurrenceCount": 34,
-      "sourceIdentityCount": 34,
-      "includedIssueCount": 34,
-      "sourceGapCount": 0,
-      "repeatedSourceReferenceCount": 0
-    },
     "authorityType": "stronger-model",
     "authorityIdentity": "claude-opus-5.5",
-    "rationale": "Model review (claude-opus-5.5, session 5226ce0d, renewal at 3fbc6d20) of the full-scope comparison with every current catalog order and the other #1626 candidate as peer. Every shared-issue relationship is approved; the subset and partial relationships with the shorter catalog lists rest on recorded owner decisions of 2026-11-30. This is a model review, not human approval.",
-    "reviewedAt": "2026-12-01T05:38:17Z",
+    "rationale": "Model review (claude-opus-5.5, session 5226ce0d, renewal at d7816478) of the full-scope comparison with every current catalog order and the other #1626 candidate as peer. Every shared-issue relationship is approved; the subset and partial relationships with the shorter catalog lists rest on recorded owner decisions of 2026-11-30. This is a model review, not human approval.",
+    "reviewedAt": "2026-12-01T07:55:58Z",
     "dispositions": [
       {
         "orderId": "abomination-reading-order",
@@ -1345,7 +1338,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1356,7 +1349,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1367,7 +1360,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1378,7 +1371,7 @@
         "rationale": "Avengers #503 is part of the character's own run.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 1,
         "sharedIds": [
           "923"
@@ -1391,7 +1384,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1402,7 +1395,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1413,7 +1406,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1424,7 +1417,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1435,7 +1428,7 @@
         "rationale": "Spectacular Spider-Man #15-20 belong to the Spider-Man run.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 6,
         "sharedIds": [
           "702",
@@ -1453,7 +1446,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1464,7 +1457,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1475,7 +1468,7 @@
         "rationale": "Avengers #500-503 are where the character dies.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 4,
         "sharedIds": [
           "532",
@@ -1491,7 +1484,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1502,7 +1495,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1513,7 +1506,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1524,7 +1517,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1535,7 +1528,7 @@
         "rationale": "The owner made the full 34-comic list the 2004 starting point. The 5-comic core stays in the catalog for search and shelves and leaves the timeline. This approval rests on a recorded owner decision of 2026-11-30.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 5,
         "sharedIds": [
           "532",
@@ -1552,7 +1545,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1563,7 +1556,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1574,7 +1567,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1585,7 +1578,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1596,7 +1589,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1607,7 +1600,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1618,7 +1611,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1629,7 +1622,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1640,7 +1633,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1651,7 +1644,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1662,7 +1655,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1673,7 +1666,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1684,7 +1677,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1695,7 +1688,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1706,7 +1699,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1717,7 +1710,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1728,7 +1721,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1739,7 +1732,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1750,7 +1743,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1761,7 +1754,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1772,7 +1765,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1783,7 +1776,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1794,7 +1787,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1805,7 +1798,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1816,7 +1809,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1827,7 +1820,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1838,7 +1831,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1849,7 +1842,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1860,7 +1853,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1871,7 +1864,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1882,7 +1875,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1893,7 +1886,18 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
+        "sharedCount": 0,
+        "sharedIds": []
+      },
+      {
+        "orderId": "dark-reign-before-siege",
+        "relationship": "none",
+        "decision": "approved",
+        "rationale": "No shared issues require a relationship exception.",
+        "authorityType": "policy",
+        "authorityIdentity": "relationship-policy-v1",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1904,7 +1908,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1915,7 +1919,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1926,7 +1930,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1937,7 +1941,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1948,7 +1952,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1959,7 +1963,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1970,7 +1974,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1981,7 +1985,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1992,7 +1996,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2003,7 +2007,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2014,7 +2018,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2025,7 +2029,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2036,7 +2040,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2047,7 +2051,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2058,7 +2062,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2069,7 +2073,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2080,7 +2084,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2091,7 +2095,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2102,7 +2106,7 @@
         "rationale": "Captain America & the Falcon #5-7 belong to his own series.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 3,
         "sharedIds": [
           "605",
@@ -2117,7 +2121,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2128,7 +2132,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2139,7 +2143,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2150,7 +2154,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2161,7 +2165,7 @@
         "rationale": "Fantastic Four #517-519 belong to the series run.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 3,
         "sharedIds": [
           "748",
@@ -2176,7 +2180,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2187,7 +2191,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2198,7 +2202,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2209,7 +2213,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2220,7 +2224,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2231,7 +2235,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2242,7 +2246,7 @@
         "rationale": "Avengers #500-503 and Finale are central to Hawkeye.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 5,
         "sharedIds": [
           "532",
@@ -2259,7 +2263,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2270,7 +2274,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2281,7 +2285,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2292,7 +2296,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2303,7 +2307,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2314,7 +2318,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2325,7 +2329,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2336,7 +2340,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2347,7 +2351,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2358,7 +2362,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2369,7 +2373,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2380,7 +2384,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2391,7 +2395,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2402,7 +2406,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2413,7 +2417,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2424,7 +2428,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2435,7 +2439,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2446,7 +2450,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2457,7 +2461,7 @@
         "rationale": "These are the six Iron Man 2004-era Disassembled tie-ins from his own run. Ids 698, 738, 585, 557, 816 and 896 appear in the guide's payload.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 6,
         "sharedIds": [
           "698",
@@ -2475,7 +2479,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2486,7 +2490,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2497,7 +2501,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2508,7 +2512,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2519,7 +2523,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2530,7 +2534,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2541,7 +2545,7 @@
         "rationale": "Thor #80-85 (Ragnarok) are central to Loki.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 6,
         "sharedIds": [
           "685",
@@ -2559,7 +2563,7 @@
         "rationale": "Excalibur #8 belongs to his own run.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 1,
         "sharedIds": [
           "1448"
@@ -2572,7 +2576,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2583,7 +2587,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2594,7 +2598,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2605,7 +2609,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2616,7 +2620,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2627,7 +2631,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2638,7 +2642,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2649,7 +2653,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2660,7 +2664,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2671,7 +2675,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2682,7 +2686,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2693,7 +2697,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2704,7 +2708,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2715,7 +2719,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2726,7 +2730,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2737,7 +2741,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2748,7 +2752,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2759,7 +2763,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2770,7 +2774,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2781,7 +2785,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2792,7 +2796,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2803,7 +2807,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2814,7 +2818,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2825,7 +2829,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2836,7 +2840,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2847,7 +2851,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2858,7 +2862,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2869,7 +2873,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2880,7 +2884,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2891,7 +2895,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2902,7 +2906,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2913,7 +2917,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2924,7 +2928,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2935,7 +2939,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2946,7 +2950,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2957,7 +2961,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2968,7 +2972,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2979,7 +2983,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2990,7 +2994,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3001,7 +3005,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3012,7 +3016,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3023,7 +3027,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3034,7 +3038,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3045,7 +3049,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3056,7 +3060,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3067,7 +3071,7 @@
         "rationale": "A film-prep guide naturally includes the Avengers core.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 5,
         "sharedIds": [
           "532",
@@ -3084,7 +3088,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3095,7 +3099,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3106,7 +3110,7 @@
         "rationale": "Thor #80-85 is the Ragnarok source arc.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 6,
         "sharedIds": [
           "685",
@@ -3124,7 +3128,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3135,7 +3139,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3146,7 +3150,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3157,7 +3161,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3168,7 +3172,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3179,7 +3183,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3190,7 +3194,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3201,7 +3205,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3212,7 +3216,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3223,7 +3227,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3234,7 +3238,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3245,7 +3249,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3256,7 +3260,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3267,7 +3271,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3278,7 +3282,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3289,7 +3293,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3300,7 +3304,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3311,7 +3315,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3322,7 +3326,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3333,7 +3337,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3344,7 +3348,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3355,7 +3359,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3366,7 +3370,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3377,7 +3381,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3388,7 +3392,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3399,7 +3403,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3410,7 +3414,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3421,7 +3425,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3432,7 +3436,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3443,7 +3447,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3454,7 +3458,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3465,7 +3469,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3476,7 +3480,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3487,7 +3491,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3498,7 +3502,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3509,7 +3513,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3520,7 +3524,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3531,7 +3535,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3542,7 +3546,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3553,7 +3557,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3564,7 +3568,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3575,7 +3579,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3586,7 +3590,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3597,7 +3601,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3608,7 +3612,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3619,7 +3623,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3630,7 +3634,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3641,7 +3645,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3652,7 +3656,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3663,7 +3667,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3674,7 +3678,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3685,7 +3689,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3696,7 +3700,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3707,7 +3711,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3718,7 +3722,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3729,7 +3733,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3740,7 +3744,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3751,7 +3755,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3762,7 +3766,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3773,7 +3777,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3784,7 +3788,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3795,7 +3799,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3806,7 +3810,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3817,7 +3821,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3828,7 +3832,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3839,7 +3843,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3850,7 +3854,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3861,7 +3865,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3872,7 +3876,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3883,7 +3887,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3894,7 +3898,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3905,7 +3909,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3916,7 +3920,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3927,7 +3931,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3938,7 +3942,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3949,7 +3953,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3960,7 +3964,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3971,7 +3975,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3982,7 +3986,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3993,7 +3997,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4004,7 +4008,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4015,7 +4019,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4026,7 +4030,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4037,7 +4041,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4048,7 +4052,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4059,7 +4063,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4070,7 +4074,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4081,7 +4085,7 @@
         "rationale": "The Avengers core is where Vision is destroyed.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 5,
         "sharedIds": [
           "532",
@@ -4098,7 +4102,7 @@
         "rationale": "Thor #85 is a curated highlight.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 1,
         "sharedIds": [
           "875"
@@ -4111,7 +4115,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4122,7 +4126,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4133,7 +4137,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4144,7 +4148,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4155,7 +4159,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4166,7 +4170,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4177,7 +4181,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4188,7 +4192,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4199,7 +4203,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4210,7 +4214,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4221,7 +4225,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4232,7 +4236,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4243,7 +4247,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4254,7 +4258,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4265,7 +4269,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4276,7 +4280,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4287,7 +4291,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4298,7 +4302,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4309,7 +4313,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4320,7 +4324,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4331,7 +4335,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4342,7 +4346,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4353,7 +4357,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4364,7 +4368,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4375,7 +4379,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4386,7 +4390,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4397,7 +4401,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4408,7 +4412,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4419,7 +4423,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4430,7 +4434,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4441,7 +4445,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4452,7 +4456,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4463,7 +4467,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4474,7 +4478,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4485,7 +4489,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4496,7 +4500,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4507,7 +4511,7 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4518,12 +4522,12 @@
         "rationale": "No shared issues require a relationship exception.",
         "authorityType": "policy",
         "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-12-01T05:38:17Z",
+        "reviewedAt": "2026-12-01T07:55:58Z",
         "sharedCount": 0,
         "sharedIds": []
       }
     ],
-    "approvalDigest": "d06f8cf6aec6d6cbebac14c36fd1839d30a864e65eda7f84496caca01d9c9c58"
+    "approvalDigest": "0e911981c5da70ccfacbe08476dad2f4a36c5ab95f1885ee591a54e61a4b1216"
   },
   "mappingDigest": "ea9ed1a73aa363baade5198023c5f5b5bc8cb5d1be07c43a792dd130426398b1"
 }
