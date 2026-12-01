@@ -26435,7 +26435,7 @@ async function runReaderLauncherFeedback(page, t) {
   page.__ux11Owner = 'reader-launcher-feedback';
   const slug = 'https://www.marvel.com/comics/issue/900002/browser_check_2';
   const viewer = 'https://www.marvelcomicsapp.com/viewer/18255';
-  const website = 'https://marvel.webtoon.com/';
+  const website = 'https://www.marvelcomicsapp.com/';
   // #1601: the launcher opens the Marvel Comics app for a viewer link and the website otherwise, with
   // no lookup. Older bookmarks still carry a book, an issue, a page or an Unlimited destination, and
   // each of those now lands on the website rather than on anything Marvel Unlimited served.

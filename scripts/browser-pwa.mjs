@@ -373,11 +373,11 @@ try {
   await app.$eval('#btn-hero-read', (button) => button.click());
   const popup = await popupPromise;
   await prepare(popup);
-  await popup.waitForFunction(() => location.hostname === 'marvel.webtoon.com', { timeout: 15000 });
+  await popup.waitForFunction(() => location.hostname === 'www.marvelcomicsapp.com', { timeout: 15000 });
   check('standalone Find opens the Marvel Comics website in a separate target',
-    popup !== app && popup.url() === 'https://marvel.webtoon.com/');
+    popup !== app && popup.url() === 'https://www.marvelcomicsapp.com/');
   check('the website request is intercepted before leaving the test browser',
-    externalRequests.some((request) => request.url === 'https://marvel.webtoon.com/'));
+    externalRequests.some((request) => request.url === 'https://www.marvelcomicsapp.com/'));
   check('ordinary browser remains usable after installation', await page.evaluate(() => !matchMedia('(display-mode: standalone)').matches));
   check('browser app has no uncaught script errors', errors.length === 0);
   check('all external requests were intercepted without errors', interceptionErrors.length === 0);

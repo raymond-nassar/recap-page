@@ -497,7 +497,7 @@ public final class NativeIntegrationTest {
         assertReadingProgress();
         Object nativeEndpoint = nativePort();
         assertNotNull("The main document has its native endpoint", nativeEndpoint);
-        String website = "https://marvel.webtoon.com/";
+        String website = "https://www.marvelcomicsapp.com/";
         waitFor("A comic with no verified viewer offers the Marvel Comics website", WAIT_MS,
                 () -> "Find on Marvel Comics".equals(text(web, "document.querySelector('#btn-hero-read').textContent")));
         assertTrue("An idle launcher is opened by a real tap",
@@ -577,7 +577,7 @@ public final class NativeIntegrationTest {
             assertEquals("Chrome is restored as the default browser",
                     Collections.singletonList("com.android.chrome"), browserRoleHolders());
             defaultBrowser = "com.android.chrome";
-            tapClosingPopup(popup, "#fallback", "https://marvel.webtoon.com/", defaultBrowser);
+            tapClosingPopup(popup, "#fallback", "https://www.marvelcomicsapp.com/", defaultBrowser);
         } else {
             defaultBrowser = afterClear.get(0);
             ResolveInfo restored = onMain(() -> MainActivity.defaultReaderBrowser(activity.getPackageManager(),
@@ -755,7 +755,7 @@ public final class NativeIntegrationTest {
 
         String order = "?order=secret-wars-2015-event-tie-ins";
         assertPackagedIssueHandoff("#/issue/56003" + order, packaged.getString("findTitle"), "Find on Marvel Comics",
-                "https://marvel.webtoon.com/", "com.android.chrome", true);
+                "https://www.marvelcomicsapp.com/", "com.android.chrome", true);
         assertPackagedIssueHandoff("#/issue/-8000000000012618" + order, "Runaways (2015) #1", "Read",
                 "marvelcomicsapp://viewer?issueId=12618", "com.webtoon.marvelcomics", false);
         assertEquals("Both real issue handoffs leave the seeded checkmarks untouched", before, text(web, checkmarks));
@@ -794,7 +794,7 @@ public final class NativeIntegrationTest {
     private void assertMarvelComicsHandoffs() throws Exception {
         String[] links = {
                 "https://www.marvelcomicsapp.com/viewer/900000001",
-                "https://marvel.webtoon.com/",
+                "https://www.marvelcomicsapp.com/",
                 "https://www.marvelcomicsapp.com/viewer/900000003"
         };
         String[] appAddresses = {
@@ -888,14 +888,14 @@ public final class NativeIntegrationTest {
                     && browsers.stream().anyMatch(info -> info.activityInfo.packageName.equals("com.android.chrome"));
         }));
         // Find on Marvel Comics hands this website to an explicit browser package (#1601), so a verified
-        // handler for its host is the one that could take it from the browser. A viewer link tries the
-        // Marvel Comics app first by design, which makes its host the weaker proof.
-        device.executeShellCommand("pm set-app-links --package " + fixturePackage + " 2 marvel.webtoon.com");
+        // handler for its host is the one that could take it from the browser. Since #1631 the website
+        // shares its host with viewer links, so this one approval stands in front of both.
+        device.executeShellCommand("pm set-app-links --package " + fixturePackage + " 2 www.marvelcomicsapp.com");
         assertTrue("Domain approval was set locally without contacting Marvel",
                 device.executeShellCommand("pm get-app-links " + fixturePackage)
-                        .contains("marvel.webtoon.com: approved"));
+                        .contains("www.marvelcomicsapp.com: approved"));
         List<ResolveInfo> domainResults = onMain(() -> activity.getPackageManager().queryIntentActivities(
-                new Intent(Intent.ACTION_VIEW, Uri.parse("https://marvel.webtoon.com/"))
+                new Intent(Intent.ACTION_VIEW, Uri.parse("https://www.marvelcomicsapp.com/"))
                         .addCategory(Intent.CATEGORY_BROWSABLE),
                 PackageManager.MATCH_DEFAULT_ONLY | PackageManager.GET_RESOLVED_FILTER));
         assertTrue("The destination-bound query reproduces browser suppression",
