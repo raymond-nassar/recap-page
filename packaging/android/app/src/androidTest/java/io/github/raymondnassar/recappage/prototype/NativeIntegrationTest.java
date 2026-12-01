@@ -98,6 +98,8 @@ public final class NativeIntegrationTest {
     private static final String SENTINEL = "native-fixture-v1";
     private static final long WAIT_MS = 15000;
     private static final String SAVE_MARKER = "NATIVE_SAVE_COMPLETION";
+    // The debug runner's CBL negative control expects exactly this failure when the chooser refuses a .cbl.
+    private static final String CBL_MARKER = "NATIVE_CBL_IMPORT";
     private final Instrumentation instrumentation = InstrumentationRegistry.getInstrumentation();
     private final Map<String, String> originalSettings = new LinkedHashMap<>();
     private final JSONObject measurements = new JSONObject();
@@ -494,7 +496,7 @@ public final class NativeIntegrationTest {
                 truth(web, "localStorage.getItem('mrt.import.draft.v1') === null"));
         stubDocument(Intent.ACTION_OPEN_DOCUMENT, FixtureDocumentProvider.readingList(instrumentation.getContext()));
         tap(web, "#btn-import-cbl");
-        waitFor("The chosen reading list opens the Marvel question", WAIT_MS,
+        waitFor(CBL_MARKER + ": the chosen reading list did not open the Marvel question", WAIT_MS,
                 () -> truth(web, "!!document.querySelector('#ask[open]')"
                         + " && document.querySelector('#ask-title').textContent"
                         + " === 'Does this reading list contain only Marvel comics?'"));

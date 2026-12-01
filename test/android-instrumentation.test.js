@@ -341,6 +341,21 @@ test('Android CI stays explicitly opt-in and uses real offline Android with boun
   assert.match(runner, /restartProbe true/);
   assert.match(runner, /instrument negative providerRoundTripAndWriteFailure/);
   assert.match(runner, /check-android-instrumentation\.mjs "\$EVIDENCE\/suite\.log"/);
+  const steps = [
+    'instrument negative providerRoundTripAndWriteFailure',
+    'providerRoundTripAndWriteFailure NATIVE_SAVE_COMPLETION\ncp "$SOURCE_BACKUP" "$ACTIVITY_SOURCE"',
+    "p.write_text(text.replace(old, 'boolean cbl = false;'))",
+    'instrument negative-cbl providerRoundTripAndWriteFailure',
+    'node scripts/check-android-instrumentation.mjs "$EVIDENCE/negative-cbl.log" "$EVIDENCE/negative-cbl.json" providerRoundTripAndWriteFailure NATIVE_CBL_IMPORT\ncp "$SOURCE_BACKUP" "$ACTIVITY_SOURCE"\nrm -f "$SOURCE_BACKUP"',
+    '\ninstrument suite all',
+    '\ngit diff --exit-code',
+  ].map((step) => runner.indexOf(step));
+  assert.ok(steps.every((at, i) => at >= 0 && (i === 0 || at > steps[i - 1])), `CBL negative control order: ${steps}`);
+  const activity = readFileSync(new URL('../packaging/android/app/src/main/java/io/github/raymondnassar/recappage/prototype/MainActivity.java', import.meta.url), 'utf8');
+  assert.equal(activity.split('boolean cbl = local.policy.canPickCbl(page, accept);').length, 2);
+  const nativeTest = readFileSync(new URL('../packaging/android/app/src/androidTest/java/io/github/raymondnassar/recappage/prototype/NativeIntegrationTest.java', import.meta.url), 'utf8');
+  assert.match(nativeTest, /CBL_MARKER = "NATIVE_CBL_IMPORT"/);
+  assert.match(nativeTest, /waitFor\(CBL_MARKER \+ ": /);
   assert.doesNotMatch(workflow, /path:[\s\S]*outputs\/apk\/debug\/app-debug\.apk/);
   assert.ok(runner.indexOf('cp "$APK" "$EVIDENCE/verified-apk/') > runner.indexOf('node scripts/check-android-instrumentation.mjs "$EVIDENCE/restart-probe.log"'));
   assert.doesNotMatch(runner, /google-atd|aosp-atd|continue-on-error/);
