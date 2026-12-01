@@ -234,6 +234,7 @@ test('only the exact canonical app viewer address supplies a viewer identity', (
     'https://www.marvelcomicsapp.com.evil.example/viewer/21709',
     'https://read.marvel.com/#/book/129648',
     'https://marvel.webtoon.com/',
+    'https://www.marvelcomicsapp.com/',
   ];
   const parsed = parseChecklist(urls.map((url, index) => `- [x] [Fixture ${index + 1}](${url})`).join('\n'));
   assert.equal(parsed.entries.length, 0);
