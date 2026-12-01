@@ -73,6 +73,7 @@ public final class MainActivity extends Activity {
     private int activePickerCode = -1;
     private PendingSave pendingSave;
     private ValueCallback<Uri[]> fileCallback;
+    private boolean fileForCbl;
     private int fileGeneration;
     private String backId;
     private int backSequence;
@@ -354,19 +355,26 @@ public final class MainActivity extends Activity {
 
         @Override
         public boolean onShowFileChooser(WebView view, ValueCallback<Uri[]> callback, FileChooserParams params) {
-            if (popup || !local.policy.isAppPage(view.getUrl()) || params.getMode() != FileChooserParams.MODE_OPEN
-                    || !acceptsJson(params.getAcceptTypes()) || activePickerCode != -1
+            String[] accept = params.getAcceptTypes();
+            String page = view.getUrl();
+            boolean localPage = local.policy.isAppPage(page);
+            boolean cbl = local.policy.canPickCbl(page, accept);
+            if (popup || !localPage || params.getMode() != FileChooserParams.MODE_OPEN
+                    || !(cbl || acceptsJson(accept)) || activePickerCode != -1
                     || pendingSave != null || writing) {
                 callback.onReceiveValue(null);
-                notice("A JSON restore file could not be selected. Finish any open file operation first.");
+                if (cbl) android.util.Log.w("RecapPage", "CBL file chooser request was refused.");
+                else notice("A JSON restore file could not be selected. Finish any open file operation first.");
                 return true;
             }
             cancelFileChooser();
             fileCallback = callback;
+            fileForCbl = cbl;
             fileGeneration = generation;
             Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT);
             intent.addCategory(Intent.CATEGORY_OPENABLE);
-            intent.setType("application/json");
+            // Providers do not agree on the CBL media type. The import checks the suffix and bytes.
+            intent.setType(cbl ? "*/*" : "application/json");
             intent.putExtra(Intent.EXTRA_LOCAL_ONLY, true);
             intent.putExtra(Intent.EXTRA_ALLOW_MULTIPLE, false);
             try {
@@ -375,7 +383,8 @@ public final class MainActivity extends Activity {
             } catch (ActivityNotFoundException | SecurityException error) {
                 activePickerCode = -1;
                 cancelFileChooser();
-                notice("No document picker is available. Nothing was restored.");
+                if (cbl) android.util.Log.w("RecapPage", "CBL file chooser could not open.", error);
+                else notice("No document picker is available. Nothing was restored.");
             }
             return true;
         }
@@ -708,7 +717,10 @@ public final class MainActivity extends Activity {
             fileCallback = null;
             boolean valid = resultCode == RESULT_OK && contentUri && fileGeneration == generation && !destroyed;
             callback.onReceiveValue(valid ? new Uri[] { uri } : null);
-            if (resultCode == RESULT_OK && !valid) notice("The selected restore file was rejected.");
+            if (resultCode == RESULT_OK && !valid) {
+                if (fileForCbl) android.util.Log.w("RecapPage", "CBL picker returned no active content document.");
+                else notice("The selected restore file was rejected.");
+            }
             return;
         }
         PendingSave request = pendingSave;

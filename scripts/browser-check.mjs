@@ -3799,7 +3799,7 @@ const SCENARIOS = [
         ['add', ['Home', 'Search']],
         ['add-series', ['Home', 'Search', 'Find a series']],
         ['add-creator', ['Home', 'Search', 'Browse a creator']],
-        ['add-import', ['Home', 'Search', 'Paste a Reading List']],
+        ['add-import', ['Home', 'Search', 'Import a Reading List']],
         ['add-manual', ['Home', 'Search', 'Add a comic by hand']],
         ['data', ['Home', 'Backup & settings']],
         ['about', ['Home', 'About this app']],

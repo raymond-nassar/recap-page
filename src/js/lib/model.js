@@ -494,7 +494,7 @@ export const MAX_COLLECTION = 200;
 //
 // Only ids the list actually holds are kept. A stale entry is invisible until the same issue is
 // added back, at which point it would reappear in a book the reader never put it in.
-function normalizeCollectedIn(raw, itemIds) {
+export function normalizeCollectedIn(raw, itemIds) {
   const ids = new Set(itemIds);
   const out = {};
   for (const [k, v] of Object.entries(raw ?? {})) {
@@ -760,18 +760,22 @@ export function moveItemTo(state, listId, issueId, index) {
   return moveItem(state, listId, issueId, clamp(index, 0, list.itemIds.length - 1) - from);
 }
 
-export function publishImportOccurrences(state, draft, inputs, indices, at) {
+export function publishImportOccurrences(state, draft, inputs, indices, at, {
+  description = 'Imported from a pasted Reading List.', cblImport = false,
+} = {}) {
   const destination = draft.destination;
   let next = state;
   if (destination.newList && !next.lists[destination.id]) {
     next = createList(next, {
-      id: destination.id, name: destination.name, description: 'Imported from a pasted Reading List.',
+      id: destination.id, name: destination.name, description,
     });
     const created = next.lists[destination.id];
     const createdList = { ...created, created: destination.created };
     next = { ...next, lists: withList(next.lists, destination.id, createdList) };
   }
-  const result = addIssuesToList(next, destination.id, indices.map((index) => inputs[index]), { sort: false });
+  const result = addIssuesToList(next, destination.id, indices.map((index) => inputs[index]), {
+    sort: false, preserveExisting: cblImport,
+  });
   const original = new Set(destination.prefix);
   const firstOccurrences = new Map();
   for (const issue of inputs) if (issue && !firstOccurrences.has(issue.issueId)) firstOccurrences.set(issue.issueId, issue);
@@ -787,6 +791,16 @@ export function publishImportOccurrences(state, draft, inputs, indices, at) {
   next = { ...result.state, lists: withList(result.state.lists, destination.id, {
     ...list, itemIds, collectedIn: normalizeCollectedIn(collectedIn, itemIds),
   }) };
+  if (cblImport) {
+    // A held comic can be unlisted and pending. Do not start a new request merely by relisting it.
+    const alreadyPending = new Set(pendingIssueIds(state));
+    const newlyPending = pendingIssueIds(next).filter((id) => !alreadyPending.has(id));
+    if (newlyPending.length) {
+      const issues = { ...next.issues };
+      for (const id of newlyPending) issues[id] = { ...issues[id], source: 'cbl' };
+      next = { ...next, issues };
+    }
+  }
   for (const index of indices) {
     if (draft.occurrences[index].read) next = markRead(next, inputs[index].issueId, true, at);
   }
@@ -991,7 +1005,7 @@ export function pendingIssueIds(state) {
     // spend the reader's own request budget, held at 45 a minute, to learn the same 404 again and
     // change nothing. Offering to fetch what cannot be fetched turns a silent omission into a
     // loud promise, which is worse than the silence.
-    return issue && !issue.hydrated && !issue.detailsRefused && issue.source !== 'manual';
+    return issue && !issue.hydrated && !issue.detailsRefused && issue.source !== 'manual' && issue.source !== 'cbl';
   });
 }
 

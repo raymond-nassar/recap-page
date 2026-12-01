@@ -88,6 +88,7 @@ import { parseMcuPrep } from './lib/mcuPrep.js';
 import { createOfflineContent } from './lib/offlineContent.js';
 import { createCollectionNavigation } from './views/shared/collection-navigation.js';
 import { createAddView, persistSearchSelection } from './views/add.js';
+import { isCblSource } from './lib/cblImport.js';
 import { createDataView, createCompleteBackupView, eraseOutcome } from './views/data.js';
 import { createRecoveryView } from './views/recovery.js';
 import { wireTooltips } from './lib/tooltips.js';
@@ -3227,6 +3228,7 @@ async function reportBundledLoadFailure({
 
 async function checkHealth() {
   const pill = $('#api-status');
+  pill.hidden = false;
   pill.className = 'pill pill-muted';
   pill.textContent = 'Checking API…';
   try {
@@ -3790,7 +3792,9 @@ export function boot() {
       if (routeReady && location.hash === acknowledgedHash && parseRoute(location.hash)) navigationPosition.capture();
     }, 500);
   }, { passive: true });
-  checkHealth();
+  if (isCblSource(importDraft.draft?.rawText)) {
+    $('#api-status').hidden = true;
+  } else checkHealth();
   void refreshLocalConnection();
   refreshCacheUsage();
   // After the first render, because it is slow, it is not urgent, and nothing on screen waits on it.
@@ -3907,6 +3911,7 @@ const addView = createAddView({
   $,
   announce,
   askConfirm,
+  askSyncChoice,
   el,
   ensureList: ensureAddList,
   friendly,
@@ -3931,6 +3936,17 @@ const addView = createAddView({
     recordNonEmptyListSave,
   ),
   search: {
+    catalogLists: async () => (await loadCatalog()).lists,
+    cblService: {
+      get baseUrl() { return api.baseUrl; },
+      searchCblIssues: (query, options) => api.searchCblIssues(query, options),
+    },
+    cblIssues: async (query, options) => {
+      const service = api;
+      const { items } = await service.searchCblIssues(query, options);
+      if (api !== service) throw new DOMException('CBL lookup service changed.', 'AbortError');
+      return items;
+    },
     creatorIssues: (id, options) => api.creatorIssues(id, options),
     creators: (query, options) => api.searchCreators(query, options),
     issues: (query, options) => api.searchIssues(query, options),

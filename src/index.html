@@ -1041,7 +1041,7 @@
                     <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#universes"/></svg><span>Universes</span>
                   </a>
                 </div>
-                <p class="search-quiet-links"><a href="#/add-import" data-view="add-import">Paste a Reading List</a><a href="#/add-manual" data-view="add-manual">Add a comic by hand</a></p>
+                <p class="search-quiet-links"><a href="#/add-import" data-view="add-import">Import a Reading List</a><a href="#/add-manual" data-view="add-manual">Add a comic by hand</a></p>
               </section>
             </section>
           </section>
@@ -1082,9 +1082,15 @@
           </section>
 
           <section id="view-add-import" class="view" hidden aria-labelledby="add-import-h">
-            <div class="head"><div class="head-left"><h1 id="add-import-h">Paste a Reading List</h1></div></div>
+            <div class="head"><div class="head-left"><h1 id="add-import-h">Import a Reading List</h1></div></div>
             <section class="card card-static addpri add-page" id="sec-import">
                 <p class="add-destination add-target"></p>
+                <p id="import-disclosure" class="rail-hint">Recap Page reads the file on this device. If you've turned on cloud backup, the list and any unfinished import can be included in your backup.</p>
+                <div class="field-row">
+                  <button type="button" class="btn btn-g" id="btn-import-cbl">Choose a .cbl file</button>
+                  <input type="file" id="import-cbl-file" accept=".cbl" class="visually-hidden" tabindex="-1" aria-hidden="true" />
+                </div>
+                <p class="rail-hint">Or paste your reading list below.</p>
                 <div class="import-guide" aria-labelledby="import-guide-h">
                   <h2 id="import-guide-h">Markdown checklist</h2>
                   <pre tabindex="0" aria-labelledby="import-guide-h"><code>- [ ] [Secret Wars (2015) #1](https://www.marvel.com/comics/issue/49201/)

@@ -1,3 +1,6 @@
+import { mkdtempSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { createEmptyState, createList, addIssuesToList, markRead, exportBackup } from '../src/js/lib/model.js';
 
 const KEY = 'mrt.state.v2';
@@ -20,18 +23,37 @@ async function setup(page) {
     const real = window.fetch.bind(window);
     window.fetch = (input, options) => {
       const url = new URL(typeof input === 'string' ? input : input.url, location.href);
+      if (url.origin !== location.origin) window.__importRequests.push(url.pathname);
       if (url.pathname.endsWith('/search/issues')) {
         const q = url.searchParams.get('q');
         window.__importSearches.push(q);
+        if (q === 'Fixture (2021)') {
+          const items = [{ id: 2093, title: 'Fixture (2021) #2', issueNumber: '2', seriesName: 'Fixture (2021)' }];
+          const reply = () => new Response(JSON.stringify({ items }), { headers: { 'Content-Type': 'application/json' } });
+          if (!window.__cblHold) return Promise.resolve(reply());
+          return new Promise((_resolve, reject) => options?.signal?.addEventListener('abort', () => reject(options.signal.reason)));
+        }
         const id = q === 'Draft (2026) #4' ? 4 : q === 'Draft (2026) #5' ? 5 : 2093;
-        const items = [{ id, title: q === 'Middle' ? 'Matched (2026) #2' : q, issueNumber: '2' }];
+        const items = [{
+          id, title: q === 'Middle' ? 'Matched (2026) #2' : q, issueNumber: '2',
+          ...(q === 'Fixture #2' ? { title: 'Fixture (2021) #2', seriesName: 'Fixture (2021)' } : {}),
+        }];
         if (q === 'Middle') items.push({ id: 22, title: 'Alternative (2026) #2', issueNumber: '2' });
         return Promise.resolve(new Response(JSON.stringify({ items }), { headers: { 'Content-Type': 'application/json' } }));
+      }
+      if (url.origin === location.origin && sessionStorage.getItem('cblCatalogHold') && /^\/data\/(?!catalog\.json$)/.test(url.pathname)) {
+        const items = [{ issueId: 2093, title: 'Fixture (2021) #2', number: '2', seriesName: 'Fixture (2021)' }];
+        const reply = () => new Response(JSON.stringify({ items }), { headers: { 'Content-Type': 'application/json' } });
+        if (window.__catalogReleased) return Promise.resolve(reply());
+        return new Promise((resolve) => window.__catalogWaiters.push(() => resolve(reply())));
       }
       if (url.origin === location.origin) return real(input, options);
       return Promise.reject(new TypeError('Import fixture blocks other external requests'));
     };
+    window.__importRequests = [];
     window.__importSearches = [];
+    window.__catalogWaiters = [];
+    window.__catalogReleased = false;
     window.__importFault = null;
     const set = Storage.prototype.setItem;
     Storage.prototype.setItem = function (key, value) {
@@ -96,6 +118,194 @@ async function discard(page) {
 
 export function importScenarios({ preparePage }) {
   return [
+    {
+      id: 'cbl-import-draft',
+      title: 'CBL input is parsed inertly and an explicit unique match never starts hydration',
+      async run(page, t) {
+        await setup(page);
+        const parsed = await page.evaluate(async () => {
+          const { parseCbl } = await import('/js/lib/cblImport.js');
+          const xml = '<ReadingList><!-- <!DOCTYPE allowed in a comment> --><Books>'
+            + '<Book Series="Fixture (&#x1F4D6;)" Number="2" Volume="2021" Year="2022"/>'
+            + '<Book Series="Fixture&#xA;[x]" Number="3"/><Book Series="Other" Number="1" Publisher="Other"/>'
+            + '</Books></ReadingList>';
+          const book = '<Book Series="Fixture" Number="2"/>';
+          const wrap = (content) => `<ReadingList><Books>${content}</Books></ReadingList>`;
+          const invalid = [
+            `<!DOCTYPE ReadingList>${wrap(book)}`, `<?xml-stylesheet href="https://example.test/"?>${wrap(book)}`,
+            wrap(book.repeat(10_001)), wrap('<TooDeep>'.repeat(33) + '</TooDeep>'.repeat(33)),
+            wrap(book.slice(0, -2)), wrap(''), wrap('<Book><Title></Book>'),
+          ];
+          return {
+            rows: parseCbl(xml),
+            maxRows: parseCbl(wrap(book.repeat(10_000))).length,
+            refused: invalid.map((value) => {
+              try { parseCbl(value); return false; } catch { return true; }
+            }),
+          };
+        });
+        t.check('XML preserves ordered rows and refuses declarations, processing instructions, caps and malformed text',
+          parsed.maxRows === 10_000 && parsed.refused.every(Boolean) && parsed.rows.map((row) => row.number).join() === '2,3,1'
+          && parsed.rows[0].series.codePointAt(9) === 0x1f4d6 && parsed.rows[1].lossy && parsed.rows[2].nonMarvel);
+        await page.evaluate(async () => {
+          const { encodeCblSource } = await import('/js/lib/cblImport.js');
+          const { DRAFT_FORMAT, DRAFT_VERSION, sourceOccurrences } = await import('/js/lib/importDraft.js');
+          const rawText = encodeCblSource({
+            filename: 'Fixture.cbl', name: 'Fixture', date: '2026-11-30', description: 'Synthetic source sentence.',
+          }, [{ series: 'Fixture', number: '2', start: '2021', year: null, lossy: false, nonMarvel: false }]);
+          const savedReader = JSON.parse(localStorage.getItem('mrt.state.v2'));
+          localStorage.setItem('mrt.import.draft.v1', JSON.stringify({
+            format: DRAFT_FORMAT, version: DRAFT_VERSION, rawText, occurrences: sourceOccurrences(rawText),
+            incarnation: 'fixture', revision: 'r1', previousSources: [],
+            destination: { id: 'from-cbl', name: 'Fixture', created: 1, newList: true, prefix: [] },
+            pending: null, paused: false, expected: null, readerToken: savedReader.writeToken ?? null,
+          }));
+        });
+        await page.goto(`${page.__origin}/?cbl-evidence=home`, { waitUntil: 'load' });
+        t.check('boot on Home with a retained CBL draft makes no metadata request',
+          await page.evaluate(() => window.__importRequests.length === 0));
+        await page.goto(`${page.__origin}/?cbl-evidence=import#/add-import`, { waitUntil: 'load' });
+        const find = '#import-report button[aria-label="Find match: Fixture (2021) #2"]';
+        await page.waitForSelector(find);
+        t.check('opening a retained CBL draft makes no metadata request', await page.evaluate(() => window.__importRequests.length === 0));
+        await click(page, find);
+        await page.waitForSelector('#import-report button[aria-label^="This one:"]');
+        let saved = await read(page);
+        t.check('even a single search result waits for selection beneath the approved warning',
+          !saved.draft.occurrences[0].applied
+          && await page.$eval('#import-report', (node) => node.textContent.includes('The details from this search could be wrong. Check them before choosing a comic.')));
+        await click(page, '#import-report button[aria-label^="This one:"]');
+        await page.waitForFunction(() => JSON.parse(localStorage.getItem('mrt.import.draft.v1')).occurrences[0].applied);
+        saved = await read(page);
+        t.check('Find match searches title plus number, and publication starts no automatic hydration',
+          await page.evaluate(() => window.__importRequests.join() === '/v1/search/issues' && window.__importSearches.join() === 'Fixture #2')
+          && saved.reader.lists['from-cbl'].itemIds.join() === '2093'
+          && saved.reader.lists['from-cbl'].description === 'Synthetic source sentence.');
+      },
+    },
+    {
+      id: 'cbl-import-file',
+      title: 'A chosen .cbl file asks first, sends nothing until consent, and a search can be cancelled',
+      async run(page, t) {
+        await setup(page);
+        const file = join(mkdtempSync(join(tmpdir(), 'cbl-')), 'Synthetic.cbl');
+        writeFileSync(file, '<ReadingList><Name>Synthetic</Name><Books>'
+          + '<Book Series="Fixture" Number="2" Volume="2021"/></Books></ReadingList>');
+        const input = await page.$('#import-cbl-file');
+        await input.uploadFile(file);
+        await page.waitForSelector('#ask[open]');
+        t.check('the Marvel question opens with the approved answers and focuses the cautious one',
+          await page.evaluate(() => document.querySelector('#ask-title').textContent === 'Does this reading list contain only Marvel comics?'
+            && document.querySelector('#ask-ok').textContent === 'Yes, only Marvel comics'
+            && document.activeElement === document.querySelector('#ask-alternate')
+            && document.activeElement.textContent === 'No, or I\'m not sure'));
+        await click(page, '#ask-alternate');
+        await page.waitForSelector('#import-report button[data-cbl-search]');
+        const report = await page.$eval('#import-report', (node) => node.textContent);
+        t.check('the summary and the unmatched row use the approved wording, with no request made',
+          report.includes('0 comics added. 1 positions still need a match. Your reading progress is unchanged.')
+          && report.includes('Position 1: Fixture (2021) #2.') && report.includes('No match yet.')
+          && await page.evaluate(() => window.__importRequests.filter((path) => !path.endsWith('/health')).length === 0));
+        const description = await page.evaluate(async () => {
+          const { decodeCblSource } = await import('/js/lib/cblImport.js');
+          return decodeCblSource(JSON.parse(localStorage.getItem('mrt.import.draft.v1')).rawText).source.description;
+        });
+        t.check('the draft records the approved source sentence with the file name',
+          /^Imported \u201cSynthetic\u201d from \u201cSynthetic\.cbl\u201d on [A-Z][a-z]+ \d{1,2}, \d{4}\.$/.test(description));
+
+        await page.waitForSelector('#import-report button[data-cbl-search]:not([disabled])');
+        await click(page, '#import-report button[data-cbl-search]');
+        await page.waitForSelector('#ask[open]');
+        const consent = await page.evaluate(() => ({
+          title: document.querySelector('#ask-title').textContent,
+          body: document.querySelector('#ask-body').textContent,
+          ok: document.querySelector('#ask-ok').textContent,
+          requests: window.__importRequests.filter((path) => !path.endsWith('/health')).length,
+        }));
+        t.check('consent names the service and the series and year it will send, before any request',
+          /^Search using .+\?$/.test(consent.title) && consent.ok === 'Search' && consent.requests === 0
+          && consent.body.startsWith('It will receive the series names and years below') && consent.body.endsWith('Fixture (2021)'));
+        await click(page, '#ask-cancel');
+        await page.waitForFunction(() => !document.querySelector('#ask[open]'));
+        t.check('declining consent sends nothing', await page.evaluate(() => window.__importRequests.filter((path) => !path.endsWith('/health')).length === 0));
+
+        await page.evaluate(() => { window.__cblHold = true; });
+        await page.waitForSelector('#import-report button[data-cbl-search]:not([disabled])');
+        await click(page, '#import-report button[data-cbl-search]');
+        await page.waitForSelector('#ask[open]');
+        await click(page, '#ask-ok');
+        await page.waitForFunction(() => window.__importSearches.includes('Fixture (2021)'));
+        await page.waitForSelector('[data-cbl-progress] button');
+        t.check('the search sends the series and year only, and offers Cancel search',
+          await page.evaluate(() => window.__importSearches.join() === 'Fixture (2021)'
+            && document.querySelector('[data-cbl-progress] button').textContent === 'Cancel search'));
+        await click(page, '[data-cbl-progress] button');
+        await page.waitForFunction(() => !document.querySelector('[data-cbl-progress]'));
+        t.check('a cancelled search shows no result and changes nothing',
+          !(await page.$('[data-cbl-choices]')) && !(await read(page)).draft.occurrences[0].choice);
+
+        await page.evaluate(() => { window.__cblHold = false; });
+        await page.waitForSelector('#import-report button[data-cbl-search]:not([disabled])');
+        await click(page, '#import-report button[data-cbl-search]');
+        await page.waitForSelector('#ask[open]');
+        await click(page, '#ask-ok');
+        await page.waitForSelector('[data-cbl-choices] button[aria-label^="This one:"]');
+        t.check('search results ask for a choice beneath the approved warning',
+          await page.$eval('[data-cbl-choices]', (node) => node.textContent.includes('Pick the right comic')
+            && node.textContent.includes('The details from this search could be wrong. Check them before choosing a comic.')));
+        await click(page, '[data-cbl-choices] button[aria-label^="This one:"]');
+        await page.waitForFunction((key) => JSON.parse(localStorage.getItem(key)).occurrences[0].applied, {}, DRAFT_KEY);
+        t.check('choosing a result saves it and starts no other request',
+          await page.evaluate(() => window.__importRequests.filter((path) => !path.endsWith('/health')).length === 2));
+      },
+    },
+    {
+      id: 'cbl-import-late-catalog',
+      title: 'A catalog that finishes loading during a CBL search keeps Cancel search and a disabled Search',
+      async run(page, t) {
+        await setup(page);
+        await page.evaluate(async () => {
+          const { encodeCblSource } = await import('/js/lib/cblImport.js');
+          const { DRAFT_FORMAT, DRAFT_VERSION, sourceOccurrences } = await import('/js/lib/importDraft.js');
+          const rawText = encodeCblSource({
+            filename: 'Fixture.cbl', name: 'Fixture', date: '2026-12-01', description: 'Synthetic source sentence.',
+          }, [{ series: 'Fixture', number: '2', start: '2021', year: null, lossy: false, nonMarvel: false }]);
+          const savedReader = JSON.parse(localStorage.getItem('mrt.state.v2'));
+          localStorage.setItem('mrt.import.draft.v1', JSON.stringify({
+            format: DRAFT_FORMAT, version: DRAFT_VERSION, rawText, occurrences: sourceOccurrences(rawText),
+            incarnation: 'late-catalog', revision: 'r1', previousSources: [],
+            destination: { id: 'from-cbl', name: 'Fixture', created: 1, newList: true, prefix: [] },
+            pending: null, paused: false, expected: null, readerToken: savedReader.writeToken ?? null,
+          }));
+          sessionStorage.setItem('cblCatalogHold', '1');
+        });
+        await page.goto(`${page.__origin}/?cbl-evidence=late-catalog#/add-import`, { waitUntil: 'load' });
+        await page.waitForSelector('#import-report button[data-cbl-search]:not([disabled])');
+        await page.evaluate(() => { window.__cblHold = true; });
+        await click(page, '#import-report button[data-cbl-search]');
+        await page.waitForSelector('#ask[open]');
+        await click(page, '#ask-ok');
+        await page.waitForSelector('[data-cbl-progress] button');
+        await page.waitForFunction(() => window.__importSearches.includes('Fixture (2021)'));
+        t.check('the search is running while the reopened draft is still loading its catalog',
+          await page.evaluate(() => window.__catalogWaiters.length > 0 && !document.querySelector('[data-cbl-choices]')));
+        await page.evaluate(() => {
+          window.__catalogReleased = true;
+          for (const release of window.__catalogWaiters.splice(0)) release();
+        });
+        await page.waitForSelector('[data-cbl-choices]');
+        t.check('after the late catalog rerenders the report, Cancel search is still there and Search is disabled',
+          await page.evaluate(() => document.querySelector('#import-report [data-cbl-progress] button')?.textContent === 'Cancel search'
+            && document.querySelector('#import-report button[data-cbl-search]')?.disabled === true));
+        await click(page, '#import-report [data-cbl-progress] button');
+        await page.waitForFunction(() => !document.querySelector('[data-cbl-progress]'));
+        await page.waitForSelector('#import-report button[data-cbl-search]:not([disabled])');
+        t.check('Cancel search stops the running search, saves no choice and enables Search again',
+          !(await read(page)).draft.occurrences[0].choice
+          && await page.evaluate(() => window.__importSearches.filter((q) => q === 'Fixture (2021)').length === 1));
+        await page.evaluate(() => sessionStorage.removeItem('cblCatalogHold'));
+      },
+    },
     {
       id: 'ordered-import',
       title: 'Pasted gaps resolve at exact original positions with explicit duplicate provenance',

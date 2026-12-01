@@ -11,7 +11,8 @@ import {
   addIssuesToList, createEmptyState, createList, normalizeIssue,
 } from '../src/js/lib/model.js';
 import {
-  ComicSearchRunner, createAddView, draftSourceRemovalQuestion, mergeSearchSelection, persistSearchSelection,
+  ComicSearchRunner, cblRowText, cblSourceSentence, cblSummary, createAddView, draftSourceRemovalQuestion,
+  looksLikeCbl, mergeSearchSelection, persistSearchSelection,
 } from '../src/js/views/add.js';
 import { KEY, Store, ImportDraftStore, IMPORT_DRAFT_KEY } from '../src/js/storage.js';
 import { wireFieldValidation } from '../src/js/views/shared/field-validation.js';
@@ -22,12 +23,127 @@ test('draft removal copy uses the app scope on iOS and preserves browser wording
   assert.match(draftSourceRemovalQuestion(true), /snapshots from this app/);
   assert.match(draftSourceRemovalQuestion(false), /snapshots from this browser/);
 });
+
+// #1433: the owner approved each of these strings word for word.
+test('CBL import text follows the approved wording', () => {
+  const when = new Date(2026, 10, 19);
+  assert.equal(
+    cblSourceSentence({ name: 'Civil War', filename: 'Civil War.cbl' }, when),
+    'Imported \u201cCivil War\u201d from \u201cCivil War.cbl\u201d on November 19, 2026.',
+  );
+  assert.equal(
+    cblSourceSentence({ name: 'Civil War', filename: null }, when),
+    'Imported \u201cCivil War\u201d from a pasted reading list on November 19, 2026.',
+  );
+  assert.equal(cblSummary(3, 2), '3 comics added. 2 positions still need a match. Your reading progress is unchanged.');
+  assert.deepEqual(cblRowText({ index: 4, title: 'X-Men #1' }, {}), { title: 'Position 5: X-Men #1.', meta: 'No match yet.' });
+  assert.equal(cblRowText({ index: 0, title: 'A' }, { nonMarvel: true }).meta, 'This comic could not be matched.');
+  assert.equal(cblRowText({ index: 0, title: 'A' }, { lossy: true }).meta, 'This comic could not be matched.');
+});
+
+test('pasted text routes to the CBL reader only when it starts with markup', () => {
+  assert.equal(looksLikeCbl('\uFEFF  \n<?xml version="1.0"?><ReadingList/>'), true);
+  assert.equal(looksLikeCbl('<ReadingList>'), true);
+  assert.equal(looksLikeCbl('- [ ] [One](https://www.marvel.com/comics/issue/1/)'), false);
+  assert.equal(looksLikeCbl(null), false);
+});
+
+test('a late catalog load keeps a running CBL search cancellable and its Search disabled', async (t) => {
+  class Node {
+    constructor(attrs = {}) { Object.assign(this, attrs); this.children = []; this.parent = null; }
+    append(...nodes) { for (const n of nodes) { if (typeof n === 'object') { n.remove(); n.parent = this; } this.children.push(n); } }
+    replaceChildren(...nodes) { for (const n of this.children) if (typeof n === 'object') n.parent = null; this.children = []; this.append(...nodes); }
+    remove() { if (this.parent) this.parent.children.splice(this.parent.children.indexOf(this), 1); this.parent = null; }
+    after(n) { n.remove(); n.parent = this.parent; this.parent.children.splice(this.parent.children.indexOf(this) + 1, 0, n); }
+    focus() {}
+    addEventListener() {}
+    get isConnected() { return !!this.parent; }
+  }
+  const el = (_tag, attrs = {}, children = []) => { const n = new Node(attrs); n.append(...[].concat(children)); return n; };
+  const values = new Map();
+  const reader = new Store({ storage: { getItem: (k) => values.get(k) ?? null, setItem: (k, v) => values.set(k, v) } });
+  reader.load();
+  const drafts = new ImportDraftStore({ reader, locks: { request: async (_key, fn) => fn() } });
+  await drafts.startCbl({
+    source: { filename: 'Fixture.cbl', name: 'Fixture', date: '2026-12-01', description: 'Synthetic source.' },
+    rows: [{ series: 'Fixture', number: '1', start: '2021', year: null, lossy: false, nonMarvel: false }],
+  });
+  let finishCatalog;
+  let lookupStarted;
+  const started = new Promise((resolve) => { lookupStarted = resolve; });
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = () => new Promise((resolve) => { finishCatalog = resolve; });
+  // Node 20 has no global navigator (Node 21 added it), so own the global when it is absent.
+  const oldNavigator = Object.getOwnPropertyDescriptor(globalThis, 'navigator');
+  if (!globalThis.navigator) Object.defineProperty(globalThis, 'navigator', { configurable: true, writable: true, value: {} });
+  const nav = globalThis.navigator;
+  const oldLocks = Object.getOwnPropertyDescriptor(nav, 'locks');
+  Object.defineProperty(nav, 'locks', { configurable: true, value: { request: async (_key, _opts, fn) => fn({}) } });
+  t.after(() => {
+    globalThis.fetch = realFetch;
+    if (oldLocks) Object.defineProperty(nav, 'locks', oldLocks); else delete nav.locks;
+    if (oldNavigator) Object.defineProperty(globalThis, 'navigator', oldNavigator); else delete globalThis.navigator;
+  });
+  const field = { value: '', readOnly: false };
+  const box = new Node();
+  const view = createAddView({
+    $: (selector) => (selector === '#import-text' ? field : box), el, importDraft: drafts,
+    askConfirm: async () => true, announce() {}, ymd: (value) => value,
+    search: {
+      catalogLists: async () => [{ file: 'fixture.json' }],
+      cblService: {
+        baseUrl: 'https://example.test/v1',
+        searchCblIssues: (_q, { signal }) => new Promise((_resolve, reject) => {
+          lookupStarted();
+          signal.addEventListener('abort', () => reject(signal.reason), { once: true });
+        }),
+      },
+    },
+  });
+  const progressOf = () => box.children.find((n) => n['data-cbl-progress'] !== undefined);
+  const searchOf = () => box.children.find((n) => n['data-cbl-search'] !== undefined);
+  view.enter('add-import');
+  const button = searchOf();
+  const run = button.onclick({ currentTarget: button });
+  await started;
+  assert.ok(progressOf());
+  finishCatalog(Response.json({ items: [{ issueId: 7, title: 'Fixture #1', seriesName: 'Fixture (2021)', number: '1' }] }));
+  await new Promise((resolve) => setImmediate(resolve));
+  const progress = progressOf();
+  assert.ok(progress, 'the rerendered report still holds the running search progress and Cancel');
+  assert.equal(searchOf()?.disabled, true);
+  progress.children[1].onclick();
+  await run;
+  assert.equal(progressOf(), undefined);
+  assert.notEqual(searchOf()?.disabled, true);
+});
 const read = (p) => readFileSync(join(ROOT, p), 'utf8');
 const html = read('src/index.html');
 const main = read('src/js/main.js');
 const add = read('src/js/views/add.js');
 const css = read('src/styles.css');
 const catalogPresentation = read('src/js/views/shared/catalog-presentation.js');
+
+test('the import page and CBL flow carry every approved string', () => {
+  const page = html.replace(/\s+/g, ' ');
+  for (const text of [
+    'Import a Reading List', 'Choose a .cbl file', 'Or paste your reading list below.',
+    'Recap Page reads the file on this device. If you&#39;ve turned on cloud backup, the list and any unfinished import can be included in your backup.',
+  ]) assert.ok(page.includes(text) || page.includes(text.replace('&#39;', "'")), `index.html lacks ${text}`);
+  const code = add.replace(/\\'/g, "'");
+  for (const text of [
+    'This reading list couldn\'t be opened. Check that it\'s a .cbl file with no more than 10,000 comics and no larger than 2 MB. Your saved lists and unfinished import are unchanged.',
+    'The file picker couldn\'t open. You can paste your reading list instead.',
+    'Finish any open file operation first.',
+    'The details from this search could be wrong. Check them before choosing a comic.',
+    'It will receive the series names and years below, and can see your IP address and normal connection information. It won\'t receive your file, its name, comic numbers, or saved progress.',
+    'The search stopped at its limit. You can still review the matches it found.',
+    'The search stopped before it finished. You can still review any matches it found.',
+    'No matches found. Your import is unchanged.',
+    'Search for more comics', 'Pick the right comic', 'This one', 'Cancel search',
+    'Does this reading list contain only Marvel comics?', 'Yes, only Marvel comics', 'No, or I\'m not sure',
+  ]) assert.ok(code.includes(text), `add.js lacks ${text}`);
+});
 
 test('pasted import publishes new destination, activation, members and checked markers in one reader write', async () => {
   const values = new Map();

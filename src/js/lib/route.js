@@ -57,7 +57,7 @@ const ADD_VIEW_LABELS = new Map([
   ['add-search', 'Search comics'],
   ['add-series', 'Find a series'],
   ['add-creator', 'Browse a creator'],
-  ['add-import', 'Paste a Reading List'],
+  ['add-import', 'Import a Reading List'],
   ['add-manual', 'Add a comic by hand'],
 ]);
 

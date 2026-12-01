@@ -410,6 +410,17 @@ test('Android tries the Marvel Comics app only from the automatic launcher step,
   assert.match(policy, /MARVEL_COMICS_APP_PACKAGE = "com\.webtoon\.marvelcomics";/);
 });
 
+test('Android allows a single local CBL document only in the local import view', async () => {
+  const activity = await readFile(new URL('../packaging/android/app/src/main/java/io/github/raymondnassar/recappage/prototype/MainActivity.java', import.meta.url), 'utf8');
+  const chooser = activity.slice(activity.indexOf('public boolean onShowFileChooser'), activity.indexOf('private static boolean acceptsJson'));
+  assert.match(chooser, /localPage = local\.policy\.isAppPage\(page\)/);
+  assert.match(chooser, /cbl = local\.policy\.canPickCbl\(page, accept\)/);
+  assert.match(chooser, /popup \|\| !localPage \|\| params\.getMode\(\) != FileChooserParams\.MODE_OPEN/);
+  assert.match(chooser, /Intent\.ACTION_OPEN_DOCUMENT[\s\S]*intent\.setType\(cbl \? "\*\/\*" : "application\/json"\)/);
+  assert.match(chooser, /Intent\.EXTRA_LOCAL_ONLY, true/);
+  assert.match(chooser, /Intent\.EXTRA_ALLOW_MULTIPLE, false/);
+});
+
 test('Android export permits only bounded text files and basenames', () => {
   assert.doesNotThrow(() => validateExport(file));
   assert.doesNotThrow(() => validateExport({ filename: 'my-list.md', type: 'text/markdown', text: '' }));
