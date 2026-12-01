@@ -52,7 +52,10 @@ import {
   validateChapterLedger,
   validateStorylinesChildren, chapterFile,
 } from './lib/chapter-orders.mjs';
-import { buildSectionalFamily, sectionalPartFile } from './lib/sectional-orders.mjs';
+import {
+  buildSectionalFamily, buildSectionalStorylines, checkReusedStorylines, sectionalPartFile,
+  sectionalStorylineFile, sectionalStorylinePositions,
+} from './lib/sectional-orders.mjs';
 import { sourceCreditRevisions } from './lib/source-credit-revisions.mjs';
 import {
   assertFindOnlySourcePositions, digestCanonicalJson, validateApprovalDigest, validateMappingDigest,
@@ -701,6 +704,13 @@ async function main() {
       childParents.set(`${id}-part-${index + 1}`, id);
       generatedFiles.push(sectionalPartFile(parent.out, index + 1));
     }
+    if (guide.storylines !== undefined) {
+      for (const { listId, own } of sectionalStorylinePositions(guide)) {
+        if (!own) continue;
+        childParents.set(listId, id);
+        generatedFiles.push(sectionalStorylineFile(parent.out, id, listId));
+      }
+    }
   }
   const allOrderFiles = [...orders.map((order) => order.out), ...generatedFiles];
   if (new Set(allOrderFiles).size !== allOrderFiles.length) throw new Error('Vendor orders share an output file');
@@ -789,6 +799,7 @@ async function main() {
   const families = new Map();
   const outputs = [];
   const derivedPaths = new Set([join(DATA_DIR, RATED_GUIDE_INDEX_FILE)]);
+  const sectionalParents = new Map();
   const addCatalogOutputs = (order, parsedOrder, payload, { writeChildren = true } = {}) => {
     const ledger = partitionLedgers.get(order.id);
     const sectional = sectionalById.get(order.id);
@@ -805,7 +816,11 @@ async function main() {
       existingPathIds: paths.map((entry) => entry.id),
     });
     if (family) families.set(order.id, family);
-    const children = family?.children ?? buildSectionalFamily({ order, parentPayload: payload, guide: sectional });
+    const children = family?.children ?? [
+      ...buildSectionalFamily({ order, parentPayload: payload, guide: sectional }),
+      ...buildSectionalStorylines({ order, parentPayload: payload, guide: sectional }),
+    ];
+    if (sectional) sectionalParents.set(order.id, payload);
     for (const child of children) {
       if (writeChildren || sectional) {
         derivedPaths.add(join(DATA_DIR, child.order.out));
@@ -973,11 +988,20 @@ async function main() {
   const catalogData = {
     lists: catalog,
     ...(sectionalGuides === undefined ? {} : {
-      sectionalGuides: sectionalGuides.map(({ id, name, year, layout, parts }) => ({
-        id, name, year, layout, parts: parts.map(({ first, last, issueIds }) => ({ first, last, issueIds })),
+      sectionalGuides: sectionalGuides.map(({ id, name, year, retired, storylines, layout, parts }) => ({
+        id, name, year,
+        // Written only on a retired guide, so a guide still shown in parts keeps its exact bytes.
+        ...(retired === true ? { retired: true } : {}),
+        ...(storylines === undefined ? {} : {
+          storylines: storylines.map((entry) => entry.id ?? entry.catalogId),
+        }),
+        layout, parts: parts.map(({ first, last, issueIds }) => ({ first, last, issueIds })),
       })),
     }),
   };
+  for (const guide of sectionalGuides ?? []) {
+    checkReusedStorylines({ guide, parentPayload: sectionalParents.get(guide.id), payloadById: payloadByCatalogId });
+  }
   validateVendoredCatalog(catalogData, payloadByCatalogId);
   const outputGeneratedAt = catalogOnly
     ? catalog.reduce((latest, entry) => (

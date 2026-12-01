@@ -1633,7 +1633,9 @@ export const phoneExploreHierarchy = {
 // X as compact markers in the same year grids. On a 393px phone the packaged stylesheet drew none of
 // the three readings inside their card, and each marker left over 340px empty beside its year. Since
 // #1627 the event is one ordinary card, so what is left to hold is that it lays out like its neighbors.
-const familyEraNames = ['Reign of X', 'X-Men: Fall of X'];
+// The Civil War to Secret Invasion heading replaced the bridge's disclosure (#1594) and takes the same
+// full-width heading treatment, so it is held to the same contract.
+const familyEraNames = ['Civil War to Secret Invasion', 'Reign of X', 'X-Men: Fall of X'];
 
 export const phoneTimelinePlacements = {
   id: 'phone-timeline-placements',
@@ -1699,7 +1701,7 @@ export const phoneTimelinePlacements = {
             empty: Math.round(next ? next.getBoundingClientRect().top - rect.bottom - gap : grid.getBoundingClientRect().bottom - rect.bottom),
           };
         }));
-        checked(t, `${label} ${size}: Reign of X and Fall of X stay compact full-width headings with no empty row beside them`,
+        checked(t, `${label} ${size}: section headings and family eras stay compact full-width headings with no empty row beside them`,
           familyEraNames.every((name) => eras.some((era) => era.name === name))
             && eras.every((era) => era.height > 0 && Math.abs(era.spare) <= 1
               && era.aboveOverlap <= 1 && Math.abs(era.empty) <= 1), eras);

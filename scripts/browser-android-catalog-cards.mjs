@@ -6,8 +6,8 @@ import { join } from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import { labelledName, labelWords, shownName } from '../src/js/lib/accname.js';
 import {
-  catalogCoverUrl, catalogEntries, catalogEntryKey, defaultPath, eraSections, filterBySpotlightKind, firstSentence, groupCatalog,
-  modernTimelineFeaturedCard, modernTimelineLists, parseCatalog, searchCatalog,
+  catalogCoverUrl, catalogEntryKey, defaultPath, eraSections, filterBySpotlightKind, firstSentence, groupCatalog,
+  modernTimelineEntries, modernTimelineFeaturedCard, modernTimelineLists, parseCatalog, searchCatalog,
   shelfLists, sortSpotlightStories, sourceLabel, sourceLink, storyYear,
 } from '../src/js/lib/catalog.js';
 import { createEmptyState } from '../src/js/lib/model.js';
@@ -19,11 +19,11 @@ const AMAZING = 'amazing-spider-man-reading-order-modern-marvel-era';
 
 function timelineYearShape(catalog) {
   const lists = modernTimelineLists(catalog.lists);
-  const placements = [...(catalog.sectionalGroups ?? [])]
+  const placements = (catalog.sectionalGroups ?? []).filter((placement) => !placement.retired)
     .map((placement) => ({ ...placement, lists: placement.options.map((option) => option.list) }));
   const placed = new Set(placements.flatMap((placement) => placement.lists.map((list) => list.id)));
   const sections = eraSections([
-    ...catalogEntries(lists).filter((story) => !story.lists.some((list) => placed.has(list.id))),
+    ...modernTimelineEntries(lists).filter((story) => !story.lists.some((list) => placed.has(list.id))),
     ...placements,
   ]);
   const shape = [];

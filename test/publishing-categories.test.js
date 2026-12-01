@@ -18,6 +18,7 @@ import {
   shelfKey,
   storyYear,
 } from '../src/js/lib/catalog.js';
+import { installmentStorylineIds } from './helpers/modern-timeline-installment-history.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const catalog = parseCatalog(JSON.parse(readFileSync(join(ROOT, 'src', 'data', 'catalog.json'), 'utf8')));
@@ -25,6 +26,8 @@ const stories = catalogEntries(catalog.lists);
 const byKey = new Map(PUBLISHING_CATEGORIES.map((category) => [category.key, category]));
 const topLevel = PUBLISHING_CATEGORIES.filter((category) => category.parent === null);
 const modernPeriods = PUBLISHING_CATEGORIES.filter((category) => category.parent === 'modern');
+// The bridge's named storylines are dated in 2007, inside the event era (#1594).
+const storylines = installmentStorylineIds.length;
 
 const one = (year, type = 'event') => ({
   key: `${type}-${year ?? 'undated'}`,
@@ -110,8 +113,8 @@ test('every shared year belongs to the later period and never to both', () => {
 test('the shipped dated catalog partitions once by age and once by Modern subperiod', () => {
   const dated = stories.filter((story) => storyYear(story) !== null);
   const modern = publishingCategoryStories(stories, 'modern');
-  assert.equal(dated.length, 229);
-  assert.equal(modern.length, 203);
+  assert.equal(dated.length, 229 + storylines);
+  assert.equal(modern.length, 203 + storylines);
 
   for (const story of dated) {
     assert.equal(
@@ -138,8 +141,8 @@ test('the shipped dated catalog partitions once by age and once by Modern subper
       .reduce((sum, story) => sum + story.lists.length, 0),
     0,
   );
-  assert.equal(topLists, 229);
-  assert.equal(periodLists, 203);
+  assert.equal(topLists, 229 + storylines);
+  assert.equal(periodLists, 203 + storylines);
 });
 
 test('undated stories are not guessed into any publishing category', () => {
@@ -161,7 +164,7 @@ test('publishing categories cross canonical shelves without changing shelf owner
 test('only populated publishing categories are available and counts use Reading Lists', () => {
   const ages = availablePublishingCategories(stories);
   assert.deepEqual(ages.map(({ key }) => key), ['silver', 'bronze', 'copper', 'modern']);
-  assert.deepEqual(ages.map(({ count }) => count), [4, 11, 11, 203]);
+  assert.deepEqual(ages.map(({ count }) => count), [4, 11, 11, 203 + storylines]);
 
   const periods = availablePublishingCategories(stories, 'modern');
   assert.deepEqual(
@@ -169,7 +172,7 @@ test('only populated publishing categories are available and counts use Reading 
     [
       ['early-modern', 18],
       ['marvel-knights-heroes-return', 82],
-      ['event-era', 44],
+      ['event-era', 44 + storylines],
       ['marvel-now', 10],
       ['all-new-all-different', 13],
       ['fresh-start', 14],
@@ -182,7 +185,7 @@ test('only populated publishing categories are available and counts use Reading 
 
 test('the Marvel Ages gateway groups populated leaves without double-counting Modern', () => {
   const groups = publishingAgeGroups(stories);
-  assert.equal(groups.count, 229);
+  assert.equal(groups.count, 229 + storylines);
   assert.equal(groups.stories.reduce(
     (total, story) => total + story.lists.length,
     0,
@@ -193,14 +196,14 @@ test('the Marvel Ages gateway groups populated leaves without double-counting Mo
   );
   assert.deepEqual(
     [groups.modern?.key, groups.modern?.count],
-    ['modern', 203],
+    ['modern', 203 + storylines],
   );
   assert.deepEqual(
     groups.modernChildren.map(({ key, count }) => [key, count]),
     [
       ['early-modern', 18],
       ['marvel-knights-heroes-return', 82],
-      ['event-era', 44],
+      ['event-era', 44 + storylines],
       ['marvel-now', 10],
       ['all-new-all-different', 13],
       ['fresh-start', 14],

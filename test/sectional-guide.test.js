@@ -55,6 +55,32 @@ test('only the exact saved part order receives its source steps and cross-part r
   assert.equal(sectionalReadingRows(seventh, items.slice().reverse()), null);
 });
 
+test('a retired guide draws its storylines under one heading and keeps its parts for saved progress (#1594)', () => {
+  const parts = bridgeParts.map(({ first, last }) => ({
+    first, last, issueIds: Array.from({ length: last - first + 1 }, (_, index) => 1000 + first + index),
+  }));
+  const partLists = () => parts.map(({ issueIds }, index) => ({
+    id: `${bridge.guideId}-part-${index + 1}`, count: issueIds.length,
+    name: sectionalPartName('Civil War to Secret Invasion', index + 1),
+  }));
+  const stories = () => [{ id: 'planet-hulk' }, { id: `${bridge.guideId}-street-level-heroes` }];
+  const group = {
+    id: bridge.guideId, name: 'Civil War to Secret Invasion', year: 2007, layout: bridge, parts,
+    retired: true, storylines: stories().map(({ id }) => id),
+  };
+  const lists = [...partLists(), ...stories()];
+  const [placement] = sectionalCatalogGroups([group], lists);
+  assert.equal(placement.retired, true);
+  assert.deepEqual(placement.section.lists.map(({ id }) => id), group.storylines);
+  assert.deepEqual(placement.section.lists.map(({ timelineSection }) => timelineSection),
+    group.storylines.map((_, rank) => ({ key: bridge.guideId, name: group.name, year: 2007, rank })));
+  assert.ok(placement.lists.every((list) => list.sectionalPart && !list.timelineSection), 'a saved part still opens its steps');
+  assert.throws(() => sectionalCatalogGroups([{ ...group, retired: false }], [...partLists(), ...stories()]),
+    /Invalid sectional guide placement/);
+  assert.throws(() => sectionalCatalogGroups([{ ...group, storylines: [`${bridge.guideId}-part-1`] }],
+    [...partLists(), ...stories()]), /missing or repeated storyline/);
+});
+
 test('the bridge keeps every source position once in order with its pauses, event link and return points', () => {
   const steps = sectionalGuideSteps(bridge);
   const positions = steps.filter((step) => step.kind === 'position').map((step) => step.position);

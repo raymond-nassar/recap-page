@@ -377,6 +377,24 @@ export function parseManifest(raw) {
   for (const id of sectionalIds) {
     if (!seen.has(id)) errors.push(`sectional guide "${id}" has no valid parent`);
   }
+  // Positions are checked against the source when the storylines are built; here a guide only
+  // has to be retired before it names storylines, and a reused storyline has to be a real list.
+  for (const guide of Array.isArray(raw.sectionalGuides) ? raw.sectionalGuides : []) {
+    if (guide?.retired !== undefined && typeof guide.retired !== 'boolean') {
+      errors.push(`sectional guide "${guide.id}" has a non-boolean retired`);
+    }
+    if (guide?.storylines === undefined) continue;
+    if (guide.retired !== true || !Array.isArray(guide.storylines) || !guide.storylines.length) {
+      errors.push(`sectional guide "${guide.id}" names storylines without being retired`);
+      continue;
+    }
+    for (const storyline of guide.storylines) {
+      if (typeof storyline?.catalogId === 'string'
+        && (!seen.has(storyline.catalogId) || sectionalIds.has(storyline.catalogId))) {
+        errors.push(`sectional guide "${guide.id}" reuses unknown list "${storyline.catalogId}"`);
+      }
+    }
+  }
 
   const groups = new Map();
   for (const entry of entries.filter((item) => item.group)) {

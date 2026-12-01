@@ -1,4 +1,5 @@
 import { currentReadingCensus, registeredCreatorGuides } from './helpers/current-reading-library.mjs';
+import { installmentStorylineIds } from './helpers/modern-timeline-installment-history.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -140,8 +141,9 @@ test('the current gateway offers four Explore modes, MCU Prep among them, and fo
     assert.equal(category.count, expected, `${category.heading} reports the wrong availability`);
   }
   assert.equal(categories.find(({ key }) => key === 'timeline').count, currentReadingCensus.modernTimeline);
-  // The dated X-Men Silver Age guide joins Marvel Ages; the pair it replaced were undated.
-  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 229);
+  // The dated X-Men Silver Age guide joins Marvel Ages; the pair it replaced were undated. The
+  // bridge's named storylines are dated in 2007 (#1594), where its undated parts never were.
+  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 229 + installmentStorylineIds.length);
   assert.equal(categories.find(({ key }) => key === 'marvel-on-screen').count, currentReadingCensus.mcu);
   assert.equal(categories.find(({ key }) => key === 'young-readers').count, 15);
 });

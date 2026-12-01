@@ -11715,6 +11715,525 @@
       "id": "civil-war-to-secret-invasion",
       "name": "Civil War to Secret Invasion",
       "year": 2007,
+      "retired": true,
+      "storylines": [
+        {
+          "catalogId": "planet-hulk",
+          "positions": [
+            [
+              1,
+              15
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-iron-man-and-captain-america-after-civil-war",
+          "name": "Iron Man and Captain America after Civil War",
+          "description": "Tony Stark runs S.H.I.E.L.D. while the world mourns Captain America.",
+          "positions": [
+            [
+              16,
+              19
+            ],
+            [
+              34,
+              58
+            ],
+            [
+              184,
+              189
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-avengers-after-civil-war",
+          "name": "The Avengers after Civil War",
+          "description": "The Mighty Avengers, the Initiative and the New Avengers go their separate ways.",
+          "positions": [
+            [
+              59,
+              72
+            ],
+            [
+              83,
+              92
+            ],
+            [
+              115,
+              139
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-spider-man-after-civil-war",
+          "name": "Spider-Man after Civil War",
+          "description": "Peter Parker deals with the fallout of revealing who he is.",
+          "positions": [
+            [
+              93,
+              114
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-street-level-heroes",
+          "name": "Street-level heroes",
+          "description": "The Punisher, Moon Knight, Ghost Rider and other street heroes face the new law.",
+          "positions": [
+            [
+              140,
+              147
+            ],
+            [
+              160,
+              168
+            ],
+            [
+              246,
+              251
+            ],
+            [
+              299,
+              305
+            ],
+            [
+              348,
+              353
+            ],
+            [
+              400,
+              414
+            ],
+            [
+              467,
+              473
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-new-heroes-and-teams",
+          "name": "New heroes and teams",
+          "description": "Ms. Marvel, the Runaways, She-Hulk and others find their place after the war.",
+          "positions": [
+            [
+              196,
+              234
+            ],
+            [
+              269,
+              274
+            ],
+            [
+              384,
+              399
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-other-worlds-and-futures",
+          "name": "Other worlds and futures",
+          "description": "Stories set in other realities and possible futures, from Spider-Girl to the Exiles.",
+          "positions": [
+            [
+              190,
+              195
+            ],
+            [
+              275,
+              298
+            ],
+            [
+              315,
+              347
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-x-men-after-civil-war",
+          "name": "X-Men after Civil War",
+          "description": "The X-Men and their students rebuild with only a handful of mutants left.",
+          "positions": [
+            [
+              172,
+              183
+            ],
+            [
+              235,
+              245
+            ],
+            [
+              252,
+              268
+            ],
+            [
+              306,
+              314
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-road-to-messiah-complex",
+          "name": "Road to Messiah Complex",
+          "description": "Wolverine, X-Factor and the X-Men head toward the birth of the first new mutant.",
+          "positions": [
+            [
+              415,
+              426
+            ],
+            [
+              431,
+              458
+            ],
+            [
+              499,
+              508
+            ]
+          ]
+        },
+        {
+          "catalogId": "messiah-complex",
+          "positions": [
+            [
+              459,
+              461
+            ],
+            [
+              509,
+              511
+            ]
+          ]
+        },
+        {
+          "catalogId": "x-men-divided-we-stand",
+          "positions": [
+            [
+              427,
+              430
+            ],
+            [
+              462,
+              466
+            ],
+            [
+              512,
+              521
+            ],
+            [
+              529,
+              533
+            ],
+            [
+              535,
+              545
+            ],
+            [
+              868,
+              868
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-x-men-after-messiah-complex",
+          "name": "X-Men after Messiah Complex",
+          "description": "The X-Men go their own ways, and the first class remembers the early days.",
+          "positions": [
+            [
+              522,
+              528
+            ],
+            [
+              534,
+              534
+            ],
+            [
+              695,
+              710
+            ]
+          ]
+        },
+        {
+          "catalogId": "silent-war",
+          "positions": [
+            [
+              479,
+              484
+            ]
+          ]
+        },
+        {
+          "catalogId": "world-war-hulk",
+          "positions": [
+            [
+              20,
+              21
+            ],
+            [
+              73,
+              74
+            ],
+            [
+              148,
+              148
+            ],
+            [
+              169,
+              169
+            ],
+            [
+              354,
+              355
+            ],
+            [
+              474,
+              478
+            ],
+            [
+              485,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-after-world-war-hulk",
+          "name": "After World War Hulk",
+          "description": "The series that paused for World War Hulk pick up where they left off.",
+          "positions": [
+            [
+              22,
+              33
+            ],
+            [
+              75,
+              82
+            ],
+            [
+              149,
+              159
+            ],
+            [
+              170,
+              171
+            ],
+            [
+              356,
+              383
+            ],
+            [
+              489,
+              489
+            ],
+            [
+              496,
+              498
+            ]
+          ]
+        },
+        {
+          "catalogId": "world-war-hulk-aftersmash",
+          "positions": [
+            [
+              486,
+              488
+            ],
+            [
+              490,
+              495
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-daredevil-iron-fist-and-penance",
+          "name": "Daredevil, Iron Fist and Penance",
+          "description": "Daredevil, Iron Fist and Penance each face their darkest days.",
+          "positions": [
+            [
+              546,
+              573
+            ],
+            [
+              586,
+              612
+            ],
+            [
+              790,
+              794
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-spider-man-brand-new-day",
+          "name": "Spider-Man: Brand New Day",
+          "description": "Spider-Man starts over with a fresh life and new enemies.",
+          "positions": [
+            [
+              613,
+              621
+            ],
+            [
+              640,
+              672
+            ],
+            [
+              691,
+              694
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-fantastic-four-black-panther-and-silver-surfer",
+          "name": "Fantastic Four, Black Panther and Silver Surfer",
+          "description": "The Fantastic Four and their closest allies after the war.",
+          "positions": [
+            [
+              622,
+              639
+            ],
+            [
+              673,
+              685
+            ],
+            [
+              711,
+              714
+            ],
+            [
+              819,
+              822
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-teams-and-legends",
+          "name": "Teams and legends",
+          "description": "Thor returns, and teams old and new step up.",
+          "positions": [
+            [
+              574,
+              585
+            ],
+            [
+              686,
+              690
+            ],
+            [
+              715,
+              745
+            ],
+            [
+              823,
+              827
+            ],
+            [
+              862,
+              867
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-cosmic-heroes",
+          "name": "Cosmic heroes",
+          "description": "Nova and his allies fight for the galaxy.",
+          "positions": [
+            [
+              746,
+              748
+            ],
+            [
+              758,
+              763
+            ],
+            [
+              785,
+              789
+            ]
+          ]
+        },
+        {
+          "catalogId": "annihilation-conquest",
+          "positions": [
+            [
+              749,
+              757
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-iron-man-and-captain-america-before-secret-invasion",
+          "name": "Iron Man and Captain America before Secret Invasion",
+          "description": "Iron Man and the new Captain America on the eve of the invasion.",
+          "positions": [
+            [
+              769,
+              774
+            ],
+            [
+              779,
+              784
+            ],
+            [
+              881,
+              887
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-other-worlds",
+          "name": "Other worlds",
+          "description": "Zombies, Exiles and other realities before the invasion.",
+          "positions": [
+            [
+              809,
+              818
+            ],
+            [
+              836,
+              861
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-odd-ones-out",
+          "name": "Odd ones out",
+          "description": "Smaller stories, from MODOK's heist to Howard the Duck.",
+          "positions": [
+            [
+              764,
+              768
+            ],
+            [
+              775,
+              778
+            ],
+            [
+              795,
+              808
+            ],
+            [
+              828,
+              835
+            ],
+            [
+              888,
+              898
+            ]
+          ]
+        },
+        {
+          "id": "civil-war-to-secret-invasion-avengers-before-secret-invasion",
+          "name": "The Avengers before Secret Invasion",
+          "description": "The Avengers and the Illuminati find the first signs of the Skrull invasion.",
+          "positions": [
+            [
+              869,
+              880
+            ],
+            [
+              899,
+              903
+            ]
+          ]
+        }
+      ],
       "layout": {
         "guideId": "civil-war-to-secret-invasion",
         "positionCount": 903,

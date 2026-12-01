@@ -12,6 +12,7 @@ import {
   groupCatalog,
   modernTimelineEventBadge,
   modernTimelineFeaturedCard,
+  modernTimelineEntries,
   modernTimelineLists,
   pathPlacements,
   resolveReadingPaths,
@@ -23,6 +24,7 @@ import {
   timelineCheckpointTargets,
   timelineFamilyEraStops,
   timelineDrawOrder,
+  timelineSectionStops,
   visibleFirstStopGuides,
 } from '../lib/catalog.js';
 import { completionState, listForCatalogId, listProgress } from '../lib/model.js';
@@ -511,7 +513,10 @@ export function createCatalogView({
     // A placement points at readings that already have a home, so those count as no stop here. An
     // option that is itself a timeline event stays the stop it is: the card is drawn in its place
     // and carries its key, so the position and "X of N" still wait for it to be read.
-    const placements = key === 'catalog' && !followed ? [...(catalog.sectionalGroups ?? [])] : [];
+    // A retired guide is no longer a stop: its storylines are drawn as cards under its heading (#1594).
+    const sectionalGroups = key === 'catalog' && !followed ? catalog.sectionalGroups ?? [] : [];
+    const placements = sectionalGroups.filter((group) => !group.retired);
+    const timelineSections = sectionalGroups.flatMap((group) => (group.retired && group.section ? [group.section] : []));
     const mine = followed
       ? followedStories.map((story) => defaultPath(story, owned))
       : key === 'catalog'
@@ -633,7 +638,7 @@ export function createCatalogView({
       return;
     }
 
-    const entries = catalogEntries(shown)
+    const entries = (key === 'catalog' && !followed ? modernTimelineEntries : catalogEntries)(shown)
       .filter((story) => !story.lists.some((list) => placedStopIds.has(list.id)));
     const listed = key === 'spotlights'
       ? sortSpotlightStories(entries, state.sort)
@@ -678,7 +683,7 @@ export function createCatalogView({
         .filter((option) => timelineStopIds.has(option.list.id))
         .map((option) => option.list.id)));
       const whole = timelineDrawOrder(eraSections([
-        ...catalogEntries(mine).filter((story) => !story.lists.some((list) => wholeStopIds.has(list.id))),
+        ...modernTimelineEntries(mine).filter((story) => !story.lists.some((list) => wholeStopIds.has(list.id))),
         ...placements.map((placement) => ({ ...placement, lists: placement.options.map((option) => option.list) })),
       ]));
       const targets = timelineCheckpointTargets(whole, timelineDrawOrder(sections));
@@ -693,7 +698,10 @@ export function createCatalogView({
         cardOptions: { surface: 'catalog', linkText },
         checkpoints: new Map(targets.map((target) => [target.before, target])),
         badgeFor: modernTimelineEventBadge,
-        familyEras: timelineFamilyEraStops(whole, { narrowed }),
+        familyEras: [
+          ...timelineSectionStops(whole, timelineSections, { narrowed }),
+          ...timelineFamilyEraStops(whole, { narrowed }),
+        ],
       });
       paintSectionJump(targets);
     } else {

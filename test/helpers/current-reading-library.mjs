@@ -14,7 +14,7 @@ import { tieInRevisions } from './mcu-tie-in-history.mjs';
 import { xmenEraItemDelta, xmenEraPlaceholderDelta, xmenEraReplacements } from './xmen-era-history.mjs';
 import {
   assertInstallmentVisibleRoster, installmentCompleteDelta, installmentIds, installmentItemDelta, installmentParentId,
-  installmentPartIds, installmentSources, installmentVisibleIds,
+  installmentPartIds, installmentSources, installmentStorylineEmpty, installmentStorylineIds, installmentVisibleIds,
 } from './modern-timeline-installment-history.mjs';
 
 const { captureSha256, ...baseline } = JSON.parse(readFileSync(
@@ -122,10 +122,12 @@ export const currentReadingCensus = Object.freeze({
   mcu: baseline.mcuEntries.length + mcuContracts.length - 1,
   // Retained internal classification, not a browse screen; includes the four CBRO additions.
   storylines: 50 + curatedNewcomerCount + registeredCreatorGuides.length + registeredTimelineEraGuides.length
-    + installmentPartIds.length,
+    + installmentPartIds.length + installmentStorylineIds.length,
   // #1627 takes four shorter readings off the timeline; only Doom's Shadow was a story of its own.
-  modernTimeline: 148 + registeredEventContracts.length + curatedEventCount - 1 + 2 - 4,
-  modernTimelineStories: 144 + registeredEventContracts.length + curatedEventCount - 1 + 2 - 1,
+  // #1594 draws the bridge's nineteen new storylines as timeline cards of their own.
+  modernTimeline: 148 + registeredEventContracts.length + curatedEventCount - 1 + 2 - 4 + installmentStorylineIds.length,
+  modernTimelineStories: 144 + registeredEventContracts.length + curatedEventCount - 1 + 2 - 1
+    + installmentStorylineIds.length,
   complete: baseline.payloadCounts.complete + addedRows - addedPlaceholderRows - registeredCuratedEmptyRecords.rows
     + spiderManSelectionItemDelta
     + amazingSpiderManSupplementDelta + wolverineCorrectionItemDelta + thorCorrectionItemDelta
@@ -133,7 +135,7 @@ export const currentReadingCensus = Object.freeze({
     + xmenEraItemDelta - xmenEraPlaceholderDelta + wolverineGapResolutions.length
     + identityRevisions.guides.filter((entry) => entry.placeholderReplacement)
       .reduce((total, entry) => total + entry.issueIds.length, 0) + installmentCompleteDelta,
-  emptyRecords: 229 + registeredCuratedEmptyRecords.rows + xgoldCorrections.length,
+  emptyRecords: 229 + registeredCuratedEmptyRecords.rows + xgoldCorrections.length + installmentStorylineEmpty.rows,
   totalItems: baseline.payloadCounts.total + addedRows + spiderManSelectionItemDelta
     + amazingSpiderManSupplementDelta + wolverineCorrectionItemDelta + thorCorrectionItemDelta
     + ultimateSelectionDelta + xmenFirstClassDelta + ultimateIntroCorrectionDelta + tieInRows - 2 + xmenEraItemDelta
@@ -158,7 +160,7 @@ function expectedRosters(contracts, curatedGuides = registeredCuratedGuides) {
     expectedSources.splice(at, 0, contract.id);
   }
   const expectedVisible = expectedSources.flatMap((id) =>
-    id === installmentParentId ? installmentPartIds : baseline.families[id] ?? [id]);
+    id === installmentParentId ? [...installmentPartIds, ...installmentStorylineIds] : baseline.families[id] ?? [id]);
   return { expectedSources, expectedVisible };
 }
 

@@ -1514,13 +1514,13 @@
     "fp": "8b1350d747d08b62",
     "head": "export const KEY = 'mrt.state.v2';"
   },
-  ".github/skills/new-reading-list/SKILL.md|classify-the-request-before-authoring#actual-comic-book-herald-source|docs/MAINTAINING.md:640|0": {
-    "anchor": "docs/MAINTAINING.md:640",
+  ".github/skills/new-reading-list/SKILL.md|classify-the-request-before-authoring#actual-comic-book-herald-source|docs/MAINTAINING.md:647|0": {
+    "anchor": "docs/MAINTAINING.md:647",
     "fp": "e68c1d5b4a58f20e",
     "head": "## Build a Comic Book Herald packet"
   },
-  ".github/skills/new-reading-list/SKILL.md|classify-the-request-before-authoring#actual-comic-book-reading-orders-source-within-a|docs/MAINTAINING.md:817|0": {
-    "anchor": "docs/MAINTAINING.md:817",
+  ".github/skills/new-reading-list/SKILL.md|classify-the-request-before-authoring#actual-comic-book-reading-orders-source-within-a|docs/MAINTAINING.md:824|0": {
+    "anchor": "docs/MAINTAINING.md:824",
     "fp": "d8181dc2cde63c63",
     "head": "## Build a Comic Book Reading Orders historical event packet"
   },
@@ -1559,8 +1559,8 @@
     "fp": "6fde7f377cd6f228",
     "head": "Finish reads GitHub; it never requests a merge. It requires an actual merge event and the published"
   },
-  ".github/skills/new-reading-list/SKILL.md|preserve-the-source-while-preparing-delivery|docs/MAINTAINING.md:1969|0": {
-    "anchor": "docs/MAINTAINING.md:1969",
+  ".github/skills/new-reading-list/SKILL.md|preserve-the-source-while-preparing-delivery|docs/MAINTAINING.md:1976|0": {
+    "anchor": "docs/MAINTAINING.md:1976",
     "fp": "bc5ae9fc4df20cc3",
     "head": "## Place a new reading list in a Universe"
   },
@@ -1594,8 +1594,8 @@
     "fp": "6fde7f377cd6f228",
     "head": "Finish reads GitHub; it never requests a merge. It requires an actual merge event and the published"
   },
-  ".github/skills/prepare-release/SKILL.md|classify-the-request|docs/MAINTAINING.md:1132-1138|0": {
-    "anchor": "docs/MAINTAINING.md:1132-1138",
+  ".github/skills/prepare-release/SKILL.md|classify-the-request|docs/MAINTAINING.md:1139-1145|0": {
+    "anchor": "docs/MAINTAINING.md:1139-1145",
     "fp": "69038f7c150c0982",
     "head": "## Cutting a release"
   },
@@ -1919,9 +1919,9 @@
     "fp": "c8320ca66b9a1b3f",
     "head": "static func marvelComicsAppAddress(for url: URL) -> URL? {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:942-1042|0": {
-    "anchor": "scripts/vendor-orders.mjs:942-1042",
-    "fp": "233e483aa833e434",
+  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:957-1066|0": {
+    "anchor": "scripts/vendor-orders.mjs:957-1066",
+    "fp": "e4e5f0f2be96d284",
     "head": "// Lists we did not rebuild still have to appear in the catalog, so their entries are derived"
   },
   "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|src/js/api.js:82-121|0": {
@@ -2059,13 +2059,13 @@
     "fp": "5a64a89ba9d4628f",
     "head": "const catalogView = createCatalogView({"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/views/catalog.js:216-274|0": {
-    "anchor": "src/js/views/catalog.js:216-274",
+  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/views/catalog.js:218-276|0": {
+    "anchor": "src/js/views/catalog.js:218-276",
     "fp": "0845c7fdeb88f4bb",
     "head": "function paintTimelineContext(context, { announceChange = false } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/views/catalog.js:35-77|0": {
-    "anchor": "src/js/views/catalog.js:35-77",
+  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/views/catalog.js:37-79|0": {
+    "anchor": "src/js/views/catalog.js:37-79",
     "fp": "da02c5953a2ee9c2",
     "head": "// One index preserves listForCatalogId's first-listOrder answer without repeating its linear scan"
   },
@@ -2089,8 +2089,8 @@
     "fp": "ffcf7e8ddf1cdadb",
     "head": "return {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:1894-1947|0": {
-    "anchor": "src/js/lib/catalog.js:1894-1947",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:1943-1996|0": {
+    "anchor": "src/js/lib/catalog.js:1943-1996",
     "fp": "2993ccc8e75ae0bb",
     "head": "// The shelf placement map deliberately keeps only the first path that reaches a story. This model"
   },
@@ -2134,43 +2134,43 @@
     "fp": "2e75d57bd558e1f6",
     "head": "onFollowChange: () => syncHash({ push: true }),"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:104-116|0": {
-    "anchor": "src/js/views/catalog.js:104-116",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:106-118|0": {
+    "anchor": "src/js/views/catalog.js:106-118",
     "fp": "31db5df35eb23cd1",
     "head": "// A bundled path's stops as the stories the follow mode shows, in the path's order. Each leads with"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:405-429|0": {
-    "anchor": "src/js/views/catalog.js:405-429",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:407-431|0": {
+    "anchor": "src/js/views/catalog.js:407-431",
     "fp": "fcf3ae561a3e2b46",
     "head": "// The jump the path's own page had, moved with it (#897): to any stop by name, or to the next"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:431-442|0": {
-    "anchor": "src/js/views/catalog.js:431-442",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:433-444|0": {
+    "anchor": "src/js/views/catalog.js:433-444",
     "fp": "b43c3c1cfef221b1",
     "head": "// Back to a path from a stop opened or previewed on it returns focus to that stop's Open or Preview"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:444-447|0": {
-    "anchor": "src/js/views/catalog.js:444-447",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:446-449|0": {
+    "anchor": "src/js/views/catalog.js:446-449",
     "fp": "79a8f31c93434de4",
     "head": "async function render(key, { isCurrent: isRequestCurrent = () => true } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:46-60|0": {
-    "anchor": "src/js/views/catalog.js:46-60",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:48-62|0": {
+    "anchor": "src/js/views/catalog.js:48-62",
     "fp": "19194659e851e7da",
     "head": "// The reading a stop is shown and counted by, and whether it is finished: its first saved reading,"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:490-504|0": {
-    "anchor": "src/js/views/catalog.js:490-504",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:492-506|0": {
+    "anchor": "src/js/views/catalog.js:492-506",
     "fp": "7dacc66641a02fed",
     "head": "// Following a bundled path narrows the Modern Timeline to that path's stops, every one of them"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:761-776|0": {
-    "anchor": "src/js/views/catalog.js:761-776",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:769-784|0": {
+    "anchor": "src/js/views/catalog.js:769-784",
     "fp": "fa5dc7703f994c80",
     "head": "follow?.whole?.addEventListener('click', async () => {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:80-102|0": {
-    "anchor": "src/js/views/catalog.js:80-102",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:82-104|0": {
+    "anchor": "src/js/views/catalog.js:82-104",
     "fp": "3261c3d6fcb283cd",
     "head": "// Where the reader is on one bundled path: its first unfinished stop, and how many of its stops are"
   },
@@ -5909,9 +5909,9 @@
     "fp": "1e32540f481bdd17",
     "head": "test('every stop is listed on the screen its own link names', () => {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:1002-1052|0": {
-    "anchor": "src/js/lib/catalog.js:1002-1052",
-    "fp": "d46ce7f5576f7715",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:1004-1057|0": {
+    "anchor": "src/js/lib/catalog.js:1004-1057",
+    "fp": "8d7be10c109fc5fe",
     "head": "export const MODERN_TIMELINE_CHAPTER_COUNT = 78;"
   },
   "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:303-309|0": {
@@ -5919,9 +5919,9 @@
     "fp": "3a6bffed9d7bfbb0",
     "head": "export function sortCatalog(lists) {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:20-144|0": {
-    "anchor": "test/helpers/current-reading-library.mjs:20-144",
-    "fp": "2cfa1b351433b55d",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:20-146|0": {
+    "anchor": "test/helpers/current-reading-library.mjs:20-146",
+    "fp": "10683e8442ea5436",
     "head": "const { captureSha256, ...baseline } = JSON.parse(readFileSync("
   },
   "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:291-320|0": {
@@ -5929,8 +5929,8 @@
     "fp": "40c251c4ae5eb17d",
     "head": "async function assertRegisteredLaterPeer(id, later, { contracts, json, candidateIds, currentCandidat"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|integrate-serially-against-fresh-evidence|scripts/vendor-orders.mjs:719-740|0": {
-    "anchor": "scripts/vendor-orders.mjs:719-740",
+  "docs/BATCH_READING_LIST_DELIVERY.md|integrate-serially-against-fresh-evidence|scripts/vendor-orders.mjs:729-750|0": {
+    "anchor": "scripts/vendor-orders.mjs:729-750",
     "fp": "a134aada39ad4af0",
     "head": "if (metadataCacheDir && (catalogOnly || only.size === 0)) {"
   },
@@ -5989,23 +5989,23 @@
     "fp": "dbe332822758972a",
     "head": "if (row.identityEvidenceKind === 'owner-confirmed-identity') {"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/lib/owner-guide.mjs:881-903|0": {
-    "anchor": "scripts/lib/owner-guide.mjs:881-903",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/lib/owner-guide.mjs:882-904|0": {
+    "anchor": "scripts/lib/owner-guide.mjs:882-904",
     "fp": "ceccab946c09b48f",
     "head": "function ownerIdentityParts(identity) {"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:448-457|0": {
-    "anchor": "scripts/vendor-orders.mjs:448-457",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:451-460|0": {
+    "anchor": "scripts/vendor-orders.mjs:451-460",
     "fp": "77fdbd63627b9e30",
     "head": "export function providerIssueIdsFor(entries) {"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:476-521|0": {
-    "anchor": "scripts/vendor-orders.mjs:476-521",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:479-524|0": {
+    "anchor": "scripts/vendor-orders.mjs:479-524",
     "fp": "18d898560df689e1",
     "head": "const ownerConfirmed = entry.identityEvidenceKind === 'owner-confirmed-identity';"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:843-851|0": {
-    "anchor": "scripts/vendor-orders.mjs:843-851",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:858-866|0": {
+    "anchor": "scripts/vendor-orders.mjs:858-866",
     "fp": "5367a3cc2922eee9",
     "head": "const issueItems = entries.map((e) => {"
   },
@@ -6029,8 +6029,8 @@
     "fp": "ff9ba71742d8b8c0",
     "head": "\"chapterCount\": 78,"
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:18967-19104|0": {
-    "anchor": "src/data/catalog.json:18967-19104",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:19646-19783|0": {
+    "anchor": "src/data/catalog.json:19646-19783",
     "fp": "364a367730afd192",
     "head": "\"paths\": ["
   },
@@ -6234,8 +6234,8 @@
     "fp": "55a4cabc45fcfd0d",
     "head": "webView.reload()"
   },
-  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/lib/catalog.js:1563|0": {
-    "anchor": "src/js/lib/catalog.js:1563",
+  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/lib/catalog.js:1610|0": {
+    "anchor": "src/js/lib/catalog.js:1610",
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
@@ -6269,8 +6269,8 @@
     "fp": "55a4cabc45fcfd0d",
     "head": "webView.reload()"
   },
-  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/lib/catalog.js:1563|0": {
-    "anchor": "src/js/lib/catalog.js:1563",
+  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/lib/catalog.js:1610|0": {
+    "anchor": "src/js/lib/catalog.js:1610",
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
@@ -6419,8 +6419,8 @@
     "fp": "ed4359c1c4354a5b",
     "head": "<form id=\"form-catalog-search\" class=\"stack\" role=\"search\">"
   },
-  "docs/UX_STUDY.md|sweep-result|src/js/views/catalog.js:743-795|0": {
-    "anchor": "src/js/views/catalog.js:743-795",
+  "docs/UX_STUDY.md|sweep-result|src/js/views/catalog.js:751-803|0": {
+    "anchor": "src/js/views/catalog.js:751-803",
     "fp": "5e7088ca767a81ab",
     "head": "function wire(key) {"
   },

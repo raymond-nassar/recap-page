@@ -20,6 +20,7 @@ import {
 } from './cbh-inventory.mjs';
 import { resolveRow } from './cbh-resolution.mjs';
 import { deriveSectionalPartMappings } from './cbh-sectional-parts.mjs';
+import { sectionalStorylinePositions } from './sectional-orders.mjs';
 import { buildComparisonReport, issueIdsFromValue } from './cbh-overlap.mjs';
 import { buildCurrentOwnerOverlap, loadCurrentOwnerLibrary } from './owner-current-library.mjs';
 import { OWNER_YOUNG_READERS_PROVIDER, ownerGuideProvider, readOwnerGuideRegistry } from './owner-guide-registry.mjs';
@@ -1047,6 +1048,15 @@ function assertLaterCbhReciprocal(current, entry, later) {
   assert.deepEqual([...reciprocal.sharedIds].sort(), [...entry.sharedIds].sort());
 }
 
+// The retired flag and the timeline storylines (#1594) were decided after the parent was signed and
+// change only how its source positions are shown, so the signed plan is the guide without them.
+function signedSectionalGuide(guide) {
+  const signed = { ...guide };
+  delete signed.retired;
+  delete signed.storylines;
+  return signed;
+}
+
 // A sectional part has no packet or review of its own: it is a fixed range of one signed parent
 // source, published as its own addable list. Its reciprocal authority is therefore the parent's,
 // accepted only when the part re-derives byte for byte from that parent, its published comics are
@@ -1058,7 +1068,7 @@ function assertLaterCbhSectionalReciprocal(current, entry, { mapping: part, sect
   validateMappingDigest(part);
   assert.equal(part.sectionalPart?.parentId, parent.id, `${part.id} names a different sectional parent.`);
   assert.equal(guide.id, parent.id);
-  assert.equal(canonicalJson(guide), canonicalJson(packet.sectionalGuide),
+  assert.equal(canonicalJson(signedSectionalGuide(guide)), canonicalJson(packet.sectionalGuide),
     'The published sectional guide differs from its signed parent packet.');
   const { reciprocal: parentReciprocal } = approvedCbhComparison({ mapping: parent, report }, current.candidateId);
   const derived = deriveSectionalPartMappings({
@@ -1083,6 +1093,34 @@ function assertLaterCbhSectionalReciprocal(current, entry, { mapping: part, sect
   const coversCurrent = shared.length === current.candidateCount;
   const expected = coversPart && coversCurrent ? 'exact'
     : coversPart ? 'existing-subset' : coversCurrent ? 'candidate-subset' : 'partial';
+  assert.equal(entry.relationship, expected);
+}
+
+// A timeline storyline of a retired sectional guide (#1594) is, like a part, a fixed selection of
+// the signed parent's source positions with no review of its own. Its authority is the parent's
+// approved overlap restricted to exactly the comics at its positions, accepted only when its
+// published comics are those positions in source order.
+function assertLaterCbhStorylineReciprocal(current, entry, { registeredId, storyline }) {
+  const { parent, report, packet, guide, payloadIds } = storyline;
+  validateMappingDigest(parent);
+  assert.equal(guide.id, parent.id);
+  assert.equal(canonicalJson(signedSectionalGuide(guide)), canonicalJson(packet.sectionalGuide),
+    'The published sectional guide differs from its signed parent packet.');
+  const { reciprocal: parentReciprocal } = approvedCbhComparison({ mapping: parent, report }, current.candidateId);
+  const match = sectionalStorylinePositions(guide).find(({ listId, own }) => own && listId === registeredId);
+  assert.ok(match, `${registeredId} is not a storyline of ${parent.id}.`);
+  const parentKeys = selectedIssueIds(parent).map(String);
+  assert.equal(parentKeys.length, guide.layout.positionCount, `${parent.id} does not cover its source span.`);
+  const keys = match.positions.map((at) => parentKeys[at - 1]);
+  assert.deepEqual(payloadIds.map(String), keys, `${registeredId} publishes comics other than its source positions.`);
+  const keySet = new Set(keys);
+  const shared = parentReciprocal.sharedIds.map(String).filter((id) => keySet.has(id));
+  assert.equal(entry.sharedCount, shared.length);
+  assert.deepEqual([...entry.sharedIds].map(String).sort(), [...shared].sort());
+  const coversStoryline = shared.length === keys.length;
+  const coversCurrent = shared.length === current.candidateCount;
+  const expected = coversStoryline && coversCurrent ? 'exact'
+    : coversStoryline ? 'existing-subset' : coversCurrent ? 'candidate-subset' : 'partial';
   assert.equal(entry.relationship, expected);
 }
 
@@ -1169,8 +1207,8 @@ export function assertRelationshipReportExtension(
     const later = laterGuides.find(({ registeredId, contract }) => (
       registeredId === entry.orderId && contract?.id === entry.orderId
     ));
-    const laterCbh = later ? null : laterCbhGuides.find(({ registeredId, mapping }) => (
-      registeredId === entry.orderId && mapping?.id === entry.orderId
+    const laterCbh = later ? null : laterCbhGuides.find(({ registeredId, mapping, storyline }) => (
+      registeredId === entry.orderId && (storyline ? true : mapping?.id === entry.orderId)
     ));
     const laterCurated = later || laterCbh ? null : laterCuratedGuides.find(({ registeredId, ledger }) => (
       registeredId === entry.orderId && ledger?.id === entry.orderId
@@ -1183,6 +1221,7 @@ export function assertRelationshipReportExtension(
     }
     if (laterCbh) {
       if (laterCbh.sectional) assertLaterCbhSectionalReciprocal(current, entry, laterCbh);
+      else if (laterCbh.storyline) assertLaterCbhStorylineReciprocal(current, entry, laterCbh);
       else assertLaterCbhReciprocal(current, entry, laterCbh);
       continue;
     }
@@ -1267,6 +1306,22 @@ async function buildOwnerGuideIdentityUpdate(request, { root = ROOT } = {}) {
         packet: path.join(root, 'scripts', 'data', 'cbh-packets', `${guide.id}.json`),
         payload: path.join(root, 'src', 'data', file),
       })));
+  // Timeline storylines of a retired parent (#1594) are found the same way, but own no mapping: each
+  // is a fixed selection of the parent's source positions named by the guide itself.
+  const laterCbhStorylinePaths = (currentLibrary.manifest.sectionalGuides ?? [])
+    .filter(({ id, storylines }) => laterCbhParents.has(id) && storylines !== undefined)
+    .flatMap((guide) => {
+      const own = new Set(guide.storylines.map(({ id }) => id).filter(Boolean));
+      return currentLibrary.descriptors
+        .filter(({ id, visible }) => visible && own.has(id)
+          && !previousOrderIds.has(id) && !ownerRegisteredIds.has(id))
+        .map(({ id, file }) => ({
+          id,
+          parentId: guide.id,
+          packet: path.join(root, 'scripts', 'data', 'cbh-packets', `${guide.id}.json`),
+          payload: path.join(root, 'src', 'data', file),
+        }));
+    });
   const laterCuratedPaths = (await Promise.all(currentLibrary.manifest.lists
     .filter(({ id }) => !previousOrderIds.has(id) && !ownerRegisteredIds.has(id))
     .map(async ({ id }) => {
@@ -1286,7 +1341,10 @@ async function buildOwnerGuideIdentityUpdate(request, { root = ROOT } = {}) {
     ...(request.id === THUNDERBOLTS_MISMATCH.guideId ? [thunderboltsSourcePath] : []),
     ...laterGuidePaths.flatMap(({ contract, mapping, report }) => [contract, mapping, report]),
     ...laterCbhPaths.flatMap(({ mapping, report }) => [mapping, report]),
-    ...[...new Set(laterCbhPartPaths.flatMap(({ mapping, packet }) => [mapping, packet]))],
+    ...[...new Set([
+      ...laterCbhPartPaths.flatMap(({ mapping, packet }) => [mapping, packet]),
+      ...laterCbhStorylinePaths.map(({ packet }) => packet),
+    ])],
     ...laterCuratedPaths.map(({ ledger }) => ledger),
     ...(retirementForPaths ? [retirementFile, ...retiredPayloadPaths] : []),
     ...currentLibrary.descriptors.map((entry) => path.join(root, 'src', 'data', entry.file)),
@@ -1364,6 +1422,18 @@ async function buildOwnerGuideIdentityUpdate(request, { root = ROOT } = {}) {
         packet: inputs.json(entry.packet),
         guide: manifest.sectionalGuides.find(({ id }) => id === entry.parentId),
         visiblePartIds: catalog.lists.map(({ id }) => id).filter((id) => id.startsWith(`${entry.parentId}-part-`)),
+        payloadIds: issueIdsFromValue(inputs.json(entry.payload)),
+      },
+    };
+  }), ...laterCbhStorylinePaths.map((entry) => {
+    const parentPaths = laterCbhPaths.find(({ id }) => id === entry.parentId);
+    return {
+      registeredId: entry.id,
+      storyline: {
+        parent: inputs.json(parentPaths.mapping),
+        report: inputs.json(parentPaths.report),
+        packet: inputs.json(entry.packet),
+        guide: manifest.sectionalGuides.find(({ id }) => id === entry.parentId),
         payloadIds: issueIdsFromValue(inputs.json(entry.payload)),
       },
     };

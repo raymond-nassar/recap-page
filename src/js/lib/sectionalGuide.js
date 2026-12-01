@@ -161,10 +161,10 @@ export function sectionalCatalogGroups(groups, lists) {
   if (!Array.isArray(groups)) throw new Error('Invalid sectional guide catalog');
   const byId = new Map(lists.map((list) => [list.id, list]));
   const seen = new Set(byId.keys());
-  return groups.map(({ id, name, year, layout, parts }) => {
+  return groups.map(({ id, name, year, retired = false, storylines, layout, parts }) => {
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id ?? '') || seen.has(id)
       || typeof name !== 'string' || !name.trim() || !Number.isInteger(year) || year < 1939
-      || layout?.guideId !== id) {
+      || layout?.guideId !== id || typeof retired !== 'boolean' || (storylines !== undefined && !retired)) {
       throw new Error('Invalid sectional guide placement');
     }
     seen.add(id);
@@ -191,11 +191,35 @@ export function sectionalCatalogGroups(groups, lists) {
       };
       return { label: list.name, list, savedAs: [] };
     });
+    // A retired guide is no longer offered as a card of parts (owner decision A1, #1594). Its parts
+    // stay in the catalog so a saved part keeps its notes and return links, and its storylines are
+    // drawn under one section heading in its year instead.
+    if (retired) {
+      const section = storylineSection(id, name, year, storylines, byId);
+      return {
+        key: `placement:${id}`, name, year, placement: true, sectional: true, retired: true,
+        options, lists: options.map(({ list }) => list), section,
+      };
+    }
     return {
       key: `placement:${id}`, name, year, placement: true, sectional: true,
       options, lists: options.map(({ list }) => list),
     };
   });
+}
+
+function storylineSection(id, name, year, storylines, byId) {
+  if (storylines === undefined) return null;
+  if (!Array.isArray(storylines) || !storylines.length) throw new Error(`${id} has no storylines`);
+  const members = storylines.map((listId, rank) => {
+    const list = typeof listId === 'string' ? byId.get(listId) : null;
+    if (!list || list.sectionalPart || list.timelineSection) {
+      throw new Error(`${id} has a missing or repeated storyline`);
+    }
+    list.timelineSection = { key: id, name, year, rank };
+    return list;
+  });
+  return { key: id, name, year, lists: members };
 }
 
 // Only the exact source vector can carry its notes. A saved copy may have been rearranged or
