@@ -56,7 +56,7 @@ const WOLVERINE_GAP_DELTA_PEER_IDS = Object.freeze([
   'road-to-secret-empire', 'secret-empire-event',
 ]);
 const WOLVERINE_GAP_DELTA_PLAN = path.join(
-  'scripts', 'data', 'cbh-source-ledgers', 'wolverine-reading-order-identity-correction-v2', 'gap-delta-plan.json',
+  'scripts', 'data', 'cbh-source-ledgers', 'wolverine-reading-order-identity-correction-v3', 'gap-delta-plan.json',
 );
 // Each published guide gets its own reviewed plan, peer set and slot list, so approving one
 // correction can never widen the slots another guide's review covered.
@@ -64,7 +64,7 @@ const GAP_DELTA_ROUTES = Object.freeze({
   [WOLVERINE_ID]: Object.freeze({
     plan: WOLVERINE_GAP_DELTA_PLAN,
     peerIds: WOLVERINE_GAP_DELTA_PEER_IDS,
-    sourcePositions: Object.freeze([1206, 1207]),
+    sourcePositions: Object.freeze([46, 47, 48, 49, 50, 51, 52, 762, 1036, 1067]),
   }),
   'winter-soldier-bucky-barnes-reading-order': Object.freeze({
     plan: path.join('scripts', 'data', 'cbh-source-ledgers',

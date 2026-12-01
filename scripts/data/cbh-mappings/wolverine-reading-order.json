@@ -37472,13 +37472,13 @@
   "packetReview": "Central review of exact source, real prospective peers, visible catalog and complete author reports; not human acceptance or authority to change unrelated saved entries.",
   "relationshipReview": {
     "authorityType": "stronger-model",
-    "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer",
-    "reviewedAt": "2026-11-27T02:45:50.294Z",
-    "rationale": "I reviewed the complete source, visible and combined rosters after Empyre and Blood Hunt were published. Neither adds a shared identity. All previous dispositions have the same editions, relationship and shared identities on this library. The two Wolverine replacements still share only the intended progress with Secret Empire.",
-    "packetDigest": "6abc33147a72b772a8a44ff3b27b36767180ae7445b95590c68457bcfe611c44",
-    "mappingDigest": "769ff069b645aa088a074d4468f6d6377f1eb83e14bc43b6b6cd7e2a8fc54071",
-    "reportDigest": "9997431c1f31e9ff51cde066209c90c27746d33579413e16059afeaab3f159dd",
-    "libraryDigest": "f5f7caf674935dfe8cc466cdc1190f8acb9bab88d2be4d4839db743c620f9415",
+    "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer",
+    "reviewedAt": "2026-12-01T09:39:44Z",
+    "rationale": "I reviewed the v3 candidate at d1d10d29: ten Wolverine source gaps (46 to 52, 762, 1036, 1067) resolved to exact provider issues proven by retained receipts, position 796 left a gap. The overlap report was rebuilt with the seven route peers and matches my independent rebuild. None of the ten new identities appears in any catalog list or route peer, and every comparison keeps the same relationship, shared count and shared identities as the previously approved review, so each shared identity keeps its proper position in both lists.",
+    "packetDigest": "0b54a5f5885f0eda94c863c63e7eff0aca80dd4b16fae140774fcc7ba4ebf802",
+    "mappingDigest": "a1a5d268d447236e51404baa7c7bb2965ccdc57d3c0609dc42a503b449d34443",
+    "reportDigest": "4ccc42f7a623e1fca9d419e60bc52d3a05755e23bc03737cbf8d75df6a9296cb",
+    "libraryDigest": "669acf2e5f9d11df02558a6112706ddd667f0b854f77cad18156fb5d95ff3ec5",
     "peerDigests": {
       "avengers-standoff": "8f8e5165eb7e7ca16ac804399e5b1bbf90f4a7a9e17f323f3d92d9406ddc5f53",
       "civil-war-ii": "8284c1e98edfde45c89d0ba65a69080a249a0be603456210a17381d85452d026",
@@ -37488,14 +37488,13 @@
       "secret-wars-2015-event-tie-ins": "3cd5ab710ed392037ce8bfc0ba9f863f6be2948f56d34108f1daa4f06c5eaa7c",
       "world-war-hulk": "f28eac245c516d7caed05a7147bdb834cf180925e6c195c48028ffa3337cddd6"
     },
-    "factualReview": {
-      "independentReviewSha256": "9579254e080229edf283c4fed31d68dffd19fa1244702b8c1b4b052b0ec363a5",
-      "sourceReportReceipt": "3a557eb0d6387c4e1256220249022c0f311790b2ae67afbc1938d230531b3106",
-      "coverage": {
-        "author": "976739eb7cb1229a8847c9b570b213880bc6adb2b7c9412be5b26b0e91bd0566",
-        "visible": "8fbf6ed521049778f62692ee8f071a6f14232b2661eff0d2ffe79f82b14f5ce9",
-        "union": "7bfe694ad51f87efcd85cb80c2608e124dc5b18ec0f1985841bab39722224ec7"
-      }
+    "sourceCounts": {
+      "sourceOccurrenceCount": 1328,
+      "sourceIdentityCount": 1272,
+      "includedIssueCount": 546,
+      "sourceGapCount": 726,
+      "repeatedSourceReferenceCount": 19,
+      "excludedSourceRowCount": 37
     },
     "dispositions": [
       {
@@ -37504,7 +37503,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37515,7 +37514,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37526,7 +37525,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37537,7 +37536,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37548,7 +37547,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37559,7 +37558,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37570,7 +37569,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37581,7 +37580,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37596,10 +37595,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Amazing Spider-Man are distinct reading sequences. The 3 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "annihilation",
@@ -37607,7 +37606,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37618,7 +37617,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37646,10 +37645,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Ant-Man are distinct reading sequences. The 16 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "apocalypse-wars",
@@ -37663,10 +37662,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and X-Men: Apocalypse Wars are distinct reading sequences. The 5 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "atlantis-attacks",
@@ -37674,7 +37673,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37685,7 +37684,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37696,7 +37695,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37707,7 +37706,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37718,7 +37717,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37729,7 +37728,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37740,7 +37739,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37753,10 +37752,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Avengers & X-Men: Axis are distinct reading sequences. The 1 shared identity keeps its proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "best-ultron-reading-order",
@@ -37766,10 +37765,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Ultron are distinct reading sequences. The 1 shared identity keeps its proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "black-panther-reading-order",
@@ -37777,7 +37776,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37801,10 +37800,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Black Widow are distinct reading sequences. The 12 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "blood-and-thunder",
@@ -37812,7 +37811,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37823,7 +37822,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The two source orders share no tracking identity.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37834,7 +37833,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37845,7 +37844,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37856,7 +37855,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37867,7 +37866,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37878,7 +37877,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37889,7 +37888,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37903,10 +37902,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Captain Marvel / Ms. Marvel are distinct reading sequences. The 2 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "chaos-war",
@@ -37914,7 +37913,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37925,7 +37924,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37936,7 +37935,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37947,7 +37946,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37966,10 +37965,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Civil War: Avengers and Aftermath Reading Order are distinct reading sequences. The 7 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "civil-war-essential",
@@ -37977,7 +37976,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -37990,10 +37989,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Civil War II are distinct reading sequences. The 1 shared identity keeps its proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "civil-war-to-secret-invasion",
@@ -38042,10 +38041,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Civil War to Secret Invasion are distinct reading sequences. The 40 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "clone-conspiracy",
@@ -38053,7 +38052,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38064,7 +38063,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38075,7 +38074,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38086,7 +38085,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38097,7 +38096,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38114,10 +38113,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Daredevil are distinct reading sequences. The 5 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "dark-phoenix-saga",
@@ -38125,7 +38124,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38136,7 +38135,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38147,7 +38146,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38158,7 +38157,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38169,7 +38168,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38180,7 +38179,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38194,10 +38193,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and The Best Deadpool Comics To Start With! are distinct reading sequences. The 2 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "death-of-doctor-strange",
@@ -38205,7 +38204,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38216,7 +38215,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38227,7 +38226,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38238,7 +38237,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38249,7 +38248,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38269,10 +38268,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Doctor Strange are distinct reading sequences. The 8 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "donny-cates-marvel-universe-reading-order-2017",
@@ -38280,7 +38279,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38291,7 +38290,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38302,7 +38301,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38430,10 +38429,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Emma Frost are distinct reading sequences. The 116 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "empyre",
@@ -38441,7 +38440,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The two source orders share no tracking identity.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38452,7 +38451,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38463,7 +38462,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38484,10 +38483,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Falcon / Sam Wilson / Captain America are distinct reading sequences. The 9 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "fall-house-x-rise-powers-x",
@@ -38495,7 +38494,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38506,7 +38505,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38521,10 +38520,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Fall of the Mutants are distinct reading sequences. The 3 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "fantastic-four-and-power-pack",
@@ -38532,7 +38531,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38545,10 +38544,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Fantastic Four are distinct reading sequences. The 1 shared identity keeps its proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "fatal-attractions",
@@ -38563,10 +38562,10 @@
         ],
         "relationship": "existing-subset",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "All 6 comics in Fatal Attractions were already present in the published Wolverine guide before either replacement. Retain this shorter independent selection and its issue order; neither corrected slot creates this containment.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "franklin-richards-one-shots",
@@ -38574,7 +38573,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38585,7 +38584,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38605,10 +38604,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Marvel Generations are distinct reading sequences. The 8 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "groot-reading-order",
@@ -38616,7 +38615,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38634,10 +38633,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Guardians of the Galaxy are distinct reading sequences. The 6 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "hawkeye-reading-order",
@@ -38663,10 +38662,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Hawkeye (Clint Barton and Kate Bishop) are distinct reading sequences. The 17 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "heroes-reborn-2021",
@@ -38674,7 +38673,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38696,10 +38695,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and The Heroic Age: An Avengers Reading List are distinct reading sequences. The 10 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "hickman-full",
@@ -38707,7 +38706,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38718,7 +38717,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38731,10 +38730,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Jonathan Hickman's X-Men are distinct reading sequences. The 1 shared identity keeps its proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "history-of-the-marvel-universe-2019",
@@ -38742,7 +38741,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38801,10 +38800,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Hope Summers are distinct reading sequences. The 47 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "house-of-m",
@@ -38821,10 +38820,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and House of M: Main Series and Branded Tie-Ins are distinct reading sequences. The 8 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "house-of-m-essential",
@@ -38841,10 +38840,10 @@
         ],
         "relationship": "existing-subset",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "All 8 comics in House of M: Main Series Only were already present in the published Wolverine guide before either replacement. Retain this shorter independent selection and its issue order; neither corrected slot creates this containment.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "hunt-for-wolverine",
@@ -38877,10 +38876,10 @@
         ],
         "relationship": "existing-subset",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "All 24 comics in Hunt for Wolverine were already present in the published Wolverine guide before either replacement. Retain this shorter independent selection and its issue order; neither corrected slot creates this containment.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "hunt-for-xavier",
@@ -38888,7 +38887,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38899,7 +38898,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38910,7 +38909,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38928,10 +38927,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Infinity Countdown and Infinity Wars are distinct reading sequences. The 6 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "inhumans-reading-order",
@@ -38939,7 +38938,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -38964,10 +38963,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Inhumans vs. X-Men are distinct reading sequences. The 13 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "iron-fist-reading-order",
@@ -38982,10 +38981,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Iron Fist are distinct reading sequences. The 6 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "iron-man-2020",
@@ -38993,7 +38992,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39020,10 +39019,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Iron Man are distinct reading sequences. The 15 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "jed-mackay-reading-list",
@@ -39031,7 +39030,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39042,7 +39041,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39053,7 +39052,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39064,7 +39063,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39075,7 +39074,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39086,7 +39085,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39106,10 +39105,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Loki are distinct reading sequences. The 8 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "magneto-reading-order",
@@ -39231,10 +39230,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Magneto are distinct reading sequences. The 113 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "magneto-war",
@@ -39242,7 +39241,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39253,7 +39252,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39264,7 +39263,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39275,7 +39274,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39286,7 +39285,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39297,7 +39296,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39308,7 +39307,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39319,7 +39318,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39330,7 +39329,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39394,10 +39393,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Marvel Knights to Planet X are distinct reading sequences. The 52 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "marvel-rising",
@@ -39405,7 +39404,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39416,7 +39415,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39427,7 +39426,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39438,7 +39437,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39449,7 +39448,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39462,10 +39461,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Marvel Zombies are distinct reading sequences. The 1 shared identity keeps its proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "marvels-1994",
@@ -39473,7 +39472,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39496,10 +39495,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Phoenix are distinct reading sequences. The 11 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
@@ -39507,7 +39506,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39518,7 +39517,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39529,7 +39528,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39540,7 +39539,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39551,7 +39550,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39573,10 +39572,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and MCU Prep: Avengers: Age of Ultron (2015) are distinct reading sequences. The 10 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "mcu-prep-avengers-infinity-war-endgame",
@@ -39584,7 +39583,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39595,7 +39594,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39606,7 +39605,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39617,7 +39616,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39628,7 +39627,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39639,7 +39638,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39650,7 +39649,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39661,7 +39660,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39683,10 +39682,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and MCU Prep: Deadpool & Wolverine are distinct reading sequences. The 10 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "mcu-prep-doctor-strange-2016",
@@ -39694,7 +39693,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39705,7 +39704,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39716,7 +39715,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39727,7 +39726,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39738,7 +39737,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39749,7 +39748,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39760,7 +39759,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39771,7 +39770,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39782,7 +39781,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39793,7 +39792,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39804,7 +39803,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39815,7 +39814,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39826,7 +39825,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39837,7 +39836,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39848,7 +39847,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39859,7 +39858,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39870,7 +39869,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39881,7 +39880,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39892,7 +39891,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39909,10 +39908,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Mephisto are distinct reading sequences. The 5 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "messiah-complex",
@@ -39932,10 +39931,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and X-Men: Messiah Complex are distinct reading sequences. The 11 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "messiah-war",
@@ -39951,10 +39950,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and X-Men: Messiah War are distinct reading sequences. The 7 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "midnight-massacre",
@@ -39962,7 +39961,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39973,7 +39972,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -39986,10 +39985,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Spider-Man: Miles Morales are distinct reading sequences. The 1 shared identity keeps its proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "minimum-carnage",
@@ -39997,7 +39996,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40145,10 +40144,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Modern X-Men Fast Track are distinct reading sequences. The 136 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "monsters-unleashed",
@@ -40156,7 +40155,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40167,7 +40166,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40178,7 +40177,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40189,7 +40188,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40200,7 +40199,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40211,7 +40210,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40222,7 +40221,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40251,10 +40250,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Namor (Sub-Mariner) are distinct reading sequences. The 17 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "nebula-reading-order",
@@ -40262,7 +40261,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40282,10 +40281,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and X-Men: Necrosha are distinct reading sequences. The 8 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "new-ultimate-universe",
@@ -40293,7 +40292,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40304,7 +40303,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40318,10 +40317,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Nick Fury and S.H.I.E.L.D. are distinct reading sequences. The 2 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "nightcrawler-best-of",
@@ -40346,10 +40345,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Best Nightcrawler Comics Reading List are distinct reading sequences. The 16 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "nova-reading-order",
@@ -40357,7 +40356,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40368,7 +40367,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40379,7 +40378,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40390,7 +40389,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40401,7 +40400,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40415,10 +40414,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Phalanx Covenant are distinct reading sequences. The 2 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "phalanx-reading-order",
@@ -40429,10 +40428,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Phalanx are distinct reading sequences. The 2 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "phoenix-saga",
@@ -40449,10 +40448,10 @@
         ],
         "relationship": "existing-subset",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "All 8 comics in Phoenix Saga were already present in the published Wolverine guide before either replacement. Retain this shorter independent selection and its issue order; neither corrected slot creates this containment.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "planet-hulk",
@@ -40460,7 +40459,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40471,7 +40470,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40482,7 +40481,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40505,10 +40504,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Professor X (Charles Xavier) are distinct reading sequences. The 11 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "punisher-reading-order",
@@ -40519,10 +40518,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Punisher are distinct reading sequences. The 2 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
@@ -40534,10 +40533,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Hulk (and She-Hulk, Red Hulk) are distinct reading sequences. The 3 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "realm-of-kings",
@@ -40545,7 +40544,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40556,7 +40555,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40567,7 +40566,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40578,7 +40577,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40589,7 +40588,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40600,7 +40599,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40611,7 +40610,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40622,7 +40621,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40633,7 +40632,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40644,7 +40643,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40669,10 +40668,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and X-Men: Second Coming are distinct reading sequences. The 13 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "secret-empire-event",
@@ -40683,10 +40682,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Both sequences contain the same two X-Men Gold editions; the event positions and the two existing Wolverine slots have exact service witnesses. Keep each occurrence in its source order with the same tracking identity. Installing shared progress is separately gated by the two-slot compatibility proof.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "secret-invasion",
@@ -40694,7 +40693,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40705,7 +40704,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40716,7 +40715,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40729,10 +40728,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Secret Wars (2015): Event and tie-ins are distinct reading sequences. The 1 shared identity keeps its proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "secret-wars-ii",
@@ -40742,10 +40741,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Secret Wars II are distinct reading sequences. The 1 shared identity keeps its proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "setup-to-modern-timeline",
@@ -40753,7 +40752,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40771,10 +40770,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Shadow King are distinct reading sequences. The 6 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "shadowland",
@@ -40782,7 +40781,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40795,10 +40794,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Shang-Chi / Master of Kung Fu are distinct reading sequences. The 1 shared identity keeps its proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "siege-dark-reign-prelude",
@@ -40806,7 +40805,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40817,7 +40816,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40828,7 +40827,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40846,10 +40845,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Silver Surfer are distinct reading sequences. The 6 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "sins-of-sinister",
@@ -40857,7 +40856,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40868,7 +40867,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40879,7 +40878,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40890,7 +40889,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40901,7 +40900,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40912,7 +40911,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40923,7 +40922,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40934,7 +40933,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40945,7 +40944,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40956,7 +40955,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40967,7 +40966,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40978,7 +40977,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -40989,7 +40988,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41000,7 +40999,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41011,7 +41010,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41022,7 +41021,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41065,10 +41064,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Apocalypse / X-Men: Age of Apocalypse are distinct reading sequences. The 31 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
@@ -41078,10 +41077,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and X-Men: Onslaught are distinct reading sequences. The 1 shared identity keeps its proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "the-death-of-ms-marvel",
@@ -41089,7 +41088,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41100,7 +41099,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41111,7 +41110,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41122,7 +41121,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41145,10 +41144,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Vision are distinct reading sequences. The 11 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "thor-best-of",
@@ -41156,7 +41155,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41167,7 +41166,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41178,7 +41177,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41189,7 +41188,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41200,7 +41199,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41211,7 +41210,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41229,10 +41228,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Venom are distinct reading sequences. The 6 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "venomverse",
@@ -41240,7 +41239,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41251,7 +41250,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41262,7 +41261,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41273,7 +41272,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41290,10 +41289,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and White Tiger: Ava Ayala are distinct reading sequences. The 5 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "winter-soldier-bucky-barnes-reading-order",
@@ -41310,10 +41309,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Bucky Barnes / Winter Soldier are distinct reading sequences. The 8 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "wolverine-goes-to-hell",
@@ -41331,10 +41330,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Wolverine Goes to Hell are distinct reading sequences. The 9 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "world-war-hulk",
@@ -41342,7 +41341,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41353,7 +41352,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41364,7 +41363,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41400,10 +41399,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and X-23 (Laura Kinney) are distinct reading sequences. The 24 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "x-cutioners-song",
@@ -41414,10 +41413,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and X-Cutioner's Song are distinct reading sequences. The 2 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "x-force-reading-order",
@@ -41493,10 +41492,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and X-Force are distinct reading sequences. The 67 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "x-men-age-of-x",
@@ -41504,7 +41503,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41520,10 +41519,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and X-Men: Battle of the Atom are distinct reading sequences. The 4 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "x-men-curse-of-the-mutants",
@@ -41531,7 +41530,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41555,10 +41554,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and X-Men: Divided We Stand are distinct reading sequences. The 12 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "x-men-extermination",
@@ -41572,10 +41571,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and X-Men: Extermination are distinct reading sequences. The 5 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "x-men-inferno",
@@ -41583,7 +41582,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41599,10 +41598,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and X-Men: Manifest Destiny are distinct reading sequences. The 4 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "x-men-nation-x",
@@ -41610,7 +41609,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41630,10 +41629,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and X-Men: Regenesis are distinct reading sequences. The 8 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "x-men-schism",
@@ -41641,7 +41640,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41652,7 +41651,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41663,7 +41662,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41674,7 +41673,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41685,7 +41684,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41696,7 +41695,7 @@
         "sharedIds": [],
         "relationship": "none",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "The compared source and current reading list have no tracking identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy"
@@ -41744,10 +41743,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and X-Men: Claremont Reading Order are distinct reading sequences. The 36 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "xmen-silver-age",
@@ -41762,10 +41761,10 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and X-Men: Silver Age Reading Order are distinct reading sequences. The 6 shared identities keep their proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       },
       {
         "orderId": "young-avengers-reading-order",
@@ -41775,20 +41774,12 @@
         ],
         "relationship": "partial",
         "decision": "approved",
-        "reviewedAt": "2026-11-27T02:45:50.294Z",
+        "reviewedAt": "2026-12-01T09:39:44Z",
         "rationale": "Wolverine and Young Avengers are distinct reading sequences. The 1 shared identity keeps its proper positions in both rather than merging or shortening the lists. Neither selection contains the other.",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GitHub Copilot (GPT-6.2 Astra), central reviewer independent of the product writer"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, claude-opus-5.5), independent model reviewer session 5226ce0d, separate from the lane writer"
       }
     ],
-    "sourceCounts": {
-      "sourceOccurrenceCount": 1328,
-      "sourceIdentityCount": 1272,
-      "includedIssueCount": 536,
-      "sourceGapCount": 736,
-      "repeatedSourceReferenceCount": 19,
-      "excludedSourceRowCount": 37
-    },
-    "approvalDigest": "04a640442f7cd76f1a831113d84304d3f86d4597d68015b34ddd70e1547ae615"
+    "approvalDigest": "f993cd4da20b57cdde5bcbbf448a29b060a19e9c34f6c935e7238c9bcea2e3dc"
   }
 }
