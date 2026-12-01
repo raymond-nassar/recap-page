@@ -48,6 +48,47 @@ const list = {
 const controls = (card) => descendants(card)
   .filter((node) => node.tag === 'button' || (node.tag === 'a' && node.href));
 
+test('timeline section heads can be omitted without removing years, cards or checkpoint destinations', () => {
+  const stories = [1998, 2000].map((year) => ({
+    key: `list:story-${year}`, name: `Story ${year}`,
+    lists: [{ ...list, id: `story-${year}`, timeline: year }],
+  }));
+  const sections = [{
+    key: 'opening', heading: 'Opening era', blurb: 'Old boxed description.',
+    from: 1998, to: 2000, stories,
+  }];
+  for (const sectionHead of [undefined, false]) {
+    const root = el('div');
+    presentation.renderTimelineSections(root, sections, {
+      showEmptyYears: true, sectionHead,
+      checkpoints: new Map([[stories[0].key, { key: 'opening', name: 'Opening section' }]]),
+    });
+    const all = descendants(root);
+    const era = all.find((node) => node.class === 'timeline-era');
+    const heads = all.filter((node) => node.class?.includes('timeline-era-head'));
+    const nodes = all.filter((node) => node.class === 'timeline-era-node');
+    assert.equal(heads.length, sectionHead === false ? 0 : 1);
+    assert.equal(nodes.length, heads.length);
+    assert.equal(era.tag, sectionHead === false ? 'div' : 'section');
+    assert.equal(era['aria-labelledby'], sectionHead === false ? undefined : 'timeline-era-opening');
+    if (sectionHead === false) {
+      assert.deepEqual(era.children.map((node) => node.class), ['timeline-year-list']);
+      assert.ok(!text(root).includes('Old boxed description.'));
+    } else {
+      assert.ok(text(heads[0]).includes('Old boxed description.'));
+    }
+    assert.deepEqual(all.filter((node) => node.class === 'catalog-card')
+      .map((node) => node.dataset.story), stories.map((story) => story.key));
+    assert.deepEqual(all.filter((node) => node.class === 'timeline-year-label')
+      .map((node) => node.text), ['1998', '2000']);
+    assert.equal(all.filter((node) => node.class === 'timeline-year-row is-empty').length, 1);
+    const checkpoint = all.find((node) => node.class === 'timeline-checkpoint');
+    assert.equal(checkpoint.id, 'timeline-section-opening');
+    assert.equal(checkpoint.tabindex, '-1');
+    assert.equal(checkpoint.text, 'Opening section');
+  }
+});
+
 test('Civil War II and Secret Empire parent cards carry Major event while Road and Standoff remain unbadged', () => {
   const raw = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
   const sections = eraSections(catalogEntries(modernTimelineLists(parseCatalog(raw).lists)));
