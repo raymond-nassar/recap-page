@@ -1923,6 +1923,9 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
   .timeline-year-marker.is-empty::after { top: .65rem; left: -1.9rem; }
   .timeline-year-list { gap: var(--space-5); }
 }
+/* Equal rows left 376px empty under Reign of X at 393px and 234px at 1280, so an era heads its row. */
+.timeline-year-cards:has(.timeline-family-era) { grid-auto-rows: auto; }
+.timeline-year-cards > .timeline-family-era { grid-column: 1 / -1; }
 
 .catalog-grid {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));

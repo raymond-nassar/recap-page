@@ -687,7 +687,7 @@ export function createCatalogView({
       presentation.renderTimelineSections(nodes.results, sections, {
         idPrefix: 'timeline',
         showEmptyYears: !narrowed,
-        sectionBlurb: true,
+        sectionHead: false,
         sectionLevel: 'h2',
         yearLevel: 'h3',
         cardLevel: 'h4',
