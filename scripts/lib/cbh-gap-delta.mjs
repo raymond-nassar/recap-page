@@ -6,7 +6,7 @@ import {
 } from '../vendor-orders.mjs';
 import { parseChecklist } from '../../src/js/lib/markdown.js';
 import {
-  digestCanonicalJson, validateApprovalDigest, validateMappingDigest,
+  CBH_SOURCE_PROVIDER, digestCanonicalJson, validateApprovalDigest, validateMappingDigest,
 } from './cbh-inventory.mjs';
 import { placeholderId } from './placeholder-id.mjs';
 import { mappedTrackingId, serviceIdentityFor } from './cbh-service-identity.mjs';
@@ -75,7 +75,14 @@ export async function preparePublishedCbhGapDelta({
   assert.equal(digestCanonicalJson(mapping.sourceGapResolutions), plan.transitionLedgerDigest,
     'Gap delta transitions differ from review');
   assert.match(plan.sourceApprovalBodyDigest, /^[a-f0-9]{64}$/u, 'Gap delta lacks the source review binding');
-  assert.equal(mapping.sourceProvider, 'comic-book-herald', 'Gap delta requires a CBH mapping');
+  // Mappings authored before sourceProvider existed omit it, and the inventory reads absence as
+  // Comic Book Herald; holding those to the CBH host keeps the same rule without rewriting them.
+  assert.equal(mapping.sourceProvider ?? CBH_SOURCE_PROVIDER.id, CBH_SOURCE_PROVIDER.id,
+    'Gap delta requires a CBH mapping');
+  if (mapping.sourceProvider == null) {
+    assert.ok(URL.canParse(mapping.sourceUrl)
+      && CBH_SOURCE_PROVIDER.hosts.includes(new URL(mapping.sourceUrl).host), 'Gap delta requires a CBH mapping');
+  }
   assert.equal(mapping.id, plan.id, 'Gap delta mapping names a different guide');
   assert.equal(new Date(generatedAt).toISOString(), generatedAt, 'Gap delta requires an exact generation timestamp');
 

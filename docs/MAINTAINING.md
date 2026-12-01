@@ -573,6 +573,17 @@ node scripts/author-cbh-packet.mjs --only=wolverine-reading-order --include-late
 The plan lives at `scripts/data/cbh-source-ledgers/wolverine-reading-order-identity-correction-v2/gap-delta-plan.json`.
 Do not use the full author or vendor output to replace this checklist or its payload.
 
+The same flag serves every guide in the route table at the top of that script, and each route fixes
+its own plan, peer set and source slots. The Bucky Barnes / Winter Soldier route replaces source
+position 405 only, with no peers, and reads a mapping that predates `sourceProvider` as Comic Book
+Herald only when its source address is on the Comic Book Herald host:
+
+```text
+node scripts/author-cbh-packet.mjs --only=winter-soldier-bucky-barnes-reading-order --include-later --wolverine-gap-delta=<reviewed-plan-sha256>
+```
+
+Its plan lives at `scripts/data/cbh-source-ledgers/winter-soldier-bucky-barnes-reading-order-identity-correction-v1/gap-delta-plan.json`.
+
 A local source can be a partition parent. Give it a `partitionFile`, set `catalog` to `false`,
 and keep the checked ledger under `scripts/data`. Before writing anything, the vendor validates
 source-position coverage, the pinned parent issue vector, child metadata, derived years, path order

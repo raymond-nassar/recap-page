@@ -1689,6 +1689,13 @@ test('Wolverine gap delta rejects incomplete peer scope and cannot reuse the his
     wolverineGapDeltaDigest: digest, wolverine18PeerEvidence: true, includeLater: true,
   }), /cannot be combined/);
   await assert.rejects(authorPacket([id]), /explicit reviewed correction route/);
+  const winterSoldier = 'winter-soldier-bucky-barnes-reading-order';
+  await assert.rejects(authorPacket([winterSoldier], {
+    wolverineGapDeltaDigest: digest, includeLater: true, peerIds: ['secret-wars-2015-event-tie-ins'],
+  }), /exact approved successor peer set/);
+  await assert.rejects(authorPacket(['runaways-reading-order'], {
+    wolverineGapDeltaDigest: digest, includeLater: true,
+  }), /one reviewed gap-delta guide/);
 });
 
 test('approved generic evidence stays current through named chronology insertion', () => {

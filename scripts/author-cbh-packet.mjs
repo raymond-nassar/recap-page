@@ -58,6 +58,21 @@ const WOLVERINE_GAP_DELTA_PEER_IDS = Object.freeze([
 const WOLVERINE_GAP_DELTA_PLAN = path.join(
   'scripts', 'data', 'cbh-source-ledgers', 'wolverine-reading-order-identity-correction-v2', 'gap-delta-plan.json',
 );
+// Each published guide gets its own reviewed plan, peer set and slot list, so approving one
+// correction can never widen the slots another guide's review covered.
+const GAP_DELTA_ROUTES = Object.freeze({
+  [WOLVERINE_ID]: Object.freeze({
+    plan: WOLVERINE_GAP_DELTA_PLAN,
+    peerIds: WOLVERINE_GAP_DELTA_PEER_IDS,
+    sourcePositions: Object.freeze([1206, 1207]),
+  }),
+  'winter-soldier-bucky-barnes-reading-order': Object.freeze({
+    plan: path.join('scripts', 'data', 'cbh-source-ledgers',
+      'winter-soldier-bucky-barnes-reading-order-identity-correction-v1', 'gap-delta-plan.json'),
+    peerIds: Object.freeze([]),
+    sourcePositions: Object.freeze([405]),
+  }),
+});
 const SHA256 = /^[a-f0-9]{64}$/u;
 const TYPHOGRAPHIC_DASHES = /[\u2013\u2014]/g;
 const LEGACY_UNREGISTERED_PACKET = Object.freeze({
@@ -633,12 +648,13 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
   if (wolverine18PeerEvidence) {
     assert(includeLater, 'Wolverine 18 peer evidence requires the approved --include-later scope');
   }
+  const gapDeltaRoute = wolverineGapDeltaDigest === null ? null : GAP_DELTA_ROUTES[packetIds[0]];
   if (wolverineGapDeltaDigest !== null) {
     assert(!wolverine18PeerEvidence, 'Wolverine correction routes cannot be combined');
     assert(SHA256.test(wolverineGapDeltaDigest), 'Wolverine gap delta requires the reviewed plan SHA-256');
-    assert(includeLater && packetIds.length === 1 && packetIds[0] === WOLVERINE_ID,
-      'Wolverine gap delta requires --only=wolverine-reading-order and --include-later');
-    assert(isDeepStrictEqual([...peerIds].sort(), [...WOLVERINE_GAP_DELTA_PEER_IDS].sort()),
+    assert(includeLater && packetIds.length === 1 && Object.hasOwn(GAP_DELTA_ROUTES, packetIds[0]),
+      'Gap delta requires --only=<one reviewed gap-delta guide> and --include-later');
+    assert(isDeepStrictEqual([...peerIds].sort(), [...gapDeltaRoute.peerIds].sort()),
       'Wolverine gap delta requires its exact approved successor peer set');
   }
   const peerEvidencePaths = wolverine18PeerEvidence
@@ -660,13 +676,14 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
       'Published Wolverine corrections require an explicit reviewed correction route');
   }
   let gapDeltaPaths;
-  if (wolverineGapDeltaDigest !== null) {
-    assert(publishedWolverine?.sourceFile && publishedWolverine.out,
-      'Wolverine gap delta requires the published checklist and payload');
+  if (gapDeltaRoute) {
+    const publishedTarget = initialManifest.lists.find(({ id }) => id === packetIds[0]);
+    assert(publishedTarget?.sourceFile && publishedTarget.out,
+      'Gap delta requires the published checklist and payload');
     gapDeltaPaths = {
-      plan: path.join(publicationRoot, WOLVERINE_GAP_DELTA_PLAN),
-      checklist: path.join(ordersDir, publishedWolverine.sourceFile),
-      payload: path.join(payloadDir, publishedWolverine.out),
+      plan: path.join(publicationRoot, gapDeltaRoute.plan),
+      checklist: path.join(ordersDir, publishedTarget.sourceFile),
+      payload: path.join(payloadDir, publishedTarget.out),
     };
   }
   const hasFrozenPacket = packetIds.some((id) => (
@@ -726,7 +743,7 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
     if (gapDeltaPaths) {
       const published = library.orderIssueIds.find((entry) => entry.id === id);
       assert(!published || isDeepStrictEqual(published.issueIds, selectedIssueIds(mapping)),
-        `${id} published issue vector differs from the reviewed Wolverine successor peer`);
+        `${id} published issue vector differs from the reviewed gap-delta successor peer`);
     }
     return mapping;
   }));
@@ -858,14 +875,16 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
       path.relative(publicationRoot, file).split(path.sep).join('/'),
     ).toString('utf8').replace(/\r\n/g, '\n'));
     const sha256 = (file) => createHash('sha256').update(lfBytes(file)).digest('hex');
-    assert(plan.schemaVersion === 2 && plan.id === WOLVERINE_ID && planDigest === wolverineGapDeltaDigest,
-      'Wolverine gap delta requires its separately reviewed version 2 plan');
-    assert(isDeepStrictEqual(plan.replacements.map(({ sourcePosition }) => sourcePosition), [1206, 1207]),
-      'Wolverine gap delta must retain the two reviewed source slots');
-    assert(sha256(mappingPath(WOLVERINE_ID)) === plan.approvedMappingFileSha256,
-      'Wolverine gap delta approved mapping bytes differ from review');
-    assert(sha256(path.join(overlapsDir, `${WOLVERINE_ID}.json`)) === plan.authoringReportFileSha256,
-      'Wolverine gap delta author report bytes differ from review');
+    const targetId = packetIds[0];
+    assert(plan.schemaVersion === 2 && plan.id === targetId && planDigest === wolverineGapDeltaDigest,
+      'Gap delta requires its separately reviewed version 2 plan');
+    assert(isDeepStrictEqual(plan.replacements.map(({ sourcePosition }) => sourcePosition),
+      [...gapDeltaRoute.sourcePositions]),
+    'Gap delta must retain exactly its reviewed source slots');
+    assert(sha256(mappingPath(targetId)) === plan.approvedMappingFileSha256,
+      'Gap delta approved mapping bytes differ from review');
+    assert(sha256(path.join(overlapsDir, `${targetId}.json`)) === plan.authoringReportFileSha256,
+      'Gap delta author report bytes differ from review');
     const { preparePublishedCbhGapDelta } = await import('./lib/cbh-gap-delta.mjs');
     const { checklist, payload } = await preparePublishedCbhGapDelta({
       payloadBytes: lfBytes(gapDeltaPaths.payload),

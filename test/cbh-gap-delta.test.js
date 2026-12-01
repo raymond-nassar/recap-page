@@ -197,6 +197,27 @@ test('CBH gap delta projects an exact service gap without provider receipts and 
   assert.match(result.checklist, /Atomic \(2020\) #1 <!-- mrt:source-occurrence=1 -->/);
 });
 
+test('CBH gap delta reads a mapping without sourceProvider as CBH only on the CBH host', async (t) => {
+  const f = await fixture(t, { serviceOnly: true });
+  delete f.mapping.sourceProvider;
+  f.mapping.sourceUrl = 'https://www.comicbookherald.com/atomic-reading-order/';
+  rebind(f);
+  const result = await preparePublishedCbhGapDelta({ ...inputFor(f), metadataCacheDir: undefined });
+  assert.equal(result.payload.items[0].issueId, viewerKey('28965'));
+  for (const change of [
+    (m) => { m.sourceUrl = 'https://example.com/atomic-reading-order/'; },
+    (m) => { delete m.sourceUrl; },
+    (m) => { m.sourceProvider = 'another-provider'; },
+  ]) {
+    const g = await fixture(t, { serviceOnly: true });
+    delete g.mapping.sourceProvider;
+    g.mapping.sourceUrl = 'https://www.comicbookherald.com/atomic-reading-order/';
+    change(g.mapping);
+    rebind(g);
+    await assert.rejects(() => preparePublishedCbhGapDelta(inputFor(g)), /requires a CBH mapping/);
+  }
+});
+
 test('CBH gap delta rejects mismatched service evidence, viewers, provider bindings and transition kinds', async (t) => {
   for (const change of [
     (f) => { f.plan.replacements[0].serviceIdentity.evidenceSha256 = 'e'.repeat(64); },
