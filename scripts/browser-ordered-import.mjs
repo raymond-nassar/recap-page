@@ -20,17 +20,22 @@ async function setup(page) {
     const real = window.fetch.bind(window);
     window.fetch = (input, options) => {
       const url = new URL(typeof input === 'string' ? input : input.url, location.href);
+      if (url.origin !== location.origin) window.__importRequests.push(url.pathname);
       if (url.pathname.endsWith('/search/issues')) {
         const q = url.searchParams.get('q');
         window.__importSearches.push(q);
         const id = q === 'Draft (2026) #4' ? 4 : q === 'Draft (2026) #5' ? 5 : 2093;
-        const items = [{ id, title: q === 'Middle' ? 'Matched (2026) #2' : q, issueNumber: '2' }];
+        const items = [{
+          id, title: q === 'Middle' ? 'Matched (2026) #2' : q, issueNumber: '2',
+          ...(q === 'Fixture #2' ? { title: 'Fixture (2021) #2', seriesName: 'Fixture (2021)' } : {}),
+        }];
         if (q === 'Middle') items.push({ id: 22, title: 'Alternative (2026) #2', issueNumber: '2' });
         return Promise.resolve(new Response(JSON.stringify({ items }), { headers: { 'Content-Type': 'application/json' } }));
       }
       if (url.origin === location.origin) return real(input, options);
       return Promise.reject(new TypeError('Import fixture blocks other external requests'));
     };
+    window.__importRequests = [];
     window.__importSearches = [];
     window.__importFault = null;
     const set = Storage.prototype.setItem;
@@ -96,6 +101,71 @@ async function discard(page) {
 
 export function importScenarios({ preparePage }) {
   return [
+    {
+      id: 'cbl-import-draft',
+      title: 'CBL input is parsed inertly and an explicit unique match never starts hydration',
+      async run(page, t) {
+        await setup(page);
+        const parsed = await page.evaluate(async () => {
+          const { parseCbl } = await import('/js/lib/cblImport.js');
+          const xml = '<ReadingList><!-- <!DOCTYPE allowed in a comment> --><Books>'
+            + '<Book Series="Fixture (&#x1F4D6;)" Number="2" Volume="2021" Year="2022"/>'
+            + '<Book Series="Fixture&#xA;[x]" Number="3"/><Book Series="Other" Number="1" Publisher="Other"/>'
+            + '</Books></ReadingList>';
+          const book = '<Book Series="Fixture" Number="2"/>';
+          const wrap = (content) => `<ReadingList><Books>${content}</Books></ReadingList>`;
+          const invalid = [
+            `<!DOCTYPE ReadingList>${wrap(book)}`, `<?xml-stylesheet href="https://example.test/"?>${wrap(book)}`,
+            wrap(book.repeat(10_001)), wrap('<TooDeep>'.repeat(33) + '</TooDeep>'.repeat(33)),
+            wrap(book.slice(0, -2)), wrap(''), wrap('<Book><Title></Book>'),
+          ];
+          return {
+            rows: parseCbl(xml),
+            maxRows: parseCbl(wrap(book.repeat(10_000))).length,
+            refused: invalid.map((value) => {
+              try { parseCbl(value); return false; } catch { return true; }
+            }),
+          };
+        });
+        t.check('XML preserves ordered rows and refuses declarations, processing instructions, caps and malformed text',
+          parsed.maxRows === 10_000 && parsed.refused.every(Boolean) && parsed.rows.map((row) => row.number).join() === '2,3,1'
+          && parsed.rows[0].series.codePointAt(9) === 0x1f4d6 && parsed.rows[1].lossy && parsed.rows[2].nonMarvel);
+        await page.evaluate(async () => {
+          const { encodeCblSource } = await import('/js/lib/cblImport.js');
+          const { DRAFT_FORMAT, DRAFT_VERSION, sourceOccurrences } = await import('/js/lib/importDraft.js');
+          const rawText = encodeCblSource({
+            filename: 'Fixture.cbl', name: 'Fixture', date: '2026-11-30', description: 'Synthetic source sentence.',
+          }, [{ series: 'Fixture', number: '2', start: '2021', year: null, lossy: false, nonMarvel: false }]);
+          const savedReader = JSON.parse(localStorage.getItem('mrt.state.v2'));
+          localStorage.setItem('mrt.import.draft.v1', JSON.stringify({
+            format: DRAFT_FORMAT, version: DRAFT_VERSION, rawText, occurrences: sourceOccurrences(rawText),
+            incarnation: 'fixture', revision: 'r1', previousSources: [],
+            destination: { id: 'from-cbl', name: 'Fixture', created: 1, newList: true, prefix: [] },
+            pending: null, paused: false, expected: null, readerToken: savedReader.writeToken ?? null,
+          }));
+        });
+        await page.goto(`${page.__origin}/?cbl-evidence=home`, { waitUntil: 'load' });
+        t.check('boot on Home with a retained CBL draft makes no metadata request',
+          await page.evaluate(() => window.__importRequests.length === 0));
+        await page.goto(`${page.__origin}/?cbl-evidence=import#/add-import`, { waitUntil: 'load' });
+        const find = '#import-report button[aria-label="Find match: Fixture (2021) #2"]';
+        await page.waitForSelector(find);
+        t.check('opening a retained CBL draft makes no metadata request', await page.evaluate(() => window.__importRequests.length === 0));
+        await click(page, find);
+        await page.waitForSelector('#import-report button[aria-label^="This one:"]');
+        let saved = await read(page);
+        t.check('even a single search result waits for selection beneath the approved warning',
+          !saved.draft.occurrences[0].applied
+          && await page.$eval('#import-report', (node) => node.textContent.includes('The details from this search could be wrong. Check them before choosing a comic.')));
+        await click(page, '#import-report button[aria-label^="This one:"]');
+        await page.waitForFunction(() => JSON.parse(localStorage.getItem('mrt.import.draft.v1')).occurrences[0].applied);
+        saved = await read(page);
+        t.check('Find match searches title plus number, and publication starts no automatic hydration',
+          await page.evaluate(() => window.__importRequests.join() === '/v1/search/issues' && window.__importSearches.join() === 'Fixture #2')
+          && saved.reader.lists['from-cbl'].itemIds.join() === '2093'
+          && saved.reader.lists['from-cbl'].description === 'Synthetic source sentence.');
+      },
+    },
     {
       id: 'ordered-import',
       title: 'Pasted gaps resolve at exact original positions with explicit duplicate provenance',

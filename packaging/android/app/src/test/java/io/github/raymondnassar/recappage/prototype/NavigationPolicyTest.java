@@ -42,6 +42,15 @@ public final class NavigationPolicyTest {
         check(!policy.isPopupAsset("index.html"), "No popup main app");
         check((origin + "/").equals(policy.restoredRoute("https://evil.example/#settings")), "Untrusted restore");
         check((origin + "/#data").equals(policy.restoredRoute(origin + "/index.html#data")), "Restore hash only");
+        check(policy.canPickCbl(origin + "/#/add-import", new String[] { ".cbl" }), "Local CBL import permits a document");
+        check(policy.canPickCbl(origin + "/index.html#/add-import", new String[] { ".CBL" }), "The explicit app page permits CBL");
+        for (String page : new String[] {
+                null, "#/add-import", "https://example.test/#/add-import", origin + "/#/data",
+                origin + "/open.html#/add-import", origin + "/?q=1#/add-import", origin + "/#/%61dd-import",
+        }) check(!policy.canPickCbl(page, new String[] { ".cbl" }), "CBL picker refuses a different page: " + page);
+        check(!policy.canPickCbl(origin + "/#/add-import", new String[] { ".json", ".cbl" }),
+                "Only the dedicated CBL input may use the wildcard provider filter");
+        check(!policy.canPickCbl(origin + "/#/add-import", new String[] { ".json" }), "JSON restores keep their own filter");
         check(!policy.isOfficialReader("https://read.marvel.com/#/book/1"), "#1601: no Marvel Unlimited reader handoff");
         check(policy.isOfficialReader("https://www.marvel.com/comics/issue/6482"), "Info page handoff kept");
         check(!policy.isOfficialReader("https://read.marvel.com.evil/#/book/1"), "Reader lookalike");

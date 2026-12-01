@@ -47,6 +47,44 @@ const rawIssue = (id) => ({
   seriesName: 'Paged',
 });
 
+test('CBL search uses one bounded, non-redirecting request and drops untrusted links and overrides', async () => {
+  const calls = [];
+  const api = new MarvelApi({
+    fetch: async (url, options) => {
+      calls.push({ url: new URL(url), options });
+      return Response.json({ items: [{
+        ...rawIssue(7), title: 'Fixture (2021) #1', seriesName: 'Fixture (2021)',
+        detailUrl: 'https://example.test/other', cover: { path: 'https://example.test/trace' },
+        digitalId: 99, read: true, availabilityOverride: true,
+      }] });
+    },
+  });
+  const result = await api.searchCblIssues('Fixture (2021)', { limit: 500 });
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].url.searchParams.get('q'), 'Fixture (2021)');
+  assert.equal(calls[0].url.searchParams.get('limit'), '200');
+  assert.equal(calls[0].options.redirect, 'error');
+  assert.equal(calls[0].options.credentials, 'omit');
+  assert.equal(calls[0].options.referrerPolicy, 'no-referrer');
+  assert.deepEqual(result.items[0], {
+    issueId: 7, title: 'Fixture (2021) #1', number: '7', seriesName: 'Fixture (2021)',
+    onSale: null, source: 'cbl',
+  });
+});
+
+test('CBL search stops on a 429, streaming overflow or an invalid item without a retry', async () => {
+  for (const [response, error] of [
+    [() => new Response(null, { status: 429 }), /429/],
+    [() => new Response(new Uint8Array(1024 * 1024 + 1)), /cbl-response-size/],
+    [() => Response.json({ items: [{ ...rawIssue(7), title: '<script>unsafe</script>' }] }), /cbl-response-item/],
+  ]) {
+    let requests = 0;
+    const api = new MarvelApi({ fetch: async () => { requests += 1; return response(); } });
+    await assert.rejects(() => api.searchCblIssues('Fixture (2021)'), error);
+    assert.equal(requests, 1);
+  }
+});
+
 test('a series search reads the vendored index rather than the API', async () => {
   const loadIndex = stubLoader(() => INDEX);
   const api = new MarvelApi({ loadIndex });

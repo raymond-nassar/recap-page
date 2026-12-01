@@ -10,8 +10,9 @@ import {
 } from './lib/model.js';
 import {
   DRAFT_FORMAT, DRAFT_VERSION, sourceOccurrences, listSignature, occurrenceIssue,
-  validateImportDraft, importProjection, pendingOutcome,
+  validateImportDraft, importProjection, pendingOutcome, cblChoice,
 } from './lib/importDraft.js';
+import { decodeCblSource, encodeCblSource, isCblSource, matchCblCatalog } from './lib/cblImport.js';
 import { isIosApp } from './lib/platform.js';
 import { reconcileIdentities } from './lib/identityReconcile.js';
 
@@ -263,30 +264,45 @@ export class ImportDraftStore {
   start(rawText, { listId = null, name = 'Imported Reading List' } = {}) {
     const expected = this.capture();
     return this.locked(expected, () => {
-      if (this.draft) throw new Error('A saved import draft already exists. Resume or export and discard it before starting another.');
-      const occurrences = sourceOccurrences(rawText, { preserveLegacyIdentityAnnotations: true });
-      if (!occurrences.length) throw new Error('Could not find any comics in that text.');
-      const list = listId ? this.reader.state.lists[listId] : null;
-      if (listId && !list) throw new Error('That destination no longer exists. Nothing was imported.');
-      const draft = {
-        format: DRAFT_FORMAT, version: DRAFT_VERSION, rawText, occurrences,
-        incarnation: newToken(), revision: newToken(), previousSources: [],
-        destination: {
-          id: list?.id ?? newToken(), created: list?.created ?? Date.now(),
-          name: list?.name ?? name, newList: !list, prefix: list ? [...list.itemIds] : [],
-        },
-        expected: listSignature(list), readerToken: this.reader.seenToken, paused: false, pending: null,
-      };
-      const prepared = this.write(draft);
-      if (!prepared.ok) return prepared;
-      return this.publish();
+      if (isCblSource(rawText)) throw new Error('Could not find any comics in that text.');
+      return this.prepareSource(rawText, { listId, name });
     });
+  }
+
+  startCbl({ source, rows, index, marvelOnly }, expected = this.capture()) {
+    return this.locked(expected, () => {
+      const rawText = encodeCblSource(source, rows);
+      const choiceFor = index && marvelOnly === true
+        ? (position) => cblChoice(matchCblCatalog(rows[position], index, true).automatic) : null;
+      return this.prepareSource(rawText, { listId: null, name: source.name, choiceFor });
+    });
+  }
+
+  prepareSource(rawText, { listId, name, choiceFor }) {
+    if (this.draft) throw new Error('A saved import draft already exists. Resume or export and discard it before starting another.');
+    const occurrences = sourceOccurrences(rawText, { preserveLegacyIdentityAnnotations: true });
+    if (!occurrences.length) throw new Error('Could not find any comics in that text.');
+    if (choiceFor) for (const entry of occurrences) entry.choice = choiceFor(entry.index);
+    const list = listId ? this.reader.state.lists[listId] : null;
+    if (listId && !list) throw new Error('That destination no longer exists. Nothing was imported.');
+    const draft = {
+      format: DRAFT_FORMAT, version: DRAFT_VERSION, rawText, occurrences,
+      incarnation: newToken(), revision: newToken(), previousSources: [],
+      destination: {
+        id: list?.id ?? newToken(), created: list?.created ?? Date.now(),
+        name: list?.name ?? name, newList: !list, prefix: list ? [...list.itemIds] : [],
+      },
+      expected: listSignature(list), readerToken: this.reader.seenToken, paused: false, pending: null,
+    };
+    const prepared = this.write(draft);
+    if (!prepared.ok) return prepared;
+    return this.publish();
   }
 
   resolve(index, candidate, expected) {
     return this.locked(expected, () => {
       if (!this.draft || this.draft.pending || this.draft.paused) throw new Error('Resume the saved draft before resolving a comic.');
-      const issue = normalizeIssue(candidate);
+      const issue = isCblSource(this.draft.rawText) ? cblChoice(candidate) : normalizeIssue(candidate);
       const entry = this.draft.occurrences[index];
       if (!entry || occurrenceIssue(entry) || !issue || issue.issueId <= 0) throw new Error('That selection is no longer an unresolved source position.');
       const occurrences = this.draft.occurrences.map((row, i) => i === index ? { ...row, choice: issue } : row);
@@ -308,7 +324,11 @@ export class ImportDraftStore {
     if (!indices.length) return { ok: true, readerSaved: false, added: 0, listId: draft.destination.id };
     const inputs = draft.occurrences.map(occurrenceIssue);
     const at = Date.now();
-    const operation = publishImportOccurrences(this.reader.state, draft, inputs, indices, at);
+    const cblImport = isCblSource(draft.rawText);
+    const description = cblImport ? decodeCblSource(draft.rawText).source.description : undefined;
+    const operation = publishImportOccurrences(this.reader.state, draft, inputs, indices, at, {
+      description, cblImport,
+    });
     const pending = {
       before: importProjection(this.reader.state, draft, indices),
       after: importProjection(operation.state, draft, indices),

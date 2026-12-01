@@ -24,6 +24,7 @@ import { labelledName } from '../lib/accname.js';
 import { appLinkFor } from '../lib/marvelComicsApp.js';
 import { wireFieldValidation } from './shared/field-validation.js';
 import { isIosApp } from '../lib/platform.js';
+import { cblIssueQuery, decodeCblSource, isCblSource } from '../lib/cblImport.js';
 
 const NAME_SEARCH_LIMIT = 40;
 const ISSUE_SEARCH_LIMIT = 50;
@@ -858,7 +859,8 @@ export function createAddView({
       : `Adding to: new ${DEFAULT_LIST_NAME}`;
   }
 
-  function unresolvedRow(entry, title = sourceDisplayTitle(entry.title)) {
+  function unresolvedRow(entry, cbl = null) {
+    const title = cbl ? entry.title : sourceDisplayTitle(entry.title);
     const row = el('div', { class: 'result' });
     const main = el('div', { class: 'result-main' }, [
       el('div', { class: 'result-title', text: title }),
@@ -871,12 +873,15 @@ export function createAddView({
       const expected = importDraft.capture();
       button.disabled = true;
       try {
-        const candidates = await search.issues(title, { limit: 25 });
+        const query = cbl ? cblIssueQuery(cbl) : title;
+        const candidates = !query ? [] : cbl
+          ? await search.cblIssues(query, { limit: 25 }) : await search.issues(query, { limit: 25 });
+        if (!row.isConnected || (cbl && row.closest('[hidden]'))) return;
         if (!importDraft.isCurrent(expected)) {
           showImportResult({ ok: false, error: 'The draft changed while searching. Review the current source; that result was not applied.' });
           return;
         }
-        const resolved = resolveUniqueExact(title, candidates);
+        const resolved = cbl ? { matches: candidates } : resolveUniqueExact(title, candidates);
         if (resolved.status === 'resolved') {
           showImportResult(await importDraft.resolve(entry.index, resolved.match, expected));
           return;
@@ -892,6 +897,11 @@ export function createAddView({
           return;
         }
         choices.append(el('p', { class: 'rail-hint', text: `Pick the right comic for “${title}”:` }));
+        const warning = cbl ? el('p', {
+          class: 'notice notice-warn', tabindex: '-1',
+          text: 'The details from this search could be wrong. Check them before choosing a comic.',
+        }) : null;
+        if (warning) choices.append(warning);
         for (const candidate of matches) {
           choices.append(el('div', { class: 'result' }, [
             el('div', { class: 'result-main' }, [
@@ -913,6 +923,7 @@ export function createAddView({
           ]));
         }
         row.replaceChildren(choices);
+        warning?.focus();
       } catch (error) {
         button.disabled = false;
         const why = friendly(error);
@@ -935,7 +946,7 @@ export function createAddView({
     if (result.ok && result.readerSaved && result.added > 0) {
       const transition = onNonEmptyListSave(result);
       importMessage = withSaveEducation(importMessage, transition);
-      hydrate(result.listId);
+      if (!isCblSource(importDraft.draft?.rawText)) hydrate(result.listId);
     }
     renderImportDraft();
     announce(importMessage);
@@ -949,8 +960,10 @@ export function createAddView({
     const renderKey = [importDraft.capture(), importMessage, importDraft.error, field.value];
     if (lastDraftRender && renderKey.every((value, index) => value === lastDraftRender[index])) return;
     const dirty = Boolean(field.value && field.value !== displayedSource);
-    if (draft && (!dirty || field.value === draft.rawText.replace(/\r\n?/g, '\n'))) {
-      field.value = draft.rawText;
+    const cbl = isCblSource(draft?.rawText) ? decodeCblSource(draft.rawText) : null;
+    const display = cbl ? draft.occurrences.map((entry) => entry.title).join('\n') : draft?.rawText;
+    if (draft && (!dirty || field.value === display.replace(/\r\n?/g, '\n'))) {
+      field.value = display;
       displayedSource = field.value;
       field.readOnly = true;
     } else if (!draft) {
@@ -970,7 +983,7 @@ export function createAddView({
       class: 'rail-hint',
       text: `Saved source: ${draft.occurrences.length} positions for ${draft.destination.name}. Original text is retained until you discard it. Reader and completion-history backups do not include this draft. Download its separate file in Backup & settings for a complete transfer.`,
     }));
-    if (dirty && field.value !== draft.rawText.replace(/\r\n?/g, '\n')) box.append(el('p', {
+    if (dirty && field.value !== display.replace(/\r\n?/g, '\n')) box.append(el('p', {
       class: 'notice notice-warn',
       text: isIosApp()
         ? 'This app also has unsaved text. It has not been replaced by the saved draft. Copy it before leaving.'
@@ -1003,7 +1016,9 @@ export function createAddView({
       },
     }));
     for (const entry of draft.occurrences) {
-      if (entry.issueId == null && !entry.choice && !draft.pending && !draft.paused) box.append(unresolvedRow(entry));
+      if (entry.issueId == null && !entry.choice && !draft.pending && !draft.paused) {
+        box.append(unresolvedRow(entry, cbl?.rows[entry.index]));
+      }
       else box.append(el('p', {
         class: 'rail-hint',
         text: `Position ${entry.index + 1} (line ${entry.line}): ${sourceDisplayTitle(entry.title)}. ${entry.applied ? 'Resolved, saved or already present.' : 'Retained; Resume reviews pending work.'}`,
@@ -1025,10 +1040,11 @@ export function createAddView({
     importMessage = '';
     importBusy = true;
     try {
-      showImportResult(importDraft.draft?.rawText === text ? await importDraft.resume() : await importDraft.start(text, {
-        listId: intoNew ? null : getActiveListId(),
-        name: (intoNew ? headings[0] || `Imported ${new Date().toLocaleDateString()}` : DEFAULT_LIST_NAME).slice(0, MAX_NAME),
-      }));
+      showImportResult((field.readOnly && field.value === displayedSource) || importDraft.draft?.rawText === text
+        ? await importDraft.resume() : await importDraft.start(text, {
+          listId: intoNew ? null : getActiveListId(),
+          name: (intoNew ? headings[0] || `Imported ${new Date().toLocaleDateString()}` : DEFAULT_LIST_NAME).slice(0, MAX_NAME),
+        }));
     } finally {
       importBusy = false;
     }

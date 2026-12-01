@@ -69,6 +69,11 @@ final class NavigationPolicy {
                 && uri.getRawQuery() == null;
     }
 
+    boolean canPickCbl(String value, String[] types) {
+        return types != null && types.length == 1 && ".cbl".equalsIgnoreCase(types[0])
+                && isAppPage(value) && "/add-import".equals(parse(value).getRawFragment());
+    }
+
     String restoredRoute(String value) {
         URI uri = parse(value);
         if (!isAppPage(value) || uri.getRawFragment() != null && uri.getRawFragment().length() > 2048) {
