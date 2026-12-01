@@ -101,7 +101,7 @@ export function beforeThorCorrectionIssueIds(ids) {
   return before;
 }
 
-function beforeSetupGuideDescriptionEntry(entry) {
+export function beforeSetupGuideDescriptionEntry(entry) {
   return entry.id === 'setup-to-modern-timeline' ? descriptionRevisions.undoEntry(entry) : entry;
 }
 
@@ -115,7 +115,6 @@ export function descriptionManifestAtReview(manifest, vectors, expectedDigest) {
 }
 
 export function beforeReadingListCorrectionEntry(entry) {
-  entry = beforeSetupGuideDescriptionEntry(entry);
   entry = beforeUltimateIntroEntry(entry);
   entry = beforeHickmanInterleaveEntry(entry);
   if (entry.id !== thorCorrection.id) return entry;
