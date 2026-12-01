@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T01:52:28.222Z",
+  "generatedAt": "2026-12-01T07:35:13.421Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -14062,6 +14062,38 @@
       "updatedAt": "2026-08-17T04:10:56.796Z"
     },
     {
+      "id": "avengers-disassembled-tie-ins",
+      "file": "avengers_disassembled_tie_ins.json",
+      "name": "Avengers Disassembled: Event and tie-ins",
+      "description": "The Avengers fall apart in a single terrible day. Read the whole story, including what happens to Thor, Iron Man, Captain America, Spider-Man and the Fantastic Four.",
+      "type": "event",
+      "depth": "complete",
+      "contains": [
+        "avengers-disassembled"
+      ],
+      "count": 34,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2004,
+      "coverIssueId": 532,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/4f5a50d019d82",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-2-disassembled/",
+      "sourceSection": "The Official Marvel Digital Comics Unlimited Event Reading Order",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-01T07:35:13.421Z"
+    },
+    {
       "id": "civil-war-avengers",
       "file": "civil_war_avengers.json",
       "name": "Civil War: Avengers and Aftermath Reading Order",
@@ -14724,6 +14756,38 @@
       "sourceOrigin": "Project-curated selection from Comic Book Herald's Dark Reign and Siege guides",
       "sourceLicense": null,
       "updatedAt": "2026-11-07T02:45:33.118Z"
+    },
+    {
+      "id": "siege-tie-ins",
+      "file": "siege_tie_ins.json",
+      "name": "Siege: Event and tie-ins",
+      "description": "Norman Osborn leads his Dark Avengers against Asgard. Read the full battle along with every tie-in that ends the Dark Reign.",
+      "type": "event",
+      "depth": "partial",
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "count": 38,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2010,
+      "coverIssueId": 30468,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/59c2d0c4a857a",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-01T07:35:13.421Z"
     },
     {
       "id": "doomwar",

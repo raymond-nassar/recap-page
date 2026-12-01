@@ -9100,6 +9100,26 @@
       "timeline": 2004
     },
     {
+      "id": "avengers-disassembled-tie-ins",
+      "name": "Avengers Disassembled: Event and tie-ins",
+      "description": "The Avengers fall apart in a single terrible day. Read the whole story, including what happens to Thor, Iron Man, Captain America, Spider-Man and the Fantastic Four.",
+      "type": "event",
+      "depth": "complete",
+      "beginner": false,
+      "coverIssueId": 532,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-2-disassembled/",
+      "sourceSection": "The Official Marvel Digital Comics Unlimited Event Reading Order",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "avengers_disassembled_tie_ins.json",
+      "expect": 34,
+      "timeline": 2004,
+      "sourceFile": "avengers-disassembled-tie-ins.md"
+    },
+    {
       "id": "civil-war-avengers",
       "storylines": true,
       "name": "Civil War: Avengers and Aftermath Reading Order",
@@ -9613,6 +9633,26 @@
       "expect": 107,
       "timeline": 2010,
       "coverIssueId": 30468
+    },
+    {
+      "id": "siege-tie-ins",
+      "name": "Siege: Event and tie-ins",
+      "description": "Norman Osborn leads his Dark Avengers against Asgard. Read the full battle along with every tie-in that ends the Dark Reign.",
+      "type": "event",
+      "depth": "partial",
+      "beginner": false,
+      "coverIssueId": 30468,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "siege_tie_ins.json",
+      "expect": 38,
+      "timeline": 2010,
+      "sourceFile": "siege-tie-ins.md"
     },
     {
       "id": "doomwar",
