@@ -1,0 +1,1516 @@
+{
+  "id": "siege-tie-ins",
+  "inventoryId": "siege",
+  "packetDigest": "6e4a75ecba6619f99573bfb6c836674c550fcd89993e7c5cc10e7bc48b39dd4a",
+  "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
+  "sourceSection": "The Complete Issue by Issue Reading Order List",
+  "sourceRetrievedAt": "2026-11-30",
+  "sourceRetrievalStatus": "retrieved",
+  "approvedSourceCount": 39,
+  "excludedSourceReferences": [
+    "Introductory prose",
+    "Siege trade reading order and its contents notes",
+    "Previous and Next links",
+    "Page support and reader interactions"
+  ],
+  "sourceOccurrenceCount": 39,
+  "sourceGaps": [
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Origins of the Siege #1",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Origins of Siege",
+      "seriesYear": 2009,
+      "issueNumber": "1",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-11-30",
+      "auditBasis": "The source places Origins of the Siege #1 third, between Avengers: The Initiative #31 and Siege #1. The vendored series index has no Origins of Siege series. Provider searches for Origins of Siege, Origins Siege and Siege Prologue returned 0 results, and Siege 2009 returned 5 results (Siege #1 to #4 and Siege: Storming Asgard) without an Origins one-shot. An independent bibliographic record retrieved on 2026-11-30 identifies the comic as Origins of Siege (2009) #1, Marvel issue 29929 in series 9174, published 2009-12-30, but the provider detail endpoint returned HTTP 404 for issue 29929 on 2026-11-30, as it did for the nearby id 29832. Without provider metadata the row cannot be published, so the position stays an open metadata gap. This bounds only these queries, not publication, provider-wide metadata or subscription availability.",
+      "evidenceSources": [
+        {
+          "kind": "bibliographic-issue",
+          "url": "https://www.marvelcomicsdb.com/comics/29929",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "bibliographic-series",
+          "url": "https://www.marvelcomicsdb.com/series/9174",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/issues/29832",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/issues/29929",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Origins%20of%20Siege",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Origins%20Siege",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Siege%202009",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Siege%20Prologue",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1629",
+          "retrievedAt": "2026-11-30"
+        }
+      ],
+      "evidenceDigest": "fcd3119cfca63ce9dbefa44d3e8a89fb79dd4c9aed6334dbd2e1504f4ff33b34"
+    }
+  ],
+  "reviewStatus": "pending-independent-review",
+  "proposedManifest": {
+    "id": "siege-tie-ins",
+    "name": "Siege: Event and tie-ins",
+    "description": "Norman Osborn leads his Dark Avengers against Asgard. Read the full battle along with every tie-in that ends the Dark Reign.",
+    "type": "event",
+    "depth": "partial",
+    "beginner": false,
+    "coverIssueId": 30468,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
+    "sourceSection": "The Complete Issue by Issue Reading Order List",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "siege_tie_ins.json",
+    "expect": 38,
+    "timeline": 2010,
+    "sourceFile": "siege-tie-ins.md"
+  },
+  "candidateMetadata": [
+    {
+      "id": 28078,
+      "title": "Siege: The Cabal",
+      "issueTitle": "Siege: The Cabal (2010) #1",
+      "seriesTitle": "Siege: The Cabal",
+      "apiSeriesName": "Siege: The Cabal (2010)",
+      "seriesId": 9057,
+      "issueNumber": "1",
+      "seriesYear": 2010,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/28078/siege_the_cabal_2010_1",
+      "onSaleDate": "2009-12-03T00:00:00+0000"
+    },
+    {
+      "id": 27548,
+      "title": "Avengers: The Initiative",
+      "issueTitle": "Avengers: The Initiative (2007) #31",
+      "seriesTitle": "Avengers: The Initiative",
+      "apiSeriesName": "Avengers: The Initiative (2007 - 2010)",
+      "seriesId": 1945,
+      "issueNumber": "31",
+      "seriesYear": 2007,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/27548/avengers_the_initiative_2007_31",
+      "onSaleDate": "2009-12-23T00:00:00+0000"
+    },
+    {
+      "id": 30468,
+      "title": "Siege",
+      "issueTitle": "Siege (2009) #1",
+      "seriesTitle": "Siege",
+      "apiSeriesName": "Siege (2009)",
+      "seriesId": 9178,
+      "issueNumber": "1",
+      "seriesYear": 2009,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/30468/siege_2009_1",
+      "onSaleDate": "2010-01-06T00:00:00+0000"
+    },
+    {
+      "id": 27549,
+      "title": "Avengers: The Initiative",
+      "issueTitle": "Avengers: The Initiative (2007) #32",
+      "seriesTitle": "Avengers: The Initiative",
+      "apiSeriesName": "Avengers: The Initiative (2007 - 2010)",
+      "seriesId": 1945,
+      "issueNumber": "32",
+      "seriesYear": 2007,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/27549/avengers_the_initiative_2007_32",
+      "onSaleDate": "2010-01-27T00:00:00+0000"
+    },
+    {
+      "id": 29594,
+      "title": "Dark Avengers",
+      "issueTitle": "Dark Avengers (2009) #13",
+      "seriesTitle": "Dark Avengers",
+      "apiSeriesName": "Dark Avengers (2009 - 2010)",
+      "seriesId": 6599,
+      "issueNumber": "13",
+      "seriesYear": 2009,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/29594/dark_avengers_2009_13",
+      "onSaleDate": "2010-01-20T00:00:00+0000"
+    },
+    {
+      "id": 24925,
+      "title": "Dark Wolverine",
+      "issueTitle": "Dark Wolverine (2009) #82",
+      "seriesTitle": "Dark Wolverine",
+      "apiSeriesName": "Dark Wolverine (2009 - 2010)",
+      "seriesId": 7707,
+      "issueNumber": "82",
+      "seriesYear": 2009,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/24925/dark_wolverine_2009_82",
+      "onSaleDate": "2010-01-20T00:00:00+0000"
+    },
+    {
+      "id": 29016,
+      "title": "New Avengers",
+      "issueTitle": "New Avengers (2004) #61",
+      "seriesTitle": "New Avengers",
+      "apiSeriesName": "New Avengers (2004 - 2010)",
+      "seriesId": 753,
+      "issueNumber": "61",
+      "seriesYear": 2004,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/29016/new_avengers_2004_61",
+      "onSaleDate": "2010-01-27T00:00:00+0000"
+    },
+    {
+      "id": 30192,
+      "title": "Siege: Embedded",
+      "issueTitle": "Siege: Embedded (2010) #1",
+      "seriesTitle": "Siege: Embedded",
+      "apiSeriesName": "Siege: Embedded (2010)",
+      "seriesId": 9184,
+      "issueNumber": "1",
+      "seriesYear": 2010,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/30192/siege_embedded_2010_1",
+      "onSaleDate": "2010-01-06T00:00:00+0000"
+    },
+    {
+      "id": 25887,
+      "title": "Siege: Storming Asgard - Heroes & Villains",
+      "issueTitle": "Siege: Storming Asgard - Heroes & Villains (2009) #1",
+      "seriesTitle": "Siege: Storming Asgard - Heroes & Villains",
+      "apiSeriesName": "Siege: Storming Asgard - Heroes & Villains (2009)",
+      "seriesId": 9195,
+      "issueNumber": "1",
+      "seriesYear": 2009,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/25887/siege_storming_asgard_-_heroes_villains_2009_1",
+      "onSaleDate": "2010-01-27T00:00:00+0000"
+    },
+    {
+      "id": 30469,
+      "title": "Siege",
+      "issueTitle": "Siege (2009) #2",
+      "seriesTitle": "Siege",
+      "apiSeriesName": "Siege (2009)",
+      "seriesId": 9178,
+      "issueNumber": "2",
+      "seriesYear": 2009,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/30469/siege_2009_2",
+      "onSaleDate": "2010-02-03T00:00:00+0000"
+    },
+    {
+      "id": 29816,
+      "title": "Avengers: The Initiative",
+      "issueTitle": "Avengers: The Initiative (2007) #33",
+      "seriesTitle": "Avengers: The Initiative",
+      "apiSeriesName": "Avengers: The Initiative (2007 - 2010)",
+      "seriesId": 1945,
+      "issueNumber": "33",
+      "seriesYear": 2007,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/29816/avengers_the_initiative_2007_33",
+      "onSaleDate": "2010-02-24T00:00:00+0000"
+    },
+    {
+      "id": 29595,
+      "title": "Dark Avengers",
+      "issueTitle": "Dark Avengers (2009) #14",
+      "seriesTitle": "Dark Avengers",
+      "apiSeriesName": "Dark Avengers (2009 - 2010)",
+      "seriesId": 6599,
+      "issueNumber": "14",
+      "seriesYear": 2009,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/29595/dark_avengers_2009_14",
+      "onSaleDate": "2010-02-17T00:00:00+0000"
+    },
+    {
+      "id": 24926,
+      "title": "Dark Wolverine",
+      "issueTitle": "Dark Wolverine (2009) #83",
+      "seriesTitle": "Dark Wolverine",
+      "apiSeriesName": "Dark Wolverine (2009 - 2010)",
+      "seriesId": 7707,
+      "issueNumber": "83",
+      "seriesYear": 2009,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/24926/dark_wolverine_2009_83",
+      "onSaleDate": "2010-02-24T00:00:00+0000"
+    },
+    {
+      "id": 29017,
+      "title": "New Avengers",
+      "issueTitle": "New Avengers (2004) #62",
+      "seriesTitle": "New Avengers",
+      "apiSeriesName": "New Avengers (2004 - 2010)",
+      "seriesId": 753,
+      "issueNumber": "62",
+      "seriesYear": 2004,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/29017/new_avengers_2004_62",
+      "onSaleDate": "2010-02-24T00:00:00+0000"
+    },
+    {
+      "id": 30193,
+      "title": "Siege: Embedded",
+      "issueTitle": "Siege: Embedded (2010) #2",
+      "seriesTitle": "Siege: Embedded",
+      "apiSeriesName": "Siege: Embedded (2010)",
+      "seriesId": 9184,
+      "issueNumber": "2",
+      "seriesYear": 2010,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/30193/siege_embedded_2010_2",
+      "onSaleDate": "2010-02-03T00:00:00+0000"
+    },
+    {
+      "id": 26694,
+      "title": "Thor",
+      "issueTitle": "Thor (2007) #607",
+      "seriesTitle": "Thor",
+      "apiSeriesName": "Thor (2007 - 2011)",
+      "seriesId": 2473,
+      "issueNumber": "607",
+      "seriesYear": 2007,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/26694/thor_2007_607",
+      "onSaleDate": "2010-02-24T00:00:00+0000"
+    },
+    {
+      "id": 29834,
+      "title": "Thunderbolts",
+      "issueTitle": "Thunderbolts (2006) #141",
+      "seriesTitle": "Thunderbolts",
+      "apiSeriesName": "Thunderbolts (2006 - 2012)",
+      "seriesId": 18527,
+      "issueNumber": "141",
+      "seriesYear": 2006,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/29834/thunderbolts_2006_141",
+      "onSaleDate": "2010-02-24T00:00:00+0000"
+    },
+    {
+      "id": 30470,
+      "title": "Siege",
+      "issueTitle": "Siege (2009) #3",
+      "seriesTitle": "Siege",
+      "apiSeriesName": "Siege (2009)",
+      "seriesId": 9178,
+      "issueNumber": "3",
+      "seriesYear": 2009,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/30470/siege_2009_3",
+      "onSaleDate": "2010-03-17T00:00:00+0000"
+    },
+    {
+      "id": 29817,
+      "title": "Avengers: The Initiative",
+      "issueTitle": "Avengers: The Initiative (2007) #34",
+      "seriesTitle": "Avengers: The Initiative",
+      "apiSeriesName": "Avengers: The Initiative (2007 - 2010)",
+      "seriesId": 1945,
+      "issueNumber": "34",
+      "seriesYear": 2007,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/29817/avengers_the_initiative_2007_34",
+      "onSaleDate": "2010-03-24T00:00:00+0000"
+    },
+    {
+      "id": 29596,
+      "title": "Dark Avengers",
+      "issueTitle": "Dark Avengers (2009) #15",
+      "seriesTitle": "Dark Avengers",
+      "apiSeriesName": "Dark Avengers (2009 - 2010)",
+      "seriesId": 6599,
+      "issueNumber": "15",
+      "seriesYear": 2009,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/29596/dark_avengers_2009_15",
+      "onSaleDate": "2010-03-17T00:00:00+0000"
+    },
+    {
+      "id": 30384,
+      "title": "Dark Wolverine",
+      "issueTitle": "Dark Wolverine (2009) #84",
+      "seriesTitle": "Dark Wolverine",
+      "apiSeriesName": "Dark Wolverine (2009 - 2010)",
+      "seriesId": 7707,
+      "issueNumber": "84",
+      "seriesYear": 2009,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/30384/dark_wolverine_2009_84",
+      "onSaleDate": "2010-03-31T00:00:00+0000"
+    },
+    {
+      "id": 29289,
+      "title": "The Mighty Avengers",
+      "issueTitle": "The Mighty Avengers (2007) #35",
+      "seriesTitle": "The Mighty Avengers",
+      "apiSeriesName": "The Mighty Avengers (2007 - 2010)",
+      "seriesId": 1866,
+      "issueNumber": "35",
+      "seriesYear": 2007,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/29289/the_mighty_avengers_2007_35",
+      "onSaleDate": "2010-03-24T00:00:00+0000"
+    },
+    {
+      "id": 29018,
+      "title": "New Avengers",
+      "issueTitle": "New Avengers (2004) #63",
+      "seriesTitle": "New Avengers",
+      "apiSeriesName": "New Avengers (2004 - 2010)",
+      "seriesId": 753,
+      "issueNumber": "63",
+      "seriesYear": 2004,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/29018/new_avengers_2004_63",
+      "onSaleDate": "2010-03-24T00:00:00+0000"
+    },
+    {
+      "id": 30484,
+      "title": "New Mutants",
+      "issueTitle": "New Mutants (2009) #11",
+      "seriesTitle": "New Mutants",
+      "apiSeriesName": "New Mutants (2009 - 2012)",
+      "seriesId": 7455,
+      "issueNumber": "11",
+      "seriesYear": 2009,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/30484/new_mutants_2009_11",
+      "onSaleDate": "2010-03-31T00:00:00+0000"
+    },
+    {
+      "id": 30194,
+      "title": "Siege: Embedded",
+      "issueTitle": "Siege: Embedded (2010) #3",
+      "seriesTitle": "Siege: Embedded",
+      "apiSeriesName": "Siege: Embedded (2010)",
+      "seriesId": 9184,
+      "issueNumber": "3",
+      "seriesYear": 2010,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/30194/siege_embedded_2010_3",
+      "onSaleDate": "2010-03-17T00:00:00+0000"
+    },
+    {
+      "id": 30570,
+      "title": "Thor",
+      "issueTitle": "Thor (2007) #608",
+      "seriesTitle": "Thor",
+      "apiSeriesName": "Thor (2007 - 2011)",
+      "seriesId": 2473,
+      "issueNumber": "608",
+      "seriesYear": 2007,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/30570/thor_2007_608",
+      "onSaleDate": "2010-03-24T00:00:00+0000"
+    },
+    {
+      "id": 29835,
+      "title": "Thunderbolts",
+      "issueTitle": "Thunderbolts (2006) #142",
+      "seriesTitle": "Thunderbolts",
+      "apiSeriesName": "Thunderbolts (2006 - 2012)",
+      "seriesId": 18527,
+      "issueNumber": "142",
+      "seriesYear": 2006,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/29835/thunderbolts_2006_142",
+      "onSaleDate": "2010-03-24T00:00:00+0000"
+    },
+    {
+      "id": 30471,
+      "title": "Siege",
+      "issueTitle": "Siege (2009) #4",
+      "seriesTitle": "Siege",
+      "apiSeriesName": "Siege (2009)",
+      "seriesId": 9178,
+      "issueNumber": "4",
+      "seriesYear": 2009,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/30471/siege_2009_4",
+      "onSaleDate": "2010-05-12T00:00:00+0000"
+    },
+    {
+      "id": 29931,
+      "title": "Avengers: The Initiative",
+      "issueTitle": "Avengers: The Initiative (2007) #35",
+      "seriesTitle": "Avengers: The Initiative",
+      "apiSeriesName": "Avengers: The Initiative (2007 - 2010)",
+      "seriesId": 1945,
+      "issueNumber": "35",
+      "seriesYear": 2007,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/29931/avengers_the_initiative_2007_35",
+      "onSaleDate": "2010-05-12T00:00:00+0000"
+    },
+    {
+      "id": 29933,
+      "title": "Dark Avengers",
+      "issueTitle": "Dark Avengers (2009) #16",
+      "seriesTitle": "Dark Avengers",
+      "apiSeriesName": "Dark Avengers (2009 - 2010)",
+      "seriesId": 6599,
+      "issueNumber": "16",
+      "seriesYear": 2009,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/29933/dark_avengers_2009_16",
+      "onSaleDate": "2010-05-12T00:00:00+0000"
+    },
+    {
+      "id": 35053,
+      "title": "Sentry: Fallen Sun",
+      "issueTitle": "Sentry: Fallen Sun (2010) #1",
+      "seriesTitle": "Sentry: Fallen Sun",
+      "apiSeriesName": "Sentry: Fallen Sun (2010)",
+      "seriesId": 12348,
+      "issueNumber": "1",
+      "seriesYear": 2010,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/35053/sentry_fallen_sun_2010_1",
+      "onSaleDate": "2010-05-12T00:00:00+0000"
+    },
+    {
+      "id": 29939,
+      "title": "The Mighty Avengers",
+      "issueTitle": "The Mighty Avengers (2007) #36",
+      "seriesTitle": "The Mighty Avengers",
+      "apiSeriesName": "The Mighty Avengers (2007 - 2010)",
+      "seriesId": 1866,
+      "issueNumber": "36",
+      "seriesYear": 2007,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/29939/the_mighty_avengers_2007_36",
+      "onSaleDate": "2010-04-28T00:00:00+0000"
+    },
+    {
+      "id": 29944,
+      "title": "New Avengers",
+      "issueTitle": "New Avengers (2004) #64",
+      "seriesTitle": "New Avengers",
+      "apiSeriesName": "New Avengers (2004 - 2010)",
+      "seriesId": 753,
+      "issueNumber": "64",
+      "seriesYear": 2004,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/29944/new_avengers_2004_64",
+      "onSaleDate": "2010-04-28T00:00:00+0000"
+    },
+    {
+      "id": 30195,
+      "title": "Siege: Embedded",
+      "issueTitle": "Siege: Embedded (2010) #4",
+      "seriesTitle": "Siege: Embedded",
+      "apiSeriesName": "Siege: Embedded (2010)",
+      "seriesId": 9184,
+      "issueNumber": "4",
+      "seriesYear": 2010,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/30195/siege_embedded_2010_4",
+      "onSaleDate": "2010-05-12T00:00:00+0000"
+    },
+    {
+      "id": 30571,
+      "title": "Thor",
+      "issueTitle": "Thor (2007) #609",
+      "seriesTitle": "Thor",
+      "apiSeriesName": "Thor (2007 - 2011)",
+      "seriesId": 2473,
+      "issueNumber": "609",
+      "seriesYear": 2007,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/30571/thor_2007_609",
+      "onSaleDate": "2010-04-28T00:00:00+0000"
+    },
+    {
+      "id": 30572,
+      "title": "Thor",
+      "issueTitle": "Thor (2007) #610",
+      "seriesTitle": "Thor",
+      "apiSeriesName": "Thor (2007 - 2011)",
+      "seriesId": 2473,
+      "issueNumber": "610",
+      "seriesYear": 2007,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/30572/thor_2007_610",
+      "onSaleDate": "2010-05-26T00:00:00+0000"
+    },
+    {
+      "id": 29862,
+      "title": "Thunderbolts",
+      "issueTitle": "Thunderbolts (2006) #143",
+      "seriesTitle": "Thunderbolts",
+      "apiSeriesName": "Thunderbolts (2006 - 2012)",
+      "seriesId": 18527,
+      "issueNumber": "143",
+      "seriesYear": 2006,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/29862/thunderbolts_2006_143",
+      "onSaleDate": "2010-04-28T00:00:00+0000"
+    },
+    {
+      "id": 31473,
+      "title": "New Avengers Finale",
+      "issueTitle": "New Avengers Finale (2010) #1",
+      "seriesTitle": "New Avengers Finale",
+      "apiSeriesName": "New Avengers Finale (2010)",
+      "seriesId": 9720,
+      "issueNumber": "1",
+      "seriesYear": 2010,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/31473/new_avengers_finale_2010_1",
+      "onSaleDate": "2010-05-12T00:00:00+0000"
+    }
+  ],
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Siege: The Cabal",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege: The Cabal",
+      "seriesYear": 2010,
+      "issueNumber": "1",
+      "seriesId": 9057,
+      "candidateIssueId": 28078,
+      "manualSeriesSelectionApproved": true,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "28078"
+      ],
+      "selectedIssueId": 28078,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/28078/siege_the_cabal_2010_1",
+      "resolvedIssueTitle": "Siege: The Cabal (2010) #1",
+      "note": "Marvel series 9057 (Siege: The Cabal (2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        28078
+      ]
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Avengers: The Initiative #31",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Avengers: The Initiative",
+      "seriesYear": 2007,
+      "issueNumber": "31",
+      "seriesId": 1945,
+      "candidateIssueId": 27548,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "27548"
+      ],
+      "selectedIssueId": 27548,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/27548/avengers_the_initiative_2007_31",
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #31",
+      "note": "Marvel series 1945 (Avengers: The Initiative (2007 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        27548
+      ]
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Siege #1",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege",
+      "seriesYear": 2009,
+      "issueNumber": "1",
+      "seriesId": 9178,
+      "candidateIssueId": 30468,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "30468"
+      ],
+      "selectedIssueId": 30468,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30468/siege_2009_1",
+      "resolvedIssueTitle": "Siege (2009) #1",
+      "note": "Marvel series 9178 (Siege (2009)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        30468
+      ]
+    },
+    {
+      "sourcePosition": 5,
+      "sourceIssueReference": "Avengers: The Initiative #32",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Avengers: The Initiative",
+      "seriesYear": 2007,
+      "issueNumber": "32",
+      "seriesId": 1945,
+      "candidateIssueId": 27549,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "27549"
+      ],
+      "selectedIssueId": 27549,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/27549/avengers_the_initiative_2007_32",
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #32",
+      "note": "Marvel series 1945 (Avengers: The Initiative (2007 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        27549
+      ]
+    },
+    {
+      "sourcePosition": 6,
+      "sourceIssueReference": "Dark Avengers #13",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Dark Avengers",
+      "seriesYear": 2009,
+      "issueNumber": "13",
+      "seriesId": 6599,
+      "candidateIssueId": 29594,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "29594"
+      ],
+      "selectedIssueId": 29594,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29594/dark_avengers_2009_13",
+      "resolvedIssueTitle": "Dark Avengers (2009) #13",
+      "note": "Marvel series 6599 (Dark Avengers (2009 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        29594
+      ]
+    },
+    {
+      "sourcePosition": 7,
+      "sourceIssueReference": "Dark Wolverine #82",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Dark Wolverine",
+      "seriesYear": 2009,
+      "issueNumber": "82",
+      "seriesId": 7707,
+      "candidateIssueId": 24925,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "24925"
+      ],
+      "selectedIssueId": 24925,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24925/dark_wolverine_2009_82",
+      "resolvedIssueTitle": "Dark Wolverine (2009) #82",
+      "note": "Marvel series 7707 (Dark Wolverine (2009 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        24925
+      ]
+    },
+    {
+      "sourcePosition": 8,
+      "sourceIssueReference": "New Avengers #61",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "New Avengers",
+      "seriesYear": 2004,
+      "issueNumber": "61",
+      "seriesId": 753,
+      "candidateIssueId": 29016,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "29016"
+      ],
+      "selectedIssueId": 29016,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29016/new_avengers_2004_61",
+      "resolvedIssueTitle": "New Avengers (2004) #61",
+      "note": "Marvel series 753 (New Avengers (2004 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        29016
+      ]
+    },
+    {
+      "sourcePosition": 9,
+      "sourceIssueReference": "Siege: Embedded #1",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege: Embedded",
+      "seriesYear": 2010,
+      "issueNumber": "1",
+      "seriesId": 9184,
+      "candidateIssueId": 30192,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "30192"
+      ],
+      "selectedIssueId": 30192,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30192/siege_embedded_2010_1",
+      "resolvedIssueTitle": "Siege: Embedded (2010) #1",
+      "note": "Marvel series 9184 (Siege: Embedded (2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        30192
+      ]
+    },
+    {
+      "sourcePosition": 10,
+      "sourceIssueReference": "Siege: Storming Asgard \u2013 Heroes & Villains",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege: Storming Asgard - Heroes & Villains",
+      "seriesYear": 2009,
+      "issueNumber": "1",
+      "seriesId": 9195,
+      "candidateIssueId": 25887,
+      "manualSeriesSelectionApproved": true,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "25887"
+      ],
+      "selectedIssueId": 25887,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/25887/siege_storming_asgard_-_heroes_villains_2009_1",
+      "resolvedIssueTitle": "Siege: Storming Asgard - Heroes & Villains (2009) #1",
+      "note": "Marvel series 9195 (Siege: Storming Asgard - Heroes & Villains (2009)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        25887
+      ]
+    },
+    {
+      "sourcePosition": 11,
+      "sourceIssueReference": "Siege #2",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege",
+      "seriesYear": 2009,
+      "issueNumber": "2",
+      "seriesId": 9178,
+      "candidateIssueId": 30469,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "30469"
+      ],
+      "selectedIssueId": 30469,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30469/siege_2009_2",
+      "resolvedIssueTitle": "Siege (2009) #2",
+      "note": "Marvel series 9178 (Siege (2009)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        30469
+      ]
+    },
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "Avengers: The Initiative #33",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Avengers: The Initiative",
+      "seriesYear": 2007,
+      "issueNumber": "33",
+      "seriesId": 1945,
+      "candidateIssueId": 29816,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "29816"
+      ],
+      "selectedIssueId": 29816,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29816/avengers_the_initiative_2007_33",
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #33",
+      "note": "Marvel series 1945 (Avengers: The Initiative (2007 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        29816
+      ]
+    },
+    {
+      "sourcePosition": 13,
+      "sourceIssueReference": "Dark Avengers #14",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Dark Avengers",
+      "seriesYear": 2009,
+      "issueNumber": "14",
+      "seriesId": 6599,
+      "candidateIssueId": 29595,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "29595"
+      ],
+      "selectedIssueId": 29595,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29595/dark_avengers_2009_14",
+      "resolvedIssueTitle": "Dark Avengers (2009) #14",
+      "note": "Marvel series 6599 (Dark Avengers (2009 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        29595
+      ]
+    },
+    {
+      "sourcePosition": 14,
+      "sourceIssueReference": "Dark Wolverine #83",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Dark Wolverine",
+      "seriesYear": 2009,
+      "issueNumber": "83",
+      "seriesId": 7707,
+      "candidateIssueId": 24926,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "24926"
+      ],
+      "selectedIssueId": 24926,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24926/dark_wolverine_2009_83",
+      "resolvedIssueTitle": "Dark Wolverine (2009) #83",
+      "note": "Marvel series 7707 (Dark Wolverine (2009 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        24926
+      ]
+    },
+    {
+      "sourcePosition": 15,
+      "sourceIssueReference": "New Avengers #62",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "New Avengers",
+      "seriesYear": 2004,
+      "issueNumber": "62",
+      "seriesId": 753,
+      "candidateIssueId": 29017,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "29017"
+      ],
+      "selectedIssueId": 29017,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29017/new_avengers_2004_62",
+      "resolvedIssueTitle": "New Avengers (2004) #62",
+      "note": "Marvel series 753 (New Avengers (2004 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        29017
+      ]
+    },
+    {
+      "sourcePosition": 16,
+      "sourceIssueReference": "Siege: Embedded #2",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege: Embedded",
+      "seriesYear": 2010,
+      "issueNumber": "2",
+      "seriesId": 9184,
+      "candidateIssueId": 30193,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "30193"
+      ],
+      "selectedIssueId": 30193,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30193/siege_embedded_2010_2",
+      "resolvedIssueTitle": "Siege: Embedded (2010) #2",
+      "note": "Marvel series 9184 (Siege: Embedded (2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        30193
+      ]
+    },
+    {
+      "sourcePosition": 17,
+      "sourceIssueReference": "Thor #607",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thor",
+      "seriesYear": 2007,
+      "issueNumber": "607",
+      "seriesId": 2473,
+      "candidateIssueId": 26694,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "26694"
+      ],
+      "selectedIssueId": 26694,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26694/thor_2007_607",
+      "resolvedIssueTitle": "Thor (2007) #607",
+      "note": "Marvel series 2473 (Thor (2007 - 2011)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        26694
+      ]
+    },
+    {
+      "sourcePosition": 18,
+      "sourceIssueReference": "Thunderbolts #141",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thunderbolts",
+      "seriesYear": 2006,
+      "issueNumber": "141",
+      "seriesId": 18527,
+      "candidateIssueId": 29834,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "29834"
+      ],
+      "selectedIssueId": 29834,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29834/thunderbolts_2006_141",
+      "resolvedIssueTitle": "Thunderbolts (2006) #141",
+      "note": "Marvel series 18527 (Thunderbolts (2006 - 2012)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        29834
+      ]
+    },
+    {
+      "sourcePosition": 19,
+      "sourceIssueReference": "Siege #3",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege",
+      "seriesYear": 2009,
+      "issueNumber": "3",
+      "seriesId": 9178,
+      "candidateIssueId": 30470,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "30470"
+      ],
+      "selectedIssueId": 30470,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30470/siege_2009_3",
+      "resolvedIssueTitle": "Siege (2009) #3",
+      "note": "Marvel series 9178 (Siege (2009)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        30470
+      ]
+    },
+    {
+      "sourcePosition": 20,
+      "sourceIssueReference": "Avengers: The Initiative #34",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Avengers: The Initiative",
+      "seriesYear": 2007,
+      "issueNumber": "34",
+      "seriesId": 1945,
+      "candidateIssueId": 29817,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "29817"
+      ],
+      "selectedIssueId": 29817,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29817/avengers_the_initiative_2007_34",
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #34",
+      "note": "Marvel series 1945 (Avengers: The Initiative (2007 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        29817
+      ]
+    },
+    {
+      "sourcePosition": 21,
+      "sourceIssueReference": "Dark Avengers #15",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Dark Avengers",
+      "seriesYear": 2009,
+      "issueNumber": "15",
+      "seriesId": 6599,
+      "candidateIssueId": 29596,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "29596"
+      ],
+      "selectedIssueId": 29596,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29596/dark_avengers_2009_15",
+      "resolvedIssueTitle": "Dark Avengers (2009) #15",
+      "note": "Marvel series 6599 (Dark Avengers (2009 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        29596
+      ]
+    },
+    {
+      "sourcePosition": 22,
+      "sourceIssueReference": "Dark Wolverine #84",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Dark Wolverine",
+      "seriesYear": 2009,
+      "issueNumber": "84",
+      "seriesId": 7707,
+      "candidateIssueId": 30384,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "30384"
+      ],
+      "selectedIssueId": 30384,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30384/dark_wolverine_2009_84",
+      "resolvedIssueTitle": "Dark Wolverine (2009) #84",
+      "note": "Marvel series 7707 (Dark Wolverine (2009 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        30384
+      ]
+    },
+    {
+      "sourcePosition": 23,
+      "sourceIssueReference": "Mighty Avengers #35",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "The Mighty Avengers",
+      "seriesYear": 2007,
+      "issueNumber": "35",
+      "seriesId": 1866,
+      "candidateIssueId": 29289,
+      "manualSeriesSelectionApproved": true,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "29289"
+      ],
+      "selectedIssueId": 29289,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29289/the_mighty_avengers_2007_35",
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #35",
+      "note": "Marvel series 1866 (The Mighty Avengers (2007 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        29289
+      ]
+    },
+    {
+      "sourcePosition": 24,
+      "sourceIssueReference": "New Avengers #63",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "New Avengers",
+      "seriesYear": 2004,
+      "issueNumber": "63",
+      "seriesId": 753,
+      "candidateIssueId": 29018,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "29018"
+      ],
+      "selectedIssueId": 29018,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29018/new_avengers_2004_63",
+      "resolvedIssueTitle": "New Avengers (2004) #63",
+      "note": "Marvel series 753 (New Avengers (2004 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        29018
+      ]
+    },
+    {
+      "sourcePosition": 25,
+      "sourceIssueReference": "New Mutants #11",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "New Mutants",
+      "seriesYear": 2009,
+      "issueNumber": "11",
+      "seriesId": 7455,
+      "candidateIssueId": 30484,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "30484"
+      ],
+      "selectedIssueId": 30484,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30484/new_mutants_2009_11",
+      "resolvedIssueTitle": "New Mutants (2009) #11",
+      "note": "Marvel series 7455 (New Mutants (2009 - 2012)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        30484
+      ]
+    },
+    {
+      "sourcePosition": 26,
+      "sourceIssueReference": "Siege: Embedded #3",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege: Embedded",
+      "seriesYear": 2010,
+      "issueNumber": "3",
+      "seriesId": 9184,
+      "candidateIssueId": 30194,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "30194"
+      ],
+      "selectedIssueId": 30194,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30194/siege_embedded_2010_3",
+      "resolvedIssueTitle": "Siege: Embedded (2010) #3",
+      "note": "Marvel series 9184 (Siege: Embedded (2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        30194
+      ]
+    },
+    {
+      "sourcePosition": 27,
+      "sourceIssueReference": "Thor #608",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thor",
+      "seriesYear": 2007,
+      "issueNumber": "608",
+      "seriesId": 2473,
+      "candidateIssueId": 30570,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "30570"
+      ],
+      "selectedIssueId": 30570,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30570/thor_2007_608",
+      "resolvedIssueTitle": "Thor (2007) #608",
+      "note": "Marvel series 2473 (Thor (2007 - 2011)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        30570
+      ]
+    },
+    {
+      "sourcePosition": 28,
+      "sourceIssueReference": "Thunderbolts #142",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thunderbolts",
+      "seriesYear": 2006,
+      "issueNumber": "142",
+      "seriesId": 18527,
+      "candidateIssueId": 29835,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "29835"
+      ],
+      "selectedIssueId": 29835,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29835/thunderbolts_2006_142",
+      "resolvedIssueTitle": "Thunderbolts (2006) #142",
+      "note": "Marvel series 18527 (Thunderbolts (2006 - 2012)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        29835
+      ]
+    },
+    {
+      "sourcePosition": 29,
+      "sourceIssueReference": "Siege #4",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege",
+      "seriesYear": 2009,
+      "issueNumber": "4",
+      "seriesId": 9178,
+      "candidateIssueId": 30471,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "30471"
+      ],
+      "selectedIssueId": 30471,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30471/siege_2009_4",
+      "resolvedIssueTitle": "Siege (2009) #4",
+      "note": "Marvel series 9178 (Siege (2009)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        30471
+      ]
+    },
+    {
+      "sourcePosition": 30,
+      "sourceIssueReference": "Avengers: The Initiative #35",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Avengers: The Initiative",
+      "seriesYear": 2007,
+      "issueNumber": "35",
+      "seriesId": 1945,
+      "candidateIssueId": 29931,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "29931"
+      ],
+      "selectedIssueId": 29931,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29931/avengers_the_initiative_2007_35",
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #35",
+      "note": "Marvel series 1945 (Avengers: The Initiative (2007 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        29931
+      ]
+    },
+    {
+      "sourcePosition": 31,
+      "sourceIssueReference": "Dark Avengers #16",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Dark Avengers",
+      "seriesYear": 2009,
+      "issueNumber": "16",
+      "seriesId": 6599,
+      "candidateIssueId": 29933,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "29933"
+      ],
+      "selectedIssueId": 29933,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29933/dark_avengers_2009_16",
+      "resolvedIssueTitle": "Dark Avengers (2009) #16",
+      "note": "Marvel series 6599 (Dark Avengers (2009 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        29933
+      ]
+    },
+    {
+      "sourcePosition": 32,
+      "sourceIssueReference": "Fallen (not official title at present)",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Sentry: Fallen Sun",
+      "seriesYear": 2010,
+      "issueNumber": "1",
+      "seriesId": 12348,
+      "candidateIssueId": 35053,
+      "manualSeriesSelectionApproved": true,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "35053"
+      ],
+      "selectedIssueId": 35053,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35053/sentry_fallen_sun_2010_1",
+      "resolvedIssueTitle": "Sentry: Fallen Sun (2010) #1",
+      "note": "Marvel series 12348 (Sentry: Fallen Sun (2010)) is the reviewed metadata series for this source reference. Owner identity decision: the source names only a placeholder, and the owner chose Sentry: Fallen Sun (2010) #1 for it.",
+      "status": "exact",
+      "selectedIssueIds": [
+        35053
+      ]
+    },
+    {
+      "sourcePosition": 33,
+      "sourceIssueReference": "Mighty Avengers #36",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "The Mighty Avengers",
+      "seriesYear": 2007,
+      "issueNumber": "36",
+      "seriesId": 1866,
+      "candidateIssueId": 29939,
+      "manualSeriesSelectionApproved": true,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "29939"
+      ],
+      "selectedIssueId": 29939,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29939/the_mighty_avengers_2007_36",
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #36",
+      "note": "Marvel series 1866 (The Mighty Avengers (2007 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        29939
+      ]
+    },
+    {
+      "sourcePosition": 34,
+      "sourceIssueReference": "New Avengers #64",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "New Avengers",
+      "seriesYear": 2004,
+      "issueNumber": "64",
+      "seriesId": 753,
+      "candidateIssueId": 29944,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "29944"
+      ],
+      "selectedIssueId": 29944,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29944/new_avengers_2004_64",
+      "resolvedIssueTitle": "New Avengers (2004) #64",
+      "note": "Marvel series 753 (New Avengers (2004 - 2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        29944
+      ]
+    },
+    {
+      "sourcePosition": 35,
+      "sourceIssueReference": "Siege: Embedded #4",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Siege: Embedded",
+      "seriesYear": 2010,
+      "issueNumber": "4",
+      "seriesId": 9184,
+      "candidateIssueId": 30195,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "30195"
+      ],
+      "selectedIssueId": 30195,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30195/siege_embedded_2010_4",
+      "resolvedIssueTitle": "Siege: Embedded (2010) #4",
+      "note": "Marvel series 9184 (Siege: Embedded (2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        30195
+      ]
+    },
+    {
+      "sourcePosition": 36,
+      "sourceIssueReference": "Thor #609",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thor",
+      "seriesYear": 2007,
+      "issueNumber": "609",
+      "seriesId": 2473,
+      "candidateIssueId": 30571,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "30571"
+      ],
+      "selectedIssueId": 30571,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30571/thor_2007_609",
+      "resolvedIssueTitle": "Thor (2007) #609",
+      "note": "Marvel series 2473 (Thor (2007 - 2011)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        30571
+      ]
+    },
+    {
+      "sourcePosition": 37,
+      "sourceIssueReference": "Thor #610",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thor",
+      "seriesYear": 2007,
+      "issueNumber": "610",
+      "seriesId": 2473,
+      "candidateIssueId": 30572,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "30572"
+      ],
+      "selectedIssueId": 30572,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30572/thor_2007_610",
+      "resolvedIssueTitle": "Thor (2007) #610",
+      "note": "Marvel series 2473 (Thor (2007 - 2011)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        30572
+      ]
+    },
+    {
+      "sourcePosition": 38,
+      "sourceIssueReference": "Thunderbolts #143",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thunderbolts",
+      "seriesYear": 2006,
+      "issueNumber": "143",
+      "seriesId": 18527,
+      "candidateIssueId": 29862,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "29862"
+      ],
+      "selectedIssueId": 29862,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29862/thunderbolts_2006_143",
+      "resolvedIssueTitle": "Thunderbolts (2006) #143",
+      "note": "Marvel series 18527 (Thunderbolts (2006 - 2012)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        29862
+      ]
+    },
+    {
+      "sourcePosition": 39,
+      "sourceIssueReference": "New Avengers Finale One-Shot",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "New Avengers Finale",
+      "seriesYear": 2010,
+      "issueNumber": "1",
+      "seriesId": 9720,
+      "candidateIssueId": 31473,
+      "manualSeriesSelectionApproved": true,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "31473"
+      ],
+      "selectedIssueId": 31473,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31473/new_avengers_finale_2010_1",
+      "resolvedIssueTitle": "New Avengers Finale (2010) #1",
+      "note": "Marvel series 9720 (New Avengers Finale (2010)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        31473
+      ]
+    }
+  ],
+  "mappingDigest": "974eb76b9dbe856633a749089ead13ac405e5ff7b056e7bb489a66bd8b6bbbfd"
+}

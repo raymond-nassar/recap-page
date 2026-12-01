@@ -1,0 +1,1301 @@
+{
+  "id": "avengers-disassembled-tie-ins",
+  "inventoryId": "avengers-disassembled",
+  "packetDigest": "512e62476b01f2cfd90a4d754459906a3ade04ca46a986e1f3386e3e6a99aaa8",
+  "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-2-disassembled/",
+  "sourceSection": "The Official Marvel Digital Comics Unlimited Event Reading Order",
+  "sourceRetrievedAt": "2026-11-30",
+  "sourceRetrievalStatus": "retrieved",
+  "approvedSourceCount": 34,
+  "excludedSourceReferences": [
+    "Introductory prose",
+    "Preceding Avengers Disassembled trade reading timeline and its notes",
+    "Italic notes after the checklist, including the Fantastic Four and Excalibur pointers",
+    "Previously and Next links",
+    "Page support and reader interactions"
+  ],
+  "reviewStatus": "pending-independent-review",
+  "proposedManifest": {
+    "id": "avengers-disassembled-tie-ins",
+    "name": "Avengers Disassembled: Event and tie-ins",
+    "description": "The Avengers fall apart in a single terrible day. Read the whole story, including what happens to Thor, Iron Man, Captain America, Spider-Man and the Fantastic Four.",
+    "type": "event",
+    "depth": "complete",
+    "beginner": false,
+    "coverIssueId": 532,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-2-disassembled/",
+    "sourceSection": "The Official Marvel Digital Comics Unlimited Event Reading Order",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "avengers_disassembled_tie_ins.json",
+    "expect": 34,
+    "timeline": 2004,
+    "sourceFile": "avengers-disassembled-tie-ins.md"
+  },
+  "candidateMetadata": [
+    {
+      "id": 685,
+      "title": "Thor",
+      "issueTitle": "Thor (1998) #80",
+      "seriesTitle": "Thor",
+      "apiSeriesName": "Thor (1998 - 2004)",
+      "seriesId": 581,
+      "issueNumber": "80",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/685/thor_1998_80",
+      "onSaleDate": "2004-08-01T00:00:00+0000"
+    },
+    {
+      "id": 715,
+      "title": "Thor",
+      "issueTitle": "Thor (1998) #81",
+      "seriesTitle": "Thor",
+      "apiSeriesName": "Thor (1998 - 2004)",
+      "seriesId": 581,
+      "issueNumber": "81",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/715/thor_1998_81",
+      "onSaleDate": "2004-08-01T00:00:00+0000"
+    },
+    {
+      "id": 599,
+      "title": "Thor",
+      "issueTitle": "Thor (1998) #82",
+      "seriesTitle": "Thor",
+      "apiSeriesName": "Thor (1998 - 2004)",
+      "seriesId": 581,
+      "issueNumber": "82",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/599/thor_1998_82",
+      "onSaleDate": "2004-09-01T00:00:00+0000"
+    },
+    {
+      "id": 567,
+      "title": "Thor",
+      "issueTitle": "Thor (1998) #83",
+      "seriesTitle": "Thor",
+      "apiSeriesName": "Thor (1998 - 2004)",
+      "seriesId": 581,
+      "issueNumber": "83",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/567/thor_1998_83",
+      "onSaleDate": "2004-10-01T00:00:00+0000"
+    },
+    {
+      "id": 795,
+      "title": "Thor",
+      "issueTitle": "Thor (1998) #84",
+      "seriesTitle": "Thor",
+      "apiSeriesName": "Thor (1998 - 2004)",
+      "seriesId": 581,
+      "issueNumber": "84",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/795/thor_1998_84",
+      "onSaleDate": "2004-11-01T00:00:00+0000"
+    },
+    {
+      "id": 875,
+      "title": "Thor",
+      "issueTitle": "Thor (1998) #85",
+      "seriesTitle": "Thor",
+      "apiSeriesName": "Thor (1998 - 2004)",
+      "seriesId": 581,
+      "issueNumber": "85",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/875/thor_1998_85",
+      "onSaleDate": "2004-12-01T00:00:00+0000"
+    },
+    {
+      "id": 698,
+      "title": "Iron Man",
+      "issueTitle": "Iron Man (1998) #84",
+      "seriesTitle": "Iron Man",
+      "apiSeriesName": "Iron Man (1998 - 2004)",
+      "seriesId": 2572,
+      "issueNumber": "84",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/698/iron_man_1998_84",
+      "onSaleDate": "2004-06-09T00:00:00+0000"
+    },
+    {
+      "id": 738,
+      "title": "Iron Man",
+      "issueTitle": "Iron Man (1998) #85",
+      "seriesTitle": "Iron Man",
+      "apiSeriesName": "Iron Man (1998 - 2004)",
+      "seriesId": 2572,
+      "issueNumber": "85",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/738/iron_man_1998_85",
+      "onSaleDate": "2004-06-30T00:00:00+0000"
+    },
+    {
+      "id": 702,
+      "title": "Spectacular Spider-Man",
+      "issueTitle": "Spectacular Spider-Man (2003) #15",
+      "seriesTitle": "Spectacular Spider-Man",
+      "apiSeriesName": "Spectacular Spider-Man (2003 - 2005)",
+      "seriesId": 556,
+      "issueNumber": "15",
+      "seriesYear": 2003,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/702/spectacular_spider-man_2003_15",
+      "onSaleDate": "2004-08-01T00:00:00+0000"
+    },
+    {
+      "id": 741,
+      "title": "Spectacular Spider-Man",
+      "issueTitle": "Spectacular Spider-Man (2003) #16",
+      "seriesTitle": "Spectacular Spider-Man",
+      "apiSeriesName": "Spectacular Spider-Man (2003 - 2005)",
+      "seriesId": 556,
+      "issueNumber": "16",
+      "seriesYear": 2003,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/741/spectacular_spider-man_2003_16",
+      "onSaleDate": "2004-08-01T00:00:00+0000"
+    },
+    {
+      "id": 552,
+      "title": "Spectacular Spider-Man",
+      "issueTitle": "Spectacular Spider-Man (2003) #17",
+      "seriesTitle": "Spectacular Spider-Man",
+      "apiSeriesName": "Spectacular Spider-Man (2003 - 2005)",
+      "seriesId": 556,
+      "issueNumber": "17",
+      "seriesYear": 2003,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/552/spectacular_spider-man_2003_17",
+      "onSaleDate": "2004-09-01T00:00:00+0000"
+    },
+    {
+      "id": 587,
+      "title": "Spectacular Spider-Man",
+      "issueTitle": "Spectacular Spider-Man (2003) #18",
+      "seriesTitle": "Spectacular Spider-Man",
+      "apiSeriesName": "Spectacular Spider-Man (2003 - 2005)",
+      "seriesId": 556,
+      "issueNumber": "18",
+      "seriesYear": 2003,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/587/spectacular_spider-man_2003_18",
+      "onSaleDate": "2004-10-01T00:00:00+0000"
+    },
+    {
+      "id": 814,
+      "title": "Spectacular Spider-Man",
+      "issueTitle": "Spectacular Spider-Man (2003) #19",
+      "seriesTitle": "Spectacular Spider-Man",
+      "apiSeriesName": "Spectacular Spider-Man (2003 - 2005)",
+      "seriesId": 556,
+      "issueNumber": "19",
+      "seriesYear": 2003,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/814/spectacular_spider-man_2003_19",
+      "onSaleDate": "2004-11-01T00:00:00+0000"
+    },
+    {
+      "id": 885,
+      "title": "Spectacular Spider-Man",
+      "issueTitle": "Spectacular Spider-Man (2003) #20",
+      "seriesTitle": "Spectacular Spider-Man",
+      "apiSeriesName": "Spectacular Spider-Man (2003 - 2005)",
+      "seriesId": 556,
+      "issueNumber": "20",
+      "seriesYear": 2003,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/885/spectacular_spider-man_2003_20",
+      "onSaleDate": "2004-12-01T00:00:00+0000"
+    },
+    {
+      "id": 605,
+      "title": "Captain America & the Falcon",
+      "issueTitle": "Captain America & the Falcon (2004) #5",
+      "seriesTitle": "Captain America & the Falcon",
+      "apiSeriesName": "Captain America & the Falcon (2004 - 2005)",
+      "seriesId": 716,
+      "issueNumber": "5",
+      "seriesYear": 2004,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/605/captain_america_the_falcon_2004_5",
+      "onSaleDate": "2004-07-07T00:00:00+0000"
+    },
+    {
+      "id": 573,
+      "title": "Captain America & the Falcon",
+      "issueTitle": "Captain America & the Falcon (2004) #6",
+      "seriesTitle": "Captain America & the Falcon",
+      "apiSeriesName": "Captain America & the Falcon (2004 - 2005)",
+      "seriesId": 716,
+      "issueNumber": "6",
+      "seriesYear": 2004,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/573/captain_america_the_falcon_2004_6",
+      "onSaleDate": "2004-08-04T00:00:00+0000"
+    },
+    {
+      "id": 784,
+      "title": "Captain America & the Falcon",
+      "issueTitle": "Captain America & the Falcon (2004) #7",
+      "seriesTitle": "Captain America & the Falcon",
+      "apiSeriesName": "Captain America & the Falcon (2004 - 2005)",
+      "seriesId": 716,
+      "issueNumber": "7",
+      "seriesYear": 2004,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/784/captain_america_the_falcon_2004_7",
+      "onSaleDate": "2004-09-01T00:00:00+0000"
+    },
+    {
+      "id": 595,
+      "title": "Captain America",
+      "issueTitle": "Captain America (2002) #29",
+      "seriesTitle": "Captain America",
+      "apiSeriesName": "Captain America (2002 - 2004)",
+      "seriesId": 485,
+      "issueNumber": "29",
+      "seriesYear": 2002,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/595/captain_america_2002_29",
+      "onSaleDate": "2004-07-14T00:00:00+0000"
+    },
+    {
+      "id": 532,
+      "title": "Avengers",
+      "issueTitle": "Avengers (1998) #500",
+      "seriesTitle": "Avengers",
+      "apiSeriesName": "Avengers (1998 - 2004)",
+      "seriesId": 354,
+      "issueNumber": "500",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/532/avengers_1998_500",
+      "onSaleDate": "2004-09-02T00:00:00+0000"
+    },
+    {
+      "id": 585,
+      "title": "Iron Man",
+      "issueTitle": "Iron Man (1998) #86",
+      "seriesTitle": "Iron Man",
+      "apiSeriesName": "Iron Man (1998 - 2004)",
+      "seriesId": 2572,
+      "issueNumber": "86",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/585/iron_man_1998_86",
+      "onSaleDate": "2004-07-14T00:00:00+0000"
+    },
+    {
+      "id": 767,
+      "title": "Avengers",
+      "issueTitle": "Avengers (1998) #501",
+      "seriesTitle": "Avengers",
+      "apiSeriesName": "Avengers (1998 - 2004)",
+      "seriesId": 354,
+      "issueNumber": "501",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/767/avengers_1998_501",
+      "onSaleDate": "2004-09-09T00:00:00+0000"
+    },
+    {
+      "id": 845,
+      "title": "Avengers",
+      "issueTitle": "Avengers (1998) #502",
+      "seriesTitle": "Avengers",
+      "apiSeriesName": "Avengers (1998 - 2004)",
+      "seriesId": 354,
+      "issueNumber": "502",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/845/avengers_1998_502",
+      "onSaleDate": "2004-09-22T00:00:00+0000"
+    },
+    {
+      "id": 514,
+      "title": "Captain America",
+      "issueTitle": "Captain America (2002) #30",
+      "seriesTitle": "Captain America",
+      "apiSeriesName": "Captain America (2002 - 2004)",
+      "seriesId": 485,
+      "issueNumber": "30",
+      "seriesYear": 2002,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/514/captain_america_2002_30",
+      "onSaleDate": "2004-08-11T00:00:00+0000"
+    },
+    {
+      "id": 801,
+      "title": "Captain America",
+      "issueTitle": "Captain America (2002) #31",
+      "seriesTitle": "Captain America",
+      "apiSeriesName": "Captain America (2002 - 2004)",
+      "seriesId": 485,
+      "issueNumber": "31",
+      "seriesYear": 2002,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/801/captain_america_2002_31",
+      "onSaleDate": "2004-09-08T00:00:00+0000"
+    },
+    {
+      "id": 893,
+      "title": "Captain America",
+      "issueTitle": "Captain America (2002) #32",
+      "seriesTitle": "Captain America",
+      "apiSeriesName": "Captain America (2002 - 2004)",
+      "seriesId": 485,
+      "issueNumber": "32",
+      "seriesYear": 2002,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/893/captain_america_2002_32",
+      "onSaleDate": "2004-10-13T00:00:00+0000"
+    },
+    {
+      "id": 923,
+      "title": "Avengers",
+      "issueTitle": "Avengers (1998) #503",
+      "seriesTitle": "Avengers",
+      "apiSeriesName": "Avengers (1998 - 2004)",
+      "seriesId": 354,
+      "issueNumber": "503",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/923/avengers_1998_503",
+      "onSaleDate": "2004-11-03T00:00:00+0000"
+    },
+    {
+      "id": 557,
+      "title": "Iron Man",
+      "issueTitle": "Iron Man (1998) #87",
+      "seriesTitle": "Iron Man",
+      "apiSeriesName": "Iron Man (1998 - 2004)",
+      "seriesId": 2572,
+      "issueNumber": "87",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/557/iron_man_1998_87",
+      "onSaleDate": "2004-08-11T00:00:00+0000"
+    },
+    {
+      "id": 816,
+      "title": "Iron Man",
+      "issueTitle": "Iron Man (1998) #88",
+      "seriesTitle": "Iron Man",
+      "apiSeriesName": "Iron Man (1998 - 2004)",
+      "seriesId": 2572,
+      "issueNumber": "88",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/816/iron_man_1998_88",
+      "onSaleDate": "2004-09-15T00:00:00+0000"
+    },
+    {
+      "id": 896,
+      "title": "Iron Man",
+      "issueTitle": "Iron Man (1998) #89",
+      "seriesTitle": "Iron Man",
+      "apiSeriesName": "Iron Man (1998 - 2004)",
+      "seriesId": 2572,
+      "issueNumber": "89",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/896/iron_man_1998_89",
+      "onSaleDate": "2004-10-13T00:00:00+0000"
+    },
+    {
+      "id": 90,
+      "title": "AVENGERS FINALE 1",
+      "issueTitle": "AVENGERS FINALE 1 (2004) #1",
+      "seriesTitle": "AVENGERS FINALE 1",
+      "apiSeriesName": "AVENGERS FINALE 1 (2004)",
+      "seriesId": 829,
+      "issueNumber": "1",
+      "seriesYear": 2004,
+      "manualSeriesSelection": true,
+      "manualSeriesSelectionApproved": true,
+      "detailUrl": "https://www.marvel.com/comics/issue/90/avengers_finale_1_2004_1",
+      "onSaleDate": "2005-01-01T00:00:00+0000"
+    },
+    {
+      "id": 748,
+      "title": "Fantastic Four",
+      "issueTitle": "Fantastic Four (1998) #517",
+      "seriesTitle": "Fantastic Four",
+      "apiSeriesName": "Fantastic Four (1998 - 2012)",
+      "seriesId": 421,
+      "issueNumber": "517",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/748/fantastic_four_1998_517",
+      "onSaleDate": "2004-10-01T00:00:00+0000"
+    },
+    {
+      "id": 826,
+      "title": "Fantastic Four",
+      "issueTitle": "Fantastic Four (1998) #518",
+      "seriesTitle": "Fantastic Four",
+      "apiSeriesName": "Fantastic Four (1998 - 2012)",
+      "seriesId": 421,
+      "issueNumber": "518",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/826/fantastic_four_1998_518",
+      "onSaleDate": "2004-11-01T00:00:00+0000"
+    },
+    {
+      "id": 912,
+      "title": "Fantastic Four",
+      "issueTitle": "Fantastic Four (1998) #519",
+      "seriesTitle": "Fantastic Four",
+      "apiSeriesName": "Fantastic Four (1998 - 2012)",
+      "seriesId": 421,
+      "issueNumber": "519",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/912/fantastic_four_1998_519",
+      "onSaleDate": "2004-12-01T00:00:00+0000"
+    },
+    {
+      "id": 1448,
+      "title": "Excalibur",
+      "issueTitle": "Excalibur (2004) #8",
+      "seriesTitle": "Excalibur",
+      "apiSeriesName": "Excalibur (2004 - 2005)",
+      "seriesId": 740,
+      "issueNumber": "8",
+      "seriesYear": 2004,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/1448/excalibur_2004_8",
+      "onSaleDate": "2005-02-01T00:00:00+0000"
+    }
+  ],
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Thor #80",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thor",
+      "seriesYear": 1998,
+      "issueNumber": "80",
+      "seriesId": 581,
+      "candidateIssueId": 685,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "685"
+      ],
+      "selectedIssueId": 685,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/685/thor_1998_80",
+      "resolvedIssueTitle": "Thor (1998) #80",
+      "note": "Marvel series 581 (Thor (1998 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        685
+      ]
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Thor #81",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thor",
+      "seriesYear": 1998,
+      "issueNumber": "81",
+      "seriesId": 581,
+      "candidateIssueId": 715,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "715"
+      ],
+      "selectedIssueId": 715,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/715/thor_1998_81",
+      "resolvedIssueTitle": "Thor (1998) #81",
+      "note": "Marvel series 581 (Thor (1998 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        715
+      ]
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Thor #82",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thor",
+      "seriesYear": 1998,
+      "issueNumber": "82",
+      "seriesId": 581,
+      "candidateIssueId": 599,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "599"
+      ],
+      "selectedIssueId": 599,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/599/thor_1998_82",
+      "resolvedIssueTitle": "Thor (1998) #82",
+      "note": "Marvel series 581 (Thor (1998 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        599
+      ]
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Thor #83",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thor",
+      "seriesYear": 1998,
+      "issueNumber": "83",
+      "seriesId": 581,
+      "candidateIssueId": 567,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "567"
+      ],
+      "selectedIssueId": 567,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/567/thor_1998_83",
+      "resolvedIssueTitle": "Thor (1998) #83",
+      "note": "Marvel series 581 (Thor (1998 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        567
+      ]
+    },
+    {
+      "sourcePosition": 5,
+      "sourceIssueReference": "Thor #84",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thor",
+      "seriesYear": 1998,
+      "issueNumber": "84",
+      "seriesId": 581,
+      "candidateIssueId": 795,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "795"
+      ],
+      "selectedIssueId": 795,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/795/thor_1998_84",
+      "resolvedIssueTitle": "Thor (1998) #84",
+      "note": "Marvel series 581 (Thor (1998 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        795
+      ]
+    },
+    {
+      "sourcePosition": 6,
+      "sourceIssueReference": "Thor #85",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Thor",
+      "seriesYear": 1998,
+      "issueNumber": "85",
+      "seriesId": 581,
+      "candidateIssueId": 875,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "875"
+      ],
+      "selectedIssueId": 875,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/875/thor_1998_85",
+      "resolvedIssueTitle": "Thor (1998) #85",
+      "note": "Marvel series 581 (Thor (1998 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        875
+      ]
+    },
+    {
+      "sourcePosition": 7,
+      "sourceIssueReference": "Iron Man #84",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Iron Man",
+      "seriesYear": 1998,
+      "issueNumber": "84",
+      "seriesId": 2572,
+      "candidateIssueId": 698,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "698"
+      ],
+      "selectedIssueId": 698,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/698/iron_man_1998_84",
+      "resolvedIssueTitle": "Iron Man (1998) #84",
+      "note": "Marvel series 2572 (Iron Man (1998 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        698
+      ]
+    },
+    {
+      "sourcePosition": 8,
+      "sourceIssueReference": "Iron Man #85",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Iron Man",
+      "seriesYear": 1998,
+      "issueNumber": "85",
+      "seriesId": 2572,
+      "candidateIssueId": 738,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "738"
+      ],
+      "selectedIssueId": 738,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/738/iron_man_1998_85",
+      "resolvedIssueTitle": "Iron Man (1998) #85",
+      "note": "Marvel series 2572 (Iron Man (1998 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        738
+      ]
+    },
+    {
+      "sourcePosition": 9,
+      "sourceIssueReference": "Spectacular Spider-Man #15",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Spectacular Spider-Man",
+      "seriesYear": 2003,
+      "issueNumber": "15",
+      "seriesId": 556,
+      "candidateIssueId": 702,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "702"
+      ],
+      "selectedIssueId": 702,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/702/spectacular_spider-man_2003_15",
+      "resolvedIssueTitle": "Spectacular Spider-Man (2003) #15",
+      "note": "Marvel series 556 (Spectacular Spider-Man (2003 - 2005)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        702
+      ]
+    },
+    {
+      "sourcePosition": 10,
+      "sourceIssueReference": "Spectacular Spider-Man #16",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Spectacular Spider-Man",
+      "seriesYear": 2003,
+      "issueNumber": "16",
+      "seriesId": 556,
+      "candidateIssueId": 741,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "741"
+      ],
+      "selectedIssueId": 741,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/741/spectacular_spider-man_2003_16",
+      "resolvedIssueTitle": "Spectacular Spider-Man (2003) #16",
+      "note": "Marvel series 556 (Spectacular Spider-Man (2003 - 2005)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        741
+      ]
+    },
+    {
+      "sourcePosition": 11,
+      "sourceIssueReference": "Spectacular Spider-Man #17",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Spectacular Spider-Man",
+      "seriesYear": 2003,
+      "issueNumber": "17",
+      "seriesId": 556,
+      "candidateIssueId": 552,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "552"
+      ],
+      "selectedIssueId": 552,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/552/spectacular_spider-man_2003_17",
+      "resolvedIssueTitle": "Spectacular Spider-Man (2003) #17",
+      "note": "Marvel series 556 (Spectacular Spider-Man (2003 - 2005)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        552
+      ]
+    },
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "Spectacular Spider-Man #18",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Spectacular Spider-Man",
+      "seriesYear": 2003,
+      "issueNumber": "18",
+      "seriesId": 556,
+      "candidateIssueId": 587,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "587"
+      ],
+      "selectedIssueId": 587,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/587/spectacular_spider-man_2003_18",
+      "resolvedIssueTitle": "Spectacular Spider-Man (2003) #18",
+      "note": "Marvel series 556 (Spectacular Spider-Man (2003 - 2005)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        587
+      ]
+    },
+    {
+      "sourcePosition": 13,
+      "sourceIssueReference": "Spectacular Spider-Man #19",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Spectacular Spider-Man",
+      "seriesYear": 2003,
+      "issueNumber": "19",
+      "seriesId": 556,
+      "candidateIssueId": 814,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "814"
+      ],
+      "selectedIssueId": 814,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/814/spectacular_spider-man_2003_19",
+      "resolvedIssueTitle": "Spectacular Spider-Man (2003) #19",
+      "note": "Marvel series 556 (Spectacular Spider-Man (2003 - 2005)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        814
+      ]
+    },
+    {
+      "sourcePosition": 14,
+      "sourceIssueReference": "Spectacular Spider-Man #20",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Spectacular Spider-Man",
+      "seriesYear": 2003,
+      "issueNumber": "20",
+      "seriesId": 556,
+      "candidateIssueId": 885,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "885"
+      ],
+      "selectedIssueId": 885,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/885/spectacular_spider-man_2003_20",
+      "resolvedIssueTitle": "Spectacular Spider-Man (2003) #20",
+      "note": "Marvel series 556 (Spectacular Spider-Man (2003 - 2005)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        885
+      ]
+    },
+    {
+      "sourcePosition": 15,
+      "sourceIssueReference": "Captain America & The Falcon #5",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Captain America & the Falcon",
+      "seriesYear": 2004,
+      "issueNumber": "5",
+      "seriesId": 716,
+      "candidateIssueId": 605,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "605"
+      ],
+      "selectedIssueId": 605,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/605/captain_america_the_falcon_2004_5",
+      "resolvedIssueTitle": "Captain America & the Falcon (2004) #5",
+      "note": "Marvel series 716 (Captain America & the Falcon (2004 - 2005)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        605
+      ]
+    },
+    {
+      "sourcePosition": 16,
+      "sourceIssueReference": "Captain America & The Falcon #6",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Captain America & the Falcon",
+      "seriesYear": 2004,
+      "issueNumber": "6",
+      "seriesId": 716,
+      "candidateIssueId": 573,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "573"
+      ],
+      "selectedIssueId": 573,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/573/captain_america_the_falcon_2004_6",
+      "resolvedIssueTitle": "Captain America & the Falcon (2004) #6",
+      "note": "Marvel series 716 (Captain America & the Falcon (2004 - 2005)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        573
+      ]
+    },
+    {
+      "sourcePosition": 17,
+      "sourceIssueReference": "Captain America & The Falcon #7",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Captain America & the Falcon",
+      "seriesYear": 2004,
+      "issueNumber": "7",
+      "seriesId": 716,
+      "candidateIssueId": 784,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "784"
+      ],
+      "selectedIssueId": 784,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/784/captain_america_the_falcon_2004_7",
+      "resolvedIssueTitle": "Captain America & the Falcon (2004) #7",
+      "note": "Marvel series 716 (Captain America & the Falcon (2004 - 2005)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        784
+      ]
+    },
+    {
+      "sourcePosition": 18,
+      "sourceIssueReference": "Captain America #29",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Captain America",
+      "seriesYear": 2002,
+      "issueNumber": "29",
+      "seriesId": 485,
+      "candidateIssueId": 595,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "595"
+      ],
+      "selectedIssueId": 595,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/595/captain_america_2002_29",
+      "resolvedIssueTitle": "Captain America (2002) #29",
+      "note": "Marvel series 485 (Captain America (2002 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        595
+      ]
+    },
+    {
+      "sourcePosition": 19,
+      "sourceIssueReference": "Avengers #500",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 1998,
+      "issueNumber": "500",
+      "seriesId": 354,
+      "candidateIssueId": 532,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "532"
+      ],
+      "selectedIssueId": 532,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/532/avengers_1998_500",
+      "resolvedIssueTitle": "Avengers (1998) #500",
+      "note": "Marvel series 354 (Avengers (1998 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        532
+      ]
+    },
+    {
+      "sourcePosition": 20,
+      "sourceIssueReference": "Iron Man #86",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Iron Man",
+      "seriesYear": 1998,
+      "issueNumber": "86",
+      "seriesId": 2572,
+      "candidateIssueId": 585,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "585"
+      ],
+      "selectedIssueId": 585,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/585/iron_man_1998_86",
+      "resolvedIssueTitle": "Iron Man (1998) #86",
+      "note": "Marvel series 2572 (Iron Man (1998 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        585
+      ]
+    },
+    {
+      "sourcePosition": 21,
+      "sourceIssueReference": "Avengers #501",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 1998,
+      "issueNumber": "501",
+      "seriesId": 354,
+      "candidateIssueId": 767,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "767"
+      ],
+      "selectedIssueId": 767,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/767/avengers_1998_501",
+      "resolvedIssueTitle": "Avengers (1998) #501",
+      "note": "Marvel series 354 (Avengers (1998 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        767
+      ]
+    },
+    {
+      "sourcePosition": 22,
+      "sourceIssueReference": "Avengers #502",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 1998,
+      "issueNumber": "502",
+      "seriesId": 354,
+      "candidateIssueId": 845,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "845"
+      ],
+      "selectedIssueId": 845,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/845/avengers_1998_502",
+      "resolvedIssueTitle": "Avengers (1998) #502",
+      "note": "Marvel series 354 (Avengers (1998 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        845
+      ]
+    },
+    {
+      "sourcePosition": 23,
+      "sourceIssueReference": "Captain America #30",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Captain America",
+      "seriesYear": 2002,
+      "issueNumber": "30",
+      "seriesId": 485,
+      "candidateIssueId": 514,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "514"
+      ],
+      "selectedIssueId": 514,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/514/captain_america_2002_30",
+      "resolvedIssueTitle": "Captain America (2002) #30",
+      "note": "Marvel series 485 (Captain America (2002 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        514
+      ]
+    },
+    {
+      "sourcePosition": 24,
+      "sourceIssueReference": "Captain America #31",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Captain America",
+      "seriesYear": 2002,
+      "issueNumber": "31",
+      "seriesId": 485,
+      "candidateIssueId": 801,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "801"
+      ],
+      "selectedIssueId": 801,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/801/captain_america_2002_31",
+      "resolvedIssueTitle": "Captain America (2002) #31",
+      "note": "Marvel series 485 (Captain America (2002 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        801
+      ]
+    },
+    {
+      "sourcePosition": 25,
+      "sourceIssueReference": "Captain America #32",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Captain America",
+      "seriesYear": 2002,
+      "issueNumber": "32",
+      "seriesId": 485,
+      "candidateIssueId": 893,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "893"
+      ],
+      "selectedIssueId": 893,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/893/captain_america_2002_32",
+      "resolvedIssueTitle": "Captain America (2002) #32",
+      "note": "Marvel series 485 (Captain America (2002 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        893
+      ]
+    },
+    {
+      "sourcePosition": 26,
+      "sourceIssueReference": "Avengers #503",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 1998,
+      "issueNumber": "503",
+      "seriesId": 354,
+      "candidateIssueId": 923,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "923"
+      ],
+      "selectedIssueId": 923,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/923/avengers_1998_503",
+      "resolvedIssueTitle": "Avengers (1998) #503",
+      "note": "Marvel series 354 (Avengers (1998 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        923
+      ]
+    },
+    {
+      "sourcePosition": 27,
+      "sourceIssueReference": "Iron Man #87",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Iron Man",
+      "seriesYear": 1998,
+      "issueNumber": "87",
+      "seriesId": 2572,
+      "candidateIssueId": 557,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "557"
+      ],
+      "selectedIssueId": 557,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/557/iron_man_1998_87",
+      "resolvedIssueTitle": "Iron Man (1998) #87",
+      "note": "Marvel series 2572 (Iron Man (1998 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        557
+      ]
+    },
+    {
+      "sourcePosition": 28,
+      "sourceIssueReference": "Iron Man #88",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Iron Man",
+      "seriesYear": 1998,
+      "issueNumber": "88",
+      "seriesId": 2572,
+      "candidateIssueId": 816,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "816"
+      ],
+      "selectedIssueId": 816,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/816/iron_man_1998_88",
+      "resolvedIssueTitle": "Iron Man (1998) #88",
+      "note": "Marvel series 2572 (Iron Man (1998 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        816
+      ]
+    },
+    {
+      "sourcePosition": 29,
+      "sourceIssueReference": "Iron Man #89",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Iron Man",
+      "seriesYear": 1998,
+      "issueNumber": "89",
+      "seriesId": 2572,
+      "candidateIssueId": 896,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "896"
+      ],
+      "selectedIssueId": 896,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/896/iron_man_1998_89",
+      "resolvedIssueTitle": "Iron Man (1998) #89",
+      "note": "Marvel series 2572 (Iron Man (1998 - 2004)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        896
+      ]
+    },
+    {
+      "sourcePosition": 30,
+      "sourceIssueReference": "Avengers Finale #1",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Avengers Finale",
+      "seriesYear": 2004,
+      "issueNumber": "1",
+      "seriesId": 829,
+      "candidateIssueId": 90,
+      "manualSeriesSelectionApproved": true,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "90"
+      ],
+      "selectedIssueId": 90,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/90/avengers_finale_1_2004_1",
+      "resolvedIssueTitle": "AVENGERS FINALE 1 (2004) #1",
+      "note": "Marvel series 829 (AVENGERS FINALE 1 (2004)) is the reviewed metadata series for this source reference. The source title is Avengers Finale; Marvel names the selected series AVENGERS FINALE 1. Provider series title is AVENGERS FINALE 1 (2004).",
+      "status": "exact",
+      "selectedIssueIds": [
+        90
+      ]
+    },
+    {
+      "sourcePosition": 31,
+      "sourceIssueReference": "Fantastic Four #517",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Fantastic Four",
+      "seriesYear": 1998,
+      "issueNumber": "517",
+      "seriesId": 421,
+      "candidateIssueId": 748,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "748"
+      ],
+      "selectedIssueId": 748,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/748/fantastic_four_1998_517",
+      "resolvedIssueTitle": "Fantastic Four (1998) #517",
+      "note": "Marvel series 421 (Fantastic Four (1998 - 2012)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        748
+      ]
+    },
+    {
+      "sourcePosition": 32,
+      "sourceIssueReference": "Fantastic Four #518",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Fantastic Four",
+      "seriesYear": 1998,
+      "issueNumber": "518",
+      "seriesId": 421,
+      "candidateIssueId": 826,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "826"
+      ],
+      "selectedIssueId": 826,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/826/fantastic_four_1998_518",
+      "resolvedIssueTitle": "Fantastic Four (1998) #518",
+      "note": "Marvel series 421 (Fantastic Four (1998 - 2012)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        826
+      ]
+    },
+    {
+      "sourcePosition": 33,
+      "sourceIssueReference": "Fantastic Four #519",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Fantastic Four",
+      "seriesYear": 1998,
+      "issueNumber": "519",
+      "seriesId": 421,
+      "candidateIssueId": 912,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "912"
+      ],
+      "selectedIssueId": 912,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/912/fantastic_four_1998_519",
+      "resolvedIssueTitle": "Fantastic Four (1998) #519",
+      "note": "Marvel series 421 (Fantastic Four (1998 - 2012)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        912
+      ]
+    },
+    {
+      "sourcePosition": 34,
+      "sourceIssueReference": "Excalibur #8",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Excalibur",
+      "seriesYear": 2004,
+      "issueNumber": "8",
+      "seriesId": 740,
+      "candidateIssueId": 1448,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "1448"
+      ],
+      "selectedIssueId": 1448,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1448/excalibur_2004_8",
+      "resolvedIssueTitle": "Excalibur (2004) #8",
+      "note": "Marvel series 740 (Excalibur (2004 - 2005)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        1448
+      ]
+    }
+  ],
+  "mappingDigest": "ea9ed1a73aa363baade5198023c5f5b5bc8cb5d1be07c43a792dd130426398b1"
+}

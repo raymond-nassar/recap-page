@@ -22,12 +22,14 @@
     "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-2-disassembled/",
     "guideType": "event",
     "window": "Q1",
-    "disposition": "reuse-existing",
-    "reason": "Shipped order exists; compare source coverage before any change",
-    "sourceRetrievedAt": "2026-08-20",
-    "overlapIds": [],
+    "disposition": "new-order",
+    "reason": "Issue #1626 compared source coverage: the shipped 5-comic order is a subset of this 34-comic event section, so the full order is prepared as a separate list beside it.",
+    "sourceRetrievedAt": "2026-11-30",
+    "overlapIds": [
+      "avengers-disassembled"
+    ],
     "catalogIds": [],
-    "deliveryStatus": "not-applicable"
+    "deliveryStatus": "ready"
   },
   {
     "position": 3,
@@ -358,12 +360,14 @@
     "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
     "guideType": "event",
     "window": "Q2",
-    "disposition": "deferred",
-    "reason": "Known shipped overlap and ambiguous source rows",
-    "sourceRetrievedAt": "2026-08-20",
-    "overlapIds": [],
+    "disposition": "new-order",
+    "reason": "Issue #1626 resolved the checklist: 38 exact rows, one of them by owner identity decision (#1630), and one open metadata gap (#1629). It overlaps the shipped Dark Reign prelude order without containing it.",
+    "sourceRetrievedAt": "2026-11-30",
+    "overlapIds": [
+      "siege-dark-reign-prelude"
+    ],
     "catalogIds": [],
-    "deliveryStatus": "not-applicable"
+    "deliveryStatus": "ready"
   },
   {
     "position": 23,
