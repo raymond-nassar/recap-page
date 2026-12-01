@@ -20,6 +20,16 @@
     "id": "avengers-disassembled-tie-ins",
     "name": "Avengers Disassembled: Event and tie-ins",
     "description": "The Avengers fall apart in a single terrible day. Read the whole story, including what happens to Thor, Iron Man, Captain America, Spider-Man and the Fantastic Four.",
+    "characters": [
+      "Avengers",
+      "Scarlet Witch",
+      "Wanda Maximoff",
+      "Vision",
+      "Hawkeye",
+      "Captain America",
+      "Iron Man",
+      "Doctor Strange"
+    ],
     "type": "event",
     "depth": "complete",
     "beginner": false,
@@ -455,5 +465,5 @@
     "rationale": "Independent stronger-model source review for Issue #1626 (Claude Opus 5.5, session 5226ce0d, record source-review-1626.md) re-read the guide on 2026-11-30, confirmed all 34 references in source order with no gaps or repeats, verified every row identity against local data and the metadata provider, and accepted the packet with no blocking findings. This is a model review, not human approval.",
     "reviewedAt": "2026-11-30"
   },
-  "packetDigest": "512e62476b01f2cfd90a4d754459906a3ade04ca46a986e1f3386e3e6a99aaa8"
+  "packetDigest": "56cf2c91bdf3a9ed2aa2c51de3370214839d93c87439e0d801eaad911a1fdd84"
 }

@@ -1,7 +1,7 @@
 {
   "id": "siege-tie-ins",
   "inventoryId": "siege",
-  "packetDigest": "6e4a75ecba6619f99573bfb6c836674c550fcd89993e7c5cc10e7bc48b39dd4a",
+  "packetDigest": "7ec39092946d1111ec786ec8d931febd7603bceb5a03cdadf44217c06e065f72",
   "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
   "sourceSection": "The Complete Issue by Issue Reading Order List",
   "sourceRetrievedAt": "2026-11-30",
@@ -146,6 +146,14 @@
     "id": "siege-tie-ins",
     "name": "Siege: Event and tie-ins",
     "description": "Norman Osborn leads his Dark Avengers against Asgard. Read the full battle along with every tie-in that ends the Dark Reign.",
+    "characters": [
+      "Avengers",
+      "Dark Avengers",
+      "Thunderbolts",
+      "Norman Osborn",
+      "Thor",
+      "Loki"
+    ],
     "type": "event",
     "depth": "partial",
     "beginner": false,
@@ -1578,6 +1586,14 @@
     "id": "siege-tie-ins",
     "name": "Siege: Event and tie-ins",
     "description": "Norman Osborn leads his Dark Avengers against Asgard. Read the full battle along with every tie-in that ends the Dark Reign.",
+    "characters": [
+      "Avengers",
+      "Dark Avengers",
+      "Thunderbolts",
+      "Norman Osborn",
+      "Thor",
+      "Loki"
+    ],
     "type": "event",
     "depth": "partial",
     "beginner": false,
@@ -4843,5 +4859,5 @@
     ],
     "approvalDigest": "b57ed28803fa7c5ae9bea82fc86451f0daa3b77562e20642e8377bb1735b4fd2"
   },
-  "mappingDigest": "013b1ab4612f2ae6efab7652e09f704f7351a3d1bf68f90053a92523fe657efe"
+  "mappingDigest": "0de674ffbf0eff24674ed0bd83dc12c83dd90319518feedd778d7c4ee3e2c43c"
 }

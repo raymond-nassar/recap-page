@@ -1,7 +1,7 @@
 {
   "id": "avengers-disassembled-tie-ins",
   "inventoryId": "avengers-disassembled",
-  "packetDigest": "512e62476b01f2cfd90a4d754459906a3ade04ca46a986e1f3386e3e6a99aaa8",
+  "packetDigest": "56cf2c91bdf3a9ed2aa2c51de3370214839d93c87439e0d801eaad911a1fdd84",
   "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-2-disassembled/",
   "sourceSection": "The Official Marvel Digital Comics Unlimited Event Reading Order",
   "sourceRetrievedAt": "2026-11-30",
@@ -19,6 +19,16 @@
     "id": "avengers-disassembled-tie-ins",
     "name": "Avengers Disassembled: Event and tie-ins",
     "description": "The Avengers fall apart in a single terrible day. Read the whole story, including what happens to Thor, Iron Man, Captain America, Spider-Man and the Fantastic Four.",
+    "characters": [
+      "Avengers",
+      "Scarlet Witch",
+      "Wanda Maximoff",
+      "Vision",
+      "Hawkeye",
+      "Captain America",
+      "Iron Man",
+      "Doctor Strange"
+    ],
     "type": "event",
     "depth": "complete",
     "beginner": false,
@@ -1302,6 +1312,16 @@
     "id": "avengers-disassembled-tie-ins",
     "name": "Avengers Disassembled: Event and tie-ins",
     "description": "The Avengers fall apart in a single terrible day. Read the whole story, including what happens to Thor, Iron Man, Captain America, Spider-Man and the Fantastic Four.",
+    "characters": [
+      "Avengers",
+      "Scarlet Witch",
+      "Wanda Maximoff",
+      "Vision",
+      "Hawkeye",
+      "Captain America",
+      "Iron Man",
+      "Doctor Strange"
+    ],
     "type": "event",
     "depth": "complete",
     "beginner": false,
@@ -4529,5 +4549,5 @@
     ],
     "approvalDigest": "37eba11744a9a18fd9486625feb65a82785ed3bd81e6f6334214c4550d1c58c2"
   },
-  "mappingDigest": "ea9ed1a73aa363baade5198023c5f5b5bc8cb5d1be07c43a792dd130426398b1"
+  "mappingDigest": "06780e75443950e1795727287d9034317a09f178b18034d38bd46f383a79e45e"
 }

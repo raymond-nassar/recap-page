@@ -9373,6 +9373,16 @@
       "id": "avengers-disassembled-tie-ins",
       "name": "Avengers Disassembled: Event and tie-ins",
       "description": "The Avengers fall apart in a single terrible day. Read the whole story, including what happens to Thor, Iron Man, Captain America, Spider-Man and the Fantastic Four.",
+            "characters": [
+              "Avengers",
+              "Scarlet Witch",
+              "Wanda Maximoff",
+              "Vision",
+              "Hawkeye",
+              "Captain America",
+              "Iron Man",
+              "Doctor Strange"
+            ],
       "type": "event",
       "depth": "complete",
       "beginner": false,
@@ -9945,6 +9955,14 @@
       "id": "siege-tie-ins",
       "name": "Siege: Event and tie-ins",
       "description": "Norman Osborn leads his Dark Avengers against Asgard. Read the full battle along with every tie-in that ends the Dark Reign.",
+            "characters": [
+              "Avengers",
+              "Dark Avengers",
+              "Thunderbolts",
+              "Norman Osborn",
+              "Thor",
+              "Loki"
+            ],
       "type": "event",
       "depth": "partial",
       "beginner": false,

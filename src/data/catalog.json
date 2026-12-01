@@ -14435,7 +14435,16 @@
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
-      "characters": [],
+      "characters": [
+        "Avengers",
+        "Scarlet Witch",
+        "Wanda Maximoff",
+        "Vision",
+        "Hawkeye",
+        "Captain America",
+        "Iron Man",
+        "Doctor Strange"
+      ],
       "keywords": [],
       "group": null,
       "groupName": null,
@@ -15182,7 +15191,14 @@
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
-      "characters": [],
+      "characters": [
+        "Avengers",
+        "Dark Avengers",
+        "Thunderbolts",
+        "Norman Osborn",
+        "Thor",
+        "Loki"
+      ],
       "keywords": [],
       "group": null,
       "groupName": null,

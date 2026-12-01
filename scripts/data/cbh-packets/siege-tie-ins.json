@@ -147,6 +147,14 @@
     "id": "siege-tie-ins",
     "name": "Siege: Event and tie-ins",
     "description": "Norman Osborn leads his Dark Avengers against Asgard. Read the full battle along with every tie-in that ends the Dark Reign.",
+    "characters": [
+      "Avengers",
+      "Dark Avengers",
+      "Thunderbolts",
+      "Norman Osborn",
+      "Thor",
+      "Loki"
+    ],
     "type": "event",
     "depth": "partial",
     "beginner": false,
@@ -630,5 +638,5 @@
     "rationale": "Independent stronger-model source review for Issue #1626 (Claude Opus 5.5, session 5226ce0d, record source-review-1626.md) re-read the checklist on 2026-11-30, confirmed 39 source positions as 38 exact rows and one open metadata gap (#1629), reproduced the gap audit, confirmed position 32 records the owner identity decision on #1630 rather than an inferred match, and accepted the packet with no blocking findings. This is a model review, not human approval.",
     "reviewedAt": "2026-11-30"
   },
-  "packetDigest": "6e4a75ecba6619f99573bfb6c836674c550fcd89993e7c5cc10e7bc48b39dd4a"
+  "packetDigest": "7ec39092946d1111ec786ec8d931febd7603bceb5a03cdadf44217c06e065f72"
 }

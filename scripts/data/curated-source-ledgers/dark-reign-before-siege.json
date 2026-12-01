@@ -1,0 +1,3999 @@
+{
+  "schemaVersion": 1,
+  "id": "dark-reign-before-siege",
+  "source": {
+    "provider": "project-curated",
+    "url": "https://github.com/raymond-nassar/recap-page/blob/main/src/data/orders/dark-reign-before-siege.md",
+    "boundary": "Derived from the siege-dark-reign-prelude ledger: its 107 source positions in order, less the 29 originals that the siege-tie-ins list contains, leaving 78 distinct originals. Source positions are the prelude positions.",
+    "derivedFrom": {
+      "ledger": "scripts/data/curated-source-ledgers/siege-dark-reign-prelude.json",
+      "ledgerDigest": "2eedf17039c6e7092568c8ec01977d15ec2b62a7ab73aaa70594d02fb80775d9",
+      "resolvedVectorSha256": "caae0c6f1f8b0e00adf52726862f387b6c814edfb1855a82e3111e3f347c2003",
+      "removalRule": "Remove every prelude original present in the siege-tie-ins payload (#1626)."
+    },
+    "sources": [
+      {
+        "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+        "section": "The Complete Issue by Issue Reading Order List",
+        "retrievedAt": "2026-11-06"
+      },
+      {
+        "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
+        "section": "The Complete Issue by Issue Reading Order List and Thor: Siege trade entry",
+        "retrievedAt": "2026-11-06"
+      },
+      {
+        "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-comics-from-dark-reign-to-siege/",
+        "role": "Bridge coverage audit only",
+        "retrievedAt": "2026-11-06"
+      },
+      {
+        "url": "https://comicbookreadingorders.com/marvel/events/siege-reading-order/",
+        "role": "Independent battlefield ordering and excluded one-shot identity verification",
+        "retrievedAt": "2026-11-06"
+      }
+    ],
+    "permission": "Owner approved the credited project-curated compilation in this conversation. Factual bibliographic identities and selected sequence only, no source prose or comic image bytes; no source license grant is inferred."
+  },
+  "counts": {
+    "intendedPositions": 78,
+    "resolved": 78,
+    "gaps": 0,
+    "repeats": 0
+  },
+  "sourceRows": [
+    {
+      "sourcePosition": 1,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Secret Invasion: Dark Reign #1",
+      "selectedIssueId": 22980,
+      "resolvedIssueTitle": "Secret Invasion: Dark Reign (2008) #1",
+      "seriesId": 6391,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/22980/secret_invasion_dark_reign_2008_1",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 2,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "New Avengers #48",
+      "selectedIssueId": 22880,
+      "resolvedIssueTitle": "New Avengers (2004) #48",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/22880/new_avengers_2004_48",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 3,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Thunderbolts #126-127",
+      "selectedIssueId": 22480,
+      "resolvedIssueTitle": "Thunderbolts (2006) #126",
+      "seriesId": 18527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/22480/thunderbolts_2006_126",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 4,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Thunderbolts #126-127",
+      "selectedIssueId": 22881,
+      "resolvedIssueTitle": "Thunderbolts (2006) #127",
+      "seriesId": 18527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/22881/thunderbolts_2006_127",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 5,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Avengers: The Initiative #20",
+      "selectedIssueId": 22912,
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #20",
+      "seriesId": 1945,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/22912/avengers_the_initiative_2007_20",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 6,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Avengers: The Initiative #21-23",
+      "selectedIssueId": 23112,
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #21",
+      "seriesId": 1945,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23112/avengers_the_initiative_2007_21",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 7,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Avengers: The Initiative #21-23",
+      "selectedIssueId": 23608,
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #22",
+      "seriesId": 1945,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23608/avengers_the_initiative_2007_22",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 8,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Avengers: The Initiative #21-23",
+      "selectedIssueId": 23968,
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #23",
+      "seriesId": 1945,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23968/avengers_the_initiative_2007_23",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 9,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "New Avengers #49",
+      "selectedIssueId": 23088,
+      "resolvedIssueTitle": "New Avengers (2004) #49",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23088/new_avengers_2004_49",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 10,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Dark Avengers #1",
+      "selectedIssueId": 23175,
+      "resolvedIssueTitle": "Dark Avengers (2009) #1",
+      "seriesId": 6599,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23175/dark_avengers_2009_1",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 11,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Thunderbolts #128-129",
+      "selectedIssueId": 23089,
+      "resolvedIssueTitle": "Thunderbolts (2006) #128",
+      "seriesId": 18527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23089/thunderbolts_2006_128",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 12,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Thunderbolts #128-129",
+      "selectedIssueId": 23584,
+      "resolvedIssueTitle": "Thunderbolts (2006) #129",
+      "seriesId": 18527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23584/thunderbolts_2006_129",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 13,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Deadpool #6-7",
+      "selectedIssueId": 23146,
+      "resolvedIssueTitle": "Deadpool (2008) #6",
+      "seriesId": 5701,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23146/",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 14,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Deadpool #6-7",
+      "selectedIssueId": 23634,
+      "resolvedIssueTitle": "Deadpool (2008) #7",
+      "seriesId": 5701,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23634/",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 15,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Avengers: The Initiative #24",
+      "selectedIssueId": 24167,
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #24",
+      "seriesId": 1945,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24167/avengers_the_initiative_2007_24",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 16,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Deadpool #8",
+      "selectedIssueId": 23790,
+      "resolvedIssueTitle": "Deadpool (2008) #8",
+      "seriesId": 5701,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23790/deadpool_2008_8",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 17,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Thunderbolts #130",
+      "selectedIssueId": 23748,
+      "resolvedIssueTitle": "Thunderbolts (2006) #130",
+      "seriesId": 18527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23748/thunderbolts_2006_130",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 18,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Deadpool #9",
+      "selectedIssueId": 23984,
+      "resolvedIssueTitle": "Deadpool (2008) #9",
+      "seriesId": 5701,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23984/deadpool_2008_9",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 19,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Thunderbolts #131",
+      "selectedIssueId": 23940,
+      "resolvedIssueTitle": "Thunderbolts (2006) #131",
+      "seriesId": 18527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23940/thunderbolts_2006_131",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 20,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Dark Avengers #2-4",
+      "selectedIssueId": 23655,
+      "resolvedIssueTitle": "Dark Avengers (2009) #2",
+      "seriesId": 6599,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23655/dark_avengers_2009_2",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Dark Avengers #2-4",
+      "selectedIssueId": 23821,
+      "resolvedIssueTitle": "Dark Avengers (2009) #3",
+      "seriesId": 6599,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23821/dark_avengers_2009_3",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 22,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Dark Avengers #2-4",
+      "selectedIssueId": 24013,
+      "resolvedIssueTitle": "Dark Avengers (2009) #4",
+      "seriesId": 6599,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24013/dark_avengers_2009_4",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 23,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Mighty Avengers #21-23",
+      "selectedIssueId": 23106,
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #21",
+      "seriesId": 1866,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23106/the_mighty_avengers_2007_21",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 24,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Mighty Avengers #21-23",
+      "selectedIssueId": 23603,
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #22",
+      "seriesId": 1866,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23603/the_mighty_avengers_2007_22",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 25,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Mighty Avengers #21-23",
+      "selectedIssueId": 23762,
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #23",
+      "seriesId": 1866,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23762/the_mighty_avengers_2007_23",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 26,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Mighty Avengers #24-26",
+      "selectedIssueId": 23964,
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #24",
+      "seriesId": 1866,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23964/the_mighty_avengers_2007_24",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 27,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Mighty Avengers #24-26",
+      "selectedIssueId": 24163,
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #25",
+      "seriesId": 1866,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24163/the_mighty_avengers_2007_25",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 28,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Mighty Avengers #24-26",
+      "selectedIssueId": 25970,
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #26",
+      "seriesId": 1866,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/25970/the_mighty_avengers_2007_26",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 29,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "New Avengers #50-54",
+      "selectedIssueId": 23583,
+      "resolvedIssueTitle": "New Avengers (2004) #50",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23583/new_avengers_2004_50",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 30,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "New Avengers #50-54",
+      "selectedIssueId": 23747,
+      "resolvedIssueTitle": "New Avengers (2004) #51",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23747/new_avengers_2004_51",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 31,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "New Avengers #50-54",
+      "selectedIssueId": 23938,
+      "resolvedIssueTitle": "New Avengers (2004) #52",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23938/new_avengers_2004_52",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 32,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "New Avengers #50-54",
+      "selectedIssueId": 24145,
+      "resolvedIssueTitle": "New Avengers (2004) #53",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24145/new_avengers_2004_53",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 33,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "New Avengers #50-54",
+      "selectedIssueId": 26031,
+      "resolvedIssueTitle": "New Avengers (2004) #54",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26031/new_avengers_2004_54",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 34,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Mighty Avengers #27-31",
+      "selectedIssueId": 25971,
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #27",
+      "seriesId": 1866,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/25971/the_mighty_avengers_2007_27",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 35,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Mighty Avengers #27-31",
+      "selectedIssueId": 25972,
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #28",
+      "seriesId": 1866,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/25972/the_mighty_avengers_2007_28",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 36,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Mighty Avengers #27-31",
+      "selectedIssueId": 25973,
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #29",
+      "seriesId": 1866,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/25973/the_mighty_avengers_2007_29",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 37,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Mighty Avengers #27-31",
+      "selectedIssueId": 25974,
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #30",
+      "seriesId": 1866,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/25974/the_mighty_avengers_2007_30",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 38,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Mighty Avengers #27-31",
+      "selectedIssueId": 25975,
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #31",
+      "seriesId": 1866,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/25975/the_mighty_avengers_2007_31",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 39,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Dark Avengers #5-6",
+      "selectedIssueId": 24216,
+      "resolvedIssueTitle": "Dark Avengers (2009) #5",
+      "seriesId": 6599,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24216/dark_avengers_2009_5",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 40,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Dark Avengers #5-6",
+      "selectedIssueId": 24810,
+      "resolvedIssueTitle": "Dark Avengers (2009) #6",
+      "seriesId": 6599,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24810/dark_avengers_2009_6",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 41,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Avengers: The Initiative #25",
+      "selectedIssueId": 24573,
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #25",
+      "seriesId": 1945,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24573/avengers_the_initiative_2007_25",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 42,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Avengers: The Initiative #26",
+      "selectedIssueId": 27543,
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #26",
+      "seriesId": 1945,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/27543/avengers_the_initiative_2007_26",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 43,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Avengers: The Initiative #27",
+      "selectedIssueId": 27544,
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #27",
+      "seriesId": 1945,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/27544/avengers_the_initiative_2007_27",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 44,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "New Avengers #55-58",
+      "selectedIssueId": 26033,
+      "resolvedIssueTitle": "New Avengers (2004) #55",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26033/new_avengers_2004_55",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 45,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "New Avengers #55-58",
+      "selectedIssueId": 26035,
+      "resolvedIssueTitle": "New Avengers (2004) #56",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26035/new_avengers_2004_56",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 46,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "New Avengers #55-58",
+      "selectedIssueId": 26036,
+      "resolvedIssueTitle": "New Avengers (2004) #57",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26036/new_avengers_2004_57",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 47,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "New Avengers #55-58",
+      "selectedIssueId": 26037,
+      "resolvedIssueTitle": "New Avengers (2004) #58",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26037/new_avengers_2004_58",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 48,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Mighty Avengers #32-33",
+      "selectedIssueId": 25976,
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #32",
+      "seriesId": 1866,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/25976/the_mighty_avengers_2007_32",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 49,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Mighty Avengers #32-33",
+      "selectedIssueId": 25977,
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #33",
+      "seriesId": 1866,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/25977/the_mighty_avengers_2007_33",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 50,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Dark Avengers X-Men Utopia #1",
+      "selectedIssueId": 27513,
+      "resolvedIssueTitle": "DARK AVENGERS/UNCANNY X-MEN: UTOPIA 1 (2009) #1",
+      "seriesId": 8799,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/27513/dark_avengersuncanny_x-men_utopia_1_2009_1",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 51,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Uncanny X-Men #513",
+      "selectedIssueId": 26966,
+      "resolvedIssueTitle": "Uncanny X-Men (1963) #513",
+      "seriesId": 2258,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26966/uncanny_x-men_1963_513",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 52,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Dark Avengers #7",
+      "selectedIssueId": 24812,
+      "resolvedIssueTitle": "Dark Avengers (2009) #7",
+      "seriesId": 6599,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24812/dark_avengers_2009_7",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 53,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Uncanny X-Men #514",
+      "selectedIssueId": 26967,
+      "resolvedIssueTitle": "Uncanny X-Men (1963) #514",
+      "seriesId": 2258,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26967/uncanny_x-men_1963_514",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 54,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Dark Avengers #8",
+      "selectedIssueId": 24813,
+      "resolvedIssueTitle": "Dark Avengers (2009) #8",
+      "seriesId": 6599,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24813/dark_avengers_2009_8",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 55,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Dark Avengers X-Men Exodus #1",
+      "selectedIssueId": 27512,
+      "resolvedIssueTitle": "Dark Avengers/Uncanny X-Men: Exodus (2009) #1",
+      "seriesId": 8798,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/27512/dark_avengersuncanny_x-men_exodus_2009_1",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 56,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Avengers: The Initiative #28-30",
+      "selectedIssueId": 27545,
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #28",
+      "seriesId": 1945,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/27545/avengers_the_initiative_2007_28",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 57,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Avengers: The Initiative #28-30",
+      "selectedIssueId": 27546,
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #29",
+      "seriesId": 1945,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/27546/avengers_the_initiative_2007_29",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 58,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Avengers: The Initiative #28-30",
+      "selectedIssueId": 27547,
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #30",
+      "seriesId": 1945,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/27547/avengers_the_initiative_2007_30",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 59,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "New Avengers #59-60",
+      "selectedIssueId": 26038,
+      "resolvedIssueTitle": "New Avengers (2004) #59",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26038/new_avengers_2004_59",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 60,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "New Avengers #59-60",
+      "selectedIssueId": 26039,
+      "resolvedIssueTitle": "New Avengers (2004) #60",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26039/new_avengers_2004_60",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 61,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Dark Reign The List: Avengers #1",
+      "selectedIssueId": 27420,
+      "resolvedIssueTitle": "DARK REIGN: THE LIST - AVENGERS 1 (2009) #1",
+      "seriesId": 43541,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/27420/dark_reign_the_list_-_avengers_1_2009_1",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 62,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "New Avengers Annual #3",
+      "selectedIssueId": 26024,
+      "resolvedIssueTitle": "New Avengers Annual (2009) #3",
+      "seriesId": 8140,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26024/new_avengers_annual_2009_3",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 63,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Mighty Avengers #34",
+      "selectedIssueId": 29288,
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #34",
+      "seriesId": 1866,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29288/the_mighty_avengers_2007_34",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 64,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Dark Avengers Annual #1",
+      "selectedIssueId": 24809,
+      "resolvedIssueTitle": "Dark Avengers Annual (2009) #1",
+      "seriesId": 7676,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24809/",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 65,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Thunderbolts #132-134",
+      "selectedIssueId": 24147,
+      "resolvedIssueTitle": "Thunderbolts (2006) #132",
+      "seriesId": 18527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24147/thunderbolts_2006_132",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 66,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Thunderbolts #132-134",
+      "selectedIssueId": 26755,
+      "resolvedIssueTitle": "Thunderbolts (2006) #133",
+      "seriesId": 18527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26755/thunderbolts_2006_133",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 67,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Thunderbolts #132-134",
+      "selectedIssueId": 26756,
+      "resolvedIssueTitle": "Thunderbolts (2006) #134",
+      "seriesId": 18527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26756/thunderbolts_2006_134",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 68,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Thunderbolts #135",
+      "selectedIssueId": 26757,
+      "resolvedIssueTitle": "Thunderbolts (2006) #135",
+      "seriesId": 18527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26757/thunderbolts_2006_135",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 69,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Thunderbolts #136",
+      "selectedIssueId": 26758,
+      "resolvedIssueTitle": "Thunderbolts (2006) #136",
+      "seriesId": 18527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26758/thunderbolts_2006_136",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 70,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Thunderbolts #137",
+      "selectedIssueId": 26759,
+      "resolvedIssueTitle": "Thunderbolts (2006) #137",
+      "seriesId": 18527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26759/thunderbolts_2006_137",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 71,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Dark Avengers #9-12",
+      "selectedIssueId": 24814,
+      "resolvedIssueTitle": "Dark Avengers (2009) #9",
+      "seriesId": 6599,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24814/dark_avengers_2009_9",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 72,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Dark Avengers #9-12",
+      "selectedIssueId": 24806,
+      "resolvedIssueTitle": "Dark Avengers (2009) #10",
+      "seriesId": 6599,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24806/dark_avengers_2009_10",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 73,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Dark Avengers #9-12",
+      "selectedIssueId": 24807,
+      "resolvedIssueTitle": "Dark Avengers (2009) #11",
+      "seriesId": 6599,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24807/dark_avengers_2009_11",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 74,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Dark Avengers #9-12",
+      "selectedIssueId": 24808,
+      "resolvedIssueTitle": "Dark Avengers (2009) #12",
+      "seriesId": 6599,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24808/dark_avengers_2009_12",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 76,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Thunderbolts #138-140",
+      "selectedIssueId": 26760,
+      "resolvedIssueTitle": "Thunderbolts (2006) #138",
+      "seriesId": 18527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26760/thunderbolts_2006_138",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 77,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Thunderbolts #138-140",
+      "selectedIssueId": 26761,
+      "resolvedIssueTitle": "Thunderbolts (2006) #139",
+      "seriesId": 18527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26761/thunderbolts_2006_139",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 78,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/dark-reign-reading-order-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Thunderbolts #138-140",
+      "selectedIssueId": 26762,
+      "resolvedIssueTitle": "Thunderbolts (2006) #140",
+      "seriesId": 18527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26762/thunderbolts_2006_140",
+      "resolutionStatus": "exact",
+      "group": "Dark Reign prelude: Avengers and Thunderbolts"
+    },
+    {
+      "sourcePosition": 98,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
+      "sourceSection": "The Complete Issue by Issue Reading Order List",
+      "sourceRangeReference": "Thor: Siege collection: Siege: Loki",
+      "selectedIssueId": 32926,
+      "resolvedIssueTitle": "Siege: Loki (2010) #1",
+      "seriesId": 9753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/32926/siege_loki_2010_1",
+      "resolutionStatus": "exact",
+      "group": "Siege #3 and essential tie-ins",
+      "normalizationNote": "Selected from the Siege trade section. Battlefield insertion before Siege #4 is supported by https://comicbookreadingorders.com/marvel/events/siege-reading-order/; the other CBH-selected rows retain their relative issue-sequence order."
+    }
+  ],
+  "resolvedVector": [
+    22980,
+    22880,
+    22480,
+    22881,
+    22912,
+    23112,
+    23608,
+    23968,
+    23088,
+    23175,
+    23089,
+    23584,
+    23146,
+    23634,
+    24167,
+    23790,
+    23748,
+    23984,
+    23940,
+    23655,
+    23821,
+    24013,
+    23106,
+    23603,
+    23762,
+    23964,
+    24163,
+    25970,
+    23583,
+    23747,
+    23938,
+    24145,
+    26031,
+    25971,
+    25972,
+    25973,
+    25974,
+    25975,
+    24216,
+    24810,
+    24573,
+    27543,
+    27544,
+    26033,
+    26035,
+    26036,
+    26037,
+    25976,
+    25977,
+    27513,
+    26966,
+    24812,
+    26967,
+    24813,
+    27512,
+    27545,
+    27546,
+    27547,
+    26038,
+    26039,
+    27420,
+    26024,
+    29288,
+    24809,
+    24147,
+    26755,
+    26756,
+    26757,
+    26758,
+    26759,
+    24814,
+    24806,
+    24807,
+    24808,
+    26760,
+    26761,
+    26762,
+    32926
+  ],
+  "resolvedVectorSha256": "dcb30d47c7c1c7edf9214b29abbbc5c22ac7ccf7cb7f7176ab75f7c3220ffc91",
+  "sourceGaps": [],
+  "repeats": [],
+  "removals": [
+    {
+      "sourcePosition": 75,
+      "selectedIssueId": 27548,
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #31",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 79,
+      "selectedIssueId": 28078,
+      "resolvedIssueTitle": "Siege: The Cabal (2010) #1",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 80,
+      "selectedIssueId": 30468,
+      "resolvedIssueTitle": "Siege (2009) #1",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 81,
+      "selectedIssueId": 27549,
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #32",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 82,
+      "selectedIssueId": 29594,
+      "resolvedIssueTitle": "Dark Avengers (2009) #13",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 83,
+      "selectedIssueId": 29016,
+      "resolvedIssueTitle": "New Avengers (2004) #61",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 84,
+      "selectedIssueId": 30469,
+      "resolvedIssueTitle": "Siege (2009) #2",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 85,
+      "selectedIssueId": 29816,
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #33",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 86,
+      "selectedIssueId": 29595,
+      "resolvedIssueTitle": "Dark Avengers (2009) #14",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 87,
+      "selectedIssueId": 29017,
+      "resolvedIssueTitle": "New Avengers (2004) #62",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 88,
+      "selectedIssueId": 26694,
+      "resolvedIssueTitle": "Thor (2007) #607",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 89,
+      "selectedIssueId": 29834,
+      "resolvedIssueTitle": "Thunderbolts (2006) #141",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 90,
+      "selectedIssueId": 30470,
+      "resolvedIssueTitle": "Siege (2009) #3",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 91,
+      "selectedIssueId": 29817,
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #34",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 92,
+      "selectedIssueId": 29596,
+      "resolvedIssueTitle": "Dark Avengers (2009) #15",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 93,
+      "selectedIssueId": 29289,
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #35",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 94,
+      "selectedIssueId": 29018,
+      "resolvedIssueTitle": "New Avengers (2004) #63",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 95,
+      "selectedIssueId": 30484,
+      "resolvedIssueTitle": "New Mutants (2009) #11",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 96,
+      "selectedIssueId": 30570,
+      "resolvedIssueTitle": "Thor (2007) #608",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 97,
+      "selectedIssueId": 29835,
+      "resolvedIssueTitle": "Thunderbolts (2006) #142",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 99,
+      "selectedIssueId": 30471,
+      "resolvedIssueTitle": "Siege (2009) #4",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 100,
+      "selectedIssueId": 29931,
+      "resolvedIssueTitle": "Avengers: The Initiative (2007) #35",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 101,
+      "selectedIssueId": 29933,
+      "resolvedIssueTitle": "Dark Avengers (2009) #16",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 102,
+      "selectedIssueId": 29939,
+      "resolvedIssueTitle": "The Mighty Avengers (2007) #36",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 103,
+      "selectedIssueId": 29944,
+      "resolvedIssueTitle": "New Avengers (2004) #64",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 104,
+      "selectedIssueId": 30571,
+      "resolvedIssueTitle": "Thor (2007) #609",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 105,
+      "selectedIssueId": 30572,
+      "resolvedIssueTitle": "Thor (2007) #610",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 106,
+      "selectedIssueId": 29862,
+      "resolvedIssueTitle": "Thunderbolts (2006) #143",
+      "reason": "Contained in siege-tie-ins."
+    },
+    {
+      "sourcePosition": 107,
+      "selectedIssueId": 31473,
+      "resolvedIssueTitle": "New Avengers Finale (2010) #1",
+      "reason": "Contained in siege-tie-ins."
+    }
+  ],
+  "exclusions": [
+    {
+      "boundary": "Dark Reign",
+      "reason": "All other character arcs, anthology/handbook companions, one-shots, and optional runs outside the expressly selected backbone and supporting-comic boundary. The bridge page is audit evidence, not imported reading."
+    },
+    {
+      "boundary": "Utopia",
+      "reason": "Keep the six main interleaved originals only; exclude the optional prologue and extended X-Men tie-ins. Preserve the complete existing Utopia guide unchanged."
+    },
+    {
+      "boundary": "Siege",
+      "references": [
+        "Origins of the Siege #1",
+        "Siege: Storming Asgard - Heroes & Villains",
+        "Dark Wolverine #82-84",
+        "Siege: Embedded #1-4",
+        "Fallen (not official title at present)"
+      ],
+      "reason": "Outside the selected Avengers/Thunderbolts and essential Asgard story boundary. The obsolete Fallen reference is independently identified as Sentry: Fallen Sun but is not added. Embedded #5 from the trade blurb is not an original in the issue sequence or independent bibliography."
+    },
+    {
+      "boundary": "Siege Battlefield trade",
+      "references": [
+        "Siege: Captain America",
+        "Siege: Spider-Man",
+        "Siege: Young Avengers",
+        "Siege: Secret Warriors"
+      ],
+      "reason": "Outside this essential selection; only Siege: Loki is selected for the Asgard thread."
+    }
+  ],
+  "ledgerDigest": "19f6554d2681d8fe3213017721c6c3db5e5237d9eafeb7fc27cd01fe3b567471",
+  "relationshipReview": {
+    "status": "pending-independent-review",
+    "report": {
+      "candidateId": "dark-reign-before-siege",
+      "ledgerDigest": "19f6554d2681d8fe3213017721c6c3db5e5237d9eafeb7fc27cd01fe3b567471",
+      "candidateCount": 78,
+      "comparisonCount": 401,
+      "comparisons": [
+        {
+          "orderId": "abomination-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "absolute-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "acts-of-vengeance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "adam-warlock-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "agatha-harkness-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-x-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "agents-of-atlas-reading-order",
+          "sharedCount": 2,
+          "sharedIds": [
+            "26761",
+            "26762"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "al-ewing-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "all-new-all-different-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "annihilation-conquest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ant-man-reading-order",
+          "sharedCount": 27,
+          "sharedIds": [
+            "23089",
+            "23584",
+            "23748",
+            "23940",
+            "23106",
+            "23603",
+            "23762",
+            "23964",
+            "24163",
+            "25970",
+            "25971",
+            "25972",
+            "25973",
+            "25974",
+            "25975",
+            "25976",
+            "25977",
+            "29288",
+            "24147",
+            "26755",
+            "26756",
+            "26757",
+            "26758",
+            "26759",
+            "26760",
+            "26761",
+            "26762"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "apocalypse-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "atlantis-attacks",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-armageddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-defenders-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-disassembled",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-disassembled-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-doomsday-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-enemy-within",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-standoff",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "axis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "best-ultron-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-panther-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-widow-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blood-and-thunder",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blood-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "bloodties",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-dooms-shadow",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-hells-angel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-our-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-reading-order-modern-marvel-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-ms-marvel-reading-order",
+          "sharedCount": 14,
+          "sharedIds": [
+            "22980",
+            "22880",
+            "23088",
+            "23583",
+            "23747",
+            "23938",
+            "24145",
+            "26031",
+            "26033",
+            "26035",
+            "26036",
+            "26037",
+            "26038",
+            "26039"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "childs-play",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "chip-zdarsky-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-after-world-war-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-avengers-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-avengers-before-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-cosmic-heroes",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-daredevil-iron-fist-and-penance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-fantastic-four-black-panther-and-silver-surfer",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-before-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-new-heroes-and-teams",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-odd-ones-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-other-worlds",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-other-worlds-and-futures",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-1",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-10",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-11",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-12",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-13",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-14",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-3",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-4",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-5",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-6",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-7",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-8",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-9",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-road-to-messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-spider-man-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-spider-man-brand-new-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-street-level-heroes",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-teams-and-legends",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-x-men-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-x-men-after-messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "clone-conspiracy",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "contest-of-champions",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "contest-of-chaos",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "damnation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dan-slott-reading-list",
+          "sharedCount": 14,
+          "sharedIds": [
+            "23106",
+            "23603",
+            "23762",
+            "23964",
+            "24163",
+            "25970",
+            "25971",
+            "25972",
+            "25973",
+            "25974",
+            "25975",
+            "25976",
+            "25977",
+            "29288"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "daredevil-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-phoenix-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-reign-avengers",
+          "sharedCount": 48,
+          "sharedIds": [
+            "22880",
+            "22912",
+            "23112",
+            "23608",
+            "23968",
+            "23088",
+            "23175",
+            "24167",
+            "23655",
+            "23821",
+            "24013",
+            "23106",
+            "23603",
+            "23762",
+            "23964",
+            "24163",
+            "25970",
+            "23583",
+            "23747",
+            "23938",
+            "24145",
+            "26031",
+            "25971",
+            "25972",
+            "25973",
+            "25974",
+            "25975",
+            "24216",
+            "24810",
+            "24573",
+            "27543",
+            "27544",
+            "26033",
+            "26035",
+            "26036",
+            "26037",
+            "27513",
+            "24812",
+            "24813",
+            "27545",
+            "27546",
+            "27547",
+            "26038",
+            "26039",
+            "24814",
+            "24806",
+            "24807",
+            "24808"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "dark-web",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "days-of-future-past",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "days-of-future-present",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dead-mans-hand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "deadpool-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "death-of-doctor-strange",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "devils-reign",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-doom-primer",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-octopus-otto-octavius-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-multiverse-of-madness",
+          "sharedCount": 1,
+          "sharedIds": [
+            "23747"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "doctor-strange-reading-order",
+          "sharedCount": 4,
+          "sharedIds": [
+            "23747",
+            "23938",
+            "24145",
+            "26031"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "donny-cates-marvel-universe-reading-order-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doomwar",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "eighth-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "emma-frost-reading-order",
+          "sharedCount": 8,
+          "sharedIds": [
+            "22980",
+            "23175",
+            "27513",
+            "26966",
+            "24812",
+            "26967",
+            "24813",
+            "27512"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "empyre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "essential-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "evolutionary-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "falcon-sam-wilson-captain-america-reading-order",
+          "sharedCount": 2,
+          "sharedIds": [
+            "27420",
+            "26024"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "fall-house-x-rise-powers-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-of-the-hulks",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-of-the-mutants",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-and-power-pack",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fatal-attractions",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "franklin-richards-one-shots",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "gang-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "generations",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "groot-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "guardians-of-the-galaxy-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-reading-order",
+          "sharedCount": 8,
+          "sharedIds": [
+            "26033",
+            "26035",
+            "26036",
+            "26037",
+            "26038",
+            "26039",
+            "27420",
+            "26024"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "heroes-reborn-2021",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroic-age-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-full",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-minimal",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "history-of-the-marvel-universe-2019",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hope-summers-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "house-of-m",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "house-of-m-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hunt-for-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hunt-for-xavier",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinite-destinies",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-countdown-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-reading-order",
+          "sharedCount": 1,
+          "sharedIds": [
+            "25971"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "inhumans-vs-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-fist-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-2020",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "jed-mackay-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-dawn-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-destiny-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-fall-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-house-of-x-powers-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-reign-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kravens-last-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kree-skrull-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "last-annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "loki-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-reading-order",
+          "sharedCount": 2,
+          "sharedIds": [
+            "26966",
+            "26967"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "magneto-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-1602",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-2099",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-black-panther",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-captain-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-spider-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-adventures-the-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-fresh-start-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-01",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-02",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-03",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-04",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-05",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-06",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-07",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-08",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-09",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-10",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-11",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-12",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-13",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-14",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-15",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-16",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-17",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-18",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-19",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-20",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-21",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-22",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-23",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-24",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-25",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-26",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-27",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-28",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-29",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-30",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-31",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-32",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-33",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-34",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-35",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-36",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-37",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-38",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-39",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-40",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-41",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-42",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-43",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-44",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-45",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-46",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-47",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-48",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-49",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-50",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-51",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-52",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-53",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-54",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-55",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-56",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-57",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-58",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-59",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-60",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-61",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-62",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-63",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-64",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-65",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-66",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-67",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-68",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-69",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-70",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-71",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-72",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-73",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-74",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-75",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-76",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-77",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-78",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-rising",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-super-hero-adventures",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-super-heroes-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-universe-guardians-of-the-galaxy-infinite-comic",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-what-if",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-zombies-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-1994",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-best-phoenix-comics",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "maximum-security",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mc2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-agatha-all-along",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-ant-man-2015",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-avengers-age-of-ultron-2015",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-avengers-infinity-war-endgame",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-black-panther-2018",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-brave-new-world",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-civil-war-2016",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-the-first-avenger-2011",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-the-winter-soldier-2014",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-marvel-2019",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-daredevil-born-again",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-deadpool-and-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-doctor-strange-2016",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-eternals",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-fantastic-four-first-steps",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-guardians-of-the-galaxy",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-2-2010",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-2008",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-3-2013",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-moon-knight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-ms-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-shang-chi-and-the-legend-of-the-ten-rings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-she-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-spider-man-brand-new-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-the-avengers-2012",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-the-incredible-hulk-2008",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-2011",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-ragnarok-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-the-dark-world-2013",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thunderbolts",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-visionquest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mephisto-reading-order",
+          "sharedCount": 1,
+          "sharedIds": [
+            "32926"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "messiah-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "midnight-massacre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "minimum-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "modern-x-men-fast-track",
+          "sharedCount": 6,
+          "sharedIds": [
+            "27513",
+            "26966",
+            "24812",
+            "26967",
+            "24813",
+            "27512"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "monsters-unleashed",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-girl-and-devil-dinosaur",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-kamala-khan-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "muir-island-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mutant-massacre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mys-tech-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "namor-sub-mariner-reading-order",
+          "sharedCount": 2,
+          "sharedIds": [
+            "26966",
+            "26967"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "nebula-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "necrosha",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-ultimate-universe",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-ultimate-universe-trades",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nick-fury-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nightcrawler-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nova-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "one-world-under-doom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "operation-galactic-storm",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "operation-zero-tolerance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "original-clone-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phalanx-covenant",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phalanx-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phoenix-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "planet-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "power-pack-pack-attack-and-team-ups",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "professor-x-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "punisher-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "realm-of-kings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "reckoning-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "reed-richards-and-sue-storms-wedding",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "revolutionary-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rise-of-the-midnight-sons",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "road-to-secret-empire",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rocket-raccoon-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "runaways-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "scarlet-witch-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "second-clone-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "second-coming",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-empire-event",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-invasion",
+          "sharedCount": 1,
+          "sharedIds": [
+            "22980"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "secret-invasion-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-wars-2015-event-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-wars-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "setup-to-modern-timeline",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shadow-king-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shadowland",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shang-chi-master-of-kung-fu-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-dark-reign-prelude",
+          "sharedCount": 78,
+          "sharedIds": [
+            "22980",
+            "22880",
+            "22480",
+            "22881",
+            "22912",
+            "23112",
+            "23608",
+            "23968",
+            "23088",
+            "23175",
+            "23089",
+            "23584",
+            "23146",
+            "23634",
+            "24167",
+            "23790",
+            "23748",
+            "23984",
+            "23940",
+            "23655",
+            "23821",
+            "24013",
+            "23106",
+            "23603",
+            "23762",
+            "23964",
+            "24163",
+            "25970",
+            "23583",
+            "23747",
+            "23938",
+            "24145",
+            "26031",
+            "25971",
+            "25972",
+            "25973",
+            "25974",
+            "25975",
+            "24216",
+            "24810",
+            "24573",
+            "27543",
+            "27544",
+            "26033",
+            "26035",
+            "26036",
+            "26037",
+            "25976",
+            "25977",
+            "27513",
+            "26966",
+            "24812",
+            "26967",
+            "24813",
+            "27512",
+            "27545",
+            "27546",
+            "27547",
+            "26038",
+            "26039",
+            "27420",
+            "26024",
+            "29288",
+            "24809",
+            "24147",
+            "26755",
+            "26756",
+            "26757",
+            "26758",
+            "26759",
+            "24814",
+            "24806",
+            "24807",
+            "24808",
+            "26760",
+            "26761",
+            "26762",
+            "32926"
+          ],
+          "relationship": "candidate-subset"
+        },
+        {
+          "orderId": "siege-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silent-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silk-cindy-moon-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sins-of-sinister",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-geddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-gwen-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-island",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-2099-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-far-from-home",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-identity-crisis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-no-way-home",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-the-other",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-verse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spidey",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "star-lord-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-imperative",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-death-of-ms-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-defenders-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-night-gwen-stacy-died",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-unbeatable-squirrel-girl",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-vision-reading-order",
+          "sharedCount": 14,
+          "sharedIds": [
+            "23106",
+            "23603",
+            "23762",
+            "23964",
+            "24163",
+            "25970",
+            "25971",
+            "25972",
+            "25973",
+            "25974",
+            "25975",
+            "25976",
+            "25977",
+            "29288"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "thor-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-the-mighty-avenger",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thunderbolts-reading-order",
+          "sharedCount": 16,
+          "sharedIds": [
+            "22480",
+            "22881",
+            "23089",
+            "23584",
+            "23790",
+            "23748",
+            "23984",
+            "23940",
+            "26755",
+            "26756",
+            "26757",
+            "26758",
+            "26759",
+            "26760",
+            "26761",
+            "26762"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "time-and-time-again",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-marvel-intro",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-reading-order",
+          "sharedCount": 14,
+          "sharedIds": [
+            "22480",
+            "22881",
+            "23175",
+            "23655",
+            "23821",
+            "24013",
+            "24216",
+            "24810",
+            "24812",
+            "24813",
+            "24814",
+            "24806",
+            "24807",
+            "24808"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "venomverse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wandavision",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "war-of-kings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "white-tiger-ava-ayala",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "winter-soldier-bucky-barnes-reading-order",
+          "sharedCount": 16,
+          "sharedIds": [
+            "22980",
+            "22880",
+            "23088",
+            "23583",
+            "23747",
+            "23938",
+            "24145",
+            "26031",
+            "26033",
+            "26035",
+            "26036",
+            "26037",
+            "26038",
+            "26039",
+            "27420",
+            "26024"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "wolverine-goes-to-hell",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "world-war-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "world-war-hulk-aftersmash",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wraith-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-23-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-cutioners-song",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-force-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-age-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-battle-of-the-atom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-curse-of-the-mutants",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-divided-we-stand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-extermination",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-manifest-destiny",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-nation-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-regenesis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-schism",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-trial-of-jean-grey",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-utopia",
+          "sharedCount": 6,
+          "sharedIds": [
+            "27513",
+            "26966",
+            "26967",
+            "27512",
+            "24814",
+            "24806"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "x-of-swords",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-termination",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-tinction-agenda",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "xmen-claremont-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "xmen-silver-age",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "young-avengers-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        }
+      ],
+      "reportDigest": "4cc725a1b808b80603f6a8abbc8cb45b343a6ba4e54856fde0ede9a3c3f385a7"
+    }
+  }
+}

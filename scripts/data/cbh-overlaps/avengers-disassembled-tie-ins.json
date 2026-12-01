@@ -1,13 +1,13 @@
 {
   "candidateId": "avengers-disassembled-tie-ins",
-  "packetDigest": "512e62476b01f2cfd90a4d754459906a3ade04ca46a986e1f3386e3e6a99aaa8",
-  "mappingDigest": "ea9ed1a73aa363baade5198023c5f5b5bc8cb5d1be07c43a792dd130426398b1",
-  "libraryDigest": "cb87e64998a4d12666cbbe62f8fe21b26945b51bf99efb5e285d880628b9712e",
+  "packetDigest": "56cf2c91bdf3a9ed2aa2c51de3370214839d93c87439e0d801eaad911a1fdd84",
+  "mappingDigest": "06780e75443950e1795727287d9034317a09f178b18034d38bd46f383a79e45e",
+  "libraryDigest": "7bb31f285bd2eb0061ff8991ae746d5d6eb76d76c5e4ed714ba74140585cc6a3",
   "peerDigests": {
-    "siege-tie-ins": "013b1ab4612f2ae6efab7652e09f704f7351a3d1bf68f90053a92523fe657efe"
+    "siege-tie-ins": "0de674ffbf0eff24674ed0bd83dc12c83dd90319518feedd778d7c4ee3e2c43c"
   },
   "candidateCount": 34,
-  "comparisonCount": 284,
+  "comparisonCount": 290,
   "comparisons": [
     {
       "orderId": "abomination-reading-order",
@@ -17,6 +17,12 @@
     },
     {
       "orderId": "absolute-carnage",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "acts-of-vengeance",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -664,6 +670,36 @@
     },
     {
       "orderId": "king-in-black",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "krakoa-dawn-of-x",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "krakoa-destiny-of-x",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "krakoa-fall-of-x",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "krakoa-house-of-x-powers-of-x",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "krakoa-reign-of-x",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -1785,5 +1821,5 @@
       "relationship": "none"
     }
   ],
-  "reportDigest": "231233714a5aad55724aec55f26d4dc21e69e4757c6c2e3e0f282827347d38f2"
+  "reportDigest": "999b1278c27bc9ed1bcc4a6b76f82bd66db7e4ed139f3f62e1e35ce700301996"
 }

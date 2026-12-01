@@ -1,10 +1,10 @@
 {
   "candidateId": "siege-tie-ins",
-  "packetDigest": "6e4a75ecba6619f99573bfb6c836674c550fcd89993e7c5cc10e7bc48b39dd4a",
-  "mappingDigest": "013b1ab4612f2ae6efab7652e09f704f7351a3d1bf68f90053a92523fe657efe",
-  "libraryDigest": "cb87e64998a4d12666cbbe62f8fe21b26945b51bf99efb5e285d880628b9712e",
+  "packetDigest": "7ec39092946d1111ec786ec8d931febd7603bceb5a03cdadf44217c06e065f72",
+  "mappingDigest": "0de674ffbf0eff24674ed0bd83dc12c83dd90319518feedd778d7c4ee3e2c43c",
+  "libraryDigest": "7bb31f285bd2eb0061ff8991ae746d5d6eb76d76c5e4ed714ba74140585cc6a3",
   "peerDigests": {
-    "avengers-disassembled-tie-ins": "ea9ed1a73aa363baade5198023c5f5b5bc8cb5d1be07c43a792dd130426398b1"
+    "avengers-disassembled-tie-ins": "06780e75443950e1795727287d9034317a09f178b18034d38bd46f383a79e45e"
   },
   "sourceCounts": {
     "sourceOccurrenceCount": 39,
@@ -15,7 +15,7 @@
     "excludedSourceRowCount": 0
   },
   "candidateCount": 38,
-  "comparisonCount": 284,
+  "comparisonCount": 290,
   "comparisons": [
     {
       "orderId": "abomination-reading-order",
@@ -25,6 +25,12 @@
     },
     {
       "orderId": "absolute-carnage",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "acts-of-vengeance",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -678,6 +684,36 @@
     },
     {
       "orderId": "king-in-black",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "krakoa-dawn-of-x",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "krakoa-destiny-of-x",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "krakoa-fall-of-x",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "krakoa-house-of-x-powers-of-x",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "krakoa-reign-of-x",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -1823,5 +1859,5 @@
       "relationship": "none"
     }
   ],
-  "reportDigest": "781d45297537942a2be5b69365b92bad660ea22a0154abc343d0ae65924822ba"
+  "reportDigest": "3240496a9c0c7edba8a1425132f68a76244d2ad07c36da7ea46a4fd985f6811b"
 }
