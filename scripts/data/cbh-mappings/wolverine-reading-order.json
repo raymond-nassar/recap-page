@@ -2,7 +2,7 @@
   "id": "wolverine-reading-order",
   "inventoryId": "wolverine-reading-order",
   "placeholderIdentityMode": "title",
-  "packetDigest": "6abc33147a72b772a8a44ff3b27b36767180ae7445b95590c68457bcfe611c44",
+  "packetDigest": "0b54a5f5885f0eda94c863c63e7eff0aca80dd4b16fae140774fcc7ba4ebf802",
   "sourceUrl": "https://www.comicbookherald.com/wolverine-reading-order/",
   "sourceRetrievedAt": "2026-08-26",
   "sourceProvider": "comic-book-herald",
@@ -240,7 +240,7 @@
   "repeatedSourceReferences": [
     {
       "sourcePosition": 223,
-      "canonicalRow": 87,
+      "canonicalRow": 94,
       "sourceIssueReference": "X-Men (1991) #25",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "X-Men",
@@ -249,7 +249,7 @@
     },
     {
       "sourcePosition": 224,
-      "canonicalRow": 84,
+      "canonicalRow": 91,
       "sourceIssueReference": "Wolverine (1988) #75",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Wolverine",
@@ -258,7 +258,7 @@
     },
     {
       "sourcePosition": 278,
-      "canonicalRow": 72,
+      "canonicalRow": 79,
       "sourceIssueReference": "Logan: Shadow Society",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Logan: Shadow Society",
@@ -267,7 +267,7 @@
     },
     {
       "sourcePosition": 528,
-      "canonicalRow": 71,
+      "canonicalRow": 78,
       "sourceIssueReference": "Wolverine (2003) #32",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Wolverine",
@@ -276,7 +276,7 @@
     },
     {
       "sourcePosition": 701,
-      "canonicalRow": 254,
+      "canonicalRow": 261,
       "sourceIssueReference": "X-Force (2008) #11",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "X-Force",
@@ -285,7 +285,7 @@
     },
     {
       "sourcePosition": 954,
-      "canonicalRow": 353,
+      "canonicalRow": 361,
       "sourceIssueReference": "18",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Wolverine & the X-Men",
@@ -294,7 +294,7 @@
     },
     {
       "sourcePosition": 1033,
-      "canonicalRow": 437,
+      "canonicalRow": 445,
       "sourceIssueReference": "Wolverine (2013) #6",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Wolverine",
@@ -303,7 +303,7 @@
     },
     {
       "sourcePosition": 1241,
-      "canonicalRow": 164,
+      "canonicalRow": 171,
       "sourceIssueReference": "Astonishing X-Men (2004) #1",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Astonishing X-Men",
@@ -312,7 +312,7 @@
     },
     {
       "sourcePosition": 1242,
-      "canonicalRow": 165,
+      "canonicalRow": 172,
       "sourceIssueReference": "Astonishing X-Men (2004) #2",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Astonishing X-Men",
@@ -321,7 +321,7 @@
     },
     {
       "sourcePosition": 1243,
-      "canonicalRow": 166,
+      "canonicalRow": 173,
       "sourceIssueReference": "Astonishing X-Men (2004) #3",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Astonishing X-Men",
@@ -330,7 +330,7 @@
     },
     {
       "sourcePosition": 1244,
-      "canonicalRow": 167,
+      "canonicalRow": 174,
       "sourceIssueReference": "Astonishing X-Men (2004) #4",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Astonishing X-Men",
@@ -339,7 +339,7 @@
     },
     {
       "sourcePosition": 1245,
-      "canonicalRow": 168,
+      "canonicalRow": 175,
       "sourceIssueReference": "Astonishing X-Men (2004) #5",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Astonishing X-Men",
@@ -348,7 +348,7 @@
     },
     {
       "sourcePosition": 1246,
-      "canonicalRow": 169,
+      "canonicalRow": 176,
       "sourceIssueReference": "Astonishing X-Men (2004) #6",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Astonishing X-Men",
@@ -357,7 +357,7 @@
     },
     {
       "sourcePosition": 1247,
-      "canonicalRow": 170,
+      "canonicalRow": 177,
       "sourceIssueReference": "Astonishing X-Men (2004) #7",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Astonishing X-Men",
@@ -366,7 +366,7 @@
     },
     {
       "sourcePosition": 1248,
-      "canonicalRow": 171,
+      "canonicalRow": 178,
       "sourceIssueReference": "Astonishing X-Men (2004) #8",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Astonishing X-Men",
@@ -375,7 +375,7 @@
     },
     {
       "sourcePosition": 1249,
-      "canonicalRow": 172,
+      "canonicalRow": 179,
       "sourceIssueReference": "Astonishing X-Men (2004) #9",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Astonishing X-Men",
@@ -384,7 +384,7 @@
     },
     {
       "sourcePosition": 1250,
-      "canonicalRow": 173,
+      "canonicalRow": 180,
       "sourceIssueReference": "Astonishing X-Men (2004) #10",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Astonishing X-Men",
@@ -393,7 +393,7 @@
     },
     {
       "sourcePosition": 1251,
-      "canonicalRow": 174,
+      "canonicalRow": 181,
       "sourceIssueReference": "Astonishing X-Men (2004) #11",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Astonishing X-Men",
@@ -402,7 +402,7 @@
     },
     {
       "sourcePosition": 1252,
-      "canonicalRow": 175,
+      "canonicalRow": 182,
       "sourceIssueReference": "Astonishing X-Men (2004) #12",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Astonishing X-Men",
@@ -450,146 +450,6 @@
         }
       ],
       "evidenceDigest": "be387ce94d85dcbacf492b5f1fc2a8436e1135e75268ff3101da496be0dd1b35"
-    },
-    {
-      "sourcePosition": 46,
-      "sourceIssueReference": "Wolverine #10",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Wolverine",
-      "seriesYear": 0,
-      "issueNumber": "10",
-      "kind": "published-metadata-gap",
-      "status": "open",
-      "checkedAt": "2026-08-26",
-      "auditBasis": "The frozen source row has no verified exact metadata match in the retained resolution output and remains published provenance pending Issue #262.",
-      "evidenceSources": [
-        {
-          "kind": "github-issue",
-          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
-          "retrievedAt": "2026-08-26"
-        }
-      ],
-      "evidenceDigest": "ca0706aacea191aca510c77aaba8f52cfaf6565a217431706bdb3924add3da8f"
-    },
-    {
-      "sourcePosition": 47,
-      "sourceIssueReference": "Wolverine #11",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Wolverine",
-      "seriesYear": 0,
-      "issueNumber": "11",
-      "kind": "published-metadata-gap",
-      "status": "open",
-      "checkedAt": "2026-08-26",
-      "auditBasis": "The frozen source row has no verified exact metadata match in the retained resolution output and remains published provenance pending Issue #262.",
-      "evidenceSources": [
-        {
-          "kind": "github-issue",
-          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
-          "retrievedAt": "2026-08-26"
-        }
-      ],
-      "evidenceDigest": "c1541846e5a6848e266e9ecd7ac8b605a5fb190f70ee3ca448f68723111a930e"
-    },
-    {
-      "sourcePosition": 48,
-      "sourceIssueReference": "Wolverine #12",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Wolverine",
-      "seriesYear": 0,
-      "issueNumber": "12",
-      "kind": "published-metadata-gap",
-      "status": "open",
-      "checkedAt": "2026-08-26",
-      "auditBasis": "The frozen source row has no verified exact metadata match in the retained resolution output and remains published provenance pending Issue #262.",
-      "evidenceSources": [
-        {
-          "kind": "github-issue",
-          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
-          "retrievedAt": "2026-08-26"
-        }
-      ],
-      "evidenceDigest": "5e4c34036b2c9758c91ab020d4d64ef365792202ce48f7d75d58d3b2734a1265"
-    },
-    {
-      "sourcePosition": 49,
-      "sourceIssueReference": "Wolverine #13",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Wolverine",
-      "seriesYear": 0,
-      "issueNumber": "13",
-      "kind": "published-metadata-gap",
-      "status": "open",
-      "checkedAt": "2026-08-26",
-      "auditBasis": "The frozen source row has no verified exact metadata match in the retained resolution output and remains published provenance pending Issue #262.",
-      "evidenceSources": [
-        {
-          "kind": "github-issue",
-          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
-          "retrievedAt": "2026-08-26"
-        }
-      ],
-      "evidenceDigest": "e9a0bb90c35d6d1d933f717fc2367e2ac2cae5c8b2f0c82a76052a0072329228"
-    },
-    {
-      "sourcePosition": 50,
-      "sourceIssueReference": "Wolverine #14",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Wolverine",
-      "seriesYear": 0,
-      "issueNumber": "14",
-      "kind": "published-metadata-gap",
-      "status": "open",
-      "checkedAt": "2026-08-26",
-      "auditBasis": "The frozen source row has no verified exact metadata match in the retained resolution output and remains published provenance pending Issue #262.",
-      "evidenceSources": [
-        {
-          "kind": "github-issue",
-          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
-          "retrievedAt": "2026-08-26"
-        }
-      ],
-      "evidenceDigest": "f4c064b30789dec8e8b1dbd65f992508e71df794a929a0915d8c238c01bed670"
-    },
-    {
-      "sourcePosition": 51,
-      "sourceIssueReference": "Wolverine #15",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Wolverine",
-      "seriesYear": 0,
-      "issueNumber": "15",
-      "kind": "published-metadata-gap",
-      "status": "open",
-      "checkedAt": "2026-08-26",
-      "auditBasis": "The frozen source row has no verified exact metadata match in the retained resolution output and remains published provenance pending Issue #262.",
-      "evidenceSources": [
-        {
-          "kind": "github-issue",
-          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
-          "retrievedAt": "2026-08-26"
-        }
-      ],
-      "evidenceDigest": "4b21d6280554cd9c3bb2d2caf18f78e2374493ceb61b14bbc8022c835c79e9d4"
-    },
-    {
-      "sourcePosition": 52,
-      "sourceIssueReference": "Wolverine #16",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Wolverine",
-      "seriesYear": 0,
-      "issueNumber": "16",
-      "kind": "published-metadata-gap",
-      "status": "open",
-      "checkedAt": "2026-08-26",
-      "auditBasis": "The frozen source row has no verified exact metadata match in the retained resolution output and remains published provenance pending Issue #262.",
-      "evidenceSources": [
-        {
-          "kind": "github-issue",
-          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
-          "retrievedAt": "2026-08-26"
-        }
-      ],
-      "evidenceDigest": "f1eafa9ef5e3fe9a4436e26201df1ef9b916ac774a87d07d5afa26fce1b1047a"
     },
     {
       "sourcePosition": 54,
@@ -8772,26 +8632,6 @@
       "evidenceDigest": "9d40feb30a43cae03f5515ec2fd170ebc44c072578ebe00d757d82667ffb371b"
     },
     {
-      "sourcePosition": 762,
-      "sourceIssueReference": "Wolverine #9",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Wolverine",
-      "seriesYear": 0,
-      "issueNumber": "9",
-      "kind": "published-metadata-gap",
-      "status": "open",
-      "checkedAt": "2026-08-26",
-      "auditBasis": "The frozen source row has no verified exact metadata match in the retained resolution output and remains published provenance pending Issue #262.",
-      "evidenceSources": [
-        {
-          "kind": "github-issue",
-          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
-          "retrievedAt": "2026-08-26"
-        }
-      ],
-      "evidenceDigest": "e03785be01fe9712c21663a74d15c846219dd771d0315f05591afb1954befa20"
-    },
-    {
       "sourcePosition": 764,
       "sourceIssueReference": "Wolverine: Road To Hell 1",
       "sourceRangeReference": null,
@@ -11352,26 +11192,6 @@
       "evidenceDigest": "7956865c7240a63f2ef32216afb630df7b91af22dea2dc8116c405d845dd0b72"
     },
     {
-      "sourcePosition": 1036,
-      "sourceIssueReference": "Wolverine (vol. 5) #9",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Wolverine (vol. 5)",
-      "seriesYear": 0,
-      "issueNumber": "9",
-      "kind": "published-metadata-gap",
-      "status": "open",
-      "checkedAt": "2026-08-26",
-      "auditBasis": "The frozen source row has no verified exact metadata match in the retained resolution output and remains published provenance pending Issue #262.",
-      "evidenceSources": [
-        {
-          "kind": "github-issue",
-          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
-          "retrievedAt": "2026-08-26"
-        }
-      ],
-      "evidenceDigest": "f71c845d0aa68a34213f08ccb8a39df13fe8ab2e0331be69bcebb0c60c20be45"
-    },
-    {
       "sourcePosition": 1038,
       "sourceIssueReference": "Wolverine (vol. 5) #11",
       "sourceRangeReference": null,
@@ -11770,26 +11590,6 @@
         }
       ],
       "evidenceDigest": "107ea3b4b205f57f1f5e7273b9cb5cec6a6ba89721c24a77fbdcf98b5ed12368"
-    },
-    {
-      "sourcePosition": 1067,
-      "sourceIssueReference": "Wolverine (vol. 6) #9",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Wolverine (vol. 6)",
-      "seriesYear": 0,
-      "issueNumber": "9",
-      "kind": "published-metadata-gap",
-      "status": "open",
-      "checkedAt": "2026-08-26",
-      "auditBasis": "The frozen source row has no verified exact metadata match in the retained resolution output and remains published provenance pending Issue #262.",
-      "evidenceSources": [
-        {
-          "kind": "github-issue",
-          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
-          "retrievedAt": "2026-08-26"
-        }
-      ],
-      "evidenceDigest": "f78f876e1d395b477f7b82cfa413d16cd16f681c4b10b720ffd26d7a1ef90fec"
     },
     {
       "sourcePosition": 1068,
@@ -15767,6 +15567,104 @@
       "onSaleDate": null
     },
     {
+      "id": 14037,
+      "title": "Wolverine",
+      "issueTitle": "Wolverine (1988) #10",
+      "seriesTitle": "Wolverine",
+      "apiSeriesName": "Wolverine (1988 - 2003)",
+      "seriesId": 2262,
+      "issueNumber": "10",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/14037/wolverine_1988_10",
+      "onSaleDate": "1988-08-01T00:00:00+0000"
+    },
+    {
+      "id": 14048,
+      "title": "Wolverine",
+      "issueTitle": "Wolverine (1988) #11",
+      "seriesTitle": "Wolverine",
+      "apiSeriesName": "Wolverine (1988 - 2003)",
+      "seriesId": 2262,
+      "issueNumber": "11",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/14048/wolverine_1988_11",
+      "onSaleDate": "1988-09-01T00:00:00+0000"
+    },
+    {
+      "id": 14059,
+      "title": "Wolverine",
+      "issueTitle": "Wolverine (1988) #12",
+      "seriesTitle": "Wolverine",
+      "apiSeriesName": "Wolverine (1988 - 2003)",
+      "seriesId": 2262,
+      "issueNumber": "12",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/14059/wolverine_1988_12",
+      "onSaleDate": "1988-09-15T00:00:00+0000"
+    },
+    {
+      "id": 14070,
+      "title": "Wolverine",
+      "issueTitle": "Wolverine (1988) #13",
+      "seriesTitle": "Wolverine",
+      "apiSeriesName": "Wolverine (1988 - 2003)",
+      "seriesId": 2262,
+      "issueNumber": "13",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/14070/wolverine_1988_13",
+      "onSaleDate": "1988-10-01T00:00:00+0000"
+    },
+    {
+      "id": 14081,
+      "title": "Wolverine",
+      "issueTitle": "Wolverine (1988) #14",
+      "seriesTitle": "Wolverine",
+      "apiSeriesName": "Wolverine (1988 - 2003)",
+      "seriesId": 2262,
+      "issueNumber": "14",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/14081/wolverine_1988_14",
+      "onSaleDate": "1988-10-15T00:00:00+0000"
+    },
+    {
+      "id": 14092,
+      "title": "Wolverine",
+      "issueTitle": "Wolverine (1988) #15",
+      "seriesTitle": "Wolverine",
+      "apiSeriesName": "Wolverine (1988 - 2003)",
+      "seriesId": 2262,
+      "issueNumber": "15",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/14092/wolverine_1988_15",
+      "onSaleDate": "1988-11-01T00:00:00+0000"
+    },
+    {
+      "id": 14103,
+      "title": "Wolverine",
+      "issueTitle": "Wolverine (1988) #16",
+      "seriesTitle": "Wolverine",
+      "apiSeriesName": "Wolverine (1988 - 2003)",
+      "seriesId": 2262,
+      "issueNumber": "16",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/14103/wolverine_1988_16",
+      "onSaleDate": "1988-11-15T00:00:00+0000"
+    },
+    {
       "id": 10010,
       "title": "Marvel Comics Presents",
       "issueTitle": "Marvel Comics Presents (1988) #1",
@@ -19509,6 +19407,20 @@
       "onSaleDate": "2011-04-20T00:00:00+0000"
     },
     {
+      "id": 30235,
+      "title": "Wolverine",
+      "issueTitle": "Wolverine (2010) #9",
+      "seriesTitle": "Wolverine",
+      "apiSeriesName": "Wolverine (2010 - 2012)",
+      "seriesId": 9962,
+      "issueNumber": "9",
+      "seriesYear": 2010,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/30235/wolverine_2010_9",
+      "onSaleDate": "2011-05-25T00:00:00+0000"
+    },
+    {
       "id": 39288,
       "title": "Wolverine",
       "issueTitle": "Wolverine (2010) #5.1",
@@ -21469,6 +21381,20 @@
       "onSaleDate": "2013-08-14T00:00:00+0000"
     },
     {
+      "id": 46728,
+      "title": "Wolverine",
+      "issueTitle": "Wolverine (2013) #9",
+      "seriesTitle": "Wolverine",
+      "apiSeriesName": "Wolverine (2013 - 2014)",
+      "seriesId": 17615,
+      "issueNumber": "9",
+      "seriesYear": 2013,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/46728/wolverine_2013_9",
+      "onSaleDate": "2013-09-11T00:00:00+0000"
+    },
+    {
       "id": 46729,
       "title": "Wolverine",
       "issueTitle": "Wolverine (2013) #10",
@@ -21607,6 +21533,20 @@
       "manualSeriesSelectionApproved": false,
       "detailUrl": "https://www.marvel.com/comics/issue/49244/wolverine_2014_8",
       "onSaleDate": "2014-06-11T00:00:00+0000"
+    },
+    {
+      "id": 49245,
+      "title": "Wolverine",
+      "issueTitle": "Wolverine (2014) #9",
+      "seriesTitle": "Wolverine",
+      "apiSeriesName": "Wolverine (2014)",
+      "seriesId": 18517,
+      "issueNumber": "9",
+      "seriesYear": 2014,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/49245/wolverine_2014_9",
+      "onSaleDate": "2014-06-25T00:00:00+0000"
     },
     {
       "id": 50946,
@@ -23720,6 +23660,174 @@
       "note": "",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/14214/wolverine_1988_9",
       "resolvedIssueTitle": "Wolverine (1988) #9"
+    },
+    {
+      "sourceIssueReference": "Wolverine #10",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1988,
+      "issueNumber": "10",
+      "seriesId": 2262,
+      "candidateIssueId": 14037,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "Issue 14037 is the provider detail record Wolverine (1988) #10, matching the source run \"Wolverine #1 to #16 (series beginning 1988)\".",
+      "sourcePosition": 46,
+      "candidateIssueIds": [
+        14037
+      ],
+      "selectedIssueId": 14037,
+      "selectedIssueIds": [
+        14037
+      ],
+      "resolutionStatus": "exact",
+      "status": "exact",
+      "note": "Issue 14037 is the provider detail record Wolverine (1988) #10, matching the source run \"Wolverine #1 to #16 (series beginning 1988)\".",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14037/wolverine_1988_10",
+      "resolvedIssueTitle": "Wolverine (1988) #10"
+    },
+    {
+      "sourceIssueReference": "Wolverine #11",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1988,
+      "issueNumber": "11",
+      "seriesId": 2262,
+      "candidateIssueId": 14048,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "Issue 14048 is the provider detail record Wolverine (1988) #11, matching the source run \"Wolverine #1 to #16 (series beginning 1988)\".",
+      "sourcePosition": 47,
+      "candidateIssueIds": [
+        14048
+      ],
+      "selectedIssueId": 14048,
+      "selectedIssueIds": [
+        14048
+      ],
+      "resolutionStatus": "exact",
+      "status": "exact",
+      "note": "Issue 14048 is the provider detail record Wolverine (1988) #11, matching the source run \"Wolverine #1 to #16 (series beginning 1988)\".",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14048/wolverine_1988_11",
+      "resolvedIssueTitle": "Wolverine (1988) #11"
+    },
+    {
+      "sourceIssueReference": "Wolverine #12",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1988,
+      "issueNumber": "12",
+      "seriesId": 2262,
+      "candidateIssueId": 14059,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "Issue 14059 is the provider detail record Wolverine (1988) #12, matching the source run \"Wolverine #1 to #16 (series beginning 1988)\".",
+      "sourcePosition": 48,
+      "candidateIssueIds": [
+        14059
+      ],
+      "selectedIssueId": 14059,
+      "selectedIssueIds": [
+        14059
+      ],
+      "resolutionStatus": "exact",
+      "status": "exact",
+      "note": "Issue 14059 is the provider detail record Wolverine (1988) #12, matching the source run \"Wolverine #1 to #16 (series beginning 1988)\".",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14059/wolverine_1988_12",
+      "resolvedIssueTitle": "Wolverine (1988) #12"
+    },
+    {
+      "sourceIssueReference": "Wolverine #13",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1988,
+      "issueNumber": "13",
+      "seriesId": 2262,
+      "candidateIssueId": 14070,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "Issue 14070 is the provider detail record Wolverine (1988) #13, matching the source run \"Wolverine #1 to #16 (series beginning 1988)\".",
+      "sourcePosition": 49,
+      "candidateIssueIds": [
+        14070
+      ],
+      "selectedIssueId": 14070,
+      "selectedIssueIds": [
+        14070
+      ],
+      "resolutionStatus": "exact",
+      "status": "exact",
+      "note": "Issue 14070 is the provider detail record Wolverine (1988) #13, matching the source run \"Wolverine #1 to #16 (series beginning 1988)\".",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14070/wolverine_1988_13",
+      "resolvedIssueTitle": "Wolverine (1988) #13"
+    },
+    {
+      "sourceIssueReference": "Wolverine #14",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1988,
+      "issueNumber": "14",
+      "seriesId": 2262,
+      "candidateIssueId": 14081,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "Issue 14081 is the provider detail record Wolverine (1988) #14, matching the source run \"Wolverine #1 to #16 (series beginning 1988)\".",
+      "sourcePosition": 50,
+      "candidateIssueIds": [
+        14081
+      ],
+      "selectedIssueId": 14081,
+      "selectedIssueIds": [
+        14081
+      ],
+      "resolutionStatus": "exact",
+      "status": "exact",
+      "note": "Issue 14081 is the provider detail record Wolverine (1988) #14, matching the source run \"Wolverine #1 to #16 (series beginning 1988)\".",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14081/wolverine_1988_14",
+      "resolvedIssueTitle": "Wolverine (1988) #14"
+    },
+    {
+      "sourceIssueReference": "Wolverine #15",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1988,
+      "issueNumber": "15",
+      "seriesId": 2262,
+      "candidateIssueId": 14092,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "Issue 14092 is the provider detail record Wolverine (1988) #15, matching the source run \"Wolverine #1 to #16 (series beginning 1988)\".",
+      "sourcePosition": 51,
+      "candidateIssueIds": [
+        14092
+      ],
+      "selectedIssueId": 14092,
+      "selectedIssueIds": [
+        14092
+      ],
+      "resolutionStatus": "exact",
+      "status": "exact",
+      "note": "Issue 14092 is the provider detail record Wolverine (1988) #15, matching the source run \"Wolverine #1 to #16 (series beginning 1988)\".",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14092/wolverine_1988_15",
+      "resolvedIssueTitle": "Wolverine (1988) #15"
+    },
+    {
+      "sourceIssueReference": "Wolverine #16",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1988,
+      "issueNumber": "16",
+      "seriesId": 2262,
+      "candidateIssueId": 14103,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "Issue 14103 is the provider detail record Wolverine (1988) #16, matching the source run \"Wolverine #1 to #16 (series beginning 1988)\".",
+      "sourcePosition": 52,
+      "candidateIssueIds": [
+        14103
+      ],
+      "selectedIssueId": 14103,
+      "selectedIssueIds": [
+        14103
+      ],
+      "resolutionStatus": "exact",
+      "status": "exact",
+      "note": "Issue 14103 is the provider detail record Wolverine (1988) #16, matching the source run \"Wolverine #1 to #16 (series beginning 1988)\".",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14103/wolverine_1988_16",
+      "resolvedIssueTitle": "Wolverine (1988) #16"
     },
     {
       "sourceIssueReference": "Marvel Comics Presents (1988) #1",
@@ -30130,6 +30238,30 @@
       "resolvedIssueTitle": "Wolverine (2010) #8"
     },
     {
+      "sourceIssueReference": "Wolverine #9",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 2010,
+      "issueNumber": "9",
+      "seriesId": 9962,
+      "candidateIssueId": 30235,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "Issue 30235 is the provider detail record Wolverine (2010) #9, matching the source run \"Wolverine 1-9, 5.1\", whose #1 to #8 are already published as Wolverine (2010).",
+      "sourcePosition": 762,
+      "candidateIssueIds": [
+        30235
+      ],
+      "selectedIssueId": 30235,
+      "selectedIssueIds": [
+        30235
+      ],
+      "resolutionStatus": "exact",
+      "status": "exact",
+      "note": "Issue 30235 is the provider detail record Wolverine (2010) #9, matching the source run \"Wolverine 1-9, 5.1\", whose #1 to #8 are already published as Wolverine (2010).",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30235/wolverine_2010_9",
+      "resolvedIssueTitle": "Wolverine (2010) #9"
+    },
+    {
       "sourceIssueReference": "Wolverine (2010) #5.1",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Wolverine",
@@ -33490,6 +33622,30 @@
       "resolvedIssueTitle": "Wolverine (2013) #8"
     },
     {
+      "sourceIssueReference": "Wolverine (vol. 5) #9",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 2013,
+      "issueNumber": "9",
+      "seriesId": 17615,
+      "candidateIssueId": 46728,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "Issue 46728 is the provider detail record Wolverine (2013) #9, matching the source run \"Wolverine (vol. 5) #6-13\", whose neighbours #8 and #10 are already published as Wolverine (2013).",
+      "sourcePosition": 1036,
+      "candidateIssueIds": [
+        46728
+      ],
+      "selectedIssueId": 46728,
+      "selectedIssueIds": [
+        46728
+      ],
+      "resolutionStatus": "exact",
+      "status": "exact",
+      "note": "Issue 46728 is the provider detail record Wolverine (2013) #9, matching the source run \"Wolverine (vol. 5) #6-13\", whose neighbours #8 and #10 are already published as Wolverine (2013).",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/46728/wolverine_2013_9",
+      "resolvedIssueTitle": "Wolverine (2013) #9"
+    },
+    {
       "sourceIssueReference": "Wolverine (2013) #10",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Wolverine",
@@ -33728,6 +33884,30 @@
       "note": "",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/49244/wolverine_2014_8",
       "resolvedIssueTitle": "Wolverine (2014) #8"
+    },
+    {
+      "sourceIssueReference": "Wolverine (vol. 6) #9",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 2014,
+      "issueNumber": "9",
+      "seriesId": 18517,
+      "candidateIssueId": 49245,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "Issue 49245 is the provider detail record Wolverine (2014) #9, matching the source run \"Wolverine (vol. 6) #1-12\", whose neighbour #8 is already published as Wolverine (2014).",
+      "sourcePosition": 1067,
+      "candidateIssueIds": [
+        49245
+      ],
+      "selectedIssueId": 49245,
+      "selectedIssueIds": [
+        49245
+      ],
+      "resolutionStatus": "exact",
+      "status": "exact",
+      "note": "Issue 49245 is the provider detail record Wolverine (2014) #9, matching the source run \"Wolverine (vol. 6) #1-12\", whose neighbour #8 is already published as Wolverine (2014).",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49245/wolverine_2014_9",
+      "resolvedIssueTitle": "Wolverine (2014) #9"
     },
     {
       "sourceIssueReference": "Death of Wolverine (2014) #1",
@@ -35563,6 +35743,237 @@
   "reviewStatus": "approved",
   "sourceGapResolutions": [
     {
+      "sourcePosition": 46,
+      "previousSourceIssueReference": "Wolverine #10",
+      "previousSourceRangeReference": null,
+      "previousNormalizedSeriesTitle": "Wolverine",
+      "previousSeriesYear": 0,
+      "previousIssueNumber": "10",
+      "resolutionKind": "exact-issue",
+      "selectedIssueId": 14037,
+      "resolvedNormalizedSeriesTitle": "Wolverine",
+      "resolvedSeriesYear": 1988,
+      "resolvedIssueNumber": "10",
+      "checkedAt": "2026-12-01",
+      "auditBasis": "The preserved source comic \"Wolverine #10\" sits in the source run \"Wolverine #1 to #16 (series beginning 1988)\". The retained provider detail record for issue 14037 (response body SHA-256 4127806e95338a6fb614690a565f5f4102de05c5e288b57862bf0bf33c1ebf98) is Wolverine (1988) #10 in series 2262, and its Marvel issue address carries the same issue id. The same source occurrence and published slot are retained.",
+      "evidenceSources": [
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1257",
+          "retrievedAt": "2026-12-01"
+        },
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
+          "retrievedAt": "2026-08-26"
+        },
+        {
+          "kind": "metadata-provider",
+          "url": "https://marvel.emreparker.com/v1/issues/14037",
+          "retrievedAt": "2026-12-01"
+        }
+      ],
+      "evidenceDigest": "46ed0c33cd4e881e5bb92a3ec2fe99174dc52513b40247fccec5263aaddef128"
+    },
+    {
+      "sourcePosition": 47,
+      "previousSourceIssueReference": "Wolverine #11",
+      "previousSourceRangeReference": null,
+      "previousNormalizedSeriesTitle": "Wolverine",
+      "previousSeriesYear": 0,
+      "previousIssueNumber": "11",
+      "resolutionKind": "exact-issue",
+      "selectedIssueId": 14048,
+      "resolvedNormalizedSeriesTitle": "Wolverine",
+      "resolvedSeriesYear": 1988,
+      "resolvedIssueNumber": "11",
+      "checkedAt": "2026-12-01",
+      "auditBasis": "The preserved source comic \"Wolverine #11\" sits in the source run \"Wolverine #1 to #16 (series beginning 1988)\". The retained provider detail record for issue 14048 (response body SHA-256 a5276a09b13c74492d01cb590decce429861eed77ab4e37992396e42769bc46d) is Wolverine (1988) #11 in series 2262, and its Marvel issue address carries the same issue id. The same source occurrence and published slot are retained.",
+      "evidenceSources": [
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1257",
+          "retrievedAt": "2026-12-01"
+        },
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
+          "retrievedAt": "2026-08-26"
+        },
+        {
+          "kind": "metadata-provider",
+          "url": "https://marvel.emreparker.com/v1/issues/14048",
+          "retrievedAt": "2026-12-01"
+        }
+      ],
+      "evidenceDigest": "77637d0e989ab6f7d5512484e43817e508a223d109c49e930a323245f6716354"
+    },
+    {
+      "sourcePosition": 48,
+      "previousSourceIssueReference": "Wolverine #12",
+      "previousSourceRangeReference": null,
+      "previousNormalizedSeriesTitle": "Wolverine",
+      "previousSeriesYear": 0,
+      "previousIssueNumber": "12",
+      "resolutionKind": "exact-issue",
+      "selectedIssueId": 14059,
+      "resolvedNormalizedSeriesTitle": "Wolverine",
+      "resolvedSeriesYear": 1988,
+      "resolvedIssueNumber": "12",
+      "checkedAt": "2026-12-01",
+      "auditBasis": "The preserved source comic \"Wolverine #12\" sits in the source run \"Wolverine #1 to #16 (series beginning 1988)\". The retained provider detail record for issue 14059 (response body SHA-256 4114d9a589537614763aa757b22a0961f9e3365a56fb1a8de41c9b12e7f207fb) is Wolverine (1988) #12 in series 2262, and its Marvel issue address carries the same issue id. The same source occurrence and published slot are retained.",
+      "evidenceSources": [
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1257",
+          "retrievedAt": "2026-12-01"
+        },
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
+          "retrievedAt": "2026-08-26"
+        },
+        {
+          "kind": "metadata-provider",
+          "url": "https://marvel.emreparker.com/v1/issues/14059",
+          "retrievedAt": "2026-12-01"
+        }
+      ],
+      "evidenceDigest": "5137627984bac05fd777461c2002dfb3b2dbfb4cb958cb17fe9021f7dcc9dabb"
+    },
+    {
+      "sourcePosition": 49,
+      "previousSourceIssueReference": "Wolverine #13",
+      "previousSourceRangeReference": null,
+      "previousNormalizedSeriesTitle": "Wolverine",
+      "previousSeriesYear": 0,
+      "previousIssueNumber": "13",
+      "resolutionKind": "exact-issue",
+      "selectedIssueId": 14070,
+      "resolvedNormalizedSeriesTitle": "Wolverine",
+      "resolvedSeriesYear": 1988,
+      "resolvedIssueNumber": "13",
+      "checkedAt": "2026-12-01",
+      "auditBasis": "The preserved source comic \"Wolverine #13\" sits in the source run \"Wolverine #1 to #16 (series beginning 1988)\". The retained provider detail record for issue 14070 (response body SHA-256 e81914b1f710d26200b3049c947b68e88765154ea689a467bba553bef8e884f1) is Wolverine (1988) #13 in series 2262, and its Marvel issue address carries the same issue id. The same source occurrence and published slot are retained.",
+      "evidenceSources": [
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1257",
+          "retrievedAt": "2026-12-01"
+        },
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
+          "retrievedAt": "2026-08-26"
+        },
+        {
+          "kind": "metadata-provider",
+          "url": "https://marvel.emreparker.com/v1/issues/14070",
+          "retrievedAt": "2026-12-01"
+        }
+      ],
+      "evidenceDigest": "fd940d7547fb1d9f5ce9219a8af33b70019a2bc12c8a7d2f0d51ca21bdc23fc3"
+    },
+    {
+      "sourcePosition": 50,
+      "previousSourceIssueReference": "Wolverine #14",
+      "previousSourceRangeReference": null,
+      "previousNormalizedSeriesTitle": "Wolverine",
+      "previousSeriesYear": 0,
+      "previousIssueNumber": "14",
+      "resolutionKind": "exact-issue",
+      "selectedIssueId": 14081,
+      "resolvedNormalizedSeriesTitle": "Wolverine",
+      "resolvedSeriesYear": 1988,
+      "resolvedIssueNumber": "14",
+      "checkedAt": "2026-12-01",
+      "auditBasis": "The preserved source comic \"Wolverine #14\" sits in the source run \"Wolverine #1 to #16 (series beginning 1988)\". The retained provider detail record for issue 14081 (response body SHA-256 65ed57e4c11b6d0f9a1e433eaa800cd1d78632f61b91da21ff52311dc09ce932) is Wolverine (1988) #14 in series 2262, and its Marvel issue address carries the same issue id. The same source occurrence and published slot are retained.",
+      "evidenceSources": [
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1257",
+          "retrievedAt": "2026-12-01"
+        },
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
+          "retrievedAt": "2026-08-26"
+        },
+        {
+          "kind": "metadata-provider",
+          "url": "https://marvel.emreparker.com/v1/issues/14081",
+          "retrievedAt": "2026-12-01"
+        }
+      ],
+      "evidenceDigest": "f272f4c86419ae92250a62147e833f89dcd910cfb1d75f34522f0536a905f4ba"
+    },
+    {
+      "sourcePosition": 51,
+      "previousSourceIssueReference": "Wolverine #15",
+      "previousSourceRangeReference": null,
+      "previousNormalizedSeriesTitle": "Wolverine",
+      "previousSeriesYear": 0,
+      "previousIssueNumber": "15",
+      "resolutionKind": "exact-issue",
+      "selectedIssueId": 14092,
+      "resolvedNormalizedSeriesTitle": "Wolverine",
+      "resolvedSeriesYear": 1988,
+      "resolvedIssueNumber": "15",
+      "checkedAt": "2026-12-01",
+      "auditBasis": "The preserved source comic \"Wolverine #15\" sits in the source run \"Wolverine #1 to #16 (series beginning 1988)\". The retained provider detail record for issue 14092 (response body SHA-256 7c3821a11f51fa905b51b966f0bcff5439a4a84896ee735776ae6817ce44f2c2) is Wolverine (1988) #15 in series 2262, and its Marvel issue address carries the same issue id. The same source occurrence and published slot are retained.",
+      "evidenceSources": [
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1257",
+          "retrievedAt": "2026-12-01"
+        },
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
+          "retrievedAt": "2026-08-26"
+        },
+        {
+          "kind": "metadata-provider",
+          "url": "https://marvel.emreparker.com/v1/issues/14092",
+          "retrievedAt": "2026-12-01"
+        }
+      ],
+      "evidenceDigest": "b074d52d1567ef11fb2f9498966893edcb80a6d549bd871025fc66c38c783b9a"
+    },
+    {
+      "sourcePosition": 52,
+      "previousSourceIssueReference": "Wolverine #16",
+      "previousSourceRangeReference": null,
+      "previousNormalizedSeriesTitle": "Wolverine",
+      "previousSeriesYear": 0,
+      "previousIssueNumber": "16",
+      "resolutionKind": "exact-issue",
+      "selectedIssueId": 14103,
+      "resolvedNormalizedSeriesTitle": "Wolverine",
+      "resolvedSeriesYear": 1988,
+      "resolvedIssueNumber": "16",
+      "checkedAt": "2026-12-01",
+      "auditBasis": "The preserved source comic \"Wolverine #16\" sits in the source run \"Wolverine #1 to #16 (series beginning 1988)\". The retained provider detail record for issue 14103 (response body SHA-256 5f14ae8c4d79bc67aff5538333d2522a9b0327ad22d81118929a5e7d24699084) is Wolverine (1988) #16 in series 2262, and its Marvel issue address carries the same issue id. The same source occurrence and published slot are retained.",
+      "evidenceSources": [
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1257",
+          "retrievedAt": "2026-12-01"
+        },
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
+          "retrievedAt": "2026-08-26"
+        },
+        {
+          "kind": "metadata-provider",
+          "url": "https://marvel.emreparker.com/v1/issues/14103",
+          "retrievedAt": "2026-12-01"
+        }
+      ],
+      "evidenceDigest": "8a30c930cec1b5eb54fc81a9d61c7dc1b4cdd99c637256fd593138c766fe2717"
+    },
+    {
       "sourcePosition": 132,
       "previousSourceIssueReference": "Ghost Rider/Wolverine/Punisher: Hearts of Darkness",
       "previousSourceRangeReference": null,
@@ -35790,7 +36201,7 @@
       "previousSeriesYear": 0,
       "previousIssueNumber": "unresolved",
       "resolutionKind": "canonical-repeat",
-      "canonicalRow": 72,
+      "canonicalRow": 79,
       "selectedIssueId": 62695,
       "resolvedNormalizedSeriesTitle": "Logan: Shadow Society",
       "resolvedSeriesYear": 1997,
@@ -35809,7 +36220,7 @@
           "retrievedAt": "2026-09-06"
         }
       ],
-      "evidenceDigest": "fbfd1735acf93868828fa280cf59b63e266081673dad0b5d144cc1fd24df712b"
+      "evidenceDigest": "94ade0a0784af5692e911e1ff189d24bef168e219abcca3fcef55d20f7e23d9a"
     },
     {
       "sourcePosition": 279,
@@ -36560,6 +36971,39 @@
       "evidenceDigest": "e863757490441b4f5803b4d019bd251497c767decde749d335b0b80d710e276e"
     },
     {
+      "sourcePosition": 762,
+      "previousSourceIssueReference": "Wolverine #9",
+      "previousSourceRangeReference": null,
+      "previousNormalizedSeriesTitle": "Wolverine",
+      "previousSeriesYear": 0,
+      "previousIssueNumber": "9",
+      "resolutionKind": "exact-issue",
+      "selectedIssueId": 30235,
+      "resolvedNormalizedSeriesTitle": "Wolverine",
+      "resolvedSeriesYear": 2010,
+      "resolvedIssueNumber": "9",
+      "checkedAt": "2026-12-01",
+      "auditBasis": "The preserved source comic \"Wolverine #9\" sits in the source run \"Wolverine 1-9, 5.1\", whose #1 to #8 are already published as Wolverine (2010). The retained provider detail record for issue 30235 (response body SHA-256 b4748ad4f3188d38e5bc1f7a9c2679fa79b43f0f4a0bf840135b4e5658607a4a) is Wolverine (2010) #9 in series 9962, and its Marvel issue address carries the same issue id. The same source occurrence and published slot are retained.",
+      "evidenceSources": [
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1257",
+          "retrievedAt": "2026-12-01"
+        },
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
+          "retrievedAt": "2026-08-26"
+        },
+        {
+          "kind": "metadata-provider",
+          "url": "https://marvel.emreparker.com/v1/issues/30235",
+          "retrievedAt": "2026-12-01"
+        }
+      ],
+      "evidenceDigest": "ba6a2b846cd3ad08ae565906038422304cdd20e22a6d91f293c7697d93bbeaae"
+    },
+    {
       "sourcePosition": 917,
       "previousSourceIssueReference": "6",
       "previousSourceRangeReference": null,
@@ -36645,7 +37089,7 @@
       "previousSeriesYear": 0,
       "previousIssueNumber": "unresolved",
       "resolutionKind": "canonical-repeat",
-      "canonicalRow": 353,
+      "canonicalRow": 361,
       "selectedIssueId": 40087,
       "resolvedNormalizedSeriesTitle": "Wolverine & the X-Men",
       "resolvedSeriesYear": 2011,
@@ -36664,7 +37108,73 @@
           "retrievedAt": "2026-09-06"
         }
       ],
-      "evidenceDigest": "4039ccad418a8a879df5a31f9ea380c2749a2a7b2a0cc5f50577b7e53e2ab76f"
+      "evidenceDigest": "750edc673f3ebf3d7906108adeec97624f63c57b49d12c8f4413e44aa2e77f18"
+    },
+    {
+      "sourcePosition": 1036,
+      "previousSourceIssueReference": "Wolverine (vol. 5) #9",
+      "previousSourceRangeReference": null,
+      "previousNormalizedSeriesTitle": "Wolverine (vol. 5)",
+      "previousSeriesYear": 0,
+      "previousIssueNumber": "9",
+      "resolutionKind": "exact-issue",
+      "selectedIssueId": 46728,
+      "resolvedNormalizedSeriesTitle": "Wolverine",
+      "resolvedSeriesYear": 2013,
+      "resolvedIssueNumber": "9",
+      "checkedAt": "2026-12-01",
+      "auditBasis": "The preserved source comic \"Wolverine (vol. 5) #9\" sits in the source run \"Wolverine (vol. 5) #6-13\", whose neighbours #8 and #10 are already published as Wolverine (2013). The retained provider detail record for issue 46728 (response body SHA-256 6f00dbeb622fa9d0032fa6bdd2f4dd3a88b654d6541728ac73c6c88a0e1058b0) is Wolverine (2013) #9 in series 17615, and its Marvel issue address carries the same issue id. The same source occurrence and published slot are retained.",
+      "evidenceSources": [
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1257",
+          "retrievedAt": "2026-12-01"
+        },
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
+          "retrievedAt": "2026-08-26"
+        },
+        {
+          "kind": "metadata-provider",
+          "url": "https://marvel.emreparker.com/v1/issues/46728",
+          "retrievedAt": "2026-11-19"
+        }
+      ],
+      "evidenceDigest": "6f78e811e9db217d1033b3fad0d8586185db3c70f1e76d4bd8c26c18c550ff6a"
+    },
+    {
+      "sourcePosition": 1067,
+      "previousSourceIssueReference": "Wolverine (vol. 6) #9",
+      "previousSourceRangeReference": null,
+      "previousNormalizedSeriesTitle": "Wolverine (vol. 6)",
+      "previousSeriesYear": 0,
+      "previousIssueNumber": "9",
+      "resolutionKind": "exact-issue",
+      "selectedIssueId": 49245,
+      "resolvedNormalizedSeriesTitle": "Wolverine",
+      "resolvedSeriesYear": 2014,
+      "resolvedIssueNumber": "9",
+      "checkedAt": "2026-12-01",
+      "auditBasis": "The preserved source comic \"Wolverine (vol. 6) #9\" sits in the source run \"Wolverine (vol. 6) #1-12\", whose neighbour #8 is already published as Wolverine (2014). The retained provider detail record for issue 49245 (response body SHA-256 070683586f1255c03754ee4913a9a634a49137ef0d854f21e51a0f49efbb26ee) is Wolverine (2014) #9 in series 18517, and its Marvel issue address carries the same issue id. The same source occurrence and published slot are retained.",
+      "evidenceSources": [
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1257",
+          "retrievedAt": "2026-12-01"
+        },
+        {
+          "kind": "github-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/262",
+          "retrievedAt": "2026-08-26"
+        },
+        {
+          "kind": "metadata-provider",
+          "url": "https://marvel.emreparker.com/v1/issues/49245",
+          "retrievedAt": "2026-11-19"
+        }
+      ],
+      "evidenceDigest": "81decd4200db46d1d5991d234046c7f7a4ba8ab234f1b61029837d85f850323f"
     },
     {
       "sourcePosition": 1100,
@@ -36927,7 +37437,7 @@
       "evidenceDigest": "58cdd0f6e52de0907fe32d9a13385cc3acda43ac3e1f468b2bf4f452b47cf769"
     }
   ],
-  "mappingDigest": "769ff069b645aa088a074d4468f6d6377f1eb83e14bc43b6b6cd7e2a8fc54071",
+  "mappingDigest": "a1a5d268d447236e51404baa7c7bb2965ccdc57d3c0609dc42a503b449d34443",
   "approvedManifest": {
     "id": "wolverine-reading-order",
     "name": "Wolverine",
