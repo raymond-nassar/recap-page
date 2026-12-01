@@ -46,7 +46,7 @@ import {
   availablePublishingCategories, catalogEntries, eraSections, parseCatalog, publishingAgeGroups,
   shelfSections, firstSentence, updatedLabel, modernTimelineFeaturedCard,
   publishingCategoryStories, resolveReadingPaths, storyYear,
-  STORY_TYPES,
+  STORY_TYPES, timelineDrawOrder,
 } from '../src/js/lib/catalog.js';
 import { parseColour, ratio } from './check-palette.mjs';
 import { isDeepStrictEqual } from 'node:util';
@@ -898,7 +898,7 @@ const MUTATIONS = [
   {
     id: 'home-paths-stack-wide',
     breaks: 'home-category-gateway',
-    why: 'the three primary reading paths stack at desktop width instead of reading as equal choices',
+    why: 'the four Explore paths stack at desktop width instead of reading as equal choices',
     script: () => {
       addEventListener('load', () => {
         const sheet = [...document.styleSheets].find((s) => s.href?.endsWith('styles.css'));
@@ -1588,27 +1588,10 @@ const MUTATIONS = [
     ),
   },
   {
-    id: 'modern-timeline-stale-era-heading',
-    breaks: 'modern-timeline-actual-data',
-    why: 'the first era reverts to the historical heading that no longer describes its cards',
-    rewriteCatalog: (source) => source.replace(
-      "    heading: 'Marvel Knights to Planet X',",
-      "    heading: \"Reed Richards and Sue Storm's Wedding to Eighth Day\",",
-    ),
-  },
-  {
-    id: 'modern-timeline-prose-cap',
+    id: 'modern-timeline-old-dividers',
     breaks: 'modern-timeline-layout',
-    why: 'the era description is forced back under the shared prose measure instead of using its box',
-    script: () => {
-      addEventListener('load', () => {
-        const sheet = [...document.styleSheets].find((s) => s.href?.endsWith('styles.css'));
-        sheet.insertRule(
-          '#view-catalog .shelf-section-blurb { max-width: 64ch !important; }',
-          sheet.cssRules.length,
-        );
-      });
-    },
+    why: 'Modern Timeline opts back into the old boxed era headings and decorative nodes',
+    rewriteCatalogView: (source) => source.replace('sectionHead: false,', 'sectionHead: true,'),
   },
   {
     id: 'modern-timeline-position-follows-filter',
@@ -3070,33 +3053,17 @@ const SCENARIOS = [
 
       const shelf = await readShelf('#catalog-results');
       const heads = shelf.filter((x) => x.kind === 'head');
-      const expectedTimelineHeadings = FIXTURE_TIMELINE_SECTIONS.map((section) => section.heading);
-      const expectedTimelineHeading = FIXTURE_TIMELINE_SECTIONS[0]?.heading;
+      t.check('Modern Timeline omits the old boxed era headings and descriptions', heads.length === 0);
+      t.check('removing the era headings preserves the fixture card sequence',
+        JSON.stringify(shelf.filter((entry) => entry.kind === 'row').map((entry) => entry.title))
+        === JSON.stringify(timelineDrawOrder(FIXTURE_TIMELINE_SECTIONS).flatMap((story) =>
+          story.lists.map((list) => list.name))), JSON.stringify(shelf));
 
-      t.check('the Timeline draws the derived eras containing the fixture events',
-        heads.map((head) => head.heading).join('/') === expectedTimelineHeadings.join('/'),
-        heads.map((h) => h.heading).join(' / '));
-      t.check('the era says what its part of the timeline is for', heads[0]?.blurb.length > 40, JSON.stringify(heads[0]?.blurb));
-
-      // The view titles itself with an h1 and every card titles itself with an h3, so h2 is the level
-      // that makes the era navigable by heading instead of a skip a screen reader has to guess at.
-      t.check('the era is a real heading at the level between the view and its cards',
-        heads[0]?.level === 'H2', JSON.stringify(heads[0]?.level));
-
-      // The acceptance criterion, read off the page rather than off the model. A route whose steps
-      // straddle a heading is a route the heading is telling the reader not to follow.
-      let head = null;
       const mainPathTitles = new Set([
         'Browser Check Order', 'Second Stop', 'Third Stop: The Long Way', 'Third Stop: The Short Way',
       ]);
-      const under = new Map();
-      for (const x of shelf) {
-        if (x.kind === 'head') head = x.heading;
-        else if (mainPathTitles.has(x.title)) under.set(x.title, head);
-      }
-      t.check('all four guides for the three path stops are on the shelf', under.size === 4, JSON.stringify([...under]));
-      t.check('and every one of them sits under the same era',
-        [...under.values()].every((h) => h === expectedTimelineHeading), JSON.stringify([...under]));
+      const pathTitles = shelf.filter((entry) => mainPathTitles.has(entry.title)).map((entry) => entry.title);
+      t.check('all four guides for the three path stops are on the shelf', pathTitles.length === 4, JSON.stringify(pathTitles));
 
       const emptyYear = await page.$$eval('.timeline-year-marker.is-empty', (els) => {
         const el = els.find((candidate) => candidate.textContent.includes('2007'));
@@ -4213,21 +4180,17 @@ const SCENARIOS = [
       t.check('the discovery tiers use concise action headings',
         JSON.stringify(context.sectionHeadings) === JSON.stringify(['Explore', 'Discover More']),
         JSON.stringify(context.sectionHeadings));
-      t.check('the three current paths carry compact labels and content counts',
+      // #1617: MCU Prep moved from Discover More into Explore, once, with its own words and count.
+      t.check('the four Explore paths carry compact labels and content counts',
         JSON.stringify(context.paths) === JSON.stringify([
           { key: 'timeline', label: 'Marvel Knights to Present Day', title: 'Modern Timeline', count: '14 Reading Lists' },
           { key: 'genres', label: 'Browse by genre and tone', title: 'Genres', count: '32 Reading Lists' },
           { key: 'character-spotlights', label: 'Browse heroes and teams', title: 'Character spotlights', count: '14 Reading Lists' },
+          { key: 'marvel-on-screen', label: 'Movies and streaming', title: 'MCU Prep', count: '5 Reading Lists' },
         ]),
         JSON.stringify(context.paths));
       t.check('the shared Marvel Ages gateway replaces peer age tiles',
         JSON.stringify(context.secondary) === JSON.stringify([
-          {
-            key: 'marvel-on-screen',
-            label: 'Movies and streaming',
-            title: 'MCU Prep',
-            count: '5 Reading Lists',
-          },
           {
             key: 'marvel-ages',
             label: 'Publication history',
@@ -4238,7 +4201,7 @@ const SCENARIOS = [
         ]),
         JSON.stringify(context.secondary));
       t.check('the primary paths remain equal choices on one desktop row',
-        context.tops.length === 3
+        context.tops.length === 4
         && new Set(context.tops).size === 1
         && Math.max(...context.heights) - Math.min(...context.heights) <= 1,
         JSON.stringify({ tops: context.tops, heights: context.heights }));
@@ -4254,12 +4217,34 @@ const SCENARIOS = [
             const { top, width, height } = node.getBoundingClientRect();
             return { top: Math.round(top), width, height };
           }));
-        t.check(`${width}px: Discover More keeps five equal cards ${width > 620 ? 'on one row' : 'in one column'}`,
-          cards.length === 5 && new Set(cards.map(({ top }) => top)).size === (width > 620 ? 1 : 5)
+        t.check(`${width}px: Discover More keeps four equal cards ${width > 620 ? 'on one row' : 'in one column'}`,
+          cards.length === 4 && new Set(cards.map(({ top }) => top)).size === (width > 620 ? 1 : 4)
           && Math.max(...cards.map(({ width }) => width)) - Math.min(...cards.map(({ width }) => width)) <= 1
           && Math.max(...cards.map(({ height }) => height)) - Math.min(...cards.map(({ height }) => height)) <= 1,
           JSON.stringify(cards));
       }
+      // #1617: Explore holds four cards, so it shows them four across, two by two or in one column,
+      // and never leaves one alone on a row (#1536). At 640px doubled text leaves too little room for two.
+      for (const width of [1440, 1280, 1024, 640, 620]) {
+        for (const text of ['100%', '200%']) {
+          await page.setViewport({ width, height: 900 });
+          await page.evaluate((size) => { document.documentElement.style.fontSize = size === '100%' ? '' : size; }, text);
+          await settleLayout();
+          const rows = await page.$$eval('#home-primary-paths .home-path', (nodes) => {
+            const counts = new Map();
+            for (const node of nodes) {
+              const top = Math.round(node.getBoundingClientRect().top);
+              counts.set(top, (counts.get(top) ?? 0) + 1);
+            }
+            return [...counts.values()];
+          });
+          const expected = width <= 620 || (width === 640 && text === '200%') ? [1, 1, 1, 1]
+            : width >= 1280 && text === '100%' ? [4] : [2, 2];
+          t.check(`${width}px at ${text} text: Explore lays its four cards out in rows of ${JSON.stringify(expected)}`,
+            JSON.stringify(rows) === JSON.stringify(expected), JSON.stringify(rows));
+        }
+      }
+      await page.evaluate(() => { document.documentElement.style.fontSize = ''; });
       await page.setViewport({ width: 1280, height: 900 });
       await settleLayout();
       t.check('the gateway has no standing tile paragraphs or retired catalog wall',
@@ -4388,8 +4373,10 @@ const SCENARIOS = [
       const emblemClient = await page.createCDPSession();
       for (const width of [1440, 1280, 1024, 640, 390]) {
         await page.setViewport({ width, height: 900 });
-        const secondaryOnly = width === 1440 || width === 1024;
-        const cardCount = secondaryOnly ? 5 : 8;
+        // #1536: 1024px measures all eight, because doubled text there pushed the three Explore
+        // cards' icons and arrows 8.67px into their padding while Discover More stayed whole.
+        const secondaryOnly = width === 1440;
+        const cardCount = secondaryOnly ? 4 : 8;
         for (const text of ['100%', '200%']) {
           await page.evaluate((size) => { document.documentElement.style.fontSize = size === '100%' ? '' : size; }, text);
           const failures = [];
@@ -4440,7 +4427,17 @@ const SCENARIOS = [
         await page.waitForSelector('#home-primary-paths .home-path', { timeout: 15000 });
       }
 
-      await click(page, '[data-category="marvel-on-screen"]');
+      // #1617: MCU Prep follows Character spotlights in Explore's keyboard order and opens from Enter.
+      await page.focus('#home-primary-paths [data-category="character-spotlights"]');
+      await page.keyboard.press('Tab');
+      const tabbed = await page.evaluate(() => ({
+        key: document.activeElement?.dataset.category ?? null,
+        explore: Boolean(document.activeElement?.closest('#home-primary-paths')),
+        focusVisible: document.activeElement?.matches(':focus-visible') ?? false,
+      }));
+      t.check('Tab moves from Character spotlights to MCU Prep inside Explore with a visible focus',
+        tabbed.key === 'marvel-on-screen' && tabbed.explore && tabbed.focusVisible, JSON.stringify(tabbed));
+      await page.keyboard.press('Enter');
       await page.waitForSelector('#marvel-on-screen-results .catalog-card', { timeout: 15000 });
       const screen = await page.evaluate(() => ({
         hash: location.hash,
@@ -4497,8 +4494,8 @@ const SCENARIOS = [
         return { top: Math.round(box.top), width: Math.round(box.width) };
       }));
       t.check('a narrow window stacks full-width paths without horizontal clipping',
-        narrow.length === 3
-        && new Set(narrow.map(({ top }) => top)).size === 3
+        narrow.length === 4
+        && new Set(narrow.map(({ top }) => top)).size === 4
         && narrow.every(({ width }) => width > 400 && width < 620),
         JSON.stringify(narrow));
     },
@@ -6298,8 +6295,7 @@ const SCENARIOS = [
         const chapterCards = cards.filter((card) => (
           /^list:marvel-knights-to-planet-x-\d{2}$/.test(card.dataset.story)
         ));
-        const latestEra = [...document.querySelectorAll('#catalog-results .timeline-era')]
-          .find((era) => era.querySelector('.shelf-section-title')?.textContent.trim() === 'From Doom to Armageddon');
+        const latestEra = [...document.querySelectorAll('#catalog-results .timeline-era')].at(-1);
         const spine = [...document.querySelectorAll('#catalog-results .timeline-year-marker')]
           .map((marker) => ({
             year: Number(
@@ -6346,11 +6342,7 @@ const SCENARIOS = [
               chapterCards.filter((card) => Number(card.dataset.year) === year).length,
             ]),
           ),
-          eras: [...document.querySelectorAll('#catalog-results .timeline-era-head')].slice(0, 2)
-            .map((head) => ({
-              heading: head.querySelector('.shelf-section-title')?.textContent.trim() ?? '',
-              copy: head.querySelector('.shelf-section-blurb')?.textContent.trim() ?? '',
-            })),
+          oldDividers: document.querySelectorAll('#catalog-results .timeline-era-head, #catalog-results .timeline-era-node').length,
           spine,
           setupCards: document.querySelectorAll(
             '#modern-timeline-feature [data-story="list:setup-to-modern-timeline"]',
@@ -6358,7 +6350,6 @@ const SCENARIOS = [
           operationCards: cards.filter((card) => card.dataset.story === 'list:operation-zero-tolerance').length,
           avengersCards: cards.filter((card) => card.dataset.story === 'list:avengers-disassembled').length,
           latestEra: {
-            copy: latestEra?.querySelector('.shelf-section-blurb')?.textContent.trim() ?? '',
             cards: [...(latestEra?.querySelectorAll('.catalog-card') ?? [])].map((card) => card.dataset.story),
           },
           hellsAngel: cards.some((card) => card.dataset.story === 'list:captain-america-2025-hells-angel'),
@@ -6440,16 +6431,12 @@ const SCENARIOS = [
           .filter((year) => year <= 2003)
           .join('/') === '1999',
         JSON.stringify(timeline.spine));
-      t.check('the first era names Marvel Knights and the 2004 era explains the Avengers handoff',
-        timeline.eras[0]?.heading === 'Marvel Knights to Planet X'
-        && timeline.eras[0]?.copy.includes('Dated 1998 to 2003.')
-        && timeline.eras[1]?.heading === 'Avengers Disassembled to Civil War'
-        && timeline.eras[1]?.copy.includes('final three Planet X bridge chapters share 2004')
+      t.check('the old dividers are absent without admitting an extra opening event',
+        timeline.oldDividers === 0
         && timeline.operationCards === 0 && timeline.avengersCards === 1,
         JSON.stringify(timeline));
       t.check("the Doom to Armageddon era shows the approved order without Hell's Angel",
-        timeline.latestEra.copy === "The road from Doctor Doom's rule to Armageddon, alongside other events of the time. Dated 2025 to 2026."
-        && JSON.stringify(timeline.latestEra.cards) === JSON.stringify([
+        JSON.stringify(timeline.latestEra.cards) === JSON.stringify([
           'list:captain-america-2025-our-secret-wars', 'list:one-world-under-doom',
           'list:captain-america-2025-dooms-shadow', 'list:avengers-armageddon',
         ])
@@ -7637,53 +7624,68 @@ const SCENARIOS = [
         window.__mrtBlockExternal = true;
       });
       await open(page, '/?catalog=actual#/catalog');
-      await page.waitForSelector('#catalog-results .shelf-section-blurb', { timeout: 15000 });
-      const wide = await page.$eval(
-        '#catalog-results .timeline-era-head',
-        (head) => {
-          const blurb = head.querySelector('.shelf-section-blurb');
-          const headRect = head.getBoundingClientRect();
-          const blurbRect = blurb.getBoundingClientRect();
-          const style = getComputedStyle(head);
-          const contentLeft = headRect.left
-            + Number.parseFloat(style.borderLeftWidth)
-            + Number.parseFloat(style.paddingLeft);
-          const contentRight = headRect.right
-            - Number.parseFloat(style.borderRightWidth)
-            - Number.parseFloat(style.paddingRight);
+      await page.waitForSelector('#catalog-results .catalog-card', { timeout: 15000 });
+      const before = await page.evaluate(() => ({
+        saved: localStorage.getItem('mrt.state.v2'),
+        cards: [...document.querySelectorAll('#catalog-results .catalog-card')].map((card) => card.dataset.story),
+      }));
+      for (const width of [1280, 320]) {
+        await page.setViewport({ width, height: 900 });
+        const layout = await page.$eval('#catalog-results .timeline-flow', (flow) => {
+          const rail = getComputedStyle(flow, '::before');
           return {
-            maxWidth: getComputedStyle(blurb).maxWidth,
-            leftGap: Math.round(blurbRect.left - contentLeft),
-            rightGap: Math.round(contentRight - blurbRect.right),
-            blurbWidth: Math.round(blurbRect.width),
+            oldDividers: flow.querySelectorAll('.timeline-era-head, .timeline-era-node, .shelf-section-blurb').length,
+            groups: [...flow.querySelectorAll('.timeline-era')].map((era) => ({
+              tag: era.tagName,
+              labelled: era.hasAttribute('aria-labelledby'),
+              children: era.children.length,
+              gap: era.querySelector('.timeline-year-list').getBoundingClientRect().top - era.getBoundingClientRect().top,
+            })),
+            rail: { content: rail.content, width: parseFloat(rail.width), top: parseFloat(rail.top), bottom: parseFloat(rail.bottom) },
+            height: flow.getBoundingClientRect().height,
           };
-        },
-      );
-      t.check('an era description uses the full content width inside its section box',
-        wide.maxWidth === 'none' && Math.abs(wide.leftGap) <= 1
-        && Math.abs(wide.rightGap) <= 1 && wide.blurbWidth > 700,
-        JSON.stringify(wide));
+        });
+        t.check(`${width}px: old era panels and nodes leave no empty header row or dangling label`,
+          layout.oldDividers === 0 && layout.groups.length > 1
+          && layout.groups.every((group) => group.tag === 'DIV' && !group.labelled
+            && group.children === 1 && Math.abs(group.gap) <= 1), JSON.stringify(layout));
+        t.check(`${width}px: one continuous rail still spans the remaining years`,
+          layout.rail.content !== 'none' && layout.rail.width === 2
+          && layout.height > layout.rail.top + layout.rail.bottom, JSON.stringify(layout.rail));
+        const jumps = await page.$$eval('#catalog-section-jump option', (options) =>
+          options.filter((option) => option.value).map((option) => option.value));
+        t.check(`${width}px: named section jump destinations remain present`, jumps.length > 1);
+        for (const value of jumps) {
+          await page.select('#catalog-section-jump', value);
+          await page.focus('#catalog-section-jump');
+          await page.keyboard.press('Tab');
+          await page.keyboard.press('Enter');
+          const target = await page.evaluate(() => ({
+            id: document.activeElement?.id,
+            checkpoint: document.activeElement?.classList.contains('timeline-checkpoint'),
+          }));
+          t.check(`${width}px: ${value} still receives keyboard jump focus`,
+            target.id === `timeline-section-${value.slice('entry:'.length)}` && target.checkpoint,
+            JSON.stringify(target));
+        }
+      }
+      const after = await page.evaluate(() => ({
+        saved: localStorage.getItem('mrt.state.v2'),
+        cards: [...document.querySelectorAll('#catalog-results .catalog-card')].map((card) => card.dataset.story),
+      }));
+      t.check('section jumps and reflow do not change card order or saved progress',
+        isDeepStrictEqual(before, after), JSON.stringify(after));
 
       await page.setViewport({ width: 320, height: 900 });
       await page.waitForFunction(() => matchMedia('(max-width: 700px)').matches);
       const narrow = await page.evaluate(() => {
-        const head = document.querySelector('#catalog-results .timeline-era-head');
         const feature = document.querySelector('#modern-timeline-feature');
         const card = feature.querySelector('.catalog-card');
         const actions = card.querySelector('.catalog-card-actions');
         const cardRect = card.getBoundingClientRect();
-        const blurb = head.querySelector('.shelf-section-blurb');
-        const headRect = head.getBoundingClientRect();
-        const blurbRect = blurb.getBoundingClientRect();
         return {
           viewport: innerWidth,
           documentWidth: document.documentElement.scrollWidth,
-          headLeft: Math.round(headRect.left),
-          headRight: Math.round(headRect.right),
-          blurbLeft: Math.round(blurbRect.left),
-          blurbRight: Math.round(blurbRect.right),
-          blurbScroll: blurb.scrollWidth,
-          blurbClient: blurb.clientWidth,
           cardLeft: Math.round(cardRect.left),
           cardRight: Math.round(cardRect.right),
           actionCount: actions.querySelectorAll('a, button').length,
@@ -7695,20 +7697,15 @@ const SCENARIOS = [
           ),
         };
       });
-      t.check('the era copy and setup card reflow without horizontal clipping at 320 pixels',
+      t.check('the timeline and setup card reflow without horizontal clipping at 320 pixels',
         narrow.documentWidth <= narrow.viewport
-        && narrow.headLeft >= 0 && narrow.headRight <= narrow.viewport
-        && narrow.blurbLeft >= narrow.headLeft && narrow.blurbRight <= narrow.headRight
-        && narrow.blurbScroll <= narrow.blurbClient
         && narrow.cardLeft >= 0 && narrow.cardRight <= narrow.viewport
         && narrow.actionCount === 1 && narrow.actionTargets && narrow.previewHeight >= 24,
         JSON.stringify(narrow));
 
       await page.setViewport({ width: 1280, height: 900 });
-      await page.evaluate(() => {
-        document.querySelector('#catalog-h').focus();
-      });
-      for (let press = 0; press < 20; press += 1) {
+      await page.focus('#modern-timeline-feature [data-act="preview"]');
+      for (let press = 0; press < 3; press += 1) {
         if (await page.evaluate(() => (
           document.activeElement?.dataset.key === 'setup-to-modern-timeline'
           && document.activeElement?.dataset.act === 'import'
@@ -7761,8 +7758,8 @@ const SCENARIOS = [
         ],
       });
       const forced = await page.$eval(
-        '#catalog-results .timeline-era-head',
-        (head) => {
+        '#catalog-results .timeline-checkpoint',
+        (checkpoint) => {
           const systemColor = (value) => {
             const probe = document.createElement('span');
             probe.style.color = value;
@@ -7771,27 +7768,20 @@ const SCENARIOS = [
             probe.remove();
             return color;
           };
-          const blurb = head.querySelector('.shelf-section-blurb');
           const feature = document.querySelector('#modern-timeline-feature');
           const card = feature.querySelector('.catalog-card');
-          const style = getComputedStyle(head);
           return {
             active: matchMedia('(forced-colors: active)').matches,
             canvasText: systemColor('CanvasText'),
-            highlight: systemColor('Highlight'),
-            headBorder: style.borderTopColor,
-            accentBorder: style.borderLeftColor,
-            blurbColor: getComputedStyle(blurb).color,
+            checkpointColor: getComputedStyle(checkpoint).color,
             featureBorder: getComputedStyle(card).borderTopColor,
             transitionDuration: getComputedStyle(card).transitionDuration,
             animationDuration: getComputedStyle(card).animationDuration,
           };
         },
       );
-      t.check('forced colors preserves system-colored era and featured-region boundaries and copy',
-        forced.active && forced.headBorder === forced.canvasText
-        && forced.accentBorder === forced.highlight
-        && forced.blurbColor === forced.canvasText
+      t.check('forced colors preserves the retained section names and featured-region boundaries',
+        forced.active && forced.checkpointColor === forced.canvasText
         && forced.featureBorder === forced.canvasText
         && forced.transitionDuration === '0s'
         && forced.animationDuration === '0s',
@@ -7927,9 +7917,9 @@ const SCENARIOS = [
         year: panel.querySelector('.timeline-year-label')?.tagName ?? null,
         card: panel.querySelector('.timeline-year-cards .catalog-card-title')?.tagName ?? null,
       }));
-      t.check('the shared renderer preserves the canonical h1 h2 h3 h4 hierarchy',
+      t.check('Modern Timeline removes only the old era level from its heading hierarchy',
         JSON.stringify(canonicalHeadings) === JSON.stringify({
-          view: 'H1', era: 'H2', year: 'H3', card: 'H4',
+          view: 'H1', era: null, year: 'H3', card: 'H4',
         }), JSON.stringify(canonicalHeadings));
 
       await open(page, '/#/age-modern');
@@ -8259,9 +8249,8 @@ const SCENARIOS = [
         browse[0].subtitle === null && browse[2].subtitle === null
         && browse[1].subtitle === 'Find a Reading List by the kind of story and the mood you want.',
         JSON.stringify(browse));
-      t.check('Timeline keeps era context while Genres avoids decade explanations',
-        browse[0].blurbs.length > 0 && browse[0].blurbs.every((text) => text.length > 40)
-        && browse[1].blurbs.length === 0,
+      t.check('Timeline omits old era explanations and Genres omits decade explanations',
+        browse[0].blurbs.length === 0 && browse[1].blurbs.length === 0,
         JSON.stringify(browse));
 
       const destinations = [];
@@ -14418,7 +14407,7 @@ const SCENARIOS = [
       }));
       t.check('Home leads to no retired page, and Young readers holds the place its card had',
         homeEntry.retired === 0
-        && homeEntry.secondary.join('|') === 'marvel-on-screen|marvel-ages|young-readers|universes|creators'
+        && homeEntry.secondary.join('|') === 'marvel-ages|young-readers|universes|creators'
         && homeEntry.title === 'Young readers' && homeEntry.count === '1 Reading List'
         && homeEntry.label === 'Stories for kids. Young readers. 1 Reading List.',
         JSON.stringify(homeEntry));

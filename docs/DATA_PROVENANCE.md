@@ -4408,3 +4408,28 @@ Blood Hunt's Amazing Spider-Man (2022) #49 reuses the existing provider identity
 so its reading progress is shared with the published Spider-Man guide, not a second checkmark.
 The final Blood Hunt payload has 28 service-only comics; Empyre has one service-only comic and
 12 other comics with absent optional fields. Neither payload adds an explicit provider refusal.
+
+## Maintainer-supplied Ultimate Comics Thor links
+
+For [Issue #1618](https://github.com/raymond-nassar/recap-page/issues/1618), the maintainer supplied
+these four exact issue/address pairings on November 30, 2026:
+
+| Comic | Existing catalog ID | Supplied Marvel Comics address |
+|---|---:|---|
+| Ultimate Comics Thor (2010) #1 | 33579 | https://www.marvelcomicsapp.com/viewer/15210 |
+| Ultimate Comics Thor (2010) #2 | 33576 | https://www.marvelcomicsapp.com/viewer/15215 |
+| Ultimate Comics Thor (2010) #3 | 33577 | https://www.marvelcomicsapp.com/viewer/15216 |
+| Ultimate Comics Thor (2010) #4 | 33578 | https://www.marvelcomicsapp.com/viewer/15218 |
+
+These are maintainer-supplied links, not matches from the private export or Comic Book Reading
+Orders. The committed selections use basis `maintainer-supplied` and source `maintainer-issue-1618`;
+the source record names the public Issue and receipt date. No comic page or image was fetched.
+Each supplied viewer was unused in the earlier shared table. The legacy catalog IDs themselves
+are viewer numbers for unrelated comics and must not be substituted for the supplied numbers.
+
+The four additions retain every earlier viewer selection. Both static tables are regenerated
+from their committed inputs. The historical Marvel Unlimited approval input and its exclusions
+stay intact; its derived active number list omits these four now-linked comics. The guide's
+membership, positions 99 through 102, comic records, saved-data and backup formats, availability
+states and reader-launch behavior are unchanged. A direct link is not a claim of availability
+or evidence of an installed-app handoff.

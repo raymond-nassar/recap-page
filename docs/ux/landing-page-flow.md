@@ -16,14 +16,14 @@ App launch, or selecting the brand lockup in the sidebar.
    secondary **Search** action opens Search without requiring the narrow Navigation menu or
    waiting for catalog load. The category tiles remain available below.
 4. Setup recommendation cards stay on the dedicated browsing pages rather than Home.
-5. Three large path tiles appear when their shelves contain published Reading Lists:
+5. Four large path tiles appear when their shelves contain published Reading Lists:
    - **Modern Timeline** with the compact label **Browse by year**
    - **Genres** with the compact label **Browse by genre and tone**
    - **Character spotlights** with the compact label **Browse heroes and teams**
+   - **MCU Prep** opens preparation lists for Marvel Cinematic Universe titles.
 6. Each tile shows its Reading List count and opens the matching browse screen.
 7. Additional populated categories appear under **Discover More**. The whole group remains
    hidden while no additional category has content:
-   - **MCU Prep** opens preparation lists for Marvel Cinematic Universe titles.
    - **Marvel Ages** opens one chronological gateway for populated publishing periods.
    - **Young readers** opens lists selected for younger readers.
 8. Marvel attribution remains at the end of the surface.

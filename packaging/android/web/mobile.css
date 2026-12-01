@@ -63,10 +63,14 @@ body .notice-act > .grow[data-horizontal-scroll] { min-height: var(--target-touc
    scaled font, so this minimum grows with the text: 20ch is 173px at normal size, where 14rem still
    decides and the row of three is unchanged, and 345px at 200%, where the cards take two columns of
    376px. Measured in Edge with Segoe UI standing in for Roboto. At 620px and below the shared
-   stylesheet stacks them in one column. The same minimum keeps "Recommended" whole in the primary row. */
+   stylesheet stacks them in one column. The same minimum keeps "Recommended" whole in the primary row.
+   Explore's four cards (#1617) also take at most two columns, since auto-fit alone left three and one. */
 @media (min-width: 621px) {
   [data-category-gateway] :is(.home-paths-primary, .home-paths-secondary) {
     grid-template-columns: repeat(auto-fit, minmax(min(100%, max(14rem, 20ch)), 1fr));
+  }
+  [data-category-gateway] .home-paths-primary {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, max(14rem, 20ch, calc((100% - var(--space-6)) / 2))), 1fr));
   }
 }
 #android-report[hidden] { display: none; }
@@ -228,7 +232,10 @@ body:has(#android-list-sheet[open], #android-spotlight-sheet[open], #more-sheet[
   /* The shared narrow rule stacks this as a column for desktop browsers. With the full-width prose
      below, a column spread every card sideways: at 360px Modern Timeline measured 1,341px wide. */
   .catalog-card-main { flex-direction: row; flex-wrap: wrap; gap: 0 var(--space-5); }
-  .catalog-card-text { display: contents; }
+  /* Only an ordinary card wraps its text in the row above. A placement card's text sits straight in
+     the card's column, where a full basis meant full height: at 393px none of Secret Wars' three
+     readings landed inside its 478px card, and they ran over the next story. */
+  .catalog-card-main > .catalog-card-text { display: contents; }
   .catalog-card .ocard-art { margin-bottom: var(--space-4); }
   /* The shared title rule breaks words anywhere, which shrinks min-content to a single letter, so at
      200 per cent text a long title split its words beside the art instead of moving below it. */
@@ -240,8 +247,8 @@ body:has(#android-list-sheet[open], #android-spotlight-sheet[open], #more-sheet[
      kept whole by the rule above a narrower column. At the largest iOS text on a 375 wide phone,
      Annihilation: Conquest ran 12.8px past it, so in Search the title breaks a word instead. */
   .search-row .catalog-card-title { min-width: 0; overflow-wrap: anywhere; }
-  .catalog-card-text > :not(.catalog-card-title) { flex: 0 0 100%; min-width: 0; }
-  .catalog-card-text > .timeline-position-current { order: -1; }
+  .catalog-card-main > .catalog-card-text > :not(.catalog-card-title) { flex: 0 0 100%; min-width: 0; }
+  .catalog-card-main > .catalog-card-text > .timeline-position-current { order: -1; }
 
   /* The year dots below sit in the era's one inset, left of the year text. The shared narrow rule
      drops that inset and pads the text instead, which put every dot 32px left of the rail. */

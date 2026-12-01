@@ -17,6 +17,20 @@ import { reviewed2025Pairs } from './helpers/reviewed-2025-viewer-links.mjs';
 const page = (slug) => `https://comicbookreadingorders.com/marvel/events/${slug}/`;
 const viewer = (n) => `https://www.marvelcomicsapp.com/viewer/${n}`;
 
+const thorPairs = [[33579, 15210], [33576, 15215], [33577, 15216], [33578, 15218]];
+const hickman = JSON.parse(readFileSync(new URL('../src/data/hickman_full.json', import.meta.url), 'utf8'));
+for (const [index, [issueId, number]] of thorPairs.entries()) {
+  test(`1618 Ultimate Comics Thor #${index + 1} resolves from its existing guide and saved identity`, () => {
+    const item = hickman.items[98 + index];
+    assert.equal(item.issueId, issueId);
+    assert.equal(item.number, String(index + 1));
+    assert.equal(appLinkFor(item), viewer(number));
+    assert.equal(appLinkFor(String(issueId)), viewer(number));
+    assert.equal(marvelComicsAppMuIssueIds.includes(issueId), false);
+    assert.equal(appLaunchUrl(new URLSearchParams(`a=${appViewerFor(item)}&i=${issueId}`)), viewer(number));
+  });
+}
+
 test('1601 reviewed 2025 comics use their direct viewer instead of the MU web route', () => {
   for (const [issueId, number] of reviewed2025Pairs) {
     assert.equal(appLinkFor(issueId), viewer(number), `comic ${issueId}`);
@@ -239,6 +253,49 @@ test('private export preserves refusals and requires its own exact source record
   assert.throws(() => selectLinks({ source: 'invented', rows: [] }), /Unknown/);
 });
 
+test('1618 maintainer pairings require their own dated Issue provenance and reject collisions', () => {
+  const source = 'maintainer-issue-1618';
+  const record = {
+    kind: 'maintainer-supplied',
+    issue: 'https://github.com/raymond-nassar/recap-page/issues/1618',
+    receivedAt: '2026-11-30',
+  };
+  const supplied = { issueId: 2, viewer: 102, basis: 'maintainer-supplied', source };
+  const base = inputFrom({ rows: [row(1, 'exact', [101])] });
+  const input = {
+    ...base, sources: { [source]: record },
+    counts: { ...base.counts, maintainerSupplied: 1, total: 2 },
+    links: [...base.links, supplied],
+  };
+  assert.deepEqual(validateInput(input), []);
+  assert.match(buildModule(input), /\[2,102\]/);
+  for (const change of [
+    { sources: {} },
+    { sources: { [source]: { ...record, kind: 'export' } } },
+    { sources: { [source]: { ...record, issue: 'https://example.invalid/issues/1618' } } },
+    { sources: { [source]: { ...record, issue: record.issue.replace('1618', '1619') } } },
+    { sources: { [source]: { ...record, receivedAt: '' } } },
+    { sources: { [source]: { ...record, receivedAt: '2026-02-30' } } },
+    { sources: { 'maintainer-issue-01618': record } },
+    { links: [...base.links, { ...supplied, basis: 'exact' }] },
+    { links: [...base.links, { ...supplied, source: EXPORT_SOURCE }] },
+    { links: [...base.links, { ...supplied, source: undefined, pages: [0] }] },
+    { links: [...base.links, { ...supplied, pages: [0] }] },
+    { links: [...base.links, { ...supplied, viewer: 101 }] },
+    { links: [...base.links, supplied, { ...supplied, issueId: 3 }] },
+    { links: [...base.links, supplied, { ...supplied, viewer: 103 }] },
+  ]) assert.throws(() => buildModule({ ...input, ...change }), /Refusing/, JSON.stringify(change));
+  const merged = mergeExportInput(input, { source: EXPORT_SOURCE, rows: [exportRow(3, 'exact', [103])] });
+  assert.deepEqual(merged.links, [...input.links, { issueId: 3, viewer: 103, basis: 'exact', source: EXPORT_SOURCE }]);
+  assert.deepEqual(merged.sources[source], record);
+  assert.equal(merged.counts.maintainerSupplied, 1);
+  assert.throws(() => mergeExportInput(input, {
+    source: EXPORT_SOURCE, rows: [exportRow(3, 'exact', [102])],
+  }), /used by two comics/);
+  const replaced = mergeExportInput(input, { source: EXPORT_SOURCE, rows: [exportRow(2, 'exact', [104])] });
+  assert.equal(replaced.counts.maintainerSupplied, 0, 'later source selection cannot leave stale accounting');
+});
+
 test('950 validation refuses a link that is not a published viewer link', () => {
   const good = { pages: [page('fixture-event-reading-order')], links: [{ issueId: 1, viewer: 5, basis: 'exact', pages: [0] }] };
   assert.deepEqual(validateInput(good), []);
@@ -261,7 +318,7 @@ test('950 the bundled module is current with its input and every comic resolves 
   assert.deepEqual(validateInput(input), []);
   assert.equal(readFileSync(MODULE_PATH, 'utf8').replace(/\r\n/g, '\n'), buildModule(input));
   assert.equal(input.counts.total, input.links.length);
-  assert.equal(input.counts.exact + input.counts.coverYearShift, input.counts.total);
+  assert.equal(input.counts.exact + input.counts.coverYearShift + (input.counts.maintainerSupplied ?? 0), input.counts.total);
   for (const link of input.links) assert.equal(appViewerFor(link.issueId), String(link.viewer));
   assert.equal(appViewerFor('12459'), appViewerFor(12459), 'saved comics are keyed by string');
   assert.equal(appViewerFor(42), null);

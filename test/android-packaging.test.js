@@ -88,6 +88,10 @@ test('Android phone catalog cards and timelines keep their composition over shar
   assert.match(block, /\.timeline-era-head \{ padding-left: var\(--space-5\); \}/);
   assert.match(block, /\.timeline-year-marker \{ padding-left: 0; \}/);
   assert.match(block, /\.timeline-era \.timeline-year-row \{ padding-left: 0; \}/);
+  // #1625: a placement card's text sits straight in the card's column, so unscoped, the full basis
+  // became full height and pushed Secret Wars' three readings out of their card.
+  assert.match(block, /\.catalog-card-main > \.catalog-card-text \{ display: contents; \}/);
+  assert.doesNotMatch(block, /^\s*\.catalog-card-text\b/m, 'every catalog-card-text rule is scoped to an ordinary card');
 });
 
 // #857: at 800 by 360 the two-row head put Continue reading's Read under the bottom bar. Four of the
@@ -130,7 +134,7 @@ test('Android package identity comes from the shared reserved-build contract', a
     readFile(new URL('../packaging/android/build.gradle', import.meta.url), 'utf8'),
     readFile(new URL('../packaging/android/gradle.properties', import.meta.url), 'utf8'),
   ]);
-  assert.match(rootBuild, /id 'com\.android\.application' version '9\.5\.1'/);
+  assert.match(rootBuild, /id 'com\.android\.application' version '9\.5\.2'/);
   assert.match(build, /android \{\s+enableKotlin = false/);
   assert.doesNotMatch(properties, /^\s*android\.builtInKotlin\s*=/m);
   assert.match(build, /commandLine 'node', 'scripts\/android-release.mjs', 'version'/);
