@@ -6059,13 +6059,13 @@
     "fp": "fcca1b9ce2478dad",
     "head": "Comic, series, and creator metadata comes from the community"
   },
-  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:217-244|0": {
-    "anchor": "scripts/marvel-comics-app-links.mjs:217-244",
+  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:223-250|0": {
+    "anchor": "scripts/marvel-comics-app-links.mjs:223-250",
     "fp": "f8ca2fe4fd2a3be5",
     "head": "export function importNewCatalog(input, muInput, items, rows) {"
   },
-  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:370-429|0": {
-    "anchor": "scripts/marvel-comics-app-links.mjs:370-429",
+  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:386-445|0": {
+    "anchor": "scripts/marvel-comics-app-links.mjs:386-445",
     "fp": "bc70fab174827f3f",
     "head": "export function buildMuModule(input, items, viewerLinks) {"
   },
