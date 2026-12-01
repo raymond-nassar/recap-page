@@ -14,7 +14,7 @@ function runCleanup(t, body) {
   const intermediate = join(directory, 'intermediate');
   const cleanup = builder.match(/^function Remove-Intermediate \{[\s\S]*?^\}/m)?.[0];
   assert.ok(cleanup, 'the builder must expose its intermediate cleanup for fault injection');
-  const finalizer = builder.match(/\} finally \{(\r?\n  Remove-Intermediate[^\r\n]*\r?\n)\}\s*$/)?.[1];
+  const finalizer = builder.match(/\} finally \{(\r?\n {2}Remove-Intermediate[^\r\n]*\r?\n)\}\s*$/)?.[1];
   assert.ok(finalizer, 'the build must use the tested cleanup in its finally block');
   const script = join(directory, 'cleanup.ps1');
   writeFileSync(script, `
