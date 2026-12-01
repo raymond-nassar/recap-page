@@ -673,27 +673,58 @@ final class LaunchUITests: XCTestCase {
         let app = launch(probe: Self.cblChooserCancel)
         let choose = app.buttons["Choose a .cbl file"]
         XCTAssertTrue(choose.waitForExistence(timeout: 60), "the .cbl chooser button appeared")
-        let cancel = app.buttons["Cancel"]
-        XCTAssertFalse(cancel.exists, "no chooser was showing before the tap")
+        let signal = app.buttons["Chooser closed"]
+        XCTAssertTrue(signal.waitForExistence(timeout: 30), "the probe's dismissal signal is ready")
+        let sourceMenu = ["Photo Library", "Take Photo or Video", "Take Photo"].map { app.buttons[$0] }
+        // The document picker's own navigation. A source menu's Cancel must never count as the picker.
+        let pickerMarks: [(String, XCUIElement)] = [
+            ("tab Recents", app.tabBars.buttons["Recents"]),
+            ("tab Browse", app.tabBars.buttons["Browse"]),
+            ("tab Shared", app.tabBars.buttons["Shared"]),
+            ("title Recents", app.navigationBars["Recents"]),
+            ("title Browse", app.navigationBars["Browse"]),
+            ("title On My iPhone", app.navigationBars["On My iPhone"]),
+        ]
+        func pickerMark() -> String? {
+            guard !sourceMenu.contains(where: { $0.exists }) else { return nil }
+            return pickerMarks.first(where: { $0.1.exists })?.0
+        }
+        XCTAssertNil(pickerMark(), "no document picker was showing before the tap")
         choose.tap()
 
-        // WebKit may first offer a menu of sources; take its document route when it does.
-        let documentRoutes = ["Choose File", "Browse", "Files"].map { app.buttons[$0] }
-        let deadline = Date().addingTimeInterval(30)
-        while !cancel.exists && Date() < deadline {
-            if let route = documentRoutes.first(where: { $0.exists && $0.isHittable }) {
+        // WebKit may first offer a menu of sources; take its document route, never its Cancel.
+        let documentRoutes = ["Choose File", "Choose Files", "Browse"].map { app.buttons[$0] }
+        var tookMenuRoute = false
+        var mark: String?
+        let deadline = Date().addingTimeInterval(45)
+        while mark == nil && Date() < deadline {
+            if !tookMenuRoute, sourceMenu.contains(where: { $0.exists }),
+               let route = documentRoutes.first(where: { $0.exists && $0.isHittable }) {
                 route.tap()
-                break
+                tookMenuRoute = true
             }
-            _ = cancel.waitForExistence(timeout: 1)
+            mark = pickerMark()
+            if mark == nil { _ = pickerMarks[0].1.waitForExistence(timeout: 1) }
         }
-        XCTAssertTrue(cancel.waitForExistence(timeout: 30), "the system document chooser appeared")
-        cancel.tap()
-        let dismissed = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == false"), object: cancel)
-        XCTAssertEqual(XCTWaiter.wait(for: [dismissed], timeout: 30), .completed, "the chooser closed")
+        let identified = try XCTUnwrap(mark, "the system document picker was positively identified")
+        let pickerCancel = app.navigationBars.buttons["Cancel"].exists
+            ? app.navigationBars.buttons["Cancel"] : app.buttons["Cancel"]
+        XCTAssertTrue(pickerCancel.waitForExistence(timeout: 10), "the document picker offers Cancel")
+        pickerCancel.tap()
+        let closed = NSPredicate(format: "exists == false")
+        let dismissed = pickerMarks.map { XCTNSPredicateExpectation(predicate: closed, object: $0.1) }
+        XCTAssertEqual(XCTWaiter.wait(for: dismissed, timeout: 30), .completed, "the document picker closed")
+        // Only now may the page take its after snapshot.
+        let tappable = XCTNSPredicateExpectation(predicate: NSPredicate(format: "isHittable == true"), object: signal)
+        XCTAssertEqual(XCTWaiter.wait(for: [tappable], timeout: 10), .completed,
+                       "the dismissal signal can be tapped once the picker is gone")
+        signal.tap()
 
-        let result = try probeResult(of: app, timeout: 150)
+        var result = try probeResult(of: app, timeout: 60)
+        result["pickerIdentifiedBy"] = identified
+        result["tookSourceMenuRoute"] = tookMenuRoute
         try record("cbl-chooser-cancel", result)
+        XCTAssertEqual(result["signalledAfterDismissal"] as? Bool, true, "the snapshot followed the dismissal")
         XCTAssertEqual(result["clicked"] as? Bool, true, "the probe saw the chooser button tapped")
         XCTAssertEqual(result["changed"] as? Bool, false, "cancelling chose no file")
         XCTAssertEqual(result["files"] as? Int, 0)
@@ -876,16 +907,25 @@ final class LaunchUITests: XCTestCase {
     let clicked = false;
     let cancelled = false;
     let changed = false;
+    let signalled = false;
+    let changedBeforeSignal = false;
+    // The test taps this only after the system picker has gone, so the after snapshot cannot precede it.
+    const signal = document.createElement('button');
+    signal.type = 'button';
+    signal.textContent = 'Chooser closed';
+    signal.setAttribute('aria-label', 'Chooser closed');
+    signal.style.cssText = 'position:fixed;top:1px;right:1px;z-index:2147483647;width:44px;height:44px;overflow:hidden';
+    signal.addEventListener('click', () => { signalled = true; signal.remove(); });
+    document.body.append(signal);
     document.getElementById('btn-import-cbl').addEventListener('click', () => { clicked = true; });
     input.addEventListener('cancel', () => { cancelled = true; });
-    input.addEventListener('change', () => { changed = true; });
+    input.addEventListener('change', () => { changed = true; if (!signalled) changedBeforeSignal = true; });
     await until(() => clicked, 90000, 'the chooser button tap');
-    // WebKit's cancel event is recorded rather than required; the deadline stands in when it never fires.
-    const end = Date.now() + 45000;
-    while (!cancelled && !changed && Date.now() < end) await sleep(100);
+    await until(() => signalled, 120000, 'the test to report the picker closed');
     await sleep(500);
     return JSON.stringify({
-      clicked, cancelled, changed,
+      clicked, cancelled, changed, changedBeforeSignal,
+      signalledAfterDismissal: signalled,
       files: input.files.length,
       askOpen: document.getElementById('ask').open,
       hashAfter: location.hash,
