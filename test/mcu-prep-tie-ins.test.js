@@ -277,7 +277,15 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...thorViewers].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'maintainer-supplied', source: 'maintainer-issue-1618',
     })));
-  const previous = links.links.filter(({ issueId }) => !additions.has(issueId) && !xmenEra.has(issueId)
+  const slugLinks = links.links.filter(({ match }) => match === 'details-slug');
+  assert.equal(slugLinks.length, 738);
+  assert.equal(digest(slugLinks.map(({ issueId, viewer }) => [issueId, viewer])),
+    'b0b340b06b2e08d59ef3859ffb84cc98f335a5282f0c93b969b9c069e4d098c1');
+  assert.ok(slugLinks.every(({ basis, source }) =>
+    basis === 'exact' && source === 'continuity-guide-discord-2026-11-19'));
+  const slugIds = new Set(slugLinks.map(({ issueId }) => issueId));
+  const previous = links.links.filter(({ issueId }) => !slugIds.has(issueId)
+    && !additions.has(issueId) && !xmenEra.has(issueId)
     && !reviewed2025.has(issueId) && !wolverine18.has(issueId) && issueId !== fcbd
     && !modernTimeline189.has(issueId) && !earlyTimelineIds.has(issueId) && !empyreViewers.has(issueId)
     && !thorViewers.has(issueId));
@@ -293,20 +301,26 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     ...frozenMu, issueIds: [...mu.issueIds, ...reviewed2025.keys(), fcbd].sort((a, b) => a - b),
   };
   assert.equal(digest(previousMu), '9fc9fe6d314b2786e16c6b6772e0104091efaa6defd59142b91f5521388e4e55');
+  const legacyIds = new Set([...mu.issueIds, ...mu.excludedIssueIds]);
+  // Recover the pre-slug pending set without overwriting the earlier delivery's evidence.
+  const upgradedPending = [...slugIds].filter((id) => !legacyIds.has(id));
+  assert.equal(upgradedPending.length, 136);
+  assert.ok(unapprovedIssueIds.every((id) => !slugIds.has(id)));
+  const previousPending = [...unapprovedIssueIds, ...upgradedPending].sort((a, b) => a - b);
   const installmentRows = read('catalog.json').lists.filter(({ id }) =>
     id === 'world-war-hulk' || id === 'secret-wars-2015-event-tie-ins' || /^civil-war-to-secret-invasion-part-\d+$/.test(id))
     .flatMap(({ file }) => read(file).items);
   const installmentIds = new Set(installmentRows.map(({ issueId }) => issueId));
-  const modernPending = unapprovedIssueIds.filter((id) => installmentIds.has(id));
+  const modernPending = previousPending.filter((id) => installmentIds.has(id));
   assert.equal(digest(modernPending), 'cc476d8503549aa3411db8603c92dba8a122ba5fa08c65a2ba1c017fa8499725');
   assert.ok([55543, 57864, 57866, 57868, 57875].every((id) => !earlyTimelineIds.has(id) && !mu.issueIds.includes(id)));
   const empyrePending = new Set([
     77220, 85304, 86495, 86496, 86497, 87440, 88624, 88628, 88629, 88630, 88631, 88667,
   ]);
   const empyreIds = new Set(read('empyre.json').items.map(({ issueId }) => issueId));
-  assert.deepEqual(unapprovedIssueIds.filter((id) => empyreIds.has(id)), [...empyrePending]);
+  assert.deepEqual(previousPending.filter((id) => empyreIds.has(id)), [...empyrePending]);
   assert.ok([...empyrePending].every((id) => !mu.issueIds.includes(id) && !empyreViewers.has(id)));
-  assert.deepEqual(unapprovedIssueIds.filter((id) => !installmentIds.has(id) && !empyrePending.has(id)), [
+  assert.deepEqual(previousPending.filter((id) => !installmentIds.has(id) && !empyrePending.has(id)), [
     17293, 42667, 42668, 51951, 51955, 55498, 55499, 55543, 57864, 57866, 57868, 57875,
     60666, 60667, 62843, 101513, 101520, 129237,
   ]);
@@ -316,7 +330,7 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     52966, 52967, 52977, 52978, 52979, 52980, 53633, 53634, 53635, 56003, 56306, 56326,
   ]);
   const linked = new Set([...links.links.map(({ issueId }) => issueId), ...mu.issueIds]);
-  assert.ok(held.every(({ issueId, url }) => url === null && !linked.has(issueId) && modernPending.includes(issueId)));
+  assert.ok(held.every(({ issueId, url }) => url === null && !linked.has(issueId) && unapprovedIssueIds.includes(issueId)));
   for (const id of [42667, 42668, 60666, 60667]) {
     assert.ok(!links.links.some(({ issueId }) => issueId === id));
     assert.ok(!mu.issueIds.includes(id));
