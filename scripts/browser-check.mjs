@@ -26013,16 +26013,20 @@ async function runLongCollectionNavigation(page, t) {
     const linksAfter = await page.$$eval('#age-event-era-results .catalog-card', (cards) => cards.map((card) => ({
       id: card.dataset.story, links: [...card.querySelectorAll('a')].map((link) => ({ href: link.getAttribute('href'), key: link.dataset.key ?? null })),
     })));
+    // 66 since this release: the nineteen Civil War to Secret Invasion storylines (#1594), the
+    // Avengers Disassembled tie-ins and the two Dark Reign and Siege lists (#1626) join the era, and
+    // the one before Civil War moves each variant one place later.
     receipt('LC03', 'independent cards and exact chronology', expectedEvent, eventIds, {
-      cards44: eventIds.length === 44, fullOrder: isDeepStrictEqual(eventIds, expectedEvent),
-      variantsExact: eventIds[9] === 'list:civil-war' && eventIds[10] === 'list:civil-war-essential' && eventIds[12] === 'list:civil-war-avengers',
+      cards66: eventIds.length === 66, fullOrder: isDeepStrictEqual(eventIds, expectedEvent),
+      variantsExact: eventIds[10] === 'list:civil-war' && eventIds[11] === 'list:civil-war-essential' && eventIds[13] === 'list:civil-war-avengers',
       crossEra3: UX10_LONG.stops.filter((stop) => stop.year === 2004).every((stop) => eventIds.includes(`list:${stop.stepId}`)),
       linksAndActionKeysRetained: isDeepStrictEqual(linksBefore, linksAfter),
     });
 
     enter('LC04 reusable long leaves and small exclusion');
+    // The Krakoa phase lists (#1619) add two to Fresh Start and three to the current era.
     for (const [key, count, last] of [
-      ['fresh-start', 14, 'king-in-black'], ['current', 22, 'avengers-armageddon'],
+      ['fresh-start', 16, 'king-in-black'], ['current', 25, 'avengers-armageddon'],
       ['early-modern', 18, 'operation-zero-tolerance'],
     ]) {
       await ageReady(key);
