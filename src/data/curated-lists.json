@@ -9635,6 +9635,50 @@
       "coverIssueId": 30468
     },
     {
+      "id": "dark-reign-before-siege",
+      "name": "Dark Reign",
+      "description": "Norman Osborn is now the most powerful man in the country, with villains dressed as heroes at his side. Read how his rule grows, and how the heroes who refuse to serve him fight back, before he marches on Asgard.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "political",
+        "thriller"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "dark-reign-before-siege.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/blob/main/src/data/orders/dark-reign-before-siege.md",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Dark Reign and Siege guides",
+      "sourceLicense": null,
+      "sectionKind": "reading-blocks",
+      "out": "dark_reign_before_siege.json",
+      "characters": [
+        "Norman Osborn",
+        "Dark Avengers",
+        "Avengers",
+        "Thunderbolts",
+        "Deadpool"
+      ],
+      "keywords": [
+        "Dark Reign",
+        "Dark Avengers",
+        "New Avengers",
+        "Mighty Avengers",
+        "Avengers: The Initiative",
+        "Thunderbolts",
+        "Utopia",
+        "Deadpool"
+      ],
+      "expect": 78,
+      "timeline": 2010,
+      "coverIssueId": 23175
+    },
+    {
       "id": "siege-tie-ins",
       "name": "Siege: Event and tie-ins",
       "description": "Norman Osborn leads his Dark Avengers against Asgard. Read the full battle along with every tie-in that ends the Dark Reign.",

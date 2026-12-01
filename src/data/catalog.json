@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:35:13.421Z",
+  "generatedAt": "2026-12-01T07:43:51.729Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -14719,6 +14719,9 @@
       "writers": [
         "Brian Michael Bendis"
       ],
+      "contains": [
+        "dark-reign-before-siege"
+      ],
       "count": 107,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -14756,6 +14759,59 @@
       "sourceOrigin": "Project-curated selection from Comic Book Herald's Dark Reign and Siege guides",
       "sourceLicense": null,
       "updatedAt": "2026-11-07T02:45:33.118Z"
+    },
+    {
+      "id": "dark-reign-before-siege",
+      "file": "dark_reign_before_siege.json",
+      "name": "Dark Reign",
+      "description": "Norman Osborn is now the most powerful man in the country, with villains dressed as heroes at his side. Read how his rule grows, and how the heroes who refuse to serve him fight back, before he marches on Asgard.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "political",
+        "thriller"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "count": 78,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Norman Osborn",
+        "Dark Avengers",
+        "Avengers",
+        "Thunderbolts",
+        "Deadpool"
+      ],
+      "keywords": [
+        "Dark Reign",
+        "Dark Avengers",
+        "New Avengers",
+        "Mighty Avengers",
+        "Avengers: The Initiative",
+        "Thunderbolts",
+        "Utopia",
+        "Deadpool"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2010,
+      "coverIssueId": 23175,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/514c9ca17bba9",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/blob/main/src/data/orders/dark-reign-before-siege.md",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Dark Reign and Siege guides",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-01T07:43:51.729Z"
     },
     {
       "id": "siege-tie-ins",

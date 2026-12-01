@@ -1023,12 +1023,16 @@ const isModernTimelineList = (list) => list?.type === 'event'
 // Shorter readings the owner took off the timeline on 2026-11-30 (#1627), because the timeline is
 // read by completionists and each event appears once in its full version. Each stays in the catalog,
 // Genres and search, and a saved copy keeps its catalog id. Doom's Shadow is wholly inside Avengers:
-// Armageddon, the way Hell's Angel is.
+// Armageddon, the way Hell's Angel is. The five-comic Avengers Disassembled and the 107-comic Siege
+// prelude left with #1626: the full Disassembled list replaces the first, and Dark Reign with Siege:
+// Event and tie-ins replaces the second without repeating a comic.
 export const MODERN_TIMELINE_EXCLUDED_IDS = Object.freeze([
   'house-of-m-essential',
   'civil-war-essential',
   'secret-invasion-essential',
   'captain-america-2025-dooms-shadow',
+  'avengers-disassembled',
+  'siege-dark-reign-prelude',
 ]);
 const timelineExcluded = new Set(MODERN_TIMELINE_EXCLUDED_IDS);
 
@@ -1074,7 +1078,7 @@ export const SECRET_WARS_2015_EVENT_ID = 'secret-wars-2015-event-tie-ins';
 // and Fresh Start ends where the 2025 stops begin, so neither period's marker can reach past them.
 export const MODERN_TIMELINE_CHECKPOINTS = Object.freeze([
   Object.freeze({ key: 'marvel-knights-to-planet-x', name: 'Marvel Knights to Planet X', year: 1998, start: 'marvel-knights-to-planet-x-01' }),
-  Object.freeze({ key: 'avengers-disassembled', name: 'Avengers Disassembled', year: 2004, start: 'avengers-disassembled' }),
+  Object.freeze({ key: 'avengers-disassembled', name: 'Avengers Disassembled', year: 2004, start: 'avengers-disassembled-tie-ins' }),
   Object.freeze({ key: 'civil-war', name: 'Civil War', year: 2006, start: 'civil-war' }),
   Object.freeze({ key: 'the-initiative', name: 'The Initiative', year: 2007, start: 'silent-war' }),
   Object.freeze({ key: 'secret-invasion', name: 'Secret Invasion', year: 2008, start: 'secret-invasion' }),
@@ -1202,8 +1206,8 @@ const FAMILY_EVENTS = Object.freeze({
   'Fantastic Four event': ['reckoning-war'],
 });
 const MAJOR_EVENTS = Object.freeze([
-  'avengers-disassembled', 'house-of-m', 'civil-war', 'world-war-hulk', 'secret-invasion',
-  'siege-dark-reign-prelude', 'chaos-war', 'axis', SECRET_WARS_2015_EVENT_ID, 'monsters-unleashed',
+  'avengers-disassembled', 'avengers-disassembled-tie-ins', 'house-of-m', 'civil-war', 'world-war-hulk',
+  'secret-invasion', 'siege-dark-reign-prelude', 'siege-tie-ins', 'chaos-war', 'axis', SECRET_WARS_2015_EVENT_ID, 'monsters-unleashed',
   'infinity-countdown-wars', 'war-of-the-realms', 'empyre', 'king-in-black', 'heroes-reborn-2021',
   'judgment-day', 'blood-hunt', 'one-world-under-doom', 'avengers-armageddon', 'civil-war-ii',
   'secret-empire-event',

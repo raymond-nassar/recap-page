@@ -59,21 +59,23 @@ const list = (id, timeline, extra = {}) => ({
   ...extra,
 });
 
-test('Siege joins 2010 with the full approved Avengers and Thunderbolts reading and labeled earlier setup', () => {
+test('Siege keeps the full approved Avengers and Thunderbolts reading in the catalog, off the timeline', () => {
   const id = 'siege-dark-reign-prelude';
   const selected = modernTimelineLists(catalog.lists);
-  const entry = selected.find((item) => item.id === id);
+  const entry = catalog.lists.find((item) => item.id === id);
   assert.ok(entry);
   assert.equal(entry.timeline, 2010);
   assert.equal(entry.collections, 0);
   assert.equal(entry.count, 107);
   assert.match(entry.description, /prelude beginning in 2008/);
+  // #1626: Dark Reign holds the prelude's 78 comics that Siege: Event and tie-ins does not, so the
+  // timeline reads each comic once and a saved copy of the 107-comic list keeps its catalog id.
   assert.deepEqual(selected.filter((item) => item.timeline === 2010).map((item) => item.id), [
-    id, 'doomwar', 'second-coming', 'thanos-imperative', 'x-men-curse-of-the-mutants',
-    'shadowland', 'wolverine-goes-to-hell', 'chaos-war',
+    'dark-reign-before-siege', 'siege-tie-ins', 'doomwar', 'second-coming', 'thanos-imperative',
+    'x-men-curse-of-the-mutants', 'shadowland', 'wolverine-goes-to-hell', 'chaos-war',
   ]);
   assert.equal(selected.length, currentReadingCensus.modernTimeline);
-  assert.equal(selected.filter((item) => item.id === id).length, 1);
+  assert.equal(selected.filter((item) => item.id === id).length, 0);
   assert.ok(!selected.some((item) => item.id === 'dark-reign-avengers'));
   const payload = JSON.parse(readFileSync(join(ROOT, 'src', 'data', entry.file), 'utf8'));
   const vector = payload.items.map((item) => item.issueId);
@@ -100,6 +102,18 @@ test('Siege joins 2010 with the full approved Avengers and Thunderbolts reading 
   assert.deepEqual(vector.slice(crossoverAt, crossoverAt + 4), [23790, 23748, 23984, 23940]);
   const utopiaAt = vector.indexOf(27513);
   assert.deepEqual(vector.slice(utopiaAt, utopiaAt + 6), [27513, 26966, 24812, 26967, 24813, 27512]);
+});
+
+test('Dark Reign is the Siege prelude in its order without a comic Siege: Event and tie-ins reads (#1626)', () => {
+  const payload = (id) => JSON.parse(readFileSync(join(ROOT, 'src', 'data',
+    catalog.lists.find((item) => item.id === id).file), 'utf8')).items.map((item) => item.issueId);
+  const siege = new Set(payload('siege-tie-ins'));
+  const prelude = payload('siege-dark-reign-prelude');
+  const dark = payload('dark-reign-before-siege');
+  assert.deepEqual(dark, prelude.filter((issueId) => !siege.has(issueId)));
+  assert.equal(dark.length, 78);
+  assert.equal(prelude.length - dark.length, 29);
+  assert.equal(new Set(dark).size, dark.length);
 });
 
 test('Siege retains exact source accounting and human authority for the complete approved library snapshot', () => {
@@ -373,7 +387,9 @@ test('the shipped Modern Timeline carries all chapters into the Avengers era', (
       .map((list) => Number(list.id.slice(-2)));
     assert.ok(ordinals.every((ordinal, index) => index === 0 || ordinal > ordinals[index - 1]));
   }
-  assert.ok(selectedLists.some(({ id }) => id === 'avengers-disassembled'));
+  assert.ok(selectedLists.some(({ id }) => id === 'avengers-disassembled-tie-ins'));
+  assert.equal(selectedLists.some(({ id }) => id === 'avengers-disassembled'), false,
+    'the five-comic Avengers Disassembled leaves the timeline for its full version (#1626)');
   assert.equal(selectedLists.some(({ id }) => id === 'operation-zero-tolerance'), false);
   assert.equal(selectedLists.some(({ id }) => id === MODERN_TIMELINE_FEATURED_ID), false);
   assert.deepEqual(
@@ -473,7 +489,10 @@ test('Jump to a section offers every CBH period in source order, each at its own
     assert.equal(Number(entry.year ?? entry.lists[0].timeline), target.year, `${target.name} is drawn in its year`);
   }
   const dark = targets.find((target) => target.key === 'dark-reign');
-  assert.ok(!readingIds(whole[rank(dark.before)]).includes('siege-dark-reign-prelude'), 'Siege is never called Dark Reign');
+  assert.ok(!readingIds(whole[rank(dark.before)]).includes('siege-tie-ins'), 'Siege is never called Dark Reign');
+  const disassembled = targets.find((target) => target.key === 'avengers-disassembled');
+  assert.deepEqual(readingIds(whole[rank(disassembled.before)]).filter((id) => id.startsWith('avengers-disassembled')),
+    ['avengers-disassembled-tie-ins'], 'the 2004 jump opens the full reading (#1626)');
   const initiative = targets.find((target) => target.key === 'the-initiative');
   const bridge = rank('placement:civil-war-to-secret-invasion');
   assert.ok(bridge > rank(initiative.before) && bridge < rank(targets.find((t) => t.key === 'secret-invasion').before),
@@ -536,7 +555,9 @@ test('an event carries its scale once, on its own card, and ordinary stops carry
   const badgeOf = (id) => modernTimelineEventBadge(whole.find((entry) => readingIds(entry).includes(id)));
   assert.deepEqual(badgeOf('civil-war'), { kind: 'major', label: 'Major event' });
   assert.deepEqual(badgeOf('secret-wars-2015-event-tie-ins'), { kind: 'major', label: 'Major event' });
-  assert.deepEqual(badgeOf('siege-dark-reign-prelude'), { kind: 'major', label: 'Major event' });
+  assert.deepEqual(badgeOf('siege-tie-ins'), { kind: 'major', label: 'Major event' });
+  assert.deepEqual(badgeOf('avengers-disassembled-tie-ins'), { kind: 'major', label: 'Major event' });
+  assert.equal(badgeOf('dark-reign-before-siege'), null, 'Dark Reign is a period, not an event');
   assert.deepEqual(badgeOf('x-of-swords'), { kind: 'family', label: 'X-Men event' });
   assert.deepEqual(badgeOf('spider-verse'), { kind: 'family', label: 'Spider-Man event' });
   assert.deepEqual(badgeOf('chaos-war'), { kind: 'major', label: 'Major event' });

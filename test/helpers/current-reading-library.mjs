@@ -124,8 +124,9 @@ export const currentReadingCensus = Object.freeze({
   storylines: 50 + curatedNewcomerCount + registeredCreatorGuides.length + registeredTimelineEraGuides.length
     + installmentPartIds.length,
   // #1627 takes four shorter readings off the timeline; only Doom's Shadow was a story of its own.
-  modernTimeline: 148 + registeredEventContracts.length + curatedEventCount - 1 + 2 - 4,
-  modernTimelineStories: 144 + registeredEventContracts.length + curatedEventCount - 1 + 2 - 1,
+  // #1626 takes two more, the short Avengers Disassembled and the Siege prelude, each its own story.
+  modernTimeline: 148 + registeredEventContracts.length + curatedEventCount - 1 + 2 - 4 - 2,
+  modernTimelineStories: 144 + registeredEventContracts.length + curatedEventCount - 1 + 2 - 1 - 2,
   complete: baseline.payloadCounts.complete + addedRows - addedPlaceholderRows - registeredCuratedEmptyRecords.rows
     + spiderManSelectionItemDelta
     + amazingSpiderManSupplementDelta + wolverineCorrectionItemDelta + thorCorrectionItemDelta

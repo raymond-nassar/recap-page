@@ -1200,10 +1200,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:11661-11712`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:11745-11796`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:18967-19104`.
+`src/data/catalog.json:19087-19224`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -4433,3 +4433,39 @@ stay intact; its derived active number list omits these four now-linked comics. 
 membership, positions 99 through 102, comic records, saved-data and backup formats, availability
 states and reader-launch behavior are unchanged. A direct link is not a claim of availability
 or evidence of an installed-app handoff.
+
+## Full Avengers Disassembled and Siege, and Dark Reign before Siege
+
+[Issue 1626](https://github.com/raymond-nassar/recap-page/issues/1626) adds complete readings of
+two events that the timeline previously offered only in shorter form. The owner supplied
+[Comic Book Herald's Avengers Disassembled guide](https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-2-disassembled/)
+and [Siege checklist](https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/),
+both retrieved on 2026-11-30. Each follows the Comic Book Herald packet route: the frozen packet,
+mapping and overlap report for each list sit under the packet, mapping and overlap folders in
+`scripts/data`, and the local checklists are generated from the reviewed mappings.
+
+The [Avengers Disassembled checklist](../src/data/orders/avengers-disassembled-tie-ins.md) accounts
+for all 34 source positions as 34 exact comics, with no repeat or gap. The
+[Siege checklist](../src/data/orders/siege-tie-ins.md) accounts for 39 source positions as 38 exact
+comics and one open metadata gap. Position 3, Origins of the Siege #1, has no record with the
+metadata provider, so it is not published; its failed lookups are recorded in the packet and in
+[Issue 1629](https://github.com/raymond-nassar/recap-page/issues/1629). Position 32 reads
+"Fallen (not official title at present)" in the source. The owner chose Sentry: Fallen Sun (2010)
+#1 for it, as recorded in [Issue 1630](https://github.com/raymond-nassar/recap-page/issues/1630);
+the packet records this as an owner identity decision, not a match inferred from the source.
+
+Source review and relationship review for both packets were model reviews by Claude Opus 5.5 on
+2026-11-30 and 2026-12-01, recorded with stronger-model authority, not as human review. Two of the
+relationship decisions rest on the owner's choices for the shorter lists; the rest are the model's
+judgments.
+
+The [Dark Reign checklist](../src/data/orders/dark-reign-before-siege.md) is a project-curated
+selection derived from the 107-comic Siege with a Dark Reign prelude checklist. It keeps that
+checklist's order and removes the 29 originals that the full Siege checklist contains, leaving 78
+distinct originals, so a reader of both new lists meets each comic once. Its source-occurrence
+numbers are positions in the 107-comic checklist. The owner approved its title, description and
+identifier, and its place immediately before Siege on the timeline.
+
+The five-comic Avengers Disassembled list and the 107-comic prelude stay in the catalog with their
+identifiers and contents unchanged; only their timeline places move to the new lists. Saved copies
+of either keep working, and no saved-data or backup format changes.
