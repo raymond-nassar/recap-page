@@ -346,8 +346,18 @@ is closed. A reader link still does not establish availability or subscription a
 Search has one box. Reading Lists, universes, series and creators match as you type, and Enter looks up
 comics online. **Top**, **Reading Lists**, **Universes**, **Series**, **Creators** and **Comics** show one kind of
 result at a time without searching again, so selected comics stay selected. **Browse by** links
-reading guides, characters, series, creators, genres, Marvel Ages and universes, with **Paste a Reading List**
+reading guides, characters, series, creators, genres, Marvel Ages and universes, with **Import a Reading List**
 and **Add a comic by hand** beneath it.
+
+**Import a Reading List** accepts a pasted checklist, or a ComicRack `.cbl` file through **Choose a .cbl
+file** or by pasting its text. The file is read on this device. If you confirm the list holds only Marvel
+comics, positions that exactly match a bundled reading guide are saved; the rest stay in the
+unfinished import until you pick a comic. Nothing is looked up
+online until you choose **Search for more comics** and agree to the series names and years it will send.
+
+Keep one tab or window of the app open while importing. The import refuses a change when it can tell
+that another tab has already changed the saved data, but in a browser two open tabs can still save over
+each other without either one noticing. The apps run in one window, so this applies only to a browser.
 
 When a local scope finds nothing, **Did you mean** can offer up to three similar bundled names.
 Choose one to search for it in the same scope. Suggestions allow one mistyped, missing, extra or

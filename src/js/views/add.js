@@ -24,7 +24,8 @@ import { labelledName } from '../lib/accname.js';
 import { appLinkFor } from '../lib/marvelComicsApp.js';
 import { wireFieldValidation } from './shared/field-validation.js';
 import { isIosApp } from '../lib/platform.js';
-import { cblIssueQuery, decodeCblSource, isCblSource } from '../lib/cblImport.js';
+import { cblIssueQuery, decodeCblSource, isCblSource, loadCblCatalog, matchCblCatalog, parseCbl, readCblFile } from '../lib/cblImport.js';
+import { runCblLookup } from '../lib/cblLookup.js';
 
 const NAME_SEARCH_LIMIT = 40;
 const ISSUE_SEARCH_LIMIT = 50;
@@ -209,10 +210,47 @@ export function draftSourceRemovalQuestion(isIos) {
   return `This removes the saved source, unresolved positions, selected matches and any previous source snapshots from ${isIos ? 'this app' : 'this browser'}. Already saved comics and reading progress stay. Download the separate draft backup first if you need it.`;
 }
 
+// #1433: owner-approved wording, used word for word.
+const CBL_INVALID = 'This reading list couldn\'t be opened. Check that it\'s a .cbl file with no more than 10,000 comics and no larger than 2 MB. Your saved lists and unfinished import are unchanged.';
+const CBL_PICKER_UNAVAILABLE = 'The file picker couldn\'t open. You can paste your reading list instead.';
+const CBL_BUSY = 'Finish any open file operation first.';
+const CBL_WARNING = 'The details from this search could be wrong. Check them before choosing a comic.';
+const CBL_CONSENT = 'It will receive the series names and years below, and can see your IP address and normal connection information. It won\'t receive your file, its name, comic numbers, or saved progress.';
+const CBL_LIMIT = 'The search stopped at its limit. You can still review the matches it found.';
+const CBL_FAILED = 'The search stopped before it finished. You can still review any matches it found.';
+const CBL_EMPTY = 'No matches found. Your import is unchanged.';
+
+export function looksLikeCbl(text) {
+  return typeof text === 'string' && text.replace(/^\uFEFF/, '').trimStart().startsWith('<');
+}
+
+export function cblSourceSentence({ name, filename }, when = new Date()) {
+  const date = when.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+  return filename
+    ? `Imported “${name}” from “${filename}” on ${date}.`
+    : `Imported “${name}” from a pasted reading list on ${date}.`;
+}
+
+export function cblSummary(added, waiting) {
+  return `${added} comics added. ${waiting} positions still need a match. Your reading progress is unchanged.`;
+}
+
+export function cblRowText(entry, row) {
+  return {
+    title: `Position ${entry.index + 1}: ${entry.title}.`,
+    meta: row?.lossy || row?.nonMarvel ? 'This comic could not be matched.' : 'No match yet.',
+  };
+}
+
+function isoDay(when) {
+  return `${when.getFullYear()}-${String(when.getMonth() + 1).padStart(2, '0')}-${String(when.getDate()).padStart(2, '0')}`;
+}
+
 export function createAddView({
   $,
   announce,
   askConfirm,
+  askSyncChoice = async () => null,
   el,
   isIos = isIosApp(),
   ensureList,
@@ -254,6 +292,12 @@ export function createAddView({
   let importMessage = '';
   let importBusy = false;
   let lastDraftRender = null;
+  let cblIndex = null;
+  let cblIndexLoading = null;
+  let cblIncarnation = null;
+  let cblLookup = null;
+  let cblFound = new Map();
+  const cblDismissed = new Set();
   const searches = [
     {
       prefix: 'search', kind: 'issue', input: '#search-q', form: '#form-search', results: '#search-results',
@@ -860,11 +904,12 @@ export function createAddView({
   }
 
   function unresolvedRow(entry, cbl = null) {
+    const cblText = cbl ? cblRowText(entry, cbl) : null;
     const title = cbl ? entry.title : sourceDisplayTitle(entry.title);
     const row = el('div', { class: 'result' });
     const main = el('div', { class: 'result-main' }, [
-      el('div', { class: 'result-title', text: title }),
-      el('div', { class: 'result-meta', text: `Source line ${entry.line}, position ${entry.index + 1}: ${entry.reason ?? 'no issue link, search to resolve'}` }),
+      el('div', { class: 'result-title', text: cblText?.title ?? title }),
+      el('div', { class: 'result-meta', text: cblText?.meta ?? `Source line ${entry.line}, position ${entry.index + 1}: ${entry.reason ?? 'no issue link, search to resolve'}` }),
     ]);
     const button = el('button', {
       type: 'button', class: 'btn btn-g', 'aria-label': labelledName('Find match', title),
@@ -898,30 +943,10 @@ export function createAddView({
         }
         choices.append(el('p', { class: 'rail-hint', text: `Pick the right comic for “${title}”:` }));
         const warning = cbl ? el('p', {
-          class: 'notice notice-warn', tabindex: '-1',
-          text: 'The details from this search could be wrong. Check them before choosing a comic.',
+          class: 'notice notice-warn', tabindex: '-1', text: CBL_WARNING,
         }) : null;
         if (warning) choices.append(warning);
-        for (const candidate of matches) {
-          choices.append(el('div', { class: 'result' }, [
-            el('div', { class: 'result-main' }, [
-              el('div', { class: 'result-title', text: candidate.title }),
-              el('div', {
-                class: 'result-meta',
-                text: `${candidate.seriesName ?? ''}${candidate.onSale ? ` · ${ymd(candidate.onSale)}` : ''}`,
-              }),
-            ]),
-            el('button', {
-              type: 'button',
-              class: 'btn btn-g',
-              'aria-label': labelledName('This one', `${candidate.title} for ${title}`),
-              onclick: async (event) => {
-                event.currentTarget.disabled = true;
-                showImportResult(await importDraft.resolve(entry.index, candidate, expected));
-              },
-            }, 'This one'),
-          ]));
-        }
+        for (const candidate of matches) choices.append(candidateRow(entry, title, candidate, expected));
         row.replaceChildren(choices);
         warning?.focus();
       } catch (error) {
@@ -937,16 +962,57 @@ export function createAddView({
     return row;
   }
 
+  function candidateRow(entry, title, candidate, expected) {
+    return el('div', { class: 'result' }, [
+      el('div', { class: 'result-main' }, [
+        el('div', { class: 'result-title', text: candidate.title }),
+        el('div', {
+          class: 'result-meta',
+          text: `${candidate.seriesName ?? ''}${candidate.onSale ? ` · ${ymd(candidate.onSale)}` : ''}`,
+        }),
+      ]),
+      el('button', {
+        type: 'button',
+        class: 'btn btn-g',
+        'aria-label': labelledName('This one', `${candidate.title} for ${title}`),
+        onclick: async (event) => {
+          event.currentTarget.disabled = true;
+          showImportResult(await importDraft.resolve(entry.index, candidate, expected));
+        },
+      }, 'This one'),
+    ]);
+  }
+
+  // #1433: local suggestions and batch results ask for a choice; Cancel only hides them.
+  function cblChoiceGroup(entry, title, candidates, { warn, onCancel }) {
+    const expected = importDraft.capture();
+    const group = el('div', { class: 'results', 'data-cbl-choices': String(entry.index) });
+    group.append(el('p', { class: 'rail-hint', text: 'Pick the right comic' }));
+    if (warn) group.append(el('p', { class: 'notice notice-warn', text: CBL_WARNING }));
+    for (const candidate of candidates) group.append(candidateRow(entry, title, candidate, expected));
+    group.append(el('button', {
+      type: 'button', class: 'btn btn-g', 'aria-label': labelledName('Cancel', title),
+      onclick: () => {
+        onCancel();
+        const next = group.nextElementSibling ?? group.previousElementSibling;
+        group.remove();
+        next?.querySelector?.('button')?.focus();
+      },
+    }, 'Cancel'));
+    return group;
+  }
+
   function showImportResult(result) {
     const resolved = importDraft.draft?.occurrences.filter((entry) => entry.applied).length ?? 0;
     const added = result.added ?? 0;
-    importMessage = result.ok
-      ? `Imported ${added} comic${added === 1 ? '' : 's'}, ${Math.max(0, resolved - added)} already present. Import source is saved. Resolved comics are in their source positions; gaps and duplicate occurrences remain in this draft.`
-      : result.error;
+    const cblDraft = isCblSource(importDraft.draft?.rawText);
+    const waiting = importDraft.draft?.occurrences.filter((entry) => entry.issueId == null && !entry.choice).length ?? 0;
+    importMessage = !result.ok ? result.error : cblDraft ? cblSummary(added, waiting)
+      : `Imported ${added} comic${added === 1 ? '' : 's'}, ${Math.max(0, resolved - added)} already present. Import source is saved. Resolved comics are in their source positions; gaps and duplicate occurrences remain in this draft.`;
     if (result.ok && result.readerSaved && result.added > 0) {
       const transition = onNonEmptyListSave(result);
       importMessage = withSaveEducation(importMessage, transition);
-      if (!isCblSource(importDraft.draft?.rawText)) hydrate(result.listId);
+      if (!cblDraft) hydrate(result.listId);
     }
     renderImportDraft();
     announce(importMessage);
@@ -1015,14 +1081,185 @@ export function createAddView({
         showImportResult(result.ok ? { ok: false, error: 'Import draft discarded. Saved comics are unchanged.' } : result);
       },
     }));
+    if (cbl && cblIncarnation !== draft.incarnation) {
+      cblIncarnation = draft.incarnation;
+      cblFound = new Map();
+      cblDismissed.clear();
+    }
+    if (cbl && cblIndex?.incarnation !== draft.incarnation) loadCblIndex(draft, cbl.rows);
+    const open = cbl && !draft.pending && !draft.paused;
+    if (open && draft.occurrences.some((entry) => entry.issueId == null && !entry.choice)) {
+      box.append(el('button', {
+        type: 'button', class: 'btn btn-g', text: 'Search for more comics', 'data-cbl-search': '',
+        onclick: (event) => runBatchSearch(event.currentTarget),
+      }));
+    }
     for (const entry of draft.occurrences) {
       if (entry.issueId == null && !entry.choice && !draft.pending && !draft.paused) {
-        box.append(unresolvedRow(entry, cbl?.rows[entry.index]));
+        const row = cbl?.rows[entry.index];
+        box.append(unresolvedRow(entry, row));
+        if (!cbl) continue;
+        const found = cblFound.get(entry.index);
+        const local = cblIndex?.index && !cblDismissed.has(entry.index)
+          ? matchCblCatalog(row, cblIndex.index, false).suggestions : [];
+        if (found?.length) {
+          box.append(cblChoiceGroup(entry, entry.title, found, { warn: true, onCancel: () => cblFound.delete(entry.index) }));
+        } else if (local.length) {
+          box.append(cblChoiceGroup(entry, entry.title, local, { warn: false, onCancel: () => cblDismissed.add(entry.index) }));
+        }
       }
       else box.append(el('p', {
         class: 'rail-hint',
         text: `Position ${entry.index + 1} (line ${entry.line}): ${sourceDisplayTitle(entry.title)}. ${entry.applied ? 'Resolved, saved or already present.' : 'Retained; Resume reviews pending work.'}`,
       }));
+    }
+  }
+
+  // The bundled catalog is the app's own files; no outside service is asked while reopening.
+  function loadCblIndex(draft, rows) {
+    const incarnation = draft.incarnation;
+    if (cblIndexLoading === incarnation) return;
+    cblIndexLoading = incarnation;
+    (async () => {
+      let index;
+      try {
+        index = await loadCblCatalog(rows, await search.catalogLists());
+      } catch {
+        index = new Map();
+      }
+      if (cblIndexLoading !== incarnation) return;
+      cblIndexLoading = null;
+      if (importDraft.draft?.incarnation !== incarnation) return;
+      cblIndex = { incarnation, index };
+      if (index.size) {
+        lastDraftRender = null;
+        renderImportDraft();
+      }
+    })();
+  }
+
+  async function runBatchSearch(button) {
+    if (cblLookup) return;
+    const draft = importDraft.draft;
+    const expected = importDraft.capture();
+    const controller = new AbortController();
+    cblLookup = controller;
+    button.disabled = true;
+    const status = el('p', { class: 'rail-hint' });
+    const stop = el('button', {
+      type: 'button', class: 'btn btn-g', text: 'Cancel search', onclick: () => controller.abort(),
+    });
+    const progress = el('div', { 'data-cbl-progress': '' }, [status, stop]);
+    let result;
+    try {
+      result = await runCblLookup(draft, {
+        service: search.cblService,
+        confirm: ({ baseUrl, queries }) => askConfirm({
+          title: `Search using ${new URL(baseUrl).host}?`,
+          body: `${CBL_CONSENT} ${queries.map(({ series, year }) => `${series} (${year})`).join('; ')}`,
+          confirmLabel: 'Search',
+        }).then((yes) => {
+          if (yes) {
+            button.after(progress);
+            stop.focus();
+          }
+          return yes;
+        }),
+        isCurrent: () => importDraft.isCurrent(expected),
+        signal: controller.signal,
+        onProgress: ({ completed, total }) => {
+          status.textContent = `Searched ${completed} of ${total} series.`;
+          announce(status.textContent);
+        },
+      });
+    } catch {
+      result = { phase: 'failed', candidates: new Map() };
+    } finally {
+      cblLookup = null;
+      progress.remove();
+      button.disabled = false;
+    }
+    if (result.phase === 'stale') {
+      showImportResult({ ok: false, error: 'The draft changed while searching. Review the current source; that result was not applied.' });
+      return;
+    }
+    for (const [index, issues] of result.candidates) if (issues.length) cblFound.set(index, issues);
+    const message = result.phase === 'cancelled' ? null
+      : result.phase === 'partial' ? CBL_LIMIT
+        : ['failed', 'busy', 'unavailable'].includes(result.phase) ? CBL_FAILED
+          : !result.candidates.size ? CBL_EMPTY : null;
+    lastDraftRender = null;
+    if (message) {
+      showImportResult({ ok: false, error: message });
+      return;
+    }
+    renderImportDraft();
+    if (button.isConnected) button.focus();
+  }
+
+  async function importCbl(read) {
+    if (importDraft.draft) {
+      showImportResult({ ok: false, error: 'A saved import draft already exists. Resume or export and discard it before starting another.' });
+      return;
+    }
+    const answer = await askSyncChoice({
+      title: 'Does this reading list contain only Marvel comics?',
+      loadLabel: 'Yes, only Marvel comics',
+      keepLabel: 'No, or I\'m not sure',
+      focusKeep: true,
+    });
+    if (answer === 'busy') {
+      showImportResult({ ok: false, error: CBL_BUSY });
+      return;
+    }
+    if (answer !== 'load' && answer !== 'keep') return;
+    const marvelOnly = answer === 'load';
+    let index;
+    try {
+      index = await loadCblCatalog(read.rows, await search.catalogLists());
+    } catch {
+      index = new Map();
+    }
+    const now = new Date();
+    const source = {
+      filename: read.filename, name: read.name, date: isoDay(now),
+      description: cblSourceSentence(read, now),
+    };
+    const result = await importDraft.startCbl({ source, rows: read.rows, index, marvelOnly });
+    if (importDraft.draft?.incarnation) cblIndex = { incarnation: importDraft.draft.incarnation, index };
+    lastDraftRender = null;
+    showImportResult(result);
+  }
+
+  async function importCblFile(file) {
+    if (!file || importBusy) return;
+    importMessage = '';
+    importBusy = true;
+    try {
+      let read;
+      try {
+        read = await readCblFile(file);
+      } catch {
+        showImportResult({ ok: false, error: CBL_INVALID });
+        return;
+      }
+      await importCbl(read);
+    } finally {
+      importBusy = false;
+    }
+  }
+
+  function pickCblFile() {
+    const input = $('#import-cbl-file');
+    if (importBusy) {
+      showImportResult({ ok: false, error: CBL_BUSY });
+      return;
+    }
+    try {
+      if (typeof input.showPicker === 'function') input.showPicker();
+      else input.click();
+    } catch (error) {
+      showImportResult({ ok: false, error: error?.name === 'InvalidStateError' ? CBL_BUSY : CBL_PICKER_UNAVAILABLE });
     }
   }
 
@@ -1035,12 +1272,30 @@ export function createAddView({
       importValidation.fail('Paste a Reading List first.');
       return;
     }
+    const resuming = (field.readOnly && field.value === displayedSource) || importDraft.draft?.rawText === text;
+    if (!resuming && looksLikeCbl(text)) {
+      importMessage = '';
+      importBusy = true;
+      try {
+        let rows;
+        try {
+          rows = parseCbl(text);
+        } catch {
+          showImportResult({ ok: false, error: CBL_INVALID });
+          return;
+        }
+        await importCbl({ filename: null, name: `Imported ${new Date().toLocaleDateString('en-US')}`, rows });
+      } finally {
+        importBusy = false;
+      }
+      return;
+    }
     const { headings } = parseChecklist(text);
     const intoNew = $('#import-new-list').checked;
     importMessage = '';
     importBusy = true;
     try {
-      showImportResult((field.readOnly && field.value === displayedSource) || importDraft.draft?.rawText === text
+      showImportResult(resuming
         ? await importDraft.resume() : await importDraft.start(text, {
           listId: intoNew ? null : getActiveListId(),
           name: (intoNew ? headings[0] || `Imported ${new Date().toLocaleDateString()}` : DEFAULT_LIST_NAME).slice(0, MAX_NAME),
@@ -1272,6 +1527,13 @@ export function createAddView({
       event.returnValue = '';
     });
     $('#form-import').addEventListener('submit', (event) => { event.preventDefault(); doImport(); });
+    $('#btn-import-cbl')?.addEventListener('click', pickCblFile);
+    $('#import-cbl-file')?.addEventListener('change', async (event) => {
+      const input = event.currentTarget;
+      const [file] = input.files ?? [];
+      input.value = '';
+      await importCblFile(file);
+    });
     $('#import-text').addEventListener('paste', (event) => {
       const field = event.currentTarget;
       if (!field.readOnly && field.selectionStart === 0 && field.selectionEnd === field.value.length) {

@@ -1,3 +1,6 @@
+import { mkdtempSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { createEmptyState, createList, addIssuesToList, markRead, exportBackup } from '../src/js/lib/model.js';
 
 const KEY = 'mrt.state.v2';
@@ -24,6 +27,12 @@ async function setup(page) {
       if (url.pathname.endsWith('/search/issues')) {
         const q = url.searchParams.get('q');
         window.__importSearches.push(q);
+        if (q === 'Fixture (2021)') {
+          const items = [{ id: 2093, title: 'Fixture (2021) #2', issueNumber: '2', seriesName: 'Fixture (2021)' }];
+          const reply = () => new Response(JSON.stringify({ items }), { headers: { 'Content-Type': 'application/json' } });
+          if (!window.__cblHold) return Promise.resolve(reply());
+          return new Promise((_resolve, reject) => options?.signal?.addEventListener('abort', () => reject(options.signal.reason)));
+        }
         const id = q === 'Draft (2026) #4' ? 4 : q === 'Draft (2026) #5' ? 5 : 2093;
         const items = [{
           id, title: q === 'Middle' ? 'Matched (2026) #2' : q, issueNumber: '2',
@@ -164,6 +173,82 @@ export function importScenarios({ preparePage }) {
           await page.evaluate(() => window.__importRequests.join() === '/v1/search/issues' && window.__importSearches.join() === 'Fixture #2')
           && saved.reader.lists['from-cbl'].itemIds.join() === '2093'
           && saved.reader.lists['from-cbl'].description === 'Synthetic source sentence.');
+      },
+    },
+    {
+      id: 'cbl-import-file',
+      title: 'A chosen .cbl file asks first, sends nothing until consent, and a search can be cancelled',
+      async run(page, t) {
+        await setup(page);
+        const file = join(mkdtempSync(join(tmpdir(), 'cbl-')), 'Synthetic.cbl');
+        writeFileSync(file, '<ReadingList><Name>Synthetic</Name><Books>'
+          + '<Book Series="Fixture" Number="2" Volume="2021"/></Books></ReadingList>');
+        const input = await page.$('#import-cbl-file');
+        await input.uploadFile(file);
+        await page.waitForSelector('#ask[open]');
+        t.check('the Marvel question opens with the approved answers and focuses the cautious one',
+          await page.evaluate(() => document.querySelector('#ask-title').textContent === 'Does this reading list contain only Marvel comics?'
+            && document.querySelector('#ask-ok').textContent === 'Yes, only Marvel comics'
+            && document.activeElement === document.querySelector('#ask-alternate')
+            && document.activeElement.textContent === 'No, or I\'m not sure'));
+        await click(page, '#ask-alternate');
+        await page.waitForSelector('#import-report button[data-cbl-search]');
+        const report = await page.$eval('#import-report', (node) => node.textContent);
+        t.check('the summary and the unmatched row use the approved wording, with no request made',
+          report.includes('0 comics added. 1 positions still need a match. Your reading progress is unchanged.')
+          && report.includes('Position 1: Fixture (2021) #2.') && report.includes('No match yet.')
+          && await page.evaluate(() => window.__importRequests.filter((path) => !path.endsWith('/health')).length === 0));
+        const description = await page.evaluate(async () => {
+          const { decodeCblSource } = await import('/js/lib/cblImport.js');
+          return decodeCblSource(JSON.parse(localStorage.getItem('mrt.import.draft.v1')).rawText).source.description;
+        });
+        t.check('the draft records the approved source sentence with the file name',
+          /^Imported \u201cSynthetic\u201d from \u201cSynthetic\.cbl\u201d on [A-Z][a-z]+ \d{1,2}, \d{4}\.$/.test(description));
+
+        await page.waitForSelector('#import-report button[data-cbl-search]:not([disabled])');
+        await click(page, '#import-report button[data-cbl-search]');
+        await page.waitForSelector('#ask[open]');
+        const consent = await page.evaluate(() => ({
+          title: document.querySelector('#ask-title').textContent,
+          body: document.querySelector('#ask-body').textContent,
+          ok: document.querySelector('#ask-ok').textContent,
+          requests: window.__importRequests.filter((path) => !path.endsWith('/health')).length,
+        }));
+        t.check('consent names the service and the series and year it will send, before any request',
+          /^Search using .+\?$/.test(consent.title) && consent.ok === 'Search' && consent.requests === 0
+          && consent.body.startsWith('It will receive the series names and years below') && consent.body.endsWith('Fixture (2021)'));
+        await click(page, '#ask-cancel');
+        await page.waitForFunction(() => !document.querySelector('#ask[open]'));
+        t.check('declining consent sends nothing', await page.evaluate(() => window.__importRequests.filter((path) => !path.endsWith('/health')).length === 0));
+
+        await page.evaluate(() => { window.__cblHold = true; });
+        await page.waitForSelector('#import-report button[data-cbl-search]:not([disabled])');
+        await click(page, '#import-report button[data-cbl-search]');
+        await page.waitForSelector('#ask[open]');
+        await click(page, '#ask-ok');
+        await page.waitForFunction(() => window.__importSearches.includes('Fixture (2021)'));
+        await page.waitForSelector('[data-cbl-progress] button');
+        t.check('the search sends the series and year only, and offers Cancel search',
+          await page.evaluate(() => window.__importSearches.join() === 'Fixture (2021)'
+            && document.querySelector('[data-cbl-progress] button').textContent === 'Cancel search'));
+        await click(page, '[data-cbl-progress] button');
+        await page.waitForFunction(() => !document.querySelector('[data-cbl-progress]'));
+        t.check('a cancelled search shows no result and changes nothing',
+          !(await page.$('[data-cbl-choices]')) && !(await read(page)).draft.occurrences[0].choice);
+
+        await page.evaluate(() => { window.__cblHold = false; });
+        await page.waitForSelector('#import-report button[data-cbl-search]:not([disabled])');
+        await click(page, '#import-report button[data-cbl-search]');
+        await page.waitForSelector('#ask[open]');
+        await click(page, '#ask-ok');
+        await page.waitForSelector('[data-cbl-choices] button[aria-label^="This one:"]');
+        t.check('search results ask for a choice beneath the approved warning',
+          await page.$eval('[data-cbl-choices]', (node) => node.textContent.includes('Pick the right comic')
+            && node.textContent.includes('The details from this search could be wrong. Check them before choosing a comic.')));
+        await click(page, '[data-cbl-choices] button[aria-label^="This one:"]');
+        await page.waitForFunction((key) => JSON.parse(localStorage.getItem(key)).occurrences[0].applied, {}, DRAFT_KEY);
+        t.check('choosing a result saves it and starts no other request',
+          await page.evaluate(() => window.__importRequests.filter((path) => !path.endsWith('/health')).length === 2));
       },
     },
     {

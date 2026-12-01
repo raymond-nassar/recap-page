@@ -1509,8 +1509,8 @@
     "fp": "6db2dec2e99dd8a3",
     "head": "if (/^\\s*absent:/.test(cell)) ranges.push([offset + from, offset + from + cell.length]);"
   },
-  ".github/copilot-instructions.md|what-the-app-is|src/js/storage.js:18|0": {
-    "anchor": "src/js/storage.js:18",
+  ".github/copilot-instructions.md|what-the-app-is|src/js/storage.js:19|0": {
+    "anchor": "src/js/storage.js:19",
     "fp": "8b1350d747d08b62",
     "head": "export const KEY = 'mrt.state.v2';"
   },
@@ -1869,13 +1869,13 @@
     "fp": "f763d40c3a35479d",
     "head": "export const CLOUD_TRANSPORT_DEADLINES_MS = Object.freeze({ list: 120_000, read: 600_000, create: 60"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|cloud-backup|src/js/main.js:119|0": {
-    "anchor": "src/js/main.js:119",
+  "docs/ARCHITECTURE_REFERENCE.md|cloud-backup|src/js/main.js:120|0": {
+    "anchor": "src/js/main.js:120",
     "fp": "21d594471401e0e6",
     "head": "const localStorage = observeSavedWrites(completeRestore.storage ?? globalThis.localStorage, savedCha"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|cloud-backup|src/js/main.js:2965|0": {
-    "anchor": "src/js/main.js:2965",
+  "docs/ARCHITECTURE_REFERENCE.md|cloud-backup|src/js/main.js:2966|0": {
+    "anchor": "src/js/main.js:2966",
     "fp": "c915c782c5b37dad",
     "head": "transport: cloudTransport(),"
   },
@@ -1924,13 +1924,13 @@
     "fp": "233e483aa833e434",
     "head": "// Lists we did not rebuild still have to appear in the catalog, so their entries are derived"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|src/js/api.js:82-121|0": {
-    "anchor": "src/js/api.js:82-121",
+  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|src/js/api.js:83-122|0": {
+    "anchor": "src/js/api.js:83-122",
     "fp": "552b51210b97e50b",
     "head": "async get(path, { signal, cache = true, attempt = 0 } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|src/js/main.js:2441-2460|0": {
-    "anchor": "src/js/main.js:2441-2460",
+  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|src/js/main.js:2442-2461|0": {
+    "anchor": "src/js/main.js:2442-2461",
     "fp": "cb1b4832836576a0",
     "head": "function loadCatalog({ refresh = false } = {}) {"
   },
@@ -1954,8 +1954,8 @@
     "fp": "f817aa9433de7dff",
     "head": "const h = document.getElementById('h');"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/api.js:197-234|0": {
-    "anchor": "src/js/api.js:197-234",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/api.js:225-262|0": {
+    "anchor": "src/js/api.js:225-262",
     "fp": "c807cc56b5a64c8d",
     "head": "// Pages to completion. Guarded so a misbehaving `has_next` cannot loop forever."
   },
@@ -1964,68 +1964,68 @@
     "fp": "2e19500d63dda59d",
     "head": "this.store.update((s) => upsertIssue(s, { ...full, hydrated: true }));"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/lib/model.js:812-814|0": {
-    "anchor": "src/js/lib/model.js:812-814",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/lib/model.js:826-828|0": {
+    "anchor": "src/js/lib/model.js:826-828",
     "fp": "d3c89ab1f16d81ee",
     "head": "export function toggleRead(state, issueId) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/main.js:3581-3610|0": {
-    "anchor": "src/js/main.js:3581-3610",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/main.js:3583-3612|0": {
+    "anchor": "src/js/main.js:3583-3612",
     "fp": "4ad2f2fc1913954d",
     "head": "function renderAll() {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/main.js:376-377|0": {
-    "anchor": "src/js/main.js:376-377",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/main.js:377-378|0": {
+    "anchor": "src/js/main.js:377-378",
     "fp": "7362f2fdd079e04b",
     "head": "if (store.lastUpdateOk) announce(msg);"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/storage.js:1015-1073|0": {
-    "anchor": "src/js/storage.js:1015-1073",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/storage.js:1035-1093|0": {
+    "anchor": "src/js/storage.js:1035-1093",
     "fp": "15319325ea0cf38d",
     "head": "restore(rawJson, { expected, recovering = false } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/storage.js:1176-1184|0": {
-    "anchor": "src/js/storage.js:1176-1184",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/storage.js:1196-1204|0": {
+    "anchor": "src/js/storage.js:1196-1204",
     "fp": "c10d8af0b6ad7801",
     "head": "// A successful restore is a deliberate overwrite, so it also clears the block."
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/storage.js:488-523|0": {
-    "anchor": "src/js/storage.js:488-523",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/storage.js:508-543|0": {
+    "anchor": "src/js/storage.js:508-543",
     "fp": "ef697d3ca482df3d",
     "head": "load() {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/storage.js:796-823|0": {
-    "anchor": "src/js/storage.js:796-823",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/storage.js:816-843|0": {
+    "anchor": "src/js/storage.js:816-843",
     "fp": "b7d36f9e697421d1",
     "head": "update(fn) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:1253-1257|0": {
-    "anchor": "src/js/views/add.js:1253-1257",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:1524-1528|0": {
+    "anchor": "src/js/views/add.js:1524-1528",
     "fp": "05a600aed3203ac7",
     "head": "globalThis.addEventListener('beforeunload', (event) => {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:32-69|0": {
-    "anchor": "src/js/views/add.js:32-69",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:34-71|0": {
+    "anchor": "src/js/views/add.js:34-71",
     "fp": "25b24212ed6208de",
     "head": "export function mergeSearchSelection(state, items, { listId = null, name = '' } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:347-390|0": {
-    "anchor": "src/js/views/add.js:347-390",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:392-435|0": {
+    "anchor": "src/js/views/add.js:392-435",
     "fp": "db2a727c16a4b4f7",
     "head": "function saveSelected(config) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:649-678|0": {
-    "anchor": "src/js/views/add.js:649-678",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:694-723|0": {
+    "anchor": "src/js/views/add.js:694-723",
     "fp": "955625acdb46c742",
     "head": "for (const config of searches) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:71-94|0": {
-    "anchor": "src/js/views/add.js:71-94",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:73-96|0": {
+    "anchor": "src/js/views/add.js:73-96",
     "fp": "2f677131e0096b88",
     "head": "export function persistSearchSelection(readerStore, items, destination = {}, onSaved = () => null) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:96-188|0": {
-    "anchor": "src/js/views/add.js:96-188",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:98-190|0": {
+    "anchor": "src/js/views/add.js:98-190",
     "fp": "b2df7c6a7a91153d",
     "head": "export class ComicSearchRunner {"
   },
@@ -2049,13 +2049,13 @@
     "fp": "931bd75b9e4067fe",
     "head": "preservingFocus(rows, () => {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:3581-3610|0": {
-    "anchor": "src/js/main.js:3581-3610",
+  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:3583-3612|0": {
+    "anchor": "src/js/main.js:3583-3612",
     "fp": "4ad2f2fc1913954d",
     "head": "function renderAll() {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:4594-4640|0": {
-    "anchor": "src/js/main.js:4594-4640",
+  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:4610-4656|0": {
+    "anchor": "src/js/main.js:4610-4656",
     "fp": "5a64a89ba9d4628f",
     "head": "const catalogView = createCatalogView({"
   },
@@ -2074,8 +2074,8 @@
     "fp": "a9c2113aa7db31e3",
     "head": "function paintTimelinePosition(root, position, {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|one-thing-the-drawing-found|src/js/storage.js:547-557|0": {
-    "anchor": "src/js/storage.js:547-557",
+  "docs/ARCHITECTURE_REFERENCE.md|one-thing-the-drawing-found|src/js/storage.js:567-577|0": {
+    "anchor": "src/js/storage.js:567-577",
     "fp": "8a51ad8622832a60",
     "head": "// The main slot is asked directly rather than through the walk, so that a storage which"
   },
@@ -2109,28 +2109,28 @@
     "fp": "8f74c324b23445e0",
     "head": "if (view === RETIRED_PATHS_SEGMENT) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:3592|0": {
-    "anchor": "src/js/main.js:3592",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:3594|0": {
+    "anchor": "src/js/main.js:3594",
     "fp": "ae55a874d470b605",
     "head": "catalogView.refreshProgress();"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4349-4368|0": {
-    "anchor": "src/js/main.js:4349-4368",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4365-4384|0": {
+    "anchor": "src/js/main.js:4365-4384",
     "fp": "361fd1a361de6372",
     "head": "function openSavedCatalogList(list, saved, report, { fromCard = false } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4370-4735|0": {
-    "anchor": "src/js/main.js:4370-4735",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4386-4751|0": {
+    "anchor": "src/js/main.js:4386-4751",
     "fp": "0abed507edf3b9a4",
     "head": "const catalogPresentation = createCatalogPresentation({"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4609-4617|0": {
-    "anchor": "src/js/main.js:4609-4617",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4625-4633|0": {
+    "anchor": "src/js/main.js:4625-4633",
     "fp": "c5f1b8ddd5524aab",
     "head": "follow: () => ({"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4638-4639|0": {
-    "anchor": "src/js/main.js:4638-4639",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4654-4655|0": {
+    "anchor": "src/js/main.js:4654-4655",
     "fp": "2e75d57bd558e1f6",
     "head": "onFollowChange: () => syncHash({ push: true }),"
   },
@@ -2194,8 +2194,8 @@
     "fp": "2691c5a6c7db0bcf",
     "head": "import { parseManifest } from '../src/js/lib/curated.js';"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|the-module-graph-drawn-as-ownership|src/js/api.js:69-70|0": {
-    "anchor": "src/js/api.js:69-70",
+  "docs/ARCHITECTURE_REFERENCE.md|the-module-graph-drawn-as-ownership|src/js/api.js:70-71|0": {
+    "anchor": "src/js/api.js:70-71",
     "fp": "84b15a5ad93ade0c",
     "head": "this.limiter = limiter ?? new RateLimiter();"
   },
@@ -2204,13 +2204,13 @@
     "fp": "ba2f2ef80f02d08a",
     "head": "export class RateLimiter {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|the-module-graph-drawn-as-ownership|src/js/main.js:126-183|0": {
-    "anchor": "src/js/main.js:126-183",
+  "docs/ARCHITECTURE_REFERENCE.md|the-module-graph-drawn-as-ownership|src/js/main.js:127-184|0": {
+    "anchor": "src/js/main.js:127-184",
     "fp": "fdc2e954ebf85a9d",
     "head": "const settings = loadSettings();"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|the-module-graph-drawn-as-ownership|src/js/main.js:2803-2817|0": {
-    "anchor": "src/js/main.js:2803-2817",
+  "docs/ARCHITECTURE_REFERENCE.md|the-module-graph-drawn-as-ownership|src/js/main.js:2804-2818|0": {
+    "anchor": "src/js/main.js:2804-2818",
     "fp": "30ee71db5582943a",
     "head": "cache = new ResponseCache({ baseUrl: value });"
   },
@@ -2224,8 +2224,8 @@
     "fp": "0c6537943c08c527",
     "head": "<script type=\"module\" src=\"./dev-faults.js\"></script>"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|the-three-entry-points|src/index.html:1770|0": {
-    "anchor": "src/index.html:1770",
+  "docs/ARCHITECTURE_REFERENCE.md|the-three-entry-points|src/index.html:1776|0": {
+    "anchor": "src/index.html:1776",
     "fp": "9f74c3a9fa356fa2",
     "head": "<script type=\"module\" src=\"./js/app.js\"></script>"
   },
@@ -2244,8 +2244,8 @@
     "fp": "e3970c93479d3f8b",
     "head": "function dismiss() {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-cache-purge-v1|src/js/main.js:503-522|0": {
-    "anchor": "src/js/main.js:503-522",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-cache-purge-v1|src/js/main.js:504-523|0": {
+    "anchor": "src/js/main.js:504-523",
     "fp": "cee382686897cf30",
     "head": "storage = globalThis.localStorage,"
   },
@@ -2274,8 +2274,8 @@
     "fp": "34a63c10ee7c6918",
     "head": "export function createSaveEducation({ storage } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-settings|src/js/main.js:548-560|0": {
-    "anchor": "src/js/main.js:548-560",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-settings|src/js/main.js:549-561|0": {
+    "anchor": "src/js/main.js:549-561",
     "fp": "7a2f5f2530eb5b8d",
     "head": "apiBase,"
   },
@@ -2289,33 +2289,33 @@
     "fp": "c87adbea67ccb312",
     "head": "askAgain() {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-prerestore|src/js/storage.js:1205-1222|0": {
-    "anchor": "src/js/storage.js:1205-1222",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-prerestore|src/js/storage.js:1225-1242|0": {
+    "anchor": "src/js/storage.js:1225-1242",
     "fp": "6a45bb40e47d2dfa",
     "head": "rewindSnapshot(held) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-prerestore|src/js/storage.js:1224-1241|0": {
-    "anchor": "src/js/storage.js:1224-1241",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-prerestore|src/js/storage.js:1244-1261|0": {
+    "anchor": "src/js/storage.js:1244-1261",
     "fp": "a2ad781c4215c805",
     "head": "undoRestore(expected) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-restore-tmp|src/js/storage.js:1058-1074|0": {
-    "anchor": "src/js/storage.js:1058-1074",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-restore-tmp|src/js/storage.js:1078-1094|0": {
+    "anchor": "src/js/storage.js:1078-1094",
     "fp": "eb720b40e6afb55a",
     "head": "if (isIosApp()) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-salvage-timestamp|src/js/storage.js:578-584|0": {
-    "anchor": "src/js/storage.js:578-584",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-salvage-timestamp|src/js/storage.js:598-604|0": {
+    "anchor": "src/js/storage.js:598-604",
     "fp": "b429c9cf55d87586",
     "head": "freeArchiveKey() {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-v2|src/js/storage.js:911|0": {
-    "anchor": "src/js/storage.js:911",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-v2|src/js/storage.js:931|0": {
+    "anchor": "src/js/storage.js:931",
     "fp": "6f5b53c08e00b5f0",
     "head": "this.storage.setItem(KEY, narrowJson(JSON.stringify({ [WRITE_TOKEN]: token, ...exportBackup(state) }"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#sidebar-collapsed|src/js/main.js:1128-1134|0": {
-    "anchor": "src/js/main.js:1128-1134",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#sidebar-collapsed|src/js/main.js:1129-1135|0": {
+    "anchor": "src/js/main.js:1129-1135",
     "fp": "a4e3ad7b248cc5a0",
     "head": "railed = Boolean(next);"
   },
@@ -2349,28 +2349,28 @@
     "fp": "610c96e2c8507a76",
     "head": "export const SAVE_EDUCATION_KEY = 'mrt.saveEducation.v1';"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|src/js/main.js:109|0": {
-    "anchor": "src/js/main.js:109",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|src/js/main.js:110|0": {
+    "anchor": "src/js/main.js:110",
     "fp": "215b776d62ddf598",
     "head": "export const CACHE_PURGE_KEY = 'mrt.cache-purge.v1';"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|src/js/storage.js:1311-1320|0": {
-    "anchor": "src/js/storage.js:1311-1320",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|src/js/storage.js:1331-1340|0": {
+    "anchor": "src/js/storage.js:1331-1340",
     "fp": "11e555e0eea228a3",
     "head": "export const SETTINGS_KEY = 'mrt.settings';"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|src/js/storage.js:1332|0": {
-    "anchor": "src/js/storage.js:1332",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|src/js/storage.js:1352|0": {
+    "anchor": "src/js/storage.js:1352",
     "fp": "fe8260d14210eff2",
     "head": "export const LIBRARY_LINKS_KEY = 'mrt.library-links.v1';"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|src/js/storage.js:18-22|0": {
-    "anchor": "src/js/storage.js:18-22",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|src/js/storage.js:19-23|0": {
+    "anchor": "src/js/storage.js:19-23",
     "fp": "28ca251f3ab3db02",
     "head": "export const KEY = 'mrt.state.v2';"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|src/js/storage.js:722-745|0": {
-    "anchor": "src/js/storage.js:722-745",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|src/js/storage.js:742-765|0": {
+    "anchor": "src/js/storage.js:742-765",
     "fp": "a217fd173d10b27a",
     "head": "salvageCopies() {"
   },
@@ -6054,8 +6054,8 @@
     "fp": "4facbee243e08cfd",
     "head": "description: synopsisFallback(issue, getSynopsis(issue.issueId), noSynopsisMarker),"
   },
-  "docs/DATA_PROVENANCE.md|what-the-first-hand-s-own-terms-said|src/index.html:1438-1442|0": {
-    "anchor": "src/index.html:1438-1442",
+  "docs/DATA_PROVENANCE.md|what-the-first-hand-s-own-terms-said|src/index.html:1444-1448|0": {
+    "anchor": "src/index.html:1444-1448",
     "fp": "fcca1b9ce2478dad",
     "head": "Comic, series, and creator metadata comes from the community"
   },
@@ -6239,8 +6239,8 @@
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
-  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/main.js:3324|0": {
-    "anchor": "src/js/main.js:3324",
+  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/main.js:3326|0": {
+    "anchor": "src/js/main.js:3326",
     "fp": "182990f15d2fff5a",
     "head": "el('p', { class: 'sub publishing-description', text: category.description }),"
   },
@@ -6274,8 +6274,8 @@
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
-  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/main.js:3324|0": {
-    "anchor": "src/js/main.js:3324",
+  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/main.js:3326|0": {
+    "anchor": "src/js/main.js:3326",
     "fp": "182990f15d2fff5a",
     "head": "el('p', { class: 'sub publishing-description', text: category.description }),"
   },
@@ -6309,8 +6309,8 @@
     "fp": "3dce39cecf76e7fc",
     "head": "export function breadcrumbHierarchy({"
   },
-  "docs/UX_STUDY.md|information-architecture-review|src/js/main.js:2020-2061|0": {
-    "anchor": "src/js/main.js:2020-2061",
+  "docs/UX_STUDY.md|information-architecture-review|src/js/main.js:2021-2062|0": {
+    "anchor": "src/js/main.js:2021-2062",
     "fp": "b85d1059ac4c0c90",
     "head": "const trail = breadcrumbHierarchy({"
   },
@@ -6339,8 +6339,8 @@
     "fp": "2318f8472fc086b9",
     "head": "<fieldset class=\"filters\" id=\"progress-scope\" aria-describedby=\"progress-subject\">"
   },
-  "docs/UX_STUDY.md|job-stories|src/js/lib/model.js:1243-1274|0": {
-    "anchor": "src/js/lib/model.js:1243-1274",
+  "docs/UX_STUDY.md|job-stories|src/js/lib/model.js:1257-1288|0": {
+    "anchor": "src/js/lib/model.js:1257-1288",
     "fp": "ec402d5548694459",
     "head": "export function validateBackup(raw) {"
   },
@@ -6404,8 +6404,8 @@
     "fp": "e4a8a4c444dd83ef",
     "head": "<!-- Shown only when saved data could not be read. Saving stays paused until the"
   },
-  "docs/UX_STUDY.md|step-1-heuristic-evaluation#5|src/js/lib/model.js:1067-1146|0": {
-    "anchor": "src/js/lib/model.js:1067-1146",
+  "docs/UX_STUDY.md|step-1-heuristic-evaluation#5|src/js/lib/model.js:1081-1160|0": {
+    "anchor": "src/js/lib/model.js:1081-1160",
     "fp": "7462a630913f868e",
     "head": "const version = Number(raw.schemaVersion ?? 1);"
   },
@@ -6569,8 +6569,8 @@
     "fp": "d6bff9bff14b0b12",
     "head": "<meta name=\"color-scheme\" content=\"dark light\" />"
   },
-  "docs/UX_STUDY.md|ux-a-008-the-interface-is-locked-to-a-dark-schem|src/js/main.js:1936-1938|0": {
-    "anchor": "src/js/main.js:1936-1938",
+  "docs/UX_STUDY.md|ux-a-008-the-interface-is-locked-to-a-dark-schem|src/js/main.js:1937-1939|0": {
+    "anchor": "src/js/main.js:1937-1939",
     "fp": "a663c64fbb9d008e",
     "head": "if (btn.dataset.view === parent) btn.setAttribute('aria-current', 'page');"
   },
@@ -6614,13 +6614,13 @@
     "fp": "2ce6e2593dd4bccc",
     "head": "function wireShortcuts() {"
   },
-  "docs/UX_STUDY.md|ux-h-001-a-single-read-toggle-re-renders-the-ent|src/js/main.js:135-144|0": {
-    "anchor": "src/js/main.js:135-144",
+  "docs/UX_STUDY.md|ux-h-001-a-single-read-toggle-re-renders-the-ent|src/js/main.js:136-145|0": {
+    "anchor": "src/js/main.js:136-145",
     "fp": "74773520541572a3",
     "head": "const store = new Store({"
   },
-  "docs/UX_STUDY.md|ux-h-001-a-single-read-toggle-re-renders-the-ent|src/js/main.js:3581-3610|0": {
-    "anchor": "src/js/main.js:3581-3610",
+  "docs/UX_STUDY.md|ux-h-001-a-single-read-toggle-re-renders-the-ent|src/js/main.js:3583-3612|0": {
+    "anchor": "src/js/main.js:3583-3612",
     "fp": "4ad2f2fc1913954d",
     "head": "function renderAll() {"
   },
@@ -6629,8 +6629,8 @@
     "fp": "7da09ffabe60ba20",
     "head": "function open({"
   },
-  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/main.js:2472-2474|0": {
-    "anchor": "src/js/main.js:2472-2474",
+  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/main.js:2473-2475|0": {
+    "anchor": "src/js/main.js:2473-2475",
     "fp": "38cfb1c5d0e1620d",
     "head": "// `report` is where a failure is written. This used to be alert(), which was the only path in"
   },
@@ -6659,8 +6659,8 @@
     "fp": "355fcaaa3ff55b6c",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/index.html:1463-1474|0": {
-    "anchor": "src/index.html:1463-1474",
+  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/index.html:1469-1480|0": {
+    "anchor": "src/index.html:1469-1480",
     "fp": "06889f6018b854e0",
     "head": "<h3>Keyboard shortcuts</h3>"
   },
@@ -6674,8 +6674,8 @@
     "fp": "2ce6e2593dd4bccc",
     "head": "function wireShortcuts() {"
   },
-  "docs/UX_STUDY.md|ux-i-001-no-application-state-is-addressable|src/js/main.js:1922-1931|0": {
-    "anchor": "src/js/main.js:1922-1931",
+  "docs/UX_STUDY.md|ux-i-001-no-application-state-is-addressable|src/js/main.js:1923-1932|0": {
+    "anchor": "src/js/main.js:1923-1932",
     "fp": "73b9748a8675022b",
     "head": "view = next;"
   },
@@ -6744,8 +6744,8 @@
     "fp": "36abce5861d613b7",
     "head": "// A file git could not read is not a file that read clean. Read from the index enumerated by"
   },
-  "scripts/check-palette.mjs|preamble|src/js/main.js:2260|0": {
-    "anchor": "src/js/main.js:2260",
+  "scripts/check-palette.mjs|preamble|src/js/main.js:2261|0": {
+    "anchor": "src/js/main.js:2261",
     "fp": "b16e0bda4cf16693",
     "head": "el('span', { class: 'n', text: `${read} / ${total}` }),"
   },
@@ -6834,13 +6834,13 @@
     "fp": "0c786a4a0e0b5b8d",
     "head": "//   MAJOR  marks a substantial new product generation. It is also required when stored data"
   },
-  "src/js/views/data.js|preamble|src/js/storage.js:760-763|0": {
-    "anchor": "src/js/storage.js:760-763",
+  "src/js/views/data.js|preamble|src/js/storage.js:780-783|0": {
+    "anchor": "src/js/storage.js:780-783",
     "fp": "8455b6473b281f3f",
     "head": "// Removes one copy, at the reader's explicit request. Nothing else in this module removes one:"
   },
-  "src/styles.css|preamble|src/js/main.js:853|0": {
-    "anchor": "src/js/main.js:853",
+  "src/styles.css|preamble|src/js/main.js:854|0": {
+    "anchor": "src/js/main.js:854",
     "fp": "76452365625519e3",
     "head": "return hueOf(fallbackName || issue?.seriesName || issue?.title || '');"
   },
@@ -6854,8 +6854,8 @@
     "fp": "307982fb4a5a2d23",
     "head": "this.onProgress(this.status('running'));"
   },
-  "test/passive-announce.test.js|preamble|src/js/views/add.js:380-389|0": {
-    "anchor": "src/js/views/add.js:380-389",
+  "test/passive-announce.test.js|preamble|src/js/views/add.js:425-434|0": {
+    "anchor": "src/js/views/add.js:425-434",
     "fp": "ab21e79435cdec8a",
     "head": "notify(report, withSaveEducation(message, result.transition), result.added ? 'ok' : 'warn');"
   },

@@ -11,7 +11,8 @@ import {
   addIssuesToList, createEmptyState, createList, normalizeIssue,
 } from '../src/js/lib/model.js';
 import {
-  ComicSearchRunner, createAddView, draftSourceRemovalQuestion, mergeSearchSelection, persistSearchSelection,
+  ComicSearchRunner, cblRowText, cblSourceSentence, cblSummary, createAddView, draftSourceRemovalQuestion,
+  looksLikeCbl, mergeSearchSelection, persistSearchSelection,
 } from '../src/js/views/add.js';
 import { KEY, Store, ImportDraftStore, IMPORT_DRAFT_KEY } from '../src/js/storage.js';
 import { wireFieldValidation } from '../src/js/views/shared/field-validation.js';
@@ -22,12 +23,57 @@ test('draft removal copy uses the app scope on iOS and preserves browser wording
   assert.match(draftSourceRemovalQuestion(true), /snapshots from this app/);
   assert.match(draftSourceRemovalQuestion(false), /snapshots from this browser/);
 });
+
+// #1433: the owner approved each of these strings word for word.
+test('CBL import text follows the approved wording', () => {
+  const when = new Date(2026, 10, 19);
+  assert.equal(
+    cblSourceSentence({ name: 'Civil War', filename: 'Civil War.cbl' }, when),
+    'Imported \u201cCivil War\u201d from \u201cCivil War.cbl\u201d on November 19, 2026.',
+  );
+  assert.equal(
+    cblSourceSentence({ name: 'Civil War', filename: null }, when),
+    'Imported \u201cCivil War\u201d from a pasted reading list on November 19, 2026.',
+  );
+  assert.equal(cblSummary(3, 2), '3 comics added. 2 positions still need a match. Your reading progress is unchanged.');
+  assert.deepEqual(cblRowText({ index: 4, title: 'X-Men #1' }, {}), { title: 'Position 5: X-Men #1.', meta: 'No match yet.' });
+  assert.equal(cblRowText({ index: 0, title: 'A' }, { nonMarvel: true }).meta, 'This comic could not be matched.');
+  assert.equal(cblRowText({ index: 0, title: 'A' }, { lossy: true }).meta, 'This comic could not be matched.');
+});
+
+test('pasted text routes to the CBL reader only when it starts with markup', () => {
+  assert.equal(looksLikeCbl('\uFEFF  \n<?xml version="1.0"?><ReadingList/>'), true);
+  assert.equal(looksLikeCbl('<ReadingList>'), true);
+  assert.equal(looksLikeCbl('- [ ] [One](https://www.marvel.com/comics/issue/1/)'), false);
+  assert.equal(looksLikeCbl(null), false);
+});
 const read = (p) => readFileSync(join(ROOT, p), 'utf8');
 const html = read('src/index.html');
 const main = read('src/js/main.js');
 const add = read('src/js/views/add.js');
 const css = read('src/styles.css');
 const catalogPresentation = read('src/js/views/shared/catalog-presentation.js');
+
+test('the import page and CBL flow carry every approved string', () => {
+  const page = html.replace(/\s+/g, ' ');
+  for (const text of [
+    'Import a Reading List', 'Choose a .cbl file', 'Or paste your reading list below.',
+    'Recap Page reads the file on this device. If you&#39;ve turned on cloud backup, the list and any unfinished import can be included in your backup.',
+  ]) assert.ok(page.includes(text) || page.includes(text.replace('&#39;', "'")), `index.html lacks ${text}`);
+  const code = add.replace(/\\'/g, "'");
+  for (const text of [
+    'This reading list couldn\'t be opened. Check that it\'s a .cbl file with no more than 10,000 comics and no larger than 2 MB. Your saved lists and unfinished import are unchanged.',
+    'The file picker couldn\'t open. You can paste your reading list instead.',
+    'Finish any open file operation first.',
+    'The details from this search could be wrong. Check them before choosing a comic.',
+    'It will receive the series names and years below, and can see your IP address and normal connection information. It won\'t receive your file, its name, comic numbers, or saved progress.',
+    'The search stopped at its limit. You can still review the matches it found.',
+    'The search stopped before it finished. You can still review any matches it found.',
+    'No matches found. Your import is unchanged.',
+    'Search for more comics', 'Pick the right comic', 'This one', 'Cancel search',
+    'Does this reading list contain only Marvel comics?', 'Yes, only Marvel comics', 'No, or I\'m not sure',
+  ]) assert.ok(code.includes(text), `add.js lacks ${text}`);
+});
 
 test('pasted import publishes new destination, activation, members and checked markers in one reader write', async () => {
   const values = new Map();

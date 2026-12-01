@@ -3911,6 +3911,7 @@ const addView = createAddView({
   $,
   announce,
   askConfirm,
+  askSyncChoice,
   el,
   ensureList: ensureAddList,
   friendly,
@@ -3935,6 +3936,11 @@ const addView = createAddView({
     recordNonEmptyListSave,
   ),
   search: {
+    catalogLists: async () => (await loadCatalog()).lists,
+    cblService: {
+      get baseUrl() { return api.baseUrl; },
+      searchCblIssues: (query, options) => api.searchCblIssues(query, options),
+    },
     cblIssues: async (query, options) => {
       const service = api;
       const { items } = await service.searchCblIssues(query, options);
