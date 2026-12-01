@@ -1,4 +1,4 @@
-export const MARVEL_COMICS_URL = 'https://marvel.webtoon.com/';
+export const MARVEL_COMICS_URL = 'https://www.marvelcomicsapp.com/';
 
 // #1601: Marvel Unlimited is no longer a destination on any platform. A comic with a verified Marvel
 // Comics app link opens that comic; any other comic opens the Marvel Comics website, never a

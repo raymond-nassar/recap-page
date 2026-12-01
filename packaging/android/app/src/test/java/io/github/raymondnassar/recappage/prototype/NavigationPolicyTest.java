@@ -59,7 +59,9 @@ public final class NavigationPolicyTest {
         String marvelIssue = "marvelunlimited://issue/drn:src:marvel:unison::prod:"
                 + "03baf094-d1bf-4eb6-8533-0840ebc0d0b9";
         check(!policy.isOfficialReader(marvelIssue), "Marvel Unlimited app links are retired");
-        check(policy.isOfficialReader("https://marvel.webtoon.com/"), "Exact general Marvel Comics website");
+        check(policy.isOfficialReader("https://www.marvelcomicsapp.com/"), "#1631: exact general Marvel Comics website");
+        check(policy.isOfficialReader("https://www.marvelcomicsapp.com:443/"), "#1631: front page on its default port");
+        check(!policy.isOfficialReader("https://marvel.webtoon.com/"), "#1631: the retired website is no longer official");
         check(policy.isOfficialReader("https://www.marvelcomicsapp.com/viewer/4879"), "Marvel Comics app comic");
         check(!policy.isOfficialReader("https://www.marvelcomicsapp.com/mu/issues/10441"), "#1601: no Marvel Unlimited issue route");
         check("marvelcomicsapp://viewer?issueId=4879".equals(
@@ -69,6 +71,7 @@ public final class NavigationPolicyTest {
         check("com.webtoon.marvelcomics".equals(NavigationPolicy.MARVEL_COMICS_APP_PACKAGE), "Only the Marvel Comics app");
         for (String browserOnly : new String[] {
                 null, "", "https://read.marvel.com/#/book/1", "https://marvel.webtoon.com/",
+                "https://www.marvelcomicsapp.com/", "https://www.marvelcomicsapp.com:443/",
                 "https://www.marvel.com/comics/issue/6482", "https://example.com/viewer/1",
                 "https://www.marvelcomicsapp.com/mu/issues/10441", "marvelcomicsapp://viewer?issueId=1"
         }) check(policy.appReaderAddress(browserOnly) == null, "No app address outside viewer links: " + browserOnly);
@@ -85,7 +88,7 @@ public final class NavigationPolicyTest {
             check(policy.appReaderAddress(rejected) == null, "No app address for MU bypass: " + rejected);
         }
         for (String rejected : new String[] {
-                "https://www.marvelcomicsapp.com/", "https://www.marvelcomicsapp.com/viewer/",
+                "https://www.marvelcomicsapp.com/viewer/",
                 "https://www.marvelcomicsapp.com/viewer/0", "https://www.marvelcomicsapp.com/viewer/012",
                 "https://www.marvelcomicsapp.com/viewer/1234567890", "https://www.marvelcomicsapp.com/viewer/12/",
                 "https://www.marvelcomicsapp.com/viewer/12?x=1", "https://www.marvelcomicsapp.com/viewer/12#x",
@@ -102,6 +105,14 @@ public final class NavigationPolicyTest {
                 "https://marvel.webtoon.com.evil/", "https://user@marvel.webtoon.com/",
                 "https://marvel.webtoon.com:8443/", "https://marvel.webtoon.com/path",
                 "https://marvel.webtoon.com/?x=1", "https://marvel.webtoon.com/#comic",
+                "https://www.marvelcomicsapp.com.evil/", "https://user@www.marvelcomicsapp.com/",
+                "https://www.marvelcomicsapp.com:8443/", "https://www.marvelcomicsapp.com:80/",
+                "https://www.marvelcomicsapp.com/path", "https://www.marvelcomicsapp.com/index.html",
+                "https://www.marvelcomicsapp.com//", "https://www.marvelcomicsapp.com/%2F",
+                "https://www.marvelcomicsapp.com/?x=1", "https://www.marvelcomicsapp.com/#comic",
+                "https://www.marvelcomicsapp.com/?", "https://www.marvelcomicsapp.com/#",
+                "https://www.marvelcomicsapp.com", "https://marvelcomicsapp.com/",
+                "http://www.marvelcomicsapp.com/", "https://evil.example/www.marvelcomicsapp.com/",
                 marvelIssue + "/", marvelIssue + "?x=1", marvelIssue + "#fragment",
                 marvelIssue.replace("prod:", "stage:"), marvelIssue.replace("issue/", "user@issue/"),
                 marvelIssue.replace("issue/", "issue:443/"), marvelIssue.replace("drn:", "%64rn:"),

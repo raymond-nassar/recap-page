@@ -101,14 +101,13 @@ final class NavigationPolicy {
         URI uri = parse(value);
         if (uri.getPort() != -1 && uri.getPort() != 443) return false;
         String host = uri.getHost();
-        if (host.equals("marvel.webtoon.com")) {
-            return "/".equals(uri.getRawPath()) && uri.getRawQuery() == null && uri.getRawFragment() == null;
-        }
-        // Only the approved single-comic viewer route, never a general redirect. #1601 retired the
-        // Marvel Unlimited routes: /mu/issues/ and read.marvel.com are no longer handed off.
+        // Only the site's exact front page, which Find on Marvel Comics opens, and the approved
+        // single-comic viewer route, never a general redirect. #1631 moved the front page here
+        // because marvel.webtoon.com no longer serves the site. #1601 retired the Marvel Unlimited
+        // routes: /mu/issues/ and read.marvel.com are no longer handed off.
         if (host.equals("www.marvelcomicsapp.com")) {
             String path = uri.getRawPath();
-            return path != null && path.matches("/viewer/[1-9][0-9]{0,8}")
+            return path != null && ("/".equals(path) || path.matches("/viewer/[1-9][0-9]{0,8}"))
                     && uri.getRawQuery() == null && uri.getRawFragment() == null;
         }
         // The Info link opens the comic's marvel.com page, which is not a reader.
