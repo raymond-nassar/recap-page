@@ -420,14 +420,14 @@ There are 406 pinned reading-order payloads under
 [`src/data/`](../src/data): 400 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
-discovery but stay readable for saved lists and offline copies. The 402 active files hold
-37,784 issue records covering 21,460 distinct tracked identities. The visible files hold 36,394 of those records;
+discovery but stay readable for saved lists and offline copies. The 403 active files hold
+37,896 issue records covering 21,473 distinct tracked identities. The visible files hold 36,506 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 402 active payloads, 30,491
-records carry a cover URL and 28,527 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 403 active payloads, 30,603
+records carry a cover URL and 28,638 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -688,6 +688,7 @@ above is listed separately because it is third-party material outside the usual 
 | `sourceLicense` | An SPDX expression, or `null`. Only a licence actually conveyed with the vendored order. No active payload currently declares a source-order licence |
 | `sourcePage` | A link a reader can follow to the upstream, when there is one |
 | `sourceSection` | A visible heading that distinguishes several guides on one exact page. Absent for an ordinary whole-page source |
+| `picksSource` | Optional. The https page of a second site that supplied some of the comics, credited and linked on the card after the main source. Must differ from the main source page. Absent on every list built from one source |
 | `spotlightKind` | An editorial classification required only for character runs. `best-of` and `complete-guide` make distinct, reviewable claims about a guide's scope; `other` records that neither claim is accurate. It is authored here and is never copied or inferred from an upstream field |
 | `audience` | Optional and closed. `young-readers` marks a list its sources recommend for younger readers, so a Home category can gather those lists across shelves. Authored here, never inferred, and absent on every other list |
 | `storyTypes` | Optional and closed, at most three. The kinds of story a list tells, such as espionage or space opera, so a reader can find lists by the kind of story they want. A judgment this project makes, informed by the guide the list already credits and by general references; no text is copied from any of them, and no tag is inferred from a field |
@@ -1200,10 +1201,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:12026-12077`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:12074-12125`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:20130-20267`.
+`src/data/catalog.json:20188-20325`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -3115,7 +3116,7 @@ Hell's Angel remains in Marvel Ages, not Modern Timeline; its visible source cre
 The owner-guide contract requires a positive ID, exact matching owner-supplied Marvel URL, named
 confirming actor, confirmation date and linked repository comment (`scripts/lib/owner-guide.mjs:898-920`).
 The vendor excludes these entries from metadata lookup and passes an empty detail object to the
-item mapper (`scripts/vendor-orders.mjs:451-460`, `scripts/vendor-orders.mjs:917-925`).
+item mapper (`scripts/vendor-orders.mjs:451-460`, `scripts/vendor-orders.mjs:918-926`).
 Unless a row carries the external supplement described below, the published rows carry only their
 confirmed identity, issue ID, URL and refusal state; optional provider details and covers remain
 empty (`scripts/vendor-orders.mjs:479-524`). The ten One World Under Doom rows are of that kind.
@@ -4561,3 +4562,40 @@ identifier, and its place immediately before Siege on the timeline.
 The five-comic Avengers Disassembled list and the 107-comic prelude stay in the catalog with their
 identifiers and contents unchanged; only their timeline places move to the new lists. Saved copies
 of either keep working, and no saved-data or backup format changes.
+
+## The Maker source boundary
+
+The Maker (Ultimate Reed Richards) follows
+[Comic Book Herald's Maker guide](https://www.comicbookherald.com/the-maker-reading-order/),
+retrieved on 2026-12-01. The guide is a fast track rather than a full issue list: three of its
+sections name a stretch of comics without listing them. On 2026-12-01 the owner approved
+[Comic Book Reading Orders' Maker order](https://comicbookreadingorders.com/marvel/characters/the-maker-reading-order/),
+retrieved the same day, as the helper for those parts, and chose each addition. The site's grant of
+2026-08-20, quoted above, asks for credit and a link on the card, so the card reads "Source: Comic
+Book Herald, with picks from Comic Book Reading Orders" with both names linked to the pages the list
+follows. The new optional manifest field that carries the second page is accepted only as an https
+page other than the main source. The Markdown export credits the main source only.
+
+The [frozen packet](../scripts/data/cbh-packets/the-maker-reading-order.json) accounts for 115
+source positions as 112 exact comics, with no repeat and no metadata gap, so no gap Issue is filed.
+Herald supplies 68 of them: The Ultimates #1 to #12, Al Ewing's New Avengers, Ultimates and
+Ultimates 2 collections in Herald's order, Venom #7 to #12, Absolute Carnage #1 to #5, Venom #20 and
+#26 after Absolute Carnage where Herald places them, and Ultimate Invasion #1 to #4. Comic Book
+Reading Orders supplies 44, each section labeled with that credit: late Ultimate Comics Ultimates
+through Cataclysm and Survive! (26), Ultimate FF #1 to #6, Avengers #41 and #44 then Secret Wars #1
+to #9 for Herald's unnamed New Avengers and Secret Wars section, and Ultimates 2 #100. Secret Wars
+#0 stays out. Herald's Eternity War collection names Ultimates 2 #10 to #12, which do not exist
+because the series continues at #100, so those three positions are recorded as source corrections
+rather than replaced.
+
+The list ends at Ultimate Invasion #1 to #4, where Herald hands off to its New Ultimate Universe
+guide. The description closes by pointing readers to the New Ultimate Universe reading list the
+catalog already carries, in wording the owner approved, instead of copying its comics. The owner
+placed the list under Ultimate Marvel (Earth-1610), with a note that it also follows Reed Richards
+into the main Marvel Universe and the new Ultimate Universe, and in Character Spotlights.
+
+The complete-library review, including later lists, compared 291 source orders: 30 share comics and
+261 share none. None is an exact duplicate or a subset, and the owner approved every relationship as
+partial. Source and
+relationship decisions are the owner's, recorded in the packet's source review. Thirteen comics
+gained Marvel Comics app links from the existing offline matches; the rest stay unlinked.

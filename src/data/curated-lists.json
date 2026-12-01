@@ -5657,6 +5657,54 @@
       "coverIssueId": 10201
     },
     {
+      "id": "the-maker-reading-order",
+      "name": "The Maker (Ultimate Reed Richards)",
+      "description": "Follow the Ultimate Universe's Reed Richards as he becomes the villain called the Maker, from The Ultimates through Cataclysm and Secret Wars to Ultimate Invasion. When you finish, continue with the New Ultimate Universe reading list.",
+      "type": "character-run",
+      "spotlightKind": "other",
+      "depth": "partial",
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "the-maker-reading-order.md",
+      "sourcePage": "https://www.comicbookherald.com/the-maker-reading-order/",
+      "picksSource": "https://comicbookreadingorders.com/marvel/characters/the-maker-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "the_maker_reading_order.json",
+      "characters": [
+        "The Maker",
+        "Reed Richards",
+        "Ultimates",
+        "New Avengers",
+        "Venom"
+      ],
+      "keywords": [
+        "The Maker",
+        "Reed Richards",
+        "Ultimate Universe",
+        "Ultimates",
+        "Cataclysm",
+        "Secret Wars",
+        "Ultimate Invasion",
+        "Comic Book Herald",
+        "Comic Book Reading Orders"
+      ],
+      "expect": 112,
+      "timeline": null,
+      "coverIssueId": 38693,
+      "universeIds": [
+        "ultimate-marvel"
+      ],
+      "universeScopes": {
+        "ultimate-marvel": {
+          "kind": "related-realities",
+          "note": "Also follows Reed Richards into the main Marvel Universe and the new Ultimate Universe."
+        }
+      }
+    },
+    {
       "id": "ultimate-spider-man-reading-order",
       "name": "Ultimate Spider-Man",
       "description": "Peter Parker and Miles Morales begin in the original Ultimate universe, and Miles continues into Marvel's main universe. Brian Michael Bendis's Ultimate Spider-Man opens the journey alongside Ultimate Marvel Team-Up, Ultimate Six and Ultimatum. Ultimate Comics Spider-Man, Spider-Men, Spider-Man (2016) and Champions follow. The separate Earth-6160 Peter Parker stories are not included.",

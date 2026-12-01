@@ -9,7 +9,7 @@ import { readFile } from 'node:fs/promises';
 import {
   parseCatalog as parseCatalogRaw, typeLabel, depthLabel, depthHint, catalogCategories, filterByCategory,
   searchCatalog, groupCatalog, catalogEntries, storyYear, variantLabel, defaultPath, pickPath,
-  sourceLink, sourceLabel, sourceLicense, updatedLabel,
+  sourceLink, picksLink, sourceLabel, sourceLicense, updatedLabel,
   safeOrderFile, LIST_TYPES, READING_DEPTHS, UNCATEGORIZED,
   catalogFacets, filterByFacet, facetLabel, isShortOrder, catalogCoverUrl,
   readingTimeLabel, MINUTES_PER_ISSUE, SHORT_ORDER_MAX, collectionsLabel, isTradeOrder, sortCatalog,
@@ -938,6 +938,22 @@ test('a source is linked only when it is a real https address', () => {
   assert.equal(sourceLink({ source: 'http://example.com/order.md' }), null);
   assert.equal(sourceLink({ source: 'Comic Book Herald' }), null);
   assert.equal(sourceLink({}), null);
+});
+
+test('a second picks source is linked only when it is a different https page', () => {
+  const source = 'https://www.comicbookherald.com/the-maker-reading-order/';
+  const picks = 'https://comicbookreadingorders.com/marvel/characters/the-maker-reading-order/';
+  assert.equal(picksLink({ source, picksSource: picks }), picks);
+  assert.equal(picksLink({ source, picksSource: source }), null);
+  assert.equal(picksLink({ source, picksSource: 'http://comicbookreadingorders.com/x/' }), null);
+  assert.equal(picksLink({ source, picksSource: 'javascript:alert(1)' }), null);
+  assert.equal(picksLink({ source }), null);
+  const [kept, dropped] = parseCatalog({ lists: [
+    { id: 'kept', name: 'Kept', file: 'kept.json', count: 1, source, picksSource: picks },
+    { id: 'dropped', name: 'Dropped', file: 'dropped.json', count: 1, source, picksSource: 'javascript:alert(1)' },
+  ] }).lists;
+  assert.equal(kept.picksSource, picks);
+  assert.equal(Object.hasOwn(dropped, 'picksSource'), false);
 });
 
 test('attribution prefers the origin, and never goes blank while any credit exists', () => {

@@ -133,6 +133,13 @@ function checkEntry(raw, index, seen, sectionalIds) {
     }
   }
   if (!str(raw.sourceOrigin)) at('has no sourceOrigin');
+  // A second site that supplied part of the order (owner decision, 2026-12-01). Its grant asks for
+  // credit and a link, so only a web page other than the main source is accepted.
+  if (Object.hasOwn(raw, 'picksSource')
+    && (!httpsUrl(raw.picksSource) || raw.picksSource !== raw.picksSource.trim()
+      || raw.picksSource === (httpsUrl(raw.sourcePage) ?? sourceUrl))) {
+    at('picksSource must be an https page other than the main source when present');
+  }
   // Origin and licence are different claims and were one field until BL-099. Ten of the twelve
   // values that field held were prose about where an order came from, which is not a grant of
   // anything, and the two that named a licence named one the upstream states for its Python
@@ -264,6 +271,7 @@ function checkEntry(raw, index, seen, sectionalIds) {
       // URL so attribution is never blank. An order authored here has no upstream page, so it
       // is credited by sourceOrigin alone rather than given a link that goes nowhere.
       sourcePage: httpsUrl(raw.sourcePage) ?? sourceUrl,
+      ...(Object.hasOwn(raw, 'picksSource') ? { picksSource: raw.picksSource } : {}),
       sourceSection,
       ...(Object.hasOwn(raw, 'sectionKind') ? { sectionKind: raw.sectionKind } : {}),
       sourceOrigin: str(raw.sourceOrigin),

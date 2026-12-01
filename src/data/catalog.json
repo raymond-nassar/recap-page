@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:45:11.413Z",
+  "generatedAt": "2026-12-01T18:59:15.649Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -7354,6 +7354,64 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-10-22T22:59:02.316Z"
+    },
+    {
+      "id": "the-maker-reading-order",
+      "file": "the_maker_reading_order.json",
+      "name": "The Maker (Ultimate Reed Richards)",
+      "description": "Follow the Ultimate Universe's Reed Richards as he becomes the villain called the Maker, from The Ultimates through Cataclysm and Secret Wars to Ultimate Invasion. When you finish, continue with the New Ultimate Universe reading list.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "universeIds": [
+        "ultimate-marvel"
+      ],
+      "universeScopes": {
+        "ultimate-marvel": {
+          "kind": "related-realities",
+          "note": "Also follows Reed Richards into the main Marvel Universe and the new Ultimate Universe."
+        }
+      },
+      "writers": [
+        "Al Ewing"
+      ],
+      "count": 112,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 16,
+      "characters": [
+        "The Maker",
+        "Reed Richards",
+        "Ultimates",
+        "New Avengers",
+        "Venom"
+      ],
+      "keywords": [
+        "The Maker",
+        "Reed Richards",
+        "Ultimate Universe",
+        "Ultimates",
+        "Cataclysm",
+        "Secret Wars",
+        "Ultimate Invasion",
+        "Comic Book Herald",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 38693,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5a1337407cd83",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-maker-reading-order/",
+      "picksSource": "https://comicbookreadingorders.com/marvel/characters/the-maker-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-01T18:59:15.649Z"
     },
     {
       "id": "ultimate-spider-man-reading-order",

@@ -163,6 +163,21 @@ test('sourcePage falls back to sourceUrl so attribution is never blank', () => {
   assert.equal(entries[0].sourcePage, valid.sourceUrl);
 });
 
+// The Maker (owner decision, 2026-12-01) takes some comics from a second site, whose grant asks for
+// credit and a link, so the second page must be a real web page and not the main source again.
+test('a second picks source is carried only as an https page other than the main source', () => {
+  const picks = 'https://comicbookreadingorders.com/marvel/characters/the-maker-reading-order/';
+  const { entries, errors } = parseManifest({ lists: [{ ...valid, picksSource: picks }] });
+  assert.deepEqual(errors, []);
+  assert.equal(entries[0].picksSource, picks);
+  assert.equal(Object.hasOwn(parseManifest({ lists: [valid] }).entries[0], 'picksSource'), false);
+  for (const bad of ['http://comicbookreadingorders.com/x/', ` ${picks}`, valid.sourcePage, '', null]) {
+    const result = parseManifest({ lists: [{ ...valid, picksSource: bad }] });
+    assert.equal(result.entries.length, 0, String(bad));
+    assert.match(result.errors.join('\n'), /picksSource must be an https page/);
+  }
+});
+
 test('a source section is preserved for distinct guides on one page', () => {
   const { entries, errors } = parseManifest({
     lists: [{ ...valid, sourceSection: '  X-Men: Divided We Stand  ' }],

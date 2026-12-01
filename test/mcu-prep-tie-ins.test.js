@@ -335,6 +335,16 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...wolverine1257Viewers].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
     })));
+  // The Maker's refresh linked thirteen of its comics to the viewer each guide position names.
+  const makerViewers = new Map([[46568, 16029], [46569, 16031], [46570, 16036], [46571, 16033],
+    [46572, 16035], [46573, 16041], [49129, 17845], [49130, 17850], [49131, 17851], [49132, 17852],
+    [49133, 17854], [49134, 17861], [50576, 17791]]);
+  const makerIds = new Set(read('the_maker_reading_order.json').items.map(({ issueId }) => issueId));
+  assert.ok([...makerViewers.keys()].every((id) => makerIds.has(id)));
+  assert.deepEqual(links.links.filter(({ issueId }) => makerViewers.has(issueId)),
+    [...makerViewers].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
+    })));
   const slugLinks = links.links.filter(({ match }) => match === 'details-slug');
   assert.equal(slugLinks.length, 738);
   assert.equal(digest(slugLinks.map(({ issueId, viewer }) => [issueId, viewer])),
@@ -347,7 +357,7 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !reviewed2025.has(issueId) && !wolverine18.has(issueId) && issueId !== fcbd
     && !modernTimeline189.has(issueId) && !earlyTimelineIds.has(issueId) && !empyreViewers.has(issueId)
     && !thorViewers.has(issueId) && !actsViewers.has(issueId) && !krakoaAdded.has(issueId)
-    && !fullListViewers.has(issueId) && !wolverine1257Viewers.has(issueId));
+    && !fullListViewers.has(issueId) && !wolverine1257Viewers.has(issueId) && !makerViewers.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;

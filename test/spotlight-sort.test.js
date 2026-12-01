@@ -125,6 +125,7 @@ test('popularity sorting keeps the ranked stories first and the rest in their cu
     'Hope Summers',
     'Hulk (and She-Hulk, Red Hulk)',
     'Iron Fist',
+    'The Maker (Ultimate Reed Richards)',
     'Ultimate Spider-Man',
     'Apocalypse / X-Men: Age of Apocalypse',
     'Shadow King',

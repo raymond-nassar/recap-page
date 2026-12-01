@@ -4665,8 +4665,8 @@ const SCENARIOS = [
       };
       // #897 moved the fifteen young readers' lists from All to Young readers; #981 adds a Best of.
       t.check('desktop All, Complete, and Best of counts classify Adam exactly once',
-        desktop.all.readings === 73 && desktop.all.stories === 73
-        && desktop.all.cards === 73 && desktop.all.adamCards === 1
+        desktop.all.readings === 74 && desktop.all.stories === 74
+        && desktop.all.cards === 74 && desktop.all.adamCards === 1
         && desktop.complete.readings === 38 && desktop.complete.stories === 38
         && desktop.complete.cards === 38 && desktop.complete.adamCards === 1
         && desktop.bestOf.readings === 10 && desktop.bestOf.stories === 10
@@ -4681,8 +4681,8 @@ const SCENARIOS = [
         overflow: await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),
       };
       t.check('narrow All, Complete, and Best of counts preserve Adam without horizontal overflow',
-        narrow.all.readings === 73 && narrow.all.stories === 73
-        && narrow.all.cards === 73 && narrow.all.adamCards === 1
+        narrow.all.readings === 74 && narrow.all.stories === 74
+        && narrow.all.cards === 74 && narrow.all.adamCards === 1
         && narrow.complete.readings === 38 && narrow.complete.stories === 38
         && narrow.complete.cards === 38 && narrow.complete.adamCards === 1
         && narrow.bestOf.readings === 10 && narrow.bestOf.stories === 10
@@ -28836,8 +28836,8 @@ SCENARIOS.push({
     await page.waitForSelector('#universe-lists [data-act="preview"]');
     const originalUltimateLists = await page.$$eval('#universe-lists [data-act="preview"]',
       (nodes) => nodes.map((node) => node.dataset.key).sort());
-    t.check('Earth-1610 retains the Ultimate Spider-Man guide and its original Ultimate introduction',
-      originalUltimateLists.join('|') === 'list:ultimate-marvel-intro|list:ultimate-spider-man-reading-order',
+    t.check('Earth-1610 retains the Ultimate Spider-Man guide and its original Ultimate introduction beside The Maker',
+      originalUltimateLists.join('|') === 'list:the-maker-reading-order|list:ultimate-marvel-intro|list:ultimate-spider-man-reading-order',
       JSON.stringify(originalUltimateLists));
     await open(page, '/?catalog=actual&local-health=ready#/universe/ultimate-universe');
     await page.waitForSelector('#universe-lists [data-act="preview"]');
