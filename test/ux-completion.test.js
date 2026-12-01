@@ -132,6 +132,8 @@ test('product labels use Reading List while authored guide titles retain their o
     .replace(/Comic Book Reading Orders/g, '')
     // The owner-approved mission in docs/BRAND_GUIDELINES.md is quoted verbatim on About.
     .replace(/Our mission is to make Marvel reading orders easier to follow/g, '')
+    // The owner approved the file import copy on #1433 word for word, lowercase included.
+    .replace(/This reading list couldn\\'t be opened|You can paste your reading list instead|from a pasted reading list on|Does this reading list contain only Marvel comics\?|Or paste your reading list below\./g, '')
     .match(/\breading (?:orders?|lists?)\b/gi) ?? [];
   assert.ok(terms.length > 0, 'the product no longer contains any Reading List labels to check');
   // "Reading order" names the switch between a list's two orders, a label the owner approved verbatim.

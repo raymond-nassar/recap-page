@@ -47,6 +47,88 @@ const rawIssue = (id) => ({
   seriesName: 'Paged',
 });
 
+test('CBL search uses one bounded, non-redirecting request and drops untrusted links and overrides', async () => {
+  const calls = [];
+  const api = new MarvelApi({
+    fetch: async (url, options) => {
+      calls.push({ url: new URL(url), options });
+      return Response.json({ items: [{
+        ...rawIssue(7), title: 'Fixture (2021) #1', seriesName: 'Fixture (2021)',
+        detailUrl: 'https://example.test/other', cover: { path: 'https://example.test/trace' },
+        digitalId: 99, read: true, availabilityOverride: true,
+      }] });
+    },
+  });
+  const result = await api.searchCblIssues('Fixture (2021)', { limit: 500 });
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].url.searchParams.get('q'), 'Fixture (2021)');
+  assert.equal(calls[0].url.searchParams.get('limit'), '200');
+  assert.equal(calls[0].options.redirect, 'error');
+  assert.equal(calls[0].options.credentials, 'omit');
+  assert.equal(calls[0].options.referrerPolicy, 'no-referrer');
+  assert.deepEqual(result.items[0], {
+    issueId: 7, title: 'Fixture (2021) #1', number: '7', seriesName: 'Fixture (2021)',
+    onSale: null, source: 'cbl',
+  });
+});
+
+test('CBL search stops on a 429, streaming overflow or an invalid item without a retry', async () => {
+  for (const [response, error] of [
+    [() => new Response(null, { status: 429 }), /429/],
+    [() => new Response(new Uint8Array(1024 * 1024 + 1)), /cbl-response-size/],
+    [() => Response.json({ items: [{ ...rawIssue(7), title: '<script>unsafe</script>' }] }), /cbl-response-item/],
+  ]) {
+    let requests = 0;
+    const api = new MarvelApi({ fetch: async () => { requests += 1; return response(); } });
+    await assert.rejects(() => api.searchCblIssues('Fixture (2021)'), error);
+    assert.equal(requests, 1);
+  }
+});
+
+test('a CBL request deadline starts only once the rate limiter admits it, and queued cancellation still stops it', async (t) => {
+  const { RateLimiter } = await import('../src/js/lib/limiter.js');
+  const deadlines = [];
+  const timeout = AbortSignal.timeout;
+  AbortSignal.timeout = () => {
+    const controller = new AbortController();
+    deadlines.push(controller);
+    return controller.signal;
+  };
+  t.after(() => { AbortSignal.timeout = timeout; });
+  const queued = () => {
+    let clock = 0;
+    let release;
+    const limiter = new RateLimiter({
+      now: () => clock,
+      sleep: (ms) => new Promise((resolve) => { release = () => { clock += ms; resolve(); }; }),
+    });
+    // A full minute window: the next request waits 21 seconds, past one 20-second deadline.
+    limiter.windows[0].hits = Array.from({ length: 45 }, (_, i) => -39_000 + Math.floor(i / 20) * 10_000);
+    let fetches = 0;
+    const api = new MarvelApi({ limiter, fetch: async () => { fetches += 1; return Response.json({ items: [] }); } });
+    return { limiter, api, fetches: () => fetches, release: () => release() };
+  };
+  const tick = () => new Promise((resolve) => setImmediate(resolve));
+
+  const slow = queued();
+  assert.equal(slow.limiter.waitMs(), 21_000);
+  const pending = slow.api.searchCblIssues('Fixture (2021)');
+  await tick();
+  for (const deadline of deadlines) deadline.abort(); // the 20 seconds pass while it is still queued
+  slow.release();
+  assert.deepEqual(await pending, { items: [], partial: false });
+  assert.equal(slow.fetches(), 1);
+
+  const cancelled = queued();
+  const caller = new AbortController();
+  const stopped = cancelled.api.searchCblIssues('Fixture (2021)', { signal: caller.signal });
+  await tick();
+  caller.abort();
+  cancelled.release();
+  await assert.rejects(stopped, { name: 'AbortError' });
+  assert.equal(cancelled.fetches(), 0);
+});
+
 test('a series search reads the vendored index rather than the API', async () => {
   const loadIndex = stubLoader(() => INDEX);
   const api = new MarvelApi({ loadIndex });

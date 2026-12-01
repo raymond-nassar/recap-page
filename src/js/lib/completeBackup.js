@@ -22,7 +22,7 @@ import {
   createEmptyState, exportBackup, validateBackup, normalizeIssue, SCHEMA_VERSION, MAX_BACKUP_BYTES,
 } from './model.js';
 import { LIST_HISTORY_KEY, LIST_HISTORY_FORMAT, parseListHistory, prepareListHistoryRestore } from './listHistory.js';
-import { DRAFT_FORMAT, DRAFT_VERSION, sourceOccurrencesForValidation, validateImportDraft } from './importDraft.js';
+import { DRAFT_FORMAT, DRAFT_VERSION, publishedDestinationSignature, sourceOccurrencesForValidation, validateImportDraft } from './importDraft.js';
 import { DEFAULT_FILTER, LEGACY_READING_FILTERS, readingFilter } from './readingFilters.js';
 import { THEMES, normaliseTheme } from './theme.js';
 import { isIosApp } from './platform.js';
@@ -138,11 +138,17 @@ function portableSettings(input) {
 // The draft travels without its lifecycle: its revision, its reader token and any half-finished
 // publication belong to the device it was saved on. It is restored paused, for review before anything
 // in it is applied.
-function lifecycle(draft) {
+function lifecycle(draft, expected = null) {
   return {
-    ...draft, expected: null, readerToken: null, paused: true, pending: null,
+    ...draft, expected, readerToken: null, paused: true, pending: null,
     incarnation: 'complete-backup', revision: 'complete-backup',
   };
+}
+
+function restoredDestination(backup) {
+  if (backup.components.draft === null) return null;
+  const checked = validateBackup(backup.components.reader);
+  return checked.ok ? publishedDestinationSignature(backup.components.draft, checked.state) : null;
 }
 
 function portableDraft(input) {
@@ -412,9 +418,10 @@ export function prepareCompleteRestore({ backup, storage, isExclusive, draftReco
     });
     const history = prepareListHistoryRestore(JSON.stringify(backup.components.history), before[LIST_HISTORY_KEY]);
     const settings = prepareSettingsRestore(backup.components.settings, before[SETTINGS_KEY], before[SIDEBAR_KEY]);
+    const bound = restoredDestination(backup);
     const draft = prepareImportDraftRestore(
-      backup.components.draft === null ? null : lifecycle(backup.components.draft),
-      before[IMPORT_DRAFT_KEY], draftRecovery.slice(),
+      backup.components.draft === null ? null : lifecycle(backup.components.draft, bound),
+      before[IMPORT_DRAFT_KEY], draftRecovery.slice(), bound,
     );
     owners = [reader, history, settings, draft];
   } catch (error) {
@@ -533,7 +540,9 @@ function verifyDraft(owner, backup, before) {
     let held;
     try { held = validateImportDraft(owner.value); } catch { invalid(); }
     const retained = [...new Set([...portable.previousSources, ...owner.retainedSources, ...(owner.before !== null ? [owner.before] : [])])];
-    if (!held.paused || held.pending !== null || held.readerToken !== null || held.expected !== null
+    // A journal prepared before the destination was bound holds null, and finishes as it was written.
+    if (!held.paused || held.pending !== null || held.readerToken !== null
+      || (held.expected !== null && held.expected !== restoredDestination(backup))
       || canonical(held.previousSources) !== canonical(retained)
       || PORTABLE_DRAFT_FIELDS.some((key) => key !== 'previousSources' && canonical(held[key]) !== canonical(portable[key]))) invalid();
   }

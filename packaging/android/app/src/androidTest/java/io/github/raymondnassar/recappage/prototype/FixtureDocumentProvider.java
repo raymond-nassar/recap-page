@@ -24,6 +24,8 @@ import java.nio.file.Files;
 public final class FixtureDocumentProvider extends ContentProvider {
     private Uri saved;
     private Uri refused;
+    private Uri readingList;
+    private int readingListReads;
     private File document;
     private int targetUid;
     private int reads;
@@ -55,12 +57,23 @@ public final class FixtureDocumentProvider extends ContentProvider {
         return Uri.parse("content://" + targetPackage(testContext) + ".test.documents/document/refuse.json");
     }
 
+    static Uri readingList(Context testContext) {
+        return Uri.parse("content://" + targetPackage(testContext) + ".test.documents/document/Synthetic.cbl");
+    }
+
+    static final String READING_LIST_NAME = "Synthetic.cbl";
+    // Synthetic only: one book that no catalog holds, so the import must leave it unmatched.
+    static final byte[] READING_LIST = ("<ReadingList><Name>Synthetic</Name><Books>"
+            + "<Book Series=\"Fixture\" Number=\"2\" Volume=\"2021\"/></Books></ReadingList>")
+            .getBytes(java.nio.charset.StandardCharsets.UTF_8);
+
     @Override
     public boolean onCreate() {
         if (getContext() == null) throw new IllegalStateException("Fixture provider has no context");
         document = new File(getContext().getFilesDir(), "native-fixture-backup.json");
         saved = saved(getContext());
         refused = refused(getContext());
+        readingList = readingList(getContext());
         try {
             targetUid = getContext().getPackageManager().getPackageUid(
                     targetPackage(getContext()), 0);
@@ -86,6 +99,18 @@ public final class FixtureDocumentProvider extends ContentProvider {
 
     @Override
     public synchronized ParcelFileDescriptor openFile(Uri uri, String mode) throws FileNotFoundException {
+        if (readingList.equals(uri)) {
+            requireTestCaller();
+            if (!"r".equals(mode)) throw new FileNotFoundException("The synthetic reading list is read-only");
+            readingListReads++;
+            File list = new File(getContext().getFilesDir(), "native-fixture-" + READING_LIST_NAME);
+            try {
+                Files.write(list.toPath(), READING_LIST);
+                return ParcelFileDescriptor.open(list, ParcelFileDescriptor.MODE_READ_ONLY);
+            } catch (IOException error) {
+                throw new FileNotFoundException(error.getMessage());
+            }
+        }
         requireDocument(uri);
         if (mode.contains("w")) {
             if (refused.equals(uri)) {
@@ -117,15 +142,18 @@ public final class FixtureDocumentProvider extends ContentProvider {
     public synchronized Cursor query(Uri uri, String[] projection, String selection,
             String[] selectionArgs, String sortOrder) {
         requireTestCaller();
-        if (!saved.equals(uri) && !refused.equals(uri)) return null;
+        boolean list = readingList.equals(uri);
+        if (!list && !saved.equals(uri) && !refused.equals(uri)) return null;
         String[] columns = projection == null
                 ? new String[] { OpenableColumns.DISPLAY_NAME, OpenableColumns.SIZE } : projection;
         MatrixCursor cursor = new MatrixCursor(columns);
         MatrixCursor.RowBuilder row = cursor.newRow();
         for (String column : columns) {
-            if (OpenableColumns.DISPLAY_NAME.equals(column)) row.add("native-fixture-backup.json");
-            else if (OpenableColumns.SIZE.equals(column)) row.add(document.length());
-            else row.add(null);
+            if (OpenableColumns.DISPLAY_NAME.equals(column)) {
+                row.add(list ? READING_LIST_NAME : "native-fixture-backup.json");
+            } else if (OpenableColumns.SIZE.equals(column)) {
+                row.add(list ? READING_LIST.length : document.length());
+            } else row.add(null);
         }
         return cursor;
     }
@@ -133,6 +161,8 @@ public final class FixtureDocumentProvider extends ContentProvider {
     @Override
     public String getType(Uri uri) {
         requireTestCaller();
+        // Providers disagree on a CBL media type, which is why the app picks with */*.
+        if (readingList.equals(uri)) return "application/octet-stream";
         return saved.equals(uri) || refused.equals(uri) ? "application/json" : null;
     }
 
@@ -143,7 +173,7 @@ public final class FixtureDocumentProvider extends ContentProvider {
             if (document.exists() && !document.delete()) {
                 throw new IllegalStateException("Could not reset synthetic document");
             }
-            reads = writes = closedWrites = refusedWrites = 0;
+            reads = writes = closedWrites = refusedWrites = readingListReads = 0;
         } else if (!"stats".equals(method) && !"bytes".equals(method)) {
             throw new IllegalArgumentException("Unknown synthetic provider operation");
         }
@@ -152,6 +182,7 @@ public final class FixtureDocumentProvider extends ContentProvider {
         result.putInt("writes", writes);
         result.putInt("closedWrites", closedWrites);
         result.putInt("refusedWrites", refusedWrites);
+        result.putInt("readingListReads", readingListReads);
         result.putLong("length", document.length());
         if ("bytes".equals(method)) {
             try {

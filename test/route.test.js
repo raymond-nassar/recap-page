@@ -423,7 +423,7 @@ test('every routable view has one stable hierarchy and Home has none', () => {
     ['add-search', 'Search comics'],
     ['add-series', 'Find a series'],
     ['add-creator', 'Browse a creator'],
-    ['add-import', 'Paste a Reading List'],
+    ['add-import', 'Import a Reading List'],
     ['add-manual', 'Add a comic by hand'],
   ]) {
     expected.set(view, ['Home', 'Search', label]);

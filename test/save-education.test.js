@@ -160,7 +160,9 @@ test('every approved list path records only its final cumulative operation resul
   assert.match(ADD, /if \(result\.ok && result\.readerSaved && result\.added > 0\)/);
   assert.equal([...ADD.matchAll(/showImportResult\(await importDraft\.resolve\(/g)].length, 2,
     'both unresolved selection routes share the verified publication outcome');
-  assert.match(ADD, /showImportResult\(importDraft\.draft\?\.rawText === text \? await importDraft\.resume\(\) : await importDraft\.start\(text,/);
+  // A CBL draft shows its readable source rather than its raw text, so either one resumes it.
+  assert.match(ADD, /const resuming = \(field\.readOnly && field\.value === displayedSource\) \|\| importDraft\.draft\?\.rawText === text;/);
+  assert.match(ADD, /showImportResult\(resuming\s*\? await importDraft\.resume\(\) : await importDraft\.start\(text,/);
   assert.match(ADD, /if \(!operation\.ok \|\| added === 0\)/);
 });
 

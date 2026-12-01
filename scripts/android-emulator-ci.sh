@@ -355,6 +355,21 @@ install_apks
 instrument negative providerRoundTripAndWriteFailure
 node scripts/check-android-instrumentation.mjs "$EVIDENCE/negative.log" "$EVIDENCE/negative.json" providerRoundTripAndWriteFailure NATIVE_SAVE_COMPLETION
 cp "$SOURCE_BACKUP" "$ACTIVITY_SOURCE"
+# A refused .cbl chooser must fail the provider case at its CBL marker, so a pass below proves native import.
+python3 - "$ACTIVITY_SOURCE" <<'PY'
+from pathlib import Path
+import sys
+p = Path(sys.argv[1])
+text = p.read_text()
+old = 'boolean cbl = local.policy.canPickCbl(page, accept);'
+assert text.count(old) == 1, 'CBL chooser routing changed; review the CBL negative control'
+p.write_text(text.replace(old, 'boolean cbl = false;'))
+PY
+gradle assembleDebug assembleDebugAndroidTest
+install_apks
+instrument negative-cbl providerRoundTripAndWriteFailure
+node scripts/check-android-instrumentation.mjs "$EVIDENCE/negative-cbl.log" "$EVIDENCE/negative-cbl.json" providerRoundTripAndWriteFailure NATIVE_CBL_IMPORT
+cp "$SOURCE_BACKUP" "$ACTIVITY_SOURCE"
 rm -f "$SOURCE_BACKUP"
 SOURCE_BACKUP=""
 gradle assembleDebug assembleDebugAndroidTest lintDebug policyTest cloudTest

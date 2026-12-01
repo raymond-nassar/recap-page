@@ -4,6 +4,7 @@
 import { RateLimiter, abortError } from './lib/limiter.js';
 import { ResponseCache } from './cache.js';
 import { isAllowedApiBase } from './lib/apiBase.js';
+import { cblServiceChoice } from './lib/cblImport.js';
 import { DEFAULT_LIMIT, parseNameIndex, searchNames } from './lib/nameIndex.js';
 import { suggestNames } from './lib/searchSpelling.js';
 
@@ -140,6 +141,34 @@ export class MarvelApi {
     return (data.items ?? []).map(toIssue);
   }
 
+  async searchCblIssues(query, { limit = MAX_LIMIT, signal } = {}) {
+    const pageSize = clampLimit(limit);
+    // The deadline covers the request, not the queue: a legitimate 45-per-minute wait can outlast it.
+    return this.limiter.schedule(async () => {
+      signal?.throwIfAborted();
+      const deadline = AbortSignal.timeout(20_000);
+      const requestSignal = signal ? AbortSignal.any([signal, deadline]) : deadline;
+      const path = `/search/issues?q=${encodeURIComponent(query)}&limit=${pageSize}`;
+      const res = await this.fetch(this.baseUrl + path, {
+        headers: { accept: 'application/json' },
+        cache: 'no-store', credentials: 'omit', redirect: 'error', referrerPolicy: 'no-referrer', signal: requestSignal,
+      });
+      this.limiter.observe(res.headers);
+      if (!res.ok) {
+        if (res.body) void res.body.cancel().catch(() => {});
+        if (res.status === 429 || res.status >= 500) this.limiter.penalize(this.limiter.backoff(0));
+        throw new ApiError(`Request failed (HTTP ${res.status}).`, res.status, false);
+      }
+      const data = await readCblResponse(res, requestSignal);
+      if (!Array.isArray(data?.items) || data.items.length > pageSize) throw new TypeError('cbl-response-items');
+      return {
+        items: data.items.map(cblServiceChoice),
+        partial: data.has_next === true || data.items.length === pageSize
+          || (Number.isSafeInteger(data.total) && data.total > data.items.length),
+      };
+    }, { signal });
+  }
+
   async issue(id, opts = {}) {
     const data = await this.get(`/issues/${Number(id)}`, opts);
     return toIssue(data);
@@ -234,6 +263,33 @@ export class MarvelApi {
     // Creator responses omit detailUrl and unlimitedDate; toIssue reconstructs the URL and
     // leaves availability `unknown` rather than implying the issue is not in Unlimited.
     return items.map(toIssue);
+  }
+}
+
+const MAX_CBL_RESPONSE_BYTES = 1024 * 1024;
+
+async function readCblResponse(response, signal) {
+  const reader = response.body?.getReader();
+  if (!reader) throw new TypeError('cbl-response-body');
+  const decoder = new TextDecoder('utf-8', { fatal: true });
+  let bytes = 0;
+  let text = '';
+  try {
+    if (Number(response.headers.get('content-length')) > MAX_CBL_RESPONSE_BYTES) throw new RangeError('cbl-response-size');
+    for (;;) {
+      signal.throwIfAborted();
+      const { done, value } = await reader.read();
+      if (done) break;
+      bytes += value.byteLength;
+      if (bytes > MAX_CBL_RESPONSE_BYTES) throw new RangeError('cbl-response-size');
+      text += decoder.decode(value, { stream: true });
+    }
+    return JSON.parse(text + decoder.decode());
+  } catch (error) {
+    void reader.cancel(error).catch(() => {});
+    throw error;
+  } finally {
+    reader.releaseLock();
   }
 }
 

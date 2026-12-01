@@ -666,6 +666,75 @@ final class LaunchUITests: XCTestCase {
         XCTAssertEqual(result["dialogOpen"] as? Bool, false)
     }
 
+    /// The real system chooser behind "Choose a .cbl file", cancelled. Selecting a file is not covered:
+    /// a test cannot place a synthetic .cbl where the chooser shows it without new file-sharing behavior.
+    @MainActor
+    func testCblChooserOpensAndCancelLeavesTheImportUnchanged() throws {
+        let app = launch(probe: Self.cblChooserCancel)
+        let choose = app.buttons["Choose a .cbl file"]
+        XCTAssertTrue(choose.waitForExistence(timeout: 60), "the .cbl chooser button appeared")
+        let signal = app.buttons["Chooser closed"]
+        XCTAssertTrue(signal.waitForExistence(timeout: 30), "the probe's dismissal signal is ready")
+        let sourceMenu = ["Photo Library", "Take Photo or Video", "Take Photo"].map { app.buttons[$0] }
+        // The document picker's own navigation. A source menu's Cancel must never count as the picker.
+        let pickerMarks: [(String, XCUIElement)] = [
+            ("tab Recents", app.tabBars.buttons["Recents"]),
+            ("tab Browse", app.tabBars.buttons["Browse"]),
+            ("tab Shared", app.tabBars.buttons["Shared"]),
+            ("title Recents", app.navigationBars["Recents"]),
+            ("title Browse", app.navigationBars["Browse"]),
+            ("title On My iPhone", app.navigationBars["On My iPhone"]),
+        ]
+        func pickerMark() -> String? {
+            guard !sourceMenu.contains(where: { $0.exists }) else { return nil }
+            return pickerMarks.first(where: { $0.1.exists })?.0
+        }
+        XCTAssertNil(pickerMark(), "no document picker was showing before the tap")
+        choose.tap()
+
+        // WebKit may first offer a menu of sources; take its document route, never its Cancel.
+        let documentRoutes = ["Choose File", "Choose Files", "Browse"].map { app.buttons[$0] }
+        var tookMenuRoute = false
+        var mark: String?
+        let deadline = Date().addingTimeInterval(45)
+        while mark == nil && Date() < deadline {
+            if !tookMenuRoute, sourceMenu.contains(where: { $0.exists }),
+               let route = documentRoutes.first(where: { $0.exists && $0.isHittable }) {
+                route.tap()
+                tookMenuRoute = true
+            }
+            mark = pickerMark()
+            if mark == nil { _ = pickerMarks[0].1.waitForExistence(timeout: 1) }
+        }
+        let identified = try XCTUnwrap(mark, "the system document picker was positively identified")
+        let pickerCancel = app.navigationBars.buttons["Cancel"].exists
+            ? app.navigationBars.buttons["Cancel"] : app.buttons["Cancel"]
+        XCTAssertTrue(pickerCancel.waitForExistence(timeout: 10), "the document picker offers Cancel")
+        pickerCancel.tap()
+        let closed = NSPredicate(format: "exists == false")
+        let dismissed = pickerMarks.map { XCTNSPredicateExpectation(predicate: closed, object: $0.1) }
+        XCTAssertEqual(XCTWaiter.wait(for: dismissed, timeout: 30), .completed, "the document picker closed")
+        // Only now may the page take its after snapshot.
+        let tappable = XCTNSPredicateExpectation(predicate: NSPredicate(format: "isHittable == true"), object: signal)
+        XCTAssertEqual(XCTWaiter.wait(for: [tappable], timeout: 10), .completed,
+                       "the dismissal signal can be tapped once the picker is gone")
+        signal.tap()
+
+        var result = try probeResult(of: app, timeout: 60)
+        result["pickerIdentifiedBy"] = identified
+        result["tookSourceMenuRoute"] = tookMenuRoute
+        try record("cbl-chooser-cancel", result)
+        XCTAssertEqual(result["signalledAfterDismissal"] as? Bool, true, "the snapshot followed the dismissal")
+        XCTAssertEqual(result["clicked"] as? Bool, true, "the probe saw the chooser button tapped")
+        XCTAssertEqual(result["changed"] as? Bool, false, "cancelling chose no file")
+        XCTAssertEqual(result["files"] as? Int, 0)
+        XCTAssertEqual(result["askOpen"] as? Bool, false, "no import question opened")
+        XCTAssertEqual(result["hashAfter"] as? String, "#/add-import", "the import page stayed open")
+        XCTAssertEqual(result["textBefore"] as? String, result["textAfter"] as? String)
+        XCTAssertEqual(result["reportBefore"] as? String, result["reportAfter"] as? String)
+        XCTAssertEqual(result["storageBefore"] as? String, result["storageAfter"] as? String, "saved data is unchanged")
+    }
+
     @MainActor
     func testManualLiveMetadataCorsFromTheAppOrigin() throws {
         guard ProcessInfo.processInfo.environment["RECAP_RUN_LIVE_CORS"] == "1" else {
@@ -814,6 +883,56 @@ final class LaunchUITests: XCTestCase {
     } catch (error) {
       return JSON.stringify({ origin: location.origin, cors: 'blocked', error: error.message });
     }
+    """#
+
+    private static let cblChooserCancel = #"""
+    const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+    const until = async (check, ms, what) => {
+      const end = Date.now() + ms;
+      for (;;) {
+        const value = check();
+        if (value) return value;
+        if (Date.now() > end) throw new Error(`Timed out waiting for ${what}`);
+        await sleep(100);
+      }
+    };
+    const storage = () => JSON.stringify(Object.keys(localStorage).sort()
+      .map((key) => [key, localStorage.getItem(key)]));
+    location.hash = '#/add-import';
+    await until(() => document.getElementById('view-add-import')?.hidden === false, 15000, 'the import page');
+    const input = document.getElementById('import-cbl-file');
+    const text = () => document.getElementById('import-text').value;
+    const report = () => document.getElementById('import-report')?.textContent ?? '';
+    const before = { storage: storage(), text: text(), report: report() };
+    let clicked = false;
+    let cancelled = false;
+    let changed = false;
+    let signalled = false;
+    let changedBeforeSignal = false;
+    // The test taps this only after the system picker has gone, so the after snapshot cannot precede it.
+    const signal = document.createElement('button');
+    signal.type = 'button';
+    signal.textContent = 'Chooser closed';
+    signal.setAttribute('aria-label', 'Chooser closed');
+    signal.style.cssText = 'position:fixed;top:1px;right:1px;z-index:2147483647;width:44px;height:44px;overflow:hidden';
+    signal.addEventListener('click', () => { signalled = true; signal.remove(); });
+    document.body.append(signal);
+    document.getElementById('btn-import-cbl').addEventListener('click', () => { clicked = true; });
+    input.addEventListener('cancel', () => { cancelled = true; });
+    input.addEventListener('change', () => { changed = true; if (!signalled) changedBeforeSignal = true; });
+    await until(() => clicked, 90000, 'the chooser button tap');
+    await until(() => signalled, 120000, 'the test to report the picker closed');
+    await sleep(500);
+    return JSON.stringify({
+      clicked, cancelled, changed, changedBeforeSignal,
+      signalledAfterDismissal: signalled,
+      files: input.files.length,
+      askOpen: document.getElementById('ask').open,
+      hashAfter: location.hash,
+      textBefore: before.text, textAfter: text(),
+      reportBefore: before.report, reportAfter: report(),
+      storageBefore: before.storage, storageAfter: storage(),
+    });
     """#
 
     private static let validReadingRestore = #"""
