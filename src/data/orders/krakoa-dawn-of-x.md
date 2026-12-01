@@ -2,6 +2,8 @@
 
 Compiled for this project from [Comic Book Reading Orders](https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/), retrieved 2026-11-30. This selection keeps 91 exact issues from source positions 13 to 104 of the 544 in the source order. The unresolved position is recorded below.
 
+The [source ledger](../../../scripts/data/curated-source-ledgers/krakoa-dawn-of-x.json) records the source positions, exact matches and any missing comics.
+
 - [ ] [X-Men (2019) #1 <!-- mrt:source-occurrence=13 -->](https://www.marvel.com/comics/issue/76803/x-men_2019_1)
 - [ ] [New Mutants (2019) #1 <!-- mrt:source-occurrence=14 -->](https://www.marvel.com/comics/issue/76757/new_mutants_2019_1)
 - [ ] [New Mutants (2019) #2 <!-- mrt:source-occurrence=15 -->](https://www.marvel.com/comics/issue/76758/new_mutants_2019_2)

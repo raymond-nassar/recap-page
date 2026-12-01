@@ -2,6 +2,8 @@
 
 Compiled for this project from [Comic Book Reading Orders](https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/), retrieved 2026-11-30. This selection keeps 131 exact issues from source positions 409 to 544 of the 544 in the source order. The 5 unresolved positions are recorded below.
 
+The [source ledger](../../../scripts/data/curated-source-ledgers/krakoa-fall-of-x.json) records the source positions, exact matches and any missing comics.
+
 - [ ] [Free Comic Book Day 2023: Avengers/X-Men (2023) #1 <!-- mrt:source-occurrence=410 -->](https://www.marvel.com/comics/issue/107204/free_comic_book_day_2023_avengersx-men_2023_1)
 - [ ] [X-Force (2019) #43 <!-- mrt:source-occurrence=411 -->](https://www.marvel.com/comics/issue/102304/x-force_2019_43)
 - [ ] [Invincible Iron Man (2022) #8 <!-- mrt:source-occurrence=412 -->](https://www.marvel.com/comics/issue/101536/invincible_iron_man_2022_8)

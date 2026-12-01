@@ -314,6 +314,19 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     '03c76683b5b46366dca486b76498cf12721a58c2bd82c470b32254714ba1cf2d');
   assert.ok(krakoaLinks.every(({ basis, source, match }) =>
     basis === 'exact' && source === 'continuity-guide-discord-2026-11-19' && match === undefined));
+  // The full Avengers Disassembled and Siege lists (#1626) added these 12 exact viewers on the
+  // combined refresh; one Siege comic, 25887, has none yet and is pending below.
+  const fullListViewers = new Map([
+    [514, 278], [595, 279], [801, 280], [893, 281], [24925, 22847], [24926, 22850], [30192, 14372],
+    [30193, 14376], [30194, 14377], [30195, 14375], [30384, 14047], [35053, 14647],
+  ]);
+  const fullListIds = new Set(['avengers_disassembled_tie_ins.json', 'siege_tie_ins.json']
+    .flatMap((file) => read(file).items.map(({ issueId }) => issueId)));
+  assert.ok([...fullListViewers.keys()].every((id) => fullListIds.has(id)));
+  assert.deepEqual(links.links.filter(({ issueId }) => fullListViewers.has(issueId)),
+    [...fullListViewers].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
+    })));
   const slugLinks = links.links.filter(({ match }) => match === 'details-slug');
   assert.equal(slugLinks.length, 738);
   assert.equal(digest(slugLinks.map(({ issueId, viewer }) => [issueId, viewer])),
@@ -325,7 +338,8 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !additions.has(issueId) && !xmenEra.has(issueId)
     && !reviewed2025.has(issueId) && !wolverine18.has(issueId) && issueId !== fcbd
     && !modernTimeline189.has(issueId) && !earlyTimelineIds.has(issueId) && !empyreViewers.has(issueId)
-    && !thorViewers.has(issueId) && !actsViewers.has(issueId) && !krakoaAdded.has(issueId));
+    && !thorViewers.has(issueId) && !actsViewers.has(issueId) && !krakoaAdded.has(issueId)
+    && !fullListViewers.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;
@@ -334,7 +348,9 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   const krakoaPending = [102434, 102435];
   assert.ok(actsPending.every((id) => read('acts_of_vengeance.json').items.some(({ issueId }) => issueId === id)));
   assert.ok(krakoaPending.every((id) => krakoaIds.has(id)));
-  const laterPending = new Set([...actsPending, ...krakoaPending]);
+  const fullListPending = [25887];
+  assert.ok(fullListPending.every((id) => fullListIds.has(id)));
+  const laterPending = new Set([...actsPending, ...krakoaPending, ...fullListPending]);
   assert.ok([...laterPending].every((id) => currentPending.includes(id)
     && !links.links.some(({ issueId }) => issueId === id) && !mu.issueIds.includes(id)));
   const unapprovedIssueIds = currentPending.filter((id) => !laterPending.has(id));

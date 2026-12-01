@@ -2,6 +2,8 @@
 
 Compiled for this project from [Comic Book Reading Orders](https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/), retrieved 2026-11-30. This selection keeps 136 exact issues from source positions 105 to 240 of the 544 in the source order.
 
+The [source ledger](../../../scripts/data/curated-source-ledgers/krakoa-reign-of-x.json) records the source positions, exact matches and any missing comics.
+
 - [ ] [S.W.O.R.D. (2020) #1 <!-- mrt:source-occurrence=105 -->](https://www.marvel.com/comics/issue/90340/sword_2020_1)
 - [ ] [Excalibur (2019) #16 <!-- mrt:source-occurrence=106 -->](https://www.marvel.com/comics/issue/91508/excalibur_2019_16)
 - [ ] [Hellions (2020) #7 <!-- mrt:source-occurrence=107 -->](https://www.marvel.com/comics/issue/85946/hellions_2020_7)

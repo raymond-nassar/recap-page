@@ -2,6 +2,8 @@
 
 Compiled for this project from [Comic Book Reading Orders](https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/), retrieved 2026-11-30. This selection keeps 167 exact issues from source positions 241 to 408 of the 544 in the source order. The unresolved position is recorded below.
 
+The [source ledger](../../../scripts/data/curated-source-ledgers/krakoa-destiny-of-x.json) records the source positions, exact matches and any missing comics.
+
 - [ ] [X-Force (2019) #27 <!-- mrt:source-occurrence=241 -->](https://www.marvel.com/comics/issue/90145/x-force_2019_27)
 - [ ] [X-Force (2019) #28 <!-- mrt:source-occurrence=242 -->](https://www.marvel.com/comics/issue/95889/x-force_2019_28)
 - [ ] [X-Force (2019) #29 <!-- mrt:source-occurrence=243 -->](https://www.marvel.com/comics/issue/95890/x-force_2019_29)

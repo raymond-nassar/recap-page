@@ -2,6 +2,8 @@
 
 Compiled for this project from [Comic Book Reading Orders](https://comicbookreadingorders.com/marvel/events/acts-of-vengeance-reading-order/), retrieved 2026-11-30. This selection keeps 68 exact issues from 70 source positions. The 2 unresolved positions are recorded below.
 
+The [source ledger](../../../scripts/data/curated-source-ledgers/acts-of-vengeance.json) records the source positions, exact matches and any missing comics.
+
 - [ ] [Thor (1966) #410 <!-- mrt:source-occurrence=1 -->](https://www.marvel.com/comics/issue/11738/thor_1966_410)
 - [ ] [X-Factor (1986) #50 <!-- mrt:source-occurrence=2 -->](https://www.marvel.com/comics/issue/12269/x-factor_1986_50)
 - [ ] [Avengers Spotlight (1989) #26 <!-- mrt:source-occurrence=3 -->](https://www.marvel.com/comics/issue/67808/avengers_spotlight_1989_26)
