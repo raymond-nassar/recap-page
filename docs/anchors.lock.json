@@ -5919,9 +5919,9 @@
     "fp": "3a6bffed9d7bfbb0",
     "head": "export function sortCatalog(lists) {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:20-143|0": {
-    "anchor": "test/helpers/current-reading-library.mjs:20-143",
-    "fp": "59f4084f4c466d6c",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:21-144|0": {
+    "anchor": "test/helpers/current-reading-library.mjs:21-144",
+    "fp": "a5785dabb540c370",
     "head": "const { captureSha256, ...baseline } = JSON.parse(readFileSync("
   },
   "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:291-320|0": {

@@ -421,7 +421,7 @@ There are 378 pinned reading-order payloads under
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
 discovery but stay readable for saved lists and offline copies. The 374 active files hold
-36,329 issue records covering 21,164 distinct tracked identities. The visible files hold 34,939 of those records;
+36,329 issue records covering 21,163 distinct tracked identities. The visible files hold 34,939 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,

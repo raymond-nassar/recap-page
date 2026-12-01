@@ -10,18 +10,16 @@ import {
   validateMappingDigest,
   validateReportDigest,
 } from '../scripts/lib/cbh-inventory.mjs';
-import { buildMarkdown } from '../scripts/author-cbh-packet.mjs';
+import { assertApprovedRelationshipReview, buildMarkdown } from '../scripts/author-cbh-packet.mjs';
+import { digestCanonicalJson } from '../scripts/lib/cbh-inventory.mjs';
 
-import { historicalAgathaLibrarySnapshot } from './helpers/agatha-historical-library.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
-import {
-  buildHistoricalReadingChoiceReport as buildReportForMapping,
-  historicalReadingChoiceManifest,
-} from './helpers/reading-choice-history.mjs';
+import { viewerKey } from '../src/js/lib/marvelComicsAppUrl.js';
 
 const id = 'winter-soldier-bucky-barnes-reading-order';
 const sourceUrl = 'https://www.comicbookherald.com/winter-soldier-bucky-barnes-reading-order/';
 const readJson = async (file) => JSON.parse(await readFile(file, 'utf8'));
+const issueIdFor = (row) => row.selectedIssueId ?? viewerKey(row.serviceIdentity?.appViewer);
 const packet = await readJson(`scripts/data/cbh-packets/${id}.json`);
 const mapping = await readJson(`scripts/data/cbh-mappings/${id}.json`);
 const ledger = await readJson(`scripts/data/cbh-source-ledgers/${id}.json`);
@@ -48,15 +46,23 @@ test('Winter Soldier preserves every source block and backward reference without
   assert.equal(canonical.sourcePosition, 136);
   assert.equal(canonical.seriesId, 2095);
   assert.equal(canonical.issueNumber, '4');
+  const resolved = new Map((packet.sourceGapResolutions ?? []).map((row) => [row.sourcePosition, row]));
+  assert.deepEqual([...resolved.keys()], [405]);
+  assert.equal(resolved.get(405).serviceIdentity.appViewer, '12618');
+  assert.ok(resolved.get(405).evidenceSources.some((source) => source.url
+    === 'https://github.com/raymond-nassar/recap-page/issues/504'));
+  // The source ledger keeps 405 as the gap it was when first read; the packet carries the #504
+  // resolution, so the mapping holds the ledger's exact rows plus that one service-only row.
   assert.deepEqual(mapping.rows.map((row) => [row.sourcePosition, row.selectedIssueId]),
-    ledger.occurrences.filter((row) => row.disposition === 'exact')
-      .map((row) => [row.sourcePosition, row.issueId]));
+    ledger.occurrences.filter((row) => row.disposition === 'exact' || resolved.has(row.sourcePosition))
+      .map((row) => [row.sourcePosition, resolved.has(row.sourcePosition) ? null : row.issueId]));
+  assert.deepEqual(mapping.rows.find((row) => row.sourcePosition === 405).serviceIdentity,
+    resolved.get(405).serviceIdentity);
   assert.deepEqual(mapping.sourceGaps ?? [], packet.sourceGaps ?? []);
-  assert.equal(packet.rows.length, 480);
+  assert.equal(packet.rows.length, 481);
   assert.deepEqual(packet.sourceGaps.map((gap) => [gap.sourcePosition, gap.sourceIssueReference]), [
     [113, 'Invaders (1975) #24'],
     [395, 'Secret Wars (2015) #0'],
-    [405, 'Runaways (2015) #1'],
     [446, 'The Punisher (2016) #229'],
   ]);
   assert.ok(packet.sourceGaps.every((gap) => gap.kind === 'published-metadata-gap'
@@ -110,28 +116,40 @@ test('Winter Soldier keeps Avengers volumes, actual Standoff tie-ins and late so
   assert.equal(mapping.rows.at(-1).sourcePosition, 485);
 });
 
-test('Winter Soldier approval preserves every source-manifest order in its reviewed library', async () => {
-  const report = await readJson(`scripts/data/cbh-overlaps/${id}.json`);
-  const manifest = await readJson('src/data/curated-lists.json');
-  const current = await buildReportForMapping(
-    `scripts/data/cbh-mappings/${id}.json`, [], { ...await historicalAgathaLibrarySnapshot(), excludedOrderIds: ['donny-cates-marvel-universe-reading-order-2017', 'falcon-sam-wilson-captain-america-reading-order', 'the-vision-reading-order', 'emma-frost-reading-order', 'doctor-octopus-otto-octavius-reading-order', 'shadow-king-reading-order', 'thunderbolts-reading-order', 'nebula-reading-order', 'hope-summers-reading-order', 'x-23-reading-order', 'ms-marvel-kamala-khan-reading-order', 'marvel-zombies-reading-order', 'hawkeye-reading-order', 'silk-cindy-moon-reading-order', 'marvels-infinity-saga-gauntlet-wars-crusade-reading-order', 'nova-reading-order', 'ultimate-spider-man-reading-order', 'planet-hulk-reading-order-and-greg-pak-hulk-comics-guide', 'shang-chi-master-of-kung-fu-reading-order', 'the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order', 'the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order', 'namor-sub-mariner-reading-order', 'iron-fist-reading-order', 'mcu-prep-shang-chi-and-the-legend-of-the-ten-rings', 'mcu-prep-thunderbolts', 'spider-man-no-way-home-owner-selected', 'mcu-prep-daredevil-born-again', 'mcu-prep-moon-knight', 'mcu-prep-deadpool-and-wolverine', 'mcu-prep-eternals', 'mcu-prep-fantastic-four-first-steps', 'mcu-prep-spider-man-brand-new-day', 'mcu-prep-she-hulk', 'mcu-prep-ms-marvel', 'mcu-prep-captain-america-brave-new-world'] },
-
-  );
+test('Winter Soldier binds the include-later relationship review and gap-delta plan approved for #504', async () => {
+  const reportText = await readFile(`scripts/data/cbh-overlaps/${id}.json`, 'utf8');
+  const mappingText = await readFile(`scripts/data/cbh-mappings/${id}.json`, 'utf8');
+  const report = JSON.parse(reportText);
+  const peerIds = Object.keys(report.peerDigests).sort();
+  const peerMappings = await Promise.all(peerIds.map((peer) => readJson(`scripts/data/cbh-mappings/${peer}.json`)));
   assert.doesNotThrow(() => validateFrozenPacket(packet));
   assert.doesNotThrow(() => validateMappingDigest(mapping));
   assert.doesNotThrow(() => assertMappingMatchesPacketOccurrences(packet, mapping));
   assert.doesNotThrow(() => validateReportDigest(report));
   assert.doesNotThrow(() => validateApprovalDigest(mapping.relationshipReview, id));
-  assert.deepEqual(current.comparisons, report.comparisons);
-  assert.equal(current.libraryDigest, report.libraryDigest);
-  assert.deepEqual(new Set(report.comparisons.map((row) => row.orderId)),
-    new Set(historicalReadingChoiceManifest(manifest).lists.filter((row) => row.id !== 'shang-chi-master-of-kung-fu-reading-order' && row.id !== 'the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order' && row.id !== 'the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order' && row.id !== id && row.id !== 'nova-reading-order' && row.id !== 'ultimate-spider-man-reading-order' && row.id !== 'planet-hulk-reading-order-and-greg-pak-hulk-comics-guide'
-      && !['donny-cates-marvel-universe-reading-order-2017', 'falcon-sam-wilson-captain-america-reading-order', 'the-vision-reading-order', 'emma-frost-reading-order', 'doctor-octopus-otto-octavius-reading-order', 'shadow-king-reading-order', 'thunderbolts-reading-order', 'nebula-reading-order', 'hope-summers-reading-order', 'x-23-reading-order', 'ms-marvel-kamala-khan-reading-order', 'marvel-zombies-reading-order', 'hawkeye-reading-order', 'silk-cindy-moon-reading-order', 'marvels-infinity-saga-gauntlet-wars-crusade-reading-order'].includes(row.id)).filter((row) => row.id !== 'namor-sub-mariner-reading-order' && row.id !== 'iron-fist-reading-order' && row.id !== 'mcu-prep-shang-chi-and-the-legend-of-the-ten-rings' && row.id !== 'mcu-prep-daredevil-born-again' && row.id !== 'mcu-prep-moon-knight' && row.id !== 'mcu-prep-deadpool-and-wolverine' && row.id !== 'mcu-prep-eternals' && row.id !== 'mcu-prep-fantastic-four-first-steps' && row.id !== 'mcu-prep-spider-man-brand-new-day' && row.id !== 'mcu-prep-she-hulk' && row.id !== 'mcu-prep-ms-marvel' && row.id !== 'mcu-prep-captain-america-brave-new-world' && row.id !== 'spider-man-no-way-home-owner-selected' && row.id !== 'mcu-prep-thunderbolts').map((row) => row.id)));
-  assert.equal(report.comparisonCount, 179);
-
+  assert.doesNotThrow(() => assertApprovedRelationshipReview({
+    packet, mapping, report, currentLibraryDigest: report.libraryDigest, peerMappings,
+    expectedOrderIds: report.comparisons.map(({ orderId }) => orderId),
+  }));
+  assert.equal(report.libraryDigest, '0bfd95613cf4bc7d8f106a2c7f06fd3ce41b9058c5da32107be2b7a63414df1c');
+  assert.equal(report.comparisonCount, 281);
   assert.ok(report.comparisons.every((row) => row.relationship !== 'exact'));
   assert.equal(mapping.relationshipReview.dispositions.length, report.comparisonCount);
   assert.ok(mapping.relationshipReview.dispositions.every((row) => row.decision === 'approved'));
+
+  const { planDigest, ...plan } = await readJson(
+    `scripts/data/cbh-source-ledgers/${id}-identity-correction-v1/gap-delta-plan.json`,
+  );
+  assert.equal(planDigest, 'be081a17a77f7d010307117f67ded0380915dfaf6cfdc24827d88ec790609caf');
+  assert.equal(digestCanonicalJson(plan), planDigest);
+  const lf = (text) => createHash('sha256').update(text.replace(/\r\n/g, '\n')).digest('hex');
+  assert.equal(lf(mappingText), plan.approvedMappingFileSha256);
+  assert.equal(lf(reportText), plan.authoringReportFileSha256);
+  assert.equal(plan.packetDigest, packet.packetDigest);
+  assert.equal(plan.mappingDigest, mapping.mappingDigest);
+  assert.equal(plan.relationshipApprovalDigest, mapping.relationshipReview.approvalDigest);
+  assert.equal(plan.transitionLedgerDigest, digestCanonicalJson(packet.sourceGapResolutions));
+  assert.deepEqual(plan.replacements.map((row) => [row.index, row.sourcePosition]), [[403, 405]]);
 });
 
 test('Winter Soldier publishes the exact issue vector with both discovery names and source credit', async () => {
@@ -145,7 +163,7 @@ test('Winter Soldier publishes the exact issue vector with both discovery names 
   assert.equal(parsed.entries.length, mapping.rows.length);
   assert.equal(parsed.unresolved.length, packet.sourceGaps?.length ?? 0);
   const sequence = [
-    ...mapping.rows.map((row) => ({ position: row.sourcePosition, id: row.selectedIssueId })),
+    ...mapping.rows.map((row) => ({ position: row.sourcePosition, id: issueIdFor(row) })),
     ...(packet.sourceGaps ?? []).map((row) => ({ position: row.sourcePosition, id: null })),
   ].sort((a, b) => a.position - b.position);
   assert.deepEqual(payload.items.map((item) => item.placeholder ? null : item.issueId),
@@ -156,7 +174,7 @@ test('Winter Soldier publishes the exact issue vector with both discovery names 
   assert.ok(payload.items.every((item) => item.description == null));
   assert.equal(payload.items.length, 484);
   for (const row of mapping.rows) {
-    const item = payload.items.find((candidate) => candidate.issueId === row.selectedIssueId);
+    const item = payload.items.find((candidate) => candidate.issueId === issueIdFor(row));
     assert.equal(item.seriesId, row.seriesId);
     assert.equal(item.number, row.metadataIssueNumber ?? row.issueNumber);
   }

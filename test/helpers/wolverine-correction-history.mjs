@@ -13,6 +13,10 @@ import {
   beforeUltimateSelectionEntry, beforeUltimateSelectionOrders,
   beforeUltimateSelectionPayloadText, beforeUltimateSelectionCatalogEntry,
 } from './ultimate-spider-man-selection-history.mjs';
+import {
+  beforeWinterSoldierCorrectionCatalogEntry, beforeWinterSoldierCorrectionOrders,
+  beforeWinterSoldierCorrectionPayloadText,
+} from './winter-soldier-correction-history.mjs';
 
 const root = fileURLToPath(new URL('../..', import.meta.url));
 const read = (file) => JSON.parse(readFileSync(path.join(root, file), 'utf8'));
@@ -119,7 +123,7 @@ export function beforeWolverineCorrectionIssueIds(ids) {
 }
 
 export function beforeWolverineCorrectionOrders(orders) {
-  orders = beforeUltimateSelectionOrders(orders);
+  orders = beforeWinterSoldierCorrectionOrders(beforeUltimateSelectionOrders(orders));
   return orders.map((order) => (order.id ?? order.orderId) === ledger.id
     ? { ...order, issueIds: beforeWolverineCorrectionIssueIds(order.issueIds) } : order);
 }
@@ -133,9 +137,13 @@ export function wolverineLibraryAtReview(manifest, orders, expectedDigest) {
   };
   const current = (value) => value;
   if (matches(orders)) return { manifest, orders, projectOrders: current };
+  // Every review recorded before issue 504 saw its Winter Soldier slot as a placeholder.
+  const beforeIssue504 = beforeWinterSoldierCorrectionOrders;
+  orders = beforeIssue504(orders);
+  if (matches(orders)) return { manifest, orders, projectOrders: beforeIssue504 };
   // Reviews recorded before the X-Men Gold correction saw both comics as placeholders. Only the
   // exact corrected vector maps back, and only a recorded digest can then select it.
-  const beforeXgold = (value) => value.map((order) => {
+  const beforeXgold = (value) => beforeIssue504(value).map((order) => {
     if ((order.id ?? order.orderId) !== ledger.id) return order;
     const { successorIds, xgoldIds } = correctionHistory();
     if (JSON.stringify(order.issueIds.map(String)) !== JSON.stringify(xgoldIds)) return order;
@@ -166,14 +174,14 @@ export function wolverineLibraryAtReview(manifest, orders, expectedDigest) {
 }
 
 export function beforeWolverineCorrectionPayloadText(file, text) {
-  text = beforeUltimateSelectionPayloadText(file, text);
+  text = beforeWinterSoldierCorrectionPayloadText(file, beforeUltimateSelectionPayloadText(file, text));
   if (path.basename(file) !== path.basename(prior.files.payload)) return text;
   beforeWolverineCorrectionIssueIds(JSON.parse(text).items.map(({ issueId }) => issueId));
   return correctionHistory().originalText;
 }
 
 export function beforeWolverineCorrectionCatalogEntry(entry) {
-  entry = beforeUltimateSelectionCatalogEntry(entry);
+  entry = beforeWinterSoldierCorrectionCatalogEntry(beforeUltimateSelectionCatalogEntry(entry));
   if (entry.id !== ledger.id) return entry;
   const { originalIds, currentIds } = correctionHistory();
   const catalog = JSON.parse(show('src/data/catalog.json'));

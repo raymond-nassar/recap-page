@@ -18547,14 +18547,22 @@
   },
   "relationshipReview": {
     "authorityType": "stronger-model",
-    "authorityIdentity": "GPT-6 Astra",
-    "rationale": "This owner-requested Bucky Barnes / Winter Soldier character guide has its own source-defined sequence across Golden Age, Captain America, espionage and Thunderbolts comics. Shared event and character issues remain at the first source occurrence; the guide does not replace its broader peers or recursively expand linked events. Every current source-manifest relationship is reviewed without changing historical approvals.",
-    "reviewedAt": "2026-09-15T06:54:17.693Z",
-    "packetDigest": "fd8b5dc85ffa8951c340d3b9ac48afe0f82a0866f2f95cf63b4dd8298b779540",
-    "mappingDigest": "c014873f62ffdf493e82bed62ec60b598216fa26db7d192d5e236fd98cde6ad6",
-    "reportDigest": "14e138089ef73cd193595e1c8ffdb0cb2572e470bd56f62aebe4578348ab3463",
-    "libraryDigest": "bef8dcf410a94707879efed9c4b3835aa0a02ff35667d402865b69857277efc5",
+    "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+    "rationale": "Renewed for the #504 gap delta, which resolves source position 405 to Runaways (2015) #1 as service viewer 12618 and changes nothing else. Every comparison in the include-later report, which the gap-delta route requires, is reviewed at these exact digests. The 35 relationships carried from the September review keep their relationship and shared count; the 22 new ones come from the wider scope and later lists, and none is exact. Shared issues stay at their source positions and every guide is retained.",
+    "reviewedAt": "2026-12-01T08:27:59Z",
+    "packetDigest": "cf1196673357b4363e4b2a3aebe908bdfbb84ffb61268e2452a3b23d5c02d104",
+    "mappingDigest": "b1f242136a2e891353da97554f2fd220ed2c2d4b61af4f6286801fda62d5f83d",
+    "reportDigest": "ba1658a326c818401f3cd0b408d087cb2bf6f8113f4e115478a7f05c8584f903",
+    "libraryDigest": "0bfd95613cf4bc7d8f106a2c7f06fd3ce41b9058c5da32107be2b7a63414df1c",
     "peerDigests": {},
+    "sourceCounts": {
+      "sourceOccurrenceCount": 485,
+      "sourceIdentityCount": 484,
+      "includedIssueCount": 481,
+      "sourceGapCount": 3,
+      "repeatedSourceReferenceCount": 1,
+      "excludedSourceRowCount": 0
+    },
     "dispositions": [
       {
         "orderId": "abomination-reading-order",
@@ -18563,7 +18571,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "absolute-carnage",
@@ -18572,7 +18580,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "adam-warlock-reading-order",
@@ -18581,7 +18589,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "agatha-harkness-reading-order",
@@ -18590,7 +18598,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "age-of-x-man",
@@ -18599,7 +18607,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "agents-of-atlas-reading-order",
@@ -18608,25 +18616,34 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "al-ewing-reading-list",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "3 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "all-new-all-different-avengers",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "2 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "8 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "annihilation",
@@ -18635,7 +18652,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "annihilation-conquest",
@@ -18644,16 +18661,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "ant-man-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "24 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "apocalypse-wars",
@@ -18662,7 +18679,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "atlantis-attacks",
@@ -18671,7 +18688,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "avengers-armageddon",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "avengers-defenders-war",
@@ -18680,7 +18706,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "avengers-disassembled",
@@ -18689,7 +18715,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "avengers-doomsday-secret-wars",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "9 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "avengers-enemy-within",
@@ -18698,7 +18733,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "avengers-standoff",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "21 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "axis",
@@ -18707,7 +18751,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "best-ultron-reading-order",
@@ -18716,7 +18760,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "black-panther-reading-order",
@@ -18725,16 +18769,34 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "black-widow-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "12 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "blood-and-thunder",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "blood-hunt",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "bloodties",
@@ -18743,34 +18805,61 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "captain-america-2025-dooms-shadow",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "captain-america-2025-hells-angel",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "captain-america-2025-our-secret-wars",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "captain-america-best-of",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "84 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "captain-america-reading-order-modern-marvel-era",
         "relationship": "existing-subset",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
-        "rationale": "All 1 issues of the existing guide occur in this broader Bucky Barnes source selection. The smaller guide retains its separate event or run purpose; retain both and every source-required issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "All 1 issues of the existing guide occur in this broader Bucky Barnes source selection. The smaller guide keeps its separate event or run purpose; retain both and every source-required issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "captain-marvel-ms-marvel-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "19 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "chaos-war",
@@ -18779,7 +18868,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "childs-play",
@@ -18788,34 +18877,61 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "chip-zdarsky-reading-list",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "5 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "civil-war",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "7 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "civil-war-avengers",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "19 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "civil-war-essential",
         "relationship": "existing-subset",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
-        "rationale": "All 7 issues of the existing guide occur in this broader Bucky Barnes source selection. The smaller guide retains its separate event or run purpose; retain both and every source-required issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "All 7 issues of the existing guide occur in this broader Bucky Barnes source selection. The smaller guide keeps its separate event or run purpose; retain both and every source-required issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "civil-war-ii",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "1 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "civil-war-to-secret-invasion",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "32 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "clone-conspiracy",
@@ -18824,7 +18940,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "contest-of-champions",
@@ -18833,7 +18949,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "contest-of-chaos",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "damnation",
@@ -18842,7 +18967,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "dan-slott-reading-list",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "daredevil-reading-order",
@@ -18851,7 +18985,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "dark-phoenix-saga",
@@ -18860,16 +18994,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "dark-reign-avengers",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "17 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "dark-web",
@@ -18878,7 +19012,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "days-of-future-past",
@@ -18887,7 +19021,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "days-of-future-present",
@@ -18896,7 +19030,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "dead-mans-hand",
@@ -18905,7 +19039,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "deadpool-best-of",
@@ -18914,7 +19048,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "death-of-doctor-strange",
@@ -18923,43 +19057,61 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "devils-reign",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "1 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "doctor-doom-primer",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "23 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "doctor-octopus-otto-octavius-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "doctor-strange-multiverse-of-madness",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "1 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "doctor-strange-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "4 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "donny-cates-marvel-universe-reading-order-2017",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "doomwar",
@@ -18968,7 +19120,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "eighth-day",
@@ -18977,16 +19129,34 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "emma-frost-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "19 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "empyre",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "essential-avengers",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "21 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "evolutionary-war",
@@ -18995,7 +19165,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "falcon-sam-wilson-captain-america-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "122 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "fall-house-x-rise-powers-x",
@@ -19004,7 +19183,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "fall-of-the-hulks",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "fall-of-the-mutants",
@@ -19013,16 +19201,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "fantastic-four-and-power-pack",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "fantastic-four-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "16 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "fatal-attractions",
@@ -19031,7 +19228,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "franklin-richards-one-shots",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "gang-war",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "generations",
@@ -19040,7 +19255,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "groot-reading-order",
@@ -19049,7 +19264,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "guardians-of-the-galaxy-reading-order",
@@ -19058,7 +19273,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "hawkeye-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "56 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "heroes-reborn-2021",
@@ -19067,34 +19291,34 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "heroic-age-avengers",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "6 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "hickman-full",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "9 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "hickman-minimal",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "9 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "hickman-x-men",
@@ -19103,25 +19327,43 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "history-of-the-marvel-universe-2019",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "hope-summers-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "house-of-m",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "8 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "house-of-m-essential",
         "relationship": "existing-subset",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
-        "rationale": "All 8 issues of the existing guide occur in this broader Bucky Barnes source selection. The smaller guide retains its separate event or run purpose; retain both and every source-required issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "All 8 issues of the existing guide occur in this broader Bucky Barnes source selection. The smaller guide keeps its separate event or run purpose; retain both and every source-required issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "hunt-for-wolverine",
@@ -19130,7 +19372,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "hunt-for-xavier",
@@ -19139,7 +19381,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "inferno",
@@ -19148,7 +19390,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "infinite-destinies",
@@ -19157,7 +19399,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "infinity-countdown-wars",
@@ -19166,7 +19408,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "inhumans-reading-order",
@@ -19175,7 +19417,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "inhumans-vs-x-men",
@@ -19184,7 +19426,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "iron-fist-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "iron-man-2020",
@@ -19193,16 +19444,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "iron-man-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "39 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "jed-mackay-reading-list",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "judgment-day",
@@ -19211,16 +19471,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "king-in-black",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "1 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "kravens-last-hunt",
@@ -19229,7 +19489,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "kree-skrull-war",
@@ -19238,7 +19498,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "last-annihilation",
@@ -19247,25 +19507,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "loki-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "20 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "magneto-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "8 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "magneto-war",
@@ -19274,7 +19534,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "marvel-1602",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "marvel-2099",
@@ -19283,7 +19552,52 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "marvel-action-avengers",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "marvel-action-black-panther",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "marvel-action-captain-marvel",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "marvel-action-spider-man",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "marvel-adventures-the-avengers",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "marvel-fresh-start-avengers",
@@ -19292,7 +19606,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "marvel-knights-to-planet-x",
@@ -19301,16 +19615,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
-        "orderId": "marvel-multiverse",
+        "orderId": "marvel-rising",
         "relationship": "none",
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "marvel-super-hero-adventures",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "marvel-super-heroes-secret-wars",
@@ -19319,7 +19642,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "marvel-universe-guardians-of-the-galaxy-infinite-comic",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "marvel-what-if",
@@ -19328,7 +19660,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "marvel-zombies-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "marvels-1994",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "marvels-best-phoenix-comics",
@@ -19337,7 +19687,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "maximum-security",
@@ -19346,7 +19705,295 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mc2",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-agatha-all-along",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-ant-man-2015",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-avengers-age-of-ultron-2015",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-avengers-infinity-war-endgame",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-black-panther-2018",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-captain-america-brave-new-world",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-captain-america-civil-war-2016",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "23 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-captain-america-the-first-avenger-2011",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-captain-america-the-winter-soldier-2014",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "13 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-captain-marvel-2019",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-daredevil-born-again",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-deadpool-and-wolverine",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-doctor-strange-2016",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-eternals",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-fantastic-four-first-steps",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-guardians-of-the-galaxy",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-iron-man-2-2010",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-iron-man-2008",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-iron-man-3-2013",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-moon-knight",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-ms-marvel",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-shang-chi-and-the-legend-of-the-ten-rings",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-she-hulk",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-spider-man-brand-new-day",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-the-avengers-2012",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-the-incredible-hulk-2008",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-thor-2011",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-thor-ragnarok-2017",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-thor-the-dark-world-2013",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-thunderbolts",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "18 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "mcu-prep-visionquest",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "mephisto-reading-order",
@@ -19355,7 +20002,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "messiah-complex",
@@ -19364,7 +20011,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "messiah-war",
@@ -19373,7 +20020,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "midnight-massacre",
@@ -19382,16 +20029,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "miles-morales-best-of",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "9 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "miles-morales-spider-man-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "11 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "minimum-carnage",
@@ -19400,7 +20056,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "modern-x-men-fast-track",
@@ -19409,7 +20065,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "monsters-unleashed",
@@ -19418,7 +20074,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "moon-girl-and-devil-dinosaur",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "moon-knight-reading-order",
@@ -19427,7 +20092,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "ms-marvel-kamala-khan-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "2 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "muir-island-saga",
@@ -19436,7 +20110,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "mutant-massacre",
@@ -19445,7 +20119,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "mys-tech-wars",
@@ -19454,7 +20128,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "namor-sub-mariner-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "111 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "nebula-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "necrosha",
@@ -19463,7 +20155,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "new-ultimate-universe",
@@ -19472,7 +20164,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "new-ultimate-universe-trades",
@@ -19481,7 +20173,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "nick-fury-reading-order",
@@ -19490,7 +20182,34 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "nightcrawler-best-of",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "nova-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "2 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "one-world-under-doom",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "operation-galactic-storm",
@@ -19499,7 +20218,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "operation-zero-tolerance",
@@ -19508,7 +20227,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "original-clone-saga",
@@ -19517,7 +20236,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "phalanx-covenant",
@@ -19526,7 +20245,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "phalanx-reading-order",
@@ -19535,7 +20254,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "phoenix-saga",
@@ -19544,7 +20263,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "planet-hulk",
@@ -19553,25 +20272,61 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "power-pack-pack-attack-and-team-ups",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "professor-x-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "punisher-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "13 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "4 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "realm-of-kings",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "reckoning-war",
@@ -19580,7 +20335,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "reed-richards-and-sue-storms-wedding",
@@ -19589,7 +20344,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "revolutionary-war",
@@ -19598,7 +20353,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "rise-of-the-midnight-sons",
@@ -19607,7 +20362,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "road-to-secret-empire",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "9 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "rocket-raccoon-reading-order",
@@ -19616,16 +20380,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "runaways-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "3 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "scarlet-witch-best-of",
@@ -19634,7 +20398,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "second-clone-saga",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "second-coming",
@@ -19643,25 +20416,34 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "secret-empire-event",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "3 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "secret-invasion",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "9 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "secret-invasion-essential",
         "relationship": "existing-subset",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
-        "rationale": "All 8 issues of the existing guide occur in this broader Bucky Barnes source selection. The smaller guide retains its separate event or run purpose; retain both and every source-required issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "All 8 issues of the existing guide occur in this broader Bucky Barnes source selection. The smaller guide keeps its separate event or run purpose; retain both and every source-required issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "secret-war",
@@ -19670,7 +20452,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "secret-wars-2015-event-tie-ins",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "13 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue. The shared set includes Runaways (2015) #1 as service viewer 12618, the identity this correction reuses from Secret Wars position 79.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "secret-wars-ii",
@@ -19679,7 +20470,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "setup-to-modern-timeline",
@@ -19688,7 +20479,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "shadow-king-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "shadowland",
@@ -19697,7 +20497,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "shang-chi-master-of-kung-fu-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "siege-dark-reign-prelude",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "21 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "silent-war",
@@ -19706,7 +20524,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "silk-cindy-moon-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "silver-surfer-reading-order",
@@ -19715,7 +20542,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "sins-of-sinister",
@@ -19724,7 +20551,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "spider-geddon",
@@ -19733,7 +20560,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "spider-gwen-reading-order",
@@ -19742,7 +20569,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "spider-island",
@@ -19751,7 +20578,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "spider-man-2099-reading-order",
@@ -19760,7 +20587,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "spider-man-best-of",
@@ -19769,7 +20596,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "spider-man-far-from-home",
@@ -19778,7 +20605,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "spider-man-identity-crisis",
@@ -19787,7 +20614,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "spider-man-no-way-home",
@@ -19796,7 +20623,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "spider-man-the-other",
@@ -19805,7 +20632,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "spider-verse",
@@ -19814,7 +20641,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "spidey",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "star-lord-reading-order",
@@ -19823,7 +20659,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "thanos-imperative",
@@ -19832,7 +20668,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "thanos-reading-order",
@@ -19841,7 +20677,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "thanos-war",
@@ -19850,7 +20686,34 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "the-death-of-ms-marvel",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "the-defenders-reading-order",
@@ -19859,7 +20722,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "the-night-gwen-stacy-died",
@@ -19868,7 +20731,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "the-unbeatable-squirrel-girl",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "the-vision-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "10 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "thor-best-of",
@@ -19877,7 +20758,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "thor-the-mighty-avenger",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "thunderbolts-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
+        "rationale": "11 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "time-and-time-again",
@@ -19886,7 +20785,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "ultimate-marvel-intro",
@@ -19895,7 +20794,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "ultimate-spider-man-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "venom-reading-order",
@@ -19904,7 +20812,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "venomverse",
@@ -19913,7 +20821,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "wandavision",
@@ -19922,7 +20830,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "war-of-kings",
@@ -19931,7 +20839,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "war-of-the-realms",
@@ -19940,16 +20848,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "white-tiger-ava-ayala",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "5 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "wolverine-goes-to-hell",
@@ -19958,16 +20866,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "wolverine-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "8 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "world-war-hulk",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "world-war-hulk-aftersmash",
@@ -19976,7 +20893,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "wraith-war",
@@ -19985,7 +20902,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
+      },
+      {
+        "orderId": "x-23-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Maintained CBH no-overlap policy",
+        "rationale": "No shared exact issue identities; retain both independently sourced guides.",
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-cutioners-song",
@@ -19994,7 +20920,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-force-reading-order",
@@ -20003,7 +20929,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-men-age-of-x",
@@ -20012,7 +20938,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-men-battle-of-the-atom",
@@ -20021,7 +20947,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-men-curse-of-the-mutants",
@@ -20030,7 +20956,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-men-divided-we-stand",
@@ -20039,7 +20965,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-men-extermination",
@@ -20048,7 +20974,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-men-inferno",
@@ -20057,7 +20983,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-men-manifest-destiny",
@@ -20066,7 +20992,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-men-nation-x",
@@ -20075,7 +21001,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-men-regenesis",
@@ -20084,7 +21010,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-men-schism",
@@ -20093,7 +21019,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-men-trial-of-jean-grey",
@@ -20102,7 +21028,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-men-utopia",
@@ -20111,7 +21037,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-of-swords",
@@ -20120,7 +21046,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-termination",
@@ -20129,7 +21055,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "x-tinction-agenda",
@@ -20138,46 +21064,37 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
-        "orderId": "xmen-claremont",
+        "orderId": "xmen-claremont-era",
         "relationship": "none",
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
-        "orderId": "xmen-claremont-complete",
+        "orderId": "xmen-silver-age",
         "relationship": "none",
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "No shared exact issue identities; retain both independently sourced guides.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       },
       {
         "orderId": "young-avengers-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-6 Astra",
+        "authorityIdentity": "GitHub Copilot (Claude Opus 5.5, model id claude-opus-5.5), independent model reviewer, session 5226ce0d",
         "rationale": "3 exact comics are shared, but neither guide duplicates the other. The Bucky Barnes page supplies an independent character-focused sequence; retain both guides and every shared issue.",
-        "reviewedAt": "2026-09-15T06:54:17.693Z"
+        "reviewedAt": "2026-12-01T08:27:59Z"
       }
     ],
-    "approvalDigest": "86999ff9d87458aa0f5cdcdab22b36b08ae96f292197e29fbff3f57f66534539",
-    "libraryMetadataRefresh": {
-      "authorityType": "stronger-model",
-      "authorityIdentity": "GPT-6 Astra",
-      "reviewedAt": "2026-09-16T07:50:21.016Z",
-      "sourceIssue": "https://github.com/raymond-nassar/recap-page/issues/500",
-      "rationale": "Every comparison and the original review scope are unchanged. Rebind the library metadata after the Miles description and expected count change; retain the original per-comparison decisions and review timestamps.",
-      "previousLibraryDigest": "ce29f8bc5ec9def2938f61d758e720e9b27c7f56a6fab30a24344306c0d15c2e",
-      "unchangedComparisonsDigest": "515aab858af0d50a3eae7b221c33319f17b33cbb9e6c6e2097f4999ab4cf0454"
-    }
+    "approvalDigest": "b0ed56286db57cf1e12d3be20e366017223fec9682dac5a0db6efae7220e18ed"
   },
   "mappingDigest": "b1f242136a2e891353da97554f2fd220ed2c2d4b61af4f6286801fda62d5f83d"
 }

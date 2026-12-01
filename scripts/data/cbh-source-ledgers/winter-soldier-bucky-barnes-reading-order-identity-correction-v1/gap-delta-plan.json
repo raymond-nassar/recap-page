@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "status": "approved-gap-delta",
+  "id": "winter-soldier-bucky-barnes-reading-order",
+  "sourceApprovalBodyDigest": "0714e8c46a8a306ce66cfbebe3650294946faf5a426a570775676b01788c0a38",
+  "transitionLedgerDigest": "0a1f435943047af0d7251458c49649fbe6a68eed52ab483f6e7d19ba558ab1bd",
+  "packetDigest": "cf1196673357b4363e4b2a3aebe908bdfbb84ffb61268e2452a3b23d5c02d104",
+  "mappingDigest": "b1f242136a2e891353da97554f2fd220ed2c2d4b61af4f6286801fda62d5f83d",
+  "approvedMappingFileSha256": "e5a4e44da045e91f235eddb3232bb69c8af9b091c94e472b1ec07136ad6a7e82",
+  "authoringReportFileSha256": "167b294d76e68b4a9fb0ecbb427727928e106232bea6a08e9012fd952385f88f",
+  "completeCatalogReportFileSha256": "167b294d76e68b4a9fb0ecbb427727928e106232bea6a08e9012fd952385f88f",
+  "relationshipReportDigest": "ba1658a326c818401f3cd0b408d087cb2bf6f8113f4e115478a7f05c8584f903",
+  "relationshipApprovalDigest": "b0ed56286db57cf1e12d3be20e366017223fec9682dac5a0db6efae7220e18ed",
+  "payloadSha256": "04e7ea2ad87f14fbccb224c737e9a5fa48c59071f1ba5c14cbfa5a502e8f7627",
+  "checklistSha256": "d23ca505b7825d365e2af19947c20fdd28769f8a79379fbcd5a88e83f18038ff",
+  "vectorDigest": "781f7d74e88687f63dcb242509ef5ef76e711d25c666c02f9fffd8d748668129",
+  "replacements": [
+    {
+      "index": 403,
+      "sourcePosition": 405,
+      "previousIssueId": -1200736424,
+      "previousSourceIssueReference": "Runaways (2015) #1",
+      "issueId": -8000000000012618,
+      "serviceIdentity": {
+        "appViewer": "12618",
+        "url": "https://www.marvelcomicsapp.com/viewer/12618",
+        "providerIssueId": null,
+        "normalizedSeriesTitle": "Runaways",
+        "seriesYear": 2015,
+        "issueNumber": "1",
+        "evidenceSha256": "801be2d7e824d46f7e5769e7779c61b04e36a16178a0af0736892965cf5dfda6"
+      }
+    }
+  ],
+  "planDigest": "be081a17a77f7d010307117f67ded0380915dfaf6cfdc24827d88ec790609caf"
+}
