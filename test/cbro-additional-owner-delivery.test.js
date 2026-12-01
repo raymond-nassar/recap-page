@@ -162,6 +162,13 @@ test('the Krakoa era keeps all 544 source positions across five approved lists a
       [434, 'Ms. Marvel: The New Mutant #2'], [435, 'Ms. Marvel: The New Mutant #3'],
       [436, 'Ms. Marvel: The New Mutant #4']]],
   ];
+  const approvedDescriptions = {
+    'house-of-x-powers-of-x': 'The Krakoa era begins as Charles Xavier, Magneto and Moira MacTaggert build a mutant nation on the living island of Krakoa.',
+    'dawn-of-x': 'Mutants settle into life on Krakoa across a new wave of X-Men books, leading up to X of Swords.',
+    'reign-of-x': 'Krakoa elects its own X-Men team and faces new threats on and off the island.',
+    'destiny-of-x': 'Mutantkind looks to its future through A.X.E.: Judgment Day and Sins of Sinister.',
+    'fall-of-x': 'Orchis attacks the Hellfire Gala and mutants fight to survive through the end of the Krakoa era.',
+  };
   const catalog = await json('src/data/catalog.json');
   const manifest = await json('src/data/curated-lists.json');
   const { lists, dropped } = parseCatalog(catalog);
@@ -209,6 +216,10 @@ test('the Krakoa era keeps all 544 source positions across five approved lists a
     assert.equal(card.count, exact.length);
     assert.equal(catalogListShelf(lists, id), 'lines');
     assert.equal(catalogListBrowseRoute(lists, id), 'genres');
+    // The owner approved these descriptions word for word; the seven gaps live in the ledgers,
+    // checklists and #1637, and each had two provider records rather than none.
+    for (const description of [card.description, manifest.lists.find((row) => row.id === id).description,
+      payload.description]) assert.equal(description, approvedDescriptions[slug], id);
   }
   assert.deepEqual(positions, Array.from({ length: 544 }, (_, index) => index + 1));
 });

@@ -1375,7 +1375,7 @@
       "id": "krakoa-dawn-of-x",
       "file": "krakoa_dawn_of_x.json",
       "name": "Krakoa Era: Dawn of X",
-      "description": "Mutants settle into life on Krakoa across a new wave of X-Men books, leading up to X of Swords. 1 comic from the source order isn't in the app's comic data yet, so it doesn't appear among this order's issues.",
+      "description": "Mutants settle into life on Krakoa across a new wave of X-Men books, leading up to X of Swords.",
       "type": "era",
       "depth": "partial",
       "storyTypes": [
@@ -1460,7 +1460,7 @@
       "id": "krakoa-destiny-of-x",
       "file": "krakoa_destiny_of_x.json",
       "name": "Krakoa Era: Destiny of X",
-      "description": "Mutantkind looks to its future through A.X.E.: Judgment Day and Sins of Sinister. 1 comic from the source order isn't in the app's comic data yet, so it doesn't appear among this order's issues.",
+      "description": "Mutantkind looks to its future through A.X.E.: Judgment Day and Sins of Sinister.",
       "type": "era",
       "depth": "partial",
       "storyTypes": [
@@ -1501,7 +1501,7 @@
       "id": "krakoa-fall-of-x",
       "file": "krakoa_fall_of_x.json",
       "name": "Krakoa Era: Fall of X",
-      "description": "Orchis attacks the Hellfire Gala and mutants fight to survive through the end of the Krakoa era. 5 comics from the source order aren't in the app's comic data yet, so they don't appear among this order's issues.",
+      "description": "Orchis attacks the Hellfire Gala and mutants fight to survive through the end of the Krakoa era.",
       "type": "era",
       "depth": "partial",
       "storyTypes": [
