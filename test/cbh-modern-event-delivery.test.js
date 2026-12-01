@@ -16,7 +16,7 @@ import { selectPreparationGuides } from '../scripts/prepare-cbh-batch.mjs';
 import { firstSentence, modernTimelineLists, parseCatalog } from '../src/js/lib/catalog.js';
 import { parseChecklist } from '../src/js/lib/markdown.js';
 import {
-  beforeWolverineCorrectionManifest, beforeWolverineCorrectionOrders,
+  beforeWolverineCorrectionManifest, beforeWolverineCorrectionOrders, readPublishedWolverineV2,
 } from './helpers/wolverine-correction-history.mjs';
 import { beforeXmenEraManifest, beforeXmenEraOrders } from './helpers/xmen-era-history.mjs';
 import { loadBeforeWolverineCorrectionLibrary } from './helpers/reading-choice-history.mjs';
@@ -57,6 +57,11 @@ test('the four early Modern Timeline guides preserve the reviewed payloads and r
   const emptyCounts = [3, 11, 4, 19];
   const all = [...ids, 'wolverine-reading-order'];
   const evidence = new Map(await Promise.all(all.map(async (id) => [id, await guideEvidence(id)])));
+  // These reviews saw the Wolverine mapping before issue 1257 resolved ten of its gaps; the shared
+  // comics below are still compared against the current Wolverine order.
+  const reviewedPeerMapping = (peer) => (peer === 'wolverine-reading-order'
+    ? JSON.parse(readPublishedWolverineV2('scripts/data/cbh-mappings/wolverine-reading-order.json'))
+    : evidence.get(peer).mapping);
   const guides = await selectPreparationGuides(ids);
   assert.deepEqual(guides.map(({ id, isFrozenPacket, approvedSourceCount }) =>
     [id, isFrozenPacket, approvedSourceCount]), ids.map((id, index) => [id, true, reviewedOccurrences[index]]));
@@ -91,7 +96,7 @@ test('the four early Modern Timeline guides preserve the reviewed payloads and r
     assert.deepEqual(Object.keys(report.peerDigests).sort(), peers.sort());
     assertApprovedRelationshipReview({
       packet, mapping, report, currentLibraryDigest: report.libraryDigest,
-      peerMappings: peers.map((peer) => evidence.get(peer).mapping),
+      peerMappings: peers.map(reviewedPeerMapping),
       expectedOrderIds: report.comparisons.map(({ orderId }) => orderId),
     });
     const checklist = await readFile(new URL(`../src/data/orders/${id}.md`, import.meta.url), 'utf8');

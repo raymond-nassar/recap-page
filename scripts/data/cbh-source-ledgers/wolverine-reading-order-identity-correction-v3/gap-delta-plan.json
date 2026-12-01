@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 2,
+  "status": "approved-gap-delta",
+  "id": "wolverine-reading-order",
+  "sourceApprovalBodyDigest": "9dffe75524c4637116a9c7e4841ceffcae302e27db44bf67cd7c03d79915804f",
+  "transitionLedgerDigest": "40ded62e396c7ef243ca18a8c84480c51786c2138696d4e74d604658d1be24f6",
+  "packetDigest": "0b54a5f5885f0eda94c863c63e7eff0aca80dd4b16fae140774fcc7ba4ebf802",
+  "mappingDigest": "a1a5d268d447236e51404baa7c7bb2965ccdc57d3c0609dc42a503b449d34443",
+  "approvedMappingFileSha256": "d8f98cb6fe58eae5c426ef26844dec5c3d750c99665ebe8239006f3755f6950d",
+  "authoringReportFileSha256": "2c68607bb76c0742b6d390599b9328f40927489e865ee141b4d73be0ca8fa11d",
+  "completeCatalogReportFileSha256": "97b4fdb9d1bf1c774829028b08504129809f8fa7ff01855497c158aa578defd6",
+  "relationshipReportDigest": "4ccc42f7a623e1fca9d419e60bc52d3a05755e23bc03737cbf8d75df6a9296cb",
+  "relationshipApprovalDigest": "f993cd4da20b57cdde5bcbbf448a29b060a19e9c34f6c935e7238c9bcea2e3dc",
+  "payloadSha256": "92fc6d0a4d4f9fc0629dc0b031472185f8242daa8535a94e0001be7f6fe3dc66",
+  "checklistSha256": "5bccf0198ef0d71c687bb494add60110d58ecc78306d3fb08c23306a214c3609",
+  "vectorDigest": "c4f4e5d26582b8bbf79aa19d91eba102a4e2a16664544eedef2aaab603e9a552",
+  "replacements": [
+    {
+      "index": 45,
+      "sourcePosition": 46,
+      "previousIssueId": -1813392250,
+      "previousSourceIssueReference": "Wolverine #10",
+      "issueId": 14037,
+      "metadataBodySha256": "4127806e95338a6fb614690a565f5f4102de05c5e288b57862bf0bf33c1ebf98"
+    },
+    {
+      "index": 46,
+      "sourcePosition": 47,
+      "previousIssueId": -1796614631,
+      "previousSourceIssueReference": "Wolverine #11",
+      "issueId": 14048,
+      "metadataBodySha256": "a5276a09b13c74492d01cb590decce429861eed77ab4e37992396e42769bc46d"
+    },
+    {
+      "index": 47,
+      "sourcePosition": 48,
+      "previousIssueId": -1779837012,
+      "previousSourceIssueReference": "Wolverine #12",
+      "issueId": 14059,
+      "metadataBodySha256": "4114d9a589537614763aa757b22a0961f9e3365a56fb1a8de41c9b12e7f207fb"
+    },
+    {
+      "index": 48,
+      "sourcePosition": 49,
+      "previousIssueId": -1763059393,
+      "previousSourceIssueReference": "Wolverine #13",
+      "issueId": 14070,
+      "metadataBodySha256": "e81914b1f710d26200b3049c947b68e88765154ea689a467bba553bef8e884f1"
+    },
+    {
+      "index": 49,
+      "sourcePosition": 50,
+      "previousIssueId": -1880502726,
+      "previousSourceIssueReference": "Wolverine #14",
+      "issueId": 14081,
+      "metadataBodySha256": "65ed57e4c11b6d0f9a1e433eaa800cd1d78632f61b91da21ff52311dc09ce932"
+    },
+    {
+      "index": 50,
+      "sourcePosition": 51,
+      "previousIssueId": -1863725107,
+      "previousSourceIssueReference": "Wolverine #15",
+      "issueId": 14092,
+      "metadataBodySha256": "7c3821a11f51fa905b51b966f0bcff5439a4a84896ee735776ae6817ce44f2c2"
+    },
+    {
+      "index": 51,
+      "sourcePosition": 52,
+      "previousIssueId": -1846947488,
+      "previousSourceIssueReference": "Wolverine #16",
+      "issueId": 14103,
+      "metadataBodySha256": "5f14ae8c4d79bc67aff5538333d2522a9b0327ad22d81118929a5e7d24699084"
+    },
+    {
+      "index": 728,
+      "sourcePosition": 762,
+      "previousIssueId": -1739883278,
+      "previousSourceIssueReference": "Wolverine #9",
+      "issueId": 30235,
+      "metadataBodySha256": "b4748ad4f3188d38e5bc1f7a9c2679fa79b43f0f4a0bf840135b4e5658607a4a"
+    },
+    {
+      "index": 997,
+      "sourcePosition": 1036,
+      "previousIssueId": -441652957,
+      "previousSourceIssueReference": "Wolverine (vol. 5) #9",
+      "issueId": 46728,
+      "metadataBodySha256": "6f00dbeb622fa9d0032fa6bdd2f4dd3a88b654d6541728ac73c6c88a0e1058b0"
+    },
+    {
+      "index": 1028,
+      "sourcePosition": 1067,
+      "previousIssueId": -1245593974,
+      "previousSourceIssueReference": "Wolverine (vol. 6) #9",
+      "issueId": 49245,
+      "metadataBodySha256": "070683586f1255c03754ee4913a9a634a49137ef0d854f21e51a0f49efbb26ee"
+    }
+  ],
+  "planDigest": "42c36a6548b2dc6be6c0ce095c7566c776c1c1fcd9038a0b579e66e899e0ab39"
+}

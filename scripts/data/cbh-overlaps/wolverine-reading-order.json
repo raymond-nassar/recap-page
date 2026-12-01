@@ -1,8 +1,8 @@
 {
   "candidateId": "wolverine-reading-order",
-  "packetDigest": "6abc33147a72b772a8a44ff3b27b36767180ae7445b95590c68457bcfe611c44",
-  "mappingDigest": "769ff069b645aa088a074d4468f6d6377f1eb83e14bc43b6b6cd7e2a8fc54071",
-  "libraryDigest": "f5f7caf674935dfe8cc466cdc1190f8acb9bab88d2be4d4839db743c620f9415",
+  "packetDigest": "0b54a5f5885f0eda94c863c63e7eff0aca80dd4b16fae140774fcc7ba4ebf802",
+  "mappingDigest": "a1a5d268d447236e51404baa7c7bb2965ccdc57d3c0609dc42a503b449d34443",
+  "libraryDigest": "669acf2e5f9d11df02558a6112706ddd667f0b854f77cad18156fb5d95ff3ec5",
   "peerDigests": {
     "avengers-standoff": "8f8e5165eb7e7ca16ac804399e5b1bbf90f4a7a9e17f323f3d92d9406ddc5f53",
     "civil-war-ii": "8284c1e98edfde45c89d0ba65a69080a249a0be603456210a17381d85452d026",
@@ -15,12 +15,12 @@
   "sourceCounts": {
     "sourceOccurrenceCount": 1328,
     "sourceIdentityCount": 1272,
-    "includedIssueCount": 536,
-    "sourceGapCount": 736,
+    "includedIssueCount": 546,
+    "sourceGapCount": 726,
     "repeatedSourceReferenceCount": 19,
     "excludedSourceRowCount": 37
   },
-  "candidateCount": 536,
+  "candidateCount": 546,
   "comparisonCount": 281,
   "comparisons": [
     {
@@ -2901,5 +2901,5 @@
       "relationship": "partial"
     }
   ],
-  "reportDigest": "9997431c1f31e9ff51cde066209c90c27746d33579413e16059afeaab3f159dd"
+  "reportDigest": "4ccc42f7a623e1fca9d419e60bc52d3a05755e23bc03737cbf8d75df6a9296cb"
 }

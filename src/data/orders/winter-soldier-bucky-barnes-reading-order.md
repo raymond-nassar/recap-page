@@ -460,7 +460,7 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [Secret Wars (2015) #8 <!-- mrt:source-occurrence=403 -->](https://www.marvel.com/comics/issue/52456/secret_wars_2015_8)
 - [ ] [Secret Wars (2015) #9 <!-- mrt:source-occurrence=404 -->](https://www.marvel.com/comics/issue/57620/secret_wars_2015_9)
 ## Collects: Runaways (2015) #1 to #4
-- [ ] Runaways (2015) #1 <!-- mrt:source-occurrence=405 -->
+- [ ] [Runaways (2015) #1 <!-- mrt:source-occurrence=405 -->](https://www.marvelcomicsapp.com/viewer/12618)
 - [ ] [Runaways (2015) #2 <!-- mrt:source-occurrence=406 -->](https://www.marvel.com/comics/issue/51798/runaways_2015_2)
 - [ ] [Runaways (2015) #3 <!-- mrt:source-occurrence=407 -->](https://www.marvel.com/comics/issue/51799/runaways_2015_3)
 - [ ] [Runaways (2015) #4 <!-- mrt:source-occurrence=408 -->](https://www.marvel.com/comics/issue/51800/runaways_2015_4)

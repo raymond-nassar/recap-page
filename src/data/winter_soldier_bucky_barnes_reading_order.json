@@ -5,11 +5,11 @@
   "source": "https://www.comicbookherald.com/winter-soldier-bucky-barnes-reading-order/",
   "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
   "sourceLicense": null,
-  "generatedAt": "2026-09-15T05:31:03.010Z",
+  "generatedAt": "2026-12-01T08:32:12.749Z",
   "apiBase": "https://marvel.emreparker.com/v1",
   "count": 484,
   "collections": 65,
-  "placeholders": 4,
+  "placeholders": 3,
   "unresolved": [
     {
       "title": "Invaders (1975) #24",
@@ -26,14 +26,6 @@
       "index": 393,
       "section": "Collects: Secret Wars #0 to #9",
       "sourceKey": "395"
-    },
-    {
-      "title": "Runaways (2015) #1",
-      "url": null,
-      "read": false,
-      "index": 403,
-      "section": "Collects: Runaways (2015) #1 to #4",
-      "sourceKey": "405"
     },
     {
       "title": "The Punisher (2016) #229",
@@ -12250,10 +12242,11 @@
       "collectedIn": "Collects: Secret Wars #0 to #9"
     },
     {
-      "issueId": -1200736424,
+      "issueId": -8000000000012618,
+      "appViewer": "12618",
       "title": "Runaways (2015) #1",
       "number": "1",
-      "url": null,
+      "url": "https://www.marvelcomicsapp.com/viewer/12618",
       "seriesId": null,
       "seriesName": null,
       "onSale": null,
@@ -12263,7 +12256,6 @@
       "description": null,
       "pageCount": null,
       "creators": [],
-      "placeholder": true,
       "collectedIn": "Collects: Runaways (2015) #1 to #4"
     },
     {

@@ -6,7 +6,7 @@ import {
 } from '../vendor-orders.mjs';
 import { parseChecklist } from '../../src/js/lib/markdown.js';
 import {
-  digestCanonicalJson, validateApprovalDigest, validateMappingDigest,
+  CBH_SOURCE_PROVIDER, digestCanonicalJson, validateApprovalDigest, validateMappingDigest,
 } from './cbh-inventory.mjs';
 import { placeholderId } from './placeholder-id.mjs';
 import { mappedTrackingId, serviceIdentityFor } from './cbh-service-identity.mjs';
@@ -75,7 +75,14 @@ export async function preparePublishedCbhGapDelta({
   assert.equal(digestCanonicalJson(mapping.sourceGapResolutions), plan.transitionLedgerDigest,
     'Gap delta transitions differ from review');
   assert.match(plan.sourceApprovalBodyDigest, /^[a-f0-9]{64}$/u, 'Gap delta lacks the source review binding');
-  assert.equal(mapping.sourceProvider, 'comic-book-herald', 'Gap delta requires a CBH mapping');
+  // Mappings authored before sourceProvider existed omit it, and the inventory reads absence as
+  // Comic Book Herald; holding those to the CBH host keeps the same rule without rewriting them.
+  assert.equal(mapping.sourceProvider ?? CBH_SOURCE_PROVIDER.id, CBH_SOURCE_PROVIDER.id,
+    'Gap delta requires a CBH mapping');
+  if (mapping.sourceProvider == null) {
+    assert.ok(URL.canParse(mapping.sourceUrl)
+      && CBH_SOURCE_PROVIDER.hosts.includes(new URL(mapping.sourceUrl).host), 'Gap delta requires a CBH mapping');
+  }
   assert.equal(mapping.id, plan.id, 'Gap delta mapping names a different guide');
   assert.equal(new Date(generatedAt).toISOString(), generatedAt, 'Gap delta requires an exact generation timestamp');
 
@@ -89,7 +96,11 @@ export async function preparePublishedCbhGapDelta({
   const beforeRows = ordered(before);
   assertMaintainedBaseline(published, before, beforeRows);
 
-  const sourceRows = [...mapping.rows, ...mapping.sourceGaps].sort((a, b) => a.sourcePosition - b.sourcePosition);
+  // A guide whose every gap is resolved omits sourceGaps, because the inventory rejects a present
+  // empty list; absence is the only spelling of none, so a present value must still be a list.
+  const sourceGaps = Object.hasOwn(mapping, 'sourceGaps') ? mapping.sourceGaps : [];
+  assert.ok(Array.isArray(sourceGaps), 'Gap delta mapping sourceGaps must be a list when present');
+  const sourceRows = [...mapping.rows, ...sourceGaps].sort((a, b) => a.sourcePosition - b.sourcePosition);
   assert.equal(sourceRows.length, beforeRows.length, 'Gap delta mapping changes the published roster length');
   assert.equal(new Set(sourceRows.map((row) => row.sourcePosition)).size, sourceRows.length,
     'Gap delta mapping repeats a source position');
