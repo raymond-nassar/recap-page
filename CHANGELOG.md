@@ -21,6 +21,7 @@ Releases are tagged `v<version>`. Quote the version shown under **About this app
 - Modern Timeline has simpler headings and fewer repeated events. Civil War to Secret Invasion now has named storylines, and Road to Secret Empire points to other lists instead of repeating their comics.
 - Read Acts of Vengeance, or follow the X-Men's Krakoa story through five new lists, starting with House of X and Powers of X. A few comics are missing while their details are checked.
 - Find fuller Avengers Disassembled and Siege lists on the timeline, alongside a new Dark Reign list. Saved copies of the earlier lists keep their comics and progress.
+- New reading list: The Maker. Follow the Ultimate Universe's Reed Richards as he turns villain, from The Ultimates to Ultimate Invasion.
 - The Wolverine and Winter Soldier reading guides now recognize 11 more comics, with their covers, credits and reading links. Your progress on them carries over.
 - Hundreds more comics have direct Marvel Comics links, including Ultimate Comics Thor issues 1 to 4 in Complete Hickman Saga to Secret Wars. Find on Marvel Comics now opens the current website instead of an old address that no longer works.
 - The Setup to Modern Timeline card now describes its stories.
@@ -63,7 +64,8 @@ The merged records since the v5.0.0 tag are #1621 (Home and four Thor links), #1
 layout), #1592 (Android build tooling), #1638 (Setup description and additional reading links),
 #1591 (lint tooling), #1640 (default Marvel Comics website), #1645 (Wolverine and Winter Soldier
 corrections), #1647 (.cbl import), #1648 (new reading lists and timeline storylines), #1652
-(development lockfile update), and #1653 (.cbl comic search fix).
+(development lockfile update), #1653 (.cbl comic search fix), and #1654 (The Maker reading
+list).
 The Unreleased section contained no additional notes.
 
 The five Krakoa lists do not claim to include the whole era. X of Swords, A.X.E. and Sins of
