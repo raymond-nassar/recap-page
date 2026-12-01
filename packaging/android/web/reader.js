@@ -7,7 +7,7 @@ export function digitalReference(value) {
 // for anything else. Marvel Unlimited, its book links, the comic detail pages and the online lookup
 // are no longer opened, so an old link that still carries those numbers opens the website too.
 export function createAndroidReader({ host, location, elements, destination, comicsUrl, appUrlFor = () => null }) {
-  if (destination !== 'comics' || comicsUrl !== 'https://marvel.webtoon.com/') {
+  if (destination !== 'comics' || comicsUrl !== 'https://www.marvelcomicsapp.com/') {
     throw new TypeError('An approved reader destination is required');
   }
   const { heading, status, fallback } = elements;

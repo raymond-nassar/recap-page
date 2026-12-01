@@ -6281,10 +6281,10 @@ try {
       // Marvel Unlimited bookmark included, opens the website without a metadata lookup.
       for (const [mode, query, expected, lookups] of [
         ['app', 'a=18255&r=comics', 'https://www.marvelcomicsapp.com/viewer/18255', 0],
-        ['legacy-known', 'd=38811&r=unlimited', 'https://marvel.webtoon.com/', 0],
-        ['legacy-lookup', 'i=52986&r=unlimited', 'https://marvel.webtoon.com/', 0],
-        ['known', 'd=38811&r=comics', 'https://marvel.webtoon.com/', 0],
-        ['unknown', 'i=52986&r=comics', 'https://marvel.webtoon.com/', 0],
+        ['legacy-known', 'd=38811&r=unlimited', 'https://www.marvelcomicsapp.com/', 0],
+        ['legacy-lookup', 'i=52986&r=unlimited', 'https://www.marvelcomicsapp.com/', 0],
+        ['known', 'd=38811&r=comics', 'https://www.marvelcomicsapp.com/', 0],
+        ['unknown', 'i=52986&r=comics', 'https://www.marvelcomicsapp.com/', 0],
       ]) {
         browserIntents.length = 0;
         metadataLookups = 0;
