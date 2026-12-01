@@ -4388,7 +4388,9 @@ const SCENARIOS = [
       const emblemClient = await page.createCDPSession();
       for (const width of [1440, 1280, 1024, 640, 390]) {
         await page.setViewport({ width, height: 900 });
-        const secondaryOnly = width === 1440 || width === 1024;
+        // #1536: 1024px measures all eight, because doubled text there pushed the three Explore
+        // cards' icons and arrows 8.67px into their padding while Discover More stayed whole.
+        const secondaryOnly = width === 1440;
         const cardCount = secondaryOnly ? 5 : 8;
         for (const text of ['100%', '200%']) {
           await page.evaluate((size) => { document.documentElement.style.fontSize = size === '100%' ? '' : size; }, text);
