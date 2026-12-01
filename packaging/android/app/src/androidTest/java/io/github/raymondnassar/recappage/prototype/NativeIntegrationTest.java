@@ -396,6 +396,28 @@ public final class NativeIntegrationTest {
         measurements.put("realDocumentsUi", pickerPackage).put("realPickerSaves", 1)
                 .put("realPickerCancellations", 1).put("savedBytes", bytes.getBytes(StandardCharsets.UTF_8).length);
         device.executeShellCommand("rm -f " + path);
+
+        // #1433: the real chooser opens for a .cbl, and backing out of it changes nothing.
+        route("add-import");
+        String targetPackage = instrumentation.getTargetContext().getPackageName();
+        tap(web, "#btn-import-cbl");
+        String cblPicker = awaitDocumentsUi();
+        screenshot("documentsui-cbl-open");
+        for (int press = 0; press < 3 && isDocumentsUi(); press++) {
+            device.pressBack();
+            device.wait(Until.gone(By.pkg(cblPicker).depth(0)), 1000);
+        }
+        waitFor("The app is foreground after the CBL chooser closes", WAIT_MS,
+                () -> targetPackage.equals(device.getCurrentPackageName()));
+        assertFalse("Cancelling the CBL chooser asks no question",
+                truth(web, "!!document.querySelector('#ask[open]')"));
+        assertTrue("Cancelling the CBL chooser starts no import draft",
+                truth(web, "localStorage.getItem('mrt.import.draft.v1') === null"));
+        assertEquals("Cancelling the CBL chooser leaves reading data unchanged", before, stateSummary());
+        intended(allOf(hasAction(Intent.ACTION_OPEN_DOCUMENT), hasCategories(Collections.singleton(Intent.CATEGORY_OPENABLE)),
+                hasType("*/*"), hasExtra(Intent.EXTRA_LOCAL_ONLY, true), hasExtra(Intent.EXTRA_ALLOW_MULTIPLE, false)));
+        assertEquals("One real CBL chooser launch", 1, countIntents(Intent.ACTION_OPEN_DOCUMENT));
+        measurements.put("realCblChooserCancellations", 1);
     }
 
     @Test
@@ -465,6 +487,33 @@ public final class NativeIntegrationTest {
         assertEquals("One restore request reached Android", 1, countIntents(Intent.ACTION_OPEN_DOCUMENT));
         measurements.put("nativeSaveMarker", SAVE_MARKER).put("exactUtf8Bytes", backup.getBytes(StandardCharsets.UTF_8).length)
                 .put("providerSaves", 1).put("providerRestores", 1).put("providerRefusals", 1);
+
+        // #1433: a .cbl chosen through Android reaches the importer, which asks before searching.
+        route("add-import");
+        assertTrue("No import draft exists before choosing a reading list",
+                truth(web, "localStorage.getItem('mrt.import.draft.v1') === null"));
+        stubDocument(Intent.ACTION_OPEN_DOCUMENT, FixtureDocumentProvider.readingList(instrumentation.getContext()));
+        tap(web, "#btn-import-cbl");
+        waitFor("The chosen reading list opens the Marvel question", WAIT_MS,
+                () -> truth(web, "!!document.querySelector('#ask[open]')"
+                        + " && document.querySelector('#ask-title').textContent"
+                        + " === 'Does this reading list contain only Marvel comics?'"));
+        tap(web, "#ask-alternate");
+        waitFor("The import summary names the unmatched position", WAIT_MS,
+                () -> truth(web, "(() => {const r=document.querySelector('#import-report').textContent;"
+                        + "return r.includes('0 comics added. 1 positions still need a match.')"
+                        + " && r.includes('Position 1: Fixture (2021) #2.');})()"));
+        assertTrue("The draft keeps the chosen file name", truth(web,
+                "JSON.parse(localStorage.getItem('mrt.import.draft.v1')).rawText.includes('Synthetic.cbl')"));
+        assertTrue("The reading list was read through ContentResolver",
+                provider("stats").getInt("readingListReads") >= 1);
+        assertEquals("Choosing a reading list leaves saved reading data unchanged", before, stateSummary());
+        intended(allOf(hasAction(Intent.ACTION_OPEN_DOCUMENT), hasCategories(Collections.singleton(Intent.CATEGORY_OPENABLE)),
+                hasType("*/*"), hasExtra(Intent.EXTRA_LOCAL_ONLY, true), hasExtra(Intent.EXTRA_ALLOW_MULTIPLE, false)));
+        assertEquals("One restore and one reading-list request reached Android", 2,
+                countIntents(Intent.ACTION_OPEN_DOCUMENT));
+        measurements.put("providerReadingLists", 1);
+        route("data");
 
         provider("reset");
         stubDocument(Intent.ACTION_CREATE_DOCUMENT, FixtureDocumentProvider.saved(instrumentation.getContext()));
