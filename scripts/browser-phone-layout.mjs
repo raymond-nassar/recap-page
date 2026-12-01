@@ -1686,21 +1686,32 @@ export const phoneTimelinePlacements = {
             .slice(0, 3).map(({ other, rect }) => ({ name: other.className || other.tagName, top: Math.round(rect.top - own.top) }));
         });
         checked(t, `${label} ${size}: nothing after Secret Wars draws over its card or readings`, overlaps.length === 0, overlaps);
-        if (profile.platform === 'desktop') continue;
+        // The owner chose full-width section headings on desktop too: in a two-column year Reign of X
+        // shared a 270px row with cards and left 234px empty under its 36px marker.
         const eras = await page.$$eval('#catalog-results .timeline-family-era', (nodes) => nodes.map((node) => {
           const rect = node.getBoundingClientRect();
           const grid = node.parentElement;
           const gap = parseFloat(getComputedStyle(grid).rowGap) || 0;
           const next = node.nextElementSibling;
+          const previous = node.previousElementSibling?.getBoundingClientRect();
           return {
             name: node.querySelector('.timeline-family-era-name')?.textContent.trim(),
             height: Math.round(rect.height), gap,
+            spare: Math.round(grid.getBoundingClientRect().width - rect.width),
+            aboveOverlap: previous ? Math.round(previous.bottom + gap - rect.top) : 0,
             empty: Math.round(next ? next.getBoundingClientRect().top - rect.bottom - gap : grid.getBoundingClientRect().bottom - rect.bottom),
           };
         }));
-        checked(t, `${label} ${size}: Reign of X and Fall of X stay compact with no empty row beside them`,
+        checked(t, `${label} ${size}: Reign of X and Fall of X stay compact full-width headings with no empty row beside them`,
           familyEraNames.every((name) => eras.some((era) => era.name === name))
-            && eras.every((era) => era.height > 0 && Math.abs(era.empty) <= 1), eras);
+            && eras.every((era) => era.height > 0 && Math.abs(era.spare) <= 1
+              && era.aboveOverlap <= 1 && Math.abs(era.empty) <= 1), eras);
+        const rowsBeside = await page.$$eval('#catalog-results .timeline-year-cards:has(.timeline-family-era)', (grids) => grids
+          .flatMap((grid) => Object.values(Object.groupBy([...grid.querySelectorAll(':scope > .catalog-card')],
+            (card) => Math.round(card.getBoundingClientRect().top)))
+            .map((cards) => cards.map((card) => Math.round(card.getBoundingClientRect().height)))));
+        checked(t, `${label} ${size}: cards sharing a row beside a family era keep one height`,
+          rowsBeside.length > 0 && rowsBeside.every((heights) => Math.max(...heights) - Math.min(...heights) <= 1), rowsBeside);
       }
       if (profile.platform !== 'desktop') await capturePhoneContent(page, profile, theme, 'timeline-secret-wars', card);
     }, selected ?? [profiles[0], { width: 320, height: 568, platform: 'ios' }, profiles[2]], actualCatalog);
