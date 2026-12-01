@@ -289,6 +289,7 @@ function catalogHarness({
     search: node(),
   };
   const paints = [];
+  const timelineOptions = [];
   const announcements = [];
   const timeline = node({ kind: 'timeline' });
   const setup = node();
@@ -319,7 +320,10 @@ function catalogHarness({
         setup.hidden = Boolean(options.hidden);
       },
       paintTimelinePosition: (...args) => paints.push(args),
-      renderTimelineSections: (root) => root.append(timeline),
+      renderTimelineSections: (root, _sections, options) => {
+        timelineOptions.push(options);
+        root.append(timeline);
+      },
     },
   });
   view.wire('catalog');
@@ -333,6 +337,7 @@ function catalogHarness({
     setActive: (value) => { active = value; },
     setState: (value) => { currentState = value; },
     timeline,
+    timelineOptions,
     view,
   };
 }
@@ -343,6 +348,7 @@ test('narrowed Timeline results lead while unrelated Setup returns only after cl
   const h = catalogHarness();
   await h.view.render('catalog');
   assert.equal(h.setup.hidden, false);
+  assert.equal(h.timelineOptions.at(-1).sectionHead, false);
   h.nodes.query.value = 'unmatched discovery';
   h.nodes.query.listeners.input();
   await h.view.render('catalog');
@@ -353,6 +359,7 @@ test('narrowed Timeline results lead while unrelated Setup returns only after cl
   await h.view.render('catalog');
   assert.equal(h.setup.hidden, false);
   assert.equal(h.paints.at(-1)[2].narrowed, false);
+  assert.equal(h.timelineOptions.at(-1).sectionHead, false);
 });
 
 test('Catalog derives before narrowing and refreshes only a changed position', async () => {
