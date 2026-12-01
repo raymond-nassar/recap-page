@@ -7602,6 +7602,40 @@
       "coverIssueId": 69460
     },
     {
+      "id": "acts-of-vengeance",
+      "name": "Acts of Vengeance",
+      "description": "Loki talks villains into swapping enemies and taking on the Avengers. The order starts with Thor and ends with Avengers Annual, with Spider-Man, the X-Men and other heroes in between. Two comics from the source order aren't in the app's comic data yet, so they don't appear among this order's issues.",
+      "type": "event",
+      "depth": "partial",
+      "storyTypes": [
+        "adventure"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "acts-of-vengeance.md",
+      "sourcePage": "https://comicbookreadingorders.com/marvel/events/acts-of-vengeance-reading-order/",
+      "sourceSection": null,
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "out": "acts_of_vengeance.json",
+      "characters": [
+        "Avengers",
+        "Fantastic Four",
+        "Loki",
+        "Spider-Man",
+        "Thor",
+        "X-Men"
+      ],
+      "expect": 68,
+      "timeline": 1989,
+      "coverIssueId": 11738
+    },
+    {
       "id": "days-of-future-present",
       "name": "Days of Future Present",
       "description": "A visitor from the future unsettles the Fantastic Four and draws mutant teams into a mystery. Fantastic Four Annual begins the crossover, followed by New Mutants, X-Factor and X-Men annuals.",

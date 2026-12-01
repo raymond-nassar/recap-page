@@ -310,9 +310,9 @@ cards use non-complete depth, name the omission in the checklist, and link to th
 The fifth continuation release adds 71 exact issue rows across The Evolutionary War, Inferno,
 Atlantis Attacks, and Days of Future Present. All four complete-library and selected-peer reports
 contain only `none` relationships. Days of Future Present includes exact issue 12360, clearing its
-earlier metadata blocker. Acts of Vengeance remains wholly blocked because Web of Spider-Man #62
-and #63 are absent from the configured series; all 70 source rows remain preserved in the batch
-evidence and none is replaced or silently omitted.
+earlier metadata blocker. At that release, Acts of Vengeance was blocked on Web of Spider-Man #62
+and #63. The later [supplemental checklist](#acts-of-vengeance) preserves all 70 source positions
+and publishes the exact matches without rewriting the historical batch.
 
 The sixth continuation release adds 46 exact issue rows across X-Tinction Agenda, Operation:
 Galactic Storm, Dead Man's Hand, and Rise of the Midnight Sons. All 496 current-library and
@@ -976,7 +976,7 @@ conditions and two exclusions:
 - Build nothing from the Marvel Master Reading Order.
 - Build nothing from any reading order that site keeps behind its Patreon.
 
-Forty-eight lists in this repository now come from that site. Each credits Comic Book Reading Orders
+Forty-nine lists in this repository now come from that site. Each credits Comic Book Reading Orders
 and links to the exact source page and section followed, which is the pattern the reply permitted.
 The site publishes no terms of use, which makes the reply the only statement of its position that
 exists.
@@ -1200,10 +1200,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:11837-11888`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:11871-11922`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:19186-19323`.
+`src/data/catalog.json:19227-19364`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -4488,5 +4488,40 @@ The complete-library content review compared 374 source orders for each phase. H
 Powers of X is wholly contained in Jonathan Hickman's X-Men, Reign of X wholly contains X-Men:
 Inferno and Fall of X wholly contains Fall of the House of X and Rise of the Powers of X. Every
 other overlap is partial. Shared comics keep their original keys, so reading progress is shared
-rather than duplicated. Source viewer numbers are not provider identities. No source prose,
+rather than duplicated. Source viewer numbers are not provider identities. The same offline link
+refresh added 254 exact viewer links from the private export, so 535 of the 537 comics now have a
+shared verified app link. X-Men Unlimited: X-Men Green (2022) #1 and #2 had no exact match and use
+the app's normal website fallback. No source prose,
+provider description or image bytes were copied.
+
+## Acts of Vengeance
+
+[Issue #1616](https://github.com/raymond-nassar/recap-page/issues/1616) requests the
+[Comic Book Reading Orders event guide](https://comicbookreadingorders.com/marvel/events/acts-of-vengeance-reading-order/).
+The public Single Issues panel was retrieved on 2026-11-30. Its 70 positions match the historical
+batch-four resolution in order and issue identity. The current Cloak and Dagger labels use the
+expanded series title, and the first issue of the second Damage Control series shows its year
+separately. The [factual ledger](../scripts/data/curated-source-ledgers/acts-of-vengeance.json)
+records those aliases. Comic Book Herald's separate event guide includes additional selections
+and does not determine the sequence here.
+
+This supplemental checklist leaves the frozen historical program unchanged. All 68 historical
+provider matches were confirmed again by exact issue and series. Web of Spider-Man (1985) #62
+and #63 remain at source positions 63 and 64 in the ledger and checklist. The complete configured
+series lookup returned neither exact issue, so they are not shipped as guessed comics or
+placeholders. [Issue #1620](https://github.com/raymond-nassar/recap-page/issues/1620) records
+the failed lookup. The event stays after Atlantis Attacks and before Days of Future Present.
+The existing event classification makes it browsable through Genres and Copper Age, without
+changing the Modern Timeline cutoff. The historical source marks it main continuity; no new
+Universe association was added.
+
+The complete-library content review compared 374 visible or retained source orders and found
+16 partial overlaps, with no duplicate or subset. The shared comics keep their original keys and
+positions in both guides. The source shows a viewer number for all 70 rows, but those numbers
+are not provider identities. Of the 68 included comics, 59 have a shared verified app link: 37
+already existed and 22 were added by the offline link refresh run for this delivery, each an exact
+match from the private export and the same viewer the link sweep selected. The other nine use the
+app's normal website fallback, and
+[Issue #1624](https://github.com/raymond-nassar/recap-page/issues/1624) tracks their missing
+links. No link was written by hand, and no Marvel Unlimited access is claimed. No source prose,
 provider description or image bytes were copied.

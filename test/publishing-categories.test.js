@@ -110,7 +110,7 @@ test('every shared year belongs to the later period and never to both', () => {
 test('the shipped dated catalog partitions once by age and once by Modern subperiod', () => {
   const dated = stories.filter((story) => storyYear(story) !== null);
   const modern = publishingCategoryStories(stories, 'modern');
-  assert.equal(dated.length, 234);
+  assert.equal(dated.length, 235);
   assert.equal(modern.length, 208);
 
   for (const story of dated) {
@@ -138,7 +138,7 @@ test('the shipped dated catalog partitions once by age and once by Modern subper
       .reduce((sum, story) => sum + story.lists.length, 0),
     0,
   );
-  assert.equal(topLists, 234);
+  assert.equal(topLists, 235);
   assert.equal(periodLists, 208);
 });
 
@@ -161,7 +161,7 @@ test('publishing categories cross canonical shelves without changing shelf owner
 test('only populated publishing categories are available and counts use Reading Lists', () => {
   const ages = availablePublishingCategories(stories);
   assert.deepEqual(ages.map(({ key }) => key), ['silver', 'bronze', 'copper', 'modern']);
-  assert.deepEqual(ages.map(({ count }) => count), [4, 11, 11, 208]);
+  assert.deepEqual(ages.map(({ count }) => count), [4, 11, 12, 208]);
 
   const periods = availablePublishingCategories(stories, 'modern');
   assert.deepEqual(
@@ -182,14 +182,14 @@ test('only populated publishing categories are available and counts use Reading 
 
 test('the Marvel Ages gateway groups populated leaves without double-counting Modern', () => {
   const groups = publishingAgeGroups(stories);
-  assert.equal(groups.count, 234);
+  assert.equal(groups.count, 235);
   assert.equal(groups.stories.reduce(
     (total, story) => total + story.lists.length,
     0,
   ), groups.count);
   assert.deepEqual(
     groups.earlier.map(({ key, count }) => [key, count]),
-    [['silver', 4], ['bronze', 11], ['copper', 11]],
+    [['silver', 4], ['bronze', 11], ['copper', 12]],
   );
   assert.deepEqual(
     [groups.modern?.key, groups.modern?.count],

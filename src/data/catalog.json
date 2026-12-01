@@ -9806,6 +9806,47 @@
       "updatedAt": "2026-08-25T04:20:54.116Z"
     },
     {
+      "id": "acts-of-vengeance",
+      "file": "acts_of_vengeance.json",
+      "name": "Acts of Vengeance",
+      "description": "Loki talks villains into swapping enemies and taking on the Avengers. The order starts with Thor and ends with Avengers Annual, with Spider-Man, the X-Men and other heroes in between. Two comics from the source order aren't in the app's comic data yet, so they don't appear among this order's issues.",
+      "type": "event",
+      "depth": "partial",
+      "storyTypes": [
+        "adventure"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "count": 68,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Avengers",
+        "Fantastic Four",
+        "Loki",
+        "Spider-Man",
+        "Thor",
+        "X-Men"
+      ],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1989,
+      "coverIssueId": 11738,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/70/59ea287677661",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/events/acts-of-vengeance-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-01T01:37:51.752Z"
+    },
+    {
       "id": "days-of-future-present",
       "file": "days_of_future_present.json",
       "name": "Days of Future Present",

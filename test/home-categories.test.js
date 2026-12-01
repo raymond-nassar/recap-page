@@ -141,8 +141,8 @@ test('the current gateway offers four Explore modes, MCU Prep among them, and fo
   }
   assert.equal(categories.find(({ key }) => key === 'timeline').count, currentReadingCensus.modernTimeline);
   // The dated X-Men Silver Age guide joins Marvel Ages; the pair it replaced were undated. The five
-  // Krakoa phases are dated, so they join it too.
-  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 234);
+  // Krakoa phases and Acts of Vengeance are dated, so they join it too.
+  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 235);
   assert.equal(categories.find(({ key }) => key === 'marvel-on-screen').count, currentReadingCensus.mcu);
   assert.equal(categories.find(({ key }) => key === 'young-readers').count, 15);
 });

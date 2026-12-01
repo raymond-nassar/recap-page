@@ -223,3 +223,42 @@ test('the Krakoa era keeps all 544 source positions across five approved lists a
   }
   assert.deepEqual(positions, Array.from({ length: 544 }, (_, index) => index + 1));
 });
+
+test('Acts of Vengeance preserves the historical order and both confirmed metadata gaps', async () => {
+  const [ledger, payload, markdown, catalog, historical] = await Promise.all([
+    json('scripts/data/curated-source-ledgers/acts-of-vengeance.json'),
+    json('src/data/acts_of_vengeance.json'),
+    readFile('src/data/orders/acts-of-vengeance.md', 'utf8'),
+    json('src/data/catalog.json'),
+    json('.copilot-tracking/research/2026-08-24/historical-event-reading-orders-batch-four-resolution.json'),
+  ]);
+  const prior = historical.events.find(({ id }) => id === 'acts-of-vengeance');
+  assert.deepEqual(ledger.sourceRows.map((row) => [row.sourcePosition, row.issueNumber, row.selectedIssueId]),
+    prior.rows.map((row) => [row.sourcePosition, row.issueNumber, row.selectedIssueId ?? null]));
+  const exact = ledger.sourceRows.filter((row) => row.resolutionStatus === 'exact');
+  const gaps = ledger.sourceRows.filter((row) => row.resolutionStatus === 'metadata-gap');
+  assert.deepEqual(gaps.map((row) => [row.sourcePosition, row.sourceIssueReference]),
+    [[63, 'Web of Spider-Man #62'], [64, 'Web of Spider-Man #63']]);
+  assert.ok(gaps.every((row) => row.failedLookups.length === 1
+    && row.failedLookups[0].status === 200 && row.failedLookups[0].exactMatchCount === 0
+    && row.gapIssue === 'https://github.com/raymond-nassar/recap-page/issues/1620'
+    && markdown.includes(row.sourceIssueReference)));
+  assert.deepEqual(parseChecklist(markdown).entries.map((row) => [row.issueId, Number(row.sourceKey)]),
+    exact.map((row) => [row.selectedIssueId, row.sourcePosition]));
+  assert.deepEqual(payload.items.map((row) => [row.issueId, row.seriesId, row.number]),
+    exact.map((row) => [row.selectedIssueId, row.seriesId, row.issueNumber]));
+  assert.equal(payload.placeholders, 0);
+
+  const { lists, dropped } = parseCatalog(catalog);
+  assert.equal(dropped, 0);
+  const id = 'acts-of-vengeance';
+  const card = lists.find((row) => row.id === id);
+  assert.equal(card.type, 'event');
+  assert.equal(card.depth, 'partial');
+  assert.equal(card.source, ledger.source.url);
+  assert.equal(card.count, 68);
+  assert.equal(catalogListShelf(lists, id), 'catalog');
+  assert.equal(catalogListBrowseRoute(lists, id), 'genres');
+  assert.ok(publishingCategoryStories(catalogEntries(lists), 'copper')
+    .some((story) => story.lists.some((row) => row.id === id)));
+});

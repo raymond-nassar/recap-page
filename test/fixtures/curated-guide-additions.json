@@ -242,6 +242,11 @@
       "id": "krakoa-fall-of-x",
       "insertionAnchor": { "beforeId": "absolute-carnage" },
       "rowCount": 131
+    },
+    {
+      "id": "acts-of-vengeance",
+      "insertionAnchor": { "beforeId": "days-of-future-present" },
+      "rowCount": 68
     }
   ]
 }

@@ -277,6 +277,43 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...thorViewers].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'maintainer-supplied', source: 'maintainer-issue-1618',
     })));
+  // The Acts of Vengeance refresh matched exactly the 22 viewers its link sweep selected; the
+  // Krakoa phases added 254 more. Neither may touch an earlier approval.
+  const actsViewers = new Map([
+    [6933, 3723], [7746, 3986], [7747, 3991], [9496, 6419], [9497, 6424], [10426, 7022], [10427, 7019],
+    [10428, 7020], [11738, 6074], [12269, 35940], [12744, 7121], [12746, 7120], [18939, 20202],
+    [18950, 20205], [18952, 20203], [67808, 26472], [67809, 26476], [67810, 26474], [67811, 26473],
+    [69322, 10449], [69749, 10597], [69750, 10598],
+  ]);
+  assert.deepEqual(links.links.filter(({ issueId }) => actsViewers.has(issueId)),
+    [...actsViewers].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
+    })));
+  const krakoaIds = new Set(read('catalog.json').lists.filter(({ id }) => id.startsWith('krakoa-'))
+    .flatMap(({ file }) => read(file).items.map(({ issueId }) => issueId)));
+  const krakoaAdded = new Set([
+    [76729, 76734], [76759, 76760], 76762, [76764, 76768], [76795, 76796], [76798, 76800], [78388, 78392],
+    78653, [78659, 78660], [78663, 78667], [78725, 78728], [78731, 78735], 83413, [83415, 83418], 85940,
+    [85942, 85943], [85947, 85949], 90087, 90125, [90127, 90130], [90133, 90137], [90139, 90144],
+    [91389, 91391], [91508, 91509], 91511, 91514, [91516, 91517], 91779, [93028, 93037], 93039,
+    [93041, 93043], 93349, [93351, 93353], [94090, 94093], [94095, 94096], [94098, 94099], [94101, 94105],
+    [94681, 94684], [95838, 95842], [95890, 95891], [95895, 95896], 96229, [96886, 96888], [96891, 96893],
+    98421, [98423, 98425], [98427, 98429], 98481, [98683, 98687], [98689, 98694], 102235, 102237,
+    [102277, 102278], 102280, 102282, 102284, 102286, 102288, [102290, 102291], [102293, 102294], 102296,
+    [102524, 102526], [102960, 102964], [103023, 103027], [103483, 103487], 105332, [105334, 105337],
+    105945, 106449, 106868, [106870, 106873], 107016, [107018, 107020], 107150, [107152, 107155], 107218,
+    107252, [107254, 107257], 107380, [107386, 107389], 107618, [107620, 107623], 107630, [107632, 107634],
+    108967, [109761, 109773], [109775, 109779], [109816, 109817], 110810, 111680, 112645, [112647, 112649],
+    113502, [115100, 115103],
+  ].flatMap((id) => Array.isArray(id)
+    ? Array.from({ length: id[1] - id[0] + 1 }, (_, n) => id[0] + n) : [id]));
+  assert.ok([...krakoaAdded].every((id) => krakoaIds.has(id)));
+  const krakoaLinks = links.links.filter(({ issueId }) => krakoaAdded.has(issueId));
+  assert.equal(krakoaLinks.length, 254);
+  assert.equal(digest(krakoaLinks.map(({ issueId, viewer }) => [issueId, viewer])),
+    '03c76683b5b46366dca486b76498cf12721a58c2bd82c470b32254714ba1cf2d');
+  assert.ok(krakoaLinks.every(({ basis, source, match }) =>
+    basis === 'exact' && source === 'continuity-guide-discord-2026-11-19' && match === undefined));
   const slugLinks = links.links.filter(({ match }) => match === 'details-slug');
   assert.equal(slugLinks.length, 738);
   assert.equal(digest(slugLinks.map(({ issueId, viewer }) => [issueId, viewer])),
@@ -288,10 +325,19 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !additions.has(issueId) && !xmenEra.has(issueId)
     && !reviewed2025.has(issueId) && !wolverine18.has(issueId) && issueId !== fcbd
     && !modernTimeline189.has(issueId) && !earlyTimelineIds.has(issueId) && !empyreViewers.has(issueId)
-    && !thorViewers.has(issueId));
+    && !thorViewers.has(issueId) && !actsViewers.has(issueId) && !krakoaAdded.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
-  const { unapprovedIssueIds, ...frozenMu } = mu;
+  const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;
+  // Six Acts comics and two Krakoa comics have no exact viewer yet; they are pending, not dropped.
+  const actsPending = [13797, 13799, 42738, 42740, 42741, 42742];
+  const krakoaPending = [102434, 102435];
+  assert.ok(actsPending.every((id) => read('acts_of_vengeance.json').items.some(({ issueId }) => issueId === id)));
+  assert.ok(krakoaPending.every((id) => krakoaIds.has(id)));
+  const laterPending = new Set([...actsPending, ...krakoaPending]);
+  assert.ok([...laterPending].every((id) => currentPending.includes(id)
+    && !links.links.some(({ issueId }) => issueId === id) && !mu.issueIds.includes(id)));
+  const unapprovedIssueIds = currentPending.filter((id) => !laterPending.has(id));
   // Only these reviewed comics moved from MU to direct viewers; reconstruct the earlier approval
   // rather than replacing its digest with one that could hide an unrelated edit.
   assert.equal(new Set(mu.issueIds).size, mu.issueIds.length);

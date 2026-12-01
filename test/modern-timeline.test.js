@@ -319,7 +319,7 @@ test('the shipped Modern Timeline carries all chapters into the Avengers era', (
   assert.ok(['list:one-world-under-doom', 'list:captain-america-2025-our-secret-wars',
     'list:captain-america-2025-dooms-shadow', 'list:avengers-armageddon']
     .every((key) => latestSection.stories.some((story) => story.key === key)));
-  assert.equal(olderEvents.length, 38);
+  assert.equal(olderEvents.length, 39);
   assert.deepEqual(
     selectedStories.slice(0, 2).map(({ lists: [first] }) => [first.name, first.timeline]),
     [
