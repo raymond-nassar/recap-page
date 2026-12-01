@@ -205,6 +205,15 @@ test('1601 desktop launcher opens the website for a refused issue page or a book
   }
 });
 
+// #1631: the launcher's markup carries its own fallback for when the script never runs. Reverting only
+// that page to the retired website failed no test before this one, because nothing compared the copies.
+test('1631 the launcher fallback written into the page is the Marvel Comics website', () => {
+  const markup = readFileSync(new URL('../src/open.html', import.meta.url), 'utf8');
+  const tags = [...markup.matchAll(/<a\b[^>]*\bid="fallback"[^>]*>/g)];
+  assert.equal(tags.length, 1);
+  assert.equal(tags[0][0].match(/\bhref="([^"]*)"/)?.[1], MARVEL_COMICS_URL);
+});
+
 const ux11Page = 'https://www.marvel.com/comics/issue/900002/browser_check_2';
 function launcherMeasure(rows, name, expected, actual) {
   const ok = JSON.stringify(actual) === JSON.stringify(expected);

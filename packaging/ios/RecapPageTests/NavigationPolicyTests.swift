@@ -125,6 +125,8 @@ final class NavigationPolicyTests: XCTestCase {
             NavigationPolicy.marvelComicsAppAddress(for: try url("https://www.marvelcomicsapp.com/viewer/123456789"))?.absoluteString,
             "marvelcomicsapp://viewer?issueId=123456789")
         for refused in [
+            "https://www.marvelcomicsapp.com/",
+            "https://www.marvelcomicsapp.com:443/",
             "https://www.marvelcomicsapp.com/mu/issues/10441",
             "https://www.marvelcomicsapp.com/issues/36887",
             "https://www.marvelcomicsapp.com/viewer/0",
@@ -169,7 +171,7 @@ final class NavigationPolicyTests: XCTestCase {
         XCTAssertEqual(results, [false], "A failed web link still reports a failure")
         attempts = []
         results = []
-        let other = try url("https://marvel.webtoon.com/")
+        let other = try url("https://www.marvelcomicsapp.com/")
         NavigationPolicy.openPreferringApp(other, appAddress: nil, open: { target, done in
             attempts.append(target.absoluteString)
             done(true)
