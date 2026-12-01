@@ -5,11 +5,11 @@
   "source": "https://www.comicbookherald.com/wolverine-reading-order/",
   "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
   "sourceLicense": null,
-  "generatedAt": "2026-11-26T23:56:20.000Z",
+  "generatedAt": "2026-12-01T09:45:11.413Z",
   "apiBase": "https://marvel.emreparker.com/v1",
   "count": 1272,
   "collections": 0,
-  "placeholders": 736,
+  "placeholders": 726,
   "unresolved": [
     {
       "title": "Iron Fist #15",
@@ -23,55 +23,6 @@
       "url": null,
       "read": false,
       "index": 22,
-      "section": null
-    },
-    {
-      "title": "Wolverine #10",
-      "url": null,
-      "read": false,
-      "index": 45,
-      "section": null
-    },
-    {
-      "title": "Wolverine #11",
-      "url": null,
-      "read": false,
-      "index": 46,
-      "section": null
-    },
-    {
-      "title": "Wolverine #12",
-      "url": null,
-      "read": false,
-      "index": 47,
-      "section": null
-    },
-    {
-      "title": "Wolverine #13",
-      "url": null,
-      "read": false,
-      "index": 48,
-      "section": null
-    },
-    {
-      "title": "Wolverine #14",
-      "url": null,
-      "read": false,
-      "index": 49,
-      "section": null
-    },
-    {
-      "title": "Wolverine #15",
-      "url": null,
-      "read": false,
-      "index": 50,
-      "section": null
-    },
-    {
-      "title": "Wolverine #16",
-      "url": null,
-      "read": false,
-      "index": 51,
       "section": null
     },
     {
@@ -2938,13 +2889,6 @@
       "section": null
     },
     {
-      "title": "Wolverine #9",
-      "url": null,
-      "read": false,
-      "index": 728,
-      "section": null
-    },
-    {
       "title": "Wolverine: Road To Hell 1",
       "url": null,
       "read": false,
@@ -3841,13 +3785,6 @@
       "section": null
     },
     {
-      "title": "Wolverine (vol. 5) #9",
-      "url": null,
-      "read": false,
-      "index": 997,
-      "section": null
-    },
-    {
       "title": "Wolverine (vol. 5) #11",
       "url": null,
       "read": false,
@@ -3985,13 +3922,6 @@
       "url": null,
       "read": false,
       "index": 1019,
-      "section": null
-    },
-    {
-      "title": "Wolverine (vol. 6) #9",
-      "url": null,
-      "read": false,
-      "index": 1028,
       "section": null
     },
     {
@@ -6511,116 +6441,221 @@
       ]
     },
     {
-      "issueId": -1813392250,
-      "title": "Wolverine #10",
+      "issueId": 14037,
+      "title": "Wolverine (1988) #10",
       "number": "10",
-      "url": null,
-      "seriesId": null,
-      "seriesName": null,
-      "onSale": null,
-      "mu": null,
-      "digitalId": null,
-      "cover": null,
+      "url": "https://www.marvel.com/comics/issue/14037/wolverine_1988_10",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1988-08-01T00:00:00+0000",
+      "mu": "1988-08-01T00:00:00+0000",
+      "digitalId": 3653,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/535145e8cae46",
+        "ext": "jpg"
+      },
       "description": null,
-      "pageCount": null,
-      "creators": [],
-      "placeholder": true
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
     },
     {
-      "issueId": -1796614631,
-      "title": "Wolverine #11",
+      "issueId": 14048,
+      "title": "Wolverine (1988) #11",
       "number": "11",
-      "url": null,
-      "seriesId": null,
-      "seriesName": null,
-      "onSale": null,
-      "mu": null,
-      "digitalId": null,
-      "cover": null,
+      "url": "https://www.marvel.com/comics/issue/14048/wolverine_1988_11",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1988-09-01T00:00:00+0000",
+      "mu": "1988-09-01T00:00:00+0000",
+      "digitalId": 3654,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/4bc33a93ce915",
+        "ext": "jpg"
+      },
       "description": null,
-      "pageCount": null,
-      "creators": [],
-      "placeholder": true
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
     },
     {
-      "issueId": -1779837012,
-      "title": "Wolverine #12",
+      "issueId": 14059,
+      "title": "Wolverine (1988) #12",
       "number": "12",
-      "url": null,
-      "seriesId": null,
-      "seriesName": null,
-      "onSale": null,
-      "mu": null,
-      "digitalId": null,
-      "cover": null,
+      "url": "https://www.marvel.com/comics/issue/14059/wolverine_1988_12",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1988-09-15T00:00:00+0000",
+      "mu": "1988-09-15T00:00:00+0000",
+      "digitalId": 3655,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/4bc36577ca046",
+        "ext": "jpg"
+      },
       "description": null,
-      "pageCount": null,
-      "creators": [],
-      "placeholder": true
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
     },
     {
-      "issueId": -1763059393,
-      "title": "Wolverine #13",
+      "issueId": 14070,
+      "title": "Wolverine (1988) #13",
       "number": "13",
-      "url": null,
-      "seriesId": null,
-      "seriesName": null,
-      "onSale": null,
-      "mu": null,
-      "digitalId": null,
-      "cover": null,
+      "url": "https://www.marvel.com/comics/issue/14070/wolverine_1988_13",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1988-10-01T00:00:00+0000",
+      "mu": "1988-10-01T00:00:00+0000",
+      "digitalId": 7600,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/4bb846820f7d1",
+        "ext": "jpg"
+      },
       "description": null,
-      "pageCount": null,
-      "creators": [],
-      "placeholder": true
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
     },
     {
-      "issueId": -1880502726,
-      "title": "Wolverine #14",
+      "issueId": 14081,
+      "title": "Wolverine (1988) #14",
       "number": "14",
-      "url": null,
-      "seriesId": null,
-      "seriesName": null,
-      "onSale": null,
-      "mu": null,
-      "digitalId": null,
-      "cover": null,
+      "url": "https://www.marvel.com/comics/issue/14081/wolverine_1988_14",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1988-10-15T00:00:00+0000",
+      "mu": "1988-10-15T00:00:00+0000",
+      "digitalId": 7602,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/f0/4bb7d2cebbe5c",
+        "ext": "jpg"
+      },
       "description": null,
-      "pageCount": null,
-      "creators": [],
-      "placeholder": true
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
     },
     {
-      "issueId": -1863725107,
-      "title": "Wolverine #15",
+      "issueId": 14092,
+      "title": "Wolverine (1988) #15",
       "number": "15",
-      "url": null,
-      "seriesId": null,
-      "seriesName": null,
-      "onSale": null,
-      "mu": null,
-      "digitalId": null,
-      "cover": null,
+      "url": "https://www.marvel.com/comics/issue/14092/wolverine_1988_15",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1988-11-01T00:00:00+0000",
+      "mu": "1988-11-01T00:00:00+0000",
+      "digitalId": 7604,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/4c36530c96e32",
+        "ext": "jpg"
+      },
       "description": null,
-      "pageCount": null,
-      "creators": [],
-      "placeholder": true
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
     },
     {
-      "issueId": -1846947488,
-      "title": "Wolverine #16",
+      "issueId": 14103,
+      "title": "Wolverine (1988) #16",
       "number": "16",
-      "url": null,
-      "seriesId": null,
-      "seriesName": null,
-      "onSale": null,
-      "mu": null,
-      "digitalId": null,
-      "cover": null,
+      "url": "https://www.marvel.com/comics/issue/14103/wolverine_1988_16",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1988-11-15T00:00:00+0000",
+      "mu": "1988-11-15T00:00:00+0000",
+      "digitalId": 7607,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/4bb79df06e6a1",
+        "ext": "jpg"
+      },
       "description": null,
-      "pageCount": null,
-      "creators": [],
-      "placeholder": true
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
     },
     {
       "issueId": 10010,
@@ -21365,20 +21400,31 @@
       ]
     },
     {
-      "issueId": -1739883278,
-      "title": "Wolverine #9",
+      "issueId": 30235,
+      "title": "Wolverine (2010) #9",
       "number": "9",
-      "url": null,
-      "seriesId": null,
-      "seriesName": null,
-      "onSale": null,
-      "mu": null,
-      "digitalId": null,
-      "cover": null,
+      "url": "https://www.marvel.com/comics/issue/30235/wolverine_2010_9",
+      "seriesId": 9962,
+      "seriesName": "Wolverine (2010 - 2012)",
+      "onSale": "2011-05-25T00:00:00+0000",
+      "mu": "2011-05-25T00:00:00+0000",
+      "digitalId": 21224,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/589a28faab4dc",
+        "ext": "jpg"
+      },
       "description": null,
-      "pageCount": null,
-      "creators": [],
-      "placeholder": true
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jae Lee",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
     },
     {
       "issueId": 39288,
@@ -27668,20 +27714,35 @@
       ]
     },
     {
-      "issueId": -441652957,
-      "title": "Wolverine (vol. 5) #9",
+      "issueId": 46728,
+      "title": "Wolverine (2013) #9",
       "number": "9",
-      "url": null,
-      "seriesId": null,
-      "seriesName": null,
-      "onSale": null,
-      "mu": null,
-      "digitalId": null,
-      "cover": null,
+      "url": "https://www.marvel.com/comics/issue/46728/wolverine_2013_9",
+      "seriesId": 17615,
+      "seriesName": "Wolverine (2013 - 2014)",
+      "onSale": "2013-09-11T00:00:00+0000",
+      "mu": "2014-03-17T00:00:00+0000",
+      "digitalId": 31506,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/522a322680840",
+        "ext": "jpg"
+      },
       "description": null,
-      "pageCount": null,
-      "creators": [],
-      "placeholder": true
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Cornell",
+          "role": "writer"
+        }
+      ]
     },
     {
       "issueId": 46729,
@@ -28274,20 +28335,31 @@
       ]
     },
     {
-      "issueId": -1245593974,
-      "title": "Wolverine (vol. 6) #9",
+      "issueId": 49245,
+      "title": "Wolverine (2014) #9",
       "number": "9",
-      "url": null,
-      "seriesId": null,
-      "seriesName": null,
-      "onSale": null,
-      "mu": null,
-      "digitalId": null,
-      "cover": null,
+      "url": "https://www.marvel.com/comics/issue/49245/wolverine_2014_9",
+      "seriesId": 18517,
+      "seriesName": "Wolverine (2014)",
+      "onSale": "2014-06-25T00:00:00+0000",
+      "mu": "2014-12-29T00:00:00+0000",
+      "digitalId": 33900,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/539f569a18e7a",
+        "ext": "jpg"
+      },
       "description": null,
-      "pageCount": null,
-      "creators": [],
-      "placeholder": true
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Cornell",
+          "role": "writer"
+        }
+      ]
     },
     {
       "issueId": -857024226,

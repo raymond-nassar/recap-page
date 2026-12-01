@@ -277,6 +277,14 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...thorViewers].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'maintainer-supplied', source: 'maintainer-issue-1618',
     })));
+  // Issue 1257 resolved ten Wolverine source gaps to these provider comics; the refresh linked
+  // each to the viewer the guide's own source position names.
+  const wolverine1257Viewers = new Map([[14037, 7369], [14048, 7368], [14059, 7371], [14070, 7372],
+    [14081, 7370], [14092, 7373], [14103, 7376], [30235, 14668], [46728, 17272], [49245, 17611]]);
+  assert.deepEqual(links.links.filter(({ issueId }) => wolverine1257Viewers.has(issueId)),
+    [...wolverine1257Viewers].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
+    })));
   const slugLinks = links.links.filter(({ match }) => match === 'details-slug');
   assert.equal(slugLinks.length, 738);
   assert.equal(digest(slugLinks.map(({ issueId, viewer }) => [issueId, viewer])),
@@ -288,7 +296,7 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !additions.has(issueId) && !xmenEra.has(issueId)
     && !reviewed2025.has(issueId) && !wolverine18.has(issueId) && issueId !== fcbd
     && !modernTimeline189.has(issueId) && !earlyTimelineIds.has(issueId) && !empyreViewers.has(issueId)
-    && !thorViewers.has(issueId));
+    && !thorViewers.has(issueId) && !wolverine1257Viewers.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds, ...frozenMu } = mu;

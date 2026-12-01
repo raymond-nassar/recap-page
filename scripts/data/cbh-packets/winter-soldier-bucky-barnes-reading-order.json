@@ -104,46 +104,6 @@
       "evidenceDigest": "c3447fec6a7bb17ec06c1d35f5f4b7a5b77e54d7b6ab61fbe814f0be16f09339"
     },
     {
-      "sourcePosition": 405,
-      "sourceIssueReference": "Runaways (2015) #1",
-      "sourceRangeReference": "Collects: Runaways (2015) #1 to #4",
-      "normalizedSeriesTitle": "Runaways",
-      "seriesYear": 2015,
-      "issueNumber": "1",
-      "kind": "published-metadata-gap",
-      "status": "open",
-      "checkedAt": "2026-09-15",
-      "auditBasis": "Configured series 19416 returned 3 records but 0 exact original-number matches. No collection, reprint or adjacent identity substituted. The broad search reaches its 100-result cap and is not exhaustive; the narrowed Runaways 2015 query returns exactly #2-4. The existing Runaways guide also records no exact provider or official-link identity for #1; its guide-specific owner exclusion is not silently applied here.",
-      "evidenceSources": [
-        {
-          "kind": "guide",
-          "url": "https://www.comicbookherald.com/winter-soldier-bucky-barnes-reading-order/",
-          "retrievedAt": "2026-09-15"
-        },
-        {
-          "kind": "metadata-api",
-          "url": "https://marvel.emreparker.com/v1/search/issues?q=Runaways&limit=100",
-          "retrievedAt": "2026-09-15"
-        },
-        {
-          "kind": "metadata-api",
-          "url": "https://marvel.emreparker.com/v1/search/issues?q=Runaways%202015&limit=100",
-          "retrievedAt": "2026-09-15"
-        },
-        {
-          "kind": "metadata-api",
-          "url": "https://marvel.emreparker.com/v1/series/19416/issues?limit=200&offset=0",
-          "retrievedAt": "2026-09-15"
-        },
-        {
-          "kind": "tracking-issue",
-          "url": "https://github.com/raymond-nassar/recap-page/issues/504",
-          "retrievedAt": "2026-09-15"
-        }
-      ],
-      "evidenceDigest": "0736748470e7c37e8499198430c9d88082e517198fe8137785a7836a7c8ce34d"
-    },
-    {
       "sourcePosition": 446,
       "sourceIssueReference": "The Punisher (2016) #229",
       "sourceRangeReference": "Collects: The Punisher 224-229",
@@ -179,7 +139,7 @@
       "evidenceDigest": "730568188feeebb0d82377f0b3a6db26fec2becd504b182ccc6a5dc9bc3fcb3e"
     }
   ],
-  "expectedCount": 480,
+  "expectedCount": 481,
   "proposedManifest": {
     "id": "winter-soldier-bucky-barnes-reading-order",
     "name": "Bucky Barnes / Winter Soldier",
@@ -5041,6 +5001,27 @@
       "selectionNote": "Exact provider series 19648 (Secret Wars (2015 - 2016)), issue 9."
     },
     {
+      "sourcePosition": 405,
+      "sourceIssueReference": "Runaways (2015) #1",
+      "sourceRangeReference": "Collects: Runaways (2015) #1 to #4",
+      "normalizedSeriesTitle": "Runaways",
+      "seriesYear": 2015,
+      "issueNumber": "1",
+      "seriesId": null,
+      "candidateIssueId": null,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null,
+      "serviceIdentity": {
+        "appViewer": "12618",
+        "url": "https://www.marvelcomicsapp.com/viewer/12618",
+        "providerIssueId": null,
+        "normalizedSeriesTitle": "Runaways",
+        "seriesYear": 2015,
+        "issueNumber": "1",
+        "evidenceSha256": "801be2d7e824d46f7e5769e7779c61b04e36a16178a0af0736892965cf5dfda6"
+      }
+    },
+    {
       "sourcePosition": 406,
       "sourceIssueReference": "Runaways (2015) #2",
       "sourceRangeReference": "Collects: Runaways (2015) #1 to #4",
@@ -5989,5 +5970,63 @@
       "selectionNote": "Exact provider series 37725 (Thunderbolts (2023 - Present)), issue 4."
     }
   ],
-  "packetDigest": "fd8b5dc85ffa8951c340d3b9ac48afe0f82a0866f2f95cf63b4dd8298b779540"
+  "sourceGapResolutions": [
+    {
+      "sourcePosition": 405,
+      "previousSourceIssueReference": "Runaways (2015) #1",
+      "previousSourceRangeReference": "Collects: Runaways (2015) #1 to #4",
+      "previousNormalizedSeriesTitle": "Runaways",
+      "previousSeriesYear": 2015,
+      "previousIssueNumber": "1",
+      "resolutionKind": "exact-service-issue",
+      "serviceIdentity": {
+        "appViewer": "12618",
+        "url": "https://www.marvelcomicsapp.com/viewer/12618",
+        "providerIssueId": null,
+        "normalizedSeriesTitle": "Runaways",
+        "seriesYear": 2015,
+        "issueNumber": "1",
+        "evidenceSha256": "801be2d7e824d46f7e5769e7779c61b04e36a16178a0af0736892965cf5dfda6"
+      },
+      "resolvedNormalizedSeriesTitle": "Runaways",
+      "resolvedSeriesYear": 2015,
+      "resolvedIssueNumber": "1",
+      "checkedAt": "2026-12-01",
+      "auditBasis": "The same comic, Runaways (2015) #1, is already published as service viewer 12618 at Secret Wars (2015) source position 79, with evidence digest 801be2d7e824d46f7e5769e7779c61b04e36a16178a0af0736892965cf5dfda6. The reviewed Secret Wars relationship registry maps this guide's placeholder -1200736424 to -8000000000012618 under adjudication aa0bf19f612c4991c4a8a27a909f3eba9e872705fc50229ff5d22fc74494ec7d, and saved progress already moves the same way. It establishes no provider identity. The viewer address is reused unchanged from the Secret Wars packet reviewed on 2026-11-25, and the viewer page was not fetched. The same source occurrence and published slot are retained.",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/winter-soldier-bucky-barnes-reading-order/",
+          "retrievedAt": "2026-09-15"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Runaways&limit=100",
+          "retrievedAt": "2026-09-15"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Runaways%202015&limit=100",
+          "retrievedAt": "2026-09-15"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/19416/issues?limit=200&offset=0",
+          "retrievedAt": "2026-09-15"
+        },
+        {
+          "kind": "service-viewer",
+          "url": "https://www.marvelcomicsapp.com/viewer/12618",
+          "retrievedAt": "2026-11-25"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/504",
+          "retrievedAt": "2026-09-15"
+        }
+      ],
+      "evidenceDigest": "b2abdd7f053d3f05e9b15276d1066d16b17b11124edb02d51b173017ce4f8377"
+    }
+  ],
+  "packetDigest": "cf1196673357b4363e4b2a3aebe908bdfbb84ffb61268e2452a3b23d5c02d104"
 }

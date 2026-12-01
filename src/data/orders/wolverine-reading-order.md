@@ -51,13 +51,13 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [Wolverine (1988) #7 <!-- mrt:source-occurrence=43 -->](https://www.marvel.com/comics/issue/14192/wolverine_1988_7)
 - [ ] [Wolverine (1988) #8 <!-- mrt:source-occurrence=44 -->](https://www.marvel.com/comics/issue/14203/wolverine_1988_8)
 - [ ] [Wolverine (1988) #9 <!-- mrt:source-occurrence=45 -->](https://www.marvel.com/comics/issue/14214/wolverine_1988_9)
-- [ ] Wolverine #10
-- [ ] Wolverine #11
-- [ ] Wolverine #12
-- [ ] Wolverine #13
-- [ ] Wolverine #14
-- [ ] Wolverine #15
-- [ ] Wolverine #16
+- [ ] [Wolverine (1988) #10 <!-- mrt:source-occurrence=46 -->](https://www.marvel.com/comics/issue/14037/wolverine_1988_10)
+- [ ] [Wolverine (1988) #11 <!-- mrt:source-occurrence=47 -->](https://www.marvel.com/comics/issue/14048/wolverine_1988_11)
+- [ ] [Wolverine (1988) #12 <!-- mrt:source-occurrence=48 -->](https://www.marvel.com/comics/issue/14059/wolverine_1988_12)
+- [ ] [Wolverine (1988) #13 <!-- mrt:source-occurrence=49 -->](https://www.marvel.com/comics/issue/14070/wolverine_1988_13)
+- [ ] [Wolverine (1988) #14 <!-- mrt:source-occurrence=50 -->](https://www.marvel.com/comics/issue/14081/wolverine_1988_14)
+- [ ] [Wolverine (1988) #15 <!-- mrt:source-occurrence=51 -->](https://www.marvel.com/comics/issue/14092/wolverine_1988_15)
+- [ ] [Wolverine (1988) #16 <!-- mrt:source-occurrence=52 -->](https://www.marvel.com/comics/issue/14103/wolverine_1988_16)
 - [ ] [Marvel Comics Presents (1988) #1 <!-- mrt:source-occurrence=53 -->](https://www.marvel.com/comics/issue/10010/marvel_comics_presents_1988_1)
 - [ ] Marvel Comics Presents #2
 - [ ] Marvel Comics Presents #3
@@ -734,7 +734,7 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [Wolverine (2010) #6 <!-- mrt:source-occurrence=759 -->](https://www.marvel.com/comics/issue/30232/wolverine_2010_6)
 - [ ] [Wolverine (2010) #7 <!-- mrt:source-occurrence=760 -->](https://www.marvel.com/comics/issue/30233/wolverine_2010_7)
 - [ ] [Wolverine (2010) #8 <!-- mrt:source-occurrence=761 -->](https://www.marvel.com/comics/issue/30234/wolverine_2010_8)
-- [ ] Wolverine #9
+- [ ] [Wolverine (2010) #9 <!-- mrt:source-occurrence=762 -->](https://www.marvel.com/comics/issue/30235/wolverine_2010_9)
 - [ ] [Wolverine (2010) #5.1 <!-- mrt:source-occurrence=763 -->](https://www.marvel.com/comics/issue/39288/wolverine_2010_5.1)
 - [ ] Wolverine: Road To Hell 1
 - [ ] [Uncanny X-Force (2010) #1 <!-- mrt:source-occurrence=765 -->](https://www.marvel.com/comics/issue/32573/uncanny_x-force_2010_1)
@@ -1003,7 +1003,7 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] Wolverine: Japan's Most Wanted #13 <!-- mrt:legacy-identity-key=Wolverine%3A%20Japan%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%A2%E2%80%9E%C2%A2s%20Most%20Wanted%20%2313 -->
 - [ ] [Wolverine (2013) #7 <!-- mrt:source-occurrence=1034 -->](https://www.marvel.com/comics/issue/46726/wolverine_2013_7)
 - [ ] [Wolverine (2013) #8 <!-- mrt:source-occurrence=1035 -->](https://www.marvel.com/comics/issue/46727/wolverine_2013_8)
-- [ ] Wolverine (vol. 5) #9
+- [ ] [Wolverine (2013) #9 <!-- mrt:source-occurrence=1036 -->](https://www.marvel.com/comics/issue/46728/wolverine_2013_9)
 - [ ] [Wolverine (2013) #10 <!-- mrt:source-occurrence=1037 -->](https://www.marvel.com/comics/issue/46729/wolverine_2013_10)
 - [ ] Wolverine (vol. 5) #11
 - [ ] Wolverine (vol. 5) #12
@@ -1034,7 +1034,7 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [Wolverine (2014) #6 <!-- mrt:source-occurrence=1064 -->](https://www.marvel.com/comics/issue/49242/wolverine_2014_6)
 - [ ] [Wolverine (2014) #7 <!-- mrt:source-occurrence=1065 -->](https://www.marvel.com/comics/issue/49243/wolverine_2014_7)
 - [ ] [Wolverine (2014) #8 <!-- mrt:source-occurrence=1066 -->](https://www.marvel.com/comics/issue/49244/wolverine_2014_8)
-- [ ] Wolverine (vol. 6) #9
+- [ ] [Wolverine (2014) #9 <!-- mrt:source-occurrence=1067 -->](https://www.marvel.com/comics/issue/49245/wolverine_2014_9)
 - [ ] Wolverine (vol. 6) #10
 - [ ] Wolverine (vol. 6) #11
 - [ ] Wolverine (vol. 6) #12
