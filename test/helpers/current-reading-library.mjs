@@ -114,6 +114,8 @@ const catalogTypes = new Map(JSON.parse(readFileSync(new URL('../../src/data/cat
 export const registeredTimelineEraGuides = registeredCuratedGuides
   .filter((guide) => guide.surface === 'modern-timeline' && catalogTypes.get(guide.id) === 'era');
 const rosterAdditionCount = registeredOwnerAdditionIds.length + registeredCuratedGuides.length;
+// #1627 trims Civil War: The Avengers Side from 83 comics to the 16 the storylines do not already hold.
+const avengersSideTrim = 83 - 16;
 export const currentReadingCensus = Object.freeze({
   sources: baseline.sourceIds.length + rosterAdditionCount - 1 + installmentSources.length,
   visible: baseline.catalogIds.length + rosterAdditionCount - 1 + installmentVisibleIds.length,
@@ -134,12 +136,12 @@ export const currentReadingCensus = Object.freeze({
     + ultimateSelectionDelta - ultimateSelectionEmptyDelta + xmenFirstClassDelta + ultimateIntroCorrectionDelta + tieInRows - 2
     + xmenEraItemDelta - xmenEraPlaceholderDelta + wolverineGapResolutions.length
     + identityRevisions.guides.filter((entry) => entry.placeholderReplacement)
-      .reduce((total, entry) => total + entry.issueIds.length, 0) + installmentCompleteDelta,
+      .reduce((total, entry) => total + entry.issueIds.length, 0) + installmentCompleteDelta - avengersSideTrim,
   emptyRecords: 229 + registeredCuratedEmptyRecords.rows + xgoldCorrections.length + installmentStorylineEmpty.rows,
   totalItems: baseline.payloadCounts.total + addedRows + spiderManSelectionItemDelta
     + amazingSpiderManSupplementDelta + wolverineCorrectionItemDelta + thorCorrectionItemDelta
     + ultimateSelectionDelta + xmenFirstClassDelta + ultimateIntroCorrectionDelta + tieInRows - 2 + xmenEraItemDelta
-    + installmentItemDelta,
+    + installmentItemDelta - avengersSideTrim,
   // The X-Men era guides replace the retired pair in discovery, but both retired payloads stay on
   // disk for saved lists, so each replacement adds an item file.
   itemFiles: 297 + rosterAdditionCount + xmenEraReplacements.size + installmentIds.size,

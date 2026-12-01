@@ -800,6 +800,18 @@ async function main() {
   const outputs = [];
   const derivedPaths = new Set([join(DATA_DIR, RATED_GUIDE_INDEX_FILE)]);
   const sectionalParents = new Map();
+  // A storyline's added comic copies its details from a pinned list that still holds it, so a
+  // storyline is rebuilt from committed files alone.
+  const storylineLenders = new Map();
+  for (const guide of sectionalGuides ?? []) {
+    for (const storyline of guide.storylines ?? []) {
+      for (const { detailsFrom } of storyline?.additions ?? []) {
+        const lender = orders.find((candidate) => candidate.id === detailsFrom);
+        if (!lender || storylineLenders.has(detailsFrom)) continue;
+        storylineLenders.set(detailsFrom, JSON.parse(await readFile(join(DATA_DIR, lender.out), 'utf8')));
+      }
+    }
+  }
   const addCatalogOutputs = (order, parsedOrder, payload, { writeChildren = true } = {}) => {
     const ledger = partitionLedgers.get(order.id);
     const sectional = sectionalById.get(order.id);
@@ -818,7 +830,7 @@ async function main() {
     if (family) families.set(order.id, family);
     const children = family?.children ?? [
       ...buildSectionalFamily({ order, parentPayload: payload, guide: sectional }),
-      ...buildSectionalStorylines({ order, parentPayload: payload, guide: sectional }),
+      ...buildSectionalStorylines({ order, parentPayload: payload, guide: sectional, lenders: storylineLenders }),
     ];
     if (sectional) sectionalParents.set(order.id, payload);
     for (const child of children) {

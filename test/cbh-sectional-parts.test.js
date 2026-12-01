@@ -132,6 +132,61 @@ test('a retired guide\'s storylines hold every source position once and copy onl
   }), /middle does not hold source position 8/);
 });
 
+// #1627 (owner decision B1): a storyline can take a comic another list gave up, placed after one of
+// its own positions, with its origin recorded and its details copied from a list still holding it.
+test('a storyline addition sits after its own position, records its origin and names no subject', () => {
+  const items = Array.from({ length: 6 }, (_, index) => ({ issueId: index + 1, seriesName: `Series ${index + 1} (2006)` }));
+  const parentPayload = { id: 'bridge', source: 'https://example.test/guide', count: 6, items };
+  const order = { id: 'bridge', name: 'Bridge', out: 'bridge.json', catalog: false };
+  const addition = { after: 2, issueId: 90, from: { listId: 'side', position: 7 }, detailsFrom: 'lender' };
+  const lent = { issueId: 90, seriesName: 'Lent Series (2006)', collectedIn: 'Lender book' };
+  const lenders = new Map([['lender', { items: [{ issueId: 89 }, lent] }]]);
+  const own = { id: 'bridge-early', name: 'Early', description: 'Early.', positions: [[1, 3]], additions: [addition] };
+  const guide = {
+    id: 'bridge', year: 2007, retired: true, layout: { positionCount: 6 },
+    storylines: [own, { id: 'bridge-late', name: 'Late', description: 'Late.', positions: [[4, 6]] }],
+  };
+  const build = (storylines, using = lenders) => buildSectionalStorylines({
+    order, parentPayload, guide: { ...guide, storylines }, lenders: using,
+  });
+  const [early, late] = build(guide.storylines);
+  assert.deepEqual(early.payload.items.map(({ issueId }) => issueId), [1, 2, 90, 3]);
+  assert.equal(early.payload.items[2].collectedIn, undefined);
+  assert.equal(early.order.expect, 4);
+  assert.deepEqual(early.payload.provenance.additions, [{ after: 2, issueId: 90, from: { listId: 'side', position: 7 } }]);
+  assert.deepEqual(early.order.characters, ['Series 1', 'Series 2', 'Series 3']);
+  assert.equal(Object.hasOwn(late.payload.provenance, 'additions'), false);
+  const withAddition = (change) => [{ ...own, additions: [{ ...addition, ...change }] }, guide.storylines[1]];
+  assert.throws(() => build(withAddition({ after: 4 })), /needs its place, comic, origin and details/);
+  assert.throws(() => build(withAddition({ from: undefined })), /needs its place, comic, origin and details/);
+  assert.throws(() => build(guide.storylines, new Map([['lender', { items: [lent, lent] }]])), /does not hold comic 90 once/);
+  assert.throws(() => build(withAddition({ issueId: 3 }), new Map([['lender', { items: [{ issueId: 3 }] }]])),
+    /comic 3 appears twice/);
+  assert.throws(() => build([own, { catalogId: 'late', positions: [[4, 6]], additions: [addition] }]),
+    /a reused storyline cannot take additions/);
+});
+
+test('the two comics Civil War: The Avengers Side gave up each sit once in their storyline', async () => {
+  const read = async (path) => JSON.parse(await readFile(new URL(`../src/data/${path}`, import.meta.url), 'utf8'));
+  const [manifest, side] = await Promise.all([read('curated-lists.json'), read('civil_war_avengers.json')]);
+  const guide = manifest.sectionalGuides.find(({ id }) => id === 'civil-war-to-secret-invasion');
+  const placed = guide.storylines.filter(({ additions }) => additions)
+    .flatMap(({ id, additions }) => additions.map(({ after, issueId, from }) => [id, after, issueId, from.listId]));
+  assert.deepEqual(placed, [
+    ['civil-war-to-secret-invasion-avengers-after-civil-war', 69, 21001, 'civil-war-avengers'],
+    ['civil-war-to-secret-invasion-avengers-before-secret-invasion', 880, 3984, 'civil-war-avengers'],
+  ]);
+  assert.equal(side.items.length, 16);
+  assert.equal(side.items.some(({ issueId }) => issueId === 21001 || issueId === 3984), false);
+  for (const [id, after, issueId] of placed) {
+    const payload = await read(`${id.replaceAll('-', '_')}.json`);
+    const parent = await read('civil_war_to_secret_invasion.json');
+    const at = payload.items.findIndex((item) => item.issueId === issueId);
+    assert.equal(payload.items.filter((item) => item.issueId === issueId).length, 1);
+    assert.equal(payload.items[at - 1].issueId, parent.items[after - 1].issueId);
+  }
+});
+
 test('the shipped bridge storylines hold all 903 positions and every reused reading holds its comics', async () => {
   const read = async (path) => JSON.parse(await readFile(new URL(`../src/data/${path}`, import.meta.url), 'utf8'));
   const [manifest, catalog, parentPayload] = await Promise.all([

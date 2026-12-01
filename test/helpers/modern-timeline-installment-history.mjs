@@ -5,6 +5,7 @@ import { compareIssueSets, issueIdsFromValue } from '../../scripts/lib/cbh-overl
 import { validateMappingDigest } from '../../scripts/lib/cbh-inventory.mjs';
 import { deriveSectionalPartMappings } from '../../scripts/lib/cbh-sectional-parts.mjs';
 import { sectionalStorylinePositions } from '../../scripts/lib/sectional-orders.mjs';
+import { avengersSideTrimId, beforeAvengersSideTrimIssueIds } from './avengers-side-history.mjs';
 
 export const installmentParentId = 'civil-war-to-secret-invasion';
 export const installmentPartIds = Object.freeze(Array.from({ length: 14 }, (_, index) =>
@@ -16,14 +17,16 @@ export const installmentSources = Object.freeze([
 ]);
 // #1594: the owner's named storylines that no existing reading already covers, in the guide's order,
 // with the size each was approved at. The other seven storylines are existing readings, counted there.
+// #1627 moves one comic from Civil War: The Avengers Side into each Avengers storyline, so those two
+// carry one more than the bridge positions they were approved from.
 export const installmentStorylines = Object.freeze([
-  ['iron-man-and-captain-america-after-civil-war', 35], ['avengers-after-civil-war', 49],
+  ['iron-man-and-captain-america-after-civil-war', 35], ['avengers-after-civil-war', 50],
   ['spider-man-after-civil-war', 22], ['street-level-heroes', 58], ['new-heroes-and-teams', 61],
   ['other-worlds-and-futures', 63], ['x-men-after-civil-war', 49], ['road-to-messiah-complex', 50],
   ['x-men-after-messiah-complex', 24], ['after-world-war-hulk', 65], ['daredevil-iron-fist-and-penance', 60],
   ['spider-man-brand-new-day', 46], ['fantastic-four-black-panther-and-silver-surfer', 39],
   ['teams-and-legends', 59], ['cosmic-heroes', 14], ['iron-man-and-captain-america-before-secret-invasion', 19],
-  ['other-worlds', 36], ['odd-ones-out', 42], ['avengers-before-secret-invasion', 17],
+  ['other-worlds', 36], ['odd-ones-out', 42], ['avengers-before-secret-invasion', 18],
 ].map(([slug, size]) => Object.freeze({ id: `${installmentParentId}-${slug}`, slug, size })));
 export const installmentStorylineIds = Object.freeze(installmentStorylines.map(({ id }) => id));
 export const installmentVisibleIds = Object.freeze([
@@ -137,7 +140,17 @@ export async function assertInstallmentLaterPeer(candidateId, later, { json, can
     const own = sectionalStorylinePositions(guide)
       .find(({ listId }) => listId === later.orderId);
     assert.ok(own, `${later.orderId}: a storyline takes its positions from the signed parent guide.`);
-    keys = own.positions.map((position) => sourceKeys[position - 1]);
+    // An addition is approved by the list it left, so it must be the comic that list held at the
+    // recorded position before the trim.
+    const additions = own.entry.additions ?? [];
+    const lender = additions.length ? beforeAvengersSideTrimIssueIds(
+      issueIdsFromValue(await json(`src/data/${avengersSideTrimId.replaceAll('-', '_')}.json`))) : [];
+    keys = own.positions.flatMap((position) => [sourceKeys[position - 1],
+      ...additions.filter(({ after }) => after === position).map(({ issueId, from }) => {
+        assert.equal(from.listId, avengersSideTrimId, `${later.orderId}: an addition comes only from the trimmed list.`);
+        assert.equal(lender[from.position - 1], String(issueId), `${later.orderId}: comic ${issueId} must be the trimmed list's position ${from.position}.`);
+        return typeof sourceKeys[0] === 'number' ? issueId : String(issueId);
+      })]);
     assert.equal(keys.length, storyline.size);
     const payload = await json(`src/data/civil_war_to_secret_invasion_${storyline.slug.replaceAll('-', '_')}.json`);
     assert.deepEqual(issueIdsFromValue(payload), keys.map(String),

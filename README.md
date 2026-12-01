@@ -22,7 +22,7 @@ Your saved lists, progress and backups stay unchanged.
 
 An example with made-up progress:
 
-1. On **Home**, open **Modern Timeline** and add **Civil War: Avengers and Aftermath Reading Order** from
+1. On **Home**, open **Modern Timeline** and add **Civil War: The Avengers Side** from
    [Comic Book Herald's guide](https://www.comicbookherald.com/where-do-i-start-with-avengers-trade-collections/).
 2. With the first six comics marked read, **Civil War (2006) #7** is next.
 3. Choose Read. When a comic has a Marvel Comics app link, Read opens that link in the Marvel Comics

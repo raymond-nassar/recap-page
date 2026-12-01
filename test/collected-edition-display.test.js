@@ -490,7 +490,7 @@ test('returned links follow their verified list comics', () => {
       ['hoopla', 'https://www.hoopladigital.com/title/15183606'],
       ['libby', 'https://share.libbyapp.com/title/9227013'],
     ]],
-    ['civil-war-avengers', 'civil_war_avengers.json', 'mighty-avengers-v1-ultron', 1866, [1, 2, 3, 4, 5, 6], [
+    ['civil-war-to-secret-invasion-avengers-after-civil-war', 'civil_war_to_secret_invasion_avengers_after_civil_war.json', 'mighty-avengers-v1-ultron', 1866, [1, 2, 3, 4, 5, 6], [
       ['hoopla', 'https://www.hoopladigital.com/title/15183607'],
       ['libby', 'https://share.libbyapp.com/title/9192151'],
     ]],
@@ -731,8 +731,12 @@ test('the bundled projection preserves pilot relations and matches selected list
   assert.ok(editionEvidence.modification);
   const groups = {};
   for (const entry of editionEvidence.relations) (groups[entry.catalogId] ||= []).push(entry);
-  assert.equal(groups['civil-war-avengers'].filter((entry) => entry.editionId !== 'mighty-avengers-v1-ultron').length, 13);
-  assert.equal(groups['civil-war-avengers'].length, 19);
+  assert.equal(groups['civil-war-avengers'].length, 7);
+  // #1627 moved the Mighty Avengers and Thunderbolts comics to the storyline that now holds them.
+  assert.deepEqual(groups['civil-war-to-secret-invasion-avengers-after-civil-war'].map((entry) => [entry.editionId, Number(entry.number)]), [
+    ...[1, 2, 3, 4, 5, 6].map((number) => ['mighty-avengers-v1-ultron', number]),
+    ...[110, 111, 112, 113, 114, 115].map((number) => ['thunderbolts-ellis-v1-faith-in-monsters', number]),
+  ]);
   assert.equal(groups['nebula-reading-order'].length, 10);
   const expected = {
     'civil-war-essential': ['civil-war-2007-tpb', 1067, 1, 7],
@@ -767,7 +771,7 @@ test('the bundled projection preserves pilot relations and matches selected list
   };
   const lists = loadInputs().lists;
   assert.deepEqual(Object.keys(groups).sort(), [
-    'civil-war-avengers', 'nebula-reading-order', 'doomwar', 'x-men-regenesis', 'secret-invasion', 'spider-geddon',
+    'civil-war-avengers', 'civil-war-to-secret-invasion-avengers-after-civil-war', 'nebula-reading-order', 'doomwar', 'x-men-regenesis', 'secret-invasion', 'spider-geddon',
     'siege-dark-reign-prelude', 'chaos-war', 'axis', 'iron-man-2020', 'thor-best-of', 'loki-reading-order', ...Object.keys(expected),
   ].sort());
   for (const [listId, [book, series, first, last]] of Object.entries(expected)) {

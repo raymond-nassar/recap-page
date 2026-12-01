@@ -1919,8 +1919,8 @@
     "fp": "c8320ca66b9a1b3f",
     "head": "static func marvelComicsAppAddress(for url: URL) -> URL? {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:957-1066|0": {
-    "anchor": "scripts/vendor-orders.mjs:957-1066",
+  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:969-1078|0": {
+    "anchor": "scripts/vendor-orders.mjs:969-1078",
     "fp": "e4e5f0f2be96d284",
     "head": "// Lists we did not rebuild still have to appear in the catalog, so their entries are derived"
   },
@@ -5919,9 +5919,9 @@
     "fp": "3a6bffed9d7bfbb0",
     "head": "export function sortCatalog(lists) {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:20-146|0": {
-    "anchor": "test/helpers/current-reading-library.mjs:20-146",
-    "fp": "10683e8442ea5436",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:20-148|0": {
+    "anchor": "test/helpers/current-reading-library.mjs:20-148",
+    "fp": "7059be72bdbba93c",
     "head": "const { captureSha256, ...baseline } = JSON.parse(readFileSync("
   },
   "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:291-320|0": {
@@ -5989,8 +5989,8 @@
     "fp": "dbe332822758972a",
     "head": "if (row.identityEvidenceKind === 'owner-confirmed-identity') {"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/lib/owner-guide.mjs:882-904|0": {
-    "anchor": "scripts/lib/owner-guide.mjs:882-904",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/lib/owner-guide.mjs:898-920|0": {
+    "anchor": "scripts/lib/owner-guide.mjs:898-920",
     "fp": "ceccab946c09b48f",
     "head": "function ownerIdentityParts(identity) {"
   },
@@ -6004,8 +6004,8 @@
     "fp": "18d898560df689e1",
     "head": "const ownerConfirmed = entry.identityEvidenceKind === 'owner-confirmed-identity';"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:858-866|0": {
-    "anchor": "scripts/vendor-orders.mjs:858-866",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:870-878|0": {
+    "anchor": "scripts/vendor-orders.mjs:870-878",
     "fp": "5367a3cc2922eee9",
     "head": "const issueItems = entries.map((e) => {"
   },
@@ -6029,13 +6029,13 @@
     "fp": "ff9ba71742d8b8c0",
     "head": "\"chapterCount\": 78,"
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:19646-19783|0": {
-    "anchor": "src/data/catalog.json:19646-19783",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:19634-19771|0": {
+    "anchor": "src/data/catalog.json:19634-19771",
     "fp": "364a367730afd192",
     "head": "\"paths\": ["
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:11661-11712|0": {
-    "anchor": "src/data/curated-lists.json:11661-11712",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:11654-11705|0": {
+    "anchor": "src/data/curated-lists.json:11654-11705",
     "fp": "3cd2da980c5c514b",
     "head": "\"paths\": ["
   },

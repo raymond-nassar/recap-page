@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T01:52:28.222Z",
+  "generatedAt": "2026-12-01T09:20:13.755Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -3610,9 +3610,6 @@
       ],
       "tones": [
         "epic"
-      ],
-      "contains": [
-        "civil-war-to-secret-invasion-avengers-before-secret-invasion"
       ],
       "count": 700,
       "placeholderCount": 8,
@@ -14067,8 +14064,8 @@
     {
       "id": "civil-war-avengers",
       "file": "civil_war_avengers.json",
-      "name": "Civil War: Avengers and Aftermath Reading Order",
-      "description": "The Avengers grapple with superhuman registration as Civil War reaches their teammates and allies. Mark Millar's Civil War is paired with New Avengers, Young Avengers and Runaways, Warren Ellis's Thunderbolts, Mighty Avengers, the Initiative and the Illuminati.",
+      "name": "Civil War: The Avengers Side",
+      "description": "The Avengers grapple with superhuman registration as Civil War reaches their teammates and allies. Mark Millar's Civil War is paired with New Avengers, Young Avengers and Runaways.",
       "type": "event",
       "depth": "complete",
       "storylines": true,
@@ -14079,39 +14076,33 @@
         "epic"
       ],
       "writers": [
-        "Brian Michael Bendis"
+        "Mark Millar",
+        "Brian Michael Bendis",
+        "Zeb Wells"
       ],
       "contains": [
-        "civil-war-essential",
-        "civil-war-to-secret-invasion-avengers-before-secret-invasion"
+        "civil-war-essential"
       ],
-      "count": 83,
+      "count": 16,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
-      "collections": 12,
+      "collections": 3,
       "characters": [
         "Avengers",
         "Captain America",
         "Iron Man",
         "Spider-Man",
         "Luke Cage",
-        "Norman Osborn",
-        "Thunderbolts",
         "Young Avengers",
         "Runaways"
       ],
       "keywords": [
         "Civil War",
-        "The Initiative",
-        "Mighty Avengers",
-        "New Avengers",
-        "Illuminati",
-        "Thunderbolts",
-        "Warren Ellis"
+        "New Avengers"
       ],
       "group": "civil-war",
       "groupName": "Civil War",
-      "variant": "The Avengers path, through the war and past it",
+      "variant": "The Avengers path, through the war",
       "beginner": false,
       "timeline": 2006,
       "coverIssueId": 4216,
@@ -14122,7 +14113,7 @@
       "source": "https://www.comicbookherald.com/where-do-i-start-with-avengers-trade-collections/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-08-17T04:10:56.797Z"
+      "updatedAt": "2026-12-01T09:20:13.755Z"
     },
     {
       "id": "mcu-prep-visionquest",
@@ -15843,9 +15834,6 @@
       "writers": [
         "Chris Claremont"
       ],
-      "contains": [
-        "civil-war-to-secret-invasion-avengers-before-secret-invasion"
-      ],
       "count": 68,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -15921,7 +15909,7 @@
       "writers": [
         "Brian Michael Bendis"
       ],
-      "count": 49,
+      "count": 50,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 2,
@@ -15939,9 +15927,9 @@
       "variant": null,
       "beginner": false,
       "timeline": 2007,
-      "coverIssueId": 5413,
+      "coverIssueId": 21001,
       "cover": {
-        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/4f7effdc01f82",
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/4d24eb19eb913",
         "ext": "jpg"
       },
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-comics-from-civil-war-to-secret-invasion/",
@@ -16494,7 +16482,7 @@
       "description": "The Avengers and the Illuminati find the first signs of the Skrull invasion.",
       "type": "era",
       "depth": "selected",
-      "count": 17,
+      "count": 18,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
@@ -16508,9 +16496,9 @@
       "variant": null,
       "beginner": false,
       "timeline": 2007,
-      "coverIssueId": 5723,
+      "coverIssueId": 3984,
       "cover": {
-        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/570e6223be57c",
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/55ba3e95d3a92",
         "ext": "jpg"
       },
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-comics-from-civil-war-to-secret-invasion/",

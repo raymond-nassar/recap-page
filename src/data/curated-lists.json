@@ -9102,8 +9102,8 @@
     {
       "id": "civil-war-avengers",
       "storylines": true,
-      "name": "Civil War: Avengers and Aftermath Reading Order",
-      "description": "The Avengers grapple with superhuman registration as Civil War reaches their teammates and allies. Mark Millar's Civil War is paired with New Avengers, Young Avengers and Runaways, Warren Ellis's Thunderbolts, Mighty Avengers, the Initiative and the Illuminati.",
+      "name": "Civil War: The Avengers Side",
+      "description": "The Avengers grapple with superhuman registration as Civil War reaches their teammates and allies. Mark Millar's Civil War is paired with New Avengers, Young Avengers and Runaways.",
       "type": "event",
       "depth": "complete",
       "storyTypes": [
@@ -9115,7 +9115,7 @@
       "beginner": false,
       "group": "civil-war",
       "groupName": "Civil War",
-      "variant": "The Avengers path, through the war and past it",
+      "variant": "The Avengers path, through the war",
       "sourceFile": "civil-war-avengers.md",
       "sourcePage": "https://www.comicbookherald.com/where-do-i-start-with-avengers-trade-collections/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -9127,21 +9127,14 @@
         "Iron Man",
         "Spider-Man",
         "Luke Cage",
-        "Norman Osborn",
-        "Thunderbolts",
         "Young Avengers",
         "Runaways"
       ],
       "keywords": [
         "Civil War",
-        "The Initiative",
-        "Mighty Avengers",
-        "New Avengers",
-        "Illuminati",
-        "Thunderbolts",
-        "Warren Ellis"
+        "New Avengers"
       ],
-      "expect": 83,
+      "expect": 16,
       "timeline": 2006
     },
     {
@@ -11762,6 +11755,17 @@
               115,
               139
             ]
+          ],
+          "additions": [
+            {
+              "after": 69,
+              "issueId": 21001,
+              "from": {
+                "listId": "civil-war-avengers",
+                "position": 64
+              },
+              "detailsFrom": "nick-fury-reading-order"
+            }
           ]
         },
         {
@@ -12231,6 +12235,17 @@
               899,
               903
             ]
+          ],
+          "additions": [
+            {
+              "after": 880,
+              "issueId": 3984,
+              "from": {
+                "listId": "civil-war-avengers",
+                "position": 78
+              },
+              "detailsFrom": "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide"
+            }
           ]
         }
       ],

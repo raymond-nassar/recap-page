@@ -137,7 +137,7 @@ test('returned Secret Invasion books and Second Semester retain original-series 
 test('returned notes-tier books name the independently indexed list series', () => {
   const data = inputs();
   for (const [id, listId, seriesId, sourceId, sourceName, appName] of [
-    ['mighty-avengers-v1-ultron', 'civil-war-avengers', 1866, 22524, 'The Mighty Avengers', 'The Mighty Avengers (2007 - 2010)'],
+    ['mighty-avengers-v1-ultron', 'civil-war-to-secret-invasion-avengers-after-civil-war', 1866, 22524, 'The Mighty Avengers', 'The Mighty Avengers (2007 - 2010)'],
     ['siege-mighty-avengers', 'siege-dark-reign-prelude', 1866, 22524, 'The Mighty Avengers', 'The Mighty Avengers (2007 - 2010)'],
     ['chaos-war-2011-tpb', 'chaos-war', 11854, 52641, 'Chaos War', 'Chaos War (2010 - 2011)'],
     ['xtreme-xmen-v3-schism', 'marvel-knights-to-planet-x-37', 646, 10197, 'X-Treme X-Men', 'X-Treme X-Men (2001 - 2004)'],
@@ -844,8 +844,8 @@ test('approved crosswalk data cannot silently lose a required entry', () => {
 test('pilot coverage records the hard cases', () => {
   const lists = Object.fromEntries(build(inputs())['gcd-editions.json'].coverage.map((list) => [list.listId, list]));
   const kinds = (id) => lists[id].findings.map((finding) => finding.kind);
-  assert.equal(lists.civil_war_avengers.verifiedRows, 13);
-  assert.equal(lists.civil_war_avengers.verifiedWithConflictsRows, 5);
+  assert.equal(lists.civil_war_avengers.verifiedRows, 7);
+  assert.equal(lists.civil_war_avengers.verifiedWithConflictsRows, 0);
   assert.equal(lists.avengers_doomsday_secret_wars.verifiedRows, 0);
   assert.ok(kinds('nebula_reading_order').includes('partial-selection'));
   assert.ok(kinds('avengers_doomsday_secret_wars').includes('overlap'));

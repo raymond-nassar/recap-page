@@ -24,7 +24,7 @@
     { "listId": "secret-invasion", "file": "src/data/secret_invasion.json", "editions": ["secret-invasion-front-line", "secret-invasion-fantastic-four", "secret-invasion-x-men"] },
     { "listId": "civil-war-essential", "file": "src/data/civil_war_essential.json", "editions": ["civil-war-2007-tpb"] },
     { "listId": "civil-war", "file": "src/data/civil_war.json", "editions": ["civil-war-2007-tpb"] },
-    { "listId": "civil-war-avengers", "file": "src/data/civil_war_avengers.json", "editions": ["mighty-avengers-v1-ultron"] },
+    { "listId": "civil-war-to-secret-invasion-avengers-after-civil-war", "file": "src/data/civil_war_to_secret_invasion_avengers_after_civil_war.json", "editions": ["mighty-avengers-v1-ultron", "thunderbolts-ellis-v1-faith-in-monsters", "thunderbolts-ellis-v2-caged-angels"] },
     { "listId": "siege-dark-reign-prelude", "file": "src/data/siege_dark_reign_prelude.json", "editions": ["siege-mighty-avengers", "mighty-avengers-earths-mightiest", "thunderbolts-burning-down-the-house"] },
     { "listId": "chaos-war", "file": "src/data/chaos_war.json", "editions": ["chaos-war-2011-tpb"] },
     { "listId": "marvel-knights-to-planet-x-37", "file": "src/data/marvel_knights_to_planet_x_37.json", "editions": ["xtreme-xmen-v3-schism"] },

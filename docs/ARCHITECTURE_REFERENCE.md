@@ -202,7 +202,7 @@ flowchart TD
 
 Targeted vendoring reuses pinned payloads for skipped orders, derives the full catalog, then writes
 the complete output batch atomically, including `catalog.json` and generated overlap artifacts,
-at `scripts/vendor-orders.mjs:957-1066`. Runtime shares the same-origin catalog load and permits
+at `scripts/vendor-orders.mjs:969-1078`. Runtime shares the same-origin catalog load and permits
 an explicit retry at `src/js/main.js:2441-2460`, independently of the metadata service.
 
 Series and creator names are searched in vendored indexes. Browsing a matching name pages its comics

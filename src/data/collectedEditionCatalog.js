@@ -33,10 +33,6 @@ export const editionCatalog = {
         }
       ]
     },
-    "thunderbolts-ellis-v1-faith-in-monsters": {
-      "title": "Thunderbolts Vol. 1: Faith in Monsters",
-      "destinations": []
-    },
     "asgardians-v1-the-infinity-armada": {
       "title": "Asgardians of the Galaxy Vol. 1: The Infinity Armada",
       "destinations": [
@@ -273,6 +269,10 @@ export const editionCatalog = {
           "confirmedBy": "owner"
         }
       ]
+    },
+    "thunderbolts-ellis-v1-faith-in-monsters": {
+      "title": "Thunderbolts Vol. 1: Faith in Monsters",
+      "destinations": []
     },
     "siege-mighty-avengers": {
       "title": "Siege: Mighty Avengers",

@@ -92,78 +92,6 @@ export const editionEvidence = {
       "checkedAt": "2026-11-10T19:33:07.305Z"
     },
     {
-      "catalogId": "civil-war-avengers",
-      "editionId": "thunderbolts-ellis-v1-faith-in-monsters",
-      "issueId": 5812,
-      "seriesId": 18527,
-      "number": "110",
-      "status": "verified",
-      "portion": "full",
-      "conflicts": [],
-      "source": "https://www.comics.org/api/issue/854274/?format=json",
-      "checkedAt": "2026-11-10T19:33:38.953Z"
-    },
-    {
-      "catalogId": "civil-war-avengers",
-      "editionId": "thunderbolts-ellis-v1-faith-in-monsters",
-      "issueId": 5965,
-      "seriesId": 18527,
-      "number": "111",
-      "status": "verified",
-      "portion": "full",
-      "conflicts": [],
-      "source": "https://www.comics.org/api/issue/854274/?format=json",
-      "checkedAt": "2026-11-10T19:33:38.953Z"
-    },
-    {
-      "catalogId": "civil-war-avengers",
-      "editionId": "thunderbolts-ellis-v1-faith-in-monsters",
-      "issueId": 6121,
-      "seriesId": 18527,
-      "number": "112",
-      "status": "verified",
-      "portion": "full",
-      "conflicts": [],
-      "source": "https://www.comics.org/api/issue/854274/?format=json",
-      "checkedAt": "2026-11-10T19:33:38.953Z"
-    },
-    {
-      "catalogId": "civil-war-avengers",
-      "editionId": "thunderbolts-ellis-v1-faith-in-monsters",
-      "issueId": 6262,
-      "seriesId": 18527,
-      "number": "113",
-      "status": "verified",
-      "portion": "full",
-      "conflicts": [],
-      "source": "https://www.comics.org/api/issue/854274/?format=json",
-      "checkedAt": "2026-11-10T19:33:38.953Z"
-    },
-    {
-      "catalogId": "civil-war-avengers",
-      "editionId": "thunderbolts-ellis-v1-faith-in-monsters",
-      "issueId": 13439,
-      "seriesId": 18527,
-      "number": "114",
-      "status": "verified",
-      "portion": "full",
-      "conflicts": [],
-      "source": "https://www.comics.org/api/issue/854274/?format=json",
-      "checkedAt": "2026-11-10T19:33:38.953Z"
-    },
-    {
-      "catalogId": "civil-war-avengers",
-      "editionId": "thunderbolts-ellis-v1-faith-in-monsters",
-      "issueId": 15820,
-      "seriesId": 18527,
-      "number": "115",
-      "status": "verified",
-      "portion": "full",
-      "conflicts": [],
-      "source": "https://www.comics.org/api/issue/854274/?format=json",
-      "checkedAt": "2026-11-10T19:33:38.953Z"
-    },
-    {
       "catalogId": "nebula-reading-order",
       "editionId": "asgardians-v1-the-infinity-armada",
       "issueId": 71308,
@@ -1604,7 +1532,7 @@ export const editionEvidence = {
       "checkedAt": "2026-11-10T19:33:07.305Z"
     },
     {
-      "catalogId": "civil-war-avengers",
+      "catalogId": "civil-war-to-secret-invasion-avengers-after-civil-war",
       "editionId": "mighty-avengers-v1-ultron",
       "issueId": 6097,
       "seriesId": 1866,
@@ -1616,7 +1544,7 @@ export const editionEvidence = {
       "checkedAt": "2026-11-13T14:16:44.328Z"
     },
     {
-      "catalogId": "civil-war-avengers",
+      "catalogId": "civil-war-to-secret-invasion-avengers-after-civil-war",
       "editionId": "mighty-avengers-v1-ultron",
       "issueId": 6301,
       "seriesId": 1866,
@@ -1628,7 +1556,7 @@ export const editionEvidence = {
       "checkedAt": "2026-11-13T14:16:44.328Z"
     },
     {
-      "catalogId": "civil-war-avengers",
+      "catalogId": "civil-war-to-secret-invasion-avengers-after-civil-war",
       "editionId": "mighty-avengers-v1-ultron",
       "issueId": 13477,
       "seriesId": 1866,
@@ -1640,7 +1568,7 @@ export const editionEvidence = {
       "checkedAt": "2026-11-13T14:16:44.328Z"
     },
     {
-      "catalogId": "civil-war-avengers",
+      "catalogId": "civil-war-to-secret-invasion-avengers-after-civil-war",
       "editionId": "mighty-avengers-v1-ultron",
       "issueId": 15855,
       "seriesId": 1866,
@@ -1652,7 +1580,7 @@ export const editionEvidence = {
       "checkedAt": "2026-11-13T14:16:44.328Z"
     },
     {
-      "catalogId": "civil-war-avengers",
+      "catalogId": "civil-war-to-secret-invasion-avengers-after-civil-war",
       "editionId": "mighty-avengers-v1-ultron",
       "issueId": 15965,
       "seriesId": 1866,
@@ -1664,7 +1592,7 @@ export const editionEvidence = {
       "checkedAt": "2026-11-13T14:16:44.328Z"
     },
     {
-      "catalogId": "civil-war-avengers",
+      "catalogId": "civil-war-to-secret-invasion-avengers-after-civil-war",
       "editionId": "mighty-avengers-v1-ultron",
       "issueId": 16519,
       "seriesId": 1866,
@@ -1674,6 +1602,78 @@ export const editionEvidence = {
       "conflicts": [],
       "source": "https://www.comics.org/api/issue/851244/?format=json",
       "checkedAt": "2026-11-13T14:16:44.328Z"
+    },
+    {
+      "catalogId": "civil-war-to-secret-invasion-avengers-after-civil-war",
+      "editionId": "thunderbolts-ellis-v1-faith-in-monsters",
+      "issueId": 5812,
+      "seriesId": 18527,
+      "number": "110",
+      "status": "verified",
+      "portion": "full",
+      "conflicts": [],
+      "source": "https://www.comics.org/api/issue/854274/?format=json",
+      "checkedAt": "2026-11-10T19:33:38.953Z"
+    },
+    {
+      "catalogId": "civil-war-to-secret-invasion-avengers-after-civil-war",
+      "editionId": "thunderbolts-ellis-v1-faith-in-monsters",
+      "issueId": 5965,
+      "seriesId": 18527,
+      "number": "111",
+      "status": "verified",
+      "portion": "full",
+      "conflicts": [],
+      "source": "https://www.comics.org/api/issue/854274/?format=json",
+      "checkedAt": "2026-11-10T19:33:38.953Z"
+    },
+    {
+      "catalogId": "civil-war-to-secret-invasion-avengers-after-civil-war",
+      "editionId": "thunderbolts-ellis-v1-faith-in-monsters",
+      "issueId": 6121,
+      "seriesId": 18527,
+      "number": "112",
+      "status": "verified",
+      "portion": "full",
+      "conflicts": [],
+      "source": "https://www.comics.org/api/issue/854274/?format=json",
+      "checkedAt": "2026-11-10T19:33:38.953Z"
+    },
+    {
+      "catalogId": "civil-war-to-secret-invasion-avengers-after-civil-war",
+      "editionId": "thunderbolts-ellis-v1-faith-in-monsters",
+      "issueId": 6262,
+      "seriesId": 18527,
+      "number": "113",
+      "status": "verified",
+      "portion": "full",
+      "conflicts": [],
+      "source": "https://www.comics.org/api/issue/854274/?format=json",
+      "checkedAt": "2026-11-10T19:33:38.953Z"
+    },
+    {
+      "catalogId": "civil-war-to-secret-invasion-avengers-after-civil-war",
+      "editionId": "thunderbolts-ellis-v1-faith-in-monsters",
+      "issueId": 13439,
+      "seriesId": 18527,
+      "number": "114",
+      "status": "verified",
+      "portion": "full",
+      "conflicts": [],
+      "source": "https://www.comics.org/api/issue/854274/?format=json",
+      "checkedAt": "2026-11-10T19:33:38.953Z"
+    },
+    {
+      "catalogId": "civil-war-to-secret-invasion-avengers-after-civil-war",
+      "editionId": "thunderbolts-ellis-v1-faith-in-monsters",
+      "issueId": 15820,
+      "seriesId": 18527,
+      "number": "115",
+      "status": "verified",
+      "portion": "full",
+      "conflicts": [],
+      "source": "https://www.comics.org/api/issue/854274/?format=json",
+      "checkedAt": "2026-11-10T19:33:38.953Z"
     },
     {
       "catalogId": "siege-dark-reign-prelude",
@@ -3160,16 +3160,22 @@ export const editionEvidence = {
       "libby": 7
     },
     "civil-war-avengers": {
-      "positions": 83,
-      "either": 13,
-      "hoopla": 13,
-      "libby": 13
+      "positions": 16,
+      "either": 7,
+      "hoopla": 7,
+      "libby": 7
     },
     "civil-war-essential": {
       "positions": 7,
       "either": 7,
       "hoopla": 7,
       "libby": 7
+    },
+    "civil-war-to-secret-invasion-avengers-after-civil-war": {
+      "positions": 50,
+      "either": 6,
+      "hoopla": 6,
+      "libby": 6
     },
     "doomwar": {
       "positions": 6,

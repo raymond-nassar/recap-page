@@ -48,6 +48,7 @@ const THUNDERBOLTS_MISMATCH = Object.freeze({
 });
 const hash = (value) => createHash('sha256').update(value).digest('hex');
 const RETIREMENT_RECORD = 'scripts/data/curated-source-ledgers/xmen-era-retirement.json';
+const TRIM_RECORD = 'scripts/data/trimmed-guides.json';
 
 // Overlaps with retired guides, recomputed from the exact payload bytes the signed retirement record
 // pins. A guide still in the manifest is compared as a live peer instead, which is how a manifest from
@@ -66,6 +67,21 @@ function retiredOrderComparisons(record, inputs, root, manifest, candidateIds) {
   });
   return new Map(buildComparisonReport({ candidateIds, orders }).comparisons
     .map((comparison) => [comparison.orderId, comparison]));
+}
+// A trimmed guide keeps its first positions and hands the rest to other lists, so an overlap sealed
+// before the trim is reproduced against the recorded fuller list, never waved through.
+function trimmedOrderComparisons(record, inputs, root, manifest, candidateIds) {
+  const listed = new Map(manifest.lists.map((entry) => [entry.id, entry]));
+  return new Map(record.trims.filter(({ id }) => listed.has(id)).map(({ id, keptCount, removed, priorIssueIdsSha256 }) => {
+    const kept = issueIdsFromValue(inputs.json(path.join(root, 'src', 'data', listed.get(id).out)));
+    assert.equal(kept.length, keptCount, `Trimmed guide ${id} no longer holds exactly its kept positions.`);
+    removed.forEach(({ position }, at) => assert.equal(position, keptCount + at + 1,
+      `Trimmed guide ${id} must record every removed position in order.`));
+    const prior = [...kept, ...removed.map(({ issueId }) => String(issueId))];
+    assert.equal(hash(JSON.stringify(prior)), priorIssueIdsSha256,
+      `Trimmed guide ${id} does not reproduce its recorded fuller list.`);
+    return [id, buildComparisonReport({ candidateIds, orders: [{ orderId: id, issueIds: prior }] }).comparisons[0]];
+  }));
 }
 const jsonText = (value) => `${JSON.stringify(value, null, 2)}\n`;
 const same = (left, right, reason) => assert.equal(canonicalJson(left), canonicalJson(right), reason);
@@ -1111,7 +1127,14 @@ function assertLaterCbhStorylineReciprocal(current, entry, { registeredId, story
   assert.ok(match, `${registeredId} is not a storyline of ${parent.id}.`);
   const parentKeys = selectedIssueIds(parent).map(String);
   assert.equal(parentKeys.length, guide.layout.positionCount, `${parent.id} does not cover its source span.`);
-  const keys = match.positions.map((at) => parentKeys[at - 1]);
+  // A comic taken from another list (#1594, B1) sits straight after its recorded position. The parent
+  // never approved it, so an overlap on it has no authority here and must get its own review.
+  const additions = match.entry.additions ?? [];
+  const added = new Set(additions.map(({ issueId }) => String(issueId)));
+  assert.ok(!entry.sharedIds.some((id) => added.has(String(id))),
+    `${registeredId} shares a comic it took from another list, which needs its own review.`);
+  const keys = match.positions.flatMap((at) => [parentKeys[at - 1],
+    ...additions.filter(({ after }) => after === at).map(({ issueId }) => String(issueId))]);
   assert.deepEqual(payloadIds.map(String), keys, `${registeredId} publishes comics other than its source positions.`);
   const keySet = new Set(keys);
   const shared = parentReciprocal.sharedIds.map(String).filter((id) => keySet.has(id));
@@ -1176,7 +1199,7 @@ function assertLaterCuratedReciprocal(current, entry, ledger) {
 
 export function assertRelationshipReportExtension(
   previous, current, laterGuides = [], laterCbhGuides = [], laterCuratedGuides = [],
-  retiredComparisons = new Map(),
+  retiredComparisons = new Map(), trimmedComparisons = new Map(),
 ) {
   for (const field of [
     'candidateId', 'packetDigest', 'mappingDigest', 'peerDigests', 'sourceCounts', 'candidateCount',
@@ -1197,7 +1220,16 @@ export function assertRelationshipReportExtension(
         `Retired guide ${comparison.orderId} no longer reproduces its approved overlap.`);
       continue;
     }
-    assert.equal(canonicalJson(currentById.get(comparison.orderId)), canonicalJson(comparison),
+    const live = currentById.get(comparison.orderId);
+    if (live && trimmedComparisons.has(comparison.orderId) && canonicalJson(live) !== canonicalJson(comparison)) {
+      assert.equal(canonicalJson(trimmedComparisons.get(comparison.orderId)), canonicalJson(comparison),
+        `Trimmed guide ${comparison.orderId} no longer reproduces its approved overlap.`);
+      const sealed = new Set(comparison.sharedIds.map(String));
+      assert.ok(live.sharedIds.every((id) => sealed.has(String(id))),
+        `A trim cannot add overlap with ${comparison.orderId}.`);
+      continue;
+    }
+    assert.equal(canonicalJson(live), canonicalJson(comparison),
       `Current relationship report changed approved overlap with ${comparison.orderId}.`);
   }
   const previousIds = new Set(previous.comparisons.map((entry) => entry.orderId));
@@ -1334,6 +1366,8 @@ async function buildOwnerGuideIdentityUpdate(request, { root = ROOT } = {}) {
     ? JSON.parse(await readFile(retirementFile, 'utf8')) : null;
   const retiredPayloadPaths = (retirementForPaths?.originalPayloads ?? [])
     .map(({ path: file }) => path.join(root, ...file.split('/')));
+  const trimFile = path.join(root, ...TRIM_RECORD.split('/'));
+  const hasTrims = await exists(trimFile);
   const payloadFile = path.join(root, 'src', 'data', `${request.id.replaceAll('-', '_')}.json`);
   const thunderboltsSourcePath = path.join(root, 'scripts', 'data', 'mcu-prep-thunderbolts-source.json');
   const inputPaths = [
@@ -1347,6 +1381,7 @@ async function buildOwnerGuideIdentityUpdate(request, { root = ROOT } = {}) {
     ])],
     ...laterCuratedPaths.map(({ ledger }) => ledger),
     ...(retirementForPaths ? [retirementFile, ...retiredPayloadPaths] : []),
+    ...(hasTrims ? [trimFile] : []),
     ...currentLibrary.descriptors.map((entry) => path.join(root, 'src', 'data', entry.file)),
   ];
   const inputs = await readPublicationInputs({ root, paths: inputPaths });
@@ -1441,6 +1476,8 @@ async function buildOwnerGuideIdentityUpdate(request, { root = ROOT } = {}) {
     registeredId: entry.id, ledger: inputs.json(entry.ledger),
   })), retirementForPaths ? retiredOrderComparisons(
     inputs.json(retirementFile), inputs, root, manifest, mapping.rows.map((row) => row.selectedIssueId),
+  ) : new Map(), hasTrims ? trimmedOrderComparisons(
+    inputs.json(trimFile), inputs, root, manifest, mapping.rows.map((row) => row.selectedIssueId),
   ) : new Map());
 
   const gapByPosition = new Map((packet.sourceGaps ?? []).map((gap) => [gap.sourcePosition, gap]));
