@@ -6059,14 +6059,14 @@
     "fp": "fcca1b9ce2478dad",
     "head": "Comic, series, and creator metadata comes from the community"
   },
-  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:223-250|0": {
-    "anchor": "scripts/marvel-comics-app-links.mjs:223-250",
-    "fp": "f8ca2fe4fd2a3be5",
+  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:225-254|0": {
+    "anchor": "scripts/marvel-comics-app-links.mjs:225-254",
+    "fp": "22883d716899bf33",
     "head": "export function importNewCatalog(input, muInput, items, rows) {"
   },
-  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:386-445|0": {
-    "anchor": "scripts/marvel-comics-app-links.mjs:386-445",
-    "fp": "bc70fab174827f3f",
+  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:397-464|0": {
+    "anchor": "scripts/marvel-comics-app-links.mjs:397-464",
+    "fp": "8ce0d62ef8c0eeb3",
     "head": "export function buildMuModule(input, items, viewerLinks) {"
   },
   "docs/MAINTAINING.md|refresh-comic-reading-links|src/js/lib/marvelComicsApp.js:8-24|0": {

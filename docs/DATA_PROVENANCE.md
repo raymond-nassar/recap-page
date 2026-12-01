@@ -4261,11 +4261,26 @@ Later reading-list deliveries repeat the same offline matching with
 `--import <private-export.csv> --new-catalog`, after rebuilding the catalog, as described in
 [the maintainer workflow](MAINTAINING.md#refresh-comic-reading-links). The command verifies this
 file's pinned SHA-256, applies the original exact title, issue-number and on-sale-year rules
-against the entire catalog, and imports only newly added identities. It preserves all earlier
+against the entire catalog, and imports only identities without a verified viewer. It preserves all earlier
 viewer selections, approved fallback numbers and exclusions. New comics without a unique exact
 match stay without a new app link and are recorded separately from approved fallbacks, so a catalog
 addition cannot silently acquire an unapproved Marvel issue-number address. Repeating the command
 does not copy the CSV or its unmatched source rows into the repository.
+
+#### Exact matches from Marvel details addresses
+
+The owner approved an additional offline match from existing Marvel issue-page slugs. The
+check compares the full slug with the export's explicitly dated series title and issue number,
+without aliases, publication-year guesses, or reuse of the number in the Marvel URL. Multiple
+identities or viewers, conflicting metadata, and Find-only holds do not gain a link. Repeated
+appearances of the same identity count once, but contradictory appearances can block a match.
+
+The pass selected 738 direct viewers, including Ultimate X-Men (2024) #21. The selected input
+marks these `details-slug`; the export credit and digest above are unchanged. Marvel Graphic
+Novel (1982) #1, catalog ID 43439, stayed unlinked because its recorded sale date conflicts with
+the candidate. No requests were made to expand the match source. The link table changed; comic
+identities, reading-list positions, saved data and availability did not. A verified address
+does not establish subscription availability or a native app handoff.
 
 ## Ultimate Marvel introduction: Team-Up #9
 
