@@ -79,12 +79,13 @@ export const readingListChoices = {
     await page.waitForSelector('#catalog-results .catalog-card');
     const first = await page.$$eval('#catalog-results .catalog-card',
       (cards) => cards.map((card) => card.dataset.placement ?? card.dataset.story));
-    t.check('the timeline keeps the event variants distinct alongside the shared Secret Wars placement',
-      first.length === eligibleEvents.length + 1 && first.includes('placement:secret-wars-2015')
-      && eligibleEvents.every((id) => first.includes(`list:${id}`)), JSON.stringify(first));
+    const timelineEvents = eligibleEvents.filter((id) => !id.endsWith('-essential'));
+    t.check('the timeline keeps the full event variants distinct and shows no Secret Wars chooser or main-series-only list',
+      first.length === timelineEvents.length && timelineEvents.every((id) => first.includes(`list:${id}`)),
+      JSON.stringify(first));
 
     for (const [surface, expected] of [
-      ['catalog', 7], ['genres', expectedGenres.size], ['spotlights', 2], ['age-event-era', 7], ['marvel-on-screen', 1],
+      ['catalog', timelineEvents.length], ['genres', expectedGenres.size], ['spotlights', 2], ['age-event-era', 7], ['marvel-on-screen', 1],
     ]) {
       await page.goto(`${page.__origin}/#/${surface}${surface === 'genres' ? '?type=political' : ''}`, { waitUntil: 'load' });
       await page.waitForSelector(`#${surface}-results .catalog-card`);

@@ -6438,7 +6438,7 @@ const SCENARIOS = [
       t.check("the Doom to Armageddon era shows the approved order without Hell's Angel",
         JSON.stringify(timeline.latestEra.cards) === JSON.stringify([
           'list:captain-america-2025-our-secret-wars', 'list:one-world-under-doom',
-          'list:captain-america-2025-dooms-shadow', 'list:avengers-armageddon',
+          'list:avengers-armageddon',
         ])
         && !timeline.hellsAngel,
         JSON.stringify(timeline.latestEra));
@@ -20845,15 +20845,15 @@ SCENARIOS.push(
           civilWar.every((id) => searched.includes(id)) && new Set(searched).size === searched.length,
           JSON.stringify(searched));
         if (!civilWar.every((id) => searched.includes(id))) return;
-        const actual = ACTUAL_CATALOG.lists.find((list) => list.id === 'civil-war-essential');
-        await click(page, '#genres-results [data-story="list:civil-war-essential"] [data-act="preview"]');
+        const actual = ACTUAL_CATALOG.lists.find((list) => list.id === 'civil-war');
+        await click(page, '#genres-results [data-story="list:civil-war"] [data-act="preview"]');
         await page.waitForFunction(() => document.querySelector('#preview')?.open === true);
         await click(page, '#preview-add [data-act="main"]');
         await page.waitForFunction(() => {
           const raw = localStorage.getItem('mrt.state.v2');
           if (raw === null) return false;
           return Object.values(JSON.parse(raw).lists)
-            .some((list) => list.catalogId === 'civil-war-essential');
+            .some((list) => list.catalogId === 'civil-war');
         });
         const savedId = await page.evaluate(() => {
           const dialog = document.querySelector('#preview');
@@ -20862,14 +20862,14 @@ SCENARIOS.push(
           dialog.addEventListener('close', observation.listener, { once: true });
           window.__ux08Close = observation;
           return Object.values(JSON.parse(localStorage.getItem('mrt.state.v2')).lists)
-            .find((list) => list.catalogId === 'civil-war-essential').id;
+            .find((list) => list.catalogId === 'civil-war').id;
         });
         const href = formatRoute({ view: 'read', listId: savedId });
         try {
           await click(page, '#preview-close');
           await page.waitForFunction((expected) => window.__ux08Close?.delivered
             && !document.querySelector('#preview')?.open
-            && document.querySelector('#genres-results a[data-key="civil-war-essential"]')?.getAttribute('href') === expected,
+            && document.querySelector('#genres-results a[data-key="civil-war"]')?.getAttribute('href') === expected,
           {}, href);
         } finally {
           await page.evaluate(() => {
@@ -20882,12 +20882,12 @@ SCENARIOS.push(
           const state = JSON.parse(localStorage.getItem('mrt.state.v2'));
           const saved = state.lists[id];
           return { catalogId: saved.catalogId, count: saved.itemIds.length,
-            href: document.querySelector('#genres-results a[data-key="civil-war-essential"]')?.getAttribute('href') };
+            href: document.querySelector('#genres-results a[data-key="civil-war"]')?.getAttribute('href') };
         }, savedId);
         t.check('Preview save preserves the original catalog ID/count and the actual saved native destination',
           identity.catalogId === actual.id && identity.count === actual.count && identity.href === href,
           JSON.stringify(identity));
-        await click(page, '#genres-results a[data-key="civil-war-essential"]');
+        await click(page, '#genres-results a[data-key="civil-war"]');
         await page.waitForFunction((expected) => location.hash === expected, {}, href);
         t.check('saved Open names the actual reading subject',
           (await page.title()).includes(actual.name), await page.title());
@@ -20907,11 +20907,11 @@ SCENARIOS.push(
         await page.waitForSelector('#catalog-results .catalog-card');
         const reused = await page.evaluate((id) => {
           const state = JSON.parse(localStorage.getItem('mrt.state.v2'));
-          const anchor = document.querySelector('#catalog-results a[data-key="civil-war-essential"]');
+          const anchor = document.querySelector('#catalog-results a[data-key="civil-war"]');
           return { href: anchor?.getAttribute('href') ?? null, savedId: state.lists[id]?.id,
             itemIds: state.lists[id]?.itemIds, read: state.read, listOrder: state.listOrder,
             catalogId: state.lists[id]?.catalogId,
-            copies: Object.values(state.lists).filter((list) => list.catalogId === 'civil-war-essential').length };
+            copies: Object.values(state.lists).filter((list) => list.catalogId === 'civil-war').length };
         }, savedId);
         t.check('canonical Timeline reuses the exact saved native destination without reimport or progress changes',
           reused.href === href && reused.savedId === savedId && reused.copies === 1

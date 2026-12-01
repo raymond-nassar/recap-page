@@ -7,7 +7,7 @@ import { isDeepStrictEqual } from 'node:util';
 import { labelledName, labelWords, shownName } from '../src/js/lib/accname.js';
 import {
   catalogCoverUrl, catalogEntries, catalogEntryKey, defaultPath, eraSections, filterBySpotlightKind, firstSentence, groupCatalog,
-  modernTimelineFeaturedCard, modernTimelineLists, modernTimelinePlacements, parseCatalog, searchCatalog,
+  modernTimelineFeaturedCard, modernTimelineLists, parseCatalog, searchCatalog,
   shelfLists, sortSpotlightStories, sourceLabel, sourceLink, storyYear,
 } from '../src/js/lib/catalog.js';
 import { createEmptyState } from '../src/js/lib/model.js';
@@ -19,7 +19,7 @@ const AMAZING = 'amazing-spider-man-reading-order-modern-marvel-era';
 
 function timelineYearShape(catalog) {
   const lists = modernTimelineLists(catalog.lists);
-  const placements = [...modernTimelinePlacements(catalog.lists), ...(catalog.sectionalGroups ?? [])]
+  const placements = [...(catalog.sectionalGroups ?? [])]
     .map((placement) => ({ ...placement, lists: placement.options.map((option) => option.list) }));
   const placed = new Set(placements.flatMap((placement) => placement.lists.map((list) => list.id)));
   const sections = eraSections([
