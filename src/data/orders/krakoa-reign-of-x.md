@@ -96,7 +96,7 @@ The [source ledger](../../../scripts/data/curated-source-ledgers/krakoa-reign-of
 - [ ] [Excalibur (2019) #26 <!-- mrt:source-occurrence=194 -->](https://www.marvel.com/comics/issue/91518/excalibur_2019_26)
 - [ ] [Way of X (2021) #4 <!-- mrt:source-occurrence=195 -->](https://www.marvel.com/comics/issue/91779/way_of_x_2021_4)
 - [ ] [Way of X (2021) #5 <!-- mrt:source-occurrence=196 -->](https://www.marvel.com/comics/issue/91780/way_of_x_2021_5)
-- [ ] [X-Men: The Onslaught Revelation  (2021) #1 <!-- mrt:source-occurrence=197 -->](https://www.marvel.com/comics/issue/97163/x-men_the_onslaught_revelation_2021_1)
+- [ ] [X-Men: The Onslaught Revelation (2021) #1 <!-- mrt:source-occurrence=197 -->](https://www.marvel.com/comics/issue/97163/x-men_the_onslaught_revelation_2021_1)
 - [ ] [Marauders (2019) #24 <!-- mrt:source-occurrence=198 -->](https://www.marvel.com/comics/issue/90092/marauders_2019_24)
 - [ ] [Marauders (2019) #25 <!-- mrt:source-occurrence=199 -->](https://www.marvel.com/comics/issue/90093/marauders_2019_25)
 - [ ] [X-Men (2021) #3 <!-- mrt:source-occurrence=200 -->](https://www.marvel.com/comics/issue/91391/x-men_2021_3)
