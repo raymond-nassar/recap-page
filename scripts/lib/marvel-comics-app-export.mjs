@@ -1,3 +1,6 @@
+import { issuePageUrl } from '../../src/js/lib/issuePageUrl.js';
+import { taggedViewer } from '../../src/js/lib/marvelComicsAppUrl.js';
+
 // These are the title, number and year rules used for the owner's first offline export import.
 const HEADER = 'issue_id,series_id,series_title,title,issue_number,issue_sort,publication_date,url,sort_order';
 const normalTitle = (text) => String(text).toLowerCase().replace(/\u2019/g, "'")
@@ -60,7 +63,7 @@ export function parseExportCsv(text) {
   });
 }
 
-export function matchExportCsv(text, items) {
+export function matchExportCsv(text, items, occurrences = items) {
   const index = new Map();
   const seen = new Set();
   for (const item of items) {
@@ -69,7 +72,8 @@ export function matchExportCsv(text, items) {
     const k = key(seriesBase(item.seriesName), item.number);
     index.set(k, [...(index.get(k) ?? []), item]);
   }
-  return parseExportCsv(text).map((record) => {
+  const records = parseExportCsv(text);
+  const rows = records.map((record) => {
     const result = { status: 'unmatched', appLinks: [record.url] };
     const parsed = /^(.*?)\s*#\s*([^\s#]+)\s*$/.exec(`${seriesBase(record.series_title)} #${record.issue_number}`);
     if (!record.issue_number || !parsed) return result;
@@ -86,4 +90,67 @@ export function matchExportCsv(text, items) {
       ? { ...result, status: 'ambiguous', ambiguity: 'cover-year-shift', issueId: shifted[0].issueId }
       : result;
   });
+  addDetailsSlugMatches(records, rows, occurrences);
+  return rows;
+}
+
+const DETAILS_SLUG = /\/([a-z0-9][a-z0-9_-]*_\d{4}_(?:[1-9]\d*|0))\/?$/;
+const EXPORT_SERIES = /^([a-z0-9]+(?:[ -][a-z0-9]+)*) \((\d{4})(?:\s*-\s*(?:\d{4})?)?\)$/i;
+const ISSUE_NUMBER = /^(?:[1-9]\d*|0)$/;
+
+function addToSet(map, key, value) {
+  if (!map.has(key)) map.set(key, new Set());
+  map.get(key).add(value);
+}
+
+function addDetailsSlugMatches(records, rows, occurrences) {
+  const slugOwners = new Map();
+  const itemsById = new Map();
+  const tagged = new Set();
+  for (const item of occurrences) {
+    const viewer = taggedViewer(item);
+    if (viewer) tagged.add(viewer);
+    if (!Number.isSafeInteger(item.issueId) || item.issueId <= 0) continue;
+    if (!itemsById.has(item.issueId)) itemsById.set(item.issueId, { items: [], slugs: new Set() });
+    const evidence = itemsById.get(item.issueId);
+    evidence.items.push(item);
+    const slug = DETAILS_SLUG.exec(issuePageUrl(item.url, item.issueId) ?? '')?.[1];
+    if (!slug) continue;
+    evidence.slugs.add(slug);
+    addToSet(slugOwners, slug, item.issueId);
+  }
+
+  const exportRowsBySlug = new Map();
+  const exactViewers = new Map();
+  records.forEach((record, i) => {
+    const result = rows[i];
+    if (result.status === 'exact') addToSet(exactViewers, result.issueId, record.issue_id);
+    const series = EXPORT_SERIES.exec(record.series_title);
+    if (!series || !ISSUE_NUMBER.test(record.issue_number)) return;
+    const slug = `${series[1].toLowerCase().replaceAll(' ', '_')}_${series[2]}_${record.issue_number}`;
+    addToSet(exportRowsBySlug, slug, i);
+  });
+
+  for (const [slug, ids] of slugOwners) {
+    const hits = exportRowsBySlug.get(slug);
+    if (ids.size !== 1 || hits?.size !== 1) continue;
+    const [issueId] = ids;
+    const { items, slugs } = itemsById.get(issueId);
+    if (slugs.size !== 1) continue;
+    const [i] = hits;
+    const record = records[i];
+    const result = rows[i];
+    if (result.status === 'exact' || (result.status !== 'unmatched' && result.issueId !== issueId)
+      || exactViewers.has(issueId) || tagged.has(record.issue_id)) continue;
+    const exportYear = +record.publication_date.slice(-4);
+    // The volume year in a slug is not its sale year. A distant known sale date is still evidence
+    // against a match, such as a later edition cataloged under the original graphic novel slug.
+    const contradicts = items.some((item) => {
+      const year = /^(\d{4})/.exec(String(item.onSale ?? ''))?.[1];
+      return (year && Math.abs(+year - exportYear) > 1)
+        || (item.number != null && item.number !== '' && normalNumber(item.number) !== record.issue_number)
+        || item.variant || item.variantLabel;
+    });
+    if (!contradicts) rows[i] = { status: 'exact', issueId, appLinks: result.appLinks, match: 'details-slug' };
+  }
 }

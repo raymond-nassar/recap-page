@@ -3155,7 +3155,7 @@ The vendored item copies exactly those fields and adds `metadataSourceKind:
 owner-confirmed evidence kind, so the app still treats the comic as having no provider metadata and
 its availability stays unknown (constraints 6 and 7). The delivery contract holds every supplemented
 item to exactly what its mapping row records and every other owner-confirmed item to the old empty
-shape (`test/helpers/owner-delivery-contract.mjs:127-155`).
+shape (`test/helpers/owner-delivery-contract.mjs:128-156`).
 
 The app carries only the optional `identityEvidenceKind` marker in the existing normalized issue
 record so the reading view can distinguish an owner-confirmed identity from an ordinary missing
@@ -4261,11 +4261,26 @@ Later reading-list deliveries repeat the same offline matching with
 `--import <private-export.csv> --new-catalog`, after rebuilding the catalog, as described in
 [the maintainer workflow](MAINTAINING.md#refresh-comic-reading-links). The command verifies this
 file's pinned SHA-256, applies the original exact title, issue-number and on-sale-year rules
-against the entire catalog, and imports only newly added identities. It preserves all earlier
+against the entire catalog, and imports only identities without a verified viewer. It preserves all earlier
 viewer selections, approved fallback numbers and exclusions. New comics without a unique exact
 match stay without a new app link and are recorded separately from approved fallbacks, so a catalog
 addition cannot silently acquire an unapproved Marvel issue-number address. Repeating the command
 does not copy the CSV or its unmatched source rows into the repository.
+
+#### Exact matches from Marvel details addresses
+
+The owner approved an additional offline match from existing Marvel issue-page slugs. The
+check compares the full slug with the export's explicitly dated series title and issue number,
+without aliases, publication-year guesses, or reuse of the number in the Marvel URL. Multiple
+identities or viewers, conflicting metadata, and Find-only holds do not gain a link. Repeated
+appearances of the same identity count once, but contradictory appearances can block a match.
+
+The pass selected 738 direct viewers, including Ultimate X-Men (2024) #21. The selected input
+marks these `details-slug`; the export credit and digest above are unchanged. Marvel Graphic
+Novel (1982) #1, catalog ID 43439, stayed unlinked because its recorded sale date conflicts with
+the candidate. No requests were made to expand the match source. The link table changed; comic
+identities, reading-list positions, saved data and availability did not. A verified address
+does not establish subscription availability or a native app handoff.
 
 ## Ultimate Marvel introduction: Team-Up #9
 
@@ -4433,3 +4448,11 @@ stay intact; its derived active number list omits these four now-linked comics. 
 membership, positions 99 through 102, comic records, saved-data and backup formats, availability
 states and reader-launch behavior are unchanged. A direct link is not a claim of availability
 or evidence of an installed-app handoff.
+
+## Setup to Modern Timeline description
+
+[Issue #1596](https://github.com/raymond-nassar/recap-page/issues/1596) approves a story-focused
+description for this optional guide. The [copy revision](../scripts/data/setup-guide-description-revision.json)
+keeps the previous and approved sentences and verifies that the rest of the reading list is unchanged.
+Earlier reviews can recover the exact copy they saw without changing their approval records.
+The title, all 21 comics and their order, and existing saved notes and reading progress stay the same.

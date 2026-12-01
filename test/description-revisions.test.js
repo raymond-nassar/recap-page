@@ -52,6 +52,26 @@ test('the committed description revision record is sealed and matches published 
   }
 });
 
+test('Setup to Modern Timeline shows the approved story copy and replays its exact prior data', async () => {
+  const id = 'setup-to-modern-timeline';
+  const file = 'setup_to_modern_timeline.json';
+  const approved = "See superheroes through a photographer's eyes in Marvels, then meet the Sentry in his first adventures.";
+  const [manifest, catalog, source] = await Promise.all([
+    json('src/data/curated-lists.json'), json('src/data/catalog.json'), text(`src/data/${file}`),
+  ]);
+  const entry = manifest.lists.find((item) => item.id === id);
+  const card = catalog.lists.find((item) => item.id === id);
+  assert.equal(card.description, approved, 'featured card');
+  assert.equal(entry.description, approved, 'manifest');
+  assert.equal(JSON.parse(source).description, approved, 'preview and import payload');
+  assert.equal(digestCanonicalJson(descriptionRevisions.undoEntry(entry)),
+    '487ff58cf99b8cfd905735963019cce71daa0164da8f4c688dd33cfe33dd0ea5');
+  assert.equal(digestCanonicalJson(descriptionRevisions.undoEntry(card)),
+    'b462be369c294effbcf450c8d7f5ce1fbee036daaac512896c056bf706fd6066');
+  assert.equal(digestCanonicalJson(JSON.parse(descriptionRevisions.undoPayloadText(file, source))),
+    '65591a78ff28a1e99648099ff02e588e1698113e4fb2ce4466b4e6d89a42a286');
+});
+
 test('planning a revision changes only the manifest copy and the payload description header', async () => {
   const revisions = createDescriptionRevisions(await fixture());
   const manifest = await json('src/data/curated-lists.json');
