@@ -12,6 +12,14 @@ export const SECTIONAL_GUIDE_COPY = Object.freeze({
   linkFailed: "This list couldn't be opened. You can keep reading this guide.",
 });
 
+// Owner-approved reader copy, 2026-11-30 (#1594, C1), keyed by the list that holds the comics.
+// Do not paraphrase.
+export const READ_ELSEWHERE_COPY = Object.freeze({
+  axis: 'The next comics are in AXIS.',
+  'avengers-standoff': 'The next comics are in Avengers: Standoff.',
+  'civil-war-ii': 'The next comics are in Civil War II.',
+});
+
 function position(value, count, label) {
   if (!Number.isInteger(value) || value < 1 || value > count) {
     throw new Error(`${label} must be a source position from 1 to ${count}`);
@@ -161,10 +169,10 @@ export function sectionalCatalogGroups(groups, lists) {
   if (!Array.isArray(groups)) throw new Error('Invalid sectional guide catalog');
   const byId = new Map(lists.map((list) => [list.id, list]));
   const seen = new Set(byId.keys());
-  return groups.map(({ id, name, year, layout, parts }) => {
+  return groups.map(({ id, name, year, retired = false, storylines, layout, parts }) => {
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id ?? '') || seen.has(id)
       || typeof name !== 'string' || !name.trim() || !Number.isInteger(year) || year < 1939
-      || layout?.guideId !== id) {
+      || layout?.guideId !== id || typeof retired !== 'boolean' || (storylines !== undefined && !retired)) {
       throw new Error('Invalid sectional guide placement');
     }
     seen.add(id);
@@ -191,11 +199,78 @@ export function sectionalCatalogGroups(groups, lists) {
       };
       return { label: list.name, list, savedAs: [] };
     });
+    // A retired guide is no longer offered as a card of parts (owner decision A1, #1594). Its parts
+    // stay in the catalog so a saved part keeps its notes and return links, and its storylines are
+    // drawn under one section heading in its year instead.
+    if (retired) {
+      const section = storylineSection(id, name, year, storylines, byId);
+      return {
+        key: `placement:${id}`, name, year, placement: true, sectional: true, retired: true,
+        options, lists: options.map(({ list }) => list), section,
+      };
+    }
     return {
       key: `placement:${id}`, name, year, placement: true, sectional: true,
       options, lists: options.map(({ list }) => list),
     };
   });
+}
+
+function storylineSection(id, name, year, storylines, byId) {
+  if (storylines === undefined) return null;
+  if (!Array.isArray(storylines) || !storylines.length) throw new Error(`${id} has no storylines`);
+  const members = storylines.map((listId, rank) => {
+    const list = typeof listId === 'string' ? byId.get(listId) : null;
+    if (!list || list.sectionalPart || list.timelineSection) {
+      throw new Error(`${id} has a missing or repeated storyline`);
+    }
+    list.timelineSection = { key: id, name, year, rank };
+    return list;
+  });
+  return { key: id, name, year, lists: members };
+}
+
+// A list that leaves its shared comics to the lists that tell them keeps one plain row wherever a
+// run of them was, so its source order still reads whole (#1594, C1). Every source position is
+// either kept here, in order, or named with the list that holds it, and a row never links.
+export function readElsewherePart(record) {
+  const { issueIds, groups } = record ?? {};
+  if (!Array.isArray(issueIds) || !issueIds.length || !Array.isArray(groups) || !groups.length
+    || new Set(issueIds).size !== issueIds.length
+    || issueIds.some((key) => !Number.isSafeInteger(key) || key === 0)) {
+    throw new Error('A list read elsewhere needs its kept comics and where the rest are');
+  }
+  const destination = new Map();
+  for (const group of groups) {
+    const { catalogId, positions } = group ?? {};
+    if (!Object.hasOwn(READ_ELSEWHERE_COPY, catalogId) || !Array.isArray(positions) || !positions.length) {
+      throw new Error('A comic read elsewhere needs a list with approved copy');
+    }
+    for (const at of positions) {
+      if (!Number.isInteger(at) || at < 1 || destination.has(at)) {
+        throw new Error('Each source position is read elsewhere at most once');
+      }
+      destination.set(at, catalogId);
+    }
+  }
+  const count = issueIds.length + destination.size;
+  if ([...destination.keys()].some((at) => at > count)) {
+    throw new Error('A source position read elsewhere is past the end of the list');
+  }
+  const steps = [];
+  let local = 0;
+  let previous = null;
+  for (let at = 1; at <= count; at += 1) {
+    const elsewhere = destination.get(at) ?? null;
+    if (elsewhere === null) {
+      local += 1;
+      steps.push({ kind: 'position', position: at, localPosition: local });
+    } else if (elsewhere !== previous) {
+      steps.push({ kind: 'elsewhere', catalogId: elsewhere, title: READ_ELSEWHERE_COPY[elsewhere] });
+    }
+    previous = elsewhere;
+  }
+  return { issueIds: [...issueIds], steps };
 }
 
 // Only the exact source vector can carry its notes. A saved copy may have been rearranged or

@@ -790,3 +790,18 @@ test('a sealed overlap with a retired guide is accepted only where its preserved
     ...current, comparisons: [{ ...sealed, sharedIds: ['99'] }],
   }, [], [], [], retired(sealed)), /approved overlap with retired-guide/);
 });
+
+test('a sealed overlap with a trimmed guide is accepted only where its recorded fuller list reproduces it', () => {
+  const sealed = { orderId: 'trimmed-guide', relationship: 'partial', sharedCount: 2, sharedIds: ['12424', '12425'] };
+  const previous = { candidateId: 'earlier-guide', comparisons: [sealed] };
+  const live = { ...sealed, sharedCount: 1, sharedIds: ['12424'] };
+  const current = { candidateId: 'earlier-guide', comparisons: [live] };
+  const trimmed = (comparison) => new Map([[comparison.orderId, comparison]]);
+  assert.doesNotThrow(() => assertRelationshipReportExtension(previous, current, [], [], [], new Map(), trimmed(sealed)));
+  assert.throws(() => assertRelationshipReportExtension(previous, current), /approved overlap with trimmed-guide/);
+  assert.throws(() => assertRelationshipReportExtension(previous, current, [], [], [], new Map(),
+    trimmed(live)), /no longer reproduces/);
+  assert.throws(() => assertRelationshipReportExtension(previous, {
+    ...current, comparisons: [{ ...live, sharedIds: ['99'] }],
+  }, [], [], [], new Map(), trimmed(sealed)), /cannot add overlap/);
+});

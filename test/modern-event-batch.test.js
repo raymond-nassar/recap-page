@@ -1,6 +1,6 @@
 import test from 'node:test';
 import {
-  installmentIds, installmentPartIds, installmentSources, installmentVisibleIds,
+  installmentIds, installmentPartIds, installmentSources, installmentStorylineIds, installmentVisibleIds,
 } from './helpers/modern-timeline-installment-history.mjs';
 import assert from 'node:assert/strict';
 import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
@@ -41,7 +41,8 @@ test("the events remain in Genres, with Hell's Angel outside Timeline, MCU Prep 
       301 + laterMcu + otherAdditions + installmentVisibleIds.length,
       302 + laterMcu + otherAdditions + installmentIds.size]);
   assert.deepEqual([currentReadingCensus.mcu, currentReadingCensus.storylines],
-    [19 + laterMcu, 49 + newcomerGuides + creatorGuides + curatedEraGuides + installmentPartIds.length]);
+    [19 + laterMcu, 49 + newcomerGuides + creatorGuides + curatedEraGuides + installmentPartIds.length
+      + installmentStorylineIds.length]);
   const catalog = parseCatalog(await json('src/data/catalog.json'));
   assert.equal(catalog.dropped, 0);
   const doomIndex = catalog.lists.findIndex((entry) => entry.id === 'one-world-under-doom');

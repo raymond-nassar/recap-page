@@ -1,4 +1,5 @@
 import { currentReadingCensus } from './helpers/current-reading-library.mjs';
+import { installmentStorylineIds } from './helpers/modern-timeline-installment-history.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
@@ -107,6 +108,8 @@ test('batch two preserves the approved queue, exact substitutions, and catalog c
     sorted
       .filter((entry) => entry.timeline >= 2000 && entry.timeline <= 2010)
       .filter((entry) => !/^marvel-knights-to-planet-x-\d{2}$/.test(entry.id))
+      // The bridge's storylines arrived later (#1594); this batch's chronology predates them.
+      .filter((entry) => !installmentStorylineIds.includes(entry.id))
       .map((entry) => entry.id),
     [
       'ultimate-marvel-intro',

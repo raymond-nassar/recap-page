@@ -38,6 +38,7 @@ import {
 } from './ultimate-marvel-intro-history.mjs';
 import { beforeXmenEraManifest } from './xmen-era-history.mjs';
 import { beforeFirstInstallmentManifest, beforeFirstInstallmentOrders } from './first-installment-history.mjs';
+import { avengersSideTrimId, beforeAvengersSideTrimIssueIds } from './avengers-side-history.mjs';
 
 const root = fileURLToPath(new URL('../..', import.meta.url));
 const curatedGuideRegistry = JSON.parse(readFileSync(
@@ -185,6 +186,7 @@ export function historicalReadingChoiceIssueIds(id, currentIds) {
   if (id === 'xmen-claremont') return beforeXmenFirstClassIssueIds(currentIds);
   if (id === 'thor-best-of') return beforeThorCorrectionIssueIds(currentIds);
   if (id === 'hickman-full') return beforeHickmanInterleaveIssueIds(currentIds);
+  if (id === avengersSideTrimId) return beforeAvengersSideTrimIssueIds(currentIds);
   if (id === 'ultimate-spider-man-reading-order') return beforeUltimateSelectionIssueIds(currentIds);
   if (id === 'wolverine-reading-order') return beforeWolverineCorrectionIssueIds(currentIds);
   if (id === amazingSpiderManGuideId) return beforeAmazingSpiderManSupplementIssueIds(currentIds);
@@ -394,7 +396,8 @@ export async function loadBeforeAmazingSpiderManSupplementLibrary(currentManifes
           : entry.id === 'wolverine-reading-order' ? beforeWolverineCorrectionIssueIds(ids)
             : entry.id === 'thor-best-of' ? beforeThorCorrectionIssueIds(ids)
               : entry.id === 'hickman-full' ? beforeHickmanInterleaveIssueIds(ids)
-                : entry.id === 'ultimate-marvel-intro' ? beforeUltimateIntroIssueIds(ids) : ids;
+                : entry.id === avengersSideTrimId ? beforeAvengersSideTrimIssueIds(ids)
+                  : entry.id === 'ultimate-marvel-intro' ? beforeUltimateIntroIssueIds(ids) : ids;
     await writeFile(path.join(payloadDir, file), `${JSON.stringify({ issueIds })}\n`);
   }));
   return { ...await loadLibrarySnapshot({ manifest, payloadDir }), payloadDir };
@@ -417,7 +420,8 @@ export async function loadBeforeWolverineCorrectionLibrary() {
         : entry.id === 'wolverine-reading-order' ? beforeWolverineCorrectionIssueIds(ids)
           : entry.id === 'thor-best-of' ? beforeThorCorrectionIssueIds(ids)
             : entry.id === 'hickman-full' ? beforeHickmanInterleaveIssueIds(ids)
-              : entry.id === 'ultimate-marvel-intro' ? beforeUltimateIntroIssueIds(ids) : ids;
+              : entry.id === avengersSideTrimId ? beforeAvengersSideTrimIssueIds(ids)
+                : entry.id === 'ultimate-marvel-intro' ? beforeUltimateIntroIssueIds(ids) : ids;
     await writeFile(path.join(payloadDir, file), `${JSON.stringify({ issueIds })}\n`);
   }));
   return { ...await loadLibrarySnapshot({ manifest, payloadDir }), payloadDir };

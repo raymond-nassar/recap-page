@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { installmentStorylineIds } from './modern-timeline-installment-history.mjs';
 
 const parentId = 'civil-war-to-secret-invasion';
 const sourceCounts = new Map([
@@ -6,9 +7,11 @@ const sourceCounts = new Map([
   ['world-war-hulk', 39],
   ['secret-wars-2015-event-tie-ins', 226],
 ]);
+// The named storylines (#1594) came later still, so no snapshot before the first installment holds them.
 const orderIds = new Set([
   ...sourceCounts.keys(),
   ...Array.from({ length: 14 }, (_, i) => `${parentId}-part-${i + 1}`),
+  ...installmentStorylineIds,
 ]);
 
 // Older approvals predate both the three source entries and the field that binds the fourteen
@@ -30,7 +33,11 @@ export function beforeFirstInstallmentManifest(manifest) {
   }
   const retained = sections.filter((section) => {
     if (section.id !== parentId) return true;
-    if (createHash('sha256').update(JSON.stringify(section)).digest('hex')
+    // The timeline storylines (#1594) were added to the plan long after the first installment.
+    const captured = { ...section };
+    delete captured.retired;
+    delete captured.storylines;
+    if (createHash('sha256').update(JSON.stringify(captured)).digest('hex')
       !== '24f4eccf80f3123a5cc9fb5e3f7dbf51c0fcb0cd23e9bbe14100bf5d102a4d93') {
       throw new Error('The bridge section plan differs from the captured first installment');
     }

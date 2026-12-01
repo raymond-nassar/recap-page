@@ -121,7 +121,8 @@ test('the default timeline draws the event as its own card with no chooser aroun
   await bare.view.render('catalog');
   assert.equal(placed.paints.at(-1).total, bare.paints.at(-1).total + 1);
   t.mock.timers.tick(600);
-  assert.match(placed.announced.at(-1), new RegExp(`shows ${modernTimelineLists(actual.lists).length + 14} Reading Lists`),
+  // The bridge's fourteen parts left the timeline for its named storylines, which it lists itself (#1594).
+  assert.match(placed.announced.at(-1), new RegExp(`shows ${modernTimelineLists(actual.lists).length} Reading Lists`),
     'the Hickman readings are no longer counted on the timeline');
   const shownIds = placed.stories().flatMap(({ lists }) => lists.map(({ id }) => id));
   assert.equal(new Set(shownIds).size, shownIds.length, 'each addable reading is shown once');

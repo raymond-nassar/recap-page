@@ -18,7 +18,7 @@ import {
 import { Store, KEY } from '../src/js/storage.js';
 import { DEFAULT_FILTER, READING_FILTERS } from '../src/js/lib/readingFilters.js';
 import { isLaunchable } from '../src/js/reader.js';
-import { eventReadingOrders } from '../src/data/eventReadingOrders.js';
+import { eventReadingOrders, retainedEventReadingOrders } from '../src/data/eventReadingOrders.js';
 import { createCatalogPresentation, PROJECT_HOME } from '../src/js/views/shared/catalog-presentation.js';
 import {
   createReadingView,
@@ -296,6 +296,32 @@ test('saved event book view opens the exact linked comic without saving or chang
     assert.equal(find((entry) => entry.dataset?.issueId === String(targetId)), undefined);
   } finally {
     h.restore();
+  }
+});
+
+test('a Road to Secret Empire copy saved before or after #1594 keeps its book view', () => {
+  const catalogId = 'road-to-secret-empire';
+  const [before] = retainedEventReadingOrders[catalogId];
+  for (const [{ issueOrder }, linkCount] of [[eventReadingOrders[catalogId], 24], [before, 67]]) {
+    let state = createList(createEmptyState(), { id: 'road', name: 'Road', catalogId });
+    state = addIssuesToList(state, 'road', issueOrder.map((id) => issue(id, `Comic ${id}`)), {}).state;
+    const h = harness({ state: setActive(state, 'road'), settings: { covers: true } });
+    try {
+      h.view.wire();
+      h.nodes.full.open = true;
+      h.view.render();
+      let book;
+      walk(h.nodes.rows, (entry) => {
+        if (!book && entry.dataset?.act === 'event-order' && entry.dataset.key === 'book') book = entry;
+      });
+      assert.ok(book, `a ${issueOrder.length}-comic copy has a book presentation`);
+      book.fire('click');
+      let links = 0;
+      walk(h.nodes.rows, (entry) => { if (entry.dataset?.act === 'event-position') links += 1; });
+      assert.equal(links, linkCount);
+    } finally {
+      h.restore();
+    }
   }
 });
 

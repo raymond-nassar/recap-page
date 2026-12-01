@@ -98,7 +98,9 @@ test('each issue breadcrumb resolves to an active browse screen', () => {
   for (const list of catalog.lists) {
     const shelf = catalogListShelf(catalog.lists, list.id);
     const expected = list.type === 'screen-companion' ? 'marvel-on-screen'
-      : shelf === 'lines' || (shelf === 'catalog' && !timeline.has(list.id)) ? 'genres' : shelf;
+      : list.timelineSection ? 'catalog'
+        : shelf === 'lines' || (shelf === 'catalog' && !timeline.has(list.id)) ? 'genres' : shelf;
+    if (list.timelineSection) assert.ok(timeline.has(list.id), `${list.id} leads back to a timeline it is not on`);
     const route = catalogListBrowseRoute(catalog.lists, list.id);
     assert.equal(route, expected, list.id);
     assert.ok(VIEWS.includes(route), `${list.id} names a retired screen`);

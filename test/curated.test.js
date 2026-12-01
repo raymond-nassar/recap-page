@@ -269,6 +269,31 @@ test('an order can be authored in this repository instead of fetched', () => {
   assert.equal(entries[0].sourcePage, null);
 });
 
+test('a local list may leave source positions to an approved list it names', () => {
+  const axis = { ...valid, id: 'axis', name: 'AXIS', out: 'axis.json' };
+  const road = {
+    ...valid, id: 'road', name: 'Road', out: 'road.json', sourceUrl: undefined, sourcePage: undefined,
+    sourceFile: 'road.md', readElsewhere: [{ catalogId: 'axis', positions: [2, 13] }],
+  };
+  const { entries, errors } = parseManifest({ lists: [axis, road] });
+  assert.deepEqual(errors, []);
+  assert.deepEqual(entries[1].readElsewhere, [{ catalogId: 'axis', positions: [2, 13] }]);
+  assert.equal(entries[0].readElsewhere, undefined);
+  for (const readElsewhere of [
+    [{ catalogId: 'civil-war-ii', positions: [2] }],
+    [{ catalogId: 'axis', positions: [2, 2] }],
+    [{ catalogId: 'axis', positions: [0] }],
+    [{ catalogId: 'axis', positions: [] }],
+    [{ catalogId: 'unapproved', positions: [2] }],
+    [],
+  ]) {
+    assert.notDeepEqual(parseManifest({ lists: [axis, { ...road, readElsewhere }] }).errors, [],
+      JSON.stringify(readElsewhere));
+  }
+  assert.notDeepEqual(parseManifest({ lists: [axis, { ...valid, id: 'road', readElsewhere: road.readElsewhere }] })
+    .errors, [], 'a fetched list cannot leave positions');
+});
+
 test('a partition parent is local, explicit and excluded from the visible catalog', () => {
   const parent = {
     ...valid,
@@ -453,6 +478,11 @@ test('the bundled manifest is valid and describes exactly the bundled catalog', 
   const partitionParents = entries.filter((entry) => !entry.catalog);
   const generatedChildren = lists.filter((list) => /^marvel-knights-to-planet-x-\d{2}$/.test(list.id));
   const sectionalChildren = lists.filter((list) => /^civil-war-to-secret-invasion-part-\d+$/.test(list.id));
+  // The retired bridge's own storylines are generated from its parent too (#1594), in the guide's order.
+  const ownStorylineIds = manifest.sectionalGuides
+    .find((guide) => guide.id === 'civil-war-to-secret-invasion').storylines
+    .filter((storyline) => typeof storyline.id === 'string').map(({ id }) => id);
+  const storylineChildren = lists.filter((list) => ownStorylineIds.includes(list.id));
   assert.deepEqual(partitionParents.map(({ id }) => id).sort(),
     ['civil-war-to-secret-invasion', 'marvel-knights-to-planet-x']);
   for (const parent of partitionParents) {
@@ -461,10 +491,13 @@ test('the bundled manifest is valid and describes exactly the bundled catalog', 
   assert.equal(generatedChildren.length, 78);
   assert.deepEqual(sectionalChildren.map(({ id }) => id),
     Array.from({ length: 14 }, (_, index) => `civil-war-to-secret-invasion-part-${index + 1}`));
-  assert.equal(new Set([...generatedChildren, ...sectionalChildren].map(({ id }) => id)).size, 92);
+  assert.deepEqual(storylineChildren.map(({ id }) => id), ownStorylineIds);
+  assert.equal(ownStorylineIds.length, 19);
+  assert.equal(new Set([...generatedChildren, ...sectionalChildren, ...storylineChildren].map(({ id }) => id)).size, 111);
   assert.deepEqual(
     visibleEntries.map((entry) => entry.id).sort(),
-    lists.filter((list) => !generatedChildren.includes(list) && !sectionalChildren.includes(list)).map((list) => list.id).sort(),
+    lists.filter((list) => !generatedChildren.includes(list) && !sectionalChildren.includes(list)
+      && !storylineChildren.includes(list)).map((list) => list.id).sort(),
   );
   for (const entry of visibleEntries) {
     const list = lists.find((l) => l.id === entry.id);

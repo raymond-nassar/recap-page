@@ -28,6 +28,7 @@ import {
   storyKey,
 } from './catalog.js';
 import { copyUniverseListFields, universeListProblems } from './universeSchema.js';
+import { READ_ELSEWHERE_COPY } from './sectionalGuide.js';
 
 const str = (v) => (typeof v === 'string' && v.trim() ? v.trim() : null);
 
@@ -220,6 +221,21 @@ function checkEntry(raw, index, seen, sectionalIds) {
   if (raw.timeline != null && !(Number.isInteger(raw.timeline) && raw.timeline >= 1939)) {
     at('timeline must be a whole year of 1939 or later when present');
   }
+  // Source positions this list leaves to the list that holds them (#1594, C1). The vendor script
+  // checks each comic is really in that list; here only the shape and the approved copy are.
+  if (Object.hasOwn(raw, 'readElsewhere')) {
+    const groups = raw.readElsewhere;
+    const positions = Array.isArray(groups) ? groups.flatMap((group) => group?.positions ?? []) : [];
+    if (parent || !sourceFile || !Array.isArray(groups) || !groups.length
+      || groups.some((group) => !group || typeof group !== 'object'
+        || Object.keys(group).some((key) => key !== 'catalogId' && key !== 'positions')
+        || !Object.hasOwn(READ_ELSEWHERE_COPY, group.catalogId) || group.catalogId === id
+        || !Array.isArray(group.positions) || !group.positions.length)
+      || positions.some((value) => !Number.isInteger(value) || value < 1)
+      || new Set(positions).size !== positions.length) {
+      at('readElsewhere must name approved lists and unique source positions on an ordinary local list');
+    }
+  }
   if (errors.length) return { entry: null, errors };
 
   return {
@@ -276,6 +292,9 @@ function checkEntry(raw, index, seen, sectionalIds) {
       // timeline rather than taking a place on it, which is what a best-of does.
       timeline: Number.isInteger(raw.timeline) && raw.timeline >= 1939 ? raw.timeline : null,
       expect: Number.isInteger(raw.expect) ? raw.expect : null,
+      ...(Object.hasOwn(raw, 'readElsewhere') ? {
+        readElsewhere: raw.readElsewhere.map(({ catalogId, positions }) => ({ catalogId, positions: [...positions] })),
+      } : {}),
     },
     errors: [],
   };
@@ -376,6 +395,31 @@ export function parseManifest(raw) {
   });
   for (const id of sectionalIds) {
     if (!seen.has(id)) errors.push(`sectional guide "${id}" has no valid parent`);
+  }
+  for (const entry of entries) {
+    for (const { catalogId } of entry.readElsewhere ?? []) {
+      if (!seen.has(catalogId) || sectionalIds.has(catalogId)) {
+        errors.push(`"${entry.id}" reads comics in unknown list "${catalogId}"`);
+      }
+    }
+  }
+  // Positions are checked against the source when the storylines are built; here a guide only
+  // has to be retired before it names storylines, and a reused storyline has to be a real list.
+  for (const guide of Array.isArray(raw.sectionalGuides) ? raw.sectionalGuides : []) {
+    if (guide?.retired !== undefined && typeof guide.retired !== 'boolean') {
+      errors.push(`sectional guide "${guide.id}" has a non-boolean retired`);
+    }
+    if (guide?.storylines === undefined) continue;
+    if (guide.retired !== true || !Array.isArray(guide.storylines) || !guide.storylines.length) {
+      errors.push(`sectional guide "${guide.id}" names storylines without being retired`);
+      continue;
+    }
+    for (const storyline of guide.storylines) {
+      if (typeof storyline?.catalogId === 'string'
+        && (!seen.has(storyline.catalogId) || sectionalIds.has(storyline.catalogId))) {
+        errors.push(`sectional guide "${guide.id}" reuses unknown list "${storyline.catalogId}"`);
+      }
+    }
   }
 
   const groups = new Map();

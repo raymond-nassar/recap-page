@@ -6236,7 +6236,8 @@ const SCENARIOS = [
       const { currentReadingCensus } = await import('../test/helpers/current-reading-library.mjs');
       const setupDescription = "See superheroes through a photographer's eyes in Marvels, then meet the Sentry in his first adventures.";
       const timelineCount = currentReadingCensus.modernTimeline;
-      const cardCount = timelineCount + 1;
+      // The bridge is a heading over its storyline cards now, so no chooser card is drawn (#1594).
+      const cardCount = timelineCount;
       const externalRequests = [];
       const browserErrors = [];
       page.on('console', (message) => {
@@ -6384,8 +6385,8 @@ const SCENARIOS = [
         && timeline.oldPlainAction === false
         && timeline.setupCards === 1,
         JSON.stringify(timeline));
-      t.check('the timeline includes one bridge chooser and begins with the owner chapters',
-        timeline.cards === cardCount && timeline.bridgeChoosers === 1
+      t.check('the timeline draws no bridge chooser and begins with the owner chapters',
+        timeline.cards === cardCount && timeline.bridgeChoosers === 0
         && timeline.doom.count === 1
         && timeline.doom.title === 'One World Under Doom'
         && timeline.doom.year === 2025
@@ -6408,11 +6409,12 @@ const SCENARIOS = [
         })),
         menu: [...document.querySelectorAll('#catalog-section-jump option')].map((option) => option.textContent),
       }));
-      t.check('the real timeline names both family eras without dates, cards or jump options',
+      t.check('the real timeline names the bridge section and both family eras without dates, cards or jump options',
         JSON.stringify(familyEras.stops) === JSON.stringify([
+          { name: 'Civil War to Secret Invasion', after: null, before: 'list:planet-hulk', controls: 0 },
           { name: 'Reign of X', after: 'list:king-in-black', before: null, controls: 0 },
           { name: 'X-Men: Fall of X', after: null, before: 'list:the-death-of-ms-marvel', controls: 0 },
-        ]) && !familyEras.menu.some((name) => /Reign of X|Fall of X/.test(name)),
+        ]) && !familyEras.menu.some((name) => /Reign of X|Fall of X|Civil War to Secret Invasion/.test(name)),
         JSON.stringify(familyEras));
       t.check('the 2025 Doom event keeps its year among its Captain America peers without joining another surface',
         timeline.doom.count === 1

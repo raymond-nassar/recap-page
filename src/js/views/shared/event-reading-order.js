@@ -1,12 +1,12 @@
-import { eventReadingOrders } from '../../../data/eventReadingOrders.js';
+import { eventReadingOrders, retainedEventReadingOrders } from '../../../data/eventReadingOrders.js';
 import { READING_ORDERS } from '../../lib/readingOrderChoices.js';
 import { formatRoute, isPlainNavigation } from '../../lib/route.js';
 
 export function eventReadingLayout(catalogId, items) {
   if (!Object.hasOwn(eventReadingOrders, catalogId) || !Array.isArray(items)) return null;
-  const layout = eventReadingOrders[catalogId];
-  return layout.issueOrder.length === items.length
-    && items.every(({ issueId }, index) => issueId === layout.issueOrder[index]) ? layout : null;
+  const retained = Object.hasOwn(retainedEventReadingOrders, catalogId) ? retainedEventReadingOrders[catalogId] : [];
+  return [eventReadingOrders[catalogId], ...retained].find((layout) => layout.issueOrder.length === items.length
+    && items.every(({ issueId }, index) => issueId === layout.issueOrder[index])) ?? null;
 }
 
 export function eventOrderControls(el, mode, choose) {

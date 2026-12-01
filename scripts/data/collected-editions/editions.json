@@ -639,24 +639,18 @@
   "lists": [
     {
       "listId": "civil_war_avengers",
-      "rows": 83,
-      "groupedRows": 19,
-      "claimedRows": 19,
+      "rows": 16,
+      "groupedRows": 7,
+      "claimedRows": 7,
       "partialRows": 0,
       "claimedBySource": {
         "cbh-ledger": 0,
         "cbh-heading": 7,
         "gcd-notes": 0,
         "gcd-stories": 0,
-        "owner-curated": 12
+        "owner-curated": 0
       },
-      "findings": [
-        {
-          "kind": "group-spans-editions",
-          "group": "Thunderbolts by Warren Ellis and Mike Deodato",
-          "detail": "thunderbolts-ellis-v1-faith-in-monsters and thunderbolts-ellis-v2-caged-angels split this group."
-        }
-      ]
+      "findings": []
     },
     {
       "listId": "nebula_reading_order",

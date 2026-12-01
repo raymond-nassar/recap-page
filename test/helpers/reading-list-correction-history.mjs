@@ -11,6 +11,10 @@ import {
   beforeUltimateIntroCatalogEntry, beforeUltimateIntroEntry, beforeUltimateIntroIssueIds,
   beforeUltimateIntroPayloadText,
 } from './ultimate-marvel-intro-history.mjs';
+import {
+  beforeAvengersSideTrimCatalogEntry, beforeAvengersSideTrimEntry, beforeAvengersSideTrimOrders,
+  beforeAvengersSideTrimPayloadText,
+} from './avengers-side-history.mjs';
 
 const root = fileURLToPath(new URL('../..', import.meta.url));
 const read = (file) => JSON.parse(readFileSync(path.join(root, file), 'utf8'));
@@ -123,6 +127,7 @@ export function descriptionManifestAtReview(manifest, vectors, expectedDigest) {
 
 export function beforeReadingListCorrectionEntry(entry) {
   entry = beforeUltimateIntroEntry(entry);
+  entry = beforeAvengersSideTrimEntry(entry);
   entry = beforeHickmanInterleaveEntry(entry);
   if (entry.id !== thorCorrection.id) return entry;
   assert.ok([131, 144].includes(entry.expect), 'Unrecorded Thor expected count.');
@@ -130,7 +135,7 @@ export function beforeReadingListCorrectionEntry(entry) {
 }
 
 export function beforeReadingListCorrectionOrders(orders) {
-  return orders.map((order) => {
+  return beforeAvengersSideTrimOrders(orders).map((order) => {
     const id = order.id ?? order.orderId;
     if (id === 'ultimate-marvel-intro') return { ...order, issueIds: beforeUltimateIntroIssueIds(order.issueIds) };
     if (id === thorCorrection.id) return { ...order, issueIds: beforeThorCorrectionIssueIds(order.issueIds) };
@@ -141,6 +146,7 @@ export function beforeReadingListCorrectionOrders(orders) {
 
 export function beforeReadingListCorrectionCatalogEntry(entry) {
   entry = beforeUltimateIntroCatalogEntry(entry);
+  entry = beforeAvengersSideTrimCatalogEntry(entry);
   if (entry.id === hickman.id) {
     const { catalog } = hickmanBaseline();
     assert.equal(entry.count, catalog.count, 'The Hickman interleave keeps every issue.');
@@ -154,6 +160,7 @@ export function beforeReadingListCorrectionCatalogEntry(entry) {
 
 export function beforeReadingListCorrectionPayloadText(file, text) {
   text = beforeUltimateIntroPayloadText(path.basename(file), text);
+  text = beforeAvengersSideTrimPayloadText(file, text);
   if (path.basename(file) === 'thor_best_of.json') {
     const payload = JSON.parse(text);
     assert.ok([thorCorrection.priorPayloadSha256, thorCorrection.correctedPayloadSha256].includes(digest(payload)),

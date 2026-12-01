@@ -10,7 +10,7 @@ import { coverAddress, normalizeCover } from './model.js';
 import { copyUniverseListFields, universeListProblems } from './universeSchema.js';
 import { universeDefinitions } from '../../data/universeCatalog.js';
 import { filterStoriesByLinks } from './libraryLinks.js';
-import { sectionalCatalogGroups } from './sectionalGuide.js';
+import { readElsewherePart, sectionalCatalogGroups } from './sectionalGuide.js';
 
 export const LIST_TYPES = ['event', 'character-run', 'creator-run', 'era', 'screen-companion'];
 export const READING_DEPTHS = ['essential', 'complete', 'partial', 'tie-ins', 'selected'];
@@ -225,6 +225,17 @@ function normalizeEntry(raw) {
     ? Math.min(raw.ownerGcdSupplementedCount, ownerSupplementedCount) : 0;
   if (!id || !name || !file || count == null
     || placeholderCount == null || emptyRecordCount == null) return null;
+  // A list that names where its other comics are must say so exactly, or its rows would sit
+  // beside the wrong comics, so a malformed record drops the entry rather than its rows.
+  let readElsewhere = null;
+  if (raw.readElsewhere !== undefined) {
+    try {
+      readElsewhere = readElsewherePart(raw.readElsewhere);
+    } catch {
+      return null;
+    }
+    if (readElsewhere.issueIds.length !== count) return null;
+  }
 
   return {
     id,
@@ -285,6 +296,7 @@ function normalizeEntry(raw) {
     // The year this order's reading starts, or null when it ranges across the timeline rather
     // than sitting at a point on it. What the catalog is ordered by; see sortCatalog.
     timeline: Number.isInteger(raw.timeline) && raw.timeline >= 1939 ? raw.timeline : null,
+    ...(readElsewhere ? { readElsewherePart: readElsewhere } : {}),
   };
 }
 
@@ -986,6 +998,8 @@ export function catalogListBrowseRoute(lists, id) {
   if (!shelf) return null;
   const list = lists.find((candidate) => candidate?.id === id);
   if (list?.type === 'screen-companion') return 'marvel-on-screen';
+  // A storyline of a retired guide is found on the timeline under its heading (#1594).
+  if (list?.timelineSection) return 'catalog';
   if (shelf === 'lines' || (shelf === 'catalog' && !modernTimelineLists(lists).some((entry) => entry.id === id))) {
     return STORY_TYPES_ROUTE;
   }
@@ -1039,6 +1053,9 @@ const timelineExcluded = new Set(MODERN_TIMELINE_EXCLUDED_IDS);
 export function modernTimelineStories(stories) {
   return (Array.isArray(stories) ? stories : []).flatMap((story) => {
     const lists = Array.isArray(story?.lists) ? story.lists : [];
+    // A storyline of a retired guide is drawn under that guide's heading whatever shelf it lives on
+    // (#1594). The guide named it, so it is never one of the excluded shorter readings.
+    if (lists.length === 1 && lists[0]?.timelineSection && !lists[0].sectionalPart) return [story];
     // This independently addable guide precedes the event without becoming an event itself.
     if (lists.length === 1 && lists[0].id === 'road-to-secret-empire') {
       return shelfKey(story) === 'lines' && lists[0].type === 'era'
@@ -1060,7 +1077,49 @@ export function modernTimelineLists(lists) {
   for (const story of modernTimelineStories(groupCatalog(lists))) {
     for (const list of story.lists) selected.add(list);
   }
-  return (Array.isArray(lists) ? lists : []).filter((list) => selected.has(list));
+  const kept = (Array.isArray(lists) ? lists : []).filter((list) => selected.has(list));
+  // A section's storylines are read one after another, so they stand together in the guide's own
+  // order, where its year begins on the timeline, rather than scattered by the years they started.
+  const sections = new Map();
+  for (const list of kept) {
+    if (!list.timelineSection) continue;
+    const { key } = list.timelineSection;
+    if (!sections.has(key)) sections.set(key, []);
+    sections.get(key).push(list);
+  }
+  const result = kept.filter((list) => !list.timelineSection);
+  for (const members of sections.values()) {
+    members.sort((a, b) => a.timelineSection.rank - b.timelineSection.rank);
+    const { year } = members[0].timelineSection;
+    const at = result.findIndex((list) => list.timeline > year);
+    result.splice(at < 0 ? result.length : at, 0, ...members);
+  }
+  return result;
+}
+
+// The timeline's own entries: a storyline is drawn in its section's year, which only the timeline
+// knows. Planet Hulk still reads 2006 on every other shelf.
+export function modernTimelineEntries(lists) {
+  return catalogEntries(lists).map((story) => {
+    const year = story.lists[0]?.timelineSection?.year;
+    return Number.isInteger(year) ? { ...story, timelineYear: year } : story;
+  });
+}
+
+// Where each retired guide's heading is drawn: before its first storyline, after the story ahead of
+// it in the same year or leading the year when none is. Like a family era it is drawn only on the
+// whole timeline, because a search lists readings and a heading over a few of them would mislead.
+export function timelineSectionStops(order, sections, { narrowed = false } = {}) {
+  if (narrowed) return [];
+  const stories = Array.isArray(order) ? order : [];
+  return (Array.isArray(sections) ? sections : []).flatMap(({ key, name, lists }) => {
+    const ids = new Set((lists ?? []).map((list) => list.id));
+    const first = stories.findIndex((story) => storyIds(story).some((id) => ids.has(id)));
+    if (first < 0) return [];
+    const year = storyYear(stories[first]);
+    const before = stories[first - 1];
+    return [{ key, name, year, after: before && storyYear(before) === year ? before.key : null }];
+  });
 }
 
 // The 2015 event-and-tie-ins reading, kept separate from the Hickman guide's two readings because
@@ -1080,7 +1139,7 @@ export const MODERN_TIMELINE_CHECKPOINTS = Object.freeze([
   Object.freeze({ key: 'marvel-knights-to-planet-x', name: 'Marvel Knights to Planet X', year: 1998, start: 'marvel-knights-to-planet-x-01' }),
   Object.freeze({ key: 'avengers-disassembled', name: 'Avengers Disassembled', year: 2004, start: 'avengers-disassembled-tie-ins' }),
   Object.freeze({ key: 'civil-war', name: 'Civil War', year: 2006, start: 'civil-war' }),
-  Object.freeze({ key: 'the-initiative', name: 'The Initiative', year: 2007, start: 'silent-war' }),
+  Object.freeze({ key: 'the-initiative', name: 'The Initiative', year: 2007, start: 'planet-hulk' }),
   Object.freeze({ key: 'secret-invasion', name: 'Secret Invasion', year: 2008, start: 'secret-invasion' }),
   Object.freeze({ key: 'dark-reign', name: 'Dark Reign', year: 2008, start: 'x-men-manifest-destiny' }),
   Object.freeze({ key: 'heroic-age', name: 'The Heroic Age', year: 2010, start: 'doomwar' }),
@@ -1767,6 +1826,8 @@ export const CATALOG_ERAS = [
 export function storyYear(story) {
   // A placement states its own year, because its readings are dated where they begin.
   if (story?.placement && Number.isInteger(story.year)) return story.year;
+  // So does a timeline entry inside a section, which is drawn in the section's year.
+  if (Number.isInteger(story?.timelineYear)) return story.timelineYear;
   const years = (Array.isArray(story?.lists) ? story.lists : [])
     .map((list) => list?.timeline)
     .filter((year) => Number.isInteger(year));

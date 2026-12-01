@@ -598,6 +598,13 @@ addable parts. Only the verified collection blocks become collected editions. Th
 shows one timeline chooser and lists the parts, never the whole parent as a list. A part is
 the app's presentation of the source and does not get its own upstream source section.
 
+A guide marked `retired` with `storylines` is no longer a chooser. Its parts stay in the catalog
+off the timeline, so saved progress, notes and bookmarks keep working, and the timeline draws a
+plain heading followed by the named storylines instead. A storyline either names an existing
+catalog list by `catalogId` or is generated from the parent with its own `id`, `name` and
+`description`. Every storyline lists the source `positions` it covers, and together they must
+cover every parent position exactly once.
+
 For a Comic Book Herald sectional guide, pin the approved parent packet and mapping and compare
 every derived part against the reviewed library and actual peer mappings before authoring.
 A source approval for the parent does not replace the required relationship reviews.

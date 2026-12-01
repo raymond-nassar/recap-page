@@ -6,6 +6,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { modernTimelinePosition } from '../src/js/views/catalog.js';
 import { currentReadingCensus } from './helpers/current-reading-library.mjs';
+import { installmentStorylineIds } from './helpers/modern-timeline-installment-history.mjs';
 import { retiredXmenEntry, retiredXmenIds } from './helpers/xmen-era-history.mjs';
 import { compareIssueSets, issueIdsFromValue } from '../scripts/lib/cbh-overlap.mjs';
 import { curatedLedgerDigestFor, curatedRelationshipReportDigestFor } from '../scripts/lib/owner-guide.mjs';
@@ -19,12 +20,12 @@ import {
   MODERN_TIMELINE_CHAPTER_COUNT,
   MODERN_TIMELINE_CONTINUATION_YEAR,
   MODERN_TIMELINE_START_YEAR,
-  catalogEntries,
   eraSections,
   groupCatalog,
   modernTimelineEventBadge,
   modernTimelineFeaturedList,
   modernTimelineFeaturedCard,
+  modernTimelineEntries,
   modernTimelineLists,
   MODERN_TIMELINE_EXCLUDED_IDS,
   catalogListBrowseRoute,
@@ -33,9 +34,11 @@ import {
   publishingCategoryStories,
   isModernTimelineChapterId,
   shelfLists,
+  storyYear,
   timelineCheckpointTargets,
   timelineFamilyEraStops,
   timelineDrawOrder,
+  timelineSectionStops,
 } from '../src/js/lib/catalog.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -365,7 +368,8 @@ test('the shipped Modern Timeline carries all chapters into the Avengers era', (
     ],
   );
   assert.ok(selectedLists.every(({ id, type, timeline }) => (
-    (type === 'event' || (id === 'road-to-secret-empire' && type === 'era'))
+    (type === 'event' || (id === 'road-to-secret-empire' && type === 'era')
+      || (installmentStorylineIds.includes(id) && type === 'era'))
     && (
       timeline >= MODERN_TIMELINE_CONTINUATION_YEAR
       || (isModernTimelineChapterId(id) && timeline >= MODERN_TIMELINE_START_YEAR)
@@ -454,19 +458,21 @@ test('Modern Timeline position keeps visible semantics and joins the Store rende
   assert.match(mainSource, /isCurrent: \(key\) => view === key/);
 });
 
-// #1603. The whole timeline as the view draws it: every stop, and the 2007 bridge as its own chooser
-// rather than fourteen loose parts.
+// #1603. The whole timeline as the view draws it: every stop, any bridge still offered as a chooser
+// drawn as one stop, and a retired guide's storylines as cards in its section's year (#1594).
 function wholeTimeline() {
   const mine = modernTimelineLists(catalog.lists);
   const stopIds = new Set(mine.map((entry) => entry.id));
-  const placements = [...(catalog.sectionalGroups ?? [])];
+  const placements = (catalog.sectionalGroups ?? []).filter((group) => !group.retired);
   const placed = new Set(placements.flatMap((placement) => placement.options
     .filter((option) => stopIds.has(option.list.id)).map((option) => option.list.id)));
   return timelineDrawOrder(eraSections([
-    ...catalogEntries(mine).filter((entry) => !entry.lists.some((item) => placed.has(item.id))),
+    ...modernTimelineEntries(mine).filter((entry) => !entry.lists.some((item) => placed.has(item.id))),
     ...placements.map((placement) => ({ ...placement, lists: placement.options.map((option) => option.list) })),
   ]));
 }
+const timelineSections = () => (catalog.sectionalGroups ?? [])
+  .flatMap((group) => (group.retired && group.section ? [group.section] : []));
 const readingIds = (entry) => [entry.key, ...entry.lists.map((item) => item.id)];
 
 test('Jump to a section offers every CBH period in source order, each at its own stop on the timeline', () => {
@@ -486,7 +492,7 @@ test('Jump to a section offers every CBH period in source order, each at its own
   for (const target of targets) {
     const entry = whole[rank(target.before)];
     assert.ok(readingIds(entry).includes(target.start), `${target.name} starts at ${target.start}`);
-    assert.equal(Number(entry.year ?? entry.lists[0].timeline), target.year, `${target.name} is drawn in its year`);
+    assert.equal(storyYear(entry), target.year, `${target.name} is drawn in its year`);
   }
   const dark = targets.find((target) => target.key === 'dark-reign');
   assert.ok(!readingIds(whole[rank(dark.before)]).includes('siege-tie-ins'), 'Siege is never called Dark Reign');
@@ -494,12 +500,30 @@ test('Jump to a section offers every CBH period in source order, each at its own
   assert.deepEqual(readingIds(whole[rank(disassembled.before)]).filter((id) => id.startsWith('avengers-disassembled')),
     ['avengers-disassembled-tie-ins'], 'the 2004 jump opens the full reading (#1626)');
   const initiative = targets.find((target) => target.key === 'the-initiative');
-  const bridge = rank('placement:civil-war-to-secret-invasion');
-  assert.ok(bridge > rank(initiative.before) && bridge < rank(targets.find((t) => t.key === 'secret-invasion').before),
-    'the 2007 bridge reads inside The Initiative');
+  const invasion = rank(targets.find((t) => t.key === 'secret-invasion').before);
+  const [section] = timelineSections();
+  const members = section.lists.map(({ id }) => whole.findIndex((entry) => readingIds(entry).includes(id)));
+  assert.equal(members[0], rank(initiative.before), 'The Initiative opens on the bridge\'s first storyline');
+  assert.ok(members.every((at, index) => at > (members[index - 1] ?? -1) && at < invasion),
+    'every bridge storyline reads inside The Initiative, in the guide\'s order');
+  assert.equal(rank('placement:civil-war-to-secret-invasion'), -1, 'the retired chooser is not drawn');
   const fresh = rank(targets.at(-1).before);
   assert.ok(whole.slice(fresh).some((entry) => Number(entry.lists[0].timeline) >= 2025),
     'the timeline carries on past Fresh Start');
+});
+
+test('the Civil War to Secret Invasion heading leads its storylines on the whole timeline only (#1594)', () => {
+  const whole = wholeTimeline();
+  const sections = timelineSections();
+  assert.equal(sections.length, 1, 'one retired guide draws a heading');
+  const stops = timelineSectionStops(whole, sections);
+  assert.deepEqual(stops.map(({ name, year }) => [name, year]), [['Civil War to Secret Invasion', 2007]]);
+  const first = whole.findIndex((entry) => readingIds(entry).includes(sections[0].lists[0].id));
+  const ahead = whole[first - 1];
+  assert.equal(stops[0].after, storyYear(ahead) === 2007 ? ahead.key : null,
+    'the heading sits straight before the first storyline');
+  assert.equal(sections[0].lists.length, 26, 'all 26 approved storylines sit under it');
+  assert.deepEqual(timelineSectionStops(whole, sections, { narrowed: true }), [], 'a search draws no heading');
 });
 
 test('a search or filter moves a period\'s marker within it, or drops only that period', () => {
@@ -567,7 +591,7 @@ test('an event carries its scale once, on its own card, and ordinary stops carry
   for (const id of ['war-of-kings', 'realm-of-kings']) {
     assert.equal(badgeOf(id), null, `${id} crosses several families, so a setting is not its family`);
   }
-  assert.equal(badgeOf('placement:civil-war-to-secret-invasion'), null, 'the bridge is a transition, not an event');
+  assert.equal(badgeOf('civil-war-to-secret-invasion-street-level-heroes'), null, 'a bridge storyline is not an event');
   assert.equal(badgeOf('marvel-knights-to-planet-x-01'), null, 'an ordinary run is not an event');
   assert.ok(!whole.some((entry) => /hickman|avengers-doomsday-secret-wars/.test(readingIds(entry).join(' '))),
     'the Hickman readings are not on the timeline');

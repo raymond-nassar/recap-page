@@ -1,6 +1,7 @@
 import { currentReadingCensus, registeredCatalogAdditionIds, registeredCuratedEmptyRecords } from './helpers/current-reading-library.mjs';
 import { wolverineGapResolutions, xgoldCorrections } from './helpers/wolverine-correction-history.mjs';
 import { xmenEraPlaceholderDelta } from './helpers/xmen-era-history.mjs';
+import { installmentStorylineEmpty } from './helpers/modern-timeline-installment-history.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
@@ -16,6 +17,14 @@ import {
   visibleFirstStopGuides, catalogGapLabels, STORY_TYPES, STORY_TONES,
 } from '../src/js/lib/catalog.js';
 import { countOrderGaps } from '../src/js/lib/model.js';
+
+// Timeline storylines (#1594) copy their comics from the bridge guide, whose source carries art for
+// only some of its comics, so a storyline can hold none. Its card then uses the drawn title tile
+// rather than borrowing art the guide never had.
+const storylineIds = new Set(JSON.parse(await readFile(new URL('../src/data/curated-lists.json', import.meta.url), 'utf8'))
+  .sectionalGuides.flatMap(({ storylines = [] }) => storylines.map(({ id }) => id).filter(Boolean)));
+const artlessAllowed = (list) => list.cover === null
+  && (registeredCatalogAdditionIds.includes(list.id) || storylineIds.has(list.id));
 
 test('every catalog description matches the payload saved when adding its list', async () => {
   const catalog = JSON.parse(await readFile(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
@@ -283,7 +292,7 @@ test('the bundled catalog is valid and its counts match the vendored orders', as
 
     // The card art has to belong to the order it represents. A cover pinned from an issue
     // that is not in the file is how a catalog ends up illustrated with the wrong comic.
-    if (registeredCatalogAdditionIds.includes(list.id) && list.cover === null) {
+    if (artlessAllowed(list)) {
       assert.equal(list.coverIssueId, null, 'No representative artwork is claimed without metadata.');
       assert.ok(order.items.every((item) => item.cover == null), 'Missing optional cover metadata is explicit.');
     } else {
@@ -311,7 +320,7 @@ test('the bundled catalog is valid and its counts match the vendored orders', as
       total: currentReadingCensus.totalItems,
       placeholderEntries: 29,
       // The Wolverine X-Gold correction adds one entry with both kinds of gap.
-      emptyEntries: 25 + registeredCuratedEmptyRecords.entries,
+      emptyEntries: 25 + registeredCuratedEmptyRecords.entries + installmentStorylineEmpty.entries,
       bothEntries: 8 + registeredCuratedEmptyRecords.bothEntries,
     },
   );
@@ -341,7 +350,7 @@ test('every catalog cover resolves to a variant URL the browser can request', as
   const url = new URL('../src/data/catalog.json', import.meta.url);
   const { lists } = parseCatalog(JSON.parse(await readFile(url, 'utf8')));
   for (const list of lists) {
-    if (registeredCatalogAdditionIds.includes(list.id) && list.cover === null) {
+    if (artlessAllowed(list)) {
       assert.equal(catalogCoverUrl(list), null, 'Absent metadata must not invent an image URL.');
     } else {
       assert.match(
@@ -1104,6 +1113,10 @@ test('the shipped catalog carries manifest timelines and generated partition yea
   assert.equal(sectional.parts.length, 14);
   for (let number = 1; number <= sectional.parts.length; number += 1) {
     wanted.set(`${sectional.id}-part-${number}`, null);
+  }
+  // The bridge's own storylines are dated in the guide's year, where its heading is drawn (#1594).
+  for (const { id } of sectional.storylines.filter((storyline) => typeof storyline.id === 'string')) {
+    wanted.set(id, sectional.year);
   }
   assert.equal(catalog.lists.length, wanted.size);
   for (const list of catalog.lists) {

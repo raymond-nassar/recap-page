@@ -146,7 +146,8 @@ export function loadInputs(dir = DATA_DIR, repoRoot = root) {
     if (fs.existsSync(file)) fixtures[id] = readJson(file);
   }
   const destinations = readJson(path.join(dir, 'destinations.json'));
-  return { pilot, curated, gcdInputs, lists, ledgers, fixtures, catalog, destinations };
+  const trims = readJson(path.join(repoRoot, 'scripts', 'data', 'trimmed-guides.json')).trims;
+  return { pilot, curated, gcdInputs, lists, ledgers, fixtures, catalog, destinations, trims };
 }
 
 const PROVIDER_PERMISSIONS = new Set(['granted', 'not-received', 'not-requested']);
@@ -1042,6 +1043,25 @@ export function buildAppData(inputs, outputs = build(inputs)) {
   }
   for (const selection of inputs.gcdInputs?.listSelections || []) {
     project(selection.listId, inputs.lists[selection.listId], selection.editions, () => true);
+  }
+  // A saved copy of a trimmed list keeps its old catalog id and every comic it held, and book links
+  // are looked up by that id. So the links a removed comic now has in the list that holds it are kept
+  // under the old id too, while the coverage counts below are still measured on the trimmed list.
+  for (const trim of inputs.trims ?? []) {
+    const removed = new Set(trim.removed.map(({ issueId }) => issueId));
+    const sources = trim.editionLinksFrom ?? [];
+    if (!sources.length) continue;
+    if (!projected.has(trim.id) || sources.some((id) => id === trim.id || !projected.has(id))) {
+      throw new Error(`Trimmed list ${trim.id} keeps book links from a list with none`);
+    }
+    const kept = new Set(relations.filter((entry) => entry.catalogId === trim.id)
+      .map((entry) => `${entry.editionId}:${entry.issueId}`));
+    for (const relation of relations.filter((entry) => sources.includes(entry.catalogId) && removed.has(entry.issueId))) {
+      const key = `${relation.editionId}:${relation.issueId}`;
+      if (kept.has(key)) continue;
+      kept.add(key);
+      relations.push({ ...relation, catalogId: trim.id });
+    }
   }
   const names = { schemaVersion: 1, providers: projectProviders(inputs.destinations), editions };
   const evidence = {

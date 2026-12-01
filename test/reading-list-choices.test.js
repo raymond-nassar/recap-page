@@ -21,7 +21,7 @@ const titles = new Map([
   ['house-of-m-essential', 'House of M: Main Series Only'],
   ['civil-war', 'Civil War: Main Series and Branded Tie-Ins'],
   ['civil-war-essential', 'Civil War: Main Series Only'],
-  ['civil-war-avengers', 'Civil War: Avengers and Aftermath Reading Order'],
+  ['civil-war-avengers', 'Civil War: The Avengers Side'],
   ['secret-invasion', 'Secret Invasion: Main Series and Branded Tie-Ins'],
   ['secret-invasion-essential', 'Secret Invasion: Main Series Only'],
   ['xmen-claremont', 'X-Men Core Reading Order: Silver Age to Claremont'],
