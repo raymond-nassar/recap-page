@@ -1,5 +1,5 @@
 import { currentReadingCensus, registeredCatalogAdditionIds, registeredCuratedEmptyRecords } from './helpers/current-reading-library.mjs';
-import { wolverineGapResolutions, xgoldCorrections } from './helpers/wolverine-correction-history.mjs';
+import { wolverineGapResolutions, wolverineIssue1257Resolutions, xgoldCorrections } from './helpers/wolverine-correction-history.mjs';
 import { xmenEraPlaceholderDelta } from './helpers/xmen-era-history.mjs';
 import { winterSoldierServiceRecords } from './helpers/winter-soldier-correction-history.mjs';
 import test from 'node:test';
@@ -308,7 +308,7 @@ test('the bundled catalog is valid and its counts match the vendored orders', as
     {
       complete: currentReadingCensus.complete,
       placeholders: 1130 + xmenEraPlaceholderDelta - wolverineGapResolutions.length - xgoldCorrections.length
-        - winterSoldierServiceRecords.length,
+        - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length,
       emptyRecords: currentReadingCensus.emptyRecords,
       total: currentReadingCensus.totalItems,
       placeholderEntries: 29,

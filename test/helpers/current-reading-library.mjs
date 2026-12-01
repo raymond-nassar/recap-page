@@ -5,7 +5,7 @@ import { readOwnerGuideRegistry } from '../../scripts/lib/owner-guide-registry.m
 import { spiderManSelectionItemDelta } from './reading-choice-history.mjs';
 import { identityRevisions } from './owner-identity-history.mjs';
 import { amazingSpiderManSupplementDelta } from './amazing-spider-man-history.mjs';
-import { wolverineCorrectionItemDelta, wolverineGapResolutions, xgoldCorrections } from './wolverine-correction-history.mjs';
+import { wolverineCorrectionItemDelta, wolverineGapResolutions, wolverineIssue1257Resolutions, xgoldCorrections } from './wolverine-correction-history.mjs';
 import { thorCorrectionItemDelta } from './reading-list-correction-history.mjs';
 import { winterSoldierServiceRecords } from './winter-soldier-correction-history.mjs';
 import { ultimateSelectionDelta, ultimateSelectionEmptyDelta } from '../../scripts/lib/ultimate-spider-man-selection.mjs';
@@ -130,7 +130,7 @@ export const currentReadingCensus = Object.freeze({
     + spiderManSelectionItemDelta
     + amazingSpiderManSupplementDelta + wolverineCorrectionItemDelta + thorCorrectionItemDelta
     + ultimateSelectionDelta - ultimateSelectionEmptyDelta + xmenFirstClassDelta + ultimateIntroCorrectionDelta + tieInRows - 2
-    + xmenEraItemDelta - xmenEraPlaceholderDelta + wolverineGapResolutions.length
+    + xmenEraItemDelta - xmenEraPlaceholderDelta + wolverineGapResolutions.length + wolverineIssue1257Resolutions.length
     + identityRevisions.guides.filter((entry) => entry.placeholderReplacement)
       .reduce((total, entry) => total + entry.issueIds.length, 0) + installmentCompleteDelta,
   emptyRecords: 229 + registeredCuratedEmptyRecords.rows + xgoldCorrections.length + winterSoldierServiceRecords.length,
