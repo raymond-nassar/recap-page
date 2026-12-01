@@ -1954,8 +1954,8 @@
     "fp": "f817aa9433de7dff",
     "head": "const h = document.getElementById('h');"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/api.js:225-262|0": {
-    "anchor": "src/js/api.js:225-262",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/api.js:226-263|0": {
+    "anchor": "src/js/api.js:226-263",
     "fp": "c807cc56b5a64c8d",
     "head": "// Pages to completion. Guarded so a misbehaving `has_next` cannot loop forever."
   },
@@ -1999,8 +1999,8 @@
     "fp": "b7d36f9e697421d1",
     "head": "update(fn) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:1524-1528|0": {
-    "anchor": "src/js/views/add.js:1524-1528",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:1536-1540|0": {
+    "anchor": "src/js/views/add.js:1536-1540",
     "fp": "05a600aed3203ac7",
     "head": "globalThis.addEventListener('beforeunload', (event) => {"
   },

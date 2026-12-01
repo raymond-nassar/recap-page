@@ -1396,10 +1396,11 @@ export function prepareReaderRestore(candidate, before) {
 }
 
 // The draft arrives paused, with no pending publication and no reader token, so it can never apply old
-// read markers by itself. Every source it displaces, the saved draft and any unsaved source this tab
+// read markers by itself. Only a caller that verified the restored destination passes its signature.
+// Every source it displaces, the saved draft and any unsaved source this tab
 // is holding, is kept inside it, and a result over the draft's own limit is refused here, before any
 // component has been written.
-export function prepareImportDraftRestore(candidate, before, recovery = []) {
+export function prepareImportDraftRestore(candidate, before, recovery = [], expected = null) {
   preparedText(before, 'Prior import draft', PRIOR_VALUE_LIMIT);
   if (!Array.isArray(recovery) || recovery.some((value) => typeof value !== 'string')) {
     throw new TypeError('Retained import draft sources must be exact strings.');
@@ -1412,7 +1413,7 @@ export function prepareImportDraftRestore(candidate, before, recovery = []) {
     ));
     value = JSON.stringify({
       ...held, incarnation: newToken(), revision: newToken(), paused: true,
-      expected: null, readerToken: null, pending: null,
+      expected, readerToken: null, pending: null,
       previousSources: [...new Set([...held.previousSources, ...recovery, ...(before !== null ? [before] : [])])],
     });
     validateImportDraft(preparedText(value, 'The restored import draft with its retained sources'));

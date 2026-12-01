@@ -41,11 +41,19 @@ async function setup(page) {
         if (q === 'Middle') items.push({ id: 22, title: 'Alternative (2026) #2', issueNumber: '2' });
         return Promise.resolve(new Response(JSON.stringify({ items }), { headers: { 'Content-Type': 'application/json' } }));
       }
+      if (url.origin === location.origin && sessionStorage.getItem('cblCatalogHold') && /^\/data\/(?!catalog\.json$)/.test(url.pathname)) {
+        const items = [{ issueId: 2093, title: 'Fixture (2021) #2', number: '2', seriesName: 'Fixture (2021)' }];
+        const reply = () => new Response(JSON.stringify({ items }), { headers: { 'Content-Type': 'application/json' } });
+        if (window.__catalogReleased) return Promise.resolve(reply());
+        return new Promise((resolve) => window.__catalogWaiters.push(() => resolve(reply())));
+      }
       if (url.origin === location.origin) return real(input, options);
       return Promise.reject(new TypeError('Import fixture blocks other external requests'));
     };
     window.__importRequests = [];
     window.__importSearches = [];
+    window.__catalogWaiters = [];
+    window.__catalogReleased = false;
     window.__importFault = null;
     const set = Storage.prototype.setItem;
     Storage.prototype.setItem = function (key, value) {
@@ -249,6 +257,53 @@ export function importScenarios({ preparePage }) {
         await page.waitForFunction((key) => JSON.parse(localStorage.getItem(key)).occurrences[0].applied, {}, DRAFT_KEY);
         t.check('choosing a result saves it and starts no other request',
           await page.evaluate(() => window.__importRequests.filter((path) => !path.endsWith('/health')).length === 2));
+      },
+    },
+    {
+      id: 'cbl-import-late-catalog',
+      title: 'A catalog that finishes loading during a CBL search keeps Cancel search and a disabled Search',
+      async run(page, t) {
+        await setup(page);
+        await page.evaluate(async () => {
+          const { encodeCblSource } = await import('/js/lib/cblImport.js');
+          const { DRAFT_FORMAT, DRAFT_VERSION, sourceOccurrences } = await import('/js/lib/importDraft.js');
+          const rawText = encodeCblSource({
+            filename: 'Fixture.cbl', name: 'Fixture', date: '2026-12-01', description: 'Synthetic source sentence.',
+          }, [{ series: 'Fixture', number: '2', start: '2021', year: null, lossy: false, nonMarvel: false }]);
+          const savedReader = JSON.parse(localStorage.getItem('mrt.state.v2'));
+          localStorage.setItem('mrt.import.draft.v1', JSON.stringify({
+            format: DRAFT_FORMAT, version: DRAFT_VERSION, rawText, occurrences: sourceOccurrences(rawText),
+            incarnation: 'late-catalog', revision: 'r1', previousSources: [],
+            destination: { id: 'from-cbl', name: 'Fixture', created: 1, newList: true, prefix: [] },
+            pending: null, paused: false, expected: null, readerToken: savedReader.writeToken ?? null,
+          }));
+          sessionStorage.setItem('cblCatalogHold', '1');
+        });
+        await page.goto(`${page.__origin}/?cbl-evidence=late-catalog#/add-import`, { waitUntil: 'load' });
+        await page.waitForSelector('#import-report button[data-cbl-search]:not([disabled])');
+        await page.evaluate(() => { window.__cblHold = true; });
+        await click(page, '#import-report button[data-cbl-search]');
+        await page.waitForSelector('#ask[open]');
+        await click(page, '#ask-ok');
+        await page.waitForSelector('[data-cbl-progress] button');
+        await page.waitForFunction(() => window.__importSearches.includes('Fixture (2021)'));
+        t.check('the search is running while the reopened draft is still loading its catalog',
+          await page.evaluate(() => window.__catalogWaiters.length > 0 && !document.querySelector('[data-cbl-choices]')));
+        await page.evaluate(() => {
+          window.__catalogReleased = true;
+          for (const release of window.__catalogWaiters.splice(0)) release();
+        });
+        await page.waitForSelector('[data-cbl-choices]');
+        t.check('after the late catalog rerenders the report, Cancel search is still there and Search is disabled',
+          await page.evaluate(() => document.querySelector('#import-report [data-cbl-progress] button')?.textContent === 'Cancel search'
+            && document.querySelector('#import-report button[data-cbl-search]')?.disabled === true));
+        await click(page, '#import-report [data-cbl-progress] button');
+        await page.waitForFunction(() => !document.querySelector('[data-cbl-progress]'));
+        await page.waitForSelector('#import-report button[data-cbl-search]:not([disabled])');
+        t.check('Cancel search stops the running search, saves no choice and enables Search again',
+          !(await read(page)).draft.occurrences[0].choice
+          && await page.evaluate(() => window.__importSearches.filter((q) => q === 'Fixture (2021)').length === 1));
+        await page.evaluate(() => sessionStorage.removeItem('cblCatalogHold'));
       },
     },
     {

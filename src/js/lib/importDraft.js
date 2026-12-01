@@ -1,5 +1,5 @@
 import { parseChecklist, readerIssueId, sourceDisplayTitle } from './markdown.js';
-import { MAX_BACKUP_BYTES, MAX_ISSUES, MAX_NAME, normalizeIssue } from './model.js';
+import { MAX_BACKUP_BYTES, MAX_ISSUES, MAX_NAME, normalizeCollectedIn, normalizeIssue } from './model.js';
 import { taggedViewer } from './marvelComicsAppUrl.js';
 import { cblRowTitle, decodeCblSource, isCblSource } from './cblImport.js';
 
@@ -10,6 +10,30 @@ export function listSignature(list) {
   return list ? JSON.stringify([
     list.id, list.created, list.itemIds, list.collectedIn ?? {}, list.deferredIssueIds ?? [],
   ]) : null;
+}
+
+// A complete backup carries the draft without the signature it last published under. The restored
+// list is bound again only when it holds exactly what the applied positions published, with nothing of
+// its own beside them, so a list edited or replaced after publishing is still refused on Resume.
+export function publishedDestinationSignature(draft, state) {
+  const { destination } = draft;
+  const list = state?.lists?.[destination.id];
+  if (!list || destination.newList || list.id !== destination.id || list.created !== destination.created) return null;
+  const first = new Map();
+  for (const entry of draft.occurrences) {
+    const issue = occurrenceIssue(entry);
+    if (issue && !entry.applied) return null;
+    if (issue && !first.has(issue.issueId)) first.set(issue.issueId, issue);
+  }
+  const original = new Set(destination.prefix);
+  const owned = [...first.keys()].filter((id) => !original.has(id));
+  const itemIds = destination.prefix.concat(owned);
+  const collectedIn = {};
+  for (const id of owned) if (first.get(id).collectedIn) collectedIn[id] = first.get(id).collectedIn;
+  const signature = listSignature(list);
+  return signature === listSignature({
+    ...list, itemIds, collectedIn: normalizeCollectedIn(collectedIn, itemIds), deferredIssueIds: [],
+  }) ? signature : null;
 }
 
 export function sourceOccurrences(rawText, options) {

@@ -494,7 +494,7 @@ export const MAX_COLLECTION = 200;
 //
 // Only ids the list actually holds are kept. A stale entry is invisible until the same issue is
 // added back, at which point it would reappear in a book the reader never put it in.
-function normalizeCollectedIn(raw, itemIds) {
+export function normalizeCollectedIn(raw, itemIds) {
   const ids = new Set(itemIds);
   const out = {};
   for (const [k, v] of Object.entries(raw ?? {})) {

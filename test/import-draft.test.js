@@ -234,6 +234,56 @@ test('CBL publishes only selected comics, preserves positions and read marks, an
   assert.throws(() => validateImportDraft(JSON.stringify(stored)));
 });
 
+test('complete restore binds only the destination its draft published, so Resume finishes it', async () => {
+  const { captureCompleteBackup, parseCompleteBackup, prepareCompleteRestore, restorePlan } = await import('../src/js/lib/completeBackup.js');
+  const locks = { request: async (_key, fn) => fn() };
+  const fixture = () => {
+    const values = new Map();
+    const storage = { getItem: (k) => values.get(k) ?? null, setItem: (k, v) => values.set(k, v), removeItem: (k) => values.delete(k) };
+    const reader = new Store({ storage });
+    reader.load();
+    return { storage, reader, draft: new ImportDraftStore({ reader, locks }) };
+  };
+  const row = { series: 'Fixture', number: '1', start: '2021', year: null, lossy: false, nonMarvel: false };
+  const source = { filename: 'Fixture.cbl', name: 'Fixture', date: '2026-12-01', description: 'Synthetic source.' };
+  const a = fixture();
+  await a.draft.startCbl({ source, rows: [row, { ...row, number: '2' }] });
+  await a.draft.resolve(0, { issueId: 7, title: 'Fixture #1', number: '1', source: 'cbl' }, a.draft.capture());
+  const listId = a.draft.draft.destination.id;
+  const restoreInto = async (edit) => {
+    if (edit) a.reader.update(edit);
+    const backup = await parseCompleteBackup((await captureCompleteBackup({ storage: a.storage, importDraft: a.draft })).text);
+    const b = fixture();
+    const prepared = prepareCompleteRestore({ backup, storage: b.storage, isExclusive: () => true });
+    assert.equal(restorePlan(prepared, backup).components.length, 4, 'the journal verifies against its backup');
+    for (const owner of prepared.owners) for (const effect of owner.effects) {
+      if (effect.value === null) b.storage.removeItem(effect.key); else b.storage.setItem(effect.key, effect.value);
+    }
+    b.reader.load();
+    b.draft.load();
+    return b;
+  };
+
+  const b = await restoreInto();
+  assert.deepEqual(b.reader.state.lists[listId].itemIds, [7]);
+  assert.equal(b.draft.draft.paused, true);
+  const resumed = await b.draft.resume();
+  assert.equal(resumed.ok, true, resumed.error);
+  assert.equal(b.draft.draft.paused, false);
+  const finished = await b.draft.resolve(1, { issueId: 8, title: 'Fixture #2', number: '2', source: 'cbl' }, b.draft.capture());
+  assert.equal(finished.ok, true, finished.error);
+  assert.deepEqual(b.reader.state.lists[listId].itemIds, [7, 8]);
+
+  const edited = await restoreInto((state) => ({
+    ...state, lists: { ...state.lists, [listId]: { ...state.lists[listId], itemIds: [7, 9] } },
+  }));
+  assert.deepEqual(edited.reader.state.lists[listId].itemIds, [7, 9]);
+  const refused = await edited.draft.resume();
+  assert.equal(refused.ok, false);
+  assert.match(refused.error, /deleted, replaced or edited/);
+  assert.deepEqual(edited.reader.state.lists[listId].itemIds, [7, 9], 'an edited destination is never overwritten');
+});
+
 test('CBL strict offline matches require unique exact IDs and present exact years', async () => {
   const {
     decodeCbl, indexCblCatalog, matchCblCatalog, MAX_CBL_BYTES,

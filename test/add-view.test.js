@@ -47,6 +47,72 @@ test('pasted text routes to the CBL reader only when it starts with markup', () 
   assert.equal(looksLikeCbl('- [ ] [One](https://www.marvel.com/comics/issue/1/)'), false);
   assert.equal(looksLikeCbl(null), false);
 });
+
+test('a late catalog load keeps a running CBL search cancellable and its Search disabled', async (t) => {
+  class Node {
+    constructor(attrs = {}) { Object.assign(this, attrs); this.children = []; this.parent = null; }
+    append(...nodes) { for (const n of nodes) { if (typeof n === 'object') { n.remove(); n.parent = this; } this.children.push(n); } }
+    replaceChildren(...nodes) { for (const n of this.children) if (typeof n === 'object') n.parent = null; this.children = []; this.append(...nodes); }
+    remove() { if (this.parent) this.parent.children.splice(this.parent.children.indexOf(this), 1); this.parent = null; }
+    after(n) { n.remove(); n.parent = this.parent; this.parent.children.splice(this.parent.children.indexOf(this) + 1, 0, n); }
+    focus() {}
+    addEventListener() {}
+    get isConnected() { return !!this.parent; }
+  }
+  const el = (_tag, attrs = {}, children = []) => { const n = new Node(attrs); n.append(...[].concat(children)); return n; };
+  const values = new Map();
+  const reader = new Store({ storage: { getItem: (k) => values.get(k) ?? null, setItem: (k, v) => values.set(k, v) } });
+  reader.load();
+  const drafts = new ImportDraftStore({ reader, locks: { request: async (_key, fn) => fn() } });
+  await drafts.startCbl({
+    source: { filename: 'Fixture.cbl', name: 'Fixture', date: '2026-12-01', description: 'Synthetic source.' },
+    rows: [{ series: 'Fixture', number: '1', start: '2021', year: null, lossy: false, nonMarvel: false }],
+  });
+  let finishCatalog;
+  let lookupStarted;
+  const started = new Promise((resolve) => { lookupStarted = resolve; });
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = () => new Promise((resolve) => { finishCatalog = resolve; });
+  const nav = globalThis.navigator;
+  const oldLocks = Object.getOwnPropertyDescriptor(nav, 'locks');
+  Object.defineProperty(nav, 'locks', { configurable: true, value: { request: async (_key, _opts, fn) => fn({}) } });
+  t.after(() => {
+    globalThis.fetch = realFetch;
+    if (oldLocks) Object.defineProperty(nav, 'locks', oldLocks); else delete nav.locks;
+  });
+  const field = { value: '', readOnly: false };
+  const box = new Node();
+  const view = createAddView({
+    $: (selector) => (selector === '#import-text' ? field : box), el, importDraft: drafts,
+    askConfirm: async () => true, announce() {}, ymd: (value) => value,
+    search: {
+      catalogLists: async () => [{ file: 'fixture.json' }],
+      cblService: {
+        baseUrl: 'https://example.test/v1',
+        searchCblIssues: (_q, { signal }) => new Promise((_resolve, reject) => {
+          lookupStarted();
+          signal.addEventListener('abort', () => reject(signal.reason), { once: true });
+        }),
+      },
+    },
+  });
+  const progressOf = () => box.children.find((n) => n['data-cbl-progress'] !== undefined);
+  const searchOf = () => box.children.find((n) => n['data-cbl-search'] !== undefined);
+  view.enter('add-import');
+  const button = searchOf();
+  const run = button.onclick({ currentTarget: button });
+  await started;
+  assert.ok(progressOf());
+  finishCatalog(Response.json({ items: [{ issueId: 7, title: 'Fixture #1', seriesName: 'Fixture (2021)', number: '1' }] }));
+  await new Promise((resolve) => setImmediate(resolve));
+  const progress = progressOf();
+  assert.ok(progress, 'the rerendered report still holds the running search progress and Cancel');
+  assert.equal(searchOf()?.disabled, true);
+  progress.children[1].onclick();
+  await run;
+  assert.equal(progressOf(), undefined);
+  assert.notEqual(searchOf()?.disabled, true);
+});
 const read = (p) => readFileSync(join(ROOT, p), 'utf8');
 const html = read('src/index.html');
 const main = read('src/js/main.js');

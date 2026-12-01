@@ -1040,6 +1040,7 @@ export function createAddView({
       field.readOnly = false;
     }
     const box = $('#import-report');
+    const stopFocused = Boolean(cblLookup) && cblLookup.stop === globalThis.document?.activeElement;
     box.replaceChildren();
     const message = importMessage || importDraft.error;
     lastDraftRender = [importDraft.capture(), importMessage, importDraft.error, field.value];
@@ -1091,8 +1092,13 @@ export function createAddView({
     if (open && draft.occurrences.some((entry) => entry.issueId == null && !entry.choice)) {
       box.append(el('button', {
         type: 'button', class: 'btn btn-g', text: 'Search for more comics', 'data-cbl-search': '',
-        onclick: (event) => runBatchSearch(event.currentTarget),
+        disabled: Boolean(cblLookup), onclick: (event) => runBatchSearch(event.currentTarget),
       }));
+    }
+    // A late catalog load rerenders mid-search; the running search keeps its progress and Cancel.
+    if (cblLookup?.shown) {
+      box.append(cblLookup.progress);
+      if (stopFocused) cblLookup.stop.focus();
     }
     for (const entry of draft.occurrences) {
       if (entry.issueId == null && !entry.choice && !draft.pending && !draft.paused) {
@@ -1143,13 +1149,14 @@ export function createAddView({
     const draft = importDraft.draft;
     const expected = importDraft.capture();
     const controller = new AbortController();
-    cblLookup = controller;
     button.disabled = true;
     const status = el('p', { class: 'rail-hint' });
     const stop = el('button', {
       type: 'button', class: 'btn btn-g', text: 'Cancel search', onclick: () => controller.abort(),
     });
     const progress = el('div', { 'data-cbl-progress': '' }, [status, stop]);
+    const lookup = { controller, progress, stop, shown: false };
+    cblLookup = lookup;
     let result;
     try {
       result = await runCblLookup(draft, {
@@ -1160,7 +1167,11 @@ export function createAddView({
           confirmLabel: 'Search',
         }).then((yes) => {
           if (yes) {
-            button.after(progress);
+            lookup.shown = true;
+            // The button may have been rebuilt while the consent question was open.
+            const current = button.isConnected ? button : $('#import-report').querySelector?.('[data-cbl-search]');
+            if (current) current.after(progress);
+            else $('#import-report').append(progress);
             stop.focus();
           }
           return yes;
@@ -1178,6 +1189,7 @@ export function createAddView({
       cblLookup = null;
       progress.remove();
       button.disabled = false;
+      lastDraftRender = null;
     }
     if (result.phase === 'stale') {
       showImportResult({ ok: false, error: 'The draft changed while searching. Review the current source; that result was not applied.' });

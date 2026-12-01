@@ -85,6 +85,50 @@ test('CBL search stops on a 429, streaming overflow or an invalid item without a
   }
 });
 
+test('a CBL request deadline starts only once the rate limiter admits it, and queued cancellation still stops it', async (t) => {
+  const { RateLimiter } = await import('../src/js/lib/limiter.js');
+  const deadlines = [];
+  const timeout = AbortSignal.timeout;
+  AbortSignal.timeout = () => {
+    const controller = new AbortController();
+    deadlines.push(controller);
+    return controller.signal;
+  };
+  t.after(() => { AbortSignal.timeout = timeout; });
+  const queued = () => {
+    let clock = 0;
+    let release;
+    const limiter = new RateLimiter({
+      now: () => clock,
+      sleep: (ms) => new Promise((resolve) => { release = () => { clock += ms; resolve(); }; }),
+    });
+    // A full minute window: the next request waits 21 seconds, past one 20-second deadline.
+    limiter.windows[0].hits = Array.from({ length: 45 }, (_, i) => -39_000 + Math.floor(i / 20) * 10_000);
+    let fetches = 0;
+    const api = new MarvelApi({ limiter, fetch: async () => { fetches += 1; return Response.json({ items: [] }); } });
+    return { limiter, api, fetches: () => fetches, release: () => release() };
+  };
+  const tick = () => new Promise((resolve) => setImmediate(resolve));
+
+  const slow = queued();
+  assert.equal(slow.limiter.waitMs(), 21_000);
+  const pending = slow.api.searchCblIssues('Fixture (2021)');
+  await tick();
+  for (const deadline of deadlines) deadline.abort(); // the 20 seconds pass while it is still queued
+  slow.release();
+  assert.deepEqual(await pending, { items: [], partial: false });
+  assert.equal(slow.fetches(), 1);
+
+  const cancelled = queued();
+  const caller = new AbortController();
+  const stopped = cancelled.api.searchCblIssues('Fixture (2021)', { signal: caller.signal });
+  await tick();
+  caller.abort();
+  cancelled.release();
+  await assert.rejects(stopped, { name: 'AbortError' });
+  assert.equal(cancelled.fetches(), 0);
+});
+
 test('a series search reads the vendored index rather than the API', async () => {
   const loadIndex = stubLoader(() => INDEX);
   const api = new MarvelApi({ loadIndex });

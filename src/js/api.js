@@ -143,10 +143,11 @@ export class MarvelApi {
 
   async searchCblIssues(query, { limit = MAX_LIMIT, signal } = {}) {
     const pageSize = clampLimit(limit);
-    const deadline = AbortSignal.timeout(20_000);
-    const requestSignal = signal ? AbortSignal.any([signal, deadline]) : deadline;
+    // The deadline covers the request, not the queue: a legitimate 45-per-minute wait can outlast it.
     return this.limiter.schedule(async () => {
-      requestSignal.throwIfAborted();
+      signal?.throwIfAborted();
+      const deadline = AbortSignal.timeout(20_000);
+      const requestSignal = signal ? AbortSignal.any([signal, deadline]) : deadline;
       const path = `/search/issues?q=${encodeURIComponent(query)}&limit=${pageSize}`;
       const res = await this.fetch(this.baseUrl + path, {
         headers: { accept: 'application/json' },
@@ -165,7 +166,7 @@ export class MarvelApi {
         partial: data.has_next === true || data.items.length === pageSize
           || (Number.isSafeInteger(data.total) && data.total > data.items.length),
       };
-    }, { signal: requestSignal });
+    }, { signal });
   }
 
   async issue(id, opts = {}) {

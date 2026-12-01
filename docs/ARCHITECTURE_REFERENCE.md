@@ -322,7 +322,7 @@ chosen overwrite, as explained at `src/js/storage.js:1196-1204`. A guard inside 
 cover these replacement paths.
 
 **Comic searches preview first and save once.** The API delivers each normalized page before it
-requests the next one, at `src/js/api.js:225-262`. Each search owns a read-only run that accumulates
+requests the next one, at `src/js/api.js:226-263`. Each search owns a read-only run that accumulates
 comics in memory, rejects invalid issue identities, and reports incomplete loads against the API's
 total, at `src/js/views/add.js:98-190`. Cancellation retires the run before aborting its request;
 late responses cannot replace a newer preview. Received partial results remain selectable, with
@@ -336,7 +336,7 @@ and activation in one Store update, at `src/js/views/add.js:34-71` and `src/js/v
 An existing destination keeps its prior order, skips duplicate membership, and retains shared progress.
 A refused write leaves the selection and intended destination intact; only a successful addition
 starts hydration, at `src/js/views/add.js:392-435`. The browser warns before leaving with an unsaved
-selection, at `src/js/views/add.js:1524-1528`. Manual entry keeps its existing path.
+selection, at `src/js/views/add.js:1536-1540`. Manual entry keeps its existing path.
 
 **Pasted imports have a separate durable source journal.** The storage-owned import draft keeps
 verbatim source (including original full-paste line endings), recognized physical positions,
