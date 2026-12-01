@@ -62,7 +62,8 @@ This is not a claim that 5.0.0 can reopen the new unfinished import.
 The merged records since the v5.0.0 tag are #1621 (Home and four Thor links), #1635 (timeline
 layout), #1592 (Android build tooling), #1638 (Setup description and additional reading links),
 #1591 (lint tooling), #1640 (default Marvel Comics website), #1645 (Wolverine and Winter Soldier
-corrections), #1647 (.cbl import), and #1648 (new reading lists and timeline storylines).
+corrections), #1647 (.cbl import), #1648 (new reading lists and timeline storylines), #1652
+(development lockfile update), and #1653 (.cbl comic search fix).
 The Unreleased section contained no additional notes.
 
 The five Krakoa lists do not claim to include the whole era. X of Swords, A.X.E. and Sins of
