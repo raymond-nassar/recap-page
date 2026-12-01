@@ -25656,15 +25656,39 @@ SCENARIOS.push({
     }));
     t.check('a plain click still opens the position in the saved list',
       plain.hash.startsWith('#/read/road') && plain.focused === String(old[1]), JSON.stringify(plain));
+    await click(page, '#rows [data-act="event-order"][data-key="book"]');
+    const context = page.browserContext();
     for (const link of [second, last]) {
-      await openFresh(page, `/?catalog=actual${link.href}`);
       const label = `Road comic ${old[link.key - 1]}`;
-      const reached = await page.waitForFunction((want) =>
-        document.querySelector('#view-issue .breadcrumb [aria-current="page"]')?.textContent.trim() === want,
-      { timeout: 15000 }, label).then(() => true, () => false);
-      const shown = await page.evaluate(() =>
-        document.querySelector('#view-issue .breadcrumb [aria-current="page"]')?.textContent.trim() ?? null);
-      t.check(`opening position ${link.key} in a new tab shows that comic`, reached, `${link.href} ${label} shown=${shown}`);
+      const before = new Set(context.targets());
+      const hashBefore = await page.evaluate(() => location.hash);
+      const target = context.waitForTarget((candidate) => !before.has(candidate) && candidate.type() === 'page',
+        { timeout: 15000 }).catch(() => null);
+      const anchor = await page.$(`#rows [data-act="event-position"][data-key="${link.key}"]`);
+      await anchor.scrollIntoView();
+      await page.keyboard.down('Control');
+      try {
+        await anchor.click();
+      } finally {
+        await page.keyboard.up('Control');
+      }
+      await anchor.dispose();
+      const opened = await (await target)?.page();
+      let shown = null;
+      let url = null;
+      if (opened) {
+        shown = await opened.waitForFunction((want) => {
+          const text = document.querySelector('#view-issue .breadcrumb [aria-current="page"]')?.textContent.trim();
+          return text === want && text;
+        }, { timeout: 15000 }, label).then((handle) => handle.jsonValue(), () => opened.evaluate(() =>
+          document.querySelector('#view-issue .breadcrumb [aria-current="page"]')?.textContent.trim() ?? null));
+        url = opened.url();
+        await opened.close();
+      }
+      const hashAfter = await page.evaluate(() => location.hash);
+      t.check(`a Ctrl-click on position ${link.key} opens that comic in a new tab and leaves the list in place`,
+        Boolean(opened) && shown === label && url?.endsWith(link.href) && hashAfter === hashBefore,
+        JSON.stringify({ opened: Boolean(opened), url, shown, label, hashBefore, hashAfter }));
     }
 
     await seed(old.slice(1));

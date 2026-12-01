@@ -26,7 +26,8 @@ export function eventBookRows(el, layout, items, {
   const titleRow = (title, tag = heading) => el('li', { class: groupClass }, [el(tag, { text: title })]);
   // A retained layout numbers the comics of an older saved copy, so its positions no longer name
   // the same comics in the current guide's Preview. Measured on the 79-comic Road copy, 66 of 67
-  // Preview addresses opened a different comic. Its links address the comic itself instead.
+  // Preview addresses failed the reader: 23 opened a different comic and 43 fell past the end of
+  // the current Preview. Its links address the comic itself instead.
   const current = layout === eventReadingOrders[catalogId];
   const positionLink = (position, label) => el('a', {
     href: current
