@@ -325,6 +325,9 @@ test('the bundled Hickman X-Men order is a distinct creator run', async () => {
   assert.equal(entry.depth, 'complete');
   assert.equal(entry.group, null);
   assert.equal(entry.count, 54);
+  assert.ok(entry.description.endsWith(
+    ' Start with House of X and Powers of X to read the Krakoa story from the beginning.',
+  ), 'the owner-approved pointer to the Krakoa era lists');
 
   const order = JSON.parse(await readFile(new URL('../src/data/hickman_x_men.json', import.meta.url), 'utf8'));
   const ids = order.items.map((item) => item.issueId);

@@ -939,7 +939,7 @@
     {
       "id": "hickman-x-men",
       "name": "Jonathan Hickman's X-Men",
-      "description": "Jonathan Hickman's Krakoa-era X-Men story from House of X and Powers of X through Inferno, limited to issues he wrote or co-wrote.",
+      "description": "Jonathan Hickman's Krakoa-era X-Men story from House of X and Powers of X through Inferno, limited to issues he wrote or co-wrote. Start with House of X and Powers of X to read the Krakoa story from the beginning.",
       "type": "creator-run",
       "depth": "complete",
       "storyTypes": [
@@ -979,6 +979,182 @@
       "expect": 54,
       "timeline": 2019,
       "coverIssueId": 72984
+    },
+    {
+      "id": "krakoa-house-of-x-powers-of-x",
+      "name": "Krakoa Era: House of X and Powers of X",
+      "description": "The Krakoa era begins as Charles Xavier, Magneto and Moira MacTaggert build a mutant nation on the living island of Krakoa.",
+      "type": "era",
+      "depth": "partial",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "krakoa-house-of-x-powers-of-x.md",
+      "sourcePage": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
+      "sourceSection": null,
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "out": "krakoa_house_of_x_powers_of_x.json",
+      "characters": [
+        "X-Men",
+        "Krakoa"
+      ],
+      "keywords": [
+        "Krakoa",
+        "House of X",
+        "Powers of X"
+      ],
+      "expect": 12,
+      "timeline": 2019,
+      "coverIssueId": 72984
+    },
+    {
+      "id": "krakoa-dawn-of-x",
+      "name": "Krakoa Era: Dawn of X",
+      "description": "Mutants settle into life on Krakoa across a new wave of X-Men books, leading up to X of Swords. 1 comic from the source order isn't in the app's comic data yet, so it doesn't appear among this order's issues.",
+      "type": "era",
+      "depth": "partial",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "krakoa-dawn-of-x.md",
+      "sourcePage": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
+      "sourceSection": null,
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "out": "krakoa_dawn_of_x.json",
+      "characters": [
+        "X-Men",
+        "Krakoa"
+      ],
+      "keywords": [
+        "Krakoa",
+        "Dawn of X"
+      ],
+      "expect": 91,
+      "timeline": 2019,
+      "coverIssueId": 76803
+    },
+    {
+      "id": "krakoa-reign-of-x",
+      "name": "Krakoa Era: Reign of X",
+      "description": "Krakoa elects its own X-Men team and faces new threats on and off the island.",
+      "type": "era",
+      "depth": "partial",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "krakoa-reign-of-x.md",
+      "sourcePage": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
+      "sourceSection": null,
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "out": "krakoa_reign_of_x.json",
+      "characters": [
+        "X-Men",
+        "Krakoa"
+      ],
+      "keywords": [
+        "Krakoa",
+        "Reign of X"
+      ],
+      "expect": 136,
+      "timeline": 2021,
+      "coverIssueId": 90340
+    },
+    {
+      "id": "krakoa-destiny-of-x",
+      "name": "Krakoa Era: Destiny of X",
+      "description": "Mutantkind looks to its future through A.X.E.: Judgment Day and Sins of Sinister. 1 comic from the source order isn't in the app's comic data yet, so it doesn't appear among this order's issues.",
+      "type": "era",
+      "depth": "partial",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "krakoa-destiny-of-x.md",
+      "sourcePage": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
+      "sourceSection": null,
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "out": "krakoa_destiny_of_x.json",
+      "characters": [
+        "X-Men",
+        "Krakoa"
+      ],
+      "keywords": [
+        "Krakoa",
+        "Destiny of X"
+      ],
+      "expect": 167,
+      "timeline": 2022,
+      "coverIssueId": 90145
+    },
+    {
+      "id": "krakoa-fall-of-x",
+      "name": "Krakoa Era: Fall of X",
+      "description": "Orchis attacks the Hellfire Gala and mutants fight to survive through the end of the Krakoa era. 5 comics from the source order aren't in the app's comic data yet, so they don't appear among this order's issues.",
+      "type": "era",
+      "depth": "partial",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "krakoa-fall-of-x.md",
+      "sourcePage": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
+      "sourceSection": null,
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "out": "krakoa_fall_of_x.json",
+      "characters": [
+        "X-Men",
+        "Krakoa"
+      ],
+      "keywords": [
+        "Krakoa",
+        "Fall of X"
+      ],
+      "expect": 131,
+      "timeline": 2023,
+      "coverIssueId": 107204
     },
     {
       "id": "absolute-carnage",

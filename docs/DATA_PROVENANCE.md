@@ -976,7 +976,7 @@ conditions and two exclusions:
 - Build nothing from the Marvel Master Reading Order.
 - Build nothing from any reading order that site keeps behind its Patreon.
 
-Forty-three lists in this repository now come from that site. Each credits Comic Book Reading Orders
+Forty-eight lists in this repository now come from that site. Each credits Comic Book Reading Orders
 and links to the exact source page and section followed, which is the pattern the reply permitted.
 The site publishes no terms of use, which makes the reply the only statement of its position that
 exists.
@@ -1200,10 +1200,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:11661-11712`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:11837-11888`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:18967-19104`.
+`src/data/catalog.json:19186-19323`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -4433,3 +4433,37 @@ stay intact; its derived active number list omits these four now-linked comics. 
 membership, positions 99 through 102, comic records, saved-data and backup formats, availability
 states and reader-launch behavior are unchanged. A direct link is not a claim of availability
 or evidence of an installed-app handoff.
+
+## Krakoa era
+
+[Issue #1619](https://github.com/raymond-nassar/recap-page/issues/1619) requests the full Krakoa era.
+The five phase lists follow the Single Issues panel of the
+[Comic Book Reading Orders Krakoa era guide](https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/),
+retrieved on 2026-11-30, in its displayed order. That panel has 544 positions. The owner decided on
+2026-11-30 to split them into five consecutive ranges of 12, 92, 136, 168 and 136 positions, one list
+per phase from House of X and Powers of X through Fall of X. The ranges are an editorial partition,
+not headings on the source page, and the 544 positions are not described as every Krakoa era comic.
+Each phase has a [factual ledger](../scripts/data/curated-source-ledgers/krakoa-dawn-of-x.json)
+and a local checklist that record every source position, label and failed lookup.
+
+Of the 544 positions, 537 resolve to exact provider issues and ship in source order. The other
+seven each match two provider records for the same issue, so neither record is chosen: Wolverine
+(2020) #1 at position 75, Fallen Friend: The Death of Ms. Marvel #1 at 402, X-Men: Hellfire Gala
+2023 #1 at 409 and Ms. Marvel: The New Mutant #1 to #4 at 433 to 436. They stay in the ledgers and
+checklists without a guessed comic or placeholder, and
+[Issue #1637](https://github.com/raymond-nassar/recap-page/issues/1637) tracks them. Dawn of X and
+Destiny of X each hold one of these positions and Fall of X holds five.
+
+Three neighboring events keep their own guides. The source includes the X of Swords lead-ins,
+Excalibur (2019) #12 and X-Men (2019) #12, nine lead-ins to A.X.E.: Judgment Day and Immortal
+X-Men #9 and #10 from Sins of Sinister, while the main issues of those events are read in their
+existing guides. The checklists name each of these as a crossover. The Jonathan Hickman's X-Men
+description now ends by pointing to House of X and Powers of X, through a sealed description
+revision, and its comics are unchanged.
+
+The complete-library content review compared 374 source orders for each phase. House of X and
+Powers of X is wholly contained in Jonathan Hickman's X-Men, Reign of X wholly contains X-Men:
+Inferno and Fall of X wholly contains Fall of the House of X and Rise of the Powers of X. Every
+other overlap is partial. Shared comics keep their original keys, so reading progress is shared
+rather than duplicated. Source viewer numbers are not provider identities. No source prose,
+provider description or image bytes were copied.

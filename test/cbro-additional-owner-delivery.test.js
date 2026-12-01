@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import {
-  catalogEntries, firstSentence, parseCatalog, PUBLISHING_CATEGORIES, publishingCategoryStories,
-  STORY_TYPES, STORY_TONES, storyTypeStories,
+  catalogEntries, catalogListBrowseRoute, catalogListShelf, firstSentence, parseCatalog,
+  PUBLISHING_CATEGORIES, publishingCategoryStories, STORY_TYPES, STORY_TONES, storyTypeStories,
 } from '../src/js/lib/catalog.js';
 import { descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
@@ -150,4 +150,65 @@ test('all four descriptions keep reader-gap-notices conditional and preserve the
       assert.doesNotMatch(card.description, /source order/i);
     }
   }
+});
+
+test('the Krakoa era keeps all 544 source positions across five approved lists and seven gaps', async () => {
+  const phases = [
+    ['house-of-x-powers-of-x', 1, 12, []],
+    ['dawn-of-x', 13, 104, [[75, 'Wolverine Vol. 7 #1']]],
+    ['reign-of-x', 105, 240, []],
+    ['destiny-of-x', 241, 408, [[402, 'Fallen Friend: The Death of Ms. Marvel #1']]],
+    ['fall-of-x', 409, 544, [[409, 'X-Men: Hellfire Gala 2023 #1'], [433, 'Ms. Marvel: The New Mutant #1'],
+      [434, 'Ms. Marvel: The New Mutant #2'], [435, 'Ms. Marvel: The New Mutant #3'],
+      [436, 'Ms. Marvel: The New Mutant #4']]],
+  ];
+  const catalog = await json('src/data/catalog.json');
+  const manifest = await json('src/data/curated-lists.json');
+  const { lists, dropped } = parseCatalog(catalog);
+  assert.equal(dropped, 0);
+  const ids = phases.map(([slug]) => `krakoa-${slug}`);
+  const hickman = manifest.lists.findIndex(({ id }) => id === 'hickman-x-men');
+  assert.deepEqual(manifest.lists.slice(hickman + 1, hickman + 6).map(({ id }) => id), ids);
+  const positions = [];
+  for (const [slug, first, last, expectedGaps] of phases) {
+    const id = `krakoa-${slug}`;
+    const file = slug.replaceAll('-', '_');
+    const [ledger, payload, markdown] = await Promise.all([
+      json(`scripts/data/curated-source-ledgers/${id}.json`),
+      json(`src/data/krakoa_${file}.json`),
+      readFile(`src/data/orders/${id}.md`, 'utf8'),
+    ]);
+    assert.equal(ledger.guideIssue, 'https://github.com/raymond-nassar/recap-page/issues/1619');
+    assert.equal(ledger.source.totalSourcePositions, 544);
+    assert.deepEqual([ledger.source.partition.first, ledger.source.partition.last], [first, last]);
+    assert.deepEqual(ledger.sourceRows.map((row) => row.sourcePosition),
+      Array.from({ length: last - first + 1 }, (_, index) => first + index));
+    positions.push(...ledger.sourceRows.map((row) => row.sourcePosition));
+    const exact = ledger.sourceRows.filter((row) => row.resolutionStatus === 'exact');
+    const gaps = ledger.sourceRows.filter((row) => row.resolutionStatus === 'metadata-gap');
+    assert.equal(exact.length + gaps.length, ledger.sourceRows.length);
+    assert.deepEqual(gaps.map((row) => [row.sourcePosition, row.sourceIssueReference]), expectedGaps);
+    assert.ok(gaps.every((row) => row.selectedIssueId === null && row.failedLookups.length === 1
+      && row.failedLookups[0].status === 200 && row.failedLookups[0].exactMatchCount === 2
+      && row.gapIssue === 'https://github.com/raymond-nassar/recap-page/issues/1637'
+      && markdown.includes(row.sourceIssueReference)));
+    assert.deepEqual(ledger.counts, {
+      sourcePositions: ledger.sourceRows.length, resolved: exact.length, gaps: gaps.length, repeats: 0,
+    });
+    assert.deepEqual(ledger.resolvedVector, exact.map((row) => row.selectedIssueId));
+    assert.deepEqual(parseChecklist(markdown).entries.map((row) => [row.issueId, Number(row.sourceKey)]),
+      exact.map((row) => [row.selectedIssueId, row.sourcePosition]));
+    assert.deepEqual(payload.items.map((row) => [row.issueId, row.seriesId, row.number]),
+      exact.map((row) => [row.selectedIssueId, row.seriesId, row.issueNumber]));
+    assert.equal(payload.placeholders, 0);
+
+    const card = lists.find((row) => row.id === id);
+    assert.equal(card.type, 'era');
+    assert.equal(card.depth, 'partial');
+    assert.equal(card.source, ledger.source.url);
+    assert.equal(card.count, exact.length);
+    assert.equal(catalogListShelf(lists, id), 'lines');
+    assert.equal(catalogListBrowseRoute(lists, id), 'genres');
+  }
+  assert.deepEqual(positions, Array.from({ length: 544 }, (_, index) => index + 1));
 });

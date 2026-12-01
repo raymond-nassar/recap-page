@@ -217,6 +217,31 @@
       "rowCount": 79,
       "emptyRecordCount": 8,
       "surface": "modern-timeline"
+    },
+    {
+      "id": "krakoa-house-of-x-powers-of-x",
+      "insertionAnchor": { "beforeId": "krakoa-dawn-of-x" },
+      "rowCount": 12
+    },
+    {
+      "id": "krakoa-dawn-of-x",
+      "insertionAnchor": { "beforeId": "krakoa-reign-of-x" },
+      "rowCount": 91
+    },
+    {
+      "id": "krakoa-reign-of-x",
+      "insertionAnchor": { "beforeId": "krakoa-destiny-of-x" },
+      "rowCount": 136
+    },
+    {
+      "id": "krakoa-destiny-of-x",
+      "insertionAnchor": { "beforeId": "krakoa-fall-of-x" },
+      "rowCount": 167
+    },
+    {
+      "id": "krakoa-fall-of-x",
+      "insertionAnchor": { "beforeId": "absolute-carnage" },
+      "rowCount": 131
     }
   ]
 }

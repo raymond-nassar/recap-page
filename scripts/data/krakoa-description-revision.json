@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "issue": 1619,
+  "entries": [
+    {
+      "id": "hickman-x-men",
+      "file": "hickman_x_men.json",
+      "before": "Jonathan Hickman's Krakoa-era X-Men story from House of X and Powers of X through Inferno, limited to issues he wrote or co-wrote.",
+      "after": "Jonathan Hickman's Krakoa-era X-Men story from House of X and Powers of X through Inferno, limited to issues he wrote or co-wrote. Start with House of X and Powers of X to read the Krakoa story from the beginning.",
+      "support": "Adds the owner-approved pointer to the Krakoa era lists, recorded on Issue 1619 on 2026-11-30. The 54 issue identities, their order and saved progress are unchanged.",
+      "sources": [],
+      "nonDescriptionSha256": "cbfc8888bd369fc9d7c76830ecbf954e2e62d77d10bd1fc46765f81842e1cede"
+    }
+  ],
+  "sha256": "dd91bf742e2b347a9ec5ddd5134781f4030a939972274a26c1c93a5ee5ee4ef3"
+}
