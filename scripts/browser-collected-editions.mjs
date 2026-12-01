@@ -16,16 +16,23 @@ const texts = Object.fromEntries(lists.map((list) => [list.file,
 const orders = Object.fromEntries(lists.map((list) => [list.file, JSON.parse(texts[list.file])]));
 // Civil War: The Avengers Side (#1627) now publishes 16 of its earlier 83 comics. Preview shows the
 // trimmed list, while a copy saved before the trim keeps all 83 comics and so all 19 book labels.
-const savedItems = Object.fromEntries(lists.map((list) => [list.id, list.id === avengersSideTrimId
-  ? JSON.parse(beforeAvengersSideTrimPayloadText(list.file, texts[list.file])).items
-  : orders[list.file].items]));
-let state = createEmptyState();
-for (const list of lists) {
-  state = createList(state, { id: `edition-${list.id}`, name: list.name, catalogId: list.id });
-  state = addIssuesToList(state, `edition-${list.id}`, savedItems[list.id]).state;
+// Built on first use, because reading the earlier payload needs Git history and browser-check
+// imports every scenario at startup, including when it only refuses its arguments.
+let savedCopy = null;
+function savedFixture() {
+  if (savedCopy) return savedCopy;
+  const savedItems = Object.fromEntries(lists.map((list) => [list.id, list.id === avengersSideTrimId
+    ? JSON.parse(beforeAvengersSideTrimPayloadText(list.file, texts[list.file])).items
+    : orders[list.file].items]));
+  let state = createEmptyState();
+  for (const list of lists) {
+    state = createList(state, { id: `edition-${list.id}`, name: list.name, catalogId: list.id });
+    state = addIssuesToList(state, `edition-${list.id}`, savedItems[list.id]).state;
+  }
+  // Normalize headings truncated on a space before comparing saved-state snapshots.
+  savedCopy = { savedItems, state, seed: exportBackup(migrate(exportBackup(state))) };
+  return savedCopy;
 }
-// Normalize headings truncated on a space before comparing saved-state snapshots.
-const seed = exportBackup(migrate(exportBackup(state)));
 const click = (page, selector) => page.$eval(selector, (node) => node.click());
 const civilWarLinks = (page, selector) => page.$$eval(selector, (nodes) =>
   nodes.length === 7 && nodes.every((node) => node.textContent.includes('Collected in Civil War')
@@ -356,6 +363,7 @@ export const collectedEditions = {
     }
   },
   async exercise(page, t, monitor) {
+    const { savedItems, state, seed } = savedFixture();
     const external = [];
     page.on('request', (request) => {
       const url = new URL(request.url());
