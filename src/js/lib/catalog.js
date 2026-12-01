@@ -1582,7 +1582,7 @@ export const HOME_CATEGORIES = [
     heading: 'MCU Prep',
     label: 'Movies and streaming',
     icon: 'E714',
-    tier: 'secondary',
+    tier: 'primary',
     description: 'Comics to read alongside the Marvel movies and streaming series.',
     select: typeCategory('screen-companion'),
   },
