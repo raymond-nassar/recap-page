@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { MARVEL_COMICS_URL } from '../src/js/lib/readerDestination.js';
 import { issuePageUrl } from '../src/js/lib/issuePageUrl.js';
+import { appViewerFor } from '../src/js/lib/marvelComicsApp.js';
 import { launchUrl, openIssue } from '../src/js/reader.js';
 import { addIssuesToList, createEmptyState, createList, exportBackup, markRead } from '../src/js/lib/model.js';
 import { originalReaderDescription, readerLinkReport } from '../src/js/lib/temporaryReaderLink.js';
@@ -18,20 +19,23 @@ const websiteCaption = 'Find this comic on the Marvel Comics website. This is no
 // #1601: no launch may reach Marvel Unlimited or a marvel.com issue page any more.
 const retired = /read\.marvel\.com|marvel\.com\/comics\/issue|marvelcomicsapp\.com\/mu\//;
 
-test('1601 all 29 owner-confirmed originals keep their exact issue pages in data but launch the website', () => {
+test('1601 the 29 owner-confirmed originals keep their issue pages and only launch verified viewers', () => {
   assert.equal(order.items.length, 132);
   assert.equal(new Set(order.items.map((item) => item.collectedIn)).size, 23);
   assert.equal(sibling.items.length, 138);
   assert.equal(missing.length, 29);
+  assert.equal(missing.filter((item) => appViewerFor(item)).length, 20);
   const siblings = new Map(sibling.items.map((item) => [item.issueId, item]));
   for (const item of missing) {
     assert.equal(issuePageUrl(item.url, item.issueId), item.url, item.title);
     assert.equal(siblings.get(item.issueId)?.url, item.url, item.title);
     for (const now of [beforeCutoff, afterCutoff]) {
       const launch = new URL(launchUrl(item, origin, { now }));
+      const viewer = appViewerFor(item);
       assert.equal(launch.origin, origin);
       assert.equal(launch.pathname, '/open.html');
-      assert.deepEqual([...launch.searchParams.keys()].sort(), ['r', 't'], item.title);
+      assert.deepEqual([...launch.searchParams.keys()].sort(), viewer ? ['a', 'r', 't'] : ['r', 't'], item.title);
+      assert.equal(launch.searchParams.get('a'), viewer);
       assert.equal(launch.searchParams.get('r'), 'comics');
       assert.doesNotMatch(launch.href, retired, item.title);
     }
@@ -73,7 +77,8 @@ test('1601 saved book IDs, issue pages and the old lookup no longer steer Read; 
   const calls = [];
   globalThis.window = { open(...args) { calls.push(args); return null; } };
   try {
-    const source = { ...missing[0] };
+    const source = missing.find(({ issueId }) => issueId === 129224);
+    assert.ok(source);
     const cases = [source, { ...source, digitalId: 38811 }, { ...source, digitalId: 77777 },
       { ...source, detailsRefused: false }];
     for (const issue of cases) {
