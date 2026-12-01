@@ -8249,9 +8249,8 @@ const SCENARIOS = [
         browse[0].subtitle === null && browse[2].subtitle === null
         && browse[1].subtitle === 'Find a Reading List by the kind of story and the mood you want.',
         JSON.stringify(browse));
-      t.check('Timeline keeps era context while Genres avoids decade explanations',
-        browse[0].blurbs.length > 0 && browse[0].blurbs.every((text) => text.length > 40)
-        && browse[1].blurbs.length === 0,
+      t.check('Timeline omits old era explanations and Genres omits decade explanations',
+        browse[0].blurbs.length === 0 && browse[1].blurbs.length === 0,
         JSON.stringify(browse));
 
       const destinations = [];
