@@ -4,6 +4,8 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { libraryDigestFor } from '../../scripts/lib/cbh-inventory.mjs';
+import { descriptionRevisions } from '../../scripts/lib/description-revisions.mjs';
 import { READING_ORDER_REVISIONS } from '../../src/js/lib/readingOrderRevisions.js';
 import {
   beforeUltimateIntroCatalogEntry, beforeUltimateIntroEntry, beforeUltimateIntroIssueIds,
@@ -97,6 +99,19 @@ export function beforeThorCorrectionIssueIds(ids) {
   assert.ok([before, after].some((vector) => JSON.stringify(vector) === JSON.stringify(ids.map(String))),
     'Thor history accepts only the captured prior vector or the exact source correction.');
   return before;
+}
+
+export function beforeSetupGuideDescriptionEntry(entry) {
+  return entry.id === 'setup-to-modern-timeline' ? descriptionRevisions.undoEntry(entry) : entry;
+}
+
+export function descriptionManifestAtReview(manifest, vectors, expectedDigest) {
+  // Some reviews saw the earlier copy revisions but predate the Setup guide's new sentence.
+  return [
+    manifest,
+    { ...manifest, lists: manifest.lists.map(beforeSetupGuideDescriptionEntry) },
+    descriptionRevisions.undoManifest(manifest),
+  ].find((candidate) => libraryDigestFor(candidate, vectors) === expectedDigest);
 }
 
 export function beforeReadingListCorrectionEntry(entry) {
