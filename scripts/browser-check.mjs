@@ -25586,6 +25586,92 @@ const { mcuPrepOrganization, mcuPrepOrganizationMutation } = await import('./bro
 SCENARIOS.push(mcuPrepOrganization);
 MUTATIONS.push(mcuPrepOrganizationMutation);
 SCENARIOS.push((await import('./browser-young-readers.mjs')).youngReadersActualData);
+SCENARIOS.push({
+  id: 'road-book-links',
+  title: 'Road to Secret Empire pointers and book links reach the comic they name',
+  async run(page, t) {
+    const { eventReadingOrders, retainedEventReadingOrders } = await import('../src/data/eventReadingOrders.js');
+    const catalogId = 'road-to-secret-empire';
+    const current = eventReadingOrders[catalogId].issueOrder;
+    const old = retainedEventReadingOrders[catalogId][0].issueOrder;
+    const saved = (order) => {
+      let state = createList(createEmptyState(), { id: 'road', name: 'Road', catalogId });
+      state = addIssuesToList(state, 'road', order.map((issueId, index) => ({
+        issueId, title: `Road comic ${issueId}`, number: String(index + 1), onSale: '2016-01-01',
+        seriesName: 'Road Check (2016)', source: 'curated', hydrated: true,
+      })), {}).state;
+      return { ...state, active: 'road' };
+    };
+    const seed = async (order) => {
+      await open(page, '/?catalog=actual');
+      await page.evaluate((state, key) => {
+        localStorage.setItem('mrt.state.v2', JSON.stringify(state));
+        localStorage.setItem('mrt.settings', JSON.stringify({ filter: 'all', covers: false, theme: 'system', apiBase: '' }));
+        localStorage.removeItem(key);
+      }, saved(order), HOME_UPDATES_SEEN_KEY);
+      await openFresh(page, '/?catalog=actual#/read/road');
+      await page.waitForSelector('#view-read:not([hidden])', { timeout: 15000 });
+      await openFullOrder(page);
+    };
+    const links = (scope) => page.evaluate((s) => [...document.querySelectorAll(`${s} [data-act="event-position"]`)]
+      .map((a) => ({ key: Number(a.dataset.key), href: a.getAttribute('href') })), scope);
+
+    await openFresh(page, `/?catalog=actual#/preview/${catalogId}`);
+    await page.waitForSelector('#preview[open] .preview-issue-link', { timeout: 15000 });
+    const preview = await page.evaluate(() => ({
+      comics: document.querySelectorAll('#preview-body .preview-issue-link').length,
+      pointers: [...document.querySelectorAll('#preview-body li.rail-hint')].map((li) => li.textContent.trim()),
+    }));
+    const { readElsewherePart } = await import('../src/js/lib/sectionalGuide.js');
+    const entry = ACTUAL_CATALOG.lists.find((list) => list.id === catalogId);
+    const pointers = readElsewherePart(entry.readElsewhere).steps
+      .filter((step) => step.kind === 'elsewhere').map((step) => step.title);
+    t.check('Preview lists the 36 kept comics with every pointer in source order',
+      preview.comics === 36 && pointers.length > 0 && JSON.stringify(preview.pointers) === JSON.stringify(pointers),
+      JSON.stringify({ preview, pointers }));
+    await click(page, '#preview-body [data-act="event-order"][data-key="book"]');
+    const previewLinks = await links('#preview-body');
+    t.check('every Preview book link names the current comic at its position',
+      previewLinks.length === 24 && previewLinks.every(({ key, href }) => {
+        const route = parseRoute(href);
+        return route?.previewId === catalogId && current[route.previewPosition - 1] === current[key - 1];
+      }), JSON.stringify(previewLinks.slice(0, 3)));
+
+    await seed(old);
+    await click(page, '#rows [data-act="event-order"][data-key="book"]');
+    const oldLinks = await links('#rows');
+    const misses = oldLinks.filter(({ key, href }) => {
+      const route = parseRoute(href);
+      return route?.view !== 'issue' || route.issueId !== old[key - 1]
+        || route.context?.kind !== 'list' || route.context.id !== 'road';
+    });
+    t.check('every book link in a 79-comic copy addresses the comic that copy holds there',
+      oldLinks.length === 67 && misses.length === 0, JSON.stringify({ count: oldLinks.length, misses: misses.slice(0, 3) }));
+    const second = oldLinks.find(({ key }) => key === 2);
+    const last = oldLinks.at(-1);
+    await click(page, `#rows [data-act="event-position"][data-key="${second.key}"]`);
+    const plain = await page.evaluate(() => ({
+      hash: location.hash,
+      focused: document.activeElement?.closest('[data-issue-id]')?.dataset.issueId ?? null,
+    }));
+    t.check('a plain click still opens the position in the saved list',
+      plain.hash.startsWith('#/read/road') && plain.focused === String(old[1]), JSON.stringify(plain));
+    for (const link of [second, last]) {
+      await openFresh(page, `/?catalog=actual${link.href}`);
+      const label = `Road comic ${old[link.key - 1]}`;
+      const reached = await page.waitForFunction((want) =>
+        document.querySelector('#view-issue .breadcrumb [aria-current="page"]')?.textContent.trim() === want,
+      { timeout: 15000 }, label).then(() => true, () => false);
+      const shown = await page.evaluate(() =>
+        document.querySelector('#view-issue .breadcrumb [aria-current="page"]')?.textContent.trim() ?? null);
+      t.check(`opening position ${link.key} in a new tab shows that comic`, reached, `${link.href} ${label} shown=${shown}`);
+    }
+
+    await seed(old.slice(1));
+    const edited = await page.evaluate(() => document.querySelectorAll('#rows [data-act="event-order"]').length);
+    t.check('an edited copy offers no book view', edited === 0, String(edited));
+  },
+});
 const { hasDedicatedCbhOwnerScenario, ownerGuideScenario } = await import('./browser-owner-guide.mjs');
 const { readOwnerGuideRegistry } = await import('./lib/owner-guide-registry.mjs');
 for (const guide of readOwnerGuideRegistry().guides) {

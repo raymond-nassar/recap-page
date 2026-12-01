@@ -21,11 +21,17 @@ export function eventOrderControls(el, mode, choose) {
 }
 
 export function eventBookRows(el, layout, items, {
-  catalogId, heading, groupClass, issueRow, openPosition,
+  catalogId, heading, groupClass, issueRow, openPosition, issueContext = null,
 }) {
   const titleRow = (title, tag = heading) => el('li', { class: groupClass }, [el(tag, { text: title })]);
+  // A retained layout numbers the comics of an older saved copy, so its positions no longer name
+  // the same comics in the current guide's Preview. Measured on the 79-comic Road copy, 66 of 67
+  // Preview addresses opened a different comic. Its links address the comic itself instead.
+  const current = layout === eventReadingOrders[catalogId];
   const positionLink = (position, label) => el('a', {
-    href: formatRoute({ view: 'new-to-comics', previewId: catalogId, previewPosition: position }),
+    href: current
+      ? formatRoute({ view: 'new-to-comics', previewId: catalogId, previewPosition: position })
+      : formatRoute({ view: 'issue', issueId: items[position - 1].issueId, context: issueContext }),
     dataset: { act: 'event-position', key: position },
     onclick: (event) => {
       if (!isPlainNavigation(event)) return;
