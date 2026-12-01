@@ -8,7 +8,9 @@ import {
   digestCanonicalJson, packetDigestFor, sourcePositionsForPacket,
 } from '../../scripts/lib/cbh-inventory.mjs';
 import { identityCorrections } from '../../src/data/identityCorrections.js';
-import { beforeSetupGuideDescriptionEntry, descriptionManifestAtReview } from './reading-list-correction-history.mjs';
+import {
+  beforeKrakoaPointerEntry, beforeSetupGuideDescriptionEntry, descriptionManifestAtReview,
+} from './reading-list-correction-history.mjs';
 import {
   beforeUltimateSelectionEntry, beforeUltimateSelectionOrders,
   beforeUltimateSelectionPayloadText, beforeUltimateSelectionCatalogEntry,
@@ -99,7 +101,7 @@ export function publishedBeforeXgoldIssueIds() {
 }
 
 export function beforeWolverineCorrectionEntry(entry) {
-  entry = beforeSetupGuideDescriptionEntry(beforeUltimateSelectionEntry(entry));
+  entry = beforeKrakoaPointerEntry(beforeSetupGuideDescriptionEntry(beforeUltimateSelectionEntry(entry)));
   if (entry.id !== ledger.id) return entry;
   const { originalIds, currentIds } = correctionHistory();
   assert.ok([originalIds.length, currentIds.length].includes(entry.expect));

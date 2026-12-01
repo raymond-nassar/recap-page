@@ -105,11 +105,18 @@ export function beforeSetupGuideDescriptionEntry(entry) {
   return entry.id === 'setup-to-modern-timeline' ? descriptionRevisions.undoEntry(entry) : entry;
 }
 
+// The Krakoa pointer joined the Hickman X-Men copy after every recorded relationship review.
+export function beforeKrakoaPointerEntry(entry) {
+  return entry.id === 'hickman-x-men' ? descriptionRevisions.undoEntry(entry) : entry;
+}
+
 export function descriptionManifestAtReview(manifest, vectors, expectedDigest) {
   // Some reviews saw the earlier copy revisions but predate the Setup guide's new sentence.
+  const beforePointer = { ...manifest, lists: manifest.lists.map(beforeKrakoaPointerEntry) };
   return [
     manifest,
-    { ...manifest, lists: manifest.lists.map(beforeSetupGuideDescriptionEntry) },
+    beforePointer,
+    { ...beforePointer, lists: beforePointer.lists.map(beforeSetupGuideDescriptionEntry) },
     descriptionRevisions.undoManifest(manifest),
   ].find((candidate) => libraryDigestFor(candidate, vectors) === expectedDigest);
 }
