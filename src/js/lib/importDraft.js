@@ -15,14 +15,16 @@ export function listSignature(list) {
 // A complete backup carries the draft without the signature it last published under. The restored
 // list is bound again only when it holds exactly what the applied positions published, with nothing of
 // its own beside them, so a list edited or replaced after publishing is still refused on Resume.
+// Choices not yet applied are left out of that comparison and kept for Resume to publish: a reader
+// write that failed after a choice, followed by a Resume whose checkpoint also failed, leaves exactly
+// such a draft beside an unedited list, and refusing it would strand a recoverable import.
 export function publishedDestinationSignature(draft, state) {
   const { destination } = draft;
   const list = state?.lists?.[destination.id];
   if (!list || destination.newList || list.id !== destination.id || list.created !== destination.created) return null;
   const first = new Map();
   for (const entry of draft.occurrences) {
-    const issue = occurrenceIssue(entry);
-    if (issue && !entry.applied) return null;
+    const issue = entry.applied ? occurrenceIssue(entry) : null;
     if (issue && !first.has(issue.issueId)) first.set(issue.issueId, issue);
   }
   const original = new Set(destination.prefix);

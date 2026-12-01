@@ -284,6 +284,73 @@ test('complete restore binds only the destination its draft published, so Resume
   assert.deepEqual(edited.reader.state.lists[listId].itemIds, [7, 9], 'an edited destination is never overwritten');
 });
 
+test('complete restore after an interrupted recovery keeps the unapplied choice for Resume', async () => {
+  const { captureCompleteBackup, parseCompleteBackup, prepareCompleteRestore, restorePlan } = await import('../src/js/lib/completeBackup.js');
+  const locks = { request: async (_key, fn) => fn() };
+  const fail = { reader: false, draft: false };
+  const values = new Map();
+  const storage = {
+    getItem: (k) => values.get(k) ?? null,
+    setItem: (k, v) => {
+      if ((k === KEY && fail.reader) || (k === IMPORT_DRAFT_KEY && fail.draft)) throw new Error('quota');
+      values.set(k, v);
+    },
+    removeItem: (k) => values.delete(k),
+  };
+  const open = (store) => {
+    const reader = new Store({ storage: store });
+    reader.load();
+    return { reader, draft: new ImportDraftStore({ reader, locks }) };
+  };
+  const row = { series: 'Fixture', number: '1', start: '2021', year: null, lossy: false, nonMarvel: false };
+  const source = { filename: 'Fixture.cbl', name: 'Fixture', date: '2026-12-01', description: 'Synthetic source.' };
+  const a = open(storage);
+  await a.draft.startCbl({ source, rows: [row, { ...row, number: '2' }] });
+  await a.draft.resolve(0, { issueId: 7, title: 'Fixture #1', number: '1', source: 'cbl' }, a.draft.capture());
+  const listId = a.draft.draft.destination.id;
+
+  fail.reader = true;
+  const failed = await a.draft.resolve(1, { issueId: 8, title: 'Fixture #2', number: '2', source: 'cbl' }, a.draft.capture());
+  fail.reader = false;
+  assert.equal(failed.ok, false);
+  assert.ok(a.draft.draft.pending, 'the failed reader write leaves the choice pending');
+  await assert.rejects(captureCompleteBackup({ storage, importDraft: a.draft }), 'a pending draft is not backed up');
+
+  const draftWrite = storage.setItem;
+  let writes = 0;
+  storage.setItem = (k, v) => {
+    if (k === IMPORT_DRAFT_KEY && ++writes === 2) throw new Error('quota');
+    draftWrite(k, v);
+  };
+  const interrupted = await a.draft.resume();
+  storage.setItem = draftWrite;
+  assert.equal(interrupted.ok, false, 'Resume cleared pending, then its next checkpoint failed');
+
+  const reopened = open(storage);
+  assert.equal(reopened.draft.draft.pending, null);
+  assert.deepEqual(reopened.draft.draft.occurrences.map((e) => [e.choice?.issueId ?? null, e.applied]), [[7, true], [8, false]]);
+  assert.deepEqual(reopened.reader.state.lists[listId].itemIds, [7]);
+  const backup = await parseCompleteBackup((await captureCompleteBackup({ storage, importDraft: reopened.draft })).text);
+
+  const control = await reopened.draft.resume();
+  assert.equal(control.ok, true, control.error);
+  assert.deepEqual(reopened.reader.state.lists[listId].itemIds, [7, 8], 'the source itself recovers on Resume');
+
+  const target = new Map();
+  const targetStorage = { getItem: (k) => target.get(k) ?? null, setItem: (k, v) => target.set(k, v), removeItem: (k) => target.delete(k) };
+  const prepared = prepareCompleteRestore({ backup, storage: targetStorage, isExclusive: () => true });
+  assert.equal(restorePlan(prepared, backup).components.length, 4);
+  for (const owner of prepared.owners) for (const effect of owner.effects) {
+    if (effect.value === null) targetStorage.removeItem(effect.key); else targetStorage.setItem(effect.key, effect.value);
+  }
+  const b = open(targetStorage);
+  assert.notEqual(b.draft.draft.expected, null, 'the restored destination is bound');
+  assert.deepEqual(b.reader.state.lists[listId].itemIds, [7]);
+  const resumed = await b.draft.resume();
+  assert.equal(resumed.ok, true, resumed.error);
+  assert.deepEqual(b.reader.state.lists[listId].itemIds, [7, 8], 'Resume publishes the retained choice');
+});
+
 test('CBL strict offline matches require unique exact IDs and present exact years', async () => {
   const {
     decodeCbl, indexCblCatalog, matchCblCatalog, MAX_CBL_BYTES,
