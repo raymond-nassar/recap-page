@@ -117,7 +117,17 @@ const HELLS_ANGEL_ID = 'captain-america-2025-hells-angel';
 // render as a link is really a web address. Anything else (a bare name, a `javascript:` URL)
 // is still shown as attribution text, so the credit is never dropped, but never linked.
 export function sourceLink(list) {
-  const s = str(list?.source);
+  return httpsLink(list?.source);
+}
+
+// A second site that supplied some of the comics, credited and linked beside the main source.
+export function picksLink(list) {
+  const href = httpsLink(list?.picksSource);
+  return href && href !== sourceLink(list) ? href : null;
+}
+
+function httpsLink(value) {
+  const s = str(value);
   if (!s) return null;
   try {
     return new URL(s).protocol === 'https:' ? s : null;
@@ -270,6 +280,7 @@ function normalizeEntry(raw) {
     characters: strings(raw.characters),
     keywords: strings(raw.keywords),
     source: str(raw.source),
+    ...(httpsLink(raw.picksSource) ? { picksSource: httpsLink(raw.picksSource) } : {}),
     sourceSection: str(raw.sourceSection),
     sourceOrigin: str(raw.sourceOrigin),
     sourceLicense: str(raw.sourceLicense),

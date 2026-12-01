@@ -265,6 +265,11 @@
       "insertionAnchor": { "beforeId": "siege-tie-ins" },
       "rowCount": 78,
       "surface": "modern-timeline"
+    },
+    {
+      "id": "the-maker-reading-order",
+      "insertionAnchor": { "beforeId": "ultimate-spider-man-reading-order" },
+      "rowCount": 112
     }
   ]
 }

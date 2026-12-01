@@ -727,6 +727,7 @@ function catalogEntry(order, payload) {
     coverIssueId,
     cover,
     source: payload.source,
+    ...(order.picksSource ? { picksSource: order.picksSource } : {}),
     ...(payload.sourceSection ? { sourceSection: payload.sourceSection } : {}),
     sourceOrigin: payload.sourceOrigin,
     sourceLicense: payload.sourceLicense,

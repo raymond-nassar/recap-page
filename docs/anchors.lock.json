@@ -1919,8 +1919,8 @@
     "fp": "c8320ca66b9a1b3f",
     "head": "static func marvelComicsAppAddress(for url: URL) -> URL? {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:1023-1135|0": {
-    "anchor": "scripts/vendor-orders.mjs:1023-1135",
+  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:1024-1136|0": {
+    "anchor": "scripts/vendor-orders.mjs:1024-1136",
     "fp": "85266107f041c8cc",
     "head": "// Lists we did not rebuild still have to appear in the catalog, so their entries are derived"
   },
@@ -2069,8 +2069,8 @@
     "fp": "da02c5953a2ee9c2",
     "head": "// One index preserves listForCatalogId's first-listOrder answer without repeating its linear scan"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/views/shared/catalog-presentation.js:316-381|0": {
-    "anchor": "src/js/views/shared/catalog-presentation.js:316-381",
+  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/views/shared/catalog-presentation.js:328-393|0": {
+    "anchor": "src/js/views/shared/catalog-presentation.js:328-393",
     "fp": "a9c2113aa7db31e3",
     "head": "function paintTimelinePosition(root, position, {"
   },
@@ -2089,13 +2089,13 @@
     "fp": "ffcf7e8ddf1cdadb",
     "head": "return {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:1959-2012|0": {
-    "anchor": "src/js/lib/catalog.js:1959-2012",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:1970-2023|0": {
+    "anchor": "src/js/lib/catalog.js:1970-2023",
     "fp": "2993ccc8e75ae0bb",
     "head": "// The shelf placement map deliberately keeps only the first path that reaches a story. This model"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:810-828|0": {
-    "anchor": "src/js/lib/catalog.js:810-828",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:821-839|0": {
+    "anchor": "src/js/lib/catalog.js:821-839",
     "fp": "c223b522bd950f07",
     "head": "stops.forEach((stop, i) => {"
   },
@@ -5909,13 +5909,13 @@
     "fp": "1e32540f481bdd17",
     "head": "test('every stop is listed on the screen its own link names', () => {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:1016-1073|0": {
-    "anchor": "src/js/lib/catalog.js:1016-1073",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:1027-1084|0": {
+    "anchor": "src/js/lib/catalog.js:1027-1084",
     "fp": "8b68a90da05965d2",
     "head": "export const MODERN_TIMELINE_CHAPTER_COUNT = 78;"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:315-321|0": {
-    "anchor": "src/js/lib/catalog.js:315-321",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:326-332|0": {
+    "anchor": "src/js/lib/catalog.js:326-332",
     "fp": "3a6bffed9d7bfbb0",
     "head": "export function sortCatalog(lists) {"
   },
@@ -5929,8 +5929,8 @@
     "fp": "40c251c4ae5eb17d",
     "head": "async function assertRegisteredLaterPeer(id, later, { contracts, json, candidateIds, currentCandidat"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|integrate-serially-against-fresh-evidence|scripts/vendor-orders.mjs:782-803|0": {
-    "anchor": "scripts/vendor-orders.mjs:782-803",
+  "docs/BATCH_READING_LIST_DELIVERY.md|integrate-serially-against-fresh-evidence|scripts/vendor-orders.mjs:783-804|0": {
+    "anchor": "scripts/vendor-orders.mjs:783-804",
     "fp": "a134aada39ad4af0",
     "head": "if (metadataCacheDir && (catalogOnly || only.size === 0)) {"
   },
@@ -6004,8 +6004,8 @@
     "fp": "18d898560df689e1",
     "head": "const ownerConfirmed = entry.identityEvidenceKind === 'owner-confirmed-identity';"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:917-925|0": {
-    "anchor": "scripts/vendor-orders.mjs:917-925",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:918-926|0": {
+    "anchor": "scripts/vendor-orders.mjs:918-926",
     "fp": "5367a3cc2922eee9",
     "head": "const issueItems = entries.map((e) => {"
   },
@@ -6029,13 +6029,13 @@
     "fp": "ff9ba71742d8b8c0",
     "head": "\"chapterCount\": 78,"
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:20130-20267|0": {
-    "anchor": "src/data/catalog.json:20130-20267",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:20188-20325|0": {
+    "anchor": "src/data/catalog.json:20188-20325",
     "fp": "364a367730afd192",
     "head": "\"paths\": ["
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:12026-12077|0": {
-    "anchor": "src/data/curated-lists.json:12026-12077",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:12074-12125|0": {
+    "anchor": "src/data/curated-lists.json:12074-12125",
     "fp": "3cd2da980c5c514b",
     "head": "\"paths\": ["
   },
@@ -6234,8 +6234,8 @@
     "fp": "55a4cabc45fcfd0d",
     "head": "webView.reload()"
   },
-  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/lib/catalog.js:1626|0": {
-    "anchor": "src/js/lib/catalog.js:1626",
+  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/lib/catalog.js:1637|0": {
+    "anchor": "src/js/lib/catalog.js:1637",
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
@@ -6269,8 +6269,8 @@
     "fp": "55a4cabc45fcfd0d",
     "head": "webView.reload()"
   },
-  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/lib/catalog.js:1626|0": {
-    "anchor": "src/js/lib/catalog.js:1626",
+  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/lib/catalog.js:1637|0": {
+    "anchor": "src/js/lib/catalog.js:1637",
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },

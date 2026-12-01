@@ -7,6 +7,7 @@ import {
   firstSentence,
   sourceLabel,
   sourceLink,
+  picksLink,
   storyYear,
   updatedLabel,
 } from '../../lib/catalog.js';
@@ -138,6 +139,8 @@ export function createCatalogPresentation({
     const label = compact && href ? sourceSiteName(href) : sourceLabel(list);
     const ownerAdditions = compact && href && typeof list.sourceOrigin === 'string'
       && list.sourceOrigin.includes('with owner-selected additions');
+    const picksHref = label ? picksLink(list) : null;
+    const picksLabel = picksHref ? sourceSiteName(picksHref) : null;
     const section = !compact && typeof list.sourceSection === 'string' && list.sourceSection.trim()
       ? list.sourceSection.trim()
       : null;
@@ -156,6 +159,15 @@ export function createCatalogPresentation({
         }, label)
         : el('span', { text: label }));
       if (ownerAdditions) parts.push(el('span', { text: ', with owner-selected additions' }));
+      if (picksHref) {
+        parts.push(el('span', { text: ', with picks from ' }));
+        parts.push(el('a', {
+          href: picksHref,
+          target: '_blank',
+          rel: 'noopener noreferrer',
+          'aria-label': `Picks for ${list.name}: ${picksLabel}`,
+        }, picksLabel));
+      }
     }
     if (section) parts.push(el('span', { text: `${label ? ' · ' : ''}Section: ${section}` }));
     if (updated) parts.push(el('span', { text: `${label || section ? ' · ' : ''}Snapshot taken ${updated}` }));
