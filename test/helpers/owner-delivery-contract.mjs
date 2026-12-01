@@ -37,6 +37,7 @@ import {
   beforeAmazingSpiderManSupplementManifest, beforeAmazingSpiderManSupplementOrders,
 } from './amazing-spider-man-history.mjs';
 import { wolverineLibraryAtReview } from './wolverine-correction-history.mjs';
+import { descriptionManifestAtReview } from './reading-list-correction-history.mjs';
 import { assertInstallmentLaterPeer, beforeInstallmentOwnerManifest } from './modern-timeline-installment-history.mjs';
 
 const hash = (value) => createHash('sha256').update(value).digest('hex');
@@ -225,28 +226,23 @@ export async function assertOwnerDeliveryContract(contract, {
   const vectorsFor = (orders) => orders.map((row) => ({ id: row.orderId, issueIds: row.issueIds.map(String) }));
   const reviewedLibrary = (manifest, orders) => {
     const at = wolverineLibraryAtReview(manifest, orders, report.libraryDigest);
-    const live = libraryDigestFor(at.manifest, vectorsFor(at.orders));
-    const undone = descriptionRevisions.undoManifest(at.manifest);
-    return { at, live, undone, undoneDigest: libraryDigestFor(undone, vectorsFor(at.orders)) };
+    const matchedManifest = descriptionManifestAtReview(at.manifest, vectorsFor(at.orders), report.libraryDigest);
+    return { at, matchedManifest };
   };
   // Every review recorded before Team-Up #9 joined the Intro saw the 121-comic Intro. Today's Intro
   // is used only when the report's own digest names it, as a review made after the change would.
   const today = reviewedLibrary(reviewedManifest, reviewedOrders);
-  const review = [today.live, today.undoneDigest].includes(report.libraryDigest) ? today : reviewedLibrary(
+  const review = today.matchedManifest ? today : reviewedLibrary(
     { ...reviewedManifest, lists: reviewedManifest.lists.map(beforeUltimateIntroEntry) },
     reviewedOrders.map((row) => (row.orderId === 'ultimate-marvel-intro'
       ? { ...row, issueIds: beforeUltimateIntroIssueIds(row.issueIds) } : row)),
   );
   const wolverineLibrary = review.at;
   const { manifest: liveRecordedManifest, orders: liveRecordedOrders } = wolverineLibrary;
-  const liveRecordedDigest = review.live;
-  const descriptionRecordedManifest = review.undone;
-  const descriptionRecordedDigest = review.undoneDigest;
-  const expandedReview = [liveRecordedDigest, descriptionRecordedDigest].includes(report.libraryDigest);
+  const expandedReview = Boolean(review.matchedManifest);
   const recordedOrders = expandedReview ? liveRecordedOrders : beforeAmazingSpiderManSupplementOrders(liveRecordedOrders);
-  const recordedManifest = expandedReview
-    ? (report.libraryDigest === liveRecordedDigest ? liveRecordedManifest : descriptionRecordedManifest)
-    : descriptionRevisions.undoManifest(beforeAmazingSpiderManSupplementManifest(liveRecordedManifest));
+  const recordedManifest = review.matchedManifest
+    ?? descriptionRevisions.undoManifest(beforeAmazingSpiderManSupplementManifest(liveRecordedManifest));
   const digestLibrary = contract.libraryDigest == null
     ? historicalSpiderManSelectionLibraryDigest : recordedEditorialDigest;
   const recordedVectors = vectorsFor(recordedOrders);
@@ -379,14 +375,11 @@ async function assertCbhOwnerBaselineContract(contract, { root, text, json, peer
     report.libraryDigest,
   );
   const liveVectors = liveRecordedOrders.map((entry) => ({ id: entry.orderId, issueIds: entry.issueIds.map(String) }));
-  const liveDigest = libraryDigestFor(liveRecordedManifest, liveVectors);
-  const descriptionRecordedManifest = descriptionRevisions.undoManifest(liveRecordedManifest);
-  const descriptionDigest = libraryDigestFor(descriptionRecordedManifest, liveVectors);
-  const expandedReview = [liveDigest, descriptionDigest].includes(report.libraryDigest);
+  const matchedManifest = descriptionManifestAtReview(liveRecordedManifest, liveVectors, report.libraryDigest);
+  const expandedReview = Boolean(matchedManifest);
   const orders = expandedReview ? liveRecordedOrders : beforeAmazingSpiderManSupplementOrders(liveRecordedOrders);
-  const recordedManifest = expandedReview
-    ? (report.libraryDigest === liveDigest ? liveRecordedManifest : descriptionRecordedManifest)
-    : descriptionRevisions.undoManifest(beforeAmazingSpiderManSupplementManifest(liveRecordedManifest));
+  const recordedManifest = matchedManifest
+    ?? descriptionRevisions.undoManifest(beforeAmazingSpiderManSupplementManifest(liveRecordedManifest));
   const current = {
     candidateId: id, packetDigest: mapping.packetDigest, mappingDigest: mapping.mappingDigest,
     libraryDigest: libraryDigestFor(recordedManifest,

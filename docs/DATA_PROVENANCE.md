@@ -3155,7 +3155,7 @@ The vendored item copies exactly those fields and adds `metadataSourceKind:
 owner-confirmed evidence kind, so the app still treats the comic as having no provider metadata and
 its availability stays unknown (constraints 6 and 7). The delivery contract holds every supplemented
 item to exactly what its mapping row records and every other owner-confirmed item to the old empty
-shape (`test/helpers/owner-delivery-contract.mjs:127-155`).
+shape (`test/helpers/owner-delivery-contract.mjs:128-156`).
 
 The app carries only the optional `identityEvidenceKind` marker in the existing normalized issue
 record so the reading view can distinguish an owner-confirmed identity from an ordinary missing
@@ -4433,3 +4433,11 @@ stay intact; its derived active number list omits these four now-linked comics. 
 membership, positions 99 through 102, comic records, saved-data and backup formats, availability
 states and reader-launch behavior are unchanged. A direct link is not a claim of availability
 or evidence of an installed-app handoff.
+
+## Setup to Modern Timeline description
+
+[Issue #1596](https://github.com/raymond-nassar/recap-page/issues/1596) approves a story-focused
+description for this optional guide. The [copy revision](../scripts/data/setup-guide-description-revision.json)
+keeps the previous and approved sentences and verifies that the rest of the reading list is unchanged.
+Earlier reviews can recover the exact copy they saw without changing their approval records.
+The title, all 21 comics and their order, and existing saved notes and reading progress stay the same.

@@ -6267,6 +6267,7 @@ const SCENARIOS = [
     title: 'the chosen 1998 timeline and 2025 Doom event stay distinct on actual data',
     async run(page, t) {
       const { currentReadingCensus } = await import('../test/helpers/current-reading-library.mjs');
+      const setupDescription = "See superheroes through a photographer's eyes in Marvels, then meet the Sentry in his first adventures.";
       const timelineCount = currentReadingCensus.modernTimeline;
       const cardCount = timelineCount + 1;
       const externalRequests = [];
@@ -6402,7 +6403,7 @@ const SCENARIOS = [
         && timeline.featureCopy.includes('It is not an official Marvel editorial-era boundary.')
         && timeline.featureIdentity === 'setup-to-modern-timeline'
         && timeline.featureStory === 'list:setup-to-modern-timeline'
-        && timeline.featureDescription.includes('orientation path through Marvels and Sentry stories')
+        && timeline.featureDescription === setupDescription
         && timeline.featureMeta === '21 comics'
         && JSON.stringify(timeline.featureActions) === JSON.stringify([
           {
@@ -6542,12 +6543,14 @@ const SCENARIOS = [
         && document.querySelector('#preview-h')?.textContent.trim() === 'Setup to Modern Timeline');
       await page.waitForSelector('#preview .preview-issue-link');
       const setupPreview = await page.evaluate(() => ({
+        description: document.querySelector('#preview-desc')?.textContent.trim() ?? '',
         meta: document.querySelector('#preview-meta')?.textContent ?? '',
         source: document.querySelector('#preview-source')?.textContent ?? '',
         issues: document.querySelectorAll('#preview .preview-issue-link').length,
       }));
-      t.check('Setup preview retains its issue count, reading commitment, source and issue list',
-        setupPreview.meta.includes('21 comics') && setupPreview.meta.includes('about 7 hours')
+      t.check('Setup preview shows the same story copy and retains its reading facts',
+        setupPreview.description === setupDescription
+        && setupPreview.meta.includes('21 comics') && setupPreview.meta.includes('about 7 hours')
         && setupPreview.source.includes('Compiled for this project')
         && setupPreview.issues === 21,
         JSON.stringify(setupPreview));
@@ -6818,6 +6821,7 @@ const SCENARIOS = [
           label: label?.textContent.trim() ?? '',
           labelInHeading: Boolean(label && title?.contains(label)),
           context: feature?.querySelector('.setup-guide-context p:last-child')?.textContent.trim() ?? '',
+          description: card?.querySelector('.catalog-card-desc')?.textContent.trim() ?? '',
           meta: card?.querySelector('.catalog-card-meta')?.textContent.trim() ?? '',
           actions: [...(card?.querySelectorAll('a[data-act="open"], button[data-act="preview"]') ?? [])].map((button) => ({
             text: button.textContent.trim(),
@@ -6841,6 +6845,7 @@ const SCENARIOS = [
         && ageFeature.context.startsWith('New to Marvel?')
         && ageFeature.context.includes('historical context on the characters and events ahead')
         && ageFeature.context.includes('Setup is optional; you can enter this age directly.')
+        && ageFeature.description === setupDescription
         && ageFeature.meta === '21 comics'
         && JSON.stringify(ageFeature.actions) === JSON.stringify([
           {

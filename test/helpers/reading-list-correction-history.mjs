@@ -4,6 +4,8 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { libraryDigestFor } from '../../scripts/lib/cbh-inventory.mjs';
+import { descriptionRevisions } from '../../scripts/lib/description-revisions.mjs';
 import { READING_ORDER_REVISIONS } from '../../src/js/lib/readingOrderRevisions.js';
 import {
   beforeUltimateIntroCatalogEntry, beforeUltimateIntroEntry, beforeUltimateIntroIssueIds,
@@ -99,7 +101,21 @@ export function beforeThorCorrectionIssueIds(ids) {
   return before;
 }
 
+function beforeSetupGuideDescriptionEntry(entry) {
+  return entry.id === 'setup-to-modern-timeline' ? descriptionRevisions.undoEntry(entry) : entry;
+}
+
+export function descriptionManifestAtReview(manifest, vectors, expectedDigest) {
+  // Some reviews saw the earlier copy revisions but predate the Setup guide's new sentence.
+  return [
+    manifest,
+    { ...manifest, lists: manifest.lists.map(beforeSetupGuideDescriptionEntry) },
+    descriptionRevisions.undoManifest(manifest),
+  ].find((candidate) => libraryDigestFor(candidate, vectors) === expectedDigest);
+}
+
 export function beforeReadingListCorrectionEntry(entry) {
+  entry = beforeSetupGuideDescriptionEntry(entry);
   entry = beforeUltimateIntroEntry(entry);
   entry = beforeHickmanInterleaveEntry(entry);
   if (entry.id !== thorCorrection.id) return entry;

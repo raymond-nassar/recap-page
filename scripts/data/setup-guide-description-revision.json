@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "issue": 1596,
+  "entries": [
+    {
+      "id": "setup-to-modern-timeline",
+      "file": "setup_to_modern_timeline.json",
+      "before": "A product-curated orientation path through Marvels and Sentry stories that sets readers up for the Modern Timeline.",
+      "after": "See superheroes through a photographer's eyes in Marvels, then meet the Sentry in his first adventures.",
+      "support": "Changes only the description for the optional Setup to Modern Timeline guide. The 21 comics and their order remain unchanged.",
+      "sources": [
+        {
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1596",
+          "retrieved": "2026-11-30",
+          "claim": "The maintainer approved the exact replacement and limited it to the description."
+        }
+      ],
+      "nonDescriptionSha256": "a4793db48b6f868076323825fa04962777f3e08bfe588a27588eaa6a1175045b"
+    }
+  ],
+  "sha256": "4b924a80ef05c23ff60fbcdb8588aff6399d89b40c44920100c8be9c449481be"
+}
