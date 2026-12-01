@@ -1629,7 +1629,96 @@ export const phoneExploreHierarchy = {
   },
 };
 
-export const phoneLayoutScenarios = [phoneFieldZoom, phoneExploreHierarchy, phoneBack, phoneContinue, continueWideMatchesMain, guideLinkPill, phoneNotices, phoneLongNotice, phoneSearchReflow, phoneSearchRowsFit, phoneCatalogReflow];
+// The Modern Timeline places Secret Wars (2015) as a card of three readings and Reign of X and Fall of
+// X as compact markers in the same year grids. On a 393px phone the packaged stylesheet drew none of
+// the three readings inside their card, and each marker left over 340px empty beside its year.
+const secretWarsReadings = ['Event and tie-ins', 'Fast track', 'Hickman saga'];
+const familyEraNames = ['Reign of X', 'X-Men: Fall of X'];
+
+export const phoneTimelinePlacements = {
+  id: 'phone-timeline-placements',
+  title: 'Secret Wars readings stay inside their card and family eras leave no empty rows on the Modern Timeline',
+  async run(page, t, selected) {
+    await forProfiles(page, t, async (profile, theme) => {
+      const label = `${profile.platform} ${profile.width} ${theme}`;
+      await open(page, 'catalog');
+      const card = '#catalog-results .placement-card[data-placement$="secret-wars-2015"]';
+      await page.waitForSelector(`${card} .placement-option`);
+      for (const size of ['ordinary', 'largest']) {
+        if (size === 'largest') await largeText(page, profile);
+        const rows = [];
+        for (const name of secretWarsReadings) {
+          rows.push(await page.$eval(card, async (node, wanted) => {
+            const option = [...node.querySelectorAll('.placement-option')]
+              .find((item) => item.querySelector('.placement-option-title')?.textContent.trim() === wanted);
+            if (!option) return { name: wanted, found: false };
+            const preview = option.querySelector('.placement-option-title');
+            const action = option.querySelector('[data-act="import"], [data-act="open"]');
+            action.scrollIntoView({ block: 'center' });
+            await new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
+            const box = node.getBoundingClientRect();
+            const hit = (target) => {
+              const rect = target.getBoundingClientRect();
+              const top = document.elementFromPoint(rect.left + rect.width / 2, rect.top + rect.height / 2);
+              return {
+                inside: rect.height > 0 && rect.top >= box.top - 0.5 && rect.bottom <= box.bottom + 0.5
+                  && rect.left >= box.left - 0.5 && rect.right <= box.right + 0.5,
+                reached: Boolean(top && (top === target || target.contains(top))),
+              };
+            };
+            return {
+              name: wanted, found: true, preview: hit(preview), action: hit(action),
+              previewButton: preview.tagName === 'BUTTON', actionFocusable: action.tabIndex >= 0 && !action.disabled,
+            };
+          }, name));
+        }
+        checked(t, `${label} ${size}: Secret Wars shows each reading and its action inside the card, reachable by pointer and keyboard`,
+          rows.every((row) => row.found && row.preview.inside && row.preview.reached && row.action.inside
+            && row.action.reached && row.previewButton && row.actionFocusable), rows);
+        const overlaps = await page.$eval(card, (node) => {
+          const own = node.getBoundingClientRect();
+          const bottom = Math.max(own.bottom, ...[...node.querySelectorAll('*')].map((child) => child.getBoundingClientRect().bottom));
+          const later = [...document.querySelectorAll('#catalog-results *')].filter((other) => !other.contains(node)
+            && (node.compareDocumentPosition(other) & Node.DOCUMENT_POSITION_FOLLOWING) && !node.contains(other));
+          return later.map((other) => ({ other, rect: other.getBoundingClientRect() }))
+            .filter(({ rect }) => rect.width > 0 && rect.height > 0 && rect.top < bottom - 0.5 && rect.bottom > own.top + 0.5
+              && rect.left < own.right - 0.5 && rect.right > own.left + 0.5)
+            .slice(0, 3).map(({ other, rect }) => ({ name: other.className || other.tagName, top: Math.round(rect.top - own.top) }));
+        });
+        checked(t, `${label} ${size}: nothing after Secret Wars draws over its card or readings`, overlaps.length === 0, overlaps);
+        // The owner chose full-width section headings on desktop too: in a two-column year Reign of X
+        // shared a 270px row with cards and left 234px empty under its 36px marker.
+        const eras = await page.$$eval('#catalog-results .timeline-family-era', (nodes) => nodes.map((node) => {
+          const rect = node.getBoundingClientRect();
+          const grid = node.parentElement;
+          const gap = parseFloat(getComputedStyle(grid).rowGap) || 0;
+          const next = node.nextElementSibling;
+          const previous = node.previousElementSibling?.getBoundingClientRect();
+          return {
+            name: node.querySelector('.timeline-family-era-name')?.textContent.trim(),
+            height: Math.round(rect.height), gap,
+            spare: Math.round(grid.getBoundingClientRect().width - rect.width),
+            aboveOverlap: previous ? Math.round(previous.bottom + gap - rect.top) : 0,
+            empty: Math.round(next ? next.getBoundingClientRect().top - rect.bottom - gap : grid.getBoundingClientRect().bottom - rect.bottom),
+          };
+        }));
+        checked(t, `${label} ${size}: Reign of X and Fall of X stay compact full-width headings with no empty row beside them`,
+          familyEraNames.every((name) => eras.some((era) => era.name === name))
+            && eras.every((era) => era.height > 0 && Math.abs(era.spare) <= 1
+              && era.aboveOverlap <= 1 && Math.abs(era.empty) <= 1), eras);
+        const rowsBeside = await page.$$eval('#catalog-results .timeline-year-cards:has(.timeline-family-era)', (grids) => grids
+          .flatMap((grid) => Object.values(Object.groupBy([...grid.querySelectorAll(':scope > .catalog-card')],
+            (card) => Math.round(card.getBoundingClientRect().top)))
+            .map((cards) => cards.map((card) => Math.round(card.getBoundingClientRect().height)))));
+        checked(t, `${label} ${size}: cards sharing a row beside a family era keep one height`,
+          rowsBeside.length > 0 && rowsBeside.every((heights) => Math.max(...heights) - Math.min(...heights) <= 1), rowsBeside);
+      }
+      if (profile.platform !== 'desktop') await capturePhoneContent(page, profile, theme, 'timeline-secret-wars', card);
+    }, selected ?? [profiles[0], { width: 320, height: 568, platform: 'ios' }, profiles[2]], actualCatalog);
+  },
+};
+
+export const phoneLayoutScenarios = [phoneFieldZoom, phoneExploreHierarchy, phoneBack, phoneContinue, continueWideMatchesMain, guideLinkPill, phoneNotices, phoneLongNotice, phoneSearchReflow, phoneSearchRowsFit, phoneCatalogReflow, phoneTimelinePlacements];
 export const phoneLayoutMutations = [
   {
     id: 'phone-back-on-roots', breaks: 'phone-back', why: 'restoring Back on every history entry puts it on tab roots',

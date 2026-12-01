@@ -272,9 +272,15 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   assert.deepEqual(empyreLinks, [...empyreViewers].map(([issueId, viewer]) => ({
     issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
   })));
+  const thorViewers = new Map([[33576, 15215], [33577, 15216], [33578, 15218], [33579, 15210]]);
+  assert.deepEqual(links.links.filter(({ issueId }) => thorViewers.has(issueId)),
+    [...thorViewers].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'maintainer-supplied', source: 'maintainer-issue-1618',
+    })));
   const previous = links.links.filter(({ issueId }) => !additions.has(issueId) && !xmenEra.has(issueId)
     && !reviewed2025.has(issueId) && !wolverine18.has(issueId) && issueId !== fcbd
-    && !modernTimeline189.has(issueId) && !earlyTimelineIds.has(issueId) && !empyreViewers.has(issueId));
+    && !modernTimeline189.has(issueId) && !earlyTimelineIds.has(issueId) && !empyreViewers.has(issueId)
+    && !thorViewers.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds, ...frozenMu } = mu;

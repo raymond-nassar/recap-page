@@ -1923,6 +1923,9 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
   .timeline-year-marker.is-empty::after { top: .65rem; left: -1.9rem; }
   .timeline-year-list { gap: var(--space-5); }
 }
+/* Equal rows left 376px empty under Reign of X at 393px and 234px at 1280, so an era heads its row. */
+.timeline-year-cards:has(.timeline-family-era) { grid-auto-rows: auto; }
+.timeline-year-cards > .timeline-family-era { grid-column: 1 / -1; }
 
 .catalog-grid {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
@@ -2272,6 +2275,21 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
   display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6);
 }
 .home-paths li { min-width: 0; display: flex; }
+/* Explore holds four cards since MCU Prep joined it (#1617), so it lays them out four across, two by
+   two or in one column, and never leaves one alone on a row. Measured in Edge across 621 to 1440px at
+   100, 150 and 200% text, two columns kept every word whole and every line inside its card's padding
+   down to 222px cards, but there the 2.75rem emblem and 1rem padding left the emblem short of the
+   card's right half, so two columns wait for 8rem a card. Four across broke words at 201px cards with
+   doubled text, 170px with 150% and 127px with normal text, so four across waits for 13rem a card,
+   which grows with the text and is 208px at normal size (#1536). */
+#home-categories { container: home-explore / inline-size; }
+.home-paths-primary { grid-template-columns: 1fr; }
+@container home-explore (min-width: calc(2 * 8rem + 1.5rem)) {
+  .home-paths-primary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container home-explore (min-width: calc(4 * 13rem + 3rem)) {
+  .home-paths-primary { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
 /* The wash fades out a fixed distance from the corner it starts in rather than at a share of the
    tile's diagonal (#875). A share reached further across a wider tile, and on the widest tiles in the
    single column the hover wash brought the count line under it to 4.06:1 in the dark theme. Measured
@@ -2383,9 +2401,6 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 }
 .mcu-prep-releases li + li { margin-top: var(--space-2); }
 
-@media (max-width: 900px) {
-  .home-paths-primary { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
-}
 @media (max-width: 620px) {
   .home-paths-primary { grid-template-columns: 1fr; }
   .home-paths-secondary { grid-template-columns: 1fr; }
@@ -3373,12 +3388,13 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 @container home-discovery (min-width: max(29rem, calc(40ch + 1rem))) {
   #home-secondary-paths { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-/* Five across needs about 15.6ch a card, plus the four 1rem gaps (#1565). Measured in Edge at 1280px,
+/* Five across needed about 15.6ch a card, plus the four 1rem gaps (#1565). Measured in Edge at 1280px,
    the widest whole word needs 15.0ch of card at 200% text and 15.4ch at 150%. At 50ch, 200% text kept
-   five 180px cards and clipped "Publication", which needs 226px, so larger text now falls back to two. */
+   five 180px cards and clipped "Publication", which needs 226px, so larger text now falls back to two.
+   Since MCU Prep moved to Explore (#1617) the row holds four, and the same floor leaves each card more. */
 @media (min-width: 1024px) {
   @container home-discovery (min-width: max(44rem, calc(78ch + 4rem))) {
-    #home-secondary-paths { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    #home-secondary-paths { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     #home-secondary-paths .home-path { padding: var(--space-4); column-gap: var(--space-4); }
     #home-secondary-paths .home-path-title { font-size: var(--t-subtitle); }
   }

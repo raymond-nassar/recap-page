@@ -1754,9 +1754,10 @@ async function categoryLabelReadability(page, label, viewport) {
   const categories = availableHomeCategories(catalogEntries(catalog.lists), HOME_CATEGORIES);
   assert.equal(categories.length, HOME_CATEGORIES.length, 'Bundled fixture must expose every Home category');
   const scale = viewport.textScale || 1;
-  // Measured in Edge at 1280px, the 964px Discover More container keeps five across up to 150% text,
-  // which needs 947px, and falls back to two columns at 200%, which needs 1241px (#1565).
-  const fiveAcross = viewport.width === 1280 && scale <= 1.5;
+  // Measured in Edge at 1280px, the 964px Discover More container keeps one row up to 150% text,
+  // which needs 947px, and falls back to two columns at 200%, which needs 1241px (#1565). Since
+  // MCU Prep moved to Explore (#1617) that row holds four cards.
+  const oneRow = viewport.width === 1280 && scale <= 1.5;
   for (const view of ['home']) {
     await route(page, view);
     await page.waitForFunction((id, count) => document.querySelectorAll(`#view-${id} .home-path`).length === count,
@@ -1844,9 +1845,9 @@ async function categoryLabelReadability(page, label, viewport) {
       // Since #1181 the primary title's floor is the subtitle token, so it grows with the reader's text
       // as the caption does; only the desktop's 1.8rem cap at normal text sits above that floor, and
       // its 2.4vw middle term wins only between the two, as at 1280px with 150% text (30.72px).
-      // Since #1535 the five Discover More cards across a desktop row take the subtitle size; once
-      // text is too large for five they fall back to two columns (#1565) and keep the full title size.
-      const title = category.tier === 'secondary' ? (fiveAcross ? 20 : 28) * scale
+      // Since #1535 the Discover More cards across one desktop row take the subtitle size; once
+      // text is too large for one row they fall back to two columns (#1565) and keep the full title size.
+      const title = category.tier === 'secondary' ? (oneRow ? 20 : 28) * scale
         : Math.min(Math.max(20 * scale, viewport.width * 0.024), Math.max(28 * scale, 28.8));
       check(card.parts[0].font === caption && Math.abs(card.parts[1].font - title) < 0.01
         && card.parts[2].font === caption && card.parts.every((part) => part.family === card.parts[0].family),
@@ -1877,13 +1878,13 @@ async function categoryLabelReadability(page, label, viewport) {
       `${label} ${view}: the ${result.cards.length} categories draw ${result.cards.length} different glyphs ${JSON.stringify(result.cards.map((card) => card.symbol))}`);
     if ([800, 1280].includes(viewport.width)) {
       const rows = new Map();
-      for (const card of result.cards.slice(3)) {
+      for (const card of result.cards.slice(4)) {
         const top = Math.round(card.box.top);
         rows.set(top, (rows.get(top) ?? 0) + 1);
       }
       const counts = [...rows.values()];
-      // Equal rows alone would accept a fall from five across to two by two, so pin each measured layout.
-      const expected = fiveAcross ? [5] : [2, 2, 1];
+      // Equal rows alone would accept a fall from one row to two by two, so pin each measured layout.
+      const expected = oneRow ? [4] : [2, 2];
       check(JSON.stringify(counts) === JSON.stringify(expected),
         `${label} ${view}: Discover More rows ${JSON.stringify(counts)} match ${JSON.stringify(expected)}`);
       console.log(`HOME_ROWS ${label}: ${JSON.stringify(counts)}`);

@@ -2017,7 +2017,7 @@ viewer matches for catalog identities that do not already have a viewer link. A 
 match supersedes any matching legacy number approval or exclusion: the source approval stays
 intact, but its generated number list omits that comic. Earlier viewer links are not revised, and
 the runtime reads only the verified viewer table, not the legacy number list
-(`scripts/marvel-comics-app-links.mjs:217-244`, `scripts/marvel-comics-app-links.mjs:370-429`,
+(`scripts/marvel-comics-app-links.mjs:223-250`, `scripts/marvel-comics-app-links.mjs:386-445`,
 `src/js/lib/marvelComicsApp.js:8-24`). Repeated runs make no further changes unless the catalog
 or unresolved match changes.
 
@@ -2040,3 +2040,13 @@ unmatched source rows or private paths. Record matched and unresolved counts in 
 If the private file is unavailable, state that the refresh was not run and obtain the coordinator's
 disposition rather than claiming new comics have been matched. A different export needs a new
 source decision; do not edit the pinned fingerprint to make it pass.
+
+For an explicit maintainer-supplied issue/address correction, record the exact pairings on a
+repository Issue first. Add sorted selections to the committed link input with basis
+`maintainer-supplied` and a source named `maintainer-issue-N`, where N is that Issue's number.
+Its `sources` entry must have kind `maintainer-supplied`, the canonical repository Issue URL in
+`issue`, and the actual receipt day in `receivedAt` (`YYYY-MM-DD`). Do not attribute those
+selections to an export or a publisher page. Update `counts.maintainerSupplied` and the total,
+then run the generation, `--check` and focused test commands above. The existing uniqueness
+checks reject repeated comics and viewer collisions across sources. Leave historical fallback
+approval inputs intact; generation removes superseded numbers from the active module.

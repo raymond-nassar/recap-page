@@ -116,7 +116,7 @@ test('creator display credits correct the approved spelling without changing pro
   assert.deepEqual(source.writers, ['Jed Mackay', 'Other Writer']);
 });
 
-test('the current gateway offers three primary modes and five secondary gateways', () => {
+test('the current gateway offers four Explore modes, MCU Prep among them, and four secondary gateways', () => {
   const categories = availableHomeCategories(stories, HOME_CATEGORIES);
   assert.deepEqual(
     categories.map(({ key }) => key),
@@ -130,7 +130,7 @@ test('the current gateway offers three primary modes and five secondary gateways
   );
   assert.deepEqual(
     categories.map(({ tier }) => tier),
-    ['primary', 'primary', 'primary', 'secondary', 'secondary', 'secondary', 'secondary', 'secondary'],
+    ['primary', 'primary', 'primary', 'primary', 'secondary', 'secondary', 'secondary', 'secondary'],
   );
 
   for (const category of categories.filter(({ shelf }) => shelf)) {
