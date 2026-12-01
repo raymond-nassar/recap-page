@@ -666,6 +666,44 @@ final class LaunchUITests: XCTestCase {
         XCTAssertEqual(result["dialogOpen"] as? Bool, false)
     }
 
+    /// The real system chooser behind "Choose a .cbl file", cancelled. Selecting a file is not covered:
+    /// a test cannot place a synthetic .cbl where the chooser shows it without new file-sharing behavior.
+    @MainActor
+    func testCblChooserOpensAndCancelLeavesTheImportUnchanged() throws {
+        let app = launch(probe: Self.cblChooserCancel)
+        let choose = app.buttons["Choose a .cbl file"]
+        XCTAssertTrue(choose.waitForExistence(timeout: 60), "the .cbl chooser button appeared")
+        let cancel = app.buttons["Cancel"]
+        XCTAssertFalse(cancel.exists, "no chooser was showing before the tap")
+        choose.tap()
+
+        // WebKit may first offer a menu of sources; take its document route when it does.
+        let documentRoutes = ["Choose File", "Browse", "Files"].map { app.buttons[$0] }
+        let deadline = Date().addingTimeInterval(30)
+        while !cancel.exists && Date() < deadline {
+            if let route = documentRoutes.first(where: { $0.exists && $0.isHittable }) {
+                route.tap()
+                break
+            }
+            _ = cancel.waitForExistence(timeout: 1)
+        }
+        XCTAssertTrue(cancel.waitForExistence(timeout: 30), "the system document chooser appeared")
+        cancel.tap()
+        let dismissed = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == false"), object: cancel)
+        XCTAssertEqual(XCTWaiter.wait(for: [dismissed], timeout: 30), .completed, "the chooser closed")
+
+        let result = try probeResult(of: app, timeout: 150)
+        try record("cbl-chooser-cancel", result)
+        XCTAssertEqual(result["clicked"] as? Bool, true, "the probe saw the chooser button tapped")
+        XCTAssertEqual(result["changed"] as? Bool, false, "cancelling chose no file")
+        XCTAssertEqual(result["files"] as? Int, 0)
+        XCTAssertEqual(result["askOpen"] as? Bool, false, "no import question opened")
+        XCTAssertEqual(result["hashAfter"] as? String, "#/add-import", "the import page stayed open")
+        XCTAssertEqual(result["textBefore"] as? String, result["textAfter"] as? String)
+        XCTAssertEqual(result["reportBefore"] as? String, result["reportAfter"] as? String)
+        XCTAssertEqual(result["storageBefore"] as? String, result["storageAfter"] as? String, "saved data is unchanged")
+    }
+
     @MainActor
     func testManualLiveMetadataCorsFromTheAppOrigin() throws {
         guard ProcessInfo.processInfo.environment["RECAP_RUN_LIVE_CORS"] == "1" else {
@@ -814,6 +852,47 @@ final class LaunchUITests: XCTestCase {
     } catch (error) {
       return JSON.stringify({ origin: location.origin, cors: 'blocked', error: error.message });
     }
+    """#
+
+    private static let cblChooserCancel = #"""
+    const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+    const until = async (check, ms, what) => {
+      const end = Date.now() + ms;
+      for (;;) {
+        const value = check();
+        if (value) return value;
+        if (Date.now() > end) throw new Error(`Timed out waiting for ${what}`);
+        await sleep(100);
+      }
+    };
+    const storage = () => JSON.stringify(Object.keys(localStorage).sort()
+      .map((key) => [key, localStorage.getItem(key)]));
+    location.hash = '#/add-import';
+    await until(() => document.getElementById('view-add-import')?.hidden === false, 15000, 'the import page');
+    const input = document.getElementById('import-cbl-file');
+    const text = () => document.getElementById('import-text').value;
+    const report = () => document.getElementById('import-report')?.textContent ?? '';
+    const before = { storage: storage(), text: text(), report: report() };
+    let clicked = false;
+    let cancelled = false;
+    let changed = false;
+    document.getElementById('btn-import-cbl').addEventListener('click', () => { clicked = true; });
+    input.addEventListener('cancel', () => { cancelled = true; });
+    input.addEventListener('change', () => { changed = true; });
+    await until(() => clicked, 90000, 'the chooser button tap');
+    // WebKit's cancel event is recorded rather than required; the deadline stands in when it never fires.
+    const end = Date.now() + 45000;
+    while (!cancelled && !changed && Date.now() < end) await sleep(100);
+    await sleep(500);
+    return JSON.stringify({
+      clicked, cancelled, changed,
+      files: input.files.length,
+      askOpen: document.getElementById('ask').open,
+      hashAfter: location.hash,
+      textBefore: before.text, textAfter: text(),
+      reportBefore: before.report, reportAfter: report(),
+      storageBefore: before.storage, storageAfter: storage(),
+    });
     """#
 
     private static let validReadingRestore = #"""
