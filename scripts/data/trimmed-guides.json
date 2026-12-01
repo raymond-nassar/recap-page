@@ -7,6 +7,9 @@
       "decidedAt": "2026-11-30",
       "keptCount": 16,
       "priorIssueIdsSha256": "11e3c920816160dec57397adbdf61e8ebbfa9539abc63a65fc0ef5e499001897",
+      "editionLinksFrom": [
+        "civil-war-to-secret-invasion-avengers-after-civil-war"
+      ],
       "removed": [
         {
           "position": 17,

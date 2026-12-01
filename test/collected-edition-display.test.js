@@ -8,6 +8,7 @@ import { collectedEditionCredit, collectedEditionLabels } from '../src/js/views/
 import { build, buildAppData, databaseLeaks, loadInputs, validateDestinations } from '../scripts/collected-editions.mjs';
 import { providerRequestsBlocked } from '../scripts/browser-collected-editions.mjs';
 import { serializeChecklist } from '../src/js/lib/markdown.js';
+import { beforeAvengersSideTrimPayloadText } from './helpers/avengers-side-history.mjs';
 
 const clone = (value) => structuredClone(value);
 const el = (tag, props, children = []) => ({ tag, ...props, children: [].concat(children).filter(Boolean) });
@@ -725,13 +726,46 @@ test('Loki volume 2 contains six original stories from the identified 2014 serie
   }
 });
 
+test('a saved copy of the fuller Avengers Side keeps every book link it had before the trim', () => {
+  const list = (file) => JSON.parse(readFileSync(new URL(`../src/data/${file}`, import.meta.url), 'utf8')).items;
+  const trimmed = list('civil_war_avengers.json');
+  const saved = JSON.parse(beforeAvengersSideTrimPayloadText('civil_war_avengers.json',
+    readFileSync(new URL('../src/data/civil_war_avengers.json', import.meta.url), 'utf8'))).items;
+  assert.equal(saved.length, 83);
+  const linked = (catalogId, items) => items.filter((item) => editionRelations(catalogId, item)
+    .some((edition) => edition.links.length)).map((item) => item.issueId);
+  const oldLinked = linked('civil-war-avengers', saved);
+  assert.equal(oldLinked.length, 13);
+  const storyline = list('civil_war_to_secret_invasion_avengers_after_civil_war.json');
+  const mightyAvengers = storyline.filter((item) => item.seriesId === 1866 && Number(item.number) <= 6);
+  assert.equal(mightyAvengers.length, 6);
+  for (const item of mightyAvengers) {
+    assert.ok(oldLinked.includes(item.issueId));
+    for (const catalogId of ['civil-war-avengers', 'civil-war-to-secret-invasion-avengers-after-civil-war']) {
+      const [edition] = editionRelations(catalogId, item);
+      assert.deepEqual(edition.links.map((link) => link.provider).sort(), ['hoopla', 'libby']);
+    }
+  }
+  assert.equal(editionCoverage('civil-war-avengers', saved).covered, 19);
+  assert.equal(editionCoverage('civil-war-avengers', trimmed).covered, 7);
+  assert.deepEqual(editionEvidence.linkCoverage['civil-war-avengers'], { positions: 16, either: 7, hoopla: 7, libby: 7 });
+  const inputs = loadInputs();
+  const outputs = build(inputs);
+  const trim = inputs.trims.find((entry) => entry.id === 'civil-war-avengers');
+  for (const sources of [['missing-list'], ['civil-war-avengers']]) {
+    trim.editionLinksFrom = sources;
+    assert.throws(() => buildAppData(inputs, outputs), /keeps book links from a list with none/);
+  }
+});
+
 test('the bundled projection preserves pilot relations and matches selected list issues', () => {
   assert.equal(editionEvidence.license, 'CC BY-SA 4.0');
   assert.match(editionEvidence.attribution, /Grand Comics Database/);
   assert.ok(editionEvidence.modification);
   const groups = {};
   for (const entry of editionEvidence.relations) (groups[entry.catalogId] ||= []).push(entry);
-  assert.equal(groups['civil-war-avengers'].length, 7);
+  // The 7 Civil War comics it still holds, plus the 12 kept for saved copies of the fuller list.
+  assert.equal(groups['civil-war-avengers'].length, 19);
   // #1627 moved the Mighty Avengers and Thunderbolts comics to the storyline that now holds them.
   assert.deepEqual(groups['civil-war-to-secret-invasion-avengers-after-civil-war'].map((entry) => [entry.editionId, Number(entry.number)]), [
     ...[1, 2, 3, 4, 5, 6].map((number) => ['mighty-avengers-v1-ultron', number]),
@@ -952,6 +986,8 @@ test('heading-free selections project only exact verified comics from the chosen
   inputs.gcdInputs.listSelections = [
     { listId: 'selection-test', file: 'src/data/selection_test.json', editions: ['civil-war-2007-tpb'] },
   ];
+  // The real selections are gone, so a trim that borrows links from one of them has nothing to borrow.
+  inputs.trims = [];
   const outputs = build(inputs);
   const project = () => {
     const text = buildAppData(inputs, outputs)['collectedEditionEvidence.js'];
