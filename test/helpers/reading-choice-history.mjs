@@ -27,6 +27,7 @@ import {
   beforeWolverineCorrectionIssueIds, beforeWolverineCorrectionManifest,
   beforeWolverineCorrectionOrders, beforeWolverineCorrectionPayloadText,
 } from './wolverine-correction-history.mjs';
+import { beforeWinterSoldierCorrectionIssueIds, winterSoldierListId } from './winter-soldier-correction-history.mjs';
 import { beforeUltimateSelectionIssueIds } from './ultimate-spider-man-selection-history.mjs';
 import { beforeHickmanInterleaveIssueIds, beforeThorCorrectionIssueIds } from './reading-list-correction-history.mjs';
 import { beforeIronManCoverCatalogEntry, beforeIronManCoverPayloadText } from './iron-man-cover-history.mjs';
@@ -187,6 +188,7 @@ export function historicalReadingChoiceIssueIds(id, currentIds) {
   if (id === 'hickman-full') return beforeHickmanInterleaveIssueIds(currentIds);
   if (id === 'ultimate-spider-man-reading-order') return beforeUltimateSelectionIssueIds(currentIds);
   if (id === 'wolverine-reading-order') return beforeWolverineCorrectionIssueIds(currentIds);
+  if (id === winterSoldierListId) return beforeWinterSoldierCorrectionIssueIds(currentIds);
   if (id === amazingSpiderManGuideId) return beforeAmazingSpiderManSupplementIssueIds(currentIds);
   if (id === spiderRevision.manifestEntry.id) {
     const ids = currentIds.map(String);
@@ -394,7 +396,8 @@ export async function loadBeforeAmazingSpiderManSupplementLibrary(currentManifes
           : entry.id === 'wolverine-reading-order' ? beforeWolverineCorrectionIssueIds(ids)
             : entry.id === 'thor-best-of' ? beforeThorCorrectionIssueIds(ids)
               : entry.id === 'hickman-full' ? beforeHickmanInterleaveIssueIds(ids)
-                : entry.id === 'ultimate-marvel-intro' ? beforeUltimateIntroIssueIds(ids) : ids;
+                : entry.id === winterSoldierListId ? beforeWinterSoldierCorrectionIssueIds(ids)
+                  : entry.id === 'ultimate-marvel-intro' ? beforeUltimateIntroIssueIds(ids) : ids;
     await writeFile(path.join(payloadDir, file), `${JSON.stringify({ issueIds })}\n`);
   }));
   return { ...await loadLibrarySnapshot({ manifest, payloadDir }), payloadDir };
@@ -417,7 +420,8 @@ export async function loadBeforeWolverineCorrectionLibrary() {
         : entry.id === 'wolverine-reading-order' ? beforeWolverineCorrectionIssueIds(ids)
           : entry.id === 'thor-best-of' ? beforeThorCorrectionIssueIds(ids)
             : entry.id === 'hickman-full' ? beforeHickmanInterleaveIssueIds(ids)
-              : entry.id === 'ultimate-marvel-intro' ? beforeUltimateIntroIssueIds(ids) : ids;
+              : entry.id === winterSoldierListId ? beforeWinterSoldierCorrectionIssueIds(ids)
+                : entry.id === 'ultimate-marvel-intro' ? beforeUltimateIntroIssueIds(ids) : ids;
     await writeFile(path.join(payloadDir, file), `${JSON.stringify({ issueIds })}\n`);
   }));
   return { ...await loadLibrarySnapshot({ manifest, payloadDir }), payloadDir };

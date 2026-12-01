@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T01:52:28.222Z",
+  "generatedAt": "2026-12-01T09:45:11.413Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -6659,8 +6659,8 @@
         "captain-america-reading-order-modern-marvel-era"
       ],
       "count": 484,
-      "placeholderCount": 4,
-      "emptyRecordCount": 0,
+      "placeholderCount": 3,
+      "emptyRecordCount": 1,
       "collections": 65,
       "characters": [
         "Bucky Barnes",
@@ -6693,7 +6693,7 @@
       "source": "https://www.comicbookherald.com/winter-soldier-bucky-barnes-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-09-15T05:31:03.010Z"
+      "updatedAt": "2026-12-01T08:32:12.749Z"
     },
     {
       "id": "wolverine-reading-order",
@@ -6726,7 +6726,7 @@
         "marvel-knights-to-planet-x-73"
       ],
       "count": 1272,
-      "placeholderCount": 736,
+      "placeholderCount": 726,
       "emptyRecordCount": 2,
       "collections": 0,
       "characters": [
@@ -6753,7 +6753,7 @@
       "source": "https://www.comicbookherald.com/wolverine-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-11-26T23:56:20.000Z"
+      "updatedAt": "2026-12-01T09:45:11.413Z"
     },
     {
       "id": "hope-summers-reading-order",

@@ -15,7 +15,8 @@ import {
 import { preparePublishedCbhGapDelta } from '../scripts/lib/cbh-gap-delta.mjs';
 import {
   beforeWolverineCorrectionIssueIds, readPreSuccessorWolverinePublication, readPublishedWolverineSuccessor,
-  wolverineGapResolutions, wolverineSeriesCorrectionReviewCommit, wolverineSuccessorLedger, xgoldCorrections,
+  readPublishedWolverineV2, wolverineGapResolutions, wolverineIssue1257Resolutions,
+  wolverineSeriesCorrectionReviewCommit, wolverineSuccessorLedger, xgoldCorrections,
 } from './helpers/wolverine-correction-history.mjs';
 import {
   registeredLegacyIdentityKey, repairWolverineChecklist, repairWolverineTitles, wolverineTitleRepairs,
@@ -313,10 +314,11 @@ test('the separate Wolverine v2 plan reproduces the two-slot checklist and paylo
   assert.equal(plan.payloadSha256, wolverineSuccessorLedger.correctedCandidate.payloadSha256);
   assert.equal(plan.checklistSha256, wolverineSuccessorLedger.correctedCandidate.checklistSha256);
   assert.equal(plan.vectorDigest, wolverineSuccessorLedger.correctedCandidate.vectorDigest);
-  const [nextPacket, mapText, reportText, manifest, payloadText, checklistText] = await Promise.all([
-    readJson(prior.files.packet), readFile(prior.files.mapping, 'utf8'), readFile(prior.files.report, 'utf8'),
-    readJson('src/data/curated-lists.json'), readFile(prior.files.payload, 'utf8'), readFile(checklistFile, 'utf8'),
-  ]);
+  const [nextPacket, mapText, reportText, manifest, payloadText, checklistText] = [
+    JSON.parse(readPublishedWolverineV2(prior.files.packet)), readPublishedWolverineV2(prior.files.mapping),
+    readPublishedWolverineV2(prior.files.report), JSON.parse(readPublishedWolverineV2('src/data/curated-lists.json')),
+    readPublishedWolverineV2(prior.files.payload), readPublishedWolverineV2(checklistFile),
+  ];
   const nextMapping = JSON.parse(mapText);
   const active = JSON.parse(reportText);
   assert.equal(packetDigestFor(nextPacket), plan.packetDigest);
@@ -329,7 +331,7 @@ test('the separate Wolverine v2 plan reproduces the two-slot checklist and paylo
     'avengers-standoff', 'civil-war-ii', 'civil-war-to-secret-invasion', 'road-to-secret-empire',
     'secret-empire-event', 'secret-wars-2015-event-tie-ins', 'world-war-hulk',
   ]);
-  const peerMappings = await Promise.all(peerIds.map((peer) => readJson(`scripts/data/cbh-mappings/${peer}.json`)));
+  const peerMappings = peerIds.map((peer) => JSON.parse(readPublishedWolverineV2(`scripts/data/cbh-mappings/${peer}.json`)));
   assert.doesNotThrow(() => assertApprovedRelationshipReview({
     packet: nextPacket, mapping: nextMapping, report: active, currentLibraryDigest: active.libraryDigest, peerMappings,
     expectedOrderIds: active.comparisons.map(({ orderId }) => orderId),
@@ -352,7 +354,7 @@ test('the separate Wolverine v2 plan reproduces the two-slot checklist and paylo
 test('X-Men Gold #7 and #8 are the only change from the published Wolverine successor', async () => {
   const checklistFile = `src/data/orders/${id}.md`;
   const published = JSON.parse(readPublishedWolverineSuccessor(prior.files.payload));
-  const current = JSON.parse(await readFile(prior.files.payload, 'utf8'));
+  const current = JSON.parse(readPublishedWolverineV2(prior.files.payload));
   const slots = new Map(xgoldCorrections.map((row) => [row.evidence.payloadIndex, row]));
   assert.equal(slots.size, 2);
   assert.equal(current.items.length, published.items.length);
@@ -371,7 +373,44 @@ test('X-Men Gold #7 and #8 are the only change from the published Wolverine succ
   }
   assert.equal(current.placeholders, published.placeholders - slots.size);
   const beforeLines = readPublishedWolverineSuccessor(checklistFile).split(/\r?\n/);
-  const afterLines = (await readFile(checklistFile, 'utf8')).split(/\r?\n/);
+  const afterLines = readPublishedWolverineV2(checklistFile).split(/\r?\n/);
+  assert.equal(afterLines.length, beforeLines.length);
+  assert.equal(afterLines.filter((line, index) => line !== beforeLines[index]).length, slots.size);
+});
+
+test('issue 1257 changes only its ten approved Wolverine slots from the published v2 order', async () => {
+  const checklistFile = `src/data/orders/${id}.md`;
+  const previousText = readPublishedWolverineV2(prior.files.payload);
+  const previousChecklist = readPublishedWolverineV2(checklistFile);
+  const payloadText = await readFile(prior.files.payload, 'utf8');
+  const checklistText = await readFile(checklistFile, 'utf8');
+  const v3Plan = await readJson(`scripts/data/cbh-source-ledgers/${id}-identity-correction-v3/gap-delta-plan.json`);
+  assert.equal(v3Plan.planDigest, '42c36a6548b2dc6be6c0ce095c7566c776c1c1fcd9038a0b579e66e899e0ab39');
+  assert.equal(sha256(previousText), v3Plan.payloadSha256);
+  assert.equal(sha256(previousChecklist), v3Plan.checklistSha256);
+  assert.equal(sha256(payloadText), '30ee0af23c6aecda300b3d8b08a025ec8b4709cd52a29fb67693e8e965f3bf8f');
+  assert.equal(sha256(checklistText), '66bf7dea6397320f8c933d2dff73ee6805a1f623c246cb1f21ef07aeaedcd98d');
+  const previous = JSON.parse(previousText);
+  const current = JSON.parse(payloadText);
+  const slots = new Map(wolverineIssue1257Resolutions.map((row) => [row.index, row]));
+  assert.deepEqual([...slots.keys()], [45, 46, 47, 48, 49, 50, 51, 728, 997, 1028]);
+  assert.equal(current.items.length, previous.items.length);
+  const links = new Map(marvelComicsAppLinkPairs);
+  for (const [index, item] of previous.items.entries()) {
+    const row = slots.get(index);
+    if (!row) {
+      assert.deepEqual(current.items[index], item, `Item ${index}`);
+      continue;
+    }
+    assert.equal(item.issueId, row.previousIssueId);
+    assert.equal(item.placeholder, true);
+    assert.equal(current.items[index].issueId, row.issueId);
+    assert.notEqual(current.items[index].placeholder, true);
+    assert.ok(links.has(row.issueId), `Reading link for ${row.issueId}`);
+  }
+  assert.equal(current.placeholders, previous.placeholders - slots.size);
+  const beforeLines = previousChecklist.split(/\r?\n/);
+  const afterLines = checklistText.split(/\r?\n/);
   assert.equal(afterLines.length, beforeLines.length);
   assert.equal(afterLines.filter((line, index) => line !== beforeLines[index]).length, slots.size);
 });

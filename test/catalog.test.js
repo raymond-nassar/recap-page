@@ -1,6 +1,7 @@
 import { currentReadingCensus, registeredCatalogAdditionIds, registeredCuratedEmptyRecords } from './helpers/current-reading-library.mjs';
-import { wolverineGapResolutions, xgoldCorrections } from './helpers/wolverine-correction-history.mjs';
+import { wolverineGapResolutions, wolverineIssue1257Resolutions, xgoldCorrections } from './helpers/wolverine-correction-history.mjs';
 import { xmenEraPlaceholderDelta } from './helpers/xmen-era-history.mjs';
+import { winterSoldierServiceRecords } from './helpers/winter-soldier-correction-history.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
@@ -306,13 +307,15 @@ test('the bundled catalog is valid and its counts match the vendored orders', as
     },
     {
       complete: currentReadingCensus.complete,
-      placeholders: 1130 + xmenEraPlaceholderDelta - wolverineGapResolutions.length - xgoldCorrections.length,
+      placeholders: 1130 + xmenEraPlaceholderDelta - wolverineGapResolutions.length - xgoldCorrections.length
+        - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length,
       emptyRecords: currentReadingCensus.emptyRecords,
       total: currentReadingCensus.totalItems,
       placeholderEntries: 29,
-      // The Wolverine X-Gold correction adds one entry with both kinds of gap.
-      emptyEntries: 25 + registeredCuratedEmptyRecords.entries,
-      bothEntries: 8 + registeredCuratedEmptyRecords.bothEntries,
+      // The Wolverine X-Gold correction adds one entry with both kinds of gap, and the Winter
+      // Soldier viewer-only correction for Issue 504 adds another.
+      emptyEntries: 26 + registeredCuratedEmptyRecords.entries,
+      bothEntries: 9 + registeredCuratedEmptyRecords.bothEntries,
     },
   );
 });

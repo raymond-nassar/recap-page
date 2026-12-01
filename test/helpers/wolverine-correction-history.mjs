@@ -13,6 +13,10 @@ import {
   beforeUltimateSelectionEntry, beforeUltimateSelectionOrders,
   beforeUltimateSelectionPayloadText, beforeUltimateSelectionCatalogEntry,
 } from './ultimate-spider-man-selection-history.mjs';
+import {
+  beforeWinterSoldierCorrectionCatalogEntry, beforeWinterSoldierCorrectionOrders,
+  beforeWinterSoldierCorrectionPayloadText,
+} from './winter-soldier-correction-history.mjs';
 
 const root = fileURLToPath(new URL('../..', import.meta.url));
 const read = (file) => JSON.parse(readFileSync(path.join(root, file), 'utf8'));
@@ -24,8 +28,18 @@ const { planDigest, ...plan } = read(`${successorDir}/gap-delta-plan.json`);
 assert.equal(digestCanonicalJson(plan), planDigest);
 assert.equal(planDigest, wolverineSuccessorLedger.planDigest);
 export const wolverineGapResolutions = plan.replacements;
+// Issue 1257: ten more source gaps become exact provider rows on top of the published X-Men Gold order.
+const v3Dir = 'scripts/data/cbh-source-ledgers/wolverine-reading-order-identity-correction-v3';
+const { planDigest: v3PlanDigest, ...v3Plan } = read(`${v3Dir}/gap-delta-plan.json`);
+assert.equal(digestCanonicalJson(v3Plan), v3PlanDigest);
+export const wolverineIssue1257Resolutions = v3Plan.replacements;
+// The last main commit that still held the published two-slot (v2) Wolverine files.
+export const wolverineV2PublicationCommit = '6760ffc90026b05d3667e25615910e84e6bdcdec';
+export function readPublishedWolverineV2(file) {
+  return show(file, wolverineV2PublicationCommit);
+}
 export const xgoldCorrections = identityCorrections.filter((row) => row.catalogId === 'wolverine-reading-order'
-  && row.evidence?.payloadIndex !== undefined);
+  && row.evidence?.payloadIndex !== undefined && row.evidence.gapDeltaPlanDigest === undefined);
 export const wolverineSeriesCorrectionReviewCommit = '81103a52e66eed50ce5b7d52ca8f1b2121d1489f';
 const show = (file, commit = prior.commit) => execFileSync('git', ['show', `${commit}:${file}`], {
   cwd: root, encoding: 'utf8', maxBuffer: 64 << 20,
@@ -90,6 +104,13 @@ function correctionHistory() {
     xgoldIds[evidence.payloadIndex] = String(to);
   }
   history = { originalText, originalIds, currentIds, successorIds, xgoldIds };
+  assert.equal(digestCanonicalJson(xgoldIds.map(Number)), v3Plan.vectorDigest);
+  const issue1257Ids = xgoldIds.slice();
+  for (const { index, previousIssueId, issueId } of wolverineIssue1257Resolutions) {
+    assert.equal(issue1257Ids[index], String(previousIssueId));
+    issue1257Ids[index] = String(issueId);
+  }
+  history.issue1257Ids = issue1257Ids;
   return history;
 }
 
@@ -111,15 +132,17 @@ export function beforeWolverineCorrectionManifest(manifest) {
 }
 
 export function beforeWolverineCorrectionIssueIds(ids) {
-  const { originalIds, currentIds, successorIds, xgoldIds } = correctionHistory();
+  const { originalIds, currentIds, successorIds, xgoldIds, issue1257Ids } = correctionHistory();
   const actual = JSON.stringify(ids.map(String));
-  assert.ok([originalIds, currentIds, successorIds, xgoldIds].some((order) => JSON.stringify(order) === actual),
+  const accepted = [originalIds, currentIds, successorIds, xgoldIds, issue1257Ids]
+    .some((order) => JSON.stringify(order) === actual);
+  assert.ok(accepted,
     'Wolverine history accepts only the captured prior vector or the exact reviewed correction.');
   return [...originalIds];
 }
 
 export function beforeWolverineCorrectionOrders(orders) {
-  orders = beforeUltimateSelectionOrders(orders);
+  orders = beforeWinterSoldierCorrectionOrders(beforeUltimateSelectionOrders(orders));
   return orders.map((order) => (order.id ?? order.orderId) === ledger.id
     ? { ...order, issueIds: beforeWolverineCorrectionIssueIds(order.issueIds) } : order);
 }
@@ -133,9 +156,23 @@ export function wolverineLibraryAtReview(manifest, orders, expectedDigest) {
   };
   const current = (value) => value;
   if (matches(orders)) return { manifest, orders, projectOrders: current };
+  // Every review recorded before issue 1257 saw its ten Wolverine slots as placeholders.
+  const beforeIssue1257 = (value) => value.map((order) => {
+    if ((order.id ?? order.orderId) !== ledger.id) return order;
+    const { xgoldIds, issue1257Ids } = correctionHistory();
+    if (JSON.stringify(order.issueIds.map(String)) !== JSON.stringify(issue1257Ids)) return order;
+    return { ...order, issueIds: xgoldIds.map((id) =>
+      typeof order.issueIds[0] === 'string' ? id : Number(id)) };
+  });
+  orders = beforeIssue1257(orders);
+  if (matches(orders)) return { manifest, orders, projectOrders: beforeIssue1257 };
+  // Every review recorded before issue 504 saw its Winter Soldier slot as a placeholder.
+  const beforeIssue504 = (value) => beforeWinterSoldierCorrectionOrders(beforeIssue1257(value));
+  orders = beforeIssue504(orders);
+  if (matches(orders)) return { manifest, orders, projectOrders: beforeIssue504 };
   // Reviews recorded before the X-Men Gold correction saw both comics as placeholders. Only the
   // exact corrected vector maps back, and only a recorded digest can then select it.
-  const beforeXgold = (value) => value.map((order) => {
+  const beforeXgold = (value) => beforeIssue504(value).map((order) => {
     if ((order.id ?? order.orderId) !== ledger.id) return order;
     const { successorIds, xgoldIds } = correctionHistory();
     if (JSON.stringify(order.issueIds.map(String)) !== JSON.stringify(xgoldIds)) return order;
@@ -166,14 +203,14 @@ export function wolverineLibraryAtReview(manifest, orders, expectedDigest) {
 }
 
 export function beforeWolverineCorrectionPayloadText(file, text) {
-  text = beforeUltimateSelectionPayloadText(file, text);
+  text = beforeWinterSoldierCorrectionPayloadText(file, beforeUltimateSelectionPayloadText(file, text));
   if (path.basename(file) !== path.basename(prior.files.payload)) return text;
   beforeWolverineCorrectionIssueIds(JSON.parse(text).items.map(({ issueId }) => issueId));
   return correctionHistory().originalText;
 }
 
 export function beforeWolverineCorrectionCatalogEntry(entry) {
-  entry = beforeUltimateSelectionCatalogEntry(entry);
+  entry = beforeWinterSoldierCorrectionCatalogEntry(beforeUltimateSelectionCatalogEntry(entry));
   if (entry.id !== ledger.id) return entry;
   const { originalIds, currentIds } = correctionHistory();
   const catalog = JSON.parse(show('src/data/catalog.json'));
@@ -183,7 +220,9 @@ export function beforeWolverineCorrectionCatalogEntry(entry) {
   // the earlier reviews' digests still need the placeholder total from before it.
   const resolved = wolverineGapResolutions.length;
   assert.ok([baseline.placeholderCount, baseline.placeholderCount - resolved,
-    baseline.placeholderCount - resolved - xgoldCorrections.length].includes(entry.placeholderCount));
+    baseline.placeholderCount - resolved - xgoldCorrections.length,
+    baseline.placeholderCount - resolved - xgoldCorrections.length - wolverineIssue1257Resolutions.length,
+  ].includes(entry.placeholderCount));
   return {
     ...entry, count: baseline.count, contains: baseline.contains, updatedAt: baseline.updatedAt,
     placeholderCount: baseline.placeholderCount, emptyRecordCount: baseline.emptyRecordCount,
