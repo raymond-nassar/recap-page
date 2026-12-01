@@ -9,7 +9,7 @@ import {
 } from '../scripts/marvel-comics-app-links.mjs';
 import { matchExportCsv, parseExportCsv } from '../scripts/lib/marvel-comics-app-export.mjs';
 import { appLinkFor, appViewerFor } from '../src/js/lib/marvelComicsApp.js';
-import { appLaunchUrl, appViewerUrl, viewerNumber } from '../src/js/lib/marvelComicsAppUrl.js';
+import { appLaunchUrl, appViewerUrl, viewerKey, viewerNumber } from '../src/js/lib/marvelComicsAppUrl.js';
 import { marvelComicsAppMuIssueIds } from '../src/data/marvelComicsAppMuIssues.js';
 import { reviewed2025Pairs } from './helpers/reviewed-2025-viewer-links.mjs';
 
@@ -135,6 +135,68 @@ test('new catalog matcher reuses exact title, number and sale-year rules across 
     text.replace('"Fixture title"', '"closed"x'),
     text.replace('"Fixture title",', ''),
   ]) assert.throws(() => parseExportCsv(bad), /export|Export/);
+});
+
+const details = (id, slug) => `https://www.marvel.com/comics/issue/${id}/${slug}`;
+
+test('exact details slug supplies a missing viewer without needing a catalog title or date', () => {
+  const items = [{ issueId: 1 }, { issueId: 2, findOnly: true }];
+  const occurrences = [...items,
+    { issueId: 1, url: details(1, 'star-team_2010_8') },
+    { issueId: 2, url: details(2, 'star-team_2010_9') }];
+  const text = csv([[101, 'Star-Team (2010 - 2019)', '8', '6/3/2017'],
+    [102, 'Star-Team (2010 - 2019)', '9', '7/3/2017']]);
+  const rows = matchExportCsv(text, items, occurrences);
+  const input = inputFrom({ rows: [] });
+  const mu = { status: 'owner-approved', asOf: '2026-11-18',
+    approvedGroups: ['unknown-unlimited'], issueIds: [1] };
+  const result = importNewCatalog(input, mu, items, rows);
+  assert.deepEqual(result.input.links, [
+    { issueId: 1, viewer: 101, basis: 'exact', match: 'details-slug', source: EXPORT_SOURCE },
+  ]);
+  assert.deepEqual(result.muInput.issueIds, [1]);
+  assert.match(buildMuModule(result.muInput, items, result.input.links), /marvelComicsAppMuIssueIds = \[\];/);
+  const [link] = result.input.links;
+  assert.match(validateInput({ ...result.input, links: [{ ...link, match: 'guessed' }] }).join('\n'), /invalid details-slug/);
+});
+
+test('details slug matching leaves unrelated, nonunique, and contradictory evidence unresolved', () => {
+  const titles = [
+    'Different', 'Wrong ID', 'Two Comics', 'Two Viewers', 'Two Slugs', 'Reprint',
+    'Wrong Issue', 'Variant', 'Host', 'Already Tagged', 'Wrong Volume', 'Carry',
+  ];
+  const text = csv(titles.map((title, i) => [101 + i, `${title} (2020)`, '1', '3/1/2020'])
+    .concat([[125, 'Two Viewers (2020)', '1', '4/1/2020'], [126, 'Carry (2021)', '1', '4/1/2021']]));
+  const items = [
+    { issueId: 1, url: details(1, 'the_different_2020_1') },
+    { issueId: 2, url: details(50, 'wrong_id_2020_1') },
+    { issueId: 3, url: details(3, 'two_comics_2020_1') },
+    { issueId: 30, url: details(30, 'two_comics_2020_1') },
+    { issueId: 4, url: details(4, 'two_viewers_2020_1') },
+    { issueId: 5, url: details(5, 'two_slugs_2020_1') },
+    { issueId: 5, url: details(5, 'two_slugs_2021_1') },
+    { issueId: 6, url: details(6, 'reprint_2020_1'), onSale: '2024-01-01' },
+    { issueId: 7, url: details(7, 'wrong_issue_2020_1'), number: '1.1' },
+    { issueId: 8, url: details(8, 'variant_2020_1'), variantLabel: 'Variant' },
+    { issueId: 9, url: details(9, 'host_2020_1').replace('www.marvel.com', 'marvel.example') },
+    { issueId: 10, url: details(10, 'already_tagged_2020_1') },
+    { issueId: viewerKey(110), appViewer: 110 },
+    { issueId: 11, url: details(11, 'wrong_volume_2021_1') },
+    { issueId: 12, url: details(12, 'carry_2021_1'), seriesName: 'Carry', number: '1', onSale: '2020-03-01' },
+  ];
+  const rows = matchExportCsv(text, items);
+  const { links } = selectLinks({ source: EXPORT_SOURCE, rows });
+  assert.deepEqual(links, [{ issueId: 12, viewer: 112, basis: 'exact', source: EXPORT_SOURCE }]);
+});
+
+test('Ultimate X-Men #21 has a direct viewer in both saved and catalog records', () => {
+  const list = JSON.parse(readFileSync(new URL('../src/data/new_ultimate_universe.json', import.meta.url), 'utf8'));
+  const item = list.items.find(({ issueId }) => issueId === 113918);
+  assert.ok(item);
+  assert.equal(appLinkFor(item), viewer(23890));
+  assert.equal(appLinkFor(String(item.issueId)), viewer(23890));
+  assert.equal(marvelComicsAppMuIssueIds.includes(item.issueId), false);
+  assert.equal(appLaunchUrl(new URLSearchParams(`a=${appViewerFor(item)}&i=${item.issueId}`)), viewer(23890));
 });
 
 test('new catalog import gives verified viewer links precedence over frozen fallbacks', () => {

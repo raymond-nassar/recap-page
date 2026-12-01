@@ -2012,12 +2012,15 @@ node --test test/marvel-comics-app-links.test.js
 ```
 
 The import verifies the file against the approved SHA-256 before matching. It uses the original
-series-title, issue-number and on-sale-year rules against the entire catalog, then selects exact
-viewer matches for catalog identities that do not already have a viewer link. A verified viewer
+series-title, issue-number and on-sale-year rules against the entire catalog. When that cannot make
+an exact match, it can use an existing Marvel details address whose full slug matches the export's
+series, volume start year and issue number. The slug must refer to the same catalog ID and be
+unique on both sides. A conflicting identity, number, edition, or sale date rules the match out.
+The import only adds links for identities without an existing viewer. A verified viewer
 match supersedes any matching legacy number approval or exclusion: the source approval stays
 intact, but its generated number list omits that comic. Earlier viewer links are not revised, and
 the runtime reads only the verified viewer table, not the legacy number list
-(`scripts/marvel-comics-app-links.mjs:223-250`, `scripts/marvel-comics-app-links.mjs:386-445`,
+(`scripts/marvel-comics-app-links.mjs:225-254`, `scripts/marvel-comics-app-links.mjs:397-464`,
 `src/js/lib/marvelComicsApp.js:8-24`). Repeated runs make no further changes unless the catalog
 or unresolved match changes.
 
