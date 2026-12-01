@@ -5,6 +5,66 @@
   "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
   "sourceSection": "The Complete Issue by Issue Reading Order List",
   "sourceRetrievedAt": "2026-11-30",
+  "sourceGapResolutions": [
+    {
+      "sourcePosition": 32,
+      "previousSourceIssueReference": "Fallen (not official title at present)",
+      "previousSourceRangeReference": null,
+      "previousNormalizedSeriesTitle": "Fallen",
+      "previousSeriesYear": null,
+      "previousIssueNumber": "null",
+      "resolutionKind": "exact-issue",
+      "selectedIssueId": 35053,
+      "resolvedNormalizedSeriesTitle": "Sentry: Fallen Sun",
+      "resolvedSeriesYear": 2010,
+      "resolvedIssueNumber": "1",
+      "checkedAt": "2026-11-30",
+      "auditBasis": "Owner identity decision, not an inferred match. The source places an entry it labels \"Fallen (not official title at present)\" 32nd, between Dark Avengers #16 and Mighty Avengers #36, with no official title, series or issue number. Provider searches for Fallen Sun, Sentry Fallen and Fallen 2010 each returned one result, Sentry: Fallen Sun (2010) #1, issue 35053, whose provider detail record returned HTTP 200 with an on-sale date of 2010-05-12. A contemporary review published as \"The Fallen #1\" on 2010-05-12 carries an editor note that the full title is \"The Sentry: Fallen Sun\". The lane did not adopt that candidate on its own. On 2026-11-30 the owner, raymond-nassar, answering the 5.1.0 coordinator, chose to use Sentry: Fallen Sun (2010) #1 for this position, and that answer is recorded on the tracking Issue.",
+      "evidenceSources": [
+        {
+          "kind": "contemporary-listing-report",
+          "url": "https://www.cbr.com/the-fallen-1/",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-13-siege-checklist/",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/issues/35053",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Fallen%202010",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Fallen%20Sun",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Sentry%20Fallen",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "owner-gap-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1630",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "owner-identity-decision",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1630#issuecomment-7301319876",
+          "retrievedAt": "2026-11-30"
+        }
+      ],
+      "evidenceDigest": "ab59d71c9085b5c6967c72af119ae081b7f64a6e095533b7bcdbacebe88359c6"
+    }
+  ],
   "sourceRetrievalStatus": "retrieved",
   "approvedSourceCount": 39,
   "excludedSourceReferences": [
@@ -823,7 +883,7 @@
     },
     {
       "sourcePosition": 10,
-      "sourceIssueReference": "Siege: Storming Asgard \u2013 Heroes & Villains",
+      "sourceIssueReference": "Siege: Storming Asgard – Heroes & Villains",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Siege: Storming Asgard - Heroes & Villains",
       "seriesYear": 2009,
@@ -1337,6 +1397,7 @@
       "seriesId": 12348,
       "candidateIssueId": 35053,
       "manualSeriesSelectionApproved": true,
+      "selectionNote": "Owner identity decision: the source names only a placeholder, and the owner chose Sentry: Fallen Sun (2010) #1 for it.",
       "resolutionStatus": "exact",
       "candidateIssueIds": [
         "35053"
@@ -1512,5 +1573,5 @@
       ]
     }
   ],
-  "mappingDigest": "974eb76b9dbe856633a749089ead13ac405e5ff7b056e7bb489a66bd8b6bbbfd"
+  "mappingDigest": "013b1ab4612f2ae6efab7652e09f704f7351a3d1bf68f90053a92523fe657efe"
 }

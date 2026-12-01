@@ -1,7 +1,7 @@
 {
   "candidateId": "siege-tie-ins",
   "packetDigest": "6e4a75ecba6619f99573bfb6c836674c550fcd89993e7c5cc10e7bc48b39dd4a",
-  "mappingDigest": "974eb76b9dbe856633a749089ead13ac405e5ff7b056e7bb489a66bd8b6bbbfd",
+  "mappingDigest": "013b1ab4612f2ae6efab7652e09f704f7351a3d1bf68f90053a92523fe657efe",
   "libraryDigest": "ee0a3388dbfee1451c2c2080ac758156d37a42742db0de6cc0178c3472c0df03",
   "peerDigests": {
     "avengers-disassembled-tie-ins": "ea9ed1a73aa363baade5198023c5f5b5bc8cb5d1be07c43a792dd130426398b1"
@@ -11,7 +11,8 @@
     "sourceIdentityCount": 39,
     "includedIssueCount": 38,
     "sourceGapCount": 1,
-    "repeatedSourceReferenceCount": 0
+    "repeatedSourceReferenceCount": 0,
+    "excludedSourceRowCount": 0
   },
   "candidateCount": 38,
   "comparisonCount": 283,
@@ -1816,5 +1817,5 @@
       "relationship": "none"
     }
   ],
-  "reportDigest": "323df53f100f7f4a50bd512b2ed9a220da94b0d62df23d9898ee055fac478165"
+  "reportDigest": "48fb0c9e0642c5f9b48798a2c07e62b9f0ff2e4db0f0baec14b407c0f7d983f4"
 }
