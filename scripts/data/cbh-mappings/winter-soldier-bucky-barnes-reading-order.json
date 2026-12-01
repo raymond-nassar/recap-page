@@ -1,7 +1,7 @@
 {
   "id": "winter-soldier-bucky-barnes-reading-order",
   "inventoryId": "winter-soldier-bucky-barnes-reading-order",
-  "packetDigest": "4d88d277c29dae2edd3c34894270c16ddb3471652802534704c5eaa6561addd5",
+  "packetDigest": "cf1196673357b4363e4b2a3aebe908bdfbb84ffb61268e2452a3b23d5c02d104",
   "sourceUrl": "https://www.comicbookherald.com/winter-soldier-bucky-barnes-reading-order/",
   "sourceRetrievedAt": "2026-09-15",
   "sourceContentSha256": "5542c4db16ec16065b89012846769a24564bc99432a669be5ab94f09196f8574",
@@ -18469,7 +18469,7 @@
       "resolvedNormalizedSeriesTitle": "Runaways",
       "resolvedSeriesYear": 2015,
       "resolvedIssueNumber": "1",
-      "checkedAt": "2026-12-02",
+      "checkedAt": "2026-12-01",
       "auditBasis": "The same comic, Runaways (2015) #1, is already published as service viewer 12618 at Secret Wars (2015) source position 79, with evidence digest 801be2d7e824d46f7e5769e7779c61b04e36a16178a0af0736892965cf5dfda6. The reviewed Secret Wars relationship registry maps this guide's placeholder -1200736424 to -8000000000012618 under adjudication aa0bf19f612c4991c4a8a27a909f3eba9e872705fc50229ff5d22fc74494ec7d, and saved progress already moves the same way. It establishes no provider identity. The viewer address is reused unchanged from the Secret Wars packet reviewed on 2026-11-25, and the viewer page was not fetched. The same source occurrence and published slot are retained.",
       "evidenceSources": [
         {
@@ -18503,7 +18503,7 @@
           "retrievedAt": "2026-09-15"
         }
       ],
-      "evidenceDigest": "65249949f09b862144c6965c2565f7d615eb74ad6dbc9615284616ade4f0e1bc"
+      "evidenceDigest": "b2abdd7f053d3f05e9b15276d1066d16b17b11124edb02d51b173017ce4f8377"
     }
   ],
   "packetReview": "Issue 499 central source and identity review; complete current-library relationship report.",
@@ -20179,5 +20179,5 @@
       "unchangedComparisonsDigest": "515aab858af0d50a3eae7b221c33319f17b33cbb9e6c6e2097f4999ab4cf0454"
     }
   },
-  "mappingDigest": "a3a37097ee14ee5bed267816f29809a44a0cf5f312b9a6bb3cb6ad76e3b8776a"
+  "mappingDigest": "b1f242136a2e891353da97554f2fd220ed2c2d4b61af4f6286801fda62d5f83d"
 }

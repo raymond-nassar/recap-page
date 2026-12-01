@@ -5991,7 +5991,7 @@
       "resolvedNormalizedSeriesTitle": "Runaways",
       "resolvedSeriesYear": 2015,
       "resolvedIssueNumber": "1",
-      "checkedAt": "2026-12-02",
+      "checkedAt": "2026-12-01",
       "auditBasis": "The same comic, Runaways (2015) #1, is already published as service viewer 12618 at Secret Wars (2015) source position 79, with evidence digest 801be2d7e824d46f7e5769e7779c61b04e36a16178a0af0736892965cf5dfda6. The reviewed Secret Wars relationship registry maps this guide's placeholder -1200736424 to -8000000000012618 under adjudication aa0bf19f612c4991c4a8a27a909f3eba9e872705fc50229ff5d22fc74494ec7d, and saved progress already moves the same way. It establishes no provider identity. The viewer address is reused unchanged from the Secret Wars packet reviewed on 2026-11-25, and the viewer page was not fetched. The same source occurrence and published slot are retained.",
       "evidenceSources": [
         {
@@ -6025,8 +6025,8 @@
           "retrievedAt": "2026-09-15"
         }
       ],
-      "evidenceDigest": "65249949f09b862144c6965c2565f7d615eb74ad6dbc9615284616ade4f0e1bc"
+      "evidenceDigest": "b2abdd7f053d3f05e9b15276d1066d16b17b11124edb02d51b173017ce4f8377"
     }
   ],
-  "packetDigest": "4d88d277c29dae2edd3c34894270c16ddb3471652802534704c5eaa6561addd5"
+  "packetDigest": "cf1196673357b4363e4b2a3aebe908bdfbb84ffb61268e2452a3b23d5c02d104"
 }
