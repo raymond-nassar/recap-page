@@ -366,7 +366,7 @@ const CATALOG = {
     shelfEntry('young-readers-fixture', 'Young Readers Fixture', {
       type: 'character-run', spotlightKind: 'other', audience: 'young-readers', beginner: true,
     }),
-    shelfEntry('avengers-disassembled', 'Avengers Disassembled', { timeline: 2004, beginner: true }),
+    shelfEntry('avengers-disassembled-tie-ins', 'Avengers Disassembled', { timeline: 2004, beginner: true }),
     ...Array.from({ length: 9 }, (_, index) => shelfEntry(
       `browser-check-extra-${index + 1}`,
       `Fixture Event ${index + 1}`,
@@ -6350,7 +6350,7 @@ const SCENARIOS = [
             '#modern-timeline-feature [data-story="list:setup-to-modern-timeline"]',
           ).length,
           operationCards: cards.filter((card) => card.dataset.story === 'list:operation-zero-tolerance').length,
-          avengersCards: cards.filter((card) => card.dataset.story === 'list:avengers-disassembled').length,
+          avengersCards: cards.filter((card) => card.dataset.story === 'list:avengers-disassembled-tie-ins').length,
           latestEra: {
             cards: [...(latestEra?.querySelectorAll('.catalog-card') ?? [])].map((card) => card.dataset.story),
           },
@@ -6600,7 +6600,7 @@ const SCENARIOS = [
         emptyMarkers: document.querySelectorAll('#catalog-results .timeline-year-marker.is-empty').length,
       }));
       t.check('search and facets rerender normal cards without removing or duplicating the feature',
-        searched.featureVisible && searched.title === 'Avengers Disassembled' && !searched.setupCard
+        searched.featureVisible && searched.title === 'Avengers Disassembled: Event and tie-ins' && !searched.setupCard
         && searched.emptyMarkers === 0
         && filtered.featureVisible && filtered.checked !== 'all' && !filtered.setupCard
         && filtered.emptyMarkers === 0,
@@ -7284,7 +7284,7 @@ const SCENARIOS = [
         };
       });
       t.check('completing the current story advances and announces without a cursor',
-        advanced.story === 'list:avengers-disassembled'
+        advanced.story === 'list:avengers-disassembled-tie-ins'
           && advanced.progress === '1 of 13 timeline stops complete'
           && advanced.announcement.includes('You are here: Avengers Disassembled')
           && advanced.unexpectedStateKeys.length === 0,
@@ -7293,7 +7293,7 @@ const SCENARIOS = [
       await page.reload({ waitUntil: 'load' });
       await page.waitForFunction(() => document.querySelector(
         '#catalog-results .catalog-card[aria-current="step"]',
-      )?.dataset.story === 'list:avengers-disassembled');
+      )?.dataset.story === 'list:avengers-disassembled-tie-ins');
       const reloaded = await page.evaluate(() => {
         const state = JSON.parse(localStorage.getItem('mrt.state.v2'));
         return {
@@ -7305,14 +7305,14 @@ const SCENARIOS = [
         };
       });
       t.check('reload reconstructs the same position from schema 2 progress',
-        reloaded.story === 'list:avengers-disassembled'
+        reloaded.story === 'list:avengers-disassembled-tie-ins'
           && reloaded.unexpectedStateKeys.length === 0,
         JSON.stringify(reloaded));
 
       await page.focus('#catalog-q');
       const beforeForeign = await page.evaluate(async () => {
         window.__mrtHeldPositionCard = document.querySelector(
-          '#catalog-results [data-story="list:avengers-disassembled"]',
+          '#catalog-results [data-story="list:avengers-disassembled-tie-ins"]',
         );
         window.scrollTo({ top: 300 });
         await new Promise((resolve) => requestAnimationFrame(resolve));
