@@ -300,6 +300,60 @@
       "insertionAnchor": { "beforeId": "iron-man-2020" },
       "rowCount": 5,
       "surface": "modern-timeline"
+    },
+    {
+      "id": "fantastic-four-whatever-happened",
+      "insertionAnchor": { "beforeId": "the-death-of-ms-marvel" },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "black-panther-reign-at-dusk",
+      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "rowCount": 10,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "captain-america-stand",
+      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "immortal-thor-all-weather",
+      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "incredible-hulk-age-of-monsters",
+      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "scarlet-witch-last-door",
+      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "doctor-strange-life",
+      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "daredevil-hell-breaks-loose",
+      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "ms-marvel-new-mutant",
+      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "rowCount": 4,
+      "surface": "modern-timeline"
     }
   ]
 }

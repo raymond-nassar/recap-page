@@ -1,0 +1,175 @@
+{
+  "id": "immortal-thor-all-weather",
+  "name": "Immortal Thor: All Weather Turns to Storm",
+  "description": "Al Ewing turns Thor into a myth with a horror edge: Thor faces the Utgard-Jotun, primal gods who are as old as creation.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1693",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:25:35.179Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 5,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 109000,
+      "title": "Immortal Thor (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/109000/immortal_thor_2023_1",
+      "seriesId": 37429,
+      "seriesName": "Immortal Thor (2023 - Present)",
+      "onSale": "2023-08-23T00:00:00+0000",
+      "mu": "2023-08-14T08:31:00+0000",
+      "digitalId": 63159,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/10/64ecae233fbfb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Martin Coccolo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109001,
+      "title": "Immortal Thor (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/109001/immortal_thor_2023_2",
+      "seriesId": 37429,
+      "seriesName": "Immortal Thor (2023 - Present)",
+      "onSale": "2023-09-27T00:00:00+0000",
+      "mu": "2023-09-14T13:13:00+0000",
+      "digitalId": 63663,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/65299043f1a45",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Martin Coccolo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109002,
+      "title": "Immortal Thor (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/109002/immortal_thor_2023_3",
+      "seriesId": 37429,
+      "seriesName": "Immortal Thor (2023 - Present)",
+      "onSale": "2023-10-25T00:00:00+0000",
+      "mu": "2023-10-05T09:48:00+0000",
+      "digitalId": 63830,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/654bb155d64d0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Martin Coccolo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109003,
+      "title": "Immortal Thor (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/109003/immortal_thor_2023_4",
+      "seriesId": 37429,
+      "seriesName": "Immortal Thor (2023 - Present)",
+      "onSale": "2023-11-15T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64097,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/654bb06c2396e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Martin Coccolo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109004,
+      "title": "Immortal Thor (2023) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/109004/immortal_thor_2023_5",
+      "seriesId": 37429,
+      "seriesName": "Immortal Thor (2023 - Present)",
+      "onSale": "2023-12-13T00:00:00+0000",
+      "mu": "2023-11-29T00:00:00+0000",
+      "digitalId": 64318,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/6596e26b0f153",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Martin Coccolo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

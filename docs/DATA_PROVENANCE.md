@@ -1201,10 +1201,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:12257-12308`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:12573-12624`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:20432-20569`.
+`src/data/catalog.json:20847-20984`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -4577,8 +4577,8 @@ character runs as well as the events.
 Every comic was resolved to a single marvel.com issue identity by exact title within its series in
 [the metadata provider](https://marvel.emreparker.com/v1), retrieved on 2026-12-02. The owner's
 marvel.com links are kept as links only, and no marvel.com or read.marvel.com page was read. No Grand
-Comics Database record was used, so nothing here is under its licence. The 5 lists below
-publish 121 exact comics from 122 source positions.
+Comics Database record was used, so nothing here is under its licence. The 14 lists below
+publish 173 exact comics from 174 source positions.
 
 | List | Year | Guide Issue | Source positions | Published | Gaps |
 |---|---|---|---|---|---|
@@ -4587,6 +4587,15 @@ publish 121 exact comics from 122 source positions.
 | [Immortal Hulk](../src/data/orders/immortal-hulk.md) | 2018 | [#1687](https://github.com/raymond-nassar/recap-page/issues/1687) | 51 | 50 | 1, [#1678](https://github.com/raymond-nassar/recap-page/issues/1678) |
 | [Miles Morales: Straight Out of Brooklyn](../src/data/orders/miles-morales-straight-out-of-brooklyn.md) | 2018 | [#1688](https://github.com/raymond-nassar/recap-page/issues/1688) | 6 | 6 | 0 |
 | [Captain Marvel: Re-Entry](../src/data/orders/captain-marvel-re-entry.md) | 2019 | [#1689](https://github.com/raymond-nassar/recap-page/issues/1689) | 5 | 5 | 0 |
+| [Fantastic Four: Whatever Happened to the Fantastic Four?](../src/data/orders/fantastic-four-whatever-happened.md) | 2022 | [#1690](https://github.com/raymond-nassar/recap-page/issues/1690) | 6 | 6 | 0 |
+| [Black Panther: Reign at Dusk](../src/data/orders/black-panther-reign-at-dusk.md) | 2023 | [#1691](https://github.com/raymond-nassar/recap-page/issues/1691) | 10 | 10 | 0 |
+| [Captain America: Stand](../src/data/orders/captain-america-stand.md) | 2023 | [#1692](https://github.com/raymond-nassar/recap-page/issues/1692) | 6 | 6 | 0 |
+| [Immortal Thor: All Weather Turns to Storm](../src/data/orders/immortal-thor-all-weather.md) | 2023 | [#1693](https://github.com/raymond-nassar/recap-page/issues/1693) | 5 | 5 | 0 |
+| [Incredible Hulk: Age of Monsters](../src/data/orders/incredible-hulk-age-of-monsters.md) | 2023 | [#1694](https://github.com/raymond-nassar/recap-page/issues/1694) | 6 | 6 | 0 |
+| [Scarlet Witch: The Last Door](../src/data/orders/scarlet-witch-last-door.md) | 2023 | [#1695](https://github.com/raymond-nassar/recap-page/issues/1695) | 5 | 5 | 0 |
+| [Doctor Strange: The Life of Doctor Strange](../src/data/orders/doctor-strange-life.md) | 2023 | [#1696](https://github.com/raymond-nassar/recap-page/issues/1696) | 5 | 5 | 0 |
+| [Daredevil: Hell Breaks Loose](../src/data/orders/daredevil-hell-breaks-loose.md) | 2023 | [#1697](https://github.com/raymond-nassar/recap-page/issues/1697) | 5 | 5 | 0 |
+| [Ms. Marvel: The New Mutant](../src/data/orders/ms-marvel-new-mutant.md) | 2023 | [#1698](https://github.com/raymond-nassar/recap-page/issues/1698) | 4 | 4 | 0 |
 
 Immortal Hulk leaves one source position unpublished (position 1, Immortal Hulk (2018) #0), because the metadata provider has no record of that comic; the checklist lists each one under its unresolved source positions, and [#1678](https://github.com/raymond-nassar/recap-page/issues/1678) records the failed lookups. No other comic takes a missing position, and each card says how many comics from the source order it leaves out.
 

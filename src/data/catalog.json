@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T20:16:28.583Z",
+  "generatedAt": "2026-12-02T20:25:35.179Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -2569,6 +2569,51 @@
       "updatedAt": "2026-08-23T04:26:42.027Z"
     },
     {
+      "id": "fantastic-four-whatever-happened",
+      "file": "fantastic_four_whatever_happened.json",
+      "name": "Fantastic Four: Whatever Happened to the Fantastic Four?",
+      "description": "The FF are split up and hiding from a secret. Ryan North's run is known for clever, standalone stories.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "adventure"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Ryan North"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Fantastic Four",
+        "The Thing",
+        "Human Torch"
+      ],
+      "keywords": [
+        "Ryan North",
+        "Fantastic Four"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2022,
+      "coverIssueId": 98724,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/60/63658b6566af9",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1690",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:25:35.179Z"
+    },
+    {
       "id": "the-death-of-ms-marvel",
       "file": "the_death_of_ms_marvel.json",
       "name": "The Death of Ms. Marvel",
@@ -2709,6 +2754,368 @@
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-10-09T02:03:17.054Z"
+    },
+    {
+      "id": "black-panther-reign-at-dusk",
+      "file": "black_panther_reign_at_dusk.json",
+      "name": "Black Panther: Reign at Dusk",
+      "description": "T'Challa has been driven off the throne and is a fugitive in his own country. In a new costume, he takes on Wakanda's streets as a street-level hero.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "political",
+        "crime-noir"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Eve Ewing"
+      ],
+      "count": 10,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Black Panther",
+        "T'Challa"
+      ],
+      "keywords": [
+        "Eve L. Ewing",
+        "Black Panther",
+        "Wakanda"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2023,
+      "coverIssueId": 104798,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/b0/648736bc759e9",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1691",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:25:35.179Z"
+    },
+    {
+      "id": "captain-america-stand",
+      "file": "captain_america_stand.json",
+      "name": "Captain America: Stand",
+      "description": "J. Michael Straczynski returns to Marvel as hidden forces work to stop Steve Rogers from ever changing the world.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "political",
+        "thriller"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "J. Michael Straczynski"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Captain America",
+        "Steve Rogers"
+      ],
+      "keywords": [
+        "J. Michael Straczynski",
+        "Captain America",
+        "Steve Rogers"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2023,
+      "coverIssueId": 110358,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/652990a1219cc",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1692",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:25:35.179Z"
+    },
+    {
+      "id": "immortal-thor-all-weather",
+      "file": "immortal_thor_all_weather.json",
+      "name": "Immortal Thor: All Weather Turns to Storm",
+      "description": "Al Ewing turns Thor into a myth with a horror edge: Thor faces the Utgard-Jotun, primal gods who are as old as creation.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "myth-fantasy",
+        "horror"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Al Ewing"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Thor",
+        "Loki"
+      ],
+      "keywords": [
+        "Al Ewing",
+        "Immortal Thor",
+        "Thor",
+        "Asgard"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2023,
+      "coverIssueId": 109000,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/10/64ecae233fbfb",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1693",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:25:35.179Z"
+    },
+    {
+      "id": "incredible-hulk-age-of-monsters",
+      "file": "incredible_hulk_age_of_monsters.json",
+      "name": "Incredible Hulk: Age of Monsters",
+      "description": "The Hulk fights for control of Banner's body while an immortal turns every monster on Earth against him. This starts Phillip Kennedy Johnson's horror Hulk story, which runs through Infernal Hulk and Hulk War.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "horror",
+        "magic-supernatural"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Phillip Kennedy Johnson"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Hulk",
+        "Bruce Banner",
+        "Charlie"
+      ],
+      "keywords": [
+        "Phillip Kennedy Johnson",
+        "Incredible Hulk",
+        "Hulk",
+        "Hulk Annual"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2023,
+      "coverIssueId": 108983,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/648735ae5b54e",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1694",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:25:35.179Z"
+    },
+    {
+      "id": "scarlet-witch-last-door",
+      "file": "scarlet_witch_last_door.json",
+      "name": "Scarlet Witch: The Last Door",
+      "description": "Wanda opens a magical door that anyone in mystical trouble can knock on for help.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "magic-supernatural"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Steve Orlando"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Scarlet Witch",
+        "Wanda Maximoff"
+      ],
+      "keywords": [
+        "Steve Orlando",
+        "Scarlet Witch",
+        "Wanda Maximoff"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2023,
+      "coverIssueId": 97133,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/63b4782a27dcf",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1695",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:25:35.179Z"
+    },
+    {
+      "id": "doctor-strange-life",
+      "file": "doctor_strange_life.json",
+      "name": "Doctor Strange: The Life of Doctor Strange",
+      "description": "Stephen is back from the dead and hunts a ghostly assassin who is targeting Clea.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "magic-supernatural"
+      ],
+      "writers": [
+        "Jed Mackay"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Doctor Strange",
+        "Clea"
+      ],
+      "keywords": [
+        "Jed MacKay",
+        "Doctor Strange",
+        "Clea"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2023,
+      "coverIssueId": 105848,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/640905fe13486",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1696",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:25:35.179Z"
+    },
+    {
+      "id": "daredevil-hell-breaks-loose",
+      "file": "daredevil_hell_breaks_loose.json",
+      "name": "Daredevil: Hell Breaks Loose",
+      "description": "Matt Murdock is back and fights the demonic threats taking over Hell's Kitchen.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "crime-noir",
+        "magic-supernatural"
+      ],
+      "tones": [
+        "street-level",
+        "dark"
+      ],
+      "writers": [
+        "Saladin Ahmed"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Daredevil",
+        "Matt Murdock"
+      ],
+      "keywords": [
+        "Saladin Ahmed",
+        "Daredevil",
+        "Hell's Kitchen"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2023,
+      "coverIssueId": 105838,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/652990e6c0d14",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1697",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:25:35.179Z"
+    },
+    {
+      "id": "ms-marvel-new-mutant",
+      "file": "ms_marvel_new_mutant.json",
+      "name": "Ms. Marvel: The New Mutant",
+      "description": "Kamala Khan is back from the dead and has to deal with life as a mutant.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "coming-of-age"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Iman Vellani",
+        "Sabir Pirzada"
+      ],
+      "count": 4,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Ms. Marvel",
+        "Kamala Khan",
+        "X-Men"
+      ],
+      "keywords": [
+        "Iman Vellani",
+        "Sabir Pirzada",
+        "Ms. Marvel",
+        "Kamala Khan",
+        "mutant"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2023,
+      "coverIssueId": 110203,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/10/6537d52903488",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1698",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:25:35.179Z"
     },
     {
       "id": "fall-house-x-rise-powers-x",
@@ -5787,6 +6194,9 @@
       "writers": [
         "Steve Orlando"
       ],
+      "contains": [
+        "scarlet-witch-last-door"
+      ],
       "count": 12,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -7335,6 +7745,7 @@
       ],
       "contains": [
         "immortal-hulk",
+        "incredible-hulk-age-of-monsters",
         "planet-hulk",
         "marvel-super-heroes-secret-wars",
         "marvel-knights-to-planet-x-17",
@@ -7865,6 +8276,7 @@
       ],
       "contains": [
         "damnation",
+        "doctor-strange-life",
         "avengers-defenders-war",
         "rise-of-the-midnight-sons"
       ],
@@ -14534,6 +14946,7 @@
       ],
       "contains": [
         "reckoning-war",
+        "fantastic-four-whatever-happened",
         "reed-richards-and-sue-storms-wedding",
         "marvel-knights-to-planet-x-34",
         "marvel-knights-to-planet-x-49",
@@ -18643,7 +19056,8 @@
         "Jed Mackay"
       ],
       "contains": [
-        "infinite-destinies"
+        "infinite-destinies",
+        "doctor-strange-life"
       ],
       "count": 243,
       "placeholderCount": 0,
@@ -18694,7 +19108,8 @@
         "Al Ewing"
       ],
       "contains": [
-        "immortal-hulk"
+        "immortal-hulk",
+        "immortal-thor-all-weather"
       ],
       "count": 222,
       "placeholderCount": 0,

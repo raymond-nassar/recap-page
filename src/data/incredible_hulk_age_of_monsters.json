@@ -1,0 +1,206 @@
+{
+  "id": "incredible-hulk-age-of-monsters",
+  "name": "Incredible Hulk: Age of Monsters",
+  "description": "The Hulk fights for control of Banner's body while an immortal turns every monster on Earth against him. This starts Phillip Kennedy Johnson's horror Hulk story, which runs through Infernal Hulk and Hulk War.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1694",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:25:35.179Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 108983,
+      "title": "Incredible Hulk (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/108983/incredible_hulk_2023_1",
+      "seriesId": 37422,
+      "seriesName": "Incredible Hulk (2023 - Present)",
+      "onSale": "2023-06-21T00:00:00+0000",
+      "mu": "2023-06-02T15:55:00+0000",
+      "digitalId": 62770,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/648735ae5b54e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Nic Klein",
+          "role": "penciler"
+        },
+        {
+          "name": "Phillip Kennedy Johnson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 108984,
+      "title": "Incredible Hulk (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/108984/incredible_hulk_2023_2",
+      "seriesId": 37422,
+      "seriesName": "Incredible Hulk (2023 - Present)",
+      "onSale": "2023-07-26T00:00:00+0000",
+      "mu": "2023-07-07T12:27:00+0000",
+      "digitalId": 62997,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/64c2904d12033",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nic Klein",
+          "role": "penciler"
+        },
+        {
+          "name": "Phillip Kennedy Johnson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 108985,
+      "title": "Incredible Hulk (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/108985/incredible_hulk_2023_3",
+      "seriesId": 37422,
+      "seriesName": "Incredible Hulk (2023 - Present)",
+      "onSale": "2023-08-30T00:00:00+0000",
+      "mu": "2023-08-29T09:38:00+0000",
+      "digitalId": 63161,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/652991766f5bb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nic Klein",
+          "role": "penciler"
+        },
+        {
+          "name": "Phillip Kennedy Johnson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 108986,
+      "title": "Incredible Hulk (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/108986/incredible_hulk_2023_4",
+      "seriesId": 37422,
+      "seriesName": "Incredible Hulk (2023 - Present)",
+      "onSale": "2023-09-13T00:00:00+0000",
+      "mu": "2023-08-30T09:35:00+0000",
+      "digitalId": 63665,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/652990d79cd37",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Travel Foreman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nic Klein",
+          "role": "penciler"
+        },
+        {
+          "name": "Phillip Kennedy Johnson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 108987,
+      "title": "Incredible Hulk (2023) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/108987/incredible_hulk_2023_5",
+      "seriesId": 37422,
+      "seriesName": "Incredible Hulk (2023 - Present)",
+      "onSale": "2023-10-18T00:00:00+0000",
+      "mu": "2023-10-03T09:50:00+0000",
+      "digitalId": 63832,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/65298f4d611cc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Alitha E. Martinez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Travel Foreman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nic Klein",
+          "role": "penciler"
+        },
+        {
+          "name": "Phillip Kennedy Johnson",
+          "role": "writer"
+        },
+        {
+          "name": "Vita Ayala",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 108490,
+      "title": "Hulk Annual (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/108490/hulk_annual_2023_1",
+      "seriesId": 37290,
+      "seriesName": "Hulk Annual (2023)",
+      "onSale": "2023-05-17T00:00:00+0000",
+      "mu": "2023-08-21T00:00:00+0000",
+      "digitalId": 62512,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/30/645110735447c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Caio Majado",
+          "role": "penciler"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Travel Foreman",
+          "role": "penciler"
+        },
+        {
+          "name": "David Pepose",
+          "role": "writer"
+        },
+        {
+          "name": "Phillip Kennedy Johnson",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

@@ -265,7 +265,7 @@ test('Infinity Saga pinned payload and catalog preserve historical Storylines me
   assert.equal(entry.emptyRecordCount, 11);
   assert.ok(!Object.hasOwn(entry, 'spotlightKind'));
   assert.equal(entry.source, ledger.sourceUrl);
-  assert.equal(catalog.lists.filter((row) => row.type === 'event').length, 219);
+  assert.equal(catalog.lists.filter((row) => row.type === 'event').length, 228);
   assert.equal(catalog.lists.filter((row) => row.type === 'era').length,
     17 + installmentPartIds.length + installmentStorylineIds.length);
   assert.equal(catalog.lists.filter((row) => row.type === 'character-run').length, 89);
