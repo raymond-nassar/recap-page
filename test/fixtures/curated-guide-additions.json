@@ -354,6 +354,42 @@
       "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
       "rowCount": 4,
       "surface": "modern-timeline"
+    },
+    {
+      "id": "sabretooth-war",
+      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "rowCount": 10,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "the-8-deaths-of-spider-man",
+      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "rowCount": 12,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "deadpool-blood-bond",
+      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "iron-man-stark-roxxon-war",
+      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "moon-knight-fist-of-khonshu",
+      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "storm-earths-mightiest",
+      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
     }
   ]
 }

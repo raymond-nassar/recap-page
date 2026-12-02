@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T20:25:35.179Z",
+  "generatedAt": "2026-12-02T20:36:35.181Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -1756,7 +1756,8 @@
         "Gerry Duggan"
       ],
       "contains": [
-        "fall-house-x-rise-powers-x"
+        "fall-house-x-rise-powers-x",
+        "sabretooth-war"
       ],
       "count": 131,
       "placeholderCount": 0,
@@ -3202,6 +3203,277 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-11-27T00:32:39.305Z"
+    },
+    {
+      "id": "sabretooth-war",
+      "file": "sabretooth_war.json",
+      "name": "Sabretooth War",
+      "description": "Sabretooth breaks out of the Pit and leads an army of Sabretooth variants from across the multiverse against Logan. It's a brutal finale to Benjamin Percy's run.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "war"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Benjamin Percy",
+        "Victor Lavalle"
+      ],
+      "count": 10,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Wolverine",
+        "Sabretooth",
+        "X-Men"
+      ],
+      "keywords": [
+        "Benjamin Percy",
+        "Wolverine",
+        "Sabretooth"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2024,
+      "coverIssueId": 109764,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/6596e0f60d20a",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1699",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:35:01.346Z"
+    },
+    {
+      "id": "the-8-deaths-of-spider-man",
+      "file": "the_8_deaths_of_spider_man.json",
+      "name": "The 8 Deaths of Spider-Man",
+      "description": "Doctor Doom makes Spider-Man his magic champion, with a new suit and eight extra lives, to fight the Scions of Cyttorak.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "magic-supernatural",
+        "adventure"
+      ],
+      "writers": [
+        "Joe Kelly",
+        "Justina Ireland"
+      ],
+      "count": 12,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Spider-Man",
+        "Peter Parker",
+        "Doctor Doom"
+      ],
+      "keywords": [
+        "Joe Kelly",
+        "Amazing Spider-Man",
+        "Spider-Man",
+        "Doctor Doom",
+        "Cyttorak"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2024,
+      "coverIssueId": 121073,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/67337c7f4253c",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1700",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:35:01.346Z"
+    },
+    {
+      "id": "deadpool-blood-bond",
+      "file": "deadpool_blood_bond.json",
+      "name": "Deadpool: Blood Bond",
+      "description": "Wade starts a mercenary agency run by Taskmaster while a new villain, Death Grip, hunts him down.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "comedy",
+        "martial-arts"
+      ],
+      "writers": [
+        "Cody Ziglar"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Deadpool",
+        "Taskmaster",
+        "Death Grip"
+      ],
+      "keywords": [
+        "Cody Ziglar",
+        "Deadpool",
+        "Wade Wilson"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2024,
+      "coverIssueId": 114906,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/6601d3468731f",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1701",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:35:01.346Z"
+    },
+    {
+      "id": "iron-man-stark-roxxon-war",
+      "file": "iron_man_stark_roxxon_war.json",
+      "name": "Iron Man: The Stark-Roxxon War",
+      "description": "Tony tries to take Stark Unlimited out of the weapons business, and Roxxon and A.I.M. move in to take over the company.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "thriller",
+        "science-fiction"
+      ],
+      "writers": [
+        "Spencer Ackerman"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Iron Man",
+        "Tony Stark"
+      ],
+      "keywords": [
+        "Spencer Ackerman",
+        "Iron Man",
+        "Tony Stark",
+        "Roxxon",
+        "A.I.M."
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2024,
+      "coverIssueId": 114934,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/67112f7a087e2",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1702",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:35:01.346Z"
+    },
+    {
+      "id": "moon-knight-fist-of-khonshu",
+      "file": "moon_knight_fist_of_khonshu.json",
+      "name": "Moon Knight: Fist of Khonshu",
+      "description": "After returning in Blood Hunt, Marc Spector learns what being chosen as Khonshu's Fist really costs him.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "crime-noir",
+        "magic-supernatural"
+      ],
+      "tones": [
+        "dark",
+        "street-level"
+      ],
+      "writers": [
+        "Jed Mackay"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Moon Knight",
+        "Marc Spector",
+        "Khonshu"
+      ],
+      "keywords": [
+        "Jed MacKay",
+        "Moon Knight",
+        "Khonshu"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2024,
+      "coverIssueId": 115539,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/67068368bcae9",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1703",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:35:01.346Z"
+    },
+    {
+      "id": "storm-earths-mightiest",
+      "file": "storm_earths_mightiest.json",
+      "name": "Storm: Earth's Mightiest Mutant",
+      "description": "After Krakoa falls, Ororo goes solo as an Omega-level hero, in her first solo ongoing series in decades.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "adventure"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Murewa Ayodele"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Storm",
+        "Ororo Munroe",
+        "X-Men"
+      ],
+      "keywords": [
+        "Murewa Ayodele",
+        "Storm",
+        "Ororo Munroe"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2024,
+      "coverIssueId": 120387,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/66fc08abc6c23",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1704",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:36:35.181Z"
     },
     {
       "id": "captain-america-2025-our-secret-wars",
@@ -19057,7 +19329,8 @@
       ],
       "contains": [
         "infinite-destinies",
-        "doctor-strange-life"
+        "doctor-strange-life",
+        "moon-knight-fist-of-khonshu"
       ],
       "count": 243,
       "placeholderCount": 0,

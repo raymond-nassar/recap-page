@@ -2434,6 +2434,215 @@
       ]
     },
     {
+      "id": "sabretooth-war",
+      "name": "Sabretooth War",
+      "description": "Sabretooth breaks out of the Pit and leads an army of Sabretooth variants from across the multiverse against Logan. It's a brutal finale to Benjamin Percy's run.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "war"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "sabretooth-war.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1699",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "sabretooth_war.json",
+      "characters": [
+        "Wolverine",
+        "Sabretooth",
+        "X-Men"
+      ],
+      "keywords": [
+        "Benjamin Percy",
+        "Wolverine",
+        "Sabretooth"
+      ],
+      "expect": 10,
+      "timeline": 2024,
+      "coverIssueId": 109764
+    },
+    {
+      "id": "the-8-deaths-of-spider-man",
+      "name": "The 8 Deaths of Spider-Man",
+      "description": "Doctor Doom makes Spider-Man his magic champion, with a new suit and eight extra lives, to fight the Scions of Cyttorak.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "magic-supernatural",
+        "adventure"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "the-8-deaths-of-spider-man.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1700",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "the_8_deaths_of_spider_man.json",
+      "characters": [
+        "Spider-Man",
+        "Peter Parker",
+        "Doctor Doom"
+      ],
+      "keywords": [
+        "Joe Kelly",
+        "Amazing Spider-Man",
+        "Spider-Man",
+        "Doctor Doom",
+        "Cyttorak"
+      ],
+      "expect": 12,
+      "timeline": 2024,
+      "coverIssueId": 121073
+    },
+    {
+      "id": "deadpool-blood-bond",
+      "name": "Deadpool: Blood Bond",
+      "description": "Wade starts a mercenary agency run by Taskmaster while a new villain, Death Grip, hunts him down.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "comedy",
+        "martial-arts"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "deadpool-blood-bond.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1701",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "deadpool_blood_bond.json",
+      "characters": [
+        "Deadpool",
+        "Taskmaster",
+        "Death Grip"
+      ],
+      "keywords": [
+        "Cody Ziglar",
+        "Deadpool",
+        "Wade Wilson"
+      ],
+      "expect": 5,
+      "timeline": 2024,
+      "coverIssueId": 114906
+    },
+    {
+      "id": "iron-man-stark-roxxon-war",
+      "name": "Iron Man: The Stark-Roxxon War",
+      "description": "Tony tries to take Stark Unlimited out of the weapons business, and Roxxon and A.I.M. move in to take over the company.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "thriller",
+        "science-fiction"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "iron-man-stark-roxxon-war.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1702",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "iron_man_stark_roxxon_war.json",
+      "characters": [
+        "Iron Man",
+        "Tony Stark"
+      ],
+      "keywords": [
+        "Spencer Ackerman",
+        "Iron Man",
+        "Tony Stark",
+        "Roxxon",
+        "A.I.M."
+      ],
+      "expect": 5,
+      "timeline": 2024,
+      "coverIssueId": 114934
+    },
+    {
+      "id": "moon-knight-fist-of-khonshu",
+      "name": "Moon Knight: Fist of Khonshu",
+      "description": "After returning in Blood Hunt, Marc Spector learns what being chosen as Khonshu's Fist really costs him.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "crime-noir",
+        "magic-supernatural"
+      ],
+      "tones": [
+        "dark",
+        "street-level"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "moon-knight-fist-of-khonshu.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1703",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "moon_knight_fist_of_khonshu.json",
+      "characters": [
+        "Moon Knight",
+        "Marc Spector",
+        "Khonshu"
+      ],
+      "keywords": [
+        "Jed MacKay",
+        "Moon Knight",
+        "Khonshu"
+      ],
+      "expect": 5,
+      "timeline": 2024,
+      "coverIssueId": 115539
+    },
+    {
+      "id": "storm-earths-mightiest",
+      "name": "Storm: Earth's Mightiest Mutant",
+      "description": "After Krakoa falls, Ororo goes solo as an Omega-level hero, in her first solo ongoing series in decades.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "adventure"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "storm-earths-mightiest.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1704",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "storm_earths_mightiest.json",
+      "characters": [
+        "Storm",
+        "Ororo Munroe",
+        "X-Men"
+      ],
+      "keywords": [
+        "Murewa Ayodele",
+        "Storm",
+        "Ororo Munroe"
+      ],
+      "expect": 5,
+      "timeline": 2024,
+      "coverIssueId": 120387
+    },
+    {
       "id": "captain-america-2025-our-secret-wars",
       "name": "Captain America (2025) Vol. 1: Our Secret Wars",
       "description": "Steve Rogers' first mission after waking from the ice, and his first encounter with Doctor Doom in Latveria.",

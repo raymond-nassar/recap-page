@@ -146,7 +146,7 @@ test('the current gateway offers four Explore modes, MCU Prep among them, and fo
   // named storylines, dated in 2007 (#1594), where its undated parts never were. The full Disassembled
   // and Siege lists add three dated lists (#1626), and each of the owner's Modern Timeline additions
   // adds one more (#1685 to #1708).
-  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 252 + installmentStorylineIds.length);
+  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 258 + installmentStorylineIds.length);
   assert.equal(categories.find(({ key }) => key === 'marvel-on-screen').count, currentReadingCensus.mcu);
   assert.equal(categories.find(({ key }) => key === 'young-readers').count, 15);
 });

@@ -339,9 +339,9 @@ test('the shipped Modern Timeline carries all chapters into the Avengers era', (
   const timelineIds = selectedLists.map(({ id }) => id);
   assert.equal(timelineIds[timelineIds.indexOf('empyre') + 1], 'x-of-swords', 'Empyre keeps its source place before X of Swords');
   assert.deepEqual(selectedLists.slice(-6).map(({ id, timeline }) => [id, timeline]), [
-    ['ms-marvel-new-mutant', 2023],
-    ['fall-house-x-rise-powers-x', 2024],
-    ['blood-hunt', 2024],
+    ['iron-man-stark-roxxon-war', 2024],
+    ['moon-knight-fist-of-khonshu', 2024],
+    ['storm-earths-mightiest', 2024],
     ['captain-america-2025-our-secret-wars', 2025],
     ['one-world-under-doom', 2025],
     ['avengers-armageddon', 2026],

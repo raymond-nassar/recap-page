@@ -1201,10 +1201,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:12573-12624`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:12782-12833`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:20847-20984`.
+`src/data/catalog.json:21120-21257`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -4577,8 +4577,8 @@ character runs as well as the events.
 Every comic was resolved to a single marvel.com issue identity by exact title within its series in
 [the metadata provider](https://marvel.emreparker.com/v1), retrieved on 2026-12-02. The owner's
 marvel.com links are kept as links only, and no marvel.com or read.marvel.com page was read. No Grand
-Comics Database record was used, so nothing here is under its licence. The 14 lists below
-publish 173 exact comics from 174 source positions.
+Comics Database record was used, so nothing here is under its licence. The 20 lists below
+publish 215 exact comics from 216 source positions.
 
 | List | Year | Guide Issue | Source positions | Published | Gaps |
 |---|---|---|---|---|---|
@@ -4596,12 +4596,20 @@ publish 173 exact comics from 174 source positions.
 | [Doctor Strange: The Life of Doctor Strange](../src/data/orders/doctor-strange-life.md) | 2023 | [#1696](https://github.com/raymond-nassar/recap-page/issues/1696) | 5 | 5 | 0 |
 | [Daredevil: Hell Breaks Loose](../src/data/orders/daredevil-hell-breaks-loose.md) | 2023 | [#1697](https://github.com/raymond-nassar/recap-page/issues/1697) | 5 | 5 | 0 |
 | [Ms. Marvel: The New Mutant](../src/data/orders/ms-marvel-new-mutant.md) | 2023 | [#1698](https://github.com/raymond-nassar/recap-page/issues/1698) | 4 | 4 | 0 |
+| [Sabretooth War](../src/data/orders/sabretooth-war.md) | 2024 | [#1699](https://github.com/raymond-nassar/recap-page/issues/1699) | 10 | 10 | 0 |
+| [The 8 Deaths of Spider-Man](../src/data/orders/the-8-deaths-of-spider-man.md) | 2024 | [#1700](https://github.com/raymond-nassar/recap-page/issues/1700) | 12 | 12 | 0 |
+| [Deadpool: Blood Bond](../src/data/orders/deadpool-blood-bond.md) | 2024 | [#1701](https://github.com/raymond-nassar/recap-page/issues/1701) | 5 | 5 | 0 |
+| [Iron Man: The Stark-Roxxon War](../src/data/orders/iron-man-stark-roxxon-war.md) | 2024 | [#1702](https://github.com/raymond-nassar/recap-page/issues/1702) | 5 | 5 | 0 |
+| [Moon Knight: Fist of Khonshu](../src/data/orders/moon-knight-fist-of-khonshu.md) | 2024 | [#1703](https://github.com/raymond-nassar/recap-page/issues/1703) | 5 | 5 | 0 |
+| [Storm: Earth's Mightiest Mutant](../src/data/orders/storm-earths-mightiest.md) | 2024 | [#1704](https://github.com/raymond-nassar/recap-page/issues/1704) | 5 | 5 | 0 |
 
 Immortal Hulk leaves one source position unpublished (position 1, Immortal Hulk (2018) #0), because the metadata provider has no record of that comic; the checklist lists each one under its unresolved source positions, and [#1678](https://github.com/raymond-nassar/recap-page/issues/1678) records the failed lookups. No other comic takes a missing position, and each card says how many comics from the source order it leaves out.
 
 Punisher MAX: In the Beginning [#1681](https://github.com/raymond-nassar/recap-page/issues/1681), Infernal Hulk [#1682](https://github.com/raymond-nassar/recap-page/issues/1682), Death Spiral [#1683](https://github.com/raymond-nassar/recap-page/issues/1683) and
 Queen in Black [#1684](https://github.com/raymond-nassar/recap-page/issues/1684) are held: the metadata provider matched none of their comics, so none of
-them is published until the owner has researched them. Welcome Back, Frank, Sins of Sinister and
+them is published until the owner has researched them. Spider-Gwen: The Ghost-Spider [#1705](https://github.com/raymond-nassar/recap-page/issues/1705) is held too: all
+five of its comics match, but its description is shorter than every published list keeps, so it waits
+for the owner to choose its wording. Welcome Back, Frank, Sins of Sinister and
 Avengers: Armageddon were already in the catalog and are unchanged, Hulk War: Infernal Rage waits for
 its first issue in 2027, and the Ultimate Universe stays out by the owner's choice.
 

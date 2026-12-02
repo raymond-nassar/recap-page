@@ -1,0 +1,408 @@
+{
+  "id": "the-8-deaths-of-spider-man",
+  "name": "The 8 Deaths of Spider-Man",
+  "description": "Doctor Doom makes Spider-Man his magic champion, with a new suit and eight extra lives, to fight the Scions of Cyttorak.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1700",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:35:01.346Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 12,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 121073,
+      "title": "The Amazing Spider-Man (2022) #61",
+      "number": "61",
+      "url": "https://www.marvel.com/comics/issue/121073/the_amazing_spider-man_2022_61",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2024-11-13T00:00:00+0000",
+      "mu": "2024-10-16T00:00:00+0000",
+      "digitalId": 69118,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/67337c7f4253c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Niko Henrichon",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Joe Kelly",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 121074,
+      "title": "The Amazing Spider-Man (2022) #62",
+      "number": "62",
+      "url": "https://www.marvel.com/comics/issue/121074/the_amazing_spider-man_2022_62",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2024-11-27T00:00:00+0000",
+      "mu": "2024-10-16T00:00:00+0000",
+      "digitalId": 69119,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/673370536c431",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Kelly",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 121075,
+      "title": "The Amazing Spider-Man (2022) #63",
+      "number": "63",
+      "url": "https://www.marvel.com/comics/issue/121075/the_amazing_spider-man_2022_63",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2024-12-11T00:00:00+0000",
+      "mu": "2024-11-13T00:00:00+0000",
+      "digitalId": 69856,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/6750d4b8e3c33",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gleb Melnikov",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Justina Ireland",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 121076,
+      "title": "The Amazing Spider-Man (2022) #64",
+      "number": "64",
+      "url": "https://www.marvel.com/comics/issue/121076/the_amazing_spider-man_2022_64",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2024-12-25T00:00:00+0000",
+      "mu": "2024-12-17T00:00:00+0000",
+      "digitalId": 69857,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/67603a8436d8d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gleb Melnikov",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Justina Ireland",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 121077,
+      "title": "The Amazing Spider-Man (2022) #65",
+      "number": "65",
+      "url": "https://www.marvel.com/comics/issue/121077/the_amazing_spider-man_2022_65",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2025-01-08T00:00:00+0000",
+      "mu": "2025-01-02T00:00:00+0000",
+      "digitalId": 69858,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/678035f5bc635",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "C Cafu",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Kelly",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 124604,
+      "title": "The Amazing Spider-Man (2022) #65.DEATHS",
+      "number": "65.DEATHS",
+      "url": "https://www.marvel.com/comics/issue/124604/the_amazing_spider-man_2022_65",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2025-01-15T00:00:00+0000",
+      "mu": "2025-01-07T00:00:00+0000",
+      "digitalId": 70939,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/6780372ace92d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kev Walker",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Derek Landy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 121078,
+      "title": "The Amazing Spider-Man (2022) #66",
+      "number": "66",
+      "url": "https://www.marvel.com/comics/issue/121078/the_amazing_spider-man_2022_66",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2025-01-22T00:00:00+0000",
+      "mu": "2025-01-08T00:00:00+0000",
+      "digitalId": 71090,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/40/678030cc000da",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrea Broccardo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Justina Ireland",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 121079,
+      "title": "The Amazing Spider-Man (2022) #67",
+      "number": "67",
+      "url": "https://www.marvel.com/comics/issue/121079/the_amazing_spider-man_2022_67",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2025-02-12T00:00:00+0000",
+      "mu": "2025-01-30T00:00:00+0000",
+      "digitalId": 69430,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/67ab71c7447c5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andrea Broccardo",
+          "role": "penciler"
+        },
+        {
+          "name": "Patrick Gleason",
+          "role": "penciler"
+        },
+        {
+          "name": "Niko Henrichon",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Justina Ireland",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 121080,
+      "title": "The Amazing Spider-Man (2022) #68",
+      "number": "68",
+      "url": "https://www.marvel.com/comics/issue/121080/the_amazing_spider-man_2022_68",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2025-02-19T00:00:00+0000",
+      "mu": "2025-02-05T00:00:00+0000",
+      "digitalId": 70985,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/67ab71b8483ff",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andrea Broccardo",
+          "role": "penciler"
+        },
+        {
+          "name": "Patrick Gleason",
+          "role": "penciler"
+        },
+        {
+          "name": "Justina Ireland",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 126386,
+      "title": "The Amazing Spider-Man (2022) #68.DEATHS",
+      "number": "68.DEATHS",
+      "url": "https://www.marvel.com/comics/issue/126386/the_amazing_spider-man_2022_68",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2025-02-26T00:00:00+0000",
+      "mu": "2025-02-26T00:00:00+0000",
+      "digitalId": 70940,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/67b74af266996",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Buckingham",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 123185,
+      "title": "The Amazing Spider-Man (2022) #69",
+      "number": "69",
+      "url": "https://www.marvel.com/comics/issue/123185/the_amazing_spider-man_2022_69",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2025-03-12T00:00:00+0000",
+      "mu": "2025-02-27T00:00:00+0000",
+      "digitalId": 70941,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/67d9cefea5718",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cliff Rathburn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Kelly",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 123186,
+      "title": "The Amazing Spider-Man (2022) #70",
+      "number": "70",
+      "url": "https://www.marvel.com/comics/issue/123186/the_amazing_spider-man_2022_70",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2025-03-26T00:00:00+0000",
+      "mu": "2025-03-26T00:00:00+0000",
+      "digitalId": 70942,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/67d99f12e25d5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "C Cafu",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cliff Rathburn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Kelly",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}
