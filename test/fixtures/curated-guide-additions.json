@@ -282,6 +282,24 @@
       "insertionAnchor": { "beforeId": "x-termination" },
       "rowCount": 6,
       "surface": "modern-timeline"
+    },
+    {
+      "id": "immortal-hulk",
+      "insertionAnchor": { "beforeId": "age-of-x-man" },
+      "rowCount": 50,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "miles-morales-straight-out-of-brooklyn",
+      "insertionAnchor": { "beforeId": "age-of-x-man" },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "captain-marvel-re-entry",
+      "insertionAnchor": { "beforeId": "iron-man-2020" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
     }
   ]
 }

@@ -1,0 +1,202 @@
+{
+  "id": "miles-morales-straight-out-of-brooklyn",
+  "name": "Miles Morales: Straight Out of Brooklyn",
+  "description": "Saladin Ahmed's run keeps Miles grounded in Brooklyn, with his family, school and the Rhino.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1688",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:16:28.583Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 71322,
+      "title": "Miles Morales: Spider-Man (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/71322/miles_morales_spider-man_2018_1",
+      "seriesId": 25999,
+      "seriesName": "Miles Morales: Spider-Man (2018 - 2022)",
+      "onSale": "2018-12-12T00:00:00+0000",
+      "mu": "2019-06-17T00:00:00+0000",
+      "digitalId": 50043,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/90/5c083bbe35a2a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71323,
+      "title": "Miles Morales: Spider-Man (2018) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/71323/miles_morales_spider-man_2018_2",
+      "seriesId": 25999,
+      "seriesName": "Miles Morales: Spider-Man (2018 - 2022)",
+      "onSale": "2019-01-09T00:00:00+0000",
+      "mu": "2019-07-15T00:00:00+0000",
+      "digitalId": 50377,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5c2f6a413c278",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco D'ALFONSO",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71324,
+      "title": "Miles Morales: Spider-Man (2018) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/71324/miles_morales_spider-man_2018_3",
+      "seriesId": 25999,
+      "seriesName": "Miles Morales: Spider-Man (2018 - 2022)",
+      "onSale": "2019-02-20T00:00:00+0000",
+      "mu": "2019-08-26T00:00:00+0000",
+      "digitalId": 50645,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/5c6493136079f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco D'ALFONSO",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71325,
+      "title": "Miles Morales: Spider-Man (2018) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/71325/miles_morales_spider-man_2018_4",
+      "seriesId": 25999,
+      "seriesName": "Miles Morales: Spider-Man (2018 - 2022)",
+      "onSale": "2019-03-20T00:00:00+0000",
+      "mu": "2019-09-23T00:00:00+0000",
+      "digitalId": 50957,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/5c8818dde366e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco D'ALFONSO",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71326,
+      "title": "Miles Morales: Spider-Man (2018) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/71326/miles_morales_spider-man_2018_5",
+      "seriesId": 25999,
+      "seriesName": "Miles Morales: Spider-Man (2018 - 2022)",
+      "onSale": "2019-04-17T00:00:00+0000",
+      "mu": "2019-04-17T00:00:00+0000",
+      "digitalId": 51152,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/5cacf61c63ed3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco D'ALFONSO",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71327,
+      "title": "Miles Morales: Spider-Man (2018) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/71327/miles_morales_spider-man_2018_6",
+      "seriesId": 25999,
+      "seriesName": "Miles Morales: Spider-Man (2018 - 2022)",
+      "onSale": "2019-05-22T00:00:00+0000",
+      "mu": "2019-11-25T00:00:00+0000",
+      "digitalId": 51450,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/04/5cd9c9ebef950",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco D'ALFONSO",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

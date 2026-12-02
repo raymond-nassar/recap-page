@@ -1201,10 +1201,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:12149-12200`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:12257-12308`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:20287-20424`.
+`src/data/catalog.json:20432-20569`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -4577,13 +4577,18 @@ character runs as well as the events.
 Every comic was resolved to a single marvel.com issue identity by exact title within its series in
 [the metadata provider](https://marvel.emreparker.com/v1), retrieved on 2026-12-02. The owner's
 marvel.com links are kept as links only, and no marvel.com or read.marvel.com page was read. No Grand
-Comics Database record was used, so nothing here is under its licence. The 2 lists below
-publish 60 exact comics from 60 source positions.
+Comics Database record was used, so nothing here is under its licence. The 5 lists below
+publish 121 exact comics from 122 source positions.
 
 | List | Year | Guide Issue | Source positions | Published | Gaps |
 |---|---|---|---|---|---|
 | [Fantastic Four by Jonathan Hickman](../src/data/orders/fantastic-four-hickman.md) | 2009 | [#1685](https://github.com/raymond-nassar/recap-page/issues/1685) | 54 | 54 | 0 |
 | [Captain Marvel: In Pursuit of Flight](../src/data/orders/captain-marvel-in-pursuit-of-flight.md) | 2012 | [#1686](https://github.com/raymond-nassar/recap-page/issues/1686) | 6 | 6 | 0 |
+| [Immortal Hulk](../src/data/orders/immortal-hulk.md) | 2018 | [#1687](https://github.com/raymond-nassar/recap-page/issues/1687) | 51 | 50 | 1, [#1678](https://github.com/raymond-nassar/recap-page/issues/1678) |
+| [Miles Morales: Straight Out of Brooklyn](../src/data/orders/miles-morales-straight-out-of-brooklyn.md) | 2018 | [#1688](https://github.com/raymond-nassar/recap-page/issues/1688) | 6 | 6 | 0 |
+| [Captain Marvel: Re-Entry](../src/data/orders/captain-marvel-re-entry.md) | 2019 | [#1689](https://github.com/raymond-nassar/recap-page/issues/1689) | 5 | 5 | 0 |
+
+Immortal Hulk leaves one source position unpublished (position 1, Immortal Hulk (2018) #0), because the metadata provider has no record of that comic; the checklist lists each one under its unresolved source positions, and [#1678](https://github.com/raymond-nassar/recap-page/issues/1678) records the failed lookups. No other comic takes a missing position, and each card says how many comics from the source order it leaves out.
 
 Punisher MAX: In the Beginning [#1681](https://github.com/raymond-nassar/recap-page/issues/1681), Infernal Hulk [#1682](https://github.com/raymond-nassar/recap-page/issues/1682), Death Spiral [#1683](https://github.com/raymond-nassar/recap-page/issues/1683) and
 Queen in Black [#1684](https://github.com/raymond-nassar/recap-page/issues/1684) are held: the metadata provider matched none of their comics, so none of

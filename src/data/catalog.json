@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T20:02:18.882Z",
+  "generatedAt": "2026-12-02T20:16:28.583Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -1324,6 +1324,99 @@
       "updatedAt": "2026-08-22T09:16:32.673Z"
     },
     {
+      "id": "immortal-hulk",
+      "file": "immortal_hulk.json",
+      "name": "Immortal Hulk",
+      "description": "Bruce Banner can't die, and every night the Devil Hulk rises. Al Ewing's horror Hulk run won wide acclaim. 1 comic from the source order isn't in the app's comic data yet, so it doesn't appear among this order's issues.",
+      "type": "event",
+      "depth": "partial",
+      "storyTypes": [
+        "horror"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Al Ewing"
+      ],
+      "count": 50,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Hulk",
+        "Bruce Banner",
+        "Gamma Flight"
+      ],
+      "keywords": [
+        "Al Ewing",
+        "Immortal Hulk",
+        "Devil Hulk",
+        "Hulk"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2018,
+      "coverIssueId": 68616,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/5b0f16d976240",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1687",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:16:28.583Z"
+    },
+    {
+      "id": "miles-morales-straight-out-of-brooklyn",
+      "file": "miles_morales_straight_out_of_brooklyn.json",
+      "name": "Miles Morales: Straight Out of Brooklyn",
+      "description": "Saladin Ahmed's run keeps Miles grounded in Brooklyn, with his family, school and the Rhino.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "coming-of-age",
+        "everyday-life"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Saladin Ahmed"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Miles Morales",
+        "Spider-Man",
+        "Rhino"
+      ],
+      "keywords": [
+        "Saladin Ahmed",
+        "Miles Morales",
+        "Spider-Man",
+        "Brooklyn"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2018,
+      "coverIssueId": 71322,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/90/5c083bbe35a2a",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1688",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:16:28.583Z"
+    },
+    {
       "id": "age-of-x-man",
       "file": "age_of_x_man.json",
       "name": "Age of X-Man",
@@ -1740,6 +1833,51 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-23T04:19:47.637Z"
+    },
+    {
+      "id": "captain-marvel-re-entry",
+      "file": "captain_marvel_re_entry.json",
+      "name": "Captain Marvel: Re-Entry",
+      "description": "Kelly Thompson starts a long, popular run. Carol comes back to New York and runs into a new threat in Nuclear Man.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "adventure"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Kelly Thompson"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Captain Marvel",
+        "Carol Danvers",
+        "Nuclear Man"
+      ],
+      "keywords": [
+        "Kelly Thompson",
+        "Captain Marvel",
+        "Carol Danvers"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2019,
+      "coverIssueId": 73999,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5c2f69ce33252",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1689",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:16:28.583Z"
     },
     {
       "id": "iron-man-2020",
@@ -7196,6 +7334,7 @@
         "dark"
       ],
       "contains": [
+        "immortal-hulk",
         "planet-hulk",
         "marvel-super-heroes-secret-wars",
         "marvel-knights-to-planet-x-17",
@@ -8215,6 +8354,7 @@
       "contains": [
         "captain-marvel-in-pursuit-of-flight",
         "avengers-enemy-within",
+        "captain-marvel-re-entry",
         "kree-skrull-war",
         "marvel-super-heroes-secret-wars"
       ],
@@ -15906,6 +16046,7 @@
         "Brian Michael Bendis"
       ],
       "contains": [
+        "miles-morales-straight-out-of-brooklyn",
         "miles-morales-best-of"
       ],
       "count": 385,
@@ -15957,6 +16098,7 @@
         "street-level"
       ],
       "contains": [
+        "miles-morales-straight-out-of-brooklyn",
         "the-death-of-ms-marvel",
         "civil-war-essential",
         "spider-man-far-from-home",
@@ -18550,6 +18692,9 @@
       ],
       "writers": [
         "Al Ewing"
+      ],
+      "contains": [
+        "immortal-hulk"
       ],
       "count": 222,
       "placeholderCount": 0,

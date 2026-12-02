@@ -144,9 +144,9 @@ test('the current gateway offers four Explore modes, MCU Prep among them, and fo
   // The dated X-Men Silver Age guide joins Marvel Ages; the pair it replaced were undated. The five
   // Krakoa phases and Acts of Vengeance are dated, so they join it too, and so do the bridge's
   // named storylines, dated in 2007 (#1594), where its undated parts never were. The full Disassembled
-  // and Siege lists add three dated lists (#1626), and the owner's Modern Timeline additions add two
-  // more (#1685 to #1708).
-  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 240 + installmentStorylineIds.length);
+  // and Siege lists add three dated lists (#1626), and each of the owner's Modern Timeline additions
+  // adds one more (#1685 to #1708).
+  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 243 + installmentStorylineIds.length);
   assert.equal(categories.find(({ key }) => key === 'marvel-on-screen').count, currentReadingCensus.mcu);
   assert.equal(categories.find(({ key }) => key === 'young-readers').count, 15);
 });
