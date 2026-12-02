@@ -328,6 +328,45 @@ test('Play services manifest and DEX profiles follow the selected source', async
   assert.throws(() => assertPlayServicesManifest({ verified: true }, true));
 });
 
+test('R8 output is checked through its mapping only when the release source minifies (#1672)', async () => {
+  const { releaseShrinkProfile, assertBundleMapping, R8_MAPPING_ENTRY } = await import('../scripts/android-candidate.mjs');
+  const inventory = (await readFile(new URL('../scripts/android/google-play-services-classes.txt', import.meta.url), 'utf8'))
+    .trimEnd().split(/\r?\n/);
+  const row = (kind, name) => `${kind} d 0\t0\t0\t${name}`;
+  const owner = 'androidx.core.app.NotificationCompatBuilder';
+  const mapped = [row('P', '<TOTAL>'), row('P', 'android'), row('P', 'android.app'), row('P', PROTOTYPE_ID),
+    row('C', `${PROTOTYPE_ID}.MainActivity`), row('C', 'android.app.AppComponentFactory'),
+    ...inventory.slice(0, 3).map((name) => row('C', name)), row('C', owner),
+    row('C', `${owner}$$ExternalSyntheticApiModelOutline4`),
+    row('C', 'androidx.fragment.app.SpecialEffectsController$Operation$LifecycleImpact$EnumUnboxingSharedUtility'),
+    row('M', `${owner} void androidx.core.app.NotificationCompatBuilder.build()`),
+    row('F', `${owner} ${owner} ${owner}$$InternalSyntheticLambda$1$${'a'.repeat(64)}$1.f$0`)];
+  assert.ok(inventory.includes(owner) && inventory.includes('androidx.fragment.app.SpecialEffectsController$Operation$LifecycleImpact'));
+  assert.doesNotThrow(() => verifyDexDefinitions(mapped.join('\n'), { playServices: true, mapped: true }));
+  assert.throws(() => verifyDexDefinitions(mapped.join('\n'), { playServices: true }));
+  assert.throws(() => verifyDexDefinitions(mapped.join('\n'), { playServices: false, mapped: true }), /profiles differ/);
+  for (const extra of [row('C', 'androidx.core.UnapprovedByRecap$$ExternalSyntheticLambda0'),
+    row('C', 'android.app.Activity'), row('C', `${PROTOTYPE_ID}.NativeIntegrationTest`),
+    row('M', `${owner} void androidx.core.UnapprovedByRecap.build()`), row('P', 'android.content')]) {
+    assert.throws(() => verifyDexDefinitions([...mapped, extra].join('\n'), { playServices: true, mapped: true }));
+  }
+  assert.throws(() => verifyDexDefinitions(mapped.join('\n'), { playServices: true, mapped: 'yes' }), /explicit/);
+
+  const build = (minify, resources = minify) => `android {\n    buildTypes {\n        release {\n`
+    + `            debuggable false\n            minifyEnabled ${minify}\n            shrinkResources ${resources}\n`
+    + '        }\n    }\n}\n';
+  assert.equal(releaseShrinkProfile(build(true)), true);
+  assert.equal(releaseShrinkProfile(build(false).replace(/\n/g, '\r\n')), false);
+  assert.throws(() => releaseShrinkProfile(build(true, false)), /alike/);
+  assert.throws(() => releaseShrinkProfile(build(true).replace('            shrinkResources true\n', '')), /alike/);
+  assert.throws(() => releaseShrinkProfile('android { }'), /release build type/);
+  const files = [{ name: 'base/manifest/AndroidManifest.xml' }];
+  assert.doesNotThrow(() => assertBundleMapping(files, false));
+  assert.throws(() => assertBundleMapping(files, true), /must carry exactly one/);
+  assert.doesNotThrow(() => assertBundleMapping([...files, { name: R8_MAPPING_ENTRY }], true));
+  assert.throws(() => assertBundleMapping([...files, { name: R8_MAPPING_ENTRY }], false), /must not carry/);
+});
+
 test('actual asset bytes, source hashes, fixed origin and exact inventory are checked', async () => {
   const mainClass = `${PROTOTYPE_ID}.MainActivity`;
   const nestedClass = `${mainClass}$Chrome`;

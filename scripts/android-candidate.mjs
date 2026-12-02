@@ -803,10 +803,18 @@ function dexDefinitionReceipt(dex, row) {
     identifier: safe ? payload : null, identifierSha256: digest(payload),
     classCount: classes.size, classes: [...classes].sort().slice(0, 8) };
 }
-export function verifyDexDefinitions(dex, { playServices } = {}) {
+// R8 output read through its own mapping (#1672). Measured on the 5.1.0 source with R8 on: 474
+// defined classes, of which 67 are app-owned, 402 come from the pinned inventory, four are R8
+// outlines or enum-unboxing helpers named after an inventory class, and one is the
+// AppComponentFactory stub R8 defines because minimum SDK 26 predates that framework class.
+const R8_SYNTHETIC = /^(.+?)(?:\$\$(?:External|Internal)Synthetic[A-Za-z]+[\w$]*|\$EnumUnboxingSharedUtility)$/;
+const R8_FRAMEWORK_STUBS = new Set(['android.app.AppComponentFactory']);
+const r8SyntheticBase = (name) => name.match(R8_SYNTHETIC)?.[1] ?? null;
+export function verifyDexDefinitions(dex, { playServices, mapped = false } = {}) {
+  requireValue(typeof mapped === 'boolean', 'DEX mapping profile must be explicit');
   const context = { row: null };
   try {
-    checkDexDefinitions(dex, context, playServices);
+    checkDexDefinitions(dex, context, playServices, mapped);
   } catch (error) {
     if (!(error instanceof CandidateError)) throw error;
     const receipt = dexDefinitionReceipt(dex, context.row);
@@ -814,7 +822,12 @@ export function verifyDexDefinitions(dex, { playServices } = {}) {
     throw error;
   }
 }
-function checkDexDefinitions(dex, context, expectedPlayServices) {
+function checkDexDefinitions(dex, context, expectedPlayServices, mapped) {
+  const inventoryClass = (name) => playServicesClasses.has(name)
+    || (mapped && playServicesClasses.has(r8SyntheticBase(name)));
+  // Mapped member rows name a member R8 merged into another class as `OriginalClass.member`.
+  const inventoryName = (name) => inventoryClass(name) || playServicesPackages.has(name)
+    || (mapped && inventoryClass(name.replace(/\.[\w$-]*$/, '')));
   requireValue(typeof dex === 'string' && Buffer.byteLength(dex, 'utf8') <= 8 * 1024 * 1024,
     'DEX inventory exceeds the supported bound');
   for (let index = 0; index < dex.length; index += 1) {
@@ -833,7 +846,7 @@ function checkDexDefinitions(dex, context, expectedPlayServices) {
     requireValue(false, 'unexpected shipped test/runtime dependency');
   }
   const unexpectedAndroidx = lines.find((line) => [...line.matchAll(/androidx\.[\w$.-]+/g)]
-    .some(([name]) => !playServicesClasses.has(name) && !playServicesPackages.has(name)));
+    .some(([name]) => !inventoryName(name)));
   if (unexpectedAndroidx) {
     context.row = dexRow(unexpectedAndroidx);
     requireValue(false, 'unexpected shipped test/runtime dependency');
@@ -861,7 +874,9 @@ function checkDexDefinitions(dex, context, expectedPlayServices) {
       } else {
         requireValue((dexQualified(payload) && (PROTOTYPE_ID.startsWith(`${payload}.`)
           || payload === PROTOTYPE_ID || payload.startsWith(`${PROTOTYPE_ID}.`)))
-          || playServicesPackages.has(payload), 'foreign DEX package hierarchy');
+          || playServicesPackages.has(payload)
+          || (mapped && [...R8_FRAMEWORK_STUBS].some((stub) => stub.startsWith(`${payload}.`))),
+        'foreign DEX package hierarchy');
         requireValue(!packages.has(payload), 'duplicate DEX package row');
         packages.add(payload);
       }
@@ -876,7 +891,8 @@ function checkDexDefinitions(dex, context, expectedPlayServices) {
         markers.add(marker);
       } else {
         requireValue((dexQualified(payload) && payload.startsWith(`${PROTOTYPE_ID}.`))
-          || playServicesClasses.has(payload), 'foreign or malformed DEX class definition');
+          || inventoryClass(payload) || (mapped && R8_FRAMEWORK_STUBS.has(payload)),
+        'foreign or malformed DEX class definition');
         requireValue(!classes.has(payload), 'duplicate DEX class definition');
         classes.add(payload);
         if (playServicesClasses.has(payload)) sdkClasses.add(payload);
@@ -891,7 +907,8 @@ function checkDexDefinitions(dex, context, expectedPlayServices) {
   }
   requireValue(totals === 1, 'DEX aggregate root missing');
   requireValue(classes.has(`${PROTOTYPE_ID}.MainActivity`), 'exact MainActivity DEX definition missing');
-  requireValue(sdkClasses.size === 0 || sdkClasses.size === playServicesClasses.size,
+  // R8 removes the unreachable part of the inventory, so a mapped build ships a subset of it.
+  requireValue(sdkClasses.size === 0 || sdkClasses.size === playServicesClasses.size || mapped,
     'Play services DEX inventory is incomplete');
   requireValue(expectedPlayServices === undefined || (typeof expectedPlayServices === 'boolean'
     && (sdkClasses.size > 0) === expectedPlayServices), 'DEX inventory and manifest Play services profiles differ');
@@ -922,6 +939,24 @@ export function playServicesSourceProfile(build) {
   'Android source must declare the exact approved Play services dependency');
   return true;
 }
+// The release build type's shrink settings decide whether the AAB must carry R8's mapping, so a
+// bundle cannot silently drop it, nor carry one the source never asked for (#1672).
+export function releaseShrinkProfile(build) {
+  requireValue(typeof build === 'string', 'Android source build is missing');
+  const release = build.match(/^ {8}release \{\r?\n([^{}]*)^ {8}\}/m)?.[1];
+  requireValue(release !== undefined, 'Android source release build type is missing');
+  const minify = [...release.matchAll(/^ +minifyEnabled (true|false)\r?$/gm)].map((match) => match[1]);
+  const resources = [...release.matchAll(/^ +shrinkResources (true|false)\r?$/gm)].map((match) => match[1]);
+  requireValue(minify.length === 1 && resources.length === 1 && minify[0] === resources[0],
+    'Android release build must set minifyEnabled and shrinkResources once and alike');
+  return minify[0] === 'true';
+}
+export const R8_MAPPING_ENTRY = 'BUNDLE-METADATA/com.android.tools.build.obfuscation/proguard.map';
+export function assertBundleMapping(files, minified) {
+  const mappings = files.filter((file) => file.name === R8_MAPPING_ENTRY);
+  requireValue(typeof minified === 'boolean' && mappings.length === (minified ? 1 : 0),
+    minified ? 'minified AAB must carry exactly one R8 mapping' : 'unminified AAB must not carry an R8 mapping');
+}
 export function assertPlayServicesManifest(receipt, expected) {
   exactKeys(receipt, ['verified', 'playServices']);
   requireValue(receipt.verified === true && typeof expected === 'boolean' && receipt.playServices === expected,
@@ -947,8 +982,9 @@ async function inspectPackages(work, root) {
   }
   const version = await json(join(work, 'version.json'));
   const signer = await json(join(work, 'signer.json'));
-  const playServices = playServicesSourceProfile(await readFile(
-    join(root, 'packaging', 'android', 'app', 'build.gradle'), 'utf8'));
+  const build = await readFile(join(root, 'packaging', 'android', 'app', 'build.gradle'), 'utf8');
+  const playServices = playServicesSourceProfile(build);
+  const minified = releaseShrinkProfile(build);
   const bundle = join(work, 'recap-page-android.aab');
   const derivedContext = derivedSdkContext(await fileDigest(join(work, 'bundletool.jar')),
     await json(join(work, 'device-spec.json')));
@@ -956,6 +992,9 @@ async function inspectPackages(work, root) {
   bundletool('AAB_STRUCTURE', work, 'validate', `--bundle=${bundle}`);
   const inventory = JSON.parse(java('AAB_ARCHIVE', 'archive', bundle, certificateFingerprint(signer.sha256), join(work, 'bundle')));
   noNative(inventory.files);
+  assertBundleMapping(inventory.files, minified);
+  const mapping = join(work, 'bundle', ...R8_MAPPING_ENTRY.split('/'));
+  if (minified) requireValue((await lstat(mapping)).isFile(), 'R8 mapping must be a regular file');
   const resourceDirectories = await readdir(join(root, 'packaging', 'android', 'app', 'src', 'main', 'res'), { withFileTypes: true });
   requireValue(resourceDirectories.every((entry) => entry.isDirectory() && !entry.isSymbolicLink()),
     'generated splits source resource directories must be regular');
@@ -1020,8 +1059,9 @@ async function inspectPackages(work, root) {
         'derived base is missing its generated splits XML resource');
       await writeFile(join(work, 'splits0.xml'), execute(sdkTool('apkanalyzer'),
         ['resources', 'xml', '--file', '/res/xml/splits0.xml', path], { env: cleanEnv() }, 'BASE_APK_SPLITS_XML_DUMP'));
-      const dex = execute(sdkTool('apkanalyzer'), ['dex', 'packages', '--defined-only', path], { env: cleanEnv() }, 'BASE_APK_DEX');
-      verifyDexDefinitions(dex, { playServices });
+      const dex = execute(sdkTool('apkanalyzer'), ['dex', 'packages', '--defined-only',
+        ...(minified ? ['--proguard-mappings', mapping] : []), path], { env: cleanEnv() }, 'BASE_APK_DEX');
+      verifyDexDefinitions(dex, { playServices, mapped: minified });
     } else {
       assertCodeFreeConfig(contents.files);
     }

@@ -341,6 +341,14 @@ library** and sent for review together with the closed-testing release; 4.2.0 us
 production rollout. The overview should list only the intended changes; send them once. This is the
 manual Console fallback described in [Normal release operations](#normal-release-operations).
 
+## Deobfuscation file
+
+The publisher makes no separate deobfuscation-file request. Release builds use R8 (#1672), and the
+signed AAB carries its own mapping file, which Play reads from the bundle
+([Play Console Help](https://support.google.com/googleplay/android-developer/answer/9848633), read on
+2026-12-02). The bundle's SHA-256 therefore binds the mapping too. If Play Console still reports a
+missing deobfuscation file for a bundle built this way, record it on #1672 before adding an upload.
+
 ## Approved 4.3.0 listing draft
 
 The owner approved the text below on 2026-10-30 for #810 and #950. It is a repository draft,
