@@ -105,7 +105,13 @@ public final class FixtureDocumentProvider extends ContentProvider {
             readingListReads++;
             File list = new File(getContext().getFilesDir(), "native-fixture-" + READING_LIST_NAME);
             try {
-                Files.write(list.toPath(), READING_LIST);
+                // #1661: Chromium opens a plain content URI once to size the chosen file and again to read
+                // it. Rewriting on every open truncated the file under an earlier descriptor, so write it
+                // only when it is missing or wrong and leave a correct file untouched.
+                if (list.length() != READING_LIST.length
+                        || !java.util.Arrays.equals(Files.readAllBytes(list.toPath()), READING_LIST)) {
+                    Files.write(list.toPath(), READING_LIST);
+                }
                 return ParcelFileDescriptor.open(list, ParcelFileDescriptor.MODE_READ_ONLY);
             } catch (IOException error) {
                 throw new FileNotFoundException(error.getMessage());
