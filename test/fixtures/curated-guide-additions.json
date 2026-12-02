@@ -390,6 +390,24 @@
       "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
       "rowCount": 5,
       "surface": "modern-timeline"
+    },
+    {
+      "id": "x-manhunt",
+      "insertionAnchor": { "beforeId": "captain-america-2025-dooms-shadow" },
+      "rowCount": 7,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "imperial",
+      "insertionAnchor": { "beforeId": "captain-america-2025-dooms-shadow" },
+      "rowCount": 9,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "x-men-age-of-revelation",
+      "insertionAnchor": { "beforeId": "captain-america-2025-dooms-shadow" },
+      "rowCount": 20,
+      "surface": "modern-timeline"
     }
   ]
 }

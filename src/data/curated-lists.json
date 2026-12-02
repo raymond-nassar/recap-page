@@ -2717,6 +2717,120 @@
       "variant": null
     },
     {
+      "id": "x-manhunt",
+      "name": "X-Manhunt",
+      "description": "Professor X escapes Graymalkin Prison, and his former students race to find out what he's after. 1 comic from the source order isn't in the app's comic data yet, so it doesn't appear among this order's issues.",
+      "type": "event",
+      "depth": "partial",
+      "storyTypes": [
+        "thriller"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "x-manhunt.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1706",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "x_manhunt.json",
+      "characters": [
+        "Professor X",
+        "Charles Xavier",
+        "X-Men",
+        "Storm",
+        "X-Force"
+      ],
+      "keywords": [
+        "X-Manhunt",
+        "Professor X",
+        "Graymalkin",
+        "X-Men"
+      ],
+      "expect": 7,
+      "timeline": 2025,
+      "coverIssueId": 115390
+    },
+    {
+      "id": "imperial",
+      "name": "Imperial",
+      "description": "A string of assassinations pulls the Galactic Council into a deadly mystery that drags in Hulks, Black Panthers, Novas and the Guardians.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera",
+        "war"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "imperial.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1707",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "imperial.json",
+      "characters": [
+        "Hulk",
+        "Black Panther",
+        "Nova",
+        "Guardians of the Galaxy",
+        "She-Hulk"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Imperial",
+        "Imperial War",
+        "Galactic Council"
+      ],
+      "expect": 9,
+      "timeline": 2025,
+      "coverIssueId": 122188
+    },
+    {
+      "id": "x-men-age-of-revelation",
+      "name": "X-Men: Age of Revelation",
+      "description": "Cyclops is thrown 10 years into the future and finds a world reshaped by Doug Ramsey, the heir of Apocalypse, now known as Revelation. 34 comics from the source order aren't in the app's comic data yet, so they don't appear among this order's issues.",
+      "type": "event",
+      "depth": "partial",
+      "storyTypes": [
+        "science-fiction",
+        "war"
+      ],
+      "tones": [
+        "epic",
+        "dark"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "x-men-age-of-revelation.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1708",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "x_men_age_of_revelation.json",
+      "characters": [
+        "Cyclops",
+        "X-Men",
+        "Revelation",
+        "Doug Ramsey",
+        "Apocalypse"
+      ],
+      "keywords": [
+        "Age of Revelation",
+        "X-Men",
+        "Revelation",
+        "Doug Ramsey"
+      ],
+      "expect": 20,
+      "timeline": 2025,
+      "coverIssueId": 119451
+    },
+    {
       "id": "captain-america-2025-dooms-shadow",
       "name": "Captain America (2025) Vol. 2: Doom's Shadow",
       "description": "The aftermath of One World Under Doom, civil war in Latveria, and a clash with Red Hulk.",

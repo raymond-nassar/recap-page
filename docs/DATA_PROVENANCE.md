@@ -1201,10 +1201,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:12782-12833`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:12896-12947`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:21120-21257`.
+`src/data/catalog.json:21262-21399`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -4577,8 +4577,8 @@ character runs as well as the events.
 Every comic was resolved to a single marvel.com issue identity by exact title within its series in
 [the metadata provider](https://marvel.emreparker.com/v1), retrieved on 2026-12-02. The owner's
 marvel.com links are kept as links only, and no marvel.com or read.marvel.com page was read. No Grand
-Comics Database record was used, so nothing here is under its licence. The 20 lists below
-publish 215 exact comics from 216 source positions.
+Comics Database record was used, so nothing here is under its licence. The 23 lists below
+publish 251 exact comics from 287 source positions.
 
 | List | Year | Guide Issue | Source positions | Published | Gaps |
 |---|---|---|---|---|---|
@@ -4602,8 +4602,11 @@ publish 215 exact comics from 216 source positions.
 | [Iron Man: The Stark-Roxxon War](../src/data/orders/iron-man-stark-roxxon-war.md) | 2024 | [#1702](https://github.com/raymond-nassar/recap-page/issues/1702) | 5 | 5 | 0 |
 | [Moon Knight: Fist of Khonshu](../src/data/orders/moon-knight-fist-of-khonshu.md) | 2024 | [#1703](https://github.com/raymond-nassar/recap-page/issues/1703) | 5 | 5 | 0 |
 | [Storm: Earth's Mightiest Mutant](../src/data/orders/storm-earths-mightiest.md) | 2024 | [#1704](https://github.com/raymond-nassar/recap-page/issues/1704) | 5 | 5 | 0 |
+| [X-Manhunt](../src/data/orders/x-manhunt.md) | 2025 | [#1706](https://github.com/raymond-nassar/recap-page/issues/1706) | 8 | 7 | 1, [#1679](https://github.com/raymond-nassar/recap-page/issues/1679) |
+| [Imperial](../src/data/orders/imperial.md) | 2025 | [#1707](https://github.com/raymond-nassar/recap-page/issues/1707) | 9 | 9 | 0 |
+| [X-Men: Age of Revelation](../src/data/orders/x-men-age-of-revelation.md) | 2025 | [#1708](https://github.com/raymond-nassar/recap-page/issues/1708) | 54 | 20 | 34, [#1680](https://github.com/raymond-nassar/recap-page/issues/1680) |
 
-Immortal Hulk leaves one source position unpublished (position 1, Immortal Hulk (2018) #0), because the metadata provider has no record of that comic; the checklist lists each one under its unresolved source positions, and [#1678](https://github.com/raymond-nassar/recap-page/issues/1678) records the failed lookups. No other comic takes a missing position, and each card says how many comics from the source order it leaves out.
+Immortal Hulk leaves one source position unpublished (position 1, Immortal Hulk (2018) #0), because the metadata provider has no record of that comic; the checklist lists each one under its unresolved source positions, and [#1678](https://github.com/raymond-nassar/recap-page/issues/1678) records the failed lookups. X-Manhunt leaves one source position unpublished (position 8, X-Manhunt Omega (2025) #1), because the metadata provider has no record of that comic; the checklist lists each one under its unresolved source positions, and [#1679](https://github.com/raymond-nassar/recap-page/issues/1679) records the failed lookups. X-Men: Age of Revelation leaves 34 source positions unpublished (position 6, Amazing X-Men (2025) #2; position 7, Amazing X-Men (2025) #3 and 32 more), because the metadata provider has no record of those comics; the checklist lists each one under its unresolved source positions, and [#1680](https://github.com/raymond-nassar/recap-page/issues/1680) records the failed lookups. No other comic takes a missing position, and each card says how many comics from the source order it leaves out.
 
 Punisher MAX: In the Beginning [#1681](https://github.com/raymond-nassar/recap-page/issues/1681), Infernal Hulk [#1682](https://github.com/raymond-nassar/recap-page/issues/1682), Death Spiral [#1683](https://github.com/raymond-nassar/recap-page/issues/1683) and
 Queen in Black [#1684](https://github.com/raymond-nassar/recap-page/issues/1684) are held: the metadata provider matched none of their comics, so none of

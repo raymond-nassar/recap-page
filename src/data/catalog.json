@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T20:36:35.181Z",
+  "generatedAt": "2026-12-02T20:43:39.178Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -3568,6 +3568,147 @@
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-10-22T12:00:00.000Z"
+    },
+    {
+      "id": "x-manhunt",
+      "file": "x_manhunt.json",
+      "name": "X-Manhunt",
+      "description": "Professor X escapes Graymalkin Prison, and his former students race to find out what he's after. 1 comic from the source order isn't in the app's comic data yet, so it doesn't appear among this order's issues.",
+      "type": "event",
+      "depth": "partial",
+      "storyTypes": [
+        "thriller"
+      ],
+      "count": 7,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Professor X",
+        "Charles Xavier",
+        "X-Men",
+        "Storm",
+        "X-Force"
+      ],
+      "keywords": [
+        "X-Manhunt",
+        "Professor X",
+        "Graymalkin",
+        "X-Men"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2025,
+      "coverIssueId": 115390,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/67b74ad8bb4b5",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1706",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:43:39.178Z"
+    },
+    {
+      "id": "imperial",
+      "file": "imperial.json",
+      "name": "Imperial",
+      "description": "A string of assassinations pulls the Galactic Council into a deadly mystery that drags in Hulks, Black Panthers, Novas and the Guardians.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera",
+        "war"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "count": 9,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Hulk",
+        "Black Panther",
+        "Nova",
+        "Guardians of the Galaxy",
+        "She-Hulk"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Imperial",
+        "Imperial War",
+        "Galactic Council"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2025,
+      "coverIssueId": 122188,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/6841c9ff062d1",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1707",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:43:39.178Z"
+    },
+    {
+      "id": "x-men-age-of-revelation",
+      "file": "x_men_age_of_revelation.json",
+      "name": "X-Men: Age of Revelation",
+      "description": "Cyclops is thrown 10 years into the future and finds a world reshaped by Doug Ramsey, the heir of Apocalypse, now known as Revelation. 34 comics from the source order aren't in the app's comic data yet, so they don't appear among this order's issues.",
+      "type": "event",
+      "depth": "partial",
+      "storyTypes": [
+        "science-fiction",
+        "war"
+      ],
+      "tones": [
+        "epic",
+        "dark"
+      ],
+      "writers": [
+        "Jed Mackay"
+      ],
+      "count": 20,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Cyclops",
+        "X-Men",
+        "Revelation",
+        "Doug Ramsey",
+        "Apocalypse"
+      ],
+      "keywords": [
+        "Age of Revelation",
+        "X-Men",
+        "Revelation",
+        "Doug Ramsey"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2025,
+      "coverIssueId": 119451,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/685c5417ab350",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1708",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:43:39.178Z"
     },
     {
       "id": "captain-america-2025-dooms-shadow",
@@ -8018,6 +8159,7 @@
       "contains": [
         "immortal-hulk",
         "incredible-hulk-age-of-monsters",
+        "imperial",
         "planet-hulk",
         "marvel-super-heroes-secret-wars",
         "marvel-knights-to-planet-x-17",
