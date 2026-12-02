@@ -86,8 +86,8 @@ test('the 2025 to 2026 section carries the approved lists in order', () => {
   assert.equal(section.heading, 'From Doom to Armageddon');
   assert.equal(section.blurb, "The road from Doctor Doom's rule to Armageddon, alongside other events of the time. Dated 2025 to 2026.");
   assert.deepEqual(section.stories.map(({ key }) => key), [
-    'list:captain-america-2025-our-secret-wars', 'list:one-world-under-doom',
-    'list:avengers-armageddon',
+    'list:captain-america-2025-our-secret-wars', 'list:one-world-under-doom', 'list:x-manhunt',
+    'list:imperial', 'list:x-men-age-of-revelation', 'list:avengers-armageddon',
   ]);
 });
 
