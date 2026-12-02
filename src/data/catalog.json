@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T18:59:15.649Z",
+  "generatedAt": "2026-12-02T20:02:18.882Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -265,6 +265,9 @@
       "writers": [
         "Jonathan Hickman"
       ],
+      "contains": [
+        "fantastic-four-hickman"
+      ],
       "count": 219,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -351,6 +354,51 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-22T05:06:19.775Z"
+    },
+    {
+      "id": "captain-marvel-in-pursuit-of-flight",
+      "file": "captain_marvel_in_pursuit_of_flight.json",
+      "name": "Captain Marvel: In Pursuit of Flight",
+      "description": "Carol Danvers takes the name Captain Marvel. Kelly Sue DeConnick's run made her one of Marvel's leading heroes.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "adventure",
+        "science-fiction"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Kelly Sue Deconnick"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Captain Marvel",
+        "Carol Danvers"
+      ],
+      "keywords": [
+        "Kelly Sue DeConnick",
+        "Captain Marvel",
+        "Carol Danvers"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2012,
+      "coverIssueId": 42671,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/5b27d584573c6",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1686",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:02:18.882Z"
     },
     {
       "id": "x-termination",
@@ -8165,6 +8213,7 @@
         "epic"
       ],
       "contains": [
+        "captain-marvel-in-pursuit-of-flight",
         "avengers-enemy-within",
         "kree-skrull-war",
         "marvel-super-heroes-secret-wars"
@@ -15122,6 +15171,56 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-11-07T06:36:13.433Z"
+    },
+    {
+      "id": "fantastic-four-hickman",
+      "file": "fantastic_four_hickman.json",
+      "name": "Fantastic Four by Jonathan Hickman",
+      "description": "Reed Richards joins a council of Reeds from across the multiverse. The run includes the \"death\" of the Human Torch and the start of the Future Foundation.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "adventure"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "count": 54,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Fantastic Four",
+        "Reed Richards",
+        "Human Torch",
+        "Future Foundation",
+        "Spider-Man"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Fantastic Four",
+        "FF",
+        "Future Foundation",
+        "Council of Reeds"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2009,
+      "coverIssueId": 25182,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/51db29bc24a98",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1685",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-02T20:02:18.882Z"
     },
     {
       "id": "siege-dark-reign-prelude",

@@ -1,0 +1,1694 @@
+{
+  "id": "fantastic-four-hickman",
+  "name": "Fantastic Four by Jonathan Hickman",
+  "description": "Reed Richards joins a council of Reeds from across the multiverse. The run includes the \"death\" of the Human Torch and the start of the Future Foundation.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1685",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:02:18.882Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 54,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 25182,
+      "title": "Fantastic Four (1998) #570",
+      "number": "570",
+      "url": "https://www.marvel.com/comics/issue/25182/fantastic_four_1998_570",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2009-08-26T00:00:00+0000",
+      "mu": "2009-08-26T00:00:00+0000",
+      "digitalId": 13541,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/51db29bc24a98",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Dale Eaglesham",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25183,
+      "title": "Fantastic Four (1998) #571",
+      "number": "571",
+      "url": "https://www.marvel.com/comics/issue/25183/fantastic_four_1998_571",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2009-09-23T00:00:00+0000",
+      "mu": "2009-11-03T00:00:00+0000",
+      "digitalId": 13542,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/51db29b943d55",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Dale Eaglesham",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25184,
+      "title": "Fantastic Four (1998) #572",
+      "number": "572",
+      "url": "https://www.marvel.com/comics/issue/25184/fantastic_four_1998_572",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2009-10-28T00:00:00+0000",
+      "mu": "2010-04-29T15:40:37+0000",
+      "digitalId": 14456,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/51db29a95ec69",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Dale Eaglesham",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25185,
+      "title": "Fantastic Four (1998) #573",
+      "number": "573",
+      "url": "https://www.marvel.com/comics/issue/25185/fantastic_four_1998_573",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2009-11-25T00:00:00+0000",
+      "mu": "2010-10-28T14:51:27+0000",
+      "digitalId": 14457,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/90/51db29a7d1d00",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Currie",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Dale Eaglesham",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25186,
+      "title": "Fantastic Four (1998) #574",
+      "number": "574",
+      "url": "https://www.marvel.com/comics/issue/25186/fantastic_four_1998_574",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2009-12-23T00:00:00+0000",
+      "mu": "2010-04-29T15:42:21+0000",
+      "digitalId": 14458,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/5ad8ac8ad8131",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Currie",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Neil Edwards",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25187,
+      "title": "Fantastic Four (1998) #575",
+      "number": "575",
+      "url": "https://www.marvel.com/comics/issue/25187/fantastic_four_1998_575",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2010-01-27T00:00:00+0000",
+      "mu": "2010-11-12T00:00:00+0000",
+      "digitalId": 13716,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/51db2ce101887",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Dale Eaglesham",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25188,
+      "title": "Fantastic Four (1998) #576",
+      "number": "576",
+      "url": "https://www.marvel.com/comics/issue/25188/fantastic_four_1998_576",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2010-02-24T00:00:00+0000",
+      "mu": "2010-11-26T00:00:00+0000",
+      "digitalId": 13923,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/51db2cd16e956",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29597,
+      "title": "Fantastic Four (1998) #577",
+      "number": "577",
+      "url": "https://www.marvel.com/comics/issue/29597/fantastic_four_1998_577",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2010-03-31T00:00:00+0000",
+      "mu": "2010-12-17T00:00:00+0000",
+      "digitalId": 14229,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/b0/51db2cd00ea78",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Dale Eaglesham",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32548,
+      "title": "Fantastic Four (1998) #578",
+      "number": "578",
+      "url": "https://www.marvel.com/comics/issue/32548/fantastic_four_1998_578",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2010-04-28T00:00:00+0000",
+      "mu": "2010-12-13T15:18:58+0000",
+      "digitalId": 14425,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/51db2cc18d3b6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dale Eaglesham",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerald Parel",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29599,
+      "title": "Fantastic Four (1998) #579",
+      "number": "579",
+      "url": "https://www.marvel.com/comics/issue/29599/fantastic_four_1998_579",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2010-05-26T00:00:00+0000",
+      "mu": "2011-01-28T00:00:00+0000",
+      "digitalId": 14752,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/51db2cbb9ef67",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Currie",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Neil Edwards",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29600,
+      "title": "Fantastic Four (1998) #580",
+      "number": "580",
+      "url": "https://www.marvel.com/comics/issue/29600/fantastic_four_1998_580",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2010-06-23T00:00:00+0000",
+      "mu": "2011-02-18T00:00:00+0000",
+      "digitalId": 14998,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/51db31d705491",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Neil Edwards",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29601,
+      "title": "Fantastic Four (1998) #581",
+      "number": "581",
+      "url": "https://www.marvel.com/comics/issue/29601/fantastic_four_1998_581",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2010-07-28T00:00:00+0000",
+      "mu": "2011-06-10T00:00:00+0000",
+      "digitalId": 15381,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5ad8c416528b8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Neary",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Neil Edwards",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29602,
+      "title": "Fantastic Four (1998) #582",
+      "number": "582",
+      "url": "https://www.marvel.com/comics/issue/29602/fantastic_four_1998_582",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2010-08-25T00:00:00+0000",
+      "mu": "2011-07-08T00:00:00+0000",
+      "digitalId": 15797,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/5ad8df8a6f505",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Neil Edwards",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29603,
+      "title": "Fantastic Four (1998) #583",
+      "number": "583",
+      "url": "https://www.marvel.com/comics/issue/29603/fantastic_four_1998_583",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2010-09-22T00:00:00+0000",
+      "mu": "2011-09-30T00:00:00+0000",
+      "digitalId": 16163,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/70/5ad8ea01b2f0c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29604,
+      "title": "Fantastic Four (1998) #584",
+      "number": "584",
+      "url": "https://www.marvel.com/comics/issue/29604/fantastic_four_1998_584",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2010-10-27T00:00:00+0000",
+      "mu": "2011-10-14T00:00:00+0000",
+      "digitalId": 16982,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5ad8f25f0f6c0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29605,
+      "title": "Fantastic Four (1998) #585",
+      "number": "585",
+      "url": "https://www.marvel.com/comics/issue/29605/fantastic_four_1998_585",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2010-11-24T00:00:00+0000",
+      "mu": "2010-11-24T00:00:00+0000",
+      "digitalId": 17913,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/5ad9fb0c8b0d5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29606,
+      "title": "Fantastic Four (1998) #586",
+      "number": "586",
+      "url": "https://www.marvel.com/comics/issue/29606/fantastic_four_1998_586",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2010-12-22T00:00:00+0000",
+      "mu": "2012-10-05T00:00:00+0000",
+      "digitalId": 18553,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5ada05d386392",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36060,
+      "title": "Fantastic Four (1998) #587",
+      "number": "587",
+      "url": "https://www.marvel.com/comics/issue/36060/fantastic_four_1998_587",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2011-01-26T00:00:00+0000",
+      "mu": "2011-12-09T00:00:00+0000",
+      "digitalId": 24451,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/5ada1371ca196",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36059,
+      "title": "Fantastic Four (1998) #588",
+      "number": "588",
+      "url": "https://www.marvel.com/comics/issue/36059/fantastic_four_1998_588",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2011-02-23T00:00:00+0000",
+      "mu": "2012-01-06T00:00:00+0000",
+      "digitalId": 19700,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/90/5ada2dff10a81",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Dragotta",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37399,
+      "title": "Fantastic Four (1998) #600",
+      "number": "600",
+      "url": "https://www.marvel.com/comics/issue/37399/fantastic_four_1998_600",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2011-11-23T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 24795,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/57e976329adaf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 104,
+      "creators": [
+        {
+          "name": "FIRM 15",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38796,
+      "title": "Fantastic Four (1998) #601",
+      "number": "601",
+      "url": "https://www.marvel.com/comics/issue/38796/fantastic_four_1998_601",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2011-12-21T00:00:00+0000",
+      "mu": "2011-12-21T00:00:00+0000",
+      "digitalId": 25060,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/60/51dc1b51ab390",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Pennington",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Choi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38795,
+      "title": "Fantastic Four (1998) #602",
+      "number": "602",
+      "url": "https://www.marvel.com/comics/issue/38795/fantastic_four_1998_602",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2012-01-25T00:00:00+0000",
+      "mu": "2012-01-25T00:00:00+0000",
+      "digitalId": 25337,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/51dc1b58c4571",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Barry Kitson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Choi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38797,
+      "title": "Fantastic Four (1998) #603",
+      "number": "603",
+      "url": "https://www.marvel.com/comics/issue/38797/fantastic_four_1998_603",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2012-02-22T00:00:00+0000",
+      "mu": "2013-03-11T00:00:00+0000",
+      "digitalId": 25582,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/80/51dc1b442b14f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40471,
+      "title": "Fantastic Four (1998) #604",
+      "number": "604",
+      "url": "https://www.marvel.com/comics/issue/40471/fantastic_four_1998_604",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2012-03-14T00:00:00+0000",
+      "mu": "2012-03-14T00:00:00+0000",
+      "digitalId": 25787,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/56bcad8b08e57",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Choi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40476,
+      "title": "Fantastic Four (1998) #605",
+      "number": "605",
+      "url": "https://www.marvel.com/comics/issue/40476/fantastic_four_1998_605",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2012-04-11T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 26076,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/56c600eb91160",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "FIRM 15",
+          "role": "writer"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40464,
+      "title": "Fantastic Four (1998) #606",
+      "number": "606",
+      "url": "https://www.marvel.com/comics/issue/40464/fantastic_four_1998_606",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2012-05-23T00:00:00+0000",
+      "mu": "2012-05-23T00:00:00+0000",
+      "digitalId": 26515,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/51dc1c8692f28",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40467,
+      "title": "Fantastic Four (1998) #607",
+      "number": "607",
+      "url": "https://www.marvel.com/comics/issue/40467/fantastic_four_1998_607",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2012-06-13T00:00:00+0000",
+      "mu": "2013-04-08T15:44:38+0000",
+      "digitalId": 26736,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/51dc1c7c0d748",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Choi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40474,
+      "title": "Fantastic Four (1998) #608",
+      "number": "608",
+      "url": "https://www.marvel.com/comics/issue/40474/fantastic_four_1998_608",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2012-07-18T00:00:00+0000",
+      "mu": "2013-07-04T00:00:00+0000",
+      "digitalId": 27199,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/40/51dc1e5fadd9c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Frank Cho",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40479,
+      "title": "Fantastic Four (1998) #609",
+      "number": "609",
+      "url": "https://www.marvel.com/comics/issue/40479/fantastic_four_1998_609",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2012-08-08T00:00:00+0000",
+      "mu": "2013-03-08T13:22:23+0000",
+      "digitalId": 27409,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/51dc1c950c81d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40478,
+      "title": "Fantastic Four (1998) #610",
+      "number": "610",
+      "url": "https://www.marvel.com/comics/issue/40478/fantastic_four_1998_610",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2012-09-12T00:00:00+0000",
+      "mu": "2013-03-08T13:22:57+0000",
+      "digitalId": 27663,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/51dc1c76c6eed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40465,
+      "title": "Fantastic Four (1998) #611",
+      "number": "611",
+      "url": "https://www.marvel.com/comics/issue/40465/fantastic_four_1998_611",
+      "seriesId": 421,
+      "seriesName": "Fantastic Four (1998 - 2012)",
+      "onSale": "2012-10-10T00:00:00+0000",
+      "mu": "2012-10-10T00:00:00+0000",
+      "digitalId": 27791,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/51dc1c677ec93",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ryan Stegman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37398,
+      "title": "FF (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/37398/ff_2011_1",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2011-03-23T00:00:00+0000",
+      "mu": "2011-11-15T00:00:00+0000",
+      "digitalId": 20186,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/5ad0de1a029f6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37400,
+      "title": "FF (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/37400/ff_2011_2",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2011-04-27T00:00:00+0000",
+      "mu": "2012-02-03T00:00:00+0000",
+      "digitalId": 20708,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/51f68be0b365a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37404,
+      "title": "FF (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/37404/ff_2011_3",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2011-05-11T00:00:00+0000",
+      "mu": "2012-03-15T00:00:00+0000",
+      "digitalId": 20939,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/51f68bd303790",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37403,
+      "title": "FF (2011) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/37403/ff_2011_4",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2011-05-25T00:00:00+0000",
+      "mu": "2012-03-26T00:00:00+0000",
+      "digitalId": 21213,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/51f68bc07b1ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Barry Kitson",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37402,
+      "title": "FF (2011) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/37402/ff_2011_5",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2011-06-29T00:00:00+0000",
+      "mu": "2012-03-27T00:00:00+0000",
+      "digitalId": 22106,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/51f68bb1f3412",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37395,
+      "title": "FF (2011) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/37395/ff_2011_6",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2011-07-13T00:00:00+0000",
+      "mu": "2012-04-03T00:00:00+0000",
+      "digitalId": 22582,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5ad1051a44986",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37401,
+      "title": "FF (2011) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/37401/ff_2011_7",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2011-07-27T00:00:00+0000",
+      "mu": "2012-04-03T00:00:00+0000",
+      "digitalId": 22861,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/50/5ad10a055632c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gregg Tocchini",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37397,
+      "title": "FF (2011) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/37397/ff_2011_8",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2011-08-24T00:00:00+0000",
+      "mu": "2012-04-04T00:00:00+0000",
+      "digitalId": 23564,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/70/5ad10fead7ff8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38609,
+      "title": "FF (2011) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/38609/ff_2011_9",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2011-09-28T00:00:00+0000",
+      "mu": "2012-04-04T00:00:00+0000",
+      "digitalId": 24027,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/5ad1145b25fe6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephane Perger",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38608,
+      "title": "FF (2011) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/38608/ff_2011_10",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2011-10-12T00:00:00+0000",
+      "mu": "2012-04-04T00:00:00+0000",
+      "digitalId": 24274,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/4e8626ba91a54",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38607,
+      "title": "FF (2011) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/38607/ff_2011_11",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2011-10-26T00:00:00+0000",
+      "mu": "2012-04-04T00:00:00+0000",
+      "digitalId": 24480,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/4f7de154b962b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41197,
+      "title": "FF (2011) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/41197/ff_2011_12",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2011-11-30T00:00:00+0000",
+      "mu": "2012-10-02T00:00:00+0000",
+      "digitalId": 24893,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/51f68cfb59341",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcelo Sosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41207,
+      "title": "FF (2011) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/41207/ff_2011_13",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2011-12-28T00:00:00+0000",
+      "mu": "2012-07-05T00:00:00+0000",
+      "digitalId": 25149,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/51f68ced1e4ab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcelo Sosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41206,
+      "title": "FF (2011) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/41206/ff_2011_14",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2012-01-25T00:00:00+0000",
+      "mu": "2012-07-05T00:00:00+0000",
+      "digitalId": 25332,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/60/51f68ce553796",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcelo Sosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41204,
+      "title": "FF (2011) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/41204/ff_2011_15",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2012-02-29T00:00:00+0000",
+      "mu": "2012-10-19T00:00:00+0000",
+      "digitalId": 25655,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/51f68cd654a40",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41201,
+      "title": "FF (2011) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/41201/ff_2011_16",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2012-03-28T00:00:00+0000",
+      "mu": "2012-10-20T00:00:00+0000",
+      "digitalId": 25877,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5ad60e88504ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Bobillo",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Choi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41200,
+      "title": "FF (2011) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/41200/ff_2011_17",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2012-04-25T00:00:00+0000",
+      "mu": "2012-04-25T00:00:00+0000",
+      "digitalId": 26214,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/4f9ad00302567",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nick Dragotta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Choi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41203,
+      "title": "FF (2011) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/41203/ff_2011_18",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2012-05-30T00:00:00+0000",
+      "mu": "2012-05-30T00:00:00+0000",
+      "digitalId": 26551,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/51f68de7f14e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kalman Andrasofszky",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Dragotta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41199,
+      "title": "FF (2011) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/41199/ff_2011_19",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2012-06-27T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 26956,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/10/51f68dda99ba8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Choi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41202,
+      "title": "FF (2011) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/41202/ff_2011_20",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2012-07-25T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 27291,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/51f68dd003c44",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Choi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41198,
+      "title": "FF (2011) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/41198/ff_2011_21",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2012-08-29T00:00:00+0000",
+      "mu": "2013-07-31T09:04:45+0000",
+      "digitalId": 27523,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/51f68dc239205",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Choi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41208,
+      "title": "FF (2011) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/41208/ff_2011_22",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2012-09-26T00:00:00+0000",
+      "mu": "2013-03-18T00:00:00+0000",
+      "digitalId": 27722,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/51f68db70d1b9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41205,
+      "title": "FF (2011) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/41205/ff_2011_23",
+      "seriesId": 13440,
+      "seriesName": "FF (2011 - 2012)",
+      "onSale": "2012-10-24T00:00:00+0000",
+      "mu": "2014-04-29T08:26:04+0000",
+      "digitalId": 27877,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/51f68da85f9b4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kalman Andrasofszky",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Dragotta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

@@ -1201,10 +1201,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:12074-12125`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:12149-12200`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:20188-20325`.
+`src/data/catalog.json:20287-20424`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -4562,6 +4562,38 @@ identifier, and its place immediately before Siege on the timeline.
 The five-comic Avengers Disassembled list and the 107-comic prelude stay in the catalog with their
 identifiers and contents unchanged; only their timeline places move to the new lists. Saved copies
 of either keep working, and no saved-data or backup format changes.
+
+## Owner-selected Modern Timeline additions
+
+On 2026-12-02 the repository owner chose a set of story arcs, character runs and events to add to the
+Modern Timeline, each with its name, year and description in the owner's own words. Each list follows
+the curated reading-order route: its checklist is authored in this repository under
+`src/data/orders`, its card credits "Selected by raymond-nassar for Modern Timeline", and its source
+link opens the list's own guide Issue, as the owner chose. The owner dropped the requested tag field,
+because the card has no place for one. Each list is typed as an event so that it appears on the
+timeline, at the end of its year in the owner's order; the owner chose on 2026-12-02 to include the
+character runs as well as the events.
+
+Every comic was resolved to a single marvel.com issue identity by exact title within its series in
+[the metadata provider](https://marvel.emreparker.com/v1), retrieved on 2026-12-02. The owner's
+marvel.com links are kept as links only, and no marvel.com or read.marvel.com page was read. No Grand
+Comics Database record was used, so nothing here is under its licence. The 2 lists below
+publish 60 exact comics from 60 source positions.
+
+| List | Year | Guide Issue | Source positions | Published | Gaps |
+|---|---|---|---|---|---|
+| [Fantastic Four by Jonathan Hickman](../src/data/orders/fantastic-four-hickman.md) | 2009 | [#1685](https://github.com/raymond-nassar/recap-page/issues/1685) | 54 | 54 | 0 |
+| [Captain Marvel: In Pursuit of Flight](../src/data/orders/captain-marvel-in-pursuit-of-flight.md) | 2012 | [#1686](https://github.com/raymond-nassar/recap-page/issues/1686) | 6 | 6 | 0 |
+
+Punisher MAX: In the Beginning [#1681](https://github.com/raymond-nassar/recap-page/issues/1681), Infernal Hulk [#1682](https://github.com/raymond-nassar/recap-page/issues/1682), Death Spiral [#1683](https://github.com/raymond-nassar/recap-page/issues/1683) and
+Queen in Black [#1684](https://github.com/raymond-nassar/recap-page/issues/1684) are held: the metadata provider matched none of their comics, so none of
+them is published until the owner has researched them. Welcome Back, Frank, Sins of Sinister and
+Avengers: Armageddon were already in the catalog and are unchanged, Hulk War: Infernal Rage waits for
+its first issue in 2027, and the Ultimate Universe stays out by the owner's choice.
+
+Each list is compared with the whole existing library, and the owner decides how overlapping lists
+relate. Comic image bytes and narrative prose are excluded, availability stays unknown, and existing
+saved data is unchanged.
 
 ## The Maker source boundary
 

@@ -279,6 +279,41 @@
       "coverIssueId": 43321
     },
     {
+      "id": "captain-marvel-in-pursuit-of-flight",
+      "name": "Captain Marvel: In Pursuit of Flight",
+      "description": "Carol Danvers takes the name Captain Marvel. Kelly Sue DeConnick's run made her one of Marvel's leading heroes.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "adventure",
+        "science-fiction"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "captain-marvel-in-pursuit-of-flight.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1686",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "captain_marvel_in_pursuit_of_flight.json",
+      "characters": [
+        "Captain Marvel",
+        "Carol Danvers"
+      ],
+      "keywords": [
+        "Kelly Sue DeConnick",
+        "Captain Marvel",
+        "Carol Danvers"
+      ],
+      "expect": 6,
+      "timeline": 2012,
+      "coverIssueId": 42671
+    },
+    {
       "id": "x-termination",
       "name": "X-Men: X-Termination",
       "description": "Nightcrawler's attempt to return home sets off a crisis that threatens more than one reality. Age of Apocalypse and X-Treme X-Men lead in, then X-Termination opens and closes the main story, with Astonishing X-Men and those two books between.",
@@ -9908,6 +9943,46 @@
       ],
       "expect": 28,
       "coverIssueId": 29293
+    },
+    {
+      "id": "fantastic-four-hickman",
+      "name": "Fantastic Four by Jonathan Hickman",
+      "description": "Reed Richards joins a council of Reeds from across the multiverse. The run includes the \"death\" of the Human Torch and the start of the Future Foundation.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "adventure"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "fantastic-four-hickman.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1685",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "fantastic_four_hickman.json",
+      "characters": [
+        "Fantastic Four",
+        "Reed Richards",
+        "Human Torch",
+        "Future Foundation",
+        "Spider-Man"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Fantastic Four",
+        "FF",
+        "Future Foundation",
+        "Council of Reeds"
+      ],
+      "expect": 54,
+      "timeline": 2009,
+      "coverIssueId": 25182
     },
     {
       "id": "siege-dark-reign-prelude",

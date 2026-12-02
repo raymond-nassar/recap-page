@@ -270,6 +270,18 @@
       "id": "the-maker-reading-order",
       "insertionAnchor": { "beforeId": "ultimate-spider-man-reading-order" },
       "rowCount": 112
+    },
+    {
+      "id": "fantastic-four-hickman",
+      "insertionAnchor": { "beforeId": "siege-dark-reign-prelude" },
+      "rowCount": 54,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "captain-marvel-in-pursuit-of-flight",
+      "insertionAnchor": { "beforeId": "x-termination" },
+      "rowCount": 6,
+      "surface": "modern-timeline"
     }
   ]
 }

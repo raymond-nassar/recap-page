@@ -6029,13 +6029,13 @@
     "fp": "ff9ba71742d8b8c0",
     "head": "\"chapterCount\": 78,"
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:20188-20325|0": {
-    "anchor": "src/data/catalog.json:20188-20325",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:20287-20424|0": {
+    "anchor": "src/data/catalog.json:20287-20424",
     "fp": "364a367730afd192",
     "head": "\"paths\": ["
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:12074-12125|0": {
-    "anchor": "src/data/curated-lists.json:12074-12125",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:12149-12200|0": {
+    "anchor": "src/data/curated-lists.json:12149-12200",
     "fp": "3cd2da980c5c514b",
     "head": "\"paths\": ["
   },

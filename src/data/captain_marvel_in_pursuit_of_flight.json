@@ -1,0 +1,190 @@
+{
+  "id": "captain-marvel-in-pursuit-of-flight",
+  "name": "Captain Marvel: In Pursuit of Flight",
+  "description": "Carol Danvers takes the name Captain Marvel. Kelly Sue DeConnick's run made her one of Marvel's leading heroes.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1686",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:02:18.882Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 42671,
+      "title": "Captain Marvel (2012) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/42671/captain_marvel_2012_1",
+      "seriesId": 16280,
+      "seriesName": "Captain Marvel (2012 - 2013)",
+      "onSale": "2012-07-18T00:00:00+0000",
+      "mu": "2013-03-22T16:54:00+0000",
+      "digitalId": 27201,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/5b27d584573c6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Sue Deconnick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42677,
+      "title": "Captain Marvel (2012) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/42677/captain_marvel_2012_2",
+      "seriesId": 16280,
+      "seriesName": "Captain Marvel (2012 - 2013)",
+      "onSale": "2012-08-15T00:00:00+0000",
+      "mu": "2013-03-08T13:13:40+0000",
+      "digitalId": 27470,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/5b27e83ca062b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Sue Deconnick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42676,
+      "title": "Captain Marvel (2012) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/42676/captain_marvel_2012_3",
+      "seriesId": 16280,
+      "seriesName": "Captain Marvel (2012 - 2013)",
+      "onSale": "2012-08-29T00:00:00+0000",
+      "mu": "2013-03-08T13:14:14+0000",
+      "digitalId": 27576,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/5b27ecfeca941",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Sue Deconnick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42675,
+      "title": "Captain Marvel (2012) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/42675/captain_marvel_2012_4",
+      "seriesId": 16280,
+      "seriesName": "Captain Marvel (2012 - 2013)",
+      "onSale": "2012-09-26T00:00:00+0000",
+      "mu": "2013-03-18T14:49:22+0000",
+      "digitalId": 27719,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5b27f20ca0794",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Sue Deconnick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42674,
+      "title": "Captain Marvel (2012) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/42674/captain_marvel_2012_5",
+      "seriesId": 16280,
+      "seriesName": "Captain Marvel (2012 - 2013)",
+      "onSale": "2012-10-17T00:00:00+0000",
+      "mu": "2013-04-15T00:00:00+0000",
+      "digitalId": 27844,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/5b27fb0bdb93f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Emma Rios",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Sue Deconnick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42673,
+      "title": "Captain Marvel (2012) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/42673/captain_marvel_2012_6",
+      "seriesId": 16280,
+      "seriesName": "Captain Marvel (2012 - 2013)",
+      "onSale": "2012-10-31T00:00:00+0000",
+      "mu": "2013-07-16T09:51:31+0000",
+      "digitalId": 27910,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/56f985e2acf10",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Sue Deconnick",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

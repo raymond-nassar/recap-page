@@ -235,7 +235,9 @@ test('both event checklists, payloads and timeline cards preserve the approved s
   const positions = ids.map((id) => selected.findIndex((entry) => entry.id === id));
   assert.ok(positions[0] >= 0);
   assert.equal(positions[1], positions[0] + 1);
-  assert.equal(selected[positions[1] + 1].id, 'dark-reign-before-siege');
+  // The owner's Fantastic Four by Jonathan Hickman closes 2009 between this pair and 2010 (#1685).
+  assert.equal(selected[positions[1] + 1].id, 'fantastic-four-hickman');
+  assert.equal(selected[positions[1] + 2].id, 'dark-reign-before-siege');
   for (const id of ids) {
     const { packet, mapping } = await guideEvidence(id);
     const entry = manifest.lists.find((item) => item.id === id);
