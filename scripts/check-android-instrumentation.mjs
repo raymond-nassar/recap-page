@@ -324,7 +324,7 @@ export async function captureNativeFailure(args, env = process.env) {
       if (uids.size > 0 && uids.size <= 2 && !lost) {
         const crash = captureCommand(['logcat', '-d', '-b', 'main', '-b', 'system', '-b', 'crash',
           '-v', 'threadtime', '-t', '160', `--uid=${[...uids].sort((a, b) => a - b).join(',')}`,
-          'AndroidRuntime:E', 'TestRunner:V', 'chromium:W', '*:S'], 5000, deadline);
+          'AndroidRuntime:E', 'TestRunner:V', 'chromium:W', 'RecapPage:W', '*:S'], 5000, deadline);
         lost = crash.lost;
         device.crash = crash.reason === 'none' ? excerpt(crash.output, { exitCode: crash.status }) : unavailable(crash.reason, crash.status);
       } else device.crash = unavailable('uid-unavailable');

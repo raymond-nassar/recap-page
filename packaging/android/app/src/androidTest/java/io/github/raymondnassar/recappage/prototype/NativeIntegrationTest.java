@@ -496,10 +496,16 @@ public final class NativeIntegrationTest {
                 truth(web, "localStorage.getItem('mrt.import.draft.v1') === null"));
         stubDocument(Intent.ACTION_OPEN_DOCUMENT, FixtureDocumentProvider.readingList(instrumentation.getContext()));
         tap(web, "#btn-import-cbl");
-        waitFor(CBL_MARKER + ": the chosen reading list did not open the Marvel question", WAIT_MS,
-                () -> truth(web, "!!document.querySelector('#ask[open]')"
-                        + " && document.querySelector('#ask-title').textContent"
-                        + " === 'Does this reading list contain only Marvel comics?'"));
+        try {
+            waitFor(CBL_MARKER + ": the chosen reading list did not open the Marvel question", WAIT_MS,
+                    () -> truth(web, "!!document.querySelector('#ask[open]')"
+                            + " && document.querySelector('#ask-title').textContent"
+                            + " === 'Does this reading list contain only Marvel comics?'"));
+        } catch (AssertionError failure) {
+            // #1661: two release candidates failed here with nothing else in the log, so the failure
+            // carries enough page and picker state to tell a refused chooser from a page that never asked.
+            throw new AssertionError(failure.getMessage() + "; " + cblImportState(), failure);
+        }
         tap(web, "#ask-alternate");
         waitFor("The import summary names the unmatched position", WAIT_MS,
                 () -> truth(web, "(() => {const r=document.querySelector('#import-report').textContent;"
@@ -1744,6 +1750,34 @@ public final class NativeIntegrationTest {
 
     private String reportText() throws Exception {
         return text(web, "document.querySelector('#android-report')?.textContent || ''");
+    }
+
+    private String cblImportState() {
+        StringBuilder state = new StringBuilder();
+        try {
+            state.append("page=").append(text(web, "JSON.stringify({hash:location.hash,"
+                    + "ask:!!document.querySelector('#ask[open]'),"
+                    + "askTitle:document.querySelector('#ask-title')?.textContent||'',"
+                    + "importReport:(document.querySelector('#import-report')?.textContent||'').slice(0,300),"
+                    + "fileInput:!!document.querySelector('#import-cbl-file'),"
+                    + "active:document.activeElement?.id||document.activeElement?.tagName||'',"
+                    + "draft:localStorage.getItem('mrt.import.draft.v1')!==null,"
+                    + "tap:window.__nativeTap?.events?.map(e=>e.type+(e.trusted?'':'!')).join(',')||''})"));
+        } catch (Throwable error) {
+            state.append("page=unavailable(").append(error.getClass().getSimpleName()).append(')');
+        }
+        try {
+            state.append(" url=").append(onMain(() -> web.getUrl()));
+        } catch (Throwable error) {
+            state.append(" url=unavailable(").append(error.getClass().getSimpleName()).append(')');
+        }
+        state.append(" openDocumentIntents=").append(countIntents(Intent.ACTION_OPEN_DOCUMENT));
+        try {
+            state.append(" readingListReads=").append(provider("stats").getInt("readingListReads"));
+        } catch (Throwable error) {
+            state.append(" readingListReads=unavailable(").append(error.getClass().getSimpleName()).append(')');
+        }
+        return state.toString();
     }
 
     private boolean reportContains(String text) throws Exception {
