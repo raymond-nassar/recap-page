@@ -6441,7 +6441,7 @@ const SCENARIOS = [
       t.check("the Doom to Armageddon era shows the approved order without Hell's Angel",
         JSON.stringify(timeline.latestEra.cards) === JSON.stringify([
           'list:captain-america-2025-our-secret-wars', 'list:one-world-under-doom',
-          'list:avengers-armageddon',
+          'list:x-manhunt', 'list:imperial', 'list:x-men-age-of-revelation', 'list:avengers-armageddon',
         ])
         && !timeline.hellsAngel,
         JSON.stringify(timeline.latestEra));
@@ -26015,18 +26015,20 @@ async function runLongCollectionNavigation(page, t) {
     })));
     // 66 since this release: the nineteen Civil War to Secret Invasion storylines (#1594), the
     // Avengers Disassembled tie-ins and the two Dark Reign and Siege lists (#1626) join the era, and
-    // the one before Civil War moves each variant one place later.
+    // the one before Civil War moves each variant one place later. Fantastic Four by Jonathan Hickman
+    // (#1685) makes it 67, after every variant.
     receipt('LC03', 'independent cards and exact chronology', expectedEvent, eventIds, {
-      cards66: eventIds.length === 66, fullOrder: isDeepStrictEqual(eventIds, expectedEvent),
+      cards67: eventIds.length === 67, fullOrder: isDeepStrictEqual(eventIds, expectedEvent),
       variantsExact: eventIds[10] === 'list:civil-war' && eventIds[11] === 'list:civil-war-essential' && eventIds[13] === 'list:civil-war-avengers',
       crossEra3: UX10_LONG.stops.filter((stop) => stop.year === 2004).every((stop) => eventIds.includes(`list:${stop.stepId}`)),
       linksAndActionKeysRetained: isDeepStrictEqual(linksBefore, linksAfter),
     });
 
     enter('LC04 reusable long leaves and small exclusion');
-    // The Krakoa phase lists (#1619) add two to Fresh Start and three to the current era.
+    // The Krakoa phase lists (#1619) add two to Fresh Start and three to the current era; the Modern
+    // Timeline additions add three more to Fresh Start and eighteen to the current era.
     for (const [key, count, last] of [
-      ['fresh-start', 16, 'king-in-black'], ['current', 25, 'avengers-armageddon'],
+      ['fresh-start', 19, 'king-in-black'], ['current', 43, 'avengers-armageddon'],
       ['early-modern', 18, 'operation-zero-tolerance'],
     ]) {
       await ageReady(key);
@@ -26044,8 +26046,8 @@ async function runLongCollectionNavigation(page, t) {
     }
     await ageReady('marvel-now');
     const small = await ageVector('marvel-now');
-    receipt('LC04', 'small Marvel NOW retains variants', 10, small, {
-      count10: small.length === 10, bothHickmanVariants: small.includes('list:hickman-minimal') && small.includes('list:hickman-full'),
+    receipt('LC04', 'small Marvel NOW retains variants', 11, small, {
+      count11: small.length === 11, bothHickmanVariants: small.includes('list:hickman-minimal') && small.includes('list:hickman-full'),
       noForm: !(await page.$('#age-marvel-now-navigation form')),
     });
 
