@@ -65,6 +65,14 @@ cleanup() {
       timeout --kill-after=5 60 adb -s "$ANDROID_SERIAL" logcat -d -v threadtime 'AndroidRuntime:V' 'chromium:W' 'TestRunner:V' 'RecapPage:W' '*:S' > "$EVIDENCE/logcat.txt" 2>&1 || true
       timeout --kill-after=5 60 adb -s "$ANDROID_SERIAL" pull "/sdcard/Android/data/$APP/files/native-test-evidence" "$EVIDENCE/screenshots" > "$EVIDENCE/pull.txt" 2>&1 || true
     fi
+    if [[ "$MODE" == derived ]]; then
+      # #1661 diag branch only: a passing rehearsal uploads no logcat, so print the probe to the job log.
+      echo "::group::RecapPage:W logcat (#1661 probe)"
+      timeout --kill-after=5 60 adb -s "$ANDROID_SERIAL" logcat -d -v threadtime 'RecapPage:W' '*:S' > "$EVIDENCE/probe-logcat.txt" 2>&1 || true
+      grep -a 'CBLPROBE' "$EVIDENCE/probe-logcat.txt" | cut -c1-8000 || true
+      tail -n 60 "$EVIDENCE/probe-logcat.txt" || true
+      echo "::endgroup::"
+    fi
     if [[ "$MODE" == derived && "$NATIVE_FAILURE_ACTIVE" == 1 ]]; then
       local shutdown_exit=0 term_sent=0 kill_sent=0
       if timeout --kill-after=1 2 adb -s "$ANDROID_SERIAL" emu kill > "$EVIDENCE/shutdown.txt" 2>&1; then

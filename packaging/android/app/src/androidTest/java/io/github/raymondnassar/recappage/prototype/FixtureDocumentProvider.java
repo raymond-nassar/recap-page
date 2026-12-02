@@ -26,6 +26,7 @@ public final class FixtureDocumentProvider extends ContentProvider {
     private Uri refused;
     private Uri readingList;
     private int readingListReads;
+    private final StringBuilder readingListOpens = new StringBuilder();
     private File document;
     private int targetUid;
     private int reads;
@@ -105,7 +106,14 @@ public final class FixtureDocumentProvider extends ContentProvider {
             readingListReads++;
             File list = new File(getContext().getFilesDir(), "native-fixture-" + READING_LIST_NAME);
             try {
+                long mtimeBefore = list.lastModified();
                 Files.write(list.toPath(), READING_LIST);
+                // #1661 probe: when each open happened and whether the rewrite moved the file's mtime.
+                readingListOpens.append(readingListOpens.length() == 0 ? "" : ";")
+                        .append(android.os.SystemClock.elapsedRealtime()).append(":mtime ")
+                        .append(mtimeBefore).append("->").append(list.lastModified())
+                        .append(":uid ").append(Binder.getCallingUid())
+                        .append(":thread ").append(Thread.currentThread().getName());
                 return ParcelFileDescriptor.open(list, ParcelFileDescriptor.MODE_READ_ONLY);
             } catch (IOException error) {
                 throw new FileNotFoundException(error.getMessage());
@@ -174,6 +182,7 @@ public final class FixtureDocumentProvider extends ContentProvider {
                 throw new IllegalStateException("Could not reset synthetic document");
             }
             reads = writes = closedWrites = refusedWrites = readingListReads = 0;
+            readingListOpens.setLength(0);
         } else if (!"stats".equals(method) && !"bytes".equals(method)) {
             throw new IllegalArgumentException("Unknown synthetic provider operation");
         }
@@ -183,6 +192,7 @@ public final class FixtureDocumentProvider extends ContentProvider {
         result.putInt("closedWrites", closedWrites);
         result.putInt("refusedWrites", refusedWrites);
         result.putInt("readingListReads", readingListReads);
+        result.putString("readingListOpens", readingListOpens.toString());
         result.putLong("length", document.length());
         if ("bytes".equals(method)) {
             try {

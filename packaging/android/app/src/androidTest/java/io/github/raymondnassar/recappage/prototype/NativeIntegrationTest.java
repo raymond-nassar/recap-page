@@ -495,6 +495,7 @@ public final class NativeIntegrationTest {
         assertTrue("No import draft exists before choosing a reading list",
                 truth(web, "localStorage.getItem('mrt.import.draft.v1') === null"));
         stubDocument(Intent.ACTION_OPEN_DOCUMENT, FixtureDocumentProvider.readingList(instrumentation.getContext()));
+        installCblProbe();
         tap(web, "#btn-import-cbl");
         try {
             waitFor(CBL_MARKER + ": the chosen reading list did not open the Marvel question", WAIT_MS,
@@ -504,8 +505,11 @@ public final class NativeIntegrationTest {
         } catch (AssertionError failure) {
             // #1661: two release candidates failed here with nothing else in the log, so the failure
             // carries enough page and picker state to tell a refused chooser from a page that never asked.
-            throw new AssertionError(failure.getMessage() + "; " + cblImportState(), failure);
+            String state = cblImportState();
+            android.util.Log.w("RecapPage", "CBLPROBE fail " + state);
+            throw new AssertionError(failure.getMessage() + "; " + state, failure);
         }
+        android.util.Log.w("RecapPage", "CBLPROBE pass " + cblImportState());
         tap(web, "#ask-alternate");
         waitFor("The import summary names the unmatched position", WAIT_MS,
                 () -> truth(web, "(() => {const r=document.querySelector('#import-report').textContent;"
@@ -1774,10 +1778,33 @@ public final class NativeIntegrationTest {
         state.append(" openDocumentIntents=").append(countIntents(Intent.ACTION_OPEN_DOCUMENT));
         try {
             state.append(" readingListReads=").append(provider("stats").getInt("readingListReads"));
+            state.append(" readingListOpens=").append(provider("stats").getString("readingListOpens"));
         } catch (Throwable error) {
             state.append(" readingListReads=unavailable(").append(error.getClass().getSimpleName()).append(')');
         }
+        try {
+            // Give the probe's own read a moment to settle so its result, not "pending", is recorded.
+            long until = android.os.SystemClock.uptimeMillis() + 2000;
+            while (android.os.SystemClock.uptimeMillis() < until && !truth(web,
+                    "(window.__cblProbe?.events||[]).every(e=>!e.size||'read' in e||'error' in e)")) {
+                Thread.sleep(100);
+            }
+            state.append(" probe=").append(text(web, "JSON.stringify(window.__cblProbe||null)"));
+        } catch (Throwable error) {
+            state.append(" probe=unavailable(").append(error.getClass().getSimpleName()).append(')');
+        }
         return state.toString();
+    }
+
+    // #1661 probe: what File the page received and whether a second, independent read of it succeeds.
+    private void installCblProbe() throws Exception {
+        assertTrue("The CBL probe installs", truth(web, "(() => {window.__cblProbe={start:performance.now(),events:[]};"
+                + "document.addEventListener('change',e=>{const t=e.target;if(!t||t.id!=='import-cbl-file')return;"
+                + "const f=t.files&&t.files[0];const r={at:performance.now(),count:t.files?t.files.length:0};"
+                + "if(f){r.name=f.name;r.size=f.size;r.type=f.type;r.lastModified=f.lastModified;"
+                + "f.arrayBuffer().then(b=>{r.read=b.byteLength;r.readAt=performance.now();},"
+                + "x=>{r.error=String(x&&x.name)+': '+String(x&&x.message);r.readAt=performance.now();});}"
+                + "window.__cblProbe.events.push(r);},true);return true;})()"));
     }
 
     private boolean reportContains(String text) throws Exception {
