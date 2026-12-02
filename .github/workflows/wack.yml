@@ -1049,18 +1049,30 @@ jobs:
         timeout-minutes: 5
         shell: pwsh
         run: |
+          # Run 46809099027 failed here on a transient "directory is not empty" lock on freshly
+          # written driver files, as #1656 saw in the native build. Retry briefly, but still fail
+          # once retries run out: the candidate is accepted only when cleanup passes, and the
+          # preparation scratch holds the protected cloud configuration.
+          $attempts = 5
           $failures = @()
           foreach ($path in @(
             (Join-Path $env:RUNNER_TEMP 'recap-release-puppeteer'),
             (Join-Path $env:RUNNER_TEMP 'recap-release-preparation'),
             (Join-Path $env:GITHUB_WORKSPACE 'dist')
           )) {
-            try {
-              if (Test-Path -LiteralPath $path) {
-                Remove-Item -LiteralPath $path -Recurse -Force -ErrorAction Stop
+            for ($attempt = 1; $attempt -le $attempts; $attempt++) {
+              try {
+                if (Test-Path -LiteralPath $path) {
+                  Remove-Item -LiteralPath $path -Recurse -Force -ErrorAction Stop
+                }
+                if (Test-Path -LiteralPath $path) { throw 'Portable preparation material remains.' }
+                break
+              } catch {
+                if ($attempt -eq $attempts) { $failures += $_.Exception; break }
+                Write-Output "Removal attempt $attempt of $attempts failed for ${path}: $($_.Exception.Message)"
+                Start-Sleep -Seconds 2
               }
-              if (Test-Path -LiteralPath $path) { throw 'Portable preparation material remains.' }
-            } catch { $failures += $_.Exception }
+            }
           }
           if ($failures.Count -ne 0) {
             throw [AggregateException]::new('Portable preparation cleanup failed.', [Exception[]]$failures)

@@ -1,8 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-import { execFileSync } from 'node:child_process';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
+import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { runInNewContext } from 'node:vm';
@@ -940,12 +941,81 @@ test('portable preparation runs the bounded release commands and cleans independ
   assert.ok(Number(preparation.match(/^ {4}timeout-minutes: (\d+)/m)?.[1]) > steps.reduce((a, b) => a + b, 0));
   const cleanup = preparation.slice(preparation.indexOf('      - name: Remove portable preparation material'));
   assert.match(cleanup, /if: always\(\)/);
-  assert.match(cleanup, /foreach \(\$path[\s\S]*try \{[\s\S]*catch \{ \$failures \+= \$_\.Exception \}/);
+  assert.match(cleanup, /foreach \(\$path[\s\S]*try \{[\s\S]*catch \{[\s\S]*\$failures \+= \$_\.Exception/);
   assert.match(cleanup, /throw \[AggregateException\]/);
   for (const path of ['recap-release-puppeteer', 'recap-release-preparation', 'dist']) {
     assert.ok(cleanup.includes(`'${path}'`));
   }
   assert.doesNotMatch(cleanup, /SilentlyContinue/);
+});
+
+function runPreparationCleanup(t, failuresBeforeSuccess) {
+  const step = workflow.slice(workflow.indexOf('      - name: Remove portable preparation material'));
+  const run = step.match(/^ {8}run: \|\r?\n((?: {10}.*\r?\n|\r?\n)+)/m)?.[1];
+  assert.ok(run, 'extract the actual cleanup script');
+  const source = run.split(/\r?\n/).map((line) => line.replace(/^ {10}/, '')).join('\n');
+  const scratch = mkdtempSync(join(tmpdir(), 'recap-preparation-cleanup-'));
+  t.after(() => rmSync(scratch, { recursive: true, force: true }));
+  const temp = join(scratch, 'temp');
+  const workspace = join(scratch, 'workspace');
+  for (const path of [join(temp, 'recap-release-puppeteer'), join(temp, 'recap-release-preparation'),
+    join(workspace, 'dist')]) {
+    mkdirSync(path, { recursive: true });
+    writeFileSync(join(path, 'remaining.txt'), 'fixture');
+  }
+  const script = join(scratch, 'cleanup.ps1');
+  writeFileSync(script, `
+Set-StrictMode -Version Latest
+$ErrorActionPreference = 'Stop'
+$script:calls = 0
+$script:delays = 0
+function Start-Sleep {
+  param($Seconds)
+  if ($Seconds -ne 2) { throw 'Unexpected retry delay' }
+  $script:delays++
+}
+function Remove-Item {
+  param($LiteralPath, [switch]$Recurse, [switch]$Force, $ErrorAction)
+  $script:calls++
+  if ($LiteralPath -like '*recap-release-puppeteer' -and $script:calls -le ${failuresBeforeSuccess}) {
+    throw [IO.IOException]::new('The directory is not empty')
+  }
+  Microsoft.PowerShell.Management\\Remove-Item -LiteralPath $LiteralPath -Recurse -Force -ErrorAction Stop
+}
+try {
+${source}
+  Write-Output 'cleanup-passed'
+} catch {
+  Write-Output "cleanup-failed: $($_.Exception.Message)"
+}
+Write-Output "calls=$script:calls delays=$script:delays"
+`, 'utf8');
+  const result = spawnSync('powershell.exe', ['-NoProfile', '-NonInteractive', '-File', script], {
+    encoding: 'utf8', windowsHide: true, timeout: 30000,
+    env: { ...process.env, RUNNER_TEMP: temp, GITHUB_WORKSPACE: workspace },
+  });
+  assert.ifError(result.error);
+  assert.equal(result.status, 0, result.stderr + result.stdout);
+  return { output: result.stdout, remains: (path) => existsSync(join(scratch, path)) };
+}
+
+test('portable preparation cleanup retries a transient lock and removes all material', { skip: process.platform !== 'win32' }, (t) => {
+  const { output, remains } = runPreparationCleanup(t, 2);
+  assert.match(output, /cleanup-passed/);
+  assert.match(output, /calls=5 delays=2/);
+  assert.match(output, /Removal attempt 2 of 5 failed for .*recap-release-puppeteer: The directory is not empty/);
+  for (const path of ['temp/recap-release-puppeteer', 'temp/recap-release-preparation', 'workspace/dist']) {
+    assert.equal(remains(path), false, `${path} survived`);
+  }
+});
+
+test('portable preparation cleanup still fails after five attempts and cleans the other paths', { skip: process.platform !== 'win32' }, (t) => {
+  const { output, remains } = runPreparationCleanup(t, 99);
+  assert.match(output, /cleanup-failed: Portable preparation cleanup failed\./);
+  assert.match(output, /calls=7 delays=4/);
+  assert.equal(remains('temp/recap-release-puppeteer'), true);
+  assert.equal(remains('temp/recap-release-preparation'), false);
+  assert.equal(remains('workspace/dist'), false);
 });
 
 test('portable preparation selects the preinstalled JDK 17 before the bare suite', () => {
