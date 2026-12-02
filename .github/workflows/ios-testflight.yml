@@ -69,11 +69,12 @@ jobs:
       (inputs.mode == 'export' || inputs.mode == 'upload') &&
       needs.preflight.outputs.environment == 'ios-testflight'
     environment: ${{ needs.preflight.outputs.environment }}
-    runs-on: macos-15
+    runs-on: xcode-27
     timeout-minutes: 90
     env:
-      # This is the toolchain whose Simulator build the minimum job runs on iOS 18.
-      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
+      # This is the toolchain whose Simulator build the minimum job runs on iOS 18, and the iOS 27 SDK
+      # that uploads need after April 2027 (#1446).
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         timeout-minutes: 3

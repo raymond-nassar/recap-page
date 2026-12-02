@@ -197,11 +197,18 @@ test('the fault-disabled restore mutation is opt-in and requires the done-row fa
 });
 
 test('newest, oldest, iPad and screenshot jobs use the intended Xcode runtimes', () => {
-  assert.deepEqual(jobs.filter(({ name }) => name !== 'docs_check').map(({ name, runsOn }) => [name, runsOn]),
-    [['newest', 'macos-26'], ['ipad', 'macos-26'], ['minimum', 'macos-15'], ['screenshots', 'macos-26']]);
+  // The test jobs build with the iOS 27 SDK that uploads need after April 2027 (#1446). The screenshot
+  // capture stays on Xcode 26, whose runtime carries the iPhone 17 Pro Max its store sizes are taken on.
+  const toolchains = [
+    ['newest', 'xcode-27', 'Xcode_27.2'], ['ipad', 'xcode-27', 'Xcode_27.2'],
+    ['minimum', 'xcode-27', 'Xcode_27.2'], ['screenshots', 'macos-26', 'Xcode_26.6'],
+  ];
+  const tested = jobs.filter(({ name }) => name !== 'docs_check');
+  assert.deepEqual(tested.map(({ name, runsOn }) => [name, runsOn]), toolchains.map(([name, runsOn]) => [name, runsOn]));
   const major = identity.minimumOS.split('.')[0];
-  for (const job of jobs.filter(({ name }) => name !== 'docs_check')) {
-    assert.match(job.env.DEVELOPER_DIR, /^\/Applications\/Xcode_26\.[\d.]+\.app\/Contents\/Developer$/, job.name);
+  for (const job of tested) {
+    const xcode = toolchains.find(([name]) => name === job.name)[2];
+    assert.equal(job.env.DEVELOPER_DIR, `/Applications/${xcode}.app/Contents/Developer`, job.name);
     assert.ok(job.steps.some(({ label }) => label === 'Show the toolchain'), `${job.name} prints its Xcode version`);
   }
   assert.match(workflow, /xcodebuild -version/);
@@ -346,9 +353,9 @@ ${capture}`;
 test('the newest runtime checks the 6.9-inch iPhone while iPad presentation runs in its own job', () => {
   const newest = jobSource('newest');
   const ipad = jobSource('ipad');
-  assert.match(newest, /SIMULATOR_NAME: iPhone 17 Pro Max/);
+  assert.match(newest, /SIMULATOR_NAME: iPhone 18 Pro Max/);
   assert.doesNotMatch(newest, /iPad Pro 13-inch|IPAD_UDID|IPAD_DESTINATION/);
-  assert.equal(jobs.find(({ name }) => name === 'ipad').runsOn, 'macos-26');
+  assert.equal(jobs.find(({ name }) => name === 'ipad').runsOn, 'xcode-27');
   assert.equal(ipad.match(/xcodebuild build-for-testing/g)?.length, 1);
   assert.match(ipad, /-only-testing:RecapPageUITests\/PresentationUITests/);
   assert.match(ipad, /-only-testing:RecapPageUITests\/LaunchUITests\/testCompleteRestoreAtTheCapacityTargetFitsInPlaceAndAfterARelaunch \\/);
@@ -595,6 +602,77 @@ test('the iPhone jobs boot and wait for the chosen Simulator before building and
     } finally {
       await rm(root, { recursive: true, force: true });
     }
+  }
+});
+
+test('the minimum job installs one usable iOS 18 runtime and both of its iPhones before finding them', async () => {
+  const minimum = jobs.find(({ name }) => name === 'minimum');
+  const source = jobSource('minimum');
+  const install = stepScript(source, 'Install the iOS 18 Simulator runtime and its iPhones');
+  assert.match(source, /- name: Install the iOS 18 Simulator runtime and its iPhones\n {8}timeout-minutes: 30\n/);
+  assert.ok(source.indexOf('name: Show the toolchain') < source.indexOf('name: Install the iOS 18 Simulator runtime'));
+  assert.ok(source.indexOf('name: Install the iOS 18 Simulator runtime') <
+    source.indexOf('name: Find the iPhone SE (3rd generation) Simulator'));
+  const runtime = `com.apple.CoreSimulator.SimRuntime.${minimum.env.SIMULATOR_RUNTIME}`;
+  const root = await mkdtemp(join(tmpdir(), 'recap-ios-runtime-'));
+  try {
+    await writeFile(join(root, 'add-device.cjs'), `const fs = require('node:fs');
+const file = process.env.RUNNER_TEMP + '/devices.json';
+const listed = JSON.parse(fs.readFileSync(file, 'utf8'));
+(listed.devices[process.argv[3]] ??= []).push({ name: process.argv[2], udid: 'created-' + process.argv[2] });
+fs.writeFileSync(file, JSON.stringify(listed));
+`);
+    const stub = `df() { :; }
+xcodebuild() { printf 'xcodebuild %s\\n' "$*" >> "$RUNNER_TEMP/calls"; }
+xcrun() {
+  case "$*" in
+    "simctl runtime list -j") cat "$RUNNER_TEMP/runtimes.json" ;;
+    "simctl list devices available --json") cat "$RUNNER_TEMP/devices.json" ;;
+    "simctl create "*)
+      printf '%s|%s|%s\\n' "$3" "$4" "$5" >> "$RUNNER_TEMP/calls"
+      if [ -n "$CREATE_WORKS" ]; then node "$RUNNER_TEMP/add-device.cjs" "$3" "$5"; fi ;;
+    *) printf 'unexpected %s\\n' "$*" >> "$RUNNER_TEMP/calls" ;;
+  esac
+}
+`;
+    const ready = { 'A-1': { runtimeIdentifier: runtime, state: 'Ready', version: '18.5' },
+      'B-2': { runtimeIdentifier: 'com.apple.CoreSimulator.SimRuntime.iOS-27-2', state: 'Ready' } };
+    const attempt = async (runtimes, devices, env = {}) => {
+      await writeFile(join(root, 'runtimes.json'), JSON.stringify(runtimes));
+      await writeFile(join(root, 'devices.json'), JSON.stringify({ devices }));
+      await writeFile(join(root, 'calls'), '');
+      const result = await runScript(root, stub + install, { ...minimum.env, CREATE_WORKS: '', ...env });
+      return { result, calls: await readFile(join(root, 'calls'), 'utf8') };
+    };
+    const download = 'xcodebuild -downloadPlatform iOS -buildVersion 18.5\n';
+
+    const present = await attempt(ready, { [runtime]: [
+      { name: minimum.env.SIMULATOR_NAME, udid: 'image-16e' }, { name: 'iPhone SE (3rd generation)', udid: 'image-se' }] });
+    assert.equal(present.result.status, 0, present.result.stderr);
+    assert.equal(present.calls, download, 'devices the image already has are not created again');
+
+    const created = await attempt(ready, { 'com.apple.CoreSimulator.SimRuntime.iOS-27-2': [
+      { name: 'iPhone SE (3rd generation)', udid: 'newest-se' }] }, { CREATE_WORKS: '1' });
+    assert.equal(created.result.status, 0, created.result.stderr);
+    assert.equal(created.calls, `${download}${minimum.env.SIMULATOR_NAME}|${minimum.env.SIMULATOR_NAME}|${runtime}\n`
+      + `iPhone SE (3rd generation)|iPhone SE (3rd generation)|${runtime}\n`);
+
+    const refused = await attempt(ready, {});
+    assert.notEqual(refused.result.status, 0, 'a device that cannot be created stops the job');
+    assert.match(refused.result.stdout, /::error::iPhone 16e is still unavailable on com\.apple\.CoreSimulator\.SimRuntime\.iOS-18-5/);
+
+    for (const [label, runtimes] of [
+      ['missing', { 'B-2': ready['B-2'] }],
+      ['remounted', { ...ready, 'C-3': { runtimeIdentifier: runtime, state: 'Unusable' } }],
+      ['unusable', { 'A-1': { ...ready['A-1'], state: 'Unusable' } }],
+    ]) {
+      const { result, calls } = await attempt(runtimes, {}, { CREATE_WORKS: '1' });
+      assert.notEqual(result.status, 0, `a ${label} runtime stops the job`);
+      assert.match(result.stderr, /Expected one Ready com\.apple\.CoreSimulator\.SimRuntime\.iOS-18-5/, label);
+      assert.equal(calls, download, `no device is created on a ${label} runtime`);
+    }
+  } finally {
+    await rm(root, { recursive: true, force: true });
   }
 });
 

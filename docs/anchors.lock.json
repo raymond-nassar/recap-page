@@ -1611,7 +1611,7 @@
   },
   ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/IOS.md:521-553|0": {
     "anchor": "docs/IOS.md:521-553",
-    "fp": "3d8eb59b07214148",
+    "fp": "78a0a2d89f6ceaff",
     "head": "### Each build: reserve, export, seal, upload"
   },
   ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/IOS.md:541-545|0": {
@@ -1681,7 +1681,7 @@
   },
   ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#ios-build-allocation-testflight-export-or-upload|docs/IOS.md:521-553|0": {
     "anchor": "docs/IOS.md:521-553",
-    "fp": "3d8eb59b07214148",
+    "fp": "78a0a2d89f6ceaff",
     "head": "### Each build: reserve, export, seal, upload"
   },
   ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#ios-build-allocation-testflight-export-or-upload|docs/RELEASING.md:274-301|0": {
