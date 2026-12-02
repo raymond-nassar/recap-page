@@ -495,6 +495,8 @@ public final class NativeIntegrationTest {
         assertTrue("No import draft exists before choosing a reading list",
                 truth(web, "localStorage.getItem('mrt.import.draft.v1') === null"));
         assertReadingListStableAcrossOpens();
+        // The stability check opens the file itself, so only reads after it prove the page read the file.
+        int readsBeforeImport = provider("stats").getInt("readingListReads");
         stubDocument(Intent.ACTION_OPEN_DOCUMENT, FixtureDocumentProvider.readingList(instrumentation.getContext()));
         tap(web, "#btn-import-cbl");
         try {
@@ -515,7 +517,7 @@ public final class NativeIntegrationTest {
         assertTrue("The draft keeps the chosen file name", truth(web,
                 "JSON.parse(localStorage.getItem('mrt.import.draft.v1')).rawText.includes('Synthetic.cbl')"));
         assertTrue("The reading list was read through ContentResolver",
-                provider("stats").getInt("readingListReads") >= 1);
+                provider("stats").getInt("readingListReads") > readsBeforeImport);
         assertEquals("Choosing a reading list leaves saved reading data unchanged", before, stateSummary());
         intended(allOf(hasAction(Intent.ACTION_OPEN_DOCUMENT), hasCategories(Collections.singleton(Intent.CATEGORY_OPENABLE)),
                 hasType("*/*"), hasExtra(Intent.EXTRA_LOCAL_ONLY, true), hasExtra(Intent.EXTRA_ALLOW_MULTIPLE, false)));
