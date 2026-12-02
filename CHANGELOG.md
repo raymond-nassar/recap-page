@@ -13,6 +13,70 @@ Releases are tagged `v<version>`. Quote the version shown under **About this app
 
 ## Unreleased
 
+## 5.1.0
+
+### What's new for readers
+
+- Home's Explore cards make more room for larger text. MCU Prep has moved to Explore near the top of Home.
+- Modern Timeline has simpler headings and fewer repeated events. Civil War to Secret Invasion now has named storylines, and Road to Secret Empire points to other lists instead of repeating their comics.
+- Read Acts of Vengeance, or follow the X-Men's Krakoa story through five new lists, starting with House of X and Powers of X. A few comics are missing while their details are checked.
+- Find fuller Avengers Disassembled and Siege lists on the timeline, alongside a new Dark Reign list. Saved copies of the earlier lists keep their comics and progress.
+- New reading list: The Maker. Follow the Ultimate Universe's Reed Richards as he turns villain, from The Ultimates to Ultimate Invasion.
+- The Wolverine and Winter Soldier reading guides now recognize 11 more comics, with their covers, credits and reading links. Your progress on them carries over.
+- Hundreds more comics have direct Marvel Comics links, including Ultimate Comics Thor issues 1 to 4 in Complete Hickman Saga to Secret Wars. Find on Marvel Comics now opens the current website instead of an old address that no longer works.
+- The Setup to Modern Timeline card now describes its stories.
+- You can now bring in a reading list file (the kind that ends in .cbl, used by apps like ComicRack and Kavita). Recap Page reads the file on your device and helps you add comics to a new list in their original order. Any comics it could not find stay in the import so you can match them yourself.
+- If you choose to search for more comics, the service receives the series names and years needed for that search, not your file or saved progress. If you've turned on cloud backup, your imported list and unfinished import can be included in those backups. Your saved progress is not affected.
+- Keep Recap Page open in one tab while importing. Finish an unfinished import in this version before returning to 5.0.0; it cannot restore a backup that contains one.
+
+### Saved data and upgrading
+
+Your existing saved lists, progress, notes, ratings and backups can come forward from 5.0.0.
+You do not need to reinstall the app or rebuild your lists. The earlier
+[5.0.0 upgrade guidance](#500) still applies if you are coming from an older version.
+
+**Keep Recap Page open in one tab while importing.** The app refuses changes it can detect, but
+two open browser tabs can still save over each other's changes. The installed apps use one window.
+
+**Finish an unfinished .cbl import in this version before returning to 5.0.0.** Version 5.0.0 cannot
+reopen it and refuses a backup containing one as a whole. Refusing that backup does not damage
+the data already saved in 5.0.0. Keep a separate backup made before importing if you might return
+to 5.0.0 without finishing the import.
+
+Saved copies of lists removed from Modern Timeline still open and keep their comics, links and
+progress. A saved copy of the earlier Civil War: The Avengers Side keeps its longer order and
+book links, and a saved Road to Secret Empire keeps its book view. The new Dark Reign list does
+not replace a saved copy of the earlier Siege lead-in.
+
+When a corrected Wolverine or Winter Soldier entry has one safe match, its read status, note,
+rating and availability choice follow it to the matched comic. A correction shared with a private
+list can stay separate to protect that list's progress. The immediately preceding Wolverine
+order updates when loaded; recognized older orders can still offer an update.
+
+### Release scope
+
+This minor version adds compatible features and interface changes within the 5.0 generation,
+with the unfinished-import limit above. Reading data remains schema 4,
+the complete backup remains format 1, and storage keys and the import-draft format are unchanged.
+This is not a claim that 5.0.0 can reopen the new unfinished import.
+
+The merged records since the v5.0.0 tag are #1621 (Home and four Thor links), #1635 (timeline
+layout), #1592 (Android build tooling), #1638 (Setup description and additional reading links),
+#1591 (lint tooling), #1640 (default Marvel Comics website), #1645 (Wolverine and Winter Soldier
+corrections), #1647 (.cbl import), #1648 (new reading lists and timeline storylines), #1652
+(development lockfile update), #1653 (.cbl comic search fix), #1654 (The Maker reading list),
+and #1656 and #1657 (release check cleanup fixes).
+The Unreleased section contained no additional notes.
+
+The five Krakoa lists do not claim to include the whole era. X of Swords, A.X.E. and Sins of
+Sinister point to existing guides; the source does not include every crossover bookend.
+Unresolved source positions and reading links remain recorded separately in #1620, #1624,
+#1637, #1629, #1630 and #1646, rather than being guessed or treated as unavailable.
+
+The Android and lint-tool updates change maintainer tooling, not reader features. This record
+prepares shared app version 5.1.0 and Windows package version 5.1.0.0. Android and iOS build
+numbers, exact packages, channel availability and publication approvals remain separate decisions.
+
 ## 5.0.0
 
 ### What's new for readers
