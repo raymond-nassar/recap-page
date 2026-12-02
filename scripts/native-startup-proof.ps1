@@ -171,6 +171,35 @@ function Test-NativeSuiteResult {
   return $labels.Count -eq 11
 }
 
+# Run 46770772771 passed all 11 fixtures, then this removal reported F02 "not empty" while the
+# finally block's plain removal of the same tree raised nothing moments later. Retry that
+# transient residue, but an exhausted removal still fails the capture with its last error, so
+# a passing proof keeps requiring completed capture-owned cleanup.
+function Remove-ProofScratch {
+  param(
+    [string]$Path,
+    [scriptblock]$Remover = { param($Path) Remove-Item -LiteralPath $Path -Recurse -Force -ErrorAction Stop }
+  )
+  $failure = $null
+  for ($attempt = 1; $attempt -le 5; $attempt++) {
+    try {
+      if (Test-Path -LiteralPath $Path) { & $Remover $Path }
+      if (-not (Test-Path -LiteralPath $Path)) { return }
+      $failure = [IO.IOException]::new("The native proof scratch directory survived removal: $Path")
+    } catch {
+      $failure = $_
+    }
+    if ($attempt -lt 5) { Start-Sleep -Milliseconds 1000 }
+  }
+  try {
+    Get-ChildItem -LiteralPath $Path -Recurse -Force -ErrorAction Stop |
+      ForEach-Object { Write-Host "CHECK INFO scratch-residue path=$($_.FullName)" }
+  } catch {
+    Write-Host "CHECK INFO scratch-residue-unlisted reason=$($_.Exception.Message)"
+  }
+  throw $failure
+}
+
 function Assert-ComposerCompletion {
   param([object[]]$Lines, [int]$ExitCode)
   $expected = 'PASS app-startup-contract-v2 profile=native-inert verdict=pass'
@@ -804,7 +833,7 @@ bool placeFailureWindow(App& app) {
     if (@($records | Where-Object { $_.StartsWith('DIAG app-capture-v2') }).Count -ne 1) {
       throw 'The native mandatory app capture record is missing or duplicated.'
     }
-    Remove-Item -LiteralPath $scratch -Recurse -Force -ErrorAction Stop
+    Remove-ProofScratch -Path $scratch
     $composition = [ordered]@{
       bindings = $invocation.Binding; profile = 'native-inert'; record = $records -join "`n"
       inputs = $true; creation = $true; behavior = $true
