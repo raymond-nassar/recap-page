@@ -171,7 +171,7 @@ export function decodeCblSource(rawText) {
 }
 
 export function cblIssueQuery({ series, number, lossy, nonMarvel }) {
-  return series && number && !lossy && !nonMarvel ? `${series} #${number}` : null;
+  return series && number && !lossy && !nonMarvel ? cblSearchQuery(series, number) : null;
 }
 
 export function cblServiceChoice(raw) {
@@ -266,4 +266,9 @@ export function matchCblCatalog(row, index, marvelOnly) {
       ? matches.get(id) : null,
     suggestions: [...matches.values()].slice(0, 8),
   };
+}
+
+export function cblSearchQuery(series, numberOrYear) {
+  // The service rejects punctuation such as hashes and apostrophes; A+X needs its plus.
+  return `${series} ${numberOrYear}`.replace(/[^\p{L}\p{N}\s&+-]/gu, ' ').replace(/\s+/g, ' ').trim();
 }
