@@ -87,7 +87,7 @@ Rationale: affects several primary flows, is permanent rather than transient, an
 product's voice in two at exactly the moments a reader is deciding something
 Confidence: Observed
 Evidence: `src/js/main.js:2473-2475`, `src/js/views/reading.js:527-535`, `src/js/views/reading.js:552-566`, against
-`src/js/views/shared/feedback.js:304-327`
+`src/js/views/shared/feedback.js:308-331`
 Source: heuristic 4 sweep, code-only framing
 Impact: the application has a careful in-page notice system with live regions, and then reports
 curated import failures through `alert()`, asks for a list name through `prompt()`, and confirms
@@ -391,7 +391,7 @@ Severity: 2, single-rater estimate
 Rationale: affects every notice in the product, and duplicate speech is disruptive rather than
 blocking
 Confidence: Observed
-Evidence: `src/js/views/shared/feedback.js:279-294`, `src/js/views/shared/feedback.js:304-327`, `src/index.html:27`,
+Evidence: `src/js/views/shared/feedback.js:279-294`, `src/js/views/shared/feedback.js:308-331`, `src/index.html:27`,
 `src/index.html:113`, `src/index.html:1014`
 Source: WCAG 2.2 Level AA sweep, criterion 4.1.3
 Impact: `notify()` writes its message into a container that already carries a live region role, and

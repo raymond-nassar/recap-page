@@ -2,9 +2,12 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { Store, KEY } from '../src/js/storage.js';
 import {
-  createEmptyState, createList, addIssuesToList, markRead, setDeferred, setListNote, exportBackup,
+  createEmptyState, createList, addIssuesToList, markRead, setDeferred, setListNote, exportBackup, setActive, upsertIssue,
 } from '../src/js/lib/model.js';
 import { createBulkReadView } from '../src/js/views/bulk-read.js';
+
+const ENDED = 'You can no longer undo marking all comics read in "Already read". You can still mark comics unread in Full Reading List.';
+const UNCONFIRMED = 'We couldn\'t confirm whether Undo was saved for "Already read". Undo is no longer available, so check your reading progress before making more changes.';
 
 function fixture(count = 3) {
   let state = createList(createEmptyState(), { id: 'bulk', name: 'Already read' });
@@ -63,8 +66,8 @@ function harness(t, initial = fixture(), answer = async () => true) {
     store, button: () => control, getListId: () => active, isCurrent: () => current,
     canSave: () => canSave,
     askConfirm: async (question) => { calls.asks.push(question); return answer(question); },
-    notify: (_selector, message, kind, key, action, dismiss) => {
-      const notice = { message, kind, action, dismiss };
+    notify: (_selector, message, kind, key, action, dismiss, options = {}) => {
+      const notice = { message, kind, action, dismiss, passive: Boolean(options.passive) };
       notices.set(key, notice);
       calls.notices.push(notice);
     },
@@ -238,7 +241,9 @@ test('post-save verification exceptions report an uncertain result for mark and 
         assert.equal(h.calls.reconciles, 1);
         assert.equal(h.notice().kind, 'error');
         assert.equal(h.notice().action?.label ?? null, operation === 'undo' && !persisted ? 'Try Undo again' : null);
-        assert.equal(h.notice().message, 'We couldn\'t confirm whether your progress was saved. Review your saved progress before trying again.');
+        assert.equal(h.notice().message, operation === 'undo' && persisted
+          ? UNCONFIRMED
+          : 'We couldn\'t confirm whether your progress was saved. Review your saved progress before trying again.');
       });
     }
   }
@@ -263,13 +268,78 @@ test('any later saved change withdraws Undo; an old action cannot erase later pr
   const h = harness(t);
   await h.view.markAllRead();
   const old = h.notice().action;
+  const count = h.calls.notices.length;
   h.store.update((s) => setListNote(s, 'bulk', 'A later note'));
-  assert.equal(h.notice(), undefined);
+  assert.deepEqual(h.notice(), {
+    message: ENDED, kind: 'warn', action: null, dismiss: h.notice().dismiss, passive: true,
+  });
+  assert.equal(h.notice().dismiss.label, 'Dismiss');
+  h.view.render();
+  h.store.update((s) => setListNote(s, 'bulk', 'Another note'));
+  assert.equal(h.calls.notices.length, count + 1, 'the ending is reported once');
   const before = h.data.get(KEY);
   old.onClick();
   assert.equal(h.data.get(KEY), before);
   assert.equal(h.notice().action, null);
   assert.equal(h.notice().kind, 'error');
+});
+
+test('opening another list, background details, a block and a scope change each report the ending', async (t) => {
+  const changes = {
+    'another list': (s) => setActive(s, 'shared'),
+    'background details': (s) => upsertIssue(s, { issueId: 2, title: 'Comic 2', source: 'manual', pageCount: 32 }),
+    'removed list': (s) => { const lists = { ...s.lists }; delete lists.bulk; return { ...s, lists }; },
+  };
+  for (const [name, change] of Object.entries(changes)) {
+    const h = harness(t);
+    await h.view.markAllRead();
+    h.store.update(change);
+    assert.equal(h.notice().message, ENDED, name);
+    assert.equal(h.notice().kind, 'warn', name);
+    assert.equal(h.notice().action, null, name);
+  }
+  const h = harness(t);
+  await h.view.markAllRead();
+  h.store.blocked = true;
+  h.view.render();
+  assert.equal(h.notice().message, ENDED);
+});
+
+test('End Undo ends the offer with one ending notice; its Dismiss never touches a newer offer', async (t) => {
+  const h = harness(t, fixture(4));
+  await h.view.markAllRead();
+  assert.equal(h.notice().dismiss.label, 'End Undo');
+  const undo = h.notice().action;
+  h.notice().dismiss.onClick();
+  assert.equal(h.notice().message, ENDED);
+  assert.equal(h.notice().kind, 'warn');
+  assert.equal(h.notice().passive, false);
+  assert.equal(h.notice().action, null);
+  const writes = h.storage.writes;
+  undo.onClick();
+  assert.equal(h.storage.writes, writes, 'an ended offer cannot write');
+  const endedDismiss = h.notice().dismiss;
+  h.store.update((s) => markRead(s, 1, false));
+  await h.view.markAllRead();
+  const offer = h.notice();
+  assert.equal(offer.action.label, 'Undo mark all read');
+  endedDismiss.onClick();
+  assert.equal(h.notice(), offer, 'an old Dismiss leaves the newer offer on screen');
+  offer.action.onClick();
+  assert.equal(h.store.state.read[1], undefined);
+  assert.equal(h.notice().kind, 'ok');
+  assert.equal(h.notice().dismiss.label, 'Dismiss');
+  h.notice().dismiss.onClick();
+  assert.equal(h.notice(), undefined);
+});
+
+test('a successful Undo reports what it undid and never an ending', async (t) => {
+  const h = harness(t);
+  await h.view.markAllRead();
+  h.notice().action.onClick();
+  h.store.update((s) => setListNote(s, 'bulk', 'Later'));
+  assert.equal(h.calls.notices.filter((notice) => notice.message === ENDED).length, 0);
+  assert.equal(h.notice().message, 'Undid marking 2 issues read in Already read.');
 });
 
 test('failed Undo retains a safe retry and silent Undo repaints saved progress', async (t) => {
@@ -281,10 +351,12 @@ test('failed Undo retains a safe retry and silent Undo repaints saved progress',
     assert.equal(h.notice().kind, 'error', mode);
     if (mode === 'unknown') {
       assert.equal(h.notice().action, null);
+      assert.equal(h.notice().message, UNCONFIRMED);
       assert.equal(h.calls.paints.at(-1).blocked, true);
     } else {
       assert.equal(Object.keys(h.calls.paints.at(-1).read).length, 3);
       assert.equal(h.notice().action.label, 'Try Undo again');
+      assert.equal(h.notice().dismiss.label, 'End Undo');
       if (mode === 'silent') {
         assert.equal(h.notice().message, 'Saved progress did not match the requested change. The outcome could not be verified. Review your saved progress before trying again.');
       }
@@ -348,7 +420,7 @@ test('a Store-reported Undo conflict gets a short outcome without a retry', asyn
   other.load();
   other.update((s) => setListNote(s, 'bulk', 'From another tab'));
   action.onClick();
-  assert.equal(h.notice().message, 'No read marks were undone.');
+  assert.equal(h.notice().message, 'Undo could not be saved for "Already read". You can no longer undo that Mark All Read action.');
   assert.equal(h.notice().action, null);
   assert.equal(h.store.state.lists.bulk.note, 'From another tab');
 });
