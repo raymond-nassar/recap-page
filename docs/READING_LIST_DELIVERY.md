@@ -236,3 +236,42 @@ If public facts or the library changed, prepare a new exact proposal and obtain 
 authority. Never refresh only a hash or bless a stale approval. Keep original research and frozen
 history unchanged. New guide additions use one registration and shared contracts; unrelated
 program changes still need their own bounded integration decisions.
+
+## Intake of order-only exports
+
+An **Export order only** checklist keeps each Marvel Comics issue link in the private original.
+Intake extracts the issue ID into its selection and the request's candidate metadata IDs
+(`scripts/lib/owner-guide.mjs:118-126`, `scripts/owner-guide.mjs:243`). For a direct
+`Series (2020) #1` selection, preparation carries that ID as a candidate and uses it to distinguish
+exact metadata matches. A conflicting candidate remains unresolved rather than being substituted
+(`scripts/lib/owner-guide.mjs:134-146`, `scripts/lib/owner-guide.mjs:349-352`,
+`scripts/lib/owner-guide.mjs:386-391`). A title outside the direct-reference form needs an explicit
+expansion even when linked; a link alone does not grant source or identity approval.
+
+## Convert a supplied .cbl into intake Markdown
+
+A `.cbl` file is a transcription aid for a list the owner already chose. It is not a source: the
+guide still credits the website that curated it, publication keeps that website-source route, and
+the file changes nothing about source authority, review, licensing or the resolver. A passing
+`owner:prepare` on converted Markdown proves the tooling, not publication readiness. Use only a file
+supplied for this purpose, and never commit one.
+
+```powershell
+npm run owner:from-cbl -- <list.cbl> <out.md>
+```
+
+The converter reads the file with the in-app importer's own rules and limits, then writes one
+`- Series (Start) #Number` line per book in source order. It refuses to overwrite an existing
+output file. The first line is a comment naming the file, its SHA-256 and the counts of books,
+written lines and commented positions. A book that cannot be written as a direct reference, such
+as a non-Marvel publisher, a missing start year, a number that is not a plain number, a field the
+importer reports as changed, or a title that would not read back from Markdown, stays as a comment
+holding its original `.cbl` position and fields. It is never dropped. Comments do not enter
+preparation's numbering, so source positions there count written lines only; treat each commented
+position as a gap under the reading-list gap policy.
+
+One deliberate difference from the app's importer: when a file's XML is malformed anywhere, even
+after a complete Books section, the converter rejects the whole file and converts nothing. A
+browser keeps the books it read before the error. The owner chose rejection so a damaged list is
+never half converted. The Node parser is the `saxes` development dependency; nothing reaches the
+browser.

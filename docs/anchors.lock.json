@@ -6104,8 +6104,8 @@
     "fp": "a6ceb97902e6f2c0",
     "head": "Two limits worth stating rather than discovering later. Every `required: true` in these forms is"
   },
-  "docs/PUBLICATION_RUNBOOK.md|settings-that-only-become-available-on-the-day|SECURITY.md:127-129|0": {
-    "anchor": "SECURITY.md:127-129",
+  "docs/PUBLICATION_RUNBOOK.md|settings-that-only-become-available-on-the-day|SECURITY.md:128-130|0": {
+    "anchor": "SECURITY.md:128-130",
     "fp": "2abc83ccc79cd632",
     "head": "- Dependabot alerts and security updates are enabled. Secret scanning and push protection were"
   },
@@ -6139,13 +6139,13 @@
     "fp": "61fe35744ce7a858",
     "head": "// The publication gate. This repository was published on 2026-08-16, and several of the things that"
   },
-  "docs/PUBLICATION_RUNBOOK.md|the-prose-that-stops-being-true#security-md-127-129|SECURITY.md:127-129|0": {
-    "anchor": "SECURITY.md:127-129",
+  "docs/PUBLICATION_RUNBOOK.md|the-prose-that-stops-being-true#security-md-128-130|SECURITY.md:128-130|0": {
+    "anchor": "SECURITY.md:128-130",
     "fp": "2abc83ccc79cd632",
     "head": "- Dependabot alerts and security updates are enabled. Secret scanning and push protection were"
   },
-  "docs/PUBLICATION_RUNBOOK.md|the-prose-that-stops-being-true#security-md-36-38|SECURITY.md:36-38|0": {
-    "anchor": "SECURITY.md:36-38",
+  "docs/PUBLICATION_RUNBOOK.md|the-prose-that-stops-being-true#security-md-37-39|SECURITY.md:37-39|0": {
+    "anchor": "SECURITY.md:37-39",
     "fp": "23dc7e0da5fde923",
     "head": "Private reporting was enabled here on 2026-08-16, but may be unavailable in a fork. If the option"
   },
@@ -6218,6 +6218,31 @@
     "anchor": "test/intake-config.test.js:109-116",
     "fp": "ff29af84034caf13",
     "head": "test('blank issues stay enabled, because the security policy sends reporters through one', () => {"
+  },
+  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:118-126|0": {
+    "anchor": "scripts/lib/owner-guide.mjs:118-126",
+    "fp": "d3a8cc117f1eb2b1",
+    "head": "const parsed = parseChecklist(`- ${item[2]}`);"
+  },
+  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:134-146|0": {
+    "anchor": "scripts/lib/owner-guide.mjs:134-146",
+    "fp": "bcd89ece0069ab9a",
+    "head": "function directIssues(selection) {"
+  },
+  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:349-352|0": {
+    "anchor": "scripts/lib/owner-guide.mjs:349-352",
+    "fp": "e96ba7857949d9a5",
+    "head": "if (identity.resolutionStatus === 'ambiguous' && row.candidateIssueId != null"
+  },
+  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:386-391|0": {
+    "anchor": "scripts/lib/owner-guide.mjs:386-391",
+    "fp": "464aa76365f5cc19",
+    "head": "const identityConflict = [row.candidateIssueId, row.originalIssueId]"
+  },
+  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/owner-guide.mjs:243|0": {
+    "anchor": "scripts/owner-guide.mjs:243",
+    "fp": "0384e570862026ef",
+    "head": "metadataIssueIds: [...new Set(intake.map((entry) => entry.issueId).filter((id) => id != null))],"
   },
   "docs/UX_FEEDBACK.md|colleague-ux-feedback|docs/UX_STUDY.md:954-955|0": {
     "anchor": "docs/UX_STUDY.md:954-955",
@@ -6794,9 +6819,9 @@
     "fp": "625387adc8d9b735",
     "head": "width: 3px; height: 60%; border-radius: 0 var(--radius-marker) var(--radius-marker) 0; background: v"
   },
-  "SECURITY.md|about-the-app|package.json:64-68|0": {
-    "anchor": "package.json:64-68",
-    "fp": "be475bcbaf145a51",
+  "SECURITY.md|about-the-app|package.json:65-70|0": {
+    "anchor": "package.json:65-70",
+    "fp": "921c764d697c235c",
     "head": "\"devDependencies\": {"
   },
   "SECURITY.md|in-scope|.github/workflows/ci.yml:38-39|0": {

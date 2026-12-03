@@ -245,7 +245,7 @@ These references and the target-size guidance were retrieved on 2026-10-07.
 npm ci
 ```
 
-This installs lint tooling only; none of it reaches the browser. With Node.js installed,
+This installs development tools only; none of it reaches the browser. With Node.js installed,
 `npm start` and `npm test` work in a fresh checkout without installing packages.
 
 ```
