@@ -1,0 +1,648 @@
+{
+  "id": "x-men-age-of-revelation",
+  "name": "X-Men: Age of Revelation",
+  "description": "Cyclops is thrown 10 years into the future and finds a world reshaped by Doug Ramsey, the heir of Apocalypse, now known as Revelation. 34 comics from the source order aren't in the app's comic data yet, so they don't appear among this order's issues.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1708",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:43:39.178Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 20,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 119451,
+      "title": "X-Men (2024) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/119451/x-men_2024_19",
+      "seriesId": 39439,
+      "seriesName": "X-Men (2024 - Present)",
+      "onSale": "2025-07-02T00:00:00+0000",
+      "mu": "2025-07-02T00:00:00+0000",
+      "digitalId": 74438,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/685c5417ab350",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Netho Diaz",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 119454,
+      "title": "X-Men (2024) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/119454/x-men_2024_22",
+      "seriesId": 39439,
+      "seriesName": "X-Men (2024 - Present)",
+      "onSale": "2025-09-24T00:00:00+0000",
+      "mu": "2025-09-24T00:00:00+0000",
+      "digitalId": 73892,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/68c1c651450b7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "C.F. Villa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 129237,
+      "title": "X-MEN: AGE OF REVELATION #0 (2025)",
+      "number": "0",
+      "url": "https://www.marvel.com/comics/issue/129237/x-men_age_of_revelation_0_2025",
+      "seriesId": 44297,
+      "seriesName": "X-MEN: AGE OF REVELATION #0 (2025 - Present)",
+      "onSale": "2025-07-16T00:00:00+0000",
+      "mu": "2025-07-16T00:00:00+0000",
+      "digitalId": 73471,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/686fe62c43e47",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ryan Stegman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "Humberto Ramos",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 126759,
+      "title": "X-MEN: AGE OF REVELATION OVERTURE (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/126759/x-men_age_of_revelation_overture_2025_1",
+      "seriesId": 43618,
+      "seriesName": "X-MEN: AGE OF REVELATION OVERTURE (2025 - Present)",
+      "onSale": "2025-10-01T00:00:00+0000",
+      "mu": "2025-09-18T00:00:00+0000",
+      "digitalId": 71529,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/68c9b5d6e01e4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 130575,
+      "title": "Amazing X-Men (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/130575/amazing_x-men_2025_1",
+      "seriesId": 44580,
+      "seriesName": "Amazing X-Men (2025 - Present)",
+      "onSale": "2025-10-08T00:00:00+0000",
+      "mu": "2025-09-25T00:00:00+0000",
+      "digitalId": 74396,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/68d3f9641393a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 130564,
+      "title": "Unbreakable X-Men (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/130564/unbreakable_x-men_2025_1",
+      "seriesId": 44577,
+      "seriesName": "Unbreakable X-Men (2025 - Present)",
+      "onSale": "2025-10-15T00:00:00+0000",
+      "mu": "2025-10-02T00:00:00+0000",
+      "digitalId": 74387,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/68de9be3acf08",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lucas Werneck",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 130581,
+      "title": "Expatriate X-Men (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/130581/expatriate_x-men_2025_1",
+      "seriesId": 44582,
+      "seriesName": "Expatriate X-Men (2025 - Present)",
+      "onSale": "2025-10-29T00:00:00+0000",
+      "mu": "2025-10-16T00:00:00+0000",
+      "digitalId": 74402,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/68f11442017c3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mortarino",
+          "role": "penciler"
+        },
+        {
+          "name": "Eve Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 130578,
+      "title": "X-Men: Book of Revelation (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/130578/x-men_book_of_revelation_2025_1",
+      "seriesId": 44581,
+      "seriesName": "X-Men: Book of Revelation (2025 - Present)",
+      "onSale": "2025-10-22T00:00:00+0000",
+      "mu": "2025-10-08T00:00:00+0000",
+      "digitalId": 74399,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/20/68e6701755564",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Netho Diaz",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 130533,
+      "title": "Binary (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/130533/binary_2025_1",
+      "seriesId": 44569,
+      "seriesName": "Binary (2025 - Present)",
+      "onSale": "2025-10-08T00:00:00+0000",
+      "mu": "2025-09-25T00:00:00+0000",
+      "digitalId": 74358,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/68d3f964240d1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giada Belviso",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rickie Yagawa",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Phillips",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 130542,
+      "title": "Laura Kinney: Sabretooth (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/130542/laura_kinney_sabretooth_2025_1",
+      "seriesId": 44572,
+      "seriesName": "Laura Kinney: Sabretooth (2025 - Present)",
+      "onSale": "2025-10-08T00:00:00+0000",
+      "mu": "2025-09-25T00:00:00+0000",
+      "digitalId": 74367,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/d0/68d3f9537be99",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Valentina Pinti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Elena Casagrande",
+          "role": "penciler"
+        },
+        {
+          "name": "Erica Schultz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 130545,
+      "title": "Longshots (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/130545/longshots_2025_1",
+      "seriesId": 44573,
+      "seriesName": "Longshots (2025 - Present)",
+      "onSale": "2025-10-08T00:00:00+0000",
+      "mu": "2025-09-25T00:00:00+0000",
+      "digitalId": 74370,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/40/68d3f9537be3f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alan Robinson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dustin Weaver",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 130701,
+      "title": "Iron & Frost (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/130701/iron_frost_2025_1",
+      "seriesId": 44600,
+      "seriesName": "Iron & Frost (2025 - Present)",
+      "onSale": "2025-10-15T00:00:00+0000",
+      "mu": "2025-10-02T00:00:00+0000",
+      "digitalId": 74476,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/68de9bf3363a4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roberto Poggi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruairi Coleman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Brown",
+          "role": "penciler"
+        },
+        {
+          "name": "Cavan Scott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 130551,
+      "title": "Rogue Storm (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/130551/rogue_storm_2025_1",
+      "seriesId": 44575,
+      "seriesName": "Rogue Storm (2025 - Present)",
+      "onSale": "2025-10-15T00:00:00+0000",
+      "mu": "2025-10-02T00:00:00+0000",
+      "digitalId": 74376,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/68de9bf3432b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roland Boschi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Humberto Ramos",
+          "role": "penciler"
+        },
+        {
+          "name": "Murewa Ayodele",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 130554,
+      "title": "Sinister's Six (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/130554/sinisters_six_2025_1",
+      "seriesId": 44576,
+      "seriesName": "Sinister's Six (2025 - Present)",
+      "onSale": "2025-10-15T00:00:00+0000",
+      "mu": "2025-10-02T00:00:00+0000",
+      "digitalId": 74379,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/68de9bf3523b0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rafael Loureiro",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 130539,
+      "title": "Omega Kids (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/130539/omega_kids_2025_1",
+      "seriesId": 44571,
+      "seriesName": "Omega Kids (2025 - Present)",
+      "onSale": "2025-10-22T00:00:00+0000",
+      "mu": "2025-10-08T00:00:00+0000",
+      "digitalId": 74364,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/68e67000ae0bc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andres Genolet",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dave Bardin",
+          "role": "penciler"
+        },
+        {
+          "name": "Rod Reis",
+          "role": "penciler"
+        },
+        {
+          "name": "Tony Fleecs",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 130548,
+      "title": "Radioactive Spider-Man (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/130548/radioactive_spider-man_2025_1",
+      "seriesId": 44574,
+      "seriesName": "Radioactive Spider-Man (2025 - Present)",
+      "onSale": "2025-10-22T00:00:00+0000",
+      "mu": "2025-10-08T00:00:00+0000",
+      "digitalId": 74373,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/68e67000a4f30",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kev Walker",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lorenzo Ruggiero",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Kelly",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 130570,
+      "title": "The Last Wolverine (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/130570/the_last_wolverine_2025_1",
+      "seriesId": 44579,
+      "seriesName": "The Last Wolverine (2025 - Present)",
+      "onSale": "2025-10-22T00:00:00+0000",
+      "mu": "2025-10-08T00:00:00+0000",
+      "digitalId": 74393,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/80/68e66ff5ca49f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Edgar Salazar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Martin Coccolo",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 130584,
+      "title": "X-Vengers (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/130584/x-vengers_2025_1",
+      "seriesId": 44583,
+      "seriesName": "X-Vengers (2025 - Present)",
+      "onSale": "2025-10-29T00:00:00+0000",
+      "mu": "2025-10-16T00:00:00+0000",
+      "digitalId": 74405,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/68f1144127ec5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Aure Jimenez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Sergio Davila",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Loo",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 130536,
+      "title": "Cloak or Dagger (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/130536/cloak_or_dagger_2025_1",
+      "seriesId": 44570,
+      "seriesName": "Cloak or Dagger (2025 - Present)",
+      "onSale": "2025-10-29T00:00:00+0000",
+      "mu": "2025-10-16T00:00:00+0000",
+      "digitalId": 74361,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/68f114411c6d6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lorenzo Tammetta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Justina Ireland",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 130567,
+      "title": "Undeadpool (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/130567/undeadpool_2025_1",
+      "seriesId": 44578,
+      "seriesName": "Undeadpool (2025 - Present)",
+      "onSale": "2025-10-29T00:00:00+0000",
+      "mu": "2025-10-16T00:00:00+0000",
+      "digitalId": 74390,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/70/68f1143264364",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Magno",
+          "role": "cover artist"
+        },
+        {
+          "name": "E.M. Gist",
+          "role": "penciler"
+        },
+        {
+          "name": "Tim Seeley",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

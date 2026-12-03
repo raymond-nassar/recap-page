@@ -270,6 +270,150 @@
       "id": "the-maker-reading-order",
       "insertionAnchor": { "beforeId": "ultimate-spider-man-reading-order" },
       "rowCount": 112
+    },
+    {
+      "id": "fantastic-four-hickman",
+      "insertionAnchor": { "beforeId": "siege-dark-reign-prelude" },
+      "rowCount": 54,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "captain-marvel-in-pursuit-of-flight",
+      "insertionAnchor": { "beforeId": "x-termination" },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "immortal-hulk",
+      "insertionAnchor": { "beforeId": "age-of-x-man" },
+      "rowCount": 50,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "miles-morales-straight-out-of-brooklyn",
+      "insertionAnchor": { "beforeId": "age-of-x-man" },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "captain-marvel-re-entry",
+      "insertionAnchor": { "beforeId": "iron-man-2020" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "fantastic-four-whatever-happened",
+      "insertionAnchor": { "beforeId": "the-death-of-ms-marvel" },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "black-panther-reign-at-dusk",
+      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "rowCount": 10,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "captain-america-stand",
+      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "immortal-thor-all-weather",
+      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "incredible-hulk-age-of-monsters",
+      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "scarlet-witch-last-door",
+      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "doctor-strange-life",
+      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "daredevil-hell-breaks-loose",
+      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "ms-marvel-new-mutant",
+      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "rowCount": 4,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "sabretooth-war",
+      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "rowCount": 10,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "the-8-deaths-of-spider-man",
+      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "rowCount": 12,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "deadpool-blood-bond",
+      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "iron-man-stark-roxxon-war",
+      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "moon-knight-fist-of-khonshu",
+      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "storm-earths-mightiest",
+      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "spider-gwen-ghost-spider",
+      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "x-manhunt",
+      "insertionAnchor": { "beforeId": "captain-america-2025-dooms-shadow" },
+      "rowCount": 7,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "imperial",
+      "insertionAnchor": { "beforeId": "captain-america-2025-dooms-shadow" },
+      "rowCount": 9,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "x-men-age-of-revelation",
+      "insertionAnchor": { "beforeId": "captain-america-2025-dooms-shadow" },
+      "rowCount": 20,
+      "surface": "modern-timeline"
     }
   ]
 }

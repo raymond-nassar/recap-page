@@ -63,9 +63,16 @@ test("the events remain in Genres, with Hell's Angel outside Timeline, MCU Prep 
   assert.ok(eventIds.every((id) => genreIds.has(id)));
   const timeline = modernTimelineLists(catalog.lists);
   assert.equal(timeline.length, currentReadingCensus.modernTimeline);
-  assert.deepEqual(timeline.filter((entry) => entry.timeline === 2023).map((entry) => entry.id), legacyEventIds);
-  assert.deepEqual(timeline.slice(-3).map((entry) => [entry.id, entry.timeline]), [
+  // The owner's 2023 Modern Timeline additions (#1691 to #1698) follow Gang War in the owner's order.
+  assert.deepEqual(timeline.filter((entry) => entry.timeline === 2023).map((entry) => entry.id), [
+    ...legacyEventIds, 'black-panther-reign-at-dusk', 'captain-america-stand', 'immortal-thor-all-weather',
+    'incredible-hulk-age-of-monsters', 'scarlet-witch-last-door', 'doctor-strange-life',
+    'daredevil-hell-breaks-loose', 'ms-marvel-new-mutant',
+  ]);
+  // The owner's 2025 additions (#1706 to #1708) follow One World Under Doom.
+  assert.deepEqual(timeline.slice(-6).map((entry) => [entry.id, entry.timeline]), [
     ['captain-america-2025-our-secret-wars', 2025], ['one-world-under-doom', 2025],
+    ['x-manhunt', 2025], ['imperial', 2025], ['x-men-age-of-revelation', 2025],
     ['avengers-armageddon', 2026],
   ]);
   assert.ok(legacyEventIds.every((id) => timeline.findIndex((entry) => entry.id === id)

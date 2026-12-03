@@ -416,18 +416,18 @@ orders: **null means nobody granted anything for this file, not that the file is
 
 ### Reading orders, pinned
 
-There are 406 pinned reading-order payloads under
-[`src/data/`](../src/data): 400 active visible catalog files, two active internal parents,
+There are 431 pinned reading-order payloads under
+[`src/data/`](../src/data): 425 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
-discovery but stay readable for saved lists and offline copies. The 403 active files hold
-37,896 issue records covering 21,473 distinct tracked identities. The visible files hold 36,506 of those records;
+discovery but stay readable for saved lists and offline copies. The 427 active files hold
+38,152 issue records covering 21,528 distinct tracked identities. The visible files hold 36,762 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 403 active payloads, 30,603
-records carry a cover URL and 28,638 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 427 active payloads, 30,859
+records carry a cover URL and 28,894 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -1201,10 +1201,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:12074-12125`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:12933-12984`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:20188-20325`.
+`src/data/catalog.json:21309-21446`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -3451,6 +3451,23 @@ cover addresses. No comic image, provider description or source prose is stored,
 or read.marvel.com page was requested. `sourceLicense` stays null. No name or description says a
 comic is on Marvel Unlimited. Saved reading data, backups and existing lists are unchanged.
 
+[Issue 1711](https://github.com/raymond-nassar/recap-page/issues/1711) replaces the one-sentence
+descriptions of eight of these lists at the owner's request: Marvel Rising, the four Marvel Action
+lists, the Guardians Infinite Comic, Fantastic Four and Power Pack, and Thor: The Mighty Avenger.
+Each now describes the story that opens the list, without naming its creators or giving away big
+twists, in owner-approved wording checked against the published issue listings. The
+[copy revision](../scripts/data/young-readers-description-revision.json) binds the exact before and
+after copy and each payload's unchanged comic data. The same Issue gives seven longer lists story
+descriptions without creator names: Franklin Richards One-Shots, Marvel Adventures: The Avengers,
+Marvel Super Hero Adventures, Moon Girl and Devil Dinosaur, Power Pack: Pack Attack! and Team-Ups,
+Spidey, and The Unbeatable Squirrel Girl. Their revisions are in the
+[description revisions](../scripts/data/description-revisions.json), and the
+[superseded-description record](../scripts/data/superseded-description-revisions.json) keeps the
+earlier revised wording each one replaced. Signed packets, mappings and review records keep their
+original bytes, and historical checks reverse only the copy changes those three records hold.
+Comic identities, order and saved reading progress are unchanged; existing descriptions remain
+personal saved values.
+
 ## Owner-requested MC2 and Second Clone Saga
 
 The owner requested [MC2 in Issue 1085](https://github.com/raymond-nassar/recap-page/issues/1085)
@@ -4563,6 +4580,64 @@ The five-comic Avengers Disassembled list and the 107-comic prelude stay in the 
 identifiers and contents unchanged; only their timeline places move to the new lists. Saved copies
 of either keep working, and no saved-data or backup format changes.
 
+## Owner-selected Modern Timeline additions
+
+On 2026-12-02 the repository owner chose a set of story arcs, character runs and events to add to the
+Modern Timeline, each with its name, year and description in the owner's own words. Each list follows
+the curated reading-order route: its checklist is authored in this repository under
+`src/data/orders`, its card credits "Selected by raymond-nassar for Modern Timeline", and its source
+link opens the list's own guide Issue, as the owner chose. The owner dropped the requested tag field,
+because the card has no place for one. Each list is typed as an event so that it appears on the
+timeline, at the end of its year in the owner's order; the owner chose on 2026-12-02 to include the
+character runs as well as the events.
+
+Every comic was resolved to a single marvel.com issue identity by exact title within its series in
+[the metadata provider](https://marvel.emreparker.com/v1), retrieved on 2026-12-02. The owner's
+marvel.com links are kept as links only, and no marvel.com or read.marvel.com page was read. No Grand
+Comics Database record was used, so nothing here is under its licence. The 24 lists below
+publish 256 exact comics from 292 source positions.
+
+| List | Year | Guide Issue | Source positions | Published | Gaps |
+|---|---|---|---|---|---|
+| [Fantastic Four by Jonathan Hickman](../src/data/orders/fantastic-four-hickman.md) | 2009 | [#1685](https://github.com/raymond-nassar/recap-page/issues/1685) | 54 | 54 | 0 |
+| [Captain Marvel: In Pursuit of Flight](../src/data/orders/captain-marvel-in-pursuit-of-flight.md) | 2012 | [#1686](https://github.com/raymond-nassar/recap-page/issues/1686) | 6 | 6 | 0 |
+| [Immortal Hulk](../src/data/orders/immortal-hulk.md) | 2018 | [#1687](https://github.com/raymond-nassar/recap-page/issues/1687) | 51 | 50 | 1, [#1678](https://github.com/raymond-nassar/recap-page/issues/1678) |
+| [Miles Morales: Straight Out of Brooklyn](../src/data/orders/miles-morales-straight-out-of-brooklyn.md) | 2018 | [#1688](https://github.com/raymond-nassar/recap-page/issues/1688) | 6 | 6 | 0 |
+| [Captain Marvel: Re-Entry](../src/data/orders/captain-marvel-re-entry.md) | 2019 | [#1689](https://github.com/raymond-nassar/recap-page/issues/1689) | 5 | 5 | 0 |
+| [Fantastic Four: Whatever Happened to the Fantastic Four?](../src/data/orders/fantastic-four-whatever-happened.md) | 2022 | [#1690](https://github.com/raymond-nassar/recap-page/issues/1690) | 6 | 6 | 0 |
+| [Black Panther: Reign at Dusk](../src/data/orders/black-panther-reign-at-dusk.md) | 2023 | [#1691](https://github.com/raymond-nassar/recap-page/issues/1691) | 10 | 10 | 0 |
+| [Captain America: Stand](../src/data/orders/captain-america-stand.md) | 2023 | [#1692](https://github.com/raymond-nassar/recap-page/issues/1692) | 6 | 6 | 0 |
+| [Immortal Thor: All Weather Turns to Storm](../src/data/orders/immortal-thor-all-weather.md) | 2023 | [#1693](https://github.com/raymond-nassar/recap-page/issues/1693) | 5 | 5 | 0 |
+| [Incredible Hulk: Age of Monsters](../src/data/orders/incredible-hulk-age-of-monsters.md) | 2023 | [#1694](https://github.com/raymond-nassar/recap-page/issues/1694) | 6 | 6 | 0 |
+| [Scarlet Witch: The Last Door](../src/data/orders/scarlet-witch-last-door.md) | 2023 | [#1695](https://github.com/raymond-nassar/recap-page/issues/1695) | 5 | 5 | 0 |
+| [Doctor Strange: The Life of Doctor Strange](../src/data/orders/doctor-strange-life.md) | 2023 | [#1696](https://github.com/raymond-nassar/recap-page/issues/1696) | 5 | 5 | 0 |
+| [Daredevil: Hell Breaks Loose](../src/data/orders/daredevil-hell-breaks-loose.md) | 2023 | [#1697](https://github.com/raymond-nassar/recap-page/issues/1697) | 5 | 5 | 0 |
+| [Ms. Marvel: The New Mutant](../src/data/orders/ms-marvel-new-mutant.md) | 2023 | [#1698](https://github.com/raymond-nassar/recap-page/issues/1698) | 4 | 4 | 0 |
+| [Sabretooth War](../src/data/orders/sabretooth-war.md) | 2024 | [#1699](https://github.com/raymond-nassar/recap-page/issues/1699) | 10 | 10 | 0 |
+| [The 8 Deaths of Spider-Man](../src/data/orders/the-8-deaths-of-spider-man.md) | 2024 | [#1700](https://github.com/raymond-nassar/recap-page/issues/1700) | 12 | 12 | 0 |
+| [Deadpool: Blood Bond](../src/data/orders/deadpool-blood-bond.md) | 2024 | [#1701](https://github.com/raymond-nassar/recap-page/issues/1701) | 5 | 5 | 0 |
+| [Iron Man: The Stark-Roxxon War](../src/data/orders/iron-man-stark-roxxon-war.md) | 2024 | [#1702](https://github.com/raymond-nassar/recap-page/issues/1702) | 5 | 5 | 0 |
+| [Moon Knight: Fist of Khonshu](../src/data/orders/moon-knight-fist-of-khonshu.md) | 2024 | [#1703](https://github.com/raymond-nassar/recap-page/issues/1703) | 5 | 5 | 0 |
+| [Storm: Earth's Mightiest Mutant](../src/data/orders/storm-earths-mightiest.md) | 2024 | [#1704](https://github.com/raymond-nassar/recap-page/issues/1704) | 5 | 5 | 0 |
+| [Spider-Gwen: The Ghost-Spider](../src/data/orders/spider-gwen-ghost-spider.md) | 2024 | [#1705](https://github.com/raymond-nassar/recap-page/issues/1705) | 5 | 5 | 0 |
+| [X-Manhunt](../src/data/orders/x-manhunt.md) | 2025 | [#1706](https://github.com/raymond-nassar/recap-page/issues/1706) | 8 | 7 | 1, [#1679](https://github.com/raymond-nassar/recap-page/issues/1679) |
+| [Imperial](../src/data/orders/imperial.md) | 2025 | [#1707](https://github.com/raymond-nassar/recap-page/issues/1707) | 9 | 9 | 0 |
+| [X-Men: Age of Revelation](../src/data/orders/x-men-age-of-revelation.md) | 2025 | [#1708](https://github.com/raymond-nassar/recap-page/issues/1708) | 54 | 20 | 34, [#1680](https://github.com/raymond-nassar/recap-page/issues/1680) |
+
+Immortal Hulk leaves one source position unpublished (position 1, Immortal Hulk (2018) #0), because the metadata provider has no record of that comic; the checklist lists each one under its unresolved source positions, and [#1678](https://github.com/raymond-nassar/recap-page/issues/1678) records the failed lookups. X-Manhunt leaves one source position unpublished (position 8, X-Manhunt Omega (2025) #1), because the metadata provider has no record of that comic; the checklist lists each one under its unresolved source positions, and [#1679](https://github.com/raymond-nassar/recap-page/issues/1679) records the failed lookups. X-Men: Age of Revelation leaves 34 source positions unpublished (position 6, Amazing X-Men (2025) #2; position 7, Amazing X-Men (2025) #3 and 32 more), because the metadata provider has no record of those comics; the checklist lists each one under its unresolved source positions, and [#1680](https://github.com/raymond-nassar/recap-page/issues/1680) records the failed lookups. No other comic takes a missing position, and each card says how many comics from the source order it leaves out.
+
+Punisher MAX: In the Beginning [#1681](https://github.com/raymond-nassar/recap-page/issues/1681), Infernal Hulk [#1682](https://github.com/raymond-nassar/recap-page/issues/1682), Death Spiral [#1683](https://github.com/raymond-nassar/recap-page/issues/1683) and
+Queen in Black [#1684](https://github.com/raymond-nassar/recap-page/issues/1684) are held: the metadata provider matched none of their comics, so none of
+them is published until the owner has researched them. The owner's own description of Spider-Gwen:
+The Ghost-Spider was too short for a card, so its description was written under the owner's
+delegation. Welcome Back, Frank, Sins of Sinister and
+Avengers: Armageddon were already in the catalog and are unchanged, Hulk War: Infernal Rage waits for
+its first issue in 2027, and the Ultimate Universe stays out by the owner's choice.
+
+Each list is compared with the whole existing library, and the owner decides how overlapping lists
+relate. Comic image bytes and narrative prose are excluded, availability stays unknown, and existing
+saved data is unchanged.
+
 ## The Maker source boundary
 
 The Maker (Ultimate Reed Richards) follows
@@ -4599,3 +4674,23 @@ The complete-library review, including later lists, compared 291 source orders: 
 partial. Source and
 relationship decisions are the owner's, recorded in the packet's source review. Thirteen comics
 gained Marvel Comics app links from the existing offline matches; the rest stay unlinked.
+
+## Creator names removed from descriptions
+
+At the owner's direction in
+[Issue 1715](https://github.com/raymond-nassar/recap-page/issues/1715), list descriptions describe
+the story and no longer name the people who made the comics. The owner approved the exact new
+wording for 199 lists, the Professor X and the X-Men reading path and the nine Modern Timeline
+additions above. Nine lists about one creator's own run keep that creator's name, as the owner
+decided. Each change removes the sentence that named a creator or rewords the part that did; no
+new story claim is added.
+
+Most of these lists already had a recorded copy revision. Their new wording replaces the revised
+copy in that record, and the
+[creator-name superseded record](../scripts/data/creator-name-superseded-description-revisions.json)
+keeps the 188 texts it replaced. The
+[creator-name layer](../scripts/data/creator-name-description-layer.json) records the before and
+after copy for the 11 lists and the path that no record owned. Signed packets, mappings and review
+records keep their original bytes, and historical checks undo only this exact copy before applying
+the older inverses. Comic identities, order and saved reading progress are unchanged; existing
+descriptions remain personal saved values.

@@ -1,0 +1,237 @@
+{
+  "id": "x-manhunt",
+  "name": "X-Manhunt",
+  "description": "Professor X escapes Graymalkin Prison, and his former students race to find out what he's after. 1 comic from the source order isn't in the app's comic data yet, so it doesn't appear among this order's issues.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1706",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:43:39.178Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 7,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 115390,
+      "title": "Uncanny X-Men (2024) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/115390/uncanny_x-men_2024_11",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2025-03-05T00:00:00+0000",
+      "mu": "2025-02-20T00:00:00+0000",
+      "digitalId": 72242,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/67b74ad8bb4b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115319,
+      "title": "Nyx (2024) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/115319/nyx_2024_9",
+      "seriesId": 39420,
+      "seriesName": "Nyx (2024 - 2025)",
+      "onSale": "2025-03-05T00:00:00+0000",
+      "mu": "2025-02-20T00:00:00+0000",
+      "digitalId": 71516,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/67b74ae62069f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mortarino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Collin Kelly",
+          "role": "writer"
+        },
+        {
+          "name": "Jackson Lanzing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 120392,
+      "title": "Storm (2024) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/120392/storm_2024_6",
+      "seriesId": 41989,
+      "seriesName": "Storm (2024 - Present)",
+      "onSale": "2025-03-05T00:00:00+0000",
+      "mu": "2025-02-20T00:00:00+0000",
+      "digitalId": 72238,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/67b74ae61b59c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luciano Vecchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mateus Manhanini",
+          "role": "penciler"
+        },
+        {
+          "name": "Murewa Ayodele",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115452,
+      "title": "X-Men (2024) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/115452/x-men_2024_13",
+      "seriesId": 39439,
+      "seriesName": "X-Men (2024 - Present)",
+      "onSale": "2025-03-12T00:00:00+0000",
+      "mu": "2025-02-27T00:00:00+0000",
+      "digitalId": 72251,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/67d9cee3d0e3f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Netho Diaz",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 116571,
+      "title": "X-Factor (2024) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/116571/x-factor_2024_8",
+      "seriesId": 39695,
+      "seriesName": "X-Factor (2024 - Present)",
+      "onSale": "2025-03-12T00:00:00+0000",
+      "mu": "2025-02-27T00:00:00+0000",
+      "digitalId": 70050,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/67d9cee3c6fb2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Quinn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Russell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115294,
+      "title": "Exceptional X-Men (2024) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/115294/exceptional_x-men_2024_7",
+      "seriesId": 39416,
+      "seriesName": "Exceptional X-Men (2024 - Present)",
+      "onSale": "2025-03-19T00:00:00+0000",
+      "mu": "2025-02-27T00:00:00+0000",
+      "digitalId": 71401,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/67d9b60b3e7fb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carmen Carnero",
+          "role": "penciler"
+        },
+        {
+          "name": "Eve Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115432,
+      "title": "X-Force (2024) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/115432/x-force_2024_9",
+      "seriesId": 39436,
+      "seriesName": "X-Force (2024 - Present)",
+      "onSale": "2025-03-19T00:00:00+0000",
+      "mu": "2025-02-27T00:00:00+0000",
+      "digitalId": 70051,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/67d9b5ed2623a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Geoffrey Thorne",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}
