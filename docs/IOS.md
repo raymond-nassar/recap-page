@@ -259,7 +259,7 @@ outside Safari.
 
 No Mac is needed. The iOS workflow runs on every pull request and on every push to main. It prepares
 the assets, builds the app for the Simulator, and runs the unit and UI tests on the newest iOS
-runtime GitHub's Xcode 27 image carries and on an iOS 18 runtime the workflow downloads onto it,
+runtime GitHub's Xcode 27 image carries and, with Xcode 26.3, on the lowest iOS 18 runtime available,
 because the app supports iOS and iPadOS 18.0 and later. Its result bundles are kept as run artifacts. The check is
 advisory: the owner decides when it becomes required.
 
@@ -525,7 +525,7 @@ Reserve a fresh number through a pull request, merge it, then start **iOS TestFl
 in **export** mode with that number. Review and approve the environment deployment yourself.
 This first approval allows cloud signing and export, **not upload**.
 
-The run uses Xcode 27.2 and the iOS 27 SDK, the toolchain whose Simulator build is tested on
+The run uses Xcode 26.3 on macOS 15, matching the toolchain whose Simulator build is tested on
 iOS 18 by the minimum job. It archives the pinned source in Release and exports a signed IPA to
 disk with destination **export**, never destination upload. The artifact contains the IPA, its
 public-safe record and a proposed ledger seal. Artifacts last **30 days**; complete the seal and

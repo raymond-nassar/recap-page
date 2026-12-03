@@ -474,16 +474,18 @@ jobs:
   minimum:
     name: iOS app on the lowest iOS 18 runtime
     needs: docs_check
-    # The app supports iOS and iPadOS 18.0 and later. Uploads after April 2027 must be built with
-    # the iOS 27 SDK (#1446), and the Xcode 27 image carries no iOS 18 runtime, so this job installs
-    # 18.5, the lowest one Apple serves, and runs the same Xcode 27.2 build TestFlight archives with.
+    # The app supports iOS and iPadOS 18.0 and later. No image carries the 18.0 runtime, and this one
+    # carries 18.5 beside Xcode 26.3. Runs 47004114250 and 47042185795 showed Xcode 27.2 refusing to
+    # download an iOS 18 runtime onto the Xcode 27 image (#1446), so this job stays on Xcode 26.3
+    # while the newest and iPad jobs build with 27.2. Each job builds its own copy, so only a 26.3
+    # build is shown to run on iOS 18.
     if: ${{ !inputs.app_store_screenshots && (github.event_name != 'pull_request' || needs.docs_check.outputs.docs_only != 'true') }}
-    runs-on: xcode-27
-    # Separate launch/presentation groups and the runtime install declare 252 step minutes; one
-    # additional minute keeps the job backstop outside every step deadline.
-    timeout-minutes: 253
+    runs-on: macos-15
+    # Separate launch/presentation groups declare 222 step minutes; one additional minute keeps
+    # the job backstop outside every step deadline.
+    timeout-minutes: 223
     env:
-      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
       SIMULATOR_NAME: iPhone 16e
       SIMULATOR_RUNTIME: iOS-18-5
     steps:
@@ -504,47 +506,6 @@ jobs:
           xcodebuild -version
           xcrun simctl list runtimes
           node --version
-
-      # Two open runner image reports (#15334 and #14946 in actions/runner-images) describe a runtime
-      # mounted twice and then unmounted under a booted Simulator, so anything but one Ready copy
-      # stops here rather than as a vanished device halfway through the UI tests.
-      # Run 47004114250 showed Xcode 27.2 refusing `-downloadPlatform iOS -buildVersion 18.5` as not
-      # available. Xcodes looks the runtime up in Apple's downloadable index and passes its build
-      # (22F77) to xcodebuild instead, with no Apple sign-in on that route.
-      - name: Install the iOS 18 Simulator runtime and its iPhones
-        timeout-minutes: 30
-        run: |
-          df -h /
-          runtime="com.apple.CoreSimulator.SimRuntime.$SIMULATOR_RUNTIME"
-          version=${SIMULATOR_RUNTIME#iOS-}
-          xcodes runtimes install "iOS ${version//-/.}"
-          xcrun simctl runtime list -j | RUNTIME="$runtime" node -e '
-            const fs = require("node:fs");
-            const listed = JSON.parse(fs.readFileSync(0, "utf8"));
-            const copies = (Array.isArray(listed) ? listed : Object.values(listed))
-              .filter((entry) => entry.runtimeIdentifier === process.env.RUNTIME);
-            if (copies.length !== 1 || copies[0].state !== "Ready") {
-              throw new Error(`Expected one Ready ${process.env.RUNTIME}, found ${JSON.stringify(copies.map((entry) => entry.state))}`);
-            }
-          '
-          find_device() {
-            xcrun simctl list devices available --json | RUNTIME="$runtime" NAME="$1" node -e '
-              const fs = require("node:fs");
-              const { devices } = JSON.parse(fs.readFileSync(0, "utf8"));
-              const device = (devices[process.env.RUNTIME] ?? []).find((entry) => entry.name === process.env.NAME);
-              if (device) process.stdout.write(device.udid);
-            '
-          }
-          for name in "$SIMULATOR_NAME" "iPhone SE (3rd generation)"; do
-            if [ -z "$(find_device "$name")" ]; then
-              xcrun simctl create "$name" "$name" "$runtime"
-              if [ -z "$(find_device "$name")" ]; then
-                echo "::error::$name is still unavailable on $runtime after creating it."
-                exit 1
-              fi
-            fi
-          done
-          df -h /
 
       - name: Find the iPhone SE (3rd generation) Simulator
         id: iphone-se
