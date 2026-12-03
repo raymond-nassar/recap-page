@@ -177,7 +177,7 @@ final class PresentationUITests: XCTestCase {
         return app
     }
 
-    private static func layoutProbe(route: String, positionsDataAudit: Bool) -> String {
+    static func layoutProbe(route: String, positionsDataAudit: Bool) -> String {
         let routeScript: String
         if route == "history" {
             // The presentation seed sets an active list, so the app may start on the list rather than

@@ -1,0 +1,439 @@
+import UIKit
+import XCTest
+
+private func monitorState(from label: String) -> [String: Any]? {
+    let prefix = "recap-layout-probe "
+    guard label.hasPrefix(prefix) else { return nil }
+    let suffix = ", application status"
+    let reported = String(label.dropFirst(prefix.count))
+    let json = reported.hasSuffix(suffix) ? String(reported.dropLast(suffix.count)) : reported
+    guard let data = json.data(using: .utf8) else { return nil }
+    return try? JSONSerialization.jsonObject(with: data) as? [String: Any]
+}
+
+/// Records what touch and the accessibility tree can reach on the newest iOS, for the four findings
+/// in run 47059889029 (#1446). It asserts nothing about what it finds, so the presentation tests keep
+/// their checks and this evidence decides later whether the tests or the page should change. It runs
+/// only when the iOS workflow is dispatched with ios27_evidence; every other run skips it.
+@MainActor
+final class IOS27EvidenceUITests: XCTestCase {
+    private struct EvidenceError: Error, CustomStringConvertible {
+        let description: String
+    }
+
+    private static let fieldTypes = [
+        XCUIElement.ElementType.textField, .textView, .searchField, .secureTextField,
+    ].map(\.rawValue)
+
+    override func setUpWithError() throws {
+        continueAfterFailure = true
+    }
+
+    func testRecordIOS27Evidence() throws {
+        guard ProcessInfo.processInfo.environment["RECAP_IOS27_EVIDENCE"] == "1" else {
+            throw XCTSkip("Runs only from a hand-started iOS 27 evidence dispatch")
+        }
+        // Each section records its own error, so one that cannot finish still leaves the others' evidence.
+        let outcomes: [String: String] = [
+            "home-counter": section("home-counter", recordHomeCounter),
+            "modern-timeline": section("modern-timeline", recordModernTimelineTargets),
+            "keyboard": section("keyboard", recordKeyboardDismissal),
+            "read-sheet-audit": section("read-sheet-audit", recordReadSheetAudit),
+        ]
+        let environment = ProcessInfo.processInfo.environment
+        try record("ios27-evidence", [
+            "device": environment["SIMULATOR_DEVICE_NAME"] ?? UIDevice.current.model,
+            "runtime": environment["SIMULATOR_RUNTIME_VERSION"] ?? UIDevice.current.systemVersion,
+            "sections": outcomes,
+        ])
+    }
+
+    private func section(_ name: String, _ body: () throws -> Void) -> String {
+        XCTContext.runActivity(named: "iOS 27 evidence: \(name)") { _ -> String in
+            do {
+                try body()
+                return "recorded"
+            } catch {
+                print("RECAP_IOS27_EVIDENCE_ERROR \(name) \(error)")
+                return "error: \(error)"
+            }
+        }
+    }
+
+    // MARK: Finding 1, the Home read counter
+
+    private func recordHomeCounter() throws {
+        let app = launch(route: "all")
+        defer { app.terminate() }
+        _ = try probeResult(of: app)
+        let webView = app.webViews.firstMatch
+        let region = webView.otherElements.matching(NSPredicate(
+            format: "label == %@ OR label == %@", "iOS presentation fixture", "iOS presentation fixture, region")).firstMatch
+        var value: [String: Any] = ["regionExists": region.waitForExistence(timeout: 30)]
+        if region.exists {
+            value["regionDebug"] = region.debugDescription
+            // Snapshot children are in accessibility tree order, which is the order VoiceOver walks.
+            let tree = try region.snapshot()
+            value["regionTree"] = describe(tree)
+        }
+        let link = webView.links.matching(NSPredicate(
+            format: "label == %@", "Open the list: iOS presentation fixture")).firstMatch
+        value["linkExists"] = link.exists
+        if link.exists {
+            value["link"] = reach(link)
+        }
+        let counter = NSPredicate(format: "label IN %@ OR label CONTAINS %@",
+                                  ["0", "of 0 comics", "read", "0 of 0 comics read"], "comics")
+        let texts = webView.staticTexts.matching(counter).allElementsBoundByIndex.prefix(40)
+        value["counterTexts"] = texts.map { reach($0, labeled: true) }
+        capture(app, named: "ios27-home-counter")
+        try record("ios27-home-counter", value, summary: [
+            "regionExists": value["regionExists"] ?? false, "counterTexts": texts.map(\.label),
+        ])
+    }
+
+    // MARK: Finding 2, the Modern Timeline link's child texts
+
+    private func recordModernTimelineTargets() throws {
+        let prefix = "Marvel Knights to Present Day. Modern Timeline. "
+        func tile(in app: XCUIApplication) -> XCUIElement {
+            explore(in: app).links.matching(NSPredicate(format: "label BEGINSWITH %@", prefix)).firstMatch
+        }
+        let app = launch(emptyHomeTest: true)
+        _ = try probeResult(of: app)
+        let link = tile(in: app)
+        guard link.waitForExistence(timeout: 30) else {
+            app.terminate()
+            throw EvidenceError(description: "the Modern Timeline link did not appear")
+        }
+        bringIntoView(link, in: app)
+        let linkFrame = link.frame
+        let tree = try link.snapshot()
+        // Each target is tapped at its own center, held as an offset from the link so a relaunch that
+        // scrolls a little differently still taps the same piece.
+        var targets: [(name: String, offset: CGVector)] = [
+            ("link-center", CGVector(dx: linkFrame.width / 2, dy: linkFrame.height / 2)),
+        ]
+        for child in descendants(of: tree) where !child.frame.isEmpty {
+            let name = "\(child.elementType.rawValue):\(child.label)"
+            targets.append((name, CGVector(dx: child.frame.midX - linkFrame.minX, dy: child.frame.midY - linkFrame.minY)))
+        }
+        var value: [String: Any] = [
+            "link": reach(link, labeled: true),
+            "linkDebug": link.debugDescription,
+            "linkTree": describe(tree),
+            "exploreTexts": explore(in: app).staticTexts.allElementsBoundByIndex.prefix(30).map {
+                reach($0, labeled: true)
+            },
+        ]
+        capture(app, named: "ios27-modern-timeline")
+        app.terminate()
+
+        var taps: [[String: Any]] = []
+        for target in targets.prefix(8) {
+            var entry: [String: Any] = ["target": target.name]
+            let app = launch(emptyHomeTest: true)
+            defer { app.terminate() }
+            do {
+                _ = try probeResult(of: app)
+                let link = tile(in: app)
+                guard link.waitForExistence(timeout: 30) else {
+                    throw EvidenceError(description: "the Modern Timeline link did not appear")
+                }
+                bringIntoView(link, in: app)
+                let origin = link.frame.origin
+                let point = CGVector(dx: origin.x + target.offset.dx, dy: origin.y + target.offset.dy)
+                entry["point"] = "{\(point.dx), \(point.dy)}"
+                app.coordinate(withNormalizedOffset: .zero).withOffset(point).tap()
+                let left = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == false"),
+                                                     object: explore(in: app))
+                entry["leftHome"] = XCTWaiter.wait(for: [left], timeout: 5) == .completed
+                entry["timelineShown"] = app.webViews.firstMatch.staticTexts["Modern Timeline"].exists
+                let monitor = layoutMonitor(of: app)
+                if monitor.exists, let state = monitorState(from: monitor.label) {
+                    entry["activeView"] = state["activeView"] ?? NSNull()
+                    entry["href"] = state["href"] ?? NSNull()
+                }
+            } catch {
+                entry["error"] = "\(error)"
+            }
+            taps.append(entry)
+        }
+        value["taps"] = taps
+        try record("ios27-modern-timeline", value, summary: [
+            "taps": taps.map { tap -> [Any] in [tap["target"] ?? "", tap["leftHome"] ?? NSNull()] },
+        ])
+    }
+
+    // MARK: Finding 3, dismissing the keyboard
+
+    private func recordKeyboardDismissal() throws {
+        let cases = [
+            (route: "field-import", label: "Reading List", heading: "Import a Reading List"),
+            (route: "search", label: "Search Reading Lists, universes, series, creators and comics", heading: "Search"),
+        ]
+        var results: [[String: Any]] = []
+        for field in cases {
+            for method in ["toolbar-done", "return", "tap-outside", "hide-key"] {
+                var entry: [String: Any] = ["route": field.route, "method": method]
+                let app = launch(route: field.route)
+                defer { app.terminate() }
+                do {
+                    _ = try probeResult(of: app)
+                    let control = field.route == "search"
+                        ? app.searchFields[field.label].firstMatch
+                        : app.webViews.firstMatch.descendants(matching: .any).matching(NSPredicate(
+                            format: "label == %@ AND elementType IN %@", field.label, Self.fieldTypes)).firstMatch
+                    guard control.waitForExistence(timeout: 30) else {
+                        throw EvidenceError(description: "no field labeled \(field.label)")
+                    }
+                    bringIntoView(control, in: app)
+                    control.tap()
+                    control.typeText("Secret")
+                    let keyboard = app.keyboards.firstMatch
+                    let done = app.toolbars.buttons["Done"].firstMatch
+                    let hide = app.keyboards.buttons["Hide keyboard"].firstMatch
+                    entry["window"] = frame(app.windows.firstMatch)
+                    entry["keyboardExists"] = keyboard.waitForExistence(timeout: 3)
+                    if keyboard.exists { entry["keyboard"] = frame(keyboard) }
+                    entry["doneExists"] = done.exists
+                    if done.exists { entry["done"] = reach(done) }
+                    entry["hideExists"] = hide.exists
+                    if hide.exists { entry["hide"] = reach(hide) }
+                    capture(app, named: "ios27-keyboard-\(field.route)-\(method)-open")
+                    switch method {
+                    case "toolbar-done":
+                        entry["attempted"] = done.exists && done.isHittable
+                        if done.exists && done.isHittable { done.tap() }
+                    case "return":
+                        entry["attempted"] = true
+                        control.typeText("\n")
+                    case "tap-outside":
+                        let heading = app.webViews.firstMatch.staticTexts.matching(
+                            NSPredicate(format: "label == %@", field.heading)).firstMatch
+                        entry["attempted"] = heading.exists && heading.isHittable
+                        if heading.exists && heading.isHittable {
+                            entry["tapped"] = frame(heading)
+                            heading.tap()
+                        }
+                    default:
+                        entry["attempted"] = hide.exists && hide.isHittable
+                        if hide.exists && hide.isHittable { hide.tap() }
+                    }
+                    let hidden = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == false"), object: keyboard)
+                    entry["keyboardDismissed"] = XCTWaiter.wait(for: [hidden], timeout: 15) == .completed
+                    let monitor = layoutMonitor(of: app)
+                    if monitor.exists, let state = monitorState(from: monitor.label) {
+                        entry["visualScale"] = state["visualScale"] ?? NSNull()
+                        entry["activeView"] = state["activeView"] ?? NSNull()
+                    }
+                    capture(app, named: "ios27-keyboard-\(field.route)-\(method)-after")
+                } catch {
+                    entry["error"] = "\(error)"
+                }
+                results.append(entry)
+            }
+        }
+        let summary = results.map { entry -> [Any] in
+            [entry["route"] ?? "", entry["method"] ?? "", entry["keyboardExists"] ?? NSNull(),
+             entry["attempted"] ?? NSNull(), entry["keyboardDismissed"] ?? NSNull()]
+        }
+        try record("ios27-keyboard", ["cases": results], summary: ["cases": summary])
+    }
+
+    // MARK: Finding 4, the Read sheet's unnamed audit finding
+
+    private func recordReadSheetAudit() throws {
+        let app = launch(readHandoffTest: true)
+        defer { app.terminate() }
+        _ = try probeResult(of: app)
+        let openRead = app.buttons["Open Read test"]
+        guard openRead.waitForExistence(timeout: 30) else {
+            throw EvidenceError(description: "the Open Read test button did not appear")
+        }
+        openRead.tap()
+        let close = app.buttons["ios-read-sheet-close"]
+        guard close.waitForExistence(timeout: 30) else {
+            throw EvidenceError(description: "the Read sheet was not presented")
+        }
+        var value: [String: Any] = ["window": frame(app.windows.firstMatch), "close": frame(close)]
+        capture(app, named: "ios27-read-sheet")
+        // Drawn text with no exposed label is a gap for VoiceOver; matching text points at the audit.
+        value["staticTexts"] = descendants(of: try app.snapshot())
+            .filter { $0.elementType == .staticText }
+            .prefix(200)
+            .map { ["label": $0.label, "frame": NSCoder.string(for: $0.frame)] }
+        let full = audit(app, for: .all)
+        value["fullAudit"] = full
+        let named: [(String, XCUIAccessibilityAuditType)] = [
+            ("contrast", .contrast), ("elementDetection", .elementDetection), ("hitRegion", .hitRegion),
+            ("sufficientElementDescription", .sufficientElementDescription), ("dynamicType", .dynamicType),
+            ("textClipped", .textClipped), ("trait", .trait), ("action", .action),
+        ]
+        var perType: [String: Any] = [:]
+        for (name, type) in named {
+            perType[name] = audit(app, for: type)
+        }
+        // A finding whose type is none of the named ones is audited alone under its raw value.
+        let namedValues = Set(named.map { $0.1.rawValue })
+        let observed = Set(((full["issues"] as? [[String: Any]]) ?? []).compactMap { $0["type"] as? XCUIAccessibilityAuditType.RawValue })
+        for raw in observed.subtracting(namedValues).sorted() {
+            perType["raw-\(raw)"] = audit(app, for: XCUIAccessibilityAuditType(rawValue: raw))
+        }
+        value["perType"] = perType
+        if let sheet = app.webViews.allElementsBoundByIndex.last {
+            sheet.swipeUp()
+            capture(app, named: "ios27-read-sheet-after-swipe-up")
+            value["afterSwipeUp"] = audit(app, for: .all)
+            // A downward swipe can dismiss a sheet, so whether it is still there is recorded with the audit.
+            sheet.swipeDown()
+            value["closeAfterSwipeDown"] = close.exists
+            capture(app, named: "ios27-read-sheet-after-swipe-down")
+            value["afterSwipeDown"] = audit(app, for: .all)
+        }
+        try record("ios27-read-sheet-audit", value, summary: [
+            "fullAuditTypes": observed.sorted(),
+            "fullAuditCount": ((full["issues"] as? [Any]) ?? []).count,
+        ])
+    }
+
+    private func audit(_ app: XCUIApplication, for types: XCUIAccessibilityAuditType) -> [String: Any] {
+        var issues: [[String: Any]] = []
+        do {
+            try app.performAccessibilityAudit(for: types) { issue in
+                issues.append([
+                    "type": issue.auditType.rawValue,
+                    "compact": issue.compactDescription,
+                    "detailed": issue.detailedDescription,
+                    "element": issue.element?.debugDescription ?? "",
+                ])
+                return true
+            }
+            return ["issues": issues]
+        } catch {
+            return ["issues": issues, "error": "\(error)"]
+        }
+    }
+
+    // MARK: Helpers
+
+    private func launch(
+        category: UIContentSizeCategory = .large,
+        route: String = "home",
+        readHandoffTest: Bool = false,
+        emptyHomeTest: Bool = false
+    ) -> XCUIApplication {
+        let app = XCUIApplication()
+        app.launchArguments = [
+            "-UIPreferredContentSizeCategoryName", category.rawValue,
+            "-uiUserInterfaceStyle", "Light",
+        ]
+        app.launchEnvironment["RECAP_ISOLATE_REQUESTS"] = "1"
+        app.launchEnvironment["RECAP_PROBE_SCRIPT"] = PresentationUITests.layoutProbe(
+            route: route, positionsDataAudit: false)
+        if route == "all" || route == "search" || route == "history" || route.hasPrefix("guard-") {
+            app.launchEnvironment["RECAP_IOS_PRESENTATION_TEST_SEED"] = "1"
+        }
+        if emptyHomeTest {
+            app.launchEnvironment["RECAP_IOS_RESTORE_TEST_SEED"] = "1"
+            app.launchEnvironment["RECAP_IOS_DATA_LOSS_RESET"] = "1"
+        }
+        if readHandoffTest {
+            app.launchEnvironment["RECAP_IOS_READ_HANDOFF_TEST"] = "1"
+            app.launchEnvironment["RECAP_IOS_RECORD_HANDOFFS"] = "1"
+        }
+        app.launch()
+        return app
+    }
+
+    private func probeResult(of app: XCUIApplication) throws -> [String: Any] {
+        let element = app.staticTexts["recap-probe-result"]
+        guard element.waitForExistence(timeout: 240) else {
+            throw EvidenceError(description: "the layout probe did not appear")
+        }
+        let settled = XCTNSPredicateExpectation(predicate: NSPredicate(format: "label != %@", "pending"), object: element)
+        guard XCTWaiter.wait(for: [settled], timeout: 240) == .completed else {
+            throw EvidenceError(description: "the layout probe did not finish")
+        }
+        let label = element.label
+        guard !label.hasPrefix("error:"),
+              let object = try? JSONSerialization.jsonObject(with: Data(label.utf8)) as? [String: Any] else {
+            throw EvidenceError(description: "the layout probe reported \(label)")
+        }
+        return object
+    }
+
+    private func explore(in app: XCUIApplication) -> XCUIElement {
+        app.webViews.firstMatch.otherElements.matching(
+            NSPredicate(format: "label == %@ OR label == %@", "Explore", "Explore, region")).firstMatch
+    }
+
+    private func layoutMonitor(of app: XCUIApplication) -> XCUIElement {
+        app.descendants(matching: .any)
+            .matching(NSPredicate(format: "label BEGINSWITH %@", "recap-layout-probe "))
+            .firstMatch
+    }
+
+    // The presentation tests' own scroll helper asserts as it goes, and this class records rather than judges.
+    private func bringIntoView(_ element: XCUIElement, in app: XCUIApplication) {
+        let webView = app.webViews.firstMatch
+        for _ in 0..<4 {
+            guard element.exists, !element.isHittable || element.frame.maxY > webView.frame.maxY - 100 else { return }
+            webView.swipeUp(velocity: .slow)
+        }
+    }
+
+    private func frame(_ element: XCUIElement) -> String {
+        NSCoder.string(for: element.frame)
+    }
+
+    private func reach(_ element: XCUIElement, labeled: Bool = false) -> [String: Any] {
+        var entry: [String: Any] = ["frame": frame(element), "hittable": element.isHittable]
+        if labeled { entry["label"] = element.label }
+        return entry
+    }
+
+    private func describe(_ snapshot: XCUIElementSnapshot, depth: Int = 0) -> [String: Any] {
+        var entry: [String: Any] = [
+            "type": snapshot.elementType.rawValue,
+            "label": snapshot.label,
+            "identifier": snapshot.identifier,
+            "frame": NSCoder.string(for: snapshot.frame),
+            "enabled": snapshot.isEnabled,
+        ]
+        if depth < 6, !snapshot.children.isEmpty {
+            entry["children"] = snapshot.children.map { describe($0, depth: depth + 1) }
+        }
+        return entry
+    }
+
+    private func descendants(of snapshot: XCUIElementSnapshot) -> [XCUIElementSnapshot] {
+        snapshot.children.flatMap { [$0] + descendants(of: $0) }
+    }
+
+    private func record(_ name: String, _ value: [String: Any], summary: [String: Any]? = nil) throws {
+        let json = serialize(value)
+        print("RECAP_PROBE_RESULT \(name) \(serialize(summary ?? value))")
+        let attachment = XCTAttachment(string: json)
+        attachment.name = "\(name).json"
+        attachment.lifetime = .keepAlways
+        add(attachment)
+    }
+
+    // JSONSerialization raises an Objective-C exception rather than a Swift error on a value it cannot
+    // write, which would end the run and lose every section, so it is checked first.
+    private func serialize(_ value: [String: Any]) -> String {
+        guard JSONSerialization.isValidJSONObject(value),
+              let data = try? JSONSerialization.data(withJSONObject: value, options: [.sortedKeys]) else {
+            return "{\"unserializable\":\(String(reflecting: String(describing: value)))}"
+        }
+        return String(decoding: data, as: UTF8.self)
+    }
+
+    private func capture(_ app: XCUIApplication, named name: String) {
+        let attachment = XCTAttachment(screenshot: app.screenshot())
+        attachment.name = name
+        attachment.lifetime = .keepAlways
+        add(attachment)
+    }
+}

@@ -105,7 +105,7 @@ test('iOS simulator jobs skip only documentation-only pull requests', () => {
   for (const [name, selection] of [
     ['newest', "!inputs.app_store_screenshots && !inputs.minimum_only && (github.event_name != 'pull_request' || needs.docs_check.outputs.docs_only != 'true')"],
     ['ipad', "!inputs.app_store_screenshots && !inputs.minimum_only && (github.event_name != 'pull_request' || needs.docs_check.outputs.docs_only != 'true')"],
-    ['minimum', "!inputs.app_store_screenshots && (github.event_name != 'pull_request' || needs.docs_check.outputs.docs_only != 'true')"],
+    ['minimum', "!inputs.app_store_screenshots && (inputs.minimum_only || !inputs.ios27_evidence) && (github.event_name != 'pull_request' || needs.docs_check.outputs.docs_only != 'true')"],
   ]) {
     const source = jobSource(name);
     assert.match(source, /^ {4}needs: docs_check$/m, `${name} waits for classification`);
@@ -121,13 +121,13 @@ test('the iOS workflow reads the repository and nothing more: no secret, no envi
   assert.equal(builds.filter(([command]) => command.includes('build-for-testing')).length, 4, 'each job builds once');
   assert.equal(builds.filter(([command]) => command.includes('xcodebuild build\n') && command.includes('-configuration Release')).length, 1,
     'the newest runtime compiles the Release configuration');
-  assert.equal(builds.filter(([command]) => command.includes('test-without-building')).length, 11,
-    'the two unit tests, newest UI, minimum launch and presentation, iPad presentation and restore capacity, SE presentation, CORS, fault-disabled mutation and the App Store capture run separately');
+  assert.equal(builds.filter(([command]) => command.includes('test-without-building')).length, 13,
+    'the two unit tests, newest UI, minimum launch and presentation, iPad presentation and restore capacity, SE presentation, CORS, fault-disabled mutation, the two iOS 27 evidence records and the App Store capture run separately');
   assert.match(builds.find(([command]) => command.includes('-configuration Release'))[0],
     /-destination "\$DESTINATION"[\s\S]*CODE_SIGNING_ALLOWED=NO/);
   assert.equal(block('concurrency').trim(),
-    "group: ios-${{ github.ref }}${{ inputs.app_store_screenshots && '-app-store-screenshots' || inputs.minimum_only && '-minimum-only' || '' }}\n  cancel-in-progress: true",
-    'a minimum-only dispatch must not cancel the full run on the same ref');
+    "group: ios-${{ github.ref }}${{ inputs.app_store_screenshots && '-app-store-screenshots' || inputs.minimum_only && '-minimum-only' || inputs.ios27_evidence && '-ios27-evidence' || '' }}\n  cancel-in-progress: true",
+    'a minimum-only or evidence dispatch must not cancel the full run on the same ref');
 });
 
 test('live metadata CORS is off by default and runs only from an opted-in manual dispatch', () => {
@@ -150,6 +150,67 @@ test('minimum-only dispatch runs just the lowest-runtime job', () => {
   // With both inputs set the capture wins, matching its concurrency group, so the run is never empty.
   assert.match(jobSource('screenshots'),
     /\n {4}if: \$\{\{ github\.event_name == 'workflow_dispatch' && inputs\.app_store_screenshots \}\}\n/);
+});
+
+test('the iOS 27 evidence dispatch is off by default and replaces the newest tests with records that must exist', async () => {
+  assert.match(workflow,
+    /ios27_evidence:\n {8}description: [^\n]+\n {8}required: false\n {8}type: boolean\n {8}default: false/);
+  // minimum_only wins, as in the concurrency group, so an evidence dispatch never runs the iOS 18 job
+  // and setting both still runs something.
+  assert.match(jobSource('minimum'), /if: \$\{\{ !inputs\.app_store_screenshots && \(inputs\.minimum_only \|\| !inputs\.ios27_evidence\) &&/);
+  const swift = readFileSync(new URL('../packaging/ios/RecapPageUITests/IOS27EvidenceUITests.swift', import.meta.url), 'utf8');
+  assert.match(swift, /ProcessInfo\.processInfo\.environment\["RECAP_IOS27_EVIDENCE"\] == "1"/);
+  assert.match(swift, /throw XCTSkip\(/, 'normal runs skip the evidence class');
+  assert.match(swift, /record\("ios27-evidence"/);
+  for (const [name, label, destination, prefix] of [
+    ['newest', 'Record iOS 27 evidence on the iPhone', '$DESTINATION', 'RecapPage-newest-evidence'],
+    ['ipad', 'Record iOS 27 evidence on iPad', '$IPAD_DESTINATION', 'RecapPage-ipad-evidence'],
+  ]) {
+    const source = jobSource(name);
+    assert.match(source, /\n {6}RECAP_IOS27_EVIDENCE_RUN: \$\{\{ inputs\.ios27_evidence \}\}\n/);
+    assert.ok(source.includes(`- name: ${label}\n        if: \${{ github.event_name == 'workflow_dispatch' && inputs.ios27_evidence }}\n        timeout-minutes: 45\n        env:\n          TEST_RUNNER_RECAP_IOS27_EVIDENCE: '1'\n`),
+      `${name} records evidence only from an opted-in manual dispatch`);
+    const step = stepScript(source, label);
+    assert.ok(step.includes(`-destination "${destination}"`));
+    assert.match(step, /-only-testing:RecapPageUITests\/IOS27EvidenceUITests \\/);
+    assert.ok(step.includes(`-resultBundlePath "$RUNNER_TEMP/${prefix}.xcresult"`));
+    const recorded = 'RECAP_PROBE_RESULT ios27-evidence {"device":"x"}';
+    for (const [why, log, code, exit] of [
+      ['a skipped class', "Test Case '-[RecapPageUITests.IOS27EvidenceUITests testRecordIOS27Evidence]' skipped", 0, 1],
+      ['a recorded pass', recorded, 0, 0],
+      ['a recorded failure', recorded, 65, 65],
+    ]) {
+      const root = await mkdtemp(join(tmpdir(), 'recap-ios-evidence-'));
+      try {
+        await writeFile(join(root, 'fixture.log'), log + '\n');
+        const stub = `defaults() { echo 0; }\nxcodebuild() { cat "$RUNNER_TEMP/fixture.log"; return ${code}; }\n`;
+        const result = await runScript(root, stub + step);
+        assert.equal(result.status, exit, `${name} ${why}: ${result.stdout}${result.stderr}`);
+      } finally {
+        await rm(root, { recursive: true, force: true });
+      }
+    }
+  }
+  // The normal test steps exit before xcodebuild in evidence mode and are unchanged otherwise.
+  for (const [name, label] of [
+    ['newest', 'Run the unit tests'],
+    ['newest', 'Run the UI tests'],
+    ['ipad', 'Run presentation UI tests on iPad'],
+    ['ipad', 'Measure restore capacity on iPad'],
+  ]) {
+    const step = stepScript(jobSource(name), label);
+    const root = await mkdtemp(join(tmpdir(), 'recap-ios-evidence-'));
+    try {
+      const stub = 'xcodebuild() { echo CALLED; return 1; }\nxcrun() { echo CALLED; return 1; }\n';
+      const skipped = await runScript(root, stub + step, { RECAP_IOS27_EVIDENCE_RUN: 'true' });
+      assert.equal(skipped.status, 0, `${label}: ${skipped.stdout}${skipped.stderr}`);
+      assert.doesNotMatch(skipped.stdout, /CALLED/, `${label} runs nothing in evidence mode`);
+      const normal = await runScript(root, stub + step, { RECAP_IOS27_EVIDENCE_RUN: 'false' });
+      assert.match(normal.stdout, /CALLED/, `${label} still runs its tests normally`);
+    } finally {
+      await rm(root, { recursive: true, force: true });
+    }
+  }
 });
 
 test('the fault-disabled restore mutation is opt-in and requires the done-row failure', async () => {
@@ -363,7 +424,7 @@ test('the newest runtime checks the 6.9-inch iPhone while iPad presentation runs
   assert.match(ipad, /-only-testing:RecapPageUITests\/LaunchUITests\/testCompleteRestoreAtTheCapacityTargetFitsInPlaceAndAfterARelaunch \\/);
   assert.doesNotMatch(ipad, /-only-testing:RecapPageUITests\s|-only-testing:RecapPageTests|live_cors/);
   assert.match(ipad, /name: iPad presentation on the newest runtime/);
-  assert.match(ipad, /timeout-minutes: 136/);
+  assert.match(ipad, /timeout-minutes: 181/);
   assert.match(ipad, /- name: Run presentation UI tests on iPad\n {8}#[^\n]*\n {8}timeout-minutes: 70\n {8}run: \|/);
   assert.match(ipad, /- name: Measure restore capacity on iPad\n {8}timeout-minutes: 15\n {8}run: \|/);
   assert.ok(ipad.indexOf('name: Run presentation UI tests on iPad') < ipad.indexOf('name: Measure restore capacity on iPad'));
@@ -596,7 +657,7 @@ test('the iPhone jobs boot and wait for the chosen Simulator before building and
     const source = jobSource(job.name);
     const boot = stepScript(source, 'Boot the Simulator before building');
     assert.ok(source.indexOf('Boot the Simulator before building') < source.indexOf('name: Build for testing'));
-    const expectedBuilds = job.name === 'newest' ? 6 : 4;
+    const expectedBuilds = job.name === 'newest' ? 7 : 4;
     assert.equal((source.match(/-destination "\$DESTINATION"/g) ?? []).length, expectedBuilds);
     assert.doesNotMatch(source, /simctl erase|retry-tests-on-failure|continue-on-error/);
     if (job.name === 'newest') {
@@ -1084,9 +1145,9 @@ test('each iOS job deadline stays out of the way until every step has used its o
     assert.ok(job.timeout >= declared + RUNNER_OVERHEAD_MINUTES,
       `job ${job.name} allows ${job.timeout} minutes but its steps allow ${declared}`);
     if (job.name === 'newest' || job.name === 'ipad') {
-      assert.equal(declared, job.name === 'newest' ? 162 : 133,
-        `${job.name} includes room to retry the failed UI tests (#1245)`);
-      assert.equal(job.timeout, job.name === 'newest' ? 165 : 136);
+      assert.equal(declared, job.name === 'newest' ? 207 : 178,
+        `${job.name} includes room to retry the failed UI tests (#1245) and the 45-minute iOS 27 evidence step (#1446)`);
+      assert.equal(job.timeout, job.name === 'newest' ? 210 : 181);
     }
   }
 });
