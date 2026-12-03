@@ -508,13 +508,16 @@ jobs:
       # Two open runner image reports (#15334 and #14946 in actions/runner-images) describe a runtime
       # mounted twice and then unmounted under a booted Simulator, so anything but one Ready copy
       # stops here rather than as a vanished device halfway through the UI tests.
+      # Run 47004114250 showed Xcode 27.2 refusing `-downloadPlatform iOS -buildVersion 18.5` as not
+      # available. Xcodes looks the runtime up in Apple's downloadable index and passes its build
+      # (22F77) to xcodebuild instead, with no Apple sign-in on that route.
       - name: Install the iOS 18 Simulator runtime and its iPhones
         timeout-minutes: 30
         run: |
           df -h /
           runtime="com.apple.CoreSimulator.SimRuntime.$SIMULATOR_RUNTIME"
           version=${SIMULATOR_RUNTIME#iOS-}
-          xcodebuild -downloadPlatform iOS -buildVersion "${version//-/.}"
+          xcodes runtimes install "iOS ${version//-/.}"
           xcrun simctl runtime list -j | RUNTIME="$runtime" node -e '
             const fs = require("node:fs");
             const listed = JSON.parse(fs.readFileSync(0, "utf8"));

@@ -624,6 +624,7 @@ fs.writeFileSync(file, JSON.stringify(listed));
 `);
     const stub = `df() { :; }
 xcodebuild() { printf 'xcodebuild %s\\n' "$*" >> "$RUNNER_TEMP/calls"; }
+xcodes() { printf 'xcodes %s\\n' "$*" >> "$RUNNER_TEMP/calls"; }
 xcrun() {
   case "$*" in
     "simctl runtime list -j") cat "$RUNNER_TEMP/runtimes.json" ;;
@@ -644,7 +645,7 @@ xcrun() {
       const result = await runScript(root, stub + install, { ...minimum.env, CREATE_WORKS: '', ...env });
       return { result, calls: await readFile(join(root, 'calls'), 'utf8') };
     };
-    const download = 'xcodebuild -downloadPlatform iOS -buildVersion 18.5\n';
+    const download = 'xcodes runtimes install iOS 18.5\n';
 
     const present = await attempt(ready, { [runtime]: [
       { name: minimum.env.SIMULATOR_NAME, udid: 'image-16e' }, { name: 'iPhone SE (3rd generation)', udid: 'image-se' }] });
