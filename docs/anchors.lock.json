@@ -6554,10 +6554,10 @@
     "fp": "61db1e1c83a53dbf",
     "head": "function isLive(node) {"
   },
-  "docs/UX_STUDY.md|ux-a-006-status-messages-are-announced-twice|src/js/views/shared/feedback.js:304-327|0": {
-    "anchor": "src/js/views/shared/feedback.js:304-327",
-    "fp": "c94e8fe441020686",
-    "head": "function notify(sel, msg, kind = 'ok', key = sel, action = null, dismiss = null) {"
+  "docs/UX_STUDY.md|ux-a-006-status-messages-are-announced-twice|src/js/views/shared/feedback.js:308-331|0": {
+    "anchor": "src/js/views/shared/feedback.js:308-331",
+    "fp": "f9313994893928f8",
+    "head": "function notify(sel, msg, kind = 'ok', key = sel, action = null, dismiss = null, { passive = false }"
   },
   "docs/UX_STUDY.md|ux-a-007-the-first-run-dom-ships-an-empty-headin|src/index.html:397-414|0": {
     "anchor": "src/index.html:397-414",
@@ -6644,10 +6644,10 @@
     "fp": "355fcaaa3ff55b6c",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/shared/feedback.js:304-327|0": {
-    "anchor": "src/js/views/shared/feedback.js:304-327",
-    "fp": "c94e8fe441020686",
-    "head": "function notify(sel, msg, kind = 'ok', key = sel, action = null, dismiss = null) {"
+  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/shared/feedback.js:308-331|0": {
+    "anchor": "src/js/views/shared/feedback.js:308-331",
+    "fp": "f9313994893928f8",
+    "head": "function notify(sel, msg, kind = 'ok', key = sel, action = null, dismiss = null, { passive = false }"
   },
   "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/data.js:378-406|0": {
     "anchor": "src/js/views/data.js:378-406",

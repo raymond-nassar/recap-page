@@ -101,7 +101,8 @@ Read progress is shared, so the same comics count as read in other lists too.
 **Undo mark all read** reverses the newly added read marks during this session, until your next
 saved reading-data change. It does not undo comics that were already read. The action does not
 change the list's Completed status, notes, order or deferrals. To correct progress later, use the
-individual read checkboxes in **Full Reading List**.
+individual read checkboxes in **Full Reading List**. The app tells you when Undo is no longer
+available. You can still mark comics unread in Full Reading List.
 
 ### Finish a reading list without removing it
 
