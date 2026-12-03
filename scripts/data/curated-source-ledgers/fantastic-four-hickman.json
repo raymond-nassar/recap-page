@@ -1,0 +1,3528 @@
+{
+  "schemaVersion": 1,
+  "id": "fantastic-four-hickman",
+  "source": {
+    "provider": "owner-selection",
+    "url": "https://github.com/raymond-nassar/recap-page/issues/1685",
+    "retrievedAt": "2026-12-02",
+    "boundary": "Fantastic Four (1998) #570 to #611, then FF (2011) #1 to #23, as selected by the owner for the Modern Timeline.",
+    "permission": "Owner selection recorded in the guide Issue. Factual issue identities and order only."
+  },
+  "ownerDecision": "Fantastic Four (1998) #570 to #611; FF (2011) #1 to #23 (54 issues)",
+  "counts": {
+    "sourcePositions": 54,
+    "resolved": 54,
+    "gaps": 0,
+    "repeats": 0
+  },
+  "sourceRows": [
+    {
+      "sourcePosition": 1,
+      "sourceKey": "1",
+      "sourceIssueReference": "Fantastic Four (1998) #570",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "570",
+      "selectedIssueId": 25182,
+      "resolvedIssueTitle": "Fantastic Four (1998) #570",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/25182/fantastic_four_1998_570",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/25182"
+    },
+    {
+      "sourcePosition": 2,
+      "sourceKey": "2",
+      "sourceIssueReference": "Fantastic Four (1998) #571",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "571",
+      "selectedIssueId": 25183,
+      "resolvedIssueTitle": "Fantastic Four (1998) #571",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/25183/fantastic_four_1998_571",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/25183"
+    },
+    {
+      "sourcePosition": 3,
+      "sourceKey": "3",
+      "sourceIssueReference": "Fantastic Four (1998) #572",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "572",
+      "selectedIssueId": 25184,
+      "resolvedIssueTitle": "Fantastic Four (1998) #572",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/25184/fantastic_four_1998_572",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/25184"
+    },
+    {
+      "sourcePosition": 4,
+      "sourceKey": "4",
+      "sourceIssueReference": "Fantastic Four (1998) #573",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "573",
+      "selectedIssueId": 25185,
+      "resolvedIssueTitle": "Fantastic Four (1998) #573",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/25185/fantastic_four_1998_573",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/25185"
+    },
+    {
+      "sourcePosition": 5,
+      "sourceKey": "5",
+      "sourceIssueReference": "Fantastic Four (1998) #574",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "574",
+      "selectedIssueId": 25186,
+      "resolvedIssueTitle": "Fantastic Four (1998) #574",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/25186/fantastic_four_1998_574",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/25186"
+    },
+    {
+      "sourcePosition": 6,
+      "sourceKey": "6",
+      "sourceIssueReference": "Fantastic Four (1998) #575",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "575",
+      "selectedIssueId": 25187,
+      "resolvedIssueTitle": "Fantastic Four (1998) #575",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/25187/fantastic_four_1998_575",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/25187"
+    },
+    {
+      "sourcePosition": 7,
+      "sourceKey": "7",
+      "sourceIssueReference": "Fantastic Four (1998) #576",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "576",
+      "selectedIssueId": 25188,
+      "resolvedIssueTitle": "Fantastic Four (1998) #576",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/25188/fantastic_four_1998_576",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/25188"
+    },
+    {
+      "sourcePosition": 8,
+      "sourceKey": "8",
+      "sourceIssueReference": "Fantastic Four (1998) #577",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "577",
+      "selectedIssueId": 29597,
+      "resolvedIssueTitle": "Fantastic Four (1998) #577",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29597/fantastic_four_1998_577",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29597"
+    },
+    {
+      "sourcePosition": 9,
+      "sourceKey": "9",
+      "sourceIssueReference": "Fantastic Four (1998) #578",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "578",
+      "selectedIssueId": 32548,
+      "resolvedIssueTitle": "Fantastic Four (1998) #578",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/32548/fantastic_four_1998_578",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/32548"
+    },
+    {
+      "sourcePosition": 10,
+      "sourceKey": "10",
+      "sourceIssueReference": "Fantastic Four (1998) #579",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "579",
+      "selectedIssueId": 29599,
+      "resolvedIssueTitle": "Fantastic Four (1998) #579",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29599/fantastic_four_1998_579",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29599"
+    },
+    {
+      "sourcePosition": 11,
+      "sourceKey": "11",
+      "sourceIssueReference": "Fantastic Four (1998) #580",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "580",
+      "selectedIssueId": 29600,
+      "resolvedIssueTitle": "Fantastic Four (1998) #580",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29600/fantastic_four_1998_580",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29600"
+    },
+    {
+      "sourcePosition": 12,
+      "sourceKey": "12",
+      "sourceIssueReference": "Fantastic Four (1998) #581",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "581",
+      "selectedIssueId": 29601,
+      "resolvedIssueTitle": "Fantastic Four (1998) #581",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29601/fantastic_four_1998_581",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29601"
+    },
+    {
+      "sourcePosition": 13,
+      "sourceKey": "13",
+      "sourceIssueReference": "Fantastic Four (1998) #582",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "582",
+      "selectedIssueId": 29602,
+      "resolvedIssueTitle": "Fantastic Four (1998) #582",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29602/fantastic_four_1998_582",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29602"
+    },
+    {
+      "sourcePosition": 14,
+      "sourceKey": "14",
+      "sourceIssueReference": "Fantastic Four (1998) #583",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "583",
+      "selectedIssueId": 29603,
+      "resolvedIssueTitle": "Fantastic Four (1998) #583",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29603/fantastic_four_1998_583",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29603"
+    },
+    {
+      "sourcePosition": 15,
+      "sourceKey": "15",
+      "sourceIssueReference": "Fantastic Four (1998) #584",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "584",
+      "selectedIssueId": 29604,
+      "resolvedIssueTitle": "Fantastic Four (1998) #584",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29604/fantastic_four_1998_584",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29604"
+    },
+    {
+      "sourcePosition": 16,
+      "sourceKey": "16",
+      "sourceIssueReference": "Fantastic Four (1998) #585",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "585",
+      "selectedIssueId": 29605,
+      "resolvedIssueTitle": "Fantastic Four (1998) #585",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29605/fantastic_four_1998_585",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29605"
+    },
+    {
+      "sourcePosition": 17,
+      "sourceKey": "17",
+      "sourceIssueReference": "Fantastic Four (1998) #586",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "586",
+      "selectedIssueId": 29606,
+      "resolvedIssueTitle": "Fantastic Four (1998) #586",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29606/fantastic_four_1998_586",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29606"
+    },
+    {
+      "sourcePosition": 18,
+      "sourceKey": "18",
+      "sourceIssueReference": "Fantastic Four (1998) #587",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "587",
+      "selectedIssueId": 36060,
+      "resolvedIssueTitle": "Fantastic Four (1998) #587",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36060/fantastic_four_1998_587",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/36060"
+    },
+    {
+      "sourcePosition": 19,
+      "sourceKey": "19",
+      "sourceIssueReference": "Fantastic Four (1998) #588",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "588",
+      "selectedIssueId": 36059,
+      "resolvedIssueTitle": "Fantastic Four (1998) #588",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36059/fantastic_four_1998_588",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/36059"
+    },
+    {
+      "sourcePosition": 20,
+      "sourceKey": "20",
+      "sourceIssueReference": "Fantastic Four (1998) #600",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "600",
+      "selectedIssueId": 37399,
+      "resolvedIssueTitle": "Fantastic Four (1998) #600",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37399/fantastic_four_1998_600",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/37399"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceKey": "21",
+      "sourceIssueReference": "Fantastic Four (1998) #601",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "601",
+      "selectedIssueId": 38796,
+      "resolvedIssueTitle": "Fantastic Four (1998) #601",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38796/fantastic_four_1998_601",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38796"
+    },
+    {
+      "sourcePosition": 22,
+      "sourceKey": "22",
+      "sourceIssueReference": "Fantastic Four (1998) #602",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "602",
+      "selectedIssueId": 38795,
+      "resolvedIssueTitle": "Fantastic Four (1998) #602",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38795/fantastic_four_1998_602",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38795"
+    },
+    {
+      "sourcePosition": 23,
+      "sourceKey": "23",
+      "sourceIssueReference": "Fantastic Four (1998) #603",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "603",
+      "selectedIssueId": 38797,
+      "resolvedIssueTitle": "Fantastic Four (1998) #603",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38797/fantastic_four_1998_603",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38797"
+    },
+    {
+      "sourcePosition": 24,
+      "sourceKey": "24",
+      "sourceIssueReference": "Fantastic Four (1998) #604",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "604",
+      "selectedIssueId": 40471,
+      "resolvedIssueTitle": "Fantastic Four (1998) #604",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40471/fantastic_four_1998_604",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40471"
+    },
+    {
+      "sourcePosition": 25,
+      "sourceKey": "25",
+      "sourceIssueReference": "Fantastic Four (1998) #605",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "605",
+      "selectedIssueId": 40476,
+      "resolvedIssueTitle": "Fantastic Four (1998) #605",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40476/fantastic_four_1998_605",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40476"
+    },
+    {
+      "sourcePosition": 26,
+      "sourceKey": "26",
+      "sourceIssueReference": "Fantastic Four (1998) #606",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "606",
+      "selectedIssueId": 40464,
+      "resolvedIssueTitle": "Fantastic Four (1998) #606",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40464/fantastic_four_1998_606",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40464"
+    },
+    {
+      "sourcePosition": 27,
+      "sourceKey": "27",
+      "sourceIssueReference": "Fantastic Four (1998) #607",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "607",
+      "selectedIssueId": 40467,
+      "resolvedIssueTitle": "Fantastic Four (1998) #607",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40467/fantastic_four_1998_607",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40467"
+    },
+    {
+      "sourcePosition": 28,
+      "sourceKey": "28",
+      "sourceIssueReference": "Fantastic Four (1998) #608",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "608",
+      "selectedIssueId": 40474,
+      "resolvedIssueTitle": "Fantastic Four (1998) #608",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40474/fantastic_four_1998_608",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40474"
+    },
+    {
+      "sourcePosition": 29,
+      "sourceKey": "29",
+      "sourceIssueReference": "Fantastic Four (1998) #609",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "609",
+      "selectedIssueId": 40479,
+      "resolvedIssueTitle": "Fantastic Four (1998) #609",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40479/fantastic_four_1998_609",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40479"
+    },
+    {
+      "sourcePosition": 30,
+      "sourceKey": "30",
+      "sourceIssueReference": "Fantastic Four (1998) #610",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "610",
+      "selectedIssueId": 40478,
+      "resolvedIssueTitle": "Fantastic Four (1998) #610",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40478/fantastic_four_1998_610",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40478"
+    },
+    {
+      "sourcePosition": 31,
+      "sourceKey": "31",
+      "sourceIssueReference": "Fantastic Four (1998) #611",
+      "seriesId": 421,
+      "seriesYear": 1998,
+      "issueNumber": "611",
+      "selectedIssueId": 40465,
+      "resolvedIssueTitle": "Fantastic Four (1998) #611",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40465/fantastic_four_1998_611",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40465"
+    },
+    {
+      "sourcePosition": 32,
+      "sourceKey": "32",
+      "sourceIssueReference": "FF (2011) #1",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "1",
+      "selectedIssueId": 37398,
+      "resolvedIssueTitle": "FF (2011) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37398/ff_2011_1",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/37398"
+    },
+    {
+      "sourcePosition": 33,
+      "sourceKey": "33",
+      "sourceIssueReference": "FF (2011) #2",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "2",
+      "selectedIssueId": 37400,
+      "resolvedIssueTitle": "FF (2011) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37400/ff_2011_2",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/37400"
+    },
+    {
+      "sourcePosition": 34,
+      "sourceKey": "34",
+      "sourceIssueReference": "FF (2011) #3",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "3",
+      "selectedIssueId": 37404,
+      "resolvedIssueTitle": "FF (2011) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37404/ff_2011_3",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/37404"
+    },
+    {
+      "sourcePosition": 35,
+      "sourceKey": "35",
+      "sourceIssueReference": "FF (2011) #4",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "4",
+      "selectedIssueId": 37403,
+      "resolvedIssueTitle": "FF (2011) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37403/ff_2011_4",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/37403"
+    },
+    {
+      "sourcePosition": 36,
+      "sourceKey": "36",
+      "sourceIssueReference": "FF (2011) #5",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "5",
+      "selectedIssueId": 37402,
+      "resolvedIssueTitle": "FF (2011) #5",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37402/ff_2011_5",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/37402"
+    },
+    {
+      "sourcePosition": 37,
+      "sourceKey": "37",
+      "sourceIssueReference": "FF (2011) #6",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "6",
+      "selectedIssueId": 37395,
+      "resolvedIssueTitle": "FF (2011) #6",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37395/ff_2011_6",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/37395"
+    },
+    {
+      "sourcePosition": 38,
+      "sourceKey": "38",
+      "sourceIssueReference": "FF (2011) #7",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "7",
+      "selectedIssueId": 37401,
+      "resolvedIssueTitle": "FF (2011) #7",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37401/ff_2011_7",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/37401"
+    },
+    {
+      "sourcePosition": 39,
+      "sourceKey": "39",
+      "sourceIssueReference": "FF (2011) #8",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "8",
+      "selectedIssueId": 37397,
+      "resolvedIssueTitle": "FF (2011) #8",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37397/ff_2011_8",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/37397"
+    },
+    {
+      "sourcePosition": 40,
+      "sourceKey": "40",
+      "sourceIssueReference": "FF (2011) #9",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "9",
+      "selectedIssueId": 38609,
+      "resolvedIssueTitle": "FF (2011) #9",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38609/ff_2011_9",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38609"
+    },
+    {
+      "sourcePosition": 41,
+      "sourceKey": "41",
+      "sourceIssueReference": "FF (2011) #10",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "10",
+      "selectedIssueId": 38608,
+      "resolvedIssueTitle": "FF (2011) #10",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38608/ff_2011_10",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38608"
+    },
+    {
+      "sourcePosition": 42,
+      "sourceKey": "42",
+      "sourceIssueReference": "FF (2011) #11",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "11",
+      "selectedIssueId": 38607,
+      "resolvedIssueTitle": "FF (2011) #11",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38607/ff_2011_11",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38607"
+    },
+    {
+      "sourcePosition": 43,
+      "sourceKey": "43",
+      "sourceIssueReference": "FF (2011) #12",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "12",
+      "selectedIssueId": 41197,
+      "resolvedIssueTitle": "FF (2011) #12",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41197/ff_2011_12",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/41197"
+    },
+    {
+      "sourcePosition": 44,
+      "sourceKey": "44",
+      "sourceIssueReference": "FF (2011) #13",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "13",
+      "selectedIssueId": 41207,
+      "resolvedIssueTitle": "FF (2011) #13",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41207/ff_2011_13",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/41207"
+    },
+    {
+      "sourcePosition": 45,
+      "sourceKey": "45",
+      "sourceIssueReference": "FF (2011) #14",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "14",
+      "selectedIssueId": 41206,
+      "resolvedIssueTitle": "FF (2011) #14",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41206/ff_2011_14",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/41206"
+    },
+    {
+      "sourcePosition": 46,
+      "sourceKey": "46",
+      "sourceIssueReference": "FF (2011) #15",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "15",
+      "selectedIssueId": 41204,
+      "resolvedIssueTitle": "FF (2011) #15",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41204/ff_2011_15",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/41204"
+    },
+    {
+      "sourcePosition": 47,
+      "sourceKey": "47",
+      "sourceIssueReference": "FF (2011) #16",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "16",
+      "selectedIssueId": 41201,
+      "resolvedIssueTitle": "FF (2011) #16",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41201/ff_2011_16",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/41201"
+    },
+    {
+      "sourcePosition": 48,
+      "sourceKey": "48",
+      "sourceIssueReference": "FF (2011) #17",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "17",
+      "selectedIssueId": 41200,
+      "resolvedIssueTitle": "FF (2011) #17",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41200/ff_2011_17",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/41200"
+    },
+    {
+      "sourcePosition": 49,
+      "sourceKey": "49",
+      "sourceIssueReference": "FF (2011) #18",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "18",
+      "selectedIssueId": 41203,
+      "resolvedIssueTitle": "FF (2011) #18",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41203/ff_2011_18",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/41203"
+    },
+    {
+      "sourcePosition": 50,
+      "sourceKey": "50",
+      "sourceIssueReference": "FF (2011) #19",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "19",
+      "selectedIssueId": 41199,
+      "resolvedIssueTitle": "FF (2011) #19",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41199/ff_2011_19",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/41199"
+    },
+    {
+      "sourcePosition": 51,
+      "sourceKey": "51",
+      "sourceIssueReference": "FF (2011) #20",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "20",
+      "selectedIssueId": 41202,
+      "resolvedIssueTitle": "FF (2011) #20",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41202/ff_2011_20",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/41202"
+    },
+    {
+      "sourcePosition": 52,
+      "sourceKey": "52",
+      "sourceIssueReference": "FF (2011) #21",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "21",
+      "selectedIssueId": 41198,
+      "resolvedIssueTitle": "FF (2011) #21",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41198/ff_2011_21",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/41198"
+    },
+    {
+      "sourcePosition": 53,
+      "sourceKey": "53",
+      "sourceIssueReference": "FF (2011) #22",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "22",
+      "selectedIssueId": 41208,
+      "resolvedIssueTitle": "FF (2011) #22",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41208/ff_2011_22",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/41208"
+    },
+    {
+      "sourcePosition": 54,
+      "sourceKey": "54",
+      "sourceIssueReference": "FF (2011) #23",
+      "seriesId": 13440,
+      "seriesYear": 2011,
+      "issueNumber": "23",
+      "selectedIssueId": 41205,
+      "resolvedIssueTitle": "FF (2011) #23",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41205/ff_2011_23",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/41205"
+    }
+  ],
+  "resolvedVector": [
+    25182,
+    25183,
+    25184,
+    25185,
+    25186,
+    25187,
+    25188,
+    29597,
+    32548,
+    29599,
+    29600,
+    29601,
+    29602,
+    29603,
+    29604,
+    29605,
+    29606,
+    36060,
+    36059,
+    37399,
+    38796,
+    38795,
+    38797,
+    40471,
+    40476,
+    40464,
+    40467,
+    40474,
+    40479,
+    40478,
+    40465,
+    37398,
+    37400,
+    37404,
+    37403,
+    37402,
+    37395,
+    37401,
+    37397,
+    38609,
+    38608,
+    38607,
+    41197,
+    41207,
+    41206,
+    41204,
+    41201,
+    41200,
+    41203,
+    41199,
+    41202,
+    41198,
+    41208,
+    41205
+  ],
+  "repeats": [],
+  "ledgerDigest": "66cd86c6c3cb78cf141fa58cf17b0e4b01c48c9cf81dea467fec967fe48eb21d",
+  "relationshipReview": {
+    "status": "approved",
+    "reviewer": "raymond-nassar",
+    "authorityType": "human",
+    "authorityIdentity": "raymond-nassar",
+    "reviewedAt": "2026-12-03T03:17:38Z",
+    "report": {
+      "candidateId": "fantastic-four-hickman",
+      "ledgerDigest": "66cd86c6c3cb78cf141fa58cf17b0e4b01c48c9cf81dea467fec967fe48eb21d",
+      "candidateCount": 54,
+      "comparisonCount": 423,
+      "comparisons": [
+        {
+          "orderId": "abomination-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "absolute-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "acts-of-vengeance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "adam-warlock-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "agatha-harkness-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-x-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "agents-of-atlas-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "al-ewing-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "all-new-all-different-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
+          "sharedCount": 31,
+          "sharedIds": [
+            "29599",
+            "29600",
+            "29601",
+            "29602",
+            "29603",
+            "29604",
+            "29605",
+            "29606",
+            "36060",
+            "36059",
+            "37399",
+            "38796",
+            "38795",
+            "38797",
+            "40471",
+            "37398",
+            "37400",
+            "37404",
+            "37403",
+            "37402",
+            "37395",
+            "37401",
+            "37397",
+            "38609",
+            "38608",
+            "38607",
+            "41197",
+            "41207",
+            "41206",
+            "41204",
+            "41201"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "annihilation-conquest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ant-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "apocalypse-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "atlantis-attacks",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-armageddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-defenders-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-disassembled",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-disassembled-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-doomsday-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-enemy-within",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-standoff",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "axis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "best-ultron-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-panther-reading-order",
+          "sharedCount": 2,
+          "sharedIds": [
+            "40467",
+            "40474"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "black-panther-reign-at-dusk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-widow-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blood-and-thunder",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blood-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "bloodties",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-dooms-shadow",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-hells-angel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-our-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-reading-order-modern-marvel-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-stand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-in-pursuit-of-flight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-ms-marvel-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-re-entry",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "childs-play",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "chip-zdarsky-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-after-world-war-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-avengers-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-avengers-before-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-cosmic-heroes",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-daredevil-iron-fist-and-penance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-fantastic-four-black-panther-and-silver-surfer",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-before-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-new-heroes-and-teams",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-odd-ones-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-other-worlds",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-other-worlds-and-futures",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-1",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-10",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-11",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-12",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-13",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-14",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-3",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-4",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-5",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-6",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-7",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-8",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-9",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-road-to-messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-spider-man-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-spider-man-brand-new-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-street-level-heroes",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-teams-and-legends",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-x-men-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-x-men-after-messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "clone-conspiracy",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "contest-of-champions",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "contest-of-chaos",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "damnation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dan-slott-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-hell-breaks-loose",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-phoenix-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-reign-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-reign-before-siege",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-web",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "days-of-future-past",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "days-of-future-present",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dead-mans-hand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "deadpool-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "deadpool-blood-bond",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "death-of-doctor-strange",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "devils-reign",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-doom-primer",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-octopus-otto-octavius-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-life",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-multiverse-of-madness",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "donny-cates-marvel-universe-reading-order-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doomwar",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "eighth-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "emma-frost-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "empyre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "essential-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "evolutionary-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "falcon-sam-wilson-captain-america-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-house-x-rise-powers-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-of-the-hulks",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-of-the-mutants",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-and-power-pack",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-reading-order",
+          "sharedCount": 39,
+          "sharedIds": [
+            "25182",
+            "25183",
+            "25184",
+            "25185",
+            "25186",
+            "25187",
+            "25188",
+            "29597",
+            "32548",
+            "29599",
+            "29600",
+            "29601",
+            "29602",
+            "29603",
+            "29604",
+            "29605",
+            "29606",
+            "36060",
+            "36059",
+            "40476",
+            "40464",
+            "40467",
+            "40474",
+            "40479",
+            "40478",
+            "40465",
+            "37398",
+            "37400",
+            "37404",
+            "37403",
+            "37402",
+            "37395",
+            "37401",
+            "37397",
+            "38609",
+            "38608",
+            "38607",
+            "41197",
+            "41207"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "fantastic-four-whatever-happened",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fatal-attractions",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "franklin-richards-one-shots",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "gang-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "generations",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "groot-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "guardians-of-the-galaxy-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroes-reborn-2021",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroic-age-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-full",
+          "sharedCount": 54,
+          "sharedIds": [
+            "25182",
+            "25183",
+            "25184",
+            "25185",
+            "25186",
+            "25187",
+            "25188",
+            "29597",
+            "32548",
+            "29599",
+            "29600",
+            "29601",
+            "29602",
+            "29603",
+            "29604",
+            "29605",
+            "29606",
+            "36060",
+            "36059",
+            "37399",
+            "38796",
+            "38795",
+            "38797",
+            "40471",
+            "40476",
+            "40464",
+            "40467",
+            "40474",
+            "40479",
+            "40478",
+            "40465",
+            "37398",
+            "37400",
+            "37404",
+            "37403",
+            "37402",
+            "37395",
+            "37401",
+            "37397",
+            "38609",
+            "38608",
+            "38607",
+            "41197",
+            "41207",
+            "41206",
+            "41204",
+            "41201",
+            "41200",
+            "41203",
+            "41199",
+            "41202",
+            "41198",
+            "41208",
+            "41205"
+          ],
+          "relationship": "candidate-subset"
+        },
+        {
+          "orderId": "hickman-minimal",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "history-of-the-marvel-universe-2019",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hope-summers-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "house-of-m",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "house-of-m-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hunt-for-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hunt-for-xavier",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "immortal-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "immortal-thor-all-weather",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "imperial",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "incredible-hulk-age-of-monsters",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinite-destinies",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-countdown-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-reading-order",
+          "sharedCount": 12,
+          "sharedIds": [
+            "29597",
+            "37399",
+            "38796",
+            "38795",
+            "38797",
+            "37402",
+            "37395",
+            "37401",
+            "37397",
+            "38609",
+            "38608",
+            "38607"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "inhumans-vs-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-fist-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-2020",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-stark-roxxon-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "jed-mackay-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-dawn-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-destiny-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-fall-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-house-of-x-powers-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-reign-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kravens-last-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kree-skrull-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "last-annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "loki-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-1602",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-2099",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-black-panther",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-captain-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-spider-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-adventures-the-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-fresh-start-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-01",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-02",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-03",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-04",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-05",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-06",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-07",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-08",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-09",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-10",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-11",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-12",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-13",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-14",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-15",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-16",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-17",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-18",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-19",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-20",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-21",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-22",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-23",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-24",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-25",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-26",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-27",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-28",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-29",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-30",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-31",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-32",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-33",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-34",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-35",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-36",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-37",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-38",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-39",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-40",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-41",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-42",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-43",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-44",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-45",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-46",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-47",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-48",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-49",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-50",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-51",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-52",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-53",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-54",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-55",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-56",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-57",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-58",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-59",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-60",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-61",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-62",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-63",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-64",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-65",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-66",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-67",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-68",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-69",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-70",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-71",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-72",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-73",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-74",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-75",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-76",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-77",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-78",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-rising",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-super-hero-adventures",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-super-heroes-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-universe-guardians-of-the-galaxy-infinite-comic",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-what-if",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-zombies-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-1994",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-best-phoenix-comics",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "maximum-security",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mc2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-agatha-all-along",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-ant-man-2015",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-avengers-age-of-ultron-2015",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-avengers-infinity-war-endgame",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-black-panther-2018",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-brave-new-world",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-civil-war-2016",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-the-first-avenger-2011",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-the-winter-soldier-2014",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-marvel-2019",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-daredevil-born-again",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-deadpool-and-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-doctor-strange-2016",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-eternals",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-fantastic-four-first-steps",
+          "sharedCount": 5,
+          "sharedIds": [
+            "25182",
+            "25183",
+            "25184",
+            "25185",
+            "25186"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "mcu-prep-guardians-of-the-galaxy",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-2-2010",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-2008",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-3-2013",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-moon-knight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-ms-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-shang-chi-and-the-legend-of-the-ten-rings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-she-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-spider-man-brand-new-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-the-avengers-2012",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-the-incredible-hulk-2008",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-2011",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-ragnarok-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-the-dark-world-2013",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thunderbolts",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-visionquest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mephisto-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "messiah-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "midnight-massacre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-straight-out-of-brooklyn",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "minimum-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "modern-x-men-fast-track",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "monsters-unleashed",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-girl-and-devil-dinosaur",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-fist-of-khonshu",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-kamala-khan-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-new-mutant",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "muir-island-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mutant-massacre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mys-tech-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "namor-sub-mariner-reading-order",
+          "sharedCount": 1,
+          "sharedIds": [
+            "25182"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "nebula-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "necrosha",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-ultimate-universe",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-ultimate-universe-trades",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nick-fury-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nightcrawler-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nova-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "one-world-under-doom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "operation-galactic-storm",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "operation-zero-tolerance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "original-clone-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phalanx-covenant",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phalanx-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phoenix-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "planet-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "power-pack-pack-attack-and-team-ups",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "professor-x-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "punisher-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "realm-of-kings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "reckoning-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "reed-richards-and-sue-storms-wedding",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "revolutionary-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rise-of-the-midnight-sons",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "road-to-secret-empire",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rocket-raccoon-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "runaways-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sabretooth-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "scarlet-witch-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "scarlet-witch-last-door",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "second-clone-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "second-coming",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-empire-event",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-invasion-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-wars-2015-event-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-wars-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "setup-to-modern-timeline",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shadow-king-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shadowland",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shang-chi-master-of-kung-fu-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-dark-reign-prelude",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silent-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silk-cindy-moon-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-reading-order",
+          "sharedCount": 4,
+          "sharedIds": [
+            "29603",
+            "29604",
+            "29605",
+            "29606"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "sins-of-sinister",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-geddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-gwen-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-island",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-2099-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-far-from-home",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-identity-crisis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-no-way-home",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-the-other",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-verse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spidey",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "star-lord-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "storm-earths-mightiest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-imperative",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-8-deaths-of-spider-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-death-of-ms-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-defenders-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-maker-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-night-gwen-stacy-died",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-unbeatable-squirrel-girl",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-vision-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-the-mighty-avenger",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thunderbolts-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "time-and-time-again",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-marvel-intro",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venomverse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wandavision",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "war-of-kings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "white-tiger-ava-ayala",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "winter-soldier-bucky-barnes-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-goes-to-hell",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "world-war-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "world-war-hulk-aftersmash",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wraith-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-23-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-cutioners-song",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-force-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-manhunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-age-of-revelation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-age-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-battle-of-the-atom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-curse-of-the-mutants",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-divided-we-stand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-extermination",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-manifest-destiny",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-nation-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-regenesis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-schism",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-trial-of-jean-grey",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-utopia",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-of-swords",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-termination",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-tinction-agenda",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "xmen-claremont-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "xmen-silver-age",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "young-avengers-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        }
+      ],
+      "reportDigest": "77ee910cc0ce7b705e8acb0ceaaccc571954e36efb385c256db3974247d74ce3"
+    },
+    "decisions": [
+      {
+        "orderId": "namor-sub-mariner-reading-order",
+        "sharedCount": 1,
+        "sharedIds": [
+          "25182"
+        ],
+        "relationship": "partial",
+        "proposedDecision": "retain-both",
+        "proposedReason": null,
+        "proposedRationale": null,
+        "decision": "approved",
+        "reviewer": "raymond-nassar",
+        "authorityType": "human",
+        "authorityIdentity": "raymond-nassar",
+        "rationale": "Owner answer relayed by the coordinator on 2026-12-02: \"c_overlap=partial\". Fantastic Four (1998) #570 stays in both lists.",
+        "reviewedAt": "2026-12-03T03:17:38Z"
+      }
+    ],
+    "dispositions": [
+      {
+        "orderId": "namor-sub-mariner-reading-order",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "25182"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "human",
+        "authority": "raymond-nassar",
+        "reviewedAt": "2026-12-03T03:17:38Z",
+        "rationale": "Owner answer relayed by the coordinator on 2026-12-02: \"c_overlap=partial\". Fantastic Four (1998) #570 stays in both lists.",
+        "ledgerDigest": "66cd86c6c3cb78cf141fa58cf17b0e4b01c48c9cf81dea467fec967fe48eb21d",
+        "reportDigest": "77ee910cc0ce7b705e8acb0ceaaccc571954e36efb385c256db3974247d74ce3"
+      }
+    ],
+    "approvalDigest": "69b44ce996d6d6d5962a71925d1f7bcde56036cb147226f7491fd83cd227a1d5"
+  }
+}
