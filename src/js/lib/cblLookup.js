@@ -1,15 +1,11 @@
-import { cblCandidateIdentity, decodeCblSource } from './cblImport.js';
+import { cblCandidateIdentity, cblSearchQuery, decodeCblSource } from './cblImport.js';
+
+export { cblSearchQuery } from './cblImport.js';
 
 const LOCK = 'recap-cbl-lookup';
 const MAX_QUERIES = 100;
 const MAX_CANDIDATES = 2_000;
 const MAX_PER_POSITION = 8;
-
-export function cblSearchQuery(series, year) {
-  // The service rejects punctuation such as parentheses and apostrophes; A+X needs its plus.
-  const words = series.replace(/[^\p{L}\p{N}\s&+-]/gu, ' ').replace(/\s+/g, ' ').trim();
-  return `${words} ${year}`;
-}
 
 function lookupGroups(draft) {
   const { rows } = decodeCblSource(draft.rawText);

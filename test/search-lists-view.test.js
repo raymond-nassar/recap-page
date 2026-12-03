@@ -322,10 +322,19 @@ test('Comics is looked up once per query: on first opening the scope or on Enter
   await h.view.update('hulk');
   assert.equal(h.nodes.comics.section.hidden, true, 'a new query hides the last query’s comics');
   h.view.submit();
-  assert.deepEqual(h.lookups.at(-1), { query: 'hulk', reveal: true });
+  assert.deepEqual(h.lookups.at(-1), { query: 'hulk', reveal: false }, 'Top lists comics last, so Enter there must not scroll to them (#1712)');
   h.comicStatus('failed', 'hulk');
   h.view.submit();
   assert.equal(h.lookups.length, 3, 'a failed lookup can be tried again');
+});
+
+test('Enter in Comics still scrolls to the comics it looks up', async () => {
+  const h = harness();
+  await h.view.update('thor');
+  h.view.setScope('comics');
+  h.comicStatus('failed', 'thor');
+  h.view.submit();
+  assert.deepEqual(h.lookups.at(-1), { query: 'thor', reveal: true });
 });
 
 test('offline, the local scopes still work and Comics says it needs a connection without a request', async () => {
