@@ -114,11 +114,22 @@ export function beforeKrakoaPointerEntry(entry) {
   return entry.id === 'hickman-x-men' ? descriptionRevisions.undoEntry(entry) : entry;
 }
 
+const youngReadersDescriptionIds = new Set(JSON.parse(readFileSync(
+  new URL('../../scripts/data/young-readers-description-revision.json', import.meta.url), 'utf8',
+)).entries.map(({ id }) => id));
+
+// The completed young readers copy joined after every recorded relationship review.
+export function beforeYoungReadersDescriptionEntry(entry) {
+  return youngReadersDescriptionIds.has(entry.id) ? descriptionRevisions.undoEntry(entry) : entry;
+}
+
 export function descriptionManifestAtReview(manifest, vectors, expectedDigest) {
   // Some reviews saw the earlier copy revisions but predate the Setup guide's new sentence.
-  const beforePointer = { ...manifest, lists: manifest.lists.map(beforeKrakoaPointerEntry) };
+  const beforeYoungReaders = { ...manifest, lists: manifest.lists.map(beforeYoungReadersDescriptionEntry) };
+  const beforePointer = { ...beforeYoungReaders, lists: beforeYoungReaders.lists.map(beforeKrakoaPointerEntry) };
   return [
     manifest,
+    beforeYoungReaders,
     beforePointer,
     { ...beforePointer, lists: beforePointer.lists.map(beforeSetupGuideDescriptionEntry) },
     descriptionRevisions.undoManifest(manifest),

@@ -222,7 +222,7 @@ const readRecord = (file) => JSON.parse(readFileSync(new URL(`../data/${file}`, 
 export const descriptionRevisions = createDescriptionRevisions(
   readRecord('description-revisions.json'), readRecord('chapter-description-revisions.json'),
   [readRecord('modern-event-description-revision.json'), readRecord('setup-guide-description-revision.json'),
-    readRecord('krakoa-description-revision.json')],
+    readRecord('krakoa-description-revision.json'), readRecord('young-readers-description-revision.json')],
 );
 
 export function describeDescriptionRevision({ id, file, before, after, support, sources = [] }, payload) {

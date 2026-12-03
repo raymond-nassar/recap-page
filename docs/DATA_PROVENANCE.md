@@ -3451,6 +3451,16 @@ cover addresses. No comic image, provider description or source prose is stored,
 or read.marvel.com page was requested. `sourceLicense` stays null. No name or description says a
 comic is on Marvel Unlimited. Saved reading data, backups and existing lists are unchanged.
 
+[Issue 1711](https://github.com/raymond-nassar/recap-page/issues/1711) completes the one-sentence
+descriptions of eight of these lists at the owner's request: Marvel Rising, the four Marvel Action
+lists, the Guardians Infinite Comic, Fantastic Four and Power Pack, and Thor: The Mighty Avenger.
+Each keeps its original opening sentence and adds its writers and artists, taken from the published
+issue credits, and how a young reader can start. The
+[copy revision](../scripts/data/young-readers-description-revision.json) binds the exact before and
+after copy and each payload's unchanged comic data. Signed packets, mappings and review records keep
+their original bytes, and historical checks reverse only these copy changes. Comic identities,
+order and saved reading progress are unchanged; existing descriptions remain personal saved values.
+
 ## Owner-requested MC2 and Second Clone Saga
 
 The owner requested [MC2 in Issue 1085](https://github.com/raymond-nassar/recap-page/issues/1085)

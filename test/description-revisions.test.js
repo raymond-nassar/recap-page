@@ -52,6 +52,22 @@ test('the committed description revision record is sealed and matches published 
   }
 });
 
+test('the short young readers cards keep their opening and show the completed copy everywhere', async () => {
+  const record = await json('scripts/data/young-readers-description-revision.json');
+  const [manifest, catalog] = await Promise.all([json('src/data/curated-lists.json'), json('src/data/catalog.json')]);
+  assert.equal(record.entries.length, 8);
+  for (const edit of record.entries) {
+    assert.ok(edit.after.startsWith(`${edit.before} `), `${edit.id}: opening sentence kept`);
+    const source = await text(`src/data/${edit.file}`);
+    const { description, ...rest } = JSON.parse(source);
+    assert.equal(description, edit.after, `${edit.id}: preview and import payload`);
+    assert.equal(digestCanonicalJson(rest), edit.nonDescriptionSha256, `${edit.id}: only the copy changed`);
+    assert.equal(manifest.lists.find((item) => item.id === edit.id).description, edit.after, `${edit.id}: manifest`);
+    assert.equal(catalog.lists.find((item) => item.id === edit.id).description, edit.after, `${edit.id}: card`);
+    assert.equal(JSON.parse(descriptionRevisions.undoPayloadText(edit.file, source)).description, edit.before);
+  }
+});
+
 test('Setup to Modern Timeline shows the approved story copy and replays its exact prior data', async () => {
   const id = 'setup-to-modern-timeline';
   const file = 'setup_to_modern_timeline.json';
