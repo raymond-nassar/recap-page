@@ -213,6 +213,31 @@ test('the iOS 27 evidence dispatch is off by default and replaces the newest tes
   }
 });
 
+test('the iOS 27 evidence class stops starting launches in time to record inside its step', () => {
+  const swift = readFileSync(new URL('../packaging/ios/RecapPageUITests/IOS27EvidenceUITests.swift', import.meta.url), 'utf8').replace(/\r\n/g, '\n');
+  const constant = (name) => Number(swift.match(new RegExp(`static let ${name}: TimeInterval = (\\d+)`))?.[1]);
+  const [probeWait, reserve, budget] = ['probeWait', 'launchReserve', 'budget'].map(constant);
+  // Run 47059889029's slowest iOS 27 launch took 82.5 s to settle its probe.
+  assert.ok(probeWait > 82.5 && probeWait <= 120, `probe wait ${probeWait}`);
+  assert.equal((swift.match(/timeout: Self\.probeWait/g) || []).length, 2, 'both probe waits use the constant');
+  // Every other wait is a literal; the reserve covers both probe waits plus the most any section holds.
+  const sections = swift.split(/\n {4}private func /).filter((body) => /^record[A-Z]/.test(body));
+  assert.equal(sections.length, 4);
+  const literal = (body) => [...body.matchAll(/timeout: (\d+)\)/g)].reduce((sum, m) => sum + Number(m[1]), 0);
+  const most = Math.max(...sections.map(literal));
+  assert.ok(reserve >= 2 * probeWait + most, `reserve ${reserve} < ${2 * probeWait + most}`);
+  // The only launch goes through the budget check, and every caller has to handle its refusal.
+  assert.equal((swift.match(/\.launch\(\)/g) || []).length, 1);
+  assert.match(swift, /\) throws -> XCUIApplication \{\n {8}let elapsed = Date\(\)\.timeIntervalSince\(startedAt\)\n {8}guard elapsed \+ Self\.launchReserve <= Self\.budget else \{/);
+  assert.equal((swift.match(/(?<!try|func) launch\(/g) || []).length, 0, 'every launch call is tried');
+  assert.equal((swift.match(/try launch\(/g) || []).length, 5);
+  // Twenty minutes of the 45 minute step stay for xcodebuild and the audits, which take no timeout.
+  for (const name of ['newest', 'ipad']) {
+    const minutes = Number(jobSource(name).match(/- name: Record iOS 27 evidence[^\n]*\n[^\n]*\n {8}timeout-minutes: (\d+)/)[1]);
+    assert.ok(budget + 20 * 60 <= minutes * 60, `${name}: budget ${budget} s in a ${minutes} minute step`);
+  }
+});
+
 test('the fault-disabled restore mutation is opt-in and requires the done-row failure', async () => {
   assert.match(workflow,
     /prove_journal_fault_disabled:\n {8}description: Prove interrupted restore rejects a completed restore without the injected fault\n {8}required: false\n {8}type: boolean\n {8}default: false/);

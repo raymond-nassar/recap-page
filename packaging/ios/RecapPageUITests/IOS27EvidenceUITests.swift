@@ -25,6 +25,19 @@ final class IOS27EvidenceUITests: XCTestCase {
         XCUIElement.ElementType.textField, .textView, .searchField, .secureTextField,
     ].map(\.rawValue)
 
+    // In the complete UI logs of run 47059889029 on iOS 27, launch to a settled probe took a median
+    // 15.8 s and at most 82.5 s over 71 iPhone launches, and at most 27.2 s over 30 iPad launches.
+    private static let probeWait: TimeInterval = 120
+    // At least what one launch can wait: both probe waits plus the most element waiting any one
+    // section holds, 65 seconds in the Modern Timeline section.
+    private static let launchReserve: TimeInterval = 320
+    // About 19 launches take a few minutes at the measured pace. A launch starts only if its reserve
+    // fits in the budget, so the summary record is written inside the workflow's 45 minute step, with
+    // 20 minutes left for xcodebuild to start and finish and for the audits, which take no timeout;
+    // launches the budget refuses are recorded as skipped.
+    private static let budget: TimeInterval = 1500
+    private var startedAt = Date()
+
     override func setUpWithError() throws {
         continueAfterFailure = true
     }
@@ -33,18 +46,21 @@ final class IOS27EvidenceUITests: XCTestCase {
         guard ProcessInfo.processInfo.environment["RECAP_IOS27_EVIDENCE"] == "1" else {
             throw XCTSkip("Runs only from a hand-started iOS 27 evidence dispatch")
         }
+        startedAt = Date()
         // Each section records its own error, so one that cannot finish still leaves the others' evidence.
-        let outcomes: [String: String] = [
-            "home-counter": section("home-counter", recordHomeCounter),
-            "modern-timeline": section("modern-timeline", recordModernTimelineTargets),
-            "keyboard": section("keyboard", recordKeyboardDismissal),
-            "read-sheet-audit": section("read-sheet-audit", recordReadSheetAudit),
-        ]
+        // The single-launch sections go first so a spent budget can cost only repeated taps.
+        var outcomes: [String: String] = [:]
+        outcomes["home-counter"] = section("home-counter", recordHomeCounter)
+        outcomes["read-sheet-audit"] = section("read-sheet-audit", recordReadSheetAudit)
+        outcomes["modern-timeline"] = section("modern-timeline", recordModernTimelineTargets)
+        outcomes["keyboard"] = section("keyboard", recordKeyboardDismissal)
         let environment = ProcessInfo.processInfo.environment
         try record("ios27-evidence", [
             "device": environment["SIMULATOR_DEVICE_NAME"] ?? UIDevice.current.model,
             "runtime": environment["SIMULATOR_RUNTIME_VERSION"] ?? UIDevice.current.systemVersion,
             "sections": outcomes,
+            "elapsedSeconds": Int(Date().timeIntervalSince(startedAt)),
+            "budgetSeconds": Int(Self.budget),
         ])
     }
 
@@ -63,7 +79,7 @@ final class IOS27EvidenceUITests: XCTestCase {
     // MARK: Finding 1, the Home read counter
 
     private func recordHomeCounter() throws {
-        let app = launch(route: "all")
+        let app = try launch(route: "all")
         defer { app.terminate() }
         _ = try probeResult(of: app)
         let webView = app.webViews.firstMatch
@@ -99,7 +115,7 @@ final class IOS27EvidenceUITests: XCTestCase {
         func tile(in app: XCUIApplication) -> XCUIElement {
             explore(in: app).links.matching(NSPredicate(format: "label BEGINSWITH %@", prefix)).firstMatch
         }
-        let app = launch(emptyHomeTest: true)
+        let app = try launch(emptyHomeTest: true)
         _ = try probeResult(of: app)
         let link = tile(in: app)
         guard link.waitForExistence(timeout: 30) else {
@@ -132,9 +148,9 @@ final class IOS27EvidenceUITests: XCTestCase {
         var taps: [[String: Any]] = []
         for target in targets.prefix(8) {
             var entry: [String: Any] = ["target": target.name]
-            let app = launch(emptyHomeTest: true)
-            defer { app.terminate() }
             do {
+                let app = try launch(emptyHomeTest: true)
+                defer { app.terminate() }
                 _ = try probeResult(of: app)
                 let link = tile(in: app)
                 guard link.waitForExistence(timeout: 30) else {
@@ -176,9 +192,9 @@ final class IOS27EvidenceUITests: XCTestCase {
         for field in cases {
             for method in ["toolbar-done", "return", "tap-outside", "hide-key"] {
                 var entry: [String: Any] = ["route": field.route, "method": method]
-                let app = launch(route: field.route)
-                defer { app.terminate() }
                 do {
+                    let app = try launch(route: field.route)
+                    defer { app.terminate() }
                     _ = try probeResult(of: app)
                     let control = field.route == "search"
                         ? app.searchFields[field.label].firstMatch
@@ -244,7 +260,7 @@ final class IOS27EvidenceUITests: XCTestCase {
     // MARK: Finding 4, the Read sheet's unnamed audit finding
 
     private func recordReadSheetAudit() throws {
-        let app = launch(readHandoffTest: true)
+        let app = try launch(readHandoffTest: true)
         defer { app.terminate() }
         _ = try probeResult(of: app)
         let openRead = app.buttons["Open Read test"]
@@ -322,7 +338,11 @@ final class IOS27EvidenceUITests: XCTestCase {
         route: String = "home",
         readHandoffTest: Bool = false,
         emptyHomeTest: Bool = false
-    ) -> XCUIApplication {
+    ) throws -> XCUIApplication {
+        let elapsed = Date().timeIntervalSince(startedAt)
+        guard elapsed + Self.launchReserve <= Self.budget else {
+            throw EvidenceError(description: "skipped: the time budget was spent after \(Int(elapsed)) s")
+        }
         let app = XCUIApplication()
         app.launchArguments = [
             "-UIPreferredContentSizeCategoryName", category.rawValue,
@@ -348,11 +368,11 @@ final class IOS27EvidenceUITests: XCTestCase {
 
     private func probeResult(of app: XCUIApplication) throws -> [String: Any] {
         let element = app.staticTexts["recap-probe-result"]
-        guard element.waitForExistence(timeout: 240) else {
+        guard element.waitForExistence(timeout: Self.probeWait) else {
             throw EvidenceError(description: "the layout probe did not appear")
         }
         let settled = XCTNSPredicateExpectation(predicate: NSPredicate(format: "label != %@", "pending"), object: element)
-        guard XCTWaiter.wait(for: [settled], timeout: 240) == .completed else {
+        guard XCTWaiter.wait(for: [settled], timeout: Self.probeWait) == .completed else {
             throw EvidenceError(description: "the layout probe did not finish")
         }
         let label = element.label
