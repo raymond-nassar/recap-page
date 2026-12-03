@@ -344,7 +344,9 @@ export function createSearchListsView({
       announce(OFFLINE_LINE);
       return;
     }
-    if (!comicsHere() || comic.phase === 'failed' || comic.phase === 'cancelled') comics.lookup(q, { reveal: true });
+    // Only Comics scrolls to its results (#1712). Top lists comics last, so at 390x844 the reveal
+    // scrolled 1,051 px past every list and series and left the focused box 865 px above the screen.
+    if (!comicsHere() || comic.phase === 'failed' || comic.phase === 'cancelled') comics.lookup(q, { reveal: scope === 'comics' });
   }
 
   // A Browse tile for a local scope: press the scope and hand the reader the box.

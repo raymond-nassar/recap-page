@@ -11515,13 +11515,10 @@ const SCENARIOS = [
       await page.waitForSelector('#search-results .comic-choice');
       await page.waitForFunction(() => document.querySelector('#search-count').textContent.startsWith('Top results'));
       const lookedUp = await state();
-      const reveal = await page.evaluate(() => {
-        const row = document.querySelector('#search-results .comic-choice').getBoundingClientRect();
-        return { inView: row.top >= 0 && row.bottom <= innerHeight, focus: document.activeElement?.id };
-      });
-      t.check('Enter looks comics up once, shows at most three beside the lists in Top and leaves focus in the box',
+      const reveal = await page.evaluate(() => ({ scrollY, focus: document.activeElement?.id }));
+      t.check('Enter looks comics up once, shows at most three beside the lists in Top, leaves the page in place and focus in the box',
         await comicRequests() === requestsBefore + 1 && lookedUp.comics && lookedUp.shownComics > 0 && lookedUp.shownComics <= 3
-          && lookedUp.listRows === 3 && reveal.inView && reveal.focus === 'search-q', JSON.stringify({ lookedUp, reveal }));
+          && lookedUp.listRows === 3 && reveal.scrollY === 0 && reveal.focus === 'search-q', JSON.stringify({ lookedUp, reveal }));
 
       await page.evaluate(() => {
         const box = document.querySelector('#search-results input[type="checkbox"]');
@@ -11555,6 +11552,31 @@ const SCENARIOS = [
       await new Promise((resolve) => setTimeout(resolve, 300));
       t.check('opening Comics for a new query looks it up once, and Enter afterwards does not repeat it',
         await comicRequests() === requestsNewQuery + 1, String(await comicRequests() - requestsNewQuery));
+
+      // #1712: on a phone with the keyboard open, Enter in Top scrolled past every list to the comics,
+      // last on the page, and left the focused box off screen. Comics alone still brings them up.
+      await page.setViewport({ width: 390, height: 450 });
+      const phoneEnter = async (scope, text) => {
+        await click(page, `#search-scopes [data-scope="${scope}"]`);
+        await type(text);
+        await page.evaluate(() => window.scrollTo(0, 0));
+        await page.focus('#search-q');
+        await page.keyboard.press('Enter');
+        await page.waitForFunction(() => [...document.querySelectorAll('#search-results .comic-choice')].some((row) => row.checkVisibility()));
+        await new Promise((resolve) => setTimeout(resolve, 300));
+        return page.evaluate(() => {
+          const box = document.querySelector('#search-q').getBoundingClientRect();
+          const row = document.querySelector('#search-results .comic-choice').getBoundingClientRect();
+          return { scrollY, box: box.top >= 0 && box.bottom <= innerHeight, comic: row.top >= 0 && row.top < innerHeight,
+            focus: document.activeElement?.id };
+        });
+      };
+      const phoneTop = await phoneEnter('top', 'Fixture Event phone top');
+      const phoneComics = await phoneEnter('comics', 'Fixture Event phone comics');
+      t.check('on a phone, Enter in Top keeps the page and the focused box where they were, and Comics still shows its results',
+        phoneTop.scrollY === 0 && phoneTop.box && phoneTop.focus === 'search-q' && phoneComics.comic,
+        JSON.stringify({ phoneTop, phoneComics }));
+      await page.setViewport({ width: 1280, height: 900 });
 
       await click(page, '#search-scopes [data-scope="top"]');
       await type('');
