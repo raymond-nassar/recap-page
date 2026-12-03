@@ -6,6 +6,16 @@
     static java.util.ArrayList readerBrowsers(android.content.pm.PackageManager);
     static android.content.pm.ResolveInfo defaultReaderBrowser(android.content.pm.PackageManager, java.util.ArrayList);
 }
+
+# The release test APK leaves out every library the app already ships and loads it from the app instead.
+# CI rehearsal 47004227608 crashed before its first test because R8 had removed androidx.tracing.Trace,
+# which AndroidJUnitRunner calls at startup, along with 58 other library classes the tests reach. The
+# candidate inspection now fails when the test APK names a class the shrunk app does not define.
+-keep class androidx.tracing.** { *; }
+-keep class androidx.concurrent.futures.** { *; }
+-keep class kotlin.** { *; }
+-keep class kotlinx.coroutines.** { *; }
+-keep interface com.google.common.util.concurrent.ListenableFuture { *; }
 
 # Keep line numbers so a Play crash report maps to the source line through the mapping the bundle carries.
 -keepattributes SourceFile,LineNumberTable

@@ -957,6 +957,67 @@ export function assertBundleMapping(files, minified) {
   requireValue(typeof minified === 'boolean' && mappings.length === (minified ? 1 : 0),
     minified ? 'minified AAB must carry exactly one R8 mapping' : 'unminified AAB must not carry an R8 mapping');
 }
+// Class names a JAR defines, read from its central directory alone. Bounded and ZIP64-free, since the
+// only inputs are the SDK platform JARs: android.jar for API 36 holds 14,996 entries.
+export function jarClassNames(zip, maxEntries = 32768) {
+  requireValue(Buffer.isBuffer(zip) && zip.length >= 22, 'platform JAR is not a ZIP archive');
+  let end = -1;
+  for (let at = zip.length - 22; at >= Math.max(0, zip.length - 65557); at -= 1) {
+    if (zip.readUInt32LE(at) === 0x06054b50) { end = at; break; }
+  }
+  requireValue(end >= 0, 'platform JAR has no central directory');
+  const count = zip.readUInt16LE(end + 10);
+  const size = zip.readUInt32LE(end + 12);
+  const start = zip.readUInt32LE(end + 16);
+  requireValue(count > 0 && count < 0xffff && count <= maxEntries && start + size === end,
+    'platform JAR central directory is out of bounds');
+  const names = new Set();
+  let at = start;
+  for (let index = 0; index < count; index += 1) {
+    requireValue(at + 46 <= end && zip.readUInt32LE(at) === 0x02014b50, 'platform JAR central entry is malformed');
+    const length = zip.readUInt16LE(at + 28);
+    const next = at + 46 + length + zip.readUInt16LE(at + 30) + zip.readUInt16LE(at + 32);
+    requireValue(next <= end, 'platform JAR central entry is out of bounds');
+    const name = zip.subarray(at + 46, at + 46 + length).toString('utf8');
+    if (name.endsWith('.class')) names.add(name.slice(0, -6).replaceAll('/', '.'));
+    at = next;
+  }
+  requireValue(at === end, 'platform JAR central directory size mismatch');
+  return names;
+}
+// Hamcrest's bean matchers name java.beans, which no Android release has ever shipped. The tests never
+// call those matchers and ART resolves a class only on first use, so the debug harness has always run
+// with these three unresolved. Exact names, so any new unresolved class still fails.
+const HARNESS_NEVER_LOADED = new Set(['java.beans.BeanInfo', 'java.beans.Introspector', 'java.beans.PropertyDescriptor']);
+const PRIMITIVE = /^(?:boolean|byte|char|short|int|long|float|double|void)$/;
+// The release test APK leaves out every library on the app's runtime classpath and loads it from the
+// app (#1672). Rehearsal 47004227608 crashed before its first test because R8 had removed
+// androidx.tracing.Trace and 58 more such classes, so every class the harness names must be defined
+// by the harness, by the app as shipped, or by the platform.
+export function assertHarnessResolves(harnessDex, appDex, platformClasses) {
+  requireValue(platformClasses instanceof Set && platformClasses.size > 0, 'platform classes are missing');
+  const read = (dex, label) => {
+    const defined = new Set();
+    const referenced = new Set();
+    for (const line of dex.split(/\r?\n/)) {
+      const row = dexRow(line);
+      if (!row || row[1] !== 'C') continue;
+      requireValue(['d', 'r'].includes(row[2]), `${label} DEX row has an unexpected status`);
+      const name = row[6].replace(/(?:\[\])+$/, '');
+      if (PRIMITIVE.test(name)) continue;
+      requireValue(/^[\w$-]+(?:\.[\w$-]+)*$/.test(name), `${label} DEX class name is malformed`);
+      (row[2] === 'd' ? defined : referenced).add(name);
+    }
+    requireValue(defined.size > 0, `${label} DEX defines no classes`);
+    return { defined, referenced };
+  };
+  const harness = read(harnessDex, 'release harness');
+  const app = read(appDex, 'base APK');
+  const unresolved = [...harness.referenced].filter((name) => !harness.defined.has(name) && !app.defined.has(name)
+    && !platformClasses.has(name) && !HARNESS_NEVER_LOADED.has(name)).sort();
+  requireValue(unresolved.length === 0, `release harness names ${unresolved.length} classes the app and platform `
+    + `do not define: ${unresolved.slice(0, 8).join(', ')}`);
+}
 export function assertPlayServicesManifest(receipt, expected) {
   exactKeys(receipt, ['verified', 'playServices']);
   requireValue(receipt.verified === true && typeof expected === 'boolean' && receipt.playServices === expected,
@@ -1016,6 +1077,7 @@ async function inspectPackages(work, root) {
   requireValue(proof !== signer.sha256, 'bundle and disposable install signer roles must differ');
   let baseCount = 0;
   let baseManifestPath;
+  let baseDex;
   const splitManifestPaths = [];
   for (const [index, split] of splits.entries()) {
     const path = join(work, 'apks', split.name);
@@ -1062,6 +1124,7 @@ async function inspectPackages(work, root) {
       const dex = execute(sdkTool('apkanalyzer'), ['dex', 'packages', '--defined-only',
         ...(minified ? ['--proguard-mappings', mapping] : []), path], { env: cleanEnv() }, 'BASE_APK_DEX');
       verifyDexDefinitions(dex, { playServices, mapped: minified });
+      baseDex = execute(sdkTool('apkanalyzer'), ['dex', 'packages', '--defined-only', path], { env: cleanEnv() }, 'BASE_APK_DEX_RAW');
     } else {
       assertCodeFreeConfig(contents.files);
     }
@@ -1071,6 +1134,15 @@ async function inspectPackages(work, root) {
     join(work, 'resources.txt'), join(work, 'splits0.xml'), ...splitManifestPaths);
   const harness = join(work, 'release-test.apk');
   requireValue(apkCertificate(harness, 'RELEASE_HARNESS_SIGNATURE') === proof, 'release harness and derived split signers must match');
+  const compileSdk = [...build.matchAll(/^ +compileSdk (\d+)\r?$/gm)].map((match) => match[1]);
+  requireValue(compileSdk.length === 1, 'Android source must set compileSdk once');
+  const platform = join(process.env.ANDROID_HOME, 'platforms', `android-${compileSdk[0]}`);
+  const platformClasses = new Set();
+  for (const jar of ['android.jar', 'optional/android.test.base.jar', 'optional/android.test.mock.jar', 'optional/android.test.runner.jar']) {
+    for (const name of jarClassNames(await readFile(join(platform, ...jar.split('/'))))) platformClasses.add(name);
+  }
+  assertHarnessResolves(execute(sdkTool('apkanalyzer'), ['dex', 'packages', harness], { env: cleanEnv() }, 'RELEASE_HARNESS_DEX'),
+    baseDex, platformClasses);
   const harnessXml = join(work, 'harness.xml');
   await writeFile(harnessXml, execute(sdkTool('apkanalyzer'), ['manifest', 'print', harness], { env: cleanEnv() }, 'RELEASE_HARNESS_MANIFEST_DUMP'));
   java('RELEASE_HARNESS_MANIFEST', 'manifest', harnessXml, `${OFFICIAL_ID}.test`, String(version.versionCode), version.versionName, 'test', 'publishing');

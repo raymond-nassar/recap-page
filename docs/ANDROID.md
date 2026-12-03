@@ -341,8 +341,14 @@ minified test APK. The AAB then carries its own mapping at
 ([Play Console Help](https://support.google.com/googleplay/android-developer/answer/9848633), read on
 2026-12-02), so the packet, seal and publisher carry nothing extra. Inspection requires exactly one
 mapping entry when the release build type minifies and none when it does not, and reads the base
-APK's DEX definitions through that mapping before applying the same inventory rules. The owner
-approved Google Play services auth and its transitive runtime libraries for Android Google Drive
+APK's DEX definitions through that mapping before applying the same inventory rules. The release
+test APK leaves out every library the app already ships and loads it from the app, so
+`proguard-rules.pro` also keeps `androidx.tracing`, `androidx.concurrent.futures`, the Kotlin
+standard library, `kotlinx.coroutines` and Guava's `ListenableFuture`. Without them the first
+rehearsal crashed before its first test (run 47004227608). Inspection now fails if the release test
+APK names a class that it, the shrunk base APK and the compile SDK's platform JARs all leave
+undefined, apart from three `java.beans` classes that Hamcrest names and the tests never load.
+The owner approved Google Play services auth and its transitive runtime libraries for Android Google Drive
 sign-in (#810); the library ships even when Google Drive is off.
 
 The derived base APK's asset inventory also mirrors Play's baseline-profile packaging.

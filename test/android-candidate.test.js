@@ -367,6 +367,52 @@ test('R8 output is checked through its mapping only when the release source mini
   assert.throws(() => assertBundleMapping([...files, { name: R8_MAPPING_ENTRY }], false), /must not carry/);
 });
 
+test('the release harness must find every class it names in itself, the shrunk app or the platform (#1672)', async () => {
+  const { assertHarnessResolves, jarClassNames } = await import('../scripts/android-candidate.mjs');
+  const row = (status, name) => `C ${status} 0\t0\t0\t${name}`;
+  const harness = [row('d', 'androidx.test.runner.AndroidJUnitRunner'), row('r', 'androidx.tracing.Trace'),
+    row('r', 'android.app.Instrumentation'), row('r', 'a.b'), row('r', 'int[]'), row('r', 'kotlin.Unit[][]'),
+    row('r', 'androidx.test.runner.AndroidJUnitRunner[]'), row('r', 'java.beans.Introspector'),
+    row('d', 'androidx.test.internal.runner.package-info'),
+    'M r 0\t0\t0\tandroidx.tracing.Trace void beginSection(java.lang.String)'].join('\n');
+  const platform = new Set(['android.app.Instrumentation']);
+  const app = (...names) => names.map((name) => row('d', name)).join('\n');
+  assert.doesNotThrow(() => assertHarnessResolves(harness, app('androidx.tracing.Trace', 'a.b', 'kotlin.Unit'), platform));
+  // Rehearsal 47004227608: R8 removed androidx.tracing.Trace from the app and the runner crashed at startup.
+  assert.throws(() => assertHarnessResolves(harness, app('a.b', 'kotlin.Unit'), platform),
+    /names 1 classes the app and platform do not define: androidx\.tracing\.Trace$/);
+  assert.throws(() => assertHarnessResolves(harness, app('androidx.tracing.Trace', 'a.b'), platform), /kotlin\.Unit$/);
+  assert.throws(() => assertHarnessResolves(`${harness}\n${row('r', 'java.beans.XMLEncoder')}`,
+    app('androidx.tracing.Trace', 'a.b', 'kotlin.Unit'), platform), /java\.beans\.XMLEncoder$/);
+  assert.throws(() => assertHarnessResolves(harness, app('androidx.tracing.Trace', 'a.b', 'kotlin.Unit'), new Set()),
+    /platform classes are missing/);
+  assert.throws(() => assertHarnessResolves(harness, '', platform), /base APK DEX defines no classes/);
+  assert.throws(() => assertHarnessResolves(`${harness}\n${row('x', 'a.c')}`, app('a.b'), platform), /unexpected status/);
+  assert.throws(() => assertHarnessResolves(`${harness}\n${row('r', 'a b')}`, app('a.b'), platform), /malformed/);
+
+  const entry = (name) => {
+    const bytes = Buffer.from(name);
+    const header = Buffer.alloc(46);
+    header.writeUInt32LE(0x02014b50, 0);
+    header.writeUInt16LE(bytes.length, 28);
+    return Buffer.concat([header, bytes]);
+  };
+  const jar = (names, count = names.length) => {
+    const directory = Buffer.concat(names.map(entry));
+    const end = Buffer.alloc(22);
+    end.writeUInt32LE(0x06054b50, 0);
+    end.writeUInt16LE(count, 10);
+    end.writeUInt32LE(directory.length, 12);
+    end.writeUInt32LE(4, 16);
+    return Buffer.concat([Buffer.alloc(4), directory, end]);
+  };
+  assert.deepEqual([...jarClassNames(jar(['android/', 'android/app/Instrumentation.class', 'android/R$id.class']))],
+    ['android.app.Instrumentation', 'android.R$id']);
+  assert.throws(() => jarClassNames(jar(['a.class', 'b.class'], 3)), /malformed|out of bounds|size mismatch/);
+  assert.throws(() => jarClassNames(jar(['a.class', 'b.class']), 1), /out of bounds/);
+  assert.throws(() => jarClassNames(Buffer.alloc(30)), /no central directory/);
+});
+
 test('actual asset bytes, source hashes, fixed origin and exact inventory are checked', async () => {
   const mainClass = `${PROTOTYPE_ID}.MainActivity`;
   const nestedClass = `${mainClass}$Chrome`;
