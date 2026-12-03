@@ -1,0 +1,171 @@
+{
+  "id": "deadpool-blood-bond",
+  "name": "Deadpool: Blood Bond",
+  "description": "Wade starts a mercenary agency run by Taskmaster while a new villain, Death Grip, hunts him down.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1701",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:35:01.346Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 5,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 114906,
+      "title": "Deadpool (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/114906/deadpool_2024_1",
+      "seriesId": 39284,
+      "seriesName": "Deadpool (2024 - Present)",
+      "onSale": "2024-04-03T00:00:00+0000",
+      "mu": "2024-03-20T00:00:00+0000",
+      "digitalId": 66116,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/6601d3468731f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Roge Antonio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Cody Ziglar",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 114907,
+      "title": "Deadpool (2024) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/114907/deadpool_2024_2",
+      "seriesId": 39284,
+      "seriesName": "Deadpool (2024 - Present)",
+      "onSale": "2024-05-08T00:00:00+0000",
+      "mu": "2024-04-24T00:00:00+0000",
+      "digitalId": 66601,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/663006575f28b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roge Antonio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Cody Ziglar",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 114908,
+      "title": "Deadpool (2024) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/114908/deadpool_2024_3",
+      "seriesId": 39284,
+      "seriesName": "Deadpool (2024 - Present)",
+      "onSale": "2024-06-12T00:00:00+0000",
+      "mu": "2024-05-29T00:00:00+0000",
+      "digitalId": 67009,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/66634e4ce8db6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roge Antonio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Cody Ziglar",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 114909,
+      "title": "Deadpool (2024) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/114909/deadpool_2024_4",
+      "seriesId": 39284,
+      "seriesName": "Deadpool (2024 - Present)",
+      "onSale": "2024-07-03T00:00:00+0000",
+      "mu": "2024-06-25T00:00:00+0000",
+      "digitalId": 67837,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/03/6679754b3e006",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roge Antonio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Cody Ziglar",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 114910,
+      "title": "Deadpool (2024) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/114910/deadpool_2024_5",
+      "seriesId": 39284,
+      "seriesName": "Deadpool (2024 - Present)",
+      "onSale": "2024-08-21T00:00:00+0000",
+      "mu": "2024-08-21T00:00:00+0000",
+      "digitalId": 67972,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/66bb7187d9306",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrea DI Vito",
+          "role": "cover artist"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Cody Ziglar",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "issue": 1711,
+  "entries": [
+    {
+      "id": "marvel-rising",
+      "file": "marvel_rising.json",
+      "before": "Ms. Marvel, Squirrel Girl and a crew of other young heroes team up in a five-issue 2019 series.",
+      "after": "The sorceress Morgan le Fay sends her knights to turn a whole city into her own Camelot. Ms. Marvel and Squirrel Girl team up with Spider-Man, Inferno and Daisy Johnson to stop her.",
+      "support": "Replaces the short young readers card copy at the owner's request with a story description that names no creators. The 5 issue identities, their order and saved progress are unchanged.",
+      "sources": [],
+      "nonDescriptionSha256": "a15b19ef76fdc7fea558827eb89c3fb36a90508901273e07bd396609f63ec228"
+    },
+    {
+      "id": "marvel-action-avengers",
+      "file": "marvel_action_avengers.json",
+      "before": "All-ages Avengers adventures from 2018 to 2020, written for newer readers.",
+      "after": "Iron Man, Captain America, Captain Marvel, Black Panther, Black Widow and Thor assemble as the Avengers. Their first fight is against Madame Masque and the U-Foes.",
+      "support": "Replaces the short young readers card copy at the owner's request with a story description that names no creators. The 11 issue identities, their order and saved progress are unchanged.",
+      "sources": [],
+      "nonDescriptionSha256": "18f8960213f2f778527a503417e1f62a3dd8497177a6c7a8b0516179fc317cba"
+    },
+    {
+      "id": "marvel-action-spider-man",
+      "file": "marvel_action_spider_man.json",
+      "before": "All-ages Spider-Man adventures from 2018 and 2019, written for newer readers.",
+      "after": "New York suddenly has three Spider-heroes. Peter Parker, Miles Morales and Gwen Stacy form an unlikely team, juggling homework and a Daily Bugle internship while the Black Cat makes trouble.",
+      "support": "Replaces the short young readers card copy at the owner's request with a story description that names no creators. The 12 issue identities, their order and saved progress are unchanged.",
+      "sources": [],
+      "nonDescriptionSha256": "3a9a6fa9fba816ab619ced0dc0e3f2eec66ba0c88e24cecb865b7fe6b23c442e"
+    },
+    {
+      "id": "marvel-action-black-panther",
+      "file": "marvel_action_black_panther.json",
+      "before": "T'Challa protects Wakanda in a six-issue all-ages series from 2019.",
+      "after": "Strange storms batter Wakanda, and King T'Challa and his genius sister Shuri race to find who is behind them. Later, T'Challa swaps places with one of his own people and uncovers a secret plot to sell Wakanda's vibranium.",
+      "support": "Replaces the short young readers card copy at the owner's request with a story description that names no creators. The 6 issue identities, their order and saved progress are unchanged.",
+      "sources": [],
+      "nonDescriptionSha256": "4c0b2d00023cdf8bbe9ac064b05130255bdf2d37393c62a06a6decc08b7238ef"
+    },
+    {
+      "id": "marvel-action-captain-marvel",
+      "file": "marvel_action_captain_marvel.json",
+      "before": "Carol Danvers stars in a six-issue all-ages series from 2019 and 2020.",
+      "after": "Cat-like aliens called Flerkens are overrunning New York. Captain Marvel teams up with Spider-Woman and her own Flerken, Chewie, to find out who sent them.",
+      "support": "Replaces the short young readers card copy at the owner's request with a story description that names no creators. The 6 issue identities, their order and saved progress are unchanged.",
+      "sources": [],
+      "nonDescriptionSha256": "16a8bee6635431e06ca8d63544182aa1e1ee23c14851a086e68f2d4cd9f8b6a4"
+    },
+    {
+      "id": "marvel-universe-guardians-of-the-galaxy-infinite-comic",
+      "file": "marvel_universe_guardians_of_the_galaxy_infinite_comic.json",
+      "before": "Star-Lord, Gamora, Rocket, Groot and Drax in a seven-chapter digital comic from 2015 and 2016.",
+      "after": "Star-Lord, Gamora, Rocket, Groot and Drax have their hands full in this all-ages digital comic. The trouble starts on their own ship, when something unfriendly turns up inside one of Rocket's storage vials.",
+      "support": "Replaces the short young readers card copy at the owner's request with a story description that names no creators. The 7 issue identities, their order and saved progress are unchanged.",
+      "sources": [],
+      "nonDescriptionSha256": "70bbd627b2f57d091f048e20508b20728731fe592cf5e6bd9603e6137da58bc6"
+    },
+    {
+      "id": "fantastic-four-and-power-pack",
+      "file": "fantastic_four_and_power_pack.json",
+      "before": "The Power Pack siblings meet the Fantastic Four in a four-issue all-ages team-up from 2007.",
+      "after": "Franklin Richards runs away from home with his friend Jack Power, and both families race to find them. Kraven the Hunter and Doctor Doom are on the boys' trail too.",
+      "support": "Replaces the short young readers card copy at the owner's request with a story description that names no creators. The 4 issue identities, their order and saved progress are unchanged.",
+      "sources": [],
+      "nonDescriptionSha256": "a8dde7447f3fd7c1a6c5c5631f131f9a5f48bcdb3ba75ac9a1db189bd282391c"
+    },
+    {
+      "id": "thor-the-mighty-avenger",
+      "file": "thor_the_mighty_avenger.json",
+      "before": "An eight-issue 2010 series about Thor's time on Earth and his romance with Jane Foster, written to be read on its own.",
+      "after": "Thor turns up in a small Oklahoma town with no memory of why he is there. Museum worker Jane Foster helps him find out, and their friendship grows into romance.",
+      "support": "Replaces the short young readers card copy at the owner's request with a story description that names no creators. The 8 issue identities, their order and saved progress are unchanged.",
+      "sources": [],
+      "nonDescriptionSha256": "eef1e7d34801c068945a560aaab04932f00d9114de1c1051e4ad01c1d2d4324c"
+    }
+  ],
+  "sha256": "3ddf1656f6d4a07b117b26c8ba3b5b0c6a4650b7fe815f0e486843714c8e812c"
+}

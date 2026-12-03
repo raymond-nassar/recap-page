@@ -143,6 +143,7 @@ test('batch two preserves the approved queue, exact substitutions, and catalog c
       'necrosha',
       'realm-of-kings',
       'fall-of-the-hulks',
+      'fantastic-four-hickman',
       'siege-dark-reign-prelude',
       'dark-reign-before-siege',
       'siege-tie-ins',

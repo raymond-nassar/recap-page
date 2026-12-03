@@ -1,0 +1,183 @@
+{
+  "id": "doctor-strange-life",
+  "name": "Doctor Strange: The Life of Doctor Strange",
+  "description": "Stephen is back from the dead and hunts a ghostly assassin who is targeting Clea.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1696",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:25:35.179Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 5,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 105848,
+      "title": "Doctor Strange (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/105848/doctor_strange_2023_1",
+      "seriesId": 36592,
+      "seriesName": "Doctor Strange (2023 - Present)",
+      "onSale": "2023-03-22T00:00:00+0000",
+      "mu": "2023-02-14T10:22:00+0000",
+      "digitalId": 61970,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/640905fe13486",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Andy Macdonald",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pasqual Ferry",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105849,
+      "title": "Doctor Strange (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/105849/doctor_strange_2023_2",
+      "seriesId": 36592,
+      "seriesName": "Doctor Strange (2023 - Present)",
+      "onSale": "2023-04-26T00:00:00+0000",
+      "mu": "2023-04-06T15:33:00+0000",
+      "digitalId": 62193,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/0/03/645111b8a3654",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pasqual Ferry",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105850,
+      "title": "Doctor Strange (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/105850/doctor_strange_2023_3",
+      "seriesId": 36592,
+      "seriesName": "Doctor Strange (2023 - Present)",
+      "onSale": "2023-05-31T00:00:00+0000",
+      "mu": "2023-05-09T18:42:00+0000",
+      "digitalId": 62500,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/a0/646e7774d7466",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Pasqual Ferry",
+          "role": "cover artist"
+        },
+        {
+          "name": "T Tokitokoro",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Amy Chu",
+          "role": "writer"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105851,
+      "title": "Doctor Strange (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/105851/doctor_strange_2023_4",
+      "seriesId": 36592,
+      "seriesName": "Doctor Strange (2023 - Present)",
+      "onSale": "2023-06-14T00:00:00+0000",
+      "mu": "2023-06-02T10:08:00+0000",
+      "digitalId": 62759,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/70/6487369bc6907",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Macdonald",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105852,
+      "title": "Doctor Strange (2023) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/105852/doctor_strange_2023_5",
+      "seriesId": 36592,
+      "seriesName": "Doctor Strange (2023 - Present)",
+      "onSale": "2023-07-05T00:00:00+0000",
+      "mu": "2023-06-16T11:44:00+0000",
+      "digitalId": 62984,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/6494a8aa88535",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pasqual Ferry",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

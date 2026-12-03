@@ -1,0 +1,198 @@
+{
+  "id": "captain-america-stand",
+  "name": "Captain America: Stand",
+  "description": "Hidden forces work to stop Steve Rogers from ever changing the world.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1692",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:25:35.179Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 110358,
+      "title": "Captain America (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/110358/captain_america_2023_1",
+      "seriesId": 37724,
+      "seriesName": "Captain America (2023 - Present)",
+      "onSale": "2023-09-20T00:00:00+0000",
+      "mu": "2023-09-07T10:30:00+0000",
+      "digitalId": 63650,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/652990a1219cc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jesus Saiz",
+          "role": "penciler"
+        },
+        {
+          "name": "J. Michael Straczynski",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110359,
+      "title": "Captain America (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/110359/captain_america_2023_2",
+      "seriesId": 37724,
+      "seriesName": "Captain America (2023 - Present)",
+      "onSale": "2023-10-25T00:00:00+0000",
+      "mu": "2023-10-05T09:48:00+0000",
+      "digitalId": 63811,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/a0/654bb16aaa5af",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jesus Saiz",
+          "role": "penciler"
+        },
+        {
+          "name": "J. Michael Straczynski",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110360,
+      "title": "Captain America (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/110360/captain_america_2023_3",
+      "seriesId": 37724,
+      "seriesName": "Captain America (2023 - Present)",
+      "onSale": "2023-11-29T00:00:00+0000",
+      "mu": "2023-11-28T00:00:00+0000",
+      "digitalId": 64081,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/6553ccd5d35f0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lan Medina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jesus Saiz",
+          "role": "penciler"
+        },
+        {
+          "name": "J. Michael Straczynski",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110361,
+      "title": "Captain America (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/110361/captain_america_2023_4",
+      "seriesId": 37724,
+      "seriesName": "Captain America (2023 - Present)",
+      "onSale": "2023-12-13T00:00:00+0000",
+      "mu": "2023-11-29T00:00:00+0000",
+      "digitalId": 64303,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/6596e2826bdab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lan Medina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jesus Saiz",
+          "role": "penciler"
+        },
+        {
+          "name": "J. Michael Straczynski",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110362,
+      "title": "Captain America (2023) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/110362/captain_america_2023_5",
+      "seriesId": 37724,
+      "seriesName": "Captain America (2023 - Present)",
+      "onSale": "2024-01-03T00:00:00+0000",
+      "mu": "2023-12-08T00:00:00+0000",
+      "digitalId": 64495,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/6596e17418d8a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lan Medina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "J. Michael Straczynski",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110363,
+      "title": "Captain America (2023) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/110363/captain_america_2023_6",
+      "seriesId": 37724,
+      "seriesName": "Captain America (2023 - Present)",
+      "onSale": "2024-02-07T00:00:00+0000",
+      "mu": "2024-01-25T00:00:00+0000",
+      "digitalId": 64779,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/65b7d7b5d14f1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lan Medina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "J. Michael Straczynski",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

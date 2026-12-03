@@ -13,6 +13,7 @@ import {
   sourcePositionsForPacket,
 } from '../scripts/lib/cbh-inventory.mjs';
 import { preparePublishedCbhGapDelta } from '../scripts/lib/cbh-gap-delta.mjs';
+import { creatorNameLayer, descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
 import {
   beforeWolverineCorrectionIssueIds, readPreSuccessorWolverinePublication, readPublishedWolverineSuccessor,
   readPublishedWolverineV2, wolverineGapResolutions, wolverineIssue1257Resolutions,
@@ -40,6 +41,9 @@ const priorReport = JSON.parse(show(prior.files.report));
 const priorPayloadText = show(prior.files.payload).replace(/\r\n/g, '\n');
 const sha256 = (text) => createHash('sha256').update(text.replace(/\r\n/g, '\n')).digest('hex');
 const readSuccessorJson = (file) => JSON.parse(readPublishedWolverineSuccessor(file));
+// A published manifest holds the copy #1715 later replaced, and the merge works on today's copy.
+const withLatestCopy = (manifest) => ({ ...manifest,
+  lists: manifest.lists.map((entry) => (entry.id === id ? descriptionRevisions.afterEntry(entry) : entry)) });
 
 // Every source position of a packet, keyed by position, as the reader sees it: a row with its
 // exact comic, a repeat pointing at one, an exclusion, or a gap.
@@ -290,8 +294,8 @@ test('the published Wolverine successor binds its own reviews without changing t
   assert.deepEqual(sourceCountsForPacket(nextPacket), wolverineSuccessorLedger.sourceCounts);
   assert.deepEqual(beforeFirstInstallmentManifest(beforeLaterModernTimelineManifest(manifest)),
     JSON.parse(readPreSuccessorWolverinePublication('src/data/curated-lists.json')));
-  assert.deepEqual(mergePublishedWolverineCorrection(manifest, manifestEntryForMapping(nextMapping),
-    nextPacket.insertionAnchor), manifest);
+  assert.deepEqual(mergePublishedWolverineCorrection(withLatestCopy(manifest), manifestEntryForMapping(nextMapping),
+    nextPacket.insertionAnchor), withLatestCopy(manifest));
 
   const { reportDigest, ...completeBody } = JSON.parse(completeText);
   const { approvalDigest, ...dispositions } = JSON.parse(dispositionText);
@@ -336,8 +340,8 @@ test('the separate Wolverine v2 plan reproduces the two-slot checklist and paylo
     packet: nextPacket, mapping: nextMapping, report: active, currentLibraryDigest: active.libraryDigest, peerMappings,
     expectedOrderIds: active.comparisons.map(({ orderId }) => orderId),
   }));
-  assert.deepEqual(mergePublishedWolverineCorrection(manifest, manifestEntryForMapping(nextMapping),
-    nextPacket.insertionAnchor), manifest);
+  assert.deepEqual(mergePublishedWolverineCorrection(withLatestCopy(manifest), manifestEntryForMapping(nextMapping),
+    nextPacket.insertionAnchor), withLatestCopy(manifest));
   assert.deepEqual(manifest.lists.find((entry) => entry.id === id),
     readSuccessorJson('src/data/curated-lists.json').lists.find((entry) => entry.id === id));
   const projected = await preparePublishedCbhGapDelta({
@@ -388,7 +392,7 @@ test('issue 1257 changes only its ten approved Wolverine slots from the publishe
   assert.equal(v3Plan.planDigest, '42c36a6548b2dc6be6c0ce095c7566c776c1c1fcd9038a0b579e66e899e0ab39');
   assert.equal(sha256(previousText), v3Plan.payloadSha256);
   assert.equal(sha256(previousChecklist), v3Plan.checklistSha256);
-  assert.equal(sha256(payloadText), '30ee0af23c6aecda300b3d8b08a025ec8b4709cd52a29fb67693e8e965f3bf8f');
+  assert.equal(sha256(creatorNameLayer.undoPayloadText(prior.files.payload, payloadText)), '30ee0af23c6aecda300b3d8b08a025ec8b4709cd52a29fb67693e8e965f3bf8f');
   assert.equal(sha256(checklistText), '66bf7dea6397320f8c933d2dff73ee6805a1f623c246cb1f21ef07aeaedcd98d');
   const previous = JSON.parse(previousText);
   const current = JSON.parse(payloadText);
