@@ -3457,9 +3457,16 @@ lists, the Guardians Infinite Comic, Fantastic Four and Power Pack, and Thor: Th
 Each now describes the story that opens the list, without naming its creators or giving away big
 twists, in owner-approved wording checked against the published issue listings. The
 [copy revision](../scripts/data/young-readers-description-revision.json) binds the exact before and
-after copy and each payload's unchanged comic data. Signed packets, mappings and review records keep
-their original bytes, and historical checks reverse only these copy changes. Comic identities,
-order and saved reading progress are unchanged; existing descriptions remain personal saved values.
+after copy and each payload's unchanged comic data. The same Issue gives seven longer lists story
+descriptions without creator names: Franklin Richards One-Shots, Marvel Adventures: The Avengers,
+Marvel Super Hero Adventures, Moon Girl and Devil Dinosaur, Power Pack: Pack Attack! and Team-Ups,
+Spidey, and The Unbeatable Squirrel Girl. Their revisions are in the
+[description revisions](../scripts/data/description-revisions.json), and the
+[superseded-description record](../scripts/data/superseded-description-revisions.json) keeps the
+earlier revised wording each one replaced. Signed packets, mappings and review records keep their
+original bytes, and historical checks reverse only the copy changes those three records hold.
+Comic identities, order and saved reading progress are unchanged; existing descriptions remain
+personal saved values.
 
 ## Owner-requested MC2 and Second Clone Saga
 
