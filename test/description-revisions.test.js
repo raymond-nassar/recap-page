@@ -72,6 +72,27 @@ test('the short young readers cards show their story copy everywhere and name no
   }
 });
 
+// The owner approved story copy for the other seven young readers lists on #1711 too.
+const OTHER_YOUNG_READERS = [
+  'franklin-richards-one-shots', 'marvel-adventures-the-avengers', 'spidey', 'moon-girl-and-devil-dinosaur',
+  'the-unbeatable-squirrel-girl', 'power-pack-pack-attack-and-team-ups', 'marvel-super-hero-adventures',
+];
+const OTHER_YOUNG_READERS_CREATORS = /Sumerak|Eliopoulos|Thompson|Bradshaw|Fisch|Tobin|Montclare|Reeder|North|Henderson|Gurihiru|Parker, Jeff|Jeff Parker|Sommariva|Fridolfs|Van Lente|Mighty Marvel|placeholder|\bwrit|\bdraws\b|artist/i;
+
+test('the other young readers cards show their story copy everywhere and name no creators', async () => {
+  const [record, manifest, catalog] = await Promise.all([
+    json('scripts/data/description-revisions.json'), json('src/data/curated-lists.json'), json('src/data/catalog.json'),
+  ]);
+  for (const id of OTHER_YOUNG_READERS) {
+    const edit = record.entries.find((entry) => entry.id === id);
+    assert.doesNotMatch(edit.after, OTHER_YOUNG_READERS_CREATORS, `${id}: names no creator`);
+    const { description } = JSON.parse(await text(`src/data/${edit.file}`));
+    assert.equal(description, edit.after, `${id}: preview and import payload`);
+    assert.equal(manifest.lists.find((item) => item.id === id).description, edit.after, `${id}: manifest`);
+    assert.equal(catalog.lists.find((item) => item.id === id).description, edit.after, `${id}: card`);
+  }
+});
+
 test('Setup to Modern Timeline shows the approved story copy and replays its exact prior data', async () => {
   const id = 'setup-to-modern-timeline';
   const file = 'setup_to_modern_timeline.json';

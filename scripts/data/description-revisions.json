@@ -542,8 +542,8 @@
       "id": "franklin-richards-one-shots",
       "file": "franklin_richards_one_shots.json",
       "before": "Fifteen short, gag-filled one-shots about Reed and Sue Richards' young son Franklin and his robot babysitter H.E.R.B.I.E., published from 2005 to 2009. Each stands alone, so any of them makes an easy first comic.",
-      "after": "When Reed and Sue's young son Franklin gets into trouble, his robot babysitter is never far behind in these gag-filled specials. The stories from 2005 to 2009 stand alone, written mostly by Marc Sumerak with Chris Eliopoulos among the creators. They suit young readers, with H.E.R.B.I.E. along for every mishap.",
-      "support": "Payload holds 15 one-shots from 2005 to 2009 with Sumerak credited as writer on most and Eliopoulos credited on art and as writer of School's Out; the gag-filled tone, the robot babysitter and the standalone note come from the current description.",
+      "after": "Franklin Richards, young son of Mister Fantastic and the Invisible Woman, keeps sneaking into his dad's lab, and things never go to plan. His patient robot babysitter, H.E.R.B.I.E., is always one step behind the mess in these funny stand-alone specials.",
+      "support": "Issue 1711: the owner asked that these descriptions name no creators and describe the story instead. Franklin raiding Reed's lab, with H.E.R.B.I.E. as his robot caretaker, is the set-up of the one-shots; each special is self-contained and many are holiday or season themed.",
       "sources": [],
       "nonDescriptionSha256": "ffa951e8549940b2fc1733f3d634c54326730bd87515be8d68dff40060364349"
     },
@@ -762,8 +762,8 @@
       "id": "marvel-adventures-the-avengers",
       "file": "marvel_adventures_the_avengers.json",
       "before": "A self-contained Avengers series from 2006 to 2009 whose lineup includes Spider-Man, Wolverine, Storm and the Hulk, in mostly single-issue adventures that assume no knowledge of the wider Marvel line.",
-      "after": "Spider-Man, Wolverine, Storm and the Hulk join Captain America and Iron Man in an all-ages Avengers lineup of self-contained adventures. The series ran from 2006 to 2009, with Jeff Parker, Ty Templeton, Marc Sumerak and Paul Tobin among its writers. Young readers need no wider knowledge to start anywhere.",
-      "support": "Payload holds #1 to 39 from 2006 to 2009 with Parker, Templeton, Sumerak and Tobin credited; the lineup and the single-issue, no-prior-knowledge note come from the current description.",
+      "after": "Captain America and Iron Man lead an all-ages Avengers team with Spider-Man, Wolverine, Storm and the Hulk. Their very first case pits them against Ultron, a robot built to take their place, and every issue brings a brand new adventure.",
+      "support": "Issue 1711: the owner asked that these descriptions name no creators and describe the story instead. Issue 1: Ultron is a computer system meant to succeed the Avengers and turns on them. The line-up is the one the current card names, and the current card already says the stories are self-contained.",
       "sources": [],
       "nonDescriptionSha256": "f708c3bf24cbe1a2f65482eea3585c3b89ed1c7f2a9eca6e3d23ca5860334b74"
     },
@@ -780,8 +780,8 @@
       "id": "marvel-super-hero-adventures",
       "file": "marvel_super_hero_adventures.json",
       "before": "Five standalone all-ages specials from 2018 and 2019, starring Captain Marvel twice, then Spider-Man, Ms. Marvel, and a shared team-up.",
-      "after": "On a first day of school and a Halloween night, Captain Marvel leads these standalone all-ages specials, joined by Spider-Man and friends. Spider-Man crosses the Spider-Verse, Ms. Marvel meets a teleporting dog, and Spider-Man, Hawkeye and Ant-Man share Webs and Arrows and Ants, Oh My! Sholly Fisch, Jeff Loveness, Daniel Kibblesmith and Jim McCann are among the writers.",
-      "support": "Payload holds 5 one-shots whose titles name First Day of School, Halloween Spooktacular, Across the Spider-Verse, Ms. Marvel and the Teleporting Dog and Webs and Arrows and Ants, Oh My!, credited to Fisch, Loveness, Kibblesmith and McCann; Hawkeye and Ant-Man are listed characters.",
+      "after": "On a first day of school and a Halloween night, Captain Marvel leads these standalone all-ages specials, joined by Spider-Man and friends. Spider-Man crosses the Spider-Verse, Ms. Marvel meets a teleporting dog, and Spider-Man, Hawkeye and Ant-Man share Webs and Arrows and Ants, Oh My!",
+      "support": "Issue 1711: the owner asked that these descriptions name no creators and describe the story instead. These are the current card's first two sentences, unchanged, since they already describe the five stories. Only the sentence naming the writers is removed.",
       "sources": [],
       "nonDescriptionSha256": "83950a1eda007ae407439521e85e46d92453492fecf3bdefac14f980aac7f3fb"
     },
@@ -984,8 +984,8 @@
       "id": "moon-girl-and-devil-dinosaur",
       "file": "moon_girl_and_devil_dinosaur.json",
       "before": "Lunella Lafayette, a nine-year-old genius, and the giant red dinosaur who becomes her partner, across the whole 47-issue series from 2015 to 2019.",
-      "after": "When a nine-year-old genius partners with a giant red dinosaur, Lunella Lafayette's lighthearted adventures begin. Moon Girl and Devil Dinosaur runs from 2015 to 2019, with Brandon Montclare, Amy Reeder and Robbie Thompson among the writers.",
-      "support": "Payload holds Moon Girl and Devil Dinosaur (2015) #1 to 47 from 2015-11 to 2019-09 with the writers and artists named credited; the nine-year-old genius and the red dinosaur come from the current description, and tones list lighthearted.",
+      "after": "Nine-year-old genius Lunella Lafayette is afraid a strange mist will change her forever. Then a giant red dinosaur crashes through time into New York, and the two become an unlikely team.",
+      "support": "Issue 1711: the owner asked that these descriptions name no creators and describe the story instead. Issue 1: Lunella fears the Terrigen Mist and her Inhuman genes; Devil Dinosaur arrives in New York through a time vortex. Her change in issue 7 is left out as a spoiler.",
       "sources": [],
       "nonDescriptionSha256": "8b6fb0fc071abc205c933c82007a394df90b32199c285ee748dbb58a7203aef5"
     },
@@ -1232,8 +1232,8 @@
       "id": "power-pack-pack-attack-and-team-ups",
       "file": "power_pack_pack_attack_and_team_ups.json",
       "before": "Four young siblings with alien-given powers in their all-ages line from 2005 to 2010: the Pack Attack! reboot, a Day One origin, a Skrull invasion, and team-ups with the X-Men, Avengers, Spider-Man, Hulk, Fantastic Four, Iron Man, Wolverine and Thor.",
-      "after": "With alien-given powers, the young Power siblings spend years teaming up with one Marvel hero after another. Marc Sumerak's Pack Attack! reboot leads to team-ups with the X-Men, Avengers, Spider-Man, Hulk, Fantastic Four and Iron Man, then Fred Van Lente's Day One origin and Skrulls Vs. Power Pack. Wolverine and Power Pack and Thor and the Warriors Four close the journey.",
-      "support": "Payload runs from Power Pack (2005) #1 credited to Sumerak with Gurihiru to Thor and the Warriors Four (2010) #4, with Day One and Skrulls Vs. Power Pack credited to Van Lente; alien-given powers and the Pack Attack! name come from the current description.",
+      "after": "Four young brothers and sisters with alien-given powers fight bad guys while keeping their secret from Mom and Dad. They team up with the X-Men, the Avengers, Spider-Man, the Hulk, the Fantastic Four and Iron Man, face the shape-changing Skrulls, and travel to Asgard to find Thor and try to save their grandmother.",
+      "support": "Issue 1711: the owner asked that these descriptions name no creators and describe the story instead. This version of the team keeps its hero work secret from its parents. The team-ups are the titles in the list; Thor and the Warriors Four is their trip to Asgard, where they seek Thor's help and the Golden Apples to save their grandmother, and whether it works is left out.",
       "sources": [],
       "nonDescriptionSha256": "af364476e7fd436abc213aefee49dad88f8347935a4b1193dcc9d4a11d5408f9"
     },
@@ -1516,8 +1516,8 @@
       "id": "spidey",
       "file": "spidey.json",
       "before": "Peter Parker's first year as Spider-Man, retold for new readers in a 2015 series with guest appearances from Iron Man and Black Panther, followed by its six-issue sequel, Spidey: School's Out.",
-      "after": "Back in Peter Parker's first year as Spider-Man, these all-ages retellings bring in Iron Man and Black Panther as guests. Robbie Thompson's Spidey is followed by Spidey: School's Out, whose entries are placeholders for now.",
-      "support": "The current description gives the first-year premise, Iron Man and Black Panther as guests, and the all-ages audience. The payload has Spidey (2015), written by Robbie Thompson, followed by placeholder entries for Spidey: School's Out. The independent fact check notes that Nick Bradshaw is credited on only part of the original series, so no whole-run art credit is claimed.",
+      "after": "In his first year as Spider-Man, high schooler Peter Parker takes on Doctor Octopus, Doctor Doom and more. Then a week at a Stark science camp turns risky when an old enemy shows up with brand new gear.",
+      "support": "Issue 1711: the owner asked that these descriptions name no creators and describe the story instead. Spidey issue 1 is Doctor Octopus and issue 4 is Doctor Doom. School's Out is Peter's week at a Stark science camp, where a returning Spider-foe has upgraded his weapons.",
       "sources": [],
       "nonDescriptionSha256": "521f2c9cfe60b8f4b4526130e82fa70a89933fc1853851e29ce9e30ad4746bfc"
     },
@@ -1579,8 +1579,8 @@
       "id": "the-unbeatable-squirrel-girl",
       "file": "the_unbeatable_squirrel_girl.json",
       "before": "Doreen Green balances computer science classes with super heroics across both 2015 volumes: an eight-issue first run, then the fifty issues that followed through 2019.",
-      "after": "Between computer science classes, Doreen Green keeps saving the day as Squirrel Girl, with Tippy-Toe at her side. The 2015 Squirrel Girl volumes carry her adventures through 2019, with Ryan North and Robbie Thompson among the writers.",
-      "support": "Payload holds 58 issues from 2015-01 to 2019-11 credited to North and Thompson as writers and Henderson, Fish and Franquiz as artists; the classes and the two-volume split come from the current description, and Tippy-Toe is a listed character.",
+      "after": "Doreen Green starts college as a computer science student, and as Squirrel Girl she still finds time to save the day. With her squirrel friend Tippy-Toe at her side, she takes on Kraven the Hunter and even Galactus.",
+      "support": "Issue 1711: the owner asked that these descriptions name no creators and describe the story instead. Volume 1: Doreen moves to Empire State University to study computer science, faces Kraven in issue 1 and Galactus in issues 2 to 4. How she beats Galactus is left out as a spoiler.",
       "sources": [],
       "nonDescriptionSha256": "4f8a691ad64ce62d14463ed625bb3c2c2dc7af1c0c2cc5e1406150d59a88b507"
     },
@@ -1981,5 +1981,5 @@
       "nonDescriptionSha256": "c587be2f71739bc15d0b9e5c201299efd0b8dd3c6bbbba9751ee2196c244861f"
     }
   ],
-  "sha256": "c781c6566c4ce7d83b3e833c1005921ea23d1fa8fa8ce12132e518cab805dd95"
+  "sha256": "855a2315e4303ec19f74d079bc1431974f34208e8185ab18ff64c1d0f5652051"
 }

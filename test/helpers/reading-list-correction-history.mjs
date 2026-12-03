@@ -118,9 +118,14 @@ const youngReadersDescriptionIds = new Set(JSON.parse(readFileSync(
   new URL('../../scripts/data/young-readers-description-revision.json', import.meta.url), 'utf8',
 )).entries.map(({ id }) => id));
 
-// The completed young readers copy joined after every recorded relationship review.
+// The other seven young readers lists already had revised copy in the main record, and every
+// relationship review saw that copy. Their #1711 story copy replaced it there, so the reviewed
+// copy is restored only from the exact current text.
 export function beforeYoungReadersDescriptionEntry(entry) {
-  return youngReadersDescriptionIds.has(entry.id) ? descriptionRevisions.undoEntry(entry) : entry;
+  if (youngReadersDescriptionIds.has(entry.id)) return descriptionRevisions.undoEntry(entry);
+  const reviewed = descriptionRevisions.supersededById.get(entry.id);
+  const revision = descriptionRevisions.entries.find(({ id }) => id === entry.id);
+  return reviewed && entry.description === revision.after ? { ...entry, description: reviewed } : entry;
 }
 
 export function descriptionManifestAtReview(manifest, vectors, expectedDigest) {

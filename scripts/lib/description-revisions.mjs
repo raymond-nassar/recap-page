@@ -101,9 +101,30 @@ export function sealChapterDescriptionRevisions({ issue, previous, current, entr
 // A copy revision is not a new source approval, so historical checks replay only its exact
 // inverse. Either recorded side is accepted, which lets the same check run before and after the
 // emitter, and anything else is unrecorded copy that must stop the check.
+export function validateSupersededDescriptionRevisions(value) {
+  const { sha256, ...record } = value;
+  assert.equal(digestCanonicalJson(record), sha256, 'Superseded description digest changed.');
+  assert.deepEqual(Object.keys(record).sort(), ['entries', 'issue', 'schemaVersion']);
+  assert.equal(record.schemaVersion, 1);
+  assert.ok(Number.isInteger(record.issue) && record.issue > 0, 'Superseded copy needs an owning Issue.');
+  assert.ok(Array.isArray(record.entries));
+  const ids = new Set();
+  for (const entry of record.entries) {
+    assert.deepEqual(Object.keys(entry).sort(), ['id', 'superseded'], `${entry.id}: unexpected superseded fields.`);
+    assert.ok(!ids.has(entry.id), `${entry.id}: duplicate superseded copy.`);
+    ids.add(entry.id);
+    assert.equal(typeof entry.superseded, 'string', `${entry.id}: superseded copy must be text.`);
+    assert.equal(entry.superseded, entry.superseded.trim(), `${entry.id}: superseded copy has edge whitespace.`);
+    assert.ok(entry.superseded.length > 0, `${entry.id}: superseded copy is empty.`);
+  }
+  return value;
+}
+
+const EMPTY_SUPERSEDED = { schemaVersion: 1, issue: 1, entries: [] };
+
 export function createDescriptionRevisions(value, chapterValue = sealChapterDescriptionRevisions({
   issue: value.issue, previous: null, current: null, entries: [],
-}), additionalValues = []) {
+}), additionalValues = [], supersededValue = { ...EMPTY_SUPERSEDED, sha256: digestCanonicalJson(EMPTY_SUPERSEDED) }) {
   const record = validateDescriptionRevisions(value);
   assert.ok(Array.isArray(additionalValues), 'Additional description revisions must be a list.');
   const records = [record, ...additionalValues.map(validateDescriptionRevisions)];
@@ -121,6 +142,18 @@ export function createDescriptionRevisions(value, chapterValue = sealChapterDesc
   const byFile = new Map(entries.map((entry) => [entry.file, entry]));
   const chapterById = new Map(chapters.entries.map((entry) => [entry.id, entry]));
   const chapterByFile = new Map(chapters.entries.map((entry) => [chapterFileFor(entry.id), entry]));
+  // A later revision can replace an entry's revised copy in place. The copy it replaced was what
+  // reviews in between saw, so the inverse still accepts it and leads back to the same original.
+  const superseded = validateSupersededDescriptionRevisions(supersededValue);
+  const supersededById = new Map(superseded.entries.map((entry) => [entry.id, entry.superseded]));
+  for (const { id, superseded: copy } of superseded.entries) {
+    const revision = byId.get(id);
+    assert.ok(revision, `${id}: superseded copy has no revision.`);
+    assert.ok(![revision.before, revision.after].includes(copy), `${id}: superseded copy is still recorded.`);
+  }
+  const isRevised = (revision, description) =>
+    description === revision.after
+    || (supersededById.has(revision.id) && supersededById.get(revision.id) === description);
 
   // Chapter copy is swapped only when it is exactly the recorded side, and only for the chapter
   // itself, never for a list whose id or file merely resembles one.
@@ -157,7 +190,7 @@ export function createDescriptionRevisions(value, chapterValue = sealChapterDesc
         assert.equal(entry[field], revision.file, `${revision.id}: description revision file changed.`);
       }
     }
-    assert.ok([revision.before, revision.after].includes(entry.description),
+    assert.ok(entry.description === revision.before || isRevised(revision, entry.description),
       `${revision.id}: unrecorded description revision copy.`);
     return revision;
   }
@@ -193,7 +226,7 @@ export function createDescriptionRevisions(value, chapterValue = sealChapterDesc
   function undoEntry(entry) {
     if (chapterById.has(entry.id)) return swapChapterEntry(entry, 'after', 'before');
     const revision = byId.get(entry.id) ?? byFile.get(entry.out ?? entry.file);
-    return revision && entry.description === revision.after ? beforeEntry(entry) : entry;
+    return revision && isRevised(revision, entry.description) ? beforeEntry(entry) : entry;
   }
 
   function redoEntry(entry) {
@@ -209,11 +242,11 @@ export function createDescriptionRevisions(value, chapterValue = sealChapterDesc
   function undoPayloadText(file, text) {
     if (chapterByFile.has(file)) return undoChapterPayloadText(file, text);
     const revision = byFile.get(file);
-    return revision && JSON.parse(text).description === revision.after ? beforePayloadText(file, text) : text;
+    return revision && isRevised(revision, JSON.parse(text).description) ? beforePayloadText(file, text) : text;
   }
 
   return {
-    record, records, entries, chapters, beforeEntry, afterEntry, beforeManifest, beforePayloadText,
+    record, records, entries, chapters, supersededById, beforeEntry, afterEntry, beforeManifest, beforePayloadText,
     undoEntry, redoEntry, undoManifest, undoPayloadText,
   };
 }
@@ -223,6 +256,7 @@ export const descriptionRevisions = createDescriptionRevisions(
   readRecord('description-revisions.json'), readRecord('chapter-description-revisions.json'),
   [readRecord('modern-event-description-revision.json'), readRecord('setup-guide-description-revision.json'),
     readRecord('krakoa-description-revision.json'), readRecord('young-readers-description-revision.json')],
+  readRecord('superseded-description-revisions.json'),
 );
 
 export function describeDescriptionRevision({ id, file, before, after, support, sources = [] }, payload) {
