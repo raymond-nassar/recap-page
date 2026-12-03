@@ -52,12 +52,16 @@ test('the committed description revision record is sealed and matches published 
   }
 });
 
-test('the short young readers cards keep their opening and show the completed copy everywhere', async () => {
+// The owner asked on #1711 for story descriptions that name no creators, so the credited writers
+// and artists of these eight lists must not return to the copy.
+const YOUNG_READERS_CREATORS = /Magruder|Mok\b|Manning|Sommariva|Fiorito|Dawson|Burnham|Ossio|Kyle Baker|Ayala|Samu\b|Florean|Maggs|Sweeney Boo|Mairghread|Van Lente|Gurihiru|Langridge|Samnee|\bwrit|\bdraws\b|artist/i;
+
+test('the short young readers cards show their story copy everywhere and name no creators', async () => {
   const record = await json('scripts/data/young-readers-description-revision.json');
   const [manifest, catalog] = await Promise.all([json('src/data/curated-lists.json'), json('src/data/catalog.json')]);
   assert.equal(record.entries.length, 8);
   for (const edit of record.entries) {
-    assert.ok(edit.after.startsWith(`${edit.before} `), `${edit.id}: opening sentence kept`);
+    assert.doesNotMatch(edit.after, YOUNG_READERS_CREATORS, `${edit.id}: names no creator`);
     const source = await text(`src/data/${edit.file}`);
     const { description, ...rest } = JSON.parse(source);
     assert.equal(description, edit.after, `${edit.id}: preview and import payload`);
