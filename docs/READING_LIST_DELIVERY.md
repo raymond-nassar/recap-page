@@ -273,5 +273,5 @@ position as a gap under the reading-list gap policy.
 One deliberate difference from the app's importer: when a file's XML is malformed anywhere, even
 after a complete Books section, the converter rejects the whole file and converts nothing. A
 browser keeps the books it read before the error. The owner chose rejection so a damaged list is
-never half converted. The Node parser is the `saxes` development dependency; nothing reaches the
-browser.
+never half converted. The Node parser is the `saxes` development dependency, with its `xmlchars`
+character tables; nothing reaches the browser.

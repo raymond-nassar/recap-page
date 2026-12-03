@@ -6819,9 +6819,9 @@
     "fp": "625387adc8d9b735",
     "head": "width: 3px; height: 60%; border-radius: 0 var(--radius-marker) var(--radius-marker) 0; background: v"
   },
-  "SECURITY.md|about-the-app|package.json:65-70|0": {
-    "anchor": "package.json:65-70",
-    "fp": "921c764d697c235c",
+  "SECURITY.md|about-the-app|package.json:65-71|0": {
+    "anchor": "package.json:65-71",
+    "fp": "f2a3962d260bc0e5",
     "head": "\"devDependencies\": {"
   },
   "SECURITY.md|in-scope|.github/workflows/ci.yml:38-39|0": {
