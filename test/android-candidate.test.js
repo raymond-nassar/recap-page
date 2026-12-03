@@ -328,6 +328,91 @@ test('Play services manifest and DEX profiles follow the selected source', async
   assert.throws(() => assertPlayServicesManifest({ verified: true }, true));
 });
 
+test('R8 output is checked through its mapping only when the release source minifies (#1672)', async () => {
+  const { releaseShrinkProfile, assertBundleMapping, R8_MAPPING_ENTRY } = await import('../scripts/android-candidate.mjs');
+  const inventory = (await readFile(new URL('../scripts/android/google-play-services-classes.txt', import.meta.url), 'utf8'))
+    .trimEnd().split(/\r?\n/);
+  const row = (kind, name) => `${kind} d 0\t0\t0\t${name}`;
+  const owner = 'androidx.core.app.NotificationCompatBuilder';
+  const mapped = [row('P', '<TOTAL>'), row('P', 'android'), row('P', 'android.app'), row('P', PROTOTYPE_ID),
+    row('C', `${PROTOTYPE_ID}.MainActivity`), row('C', 'android.app.AppComponentFactory'),
+    ...inventory.slice(0, 3).map((name) => row('C', name)), row('C', owner),
+    row('C', `${owner}$$ExternalSyntheticApiModelOutline4`),
+    row('C', 'androidx.fragment.app.SpecialEffectsController$Operation$LifecycleImpact$EnumUnboxingSharedUtility'),
+    row('M', `${owner} void androidx.core.app.NotificationCompatBuilder.build()`),
+    row('F', `${owner} ${owner} ${owner}$$InternalSyntheticLambda$1$${'a'.repeat(64)}$1.f$0`)];
+  assert.ok(inventory.includes(owner) && inventory.includes('androidx.fragment.app.SpecialEffectsController$Operation$LifecycleImpact'));
+  assert.doesNotThrow(() => verifyDexDefinitions(mapped.join('\n'), { playServices: true, mapped: true }));
+  assert.throws(() => verifyDexDefinitions(mapped.join('\n'), { playServices: true }));
+  assert.throws(() => verifyDexDefinitions(mapped.join('\n'), { playServices: false, mapped: true }), /profiles differ/);
+  for (const extra of [row('C', 'androidx.core.UnapprovedByRecap$$ExternalSyntheticLambda0'),
+    row('C', 'android.app.Activity'), row('C', `${PROTOTYPE_ID}.NativeIntegrationTest`),
+    row('M', `${owner} void androidx.core.UnapprovedByRecap.build()`), row('P', 'android.content')]) {
+    assert.throws(() => verifyDexDefinitions([...mapped, extra].join('\n'), { playServices: true, mapped: true }));
+  }
+  assert.throws(() => verifyDexDefinitions(mapped.join('\n'), { playServices: true, mapped: 'yes' }), /explicit/);
+
+  const build = (minify, resources = minify) => `android {\n    buildTypes {\n        release {\n`
+    + `            debuggable false\n            minifyEnabled ${minify}\n            shrinkResources ${resources}\n`
+    + '        }\n    }\n}\n';
+  assert.equal(releaseShrinkProfile(build(true)), true);
+  assert.equal(releaseShrinkProfile(build(false).replace(/\n/g, '\r\n')), false);
+  assert.throws(() => releaseShrinkProfile(build(true, false)), /alike/);
+  assert.throws(() => releaseShrinkProfile(build(true).replace('            shrinkResources true\n', '')), /alike/);
+  assert.throws(() => releaseShrinkProfile('android { }'), /release build type/);
+  const files = [{ name: 'base/manifest/AndroidManifest.xml' }];
+  assert.doesNotThrow(() => assertBundleMapping(files, false));
+  assert.throws(() => assertBundleMapping(files, true), /must carry exactly one/);
+  assert.doesNotThrow(() => assertBundleMapping([...files, { name: R8_MAPPING_ENTRY }], true));
+  assert.throws(() => assertBundleMapping([...files, { name: R8_MAPPING_ENTRY }], false), /must not carry/);
+});
+
+test('the release harness must find every class it names in itself, the shrunk app or the platform (#1672)', async () => {
+  const { assertHarnessResolves, jarClassNames } = await import('../scripts/android-candidate.mjs');
+  const row = (status, name) => `C ${status} 0\t0\t0\t${name}`;
+  const harness = [row('d', 'androidx.test.runner.AndroidJUnitRunner'), row('r', 'androidx.tracing.Trace'),
+    row('r', 'android.app.Instrumentation'), row('r', 'a.b'), row('r', 'int[]'), row('r', 'kotlin.Unit[][]'),
+    row('r', 'androidx.test.runner.AndroidJUnitRunner[]'), row('r', 'java.beans.Introspector'),
+    row('d', 'androidx.test.internal.runner.package-info'),
+    'M r 0\t0\t0\tandroidx.tracing.Trace void beginSection(java.lang.String)'].join('\n');
+  const platform = new Set(['android.app.Instrumentation']);
+  const app = (...names) => names.map((name) => row('d', name)).join('\n');
+  assert.doesNotThrow(() => assertHarnessResolves(harness, app('androidx.tracing.Trace', 'a.b', 'kotlin.Unit'), platform));
+  // Rehearsal 47004227608: R8 removed androidx.tracing.Trace from the app and the runner crashed at startup.
+  assert.throws(() => assertHarnessResolves(harness, app('a.b', 'kotlin.Unit'), platform),
+    /names 1 classes the app and platform do not define: androidx\.tracing\.Trace$/);
+  assert.throws(() => assertHarnessResolves(harness, app('androidx.tracing.Trace', 'a.b'), platform), /kotlin\.Unit$/);
+  assert.throws(() => assertHarnessResolves(`${harness}\n${row('r', 'java.beans.XMLEncoder')}`,
+    app('androidx.tracing.Trace', 'a.b', 'kotlin.Unit'), platform), /java\.beans\.XMLEncoder$/);
+  assert.throws(() => assertHarnessResolves(harness, app('androidx.tracing.Trace', 'a.b', 'kotlin.Unit'), new Set()),
+    /platform classes are missing/);
+  assert.throws(() => assertHarnessResolves(harness, '', platform), /base APK DEX defines no classes/);
+  assert.throws(() => assertHarnessResolves(`${harness}\n${row('x', 'a.c')}`, app('a.b'), platform), /unexpected status/);
+  assert.throws(() => assertHarnessResolves(`${harness}\n${row('r', 'a b')}`, app('a.b'), platform), /malformed/);
+
+  const entry = (name) => {
+    const bytes = Buffer.from(name);
+    const header = Buffer.alloc(46);
+    header.writeUInt32LE(0x02014b50, 0);
+    header.writeUInt16LE(bytes.length, 28);
+    return Buffer.concat([header, bytes]);
+  };
+  const jar = (names, count = names.length) => {
+    const directory = Buffer.concat(names.map(entry));
+    const end = Buffer.alloc(22);
+    end.writeUInt32LE(0x06054b50, 0);
+    end.writeUInt16LE(count, 10);
+    end.writeUInt32LE(directory.length, 12);
+    end.writeUInt32LE(4, 16);
+    return Buffer.concat([Buffer.alloc(4), directory, end]);
+  };
+  assert.deepEqual([...jarClassNames(jar(['android/', 'android/app/Instrumentation.class', 'android/R$id.class']))],
+    ['android.app.Instrumentation', 'android.R$id']);
+  assert.throws(() => jarClassNames(jar(['a.class', 'b.class'], 3)), /malformed|out of bounds|size mismatch/);
+  assert.throws(() => jarClassNames(jar(['a.class', 'b.class']), 1), /out of bounds/);
+  assert.throws(() => jarClassNames(Buffer.alloc(30)), /no central directory/);
+});
+
 test('actual asset bytes, source hashes, fixed origin and exact inventory are checked', async () => {
   const mainClass = `${PROTOTYPE_ID}.MainActivity`;
   const nestedClass = `${mainClass}$Chrome`;
@@ -785,6 +870,10 @@ test('private signing scratch is removed on child failure and refuses unknown cl
     childProcess.execFileSync = () => ' verified\n';
     syncBuiltinESMExports();
     assert.equal(execute('java', [], {}, 'AAB_MANIFEST'), 'verified');
+    // Rehearsal 47042635977 stopped at "unknown inspection stage" because these were unlisted.
+    for (const stage of ['BASE_APK_DEX_RAW', 'RELEASE_HARNESS_DEX']) {
+      assert.equal(execute('apkanalyzer', ['dex', 'packages'], {}, stage), 'verified');
+    }
   } finally {
     childProcess.execFileSync = original;
     syncBuiltinESMExports();

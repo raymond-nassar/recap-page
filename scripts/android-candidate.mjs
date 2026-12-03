@@ -37,8 +37,8 @@ const INSPECTION_STAGES = new Set([
   ...VERIFIER_STAGES, 'AAB_STRUCTURE', 'AAB_MANIFEST_DUMP', 'SPLIT_SIGNATURE',
   'SPLIT_ALIGNMENT', 'SPLIT_MANIFEST_DUMP', 'BASE_APK_BADGING', 'BASE_APK_RESOURCES_DUMP',
   'BASE_APK_BACKUP_XML_DUMP', 'BASE_APK_EXTRACTION_XML_DUMP', 'BASE_APK_NETWORK_XML_DUMP',
-  'BASE_APK_DEX', 'BASE_APK_SPLITS_XML_DUMP', 'RELEASE_HARNESS_SIGNATURE', 'RELEASE_HARNESS_MANIFEST_DUMP',
-  'PROTOTYPE_SIGNATURE', 'PROTOTYPE_HARNESS_SIGNATURE', 'PROTOTYPE_SUMMARY',
+  'BASE_APK_DEX', 'BASE_APK_DEX_RAW', 'BASE_APK_SPLITS_XML_DUMP', 'RELEASE_HARNESS_SIGNATURE',
+  'RELEASE_HARNESS_MANIFEST_DUMP', 'RELEASE_HARNESS_DEX', 'PROTOTYPE_SIGNATURE', 'PROTOTYPE_HARNESS_SIGNATURE', 'PROTOTYPE_SUMMARY',
   'PROTOTYPE_HARNESS_MANIFEST_DUMP',
 ]);
 const PUBLIC_VERIFIER_CODES = new Set([
@@ -803,10 +803,18 @@ function dexDefinitionReceipt(dex, row) {
     identifier: safe ? payload : null, identifierSha256: digest(payload),
     classCount: classes.size, classes: [...classes].sort().slice(0, 8) };
 }
-export function verifyDexDefinitions(dex, { playServices } = {}) {
+// R8 output read through its own mapping (#1672). Measured on the 5.1.0 source with R8 on: 474
+// defined classes, of which 67 are app-owned, 402 come from the pinned inventory, four are R8
+// outlines or enum-unboxing helpers named after an inventory class, and one is the
+// AppComponentFactory stub R8 defines because minimum SDK 26 predates that framework class.
+const R8_SYNTHETIC = /^(.+?)(?:\$\$(?:External|Internal)Synthetic[A-Za-z]+[\w$]*|\$EnumUnboxingSharedUtility)$/;
+const R8_FRAMEWORK_STUBS = new Set(['android.app.AppComponentFactory']);
+const r8SyntheticBase = (name) => name.match(R8_SYNTHETIC)?.[1] ?? null;
+export function verifyDexDefinitions(dex, { playServices, mapped = false } = {}) {
+  requireValue(typeof mapped === 'boolean', 'DEX mapping profile must be explicit');
   const context = { row: null };
   try {
-    checkDexDefinitions(dex, context, playServices);
+    checkDexDefinitions(dex, context, playServices, mapped);
   } catch (error) {
     if (!(error instanceof CandidateError)) throw error;
     const receipt = dexDefinitionReceipt(dex, context.row);
@@ -814,7 +822,12 @@ export function verifyDexDefinitions(dex, { playServices } = {}) {
     throw error;
   }
 }
-function checkDexDefinitions(dex, context, expectedPlayServices) {
+function checkDexDefinitions(dex, context, expectedPlayServices, mapped) {
+  const inventoryClass = (name) => playServicesClasses.has(name)
+    || (mapped && playServicesClasses.has(r8SyntheticBase(name)));
+  // Mapped member rows name a member R8 merged into another class as `OriginalClass.member`.
+  const inventoryName = (name) => inventoryClass(name) || playServicesPackages.has(name)
+    || (mapped && inventoryClass(name.replace(/\.[\w$-]*$/, '')));
   requireValue(typeof dex === 'string' && Buffer.byteLength(dex, 'utf8') <= 8 * 1024 * 1024,
     'DEX inventory exceeds the supported bound');
   for (let index = 0; index < dex.length; index += 1) {
@@ -833,7 +846,7 @@ function checkDexDefinitions(dex, context, expectedPlayServices) {
     requireValue(false, 'unexpected shipped test/runtime dependency');
   }
   const unexpectedAndroidx = lines.find((line) => [...line.matchAll(/androidx\.[\w$.-]+/g)]
-    .some(([name]) => !playServicesClasses.has(name) && !playServicesPackages.has(name)));
+    .some(([name]) => !inventoryName(name)));
   if (unexpectedAndroidx) {
     context.row = dexRow(unexpectedAndroidx);
     requireValue(false, 'unexpected shipped test/runtime dependency');
@@ -861,7 +874,9 @@ function checkDexDefinitions(dex, context, expectedPlayServices) {
       } else {
         requireValue((dexQualified(payload) && (PROTOTYPE_ID.startsWith(`${payload}.`)
           || payload === PROTOTYPE_ID || payload.startsWith(`${PROTOTYPE_ID}.`)))
-          || playServicesPackages.has(payload), 'foreign DEX package hierarchy');
+          || playServicesPackages.has(payload)
+          || (mapped && [...R8_FRAMEWORK_STUBS].some((stub) => stub.startsWith(`${payload}.`))),
+        'foreign DEX package hierarchy');
         requireValue(!packages.has(payload), 'duplicate DEX package row');
         packages.add(payload);
       }
@@ -876,7 +891,8 @@ function checkDexDefinitions(dex, context, expectedPlayServices) {
         markers.add(marker);
       } else {
         requireValue((dexQualified(payload) && payload.startsWith(`${PROTOTYPE_ID}.`))
-          || playServicesClasses.has(payload), 'foreign or malformed DEX class definition');
+          || inventoryClass(payload) || (mapped && R8_FRAMEWORK_STUBS.has(payload)),
+        'foreign or malformed DEX class definition');
         requireValue(!classes.has(payload), 'duplicate DEX class definition');
         classes.add(payload);
         if (playServicesClasses.has(payload)) sdkClasses.add(payload);
@@ -891,7 +907,8 @@ function checkDexDefinitions(dex, context, expectedPlayServices) {
   }
   requireValue(totals === 1, 'DEX aggregate root missing');
   requireValue(classes.has(`${PROTOTYPE_ID}.MainActivity`), 'exact MainActivity DEX definition missing');
-  requireValue(sdkClasses.size === 0 || sdkClasses.size === playServicesClasses.size,
+  // R8 removes the unreachable part of the inventory, so a mapped build ships a subset of it.
+  requireValue(sdkClasses.size === 0 || sdkClasses.size === playServicesClasses.size || mapped,
     'Play services DEX inventory is incomplete');
   requireValue(expectedPlayServices === undefined || (typeof expectedPlayServices === 'boolean'
     && (sdkClasses.size > 0) === expectedPlayServices), 'DEX inventory and manifest Play services profiles differ');
@@ -922,6 +939,85 @@ export function playServicesSourceProfile(build) {
   'Android source must declare the exact approved Play services dependency');
   return true;
 }
+// The release build type's shrink settings decide whether the AAB must carry R8's mapping, so a
+// bundle cannot silently drop it, nor carry one the source never asked for (#1672).
+export function releaseShrinkProfile(build) {
+  requireValue(typeof build === 'string', 'Android source build is missing');
+  const release = build.match(/^ {8}release \{\r?\n([^{}]*)^ {8}\}/m)?.[1];
+  requireValue(release !== undefined, 'Android source release build type is missing');
+  const minify = [...release.matchAll(/^ +minifyEnabled (true|false)\r?$/gm)].map((match) => match[1]);
+  const resources = [...release.matchAll(/^ +shrinkResources (true|false)\r?$/gm)].map((match) => match[1]);
+  requireValue(minify.length === 1 && resources.length === 1 && minify[0] === resources[0],
+    'Android release build must set minifyEnabled and shrinkResources once and alike');
+  return minify[0] === 'true';
+}
+export const R8_MAPPING_ENTRY = 'BUNDLE-METADATA/com.android.tools.build.obfuscation/proguard.map';
+export function assertBundleMapping(files, minified) {
+  const mappings = files.filter((file) => file.name === R8_MAPPING_ENTRY);
+  requireValue(typeof minified === 'boolean' && mappings.length === (minified ? 1 : 0),
+    minified ? 'minified AAB must carry exactly one R8 mapping' : 'unminified AAB must not carry an R8 mapping');
+}
+// Class names a JAR defines, read from its central directory alone. Bounded and ZIP64-free, since the
+// only inputs are the SDK platform JARs: android.jar for API 36 holds 14,996 entries.
+export function jarClassNames(zip, maxEntries = 32768) {
+  requireValue(Buffer.isBuffer(zip) && zip.length >= 22, 'platform JAR is not a ZIP archive');
+  let end = -1;
+  for (let at = zip.length - 22; at >= Math.max(0, zip.length - 65557); at -= 1) {
+    if (zip.readUInt32LE(at) === 0x06054b50) { end = at; break; }
+  }
+  requireValue(end >= 0, 'platform JAR has no central directory');
+  const count = zip.readUInt16LE(end + 10);
+  const size = zip.readUInt32LE(end + 12);
+  const start = zip.readUInt32LE(end + 16);
+  requireValue(count > 0 && count < 0xffff && count <= maxEntries && start + size === end,
+    'platform JAR central directory is out of bounds');
+  const names = new Set();
+  let at = start;
+  for (let index = 0; index < count; index += 1) {
+    requireValue(at + 46 <= end && zip.readUInt32LE(at) === 0x02014b50, 'platform JAR central entry is malformed');
+    const length = zip.readUInt16LE(at + 28);
+    const next = at + 46 + length + zip.readUInt16LE(at + 30) + zip.readUInt16LE(at + 32);
+    requireValue(next <= end, 'platform JAR central entry is out of bounds');
+    const name = zip.subarray(at + 46, at + 46 + length).toString('utf8');
+    if (name.endsWith('.class')) names.add(name.slice(0, -6).replaceAll('/', '.'));
+    at = next;
+  }
+  requireValue(at === end, 'platform JAR central directory size mismatch');
+  return names;
+}
+// Hamcrest's bean matchers name java.beans, which no Android release has ever shipped. The tests never
+// call those matchers and ART resolves a class only on first use, so the debug harness has always run
+// with these three unresolved. Exact names, so any new unresolved class still fails.
+const HARNESS_NEVER_LOADED = new Set(['java.beans.BeanInfo', 'java.beans.Introspector', 'java.beans.PropertyDescriptor']);
+const PRIMITIVE = /^(?:boolean|byte|char|short|int|long|float|double|void)$/;
+// The release test APK leaves out every library on the app's runtime classpath and loads it from the
+// app (#1672). Rehearsal 47004227608 crashed before its first test because R8 had removed
+// androidx.tracing.Trace and 58 more such classes, so every class the harness names must be defined
+// by the harness, by the app as shipped, or by the platform.
+export function assertHarnessResolves(harnessDex, appDex, platformClasses) {
+  requireValue(platformClasses instanceof Set && platformClasses.size > 0, 'platform classes are missing');
+  const read = (dex, label) => {
+    const defined = new Set();
+    const referenced = new Set();
+    for (const line of dex.split(/\r?\n/)) {
+      const row = dexRow(line);
+      if (!row || row[1] !== 'C') continue;
+      requireValue(['d', 'r'].includes(row[2]), `${label} DEX row has an unexpected status`);
+      const name = row[6].replace(/(?:\[\])+$/, '');
+      if (PRIMITIVE.test(name)) continue;
+      requireValue(/^[\w$-]+(?:\.[\w$-]+)*$/.test(name), `${label} DEX class name is malformed`);
+      (row[2] === 'd' ? defined : referenced).add(name);
+    }
+    requireValue(defined.size > 0, `${label} DEX defines no classes`);
+    return { defined, referenced };
+  };
+  const harness = read(harnessDex, 'release harness');
+  const app = read(appDex, 'base APK');
+  const unresolved = [...harness.referenced].filter((name) => !harness.defined.has(name) && !app.defined.has(name)
+    && !platformClasses.has(name) && !HARNESS_NEVER_LOADED.has(name)).sort();
+  requireValue(unresolved.length === 0, `release harness names ${unresolved.length} classes the app and platform `
+    + `do not define: ${unresolved.slice(0, 8).join(', ')}`);
+}
 export function assertPlayServicesManifest(receipt, expected) {
   exactKeys(receipt, ['verified', 'playServices']);
   requireValue(receipt.verified === true && typeof expected === 'boolean' && receipt.playServices === expected,
@@ -947,8 +1043,9 @@ async function inspectPackages(work, root) {
   }
   const version = await json(join(work, 'version.json'));
   const signer = await json(join(work, 'signer.json'));
-  const playServices = playServicesSourceProfile(await readFile(
-    join(root, 'packaging', 'android', 'app', 'build.gradle'), 'utf8'));
+  const build = await readFile(join(root, 'packaging', 'android', 'app', 'build.gradle'), 'utf8');
+  const playServices = playServicesSourceProfile(build);
+  const minified = releaseShrinkProfile(build);
   const bundle = join(work, 'recap-page-android.aab');
   const derivedContext = derivedSdkContext(await fileDigest(join(work, 'bundletool.jar')),
     await json(join(work, 'device-spec.json')));
@@ -956,6 +1053,9 @@ async function inspectPackages(work, root) {
   bundletool('AAB_STRUCTURE', work, 'validate', `--bundle=${bundle}`);
   const inventory = JSON.parse(java('AAB_ARCHIVE', 'archive', bundle, certificateFingerprint(signer.sha256), join(work, 'bundle')));
   noNative(inventory.files);
+  assertBundleMapping(inventory.files, minified);
+  const mapping = join(work, 'bundle', ...R8_MAPPING_ENTRY.split('/'));
+  if (minified) requireValue((await lstat(mapping)).isFile(), 'R8 mapping must be a regular file');
   const resourceDirectories = await readdir(join(root, 'packaging', 'android', 'app', 'src', 'main', 'res'), { withFileTypes: true });
   requireValue(resourceDirectories.every((entry) => entry.isDirectory() && !entry.isSymbolicLink()),
     'generated splits source resource directories must be regular');
@@ -977,6 +1077,7 @@ async function inspectPackages(work, root) {
   requireValue(proof !== signer.sha256, 'bundle and disposable install signer roles must differ');
   let baseCount = 0;
   let baseManifestPath;
+  let baseDex;
   const splitManifestPaths = [];
   for (const [index, split] of splits.entries()) {
     const path = join(work, 'apks', split.name);
@@ -1020,8 +1121,10 @@ async function inspectPackages(work, root) {
         'derived base is missing its generated splits XML resource');
       await writeFile(join(work, 'splits0.xml'), execute(sdkTool('apkanalyzer'),
         ['resources', 'xml', '--file', '/res/xml/splits0.xml', path], { env: cleanEnv() }, 'BASE_APK_SPLITS_XML_DUMP'));
-      const dex = execute(sdkTool('apkanalyzer'), ['dex', 'packages', '--defined-only', path], { env: cleanEnv() }, 'BASE_APK_DEX');
-      verifyDexDefinitions(dex, { playServices });
+      const dex = execute(sdkTool('apkanalyzer'), ['dex', 'packages', '--defined-only',
+        ...(minified ? ['--proguard-mappings', mapping] : []), path], { env: cleanEnv() }, 'BASE_APK_DEX');
+      verifyDexDefinitions(dex, { playServices, mapped: minified });
+      baseDex = execute(sdkTool('apkanalyzer'), ['dex', 'packages', '--defined-only', path], { env: cleanEnv() }, 'BASE_APK_DEX_RAW');
     } else {
       assertCodeFreeConfig(contents.files);
     }
@@ -1031,6 +1134,15 @@ async function inspectPackages(work, root) {
     join(work, 'resources.txt'), join(work, 'splits0.xml'), ...splitManifestPaths);
   const harness = join(work, 'release-test.apk');
   requireValue(apkCertificate(harness, 'RELEASE_HARNESS_SIGNATURE') === proof, 'release harness and derived split signers must match');
+  const compileSdk = [...build.matchAll(/^ +compileSdk (\d+)\r?$/gm)].map((match) => match[1]);
+  requireValue(compileSdk.length === 1, 'Android source must set compileSdk once');
+  const platform = join(process.env.ANDROID_HOME, 'platforms', `android-${compileSdk[0]}`);
+  const platformClasses = new Set();
+  for (const jar of ['android.jar', 'optional/android.test.base.jar', 'optional/android.test.mock.jar', 'optional/android.test.runner.jar']) {
+    for (const name of jarClassNames(await readFile(join(platform, ...jar.split('/'))))) platformClasses.add(name);
+  }
+  assertHarnessResolves(execute(sdkTool('apkanalyzer'), ['dex', 'packages', harness], { env: cleanEnv() }, 'RELEASE_HARNESS_DEX'),
+    baseDex, platformClasses);
   const harnessXml = join(work, 'harness.xml');
   await writeFile(harnessXml, execute(sdkTool('apkanalyzer'), ['manifest', 'print', harness], { env: cleanEnv() }, 'RELEASE_HARNESS_MANIFEST_DUMP'));
   java('RELEASE_HARNESS_MANIFEST', 'manifest', harnessXml, `${OFFICIAL_ID}.test`, String(version.versionCode), version.versionName, 'test', 'publishing');
