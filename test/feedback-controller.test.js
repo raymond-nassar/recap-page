@@ -16,6 +16,16 @@ function fixture({ live = false } = {}) {
     getAttribute(name) { return this.attributes[name] ?? null; },
     replaceChildren(...children) { this.children = children; },
   };
+  const appReport = {
+    classList: { contains: (name) => name === 'report' },
+    offsetParent: {},
+    scrolls: 0,
+    children: [],
+    parentElement: null,
+    getAttribute: () => null,
+    replaceChildren(...children) { this.children = children; },
+    scrollIntoView() { this.scrolls += 1; },
+  };
   const document = {
     defaultView: {
       MutationObserver: class {
@@ -41,9 +51,13 @@ function fixture({ live = false } = {}) {
     querySelector(selector) {
       if (selector === '#announcer') return announcer;
       if (selector === '#save-report' || selector === '#report') return pane;
+      if (selector === '#app-report') return appReport;
       return null;
     },
-    querySelectorAll: (selector) => selector === 'dialog[open]' && modal ? [modal] : [],
+    querySelectorAll: (selector) => {
+      if (selector === '.report') return [appReport];
+      return selector === 'dialog[open]' && modal ? [modal] : [];
+    },
   };
   const createElement = (tag, props = {}, children = []) => {
     const node = document.createElement(tag);
@@ -68,6 +82,7 @@ function fixture({ live = false } = {}) {
   });
   return {
     announcer,
+    appReport,
     feedback,
     pane,
     open(dialog = null) {
@@ -190,6 +205,18 @@ test('feedback speaks a non-live notice once and leaves a live notice in its own
   live.flush();
   assert.equal(live.announcer.textContent, '');
   assert.equal(live.pane.children.length, 1);
+});
+
+test('a passive notice is placed and spoken once without scrolling; the default still scrolls', () => {
+  const h = fixture();
+  const dismiss = { label: 'Dismiss', onClick() {} };
+  h.feedback.notify('#app-report', 'Undo ended.', 'warn', 'bulk-read', null, dismiss, { passive: true });
+  h.flush();
+  assert.equal(h.appReport.scrolls, 0);
+  assert.equal(h.appReport.children.length, 1);
+  assert.equal(h.announcer.textContent, 'Undo ended. Dismiss is available.');
+  h.feedback.notify('#app-report', 'Saved.', 'ok', 'other');
+  assert.equal(h.appReport.scrolls, 1);
 });
 
 test('the app controller can be imported before a document exists', async () => {

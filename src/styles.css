@@ -1778,7 +1778,12 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
 .comic-results-heading { overflow-wrap: anywhere; }
 .comic-result-tools { justify-content: space-between; }
 .comic-results { display: grid; gap: var(--space-3); }
-.comic-choice { flex-wrap: wrap; content-visibility: auto; contain-intrinsic-size: auto 80px; }
+.comic-choice { flex-wrap: wrap; }
+/* Comic search stops at 50 rows, so it renders them all. Skipped off screen, as Edge 158 did at
+   390 by 844, only 16 of 50 titles and Select boxes reached the accessibility tree before a scroll;
+   rendering all 50 cost a median 3 to 13 ms more at fourfold CPU slowdown. Series and creator lists
+   load in pages without that cap, so their rows keep the skip. */
+:where(#series-results, #creator-results) .comic-choice { content-visibility: auto; contain-intrinsic-size: auto 80px; }
 .comic-choice .result-title, .comic-choice .result-meta { overflow-wrap: anywhere; }
 .comic-choice .pill-held { max-width: 100%; white-space: normal; }
 /* Series and creator rows in Search set a name, its count and Open on one flex line that could not

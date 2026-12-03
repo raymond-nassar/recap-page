@@ -36,7 +36,7 @@ async function setup(page) {
         const id = q === 'Draft (2026) #4' ? 4 : q === 'Draft (2026) #5' ? 5 : 2093;
         const items = [{
           id, title: q === 'Middle' ? 'Matched (2026) #2' : q, issueNumber: '2',
-          ...(q === 'Fixture #2' ? { title: 'Fixture (2021) #2', seriesName: 'Fixture (2021)' } : {}),
+          ...(q === 'Fixture 2' ? { title: 'Fixture (2021) #2', seriesName: 'Fixture (2021)' } : {}),
         }];
         if (q === 'Middle') items.push({ id: 22, title: 'Alternative (2026) #2', issueNumber: '2' });
         return Promise.resolve(new Response(JSON.stringify({ items }), { headers: { 'Content-Type': 'application/json' } }));
@@ -178,7 +178,7 @@ export function importScenarios({ preparePage }) {
         await page.waitForFunction(() => JSON.parse(localStorage.getItem('mrt.import.draft.v1')).occurrences[0].applied);
         saved = await read(page);
         t.check('Find match searches title plus number, and publication starts no automatic hydration',
-          await page.evaluate(() => window.__importRequests.join() === '/v1/search/issues' && window.__importSearches.join() === 'Fixture #2')
+          await page.evaluate(() => window.__importRequests.join() === '/v1/search/issues' && window.__importSearches.join() === 'Fixture 2')
           && saved.reader.lists['from-cbl'].itemIds.join() === '2093'
           && saved.reader.lists['from-cbl'].description === 'Synthetic source sentence.');
       },

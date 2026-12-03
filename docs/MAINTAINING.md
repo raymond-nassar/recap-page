@@ -2076,3 +2076,16 @@ selections to an export or a publisher page. Update `counts.maintainerSupplied` 
 then run the generation, `--check` and focused test commands above. The existing uniqueness
 checks reject repeated comics and viewer collisions across sources. Leave historical fallback
 approval inputs intact; generation removes superseded numbers from the active module.
+
+## Check reading-list file matches
+
+For `.cbl` files, both Find match and Search for more comics use `cblSearchQuery` to remove
+punctuation the lookup service rejects. Find match sends the series and comic number; the
+batch search sends the series and year. Keep the saved source identity unchanged and require
+the existing explicit choice before adding a service result. A successful search with no
+results does not establish that the comic is absent: the service may list it under another title.
+
+Run `node --test test/import-draft.test.js test/api.test.js` and the `cbl-import-draft`,
+`cbl-import-file` and `cbl-import-late-catalog` browser owners when changing these paths.
+Matched comics already use the shared verified app-link table through their saved comic ID.
+Do not derive an app viewer number from a lookup-service ID or add an unverified link.
