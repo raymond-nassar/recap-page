@@ -268,7 +268,11 @@ as a non-Marvel publisher, a missing start year, a number that is not a plain nu
 importer reports as changed, or a title that would not read back from Markdown, stays as a comment
 holding its original `.cbl` position and fields. It is never dropped. Comments do not enter
 preparation's numbering, so source positions there count written lines only; treat each commented
-position as a gap under the reading-list gap policy.
+position as a gap under the reading-list gap policy. Written lines keep the file's own series
+names and years, which often differ from the metadata (`The Mighty Thor (1989)` where the metadata
+has `Thor (1966)`), so preparation reports such a row as unresolved in its position for an explicit
+request selection, and a comic absent from the metadata becomes a gap; the converter never renames
+or aliases a series.
 
 One deliberate difference from the app's importer: when a file's XML is malformed anywhere, even
 after a complete Books section, the converter rejects the whole file and converts nothing. A
