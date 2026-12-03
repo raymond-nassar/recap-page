@@ -11342,6 +11342,39 @@ const SCENARIOS = [
             && !form.checkVisibility()
             && form.querySelector('.comic-save-toggle').getAttribute('aria-expanded') === 'false';
         }));
+
+      await page.setViewport({ width: 390, height: 844 });
+      await query('search', 'AX Fixture');
+      await click(page, '#search-scopes [data-scope="comics"]');
+      await page.waitForFunction(() => document.querySelectorAll('#search-results .comic-choice').length === 50);
+      await page.evaluate(() => new Promise((resolve) => {
+        window.scrollTo(0, 0);
+        requestAnimationFrame(() => requestAnimationFrame(resolve));
+      }));
+      // Take the tree before measuring a row or moving focus: either may make skipped content render.
+      const client = await page.createCDPSession();
+      const { nodes } = await client.send('Accessibility.getFullAXTree');
+      await client.detach();
+      const links = new Set(nodes.filter((n) => !n.ignored && n.role?.value === 'link').map((n) => n.name?.value));
+      const boxes = new Set(nodes.filter((n) => !n.ignored && n.role?.value === 'checkbox').map((n) => n.name?.value));
+      const results = await page.$$eval('#search-results .comic-choice .result-title-link', (rows) => ({
+        titles: rows.map((row) => row.textContent),
+        lastOffscreen: scrollY === 0 && rows.at(-1).closest('.comic-choice').getBoundingClientRect().top > innerHeight,
+      }));
+      const exposed = results.titles.filter((title) => links.has(title)).length;
+      const selectable = results.titles.filter((title) => boxes.has(`Select ${title}`)).length;
+      t.check('at phone size the initial accessibility tree exposes all 50 titles and Select boxes before scrolling',
+        results.lastOffscreen && exposed === 50 && selectable === 50,
+        JSON.stringify({ lastOffscreen: results.lastOffscreen, exposed, selectable }));
+
+      const found = await page.evaluate((title) => window.find(title) && scrollY > 0, results.titles.at(-1));
+      t.check('browser find-in-page reaches the last comic below the initial viewport', found);
+      await page.focus('#search-results a[data-issue-id="989049"]');
+      await page.keyboard.press('Tab');
+      await page.keyboard.press('Space');
+      t.check('Tab and Space reach and select the last comic without moving focus',
+        await count('search') === '1 comic selected' && await page.evaluate(() =>
+          document.activeElement?.dataset.comicId === '989050' && document.activeElement.checked));
     },
   },
   {
@@ -20516,6 +20549,13 @@ async function preparePage(page, origin, mutation, scenarioId = null) {
           }
           if (window.__mrtComicSearchFlow && requestUrl.searchParams.get('q') === 'UX06 fail') {
             return Promise.resolve(json({ error: 'Fixture refused query' }, 400));
+          }
+          if (window.__mrtComicSearchFlow && requestUrl.searchParams.get('q') === 'AX Fixture') {
+            return Promise.resolve(json({ items: Array.from({ length: 50 }, (_, index) => ({
+              id: 989001 + index, title: `AX Fixture Comic ${String(index + 1).padStart(2, '0')}`,
+              issueNumber: String(index + 1), seriesId: 989000, seriesName: 'AX Fixture Series',
+              onSaleDate: '2000-01-01',
+            })) }));
           }
           const held = order.items[0];
           return Promise.resolve(json({
