@@ -870,6 +870,10 @@ test('private signing scratch is removed on child failure and refuses unknown cl
     childProcess.execFileSync = () => ' verified\n';
     syncBuiltinESMExports();
     assert.equal(execute('java', [], {}, 'AAB_MANIFEST'), 'verified');
+    // Rehearsal 47042635977 stopped at "unknown inspection stage" because these were unlisted.
+    for (const stage of ['BASE_APK_DEX_RAW', 'RELEASE_HARNESS_DEX']) {
+      assert.equal(execute('apkanalyzer', ['dex', 'packages'], {}, stage), 'verified');
+    }
   } finally {
     childProcess.execFileSync = original;
     syncBuiltinESMExports();
