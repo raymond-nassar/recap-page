@@ -6294,8 +6294,10 @@ try {
           { waitUntil: 'domcontentloaded' });
         await handoff;
         check(new URL(page.url()).pathname === '/open.html', `${label} ${mode}: intercepted handoff retains launcher for observation`);
+        // #1632: the Android reader script replaces the shared page's "Continue manually" with
+        // "Open in browser", the name the Android guides and the browser chooser use.
         check(await page.$eval('#fallback', (node, url) => node.href === url
-          && node.textContent === 'Continue manually' && node.getBoundingClientRect().height >= 48, expected),
+          && node.textContent === 'Open in browser' && node.getBoundingClientRect().height >= 48, expected),
         `${label} ${mode}: intended full browser URL and accessible fallback are exact`);
         check(browserIntents.length === 1 && browserIntents[0] === expected,
           `${label} ${mode}: one intercepted browser navigation preserves the destination ${JSON.stringify(browserIntents)}`);
