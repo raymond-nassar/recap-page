@@ -112,7 +112,7 @@ jobs:
             const fs = require("node:fs");
             const { devices } = JSON.parse(fs.readFileSync(0, "utf8"));
             const runtimes = Object.keys(devices).filter((runtime) =>
-              runtime.startsWith("com.apple.CoreSimulator.SimRuntime.iOS-") &&
+              /^com\.apple\.CoreSimulator\.SimRuntime\.iOS-\d+(-\d+)*$/.test(runtime) &&
               (process.env.SIMULATOR_RUNTIME === "latest" || runtime.endsWith("." + process.env.SIMULATOR_RUNTIME))
             ).sort((a, b) => a.localeCompare(b, "en", { numeric: true }));
             const device = devices[runtimes.at(-1)]?.find((entry) => entry.name === process.env.SIMULATOR_NAME);
@@ -334,7 +334,7 @@ jobs:
             const fs = require("node:fs");
             const { devices } = JSON.parse(fs.readFileSync(0, "utf8"));
             const runtimes = Object.keys(devices)
-              .filter((runtime) => runtime.startsWith("com.apple.CoreSimulator.SimRuntime.iOS-"))
+              .filter((runtime) => /^com\.apple\.CoreSimulator\.SimRuntime\.iOS-\d+(-\d+)*$/.test(runtime))
               .sort((a, b) => a.localeCompare(b, "en", { numeric: true }));
             const device = devices[runtimes.at(-1)]?.find((entry) => entry.name.startsWith("iPad Pro 13-inch"));
             if (!device) throw new Error("Requested 13-inch iPad Simulator is not available");

@@ -395,6 +395,7 @@ test('the separate iPad job starts only the iPad boot before building and waits 
           { name: 'iPhone 17 Pro Max', udid: 'newest-phone' },
           { name: 'iPad Pro 13-inch (M5)', udid: 'newest-ipad' },
         ],
+        'com.apple.CoreSimulator.SimRuntime.iOS-26-5-iPhone19-4': [{ name: 'iPhone 19', udid: 'device-runtime' }],
       },
     };
     await writeFile(join(root, 'devices.json'), JSON.stringify(fixture));
@@ -557,6 +558,38 @@ async function runScript(root, script, env = {}, timeout = 15000) {
   assert.ifError(result.error);
   return result;
 }
+
+test('the newest iPhone boot ignores device-specific runtimes that sort after the plain newest one', async () => {
+  const boot = stepScript(jobSource('newest'), 'Boot the Simulator before building');
+  const root = await mkdtemp(join(tmpdir(), 'recap-ios-newest-boot-'));
+  try {
+    await writeFile(join(root, 'devices.json'), JSON.stringify({
+      devices: {
+        'com.apple.CoreSimulator.SimRuntime.iOS-27-0': [{ name: 'iPhone 18 Pro Max', udid: 'older-phone' }],
+        'com.apple.CoreSimulator.SimRuntime.iOS-27-2': [{ name: 'iPhone 18 Pro Max', udid: 'newest-phone' }],
+        'com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4': [{ name: 'iPhone 19', udid: 'device-runtime' }],
+      },
+    }));
+    const stub = `xcrun() {
+  if [ "$*" = "simctl list devices available --json" ]; then
+    cat "$RUNNER_TEMP/devices.json"
+  else
+    printf '%s\\n' "$*" >> "$RUNNER_TEMP/calls"
+  fi
+}
+`;
+    const githubEnv = join(root, 'github-env');
+    const result = await runScript(root, stub + boot, {
+      GITHUB_ENV: githubEnv, SIMULATOR_NAME: 'iPhone 18 Pro Max', SIMULATOR_RUNTIME: 'latest',
+    });
+    assert.equal(result.status, 0, result.stderr);
+    assert.equal(await readFile(join(root, 'calls'), 'utf8'),
+      'simctl boot newest-phone\nsimctl bootstatus newest-phone -b\n');
+    assert.equal(await readFile(githubEnv, 'utf8'), 'DESTINATION=platform=iOS Simulator,id=newest-phone\n');
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
 
 test('the iPhone jobs boot and wait for the chosen Simulator before building and keep all attempt bundles', async () => {
   for (const job of jobs.filter(({ name }) => ['newest', 'minimum'].includes(name))) {
