@@ -4674,3 +4674,23 @@ The complete-library review, including later lists, compared 291 source orders: 
 partial. Source and
 relationship decisions are the owner's, recorded in the packet's source review. Thirteen comics
 gained Marvel Comics app links from the existing offline matches; the rest stay unlinked.
+
+## Creator names removed from descriptions
+
+At the owner's direction in
+[Issue 1715](https://github.com/raymond-nassar/recap-page/issues/1715), list descriptions describe
+the story and no longer name the people who made the comics. The owner approved the exact new
+wording for 199 lists, the Professor X and the X-Men reading path and the nine Modern Timeline
+additions above. Nine lists about one creator's own run keep that creator's name, as the owner
+decided. Each change removes the sentence that named a creator or rewords the part that did; no
+new story claim is added.
+
+Most of these lists already had a recorded copy revision. Their new wording replaces the revised
+copy in that record, and the
+[creator-name superseded record](../scripts/data/creator-name-superseded-description-revisions.json)
+keeps the 188 texts it replaced. The
+[creator-name layer](../scripts/data/creator-name-description-layer.json) records the before and
+after copy for the 11 lists and the path that no record owned. Signed packets, mappings and review
+records keep their original bytes, and historical checks undo only this exact copy before applying
+the older inverses. Comic identities, order and saved reading progress are unchanged; existing
+descriptions remain personal saved values.

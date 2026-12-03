@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
+import { creatorNameLayer } from '../../scripts/lib/description-revisions.mjs';
 import { parseChecklist } from '../../src/js/lib/markdown.js';
 import { beforeIdentityJson, beforeIdentityText } from './owner-identity-history.mjs';
 
@@ -40,6 +41,7 @@ export function isPreTieInOwnerApproval(contract) {
 // under the one approved heading, so a dropped, extra or reordered comic all fail here.
 export function beforeTieInPayload(payload, revision = tieInRevisionFor(payload.id)) {
   if (!revision) return payload;
+  payload = creatorNameLayer.undoEntry(payload);
   const original = beforeIdentityJson(`src/data/${revision.file}`, tieInRevisions.baselineCommit);
   assert.equal(original.items.length, revision.originalCount);
   assert.equal(vectorDigest(original.items), revision.originalIssueIdsSha256);

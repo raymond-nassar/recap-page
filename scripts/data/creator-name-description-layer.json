@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "issue": 1715,
+  "entries": [
+    {
+      "id": "agents-of-atlas-reading-order",
+      "file": "agents_of_atlas_reading_order.json",
+      "before": "Agents of Atlas from the 1950s background reading through Jeff Parker, Fear Itself, and the New Agents of Atlas.",
+      "after": "Agents of Atlas from the 1950s background reading through Fear Itself and the New Agents of Atlas."
+    },
+    {
+      "id": "avengers-armageddon",
+      "file": "avengers_armageddon.json",
+      "before": "Chip Zdarsky's 2026 Avengers event in Comic Book Herald's reading order. The prologue gathers The Will of Doom, Captain America, Ultimate Impact: Reborn, Wolverine: Weapons of Armageddon and the Comics Giveaway Day issue, then the five-issue main series runs alongside its Captain America chapters and ends with Avengers (2026) #1. One comic in Comic Book Herald's order, Immortal Soldiers #1, isn't available digitally yet, so it isn't in this list for now.",
+      "after": "The 2026 Avengers event in Comic Book Herald's reading order. The prologue gathers The Will of Doom, Captain America, Ultimate Impact: Reborn, Wolverine: Weapons of Armageddon and the Comics Giveaway Day issue, then the five-issue main series runs alongside its Captain America chapters and ends with Avengers (2026) #1. One comic in Comic Book Herald's order, Immortal Soldiers #1, isn't available digitally yet, so it isn't in this list for now."
+    },
+    {
+      "id": "civil-war-avengers",
+      "file": "civil_war_avengers.json",
+      "before": "The Avengers grapple with superhuman registration as Civil War reaches their teammates and allies. Mark Millar's Civil War is paired with New Avengers, Young Avengers and Runaways.",
+      "after": "The Avengers grapple with superhuman registration as Civil War reaches their teammates and allies. Civil War is paired with New Avengers, Young Avengers and Runaways."
+    },
+    {
+      "id": "history-of-the-marvel-universe-2019",
+      "file": "history_of_the_marvel_universe_2019.json",
+      "before": "Mark Waid and Javier Rodriguez trace the history of the Marvel Universe in a six-issue story.",
+      "after": "A six-issue story traces the history of the Marvel Universe."
+    },
+    {
+      "id": "marvels-1994",
+      "file": "marvels_1994.json",
+      "before": "Kurt Busiek and Alex Ross tell Marvel's history through photographer Phil Sheldon. Includes the original four issues; the later issue 0 is not included.",
+      "after": "Marvel's history is told through photographer Phil Sheldon. Includes the original four issues; the later issue 0 is not included."
+    },
+    {
+      "id": "mcu-prep-thor-2011",
+      "file": "mcu_prep_thor_2011.json",
+      "before": "Meet Thor and Loki in the comics to understand the family rivalry and questions of worthiness behind Thor's first film. Season One revisits Thor's beginnings, Blood Brothers gives Loki's perspective, and the early Simonson issues introduce Beta Ray Bill, another wielder of Thor's power. Bill broadens the mythology rather than appearing in the film.",
+      "after": "Meet Thor and Loki in the comics to understand the family rivalry and questions of worthiness behind Thor's first film. Season One revisits Thor's beginnings, Blood Brothers gives Loki's perspective, and Beta Ray Bill arrives as another wielder of Thor's power. Bill broadens the mythology rather than appearing in the film."
+    },
+    {
+      "id": "mcu-prep-thor-the-dark-world-2013",
+      "file": "mcu_prep_thor_the_dark_world_2013.json",
+      "before": "Meet Malekith and the Dark Elves in Thor's comics to understand the enemies brought to the screen in The Dark World. First Thunder revisits Thor's early days on Earth, then the opening Simonson run introduces Beta Ray Bill and Malekith's threat. The reading expands Asgard's mythology rather than retelling the film's Aether story.",
+      "after": "Meet Malekith and the Dark Elves in Thor's comics to understand the enemies brought to the screen in The Dark World. First Thunder revisits Thor's early days on Earth, then later Thor issues introduce Beta Ray Bill and Malekith's threat. The reading expands Asgard's mythology rather than retelling the film's Aether story."
+    },
+    {
+      "id": "new-ultimate-universe",
+      "file": "new_ultimate_universe.json",
+      "before": "Jonathan Hickman's rebuilt Ultimate line in publication-adjacent order, from Ultimate Invasion (2023) through Ultimate Impact: Reborn.",
+      "after": "The rebuilt Ultimate line in publication-adjacent order, from Ultimate Invasion (2023) through Ultimate Impact: Reborn."
+    },
+    {
+      "id": "nightcrawler-best-of",
+      "file": "nightcrawler_best_of.json",
+      "before": "Kurt Wagner teleports into the X-Men in 1975 and these picks follow him from Claremont's X-Men to leading Excalibur, his solo series, Amazing X-Men and a stint as Uncanny Spider-Man. Four standalone favorites close the list. 4 comics from the source order aren't in the app's comic data yet, so they don't appear among this order's issues.",
+      "after": "Kurt Wagner teleports into the X-Men in 1975. These picks follow him from X-Men to leading Excalibur, his solo series, Amazing X-Men and a stint as Uncanny Spider-Man. Four standalone favorites close the list. 4 comics from the source order aren't in the app's comic data yet, so they don't appear among this order's issues."
+    },
+    {
+      "id": "professor-x-and-the-x-men",
+      "file": null,
+      "before": "Professor X's essential comics first, then the X-Men stories that carry his part further: Onslaught, Jonathan Hickman's Krakoa era and its 2024 finale. Messiah Complex, which the guide also names, opens the X-Men: Messiah Complex to Avengers vs. X-Men path. No two stops share an issue, so nothing is read twice.",
+      "after": "Professor X's essential comics first, then the X-Men stories that carry his part further: Onslaught, the Krakoa era and its 2024 finale. Messiah Complex, which the guide also names, opens the X-Men: Messiah Complex to Avengers vs. X-Men path. No two stops share an issue, so nothing is read twice."
+    },
+    {
+      "id": "ultimate-marvel-intro",
+      "file": "ultimate_marvel_intro.json",
+      "before": "Earth-1610 gives Spider-Man, the X-Men, the Ultimates and the Fantastic Four fresh starts, building toward Ultimate War. Brian Michael Bendis's Ultimate Spider-Man runs alongside Mark Millar's Ultimate X-Men and Ultimates, with Ultimate Marvel Team-Up, Daredevil and Elektra, and Ultimate Iron Man along the way. The selection is not in publication order.",
+      "after": "Earth-1610 gives Spider-Man, the X-Men, the Ultimates and the Fantastic Four fresh starts, building toward Ultimate War. Ultimate Spider-Man runs alongside Ultimate X-Men and Ultimates, with Ultimate Marvel Team-Up, Daredevil and Elektra, and Ultimate Iron Man along the way. The selection is not in publication order."
+    },
+    {
+      "id": "ultimate-spider-man-reading-order",
+      "file": "ultimate_spider_man_reading_order.json",
+      "before": "Peter Parker and Miles Morales begin in the original Ultimate universe, and Miles continues into Marvel's main universe. Brian Michael Bendis's Ultimate Spider-Man opens the journey alongside Ultimate Marvel Team-Up, Ultimate Six and Ultimatum. Ultimate Comics Spider-Man, Spider-Men, Spider-Man (2016) and Champions follow. The separate Earth-6160 Peter Parker stories are not included.",
+      "after": "Peter Parker and Miles Morales begin in the original Ultimate universe, and Miles continues into Marvel's main universe. Ultimate Spider-Man opens the journey alongside Ultimate Marvel Team-Up, Ultimate Six and Ultimatum. Ultimate Comics Spider-Man, Spider-Men, Spider-Man (2016) and Champions follow. The separate Earth-6160 Peter Parker stories are not included."
+    }
+  ],
+  "sha256": "efc4ba6a472b8ba2053dc09967f229c9e8415e62230aa1f5e12a2ae3754bebef"
+}

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import {
-  createDescriptionRevisions, describeDescriptionRevision, descriptionRevisions, planDescriptionRevisions,
+  createDescriptionRevisions, creatorNameLayer, describeDescriptionRevision, descriptionRevisions, planDescriptionRevisions,
   sealChapterDescriptionRevisions, sealDescriptionRevisions, validateChapterDescriptionRevisions,
   validateDescriptionRevisions,
 } from '../scripts/lib/description-revisions.mjs';
@@ -34,21 +34,23 @@ test('the committed description revision record is sealed and matches published 
   const manifest = await json('src/data/curated-lists.json');
   const catalog = await json('src/data/catalog.json');
   for (const edit of descriptionRevisions.entries) {
+    // Histories before #1715 return its replaced copy, which is what they last saw.
+    const shown = creatorNameLayer.undoEntry({ id: edit.id, description: edit.after }).description;
     const payload = JSON.parse(beforeUltimateSelectionPayloadText(edit.file, await text(`src/data/${edit.file}`)));
-    assert.equal(payload.description, edit.after, `${edit.id}: payload copy`);
+    assert.equal(payload.description, shown, `${edit.id}: payload copy`);
     const retired = retiredXmenEntry(edit.id);
     if (retired) {
       // A retired guide keeps its manifest copy in its retirement record, off discovery.
       assert.equal(retired.out, edit.file, `${edit.id}: retired file`);
-      assert.equal(beforeUltimateSelectionEntry(retired).description, edit.after, `${edit.id}: retired manifest copy`);
+      assert.equal(beforeUltimateSelectionEntry(retired).description, shown, `${edit.id}: retired manifest copy`);
       assert.equal(manifest.lists.some(({ id }) => id === edit.id), false, `${edit.id}: retired from the manifest`);
       assert.equal(catalog.lists.some(({ id }) => id === edit.id), false, `${edit.id}: retired from the catalog`);
       continue;
     }
     const entry = beforeUltimateSelectionEntry(manifest.lists.find(({ id }) => id === edit.id));
     const card = beforeUltimateSelectionCatalogEntry(catalog.lists.find(({ id }) => id === edit.id));
-    assert.equal(entry.description, edit.after, `${edit.id}: manifest copy`);
-    assert.equal(card.description, edit.after, `${edit.id}: catalog copy`);
+    assert.equal(entry.description, shown, `${edit.id}: manifest copy`);
+    assert.equal(card.description, shown, `${edit.id}: catalog copy`);
   }
 });
 
@@ -90,6 +92,43 @@ test('the other young readers cards show their story copy everywhere and name no
     assert.equal(description, edit.after, `${id}: preview and import payload`);
     assert.equal(manifest.lists.find((item) => item.id === id).description, edit.after, `${id}: manifest`);
     assert.equal(catalog.lists.find((item) => item.id === id).description, edit.after, `${id}: card`);
+  }
+});
+
+// #1715: the owner left only the lists about a creator's own run naming that creator.
+const CREATOR_LISTS = new Set([
+  'hickman-minimal', 'hickman-full', 'donny-cates-marvel-universe-reading-order-2017', 'hickman-x-men',
+  'planet-hulk-reading-order-and-greg-pak-hulk-comics-guide', 'jed-mackay-reading-list', 'al-ewing-reading-list',
+  'chip-zdarsky-reading-list', 'dan-slott-reading-list',
+]);
+// Named in descriptions before #1715 but credited in no list's writers field.
+const UNCREDITED_CREATORS = ['Walt Simonson', 'Kelly Thompson', 'Marv Wolfman', 'Tom Taylor', 'Mariko Tamaki',
+  'John Ostrander', 'Steve Gerber', 'Jack Kirby', 'Steve Ditko', 'John Romita Jr.', 'Frank Quitely', 'Stan Lee',
+  'Jim Shooter', 'Ann Nocenti', 'Larry Hama', 'Louise Simonson', 'Seanan McGuire', 'Robert Kirkman', 'Jed MacKay'];
+
+test('no description outside the creator lists names a creator, and history still sees the replaced copy', async () => {
+  const [catalog, manifest] = await Promise.all([json('src/data/catalog.json'), json('src/data/curated-lists.json')]);
+  const escape = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const names = [...new Set([...catalog.lists.flatMap((list) => list.writers ?? []), ...UNCREDITED_CREATORS])]
+    .map((name) => [name, new RegExp(`(^|[^\\w])${escape(String(name).trim())}(?![\\w])`)]);
+  const shown = [
+    ...catalog.lists.map((list) => [list.id, list.description]),
+    ...(catalog.paths ?? []).map((item) => [item.id, item.description]),
+    ...manifest.lists.map((list) => [list.id, list.description]),
+  ].filter(([id]) => !CREATOR_LISTS.has(id));
+  for (const [id, description] of shown) {
+    const named = names.filter(([, pattern]) => pattern.test(description ?? '')).map(([name]) => name);
+    assert.deepEqual(named, [], `${id}: names a creator`);
+  }
+  assert.equal(creatorNameLayer.record.issue, 1715);
+  for (const entry of creatorNameLayer.byId.values()) {
+    const card = catalog.lists.find((item) => item.id === entry.id) ?? catalog.paths.find((item) => item.id === entry.id);
+    assert.equal(card.description, entry.after, `${entry.id}: card`);
+    assert.deepEqual(creatorNameLayer.undoEntry(card).description, entry.before, `${entry.id}: history`);
+    if (!entry.file) continue;
+    const payloadText = await text(`src/data/${entry.file}`);
+    assert.equal(JSON.parse(payloadText).description, entry.after, `${entry.id}: payload`);
+    assert.equal(JSON.parse(creatorNameLayer.undoPayloadText(entry.file, payloadText)).description, entry.before);
   }
 });
 

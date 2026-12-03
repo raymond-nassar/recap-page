@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { descriptionRevisions } from '../../scripts/lib/description-revisions.mjs';
+import { creatorNameLayer, descriptionRevisions } from '../../scripts/lib/description-revisions.mjs';
 
 // Civil War: The Avengers Side (#1627) kept the first 16 of the 83 issues published at main
 // 6760ffc9 and handed the rest to the timeline storylines, so reviews approved before the trim
@@ -74,10 +74,12 @@ function restore(entry, keys, recordedSha256, prior) {
 }
 
 export function beforeAvengersSideTrimEntry(entry) {
+  entry = creatorNameLayer.undoEntry(entry);
   return entry.id === trim.id ? restore(entry, entryFields, trimmed.entrySha256, records().entry) : entry;
 }
 
 export function beforeAvengersSideTrimCatalogEntry(entry) {
+  entry = creatorNameLayer.undoEntry(entry);
   return entry.id === trim.id ? restore(entry, catalogFields, trimmed.catalogSha256, records().catalog) : entry;
 }
 
@@ -89,6 +91,7 @@ export function beforeAvengersSideTrimOrders(orders) {
 
 export function beforeAvengersSideTrimPayloadText(file, text) {
   if (file.replace(/\\/g, '/').split('/').pop() !== 'civil_war_avengers.json') return text;
+  text = creatorNameLayer.undoPayloadText(file, text);
   const { text: priorText } = records();
   if (text.replace(/\r\n/g, '\n') === priorText) return text;
   assert.equal(fieldsDigest(JSON.parse(text)), trimmed.payloadSha256,

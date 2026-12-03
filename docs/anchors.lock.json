@@ -6031,12 +6031,12 @@
   },
   "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:21309-21446|0": {
     "anchor": "src/data/catalog.json:21309-21446",
-    "fp": "364a367730afd192",
+    "fp": "83cf4c463ae12fcd",
     "head": "\"paths\": ["
   },
   "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:12933-12984|0": {
     "anchor": "src/data/curated-lists.json:12933-12984",
-    "fp": "3cd2da980c5c514b",
+    "fp": "e9d6db0efa235099",
     "head": "\"paths\": ["
   },
   "docs/DATA_PROVENANCE.md|the-size-of-the-question-measured-and-what-was-d|src/js/views/issue.js:108|0": {
