@@ -355,7 +355,7 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     'immortal_thor_all_weather.json', 'imperial.json', 'incredible_hulk_age_of_monsters.json',
     'iron_man_stark_roxxon_war.json', 'miles_morales_straight_out_of_brooklyn.json',
     'moon_knight_fist_of_khonshu.json', 'ms_marvel_new_mutant.json', 'sabretooth_war.json',
-    'scarlet_witch_last_door.json', 'storm_earths_mightiest.json',
+    'scarlet_witch_last_door.json', 'spider_gwen_ghost_spider.json', 'storm_earths_mightiest.json',
     'the_8_deaths_of_spider_man.json', 'x_manhunt.json', 'x_men_age_of_revelation.json',
   ];
   const modernAdditionIds = new Set(modernAdditionFiles.flatMap((file) => read(file).items.map(({ issueId }) => issueId)));
@@ -364,13 +364,14 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [110358, 23429], [110359, 23427], [110360, 23431], [110361, 23433], [110362, 23434],
     [110363, 23432], [114906, 23925], [114907, 23923], [114908, 23929], [114909, 23928],
     [114910, 23933], [114934, 24562], [114935, 24569], [114936, 24570], [114937, 24573],
-    [114938, 36080], [115294, 24423], [115390, 24326], [115432, 24296], [116571, 24352],
+    [114938, 36080], [115077, 23996], [115079, 23998], [115081, 23995], [115082, 36035],
+    [115083, 24007], [115294, 24423], [115390, 24326], [115432, 24296], [116571, 24352],
     [120387, 36077], [120388, 24507], [120389, 24506], [120390, 36078], [120392, 24510],
     [128406, 25260], [130533, 25339], [130536, 25399], [130539, 36147], [130542, 25341],
     [130545, 25342], [130548, 25381], [130551, 25357], [130554, 25361], [130564, 25364],
     [130567, 25396], [130570, 25386], [130581, 25406], [130584, 25403],     [130701, 25369],
   ]);
-  assert.equal(modernAdditionViewers.size, 45);
+  assert.equal(modernAdditionViewers.size, 50);
   assert.ok([...modernAdditionViewers.keys()].every((id) => modernAdditionIds.has(id)));
   assert.deepEqual(links.links.filter(({ issueId }) => modernAdditionViewers.has(issueId)),
     [...modernAdditionViewers].map(([issueId, viewer]) => ({

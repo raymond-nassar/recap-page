@@ -2643,6 +2643,43 @@
       "coverIssueId": 120387
     },
     {
+      "id": "spider-gwen-ghost-spider",
+      "name": "Spider-Gwen: The Ghost-Spider",
+      "description": "Gwen Stacy, the Ghost-Spider from another world, goes solo in a new series.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "coming-of-age",
+        "adventure"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "spider-gwen-ghost-spider.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1705",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "spider_gwen_ghost_spider.json",
+      "characters": [
+        "Spider-Gwen",
+        "Gwen Stacy",
+        "Ghost-Spider"
+      ],
+      "keywords": [
+        "Stephanie Phillips",
+        "Spider-Gwen",
+        "Ghost-Spider",
+        "Gwen Stacy"
+      ],
+      "expect": 5,
+      "timeline": 2024,
+      "coverIssueId": 115077
+    },
+    {
       "id": "captain-america-2025-our-secret-wars",
       "name": "Captain America (2025) Vol. 1: Our Secret Wars",
       "description": "Steve Rogers' first mission after waking from the ice, and his first encounter with Doctor Doom in Latveria.",

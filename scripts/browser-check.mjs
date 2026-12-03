@@ -26026,9 +26026,9 @@ async function runLongCollectionNavigation(page, t) {
 
     enter('LC04 reusable long leaves and small exclusion');
     // The Krakoa phase lists (#1619) add two to Fresh Start and three to the current era; the Modern
-    // Timeline additions add three more to Fresh Start and eighteen to the current era.
+    // Timeline additions add three more to Fresh Start and nineteen to the current era.
     for (const [key, count, last] of [
-      ['fresh-start', 19, 'king-in-black'], ['current', 43, 'avengers-armageddon'],
+      ['fresh-start', 19, 'king-in-black'], ['current', 44, 'avengers-armageddon'],
       ['early-modern', 18, 'operation-zero-tolerance'],
     ]) {
       await ageReady(key);

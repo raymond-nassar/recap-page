@@ -416,18 +416,18 @@ orders: **null means nobody granted anything for this file, not that the file is
 
 ### Reading orders, pinned
 
-There are 430 pinned reading-order payloads under
-[`src/data/`](../src/data): 424 active visible catalog files, two active internal parents,
+There are 431 pinned reading-order payloads under
+[`src/data/`](../src/data): 425 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
-discovery but stay readable for saved lists and offline copies. The 426 active files hold
-38,147 issue records covering 21,523 distinct tracked identities. The visible files hold 36,757 of those records;
+discovery but stay readable for saved lists and offline copies. The 427 active files hold
+38,152 issue records covering 21,528 distinct tracked identities. The visible files hold 36,762 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 426 active payloads, 30,854
-records carry a cover URL and 28,889 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 427 active payloads, 30,859
+records carry a cover URL and 28,894 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -1201,10 +1201,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:12896-12947`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:12933-12984`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:21262-21399`.
+`src/data/catalog.json:21309-21446`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -4577,8 +4577,8 @@ character runs as well as the events.
 Every comic was resolved to a single marvel.com issue identity by exact title within its series in
 [the metadata provider](https://marvel.emreparker.com/v1), retrieved on 2026-12-02. The owner's
 marvel.com links are kept as links only, and no marvel.com or read.marvel.com page was read. No Grand
-Comics Database record was used, so nothing here is under its licence. The 23 lists below
-publish 251 exact comics from 287 source positions.
+Comics Database record was used, so nothing here is under its licence. The 24 lists below
+publish 256 exact comics from 292 source positions.
 
 | List | Year | Guide Issue | Source positions | Published | Gaps |
 |---|---|---|---|---|---|
@@ -4602,6 +4602,7 @@ publish 251 exact comics from 287 source positions.
 | [Iron Man: The Stark-Roxxon War](../src/data/orders/iron-man-stark-roxxon-war.md) | 2024 | [#1702](https://github.com/raymond-nassar/recap-page/issues/1702) | 5 | 5 | 0 |
 | [Moon Knight: Fist of Khonshu](../src/data/orders/moon-knight-fist-of-khonshu.md) | 2024 | [#1703](https://github.com/raymond-nassar/recap-page/issues/1703) | 5 | 5 | 0 |
 | [Storm: Earth's Mightiest Mutant](../src/data/orders/storm-earths-mightiest.md) | 2024 | [#1704](https://github.com/raymond-nassar/recap-page/issues/1704) | 5 | 5 | 0 |
+| [Spider-Gwen: The Ghost-Spider](../src/data/orders/spider-gwen-ghost-spider.md) | 2024 | [#1705](https://github.com/raymond-nassar/recap-page/issues/1705) | 5 | 5 | 0 |
 | [X-Manhunt](../src/data/orders/x-manhunt.md) | 2025 | [#1706](https://github.com/raymond-nassar/recap-page/issues/1706) | 8 | 7 | 1, [#1679](https://github.com/raymond-nassar/recap-page/issues/1679) |
 | [Imperial](../src/data/orders/imperial.md) | 2025 | [#1707](https://github.com/raymond-nassar/recap-page/issues/1707) | 9 | 9 | 0 |
 | [X-Men: Age of Revelation](../src/data/orders/x-men-age-of-revelation.md) | 2025 | [#1708](https://github.com/raymond-nassar/recap-page/issues/1708) | 54 | 20 | 34, [#1680](https://github.com/raymond-nassar/recap-page/issues/1680) |
@@ -4610,9 +4611,9 @@ Immortal Hulk leaves one source position unpublished (position 1, Immortal Hulk 
 
 Punisher MAX: In the Beginning [#1681](https://github.com/raymond-nassar/recap-page/issues/1681), Infernal Hulk [#1682](https://github.com/raymond-nassar/recap-page/issues/1682), Death Spiral [#1683](https://github.com/raymond-nassar/recap-page/issues/1683) and
 Queen in Black [#1684](https://github.com/raymond-nassar/recap-page/issues/1684) are held: the metadata provider matched none of their comics, so none of
-them is published until the owner has researched them. Spider-Gwen: The Ghost-Spider [#1705](https://github.com/raymond-nassar/recap-page/issues/1705) is held too: all
-five of its comics match, but its description is shorter than every published list keeps, so it waits
-for the owner to choose its wording. Welcome Back, Frank, Sins of Sinister and
+them is published until the owner has researched them. The owner's own description of Spider-Gwen:
+The Ghost-Spider was too short for a card, so its description was written under the owner's
+delegation. Welcome Back, Frank, Sins of Sinister and
 Avengers: Armageddon were already in the catalog and are unchanged, Hulk War: Infernal Rage waits for
 its first issue in 2027, and the Ultimate Universe stays out by the owner's choice.
 

@@ -392,6 +392,12 @@
       "surface": "modern-timeline"
     },
     {
+      "id": "spider-gwen-ghost-spider",
+      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
       "id": "x-manhunt",
       "insertionAnchor": { "beforeId": "captain-america-2025-dooms-shadow" },
       "rowCount": 7,

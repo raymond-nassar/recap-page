@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T20:43:39.178Z",
+  "generatedAt": "2026-12-03T03:20:39.480Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -3474,6 +3474,53 @@
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-12-02T20:36:35.181Z"
+    },
+    {
+      "id": "spider-gwen-ghost-spider",
+      "file": "spider_gwen_ghost_spider.json",
+      "name": "Spider-Gwen: The Ghost-Spider",
+      "description": "Gwen Stacy, the Ghost-Spider from another world, goes solo in a new series.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "coming-of-age",
+        "adventure"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Stephanie Phillips"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Spider-Gwen",
+        "Gwen Stacy",
+        "Ghost-Spider"
+      ],
+      "keywords": [
+        "Stephanie Phillips",
+        "Spider-Gwen",
+        "Ghost-Spider",
+        "Gwen Stacy"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2024,
+      "coverIssueId": 115077,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/663e5c1bd16ab",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1705",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-03T03:20:39.480Z"
     },
     {
       "id": "captain-america-2025-our-secret-wars",
