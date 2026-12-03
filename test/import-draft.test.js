@@ -373,6 +373,30 @@ test('CBL strict offline matches require unique exact IDs and present exact year
   assert.equal(matchCblCatalog(source, indexCblCatalog([item, { ...item, issueId: 8 }]), true).automatic, null);
 });
 
+test('CBL Find match uses service-safe series and number without changing the source identity', async () => {
+  const { cblIssueQuery } = await import('../src/js/lib/cblImport.js');
+  const row = { series: 'Daredevil', number: '162', start: '1964', year: null, lossy: false, nonMarvel: false };
+  for (const [series, number, expected] of [
+    ['Daredevil', '162', 'Daredevil 162'],
+    ['Marvel Graphic Novel', '24', 'Marvel Graphic Novel 24'],
+    ['New Avengers Annual', '1', 'New Avengers Annual 1'],
+    ["Deadpool's Secret Secret Wars", '1', 'Deadpool s Secret Secret Wars 1'],
+    ['Fantastic ["Four"] (Special)', '1', 'Fantastic Four Special 1'],
+    ['Uncanny X-Men/Fantastic Four Annual', '1', 'Uncanny X-Men Fantastic Four Annual 1'],
+    ['Cable & Deadpool', '1', 'Cable & Deadpool 1'],
+    ['A+X', '1', 'A+X 1'],
+    ['Avengers', '1/2', 'Avengers 1 2'],
+  ]) {
+    const source = { ...row, series, number };
+    const before = { ...source };
+    assert.equal(cblIssueQuery(source), expected);
+    assert.deepEqual(source, before);
+  }
+  for (const changes of [{ series: '' }, { number: '' }, { lossy: true }, { nonMarvel: true }]) {
+    assert.equal(cblIssueQuery({ ...row, ...changes }), null);
+  }
+});
+
 test('CBL series lookup waits for consent, batches exact pairs, and discards stale results', async () => {
   const { encodeCblSource } = await import('../src/js/lib/cblImport.js');
   const { runCblLookup } = await import('../src/js/lib/cblLookup.js');
