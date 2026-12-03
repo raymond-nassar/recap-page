@@ -333,8 +333,23 @@ The producer builds clean pinned source with the approved later ledger. It signs
 narrow temporary-key step and deletes upload material before native proof. It checks signed
 entries, manifest/resources/permissions, embedded source/build records and native-library
 inventory. Unexpected native libraries stop qualification pending a separate ABI/16 KB assessment.
-Release shrinking stays off. The owner approved Google Play services auth and its transitive runtime
-libraries for Android Google Drive sign-in (#810); the library ships even when Google Drive is off.
+Release builds shrink and obfuscate with R8 (#1672), because Google Play warned that an unshrunk
+bundle carries no deobfuscation file. `proguard-rules.pro` keeps the `MainActivity` members the
+release instrumentation reaches from outside the app, and `proguard-test-rules.pro` covers the
+minified test APK. The AAB then carries its own mapping at
+`BUNDLE-METADATA/com.android.tools.build.obfuscation/proguard.map`; Play reads it from the bundle
+([Play Console Help](https://support.google.com/googleplay/android-developer/answer/9848633), read on
+2026-12-02), so the packet, seal and publisher carry nothing extra. Inspection requires exactly one
+mapping entry when the release build type minifies and none when it does not, and reads the base
+APK's DEX definitions through that mapping before applying the same inventory rules. The release
+test APK leaves out every library the app already ships and loads it from the app, so
+`proguard-rules.pro` also keeps `androidx.tracing`, `androidx.concurrent.futures`, the Kotlin
+standard library, `kotlinx.coroutines` and Guava's `ListenableFuture`. Without them the first
+rehearsal crashed before its first test (run 47004227608). Inspection now fails if the release test
+APK names a class that it, the shrunk base APK and the compile SDK's platform JARs all leave
+undefined, apart from three `java.beans` classes that Hamcrest names and the tests never load.
+The owner approved Google Play services auth and its transitive runtime libraries for Android Google Drive
+sign-in (#810); the library ships even when Google Drive is off.
 
 The derived base APK's asset inventory also mirrors Play's baseline-profile packaging.
 Only `assets/dexopt/baseline.prof` and `assets/dexopt/baseline.profm` may accompany the generated
