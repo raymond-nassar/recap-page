@@ -831,13 +831,13 @@
     }
   ],
   "descriptionCopy": {
-    "ownerAttachmentSha256": "95296c6a3ea1edb3e0c775159ee669b39b63080a3cc02ac49c48b58445dd5582",
-    "entriesSha256": "165f5ddd4547425a08c7e181506e5ec33c0466e5d7816b596650f721a2996146",
+    "ownerAttachmentSha256": "868c2c58d3a5f96e6da606a7a3423327a8abcc97f149127a364c9e4ced5e3528",
+    "entriesSha256": "2cff359f1f687879b4575919eeb71543872e096a0f8ea7609f3001f86196e2ab",
     "entries": [
       {
         "id": "marvel-knights-to-planet-x-01",
         "sourceHeading": "Daredevil & Black Widow Opening Sequence",
-        "description": "Daredevil gets a reset with sharper emotional stakes, while Black Widow widens the street-level world around him. Kevin Smith's Daredevil opens the journey, followed by Black Widow stories and a return to Daredevil."
+        "description": "Daredevil gets a reset with sharper emotional stakes, while Black Widow widens the street-level world around him. Daredevil opens the journey, followed by Black Widow stories and a return to Daredevil."
       },
       {
         "id": "marvel-knights-to-planet-x-02",
@@ -847,52 +847,52 @@
       {
         "id": "marvel-knights-to-planet-x-03",
         "sourceHeading": "Marvel Boy to Early X-Men Setup",
-        "description": "Marvel Boy arrives with a sharp, rebellious energy that signals Marvel's shift toward modern storytelling. Grant Morrison's Marvel Boy leads to Joe Casey's Uncanny X-Men, carrying that momentum into a fresh direction for the X-Men."
+        "description": "Marvel Boy arrives with a sharp, rebellious energy that signals Marvel's shift toward modern storytelling. Marvel Boy leads to Uncanny X-Men, carrying that momentum into a fresh direction for the X-Men."
       },
       {
         "id": "marvel-knights-to-planet-x-04",
         "sourceHeading": "X-Treme X-Men Launch",
-        "description": "Globe-spanning missions take the X-Men in a new direction, with independence and identity at the center. Chris Claremont's X-Treme X-Men begins a parallel strand beside the main mutant titles and returns throughout the journey."
+        "description": "Globe-spanning missions take the X-Men in a new direction, with independence and identity at the center. X-Treme X-Men begins a parallel strand beside the main mutant titles and returns throughout the journey."
       },
       {
         "id": "marvel-knights-to-planet-x-05",
         "sourceHeading": "New X-Men Begins",
-        "description": "A new era opens for the X-Men that recasts mutants as cultural icons and raises the stakes for the whole line. Grant Morrison's New X-Men begins here and returns in later chapters through Planet X."
+        "description": "A new era opens for the X-Men that recasts mutants as cultural icons and raises the stakes for the whole line. New X-Men begins here and returns in later chapters through Planet X."
       },
       {
         "id": "marvel-knights-to-planet-x-06",
         "sourceHeading": "Daredevil Companion",
-        "description": "Grounded and personal, these stories deepen Matt Murdock's emotional world and weigh what heroism costs him. Brian Michael Bendis's Daredevil is followed by Jeph Loeb's Daredevil: Yellow."
+        "description": "Grounded and personal, these stories deepen Matt Murdock's emotional world and weigh what heroism costs him. Daredevil is followed by Daredevil: Yellow."
       },
       {
         "id": "marvel-knights-to-planet-x-07",
         "sourceHeading": "Spider-Man: JMS Era Begins",
-        "description": "Spider-Man's stories turn introspective and mythic, mixing street-level trouble with larger mysteries. Paul Jenkins's Peter Parker: Spider-Man leads into Amazing Spider-Man as the newer direction takes shape."
+        "description": "Spider-Man's stories turn introspective and mythic, mixing street-level trouble with larger mysteries. Peter Parker: Spider-Man leads into Amazing Spider-Man as the newer direction takes shape."
       },
       {
         "id": "marvel-knights-to-planet-x-08",
         "sourceHeading": "Uncanny X-Men: Poptopia",
-        "description": "Fame, pop culture and life as public figures press on the X-Men, in action laced with social commentary. Joe Casey's Uncanny X-Men tells the Poptopia story in 2001."
+        "description": "Fame, pop culture and life as public figures press on the X-Men, in action laced with social commentary. Uncanny X-Men tells the Poptopia story in 2001."
       },
       {
         "id": "marvel-knights-to-planet-x-09",
         "sourceHeading": "Exiles Launch",
-        "description": "Leaping from reality to reality, a new team works to repair broken timelines, a concept built for constant reinvention. The Exiles launch includes art by Mike McKone, and the team returns in later chapters."
+        "description": "Leaping from reality to reality, a new team works to repair broken timelines, a concept built for constant reinvention. The Exiles launch here, and the team returns in later chapters."
       },
       {
         "id": "marvel-knights-to-planet-x-10",
         "sourceHeading": "Wolverine: Origin",
-        "description": "Logan's origin comes to light in a quiet, character-focused story that gives his mythology new emotional weight. Paul Jenkins writes Wolverine: The Origin, published from 2001 into 2002."
+        "description": "Logan's origin comes to light in a quiet, character-focused story that gives his mythology new emotional weight. Wolverine: The Origin was published from 2001 into 2002."
       },
       {
         "id": "marvel-knights-to-planet-x-11",
         "sourceHeading": "X-Treme X-Men: Savage Land",
-        "description": "Survival in a hostile land tests the X-Treme X-Men's leadership and the trust between them. Chris Claremont's X-Treme X-Men: Savage Land is read here ahead of X-Treme X-Men #5, which went on sale first."
+        "description": "Survival in a hostile land tests the X-Treme X-Men's leadership and the trust between them. X-Treme X-Men: Savage Land is read here ahead of X-Treme X-Men #5, which went on sale first."
       },
       {
         "id": "marvel-knights-to-planet-x-12",
         "sourceHeading": "New X-Men: Germ-Free Generation",
-        "description": "Biological threats and hard ethical choices drag the X-Men, and the mutant metaphor, into new territory. Grant Morrison's New X-Men Annual and New X-Men continue the series after its opening chapter."
+        "description": "Biological threats and hard ethical choices drag the X-Men, and the mutant metaphor, into new territory. New X-Men Annual and New X-Men continue the series after its opening chapter."
       },
       {
         "id": "marvel-knights-to-planet-x-13",
@@ -902,27 +902,27 @@
       {
         "id": "marvel-knights-to-planet-x-14",
         "sourceHeading": "X-Treme X-Men: Paradise Lost + Annual",
-        "description": "The X-Treme X-Men are caught between political tension and moral conflict, and an annual raises the stakes with a supernatural turn. Chris Claremont writes the X-Treme X-Men stories and the annual."
+        "description": "The X-Treme X-Men are caught between political tension and moral conflict, and an annual raises the stakes with a supernatural turn."
       },
       {
         "id": "marvel-knights-to-planet-x-15",
         "sourceHeading": "New X-Men: Imperial",
-        "description": "Cosmic politics and a struggle for power raise the scale for the X-Men without losing sight of the people in it. Grant Morrison's New X-Men carries the Imperial story in 2002."
+        "description": "Cosmic politics and a struggle for power raise the scale for the X-Men without losing sight of the people in it. New X-Men carries the Imperial story in 2002."
       },
       {
         "id": "marvel-knights-to-planet-x-16",
         "sourceHeading": "Uncanny X-Men: X-Corps (Prelude)",
-        "description": "Cracks open inside the X-Men as alliances start to shift, building toward a larger conflict. Joe Casey's Uncanny X-Men and its 2001 annual set up the X-Corps story that follows in a later chapter."
+        "description": "Cracks open inside the X-Men as alliances start to shift, building toward a larger conflict. Uncanny X-Men and its 2001 annual set up the X-Corps story that follows in a later chapter."
       },
       {
         "id": "marvel-knights-to-planet-x-17",
         "sourceHeading": "Hulk: Return of the Monster",
-        "description": "Bruce Banner wrestles with the monster inside him, in a quiet, eerie psychological story. Bruce Jones's Hulk begins here and continues across later chapters of the journey."
+        "description": "Bruce Banner wrestles with the monster inside him, in a quiet, eerie psychological story. Hulk begins here and continues across later chapters of the journey."
       },
       {
         "id": "marvel-knights-to-planet-x-18",
         "sourceHeading": "Exiles: A World Apart",
-        "description": "A reality that challenges their core values tests the Exiles' loyalty and their sense of purpose. Exiles continues into 2002, with art by Mike McKone and James Calafiore."
+        "description": "A reality that challenges their core values tests the Exiles' loyalty and their sense of purpose. Exiles continues into 2002."
       },
       {
         "id": "marvel-knights-to-planet-x-19",
@@ -937,27 +937,27 @@
       {
         "id": "marvel-knights-to-planet-x-21",
         "sourceHeading": "Spider-Man: Revelations",
-        "description": "Hidden truths come out and reshape Peter Parker's relationships, in an arc that is emotional and reflective. J. Michael Straczynski writes this Amazing Spider-Man story in 2002."
+        "description": "Hidden truths come out and reshape Peter Parker's relationships, in an arc that is emotional and reflective. This Amazing Spider-Man story runs in 2002."
       },
       {
         "id": "marvel-knights-to-planet-x-22",
         "sourceHeading": "Uncanny X-Men: X-Corps (Main Arc)",
-        "description": "A dangerous new mutant organization puts the X-Men at the center of political tension and action. Joe Casey's Uncanny X-Men continues the X-Corps story after its earlier prelude."
+        "description": "A dangerous new mutant organization puts the X-Men at the center of political tension and action. Uncanny X-Men continues the X-Corps story after its earlier prelude."
       },
       {
         "id": "marvel-knights-to-planet-x-23",
         "sourceHeading": "X-Treme X-Men: Invasion",
-        "description": "A global threat calls on the X-Treme X-Men's teamwork and resilience, and the stakes run high. Chris Claremont writes the Invasion story in X-Treme X-Men."
+        "description": "A global threat calls on the X-Treme X-Men's teamwork and resilience, and the stakes run high. X-Treme X-Men carries the Invasion story."
       },
       {
         "id": "marvel-knights-to-planet-x-24",
         "sourceHeading": "Spider-Man: Until the Stars Turn Cold",
-        "description": "Moral dilemmas and personal loss weigh on Peter Parker, with responsibility at the heart of it. J. Michael Straczynski's Amazing Spider-Man continues with Until the Stars Turn Cold."
+        "description": "Moral dilemmas and personal loss weigh on Peter Parker, with responsibility at the heart of it. Amazing Spider-Man continues with Until the Stars Turn Cold."
       },
       {
         "id": "marvel-knights-to-planet-x-25",
         "sourceHeading": "Hulk: Boiling Point",
-        "description": "Pressure builds around Bruce Banner and his alliances turn unstable, driving him toward a breaking point. Bruce Jones writes the Boiling Point story in Hulk."
+        "description": "Pressure builds around Bruce Banner and his alliances turn unstable, driving him toward a breaking point. Hulk carries the Boiling Point story."
       },
       {
         "id": "marvel-knights-to-planet-x-26",
@@ -967,32 +967,32 @@
       {
         "id": "marvel-knights-to-planet-x-27",
         "sourceHeading": "Exiles: Out of Time",
-        "description": "A mission that puts their own future in question raises the emotional stakes for the Exiles. Exiles continues with Out of Time, including artwork by Mike McKone and James Calafiore."
+        "description": "A mission that puts their own future in question raises the emotional stakes for the Exiles. Exiles continues with Out of Time."
       },
       {
         "id": "marvel-knights-to-planet-x-28",
         "sourceHeading": "Spider-Man: Return of the Goblin",
-        "description": "The Goblin returns to Peter Parker's life with new complications, blending nostalgia and danger. Paul Jenkins writes Peter Parker: Spider-Man, and the story continues the series in 2002."
+        "description": "The Goblin returns to Peter Parker's life with new complications, blending nostalgia and danger. The story continues Peter Parker: Spider-Man in 2002."
       },
       {
         "id": "marvel-knights-to-planet-x-29",
         "sourceHeading": "New X-Men: New Worlds (Part 1)",
-        "description": "Cultural change pushes the X-Men to widen their mission, in an ambitious, forward-looking chapter. Grant Morrison's New X-Men begins New Worlds, which resumes after chapters of Uncanny X-Men and Hulk."
+        "description": "Cultural change pushes the X-Men to widen their mission, in an ambitious, forward-looking chapter. New X-Men begins New Worlds, which resumes after chapters of Uncanny X-Men and Hulk."
       },
       {
         "id": "marvel-knights-to-planet-x-30",
         "sourceHeading": "Uncanny X-Men: Identity Crisis",
-        "description": "Trust and identity are on the line as personal conflict and shifting loyalties strain the X-Men. Joe Casey's Uncanny X-Men carries the Identity Crisis story in 2002."
+        "description": "Trust and identity are on the line as personal conflict and shifting loyalties strain the X-Men. Uncanny X-Men carries the Identity Crisis story in 2002."
       },
       {
         "id": "marvel-knights-to-planet-x-31",
         "sourceHeading": "Hulk: Transfer of Power",
-        "description": "Political manipulation and moral pressure test how long Bruce Banner can hold on to control. Bruce Jones writes Hulk: Transfer of Power, published from 2002 into 2003."
+        "description": "Political manipulation and moral pressure test how long Bruce Banner can hold on to control. Hulk: Transfer of Power was published from 2002 into 2003."
       },
       {
         "id": "marvel-knights-to-planet-x-32",
         "sourceHeading": "New X-Men: New Worlds (Part 2)",
-        "description": "The X-Men reach further into the world, and their growing global influence builds toward larger themes. Grant Morrison's New X-Men continues the New Worlds story begun in an earlier chapter."
+        "description": "The X-Men reach further into the world, and their growing global influence builds toward larger themes. New X-Men continues the New Worlds story begun in an earlier chapter."
       },
       {
         "id": "marvel-knights-to-planet-x-33",
@@ -1012,22 +1012,22 @@
       {
         "id": "marvel-knights-to-planet-x-36",
         "sourceHeading": "Spider-Man: Life and Death of Spiders",
-        "description": "Peter Parker is pushed to his limits by moral choices, in a story that pairs action with introspection. J. Michael Straczynski's Amazing Spider-Man continues through Life and Death of Spiders."
+        "description": "Peter Parker is pushed to his limits by moral choices, in a story that pairs action with introspection. Amazing Spider-Man continues through Life and Death of Spiders."
       },
       {
         "id": "marvel-knights-to-planet-x-37",
         "sourceHeading": "X-Treme X-Men: X-Posé + Schism",
-        "description": "Media pressure from outside and conflict from within test the X-Treme X-Men, in a story about perception and division. Chris Claremont's X-Treme X-Men is read with the X-Pose miniseries before the main series resumes."
+        "description": "Media pressure from outside and conflict from within test the X-Treme X-Men, in a story about perception and division. X-Treme X-Men is read with the X-Pose miniseries before the main series resumes."
       },
       {
         "id": "marvel-knights-to-planet-x-38",
         "sourceHeading": "Captain America: Enemy",
-        "description": "Threats aimed at his ideals put Steve Rogers to the test, with the focus kept on leadership. John Ney Rieber's Captain America launches in 2002, with interior art by John Cassaday."
+        "description": "Threats aimed at his ideals put Steve Rogers to the test, with the focus kept on leadership. This Captain America series launches in 2002."
       },
       {
         "id": "marvel-knights-to-planet-x-39",
         "sourceHeading": "Truth: Red, White and Black",
-        "description": "The hidden history of the super-soldier program comes into the light in a serious, reflective series. Robert Morales writes Truth: Red, White and Black, illustrated by Kyle Baker."
+        "description": "The hidden history of the super-soldier program comes into the light in a serious, reflective series. Truth: Red, White and Black tells this story."
       },
       {
         "id": "marvel-knights-to-planet-x-40",
@@ -1042,12 +1042,12 @@
       {
         "id": "marvel-knights-to-planet-x-42",
         "sourceHeading": "New X-Men: Riot at Xavier’s",
-        "description": "Xavier's school erupts in rebellion and cultural tension, in an arc that is sharp, loud and emotional. Grant Morrison's New X-Men continues with Riot at Xavier's."
+        "description": "Xavier's school erupts in rebellion and cultural tension, in an arc that is sharp, loud and emotional. New X-Men continues with Riot at Xavier's."
       },
       {
         "id": "marvel-knights-to-planet-x-43",
         "sourceHeading": "Hulk: Dark Minds, Dark Hearts",
-        "description": "Psychological manipulation closes around Bruce Banner in a tense, atmospheric chapter. Bruce Jones writes the Hulk story Dark Minds, Dark Hearts, published in 2003."
+        "description": "Psychological manipulation closes around Bruce Banner in a tense, atmospheric chapter. The Hulk story Dark Minds, Dark Hearts was published in 2003."
       },
       {
         "id": "marvel-knights-to-planet-x-44",
@@ -1062,17 +1062,17 @@
       {
         "id": "marvel-knights-to-planet-x-46",
         "sourceHeading": "Spider-Man: Unintended Consequences",
-        "description": "Past choices come due for Peter Parker, and the story holds him to account. John Romita Jr. draws this Amazing Spider-Man arc, Unintended Consequences, as the series continues in 2003."
+        "description": "Past choices come due for Peter Parker, and the story holds him to account. This Amazing Spider-Man arc, Unintended Consequences, continues the series in 2003."
       },
       {
         "id": "marvel-knights-to-planet-x-47",
         "sourceHeading": "Spider-Man: Blue",
-        "description": "Peter Parker looks back on love and loss in a nostalgic, heartfelt story. Jeph Loeb and Tim Sale's Spider-Man: Blue follows their Daredevil: Yellow earlier in the journey."
+        "description": "Peter Parker looks back on love and loss in a nostalgic, heartfelt story. Spider-Man: Blue follows Daredevil: Yellow, read earlier in the journey."
       },
       {
         "id": "marvel-knights-to-planet-x-48",
         "sourceHeading": "Uncanny X-Men: Holy War",
-        "description": "Belief and ideology collide around the X-Men, bringing spiritual tension into the action. Chuck Austen writes the Holy War story in Uncanny X-Men in 2003."
+        "description": "Belief and ideology collide around the X-Men, bringing spiritual tension into the action. Uncanny X-Men carries the Holy War story in 2003."
       },
       {
         "id": "marvel-knights-to-planet-x-49",
@@ -1082,12 +1082,12 @@
       {
         "id": "marvel-knights-to-planet-x-50",
         "sourceHeading": "Avengers: Red Zone + Search for She-Hulk",
-        "description": "Political threats and personal fallout test the Avengers in Red Zone and the Search for She-Hulk, arcs about teamwork and recovery. Geoff Johns writes both stories in Avengers."
+        "description": "Political threats and personal fallout test the Avengers in Red Zone and the Search for She-Hulk, arcs about teamwork and recovery. Both stories run in Avengers."
       },
       {
         "id": "marvel-knights-to-planet-x-51",
         "sourceHeading": "X-Treme X-Men: God Loves, Man Kills II",
-        "description": "Ideological extremism stands against the X-Treme X-Men in a sequel that expands on classic themes. Chris Claremont's X-Treme X-Men continues with God Loves, Man Kills II."
+        "description": "Ideological extremism stands against the X-Treme X-Men in a sequel that expands on classic themes. X-Treme X-Men continues with God Loves, Man Kills II."
       },
       {
         "id": "marvel-knights-to-planet-x-52",
@@ -1102,7 +1102,7 @@
       {
         "id": "marvel-knights-to-planet-x-54",
         "sourceHeading": "Hulk: Hide in Plain Sight",
-        "description": "Hiding in plain sight is Bruce Banner's plan, but there is no escaping conflict in this tense, inward-looking story. Bruce Jones writes Hulk: Hide in Plain Sight."
+        "description": "Hiding in plain sight is Bruce Banner's plan, but there is no escaping conflict in this tense, inward-looking story. Hulk: Hide in Plain Sight tells this story."
       },
       {
         "id": "marvel-knights-to-planet-x-55",
@@ -1112,7 +1112,7 @@
       {
         "id": "marvel-knights-to-planet-x-56",
         "sourceHeading": "Elektra: Introspect",
-        "description": "Elektra turns inward, working through internal conflict toward personal growth in a quiet, sharp story. Greg Rucka writes Elektra: Introspect, and the series returns in a later chapter."
+        "description": "Elektra turns inward, working through internal conflict toward personal growth in a quiet, sharp story. Elektra: Introspect tells this story, and the series returns in a later chapter."
       },
       {
         "id": "marvel-knights-to-planet-x-57",
@@ -1122,27 +1122,27 @@
       {
         "id": "marvel-knights-to-planet-x-58",
         "sourceHeading": "Elektra: Everything Old Is New Again",
-        "description": "Ghosts from her past return to Elektra, in an arc that weighs action against reflection. Greg Rucka writes Elektra: Everything Old Is New Again after the earlier Introspect chapter."
+        "description": "Ghosts from her past return to Elektra, in an arc that weighs action against reflection. Elektra: Everything Old Is New Again follows the earlier Introspect chapter."
       },
       {
         "id": "marvel-knights-to-planet-x-59",
         "sourceHeading": "Exiles: Unnatural Instincts",
-        "description": "Primal threats and moral tests carry the Exiles into unfamiliar territory. Chuck Austen writes Exiles: Unnatural Instincts, followed later by Fantastic Voyage."
+        "description": "Primal threats and moral tests carry the Exiles into unfamiliar territory. Exiles: Unnatural Instincts is followed later by Fantastic Voyage."
       },
       {
         "id": "marvel-knights-to-planet-x-60",
         "sourceHeading": "New Mutants: Back to School",
-        "description": "A new class of young mutants learns to work together in a youthful, energetic school story. Christina Weir and Nunzio DeFilippis write New Mutants: Back to School, and the class returns in The Ties That Bind."
+        "description": "A new class of young mutants learns to work together in a youthful, energetic school story. New Mutants: Back to School tells this story, and the class returns in The Ties That Bind."
       },
       {
         "id": "marvel-knights-to-planet-x-61",
         "sourceHeading": "Runaways: Pride and Joy",
-        "description": "A group of teenagers uncovers their parents' secrets, in an adventure about who they really are. Brian K. Vaughan writes Runaways: Pride and Joy, with Teenage Wasteland continuing the series later."
+        "description": "A group of teenagers uncovers their parents' secrets, in an adventure about who they really are. Runaways: Pride and Joy tells this story, with Teenage Wasteland continuing the series later."
       },
       {
         "id": "marvel-knights-to-planet-x-62",
         "sourceHeading": "Fantastic Four: Authoritative Action + Hereafter",
-        "description": "Bold action by the Fantastic Four brings cosmic consequences, in back-to-back arcs about leadership and legacy. Mark Waid writes Fantastic Four: Authoritative Action and Hereafter."
+        "description": "Bold action by the Fantastic Four brings cosmic consequences, in back-to-back arcs about leadership and legacy. Fantastic Four: Authoritative Action and Hereafter tell this story."
       },
       {
         "id": "marvel-knights-to-planet-x-63",
@@ -1152,7 +1152,7 @@
       {
         "id": "marvel-knights-to-planet-x-64",
         "sourceHeading": "Spectacular Spider-Man: The Hunger",
-        "description": "A predatory threat tests Spider-Man's limits, and the tone stays tense and focused. Spectacular Spider-Man begins its 2003 series with The Hunger, written by Paul Jenkins."
+        "description": "A predatory threat tests Spider-Man's limits, and the tone stays tense and focused. Spectacular Spider-Man begins its 2003 series with The Hunger."
       },
       {
         "id": "marvel-knights-to-planet-x-65",
@@ -1162,7 +1162,7 @@
       {
         "id": "marvel-knights-to-planet-x-66",
         "sourceHeading": "Uncanny X-Men: The Draco",
-        "description": "A mythic threat with personal ties drives the X-Men into crisis. Chuck Austen writes The Draco, continuing the team's Uncanny X-Men story through 2003."
+        "description": "A mythic threat with personal ties drives the X-Men into crisis. The Draco continues the team's Uncanny X-Men story through 2003."
       },
       {
         "id": "marvel-knights-to-planet-x-67",
@@ -1172,7 +1172,7 @@
       {
         "id": "marvel-knights-to-planet-x-68",
         "sourceHeading": "Iron Man: The Best Defense",
-        "description": "Tony Stark is squeezed by political and technological pressure, in a story about responsibility and innovation. John Jackson Miller writes Iron Man: The Best Defense."
+        "description": "Tony Stark is squeezed by political and technological pressure, in a story about responsibility and innovation. Iron Man: The Best Defense tells this story."
       },
       {
         "id": "marvel-knights-to-planet-x-69",
@@ -1187,7 +1187,7 @@
       {
         "id": "marvel-knights-to-planet-x-71",
         "sourceHeading": "New Mutants: The Ties That Bind",
-        "description": "Emotional and social pressures test the young New Mutants and draw them closer together. Christina Weir and Nunzio DeFilippis write New Mutants: The Ties That Bind."
+        "description": "Emotional and social pressures test the young New Mutants and draw them closer together. New Mutants: The Ties That Bind tells this story."
       },
       {
         "id": "marvel-knights-to-planet-x-72",
@@ -1197,7 +1197,7 @@
       {
         "id": "marvel-knights-to-planet-x-73",
         "sourceHeading": "New X-Men: Assault on Weapon Plus",
-        "description": "The X-Men go after the roots of mutant experimentation in an intense, revealing arc. Grant Morrison's New X-Men continues with Assault on Weapon Plus."
+        "description": "The X-Men go after the roots of mutant experimentation in an intense, revealing arc. New X-Men continues with Assault on Weapon Plus."
       },
       {
         "id": "marvel-knights-to-planet-x-74",
@@ -1222,7 +1222,7 @@
       {
         "id": "marvel-knights-to-planet-x-78",
         "sourceHeading": "Planet X Crossover Cluster",
-        "description": "The whole X-Men line converges on a dark, epic turning point that reshapes its relationships and leadership. Grant Morrison's New X-Men opens the cluster, which weaves in X-Treme X-Men, more New X-Men, Uncanny X-Men, New Mutants and Excalibur."
+        "description": "The whole X-Men line converges on a dark, epic turning point that reshapes its relationships and leadership. New X-Men opens the cluster, which weaves in X-Treme X-Men, more New X-Men, Uncanny X-Men, New Mutants and Excalibur."
       }
     ]
   }

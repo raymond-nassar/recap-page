@@ -1,0 +1,171 @@
+{
+  "id": "iron-man-stark-roxxon-war",
+  "name": "Iron Man: The Stark-Roxxon War",
+  "description": "Tony tries to take Stark Unlimited out of the weapons business, and Roxxon and A.I.M. move in to take over the company.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1702",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:35:01.346Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 5,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 114934,
+      "title": "Iron Man (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/114934/iron_man_2024_1",
+      "seriesId": 39289,
+      "seriesName": "Iron Man (2024 - Present)",
+      "onSale": "2024-10-23T00:00:00+0000",
+      "mu": "2024-09-10T00:00:00+0000",
+      "digitalId": 68917,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/67112f7a087e2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julius Ohta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yasmine Putri",
+          "role": "penciler"
+        },
+        {
+          "name": "Spencer Ackerman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 114935,
+      "title": "Iron Man (2024) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/114935/iron_man_2024_2",
+      "seriesId": 39289,
+      "seriesName": "Iron Man (2024 - Present)",
+      "onSale": "2024-11-27T00:00:00+0000",
+      "mu": "2024-10-16T00:00:00+0000",
+      "digitalId": 69138,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/03/6733705323ec2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julius Ohta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yasmine Putri",
+          "role": "penciler"
+        },
+        {
+          "name": "Spencer Ackerman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 114936,
+      "title": "Iron Man (2024) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/114936/iron_man_2024_3",
+      "seriesId": 39289,
+      "seriesName": "Iron Man (2024 - Present)",
+      "onSale": "2024-12-25T00:00:00+0000",
+      "mu": "2024-12-17T00:00:00+0000",
+      "digitalId": 69905,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/60/67603a8344155",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julius Ohta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yasmine Putri",
+          "role": "penciler"
+        },
+        {
+          "name": "Spencer Ackerman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 114937,
+      "title": "Iron Man (2024) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/114937/iron_man_2024_4",
+      "seriesId": 39289,
+      "seriesName": "Iron Man (2024 - Present)",
+      "onSale": "2025-01-22T00:00:00+0000",
+      "mu": "2025-01-08T00:00:00+0000",
+      "digitalId": 71105,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/678030cbf2f7b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Pina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rod Reis",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yasmine Putri",
+          "role": "penciler"
+        },
+        {
+          "name": "Spencer Ackerman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 114938,
+      "title": "Iron Man (2024) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/114938/iron_man_2024_5",
+      "seriesId": 39289,
+      "seriesName": "Iron Man (2024 - Present)",
+      "onSale": "2025-02-26T00:00:00+0000",
+      "mu": "2025-02-11T00:00:00+0000",
+      "digitalId": 69487,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/67b74aab45d34",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Yasmine Putri",
+          "role": "penciler"
+        },
+        {
+          "name": "Spencer Ackerman",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

@@ -339,11 +339,11 @@ test('the shipped Modern Timeline carries all chapters into the Avengers era', (
   const timelineIds = selectedLists.map(({ id }) => id);
   assert.equal(timelineIds[timelineIds.indexOf('empyre') + 1], 'x-of-swords', 'Empyre keeps its source place before X of Swords');
   assert.deepEqual(selectedLists.slice(-6).map(({ id, timeline }) => [id, timeline]), [
-    ['gang-war', 2023],
-    ['fall-house-x-rise-powers-x', 2024],
-    ['blood-hunt', 2024],
     ['captain-america-2025-our-secret-wars', 2025],
     ['one-world-under-doom', 2025],
+    ['x-manhunt', 2025],
+    ['imperial', 2025],
+    ['x-men-age-of-revelation', 2025],
     ['avengers-armageddon', 2026],
   ]);
   const doomStory = selectedStories.find(({ key }) => key === 'list:one-world-under-doom');
@@ -593,8 +593,11 @@ test('an event carries its scale once, on its own card, and ordinary stops carry
   }
   assert.equal(badgeOf('civil-war-to-secret-invasion-street-level-heroes'), null, 'a bridge storyline is not an event');
   assert.equal(badgeOf('marvel-knights-to-planet-x-01'), null, 'an ordinary run is not an event');
-  assert.ok(!whole.some((entry) => /hickman|avengers-doomsday-secret-wars/.test(readingIds(entry).join(' '))),
-    'the Hickman readings are not on the timeline');
+  // The owner's Fantastic Four by Jonathan Hickman is a timeline reading of its own (#1685); the
+  // creator-run readings #1627 took off the timeline stay off it.
+  const creatorRunReadings = ['hickman-full', 'hickman-minimal', 'hickman-x-men', 'avengers-doomsday-secret-wars'];
+  assert.ok(!whole.some((entry) => readingIds(entry).some((id) => creatorRunReadings.includes(id))),
+    'the Hickman creator-run readings are not on the timeline');
   const labels = new Set(whole.map(modernTimelineEventBadge).filter(Boolean).map((badge) => badge.label));
   assert.ok(!labels.has('Family event'));
   assert.ok([...labels].every((label) => label === 'Major event' || / event$/.test(label)));

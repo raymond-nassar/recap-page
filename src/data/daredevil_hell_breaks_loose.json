@@ -1,0 +1,199 @@
+{
+  "id": "daredevil-hell-breaks-loose",
+  "name": "Daredevil: Hell Breaks Loose",
+  "description": "Matt Murdock is back and fights the demonic threats taking over Hell's Kitchen.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1697",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:25:35.179Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 5,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 105838,
+      "title": "Daredevil (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/105838/daredevil_2023_1",
+      "seriesId": 36591,
+      "seriesName": "Daredevil (2023 - Present)",
+      "onSale": "2023-09-13T00:00:00+0000",
+      "mu": "2023-08-18T10:59:00+0000",
+      "digitalId": 63655,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/652990e6c0d14",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Aaron Kuder",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105839,
+      "title": "Daredevil (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/105839/daredevil_2023_2",
+      "seriesId": 36591,
+      "seriesName": "Daredevil (2023 - Present)",
+      "onSale": "2023-10-18T00:00:00+0000",
+      "mu": "2023-10-03T09:50:00+0000",
+      "digitalId": 63819,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/00/65298f5162175",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Aaron Kuder",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105840,
+      "title": "Daredevil (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/105840/daredevil_2023_3",
+      "seriesId": 36591,
+      "seriesName": "Daredevil (2023 - Present)",
+      "onSale": "2023-11-15T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64087,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/654bb0816a151",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aaron Kuder",
+          "role": "penciler"
+        },
+        {
+          "name": "Farid Karami",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105841,
+      "title": "Daredevil (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/105841/daredevil_2023_4",
+      "seriesId": 36591,
+      "seriesName": "Daredevil (2023 - Present)",
+      "onSale": "2023-12-06T00:00:00+0000",
+      "mu": "2023-11-29T00:00:00+0000",
+      "digitalId": 64307,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/6596e2ae277f4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "German Peralta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105842,
+      "title": "Daredevil (2023) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/105842/daredevil_2023_5",
+      "seriesId": 36591,
+      "seriesName": "Daredevil (2023 - Present)",
+      "onSale": "2024-01-17T00:00:00+0000",
+      "mu": "2024-01-11T00:00:00+0000",
+      "digitalId": 64499,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/65a00c84e7e09",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Farid Karami",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

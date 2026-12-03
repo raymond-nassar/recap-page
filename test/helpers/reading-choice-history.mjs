@@ -11,6 +11,7 @@ import { buildReportForMapping, loadLibrarySnapshot } from '../../scripts/report
 import { registeredOwnerAdditionIds } from '../../scripts/lib/owner-guide-registry.mjs';
 import { libraryDigestFor, withoutDiscoveryTags } from '../../scripts/lib/cbh-inventory.mjs';
 import { sourceCreditRevisions } from '../../scripts/lib/source-credit-revisions.mjs';
+import { creatorNameLayer } from '../../scripts/lib/description-revisions.mjs';
 import {
   beforeMcuEditorialEntry, beforeMcuEditorialManifest, beforeMcuEditorialPayloadText,
 } from '../../scripts/lib/mcu-editorial.mjs';
@@ -407,7 +408,9 @@ export async function loadBeforeAmazingSpiderManSupplementLibrary(currentManifes
 }
 
 export async function loadBeforeWolverineCorrectionLibrary() {
-  const live = JSON.parse(await readFile(path.join(root, 'src', 'data', 'curated-lists.json'), 'utf8'));
+  // This library predates the #1715 creator-name removal as well.
+  const live = creatorNameLayer.undoManifest(
+    JSON.parse(await readFile(path.join(root, 'src', 'data', 'curated-lists.json'), 'utf8')));
   const manifest = beforeWolverineCorrectionManifest(beforeXmenEraManifest(beforeTieInManifest(beforeFirstInstallmentManifest(live))));
   const dir = await mkdtemp(path.join(os.tmpdir(), 'wolverine-history-'));
   tempDirs.add(dir);

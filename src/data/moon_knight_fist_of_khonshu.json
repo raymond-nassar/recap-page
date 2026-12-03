@@ -1,0 +1,171 @@
+{
+  "id": "moon-knight-fist-of-khonshu",
+  "name": "Moon Knight: Fist of Khonshu",
+  "description": "After returning in Blood Hunt, Marc Spector learns what being chosen as Khonshu's Fist really costs him.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1703",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:35:01.346Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 5,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 115539,
+      "title": "Moon Knight: Fist of Khonshu (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/115539/moon_knight_fist_of_khonshu_2024_1",
+      "seriesId": 39473,
+      "seriesName": "Moon Knight: Fist of Khonshu (2024 - Present)",
+      "onSale": "2024-10-16T00:00:00+0000",
+      "mu": "2024-10-16T00:00:00+0000",
+      "digitalId": 68920,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/67068368bcae9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Davide Paratore",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115540,
+      "title": "Moon Knight: Fist of Khonshu (2024) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/115540/moon_knight_fist_of_khonshu_2024_2",
+      "seriesId": 39473,
+      "seriesName": "Moon Knight: Fist of Khonshu (2024 - Present)",
+      "onSale": "2024-11-20T00:00:00+0000",
+      "mu": "2024-10-16T00:00:00+0000",
+      "digitalId": 69148,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/67337080b3c4f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Davide Paratore",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115541,
+      "title": "Moon Knight: Fist of Khonshu (2024) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/115541/moon_knight_fist_of_khonshu_2024_3",
+      "seriesId": 39473,
+      "seriesName": "Moon Knight: Fist of Khonshu (2024 - Present)",
+      "onSale": "2024-12-25T00:00:00+0000",
+      "mu": "2024-12-17T00:00:00+0000",
+      "digitalId": 69923,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/80/67603a8043656",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Davide Paratore",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115542,
+      "title": "Moon Knight: Fist of Khonshu (2024) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/115542/moon_knight_fist_of_khonshu_2024_4",
+      "seriesId": 39473,
+      "seriesName": "Moon Knight: Fist of Khonshu (2024 - Present)",
+      "onSale": "2025-01-29T00:00:00+0000",
+      "mu": "2025-01-24T00:00:00+0000",
+      "digitalId": 71124,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/679ba3e29ec11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Devmalya Pramanik",
+          "role": "cover artist"
+        },
+        {
+          "name": "Davide Paratore",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115543,
+      "title": "Moon Knight: Fist of Khonshu (2024) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/115543/moon_knight_fist_of_khonshu_2024_5",
+      "seriesId": 39473,
+      "seriesName": "Moon Knight: Fist of Khonshu (2024 - Present)",
+      "onSale": "2025-02-12T00:00:00+0000",
+      "mu": "2025-01-30T00:00:00+0000",
+      "digitalId": 71513,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/67ab71bd120d5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Devmalya Pramanik",
+          "role": "cover artist"
+        },
+        {
+          "name": "Davide Paratore",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

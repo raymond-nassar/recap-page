@@ -3,7 +3,7 @@ import { isDeepStrictEqual } from 'node:util';
 import {
   addIssuesToList, createEmptyState, createList, setDeferred,
 } from '../src/js/lib/model.js';
-import { descriptionRevisions } from './lib/description-revisions.mjs';
+import { creatorNameLayer, descriptionRevisions } from './lib/description-revisions.mjs';
 import { firstSentence } from '../src/js/lib/catalog.js';
 import { LIST_HISTORY_FORMAT, LIST_HISTORY_KEY } from '../src/js/lib/listHistory.js';
 import { KEY } from '../src/js/storage.js';
@@ -14,7 +14,8 @@ const identityRevisions = json('scripts/data/owner-identity-revisions.json');
 const edits = json('scripts/data/mcu-prep-description-revision.json').entries.map((edit) => {
   const identity = identityRevisions.guides.find(({ id }) => id === edit.id);
   const published = identity?.publishedDescription ?? identity?.description ?? edit.after;
-  const { description } = descriptionRevisions.redoEntry({ id: edit.id, file: edit.file, description: published });
+  const { description } = creatorNameLayer.redoEntry(
+    descriptionRevisions.redoEntry({ id: edit.id, file: edit.file, description: published }));
   return { ...edit, after: description };
 });
 const catalog = json('src/data/catalog.json');
