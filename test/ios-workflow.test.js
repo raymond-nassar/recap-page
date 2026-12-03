@@ -1133,10 +1133,10 @@ test('TestFlight secrets are confined to the owner-protected sign and upload ste
   assert.ok(deliver.indexOf('Recheck current protection') < deliver.indexOf('Fetch the exact successful export packet'));
 });
 
-test('TestFlight export uses the iOS-18-tested toolchain and upload downloads and checks the sealed bytes', () => {
-  const minimum = jobs.find((job) => job.name === 'minimum');
-  assert.equal(deliveryJobs.find((job) => job.name === 'deliver').runsOn, minimum.runsOn);
-  assert.equal(deliveryJobs.find((job) => job.name === 'deliver').env.DEVELOPER_DIR, minimum.env.DEVELOPER_DIR);
+test('TestFlight export uses the newest job\'s iOS 27 SDK toolchain and upload downloads and checks the sealed bytes', () => {
+  const newest = jobs.find((job) => job.name === 'newest');
+  assert.equal(deliveryJobs.find((job) => job.name === 'deliver').runsOn, newest.runsOn);
+  assert.equal(deliveryJobs.find((job) => job.name === 'deliver').env.DEVELOPER_DIR, newest.env.DEVELOPER_DIR);
   assert.match(testflight, /ref: \$\{\{ needs.preflight.outputs.source_sha \}\}\n {10}path: application/);
   assert.match(testflight, /run-id: \$\{\{ inputs.export_run \}\}/);
   assert.match(testflight, /name: ios-export-\$\{\{ inputs.build_number \}\}-\$\{\{ inputs.export_run \}\}/);

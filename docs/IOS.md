@@ -525,8 +525,8 @@ Reserve a fresh number through a pull request, merge it, then start **iOS TestFl
 in **export** mode with that number. Review and approve the environment deployment yourself.
 This first approval allows cloud signing and export, **not upload**.
 
-The run uses Xcode 26.3 on macOS 15, matching the toolchain whose Simulator build is tested on
-iOS 18 by the minimum job. It archives the pinned source in Release and exports a signed IPA to
+The run uses the newest job's Xcode 27.2 for the iOS 27 SDK Apple requires from April 2027; only
+a 26.3 build runs on iOS 18. It archives the pinned source in Release and exports a signed IPA to
 disk with destination **export**, never destination upload. The artifact contains the IPA, its
 public-safe record and a proposed ledger seal. Artifacts last **30 days**; complete the seal and
 upload before they expire, or preserve the exact packet securely before expiry. Expired artifacts
