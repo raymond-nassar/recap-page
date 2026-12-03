@@ -24453,7 +24453,7 @@ async function runContextExportIsolation(mode) {
     const { createHash } = await import('node:crypto');
     const lock = readFileSync(new URL('../.github/browser-proof/package-lock.json', import.meta.url));
     if (createHash('sha256').update(lock).digest('hex')
-      !== '579f69a8b9cecb2d583e30705ea8aca202f96f3b9496fe412395ae13e829e607'
+      !== '46d0cc71e1bf3cb28dcd3e435e4b4babec58a57dad1cc3e1d1cdbcdc1e59631d'
       || !/^[0-9a-f]{40}$/.test(process.env.GITHUB_SHA ?? '')
       || process.env.GITHUB_SHA !== process.env.GITHUB_WORKFLOW_SHA
       || !/^[1-9]\d*$/.test(process.env.GITHUB_RUN_ID ?? '')
