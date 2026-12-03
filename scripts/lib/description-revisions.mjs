@@ -294,6 +294,12 @@ export function createDescriptionLayer(value, extraEntries = []) {
     const layer = allById.get(entry?.id);
     return layer && entry.description === layer.after ? { ...entry, description: layer.before } : entry;
   };
+  // Forward only over this layer's own entries; copy it replaced inside an older record is
+  // already that record's latest side.
+  const redoEntry = (entry) => {
+    const layer = byId.get(entry?.id);
+    return layer && entry.description === layer.before ? { ...entry, description: layer.after } : entry;
+  };
   const undoPayloadText = (file, text) => {
     const layer = allByFile.get(String(file).replace(/\\/g, '/').split('/').pop());
     if (!layer) return text;
@@ -309,7 +315,7 @@ export function createDescriptionLayer(value, extraEntries = []) {
   };
   const undoManifest = (manifest) => Object.fromEntries(Object.entries(manifest).map(([key, value]) =>
     [key, ['lists', 'paths', 'sectionalGuides'].includes(key) && Array.isArray(value) ? value.map(undoEntry) : value]));
-  return { record, entries: record.entries, byId, undoEntry, undoPayloadText, undoManifest };
+  return { record, entries: record.entries, byId, undoEntry, redoEntry, undoPayloadText, undoManifest };
 }
 
 const readRecord = (file) => JSON.parse(readFileSync(new URL(`../data/${file}`, import.meta.url), 'utf8'));
