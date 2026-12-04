@@ -153,6 +153,7 @@ export function createReadingView({
   launch: launchSaved,
   loadCatalog = null,
   listAttribution = () => null,
+  listCriticCredit = () => null,
   listUniverseLines,
   noSynopsisMarker,
   notify,
@@ -322,6 +323,7 @@ export function createReadingView({
       const entry = catalog.lists.find((candidate) => candidate.id === list.catalogId);
       const content = entry ? [
         listAttribution(entry),
+        listCriticCredit(entry),
         ...(entry.universeIds?.length ? listUniverseLines(entry) : []),
       ].filter(Boolean) : [];
       source.replaceChildren(...content);

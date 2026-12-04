@@ -5,6 +5,8 @@ import {
   catalogCoverUrl,
   defaultPath,
   firstSentence,
+  isCriticsPick,
+  recommendedByEntries,
   sourceLabel,
   sourceLink,
   picksLink,
@@ -12,6 +14,7 @@ import {
   updatedLabel,
 } from '../../lib/catalog.js';
 const CATALOG_ADD = '+ Add to library';
+const CRITIC_LABEL = "Critic's pick";
 
 export function createCatalogPresentation({
   el,
@@ -215,7 +218,7 @@ export function createCatalogPresentation({
         el('div', { class: 'ocard-art' }, [img, fallback]),
         el('div', { class: 'catalog-card-text' }, [
           el(level, { class: 'catalog-card-title' }, preview),
-          eventBadge(badge),
+          eventBadge(badge, list),
           desc ? el('p', { class: 'catalog-card-desc', text: desc }) : el('p', { class: 'catalog-card-desc', hidden: true }),
           el('p', {
             class: 'catalog-card-meta',
@@ -235,12 +238,35 @@ export function createCatalogPresentation({
   }
 
   // The event's own card carries its scale once, in words beside the title, so neither the outline
-  // nor its colour is the only signal. Readings, bridges and tie-ins inside it carry none.
-  function eventBadge(badge) {
-    if (!badge?.label) return null;
-    return el('p', { class: 'catalog-card-badges' }, [
-      el('span', { class: `badge event-badge event-badge-${badge.kind}`, text: badge.label }),
-    ]);
+  // nor its colour is the only signal. Readings, bridges and tie-ins inside it carry none. A list a
+  // critic picked says so in the same row, in words, and its list page names who picked it.
+  function eventBadge(badge, list = null) {
+    const spans = [];
+    if (badge?.label) spans.push(el('span', { class: `badge event-badge event-badge-${badge.kind}`, text: badge.label }));
+    if (list && isCriticsPick(list)) spans.push(el('span', { class: 'badge critic-badge', text: CRITIC_LABEL }));
+    if (!spans.length) return null;
+    return el('p', { class: 'catalog-card-badges' }, spans);
+  }
+
+  // Owner wording (Q62, 2026-12-03): each page name links to the page that picked the list, and a
+  // list several pages picked names them all in one sentence per site.
+  function criticCredit(list) {
+    const picks = recommendedByEntries(list?.recommendedBy);
+    if (!picks.length) return null;
+    const sites = [...new Set(picks.map((pick) => pick.site))];
+    const parts = [];
+    sites.forEach((site, siteIndex) => {
+      const pages = picks.filter((pick) => pick.site === site);
+      parts.push(el('span', { text: `${siteIndex ? ' ' : ''}Picked by ${site} in ` }));
+      pages.forEach((pick, index) => {
+        if (index) parts.push(el('span', { text: index === pages.length - 1 ? (pages.length > 2 ? ', and ' : ' and ') : ', ' }));
+        parts.push(el('span', { text: '"' }));
+        parts.push(el('a', { href: pick.url, target: '_blank', rel: 'noopener noreferrer' }, pick.title));
+        parts.push(el('span', { text: '"' }));
+      });
+      parts.push(el('span', { text: '.' }));
+    });
+    return el('p', { class: 'result-meta critic-credit' }, parts);
   }
 
   // One timeline stop with several readings (owner decision, 2026-11-24): each reading keeps its own
@@ -277,6 +303,7 @@ export function createCatalogPresentation({
             },
             ...destination,
           }, el('span', { text: option.label })),
+          eventBadge(null, list),
           el('p', { class: 'catalog-card-meta', text: catalogMeta(list) }),
           ...(story.sectional && list.description
             ? [el('p', { class: 'catalog-card-desc', text: list.description })] : []),
@@ -315,6 +342,7 @@ export function createCatalogPresentation({
           dataset: { key: `list:${list.id}`, act: 'preview' },
           onclick: () => onPreview(list),
         }, el('span', { text: list.name }))),
+        eventBadge(null, list),
         el('p', {
           class: 'result-meta',
           text: catalogMeta(list),
@@ -598,6 +626,7 @@ export function createCatalogPresentation({
 
   return {
     attributionLine,
+    criticCredit,
     catalogCard,
     catalogRow,
     chosenPath,

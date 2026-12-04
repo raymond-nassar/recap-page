@@ -4019,6 +4019,7 @@ const readingView = createReadingView({
   fact,
   loadCatalog,
   listAttribution: (list) => catalogPresentation.attributionLine(list),
+  listCriticCredit: (list) => catalogPresentation.criticCredit(list),
   listUniverseLines: (list) => catalogPresentation.listUniverseLines(list),
   focusCurrentView: () => {
     focusViewHeading(view);
