@@ -1156,6 +1156,9 @@ function wireSidebar() {
   // preference to record, and recording one would freeze the first window size they happened
   // to open the app at.
   setRailed(saved !== null ? saved : wasCompact);
+  const shell = $('#shell');
+  shell.getBoundingClientRect();
+  requestAnimationFrame(() => shell.classList.add('sidebar-ready'));
 
   $('#btn-rail-toggle').addEventListener('click', toggleSidebar);
 

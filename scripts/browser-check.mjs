@@ -16247,6 +16247,14 @@ const SCENARIOS = [
     id: 'sidebar-transitions',
     title: 'sidebar transitions keep desktop preference persistence and narrow state separate',
     async run(page, t) {
+      await page.evaluateOnNewDocument(() => {
+        window.__mrtSidebarTransitions1413 = [];
+        document.addEventListener('transitionrun', (event) => {
+          if (event.target?.id === 'shell' && event.propertyName === 'grid-template-columns') {
+            window.__mrtSidebarTransitions1413.push(event.propertyName);
+          }
+        });
+      });
       const installWriteCounter = () => page.evaluate(() => {
         const real = Storage.prototype.setItem;
         window.__mrtSidebarWrites = [];
@@ -16319,6 +16327,25 @@ const SCENARIOS = [
         JSON.stringify({ absentWide, absentCompact, absentManual, absentNarrowStay, absentReturn }));
 
       await seedFixtureState(page, { sidebarCollapsed: true, openRead: true });
+      const savedTrueStartup = await sidebarState();
+      const startupTransitions = await page.evaluate(() => window.__mrtSidebarTransitions1413.length);
+      t.check('a saved collapsed sidebar starts in its saved layout without a column transition',
+        savedTrueStartup.railedClass && savedTrueStartup.stored === 'true' && startupTransitions === 0,
+        JSON.stringify({ savedTrueStartup, startupTransitions }));
+      const afterFrame = () => page.evaluate(() => new Promise((resolve) =>
+        requestAnimationFrame(() => requestAnimationFrame(resolve))));
+      await click(page, '#btn-rail-toggle');
+      await afterFrame();
+      const firstToggleTransitions = await page.evaluate(() => window.__mrtSidebarTransitions1413.length);
+      await click(page, '#btn-rail-toggle');
+      await afterFrame();
+      const deliberateTransitions = await page.evaluate(() => window.__mrtSidebarTransitions1413.length);
+      const deliberateState = await sidebarState();
+      t.check('deliberate desktop toggles still animate and restore the saved collapsed state',
+        firstToggleTransitions === startupTransitions + 1
+        && deliberateTransitions === startupTransitions + 2 && deliberateState.railedClass
+        && deliberateState.stored === 'true',
+        JSON.stringify({ firstToggleTransitions, deliberateTransitions, deliberateState }));
       await installWriteCounter();
       await resizeTo(1280, { narrow: false, railed: true, panelHidden: false });
       const savedTrueWide = await sidebarState();
@@ -25007,7 +25034,7 @@ SCENARIOS.push({
       const options = { capture: true, signal: listeners.signal };
       const pan = () => {
         const target = window.zoomTarget1105;
-        if (!target || visualViewport.scale === 1) return;
+        if (!target || visualViewport.scale === 1 || window.deferZoomPan1414) return;
         listeners.abort();
         target.scrollIntoView({ block: 'nearest', inline: 'nearest' });
         window.zoomPanned1105 = true;
@@ -25041,11 +25068,6 @@ SCENARIOS.push({
       setup.active === 'fixture' && setup.view === 'view-read' && setup.full && setup.rows > 0,
       JSON.stringify(setup));
     const saved = await readState(page);
-    // Boot applies the saved collapsed rail after the shell's 150ms column transition is live, so the
-    // pane slides left as the page settles. A hover point taken mid-slide goes stale: two runs of 23
-    // failed this way, and in the probed one the pointer went to x 646.5, hit Done, then landed on its
-    // row when Done settled at 568.9 to 644.9, so the hint never showed. Measure once the slide ends.
-    await page.$eval('.shell', (shell) => Promise.all(shell.getAnimations().map((motion) => motion.finished.catch(() => {}))));
     const settle = () => page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))));
     const reset = async () => {
       await page.mouse.move(page.viewport().width - 1, page.viewport().height - 1);
@@ -25219,6 +25241,51 @@ SCENARIOS.push({
       }, tipId);
       console.log(`  ${name} rendered meaningful content beneath long hint: ${JSON.stringify(occlusion)}`);
       if (name === 'action') await page.$eval(selector, (node) => { window.zoomTarget1105 = node; });
+      if (name === 'action') {
+        await page.evaluate(() => { window.deferZoomPan1414 = true; });
+        await client.send('Emulation.setPageScaleFactor', { pageScaleFactor: 2 });
+        await page.waitForFunction(() => visualViewport.scale === 2);
+        await page.waitForFunction(() => document.querySelector('#action-tip').hidden, { timeout: 5000 });
+        const hiddenDuringPan = await page.evaluate((target) => ({
+          hidden: document.querySelector('#action-tip').hidden,
+          focused: document.activeElement === document.querySelector(target),
+          outside: (() => {
+            const box = document.querySelector(target).getBoundingClientRect();
+            const viewport = visualViewport;
+            return box.right <= viewport.offsetLeft || box.left >= viewport.offsetLeft + viewport.width
+              || box.bottom <= viewport.offsetTop || box.top >= viewport.offsetTop + viewport.height;
+          })(),
+        }), selector);
+        t.check('a focused hint withdraws when its control leaves the zoomed viewport',
+          hiddenDuringPan.hidden && hiddenDuringPan.focused && hiddenDuringPan.outside, JSON.stringify(hiddenDuringPan));
+        await page.$eval(selector, (node) => node.scrollIntoView({ block: 'center', inline: 'center' }));
+        const restored = await page.waitForFunction((target) => {
+          const button = document.querySelector(target);
+          const box = button.getBoundingClientRect();
+          const viewport = visualViewport;
+          return !document.querySelector('#action-tip').hidden
+            && document.activeElement === button
+            && box.left >= viewport.offsetLeft && box.right <= viewport.offsetLeft + viewport.width
+            && box.top >= viewport.offsetTop && box.bottom <= viewport.offsetTop + viewport.height;
+        }, { timeout: 3000 }, selector).then(() => true, (error) => {
+          if (error.name === 'TimeoutError') return false;
+          throw error;
+        });
+        const restoredAfterPan = await tooltipVisual449(page, selector, tipId);
+        t.check('panning the still-focused control back into view restores its hint',
+          restored && restoredAfterPan.visible && restoredAfterPan.focus, JSON.stringify(restoredAfterPan));
+        if (!restored) {
+          await page.evaluate((target) => {
+            const button = document.querySelector(target);
+            button.blur();
+            button.focus();
+          }, selector);
+          await settle();
+        }
+        await client.send('Emulation.setPageScaleFactor', { pageScaleFactor: 1 });
+        await page.evaluate(() => { window.deferZoomPan1414 = false; });
+        await settle();
+      }
       await client.send('Emulation.setPageScaleFactor', { pageScaleFactor: 2 });
       if (name === 'action') await page.waitForFunction(() => window.zoomPanned1105 === true, { timeout: 5000 });
       await settle();
