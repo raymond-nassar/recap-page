@@ -66,6 +66,7 @@ export function wireTooltips({ resolve, document: doc = document, window: win = 
   let active = null;
   let pointer = null;
   let point = null;
+  let pendingFocused = null;
   let focused = doc.activeElement;
   const suppressed = new Set();
   const contains = (root, node) => node instanceof win.Node && root.contains(node);
@@ -82,6 +83,8 @@ export function wireTooltips({ resolve, document: doc = document, window: win = 
   };
   const suppress = () => {
     if (active) suppressed.add(active.trigger);
+    if (pendingFocused) suppressed.add(pendingFocused);
+    pendingFocused = null;
     dismiss();
     release();
   };
@@ -90,6 +93,17 @@ export function wireTooltips({ resolve, document: doc = document, window: win = 
     && !trigger.closest('[hidden], [inert]')
     && trigger.checkVisibility({ checkVisibilityCSS: true })
     && (!doc.querySelector('dialog[open]') || Boolean(trigger.closest('dialog[open]')));
+
+  function inVisualViewport(trigger) {
+    const box = trigger.getBoundingClientRect();
+    const viewport = win.visualViewport;
+    const left = viewport?.offsetLeft ?? 0;
+    const top = viewport?.offsetTop ?? 0;
+    const width = viewport?.width ?? win.innerWidth;
+    const height = viewport?.height ?? win.innerHeight;
+    return box.right > left && box.left < left + width
+      && box.bottom > top && box.top < top + height;
+  }
 
   function position() {
     const { trigger, tip, preferRight } = active;
@@ -101,7 +115,10 @@ export function wireTooltips({ resolve, document: doc = document, window: win = 
       width: viewport?.width ?? win.innerWidth, height: viewport?.height ?? win.innerHeight,
     };
     if (box.right <= visible.left || box.left >= visible.left + visible.width
-        || box.bottom <= visible.top || box.top >= visible.top + visible.height) return dismiss();
+        || box.bottom <= visible.top || box.top >= visible.top + visible.height) {
+      if (contains(trigger, focused)) pendingFocused = trigger;
+      return dismiss();
+    }
     const regions = tooltipRegions(box, visible, preferRight);
     const keep = [...doc.querySelectorAll('[data-keep-uncovered]')]
       .filter((node) => node.getClientRects().length).map((node) => node.getBoundingClientRect());
@@ -168,10 +185,30 @@ export function wireTooltips({ resolve, document: doc = document, window: win = 
     position();
   }
 
+  function restoreFocusedHint() {
+    const trigger = pendingFocused;
+    if (!trigger) return;
+    if (!trigger.isConnected || !contains(trigger, focused) || suppressed.has(trigger)) {
+      pendingFocused = null;
+      return;
+    }
+    const next = resolve(trigger);
+    if (!next || next.trigger !== trigger || !valid(trigger)) {
+      pendingFocused = null;
+      return;
+    }
+    if (!inVisualViewport(trigger)) return;
+    pendingFocused = null;
+    show(trigger);
+  }
+
   function show(node) {
     release();
     const next = node instanceof win.Element ? resolve(node) : null;
-    if (!next || suppressed.has(next.trigger) || !valid(next.trigger)) return refresh();
+    if (!next) return refresh();
+    if (pendingFocused && pendingFocused !== next.trigger) pendingFocused = null;
+    if (suppressed.has(next.trigger) || !valid(next.trigger)) return refresh();
+    pendingFocused = null;
     if (active?.trigger !== next.trigger) dismiss();
     active = next;
     if (next.tip.textContent !== next.text) next.tip.firstElementChild.textContent = next.text;
@@ -205,7 +242,14 @@ export function wireTooltips({ resolve, document: doc = document, window: win = 
     refresh();
   });
   doc.addEventListener('keydown', (event) => {
-    if (event.key !== 'Escape' || !active) return;
+    if (event.key !== 'Escape') return;
+    if (!active && pendingFocused) {
+      suppressed.add(pendingFocused);
+      pendingFocused = null;
+      release();
+      return;
+    }
+    if (!active) return;
     suppress();
     // The next Escape still belongs to the row disclosure or dialog. This one only removes
     // the hint, so those handlers must not move focus out from under its reader.
@@ -213,10 +257,14 @@ export function wireTooltips({ resolve, document: doc = document, window: win = 
     event.stopPropagation();
   }, true);
   win.addEventListener('hashchange', suppress);
-  win.addEventListener('resize', refresh);
-  win.addEventListener('scroll', refresh, true);
-  win.visualViewport?.addEventListener('resize', refresh);
-  win.visualViewport?.addEventListener('scroll', refresh);
+  const refreshViewport = () => {
+    refresh();
+    restoreFocusedHint();
+  };
+  win.addEventListener('resize', refreshViewport);
+  win.addEventListener('scroll', refreshViewport, true);
+  win.visualViewport?.addEventListener('resize', refreshViewport);
+  win.visualViewport?.addEventListener('scroll', refreshViewport);
   new win.MutationObserver((records) => {
     if (records.some((record) => !(record.target.parentElement?.closest('.visual-tooltip')
       || record.target.closest?.('.visual-tooltip')))) refresh();

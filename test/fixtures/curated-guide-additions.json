@@ -191,6 +191,21 @@
       "surface": "modern-timeline"
     },
     {
+      "id": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 319
+    },
+    {
+      "id": "the-55-best-marvel-comics-of-the-1980s",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 188
+    },
+    {
+      "id": "the-best-marvel-cosmic-stories-of-all-time",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 74
+    },
+    {
       "id": "avengers-standoff",
       "insertionAnchor": { "beforeId": "apocalypse-wars" },
       "rowCount": 26,

@@ -246,9 +246,13 @@ test('the approved Blood Hunt source stays on its supplemental registration and 
   const supplementalFile = path.join(root, 'scripts', 'data', 'cbh-supplemental-inventory.json');
   const supplemental = await readJson(supplementalFile);
   validateInventoryState(supplemental);
-  const [record] = supplemental;
-  assert.equal(supplemental.length, 1);
-  assert.equal(record.id, 'blood-hunt');
+  assert.deepEqual(supplemental.map((entry) => entry.id), [
+    'blood-hunt',
+    'the-25-essential-trades-to-marvel-comics-from-1961-to-2000',
+    'the-55-best-marvel-comics-of-the-1980s',
+    'the-best-marvel-cosmic-stories-of-all-time',
+  ]);
+  const record = supplemental[0];
   assert.equal(record.guideType, 'event');
   assert.equal(record.deliveryStatus, 'ready');
   assert.equal(record.url, 'https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/');

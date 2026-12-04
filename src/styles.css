@@ -3414,3 +3414,4 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 @media (max-width: 700px) {
   .search-scope, .order-choice { min-width: var(--target); padding-inline: var(--space-4); }
 }
+.shell:not(.sidebar-ready) { transition: none; }

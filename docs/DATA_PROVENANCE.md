@@ -416,18 +416,18 @@ orders: **null means nobody granted anything for this file, not that the file is
 
 ### Reading orders, pinned
 
-There are 431 pinned reading-order payloads under
-[`src/data/`](../src/data): 425 active visible catalog files, two active internal parents,
+There are 434 pinned reading-order payloads under
+[`src/data/`](../src/data): 428 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
-discovery but stay readable for saved lists and offline copies. The 427 active files hold
-38,152 issue records covering 21,528 distinct tracked identities. The visible files hold 36,762 of those records;
+discovery but stay readable for saved lists and offline copies. The 430 active files hold
+38,733 issue records covering 21,587 distinct tracked identities. The visible files hold 37,343 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 427 active payloads, 30,859
-records carry a cover URL and 28,894 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 430 active payloads, 31,440
+records carry a cover URL and 29,448 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -1202,10 +1202,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:12933-12984`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:13044-13095`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:21425-21562`.
+`src/data/catalog.json:21667-21804`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
