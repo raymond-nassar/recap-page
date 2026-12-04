@@ -2411,6 +2411,117 @@
       "coverIssueId": 111661
     },
     {
+      "id": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
+      "name": "The 25 Essential Trades to Marvel Comics From 1961 to 2000",
+      "description": "Comic Book Herald's 25 essential Marvel collections from 1961 to 2000, in the page's ranked order, from early Spider-Man and the Fantastic Four to Secret Wars and beyond.",
+      "type": "era",
+      "depth": "partial",
+      "beginner": false,
+      "coverIssueId": 6482,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000.md",
+      "sourcePage": "https://www.comicbookherald.com/the-25-essential-trades-to-marvel-comics-from-1961-to-2000/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "the_25_essential_trades_to_marvel_comics_from_1961_to_2000.json",
+      "characters": [
+        "Spider-Man",
+        "Fantastic Four",
+        "X-Men",
+        "Daredevil",
+        "Thor",
+        "Doctor Strange",
+        "Silver Surfer",
+        "Wolverine"
+      ],
+      "keywords": [
+        "Silver Age",
+        "Bronze Age",
+        "Classic Marvel",
+        "Essential collections"
+      ],
+      "expect": 319,
+      "timeline": 1961
+    },
+    {
+      "id": "the-55-best-marvel-comics-of-the-1980s",
+      "name": "The 55 Best Marvel Comics of the 1980s",
+      "description": "Comic Book Herald's ranked picks of the best Marvel comics of the 1980s, from Daredevil and the X-Men to Thor, Secret Wars and Squadron Supreme.",
+      "type": "era",
+      "depth": "partial",
+      "beginner": false,
+      "coverIssueId": 8160,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "the-55-best-marvel-comics-of-the-1980s.md",
+      "sourcePage": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "the_55_best_marvel_comics_of_the_1980s.json",
+      "characters": [
+        "Daredevil",
+        "X-Men",
+        "Thor",
+        "Spider-Man",
+        "Captain America",
+        "New Mutants",
+        "Hulk",
+        "Wolverine"
+      ],
+      "keywords": [
+        "1980s",
+        "Classic Marvel",
+        "Best of the decade"
+      ],
+      "expect": 188,
+      "timeline": 1980
+    },
+    {
+      "id": "the-best-marvel-cosmic-stories-of-all-time",
+      "name": "The Best Marvel Cosmic Stories Of All Time!",
+      "description": "Comic Book Herald's ranked picks of Marvel's biggest cosmic stories, from the Galactus Trilogy and the Kree-Skrull War to Thanos, Planet Hulk and beyond.",
+      "type": "era",
+      "depth": "partial",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "coverIssueId": 11059,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "the-best-marvel-cosmic-stories-of-all-time.md",
+      "sourcePage": "https://www.comicbookherald.com/the-best-marvel-cosmic-stories-of-all-time/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "the_best_marvel_cosmic_stories_of_all_time.json",
+      "characters": [
+        "Silver Surfer",
+        "Galactus",
+        "Thanos",
+        "Adam Warlock",
+        "Captain Marvel",
+        "Fantastic Four",
+        "Avengers",
+        "Hulk"
+      ],
+      "keywords": [
+        "Cosmic",
+        "Galactus",
+        "Thanos",
+        "Kree-Skrull War",
+        "Planet Hulk"
+      ],
+      "expect": 74,
+      "timeline": null
+    },
+    {
       "id": "blood-hunt",
       "name": "Blood Hunt",
       "description": "A shroud of darkness cuts Earth off from the sun, and vampires step out of hiding to strike across the world. The Avengers are among their first targets. For Doctor Strange, Miles Morales and the people caught in the streets, there's no waiting for morning. Someone has to bring the daylight back.",
@@ -10240,16 +10351,16 @@
       "id": "avengers-disassembled-tie-ins",
       "name": "Avengers Disassembled: Event and tie-ins",
       "description": "The Avengers fall apart in a single terrible day. Read the whole story, including what happens to Thor, Iron Man, Captain America, Spider-Man and the Fantastic Four.",
-            "characters": [
-              "Avengers",
-              "Scarlet Witch",
-              "Wanda Maximoff",
-              "Vision",
-              "Hawkeye",
-              "Captain America",
-              "Iron Man",
-              "Doctor Strange"
-            ],
+      "characters": [
+        "Avengers",
+        "Scarlet Witch",
+        "Wanda Maximoff",
+        "Vision",
+        "Hawkeye",
+        "Captain America",
+        "Iron Man",
+        "Doctor Strange"
+      ],
       "type": "event",
       "depth": "complete",
       "beginner": false,
@@ -10862,14 +10973,14 @@
       "id": "siege-tie-ins",
       "name": "Siege: Event and tie-ins",
       "description": "Norman Osborn leads his Dark Avengers against Asgard. Read the full battle along with every tie-in that ends the Dark Reign.",
-            "characters": [
-              "Avengers",
-              "Dark Avengers",
-              "Thunderbolts",
-              "Norman Osborn",
-              "Thor",
-              "Loki"
-            ],
+      "characters": [
+        "Avengers",
+        "Dark Avengers",
+        "Thunderbolts",
+        "Norman Osborn",
+        "Thor",
+        "Loki"
+      ],
       "type": "event",
       "depth": "partial",
       "beginner": false,

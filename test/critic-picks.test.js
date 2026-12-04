@@ -35,7 +35,7 @@ test('applying critic picks credits only named lists, before their source, and r
   assert.throws(() => applyCriticPicks([entries[1]], picks), /does not have: a/);
 });
 
-test('the committed critic picks file is valid and names thirteen lists', async () => {
+test('the committed critic picks file is valid and names twenty-three lists', async () => {
   const raw = JSON.parse(await readFile(new URL('../scripts/data/critic-picks.json', import.meta.url), 'utf8'));
-  assert.equal(parseCriticPicks(raw).size, 13);
+  assert.equal(parseCriticPicks(raw).size, 23);
 });

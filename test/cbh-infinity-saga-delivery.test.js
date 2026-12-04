@@ -267,7 +267,8 @@ test('Infinity Saga pinned payload and catalog preserve historical Storylines me
   assert.equal(entry.source, ledger.sourceUrl);
   assert.equal(catalog.lists.filter((row) => row.type === 'event').length, 238);
   assert.equal(catalog.lists.filter((row) => row.type === 'era').length,
-    17 + installmentPartIds.length + installmentStorylineIds.length);
+    // Three later Comic Book Herald best-of pages are each delivered as one era list.
+    20 + installmentPartIds.length + installmentStorylineIds.length);
   assert.equal(catalog.lists.filter((row) => row.type === 'character-run').length, 89);
   const normalized = parseCatalog(catalog);
   const storylines = shelfStories(groupCatalog(normalized.lists), 'lines');

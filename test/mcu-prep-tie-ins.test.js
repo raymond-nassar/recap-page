@@ -377,6 +377,30 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...modernAdditionViewers].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
     })));
+  // The three Comic Book Herald best-of page lists linked these 52 comics on the offline refresh;
+  // seven more of their comics have no exact viewer yet and are pending below.
+  const cbhPageFiles = [
+    'the_25_essential_trades_to_marvel_comics_from_1961_to_2000.json',
+    'the_55_best_marvel_comics_of_the_1980s.json', 'the_best_marvel_cosmic_stories_of_all_time.json',
+  ];
+  const cbhPageIds = new Set(cbhPageFiles.flatMap((file) => read(file).items.map(({ issueId }) => issueId)));
+  const cbhPageViewers = new Map([
+    [7169, 3121], [7170, 3130], [7171, 3127], [8143, 3489], [10985, 7213], [10986, 7223],
+    [10987, 7224], [10988, 7226], [10989, 7214], [10990, 7218], [10991, 7217], [10992, 7219],
+    [10993, 7221], [10994, 7220], [10995, 7222], [10996, 7225], [11684, 6019], [12723, 7029],
+    [19788, 19557], [21096, 19359], [21097, 19365], [21098, 19364], [21099, 19368], [21100, 19370],
+    [21101, 19367], [21102, 19369], [21103, 19372], [21104, 19371], [21105, 19373], [21106, 19374],
+    [21107, 19357], [21108, 19377], [21109, 19375], [21110, 19376], [21111, 19380], [21112, 19378],
+    [21113, 19379], [21114, 19383], [21115, 19381], [21116, 19384], [21117, 19382], [21118, 19358],
+    [21119, 19386], [21120, 19387], [21121, 19356], [21122, 19361], [21123, 19362], [21124, 19360],
+    [21125, 19363], [21126, 19366], [21133, 19388], [21134, 19395],
+  ]);
+  assert.equal(cbhPageViewers.size, 52);
+  assert.ok([...cbhPageViewers.keys()].every((id) => cbhPageIds.has(id)));
+  assert.deepEqual(links.links.filter(({ issueId }) => cbhPageViewers.has(issueId)),
+    [...cbhPageViewers].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
+    })));
   const slugLinks = links.links.filter(({ match }) => match === 'details-slug');
   assert.equal(slugLinks.length, 738);
   assert.equal(digest(slugLinks.map(({ issueId, viewer }) => [issueId, viewer])),
@@ -390,7 +414,7 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !modernTimeline189.has(issueId) && !earlyTimelineIds.has(issueId) && !empyreViewers.has(issueId)
     && !thorViewers.has(issueId) && !actsViewers.has(issueId) && !krakoaAdded.has(issueId)
     && !fullListViewers.has(issueId) && !wolverine1257Viewers.has(issueId) && !makerViewers.has(issueId)
-    && !modernAdditionViewers.has(issueId));
+    && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;
@@ -403,7 +427,11 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   assert.ok(fullListPending.every((id) => fullListIds.has(id)));
   const modernAdditionPending = [110203, 110204, 110205, 110206, 124604, 126386];
   assert.ok(modernAdditionPending.every((id) => modernAdditionIds.has(id)));
-  const laterPending = new Set([...actsPending, ...krakoaPending, ...fullListPending, ...modernAdditionPending]);
+  const cbhPagePending = [13776, 13777, 13778, 13779, 57668, 57669, 57670];
+  assert.ok(cbhPagePending.every((id) => cbhPageIds.has(id)));
+  const laterPending = new Set([
+    ...actsPending, ...krakoaPending, ...fullListPending, ...modernAdditionPending, ...cbhPagePending,
+  ]);
   assert.ok([...laterPending].every((id) => currentPending.includes(id)
     && !links.links.some(({ issueId }) => issueId === id) && !mu.issueIds.includes(id)));
   const unapprovedIssueIds = currentPending.filter((id) => !laterPending.has(id));
