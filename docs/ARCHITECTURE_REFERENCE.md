@@ -202,7 +202,7 @@ flowchart TD
 
 Targeted vendoring reuses pinned payloads for skipped orders, derives the full catalog, then writes
 the complete output batch atomically, including `catalog.json` and generated overlap artifacts,
-at `scripts/vendor-orders.mjs:1024-1136`. Runtime shares the same-origin catalog load and permits
+at `scripts/vendor-orders.mjs:1025-1140`. Runtime shares the same-origin catalog load and permits
 an explicit retry at `src/js/main.js:2445-2464`, independently of the metadata service.
 
 Series and creator names are searched in vendored indexes. Browsing a matching name pages its comics
@@ -279,7 +279,7 @@ sequenceDiagram
     end
 ```
 
-**The transform is pure; the Store writes.** The shared read action at `src/js/views/reading.js:1403-1421` passes
+**The transform is pure; the Store writes.** The shared read action at `src/js/views/reading.js:1405-1423` passes
 a function to the Store. That transform returns new state without side effects at
 `src/js/lib/model.js:826-828`. The write, result, and notification are handled together at
 `src/js/storage.js:816-843`.
@@ -295,7 +295,7 @@ The UI restores the row and shows a notice rather than making an unsaved change 
 offered only after the mark is saved. The next Done, a change of view, and ten seconds
 (`DONE_RESULT_MS`) without the pointer on the message or keyboard focus in it each retire it. The
 offer records the view it was made in, the list's membership and deferral arrays by reference, the
-comic's read timestamp and the list's queue, at `src/js/views/reading.js:1760-1774`. The first
+comic's read timestamp and the list's queue, at `src/js/views/reading.js:1762-1776`. The first
 repaint that changes any of them withdraws it, as does a switch of list, completion, blocked storage
 or another tab's save, while a rename or a note keeps it. Undo checks the same record inside its own
 transaction, so a change that arrives without a repaint is refused rather than written over. Nothing
@@ -310,7 +310,7 @@ synchronization. Catalog and generated publishing panels render when their route
 the reading view, each row is compared against a cache key built from the whole item and its node is
 reused when nothing changed, while the full order is skipped entirely when its container is closed.
 Focus is captured before a rebuild and restored by identity afterwards, at
-`src/js/views/reading.js:905`, which is what keeps the keyboard where the reader left it. The row list is
+`src/js/views/reading.js:907`, which is what keeps the keyboard where the reader left it. The row list is
 committed by moving nodes rather than replacing the container, at
 `src/js/views/reading.js:55-63`.
 
@@ -1051,12 +1051,12 @@ architecture and must rewrite the relevant section rather than merely re-aim its
 Reading Paths add no second content or persistence model. Build-time authoring emits path
 descriptions and ordered Reading List ids into `catalog.json`; the browser treats the paths in that
 parsed generated catalog as the complete authority. `resolveReadingPaths()` resolves every path
-independently against the same catalog stories at `src/js/lib/catalog.js:1970-2023`, including paths
+independently against the same catalog stories at `src/js/lib/catalog.js:1999-2052`, including paths
 emitted from a partition ledger rather than declared in the ordinary curated manifest, at
 `scripts/lib/chapter-orders.mjs:406-416`.
 
 That aggregate model is deliberately separate from shelf orientation. Shelf badges keep the first
-path that reaches a story so one row has one stable position, at `src/js/lib/catalog.js:821-839`.
+path that reaches a story so one row has one stable position, at `src/js/lib/catalog.js:850-868`.
 The aggregate resolver keeps each path's own ordinal and neighbors, so a story shared by future
 paths remains a separate stop in each sequence.
 
@@ -1065,8 +1065,8 @@ page. Since #1603 the whole Timeline offers no path chooser: a path is followed 
 a return from one of its stops, and following one narrows the Timeline to that path's stops in the
 path's own order, each led by the reading the path names, at
 `src/js/views/catalog.js:106-118`. The controller gives the catalog view the control's elements and
-its history effects rather than those concrete owners, at `src/js/main.js:4628-4636` and
-`src/js/main.js:4657-4658`. The followed id lives only in the validated `path` query of the
+its history effects rather than those concrete owners, at `src/js/main.js:4629-4637` and
+`src/js/main.js:4658-4659`. The followed id lives only in the validated `path` query of the
 Timeline's hash route, not in saved reader state, at `src/js/lib/route.js:339-341`. The retired
 page's addresses parse to the Timeline following the path they name, with the first path as the
 page's own fallback, at `src/js/lib/route.js:395-401`.
@@ -1091,7 +1091,7 @@ Each stop is the Timeline's own card, with its Preview and its Add or Open. A fo
 retired page's jump, to any stop by name or to **Next unfinished stop**, which is the stop marked
 **You are here**, at `src/js/views/catalog.js:407-431`; a jump opens, saves and marks nothing.
 Opening or previewing a stop records the path and that control in the current history entry, after
-any selection has settled, while its source address is retained, at `src/js/main.js:4368-4387`. After Back renders that path,
+any selection has settled, while its source address is retained, at `src/js/main.js:4369-4388`. After Back renders that path,
 focus returns to the control and brings it into view at `src/js/views/catalog.js:433-444`; there is
 no scroll position in saved reading data. Shared history-entry positions yield to this explicit
 opener so the focused control remains in view.
@@ -1100,7 +1100,7 @@ Catalog shelves, Preview and generated publishing pages share one constructed pr
 contract for individually titled cards, exact-list inspection and source attribution.
 That internal module imports neither the controller nor another concrete view; the controller injects
 navigation, imports, Store effects and publishing-page orchestration at
-`src/js/main.js:4389-4754`.
+`src/js/main.js:4390-4755`.
 
 Closing an unchanged Preview leaves its source cards and focus intact. A changed library refreshes
 the source, including an Add that finishes after dismissal. Each refresh belongs to its specific
@@ -1125,9 +1125,9 @@ filtered completion is stated before the narrowed results.
 
 The shared presentation contract removes the previous positional state and paints exactly one
 current label, hidden message, completion state or unavailable message at
-`src/js/views/shared/catalog-presentation.js:328-393`. Only the visible current list receives
+`src/js/views/shared/catalog-presentation.js:356-421`. Only the visible current list receives
 `aria-current="step"`. The controller injects live state and current-view knowledge at
-`src/js/main.js:4613-4659`, while the existing Store-driven render path calls the position-only
+`src/js/main.js:4614-4660`, while the existing Store-driven render path calls the position-only
 refresh at `src/js/main.js:3586-3615`. That refresh leaves cards, controls, focus and scroll
 intact across same-tab and cross-tab state changes.
 

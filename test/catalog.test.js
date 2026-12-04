@@ -459,6 +459,41 @@ test('a stale facet matches nothing rather than quietly widening to everything',
   assert.equal(facetLabel(lists, 'nonsense'), 'that filter');
 });
 
+test('critic picks keep only linked page credits, and the filter appears only for a proper subset', () => {
+  const page = { site: ' Comic Book Herald ', title: ' Best 100 ', url: 'https://example.test/best-100/' };
+  const { lists } = parseCatalog({ lists: [
+    { id: 'a', file: 'a.json', name: 'A', count: 300, type: 'event', recommendedBy: [
+      page, { ...page, title: 'Again' }, { ...page, url: 'http://example.test/plain/' },
+      { ...page, url: 'javascript:alert(1)' }, { site: 'X', url: 'https://example.test/x/' }, 'nonsense',
+    ] },
+    { id: 'b', file: 'b.json', name: 'B', count: 300, type: 'event', recommendedBy: [{ ...page, url: 'ftp://x/' }] },
+    { id: 'c', file: 'c.json', name: 'C', count: 300, type: 'event' },
+  ] });
+  assert.deepEqual(lists[0].recommendedBy, [{ site: 'Comic Book Herald', title: 'Best 100', url: 'https://example.test/best-100/' }]);
+  // A list whose every credit was unusable carries no field at all, so it is no pick.
+  assert.equal(Object.hasOwn(lists[1], 'recommendedBy'), false);
+  assert.equal(Object.hasOwn(lists[2], 'recommendedBy'), false);
+  assert.deepEqual(catalogFacets(lists).map((f) => f.key), ['all', 'critics']);
+  assert.deepEqual(catalogFacets(lists).find((f) => f.key === 'critics'), { key: 'critics', label: "Critic's picks", count: 1 });
+  assert.deepEqual(filterByFacet(lists, 'critics').map((l) => l.id), ['a']);
+  assert.equal(facetLabel(lists, 'critics'), "Critic's picks");
+  // None picked, or all picked: either way the chip would not narrow anything.
+  assert.equal(catalogFacets(lists.slice(1)).some((f) => f.key === 'critics'), false);
+  assert.deepEqual(filterByFacet(lists.slice(1), 'critics'), []);
+  assert.equal(catalogFacets(lists.slice(0, 1)).some((f) => f.key === 'critics'), false);
+});
+
+test('the shipped catalog labels exactly the thirteen lists the owner approved', async () => {
+  const raw = JSON.parse(await readFile(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
+  const picked = parseCatalogRaw(raw).lists.filter((list) => list.recommendedBy).map((list) => list.id).sort();
+  assert.deepEqual(picked, [
+    'annihilation', 'captain-marvel-in-pursuit-of-flight', 'civil-war-essential', 'fantastic-four-hickman',
+    'hickman-x-men', 'house-of-m-essential', 'immortal-hulk', 'krakoa-house-of-x-powers-of-x',
+    'marvel-knights-to-planet-x-02', 'mcu-prep-captain-america-the-winter-soldier-2014', 'planet-hulk',
+    'secret-war', 'world-war-hulk',
+  ]);
+});
+
 test('spotlight taxonomy is explicit, conservative, and filterable', () => {
   const { lists } = parseCatalog({
     lists: [
