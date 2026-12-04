@@ -2,10 +2,10 @@ import { readFileSync } from 'node:fs';
 
 // Owner decisions Q60 to Q62 (2026-12-03): picked lists carry a Critic's pick label on their
 // card, the catalog's filter row offers Critic's picks, and Preview and the saved list page name
-// and link each page that picked the list. Q68 later widened the picks from thirteen to twenty.
+// and link each page that picked the list. Later checks of three more pages widened the picks to twenty-three.
 const catalog = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
 const picked = catalog.lists.filter((list) => list.recommendedBy?.length);
-if (picked.length !== 20) throw new Error(`Expected 20 critic picks, found ${picked.length}`);
+if (picked.length !== 23) throw new Error(`Expected 23 critic picks, found ${picked.length}`);
 // Unpicked lists keep the filter meaningful: a facet that matches every list is dropped by design,
 // and the catalog shows its filter row only above twelve lists, so modern events pad the shelf.
 const unpicked = ['x-men-age-of-x', 'agents-of-atlas-reading-order', 'muir-island-saga']
