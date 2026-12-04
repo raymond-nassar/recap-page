@@ -910,9 +910,9 @@ test('the character inventory preserves every central disposition, ships 62 char
 
   const inventory = await readJson('scripts/data/cbh-character-inventory.json');
   assert.doesNotThrow(() => validateInventoryState(inventory));
-  assert.equal(inventory.length, 133);
-  assert.equal(new Set(inventory.map((record) => record.id)).size, 133);
-  assert.equal(new Set(inventory.map((record) => record.url)).size, 133);
+  assert.equal(inventory.length, 146);
+  assert.equal(new Set(inventory.map((record) => record.id)).size, 146);
+  assert.equal(new Set(inventory.map((record) => record.url)).size, 146);
 
   const dispositionCounts = inventory.reduce((counts, record) => {
     counts[record.centralDisposition] = (counts[record.centralDisposition] ?? 0) + 1;
@@ -921,7 +921,7 @@ test('the character inventory preserves every central disposition, ships 62 char
   assert.equal(dispositionCounts.deferred, 55);
   assert.equal(dispositionCounts.excluded, 6);
   assert.equal(dispositionCounts.blocked ?? 0, 0);
-  assert.equal(dispositionCounts['pilot-approved'], 67);
+  assert.equal(dispositionCounts['pilot-approved'], 80);
 
   assert.equal(dispositionCounts['reuse-existing'], 5);
 
@@ -3066,11 +3066,11 @@ test('the character inventory rejects incomplete evidence and source sets', asyn
   const missingField = inventory.map((record) => ({ ...record }));
   delete missingField[0].sourceContentSha256;
   assert.throws(() => validateInventoryState(missingField), /sourceContentSha256/i);
-  assert.throws(() => validateInventoryState(inventory.slice(0, -1)), /exactly 133 records/i);
+  assert.throws(() => validateInventoryState(inventory.slice(0, -1)), /exactly 146 records/i);
   assert.throws(
     () => validateInventoryState([
       ...inventory.slice(0, -1),
-      { ...inventory[0], position: 133 },
+      { ...inventory[0], position: 146 },
     ]),
     /duplicate inventory id/i,
   );

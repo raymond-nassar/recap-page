@@ -4819,5 +4819,330 @@
     "sourceContentSha256": "2ecec5d22636d8df48cd602c74ba9ffff83a69b267d9a40c564ce64ccee97e5a",
     "sourceBoundaryStatus": "exact-page-snapshot",
     "metadataHorizonStatus": "approved"
+  },
+  {
+    "position": 134,
+    "id": "the-best-5-modern-blade-comics",
+    "title": "The Best 5 Modern Blade Comics!",
+    "url": "https://www.comicbookherald.com/the-best-5-modern-blade-comics/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 55202 on 2026-12-04. Preserves all 16 source positions as exact comics. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [],
+    "catalogIds": [],
+    "deliveryStatus": "ready",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Best 5 Modern Blade Comics!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "83baf85c38af980e4926a710b07107492c0ab1aea4b6da4859f597d6c85652d3",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved"
+  },
+  {
+    "position": 135,
+    "id": "the-best-carnage-comics-of-all-time",
+    "title": "The Best Carnage Comics of All Time!",
+    "url": "https://www.comicbookherald.com/the-best-carnage-comics-of-all-time/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 54809 on 2026-12-04. Preserves all 55 source positions as exact comics: 54 with provider records and position 52, Spider-Man Unlimited (1993) #2, identified through the Marvel Comics app while its missing provider details are tracked in issue #1757. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [],
+    "catalogIds": [],
+    "deliveryStatus": "ready",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Best Carnage Comics of All Time!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "1ec88e122f03de2d6cba5e18e8cb7c67c2cff0533173fc3ff1f88559b7d86307",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved"
+  },
+  {
+    "position": 136,
+    "id": "the-greatest-daredevil-stories-of-all-time",
+    "title": "The Greatest Daredevil Stories of All Time!",
+    "url": "https://www.comicbookherald.com/the-greatest-daredevil-stories-of-all-time/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 50781 on 2026-12-04. Preserves all 110 source positions as exact comics. Position 64, Daredevil (1964) #220, takes its identity from owner-supplied evidence recorded in issue #1756. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [],
+    "catalogIds": [],
+    "deliveryStatus": "ready",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Greatest Daredevil Stories of All Time!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "a1099ec2895ee18444700be3c82482f29ec2325b8c6190c33a1e83b4311a6191",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved"
+  },
+  {
+    "position": 137,
+    "id": "the-best-ghost-rider-comics",
+    "title": "The Best Ghost Rider Comics!",
+    "url": "https://www.comicbookherald.com/the-best-ghost-rider-comics/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 51994 on 2026-12-04. Preserves all 88 source positions as exact comics. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [],
+    "catalogIds": [],
+    "deliveryStatus": "ready",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Best Ghost Rider Comics!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "0c117cadf3e42fad6e892e1b9de537e2c09b7542074ef3c53fd31843200b525c",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved"
+  },
+  {
+    "position": 138,
+    "id": "best-5-hawkeye-marvel-comics-graphic-novels",
+    "title": "Best 5 Hawkeye (Marvel) Comics & Graphic Novels!",
+    "url": "https://www.comicbookherald.com/best-5-hawkeye-marvel-comics-graphic-novels/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 55769 on 2026-12-04. Preserves all 35 source positions as exact comics. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [],
+    "catalogIds": [],
+    "deliveryStatus": "ready",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "Best 5 Hawkeye (Marvel) Comics & Graphic Novels!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "e31839e0d615d03f2f6307462655b06f2f95a1f42f98b024609bb65a1b0aee98",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved"
+  },
+  {
+    "position": 139,
+    "id": "all-smash-no-pass-the-best-hulk-comics-of-all-time",
+    "title": "All Smash, No Pass: The Best Hulk Comics Of All Time!",
+    "url": "https://www.comicbookherald.com/all-smash-no-pass-the-best-hulk-comics-of-all-time/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 56542 on 2026-12-04. Preserves all 85 source positions as exact comics. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [],
+    "catalogIds": [],
+    "deliveryStatus": "ready",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "All Smash, No Pass: The Best Hulk Comics Of All Time!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "8b6b68e6d801531017d79b1f9f10f70c7d8dc8e29dc49af4f560e8c094cad55e",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved"
+  },
+  {
+    "position": 140,
+    "id": "the-best-kang-the-conqueror-comics-of-all-time",
+    "title": "The Best Kang the Conqueror Comics of All Time!",
+    "url": "https://www.comicbookherald.com/the-best-kang-the-conqueror-comics-of-all-time/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 56482 on 2026-12-04. Preserves 58 source positions: 57 exact comics and position 58, three animated episodes rather than comics, recorded as an excluded source row. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [],
+    "catalogIds": [],
+    "deliveryStatus": "ready",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Best Kang the Conqueror Comics of All Time!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "104986fa54f4570b244cb856d5e458ab26f23789aaa61e766103936abb0c55b5",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved"
+  },
+  {
+    "position": 141,
+    "id": "the-best-loki-comics",
+    "title": "The Best Loki Comics!",
+    "url": "https://www.comicbookherald.com/the-best-loki-comics/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 52411 on 2026-12-04. Preserves all 53 source positions as exact comics. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [],
+    "catalogIds": [],
+    "deliveryStatus": "ready",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Best Loki Comics!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "08f74517576dd043bd1ee6e618df59b75571bf459b50fd308d25922322f268e8",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved"
+  },
+  {
+    "position": 142,
+    "id": "the-best-magneto-stories-of-all-time",
+    "title": "The Best Magneto Stories Of All Time!",
+    "url": "https://www.comicbookherald.com/the-best-magneto-stories-of-all-time/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 49689 on 2026-12-04. Preserves all 29 source positions as exact comics. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [],
+    "catalogIds": [],
+    "deliveryStatus": "ready",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Best Magneto Stories Of All Time!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "3897b5bd73c02b4b8e0ef1d0886e110153f41c738ed1425f45d14314dbaf86a4",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved"
+  },
+  {
+    "position": 143,
+    "id": "the-best-moon-knight-comics-of-all-time",
+    "title": "The Best Moon Knight Comics Of All Time!",
+    "url": "https://www.comicbookherald.com/the-best-moon-knight-comics-of-all-time/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 49918 on 2026-12-04. Preserves 29 source positions: 28 exact comics and position 25, Moon Knight (2016) #10, which repeats entry 5 and is shown once. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [],
+    "catalogIds": [],
+    "deliveryStatus": "ready",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Best Moon Knight Comics Of All Time!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "4951d7c0083ba4b34e34250028ec97d618d6c047b04e48011695f7b7c9bfc347",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved"
+  },
+  {
+    "position": 144,
+    "id": "spider-man-history-6-significant-sinister-six-squads",
+    "title": "Spider-Man History: 6 Significant Sinister Six Squads!",
+    "url": "https://www.comicbookherald.com/spider-man-history-6-significant-sinister-six-squads/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 58144 on 2026-12-04. Preserves all 30 source positions as exact comics. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [],
+    "catalogIds": [],
+    "deliveryStatus": "ready",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "Spider-Man History: 6 Significant Sinister Six Squads!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "7624ca76fd56224ac7dba834f0e380f9abab3c824e2025be652af2fdf65018e1",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved"
+  },
+  {
+    "position": 145,
+    "id": "the-best-venom-comics",
+    "title": "The Best Venom Comics!",
+    "url": "https://www.comicbookherald.com/the-best-venom-comics/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 51632 on 2026-12-04. Preserves all 41 source positions as exact comics. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [],
+    "catalogIds": [],
+    "deliveryStatus": "ready",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Best Venom Comics!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "8faef6242ada05ac784d5d5c99044ecea572f2c947db8f5f2ee13963e4da0b6d",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved"
+  },
+  {
+    "position": 146,
+    "id": "best-wolverine-comics",
+    "title": "The 10 Best Wolverine Comics!",
+    "url": "https://www.comicbookherald.com/best-wolverine-comics/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 58100 on 2026-12-04. Preserves 71 source positions: 67 exact comics and four explicit metadata gaps at positions 26 to 29, Havok and Wolverine: Meltdown #1 to #4, tracked in issue #1755. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [],
+    "catalogIds": [],
+    "deliveryStatus": "ready",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The 10 Best Wolverine Comics!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "81608a9a0a6d1481f361c3d39f6405e3b2bd086cee6fd9e1e965d3f73e256c89",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved"
   }
 ]

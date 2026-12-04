@@ -243,7 +243,7 @@ test('Thunderbolts is discoverable with source credit and measured maintained to
 
   assert.equal(manifest.lists.length, currentReadingCensus.sources);
   assert.equal(catalog.lists.length, currentReadingCensus.visible);
-  assert.equal(inventory.length, 133);
+  assert.equal(inventory.length, 146);
 
   assert.doesNotThrow(() => validateInventoryState(inventory));
   assert.deepEqual(withoutDiscoveryTags(descriptionRevisions.undoEntry(entry)), mapping.approvedManifest);
