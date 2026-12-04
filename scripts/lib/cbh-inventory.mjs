@@ -1601,6 +1601,7 @@ export function withoutDiscoveryTags(entry) {
   delete rest.contains;
   delete rest.universeIds;
   delete rest.universeScopes;
+  delete rest.recommendedBy;
   return rest;
 }
 
@@ -1632,6 +1633,8 @@ export function libraryDigestFor(manifest, orderIssueIds) {
       chapterTags: _chapterTags,
       universeIds: _universeIds,
       universeScopes: _universeScopes,
+      // A critic's credit is editorial discovery, like the tags above, and leaves reading content alone.
+      recommendedBy: _recommendedBy,
       ...entry
     }) => entry),
   };

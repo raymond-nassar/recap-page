@@ -1889,10 +1889,13 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
 .timeline-year-body > .timeline-checkpoint:first-child { border-top: 0; padding-top: 0; }
 /* The words say how far an event reaches; the solid and dashed edges repeat it in shape, never in
    colour alone, and stay distinct when forced colours replace the palette. */
-.catalog-card-badges { margin: var(--space-2) 0 0; }
+.catalog-card-badges { margin: var(--space-2) 0 0; display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .event-badge { display: inline-block; color: var(--text); font-weight: 600; white-space: normal; }
 .event-badge-major { border: var(--stroke-2) solid var(--text); }
 .event-badge-family { border-style: dashed; border-color: var(--line-2); font-weight: 500; }
+/* A critic's pick says so in words; its outline only groups it with the event label beside it. */
+.critic-badge { display: inline-block; color: var(--text); font-weight: 600; white-space: normal; border-color: var(--line-2); }
+.critic-credit { margin-top: var(--space-2); }
 /* A family era is a stop in the grid with nothing to add, so it drops the card's surface and keeps
    only a dashed edge: it reads as a waypoint between readings rather than a reading itself. */
 .timeline-family-era {
@@ -1905,6 +1908,7 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
   .timeline-family-era { border-color: CanvasText; }
   .event-badge-major { border: var(--stroke-2) solid CanvasText; }
   .event-badge-family { border: var(--stroke-1) dashed CanvasText; }
+  .critic-badge { border-color: CanvasText; }
 }
 
 @media (max-width: 700px) {

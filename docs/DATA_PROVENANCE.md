@@ -689,6 +689,7 @@ above is listed separately because it is third-party material outside the usual 
 | `sourcePage` | A link a reader can follow to the upstream, when there is one |
 | `sourceSection` | A visible heading that distinguishes several guides on one exact page. Absent for an ordinary whole-page source |
 | `picksSource` | Optional. The https page of a second site that supplied some of the comics, credited and linked on the card after the main source. Must differ from the main source page. Absent on every list built from one source |
+| `recommendedBy` | Optional. The best-of pages that picked this list's story, each as `site`, `title` and https `url` only; none of a page's write-up is stored. Written by the vendor run from `scripts/data/critic-picks.json`, which also records the day each page was read and fails the run on an unknown list, a page no list names, or a page without an https address. Shown as a Critic's pick label on the card, a Critic's picks filter in the catalog, and a linked credit line on the list page. Absent on every list no page picked |
 | `spotlightKind` | An editorial classification required only for character runs. `best-of` and `complete-guide` make distinct, reviewable claims about a guide's scope; `other` records that neither claim is accurate. It is authored here and is never copied or inferred from an upstream field |
 | `audience` | Optional and closed. `young-readers` marks a list its sources recommend for younger readers, so a Home category can gather those lists across shelves. Authored here, never inferred, and absent on every other list |
 | `storyTypes` | Optional and closed, at most three. The kinds of story a list tells, such as espionage or space opera, so a reader can find lists by the kind of story they want. A judgment this project makes, informed by the guide the list already credits and by general references; no text is copied from any of them, and no tag is inferred from a field |
@@ -1075,7 +1076,7 @@ app encounters that state rather than hypothetically. At removal, 606 carried a 
 id and 69 held neither. Neither metadata shape proves that a synopsis request has completed.
 The interface now distinguishes a summary that has not been loaded from a completed request with
 no synopsis and from prose held only in memory after explicit consent. The shared presentation
-reaches the interface in the reading hero at `src/js/views/reading.js:776` and the issue-details view at
+reaches the interface in the reading hero at `src/js/views/reading.js:778` and the issue-details view at
 `src/js/views/issue.js:108`. The function behind both already answers for the absence at
 `src/js/views/reading.js:114-125`, with a test asserting the sentence it returns. It is also reversible:
 the project this repository fetched from still serves the field,
@@ -1204,7 +1205,7 @@ authored paths with 10, 12 and 4 stops from the curated manifest at
 `src/data/curated-lists.json:12933-12984`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:21309-21446`.
+`src/data/catalog.json:21425-21562`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -3116,10 +3117,10 @@ Hell's Angel remains in Marvel Ages, not Modern Timeline; its visible source cre
 The owner-guide contract requires a positive ID, exact matching owner-supplied Marvel URL, named
 confirming actor, confirmation date and linked repository comment (`scripts/lib/owner-guide.mjs:898-920`).
 The vendor excludes these entries from metadata lookup and passes an empty detail object to the
-item mapper (`scripts/vendor-orders.mjs:451-460`, `scripts/vendor-orders.mjs:918-926`).
+item mapper (`scripts/vendor-orders.mjs:452-461`, `scripts/vendor-orders.mjs:919-927`).
 Unless a row carries the external supplement described below, the published rows carry only their
 confirmed identity, issue ID, URL and refusal state; optional provider details and covers remain
-empty (`scripts/vendor-orders.mjs:479-524`). The ten One World Under Doom rows are of that kind.
+empty (`scripts/vendor-orders.mjs:480-525`). The ten One World Under Doom rows are of that kind.
 No comic image bytes are stored and no Unlimited availability is inferred.
 
 ### Owner-approved external supplement for owner-confirmed comics

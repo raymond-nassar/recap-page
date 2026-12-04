@@ -62,6 +62,7 @@ import {
 } from './lib/cbh-inventory.mjs';
 import { findOnlyChecklistTitle } from './lib/cbh-checklist-title.mjs';
 import { loadReviewedVendorFields, parseReviewedVendorFields } from './lib/reviewed-vendor-fields.mjs';
+import { applyCriticPicks, parseCriticPicks } from './lib/critic-picks.mjs';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const API = 'https://marvel.emreparker.com/v1';
 const MANIFEST = join(ROOT, 'src', 'data', 'curated-lists.json');
@@ -1043,7 +1044,10 @@ async function main() {
     addCatalogOutputs(order, parsedOrder, payload, { writeChildren: catalogOnly });
   }
 
-  const assembled = orders.flatMap((order) => catalogById.get(order.id));
+  const assembled = applyCriticPicks(
+    orders.flatMap((order) => catalogById.get(order.id)),
+    parseCriticPicks(JSON.parse(await readFile(join(SCRIPT_DATA_DIR, 'critic-picks.json'), 'utf8'))),
+  );
   const containsById = catalogContains(new Map(assembled.map((entry) => [entry.id, payloadByCatalogId.get(entry.id)])));
   // Beside the writers, ahead of the count, and only on a list that contains another, so every
   // other entry keeps its exact bytes.

@@ -421,6 +421,41 @@ test('cards, search rows and Preview credit and link a second picks site after t
   }
 });
 
+test('cards and search rows show a passive Critic\'s pick label, and Preview names and links each page', () => {
+  const pages = [
+    { site: 'Comic Book Herald', title: 'Decade', url: 'https://example.test/decade/' },
+    { site: 'Comic Book Herald', title: 'Best of 2021!', url: 'https://example.test/2021/' },
+    { site: 'Comic Book Herald', title: 'Best of 2020!', url: 'https://example.test/2020/' },
+  ];
+  const picked = { ...list, recommendedBy: pages };
+  for (const surface of [
+    presentation.catalogCard({ key: 'spider-man', lists: [picked] }),
+    presentation.catalogRow(picked, { report: '#catalog-report' }),
+    presentation.placementCard({ key: 'stop', name: 'Stop', options: [{ label: 'One', list: picked }] }),
+  ]) {
+    const labels = descendants(surface).filter((node) => node.class === 'badge critic-badge');
+    assert.deepEqual(labels.map(text), ["Critic's pick"]);
+    // The label is words, not a control: it adds no keyboard stop to the card.
+    assert.equal(descendants(labels[0]).some((node) => node.tag === 'a' || node.tag === 'button'), false);
+  }
+  for (const surface of [
+    presentation.catalogCard({ key: 'spider-man', lists: [list] }),
+    presentation.catalogRow(list, { report: '#catalog-report' }),
+  ]) assert.equal(descendants(surface).some((node) => node.class === 'badge critic-badge'), false);
+
+  const credit = presentation.criticCredit(picked);
+  assert.equal(text(credit), 'Picked by Comic Book Herald in "Decade", "Best of 2021!", and "Best of 2020!".');
+  const links = descendants(credit).filter((node) => node.tag === 'a');
+  assert.deepEqual(links.map((node) => [text(node), node.href, node.target, node.rel]),
+    pages.map((page) => [page.title, page.url, '_blank', 'noopener noreferrer']));
+  assert.equal(text(presentation.criticCredit({ ...list, recommendedBy: pages.slice(0, 1) })),
+    'Picked by Comic Book Herald in "Decade".');
+  assert.equal(text(presentation.criticCredit({ ...list, recommendedBy: pages.slice(0, 2) })),
+    'Picked by Comic Book Herald in "Decade" and "Best of 2021!".');
+  assert.equal(presentation.criticCredit(list), null);
+  assert.equal(presentation.criticCredit({ ...list, recommendedBy: [{ ...pages[0], url: 'http://example.test/' }] }), null);
+});
+
 test('cards and search rows distinguish a saved copy with a different comic count', () => {
   const saved = { id: 'existing', itemIds: [1, 2] };
   const shared = createCatalogPresentation({

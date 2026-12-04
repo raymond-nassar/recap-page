@@ -93,6 +93,10 @@ function writeFixture(rootPath) {
     JSON.stringify({ schemaVersion: 1, entries: [] }));
   writeFileSync(path.join(rootPath, 'scripts', 'data', 'source-credit-revisions.lock.json'),
     JSON.stringify({ schemaVersion: 1, digests: [] }));
+  // The copied record names the repository's own lists, which no fixture manifest has, and a
+  // picked list the catalog lacks refuses the run by design.
+  writeFileSync(path.join(rootPath, 'scripts', 'data', 'critic-picks.json'),
+    JSON.stringify({ pages: {}, lists: {} }));
   writeFileSync(path.join(rootPath, 'package.json'), '{"type":"module"}\n');
   const data = path.join(rootPath, 'src', 'data');
   const orders = path.join(data, 'orders');
@@ -937,6 +941,34 @@ test('catalog-only expands a noncatalog parent into ordinary children, a path, a
   assert.deepEqual(index.guides.map(([id]) => id), ['atomic-parent-01', 'atomic-parent-02', 'peer']);
   const issueOne = index.issueGuides.find(([id]) => id === 1);
   assert.ok(issueOne?.[1].includes(0), 'issue 1 is associated with the first child');
+});
+
+test('catalog-only credits a picked list and refuses a pick the catalog does not have', (t) => {
+  const page = {
+    site: 'Fixture site', title: 'Fixture best of', url: 'https://example.test/best', retrieved: '2026-12-03',
+  };
+  const run = (lists) => {
+    const fixture = mkdtempSync(path.join(os.tmpdir(), 'mrt-vendor-critic-picks-'));
+    t.after(() => rmSync(fixture, { recursive: true, force: true }));
+    writePartitionFixture(fixture);
+    writeFileSync(path.join(fixture, 'scripts', 'data', 'critic-picks.json'),
+      JSON.stringify({ pages: { best: page }, lists }));
+    const output = spawnSync(process.execPath, ['scripts/vendor-orders.mjs', '--catalog-only'], {
+      cwd: fixture, encoding: 'utf8',
+    });
+    return { output, catalogPath: path.join(fixture, 'src', 'data', 'catalog.json') };
+  };
+
+  const credited = run({ peer: ['best'] });
+  assert.equal(credited.output.status, 0, credited.output.stderr);
+  const lists = JSON.parse(readFileSync(credited.catalogPath, 'utf8')).lists;
+  assert.deepEqual(lists.find((entry) => entry.id === 'peer').recommendedBy,
+    [{ site: page.site, title: page.title, url: page.url }]);
+  assert.ok(lists.filter((entry) => entry.id !== 'peer').every((entry) => !Object.hasOwn(entry, 'recommendedBy')));
+
+  const refused = run({ 'retired-list': ['best'] });
+  assert.notEqual(refused.output.status, 0);
+  assert.match(refused.output.stderr, /critic picks name lists the catalog does not have: retired-list/);
 });
 
 test('the committed Character guide index matches the committed catalog and guides', async () => {

@@ -120,6 +120,29 @@ export function sourceLink(list) {
   return httpsLink(list?.source);
 }
 
+// The best-of pages that picked a list's story (owner decision Q60, 2026-12-03). Only the site,
+// the page title and its address are kept: the credit is a fact about the page, and none of its
+// write-up is copied here. An entry without an https page is dropped rather than shown unlinked,
+// because a pick nobody can follow back to its page is a claim the reader cannot check.
+export function recommendedByEntries(value) {
+  if (!Array.isArray(value)) return [];
+  const seen = new Set();
+  const entries = [];
+  for (const raw of value) {
+    const site = str(raw?.site);
+    const title = str(raw?.title);
+    const url = httpsLink(raw?.url);
+    if (!site || !title || !url || seen.has(url)) continue;
+    seen.add(url);
+    entries.push({ site, title, url });
+  }
+  return entries;
+}
+
+export function isCriticsPick(list) {
+  return recommendedByEntries(list?.recommendedBy).length > 0;
+}
+
 // A second site that supplied some of the comics, credited and linked beside the main source.
 export function picksLink(list) {
   const href = httpsLink(list?.picksSource);
@@ -281,6 +304,8 @@ function normalizeEntry(raw) {
     keywords: strings(raw.keywords),
     source: str(raw.source),
     ...(httpsLink(raw.picksSource) ? { picksSource: httpsLink(raw.picksSource) } : {}),
+    ...(recommendedByEntries(raw.recommendedBy).length
+      ? { recommendedBy: recommendedByEntries(raw.recommendedBy) } : {}),
     sourceSection: str(raw.sourceSection),
     sourceOrigin: str(raw.sourceOrigin),
     sourceLicense: str(raw.sourceLicense),
@@ -446,6 +471,9 @@ export function catalogFacets(lists) {
   const beginner = all.filter(isBeginnerOrder).length;
   if (beginner) facets.push({ key: 'beginner', label: 'Beginner-friendly', count: beginner });
 
+  const critics = all.filter(isCriticsPick).length;
+  if (critics) facets.push({ key: 'critics', label: "Critic's picks", count: critics });
+
   for (const c of catalogCategories(all)) {
     facets.push({
       key: `type:${c.key}`,
@@ -489,6 +517,7 @@ export function filterByFacet(lists, key) {
   const all = Array.isArray(lists) ? lists : [];
   if (!key || key === 'all') return all;
   if (key === 'beginner') return all.filter(isBeginnerOrder);
+  if (key === 'critics') return all.filter(isCriticsPick);
   if (key === 'trade') return all.filter(isTradeOrder);
   if (key === 'short') return all.filter(isShortOrder);
   if (key.startsWith('type:')) return filterByCategory(all, key.slice(5));

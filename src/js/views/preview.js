@@ -331,6 +331,7 @@ export function createPreviewView({
     nodes.description.hidden = !list.description;
     const source = [
       presentation.attributionLine(list),
+      presentation.criticCredit?.(list),
       ...(list.universeIds?.length ? presentation.listUniverseLines(list) : []),
     ].filter(Boolean);
     nodes.source.replaceChildren(...source);
