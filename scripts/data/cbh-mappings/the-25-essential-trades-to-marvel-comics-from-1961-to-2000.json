@@ -12486,16 +12486,25 @@
     "authorityType": "stronger-model",
     "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
     "reviewedAt": "2026-12-03",
-    "rationale": "Independently recomputed all 204 comparisons from the mapping's 319 selected issue ids against the current library and the two sibling page mappings: no exact duplicate, 22 non-none relationships, each a genuine shared-issue overlap between a separate ranked best-of page list and an existing list. Approved as separate lists under owner decision Q72 and coordinator decisions D3 to D6.",
-    "reportDigest": "d28bcfa580abfae2a39c24a1c79b5c8bd12d03b9224a5a164ee9eff77e9ba5c5",
+    "rationale": "Independently recomputed all 318 comparisons, covering every current catalog order including the later orders, from the mapping's 319 selected issue ids against the current library and the two sibling page mappings: no exact duplicate, 53 non-none relationships, each a genuine shared-issue overlap between a separate ranked best-of page list and an existing list. Approved as separate lists under owner decision Q72 and coordinator decisions D3 to D6.",
+    "reportDigest": "45f0c668853f64a9a84ca8340e62819abbf96b6da3630a5a817ca50b421d5938",
     "packetDigest": "8e4138ffa8f21f7f17dc9ca67af9eb9d9c440c561b634d2dfb9c8fc0dfc0604e",
     "mappingDigest": "2d4d1497b195b6b95626452aa81af4fd6ccc1c76b7aaf6fcdcb6a8181996e2e4",
-    "libraryDigest": "b56b77eb80355e4952c254dde55ff485452bb0c79f599fe7f98e90a275ec4687",
+    "libraryDigest": "95efc1ec471a25200b4ca39eab964b9dd8d1bbee262d1f5b88bcc3bce1452ced",
     "peerDigests": {
       "the-55-best-marvel-comics-of-the-1980s": "bb19d93db20fe1207d10cf856504bfacf05a481b3d58f40b24629be9ab00326d",
       "the-best-marvel-cosmic-stories-of-all-time": "4b2c1a1e6b3396b8595a00f6069bd3df13af603c0c3b3c598069999ad1ad4c43"
     },
     "dispositions": [
+      {
+        "orderId": "abomination-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "1 shared issues with Abomination, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
       {
         "orderId": "absolute-carnage",
         "relationship": "none",
@@ -12515,6 +12524,24 @@
         "rationale": "No shared issue ids with acts-of-vengeance."
       },
       {
+        "orderId": "adam-warlock-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with adam-warlock-reading-order."
+      },
+      {
+        "orderId": "agatha-harkness-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with agatha-harkness-reading-order."
+      },
+      {
         "orderId": "age-of-x-man",
         "relationship": "none",
         "decision": "approved",
@@ -12522,6 +12549,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with age-of-x-man."
+      },
+      {
+        "orderId": "agents-of-atlas-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with agents-of-atlas-reading-order."
       },
       {
         "orderId": "al-ewing-reading-list",
@@ -12542,6 +12578,15 @@
         "rationale": "No shared issue ids with all-new-all-different-avengers."
       },
       {
+        "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "45 shared issues with Amazing Spider-Man, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
         "orderId": "annihilation",
         "relationship": "none",
         "decision": "approved",
@@ -12560,6 +12605,15 @@
         "rationale": "No shared issue ids with annihilation-conquest."
       },
       {
+        "orderId": "ant-man-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "1 shared issues with Ant-Man, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
         "orderId": "apocalypse-wars",
         "relationship": "none",
         "decision": "approved",
@@ -12576,6 +12630,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with atlantis-attacks."
+      },
+      {
+        "orderId": "avengers-armageddon",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with avengers-armageddon."
       },
       {
         "orderId": "avengers-defenders-war",
@@ -12641,6 +12704,24 @@
         "rationale": "No shared issue ids with axis."
       },
       {
+        "orderId": "best-ultron-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "12 shared issues with Ultron, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "black-panther-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "8 shared issues with Black Panther, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
         "orderId": "black-panther-reign-at-dusk",
         "relationship": "none",
         "decision": "approved",
@@ -12686,6 +12767,33 @@
         "rationale": "No shared issue ids with bloodties."
       },
       {
+        "orderId": "captain-america-2025-dooms-shadow",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with captain-america-2025-dooms-shadow."
+      },
+      {
+        "orderId": "captain-america-2025-hells-angel",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with captain-america-2025-hells-angel."
+      },
+      {
+        "orderId": "captain-america-2025-our-secret-wars",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with captain-america-2025-our-secret-wars."
+      },
+      {
         "orderId": "captain-america-best-of",
         "relationship": "none",
         "decision": "approved",
@@ -12693,6 +12801,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with captain-america-best-of."
+      },
+      {
+        "orderId": "captain-america-reading-order-modern-marvel-era",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with captain-america-reading-order-modern-marvel-era."
       },
       {
         "orderId": "captain-america-stand",
@@ -12711,6 +12828,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with captain-marvel-in-pursuit-of-flight."
+      },
+      {
+        "orderId": "captain-marvel-ms-marvel-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "21 shared issues with Captain Marvel / Ms. Marvel, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
         "orderId": "captain-marvel-re-entry",
@@ -12812,6 +12938,15 @@
         "rationale": "No shared issue ids with contest-of-champions."
       },
       {
+        "orderId": "contest-of-chaos",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with contest-of-chaos."
+      },
+      {
         "orderId": "damnation",
         "relationship": "none",
         "decision": "approved",
@@ -12837,6 +12972,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with daredevil-hell-breaks-loose."
+      },
+      {
+        "orderId": "daredevil-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "34 shared issues with Daredevil, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
         "orderId": "dark-phoenix-saga",
@@ -12902,6 +13046,15 @@
         "rationale": "No shared issue ids with dead-mans-hand."
       },
       {
+        "orderId": "deadpool-best-of",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with deadpool-best-of."
+      },
+      {
         "orderId": "deadpool-blood-bond",
         "relationship": "none",
         "decision": "approved",
@@ -12938,6 +13091,15 @@
         "rationale": "17 shared issues with There is Only Doom, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
+        "orderId": "doctor-octopus-otto-octavius-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "46 shared issues with Doctor Octopus / Otto Octavius, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
         "orderId": "doctor-strange-life",
         "relationship": "none",
         "decision": "approved",
@@ -12956,6 +13118,24 @@
         "rationale": "No shared issue ids with doctor-strange-multiverse-of-madness."
       },
       {
+        "orderId": "doctor-strange-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "36 shared issues with Doctor Strange, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "donny-cates-marvel-universe-reading-order-2017",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with donny-cates-marvel-universe-reading-order-2017."
+      },
+      {
         "orderId": "doomwar",
         "relationship": "none",
         "decision": "approved",
@@ -12972,6 +13152,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with eighth-day."
+      },
+      {
+        "orderId": "emma-frost-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "3 shared issues with Emma Frost, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
         "orderId": "empyre",
@@ -13001,6 +13190,15 @@
         "rationale": "No shared issue ids with evolutionary-war."
       },
       {
+        "orderId": "falcon-sam-wilson-captain-america-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with falcon-sam-wilson-captain-america-reading-order."
+      },
+      {
         "orderId": "fall-house-x-rise-powers-x",
         "relationship": "none",
         "decision": "approved",
@@ -13028,6 +13226,15 @@
         "rationale": "No shared issue ids with fall-of-the-mutants."
       },
       {
+        "orderId": "fantastic-four-and-power-pack",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with fantastic-four-and-power-pack."
+      },
+      {
         "orderId": "fantastic-four-hickman",
         "relationship": "none",
         "decision": "approved",
@@ -13035,6 +13242,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with fantastic-four-hickman."
+      },
+      {
+        "orderId": "fantastic-four-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "33 shared issues with Fantastic Four, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
         "orderId": "fantastic-four-whatever-happened",
@@ -13064,6 +13280,15 @@
         "rationale": "No shared issue ids with franklin-richards-one-shots."
       },
       {
+        "orderId": "gang-war",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with gang-war."
+      },
+      {
         "orderId": "generations",
         "relationship": "none",
         "decision": "approved",
@@ -13089,6 +13314,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with guardians-of-the-galaxy-reading-order."
+      },
+      {
+        "orderId": "hawkeye-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "9 shared issues with Hawkeye (Clint Barton and Kate Bishop), where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
         "orderId": "heroes-reborn-2021",
@@ -13127,6 +13361,15 @@
         "rationale": "12 shared issues with Secret Wars Fast Track Trade Reading Order, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
+        "orderId": "hickman-x-men",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with hickman-x-men."
+      },
+      {
         "orderId": "history-of-the-marvel-universe-2019",
         "relationship": "none",
         "decision": "approved",
@@ -13134,6 +13377,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with history-of-the-marvel-universe-2019."
+      },
+      {
+        "orderId": "hope-summers-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with hope-summers-reading-order."
       },
       {
         "orderId": "house-of-m",
@@ -13235,6 +13487,15 @@
         "rationale": "No shared issue ids with infinity-countdown-wars."
       },
       {
+        "orderId": "inhumans-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "11 shared issues with Inhumans, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
         "orderId": "inhumans-vs-x-men",
         "relationship": "none",
         "decision": "approved",
@@ -13244,6 +13505,15 @@
         "rationale": "No shared issue ids with inhumans-vs-x-men."
       },
       {
+        "orderId": "iron-fist-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "1 shared issues with Iron Fist, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
         "orderId": "iron-man-2020",
         "relationship": "none",
         "decision": "approved",
@@ -13251,6 +13521,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with iron-man-2020."
+      },
+      {
+        "orderId": "iron-man-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with iron-man-reading-order."
       },
       {
         "orderId": "iron-man-stark-roxxon-war",
@@ -13361,6 +13640,24 @@
         "rationale": "No shared issue ids with last-annihilation."
       },
       {
+        "orderId": "loki-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "80 shared issues with Loki, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "magneto-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "54 shared issues with Magneto, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
         "orderId": "magneto-war",
         "relationship": "none",
         "decision": "approved",
@@ -13377,6 +13674,51 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with marvel-1602."
+      },
+      {
+        "orderId": "marvel-2099",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with marvel-2099."
+      },
+      {
+        "orderId": "marvel-action-avengers",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with marvel-action-avengers."
+      },
+      {
+        "orderId": "marvel-action-black-panther",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with marvel-action-black-panther."
+      },
+      {
+        "orderId": "marvel-action-captain-marvel",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with marvel-action-captain-marvel."
+      },
+      {
+        "orderId": "marvel-action-spider-man",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with marvel-action-spider-man."
       },
       {
         "orderId": "marvel-adventures-the-avengers",
@@ -13397,6 +13739,33 @@
         "rationale": "No shared issue ids with marvel-fresh-start-avengers."
       },
       {
+        "orderId": "marvel-knights-to-planet-x",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with marvel-knights-to-planet-x."
+      },
+      {
+        "orderId": "marvel-rising",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with marvel-rising."
+      },
+      {
+        "orderId": "marvel-super-hero-adventures",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with marvel-super-hero-adventures."
+      },
+      {
         "orderId": "marvel-super-heroes-secret-wars",
         "relationship": "existing-subset",
         "decision": "approved",
@@ -13406,6 +13775,15 @@
         "rationale": "All 12 issues of Marvel Super Heroes Secret Wars sit inside this page's ranked best-of list because the page itself ranks that story. Owner decisions D3 to D6 make this a separate ranked best-of list, not a replacement; Marvel Super Heroes Secret Wars stays published unchanged and no issue is dropped."
       },
       {
+        "orderId": "marvel-universe-guardians-of-the-galaxy-infinite-comic",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with marvel-universe-guardians-of-the-galaxy-infinite-comic."
+      },
+      {
         "orderId": "marvel-what-if",
         "relationship": "none",
         "decision": "approved",
@@ -13413,6 +13791,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with marvel-what-if."
+      },
+      {
+        "orderId": "marvel-zombies-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with marvel-zombies-reading-order."
       },
       {
         "orderId": "marvels-1994",
@@ -13433,6 +13820,15 @@
         "rationale": "No shared issue ids with marvels-best-phoenix-comics."
       },
       {
+        "orderId": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with marvels-infinity-saga-gauntlet-wars-crusade-reading-order."
+      },
+      {
         "orderId": "maximum-security",
         "relationship": "none",
         "decision": "approved",
@@ -13449,6 +13845,294 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with mc2."
+      },
+      {
+        "orderId": "mcu-prep-agatha-all-along",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-agatha-all-along."
+      },
+      {
+        "orderId": "mcu-prep-ant-man-2015",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-ant-man-2015."
+      },
+      {
+        "orderId": "mcu-prep-avengers-age-of-ultron-2015",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-avengers-age-of-ultron-2015."
+      },
+      {
+        "orderId": "mcu-prep-avengers-infinity-war-endgame",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-avengers-infinity-war-endgame."
+      },
+      {
+        "orderId": "mcu-prep-black-panther-2018",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-black-panther-2018."
+      },
+      {
+        "orderId": "mcu-prep-captain-america-brave-new-world",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-captain-america-brave-new-world."
+      },
+      {
+        "orderId": "mcu-prep-captain-america-civil-war-2016",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-captain-america-civil-war-2016."
+      },
+      {
+        "orderId": "mcu-prep-captain-america-the-first-avenger-2011",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-captain-america-the-first-avenger-2011."
+      },
+      {
+        "orderId": "mcu-prep-captain-america-the-winter-soldier-2014",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-captain-america-the-winter-soldier-2014."
+      },
+      {
+        "orderId": "mcu-prep-captain-marvel-2019",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "9 shared issues with MCU Prep: Captain Marvel (2019), where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "mcu-prep-daredevil-born-again",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-daredevil-born-again."
+      },
+      {
+        "orderId": "mcu-prep-deadpool-and-wolverine",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-deadpool-and-wolverine."
+      },
+      {
+        "orderId": "mcu-prep-doctor-strange-2016",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-doctor-strange-2016."
+      },
+      {
+        "orderId": "mcu-prep-eternals",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-eternals."
+      },
+      {
+        "orderId": "mcu-prep-fantastic-four-first-steps",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "3 shared issues with MCU Prep: The Fantastic Four: First Steps, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "mcu-prep-guardians-of-the-galaxy",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-guardians-of-the-galaxy."
+      },
+      {
+        "orderId": "mcu-prep-iron-man-2-2010",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-iron-man-2-2010."
+      },
+      {
+        "orderId": "mcu-prep-iron-man-2008",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-iron-man-2008."
+      },
+      {
+        "orderId": "mcu-prep-iron-man-3-2013",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-iron-man-3-2013."
+      },
+      {
+        "orderId": "mcu-prep-moon-knight",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-moon-knight."
+      },
+      {
+        "orderId": "mcu-prep-ms-marvel",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-ms-marvel."
+      },
+      {
+        "orderId": "mcu-prep-shang-chi-and-the-legend-of-the-ten-rings",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-shang-chi-and-the-legend-of-the-ten-rings."
+      },
+      {
+        "orderId": "mcu-prep-she-hulk",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-she-hulk."
+      },
+      {
+        "orderId": "mcu-prep-spider-man-brand-new-day",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-spider-man-brand-new-day."
+      },
+      {
+        "orderId": "mcu-prep-the-avengers-2012",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "9 shared issues with MCU Prep: The Avengers (2012), where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "mcu-prep-the-incredible-hulk-2008",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-the-incredible-hulk-2008."
+      },
+      {
+        "orderId": "mcu-prep-thor-2011",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "9 shared issues with MCU Prep: Thor (2011), where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "mcu-prep-thor-ragnarok-2017",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "9 shared issues with MCU Prep: Thor: Ragnarok (2017), where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "mcu-prep-thor-the-dark-world-2013",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "9 shared issues with MCU Prep: Thor: The Dark World (2013), where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "mcu-prep-thunderbolts",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-thunderbolts."
+      },
+      {
+        "orderId": "mcu-prep-visionquest",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with mcu-prep-visionquest."
+      },
+      {
+        "orderId": "mephisto-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "19 shared issues with Mephisto, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
         "orderId": "messiah-complex",
@@ -13487,6 +14171,15 @@
         "rationale": "No shared issue ids with miles-morales-best-of."
       },
       {
+        "orderId": "miles-morales-spider-man-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with miles-morales-spider-man-reading-order."
+      },
+      {
         "orderId": "miles-morales-straight-out-of-brooklyn",
         "relationship": "none",
         "decision": "approved",
@@ -13503,6 +14196,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with minimum-carnage."
+      },
+      {
+        "orderId": "modern-x-men-fast-track",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with modern-x-men-fast-track."
       },
       {
         "orderId": "monsters-unleashed",
@@ -13530,6 +14232,24 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with moon-knight-fist-of-khonshu."
+      },
+      {
+        "orderId": "moon-knight-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with moon-knight-reading-order."
+      },
+      {
+        "orderId": "ms-marvel-kamala-khan-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with ms-marvel-kamala-khan-reading-order."
       },
       {
         "orderId": "ms-marvel-new-mutant",
@@ -13568,6 +14288,24 @@
         "rationale": "No shared issue ids with mys-tech-wars."
       },
       {
+        "orderId": "namor-sub-mariner-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "3 shared issues with Namor (Sub-Mariner), where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "nebula-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with nebula-reading-order."
+      },
+      {
         "orderId": "necrosha",
         "relationship": "none",
         "decision": "approved",
@@ -13595,6 +14333,15 @@
         "rationale": "No shared issue ids with new-ultimate-universe-trades."
       },
       {
+        "orderId": "nick-fury-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with nick-fury-reading-order."
+      },
+      {
         "orderId": "nightcrawler-best-of",
         "relationship": "partial",
         "decision": "approved",
@@ -13602,6 +14349,24 @@
         "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
         "reviewedAt": "2026-12-03",
         "rationale": "28 shared issues with Best Nightcrawler Comics Reading List, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "nova-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with nova-reading-order."
+      },
+      {
+        "orderId": "one-world-under-doom",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with one-world-under-doom."
       },
       {
         "orderId": "operation-galactic-storm",
@@ -13667,6 +14432,15 @@
         "rationale": "No shared issue ids with planet-hulk."
       },
       {
+        "orderId": "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with planet-hulk-reading-order-and-greg-pak-hulk-comics-guide."
+      },
+      {
         "orderId": "power-pack-pack-attack-and-team-ups",
         "relationship": "none",
         "decision": "approved",
@@ -13674,6 +14448,33 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with power-pack-pack-attack-and-team-ups."
+      },
+      {
+        "orderId": "professor-x-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "4 shared issues with Professor X (Charles Xavier), where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "punisher-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "3 shared issues with Punisher, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "13 shared issues with Hulk (and She-Hulk, Red Hulk), where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
         "orderId": "realm-of-kings",
@@ -13737,6 +14538,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with rocket-raccoon-reading-order."
+      },
+      {
+        "orderId": "runaways-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with runaways-reading-order."
       },
       {
         "orderId": "sabretooth-war",
@@ -13838,6 +14648,24 @@
         "rationale": "1 shared issues with Secret Wars II, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
+        "orderId": "setup-to-modern-timeline",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with setup-to-modern-timeline."
+      },
+      {
+        "orderId": "shadow-king-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "1 shared issues with Shadow King, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
         "orderId": "shadowland",
         "relationship": "none",
         "decision": "approved",
@@ -13845,6 +14673,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with shadowland."
+      },
+      {
+        "orderId": "shang-chi-master-of-kung-fu-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with shang-chi-master-of-kung-fu-reading-order."
       },
       {
         "orderId": "siege-dark-reign-prelude",
@@ -13872,6 +14709,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with silent-war."
+      },
+      {
+        "orderId": "silk-cindy-moon-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with silk-cindy-moon-reading-order."
       },
       {
         "orderId": "silver-surfer-reading-order",
@@ -13910,6 +14756,15 @@
         "rationale": "No shared issue ids with spider-gwen-ghost-spider."
       },
       {
+        "orderId": "spider-gwen-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with spider-gwen-reading-order."
+      },
+      {
         "orderId": "spider-island",
         "relationship": "none",
         "decision": "approved",
@@ -13919,6 +14774,15 @@
         "rationale": "No shared issue ids with spider-island."
       },
       {
+        "orderId": "spider-man-2099-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with spider-man-2099-reading-order."
+      },
+      {
         "orderId": "spider-man-best-of",
         "relationship": "partial",
         "decision": "approved",
@@ -13926,6 +14790,15 @@
         "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
         "reviewedAt": "2026-12-03",
         "rationale": "42 shared issues with 10 Best Spider-Man (Peter Parker) Comics Reading List, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "spider-man-far-from-home",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with spider-man-far-from-home."
       },
       {
         "orderId": "spider-man-identity-crisis",
@@ -14045,6 +14918,51 @@
         "rationale": "17 shared issues with the sibling Comic Book Herald page list The Best Marvel Cosmic Stories of All Time, where both pages rank the same stories. Each list keeps its own page's ranked order; neither replaces the other."
       },
       {
+        "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "2 shared issues with Apocalypse / X-Men: Age of Apocalypse, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order."
+      },
+      {
+        "orderId": "the-death-of-ms-marvel",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with the-death-of-ms-marvel."
+      },
+      {
+        "orderId": "the-defenders-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with the-defenders-reading-order."
+      },
+      {
+        "orderId": "the-maker-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with the-maker-reading-order."
+      },
+      {
         "orderId": "the-night-gwen-stacy-died",
         "relationship": "existing-subset",
         "decision": "approved",
@@ -14061,6 +14979,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with the-unbeatable-squirrel-girl."
+      },
+      {
+        "orderId": "the-vision-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with the-vision-reading-order."
       },
       {
         "orderId": "thor-best-of",
@@ -14081,6 +15008,15 @@
         "rationale": "No shared issue ids with thor-the-mighty-avenger."
       },
       {
+        "orderId": "thunderbolts-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with thunderbolts-reading-order."
+      },
+      {
         "orderId": "time-and-time-again",
         "relationship": "none",
         "decision": "approved",
@@ -14090,6 +15026,33 @@
         "rationale": "No shared issue ids with time-and-time-again."
       },
       {
+        "orderId": "ultimate-marvel-intro",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with ultimate-marvel-intro."
+      },
+      {
+        "orderId": "ultimate-spider-man-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with ultimate-spider-man-reading-order."
+      },
+      {
+        "orderId": "venom-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "1 shared issues with Venom, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
         "orderId": "venomverse",
         "relationship": "none",
         "decision": "approved",
@@ -14097,6 +15060,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with venomverse."
+      },
+      {
+        "orderId": "wandavision",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with wandavision."
       },
       {
         "orderId": "war-of-kings",
@@ -14126,6 +15098,15 @@
         "rationale": "No shared issue ids with white-tiger-ava-ayala."
       },
       {
+        "orderId": "winter-soldier-bucky-barnes-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with winter-soldier-bucky-barnes-reading-order."
+      },
+      {
         "orderId": "wolverine-goes-to-hell",
         "relationship": "none",
         "decision": "approved",
@@ -14133,6 +15114,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with wolverine-goes-to-hell."
+      },
+      {
+        "orderId": "wolverine-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
+        "reviewedAt": "2026-12-03",
+        "rationale": "22 shared issues with Wolverine, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
         "orderId": "world-war-hulk",
@@ -14162,6 +15152,15 @@
         "rationale": "No shared issue ids with wraith-war."
       },
       {
+        "orderId": "x-23-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with x-23-reading-order."
+      },
+      {
         "orderId": "x-cutioners-song",
         "relationship": "none",
         "decision": "approved",
@@ -14169,6 +15168,15 @@
         "authorityIdentity": "Complete-library no-overlap policy",
         "reviewedAt": "2026-12-03",
         "rationale": "No shared issue ids with x-cutioners-song."
+      },
+      {
+        "orderId": "x-force-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with x-force-reading-order."
       },
       {
         "orderId": "x-manhunt",
@@ -14288,6 +15296,15 @@
         "rationale": "No shared issue ids with x-men-trial-of-jean-grey."
       },
       {
+        "orderId": "x-men-utopia",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with x-men-utopia."
+      },
+      {
         "orderId": "x-of-swords",
         "relationship": "none",
         "decision": "approved",
@@ -14331,8 +15348,17 @@
         "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), GitHub Copilot",
         "reviewedAt": "2026-12-03",
         "rationale": "1 shared issues with X-Men: Silver Age Reading Order, where this ranked best-of page includes stories that list also covers. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "young-avengers-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-03",
+        "rationale": "No shared issue ids with young-avengers-reading-order."
       }
     ],
-    "approvalDigest": "6f8b47e5e0f56006b15a31c2b07c5744927df3226479e2549a5a6c2400f6eee5"
+    "approvalDigest": "f36ddcb623b7b3f3a2e1e9f14fceeaf3ab812fa505bc78ebf9b7e41afd5989e4"
   }
 }
