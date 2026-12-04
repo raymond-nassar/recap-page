@@ -26,7 +26,7 @@ function lookupGroups(draft) {
 export async function runCblLookup(draft, {
   service, confirm, isCurrent, locks = globalThis.navigator?.locks, signal, onProgress = () => {},
 }) {
-  const empty = (phase) => ({ phase, candidates: new Map(), completed: 0 });
+  const empty = (phase) => ({ phase, candidates: new Map(), outcomes: new Map(), completed: 0 });
   if (draft.pending || draft.paused || !isCurrent()) return empty('stale');
   if (!locks?.request) return empty('unavailable');
   const groups = lookupGroups(draft);
@@ -45,17 +45,26 @@ export async function runCblLookup(draft, {
     let completed = 0;
     let partial = skipped > 0;
     const candidates = new Map();
+    const outcomes = new Map();
     const ids = new Set();
     const current = () => isCurrent() && service.baseUrl === baseUrl;
-    const result = (phase, error) => current() ? { phase, candidates, completed, error } : empty('stale');
+    const result = (phase, error) => current() ? { phase, candidates, outcomes, completed, error } : empty('stale');
     for (const group of run) {
       if (!current()) return empty('stale');
       try {
         dispatch.throwIfAborted();
+        for (const positions of group.positions.values()) {
+          for (const { index } of positions) outcomes.set(index, 'incomplete');
+        }
         const reply = await service.searchCblIssues(cblSearchQuery(group.series, group.year), { signal: dispatch });
         if (!current()) return empty('stale');
         dispatch.throwIfAborted();
         partial ||= reply.partial;
+        if (!reply.partial) {
+          for (const positions of group.positions.values()) {
+            for (const { index } of positions) outcomes.set(index, 'empty');
+          }
+        }
         for (const issue of reply.items) {
           const identity = cblCandidateIdentity(issue);
           if (!identity || identity.series !== group.series) continue;
@@ -65,11 +74,13 @@ export async function runCblLookup(draft, {
             if (choices.some((choice) => choice.issueId === issue.issueId)) continue;
             if (choices.length >= MAX_PER_POSITION || (ids.size >= MAX_CANDIDATES && !ids.has(issue.issueId))) {
               partial = true;
+              if (!choices.length) outcomes.set(index, 'incomplete');
               continue;
             }
             ids.add(issue.issueId);
             choices.push(issue);
             candidates.set(index, choices);
+            outcomes.set(index, 'choice');
           }
         }
         completed += 1;
