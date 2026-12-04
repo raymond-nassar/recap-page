@@ -7,7 +7,7 @@ someone who then broke it anyway.
 ## What the app is
 
 A local-first static site for tracking progress through curated Marvel reading orders. Vanilla ES
-modules, no build step, no browser runtime dependencies. `npm ci` installs lint tooling only, and nothing
+modules, no build step, no browser runtime dependencies. `npm ci` installs development tools only, and nothing
 it installs reaches the browser. Reading progress lives in one `localStorage` key, `mrt.state.v2`,
 defined at `src/js/storage.js:19`. That module owns the other keys too, including the temporary,
 pre-restore and salvage keys the recovery paths depend on, so read it before touching persistence.

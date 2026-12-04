@@ -4694,3 +4694,11 @@ after copy for the 11 lists and the path that no record owned. Signed packets, m
 records keep their original bytes, and historical checks undo only this exact copy before applying
 the older inverses. Comic identities, order and saved reading progress are unchanged; existing
 descriptions remain personal saved values.
+
+## Reading list file credits
+
+Thanks to [DieselTech / CBL-ReadingLists](https://github.com/DieselTech/CBL-ReadingLists) for
+transcribing reading orders from
+https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/ and
+https://comicbookreadingorders.com/marvel/event-timeline/ into .cbl files, with those sites'
+permission. Each guide still credits the website that curated it.

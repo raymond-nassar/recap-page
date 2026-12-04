@@ -28,14 +28,16 @@ test('the security policy distinguishes browser dependencies from the Android ex
   assert.match(policy, /Android app includes Google Play services auth and its transitive libraries/);
 });
 
-test('the packages the policy calls lint tooling are all it declares', () => {
-  // The policy says "the four packages". A fifth added later would make that sentence wrong in
+test('the packages the policy calls development tools are all it declares', () => {
+  // The policy says "the six packages". A seventh added later would make that sentence wrong in
   // a document whose whole value is that a reporter can trust it. It was three until ESLint 10
   // stopped bundling its own recommended rule set, which is a package appearing without anything
-  // new being wanted, and so is exactly the drift this asserts on.
+  // new being wanted, and so is exactly the drift this asserts on. The fifth and sixth are the XML
+  // parser the owner approved for converting reading list files and its character tables, both
+  // declared directly so the lockfile pins each one.
   const dev = Object.keys(pkg.devDependencies ?? {});
-  assert.equal(dev.length, 4, `devDependencies are now ${dev.length}: ${dev.join(', ')}`);
-  assert.match(policy, /the four packages listed at/);
+  assert.equal(dev.length, 6, `devDependencies are now ${dev.length}: ${dev.join(', ')}`);
+  assert.match(policy, /the six packages listed at/);
 });
 
 test('security fixes target the default branch and latest release without backports', () => {
