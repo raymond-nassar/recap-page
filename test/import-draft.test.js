@@ -373,6 +373,30 @@ test('CBL strict offline matches require unique exact IDs and present exact year
   assert.equal(matchCblCatalog(source, indexCblCatalog([item, { ...item, issueId: 8 }]), true).automatic, null);
 });
 
+test('CBL Find match uses service-safe series and number without changing the source identity', async () => {
+  const { cblIssueQuery } = await import('../src/js/lib/cblImport.js');
+  const row = { series: 'Daredevil', number: '162', start: '1964', year: null, lossy: false, nonMarvel: false };
+  for (const [series, number, expected] of [
+    ['Daredevil', '162', 'Daredevil 162'],
+    ['Marvel Graphic Novel', '24', 'Marvel Graphic Novel 24'],
+    ['New Avengers Annual', '1', 'New Avengers Annual 1'],
+    ["Deadpool's Secret Secret Wars", '1', 'Deadpool s Secret Secret Wars 1'],
+    ['Fantastic ["Four"] (Special)', '1', 'Fantastic Four Special 1'],
+    ['Uncanny X-Men/Fantastic Four Annual', '1', 'Uncanny X-Men Fantastic Four Annual 1'],
+    ['Cable & Deadpool', '1', 'Cable & Deadpool 1'],
+    ['A+X', '1', 'A+X 1'],
+    ['Avengers', '1/2', 'Avengers 1 2'],
+  ]) {
+    const source = { ...row, series, number };
+    const before = { ...source };
+    assert.equal(cblIssueQuery(source), expected);
+    assert.deepEqual(source, before);
+  }
+  for (const changes of [{ series: '' }, { number: '' }, { lossy: true }, { nonMarvel: true }]) {
+    assert.equal(cblIssueQuery({ ...row, ...changes }), null);
+  }
+});
+
 test('CBL series lookup waits for consent, batches exact pairs, and discards stale results', async () => {
   const { encodeCblSource } = await import('../src/js/lib/cblImport.js');
   const { runCblLookup } = await import('../src/js/lib/cblLookup.js');
@@ -416,7 +440,7 @@ test('CBL series lookup waits for consent, batches exact pairs, and discards sta
   assert.equal(completed.candidates.get(0).length, 8);
   assert.equal(completed.candidates.has(1), false);
   assert.equal(calls.length, 100);
-  assert.equal(calls[0], 'Fixture (2021)');
+  assert.equal(calls[0], 'Fixture 2021');
   assert.ok(calls.every((query) => !query.includes('#') && !query.includes('Private')));
   const stale = await runCblLookup(draft, {
     ...options,
@@ -428,6 +452,50 @@ test('CBL series lookup waits for consent, batches exact pairs, and discards sta
   });
   assert.equal(stale.phase, 'stale');
   assert.equal(stale.candidates.size, 0);
+});
+
+test('CBL lookup uses service-safe queries but filters candidates by unchanged exact identities', async () => {
+  const { encodeCblSource } = await import('../src/js/lib/cblImport.js');
+  const { runCblLookup } = await import('../src/js/lib/cblLookup.js');
+  for (const [series, query] of [
+    ["Deadpool's Secret Secret Wars", 'Deadpool s Secret Secret Wars 2021'],
+    ['Marvel: 1602', 'Marvel 1602 2021'],
+    ['Ms. Marvel', 'Ms Marvel 2021'],
+    ['Uncanny X-Men/Fantastic Four Annual', 'Uncanny X-Men Fantastic Four Annual 2021'],
+    ['Fantastic ["Four"] (Special)', 'Fantastic Four Special 2021'],
+    ['Cable & Deadpool', 'Cable & Deadpool 2021'],
+    ['A+X', 'A+X 2021'],
+  ]) {
+    const row = { series, number: '1', start: '2021', year: '2022', lossy: false, nonMarvel: false };
+    const draft = sample(encodeCblSource({
+      filename: 'Fixture.cbl', name: 'Fixture', date: '2026-12-01', description: 'Synthetic source.',
+    }, [row, { ...row, start: null, number: '2' }]));
+    const issue = { issueId: 7, title: `${series} (2021) #1`, seriesName: `${series} (2021)`, number: '1', onSale: '2022-01-01' };
+    const calls = [];
+    const result = await runCblLookup(draft, {
+      locks: { request: async (_name, _options, operation) => operation({}) },
+      confirm: async () => true,
+      isCurrent: () => true,
+      service: {
+        baseUrl: 'https://example.test/v1',
+        searchCblIssues: async (q) => {
+          calls.push(q);
+          return { partial: false, items: [
+            issue,
+            { ...issue, issueId: 8, seriesName: 'Another series (2021)' },
+            { ...issue, issueId: 9, number: '3' },
+            { ...issue, issueId: 10, seriesName: `${series} (2020)` },
+            { ...issue, issueId: 11, onSale: '2023-01-01' },
+            { ...issue, issueId: 12, number: '2' },
+          ] };
+        },
+      },
+    });
+    assert.equal(result.phase, 'complete');
+    assert.deepEqual(calls, [query, query.replace(/2021$/, '2022')]);
+    assert.deepEqual(result.candidates.get(0)?.map((item) => item.issueId), [7], series);
+    assert.deepEqual(result.candidates.get(1)?.map((item) => item.issueId), [12], series);
+  }
 });
 
 test('CBL file preflight refuses a different extension or oversized file before reading bytes', async () => {

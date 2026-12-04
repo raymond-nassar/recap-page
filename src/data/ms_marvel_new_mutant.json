@@ -1,0 +1,168 @@
+{
+  "id": "ms-marvel-new-mutant",
+  "name": "Ms. Marvel: The New Mutant",
+  "description": "Kamala Khan is back from the dead and has to deal with life as a mutant.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1698",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:25:35.179Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 4,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 110203,
+      "title": "Ms. Marvel: The New Mutant (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/110203/ms_marvel_the_new_mutant_2023_1",
+      "seriesId": 37674,
+      "seriesName": "Ms. Marvel: The New Mutant (2023 - Present)",
+      "onSale": "2023-08-30T00:00:00+0000",
+      "mu": "2023-08-30T00:00:00+0000",
+      "digitalId": 63139,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/10/6537d52903488",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Adam Gorham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Iman Vellani",
+          "role": "writer"
+        },
+        {
+          "name": "Sabir Pirzada",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110204,
+      "title": "Ms. Marvel: The New Mutant (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/110204/ms_marvel_the_new_mutant_2023_2",
+      "seriesId": 37674,
+      "seriesName": "Ms. Marvel: The New Mutant (2023 - Present)",
+      "onSale": "2023-09-27T00:00:00+0000",
+      "mu": "2023-09-27T00:00:00+0000",
+      "digitalId": 63653,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/70/6537d62ddf98f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Gorham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Iman Vellani",
+          "role": "writer"
+        },
+        {
+          "name": "Sabir Pirzada",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110205,
+      "title": "Ms. Marvel: The New Mutant (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/110205/ms_marvel_the_new_mutant_2023_3",
+      "seriesId": 37674,
+      "seriesName": "Ms. Marvel: The New Mutant (2023 - Present)",
+      "onSale": "2023-10-25T00:00:00+0000",
+      "mu": "2023-10-25T00:00:00+0000",
+      "digitalId": 63817,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/655bc15d5d075",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Gorham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Iman Vellani",
+          "role": "writer"
+        },
+        {
+          "name": "Sabir Pirzada",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110206,
+      "title": "Ms. Marvel: The New Mutant (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/110206/ms_marvel_the_new_mutant_2023_4",
+      "seriesId": 37674,
+      "seriesName": "Ms. Marvel: The New Mutant (2023 - Present)",
+      "onSale": "2023-11-29T00:00:00+0000",
+      "mu": "2023-11-29T00:00:00+0000",
+      "digitalId": 64111,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/6565fe6772a4a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Iman Vellani",
+          "role": "writer"
+        },
+        {
+          "name": "Sabir Pirzada",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

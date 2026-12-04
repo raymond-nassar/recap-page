@@ -27,7 +27,7 @@ async function setup(page) {
       if (url.pathname.endsWith('/search/issues')) {
         const q = url.searchParams.get('q');
         window.__importSearches.push(q);
-        if (q === 'Fixture (2021)') {
+        if (q === 'Fixture 2021') {
           const items = [{ id: 2093, title: 'Fixture (2021) #2', issueNumber: '2', seriesName: 'Fixture (2021)' }];
           const reply = () => new Response(JSON.stringify({ items }), { headers: { 'Content-Type': 'application/json' } });
           if (!window.__cblHold) return Promise.resolve(reply());
@@ -36,7 +36,7 @@ async function setup(page) {
         const id = q === 'Draft (2026) #4' ? 4 : q === 'Draft (2026) #5' ? 5 : 2093;
         const items = [{
           id, title: q === 'Middle' ? 'Matched (2026) #2' : q, issueNumber: '2',
-          ...(q === 'Fixture #2' ? { title: 'Fixture (2021) #2', seriesName: 'Fixture (2021)' } : {}),
+          ...(q === 'Fixture 2' ? { title: 'Fixture (2021) #2', seriesName: 'Fixture (2021)' } : {}),
         }];
         if (q === 'Middle') items.push({ id: 22, title: 'Alternative (2026) #2', issueNumber: '2' });
         return Promise.resolve(new Response(JSON.stringify({ items }), { headers: { 'Content-Type': 'application/json' } }));
@@ -178,7 +178,7 @@ export function importScenarios({ preparePage }) {
         await page.waitForFunction(() => JSON.parse(localStorage.getItem('mrt.import.draft.v1')).occurrences[0].applied);
         saved = await read(page);
         t.check('Find match searches title plus number, and publication starts no automatic hydration',
-          await page.evaluate(() => window.__importRequests.join() === '/v1/search/issues' && window.__importSearches.join() === 'Fixture #2')
+          await page.evaluate(() => window.__importRequests.join() === '/v1/search/issues' && window.__importSearches.join() === 'Fixture 2')
           && saved.reader.lists['from-cbl'].itemIds.join() === '2093'
           && saved.reader.lists['from-cbl'].description === 'Synthetic source sentence.');
       },
@@ -234,10 +234,10 @@ export function importScenarios({ preparePage }) {
         await click(page, '#import-report button[data-cbl-search]');
         await page.waitForSelector('#ask[open]');
         await click(page, '#ask-ok');
-        await page.waitForFunction(() => window.__importSearches.includes('Fixture (2021)'));
+        await page.waitForFunction(() => window.__importSearches.includes('Fixture 2021'));
         await page.waitForSelector('[data-cbl-progress] button');
         t.check('the search sends the series and year only, and offers Cancel search',
-          await page.evaluate(() => window.__importSearches.join() === 'Fixture (2021)'
+          await page.evaluate(() => window.__importSearches.join() === 'Fixture 2021'
             && document.querySelector('[data-cbl-progress] button').textContent === 'Cancel search'));
         await click(page, '[data-cbl-progress] button');
         await page.waitForFunction(() => !document.querySelector('[data-cbl-progress]'));
@@ -286,7 +286,7 @@ export function importScenarios({ preparePage }) {
         await page.waitForSelector('#ask[open]');
         await click(page, '#ask-ok');
         await page.waitForSelector('[data-cbl-progress] button');
-        await page.waitForFunction(() => window.__importSearches.includes('Fixture (2021)'));
+        await page.waitForFunction(() => window.__importSearches.includes('Fixture 2021'));
         t.check('the search is running while the reopened draft is still loading its catalog',
           await page.evaluate(() => window.__catalogWaiters.length > 0 && !document.querySelector('[data-cbl-choices]')));
         await page.evaluate(() => {
@@ -302,7 +302,7 @@ export function importScenarios({ preparePage }) {
         await page.waitForSelector('#import-report button[data-cbl-search]:not([disabled])');
         t.check('Cancel search stops the running search, saves no choice and enables Search again',
           !(await read(page)).draft.occurrences[0].choice
-          && await page.evaluate(() => window.__importSearches.filter((q) => q === 'Fixture (2021)').length === 1));
+          && await page.evaluate(() => window.__importSearches.filter((q) => q === 'Fixture 2021').length === 1));
         await page.evaluate(() => sessionStorage.removeItem('cblCatalogHold'));
       },
     },

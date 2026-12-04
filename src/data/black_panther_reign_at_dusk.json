@@ -1,0 +1,386 @@
+{
+  "id": "black-panther-reign-at-dusk",
+  "name": "Black Panther: Reign at Dusk",
+  "description": "T'Challa has been driven off the throne and is a fugitive in his own country. In a new costume, he takes on Wakanda's streets as a street-level hero.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1691",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:25:35.179Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 10,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 104798,
+      "title": "Black Panther (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/104798/black_panther_2023_1",
+      "seriesId": 36245,
+      "seriesName": "Black Panther (2023 - Present)",
+      "onSale": "2023-06-14T00:00:00+0000",
+      "mu": "2023-06-02T09:47:00+0000",
+      "digitalId": 62743,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/b0/648736bc759e9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Christopher Allen",
+          "role": "cover artist"
+        },
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Eve Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 104799,
+      "title": "Black Panther (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/104799/black_panther_2023_2",
+      "seriesId": 36245,
+      "seriesName": "Black Panther (2023 - Present)",
+      "onSale": "2023-07-19T00:00:00+0000",
+      "mu": "2023-06-30T09:35:00+0000",
+      "digitalId": 62972,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/64b04e24a578a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Christopher Allen",
+          "role": "penciler"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Eve Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 104800,
+      "title": "Black Panther (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/104800/black_panther_2023_3",
+      "seriesId": 36245,
+      "seriesName": "Black Panther (2023 - Present)",
+      "onSale": "2023-08-23T00:00:00+0000",
+      "mu": "2023-08-14T08:30:00+0000",
+      "digitalId": 63134,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/64ecae2f7ec68",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mack Chater",
+          "role": "cover artist"
+        },
+        {
+          "name": "Christopher Allen",
+          "role": "penciler"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Eve Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 104801,
+      "title": "Black Panther (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/104801/black_panther_2023_4",
+      "seriesId": 36245,
+      "seriesName": "Black Panther (2023 - Present)",
+      "onSale": "2023-09-06T00:00:00+0000",
+      "mu": "2023-08-29T09:41:00+0000",
+      "digitalId": 63648,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/6529914eedbd1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mack Chater",
+          "role": "cover artist"
+        },
+        {
+          "name": "Christopher Allen",
+          "role": "penciler"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Eve Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 104802,
+      "title": "Black Panther (2023) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/104802/black_panther_2023_5",
+      "seriesId": 36245,
+      "seriesName": "Black Panther (2023 - Present)",
+      "onSale": "2023-10-04T00:00:00+0000",
+      "mu": "2023-09-21T09:12:00+0000",
+      "digitalId": 63809,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/80/65299003832e3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mack Chater",
+          "role": "cover artist"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Eve Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 104803,
+      "title": "Black Panther (2023) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/104803/black_panther_2023_6",
+      "seriesId": 36245,
+      "seriesName": "Black Panther (2023 - Present)",
+      "onSale": "2023-11-15T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64079,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/c0/654bb0e0c7126",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mack Chater",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matt Horak",
+          "role": "cover artist"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Eve Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 104804,
+      "title": "Black Panther (2023) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/104804/black_panther_2023_7",
+      "seriesId": 36245,
+      "seriesName": "Black Panther (2023 - Present)",
+      "onSale": "2023-12-27T00:00:00+0000",
+      "mu": "2023-12-08T00:00:00+0000",
+      "digitalId": 64301,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/a0/6596e1ce9f9cf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mack Chater",
+          "role": "cover artist"
+        },
+        {
+          "name": "Christopher Allen",
+          "role": "penciler"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Eve Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 104805,
+      "title": "Black Panther (2023) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/104805/black_panther_2023_8",
+      "seriesId": 36245,
+      "seriesName": "Black Panther (2023 - Present)",
+      "onSale": "2024-01-17T00:00:00+0000",
+      "mu": "2024-01-11T00:00:00+0000",
+      "digitalId": 64492,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/65a00c888e08c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mack Chater",
+          "role": "cover artist"
+        },
+        {
+          "name": "Christopher Allen",
+          "role": "penciler"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Eve Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 104806,
+      "title": "Black Panther (2023) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/104806/black_panther_2023_9",
+      "seriesId": 36245,
+      "seriesName": "Black Panther (2023 - Present)",
+      "onSale": "2024-02-14T00:00:00+0000",
+      "mu": "2024-02-02T00:00:00+0000",
+      "digitalId": 64776,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/65b7df4b1a224",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Christopher Allen",
+          "role": "penciler"
+        },
+        {
+          "name": "Mack Chater",
+          "role": "penciler"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Eve Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 104807,
+      "title": "Black Panther (2023) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/104807/black_panther_2023_10",
+      "seriesId": 36245,
+      "seriesName": "Black Panther (2023 - Present)",
+      "onSale": "2024-03-20T00:00:00+0000",
+      "mu": "2024-03-01T00:00:00+0000",
+      "digitalId": 65660,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/65f074602e334",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Christopher Allen",
+          "role": "penciler"
+        },
+        {
+          "name": "Taurin Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Eve Ewing",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

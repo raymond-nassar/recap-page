@@ -62,7 +62,7 @@ cleanup() {
   if [[ -n "$EMULATOR_PID" ]]; then
     # A lost device makes logcat print "- waiting for device -" and block, so every cleanup call is bounded.
     if [[ "$MODE" == debug ]]; then
-      timeout --kill-after=5 60 adb -s "$ANDROID_SERIAL" logcat -d -v threadtime 'AndroidRuntime:V' 'chromium:W' 'TestRunner:V' '*:S' > "$EVIDENCE/logcat.txt" 2>&1 || true
+      timeout --kill-after=5 60 adb -s "$ANDROID_SERIAL" logcat -d -v threadtime 'AndroidRuntime:V' 'chromium:W' 'TestRunner:V' 'RecapPage:W' '*:S' > "$EVIDENCE/logcat.txt" 2>&1 || true
       timeout --kill-after=5 60 adb -s "$ANDROID_SERIAL" pull "/sdcard/Android/data/$APP/files/native-test-evidence" "$EVIDENCE/screenshots" > "$EVIDENCE/pull.txt" 2>&1 || true
     fi
     if [[ "$MODE" == derived && "$NATIVE_FAILURE_ACTIVE" == 1 ]]; then

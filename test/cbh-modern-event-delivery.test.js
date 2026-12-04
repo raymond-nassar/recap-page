@@ -10,7 +10,7 @@ import {
   validateMappingDigest,
 } from '../scripts/lib/cbh-inventory.mjs';
 import { loadCurrentOwnerLibrary } from '../scripts/lib/owner-current-library.mjs';
-import { descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
+import { creatorNameLayer, descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
 import { buildReportForMapping } from '../scripts/report-order-overlap.mjs';
 import { selectPreparationGuides } from '../scripts/prepare-cbh-batch.mjs';
 import { firstSentence, modernTimelineLists, parseCatalog } from '../src/js/lib/catalog.js';
@@ -153,7 +153,9 @@ test('the owner-approved event packets preserve both ordered vectors and the ope
 });
 
 test('the signed comparisons cover the complete reviewed library and both mapped peers', async () => {
-  const library = await loadCurrentOwnerLibrary(ids[0]);
+  const current = await loadCurrentOwnerLibrary(ids[0]);
+  // The review also predates the #1715 creator-name removal.
+  const library = { ...current, manifest: creatorNameLayer.undoManifest(current.manifest) };
   const reviewedIds = new Set(contract.orderIds);
   assert.equal(reviewedIds.size, 341);
   // The review predates the X-Men era replacement, so the retired pair takes its slot back. The
@@ -235,7 +237,9 @@ test('both event checklists, payloads and timeline cards preserve the approved s
   const positions = ids.map((id) => selected.findIndex((entry) => entry.id === id));
   assert.ok(positions[0] >= 0);
   assert.equal(positions[1], positions[0] + 1);
-  assert.equal(selected[positions[1] + 1].id, 'dark-reign-before-siege');
+  // The owner's Fantastic Four by Jonathan Hickman closes 2009 between this pair and 2010 (#1685).
+  assert.equal(selected[positions[1] + 1].id, 'fantastic-four-hickman');
+  assert.equal(selected[positions[1] + 2].id, 'dark-reign-before-siege');
   for (const id of ids) {
     const { packet, mapping } = await guideEvidence(id);
     const entry = manifest.lists.find((item) => item.id === id);

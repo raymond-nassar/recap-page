@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 
 import { withoutDiscoveryTags } from '../../scripts/lib/cbh-inventory.mjs';
-import { descriptionRevisions } from '../../scripts/lib/description-revisions.mjs';
+import { creatorNameLayer, descriptionRevisions } from '../../scripts/lib/description-revisions.mjs';
 import { beforeIdentityText } from './owner-identity-history.mjs';
 
 const hash = (value) => createHash('sha256').update(value).digest('hex');
@@ -36,8 +36,9 @@ assert.equal(baseline.catalogEntry.id, amazingSpiderManGuideId);
 const origin = "Compiled for this project from Comic Book Herald's guide, with owner-selected additions";
 const same = (left, right) => JSON.stringify(left) === JSON.stringify(right);
 const descriptionRevision = descriptionRevisions.entries.find(({ id }) => id === amazingSpiderManGuideId);
-assert.equal(descriptionRevision?.after, baseline.manifestEntry.description);
-const knownDescriptions = new Set([descriptionRevision.before, descriptionRevision.after]);
+const replacedCopy = descriptionRevisions.supersededById.get(amazingSpiderManGuideId);
+assert.equal(replacedCopy ?? descriptionRevision?.after, baseline.manifestEntry.description);
+const knownDescriptions = new Set([descriptionRevision.before, descriptionRevision.after, replacedCopy].filter(Boolean));
 
 function assertKnownDescription(entry) {
   assert.ok(knownDescriptions.has(entry.description), 'The historical description must be a recorded revision.');
@@ -112,7 +113,7 @@ export function beforeAmazingSpiderManSupplementOrders(orders) {
 }
 
 export function beforeAmazingSpiderManSupplementPayloadText(text) {
-  const current = JSON.parse(text);
+  const current = creatorNameLayer.undoEntry(JSON.parse(text));
   assert.equal(current.id, amazingSpiderManGuideId);
   beforeAmazingSpiderManSupplementIssueIds(current.items.map(({ issueId }) => issueId));
   const originalText = beforeIdentityText(supplement.originalGuide.payloadFile, baseline.sourceCommit);

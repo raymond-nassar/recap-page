@@ -9,7 +9,8 @@ import {
 } from '../../scripts/lib/cbh-inventory.mjs';
 import { identityCorrections } from '../../src/data/identityCorrections.js';
 import {
-  beforeKrakoaPointerEntry, beforeSetupGuideDescriptionEntry, descriptionManifestAtReview,
+  beforeKrakoaPointerEntry, beforeSetupGuideDescriptionEntry, beforeYoungReadersDescriptionEntry,
+  descriptionManifestAtReview,
 } from './reading-list-correction-history.mjs';
 import { beforeAvengersSideTrimEntry, beforeAvengersSideTrimOrders } from './avengers-side-history.mjs';
 import {
@@ -123,7 +124,8 @@ export function publishedBeforeXgoldIssueIds() {
 }
 
 export function beforeWolverineCorrectionEntry(entry) {
-  entry = beforeKrakoaPointerEntry(beforeSetupGuideDescriptionEntry(beforeUltimateSelectionEntry(entry)));
+  entry = beforeKrakoaPointerEntry(beforeSetupGuideDescriptionEntry(beforeUltimateSelectionEntry(
+    beforeYoungReadersDescriptionEntry(entry))));
   if (entry.id !== ledger.id) return entry;
   const { originalIds, currentIds } = correctionHistory();
   assert.ok([originalIds.length, currentIds.length].includes(entry.expect));

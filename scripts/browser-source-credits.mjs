@@ -28,6 +28,10 @@ const lists = cases.map(([, , id]) => {
   if (!list) throw new Error(`Missing source credit fixture: ${id}`);
   return list;
 });
+// The Maker takes some comics from a second site, whose grant asks for credit and a link on the card.
+const maker = catalog.lists.find((entry) => entry.id === 'the-maker-reading-order');
+if (!maker?.picksSource) throw new Error('Missing two-source credit fixture: the-maker-reading-order');
+lists.push(maker);
 const orders = Object.fromEntries(lists.map((list) => [
   list.file, JSON.parse(readFileSync(new URL(`../src/data/${list.file}`, import.meta.url), 'utf8')),
 ]));
@@ -121,6 +125,52 @@ export const sourceCredits = {
       }
       await page.keyboard.press('Escape');
     }
+
+    await page.setViewport({ width: 1280, height: 900 });
+    await page.goto(`${page.__origin}/#/spotlights`, { waitUntil: 'load' });
+    const makerCard = `#spotlights-results [data-story="list:${maker.id}"]`;
+    await page.waitForSelector(makerCard, { visible: true });
+    const linksOf = (node) => [...node.querySelectorAll('a')].map((link) => {
+      const box = link.getBoundingClientRect();
+      return {
+        text: link.textContent, href: link.href, target: link.target, rel: link.rel,
+        label: link.getAttribute('aria-label'),
+        fits: link.checkVisibility() && box.left >= 0 && box.right <= innerWidth,
+      };
+    });
+    const twoSites = (links) => links.length === 2
+      && links[0].text === 'Comic Book Herald' && links[0].href === maker.source
+      && links[1].text === 'Comic Book Reading Orders' && links[1].href === maker.picksSource
+      && links[1].label === `Picks for ${maker.name}: Comic Book Reading Orders`
+      && links.every((link) => link.fits && link.target === '_blank' && link.rel === 'noopener noreferrer');
+    for (const width of [1280, 390, 360]) {
+      await page.setViewport({ width, height: 900 });
+      const credit = await page.$eval(`${makerCard} .result-source`, (node, fn) => ({
+        text: node.textContent, links: new Function(`return (${fn})`)()(node),
+        overflow: document.documentElement.scrollWidth > innerWidth,
+      }), linksOf.toString());
+      t.check(`${width}px: two-source card names and links both sites without overflow`,
+        credit.text === 'Source: Comic Book Herald, with picks from Comic Book Reading Orders'
+        && twoSites(credit.links) && !credit.overflow, JSON.stringify(credit));
+    }
+    await page.setViewport({ width: 1280, height: 900 });
+    await page.focus(`${makerCard} .result-source a`);
+    await page.keyboard.press('Tab');
+    t.check('two-source card: the second site link is the next keyboard stop',
+      await page.evaluate((href) => document.activeElement.matches('.result-source a')
+        && document.activeElement.href === href, maker.picksSource));
+    await page.$eval(`${makerCard} [data-act="preview"]`, (button) => button.click());
+    await page.waitForSelector('#preview[open]');
+    const makerPreview = await page.$eval('#preview-source', (node, fn) => ({
+      text: node.textContent, links: new Function(`return (${fn})`)()(node),
+    }), linksOf.toString());
+    t.check('two-source Preview keeps full attribution and links both sites',
+      makerPreview.text.startsWith(`Source: ${maker.sourceOrigin}, with picks from Comic Book Reading Orders · `)
+      && makerPreview.text.includes(`Snapshot taken ${updatedLabel(maker)}`)
+      && makerPreview.links[0].href === maker.source && makerPreview.links[1].href === maker.picksSource
+      && makerPreview.links.slice(0, 2).every((link) => link.fits && link.target === '_blank' && link.rel === 'noopener noreferrer'),
+      JSON.stringify(makerPreview));
+    await page.keyboard.press('Escape');
 
     await page.goto(`${page.__origin}/#/catalog`, { waitUntil: 'load' });
     await page.waitForSelector('#catalog-results .catalog-card');

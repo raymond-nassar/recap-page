@@ -202,7 +202,7 @@ flowchart TD
 
 Targeted vendoring reuses pinned payloads for skipped orders, derives the full catalog, then writes
 the complete output batch atomically, including `catalog.json` and generated overlap artifacts,
-at `scripts/vendor-orders.mjs:1023-1135`. Runtime shares the same-origin catalog load and permits
+at `scripts/vendor-orders.mjs:1024-1136`. Runtime shares the same-origin catalog load and permits
 an explicit retry at `src/js/main.js:2445-2464`, independently of the metadata service.
 
 Series and creator names are searched in vendored indexes. Browsing a matching name pages its comics
@@ -1051,12 +1051,12 @@ architecture and must rewrite the relevant section rather than merely re-aim its
 Reading Paths add no second content or persistence model. Build-time authoring emits path
 descriptions and ordered Reading List ids into `catalog.json`; the browser treats the paths in that
 parsed generated catalog as the complete authority. `resolveReadingPaths()` resolves every path
-independently against the same catalog stories at `src/js/lib/catalog.js:1959-2012`, including paths
+independently against the same catalog stories at `src/js/lib/catalog.js:1970-2023`, including paths
 emitted from a partition ledger rather than declared in the ordinary curated manifest, at
 `scripts/lib/chapter-orders.mjs:406-416`.
 
 That aggregate model is deliberately separate from shelf orientation. Shelf badges keep the first
-path that reaches a story so one row has one stable position, at `src/js/lib/catalog.js:810-828`.
+path that reaches a story so one row has one stable position, at `src/js/lib/catalog.js:821-839`.
 The aggregate resolver keeps each path's own ordinal and neighbors, so a story shared by future
 paths remains a separate stop in each sequence.
 
@@ -1125,7 +1125,7 @@ filtered completion is stated before the narrowed results.
 
 The shared presentation contract removes the previous positional state and paints exactly one
 current label, hidden message, completion state or unavailable message at
-`src/js/views/shared/catalog-presentation.js:316-381`. Only the visible current list receives
+`src/js/views/shared/catalog-presentation.js:328-393`. Only the visible current list receives
 `aria-current="step"`. The controller injects live state and current-view knowledge at
 `src/js/main.js:4613-4659`, while the existing Store-driven render path calls the position-only
 refresh at `src/js/main.js:3586-3615`. That refresh leaves cards, controls, focus and scroll

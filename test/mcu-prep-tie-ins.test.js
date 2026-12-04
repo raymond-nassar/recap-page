@@ -335,6 +335,48 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...wolverine1257Viewers].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
     })));
+  // The Maker's refresh linked thirteen of its comics to the viewer each guide position names.
+  const makerViewers = new Map([[46568, 16029], [46569, 16031], [46570, 16036], [46571, 16033],
+    [46572, 16035], [46573, 16041], [49129, 17845], [49130, 17850], [49131, 17851], [49132, 17852],
+    [49133, 17854], [49134, 17861], [50576, 17791]]);
+  const makerIds = new Set(read('the_maker_reading_order.json').items.map(({ issueId }) => issueId));
+  assert.ok([...makerViewers.keys()].every((id) => makerIds.has(id)));
+  assert.deepEqual(links.links.filter(({ issueId }) => makerViewers.has(issueId)),
+    [...makerViewers].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
+    })));
+  // The owner's Modern Timeline additions linked these 45 comics to the viewer each guide position
+  // names; six more of their comics have no exact viewer yet and are pending below.
+  const modernAdditionFiles = [
+    'black_panther_reign_at_dusk.json', 'captain_america_stand.json',
+    'captain_marvel_in_pursuit_of_flight.json', 'captain_marvel_re_entry.json',
+    'daredevil_hell_breaks_loose.json', 'deadpool_blood_bond.json', 'doctor_strange_life.json',
+    'fantastic_four_hickman.json', 'fantastic_four_whatever_happened.json', 'immortal_hulk.json',
+    'immortal_thor_all_weather.json', 'imperial.json', 'incredible_hulk_age_of_monsters.json',
+    'iron_man_stark_roxxon_war.json', 'miles_morales_straight_out_of_brooklyn.json',
+    'moon_knight_fist_of_khonshu.json', 'ms_marvel_new_mutant.json', 'sabretooth_war.json',
+    'scarlet_witch_last_door.json', 'spider_gwen_ghost_spider.json', 'storm_earths_mightiest.json',
+    'the_8_deaths_of_spider_man.json', 'x_manhunt.json', 'x_men_age_of_revelation.json',
+  ];
+  const modernAdditionIds = new Set(modernAdditionFiles.flatMap((file) => read(file).items.map(({ issueId }) => issueId)));
+  const modernAdditionViewers = new Map([
+    [104804, 35247], [104805, 35248], [104806, 35249], [104807, 35252], [105842, 35413],
+    [110358, 23429], [110359, 23427], [110360, 23431], [110361, 23433], [110362, 23434],
+    [110363, 23432], [114906, 23925], [114907, 23923], [114908, 23929], [114909, 23928],
+    [114910, 23933], [114934, 24562], [114935, 24569], [114936, 24570], [114937, 24573],
+    [114938, 36080], [115077, 23996], [115079, 23998], [115081, 23995], [115082, 36035],
+    [115083, 24007], [115294, 24423], [115390, 24326], [115432, 24296], [116571, 24352],
+    [120387, 36077], [120388, 24507], [120389, 24506], [120390, 36078], [120392, 24510],
+    [128406, 25260], [130533, 25339], [130536, 25399], [130539, 36147], [130542, 25341],
+    [130545, 25342], [130548, 25381], [130551, 25357], [130554, 25361], [130564, 25364],
+    [130567, 25396], [130570, 25386], [130581, 25406], [130584, 25403],     [130701, 25369],
+  ]);
+  assert.equal(modernAdditionViewers.size, 50);
+  assert.ok([...modernAdditionViewers.keys()].every((id) => modernAdditionIds.has(id)));
+  assert.deepEqual(links.links.filter(({ issueId }) => modernAdditionViewers.has(issueId)),
+    [...modernAdditionViewers].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
+    })));
   const slugLinks = links.links.filter(({ match }) => match === 'details-slug');
   assert.equal(slugLinks.length, 738);
   assert.equal(digest(slugLinks.map(({ issueId, viewer }) => [issueId, viewer])),
@@ -347,7 +389,8 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !reviewed2025.has(issueId) && !wolverine18.has(issueId) && issueId !== fcbd
     && !modernTimeline189.has(issueId) && !earlyTimelineIds.has(issueId) && !empyreViewers.has(issueId)
     && !thorViewers.has(issueId) && !actsViewers.has(issueId) && !krakoaAdded.has(issueId)
-    && !fullListViewers.has(issueId) && !wolverine1257Viewers.has(issueId));
+    && !fullListViewers.has(issueId) && !wolverine1257Viewers.has(issueId) && !makerViewers.has(issueId)
+    && !modernAdditionViewers.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;
@@ -358,7 +401,9 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   assert.ok(krakoaPending.every((id) => krakoaIds.has(id)));
   const fullListPending = [25887];
   assert.ok(fullListPending.every((id) => fullListIds.has(id)));
-  const laterPending = new Set([...actsPending, ...krakoaPending, ...fullListPending]);
+  const modernAdditionPending = [110203, 110204, 110205, 110206, 124604, 126386];
+  assert.ok(modernAdditionPending.every((id) => modernAdditionIds.has(id)));
+  const laterPending = new Set([...actsPending, ...krakoaPending, ...fullListPending, ...modernAdditionPending]);
   assert.ok([...laterPending].every((id) => currentPending.includes(id)
     && !links.links.some(({ issueId }) => issueId === id) && !mu.issueIds.includes(id)));
   const unapprovedIssueIds = currentPending.filter((id) => !laterPending.has(id));

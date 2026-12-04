@@ -494,12 +494,21 @@ public final class NativeIntegrationTest {
         route("add-import");
         assertTrue("No import draft exists before choosing a reading list",
                 truth(web, "localStorage.getItem('mrt.import.draft.v1') === null"));
+        assertReadingListStableAcrossOpens();
+        // The stability check opens the file itself, so only reads after it prove the page read the file.
+        int readsBeforeImport = provider("stats").getInt("readingListReads");
         stubDocument(Intent.ACTION_OPEN_DOCUMENT, FixtureDocumentProvider.readingList(instrumentation.getContext()));
         tap(web, "#btn-import-cbl");
-        waitFor(CBL_MARKER + ": the chosen reading list did not open the Marvel question", WAIT_MS,
-                () -> truth(web, "!!document.querySelector('#ask[open]')"
-                        + " && document.querySelector('#ask-title').textContent"
-                        + " === 'Does this reading list contain only Marvel comics?'"));
+        try {
+            waitFor(CBL_MARKER + ": the chosen reading list did not open the Marvel question", WAIT_MS,
+                    () -> truth(web, "!!document.querySelector('#ask[open]')"
+                            + " && document.querySelector('#ask-title').textContent"
+                            + " === 'Does this reading list contain only Marvel comics?'"));
+        } catch (AssertionError failure) {
+            // #1661: two release candidates failed here with nothing else in the log, so the failure
+            // carries enough page and picker state to tell a refused chooser from a page that never asked.
+            throw new AssertionError(failure.getMessage() + "; " + cblImportState(), failure);
+        }
         tap(web, "#ask-alternate");
         waitFor("The import summary names the unmatched position", WAIT_MS,
                 () -> truth(web, "(() => {const r=document.querySelector('#import-report').textContent;"
@@ -508,7 +517,7 @@ public final class NativeIntegrationTest {
         assertTrue("The draft keeps the chosen file name", truth(web,
                 "JSON.parse(localStorage.getItem('mrt.import.draft.v1')).rawText.includes('Synthetic.cbl')"));
         assertTrue("The reading list was read through ContentResolver",
-                provider("stats").getInt("readingListReads") >= 1);
+                provider("stats").getInt("readingListReads") > readsBeforeImport);
         assertEquals("Choosing a reading list leaves saved reading data unchanged", before, stateSummary());
         intended(allOf(hasAction(Intent.ACTION_OPEN_DOCUMENT), hasCategories(Collections.singleton(Intent.CATEGORY_OPENABLE)),
                 hasType("*/*"), hasExtra(Intent.EXTRA_LOCAL_ONLY, true), hasExtra(Intent.EXTRA_ALLOW_MULTIPLE, false)));
@@ -1727,6 +1736,30 @@ public final class NativeIntegrationTest {
         return result;
     }
 
+    // #1661: the page reads the chosen file through a descriptor opened before a later one, so a second
+    // open must not change what the first descriptor sees. The wait crosses a whole mtime second.
+    private void assertReadingListStableAcrossOpens() throws Exception {
+        Uri uri = FixtureDocumentProvider.readingList(instrumentation.getContext());
+        android.content.ContentResolver resolver = instrumentation.getTargetContext().getContentResolver();
+        try (android.os.ParcelFileDescriptor first = resolver.openFileDescriptor(uri, "r")) {
+            assertNotNull(CBL_MARKER + ": the reading list opens", first);
+            android.system.StructStat before = android.system.Os.fstat(first.getFileDescriptor());
+            Thread.sleep(1100);
+            try (android.os.ParcelFileDescriptor second = resolver.openFileDescriptor(uri, "r")) {
+                assertNotNull(CBL_MARKER + ": the reading list opens again", second);
+                android.system.StructStat after = android.system.Os.fstat(first.getFileDescriptor());
+                assertEquals(CBL_MARKER + ": a second open left the first open's modification time alone",
+                        before.st_mtime, after.st_mtime);
+                assertEquals(CBL_MARKER + ": a second open left the first open's size alone",
+                        before.st_size, after.st_size);
+                byte[] read = new byte[FixtureDocumentProvider.READING_LIST.length + 1];
+                int count = android.system.Os.pread(first.getFileDescriptor(), read, 0, read.length, 0);
+                assertArrayEquals(CBL_MARKER + ": the first open still reads the whole reading list",
+                        FixtureDocumentProvider.READING_LIST, java.util.Arrays.copyOf(read, Math.max(count, 0)));
+            }
+        }
+    }
+
     private void startNativeSave(String content, String filename) throws Exception {
         evaluate(web, "(() => {window.__nativeSave={done:false};"
                 + "(async()=>{await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));"
@@ -1744,6 +1777,34 @@ public final class NativeIntegrationTest {
 
     private String reportText() throws Exception {
         return text(web, "document.querySelector('#android-report')?.textContent || ''");
+    }
+
+    private String cblImportState() {
+        StringBuilder state = new StringBuilder();
+        try {
+            state.append("page=").append(text(web, "JSON.stringify({hash:location.hash,"
+                    + "ask:!!document.querySelector('#ask[open]'),"
+                    + "askTitle:document.querySelector('#ask-title')?.textContent||'',"
+                    + "importReport:(document.querySelector('#import-report')?.textContent||'').slice(0,300),"
+                    + "fileInput:!!document.querySelector('#import-cbl-file'),"
+                    + "active:document.activeElement?.id||document.activeElement?.tagName||'',"
+                    + "draft:localStorage.getItem('mrt.import.draft.v1')!==null,"
+                    + "tap:window.__nativeTap?.events?.map(e=>e.type+(e.trusted?'':'!')).join(',')||''})"));
+        } catch (Throwable error) {
+            state.append("page=unavailable(").append(error.getClass().getSimpleName()).append(')');
+        }
+        try {
+            state.append(" url=").append(onMain(() -> web.getUrl()));
+        } catch (Throwable error) {
+            state.append(" url=unavailable(").append(error.getClass().getSimpleName()).append(')');
+        }
+        state.append(" openDocumentIntents=").append(countIntents(Intent.ACTION_OPEN_DOCUMENT));
+        try {
+            state.append(" readingListReads=").append(provider("stats").getInt("readingListReads"));
+        } catch (Throwable error) {
+            state.append(" readingListReads=unavailable(").append(error.getClass().getSimpleName()).append(')');
+        }
+        return state.toString();
     }
 
     private boolean reportContains(String text) throws Exception {

@@ -75,7 +75,7 @@ test('the favorite question names each character or team once, most popular firs
     ['Spider-Man (Peter Parker)', 'Wolverine', 'Iron Man', 'Captain America']);
   const names = options.slice(1).map(({ text }) => text);
   assert.equal(new Set(names).size, names.length, 'each subject is offered once');
-  assert.equal(names.length, 68, 'the 73 Character spotlights name 68 different subjects');
+  assert.equal(names.length, 69, 'the 74 Character spotlights name 69 different subjects');
   for (const name of names) {
     assert.doesNotMatch(name, /Reading (List|Order)|\bBest\b|Comics|Essential|Primer|Fast Track|Only Doom/,
       `${name} is a subject, not a guide title`);
@@ -192,7 +192,7 @@ test('a catalog that cannot load keeps both no-preference results and recovers o
   h.setLoader(async () => catalog);
   await h.calls.failures[0].retry();
   assert.equal(h.calls.cleared, 1);
-  assert.equal(h.nodes.favorite.children.length, 69);
+  assert.equal(h.nodes.favorite.children.length, 70);
   assert.deepEqual(h.shown(), ['timeline'], 'the answer given while offline is kept');
 });
 

@@ -79,17 +79,28 @@ test('native fixture identities follow the selected test target while default de
   assert.ok(emulator.includes('RUNNER="$APP.test/androidx.test.runner.AndroidJUnitRunner"'));
 });
 
-test('release source stays explicitly unsigned, non-debug and unshrunk', () => {
+test('release source stays explicitly unsigned and non-debug, and shrinks with its keep rules (#1672)', () => {
   const build = buildSource();
   const types = build.match(/^ {4}buildTypes \{\r?\n([\s\S]*?)^ {4}\}/m)?.[1];
   assert.ok(types, 'Inspect the buildTypes declarations');
   const debugBlock = /^ {8}debug \{\r?\n[^{}]*^ {8}\}/m;
   assert.match(types, debugBlock);
   const release = types.match(/^ {8}release \{\r?\n([^{}]*)^ {8}\}/m)?.[1];
-  assert.ok(release, 'The release type has explicit non-debug, unshrunk settings');
+  assert.ok(release, 'The release type has explicit non-debug, shrinking settings');
   assert.match(release, /^ +debuggable false$/m);
-  assert.match(release, /^ +minifyEnabled false$/m);
-  assert.match(release, /^ +shrinkResources false$/m);
+  assert.match(release, /^ +minifyEnabled true$/m);
+  assert.match(release, /^ +shrinkResources true$/m);
+  assert.match(release, /^ +proguardFiles getDefaultProguardFile\('proguard-android-optimize\.txt'\), 'proguard-rules\.pro'$/m);
+  assert.match(release, /^ +testProguardFiles 'proguard-test-rules\.pro'$/m);
+  // The release instrumentation reaches these members by reflection or direct call, and R8 would
+  // otherwise rename the field and inline both single-caller methods away.
+  const rules = read(`${app}proguard-rules.pro`);
+  for (const member of ['private android.webkit.WebMessagePort port;',
+    'static java.util.ArrayList readerBrowsers(android.content.pm.PackageManager);',
+    'static android.content.pm.ResolveInfo defaultReaderBrowser(android.content.pm.PackageManager, java.util.ArrayList);']) {
+    assert.ok(rules.includes(member), `keep rule for ${member}`);
+  }
+  assert.match(rules, /^-keepattributes SourceFile,LineNumberTable$/m);
   assert.doesNotMatch(build, /\b(?:signingConfig|signingConfigs|initWith)\b/);
   assert.deepEqual([...build.matchAll(/^ +debuggable (.+)$/gm)].map((match) => match[1]), ['true', 'false']);
 });

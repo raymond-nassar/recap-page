@@ -1,0 +1,319 @@
+{
+  "id": "imperial",
+  "name": "Imperial",
+  "description": "A string of assassinations pulls the Galactic Council into a deadly mystery that drags in Hulks, Black Panthers, Novas and the Guardians.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1707",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-02T20:43:39.178Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 9,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 122188,
+      "title": "Imperial (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/122188/imperial_2025_1",
+      "seriesId": 42471,
+      "seriesName": "Imperial (2025 - Present)",
+      "onSale": "2025-06-04T00:00:00+0000",
+      "mu": "2025-06-04T00:00:00+0000",
+      "digitalId": 71417,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/6841c9ff062d1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Federico Vicentini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Iban Coello",
+          "role": "penciler"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 122189,
+      "title": "Imperial (2025) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/122189/imperial_2025_2",
+      "seriesId": 42471,
+      "seriesName": "Imperial (2025 - Present)",
+      "onSale": "2025-07-16T00:00:00+0000",
+      "mu": "2025-07-08T00:00:00+0000",
+      "digitalId": 71418,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/68761fc164e1a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Federico Vicentini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 122190,
+      "title": "Imperial (2025) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/122190/imperial_2025_3",
+      "seriesId": 42471,
+      "seriesName": "Imperial (2025 - Present)",
+      "onSale": "2025-08-20T00:00:00+0000",
+      "mu": "2025-08-12T00:00:00+0000",
+      "digitalId": 71419,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/80/689cdb3ee98e4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Federico Vicentini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 128406,
+      "title": "IMPERIAL WAR: BLACK PANTHER (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/128406/imperial_war_black_panther_2025_1",
+      "seriesId": 44136,
+      "seriesName": "IMPERIAL WAR: BLACK PANTHER (2025 - Present)",
+      "onSale": "2025-08-20T00:00:00+0000",
+      "mu": "2025-08-20T00:00:00+0000",
+      "digitalId": 72816,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/e0/689ce5be8889a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mortarino",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        },
+        {
+          "name": "Victor Lavalle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 129185,
+      "title": "IMPERIAL WAR: PLANET SHE-HULK (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/129185/imperial_war_planet_she-hulk_2025_1",
+      "seriesId": 44283,
+      "seriesName": "IMPERIAL WAR: PLANET SHE-HULK (2025 - Present)",
+      "onSale": "2025-08-27T00:00:00+0000",
+      "mu": "2025-08-21T00:00:00+0000",
+      "digitalId": 73396,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/c0/689f6964e6a90",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mortarino",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        },
+        {
+          "name": "Stephanie Phillips",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 128405,
+      "title": "IMPERIAL WAR: EXILES (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/128405/imperial_war_exiles_2025_1",
+      "seriesId": 44135,
+      "seriesName": "IMPERIAL WAR: EXILES (2025 - Present)",
+      "onSale": "2025-09-03T00:00:00+0000",
+      "mu": "2025-08-26T00:00:00+0000",
+      "digitalId": 72815,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/68ae03d47c16e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Manna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Francesco Mortarino",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 128403,
+      "title": "IMPERIAL WAR: NOVA - CENTURION (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/128403/imperial_war_nova_-_centurion_2025_1",
+      "seriesId": 44133,
+      "seriesName": "IMPERIAL WAR: NOVA - CENTURION (2025 - Present)",
+      "onSale": "2025-09-10T00:00:00+0000",
+      "mu": "2025-08-27T00:00:00+0000",
+      "digitalId": 72813,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/50/68ae095f7f5c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mortarino",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 128404,
+      "title": "IMPERIAL WAR: IMPERIAL GUARDIANS (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/128404/imperial_war_imperial_guardians_2025_1",
+      "seriesId": 44134,
+      "seriesName": "IMPERIAL WAR: IMPERIAL GUARDIANS (2025 - Present)",
+      "onSale": "2025-10-08T00:00:00+0000",
+      "mu": "2025-09-25T00:00:00+0000",
+      "digitalId": 72814,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/30/68d3f984e4fab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Francesco Mortarino",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 122191,
+      "title": "Imperial (2025) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/122191/imperial_2025_4",
+      "seriesId": 42471,
+      "seriesName": "Imperial (2025 - Present)",
+      "onSale": "2025-10-29T00:00:00+0000",
+      "mu": "2025-10-16T00:00:00+0000",
+      "digitalId": 71420,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/68f1144312431",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Federico Vicentini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

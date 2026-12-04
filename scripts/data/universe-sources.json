@@ -944,6 +944,12 @@
       "retrieved": "2026-11-14",
       "credit": "Configured metadata provider",
       "kind": "issue-id-and-on-sale-date-cross-check"
+    },
+    "owner-maker-placement-2026-12-01": {
+      "url": "https://www.comicbookherald.com/the-maker-reading-order/",
+      "retrieved": "2026-12-01",
+      "credit": "Owner decision on 2026-12-01: The Maker is listed under Ultimate Marvel (Earth-1610), noting it also follows him into the main Marvel Universe and the new Ultimate Universe.",
+      "kind": "owner-association-decision"
     }
   },
   "universes": [
@@ -3594,6 +3600,24 @@
         "catalog",
         "F1610",
         "owner-ultimate-list-placement"
+      ]
+    },
+    {
+      "listId": "the-maker-reading-order",
+      "universeIds": [
+        "ultimate-marvel"
+      ],
+      "universeScopes": {
+        "ultimate-marvel": {
+          "kind": "related-realities",
+          "note": "Also follows Reed Richards into the main Marvel Universe and the new Ultimate Universe."
+        }
+      },
+      "rationale": "Comic Book Herald's guide follows Earth-1610 Reed Richards. The owner places it only under Earth-1610; the list also follows him into the main Marvel Universe and ends at Ultimate Invasion, where the New Ultimate Universe guide continues.",
+      "sources": [
+        "catalog",
+        "F1610",
+        "owner-maker-placement-2026-12-01"
       ]
     },
     {

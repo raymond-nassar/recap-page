@@ -3259,6 +3259,46 @@ async function focusedActionHiddenBeforeMediaCallback(page, label) {
     `${label}: widening does not reclaim focus from another control`);
 }
 
+async function undoEnding(page, label) {
+  const ended = 'You can no longer undo marking all comics read in "';
+  const before = await page.evaluate((key) => JSON.parse(localStorage.getItem(key)).read, KEY);
+  await click(page, '#android-list-options');
+  await click(page, '#btn-mark-all-read');
+  await page.waitForSelector('#ask[open]');
+  await page.$eval('#ask-ok', (node) => node.click());
+  const measure = (name) => page.evaluate((text) => {
+    const button = [...document.querySelectorAll('#app-report button')].find((node) => node.textContent === text);
+    if (!button) return null;
+    const box = button.getBoundingClientRect();
+    const notice = button.closest('#app-report > *').getBoundingClientRect();
+    return { fits: box.left >= 0 && box.right <= innerWidth && box.width >= 24 && box.height >= 24
+      && notice.left >= 0 && notice.right <= innerWidth && document.documentElement.scrollWidth <= innerWidth,
+    focus: document.activeElement !== document.body };
+  }, name);
+  await page.waitForFunction(() => [...document.querySelectorAll('#app-report button')]
+    .some((node) => node.textContent === 'End Undo'));
+  const offer = await measure('End Undo');
+  check(offer?.fits, `${label}: the Mark All Read offer fits with its End Undo control ${JSON.stringify(offer)}`);
+  await page.evaluate(() => [...document.querySelectorAll('#app-report button')]
+    .find((node) => node.textContent === 'End Undo').click());
+  await page.waitForFunction((text) => document.querySelector('#app-report').textContent.includes(text), {}, ended);
+  const ending = await measure('Dismiss');
+  const undoLeft = await page.$$eval('#app-report button', (nodes) => nodes.some((node) => node.textContent === 'Undo mark all read'));
+  check(ending?.fits && ending.focus && !undoLeft,
+    `${label}: the Undo ending fits the phone, keeps focus on the page and leaves no Undo ${JSON.stringify(ending)}`);
+  await page.evaluate((text) => [...document.querySelectorAll('#app-report button')]
+    .find((node) => node.textContent === 'Dismiss' && node.closest('#app-report > *').textContent.includes(text)).click(), ended);
+  const peer = await page.browserContext().newPage();
+  await peer.goto(new URL('/icons/ui.svg', page.url()).href);
+  await peer.evaluate((key, read) => {
+    const state = JSON.parse(localStorage.getItem(key));
+    localStorage.setItem(key, JSON.stringify({ ...state, read }));
+  }, KEY, before);
+  await peer.close();
+  await page.waitForFunction(() => document.querySelector('#btn-mark-all-read').getAttribute('aria-disabled') === 'false'
+    && !document.querySelector('#btn-mark-all-read').disabled);
+}
+
 async function mobileLayout(page, label, narrow) {
   await page.waitForSelector('#home-primary-paths [data-category="timeline"]');
   const guideEntry = await page.evaluate(() => {
@@ -3665,6 +3705,7 @@ async function mobileLayout(page, label, narrow) {
     check(await page.$eval('#android-list-options', (node) => document.activeElement === node),
       `${label}: ${action} cancellation returns to visible list options`);
   }
+  await undoEnding(page, label);
   // Add saves the order file's own name, and this reading was renamed on 2026-10-03.
   const minimal = catalog.lists.find((entry) => entry.id === 'hickman-minimal');
   const minimalName = JSON.parse(await readFile(new URL(`../src/data/${minimal.file}`, import.meta.url))).name;
@@ -6294,8 +6335,10 @@ try {
           { waitUntil: 'domcontentloaded' });
         await handoff;
         check(new URL(page.url()).pathname === '/open.html', `${label} ${mode}: intercepted handoff retains launcher for observation`);
+        // #1632: the Android reader script replaces the shared page's "Continue manually" with
+        // "Open in browser", the name the Android guides and the browser chooser use.
         check(await page.$eval('#fallback', (node, url) => node.href === url
-          && node.textContent === 'Continue manually' && node.getBoundingClientRect().height >= 48, expected),
+          && node.textContent === 'Open in browser' && node.getBoundingClientRect().height >= 48, expected),
         `${label} ${mode}: intended full browser URL and accessible fallback are exact`);
         check(browserIntents.length === 1 && browserIntents[0] === expected,
           `${label} ${mode}: one intercepted browser navigation preserves the destination ${JSON.stringify(browserIntents)}`);

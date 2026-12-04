@@ -2389,13 +2389,32 @@
     "url": "https://www.comicbookherald.com/the-maker-reading-order/",
     "guideType": "character-run",
     "window": null,
-    "disposition": "deferred",
-    "reason": "The source boundary is exact, but issue rows have not been frozen and resolved against the metadata snapshot, so a complete-library relationship cannot be asserted safely.",
-    "sourceRetrievedAt": "2026-08-23",
-    "overlapIds": [],
-    "catalogIds": [],
-    "deliveryStatus": "not-applicable",
-    "centralDisposition": "deferred",
+    "disposition": "new-order",
+    "reason": "The fast track publishes 112 exact originals: Comic Book Herald's selections plus the owner-approved Comic Book Reading Orders picks for the spans Herald leaves out. Three source rows for Ultimates 2 #10 to #12 name issues that were never published and are excluded. The reviewed 178-guide library has 16 approved partial relationships and 162 with no shared issues.",
+    "sourceRetrievedAt": "2026-12-01",
+    "overlapIds": [
+      "absolute-carnage",
+      "al-ewing-reading-list",
+      "all-new-all-different-avengers",
+      "avengers-doomsday-secret-wars",
+      "avengers-standoff",
+      "civil-war-ii",
+      "doctor-doom-primer",
+      "hickman-full",
+      "hickman-minimal",
+      "miles-morales-best-of",
+      "new-ultimate-universe",
+      "new-ultimate-universe-trades",
+      "secret-empire-event",
+      "secret-wars-2015-event-tie-ins",
+      "silver-surfer-reading-order",
+      "white-tiger-ava-ayala"
+    ],
+    "catalogIds": [
+      "the-maker-reading-order"
+    ],
+    "deliveryStatus": "shipped",
+    "centralDisposition": "pilot-approved",
     "labels": [
       "The Maker"
     ],
@@ -2403,9 +2422,9 @@
       66
     ],
     "duplicateFlags": [],
-    "sourceContentSha256": "9b33c35b6b096565a3eb2746eb6a32a292d06882fc205a0d24159124f8db24ad",
+    "sourceContentSha256": "e6f65758dbb578ebd25ef906ab48dfbf67b5cbfad3225fd3060c6fd03106c554",
     "sourceBoundaryStatus": "exact-page-snapshot",
-    "metadataHorizonStatus": "blocked-exact-resolution-not-run"
+    "metadataHorizonStatus": "approved"
   },
   {
     "position": 67,

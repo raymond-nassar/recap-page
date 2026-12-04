@@ -159,7 +159,8 @@ test('Iron Fist retains its publication-time relationship review and unchanged n
     /Heroes for Hire story material/i.test(row.section)));
   const position = manifest.lists.findIndex((entry) => entry.id === id);
   assert.ok(position >= 0);
-  assert.equal(manifest.lists[position + 1].id, 'ultimate-spider-man-reading-order');
+  assert.equal(manifest.lists[position + 1].id, 'the-maker-reading-order');
+  assert.equal(manifest.lists[position + 2].id, 'ultimate-spider-man-reading-order');
   assert.deepEqual(withoutDiscoveryTags(descriptionRevisions.undoEntry(manifest.lists[position])), packet.proposedManifest);
 });
 
@@ -202,9 +203,9 @@ test('Iron Fist pinned payload and catalog retain all 414 original slots, cover 
     ['character-run', 'partial', 'other', null]);
   assert.equal(manifest.lists.length, currentReadingCensus.sources);
   assert.equal(catalog.lists.length, currentReadingCensus.visible);
-  assert.equal(catalog.lists.filter((entry) => entry.type === 'character-run').length, 88);
+  assert.equal(catalog.lists.filter((entry) => entry.type === 'character-run').length, 89);
   assert.equal(catalog.lists.filter((entry) => entry.type === 'character-run'
-    && entry.id !== id).length, 87);
+    && entry.id !== id).length, 88);
   assert.equal(catalog.lists.filter((entry) => entry.sourceLicense != null).length, 0);
   assert.equal(manifest.lists.find((entry) => entry.id === id).sourceLicense, null);
   const inventoryEntry = inventory.find((entry) => entry.id === id);

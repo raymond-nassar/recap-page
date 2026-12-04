@@ -1,4 +1,6 @@
-import { cblCandidateIdentity, decodeCblSource } from './cblImport.js';
+import { cblCandidateIdentity, cblSearchQuery, decodeCblSource } from './cblImport.js';
+
+export { cblSearchQuery } from './cblImport.js';
 
 const LOCK = 'recap-cbl-lookup';
 const MAX_QUERIES = 100;
@@ -50,7 +52,7 @@ export async function runCblLookup(draft, {
       if (!current()) return empty('stale');
       try {
         dispatch.throwIfAborted();
-        const reply = await service.searchCblIssues(`${group.series} (${group.year})`, { signal: dispatch });
+        const reply = await service.searchCblIssues(cblSearchQuery(group.series, group.year), { signal: dispatch });
         if (!current()) return empty('stale');
         dispatch.throwIfAborted();
         partial ||= reply.partial;

@@ -399,6 +399,28 @@ test('mixed-source cards and search rows credit owner-selected additions separat
   assert.equal(text(presentation.attributionLine(mixed)).includes(mixed.sourceOrigin), true);
 });
 
+test('cards, search rows and Preview credit and link a second picks site after the main source', () => {
+  const picks = 'https://comicbookreadingorders.com/marvel/characters/the-maker-reading-order/';
+  const mixed = { ...list, picksSource: picks };
+  for (const surface of [
+    presentation.catalogCard({ key: 'spider-man', lists: [mixed] }),
+    presentation.catalogRow(mixed, { report: '#catalog-report' }),
+  ]) {
+    const line = descendants(surface).find((node) => node.tag === 'p' && node.class.includes('result-source'));
+    assert.equal(text(line), 'Source: Comic Book Herald, with picks from Comic Book Reading Orders');
+    const links = descendants(line).filter((node) => node.tag === 'a');
+    assert.deepEqual(links.map((node) => node.href), [list.source, picks]);
+    assert.equal(links[1].target, '_blank');
+    assert.equal(links[1].rel, 'noopener noreferrer');
+    assert.equal(links[1]['aria-label'], `Picks for ${list.name}: Comic Book Reading Orders`);
+  }
+  assert.equal(text(presentation.attributionLine(mixed)),
+    `Source: ${list.sourceOrigin}, with picks from Comic Book Reading Orders · Section: ${list.sourceSection} · Snapshot taken ${updatedLabel(list)}`);
+  for (const picksSource of [list.source, 'http://comicbookreadingorders.com/x/']) {
+    assert.doesNotMatch(text(presentation.attributionLine({ ...list, picksSource }, { compact: true })), /picks/);
+  }
+});
+
 test('cards and search rows distinguish a saved copy with a different comic count', () => {
   const saved = { id: 'existing', itemIds: [1, 2] };
   const shared = createCatalogPresentation({

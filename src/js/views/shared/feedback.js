@@ -301,7 +301,11 @@ export function createFeedback({
   // after a delete. `dismiss` puts a second one there for a message the reader can be finished with
   // before anything replaces it, which is the only way a notice under a long-lived key ever leaves
   // the screen: these panes hold what they are given until something clears them.
-  function notify(sel, msg, kind = 'ok', key = sel, action = null, dismiss = null) {
+  //
+  // `passive` is for a message the reader did not cause just now, such as an Undo withdrawn by a
+  // background save. It is still placed and spoken, but the page is not scrolled to it, because
+  // moving the page under someone who is reading or typing elsewhere loses their place.
+  function notify(sel, msg, kind = 'ok', key = sel, action = null, dismiss = null, { passive = false } = {}) {
     const own = query(sel);
     if (!own) return;
     // Only the general notice panes move. #save-report sits above every view and is assertive
@@ -322,7 +326,7 @@ export function createFeedback({
     const box = placeNotices().get(sel) ?? own;
     // Nothing else scrolls a pane into view, and "nearest" is a no-op once it is fully visible, so
     // this moves the page only when the message would otherwise be missed.
-    box.scrollIntoView?.({ block: 'nearest' });
+    if (!passive) box.scrollIntoView?.({ block: 'nearest' });
     if (!isLive(box)) announce(spoken(msg, action, dismiss));
   }
 

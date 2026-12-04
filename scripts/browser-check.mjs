@@ -4665,8 +4665,8 @@ const SCENARIOS = [
       };
       // #897 moved the fifteen young readers' lists from All to Young readers; #981 adds a Best of.
       t.check('desktop All, Complete, and Best of counts classify Adam exactly once',
-        desktop.all.readings === 73 && desktop.all.stories === 73
-        && desktop.all.cards === 73 && desktop.all.adamCards === 1
+        desktop.all.readings === 74 && desktop.all.stories === 74
+        && desktop.all.cards === 74 && desktop.all.adamCards === 1
         && desktop.complete.readings === 38 && desktop.complete.stories === 38
         && desktop.complete.cards === 38 && desktop.complete.adamCards === 1
         && desktop.bestOf.readings === 10 && desktop.bestOf.stories === 10
@@ -4681,8 +4681,8 @@ const SCENARIOS = [
         overflow: await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),
       };
       t.check('narrow All, Complete, and Best of counts preserve Adam without horizontal overflow',
-        narrow.all.readings === 73 && narrow.all.stories === 73
-        && narrow.all.cards === 73 && narrow.all.adamCards === 1
+        narrow.all.readings === 74 && narrow.all.stories === 74
+        && narrow.all.cards === 74 && narrow.all.adamCards === 1
         && narrow.complete.readings === 38 && narrow.complete.stories === 38
         && narrow.complete.cards === 38 && narrow.complete.adamCards === 1
         && narrow.bestOf.readings === 10 && narrow.bestOf.stories === 10
@@ -6441,7 +6441,7 @@ const SCENARIOS = [
       t.check("the Doom to Armageddon era shows the approved order without Hell's Angel",
         JSON.stringify(timeline.latestEra.cards) === JSON.stringify([
           'list:captain-america-2025-our-secret-wars', 'list:one-world-under-doom',
-          'list:avengers-armageddon',
+          'list:x-manhunt', 'list:imperial', 'list:x-men-age-of-revelation', 'list:avengers-armageddon',
         ])
         && !timeline.hellsAngel,
         JSON.stringify(timeline.latestEra));
@@ -11342,6 +11342,39 @@ const SCENARIOS = [
             && !form.checkVisibility()
             && form.querySelector('.comic-save-toggle').getAttribute('aria-expanded') === 'false';
         }));
+
+      await page.setViewport({ width: 390, height: 844 });
+      await query('search', 'AX Fixture');
+      await click(page, '#search-scopes [data-scope="comics"]');
+      await page.waitForFunction(() => document.querySelectorAll('#search-results .comic-choice').length === 50);
+      await page.evaluate(() => new Promise((resolve) => {
+        window.scrollTo(0, 0);
+        requestAnimationFrame(() => requestAnimationFrame(resolve));
+      }));
+      // Take the tree before measuring a row or moving focus: either may make skipped content render.
+      const client = await page.createCDPSession();
+      const { nodes } = await client.send('Accessibility.getFullAXTree');
+      await client.detach();
+      const links = new Set(nodes.filter((n) => !n.ignored && n.role?.value === 'link').map((n) => n.name?.value));
+      const boxes = new Set(nodes.filter((n) => !n.ignored && n.role?.value === 'checkbox').map((n) => n.name?.value));
+      const results = await page.$$eval('#search-results .comic-choice .result-title-link', (rows) => ({
+        titles: rows.map((row) => row.textContent),
+        lastOffscreen: scrollY === 0 && rows.at(-1).closest('.comic-choice').getBoundingClientRect().top > innerHeight,
+      }));
+      const exposed = results.titles.filter((title) => links.has(title)).length;
+      const selectable = results.titles.filter((title) => boxes.has(`Select ${title}`)).length;
+      t.check('at phone size the initial accessibility tree exposes all 50 titles and Select boxes before scrolling',
+        results.lastOffscreen && exposed === 50 && selectable === 50,
+        JSON.stringify({ lastOffscreen: results.lastOffscreen, exposed, selectable }));
+
+      const found = await page.evaluate((title) => window.find(title) && scrollY > 0, results.titles.at(-1));
+      t.check('browser find-in-page reaches the last comic below the initial viewport', found);
+      await page.focus('#search-results a[data-issue-id="989049"]');
+      await page.keyboard.press('Tab');
+      await page.keyboard.press('Space');
+      t.check('Tab and Space reach and select the last comic without moving focus',
+        await count('search') === '1 comic selected' && await page.evaluate(() =>
+          document.activeElement?.dataset.comicId === '989050' && document.activeElement.checked));
     },
   },
   {
@@ -11482,13 +11515,10 @@ const SCENARIOS = [
       await page.waitForSelector('#search-results .comic-choice');
       await page.waitForFunction(() => document.querySelector('#search-count').textContent.startsWith('Top results'));
       const lookedUp = await state();
-      const reveal = await page.evaluate(() => {
-        const row = document.querySelector('#search-results .comic-choice').getBoundingClientRect();
-        return { inView: row.top >= 0 && row.bottom <= innerHeight, focus: document.activeElement?.id };
-      });
-      t.check('Enter looks comics up once, shows at most three beside the lists in Top and leaves focus in the box',
+      const reveal = await page.evaluate(() => ({ scrollY, focus: document.activeElement?.id }));
+      t.check('Enter looks comics up once, shows at most three beside the lists in Top, leaves the page in place and focus in the box',
         await comicRequests() === requestsBefore + 1 && lookedUp.comics && lookedUp.shownComics > 0 && lookedUp.shownComics <= 3
-          && lookedUp.listRows === 3 && reveal.inView && reveal.focus === 'search-q', JSON.stringify({ lookedUp, reveal }));
+          && lookedUp.listRows === 3 && reveal.scrollY === 0 && reveal.focus === 'search-q', JSON.stringify({ lookedUp, reveal }));
 
       await page.evaluate(() => {
         const box = document.querySelector('#search-results input[type="checkbox"]');
@@ -11522,6 +11552,31 @@ const SCENARIOS = [
       await new Promise((resolve) => setTimeout(resolve, 300));
       t.check('opening Comics for a new query looks it up once, and Enter afterwards does not repeat it',
         await comicRequests() === requestsNewQuery + 1, String(await comicRequests() - requestsNewQuery));
+
+      // #1712: on a phone with the keyboard open, Enter in Top scrolled past every list to the comics,
+      // last on the page, and left the focused box off screen. Comics alone still brings them up.
+      await page.setViewport({ width: 390, height: 450 });
+      const phoneEnter = async (scope, text) => {
+        await click(page, `#search-scopes [data-scope="${scope}"]`);
+        await type(text);
+        await page.evaluate(() => window.scrollTo(0, 0));
+        await page.focus('#search-q');
+        await page.keyboard.press('Enter');
+        await page.waitForFunction(() => [...document.querySelectorAll('#search-results .comic-choice')].some((row) => row.checkVisibility()));
+        await new Promise((resolve) => setTimeout(resolve, 300));
+        return page.evaluate(() => {
+          const box = document.querySelector('#search-q').getBoundingClientRect();
+          const row = document.querySelector('#search-results .comic-choice').getBoundingClientRect();
+          return { scrollY, box: box.top >= 0 && box.bottom <= innerHeight, comic: row.top >= 0 && row.top < innerHeight,
+            focus: document.activeElement?.id };
+        });
+      };
+      const phoneTop = await phoneEnter('top', 'Fixture Event phone top');
+      const phoneComics = await phoneEnter('comics', 'Fixture Event phone comics');
+      t.check('on a phone, Enter in Top keeps the page and the focused box where they were, and Comics still shows its results',
+        phoneTop.scrollY === 0 && phoneTop.box && phoneTop.focus === 'search-q' && phoneComics.comic,
+        JSON.stringify({ phoneTop, phoneComics }));
+      await page.setViewport({ width: 1280, height: 900 });
 
       await click(page, '#search-scopes [data-scope="top"]');
       await type('');
@@ -20544,6 +20599,13 @@ async function preparePage(page, origin, mutation, scenarioId = null) {
           if (window.__mrtComicSearchFlow && requestUrl.searchParams.get('q') === 'UX06 fail') {
             return Promise.resolve(json({ error: 'Fixture refused query' }, 400));
           }
+          if (window.__mrtComicSearchFlow && requestUrl.searchParams.get('q') === 'AX Fixture') {
+            return Promise.resolve(json({ items: Array.from({ length: 50 }, (_, index) => ({
+              id: 989001 + index, title: `AX Fixture Comic ${String(index + 1).padStart(2, '0')}`,
+              issueNumber: String(index + 1), seriesId: 989000, seriesName: 'AX Fixture Series',
+              onSaleDate: '2000-01-01',
+            })) }));
+          }
           const held = order.items[0];
           return Promise.resolve(json({
             items: [searchComic, {
@@ -24480,7 +24542,7 @@ async function runContextExportIsolation(mode) {
     const { createHash } = await import('node:crypto');
     const lock = readFileSync(new URL('../.github/browser-proof/package-lock.json', import.meta.url));
     if (createHash('sha256').update(lock).digest('hex')
-      !== '579f69a8b9cecb2d583e30705ea8aca202f96f3b9496fe412395ae13e829e607'
+      !== '46d0cc71e1bf3cb28dcd3e435e4b4babec58a57dad1cc3e1d1cdbcdc1e59631d'
       || !/^[0-9a-f]{40}$/.test(process.env.GITHUB_SHA ?? '')
       || process.env.GITHUB_SHA !== process.env.GITHUB_WORKFLOW_SHA
       || !/^[1-9]\d*$/.test(process.env.GITHUB_RUN_ID ?? '')
@@ -26082,18 +26144,20 @@ async function runLongCollectionNavigation(page, t) {
     })));
     // 66 since this release: the nineteen Civil War to Secret Invasion storylines (#1594), the
     // Avengers Disassembled tie-ins and the two Dark Reign and Siege lists (#1626) join the era, and
-    // the one before Civil War moves each variant one place later.
+    // the one before Civil War moves each variant one place later. Fantastic Four by Jonathan Hickman
+    // (#1685) makes it 67, after every variant.
     receipt('LC03', 'independent cards and exact chronology', expectedEvent, eventIds, {
-      cards66: eventIds.length === 66, fullOrder: isDeepStrictEqual(eventIds, expectedEvent),
+      cards67: eventIds.length === 67, fullOrder: isDeepStrictEqual(eventIds, expectedEvent),
       variantsExact: eventIds[10] === 'list:civil-war' && eventIds[11] === 'list:civil-war-essential' && eventIds[13] === 'list:civil-war-avengers',
       crossEra3: UX10_LONG.stops.filter((stop) => stop.year === 2004).every((stop) => eventIds.includes(`list:${stop.stepId}`)),
       linksAndActionKeysRetained: isDeepStrictEqual(linksBefore, linksAfter),
     });
 
     enter('LC04 reusable long leaves and small exclusion');
-    // The Krakoa phase lists (#1619) add two to Fresh Start and three to the current era.
+    // The Krakoa phase lists (#1619) add two to Fresh Start and three to the current era; the Modern
+    // Timeline additions add three more to Fresh Start and nineteen to the current era.
     for (const [key, count, last] of [
-      ['fresh-start', 16, 'king-in-black'], ['current', 25, 'avengers-armageddon'],
+      ['fresh-start', 19, 'king-in-black'], ['current', 44, 'avengers-armageddon'],
       ['early-modern', 18, 'operation-zero-tolerance'],
     ]) {
       await ageReady(key);
@@ -26111,8 +26175,8 @@ async function runLongCollectionNavigation(page, t) {
     }
     await ageReady('marvel-now');
     const small = await ageVector('marvel-now');
-    receipt('LC04', 'small Marvel NOW retains variants', 10, small, {
-      count10: small.length === 10, bothHickmanVariants: small.includes('list:hickman-minimal') && small.includes('list:hickman-full'),
+    receipt('LC04', 'small Marvel NOW retains variants', 11, small, {
+      count11: small.length === 11, bothHickmanVariants: small.includes('list:hickman-minimal') && small.includes('list:hickman-full'),
       noForm: !(await page.$('#age-marvel-now-navigation form')),
     });
 
@@ -28903,8 +28967,8 @@ SCENARIOS.push({
     await page.waitForSelector('#universe-lists [data-act="preview"]');
     const originalUltimateLists = await page.$$eval('#universe-lists [data-act="preview"]',
       (nodes) => nodes.map((node) => node.dataset.key).sort());
-    t.check('Earth-1610 retains the Ultimate Spider-Man guide and its original Ultimate introduction',
-      originalUltimateLists.join('|') === 'list:ultimate-marvel-intro|list:ultimate-spider-man-reading-order',
+    t.check('Earth-1610 retains the Ultimate Spider-Man guide and its original Ultimate introduction beside The Maker',
+      originalUltimateLists.join('|') === 'list:the-maker-reading-order|list:ultimate-marvel-intro|list:ultimate-spider-man-reading-order',
       JSON.stringify(originalUltimateLists));
     await open(page, '/?catalog=actual&local-health=ready#/universe/ultimate-universe');
     await page.waitForSelector('#universe-lists [data-act="preview"]');
