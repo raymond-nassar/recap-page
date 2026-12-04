@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:20:39.480Z",
+  "generatedAt": "2026-12-04T05:06:52.684Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -3216,6 +3216,158 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-22T09:26:45.416Z"
+    },
+    {
+      "id": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
+      "file": "the_25_essential_trades_to_marvel_comics_from_1961_to_2000.json",
+      "name": "The 25 Essential Trades to Marvel Comics From 1961 to 2000",
+      "description": "Comic Book Herald's 25 essential Marvel collections from 1961 to 2000, in the page's ranked order, from early Spider-Man and the Fantastic Four to Secret Wars and beyond.",
+      "type": "era",
+      "depth": "partial",
+      "writers": [
+        "Stan Lee"
+      ],
+      "contains": [
+        "reed-richards-and-sue-storms-wedding",
+        "kree-skrull-war",
+        "the-night-gwen-stacy-died",
+        "phoenix-saga",
+        "dark-phoenix-saga",
+        "days-of-future-past",
+        "marvel-super-heroes-secret-wars"
+      ],
+      "count": 319,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 18,
+      "characters": [
+        "Spider-Man",
+        "Fantastic Four",
+        "X-Men",
+        "Daredevil",
+        "Thor",
+        "Doctor Strange",
+        "Silver Surfer",
+        "Wolverine"
+      ],
+      "keywords": [
+        "Silver Age",
+        "Bronze Age",
+        "Classic Marvel",
+        "Essential collections"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1961,
+      "coverIssueId": 6482,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/5196582d03800",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-25-essential-trades-to-marvel-comics-from-1961-to-2000/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-04T04:41:24.810Z"
+    },
+    {
+      "id": "the-55-best-marvel-comics-of-the-1980s",
+      "file": "the_55_best_marvel_comics_of_the_1980s.json",
+      "name": "The 55 Best Marvel Comics of the 1980s",
+      "description": "Comic Book Herald's ranked picks of the best Marvel comics of the 1980s, from Daredevil and the X-Men to Thor, Secret Wars and Squadron Supreme.",
+      "type": "era",
+      "depth": "partial",
+      "contains": [
+        "dark-phoenix-saga",
+        "days-of-future-past",
+        "marvel-super-heroes-secret-wars"
+      ],
+      "count": 188,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 43,
+      "characters": [
+        "Daredevil",
+        "X-Men",
+        "Thor",
+        "Spider-Man",
+        "Captain America",
+        "New Mutants",
+        "Hulk",
+        "Wolverine"
+      ],
+      "keywords": [
+        "1980s",
+        "Classic Marvel",
+        "Best of the decade"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1980,
+      "coverIssueId": 8160,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5b4e42f44f2d1",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-04T04:59:43.881Z"
+    },
+    {
+      "id": "the-best-marvel-cosmic-stories-of-all-time",
+      "file": "the_best_marvel_cosmic_stories_of_all_time.json",
+      "name": "The Best Marvel Cosmic Stories Of All Time!",
+      "description": "Comic Book Herald's ranked picks of Marvel's biggest cosmic stories, from the Galactus Trilogy and the Kree-Skrull War to Thanos, Planet Hulk and beyond.",
+      "type": "era",
+      "depth": "partial",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "contains": [
+        "kree-skrull-war"
+      ],
+      "count": 74,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 15,
+      "characters": [
+        "Silver Surfer",
+        "Galactus",
+        "Thanos",
+        "Adam Warlock",
+        "Captain Marvel",
+        "Fantastic Four",
+        "Avengers",
+        "Hulk"
+      ],
+      "keywords": [
+        "Cosmic",
+        "Galactus",
+        "Thanos",
+        "Kree-Skrull War",
+        "Planet Hulk"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 11059,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/f0/66437458712e4",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-best-marvel-cosmic-stories-of-all-time/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-04T05:06:52.684Z"
     },
     {
       "id": "blood-hunt",
