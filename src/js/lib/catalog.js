@@ -1712,8 +1712,18 @@ export const LIBRARY_LINKS_CATEGORY = Object.freeze({
   select: (stories) => filterStoriesByLinks(stories, { coverage: 'any', provider: 'either' }),
 });
 
+const CRITICS_PICKS_CATEGORY = Object.freeze({
+  key: 'critics-picks',
+  route: 'critics-picks',
+  heading: "Critic's Picks",
+  description: 'Comic Book Herald recommends these stories in its "Best of" lists and guides to essential comics.',
+  // The Home shortcut promises every pick, regardless of narrowing on another shelf.
+  libraryLinkFilter: false,
+  select: (stories) => catalogEntries(filterByFacet(stories.flatMap((story) => story.lists), 'critics')),
+});
+
 // Every category that owns a routable page, Home's cards and the pages reached another way.
-export const ROUTED_CATEGORIES = Object.freeze([...HOME_CATEGORIES, LIBRARY_LINKS_CATEGORY]);
+export const ROUTED_CATEGORIES = Object.freeze([...HOME_CATEGORIES, LIBRARY_LINKS_CATEGORY, CRITICS_PICKS_CATEGORY]);
 
 export function availableHomeCategories(stories, definitions = HOME_CATEGORIES) {
   const all = Array.isArray(stories) ? stories : [];

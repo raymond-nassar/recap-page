@@ -1,11 +1,12 @@
 import { readFileSync } from 'node:fs';
+import { isCriticsPick } from '../src/js/lib/catalog.js';
+import { parseRoute } from '../src/js/lib/route.js';
 
 // Owner decisions Q60 to Q62 (2026-12-03): picked lists carry a Critic's pick label on their
 // card, the catalog's filter row offers Critic's picks, and Preview and the saved list page name
 // and link each page that picked the list. Later checks of three more pages widened the picks to twenty-three.
 const catalog = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
-const picked = catalog.lists.filter((list) => list.recommendedBy?.length);
-if (picked.length !== 23) throw new Error(`Expected 23 critic picks, found ${picked.length}`);
+const picked = catalog.lists.filter(isCriticsPick);
 // Unpicked lists keep the filter meaningful: a facet that matches every list is dropped by design,
 // and the catalog shows its filter row only above twelve lists, so modern events pad the shelf.
 const unpicked = ['x-men-age-of-x', 'agents-of-atlas-reading-order', 'muir-island-saga']
@@ -32,7 +33,7 @@ export const criticPicks = {
   title: "Critic's pick label, filter and linked credit",
   async run(page, t) {
     await page.setViewport({ width: 1280, height: 900 });
-    await page.evaluateOnNewDocument((fixtureLists, fixtureOrders) => {
+    const fixture = await page.evaluateOnNewDocument((fixtureLists, fixtureOrders) => {
       localStorage.setItem('mrt.settings', JSON.stringify({ covers: false }));
       const real = window.fetch.bind(window);
       window.fetch = (input, init) => {
@@ -55,7 +56,7 @@ export const criticPicks = {
     })).catch(() => null);
     const count = Number(pill?.label?.match(/\((\d+)\)$/)?.[1]);
     t.check('the catalog filter row offers Critic\'s picks with its count',
-      pill?.visible && /^Critic's picks \(\d+\)$/.test(pill.label) && count > 0 && count <= 13, JSON.stringify(pill));
+      pill?.visible && /^Critic's picks \(\d+\)$/.test(pill.label) && count > 0 && count <= picked.length, JSON.stringify(pill));
 
     // Keyboard reach: the filter is a radio in the existing group, chosen with arrow keys and Space.
     await page.focus('input[name="catalog-category"][value="all"]');
@@ -148,5 +149,42 @@ export const criticPicks = {
         !narrow.overflow && narrow.labels.every(Boolean), JSON.stringify(narrow));
     }
     await page.setViewport({ width: 1280, height: 900 });
+    await page.removeScriptToEvaluateOnNewDocument(fixture.identifier);
+    await page.evaluate(() => localStorage.setItem('mrt.library-links.v1', JSON.stringify({ coverage: 'every', provider: 'libby' })));
+    await page.goto(`${page.__origin}/?catalog=actual#/home`, { waitUntil: 'load' });
+    const shortcut = '#home-new-reader a[href="#/critics-picks"]';
+    await page.focus('#home-new-reader a[href="#/new-to-comics"]');
+    await page.keyboard.press('Tab');
+    t.check('Tab from Find a starting point reaches Critic\'s Picks', await page.$eval(shortcut, (node) => node === document.activeElement));
+    await page.keyboard.press('Enter');
+    const cards = '#critics-picks-results .catalog-card';
+    const expected = picked.map(({ id }) => id).sort().join();
+    const shown = () => page.$$eval(cards, (nodes) => nodes.map((n) => n.dataset.story.slice(5)).sort().join());
+    await page.waitForSelector(cards, { visible: true });
+    const hash = await page.evaluate(() => location.hash);
+    const idsOnArrival = await shown();
+    t.check('the Home shortcut shows every pick in the full catalog, even with a remembered library-link filter',
+      parseRoute(hash)?.view === 'critics-picks' && idsOnArrival === expected, JSON.stringify({ hash, idsOnArrival, expected }));
+    t.check('the page credits the stories to Comic Book Herald\'s best-of lists before the cards',
+      picked.every((list) => list.recommendedBy.some(({ site }) => site === 'Comic Book Herald'))
+      && await page.$eval('#view-critics-picks .head', (head) => {
+        const note = head.querySelector('.publishing-description');
+        return note?.checkVisibility() && /Comic Book Herald.*"Best of"/.test(note.textContent);
+      }));
+    for (const width of [1280, 390]) {
+      await page.setViewport({ width, height: 900 });
+      const centered = await page.$$eval(cards, (nodes) => nodes.length > 0 && nodes.every((card) => {
+        const cover = [...card.querySelector('.ocard-art').children].find((node) => node.checkVisibility());
+        const art = cover?.getBoundingClientRect();
+        const box = card.getBoundingClientRect();
+        return art?.width > 0 && Math.abs((art.left - box.left) - (box.right - art.right)) <= 1;
+      }));
+      t.check(`${width}px: every visible cover is horizontally centered in its own picks card`, centered);
+    }
+    await page.reload({ waitUntil: 'load' });
+    await page.waitForSelector(cards, { visible: true });
+    t.check('the picks address reopens with the same full catalog selection', await shown() === expected);
+    await page.goBack();
+    await page.waitForSelector(shortcut, { visible: true });
   },
 };

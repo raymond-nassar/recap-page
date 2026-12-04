@@ -3330,6 +3330,26 @@ async function mobileLayout(page, label, narrow) {
     && guideEntry.width > 0 && guideEntry.height >= 44
     && guideEntry.left >= 0 && guideEntry.right <= guideEntry.viewportWidth && !guideEntry.overflow;
   check(guideUsable, `${label}: the New to comics? card sits before Explore with its button usable ${JSON.stringify(guideEntry)}`);
+  const shortcut = '#home-new-reader a[href="#/critics-picks"]';
+  const picksFit = await page.$eval(shortcut, (link) => {
+    const box = link.getBoundingClientRect();
+    const primary = link.previousElementSibling.getBoundingClientRect();
+    const card = link.closest('.card').getBoundingClientRect();
+    return box.height >= 48 && box.left >= card.left && box.right <= card.right
+      && (box.top >= primary.bottom || box.left >= primary.right);
+  });
+  check(picksFit, `${label}: Critic's Picks fits beside or below the starter button with a 48px target`);
+  await page.tap(shortcut);
+  await page.waitForSelector('#critics-picks-results .catalog-card .critic-badge', { visible: true });
+  check(await page.$eval('#critics-picks-h', (heading) => document.activeElement === heading),
+    `${label}: tapping the shortcut opens the picks and focuses their heading`);
+  check(await page.$eval('#critics-picks-results .catalog-card', (card) => {
+    const art = card.querySelector('.ocard-art').getBoundingClientRect();
+    const title = card.querySelector('.catalog-card-title').getBoundingClientRect();
+    const box = card.getBoundingClientRect();
+    return art.width > 0 && Math.abs((art.left - box.left) - (box.right - art.right)) <= 1 && title.top >= art.bottom;
+  }), `${label}: the picks cover is centered above its title in the packaged card`);
+  await route(page, 'home');
   if (guideUsable) {
     await click(page, '#home-new-reader a[href="#/new-to-comics"]');
     await page.waitForSelector('#view-new-to-comics:not([hidden])');

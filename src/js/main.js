@@ -3317,6 +3317,7 @@ function ensurePublishingViews() {
   const root = $('#main .wrap');
   for (const category of generatedCategoryByRoute.values()) {
     if ($(`#view-${category.route}`)) continue;
+    const linksBox = category.libraryLinkFilter === false ? null : el('div', { id: `${category.route}-links`, class: 'link-filter', hidden: true });
     root.insertBefore(el('section', {
       id: `view-${category.route}`,
       class: 'view view-wide publishing-view',
@@ -3350,12 +3351,12 @@ function ensurePublishingViews() {
         el('div', { class: 'sec-h' }, el('h2', { id: `${category.route}-categories-h`, text: 'Choose a Period' })),
         el('ul', { id: `${category.route}-category-list`, class: 'home-paths home-paths-secondary' }),
       ])]),
-      el('div', { id: `${category.route}-links`, class: 'link-filter', hidden: true }),
+      linksBox,
       el('div', { id: `${category.route}-navigation` }),
       el('div', { id: `${category.route}-results`, class: 'results' }),
     ]), $('.app-footer'));
-    if (category.kind !== 'publishing-index') {
-      libraryLinkFilter.mount(category.route, $(`#${category.route}-links`), {
+    if (category.kind !== 'publishing-index' && linksBox) {
+      libraryLinkFilter.mount(category.route, linksBox, {
         always: category.route === LIBRARY_LINKS_ROUTE,
         onChange: () => void renderPublishingCategory(category.route),
       });
@@ -3487,7 +3488,7 @@ async function renderPublishingCategory(route, { isCurrent = () => view === rout
   const inCategory = typeof category.select === 'function'
     ? category.select(allStories)
     : publishingCategoryStories(allStories, category.key);
-  const narrower = linkNarrower(libraryLinkFilter.current(route));
+  const narrower = linkNarrower(linksBox ? libraryLinkFilter.current(route) : null);
   const stories = inCategory.filter(narrower.keep);
   const count = stories.reduce((total, story) => total + story.lists.length, 0);
   const countText = `${count} ${count === 1 ? 'Reading List' : 'Reading Lists'}${narrower.narrowing}`;
@@ -3526,7 +3527,7 @@ async function renderPublishingCategory(route, { isCurrent = () => view === rout
     }
     box.append(el('p', {
       class: 'rail-hint publishing-empty',
-      text: 'No Reading Lists are published for this period yet.',
+      text: isPublishingCategory ? 'No Reading Lists are published for this period yet.' : `No Reading Lists in ${category.heading}.`,
     }));
     if (isPublishingCategory) box.append(el('a', {
       class: 'btn btn-g',
