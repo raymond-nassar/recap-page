@@ -284,7 +284,7 @@ final class IOS27EvidenceUITests: XCTestCase {
         let named: [(String, XCUIAccessibilityAuditType)] = [
             ("contrast", .contrast), ("elementDetection", .elementDetection), ("hitRegion", .hitRegion),
             ("sufficientElementDescription", .sufficientElementDescription), ("dynamicType", .dynamicType),
-            ("textClipped", .textClipped), ("trait", .trait), ("action", .action),
+            ("textClipped", .textClipped), ("trait", .trait),
         ]
         var perType: [String: Any] = [:]
         for (name, type) in named {

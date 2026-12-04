@@ -238,6 +238,20 @@ test('the iOS 27 evidence class stops starting launches in time to record inside
   }
 });
 
+test('the iOS 27 evidence class names only audit types that exist on iOS', () => {
+  const swift = readFileSync(new URL('../packaging/ios/RecapPageUITests/IOS27EvidenceUITests.swift', import.meta.url), 'utf8').replace(/\r\n/g, '\n');
+  // Apple lists action and parentChild for macOS only; run 47287798950 failed to build on .action.
+  // https://developer.apple.com/documentation/xcuiautomation/xcuiaccessibilityaudittype (read 2026-12-03)
+  const ios = new Set(['all', 'contrast', 'elementDetection', 'hitRegion', 'sufficientElementDescription', 'dynamicType', 'textClipped', 'trait']);
+  const table = swift.match(/let named: \[\(String, XCUIAccessibilityAuditType\)\] = \[\n([\s\S]*?)\n {8}\]/)[1];
+  const used = [
+    ...[...table.matchAll(/\("\w+", \.(\w+)\)/g)].map((m) => m[1]),
+    ...[...swift.matchAll(/audit\(app, for: \.(\w+)\)/g)].map((m) => m[1]),
+  ];
+  assert.ok(used.length >= 8, `found ${used.length} audit types`);
+  assert.deepEqual(used.filter((type) => !ios.has(type)), []);
+});
+
 test('the fault-disabled restore mutation is opt-in and requires the done-row failure', async () => {
   assert.match(workflow,
     /prove_journal_fault_disabled:\n {8}description: Prove interrupted restore rejects a completed restore without the injected fault\n {8}required: false\n {8}type: boolean\n {8}default: false/);
