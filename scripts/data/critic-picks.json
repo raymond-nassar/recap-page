@@ -23,6 +23,24 @@
       "title": "The Best Marvel Comics of 2020!",
       "url": "https://www.comicbookherald.com/best-marvel-comics-of-2020/",
       "retrieved": "2026-12-03"
+    },
+    "cbh-essential-trades-1961-2000": {
+      "site": "Comic Book Herald",
+      "title": "The 25 Essential Trades to Marvel Comics From 1961 to 2000",
+      "url": "https://www.comicbookherald.com/the-25-essential-trades-to-marvel-comics-from-1961-to-2000/",
+      "retrieved": "2026-12-03"
+    },
+    "cbh-best-1980s": {
+      "site": "Comic Book Herald",
+      "title": "The 55 Best Marvel Comics of the 1980s",
+      "url": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
+      "retrieved": "2026-12-03"
+    },
+    "cbh-best-cosmic": {
+      "site": "Comic Book Herald",
+      "title": "The Best Marvel Cosmic Stories Of All Time!",
+      "url": "https://www.comicbookherald.com/the-best-marvel-cosmic-stories-of-all-time/",
+      "retrieved": "2026-12-03"
     }
   },
   "lists": {
@@ -31,13 +49,20 @@
     "secret-war": ["cbh-top-100-since-2000"],
     "mcu-prep-captain-america-the-winter-soldier-2014": ["cbh-top-100-since-2000"],
     "house-of-m-essential": ["cbh-top-100-since-2000"],
-    "planet-hulk": ["cbh-top-100-since-2000"],
+    "planet-hulk": ["cbh-top-100-since-2000", "cbh-best-cosmic"],
     "civil-war-essential": ["cbh-top-100-since-2000"],
     "immortal-hulk": ["cbh-decade-2010s", "cbh-best-2021", "cbh-best-2020"],
     "hickman-x-men": ["cbh-decade-2010s", "cbh-best-2021", "cbh-best-2020"],
     "fantastic-four-hickman": ["cbh-decade-2010s", "cbh-top-100-since-2000"],
     "annihilation": ["cbh-top-100-since-2000"],
     "world-war-hulk": ["cbh-top-100-since-2000"],
-    "captain-marvel-in-pursuit-of-flight": ["cbh-top-100-since-2000"]
+    "captain-marvel-in-pursuit-of-flight": ["cbh-top-100-since-2000"],
+    "kree-skrull-war": ["cbh-essential-trades-1961-2000", "cbh-best-cosmic"],
+    "marvel-super-heroes-secret-wars": ["cbh-essential-trades-1961-2000", "cbh-best-1980s"],
+    "kravens-last-hunt": ["cbh-essential-trades-1961-2000", "cbh-best-1980s"],
+    "marvels-1994": ["cbh-essential-trades-1961-2000"],
+    "dark-phoenix-saga": ["cbh-best-1980s"],
+    "days-of-future-past": ["cbh-best-1980s"],
+    "inferno": ["cbh-best-1980s"]
   }
 }

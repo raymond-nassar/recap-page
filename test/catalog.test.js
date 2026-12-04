@@ -483,14 +483,20 @@ test('critic picks keep only linked page credits, and the filter appears only fo
   assert.equal(catalogFacets(lists.slice(0, 1)).some((f) => f.key === 'critics'), false);
 });
 
-test('the shipped catalog labels exactly the thirteen lists the owner approved', async () => {
+test('the shipped catalog labels exactly the twenty lists the owner approved', async () => {
   const raw = JSON.parse(await readFile(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
-  const picked = parseCatalogRaw(raw).lists.filter((list) => list.recommendedBy).map((list) => list.id).sort();
+  const { lists } = parseCatalogRaw(raw);
+  const picked = lists.filter((list) => list.recommendedBy).map((list) => list.id).sort();
   assert.deepEqual(picked, [
-    'annihilation', 'captain-marvel-in-pursuit-of-flight', 'civil-war-essential', 'fantastic-four-hickman',
-    'hickman-x-men', 'house-of-m-essential', 'immortal-hulk', 'krakoa-house-of-x-powers-of-x',
-    'marvel-knights-to-planet-x-02', 'mcu-prep-captain-america-the-winter-soldier-2014', 'planet-hulk',
-    'secret-war', 'world-war-hulk',
+    'annihilation', 'captain-marvel-in-pursuit-of-flight', 'civil-war-essential', 'dark-phoenix-saga',
+    'days-of-future-past', 'fantastic-four-hickman', 'hickman-x-men', 'house-of-m-essential', 'immortal-hulk',
+    'inferno', 'krakoa-house-of-x-powers-of-x', 'kravens-last-hunt', 'kree-skrull-war',
+    'marvel-knights-to-planet-x-02', 'marvel-super-heroes-secret-wars', 'marvels-1994',
+    'mcu-prep-captain-america-the-winter-soldier-2014', 'planet-hulk', 'secret-war', 'world-war-hulk',
+  ]);
+  // Owner decision Q68: a story picked by a second page carries both credits, in the order recorded.
+  assert.deepEqual(lists.find((list) => list.id === 'planet-hulk').recommendedBy.map((page) => page.title), [
+    'Best 100 Marvel Graphic Novels & Stories Since 2000', 'The Best Marvel Cosmic Stories Of All Time!',
   ]);
 });
 
