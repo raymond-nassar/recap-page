@@ -3946,9 +3946,9 @@ const addView = createAddView({
     },
     cblIssues: async (query, options) => {
       const service = api;
-      const { items } = await service.searchCblIssues(query, options);
+      const reply = await service.searchCblIssues(query, options);
       if (api !== service) throw new DOMException('CBL lookup service changed.', 'AbortError');
-      return items;
+      return reply;
     },
     creatorIssues: (id, options) => api.creatorIssues(id, options),
     creators: (query, options) => api.searchCreators(query, options),
