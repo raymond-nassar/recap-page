@@ -2314,6 +2314,15 @@ final class PresentationUITests: XCTestCase {
             ])
             XCTAssertEqual(namedLinks.count, 1, "Home draws exactly one guide button")
             XCTAssertTrue(found, "the New to comics? card holds the guide button")
+            let picksName = "Critic's Picks"
+            let picksLinks = card.links.matching(NSPredicate(format: "label == %@", picksName))
+            XCTAssertEqual(picksLinks.count, 1, "the Home card has one Critic's Picks link")
+            let picks = picksLinks.firstMatch
+            revealNativeTarget(picks, in: app, precise: true)
+            assertNoSeparateTextTarget([picksName], in: card, within: picks, for: "critics-picks")
+            XCTAssertGreaterThanOrEqual(picks.frame.width, 44)
+            XCTAssertGreaterThanOrEqual(picks.frame.height, 44)
+            XCTAssertTrue(picks.isHittable)
             let link = card.links.matching(named).firstMatch
             XCTAssertTrue(link.waitForExistence(timeout: 30), "the guide button is one native link")
             revealNativeTarget(link, in: app, precise: true)

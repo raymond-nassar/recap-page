@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 import { LIBRARY_VIEWS, libraryView, isLibraryView, libraryViewProblems } from '../src/js/lib/library.js';
 import { ADD_VIEWS, HOME_CARDS, VIEWS, formatRoute } from '../src/js/lib/route.js';
-import { HOME_CATEGORIES, PUBLISHING_CATEGORIES } from '../src/js/lib/catalog.js';
+import { ROUTED_CATEGORIES, PUBLISHING_CATEGORIES } from '../src/js/lib/catalog.js';
 import {
   createEmptyState, createList, addIssuesToList, markRead, deleteList, removeFromList,
   readIssues, manualIssues, listsContaining, migrate, SCHEMA_VERSION,
@@ -283,7 +283,7 @@ test('every view main.js switches between has a section in the markup, and the r
 
 test('every markup navigation target has a static or generated view', () => {
   const html = read('src/index.html');
-  const generated = [...PUBLISHING_CATEGORIES, ...HOME_CATEGORIES.filter((category) => !category.shelf)]
+  const generated = [...PUBLISHING_CATEGORIES, ...ROUTED_CATEGORIES.filter((category) => !category.shelf)]
     .map((category) => category.route);
   const sections = new Set([...sectionIds(html), ...generated]);
   const routes = [...html.matchAll(/data-view="([a-z0-9-]+)"/g)].map((m) => m[1]);

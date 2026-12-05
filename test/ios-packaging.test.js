@@ -2044,7 +2044,7 @@ test('iOS web controls expose one accessible target without changing visible lay
   assert.match(tests, /let displacement = frame\.midY - usableFrame\.midY/);
   assert.match(tests, /press\(forDuration: 0\.1, thenDragTo: end\)/);
   for (const selector of ['#sidebar-nav a.ri[data-view=', '#btn-chero-open', '.app-footer > a[data-view=', '.home-guide-link',
-    '#home-new-reader a[href="#/new-to-comics"]']) {
+    '#home-new-reader a[href="#/new-to-comics"]', '.home-picks-link']) {
     assert.ok(controller.includes(selector), `reviewed parent control ${selector}`);
   }
 });

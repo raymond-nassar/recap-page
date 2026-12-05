@@ -84,8 +84,8 @@ test('the rail groups Reading and App while Library and Search own their child p
   assert.match(main, /ROUTED_CATEGORIES\.some\(\(\{ route \}\) => route === next\)/);
   assert.deepEqual(ROUTED_CATEGORIES.map(({ route }) => route), [
     ...HOME_CATEGORIES.map(({ route }) => route),
-    LIBRARY_LINKS_ROUTE,
-  ], 'every Home category and the Library links page must select the Home hub');
+    LIBRARY_LINKS_ROUTE, 'critics-picks',
+  ], 'every Home category and standalone browse page must select the Home hub');
   assert.match(main, /ADD_VIEWS\.includes\(next\)/);
   assert.match(main, /LIBRARY_VIEWS\.some\(\(\{ value \}\) => value === next\)/);
 });
