@@ -225,6 +225,13 @@
         "bytes": 6936036,
         "sha256": "43c84d5c76eab37e6918cd71c1c01a4c3faabb6501e950fef981cc027fdfbada"
       }
+    },
+    {
+      "versionCode": 3000027,
+      "productVersion": "5.2.0",
+      "sourceRevision": "0adcd05b8a2350766c39e354b2267a5b4d284d95",
+      "sourceTree": "9b45db3bd6cace5eb4fb63b9e16f21804fff96c1",
+      "artifact": null
     }
   ]
 }
