@@ -4703,3 +4703,19 @@ transcribing reading orders from
 https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/ and
 https://comicbookreadingorders.com/marvel/event-timeline/ into .cbl files, with those sites'
 permission. Each guide still credits the website that curated it.
+
+## Maintainer-supplied 2026 Modern Timeline links
+
+The owner supplied twelve direct reader addresses on December 4, 2026, recorded with their exact
+comic identities in the [source comment on Issue #1427](https://github.com/raymond-nassar/recap-page/issues/1427#issuecomment-7432594524).
+They cover Avengers (2026) #1, Ultimate Impact: Reborn #1, Avengers: Armageddon #1 to #5,
+Wolverine: Weapons of Armageddon #1 to #4, and Comics Giveaway Day 2026: Armageddon / X-Men #1.
+These are maintainer-supplied links, not matches from the private export or new provider records.
+The selections use basis `maintainer-supplied` and source `maintainer-issue-1427`, whose record
+names the public Issue and receipt date.
+
+Every earlier viewer selection is retained. The historical Marvel Unlimited approval input stays
+unchanged; its regenerated active table omits only these twelve newly linked comics. The guide's
+24 comic identities, order, covers, saved progress and availability states are unchanged.
+Captain America (2025) #16 already had its supplied address and needs no correction.
+A direct link does not guarantee availability or prove an installed-app handoff.

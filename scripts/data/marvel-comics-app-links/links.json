@@ -4,8 +4,8 @@
   "counts": {
     "exact": 19110,
     "coverYearShift": 30,
-    "maintainerSupplied": 4,
-    "total": 19144,
+    "maintainerSupplied": 16,
+    "total": 19156,
     "leftOut": {
       "conflict": 0,
       "severalNumbers": 1,
@@ -296,6 +296,11 @@
       "sha256": "0477bb37c1e18906738c626340efd5f75e517db43b679852fc9c4fa86881a48a",
       "rows": 36985,
       "method": "Owner-reported issue ID replacement from emreparker API URLs to WEBTOON URLs"
+    },
+    "maintainer-issue-1427": {
+      "kind": "maintainer-supplied",
+      "issue": "https://github.com/raymond-nassar/recap-page/issues/1427",
+      "receivedAt": "2026-12-04"
     },
     "maintainer-issue-1618": {
       "kind": "maintainer-supplied",
@@ -19447,6 +19452,7 @@
     {"issueId":130147,"viewer":36127,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":130148,"viewer":36331,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":130149,"viewer":36334,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
+    {"issueId":130523,"viewer":36959,"basis":"maintainer-supplied","source":"maintainer-issue-1427"},
     {"issueId":130533,"viewer":25339,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":130536,"viewer":25399,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":130539,"viewer":36147,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
@@ -19471,7 +19477,18 @@
     {"issueId":131953,"viewer":22941,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":131960,"viewer":10329,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":131961,"viewer":35980,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
+    {"issueId":132862,"viewer":25698,"basis":"maintainer-supplied","source":"maintainer-issue-1427"},
     {"issueId":133124,"viewer":22990,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
+    {"issueId":134097,"viewer":36240,"basis":"maintainer-supplied","source":"maintainer-issue-1427"},
+    {"issueId":134098,"viewer":36241,"basis":"maintainer-supplied","source":"maintainer-issue-1427"},
+    {"issueId":134099,"viewer":36383,"basis":"maintainer-supplied","source":"maintainer-issue-1427"},
+    {"issueId":134100,"viewer":36862,"basis":"maintainer-supplied","source":"maintainer-issue-1427"},
+    {"issueId":134101,"viewer":36924,"basis":"maintainer-supplied","source":"maintainer-issue-1427"},
+    {"issueId":134111,"viewer":25621,"basis":"maintainer-supplied","source":"maintainer-issue-1427"},
+    {"issueId":134112,"viewer":36190,"basis":"maintainer-supplied","source":"maintainer-issue-1427"},
+    {"issueId":134113,"viewer":25623,"basis":"maintainer-supplied","source":"maintainer-issue-1427"},
+    {"issueId":134114,"viewer":36192,"basis":"maintainer-supplied","source":"maintainer-issue-1427"},
+    {"issueId":135239,"viewer":25669,"basis":"maintainer-supplied","source":"maintainer-issue-1427"},
     {"issueId":135945,"viewer":36953,"basis":"exact","source":"continuity-guide-discord-2026-11-19"}
   ]
 }

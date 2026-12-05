@@ -458,3 +458,20 @@ test('950 the bundled MU set is current and frozen to its approval record, but g
   for (const link of input.links) assert.equal(appLinkFor(link.issueId), viewer(link.viewer));
   for (const id of [-1001, 999999999, '010441', undefined, {}]) assert.equal(appLinkFor(id), null);
 });
+
+const armageddon = JSON.parse(readFileSync(new URL('../src/data/avengers_armageddon.json', import.meta.url), 'utf8'));
+const armageddonPairs = [
+  [130523, 36959], [132862, 25698],
+  [134097, 36240], [134098, 36241], [134099, 36383], [134100, 36862], [134101, 36924],
+  [134111, 25621], [134112, 36190], [134113, 25623], [134114, 36192], [135239, 25669],
+];
+for (const [issueId, number] of armageddonPairs) {
+  test(`1427 comic ${issueId} opens its supplied viewer from the guide and saved identity`, () => {
+    const item = armageddon.items.find((issue) => issue.issueId === issueId);
+    assert.ok(item);
+    assert.equal(appLinkFor(item), viewer(number));
+    assert.equal(appLinkFor(String(issueId)), viewer(number));
+    assert.equal(marvelComicsAppMuIssueIds.includes(issueId), false);
+    assert.equal(appLaunchUrl(new URLSearchParams(`a=${appViewerFor(item)}&i=${issueId}`)), viewer(number));
+  });
+}
