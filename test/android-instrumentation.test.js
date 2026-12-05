@@ -283,8 +283,17 @@ function popupHandoffFindings(java, activity) {
   const closingCalls = [...java.matchAll(/(?<!void )\btapClosingPopup\(([^;{]*)\);/g)].map((match) => match[1]);
   require(JSON.stringify(closingCalls) === JSON.stringify([
     'popup, "#fallback", "https://www.marvelcomicsapp.com/", defaultBrowser',
-    'popup, "#fallback", escape, "com.android.chrome"',
+    'popup, "#fallback[href=" + quote(escape) + "]", escape, "com.android.chrome"',
   ]), `exactly the two browser fallbacks may close their popup: ${closingCalls.join(' | ')}`);
+  // Candidate 3000027 tapped a launcher document that never held the rewritten escape link.
+  const escapeArming = between(java, 'String escape = "https://www.marvelcomicsapp.com/viewer/900000004";',
+    'tapClosingPopup(popup, "#fallback[href="');
+  const settledArming = escapeArming !== null
+    && /waitFor\("Idle launcher settles with its escape link armed"/.test(escapeArming)
+    && escapeArming.includes("document.readyState!=='complete'")
+    && escapeArming.includes("!document.querySelector('#p')?.textContent.includes('missing a valid issue reference')")
+    && !/\basyncJs\(popup/.test(escapeArming);
+  require(settledArming, 'the browser escape is rewritten before the launcher document settles');
   require(!/\btap\(popup, "#fallback"\)/.test(java), 'a browser fallback still uses an ordinary tap');
   return findings;
 }
@@ -313,7 +322,9 @@ test('only the two browser fallbacks may close the popup they tap, and they prov
     'any intent count': mutate('1, added.size());', 'added.size(), added.size());'),
     'package unchecked': mutate('assertEquals("The handoff is pinned to the expected browser", handoff.browserPackage, intent.getPackage());', ''),
     'state unchecked': mutate('assertEquals("The handoff does not change saved reading data", handoff.stateBefore, stateSummary());', ''),
-    'fallback tapped ordinarily': mutate('tapClosingPopup(popup, "#fallback", escape, "com.android.chrome");', 'tap(popup, "#fallback");'),
+    'fallback tapped ordinarily': mutate('tapClosingPopup(popup, "#fallback[href=" + quote(escape) + "]", escape, "com.android.chrome");', 'tap(popup, "#fallback");'),
+    'escape armed before the page loads': mutate("if(document.readyState!=='complete'\"", 'if(false"'),
+    'escape armed before the launcher runs': mutate(" || !document.querySelector('#p')?.textContent.includes('missing a valid issue reference'))return false;", ')return false;'),
     'another tap may close': mutate('tap(web, "#native-app-read");', 'tapClosingPopup(web, "#native-app-read", escape, "com.android.chrome");'),
     'render loss not forwarded': mutate('return delegate.onRenderProcessGone(view, detail);', 'return false;'),
     'diagnostics question the closed popup': mutate('lastTapRecord.put("targetAttached", onMain(() -> lastTapTarget.isAttachedToWindow()));',
