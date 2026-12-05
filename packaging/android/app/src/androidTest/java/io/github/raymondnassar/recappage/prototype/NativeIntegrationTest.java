@@ -918,13 +918,14 @@ public final class NativeIntegrationTest {
         waitFor("Idle launcher loads its fallback", WAIT_MS,
                 () -> truth(popup, "location.pathname==='/open.html' && !!document.querySelector('#fallback')"));
         String escape = "https://www.marvelcomicsapp.com/viewer/900000004";
-        // Candidate 3000027 tapped a launcher whose link still held open.html's default address and
-        // was still visible, so the rewrite had landed on a document that was no longer the one
-        // tapped. Rewrite only once open.js has run on a loaded document, re-arm on every poll so a
-        // replacement document is rewritten too, and tap only the rewritten link.
+        // Candidate 3000027 tapped a link that held the website address the Android launcher assigns
+        // when it starts. The link exists as soon as the page is parsed, but the deferred launcher
+        // script runs later and overwrites its address, so a rewrite made in between is lost.
+        // Rewrite only once the launcher has reported its idle state on a loaded page, re-arm on
+        // every poll, and tap only the rewritten link.
         waitFor("Idle launcher settles with its escape link armed", WAIT_MS, () -> truth(popup,
                 "(() => {if(document.readyState!=='complete'"
-                        + " || document.documentElement.getAttribute('data-state')!=='missing-reference')return false;"
+                        + " || !document.querySelector('#p')?.textContent.includes('missing a valid issue reference'))return false;"
                         + "const a=document.querySelector('#fallback');if(!a)return false;"
                         + "a.href=" + quote(escape) + ";a.hidden=false;"
                         + "return a.href===" + quote(escape) + " && a.getBoundingClientRect().width>0;})()"));
