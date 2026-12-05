@@ -411,6 +411,7 @@ test('every routable view has one stable hierarchy and Home has none', () => {
     ['marvel-ages', ['Home', 'Marvel Ages']],
     ['genres', ['Home', 'Genres']],
     ['library-links', ['Home', 'Library links']],
+    ['critics-picks', ['Home', "Critic's Picks"]],
     ['universes', ['Home', 'Universes']],
     ['creators', ['Home', 'Creators']],
     ['universe', ['Home', 'Universes', 'Universe not found']],

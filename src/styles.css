@@ -2270,13 +2270,22 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 @media (forced-colors: active) {
   .home-guide-link { border-color: LinkText; color: LinkText; background: Canvas; }
 }
-#home-new-reader .btn { max-inline-size: 100%; }
+#home-new-reader .btn { flex: none; max-inline-size: 100%; }
+#home-new-reader p { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
+.home-picks-link {
+  min-height: var(--target-touch); border-color: var(--blue);
+  color: hsl(from var(--blue) h 62% 18%); background: hsl(from var(--blue) h 92% 79%);
+}
+.home-picks-link:hover { background: hsl(from var(--blue) h 94% 74%); filter: none; text-decoration: underline; }
+@media (forced-colors: active) {
+  .home-picks-link, .home-picks-link:hover { color: LinkText; border-color: LinkText; background: Canvas; }
+}
 #home-new-reader .btn .gi {
   box-sizing: content-box; padding-inline-start: var(--space-4);
   border-inline-start: var(--stroke-1) solid currentColor;
 }
 /* Darken only the fill: the shared brightness filter also changes the label and arrow. */
-#home-new-reader .btn:hover { background: color-mix(in srgb, var(--accent) 90%, black); filter: none; }
+#home-new-reader .primary:hover { background: color-mix(in srgb, var(--accent) 90%, black); filter: none; }
 .guide-familiarity { flex-direction: column; align-items: flex-start; }
 .guide-familiarity .filter-legend { float: none; margin-block-end: var(--space-3); }
 .home-paths {
@@ -3411,6 +3420,8 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 @media (max-width: 620px) {
   #home-secondary-paths { grid-template-columns: 1fr; }
 }
+#critics-picks-results .catalog-card-main { display: grid; grid-template-columns: minmax(0, 1fr); }
+#critics-picks-results .ocard-art { justify-self: center; }
 @media (max-width: 700px) {
   .search-scope, .order-choice { min-width: var(--target); padding-inline: var(--space-4); }
 }

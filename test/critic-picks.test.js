@@ -2,8 +2,24 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { applyCriticPicks, parseCriticPicks } from '../scripts/lib/critic-picks.mjs';
+import { groupCatalog, ROUTED_CATEGORIES } from '../src/js/lib/catalog.js';
 
 const page = { site: 'Comic Book Herald', title: 'Best', url: 'https://example.test/best/', retrieved: '2026-12-03' };
+
+test('the Critic\'s Picks page includes only credited readings across shelves, not their unpicked variants', () => {
+  const readings = [
+    { id: 'plain', group: 'shared', groupName: 'Shared', type: 'event' },
+    { id: 'picked', group: 'shared', groupName: 'Shared', type: 'event', recommendedBy: [page] },
+    { id: 'older', type: 'character-run', timeline: 1963, recommendedBy: [page] },
+    { id: 'screen', type: 'screen-companion', recommendedBy: [page] },
+    { id: 'invalid-credit', type: 'screen-companion', recommendedBy: [{}] },
+  ];
+  const category = ROUTED_CATEGORIES.find(({ route }) => route === 'critics-picks');
+  assert.ok(category, 'the whole-catalog page is routable');
+  const selectedIds = category.select(groupCatalog(readings)).flatMap((story) => story.lists.map((list) => list.id));
+  assert.deepEqual(selectedIds.sort(), ['older', 'picked', 'screen']);
+  assert.deepEqual(category.select(groupCatalog([readings[0]])), []);
+});
 
 test('critic picks resolve each list to its pages and record only site, title and address', () => {
   const picks = parseCriticPicks({ pages: { best: page }, lists: { a: ['best'] } });

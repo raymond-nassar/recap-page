@@ -272,3 +272,17 @@ export function cblSearchQuery(series, numberOrYear) {
   // The service rejects punctuation such as hashes and apostrophes; A+X needs its plus.
   return `${series} ${numberOrYear}`.replace(/[^\p{L}\p{N}\s&+-]/gu, ' ').replace(/\s+/g, ' ').trim();
 }
+
+export function cblReviewPositions(draft, list) {
+  const members = new Set(list && list.created === draft.destination.created ? list.itemIds : []);
+  const first = new Map();
+  let repeated = 0;
+  const firstPositions = draft.occurrences.map((entry) => {
+    const id = entry.choice?.issueId ?? entry.issueId;
+    if (!entry.applied || !members.has(id)) return null;
+    if (first.has(id)) repeated += 1;
+    else first.set(id, entry.index + 1);
+    return first.get(id);
+  });
+  return { saved: first.size, repeated, attention: firstPositions.length - first.size - repeated, firstPositions };
+}

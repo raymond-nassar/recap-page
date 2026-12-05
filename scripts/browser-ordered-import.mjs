@@ -27,6 +27,7 @@ async function setup(page) {
       if (url.pathname.endsWith('/search/issues')) {
         const q = url.searchParams.get('q');
         window.__importSearches.push(q);
+        if (q === 'Stopped 2021') return Promise.reject(new TypeError('Fixture search stopped'));
         if (q === 'Fixture 2021') {
           const items = [{ id: 2093, title: 'Fixture (2021) #2', issueNumber: '2', seriesName: 'Fixture (2021)' }];
           const reply = () => new Response(JSON.stringify({ items }), { headers: { 'Content-Type': 'application/json' } });
@@ -40,6 +41,9 @@ async function setup(page) {
         }];
         if (q === 'Middle') items.push({ id: 22, title: 'Alternative (2026) #2', issueNumber: '2' });
         return Promise.resolve(new Response(JSON.stringify({ items }), { headers: { 'Content-Type': 'application/json' } }));
+      }
+      if (window.__reviewCatalog && url.origin === location.origin && /^\/data\/(?!catalog\.json$).*\.json$/.test(url.pathname)) {
+        return Promise.resolve(Response.json({ items: [{ issueId: 7, title: 'Saved #2', number: '2', seriesName: 'Saved (2021)' }] }));
       }
       if (url.origin === location.origin && sessionStorage.getItem('cblCatalogHold') && /^\/data\/(?!catalog\.json$)/.test(url.pathname)) {
         const items = [{ issueId: 2093, title: 'Fixture (2021) #2', number: '2', seriesName: 'Fixture (2021)' }];
@@ -181,6 +185,83 @@ export function importScenarios({ preparePage }) {
           await page.evaluate(() => window.__importRequests.join() === '/v1/search/issues' && window.__importSearches.join() === 'Fixture 2')
           && saved.reader.lists['from-cbl'].itemIds.join() === '2093'
           && saved.reader.lists['from-cbl'].description === 'Synthetic source sentence.');
+        t.check('when no positions need attention the saved position is visible in All positions',
+          await page.$eval('#import-report', (box) => box.querySelector('input[name="cbl-review"]:checked')?.value === 'all'
+            && box.querySelector('[data-cbl-position="1"]:not([hidden])')?.textContent.includes('In list')));
+
+        await discard(page);
+        await page.setViewport({ width: 390, height: 844 });
+        await page.evaluate(() => {
+          window.__reviewCatalog = true;
+          window.__importSearches.length = 0;
+          window.__importRequests.length = 0;
+          const xml = `<ReadingList><Books>${['Saved', 'Saved', 'Fixture', 'Empty', 'Stopped', 'Later']
+            .map((series) => `<Book Series="${series}" Number="2" Volume="2021"/>`).join('')}</Books></ReadingList>`;
+          const files = new DataTransfer();
+          files.items.add(new File([xml], 'Six positions.cbl'));
+          const input = document.querySelector('#import-cbl-file');
+          input.files = files.files;
+          input.dispatchEvent(new Event('change'));
+        });
+        await page.waitForSelector('#ask[open]');
+        await click(page, '#ask-ok');
+        await page.waitForFunction(() => JSON.parse(localStorage.getItem('mrt.import.draft.v1'))?.occurrences[0].applied);
+        const filter = 'input[name="cbl-review"]';
+        const state = () => page.$eval('#import-report', (box) => ({
+          rows: [...box.querySelectorAll('[data-cbl-position]')].filter((row) => !row.hidden).map((row) => row.textContent),
+          summary: box.querySelector('[data-cbl-summary]')?.textContent,
+          selection: box.querySelector('input[name="cbl-review"]:checked')?.value,
+        }));
+        const before = await read(page);
+        const initial = await state();
+        t.check('opening shows only the four positions needing attention, with original numbers',
+          initial.selection === 'attention' && initial.summary === 'In list: 1. Repeated: 1. Needs attention: 4.'
+          && initial.rows.length === 4 && initial.rows.every((text, i) => text.includes(`Position ${i + 3}:`) && text.includes('Not checked')));
+        await page.focus(`${filter}:checked`);
+        await page.keyboard.press('ArrowRight');
+        const all = await state();
+        t.check('keyboard selection shows every source position, keeps focus and mutates neither save nor search',
+          all.rows.length === 6 && all.rows[0].includes('In list') && all.rows[1].includes('Repeat of position 1')
+          && all.rows.every((text, i) => text.includes(`Position ${i + 1}:`))
+          && JSON.stringify(await read(page)) === JSON.stringify(before)
+          && await page.evaluate(() => document.activeElement.value === 'all' && window.__importRequests.length === 0
+            && document.documentElement.scrollWidth <= innerWidth));
+        await click(page, '[data-cbl-search]');
+        await page.waitForSelector('#ask[open]');
+        await click(page, '#ask-ok');
+        await page.waitForFunction(() => document.querySelector('#import-report').textContent.includes("Search didn't finish"));
+        const looked = await state();
+        t.check('batch search distinguishes a choice, an empty reply, a failed search and an unsent position',
+          ['Choose a comic', 'No exact match found', "Search didn't finish", 'Not checked'].every((s, i) => looked.rows[i + 2].includes(s))
+          && await page.evaluate(() => window.__importSearches.join() === 'Fixture 2021,Empty 2021,Stopped 2021')
+          && JSON.stringify(await read(page)) === JSON.stringify(before));
+        const choose = '[data-cbl-position="3"] [data-cbl-choices] button[aria-label^="This one:"]';
+        await page.evaluate(() => { window.__importFault = 'checkpoint'; });
+        await page.focus(choose);
+        await click(page, choose);
+        await page.waitForFunction(() => document.activeElement.id === 'import-report');
+        const pending = await read(page);
+        t.check('a refused draft checkpoint leaves the chosen comic under Needs attention until Resume confirms it',
+          pending.draft.pending && !pending.draft.occurrences[2].applied
+          && (await state()).summary === 'In list: 1. Repeated: 1. Needs attention: 4.'
+          && await page.$eval('#import-report', (box) => box.textContent.includes('Comics were saved, but the draft checkpoint did not finish.')));
+        await page.evaluate(() => {
+          window.__importFault = null;
+          [...document.querySelectorAll('#import-report button')].find((button) => button.textContent === 'Resume saved import').click();
+        });
+        await page.waitForFunction(() => JSON.parse(localStorage.getItem('mrt.import.draft.v1')).occurrences[2].applied);
+        const after = await read(page);
+        t.check('only the confirmed choice changes the summary; all six source positions survive',
+          (await state()).summary === 'In list: 2. Repeated: 1. Needs attention: 3.'
+          && after.draft.rawText === before.draft.rawText && after.draft.occurrences.length === 6
+          && after.reader.lists[after.draft.destination.id].itemIds.join() === '7,2093',
+          await page.$eval('#import-report', (box) => box.querySelector('.notice')?.textContent));
+        await page.reload({ waitUntil: 'load' });
+        const reopened = await state();
+        t.check('opening again forgets temporary search evidence, not the saved matches or repeat',
+          reopened.selection === 'attention' && reopened.rows.length === 3 && reopened.rows.every((text) => text.includes('Not checked'))
+          && reopened.summary === 'In list: 2. Repeated: 1. Needs attention: 3.'
+          && await page.evaluate(() => window.__importRequests.length === 0));
       },
     },
     {
@@ -204,7 +285,7 @@ export function importScenarios({ preparePage }) {
         const report = await page.$eval('#import-report', (node) => node.textContent);
         t.check('the summary and the unmatched row use the approved wording, with no request made',
           report.includes('0 comics added. 1 positions still need a match. Your reading progress is unchanged.')
-          && report.includes('Position 1: Fixture (2021) #2.') && report.includes('No match yet.')
+          && report.includes('Position 1: Fixture (2021) #2.') && report.includes('Not checked')
           && await page.evaluate(() => window.__importRequests.filter((path) => !path.endsWith('/health')).length === 0));
         const description = await page.evaluate(async () => {
           const { decodeCblSource } = await import('/js/lib/cblImport.js');
