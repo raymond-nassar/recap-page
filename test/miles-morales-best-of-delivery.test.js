@@ -175,9 +175,9 @@ test('Miles Morales best-of classifies its relationships against the full curren
   assert.equal(report.candidateCount, 84);
   assert.equal(report.comparisonCount, catalog.lists.length - 1);
   assert.equal(report.comparisons.filter((entry) => entry.relationship === 'candidate-subset').length, 1);
-  assert.equal(report.comparisons.filter((entry) => entry.relationship === 'partial').length, 18);
+  assert.equal(report.comparisons.filter((entry) => entry.relationship === 'partial').length, 19);
   assert.equal(report.comparisons.filter((entry) => entry.relationship === 'none').length,
-    report.comparisonCount - 19);
+    report.comparisonCount - 20);
   assert.equal(report.comparisons.filter((entry) => entry.relationship === 'exact').length, 0);
   assert.equal(report.comparisons.filter((entry) => entry.relationship === 'existing-subset').length, 0);
   assert.deepEqual(report.comparisons.map((entry) => entry.orderId),
@@ -203,6 +203,7 @@ test('Miles Morales best-of classifies its relationships against the full curren
     ['spider-verse', 'partial'],
     ['the-maker-reading-order', 'partial'],
     ['ultimate-spider-man-reading-order', 'partial'],
+    ['venom-best-of', 'partial'],
     ['venom-reading-order', 'partial'],
     ['winter-soldier-bucky-barnes-reading-order', 'partial'],
   ]);

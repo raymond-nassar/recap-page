@@ -1,0 +1,28 @@
+# Ultimate Spider-Man (2024): Issue-by-Issue Reading Checklist
+
+Selected for this project by raymond-nassar on 2026-12-04 for Critic's Picks and recorded in [the guide Issue](https://github.com/raymond-nassar/recap-page/issues/1760). Factual issue identities and reading order only; no source commentary is reproduced, and issue details come from the configured metadata provider, retrieved 2026-12-04. The provider returned no details for #23 and #24, so their publication dates, page counts and writer and artist credits were transcribed by the owner from Marvel's comic catalog and are recorded in the guide Issue. 24 exact issues are published from 24 source positions. See [the data provenance record](../../../docs/DATA_PROVENANCE.md#owner-selected-critics-picks-additions).
+
+- [ ] [Ultimate Spider-Man (2024) #1 <!-- mrt:source-occurrence=1 -->](https://www.marvel.com/comics/issue/112985/ultimate_spider-man_2024_1)
+- [ ] [Ultimate Spider-Man (2024) #2 <!-- mrt:source-occurrence=2 -->](https://www.marvel.com/comics/issue/112987/ultimate_spider-man_2024_2)
+- [ ] [Ultimate Spider-Man (2024) #3 <!-- mrt:source-occurrence=3 -->](https://www.marvel.com/comics/issue/112988/ultimate_spider-man_2024_3)
+- [ ] [Ultimate Spider-Man (2024) #4 <!-- mrt:source-occurrence=4 -->](https://www.marvel.com/comics/issue/112989/ultimate_spider-man_2024_4)
+- [ ] [Ultimate Spider-Man (2024) #5 <!-- mrt:source-occurrence=5 -->](https://www.marvel.com/comics/issue/113882/ultimate_spider-man_2024_5)
+- [ ] [Ultimate Spider-Man (2024) #6 <!-- mrt:source-occurrence=6 -->](https://www.marvel.com/comics/issue/113883/ultimate_spider-man_2024_6)
+- [ ] [Ultimate Spider-Man (2024) #7 <!-- mrt:source-occurrence=7 -->](https://www.marvel.com/comics/issue/113884/ultimate_spider-man_2024_7)
+- [ ] [Ultimate Spider-Man (2024) #8 <!-- mrt:source-occurrence=8 -->](https://www.marvel.com/comics/issue/113885/ultimate_spider-man_2024_8)
+- [ ] [Ultimate Spider-Man (2024) #9 <!-- mrt:source-occurrence=9 -->](https://www.marvel.com/comics/issue/113886/ultimate_spider-man_2024_9)
+- [ ] [Ultimate Spider-Man (2024) #10 <!-- mrt:source-occurrence=10 -->](https://www.marvel.com/comics/issue/113887/ultimate_spider-man_2024_10)
+- [ ] [Ultimate Spider-Man (2024) #11 <!-- mrt:source-occurrence=11 -->](https://www.marvel.com/comics/issue/113888/ultimate_spider-man_2024_11)
+- [ ] [Ultimate Spider-Man (2024) #12 <!-- mrt:source-occurrence=12 -->](https://www.marvel.com/comics/issue/113889/ultimate_spider-man_2024_12)
+- [ ] [Ultimate Spider-Man (2024) #13 <!-- mrt:source-occurrence=13 -->](https://www.marvel.com/comics/issue/113890/ultimate_spider-man_2024_13)
+- [ ] [Ultimate Spider-Man (2024) #14 <!-- mrt:source-occurrence=14 -->](https://www.marvel.com/comics/issue/113891/ultimate_spider-man_2024_14)
+- [ ] [Ultimate Spider-Man (2024) #15 <!-- mrt:source-occurrence=15 -->](https://www.marvel.com/comics/issue/113892/ultimate_spider-man_2024_15)
+- [ ] [Ultimate Spider-Man (2024) #16 <!-- mrt:source-occurrence=16 -->](https://www.marvel.com/comics/issue/113893/ultimate_spider-man_2024_16)
+- [ ] [Ultimate Spider-Man (2024) #17 <!-- mrt:source-occurrence=17 -->](https://www.marvel.com/comics/issue/113894/ultimate_spider-man_2024_17)
+- [ ] [Ultimate Spider-Man (2024) #18 <!-- mrt:source-occurrence=18 -->](https://www.marvel.com/comics/issue/113895/ultimate_spider-man_2024_18)
+- [ ] [Ultimate Spider-Man (2024) #19 <!-- mrt:source-occurrence=19 -->](https://www.marvel.com/comics/issue/113896/ultimate_spider-man_2024_19)
+- [ ] [Ultimate Spider-Man (2024) #20 <!-- mrt:source-occurrence=20 -->](https://www.marvel.com/comics/issue/113897/ultimate_spider-man_2024_20)
+- [ ] [Ultimate Spider-Man (2024) #21 <!-- mrt:source-occurrence=21 -->](https://www.marvel.com/comics/issue/113898/ultimate_spider-man_2024_21)
+- [ ] [Ultimate Spider-Man (2024) #22 <!-- mrt:source-occurrence=22 -->](https://www.marvel.com/comics/issue/113899/ultimate_spider-man_2024_22)
+- [ ] [Ultimate Spider-Man (2024) #23 <!-- mrt:source-occurrence=23 -->](https://www.marvel.com/comics/issue/113900/ultimate_spider-man_2024_23)
+- [ ] [Ultimate Spider-Man (2024) #24 <!-- mrt:source-occurrence=24 -->](https://www.marvel.com/comics/issue/113901/ultimate_spider-man_2024_24)

@@ -8,7 +8,7 @@ import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import { extname, join, normalize, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { COVER_IMAGE_HOST } from './src/js/lib/coverHost.js';
+import { COVER_IMAGE_HOSTS } from './src/js/lib/coverHost.js';
 import {
   LOCAL_SERVER_GENERATION_HEADER_NAME,
   LOCAL_SERVER_HEADER_NAME,
@@ -57,7 +57,7 @@ const TYPES = {
 // inside the response body, and every service serving that shape reports Marvel's own CDN. So
 // the mirror argument that keeps connect-src wide does not reach img-src, and leaving it wide
 // only meant a compromised or hostile service could name any host it liked and have the browser
-// fetch it on every render. The host is imported from the same module that decides which cover
+// fetch it on every render. The hosts are imported from the same module that decides which cover
 // URLs may be built, so the directive and the URL policy cannot disagree. The favicon in
 // index.html is a data: SVG, which is what the data: source is for, and nothing else in the
 // app loads an image over the network.
@@ -65,7 +65,7 @@ const CSP = [
   "default-src 'self'",
   "script-src 'self'",
   "style-src 'self'",
-  `img-src 'self' https://${COVER_IMAGE_HOST} data:`,
+  `img-src 'self' ${COVER_IMAGE_HOSTS.map((host) => `https://${host}`).join(' ')} data:`,
   "font-src 'self'",
   "connect-src 'self' https: http://127.0.0.1:* http://localhost:*",
   "object-src 'none'",

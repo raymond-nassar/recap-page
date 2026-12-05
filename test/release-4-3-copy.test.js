@@ -68,11 +68,12 @@ test('approved field extraction preserves trailing whitespace and blank lines', 
 // 19 November 2026.
 // The replacement Read and Find disclosure was approved on #1601:
 // https://github.com/raymond-nassar/recap-page/issues/1601#issuecomment-7176342721
+// The Penguin Random House cover sentence was approved word for word on 4 December 2026, for #1760.
 test('the privacy policy preserves its approved wording', () => {
   const privacy = read('PRIVACY.md');
   assert.match(privacy, /It normally backs up no more than once every five\s+minutes\./);
   assert.match(privacy, /after a progress check confirms that\s+this device's data needs backing up\./);
-  assert.equal(digest(privacy), 'a394cc6cbdf44ec18d6b83b417a664581c5d6783ba4410926445fcf571f03ad4');
+  assert.equal(digest(privacy), 'b20e7959230abde76b7e8cf811aabf022d5d90a6f4d4604d16473e1db82abfdd');
 });
 
 test('the Microsoft Store packet fields are the approved text', () => {

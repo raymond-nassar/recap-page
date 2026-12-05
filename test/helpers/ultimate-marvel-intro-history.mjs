@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { creatorNameLayer } from '../../scripts/lib/description-revisions.mjs';
+import { currentDescriptionLayers } from '../../scripts/lib/description-revisions.mjs';
 
 const correction = JSON.parse(readFileSync(new URL(
   '../../scripts/data/ultimate-marvel-intro-correction.json', import.meta.url,
@@ -37,7 +37,7 @@ export function beforeUltimateIntroIssueIds(value) {
 
 export function beforeUltimateIntroEntry(entry) {
   if (entry.id !== correction.id) return entry;
-  entry = creatorNameLayer.undoEntry(entry);
+  entry = currentDescriptionLayers.undoEntry(entry);
   // A catalog card carries count rather than expect, and has its own exact reversal.
   if (!Object.hasOwn(entry, 'expect') && Object.hasOwn(entry, 'count')) return beforeUltimateIntroCatalogEntry(entry);
   assert.ok([121, 122].includes(entry.expect), 'Unrecorded Intro expected count.');
@@ -50,7 +50,7 @@ export function beforeUltimateIntroEntry(entry) {
 
 export function beforeUltimateIntroCatalogEntry(entry) {
   if (entry.id !== correction.id) return entry;
-  entry = creatorNameLayer.undoEntry(entry);
+  entry = currentDescriptionLayers.undoEntry(entry);
   assert.ok([121, 122].includes(entry.count), 'Unrecorded Intro catalog count.');
   return { ...entry, count: 121, updatedAt: correction.beforeCatalogEntry.updatedAt,
     description: entry.description === correction.afterDescription ? correction.beforeDescription : entry.description };
@@ -58,7 +58,7 @@ export function beforeUltimateIntroCatalogEntry(entry) {
 
 export function beforeUltimateIntroPayload(payload) {
   if (payload.id !== correction.id) return payload;
-  payload = creatorNameLayer.undoEntry(payload);
+  payload = currentDescriptionLayers.undoEntry(payload);
   beforeUltimateIntroIssueIds(payload.items.map(({ issueId }) => issueId));
   const { payload: before } = baseline();
   assert.deepEqual(payload.items.filter(({ issueId }) => issueId !== correction.issueId), before.items,

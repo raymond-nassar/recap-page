@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 
 import { withoutDiscoveryTags } from '../../scripts/lib/cbh-inventory.mjs';
-import { creatorNameLayer, descriptionRevisions } from '../../scripts/lib/description-revisions.mjs';
+import { currentDescriptionLayers, descriptionRevisions } from '../../scripts/lib/description-revisions.mjs';
 import { beforeIdentityText } from './owner-identity-history.mjs';
 
 const hash = (value) => createHash('sha256').update(value).digest('hex');
@@ -113,7 +113,7 @@ export function beforeAmazingSpiderManSupplementOrders(orders) {
 }
 
 export function beforeAmazingSpiderManSupplementPayloadText(text) {
-  const current = creatorNameLayer.undoEntry(JSON.parse(text));
+  const current = currentDescriptionLayers.undoEntry(JSON.parse(text));
   assert.equal(current.id, amazingSpiderManGuideId);
   beforeAmazingSpiderManSupplementIssueIds(current.items.map(({ issueId }) => issueId));
   const originalText = beforeIdentityText(supplement.originalGuide.payloadFile, baseline.sourceCommit);

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { afterMcuEditorialEntry } from './lib/mcu-editorial.mjs';
-import { creatorNameLayer, descriptionRevisions } from './lib/description-revisions.mjs';
+import { currentDescriptionLayers, descriptionRevisions } from './lib/description-revisions.mjs';
 import { sourceCreditRevisions } from './lib/source-credit-revisions.mjs';
 import { isComicLauncherCall } from './lib/reader-launch-verdict.mjs';
 import { isDeepStrictEqual } from 'node:util';
@@ -144,7 +144,7 @@ export function ownerGuideSavedCopyItems(payload, contract) {
 export function ownerGuideScenario(contract, { savedCopyOnly = false } = {}) {
   // The accepted copy predates the recorded description revisions, so the preview is held to the
   // revised side of that record rather than to a second hand-typed copy of it.
-  const expectedDescription = creatorNameLayer.redoEntry(descriptionRevisions.afterEntry({
+  const expectedDescription = currentDescriptionLayers.redoEntry(descriptionRevisions.afterEntry({
     id: contract.id, description: afterMcuEditorialEntry(contract).description,
   })).description;
   // Approved off-timeline owner guides, written out rather than read from the app's exclusion set

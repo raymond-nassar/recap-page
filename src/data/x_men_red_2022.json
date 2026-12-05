@@ -1,0 +1,598 @@
+{
+  "id": "x-men-red-2022",
+  "name": "X-Men Red (2022)",
+  "description": "Storm and the mutants of Arakko struggle over the future of their new home on Mars.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-05T05:06:01.786Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 18,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 96265,
+      "title": "X-Men Red (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/96265/x-men_red_2022_1",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2022-04-06T00:00:00+0000",
+      "mu": "2022-07-11T00:00:00+0000",
+      "digitalId": 59185,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/62432e4f27fcd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 96266,
+      "title": "X-Men Red (2022) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/96266/x-men_red_2022_2",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2022-05-18T00:00:00+0000",
+      "mu": "2022-08-22T00:00:00+0000",
+      "digitalId": 59186,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/62b9e20b6cd5c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 96267,
+      "title": "X-Men Red (2022) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/96267/x-men_red_2022_3",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2022-06-15T00:00:00+0000",
+      "mu": "2022-09-19T00:00:00+0000",
+      "digitalId": 59402,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/62b9e125af2b0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 96268,
+      "title": "X-Men Red (2022) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/96268/x-men_red_2022_4",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2022-06-29T00:00:00+0000",
+      "mu": "2022-10-03T00:00:00+0000",
+      "digitalId": 59662,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/62b9e09030efb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andres Genolet",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Sta. Maria",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 96269,
+      "title": "X-Men Red (2022) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/96269/x-men_red_2022_5",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2022-08-03T00:00:00+0000",
+      "mu": "2022-11-07T00:00:00+0000",
+      "digitalId": 60038,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/40/62dab23aad018",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102552,
+      "title": "X-Men Red (2022) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/102552/x-men_red_2022_6",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2022-09-14T00:00:00+0000",
+      "mu": "2022-12-19T00:00:00+0000",
+      "digitalId": 60227,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/631b39c241d6d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102553,
+      "title": "X-Men Red (2022) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/102553/x-men_red_2022_7",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2022-10-05T00:00:00+0000",
+      "mu": "2023-01-09T00:00:00+0000",
+      "digitalId": 60600,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/633cefa05cbd8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Madibek Musabekov",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102554,
+      "title": "X-Men Red (2022) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/102554/x-men_red_2022_8",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2022-11-02T00:00:00+0000",
+      "mu": "2023-02-06T00:00:00+0000",
+      "digitalId": 60788,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/63613a08bddfa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Madibek Musabekov",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102555,
+      "title": "X-Men Red (2022) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/102555/x-men_red_2022_9",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2022-12-07T00:00:00+0000",
+      "mu": "2023-03-13T00:00:00+0000",
+      "digitalId": 61095,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/63863ccca33b1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102556,
+      "title": "X-Men Red (2022) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/102556/x-men_red_2022_10",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2023-01-04T00:00:00+0000",
+      "mu": "2023-01-04T00:00:00+0000",
+      "digitalId": 61267,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/63b477d68497a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jacopo Camagni",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107694,
+      "title": "X-Men Red (2022) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/107694/x-men_red_2022_11",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2023-05-10T00:00:00+0000",
+      "mu": "2023-08-14T00:00:00+0000",
+      "digitalId": 62559,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/6451109f198d1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jacopo Camagni",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107696,
+      "title": "X-Men Red (2022) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/107696/x-men_red_2022_12",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2023-06-14T00:00:00+0000",
+      "mu": "2023-06-02T10:11:00+0000",
+      "digitalId": 62810,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/648736624f8ad",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jacopo Camagni",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107697,
+      "title": "X-Men Red (2022) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/107697/x-men_red_2022_13",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2023-07-19T00:00:00+0000",
+      "mu": "2023-06-30T09:36:00+0000",
+      "digitalId": 63039,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/64b04dcb17356",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jacopo Camagni",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107698,
+      "title": "X-Men Red (2022) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/107698/x-men_red_2022_14",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2023-08-16T00:00:00+0000",
+      "mu": "2023-07-27T09:36:00+0000",
+      "digitalId": 63204,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/64ecae44e5ce8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107699,
+      "title": "X-Men Red (2022) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/107699/x-men_red_2022_15",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2023-09-13T00:00:00+0000",
+      "mu": "2023-08-30T09:36:00+0000",
+      "digitalId": 63704,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/652990af7f630",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109819,
+      "title": "X-Men Red (2022) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/109819/x-men_red_2022_16",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2023-10-11T00:00:00+0000",
+      "mu": "2023-09-25T15:00:00+0000",
+      "digitalId": 63868,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/65298f6e13f6f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Marcelo Costa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Carolina Munhoz",
+          "role": "writer"
+        },
+        {
+          "name": "Raphael Draccon",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109820,
+      "title": "X-Men Red (2022) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/109820/x-men_red_2022_17",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2023-11-08T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64149,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/654bb0a6c3d15",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109821,
+      "title": "X-Men Red (2022) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/109821/x-men_red_2022_18",
+      "seriesId": 32962,
+      "seriesName": "X-Men Red (2022 - Present)",
+      "onSale": "2023-12-13T00:00:00+0000",
+      "mu": "2023-11-29T00:00:00+0000",
+      "digitalId": 64361,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/6596e240bd30a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

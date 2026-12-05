@@ -4,7 +4,9 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { COVER_IMAGE_HOST, isAllowedCoverUrl } from '../src/js/lib/coverHost.js';
+import {
+  COVER_IMAGE_HOST, COVER_IMAGE_HOSTS, PUBLISHER_COVER_HOST, coverNamesItsImage, isAllowedCoverUrl,
+} from '../src/js/lib/coverHost.js';
 import { normalizeCover, normalizeIssue, coverUrl } from '../src/js/lib/model.js';
 import { catalogCoverUrl } from '../src/js/lib/catalog.js';
 
@@ -84,6 +86,46 @@ test('a quote in a cover path cannot open a second layer in the hero background'
   assert.equal(new URL(declaration.slice(5, -2)).host, COVER_IMAGE_HOST, 'the one layer must name the CDN');
 });
 
+// The second host is admitted in the one shape the owner's six addresses take (#1760) and in no
+// other, so the host alone never makes an address a cover.
+const publisher = `https://${PUBLISHER_COVER_HOST}/cover/d/75960620830201811`;
+
+test('a publisher cover is accepted only as a bare product code address', () => {
+  assert.equal(isAllowedCoverUrl(publisher), true);
+  assert.equal(coverNamesItsImage(publisher), true);
+  for (const path of [
+    `${publisher}?w=300`,
+    `${publisher}#x`,
+    `${publisher}/portrait_uncanny.jpg`,
+    `https://${PUBLISHER_COVER_HOST}/cover/9780785194385`,
+    `https://${PUBLISHER_COVER_HOST}/cover/d/abc`,
+    `https://${PUBLISHER_COVER_HOST}/pixel`,
+    `https://${PUBLISHER_COVER_HOST}:8443/cover/d/75960620830201811`,
+    `https://user@${PUBLISHER_COVER_HOST}/cover/d/75960620830201811`,
+    `http://${PUBLISHER_COVER_HOST}/cover/d/75960620830201811`,
+    `https://${PUBLISHER_COVER_HOST}.tracker.example/cover/d/75960620830201811`,
+    `https://tracker.example/cover/d/75960620830201811`,
+  ]) {
+    assert.equal(isAllowedCoverUrl(path), false, `${path} must not be treated as a publisher cover`);
+    assert.equal(coverNamesItsImage(path), false, `${path} must not be requested as it stands`);
+  }
+  assert.equal(coverNamesItsImage(ok('/u/prod/marvel/i/mg/6/60/abcdef0123456')), false);
+});
+
+// A Marvel size suffix appended to a publisher address asks for a file that host does not serve,
+// so every builder has to request the address exactly as it was admitted, and a restored backup
+// carrying one has to keep it rather than drop it.
+test('a publisher cover is requested exactly as stored, by every builder and after a restore', () => {
+  const issue = normalizeIssue({ issueId: 113935, title: 'T', cover: { path: publisher, ext: 'jpg' } });
+  assert.deepEqual(issue.cover, { path: publisher, ext: 'jpg' });
+  for (const variant of ['portrait_uncanny', 'detail', 'portrait_xlarge']) {
+    assert.equal(coverUrl(issue, variant), publisher);
+  }
+  assert.equal(catalogCoverUrl({ id: 'x', cover: { path: publisher, ext: 'jpg' } }), publisher);
+  assert.equal(coverUrl(normalizeIssue({ issueId: 1, title: 'T', cover: { path: ok('/u/x'), ext: 'jpg' } }), 'detail'),
+    ok('/u/x/detail.jpg'), 'a Marvel cover must still name a rendition');
+});
+
 // The point of refusing at normalizeCover rather than at the point of painting: no URL is ever
 // built, so there is nothing for a caller to request even if it ignores the setting entirely.
 test('a hostile cover yields no URL for any builder to request', () => {
@@ -104,6 +146,7 @@ test('a hostile cover cannot ride in on a restored backup', () => {
 function scanBundledCovers() {
   const dir = join(ROOT, 'src/data');
   const hosts = new Map();
+  const publisherCovers = [];
   const reserialized = [];
   let covers = 0;
   const scan = (node, file) => {
@@ -115,6 +158,7 @@ function scanBundledCovers() {
       let host;
       try { host = new URL(upgraded).host; } catch { host = `unparseable in ${file}`; }
       hosts.set(host, (hosts.get(host) ?? 0) + 1);
+      if (host === PUBLISHER_COVER_HOST) publisherCovers.push({ file, issueId: node.issueId, path: upgraded });
       const stored = normalizeCover(node.cover)?.path;
       if (stored !== upgraded) reserialized.push({ file, upgraded, stored });
     }
@@ -123,16 +167,26 @@ function scanBundledCovers() {
   for (const f of readdirSync(dir).filter((n) => n.endsWith('.json'))) {
     scan(JSON.parse(readFileSync(join(dir, f), 'utf8')), f);
   }
-  return { covers, hosts, reserialized };
+  return { covers, hosts, publisherCovers, reserialized };
 }
 
 // If a future vendoring run introduces a host that is not the pinned one, every cover in that
 // order would silently become a typographic tile; this fails instead, and names the file, so the
-// pin is revisited deliberately rather than discovered later.
-test('every cover in the bundled reading orders is on the pinned host', () => {
-  const { covers, hosts } = scanBundledCovers();
+// pin is revisited deliberately rather than discovered later. The publisher host carries exactly
+// the six comics the owner supplied its addresses for (#1760), so a seventh is a new decision too.
+test('every cover in the bundled reading orders is on the pinned host or one of the six publisher covers', () => {
+  const { covers, hosts, publisherCovers } = scanBundledCovers();
   assert.ok(covers > 0, 'the bundled orders must still carry covers for this to measure anything');
-  assert.deepEqual([...hosts.keys()], [COVER_IMAGE_HOST], `bundled covers name ${[...hosts.keys()].join(', ')}`);
+  assert.deepEqual([...hosts.keys()].sort(), [...COVER_IMAGE_HOSTS].sort(), `bundled covers name ${[...hosts.keys()].join(', ')}`);
+  assert.deepEqual(publisherCovers.map(({ file, issueId }) => `${file} ${issueId}`).sort(), [
+    'the_ultimates_by_deniz_camp.json 113935',
+    'the_ultimates_by_deniz_camp.json 113936',
+    'the_ultimates_by_deniz_camp.json 113937',
+    'the_ultimates_by_deniz_camp.json 113939',
+    'the_ultimates_by_deniz_camp.json 113940',
+    'ultimate_spider_man_2024.json 113900',
+  ]);
+  for (const { path } of publisherCovers) assert.equal(coverNamesItsImage(path), true, path);
 });
 
 // What is stored is the parsed address serialized again rather than the string the file carries,
@@ -149,15 +203,14 @@ test('serializing the address changes no cover that ships', () => {
 // The half of the pin the browser enforces. server.mjs imports the constant, so the two cannot
 // disagree by construction, and this holds the shape that makes the import worth having: no bare
 // https: source, which would readmit every host the policy has just refused.
-test('the image directive names the pinned host and no longer admits every https origin', () => {
+test('the image directive names the pinned hosts and no longer admits every https origin', () => {
   const src = read('server.mjs');
-  const directive = /"?`?img-src ([^"`]+)`?"?,/.exec(src);
-  assert.ok(directive, 'server.mjs must still carry an img-src directive');
-  const sources = directive[1].trim().split(/\s+/);
-  assert.deepEqual(sources, ["'self'", 'https://${COVER_IMAGE_HOST}', 'data:']);
-  assert.ok(!sources.includes('https:'), 'a bare https: source would permit every host the URL policy refuses');
-  assert.match(src, /import \{ COVER_IMAGE_HOST \} from '\.\/src\/js\/lib\/coverHost\.js'/,
+  assert.ok(src.includes("`img-src 'self' ${COVER_IMAGE_HOSTS.map((host) => `https://${host}`).join(' ')} data:`,"),
+    'server.mjs must build its img-src directive from the module');
+  assert.match(src, /import \{ COVER_IMAGE_HOSTS \} from '\.\/src\/js\/lib\/coverHost\.js'/,
     'the directive must be built from the module rather than repeating the host');
+  assert.deepEqual([...COVER_IMAGE_HOSTS], [COVER_IMAGE_HOST, PUBLISHER_COVER_HOST]);
+  assert.ok(Object.isFrozen(COVER_IMAGE_HOSTS), 'a caller must not be able to widen the directive at run time');
 });
 
 // connect-src has to stay wide, and it is the reason img-src was wide too. Losing that distinction

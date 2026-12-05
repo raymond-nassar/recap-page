@@ -416,18 +416,18 @@ orders: **null means nobody granted anything for this file, not that the file is
 
 ### Reading orders, pinned
 
-There are 434 pinned reading-order payloads under
-[`src/data/`](../src/data): 428 active visible catalog files, two active internal parents,
+There are 453 pinned reading-order payloads under
+[`src/data/`](../src/data): 447 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
-discovery but stay readable for saved lists and offline copies. The 430 active files hold
-38,733 issue records covering 21,587 distinct tracked identities. The visible files hold 37,343 of those records;
+discovery but stay readable for saved lists and offline copies. The 449 active files hold
+39,531 issue records covering 21,701 distinct tracked identities. The visible files hold 38,141 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 430 active payloads, 31,440
-records carry a cover URL and 29,448 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 449 active payloads, 32,237
+records carry a cover URL and 30,215 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -438,11 +438,11 @@ The key is `null` on every record, the vendoring script no longer writes it, and
 A further 41, 7,193 characters, were removed from the design mockups described below, which a
 first pass missed because it looked only at the files the catalog names.
 
-Of the visible records, 1,109 are unopenable placeholders for unresolved source positions and 270
-non-placeholder records lack optional provider metadata. Of those sparse records, 221 explicitly
-record an upstream refusal, 37 have service-only viewer links, and 12 retain exact issue identities
-with absent optional fields but no recorded refusal. Those 1,379 gap positions affect 48 catalog
-entries: twenty-nine carry placeholders, twenty-six carry empty records, and seven carry both kinds.
+Of the visible records, 1,096 are unopenable placeholders for unresolved source positions and 317
+non-placeholder records lack optional provider metadata. Sparse records include upstream refusals,
+service-only viewer links and exact issue identities with absent optional fields but no recorded
+refusal. Those 1,413 gap positions affect 54 catalog entries: twenty-nine carry placeholders,
+thirty-four carry empty records, and nine carry both kinds.
 One legacy item retains a placeholder flag alongside real identity and launch
 metadata, so it belongs to neither gap category. Placeholder
 IDs are computed here by [`scripts/vendor-orders.mjs`](../scripts/vendor-orders.mjs) from the order
@@ -645,14 +645,14 @@ selection here is not editorial, because it is simply all of them.
 [`src/data/rated-guide-index.json`](../src/data/rated-guide-index.json) is derived, not collected.
 `npm run vendor` builds it from the catalog already in this repository: each guide's `id`, `name`
 and editorial `characters` labels, and the `issueId` of every item in that guide's payload. It holds
-314 guides and 19,405 issue IDs. No new source, metadata field or artwork enters with it, and its
+441 guides and 21,696 issue IDs. No new source, metadata field or artwork enters with it, and its
 character labels say which guide an issue belongs to, not who appears in the issue.
 
 ### Order checklists
 
-The 270 Markdown files retained in [`src/data/orders/`](../src/data/orders) contain 268 active
-local source files, the retired owner-selected No Way Home checklist and the withdrawn Marvel
-Multiverse checklist. Every active source order now has a local checklist. The fast-track
+The 335 Markdown files retained in [`src/data/orders/`](../src/data/orders) contain 331 active
+local source files and four retired checklists: No Way Home, Marvel Multiverse and the two
+earlier X-Men orders. Every active source order now has a local checklist. The fast-track
 checklist serves two independent Reading Lists, so local-file and source-order counts differ.
 The active local sources include publication-order metadata, reviewed Comic Book Herald and
 Comic Book Reading Orders selections, and owner-authored compilations.
@@ -1031,7 +1031,7 @@ The first is that displaying a description and shipping a copy of one are differ
 those terms rather than two degrees of one act. Using Content inside an App is what the licence is
 for, on a condition the attribution page states plainly: "You must attribute Marvel as the source
 of data whenever you display any results from the Marvel Comics API". The app now names both the
-Marvel origin and its actual route in About at `src/index.html:1445-1449`. Redistributing Content outside an App, and sublicensing it onward, are the
+Marvel origin and its actual route in About at `src/index.html:1447-1451`. Redistributing Content outside an App, and sublicensing it onward, are the
 two things sections 4 and 5 name. An MIT grant is a sublicence to everyone who receives a copy, and
 offers them "sublicense, and/or sell".
 
@@ -1202,10 +1202,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:13044-13095`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:13620-13671`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:21667-21804`.
+`src/data/catalog.json:22597-22734`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -3117,10 +3117,10 @@ Hell's Angel remains in Marvel Ages, not Modern Timeline; its visible source cre
 The owner-guide contract requires a positive ID, exact matching owner-supplied Marvel URL, named
 confirming actor, confirmation date and linked repository comment (`scripts/lib/owner-guide.mjs:898-920`).
 The vendor excludes these entries from metadata lookup and passes an empty detail object to the
-item mapper (`scripts/vendor-orders.mjs:452-461`, `scripts/vendor-orders.mjs:919-927`).
+item mapper (`scripts/vendor-orders.mjs:455-464`, `scripts/vendor-orders.mjs:925-935`).
 Unless a row carries the external supplement described below, the published rows carry only their
 confirmed identity, issue ID, URL and refusal state; optional provider details and covers remain
-empty (`scripts/vendor-orders.mjs:480-525`). The ten One World Under Doom rows are of that kind.
+empty (`scripts/vendor-orders.mjs:483-528`). The ten One World Under Doom rows are of that kind.
 No comic image bytes are stored and no Unlimited availability is inferred.
 
 ### Owner-approved external supplement for owner-confirmed comics
@@ -4639,6 +4639,66 @@ Each list is compared with the whole existing library, and the owner decides how
 relate. Comic image bytes and narrative prose are excluded, availability stays unknown, and existing
 saved data is unchanged.
 
+## Owner-selected Critic's Picks additions
+
+On 2026-12-04 the repository owner chose six more lists for Critic's Picks from three Comic Book
+Herald best-of pages, and approved their titles and descriptions. All six are recorded in
+[the source Issue](https://github.com/raymond-nassar/recap-page/issues/1760), which is each list's
+source link. Each follows the curated reading-order route: its checklist is authored in this
+repository under `src/data/orders` and credits the owner's selection. The pages credit narrower
+picks than some lists hold, so each credit names only the page, never a range. The full Ultimate
+Spider-Man (2024) and The Ultimates runs are the owner's own scope, not a claim that the page
+recommended every issue.
+
+| Page | Retrieved | Lists credited |
+|---|---|---|
+| [The Best Comics of 2023!](https://www.comicbookherald.com/best-comics-of-2023/) | 2026-12-04 | X-Men Red (2022) |
+| [50 Best Comic Books of 2024!](https://www.comicbookherald.com/the-best-comics-of-2024/) | 2026-12-04 | Fantastic Four by Ryan North, Ultimate Spider-Man (2024), DOOM (2024) |
+| [The Best Comics of 2025!](https://www.comicbookherald.com/the-best-comics-of-2025/) | 2026-12-04 | Fantastic Four by Ryan North, Ultimate Spider-Man (2024), The Ultimates by Deniz Camp, Aliens vs Avengers, One World Under Doom |
+
+One World Under Doom was already in the catalog and gains only the 2025 credit. The six new lists
+publish 104 exact comics from 104 source positions, with no gaps.
+
+| List | Source positions | Published |
+|---|---|---|
+| [X-Men Red (2022)](../src/data/orders/x-men-red-2022.md) | 18 | 18 |
+| [Fantastic Four by Ryan North](../src/data/orders/fantastic-four-by-ryan-north.md) | 33 | 33 |
+| [Ultimate Spider-Man (2024)](../src/data/orders/ultimate-spider-man-2024.md) | 24 | 24 |
+| [The Ultimates by Deniz Camp](../src/data/orders/the-ultimates-by-deniz-camp.md) | 24 | 24 |
+| [DOOM (2024)](../src/data/orders/doom-2024.md) | 1 | 1 |
+| [Aliens vs Avengers](../src/data/orders/aliens-vs-avengers.md) | 4 | 4 |
+
+The owner placed X-Men Red on the Modern Timeline among the Krakoa era stories, as one complete
+run in 2022 immediately before A.X.E.: Judgment Day. It is typed as an event so the timeline shows
+it. Ultimate Spider-Man (2024) stops at #24, the end of the numbered run, and sits beside the older
+Ultimate Spider-Man list rather than replacing it.
+
+Comic identities and details come from
+[the metadata provider](https://marvel.emreparker.com/v1), retrieved in owner-approved windows on
+2026-12-04. It answered 404 for nine comics: Ultimate Spider-Man (2024) #23-24 and The Ultimates
+(2024) #18-24. For those nine only, the owner transcribed the release date, page count, writer and
+artist credits from [Marvel's comic catalog](https://www.marvel.com/comics/series), and the source
+Issue records them. They are pinned in `scripts/data/owner-transcribed-marvel-details.json`, which
+names the two lists it applies to. The vendor uses a record only in those lists and only for a
+comic the provider refused, and fails if a record goes unused or the provider later answers for it
+(`scripts/lib/owner-transcribed-details.mjs:83-103`, `scripts/vendor-orders.mjs:904-908`). These rows
+keep `detailsRefused` true, and their digital id, Unlimited date and description stay empty, so
+availability stays unknown. The owner also supplied a cover address for each. Six are
+[Penguin Random House](https://www.penguinrandomhouse.com/) product-code addresses, admitted only
+in that exact shape. The other three are Marvel CDN files. Header-only checks, which read no image
+body, showed each is served identically from `i.annihil.us`, so that address is stored instead.
+Only the addresses are stored. No marvel.com or read.marvel.com page was read for them, and
+no Grand Comics Database record was used. This is a narrow approval for nine comics, not a change to
+the owner-external supplement rules above.
+
+After the catalog rebuild, the [comic reading-link refresh](MAINTAINING.md#refresh-comic-reading-links)
+matched five more comics exactly (Aliens vs Avengers #1-4 and DOOM #1), and the owner supplied reader
+links for Ultimate Spider-Man (2024) #23-24 in the source Issue on 4 December 2026. On 5 December 2026
+the owner supplied links for #18 and #21 directly, after a check found their old catalog numbers led
+to no reader link; they are filed under the same source Issue. With the 95
+already linked, all 104 comics in the six lists have an app link. Comic image bytes and page prose are
+excluded, and existing saved data is unchanged.
+
 ## The Maker source boundary
 
 The Maker (Ultimate Reed Richards) follows
@@ -4703,3 +4763,54 @@ transcribing reading orders from
 https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/ and
 https://comicbookreadingorders.com/marvel/event-timeline/ into .cbl files, with those sites'
 permission. Each guide still credits the website that curated it.
+
+## Essential Character Spotlights
+
+The 13 reviewed Comic Book Herald best-of pages captured on 2026-12-04 add Blade, Carnage,
+Daredevil, Ghost Rider, Hawkeye, Hulk, Kang, Loki, Magneto, Moon Knight, Sinister Six, Venom
+and Wolverine. Their [frozen packets](../scripts/data/cbh-packets/) retain source URLs, the
+normalized full-post text hashes, exact selections and the independent source-review authority.
+Only factual selections and original app descriptions are retained, not article prose or artwork.
+The lists keep each page's ranked order, not publication order, and every list carries its own
+Critic's pick credit. No Universe association is inferred from a character's name.
+
+The 700 source positions account for 694 included comics, four Wolverine gaps, one Moon Knight
+repeat and one Kang exclusion. Wolverine's Havok and Wolverine: Meltdown #1-4 stay explicitly
+recorded at source positions 26-29 in the packet and mapping, without invented issue records;
+[#1755](https://github.com/raymond-nassar/recap-page/issues/1755) tracks that gap. The owner approved
+keeping this gap-tolerant guide under Best of. Daredevil's "Fog" position resolves to Daredevil
+(1964) #220, provider ID 8208 and viewer 3550. Its dedicated selection note and source-gap
+resolution are retained; [#1756](https://github.com/raymond-nassar/recap-page/issues/1756) is
+resolved in this candidate but remains open. Carnage includes Spider-Man Unlimited (1993) #2
+only as the confirmed viewer 13474, not a guessed provider identity; its absent optional listing
+fields remain tracked by [#1757](https://github.com/raymond-nassar/recap-page/issues/1757).
+
+Metadata comes from 693 valid individual-comic receipts: seven reused responses and 686 authorized,
+serial, unretried HTTP 200 reads. Series listings were used for resolution, not substituted for
+individual receipts. The offline reading-link refresh matches 684 of the included comics, including
+the service-only row. The other ten keep no app link rather than borrowing a different comic's.
+The independent stronger-model relationship review covers all 5,746 comparisons: the 319 earlier
+source orders, 111 visible children and twelve other new guides for each candidate. The approved
+source and relationship bindings remain unchanged.
+
+Fifteen existing Spotlight descriptions also receive the exact owner-approved copy recorded in
+the [sealed revision layer](../scripts/data/spotlight-description-layer.json). Only that exact
+record permits an opening sentence up to 177 characters; every other layer retains the 140-character
+limit. The inverse removes only those exact description changes when checking earlier evidence.
+Comic identities, reading order and previously saved descriptions are unchanged.
+
+## Maintainer-supplied 2026 Modern Timeline links
+
+The owner supplied twelve direct reader addresses on December 4, 2026, recorded with their exact
+comic identities in the [source comment on Issue #1427](https://github.com/raymond-nassar/recap-page/issues/1427#issuecomment-7432594524).
+They cover Avengers (2026) #1, Ultimate Impact: Reborn #1, Avengers: Armageddon #1 to #5,
+Wolverine: Weapons of Armageddon #1 to #4, and Comics Giveaway Day 2026: Armageddon / X-Men #1.
+These are maintainer-supplied links, not matches from the private export or new provider records.
+The selections use basis `maintainer-supplied` and source `maintainer-issue-1427`, whose record
+names the public Issue and receipt date.
+
+Every earlier viewer selection is retained. The historical Marvel Unlimited approval input stays
+unchanged; its regenerated active table omits only these twelve newly linked comics. The guide's
+24 comic identities, order, covers, saved progress and availability states are unchanged.
+Captain America (2025) #16 already had its supplied address and needs no correction.
+A direct link does not guarantee availability or prove an installed-app handoff.

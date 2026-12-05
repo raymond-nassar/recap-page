@@ -145,8 +145,9 @@ test('the current gateway offers four Explore modes, MCU Prep among them, and fo
   // Krakoa phases and Acts of Vengeance are dated, so they join it too, and so do the bridge's
   // named storylines, dated in 2007 (#1594), where its undated parts never were. The full Disassembled
   // and Siege lists add three dated lists (#1626), and each of the owner's Modern Timeline additions
-  // adds one more (#1685 to #1708). Two dated Comic Book Herald best-of pages add two more.
-  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 264 + installmentStorylineIds.length);
+  // adds one more (#1685 to #1708). Two dated Comic Book Herald best-of pages add two more, and the six
+  // owner-selected Critic's Picks runs from #1760 add six.
+  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 270 + installmentStorylineIds.length);
   assert.equal(categories.find(({ key }) => key === 'marvel-on-screen').count, currentReadingCensus.mcu);
   assert.equal(categories.find(({ key }) => key === 'young-readers').count, 15);
 });

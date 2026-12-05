@@ -1,0 +1,1539 @@
+{
+  "id": "loki-best-of",
+  "name": "The Best of Loki",
+  "description": "Thor's brother Loki, the god of mischief, schemes against Asgard, then sets out to prove the god of lies can change, even as a secret agent trying to rewrite his own story. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+  "source": "https://www.comicbookherald.com/the-best-loki-comics/",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-05T03:51:19.236Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 53,
+  "collections": 10,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 11681,
+      "title": "Thor (1966) #353",
+      "number": "353",
+      "url": "https://www.marvel.com/comics/issue/11681/thor_1966_353",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1985-03-01T00:00:00+0000",
+      "mu": "1985-03-01T00:00:00+0000",
+      "digitalId": 2615,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/4bc46fd181f79",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ],
+      "collectedIn": "The Surtur Saga"
+    },
+    {
+      "issueId": 11682,
+      "title": "Thor (1966) #354",
+      "number": "354",
+      "url": "https://www.marvel.com/comics/issue/11682/thor_1966_354",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1985-04-01T00:00:00+0000",
+      "mu": "1985-04-01T00:00:00+0000",
+      "digitalId": 2616,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/4bc46fcc56b65",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ],
+      "collectedIn": "The Surtur Saga"
+    },
+    {
+      "issueId": 11692,
+      "title": "Thor (1966) #364",
+      "number": "364",
+      "url": "https://www.marvel.com/comics/issue/11692/thor_1966_364",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1986-02-01T00:00:00+0000",
+      "mu": "1986-02-01T00:00:00+0000",
+      "digitalId": 2625,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/4bc46ed72f5f7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ],
+      "collectedIn": "Frog Thor"
+    },
+    {
+      "issueId": 11693,
+      "title": "Thor (1966) #365",
+      "number": "365",
+      "url": "https://www.marvel.com/comics/issue/11693/thor_1966_365",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1986-03-01T00:00:00+0000",
+      "mu": "1986-03-01T00:00:00+0000",
+      "digitalId": 2626,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/59f0eb43d34a3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ],
+      "collectedIn": "Frog Thor"
+    },
+    {
+      "issueId": 11694,
+      "title": "Thor (1966) #366",
+      "number": "366",
+      "url": "https://www.marvel.com/comics/issue/11694/thor_1966_366",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1986-04-01T00:00:00+0000",
+      "mu": "1986-04-01T00:00:00+0000",
+      "digitalId": 2627,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/59f38dd14cb56",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ],
+      "collectedIn": "Frog Thor"
+    },
+    {
+      "issueId": 608,
+      "title": "Loki (2004) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/608/loki_2004_1",
+      "seriesId": 530,
+      "seriesName": "Loki (2004)",
+      "onSale": "2004-07-07T00:00:00+0000",
+      "mu": "2004-07-07T00:00:00+0000",
+      "digitalId": 942,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/4d24e58c2062a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Rob Rodi",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thor & Loki: Blood Brothers"
+    },
+    {
+      "issueId": 544,
+      "title": "Loki (2004) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/544/loki_2004_2",
+      "seriesId": 530,
+      "seriesName": "Loki (2004)",
+      "onSale": "2004-07-21T00:00:00+0000",
+      "mu": "2004-07-21T00:00:00+0000",
+      "digitalId": 3380,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5c9a42387db20",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Rob Rodi",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thor & Loki: Blood Brothers"
+    },
+    {
+      "issueId": 751,
+      "title": "Loki (2004) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/751/loki_2004_3",
+      "seriesId": 530,
+      "seriesName": "Loki (2004)",
+      "onSale": "2004-08-18T00:00:00+0000",
+      "mu": "2004-08-18T00:00:00+0000",
+      "digitalId": 3381,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/5c9a49beba2b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Rob Rodi",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thor & Loki: Blood Brothers"
+    },
+    {
+      "issueId": 823,
+      "title": "Loki (2004) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/823/loki_2004_4",
+      "seriesId": 530,
+      "seriesName": "Loki (2004)",
+      "onSale": "2004-10-06T00:00:00+0000",
+      "mu": "2004-10-06T00:00:00+0000",
+      "digitalId": 3382,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5c9a50a4336b6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Rob Rodi",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thor & Loki: Blood Brothers"
+    },
+    {
+      "issueId": 33843,
+      "title": "Loki (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/33843/loki_2010_1",
+      "seriesId": 10830,
+      "seriesName": "Loki (2010 - 2011)",
+      "onSale": "2010-10-20T00:00:00+0000",
+      "mu": "2010-10-20T00:00:00+0000",
+      "digitalId": 16845,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/59fb4faf4c4fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michel Lacombe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sebastian Fiumara",
+          "role": "penciler"
+        },
+        {
+          "name": "Roberto Aguirre-Sacasa",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Trials of Loki"
+    },
+    {
+      "issueId": 33841,
+      "title": "Loki (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/33841/loki_2010_2",
+      "seriesId": 10830,
+      "seriesName": "Loki (2010 - 2011)",
+      "onSale": "2010-12-15T00:00:00+0000",
+      "mu": "2010-12-15T00:00:00+0000",
+      "digitalId": 18468,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/59fb4f71036fe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michel Lacombe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sebastian Fiumara",
+          "role": "penciler"
+        },
+        {
+          "name": "Travel Foreman",
+          "role": "penciler"
+        },
+        {
+          "name": "Roberto Aguirre-Sacasa",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Trials of Loki"
+    },
+    {
+      "issueId": 33848,
+      "title": "Loki (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/33848/loki_2010_3",
+      "seriesId": 10830,
+      "seriesName": "Loki (2010 - 2011)",
+      "onSale": "2011-02-16T00:00:00+0000",
+      "mu": "2011-02-16T00:00:00+0000",
+      "digitalId": 19242,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/59fb4f8fb5382",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michel Lacombe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sebastian Fiumara",
+          "role": "penciler"
+        },
+        {
+          "name": "Travel Foreman",
+          "role": "penciler"
+        },
+        {
+          "name": "Roberto Aguirre-Sacasa",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Trials of Loki"
+    },
+    {
+      "issueId": 33844,
+      "title": "Loki (2010) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/33844/loki_2010_4",
+      "seriesId": 10830,
+      "seriesName": "Loki (2010 - 2011)",
+      "onSale": "2011-03-16T00:00:00+0000",
+      "mu": "2011-03-16T00:00:00+0000",
+      "digitalId": 19303,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/59fb5003826a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michel Lacombe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Al Barrionuevo",
+          "role": "penciler"
+        },
+        {
+          "name": "Sebastian Fiumara",
+          "role": "penciler"
+        },
+        {
+          "name": "Travel Foreman",
+          "role": "penciler"
+        },
+        {
+          "name": "Roberto Aguirre-Sacasa",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Trials of Loki"
+    },
+    {
+      "issueId": 22484,
+      "title": "Thor (2007) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/22484/thor_2007_12",
+      "seriesId": 2473,
+      "seriesName": "Thor (2007 - 2011)",
+      "onSale": "2008-12-24T00:00:00+0000",
+      "mu": "2008-12-24T00:00:00+0000",
+      "digitalId": 11621,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/4d24f87b77073",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "J. Michael Straczynski",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Straczynski's Thor #12"
+    },
+    {
+      "issueId": 32926,
+      "title": "Siege: Loki (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/32926/siege_loki_2010_1",
+      "seriesId": 9753,
+      "seriesName": "Siege: Loki (2010)",
+      "onSale": "2010-04-14T00:00:00+0000",
+      "mu": "2011-01-13T00:00:00+0000",
+      "digitalId": 14316,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/517af069cce2a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jamie Mckelvie",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Siege: Loki"
+    },
+    {
+      "issueId": 39901,
+      "title": "Journey Into Mystery (2011) #622",
+      "number": "622",
+      "url": "https://www.marvel.com/comics/issue/39901/journey_into_mystery_2011_622",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2011-04-13T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 20480,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/5a83537da94a8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Journey Into Mystery: Fear Itself"
+    },
+    {
+      "issueId": 40887,
+      "title": "Journey Into Mystery (2011) #623",
+      "number": "623",
+      "url": "https://www.marvel.com/comics/issue/40887/journey_into_mystery_2011_623",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2011-05-11T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 20940,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/10/5a84478059481",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Journey Into Mystery: Fear Itself"
+    },
+    {
+      "issueId": 39878,
+      "title": "Journey Into Mystery (2011) #624",
+      "number": "624",
+      "url": "https://www.marvel.com/comics/issue/39878/journey_into_mystery_2011_624",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2011-06-08T00:00:00+0000",
+      "mu": "2011-06-08T00:00:00+0000",
+      "digitalId": 21455,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5a8451cc49c5b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Journey Into Mystery: Fear Itself"
+    },
+    {
+      "issueId": 41482,
+      "title": "Journey Into Mystery (2011) #625",
+      "number": "625",
+      "url": "https://www.marvel.com/comics/issue/41482/journey_into_mystery_2011_625",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2011-07-13T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 22631,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/5a8459a94ae86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Journey Into Mystery: Fear Itself"
+    },
+    {
+      "issueId": 41056,
+      "title": "Journey Into Mystery (2011) #626",
+      "number": "626",
+      "url": "https://www.marvel.com/comics/issue/41056/journey_into_mystery_2011_626",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2011-08-17T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 23436,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/5a8461ed5823f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Journey Into Mystery: Fear Itself"
+    },
+    {
+      "issueId": 40558,
+      "title": "Journey Into Mystery (2011) #645",
+      "number": "645",
+      "url": "https://www.marvel.com/comics/issue/40558/journey_into_mystery_2011_645",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2012-10-24T00:00:00+0000",
+      "mu": "2013-04-29T00:00:00+0000",
+      "digitalId": 27872,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/00/518956455414f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Journey Into Mystery final issue"
+    },
+    {
+      "issueId": 46824,
+      "title": "Young Avengers (2013) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/46824/young_avengers_2013_1",
+      "seriesId": 17647,
+      "seriesName": "Young Avengers (2013)",
+      "onSale": "2013-01-23T00:00:00+0000",
+      "mu": "2013-07-22T09:27:00+0000",
+      "digitalId": 28064,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/70/5b16c769d894f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Norton",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Young Avengers Vol. 2"
+    },
+    {
+      "issueId": 46829,
+      "title": "Young Avengers (2013) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/46829/young_avengers_2013_2",
+      "seriesId": 17647,
+      "seriesName": "Young Avengers (2013)",
+      "onSale": "2013-02-27T00:00:00+0000",
+      "mu": "2013-08-26T00:00:00+0000",
+      "digitalId": 28410,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/5b16d7ae057f8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jamie Mckelvie",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Young Avengers Vol. 2"
+    },
+    {
+      "issueId": 46832,
+      "title": "Young Avengers (2013) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/46832/young_avengers_2013_3",
+      "seriesId": 17647,
+      "seriesName": "Young Avengers (2013)",
+      "onSale": "2013-03-27T00:00:00+0000",
+      "mu": "2013-09-30T00:00:00+0000",
+      "digitalId": 28763,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/03/5b16f06244535",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jamie Mckelvie",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Young Avengers Vol. 2"
+    },
+    {
+      "issueId": 46834,
+      "title": "Young Avengers (2013) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/46834/young_avengers_2013_4",
+      "seriesId": 17647,
+      "seriesName": "Young Avengers (2013)",
+      "onSale": "2013-04-24T00:00:00+0000",
+      "mu": "2013-10-28T00:00:00+0000",
+      "digitalId": 29413,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/5b16f761d864e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jamie Mckelvie",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Young Avengers Vol. 2"
+    },
+    {
+      "issueId": 46836,
+      "title": "Young Avengers (2013) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/46836/young_avengers_2013_5",
+      "seriesId": 17647,
+      "seriesName": "Young Avengers (2013)",
+      "onSale": "2013-05-22T00:00:00+0000",
+      "mu": "2013-11-25T00:00:00+0000",
+      "digitalId": 29414,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5b17e517d1c07",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jamie Mckelvie",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Young Avengers Vol. 2"
+    },
+    {
+      "issueId": 46838,
+      "title": "Young Avengers (2013) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/46838/young_avengers_2013_6",
+      "seriesId": 17647,
+      "seriesName": "Young Avengers (2013)",
+      "onSale": "2013-06-26T00:00:00+0000",
+      "mu": "2013-12-30T00:00:00+0000",
+      "digitalId": 29415,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/589ddebd1cb14",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jamie Mckelvie",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kate Brown",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Young Avengers Vol. 2"
+    },
+    {
+      "issueId": 46839,
+      "title": "Young Avengers (2013) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/46839/young_avengers_2013_7",
+      "seriesId": 17647,
+      "seriesName": "Young Avengers (2013)",
+      "onSale": "2013-07-10T00:00:00+0000",
+      "mu": "2014-01-13T00:00:00+0000",
+      "digitalId": 30452,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/a0/51d1e5bc20184",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jamie Mckelvie",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Young Avengers Vol. 2"
+    },
+    {
+      "issueId": 46840,
+      "title": "Young Avengers (2013) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/46840/young_avengers_2013_8",
+      "seriesId": 17647,
+      "seriesName": "Young Avengers (2013)",
+      "onSale": "2013-07-24T00:00:00+0000",
+      "mu": "2014-01-27T00:00:00+0000",
+      "digitalId": 30680,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/51dae5a62566c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jamie Mckelvie",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Young Avengers Vol. 2"
+    },
+    {
+      "issueId": 46841,
+      "title": "Young Avengers (2013) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/46841/young_avengers_2013_9",
+      "seriesId": 17647,
+      "seriesName": "Young Avengers (2013)",
+      "onSale": "2013-08-28T00:00:00+0000",
+      "mu": "2014-02-03T00:00:00+0000",
+      "digitalId": 31348,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/5213bbc450f9a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jamie Mckelvie",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Young Avengers Vol. 2"
+    },
+    {
+      "issueId": 46842,
+      "title": "Young Avengers (2013) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/46842/young_avengers_2013_10",
+      "seriesId": 17647,
+      "seriesName": "Young Avengers (2013)",
+      "onSale": "2013-09-25T00:00:00+0000",
+      "mu": "2014-03-24T00:00:00+0000",
+      "digitalId": 31598,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/c0/5238763299221",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jamie Mckelvie",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Young Avengers Vol. 2"
+    },
+    {
+      "issueId": 46843,
+      "title": "Young Avengers (2013) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/46843/young_avengers_2013_11",
+      "seriesId": 17647,
+      "seriesName": "Young Avengers (2013)",
+      "onSale": "2013-10-23T00:00:00+0000",
+      "mu": "2014-04-28T00:00:00+0000",
+      "digitalId": 31753,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/5260099f3f550",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kris Anka",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jamie Mckelvie",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Young Avengers Vol. 2"
+    },
+    {
+      "issueId": 46844,
+      "title": "Young Avengers (2013) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/46844/young_avengers_2013_12",
+      "seriesId": 17647,
+      "seriesName": "Young Avengers (2013)",
+      "onSale": "2013-11-20T00:00:00+0000",
+      "mu": "2014-05-19T00:00:00+0000",
+      "digitalId": 32293,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/528149c2cef7c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Norton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jamie Mckelvie",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Young Avengers Vol. 2"
+    },
+    {
+      "issueId": 46845,
+      "title": "Young Avengers (2013) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/46845/young_avengers_2013_13",
+      "seriesId": 17647,
+      "seriesName": "Young Avengers (2013)",
+      "onSale": "2013-12-04T00:00:00+0000",
+      "mu": "2014-07-07T00:00:00+0000",
+      "digitalId": 32292,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/529e53e17331d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jamie Mckelvie",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Young Avengers Vol. 2"
+    },
+    {
+      "issueId": 47720,
+      "title": "Young Avengers (2013) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/47720/young_avengers_2013_14",
+      "seriesId": 17647,
+      "seriesName": "Young Avengers (2013)",
+      "onSale": "2013-12-18T00:00:00+0000",
+      "mu": "2014-06-23T00:00:00+0000",
+      "digitalId": 32723,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/10/52a7889c7afcd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jamie Mckelvie",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Young Avengers Vol. 2"
+    },
+    {
+      "issueId": 47721,
+      "title": "Young Avengers (2013) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/47721/young_avengers_2013_15",
+      "seriesId": 17647,
+      "seriesName": "Young Avengers (2013)",
+      "onSale": "2014-01-08T00:00:00+0000",
+      "mu": "2014-07-09T00:00:00+0000",
+      "digitalId": 32886,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/589dde7f21dbd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jamie Mckelvie",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Young Avengers Vol. 2"
+    },
+    {
+      "issueId": 48514,
+      "title": "Loki: Agent of Asgard (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/48514/loki_agent_of_asgard_2014_1",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2014-02-05T00:00:00+0000",
+      "mu": "2014-08-04T00:00:00+0000",
+      "digitalId": 32973,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/52e6bb43c1144",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jenny Frison",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Loki: Agent of Asgard"
+    },
+    {
+      "issueId": 48515,
+      "title": "Loki: Agent of Asgard (2014) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/48515/loki_agent_of_asgard_2014_2",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2014-03-05T00:00:00+0000",
+      "mu": "2014-09-01T00:00:00+0000",
+      "digitalId": 33331,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/530e492b2d0dd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jenny Frison",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Loki: Agent of Asgard"
+    },
+    {
+      "issueId": 48516,
+      "title": "Loki: Agent of Asgard (2014) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/48516/loki_agent_of_asgard_2014_3",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2014-04-02T00:00:00+0000",
+      "mu": "2014-10-06T00:00:00+0000",
+      "digitalId": 33484,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/533457070c6e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jenny Frison",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Loki: Agent of Asgard"
+    },
+    {
+      "issueId": 48517,
+      "title": "Loki: Agent of Asgard (2014) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/48517/loki_agent_of_asgard_2014_4",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2014-05-07T00:00:00+0000",
+      "mu": "2014-11-03T00:00:00+0000",
+      "digitalId": 33768,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/535ff9303bd1e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jenny Frison",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Loki: Agent of Asgard"
+    },
+    {
+      "issueId": 48518,
+      "title": "Loki: Agent of Asgard (2014) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/48518/loki_agent_of_asgard_2014_5",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2014-06-04T00:00:00+0000",
+      "mu": "2014-12-01T00:00:00+0000",
+      "digitalId": 34034,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/5388a6485c5b7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jenny Frison",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Loki: Agent of Asgard"
+    },
+    {
+      "issueId": 48519,
+      "title": "Loki: Agent of Asgard (2014) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/48519/loki_agent_of_asgard_2014_6",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2014-09-24T00:00:00+0000",
+      "mu": "2015-03-30T00:00:00+0000",
+      "digitalId": 34798,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/54173810e414c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Garbett",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Loki: Agent of Asgard"
+    },
+    {
+      "issueId": 50715,
+      "title": "Loki: Agent of Asgard (2014) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/50715/loki_agent_of_asgard_2014_7",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2014-10-15T00:00:00+0000",
+      "mu": "2015-04-13T00:00:00+0000",
+      "digitalId": 34878,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/60/54342455458c1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Garbett",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Loki: Agent of Asgard"
+    },
+    {
+      "issueId": 51078,
+      "title": "Loki: Agent of Asgard (2014) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/51078/loki_agent_of_asgard_2014_8",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2014-11-19T00:00:00+0000",
+      "mu": "2015-05-18T00:00:00+0000",
+      "digitalId": 35450,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/03/5464f135f0154",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Garbett",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Loki: Agent of Asgard"
+    },
+    {
+      "issueId": 51170,
+      "title": "Loki: Agent of Asgard (2014) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/51170/loki_agent_of_asgard_2014_9",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2014-12-24T00:00:00+0000",
+      "mu": "2015-06-29T00:00:00+0000",
+      "digitalId": 35869,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/54982cb083551",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "Loki: Agent of Asgard"
+    },
+    {
+      "issueId": 52044,
+      "title": "Loki: Agent of Asgard (2014) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/52044/loki_agent_of_asgard_2014_10",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2015-01-21T00:00:00+0000",
+      "mu": "2015-07-20T00:00:00+0000",
+      "digitalId": 36373,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/54b56778519cc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Garbett",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Loki: Agent of Asgard"
+    },
+    {
+      "issueId": 52045,
+      "title": "Loki: Agent of Asgard (2014) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/52045/loki_agent_of_asgard_2014_11",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2015-02-18T00:00:00+0000",
+      "mu": "2015-08-24T00:00:00+0000",
+      "digitalId": 36727,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/54d8f4928e24d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Garbett",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Loki: Agent of Asgard"
+    },
+    {
+      "issueId": 52046,
+      "title": "Loki: Agent of Asgard (2014) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/52046/loki_agent_of_asgard_2014_12",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2015-03-18T00:00:00+0000",
+      "mu": "2015-09-21T00:00:00+0000",
+      "digitalId": 36950,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/55019fb1d4a66",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Garbett",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Loki: Agent of Asgard"
+    },
+    {
+      "issueId": 52047,
+      "title": "Loki: Agent of Asgard (2014) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/52047/loki_agent_of_asgard_2014_13",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2015-04-15T00:00:00+0000",
+      "mu": "2015-10-12T00:00:00+0000",
+      "digitalId": 37665,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/03/5526db7254191",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Garbett",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Loki: Agent of Asgard"
+    },
+    {
+      "issueId": 52048,
+      "title": "Loki: Agent of Asgard (2014) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/52048/loki_agent_of_asgard_2014_14",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2015-05-20T00:00:00+0000",
+      "mu": "2015-11-23T00:00:00+0000",
+      "digitalId": 38427,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/5554f17e53bf8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Garbett",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Loki: Agent of Asgard"
+    },
+    {
+      "issueId": 52049,
+      "title": "Loki: Agent of Asgard (2014) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/52049/loki_agent_of_asgard_2014_15",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2015-06-24T00:00:00+0000",
+      "mu": "2015-12-21T00:00:00+0000",
+      "digitalId": 39072,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/50/5580692c36768",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Garbett",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Loki: Agent of Asgard"
+    },
+    {
+      "issueId": 52050,
+      "title": "Loki: Agent of Asgard (2014) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/52050/loki_agent_of_asgard_2014_16",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2015-07-22T00:00:00+0000",
+      "mu": "2016-01-18T00:00:00+0000",
+      "digitalId": 39395,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/55abdd1370742",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Garbett",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Loki: Agent of Asgard"
+    },
+    {
+      "issueId": 52051,
+      "title": "Loki: Agent of Asgard (2014) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/52051/loki_agent_of_asgard_2014_17",
+      "seriesId": 18340,
+      "seriesName": "Loki: Agent of Asgard (2014 - 2015)",
+      "onSale": "2015-08-19T00:00:00+0000",
+      "mu": "2016-02-22T00:00:00+0000",
+      "digitalId": 39736,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/55d1ef3a330b8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Loki: Agent of Asgard"
+    }
+  ]
+}

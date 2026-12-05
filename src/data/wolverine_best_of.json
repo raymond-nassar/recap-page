@@ -1,0 +1,2508 @@
+{
+  "id": "wolverine-best-of",
+  "name": "The Best of Wolverine",
+  "description": "Follow Logan from the Weapon X experiment that laced his bones with metal to a fight for his life in the jungle, then watch Laura Kinney make her own way as X-23. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+  "source": "https://www.comicbookherald.com/best-wolverine-comics/",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-05T03:51:31.990Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 67,
+  "collections": 9,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 14150,
+      "title": "Wolverine (1988) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/14150/wolverine_1988_31",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1990-09-30T00:00:00+0000",
+      "mu": "1990-09-30T00:00:00+0000",
+      "digitalId": 46140,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5bae437a40ec9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14151,
+      "title": "Wolverine (1988) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/14151/wolverine_1988_32",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1990-10-01T00:00:00+0000",
+      "mu": "1990-10-01T00:00:00+0000",
+      "digitalId": 46141,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/5bae4253ade77",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14152,
+      "title": "Wolverine (1988) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/14152/wolverine_1988_33",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1990-11-01T00:00:00+0000",
+      "mu": "1990-11-01T00:00:00+0000",
+      "digitalId": 46142,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/5bae42b19441b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14153,
+      "title": "Wolverine (1988) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/14153/wolverine_1988_34",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1990-12-01T00:00:00+0000",
+      "mu": "1990-12-01T00:00:00+0000",
+      "digitalId": 46143,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/5bae4019407ce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14154,
+      "title": "Wolverine (1988) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/14154/wolverine_1988_35",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1991-01-01T00:00:00+0000",
+      "mu": "1991-01-01T00:00:00+0000",
+      "digitalId": 46144,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/5bae3ffa89044",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14155,
+      "title": "Wolverine (1988) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/14155/wolverine_1988_36",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1991-02-01T00:00:00+0000",
+      "mu": "1991-02-01T00:00:00+0000",
+      "digitalId": 46145,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5bae3e44029f8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14156,
+      "title": "Wolverine (1988) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/14156/wolverine_1988_37",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1991-03-01T00:00:00+0000",
+      "mu": "1991-03-01T00:00:00+0000",
+      "digitalId": 46139,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/5bae3e2d0339e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14157,
+      "title": "Wolverine (1988) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/14157/wolverine_1988_38",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1991-04-01T00:00:00+0000",
+      "mu": "1991-04-01T00:00:00+0000",
+      "digitalId": 46146,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5bae3f4c97900",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14158,
+      "title": "Wolverine (1988) #39",
+      "number": "39",
+      "url": "https://www.marvel.com/comics/issue/14158/wolverine_1988_39",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1991-05-01T00:00:00+0000",
+      "mu": "1991-05-01T00:00:00+0000",
+      "digitalId": 46147,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/d0/5bae42c1cfb6d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14160,
+      "title": "Wolverine (1988) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/14160/wolverine_1988_40",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1991-06-01T00:00:00+0000",
+      "mu": "1991-06-01T00:00:00+0000",
+      "digitalId": 46148,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/b0/5bae3f8b0db3a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14161,
+      "title": "Wolverine (1988) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/14161/wolverine_1988_41",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1991-07-07T00:00:00+0000",
+      "mu": "1991-07-07T00:00:00+0000",
+      "digitalId": 7651,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/5846fccde7a0d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mignola",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14162,
+      "title": "Wolverine (1988) #42",
+      "number": "42",
+      "url": "https://www.marvel.com/comics/issue/14162/wolverine_1988_42",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1991-07-25T00:00:00+0000",
+      "mu": "1991-07-25T00:00:00+0000",
+      "digitalId": 46149,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/00/5bae3fac83cfa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14163,
+      "title": "Wolverine (1988) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/14163/wolverine_1988_43",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1991-08-07T00:00:00+0000",
+      "mu": "1991-08-07T00:00:00+0000",
+      "digitalId": 46150,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/5bae43bf78e59",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14165,
+      "title": "Wolverine (1988) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/14165/wolverine_1988_45",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1991-09-07T00:00:00+0000",
+      "mu": "1991-09-07T00:00:00+0000",
+      "digitalId": 46152,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5bae4317d1849",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14166,
+      "title": "Wolverine (1988) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/14166/wolverine_1988_46",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1991-09-25T00:00:00+0000",
+      "mu": "1991-09-25T00:00:00+0000",
+      "digitalId": 46153,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/e0/5bae408155621",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14167,
+      "title": "Wolverine (1988) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/14167/wolverine_1988_47",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1991-10-01T00:00:00+0000",
+      "mu": "1991-10-01T00:00:00+0000",
+      "digitalId": 44240,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/5bb7a2b63d2cc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Donald Hudson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jerry Decaire",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14168,
+      "title": "Wolverine (1988) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/14168/wolverine_1988_48",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1991-11-01T00:00:00+0000",
+      "mu": "1991-11-01T00:00:00+0000",
+      "digitalId": 7657,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/4bb79c07a10c8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14169,
+      "title": "Wolverine (1988) #49",
+      "number": "49",
+      "url": "https://www.marvel.com/comics/issue/14169/wolverine_1988_49",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1991-12-01T00:00:00+0000",
+      "mu": "1991-12-01T00:00:00+0000",
+      "digitalId": 7659,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/4bb79c0252648",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Hilary Barta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14171,
+      "title": "Wolverine (1988) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/14171/wolverine_1988_50",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1992-01-01T00:00:00+0000",
+      "mu": "1992-01-01T00:00:00+0000",
+      "digitalId": 7661,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/4bb79a8a6dbd4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Hilary Barta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14172,
+      "title": "Wolverine (1988) #51",
+      "number": "51",
+      "url": "https://www.marvel.com/comics/issue/14172/wolverine_1988_51",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1992-02-01T00:00:00+0000",
+      "mu": "1992-02-01T00:00:00+0000",
+      "digitalId": 44241,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/59a481c76882b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14173,
+      "title": "Wolverine (1988) #52",
+      "number": "52",
+      "url": "https://www.marvel.com/comics/issue/14173/wolverine_1988_52",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1992-03-01T00:00:00+0000",
+      "mu": "1992-03-01T00:00:00+0000",
+      "digitalId": 44242,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/59a48274e37bf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14174,
+      "title": "Wolverine (1988) #53",
+      "number": "53",
+      "url": "https://www.marvel.com/comics/issue/14174/wolverine_1988_53",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1992-04-01T00:00:00+0000",
+      "mu": "1992-04-01T00:00:00+0000",
+      "digitalId": 44243,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/59a482f93cc2e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Hilary Barta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14176,
+      "title": "Wolverine (1988) #55",
+      "number": "55",
+      "url": "https://www.marvel.com/comics/issue/14176/wolverine_1988_55",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1992-06-01T00:00:00+0000",
+      "mu": "1992-06-01T00:00:00+0000",
+      "digitalId": 44244,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/59a4839aad0c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14177,
+      "title": "Wolverine (1988) #56",
+      "number": "56",
+      "url": "https://www.marvel.com/comics/issue/14177/wolverine_1988_56",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1992-07-01T00:00:00+0000",
+      "mu": "1992-07-01T00:00:00+0000",
+      "digitalId": 44245,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/59a484351122f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 14178,
+      "title": "Wolverine (1988) #57",
+      "number": "57",
+      "url": "https://www.marvel.com/comics/issue/14178/wolverine_1988_57",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1992-07-01T00:00:00+0000",
+      "mu": "1992-07-01T00:00:00+0000",
+      "digitalId": 44246,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/59a484b9d3a2d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Larry Hama and Marc Silvestri run"
+    },
+    {
+      "issueId": 36471,
+      "title": "Wolverine (2010) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/36471/wolverine_2010_15",
+      "seriesId": 9962,
+      "seriesName": "Wolverine (2010 - 2012)",
+      "onSale": "2011-09-07T00:00:00+0000",
+      "mu": "2012-12-07T00:00:00+0000",
+      "digitalId": 23799,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/589a2e9667f31",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jae Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "June Chung",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Wolverine (2010) #15-16"
+    },
+    {
+      "issueId": 36467,
+      "title": "Wolverine (2010) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/36467/wolverine_2010_16",
+      "seriesId": 9962,
+      "seriesName": "Wolverine (2010 - 2012)",
+      "onSale": "2011-09-28T00:00:00+0000",
+      "mu": "2012-12-10T00:00:00+0000",
+      "digitalId": 24044,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/4e80840d17894",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jae Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "June Chung",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Wolverine (2010) #15-16"
+    },
+    {
+      "issueId": 65025,
+      "title": "WOLVERINE: THE JUNGLE ADVENTURE 1 (1990) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/65025/wolverine_the_jungle_adventure_1_1990_1",
+      "seriesId": 44672,
+      "seriesName": "WOLVERINE: THE JUNGLE ADVENTURE 1 (1990 - Present)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "1990-01-01T00:00:00+0000",
+      "digitalId": 46187,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/5a21b7e7ee89f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Wiacek",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mignola",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Jungle Adventure"
+    },
+    {
+      "issueId": 60515,
+      "title": "All-New Wolverine (2015) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/60515/all-new_wolverine_2015_25",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2017-10-11T00:00:00+0000",
+      "mu": "2018-04-16T00:00:00+0000",
+      "digitalId": 45980,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/80/59d53d8d6d6d9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Orphans of X"
+    },
+    {
+      "issueId": 60516,
+      "title": "All-New Wolverine (2015) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/60516/all-new_wolverine_2015_26",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2017-10-25T00:00:00+0000",
+      "mu": "2018-04-30T00:00:00+0000",
+      "digitalId": 45981,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/59e7b28f0ab61",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Orphans of X"
+    },
+    {
+      "issueId": 60517,
+      "title": "All-New Wolverine (2015) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/60517/all-new_wolverine_2015_27",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2017-11-22T00:00:00+0000",
+      "mu": "2018-05-28T00:00:00+0000",
+      "digitalId": 46326,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5a0c690d868f0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Orphans of X"
+    },
+    {
+      "issueId": 65258,
+      "title": "All-New Wolverine (2015) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/65258/all-new_wolverine_2015_28",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2017-12-13T00:00:00+0000",
+      "mu": "2018-06-18T00:00:00+0000",
+      "digitalId": 46749,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/5a2842619c94c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Elizabeth Torque",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Orphans of X"
+    },
+    {
+      "issueId": 65892,
+      "title": "All-New Wolverine (2015) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/65892/all-new_wolverine_2015_29",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2018-01-17T00:00:00+0000",
+      "mu": "2018-07-23T00:00:00+0000",
+      "digitalId": 47091,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/70/5a5667fd776fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Elizabeth Torque",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Orphans of X"
+    },
+    {
+      "issueId": 65893,
+      "title": "All-New Wolverine (2015) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/65893/all-new_wolverine_2015_30",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2018-01-31T00:00:00+0000",
+      "mu": "2018-08-06T00:00:00+0000",
+      "digitalId": 47092,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/5a68ec32794ce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Mora",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Orphans of X"
+    },
+    {
+      "issueId": 70155,
+      "title": "X-23 (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/70155/x-23_2018_1",
+      "seriesId": 25602,
+      "seriesName": "X-23 (2018 - 2019)",
+      "onSale": "2018-07-11T00:00:00+0000",
+      "mu": "2019-01-14T00:00:00+0000",
+      "digitalId": 48581,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5b3fea4a2727e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Choi",
+          "role": "penciler"
+        },
+        {
+          "name": "Mariko Tamaki",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-23 (2018) #1-12"
+    },
+    {
+      "issueId": 70158,
+      "title": "X-23 (2018) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/70158/x-23_2018_2",
+      "seriesId": 25602,
+      "seriesName": "X-23 (2018 - 2019)",
+      "onSale": "2018-07-25T00:00:00+0000",
+      "mu": "2019-01-28T00:00:00+0000",
+      "digitalId": 48582,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5b50b7cd279c4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Choi",
+          "role": "penciler"
+        },
+        {
+          "name": "Mariko Tamaki",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-23 (2018) #1-12"
+    },
+    {
+      "issueId": 70159,
+      "title": "X-23 (2018) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/70159/x-23_2018_3",
+      "seriesId": 25602,
+      "seriesName": "X-23 (2018 - 2019)",
+      "onSale": "2018-08-29T00:00:00+0000",
+      "mu": "2019-03-04T00:00:00+0000",
+      "digitalId": 48926,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5b7ed4c413b19",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Choi",
+          "role": "penciler"
+        },
+        {
+          "name": "Mariko Tamaki",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-23 (2018) #1-12"
+    },
+    {
+      "issueId": 70160,
+      "title": "X-23 (2018) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/70160/x-23_2018_4",
+      "seriesId": 25602,
+      "seriesName": "X-23 (2018 - 2019)",
+      "onSale": "2018-09-12T00:00:00+0000",
+      "mu": "2019-03-18T00:00:00+0000",
+      "digitalId": 49160,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/5b90141f31f04",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Choi",
+          "role": "penciler"
+        },
+        {
+          "name": "Mariko Tamaki",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-23 (2018) #1-12"
+    },
+    {
+      "issueId": 70161,
+      "title": "X-23 (2018) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/70161/x-23_2018_5",
+      "seriesId": 25602,
+      "seriesName": "X-23 (2018 - 2019)",
+      "onSale": "2018-10-10T00:00:00+0000",
+      "mu": "2019-04-15T00:00:00+0000",
+      "digitalId": 49506,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/5bb52ff950ef1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marcio Fiorito",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Choi",
+          "role": "penciler"
+        },
+        {
+          "name": "Mariko Tamaki",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-23 (2018) #1-12"
+    },
+    {
+      "issueId": 70162,
+      "title": "X-23 (2018) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/70162/x-23_2018_6",
+      "seriesId": 25602,
+      "seriesName": "X-23 (2018 - 2019)",
+      "onSale": "2018-11-07T00:00:00+0000",
+      "mu": "2019-05-13T00:00:00+0000",
+      "digitalId": 49745,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/5bdb681444bae",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Georges Duarte",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ashley Witter",
+          "role": "penciler"
+        },
+        {
+          "name": "Mariko Tamaki",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-23 (2018) #1-12"
+    },
+    {
+      "issueId": 74080,
+      "title": "X-23 (2018) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/74080/x-23_2018_7",
+      "seriesId": 25602,
+      "seriesName": "X-23 (2018 - 2019)",
+      "onSale": "2018-12-12T00:00:00+0000",
+      "mu": "2019-06-17T00:00:00+0000",
+      "digitalId": 50063,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/e0/5c083b3636a14",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ashley Witter",
+          "role": "penciler"
+        },
+        {
+          "name": "Diego Olortegui",
+          "role": "penciler"
+        },
+        {
+          "name": "Mariko Tamaki",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-23 (2018) #1-12"
+    },
+    {
+      "issueId": 74081,
+      "title": "X-23 (2018) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/74081/x-23_2018_8",
+      "seriesId": 25602,
+      "seriesName": "X-23 (2018 - 2019)",
+      "onSale": "2019-01-09T00:00:00+0000",
+      "mu": "2019-07-15T00:00:00+0000",
+      "digitalId": 50388,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/5c2f6b0e9dcce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ashley Witter",
+          "role": "penciler"
+        },
+        {
+          "name": "Diego Olortegui",
+          "role": "penciler"
+        },
+        {
+          "name": "Mariko Tamaki",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-23 (2018) #1-12"
+    },
+    {
+      "issueId": 74082,
+      "title": "X-23 (2018) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/74082/x-23_2018_9",
+      "seriesId": 25602,
+      "seriesName": "X-23 (2018 - 2019)",
+      "onSale": "2019-02-06T00:00:00+0000",
+      "mu": "2019-08-12T00:00:00+0000",
+      "digitalId": 50625,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/5c523c9e44555",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ashley Witter",
+          "role": "penciler"
+        },
+        {
+          "name": "Diego Olortegui",
+          "role": "penciler"
+        },
+        {
+          "name": "Mariko Tamaki",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-23 (2018) #1-12"
+    },
+    {
+      "issueId": 74083,
+      "title": "X-23 (2018) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/74083/x-23_2018_10",
+      "seriesId": 25602,
+      "seriesName": "X-23 (2018 - 2019)",
+      "onSale": "2019-03-13T00:00:00+0000",
+      "mu": "2019-09-16T00:00:00+0000",
+      "digitalId": 50935,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/5c802b4edb1c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ashley Witter",
+          "role": "penciler"
+        },
+        {
+          "name": "Diego Olortegui",
+          "role": "penciler"
+        },
+        {
+          "name": "Mariko Tamaki",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-23 (2018) #1-12"
+    },
+    {
+      "issueId": 74084,
+      "title": "X-23 (2018) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/74084/x-23_2018_11",
+      "seriesId": 25602,
+      "seriesName": "X-23 (2018 - 2019)",
+      "onSale": "2019-04-10T00:00:00+0000",
+      "mu": "2019-10-14T00:00:00+0000",
+      "digitalId": 51137,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/30/5ca3bb3dc1007",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ashley Witter",
+          "role": "penciler"
+        },
+        {
+          "name": "Diego Olortegui",
+          "role": "penciler"
+        },
+        {
+          "name": "Mariko Tamaki",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-23 (2018) #1-12"
+    },
+    {
+      "issueId": 74085,
+      "title": "X-23 (2018) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/74085/x-23_2018_12",
+      "seriesId": 25602,
+      "seriesName": "X-23 (2018 - 2019)",
+      "onSale": "2019-05-29T00:00:00+0000",
+      "mu": "2019-12-02T00:00:00+0000",
+      "digitalId": 51410,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/5ce402beb193e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ashley Witter",
+          "role": "penciler"
+        },
+        {
+          "name": "Diego Olortegui",
+          "role": "penciler"
+        },
+        {
+          "name": "Mariko Tamaki",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-23 (2018) #1-12"
+    },
+    {
+      "issueId": 30225,
+      "title": "Wolverine (2010) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/30225/wolverine_2010_10",
+      "seriesId": 9962,
+      "seriesName": "Wolverine (2010 - 2012)",
+      "onSale": "2011-06-08T00:00:00+0000",
+      "mu": "2012-02-01T00:00:00+0000",
+      "digitalId": 21452,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/589a29ecb6e09",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jae Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Renato Guedes",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Wolverine's Revenge"
+    },
+    {
+      "issueId": 30226,
+      "title": "Wolverine (2010) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/30226/wolverine_2010_11",
+      "seriesId": 9962,
+      "seriesName": "Wolverine (2010 - 2012)",
+      "onSale": "2011-06-22T00:00:00+0000",
+      "mu": "2012-12-03T00:00:00+0000",
+      "digitalId": 21841,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/589a2ab645f2f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jae Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Renato Guedes",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Wolverine's Revenge"
+    },
+    {
+      "issueId": 14215,
+      "title": "Wolverine (1988) #90",
+      "number": "90",
+      "url": "https://www.marvel.com/comics/issue/14215/wolverine_1988_90",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1995-02-10T00:00:00+0000",
+      "mu": "2008-04-28T00:00:00+0000",
+      "digitalId": 1241,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/0/04/589a3cfdd2de9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Hildebrandt",
+          "role": "penciler"
+        },
+        {
+          "name": "Tim Hildebrandt",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Wolverine #90"
+    },
+    {
+      "issueId": 17619,
+      "title": "Wolverine Origins (2006) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/17619/wolverine_origins_2006_21",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2008-01-16T00:00:00+0000",
+      "mu": "2008-01-16T00:00:00+0000",
+      "digitalId": 10324,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/58419d7c98a30",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Dillon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Wolverine vs. Deadpool"
+    },
+    {
+      "issueId": 20664,
+      "title": "Wolverine Origins (2006) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/20664/wolverine_origins_2006_22",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2008-02-20T00:00:00+0000",
+      "mu": "2008-02-20T00:00:00+0000",
+      "digitalId": 11801,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/58419e66a3f92",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Dillon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Wolverine vs. Deadpool"
+    },
+    {
+      "issueId": 20859,
+      "title": "Wolverine Origins (2006) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/20859/wolverine_origins_2006_23",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2008-03-19T00:00:00+0000",
+      "mu": "2008-03-19T00:00:00+0000",
+      "digitalId": 11802,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/10/58419f349f621",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Dillon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Wolverine vs. Deadpool"
+    },
+    {
+      "issueId": 20994,
+      "title": "Wolverine Origins (2006) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/20994/wolverine_origins_2006_24",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2008-04-16T00:00:00+0000",
+      "mu": "2008-04-16T00:00:00+0000",
+      "digitalId": 11803,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/58419ffa25da5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Dillon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Wolverine vs. Deadpool"
+    },
+    {
+      "issueId": 21206,
+      "title": "Wolverine Origins (2006) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/21206/wolverine_origins_2006_25",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2008-05-21T00:00:00+0000",
+      "mu": "2008-05-21T00:00:00+0000",
+      "digitalId": 11804,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5841a0e96e5d4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Steve Dillon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Wolverine vs. Deadpool"
+    },
+    {
+      "issueId": 10155,
+      "title": "Marvel Comics Presents (1988) #72",
+      "number": "72",
+      "url": "https://www.marvel.com/comics/issue/10155/marvel_comics_presents_1988_72",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-03-15T00:00:00+0000",
+      "mu": "1991-03-15T00:00:00+0000",
+      "digitalId": 3039,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/a0/66c64d8f69e7c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Ivy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Dwayne Turner",
+          "role": "penciler"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Gulacy",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        },
+        {
+          "name": "Gerard Jones",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Weapon X"
+    },
+    {
+      "issueId": 10156,
+      "title": "Marvel Comics Presents (1988) #73",
+      "number": "73",
+      "url": "https://www.marvel.com/comics/issue/10156/marvel_comics_presents_1988_73",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-03-30T00:00:00+0000",
+      "mu": "1991-03-30T00:00:00+0000",
+      "digitalId": 6378,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/90/66c64d8f6e88b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dave Cockrum",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Mooney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Gulacy",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerard Jones",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Weapon X"
+    },
+    {
+      "issueId": 10157,
+      "title": "Marvel Comics Presents (1988) #74",
+      "number": "74",
+      "url": "https://www.marvel.com/comics/issue/10157/marvel_comics_presents_1988_74",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-04-05T00:00:00+0000",
+      "mu": "1991-04-05T00:00:00+0000",
+      "digitalId": 6379,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/66c64d8f67d42",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Adkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Randy Emberlin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Staton",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Gulacy",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Mcdaniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerard Jones",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Weapon X"
+    },
+    {
+      "issueId": 10158,
+      "title": "Marvel Comics Presents (1988) #75",
+      "number": "75",
+      "url": "https://www.marvel.com/comics/issue/10158/marvel_comics_presents_1988_75",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-04-30T00:00:00+0000",
+      "mu": "1991-04-30T00:00:00+0000",
+      "digitalId": 6380,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/b0/66c64d8f68386",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Ivy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Dave Cockrum",
+          "role": "penciler"
+        },
+        {
+          "name": "Gavin Curtis",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Gulacy",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerard Jones",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Weapon X"
+    },
+    {
+      "issueId": 10159,
+      "title": "Marvel Comics Presents (1988) #76",
+      "number": "76",
+      "url": "https://www.marvel.com/comics/issue/10159/marvel_comics_presents_1988_76",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-05-15T00:00:00+0000",
+      "mu": "1991-05-15T00:00:00+0000",
+      "digitalId": 6381,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/a0/66c64d8f71598",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dave Cockrum",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Gulacy",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerard Jones",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Campanella",
+          "role": "writer"
+        },
+        {
+          "name": "Simon Furman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Weapon X"
+    },
+    {
+      "issueId": 10160,
+      "title": "Marvel Comics Presents (1988) #77",
+      "number": "77",
+      "url": "https://www.marvel.com/comics/issue/10160/marvel_comics_presents_1988_77",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-06-05T00:00:00+0000",
+      "mu": "1991-06-05T00:00:00+0000",
+      "digitalId": 6382,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/66c64db2041ec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Nichols",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rob Campanella",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Grant Miehm",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Gulacy",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Lyle",
+          "role": "penciler"
+        },
+        {
+          "name": "Doug Murray",
+          "role": "writer"
+        },
+        {
+          "name": "Gerard Jones",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Weapon X"
+    },
+    {
+      "issueId": 10161,
+      "title": "Marvel Comics Presents (1988) #78",
+      "number": "78",
+      "url": "https://www.marvel.com/comics/issue/10161/marvel_comics_presents_1988_78",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-06-30T00:00:00+0000",
+      "mu": "1991-06-30T00:00:00+0000",
+      "digitalId": 6383,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/66c64db2bd75f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Lyle",
+          "role": "penciler"
+        },
+        {
+          "name": "Doug Murray",
+          "role": "writer"
+        },
+        {
+          "name": "Dwight Jon Zimmerman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Weapon X"
+    },
+    {
+      "issueId": 10162,
+      "title": "Marvel Comics Presents (1988) #79",
+      "number": "79",
+      "url": "https://www.marvel.com/comics/issue/10162/marvel_comics_presents_1988_79",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-07-05T00:00:00+0000",
+      "mu": "1991-07-05T00:00:00+0000",
+      "digitalId": 6384,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/66c64db2d5e5f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Geiger",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Lyle",
+          "role": "penciler"
+        },
+        {
+          "name": "Doug Murray",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Campanella",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Weapon X"
+    },
+    {
+      "issueId": 10164,
+      "title": "Marvel Comics Presents (1988) #80",
+      "number": "80",
+      "url": "https://www.marvel.com/comics/issue/10164/marvel_comics_presents_1988_80",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-07-30T00:00:00+0000",
+      "mu": "1991-07-30T00:00:00+0000",
+      "digitalId": 6386,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/66c64db33cfab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rosas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Ditko",
+          "role": "penciler"
+        },
+        {
+          "name": "Danny Fingeroth",
+          "role": "writer"
+        },
+        {
+          "name": "Jo Duffy",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Weapon X"
+    },
+    {
+      "issueId": 10165,
+      "title": "Marvel Comics Presents (1988) #81",
+      "number": "81",
+      "url": "https://www.marvel.com/comics/issue/10165/marvel_comics_presents_1988_81",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-08-01T00:00:00+0000",
+      "mu": "1991-08-01T00:00:00+0000",
+      "digitalId": 6387,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/66c64db45a3d9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Hilary Barta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "James Fry",
+          "role": "penciler"
+        },
+        {
+          "name": "Marshall Rogers",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Ditko",
+          "role": "penciler"
+        },
+        {
+          "name": "Dana Moreshead",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Weapon X"
+    },
+    {
+      "issueId": 10166,
+      "title": "Marvel Comics Presents (1988) #82",
+      "number": "82",
+      "url": "https://www.marvel.com/comics/issue/10166/marvel_comics_presents_1988_82",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-08-15T00:00:00+0000",
+      "mu": "1991-08-15T00:00:00+0000",
+      "digitalId": 6388,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/66c64db4e6ca2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Brad Vancata",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jose Marzan Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dwayne Turner",
+          "role": "penciler"
+        },
+        {
+          "name": "Sal Velluto",
+          "role": "penciler"
+        },
+        {
+          "name": "Marcus Mclaurin",
+          "role": "writer"
+        },
+        {
+          "name": "Marie Javins",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Weapon X"
+    },
+    {
+      "issueId": 10167,
+      "title": "Marvel Comics Presents (1988) #83",
+      "number": "83",
+      "url": "https://www.marvel.com/comics/issue/10167/marvel_comics_presents_1988_83",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-08-30T00:00:00+0000",
+      "mu": "1991-08-30T00:00:00+0000",
+      "digitalId": 6389,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/66c64dd9b913a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Donald Hudson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Erik Larsen",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jose Marzan Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dwayne Turner",
+          "role": "penciler"
+        },
+        {
+          "name": "John Stanisci",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Ditko",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        },
+        {
+          "name": "Marcus Mclaurin",
+          "role": "writer"
+        },
+        {
+          "name": "Marie Javins",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Weapon X"
+    },
+    {
+      "issueId": 10168,
+      "title": "Marvel Comics Presents (1988) #84",
+      "number": "84",
+      "url": "https://www.marvel.com/comics/issue/10168/marvel_comics_presents_1988_84",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-09-05T00:00:00+0000",
+      "mu": "1991-09-05T00:00:00+0000",
+      "digitalId": 6390,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/66c64ddb28b06",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jose Marzan Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dwayne Turner",
+          "role": "penciler"
+        },
+        {
+          "name": "Marcus Mclaurin",
+          "role": "writer"
+        },
+        {
+          "name": "Marie Javins",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Weapon X"
+    }
+  ]
+}

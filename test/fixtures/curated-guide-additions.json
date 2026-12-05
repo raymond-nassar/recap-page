@@ -192,243 +192,453 @@
     },
     {
       "id": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
-      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "insertionAnchor": {
+        "beforeId": "blood-hunt"
+      },
       "rowCount": 319
     },
     {
       "id": "the-55-best-marvel-comics-of-the-1980s",
-      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "insertionAnchor": {
+        "beforeId": "blood-hunt"
+      },
       "rowCount": 188
     },
     {
       "id": "the-best-marvel-cosmic-stories-of-all-time",
-      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "insertionAnchor": {
+        "beforeId": "blood-hunt"
+      },
       "rowCount": 74
     },
     {
       "id": "avengers-standoff",
-      "insertionAnchor": { "beforeId": "apocalypse-wars" },
+      "insertionAnchor": {
+        "beforeId": "apocalypse-wars"
+      },
       "rowCount": 26,
       "emptyRecordCount": 3,
       "surface": "modern-timeline"
     },
     {
       "id": "civil-war-ii",
-      "insertionAnchor": { "beforeId": "clone-conspiracy" },
+      "insertionAnchor": {
+        "beforeId": "clone-conspiracy"
+      },
       "rowCount": 154,
       "emptyRecordCount": 11,
       "surface": "modern-timeline"
     },
     {
       "id": "secret-empire-event",
-      "insertionAnchor": { "beforeId": "venomverse" },
+      "insertionAnchor": {
+        "beforeId": "venomverse"
+      },
       "rowCount": 85,
       "emptyRecordCount": 19,
       "surface": "modern-timeline"
     },
     {
       "id": "road-to-secret-empire",
-      "insertionAnchor": { "beforeId": "secret-empire-event" },
+      "insertionAnchor": {
+        "beforeId": "secret-empire-event"
+      },
       "rowCount": 79,
       "emptyRecordCount": 8,
       "surface": "modern-timeline"
     },
     {
       "id": "krakoa-house-of-x-powers-of-x",
-      "insertionAnchor": { "beforeId": "absolute-carnage" },
+      "insertionAnchor": {
+        "beforeId": "absolute-carnage"
+      },
       "rowCount": 12
     },
     {
       "id": "krakoa-dawn-of-x",
-      "insertionAnchor": { "beforeId": "absolute-carnage" },
+      "insertionAnchor": {
+        "beforeId": "absolute-carnage"
+      },
       "rowCount": 91
     },
     {
       "id": "krakoa-reign-of-x",
-      "insertionAnchor": { "beforeId": "absolute-carnage" },
+      "insertionAnchor": {
+        "beforeId": "absolute-carnage"
+      },
       "rowCount": 136
     },
     {
       "id": "krakoa-destiny-of-x",
-      "insertionAnchor": { "beforeId": "absolute-carnage" },
+      "insertionAnchor": {
+        "beforeId": "absolute-carnage"
+      },
       "rowCount": 167
     },
     {
       "id": "krakoa-fall-of-x",
-      "insertionAnchor": { "beforeId": "absolute-carnage" },
+      "insertionAnchor": {
+        "beforeId": "absolute-carnage"
+      },
       "rowCount": 131
     },
     {
       "id": "acts-of-vengeance",
-      "insertionAnchor": { "beforeId": "days-of-future-present" },
+      "insertionAnchor": {
+        "beforeId": "days-of-future-present"
+      },
       "rowCount": 68
     },
     {
       "id": "avengers-disassembled-tie-ins",
-      "insertionAnchor": { "beforeId": "civil-war-avengers" },
+      "insertionAnchor": {
+        "beforeId": "civil-war-avengers"
+      },
       "rowCount": 34,
       "surface": "modern-timeline"
     },
     {
       "id": "siege-tie-ins",
-      "insertionAnchor": { "beforeId": "doomwar" },
+      "insertionAnchor": {
+        "beforeId": "doomwar"
+      },
       "rowCount": 38,
       "surface": "modern-timeline"
     },
     {
       "id": "dark-reign-before-siege",
-      "insertionAnchor": { "beforeId": "siege-tie-ins" },
+      "insertionAnchor": {
+        "beforeId": "siege-tie-ins"
+      },
       "rowCount": 78,
       "surface": "modern-timeline"
     },
     {
       "id": "the-maker-reading-order",
-      "insertionAnchor": { "beforeId": "ultimate-spider-man-reading-order" },
+      "insertionAnchor": {
+        "beforeId": "ultimate-spider-man-reading-order"
+      },
       "rowCount": 112
     },
     {
       "id": "fantastic-four-hickman",
-      "insertionAnchor": { "beforeId": "siege-dark-reign-prelude" },
+      "insertionAnchor": {
+        "beforeId": "siege-dark-reign-prelude"
+      },
       "rowCount": 54,
       "surface": "modern-timeline"
     },
     {
       "id": "captain-marvel-in-pursuit-of-flight",
-      "insertionAnchor": { "beforeId": "x-termination" },
+      "insertionAnchor": {
+        "beforeId": "x-termination"
+      },
       "rowCount": 6,
       "surface": "modern-timeline"
     },
     {
       "id": "immortal-hulk",
-      "insertionAnchor": { "beforeId": "age-of-x-man" },
+      "insertionAnchor": {
+        "beforeId": "age-of-x-man"
+      },
       "rowCount": 50,
       "surface": "modern-timeline"
     },
     {
       "id": "miles-morales-straight-out-of-brooklyn",
-      "insertionAnchor": { "beforeId": "age-of-x-man" },
+      "insertionAnchor": {
+        "beforeId": "age-of-x-man"
+      },
       "rowCount": 6,
       "surface": "modern-timeline"
     },
     {
       "id": "captain-marvel-re-entry",
-      "insertionAnchor": { "beforeId": "iron-man-2020" },
+      "insertionAnchor": {
+        "beforeId": "iron-man-2020"
+      },
       "rowCount": 5,
       "surface": "modern-timeline"
     },
     {
       "id": "fantastic-four-whatever-happened",
-      "insertionAnchor": { "beforeId": "the-death-of-ms-marvel" },
+      "insertionAnchor": {
+        "beforeId": "the-death-of-ms-marvel"
+      },
       "rowCount": 6,
       "surface": "modern-timeline"
     },
     {
       "id": "black-panther-reign-at-dusk",
-      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "insertionAnchor": {
+        "beforeId": "fall-house-x-rise-powers-x"
+      },
       "rowCount": 10,
       "surface": "modern-timeline"
     },
     {
       "id": "captain-america-stand",
-      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "insertionAnchor": {
+        "beforeId": "fall-house-x-rise-powers-x"
+      },
       "rowCount": 6,
       "surface": "modern-timeline"
     },
     {
       "id": "immortal-thor-all-weather",
-      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "insertionAnchor": {
+        "beforeId": "fall-house-x-rise-powers-x"
+      },
       "rowCount": 5,
       "surface": "modern-timeline"
     },
     {
       "id": "incredible-hulk-age-of-monsters",
-      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "insertionAnchor": {
+        "beforeId": "fall-house-x-rise-powers-x"
+      },
       "rowCount": 6,
       "surface": "modern-timeline"
     },
     {
       "id": "scarlet-witch-last-door",
-      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "insertionAnchor": {
+        "beforeId": "fall-house-x-rise-powers-x"
+      },
       "rowCount": 5,
       "surface": "modern-timeline"
     },
     {
       "id": "doctor-strange-life",
-      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "insertionAnchor": {
+        "beforeId": "fall-house-x-rise-powers-x"
+      },
       "rowCount": 5,
       "surface": "modern-timeline"
     },
     {
       "id": "daredevil-hell-breaks-loose",
-      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "insertionAnchor": {
+        "beforeId": "fall-house-x-rise-powers-x"
+      },
       "rowCount": 5,
       "surface": "modern-timeline"
     },
     {
       "id": "ms-marvel-new-mutant",
-      "insertionAnchor": { "beforeId": "fall-house-x-rise-powers-x" },
+      "insertionAnchor": {
+        "beforeId": "fall-house-x-rise-powers-x"
+      },
       "rowCount": 4,
       "surface": "modern-timeline"
     },
     {
       "id": "sabretooth-war",
-      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "insertionAnchor": {
+        "beforeId": "captain-america-2025-our-secret-wars"
+      },
       "rowCount": 10,
       "surface": "modern-timeline"
     },
     {
       "id": "the-8-deaths-of-spider-man",
-      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "insertionAnchor": {
+        "beforeId": "captain-america-2025-our-secret-wars"
+      },
       "rowCount": 12,
       "surface": "modern-timeline"
     },
     {
       "id": "deadpool-blood-bond",
-      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "insertionAnchor": {
+        "beforeId": "captain-america-2025-our-secret-wars"
+      },
       "rowCount": 5,
       "surface": "modern-timeline"
     },
     {
       "id": "iron-man-stark-roxxon-war",
-      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "insertionAnchor": {
+        "beforeId": "captain-america-2025-our-secret-wars"
+      },
       "rowCount": 5,
       "surface": "modern-timeline"
     },
     {
       "id": "moon-knight-fist-of-khonshu",
-      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "insertionAnchor": {
+        "beforeId": "captain-america-2025-our-secret-wars"
+      },
       "rowCount": 5,
       "surface": "modern-timeline"
     },
     {
       "id": "storm-earths-mightiest",
-      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "insertionAnchor": {
+        "beforeId": "captain-america-2025-our-secret-wars"
+      },
       "rowCount": 5,
       "surface": "modern-timeline"
     },
     {
       "id": "spider-gwen-ghost-spider",
-      "insertionAnchor": { "beforeId": "captain-america-2025-our-secret-wars" },
+      "insertionAnchor": {
+        "beforeId": "captain-america-2025-our-secret-wars"
+      },
       "rowCount": 5,
       "surface": "modern-timeline"
     },
     {
       "id": "x-manhunt",
-      "insertionAnchor": { "beforeId": "captain-america-2025-dooms-shadow" },
+      "insertionAnchor": {
+        "beforeId": "captain-america-2025-dooms-shadow"
+      },
       "rowCount": 7,
       "surface": "modern-timeline"
     },
     {
       "id": "imperial",
-      "insertionAnchor": { "beforeId": "captain-america-2025-dooms-shadow" },
+      "insertionAnchor": {
+        "beforeId": "captain-america-2025-dooms-shadow"
+      },
       "rowCount": 9,
       "surface": "modern-timeline"
     },
     {
       "id": "x-men-age-of-revelation",
-      "insertionAnchor": { "beforeId": "captain-america-2025-dooms-shadow" },
+      "insertionAnchor": {
+        "beforeId": "captain-america-2025-dooms-shadow"
+      },
       "rowCount": 20,
       "surface": "modern-timeline"
+    },
+    {
+      "id": "x-men-red-2022",
+      "insertionAnchor": { "beforeId": "judgment-day" },
+      "rowCount": 18,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "fantastic-four-by-ryan-north",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 33,
+      "surface": "creators"
+    },
+    {
+      "id": "ultimate-spider-man-2024",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 24,
+      "surface": "creators"
+    },
+    {
+      "id": "the-ultimates-by-deniz-camp",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 24,
+      "surface": "creators"
+    },
+    {
+      "id": "doom-2024",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 1,
+      "surface": "creators"
+    },
+    {
+      "id": "aliens-vs-avengers",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 4,
+      "surface": "creators"
+    },
+    {
+      "id": "blade-best-of",
+      "insertionAnchor": {
+        "beforeId": "scarlet-witch-best-of"
+      },
+      "rowCount": 16
+    },
+    {
+      "id": "carnage-best-of",
+      "insertionAnchor": {
+        "beforeId": "scarlet-witch-best-of"
+      },
+      "rowCount": 55,
+      "emptyRecordCount": 1
+    },
+    {
+      "id": "daredevil-best-of",
+      "insertionAnchor": {
+        "beforeId": "scarlet-witch-best-of"
+      },
+      "rowCount": 110
+    },
+    {
+      "id": "ghost-rider-best-of",
+      "insertionAnchor": {
+        "beforeId": "scarlet-witch-best-of"
+      },
+      "rowCount": 88
+    },
+    {
+      "id": "hawkeye-best-of",
+      "insertionAnchor": {
+        "beforeId": "scarlet-witch-best-of"
+      },
+      "rowCount": 35
+    },
+    {
+      "id": "hulk-best-of",
+      "insertionAnchor": {
+        "beforeId": "scarlet-witch-best-of"
+      },
+      "rowCount": 85
+    },
+    {
+      "id": "kang-best-of",
+      "insertionAnchor": {
+        "beforeId": "scarlet-witch-best-of"
+      },
+      "rowCount": 57
+    },
+    {
+      "id": "loki-best-of",
+      "insertionAnchor": {
+        "beforeId": "scarlet-witch-best-of"
+      },
+      "rowCount": 53
+    },
+    {
+      "id": "magneto-best-of",
+      "insertionAnchor": {
+        "beforeId": "scarlet-witch-best-of"
+      },
+      "rowCount": 29
+    },
+    {
+      "id": "moon-knight-best-of",
+      "insertionAnchor": {
+        "beforeId": "scarlet-witch-best-of"
+      },
+      "rowCount": 28
+    },
+    {
+      "id": "sinister-six-best-of",
+      "insertionAnchor": {
+        "beforeId": "scarlet-witch-best-of"
+      },
+      "rowCount": 30
+    },
+    {
+      "id": "venom-best-of",
+      "insertionAnchor": {
+        "beforeId": "scarlet-witch-best-of"
+      },
+      "rowCount": 41
+    },
+    {
+      "id": "wolverine-best-of",
+      "insertionAnchor": {
+        "beforeId": "scarlet-witch-best-of"
+      },
+      "rowCount": 67
     }
   ]
 }

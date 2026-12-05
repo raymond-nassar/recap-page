@@ -4819,5 +4819,502 @@
     "sourceContentSha256": "2ecec5d22636d8df48cd602c74ba9ffff83a69b267d9a40c564ce64ccee97e5a",
     "sourceBoundaryStatus": "exact-page-snapshot",
     "metadataHorizonStatus": "approved"
+  },
+  {
+    "position": 134,
+    "id": "the-best-5-modern-blade-comics",
+    "title": "The Best 5 Modern Blade Comics!",
+    "url": "https://www.comicbookherald.com/the-best-5-modern-blade-comics/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 55202 on 2026-12-04. Preserves all 16 source positions as exact comics. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [
+      "civil-war-to-secret-invasion",
+      "x-men-curse-of-the-mutants"
+    ],
+    "catalogIds": [
+      "blade-best-of"
+    ],
+    "deliveryStatus": "shipped",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Best 5 Modern Blade Comics!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "83baf85c38af980e4926a710b07107492c0ab1aea4b6da4859f597d6c85652d3",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved",
+    "relationshipStatus": "reviewed"
+  },
+  {
+    "position": 135,
+    "id": "the-best-carnage-comics-of-all-time",
+    "title": "The Best Carnage Comics of All Time!",
+    "url": "https://www.comicbookherald.com/the-best-carnage-comics-of-all-time/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 54809 on 2026-12-04. Preserves all 55 source positions as exact comics: 54 with provider records and position 52, Spider-Man Unlimited (1993) #2, identified through the Marvel Comics app while its missing provider details are tracked in issue #1757. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [
+      "absolute-carnage",
+      "amazing-spider-man-reading-order-modern-marvel-era",
+      "dan-slott-reading-list",
+      "doctor-octopus-otto-octavius-reading-order",
+      "miles-morales-spider-man-reading-order",
+      "the-maker-reading-order",
+      "venom-reading-order"
+    ],
+    "catalogIds": [
+      "carnage-best-of"
+    ],
+    "deliveryStatus": "shipped",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Best Carnage Comics of All Time!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "1ec88e122f03de2d6cba5e18e8cb7c67c2cff0533173fc3ff1f88559b7d86307",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved",
+    "relationshipStatus": "reviewed"
+  },
+  {
+    "position": 136,
+    "id": "the-greatest-daredevil-stories-of-all-time",
+    "title": "The Greatest Daredevil Stories of All Time!",
+    "url": "https://www.comicbookherald.com/the-greatest-daredevil-stories-of-all-time/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 50781 on 2026-12-04. Preserves all 110 source positions as exact comics. Position 64, Daredevil (1964) #220, takes its identity from owner-supplied evidence recorded in issue #1756. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [
+      "black-widow-reading-order",
+      "chip-zdarsky-reading-list",
+      "daredevil-reading-order",
+      "fantastic-four-reading-order",
+      "inferno",
+      "iron-fist-reading-order",
+      "marvel-knights-to-planet-x",
+      "mcu-prep-daredevil-born-again",
+      "mephisto-reading-order",
+      "namor-sub-mariner-reading-order",
+      "punisher-reading-order",
+      "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
+      "the-55-best-marvel-comics-of-the-1980s",
+      "venom-reading-order"
+    ],
+    "catalogIds": [
+      "daredevil-best-of"
+    ],
+    "deliveryStatus": "shipped",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Greatest Daredevil Stories of All Time!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "a1099ec2895ee18444700be3c82482f29ec2325b8c6190c33a1e83b4311a6191",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved",
+    "relationshipStatus": "reviewed"
+  },
+  {
+    "position": 137,
+    "id": "the-best-ghost-rider-comics",
+    "title": "The Best Ghost Rider Comics!",
+    "url": "https://www.comicbookherald.com/the-best-ghost-rider-comics/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 51994 on 2026-12-04. Preserves all 88 source positions as exact comics. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [
+      "civil-war-to-secret-invasion",
+      "doctor-strange-reading-order",
+      "mephisto-reading-order",
+      "rise-of-the-midnight-sons",
+      "venom-reading-order",
+      "world-war-hulk"
+    ],
+    "catalogIds": [
+      "ghost-rider-best-of"
+    ],
+    "deliveryStatus": "shipped",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Best Ghost Rider Comics!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "0c117cadf3e42fad6e892e1b9de537e2c09b7542074ef3c53fd31843200b525c",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved",
+    "relationshipStatus": "reviewed"
+  },
+  {
+    "position": 138,
+    "id": "best-5-hawkeye-marvel-comics-graphic-novels",
+    "title": "Best 5 Hawkeye (Marvel) Comics & Graphic Novels!",
+    "url": "https://www.comicbookherald.com/best-5-hawkeye-marvel-comics-graphic-novels/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 55769 on 2026-12-04. Preserves all 35 source positions as exact comics. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [
+      "black-widow-reading-order",
+      "captain-marvel-ms-marvel-reading-order",
+      "essential-avengers",
+      "guardians-of-the-galaxy-reading-order",
+      "hawkeye-reading-order",
+      "iron-man-reading-order",
+      "white-tiger-ava-ayala",
+      "winter-soldier-bucky-barnes-reading-order"
+    ],
+    "catalogIds": [
+      "hawkeye-best-of"
+    ],
+    "deliveryStatus": "shipped",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "Best 5 Hawkeye (Marvel) Comics & Graphic Novels!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "e31839e0d615d03f2f6307462655b06f2f95a1f42f98b024609bb65a1b0aee98",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved",
+    "relationshipStatus": "reviewed"
+  },
+  {
+    "position": 139,
+    "id": "all-smash-no-pass-the-best-hulk-comics-of-all-time",
+    "title": "All Smash, No Pass: The Best Hulk Comics Of All Time!",
+    "url": "https://www.comicbookherald.com/all-smash-no-pass-the-best-hulk-comics-of-all-time/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 56542 on 2026-12-04. Preserves all 85 source positions as exact comics. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [
+      "abomination-reading-order",
+      "al-ewing-reading-list",
+      "civil-war-to-secret-invasion",
+      "immortal-hulk",
+      "inhumans-reading-order",
+      "mcu-prep-the-incredible-hulk-2008",
+      "mcu-prep-thor-ragnarok-2017",
+      "planet-hulk",
+      "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide",
+      "question-of-the-week-do-you-have-a-hulk-reading-order",
+      "silver-surfer-reading-order",
+      "the-best-marvel-cosmic-stories-of-all-time",
+      "world-war-hulk"
+    ],
+    "catalogIds": [
+      "hulk-best-of"
+    ],
+    "deliveryStatus": "shipped",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "All Smash, No Pass: The Best Hulk Comics Of All Time!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "8b6b68e6d801531017d79b1f9f10f70c7d8dc8e29dc49af4f560e8c094cad55e",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved",
+    "relationshipStatus": "reviewed"
+  },
+  {
+    "position": 140,
+    "id": "the-best-kang-the-conqueror-comics-of-all-time",
+    "title": "The Best Kang the Conqueror Comics of All Time!",
+    "url": "https://www.comicbookherald.com/the-best-kang-the-conqueror-comics-of-all-time/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 56482 on 2026-12-04. Preserves 58 source positions: 57 exact comics and position 58, three animated episodes rather than comics, recorded as an excluded source row. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [
+      "agatha-harkness-reading-order",
+      "ant-man-reading-order",
+      "captain-marvel-ms-marvel-reading-order",
+      "doctor-strange-reading-order",
+      "essential-avengers",
+      "falcon-sam-wilson-captain-america-reading-order",
+      "hawkeye-reading-order",
+      "loki-reading-order",
+      "mcu-prep-visionquest",
+      "namor-sub-mariner-reading-order",
+      "thanos-reading-order",
+      "thanos-war",
+      "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
+      "the-defenders-reading-order",
+      "the-vision-reading-order",
+      "wandavision",
+      "winter-soldier-bucky-barnes-reading-order",
+      "young-avengers-reading-order"
+    ],
+    "catalogIds": [
+      "kang-best-of"
+    ],
+    "deliveryStatus": "shipped",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Best Kang the Conqueror Comics of All Time!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "104986fa54f4570b244cb856d5e458ab26f23789aaa61e766103936abb0c55b5",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved",
+    "relationshipStatus": "reviewed"
+  },
+  {
+    "position": 141,
+    "id": "the-best-loki-comics",
+    "title": "The Best Loki Comics!",
+    "url": "https://www.comicbookherald.com/the-best-loki-comics/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 52411 on 2026-12-04. Preserves all 53 source positions as exact comics. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [
+      "al-ewing-reading-list",
+      "axis",
+      "civil-war-to-secret-invasion",
+      "dark-reign-before-siege",
+      "hawkeye-reading-order",
+      "loki-reading-order",
+      "mcu-prep-thor-2011",
+      "mephisto-reading-order",
+      "secret-wars-2015-event-tie-ins",
+      "siege-dark-reign-prelude",
+      "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
+      "the-55-best-marvel-comics-of-the-1980s",
+      "thor-best-of",
+      "white-tiger-ava-ayala",
+      "young-avengers-reading-order"
+    ],
+    "catalogIds": [
+      "loki-best-of"
+    ],
+    "deliveryStatus": "shipped",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Best Loki Comics!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "08f74517576dd043bd1ee6e618df59b75571bf459b50fd308d25922322f268e8",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved",
+    "relationshipStatus": "reviewed"
+  },
+  {
+    "position": 142,
+    "id": "the-best-magneto-stories-of-all-time",
+    "title": "The Best Magneto Stories Of All Time!",
+    "url": "https://www.comicbookherald.com/the-best-magneto-stories-of-all-time/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 49689 on 2026-12-04. Preserves all 29 source positions as exact comics. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [
+      "acts-of-vengeance",
+      "captain-marvel-ms-marvel-reading-order",
+      "emma-frost-reading-order",
+      "hickman-x-men",
+      "hope-summers-reading-order",
+      "krakoa-house-of-x-powers-of-x",
+      "magneto-reading-order",
+      "namor-sub-mariner-reading-order",
+      "the-55-best-marvel-comics-of-the-1980s",
+      "wandavision",
+      "xmen-claremont-era"
+    ],
+    "catalogIds": [
+      "magneto-best-of"
+    ],
+    "deliveryStatus": "shipped",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Best Magneto Stories Of All Time!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "3897b5bd73c02b4b8e0ef1d0886e110153f41c738ed1425f45d14314dbaf86a4",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved",
+    "relationshipStatus": "reviewed"
+  },
+  {
+    "position": 143,
+    "id": "the-best-moon-knight-comics-of-all-time",
+    "title": "The Best Moon Knight Comics Of All Time!",
+    "url": "https://www.comicbookherald.com/the-best-moon-knight-comics-of-all-time/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 49918 on 2026-12-04. Preserves 29 source positions: 28 exact comics and position 25, Moon Knight (2016) #10, which repeats entry 5 and is shown once. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [
+      "iron-fist-reading-order",
+      "mcu-prep-moon-knight",
+      "moon-knight-reading-order",
+      "the-55-best-marvel-comics-of-the-1980s"
+    ],
+    "catalogIds": [
+      "moon-knight-best-of"
+    ],
+    "deliveryStatus": "shipped",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Best Moon Knight Comics Of All Time!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "4951d7c0083ba4b34e34250028ec97d618d6c047b04e48011695f7b7c9bfc347",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved",
+    "relationshipStatus": "reviewed"
+  },
+  {
+    "position": 144,
+    "id": "spider-man-history-6-significant-sinister-six-squads",
+    "title": "Spider-Man History: 6 Significant Sinister Six Squads!",
+    "url": "https://www.comicbookherald.com/spider-man-history-6-significant-sinister-six-squads/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 58144 on 2026-12-04. Preserves all 30 source positions as exact comics. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [
+      "amazing-spider-man-reading-order-modern-marvel-era",
+      "dan-slott-reading-list",
+      "doctor-octopus-otto-octavius-reading-order",
+      "spider-man-best-of",
+      "ultimate-spider-man-reading-order",
+      "venom-reading-order"
+    ],
+    "catalogIds": [
+      "sinister-six-best-of"
+    ],
+    "deliveryStatus": "shipped",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "Spider-Man History: 6 Significant Sinister Six Squads!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "7624ca76fd56224ac7dba834f0e380f9abab3c824e2025be652af2fdf65018e1",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved",
+    "relationshipStatus": "reviewed"
+  },
+  {
+    "position": 145,
+    "id": "the-best-venom-comics",
+    "title": "The Best Venom Comics!",
+    "url": "https://www.comicbookherald.com/the-best-venom-comics/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 51632 on 2026-12-04. Preserves all 41 source positions as exact comics. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [
+      "absolute-carnage",
+      "amazing-spider-man-reading-order-modern-marvel-era",
+      "doctor-octopus-otto-octavius-reading-order",
+      "donny-cates-marvel-universe-reading-order-2017",
+      "miles-morales-best-of",
+      "miles-morales-spider-man-reading-order",
+      "the-55-best-marvel-comics-of-the-1980s",
+      "the-maker-reading-order",
+      "venom-reading-order",
+      "war-of-the-realms"
+    ],
+    "catalogIds": [
+      "venom-best-of"
+    ],
+    "deliveryStatus": "shipped",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The Best Venom Comics!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "8faef6242ada05ac784d5d5c99044ecea572f2c947db8f5f2ee13963e4da0b6d",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved",
+    "relationshipStatus": "reviewed"
+  },
+  {
+    "position": 146,
+    "id": "best-wolverine-comics",
+    "title": "The 10 Best Wolverine Comics!",
+    "url": "https://www.comicbookherald.com/best-wolverine-comics/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested standalone best-of page, read as Comic Book Herald post 58100 on 2026-12-04. Preserves 71 source positions: 67 exact comics and four explicit metadata gaps at positions 26 to 29, Havok and Wolverine: Meltdown #1 to #4, tracked in issue #1755. sourceContentSha256 hashes the normalized full post text, not HTML.",
+    "sourceRetrievedAt": "2026-12-04",
+    "overlapIds": [
+      "civil-war-to-secret-invasion",
+      "emma-frost-reading-order",
+      "mcu-prep-deadpool-and-wolverine",
+      "nick-fury-reading-order",
+      "wolverine-reading-order",
+      "x-23-reading-order"
+    ],
+    "catalogIds": [
+      "wolverine-best-of"
+    ],
+    "deliveryStatus": "shipped",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "The 10 Best Wolverine Comics!"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "81608a9a0a6d1481f361c3d39f6405e3b2bd086cee6fd9e1e965d3f73e256c89",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved",
+    "relationshipStatus": "reviewed"
   }
 ]

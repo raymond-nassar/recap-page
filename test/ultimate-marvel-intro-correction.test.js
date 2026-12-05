@@ -4,7 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
 import { validateMappingDigest, validateFrozenPacket } from '../scripts/lib/cbh-inventory.mjs';
-import { creatorNameLayer } from '../scripts/lib/description-revisions.mjs';
+import { currentDescriptionLayers } from '../scripts/lib/description-revisions.mjs';
 import { beforeUltimateIntroIssueIds, beforeUltimateIntroPayload } from './helpers/ultimate-marvel-intro-history.mjs';
 
 const json = (file) => JSON.parse(readFileSync(new URL(`../${file}`, import.meta.url), 'utf8'));
@@ -45,9 +45,9 @@ test('the checklist, packet, mapping and catalog include all 122 source position
   for (const [file, field] of [['src/data/curated-lists.json', 'expect'], ['src/data/catalog.json', 'count']]) {
     const entry = json(file).lists.find(({ id }) => id === correction.id);
     assert.equal(entry[field], 122);
-    assert.equal(creatorNameLayer.undoEntry(entry).description, correction.afterDescription);
+    assert.equal(currentDescriptionLayers.undoEntry(entry).description, correction.afterDescription);
   }
-  assert.equal(creatorNameLayer.undoEntry(payload).description, correction.afterDescription);
+  assert.equal(currentDescriptionLayers.undoEntry(payload).description, correction.afterDescription);
   assert.doesNotMatch(payload.description, /omits an entry/);
 });
 

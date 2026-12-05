@@ -1919,8 +1919,8 @@
     "fp": "c8320ca66b9a1b3f",
     "head": "static func marvelComicsAppAddress(for url: URL) -> URL? {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:1025-1140|0": {
-    "anchor": "scripts/vendor-orders.mjs:1025-1140",
+  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:1034-1149|0": {
+    "anchor": "scripts/vendor-orders.mjs:1034-1149",
     "fp": "a396866c132e4c25",
     "head": "// Lists we did not rebuild still have to appear in the catalog, so their entries are derived"
   },
@@ -1964,8 +1964,8 @@
     "fp": "2e19500d63dda59d",
     "head": "this.store.update((s) => upsertIssue(s, { ...full, hydrated: true }));"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/lib/model.js:826-828|0": {
-    "anchor": "src/js/lib/model.js:826-828",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/lib/model.js:830-832|0": {
+    "anchor": "src/js/lib/model.js:830-832",
     "fp": "d3c89ab1f16d81ee",
     "head": "export function toggleRead(state, issueId) {"
   },
@@ -2224,8 +2224,8 @@
     "fp": "0c6537943c08c527",
     "head": "<script type=\"module\" src=\"./dev-faults.js\"></script>"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|the-three-entry-points|src/index.html:1777|0": {
-    "anchor": "src/index.html:1777",
+  "docs/ARCHITECTURE_REFERENCE.md|the-three-entry-points|src/index.html:1780|0": {
+    "anchor": "src/index.html:1780",
     "fp": "9f74c3a9fa356fa2",
     "head": "<script type=\"module\" src=\"./js/app.js\"></script>"
   },
@@ -5929,8 +5929,8 @@
     "fp": "40c251c4ae5eb17d",
     "head": "async function assertRegisteredLaterPeer(id, later, { contracts, json, candidateIds, currentCandidat"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|integrate-serially-against-fresh-evidence|scripts/vendor-orders.mjs:784-805|0": {
-    "anchor": "scripts/vendor-orders.mjs:784-805",
+  "docs/BATCH_READING_LIST_DELIVERY.md|integrate-serially-against-fresh-evidence|scripts/vendor-orders.mjs:787-808|0": {
+    "anchor": "scripts/vendor-orders.mjs:787-808",
     "fp": "a134aada39ad4af0",
     "head": "if (metadataCacheDir && (catalogOnly || only.size === 0)) {"
   },
@@ -5994,20 +5994,30 @@
     "fp": "ceccab946c09b48f",
     "head": "function ownerIdentityParts(identity) {"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:452-461|0": {
-    "anchor": "scripts/vendor-orders.mjs:452-461",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:455-464|0": {
+    "anchor": "scripts/vendor-orders.mjs:455-464",
     "fp": "77fdbd63627b9e30",
     "head": "export function providerIssueIdsFor(entries) {"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:480-525|0": {
-    "anchor": "scripts/vendor-orders.mjs:480-525",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:483-528|0": {
+    "anchor": "scripts/vendor-orders.mjs:483-528",
     "fp": "18d898560df689e1",
     "head": "const ownerConfirmed = entry.identityEvidenceKind === 'owner-confirmed-identity';"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:919-927|0": {
-    "anchor": "scripts/vendor-orders.mjs:919-927",
-    "fp": "5367a3cc2922eee9",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:925-935|0": {
+    "anchor": "scripts/vendor-orders.mjs:925-935",
+    "fp": "a2878ae97b017539",
     "head": "const issueItems = entries.map((e) => {"
+  },
+  "docs/DATA_PROVENANCE.md|owner-selected-critic-s-picks-additions|scripts/lib/owner-transcribed-details.mjs:83-103|0": {
+    "anchor": "scripts/lib/owner-transcribed-details.mjs:83-103",
+    "fp": "5fab7c189727dc6e",
+    "head": "export function transcribedDetailsFor(details, orderId, entries, refused) {"
+  },
+  "docs/DATA_PROVENANCE.md|owner-selected-critic-s-picks-additions|scripts/vendor-orders.mjs:904-908|0": {
+    "anchor": "scripts/vendor-orders.mjs:904-908",
+    "fp": "6158960fe8e2eda2",
+    "head": "const transcribedDetails = await loadOwnerTranscribedDetails(join(SCRIPT_DATA_DIR, 'owner-transcribe"
   },
   "docs/DATA_PROVENANCE.md|owner-selected-shang-chi-compilation|scripts/data/mcu-prep-source-ledgers/mcu-prep-shang-chi-and-the-legend-of-the-ten-rings.json:578-583|0": {
     "anchor": "scripts/data/mcu-prep-source-ledgers/mcu-prep-shang-chi-and-the-legend-of-the-ten-rings.json:578-583",
@@ -6029,13 +6039,13 @@
     "fp": "ff9ba71742d8b8c0",
     "head": "\"chapterCount\": 78,"
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:21667-21804|0": {
-    "anchor": "src/data/catalog.json:21667-21804",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:22597-22734|0": {
+    "anchor": "src/data/catalog.json:22597-22734",
     "fp": "83cf4c463ae12fcd",
     "head": "\"paths\": ["
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:13044-13095|0": {
-    "anchor": "src/data/curated-lists.json:13044-13095",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:13620-13671|0": {
+    "anchor": "src/data/curated-lists.json:13620-13671",
     "fp": "e9d6db0efa235099",
     "head": "\"paths\": ["
   },
@@ -6054,8 +6064,8 @@
     "fp": "4facbee243e08cfd",
     "head": "description: synopsisFallback(issue, getSynopsis(issue.issueId), noSynopsisMarker),"
   },
-  "docs/DATA_PROVENANCE.md|what-the-first-hand-s-own-terms-said|src/index.html:1445-1449|0": {
-    "anchor": "src/index.html:1445-1449",
+  "docs/DATA_PROVENANCE.md|what-the-first-hand-s-own-terms-said|src/index.html:1447-1451|0": {
+    "anchor": "src/index.html:1447-1451",
     "fp": "fcca1b9ce2478dad",
     "head": "Comic, series, and creator metadata comes from the community"
   },
@@ -6104,8 +6114,8 @@
     "fp": "a6ceb97902e6f2c0",
     "head": "Two limits worth stating rather than discovering later. Every `required: true` in these forms is"
   },
-  "docs/PUBLICATION_RUNBOOK.md|settings-that-only-become-available-on-the-day|SECURITY.md:128-130|0": {
-    "anchor": "SECURITY.md:128-130",
+  "docs/PUBLICATION_RUNBOOK.md|settings-that-only-become-available-on-the-day|SECURITY.md:130-132|0": {
+    "anchor": "SECURITY.md:130-132",
     "fp": "2abc83ccc79cd632",
     "head": "- Dependabot alerts and security updates are enabled. Secret scanning and push protection were"
   },
@@ -6139,8 +6149,8 @@
     "fp": "61fe35744ce7a858",
     "head": "// The publication gate. This repository was published on 2026-08-16, and several of the things that"
   },
-  "docs/PUBLICATION_RUNBOOK.md|the-prose-that-stops-being-true#security-md-128-130|SECURITY.md:128-130|0": {
-    "anchor": "SECURITY.md:128-130",
+  "docs/PUBLICATION_RUNBOOK.md|the-prose-that-stops-being-true#security-md-130-132|SECURITY.md:130-132|0": {
+    "anchor": "SECURITY.md:130-132",
     "fp": "2abc83ccc79cd632",
     "head": "- Dependabot alerts and security updates are enabled. Secret scanning and push protection were"
   },
@@ -6364,8 +6374,8 @@
     "fp": "2318f8472fc086b9",
     "head": "<fieldset class=\"filters\" id=\"progress-scope\" aria-describedby=\"progress-subject\">"
   },
-  "docs/UX_STUDY.md|job-stories|src/js/lib/model.js:1257-1288|0": {
-    "anchor": "src/js/lib/model.js:1257-1288",
+  "docs/UX_STUDY.md|job-stories|src/js/lib/model.js:1261-1292|0": {
+    "anchor": "src/js/lib/model.js:1261-1292",
     "fp": "ec402d5548694459",
     "head": "export function validateBackup(raw) {"
   },
@@ -6429,8 +6439,8 @@
     "fp": "e4a8a4c444dd83ef",
     "head": "<!-- Shown only when saved data could not be read. Saving stays paused until the"
   },
-  "docs/UX_STUDY.md|step-1-heuristic-evaluation#5|src/js/lib/model.js:1081-1160|0": {
-    "anchor": "src/js/lib/model.js:1081-1160",
+  "docs/UX_STUDY.md|step-1-heuristic-evaluation#5|src/js/lib/model.js:1085-1164|0": {
+    "anchor": "src/js/lib/model.js:1085-1164",
     "fp": "7462a630913f868e",
     "head": "const version = Number(raw.schemaVersion ?? 1);"
   },
@@ -6684,8 +6694,8 @@
     "fp": "355fcaaa3ff55b6c",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/index.html:1470-1481|0": {
-    "anchor": "src/index.html:1470-1481",
+  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/index.html:1472-1483|0": {
+    "anchor": "src/index.html:1472-1483",
     "fp": "06889f6018b854e0",
     "head": "<h3>Keyboard shortcuts</h3>"
   },
@@ -6841,7 +6851,7 @@
   },
   "SECURITY.md|what-already-reduces-risk-here|server.mjs:64-75|0": {
     "anchor": "server.mjs:64-75",
-    "fp": "785f5b41582f02a1",
+    "fp": "267b7463126fc598",
     "head": "const CSP = ["
   },
   "SECURITY.md|what-already-reduces-risk-here|server.mjs:79-84|0": {

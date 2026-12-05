@@ -1829,6 +1829,47 @@
       "coverIssueId": 95798
     },
     {
+      "id": "x-men-red-2022",
+      "name": "X-Men Red (2022)",
+      "description": "Storm and the mutants of Arakko struggle over the future of their new home on Mars.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "x-men-red-2022.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "x_men_red_2022.json",
+      "characters": [
+        "Storm",
+        "Arakko",
+        "Magneto",
+        "Sunfire",
+        "Brotherhood"
+      ],
+      "keywords": [
+        "Al Ewing",
+        "X-Men Red",
+        "Arakko",
+        "Mars",
+        "Krakoa",
+        "Comic Book Herald"
+      ],
+      "expect": 18,
+      "timeline": 2022,
+      "coverIssueId": 96265
+    },
+    {
       "id": "judgment-day",
       "name": "A.X.E.: Judgment Day",
       "description": "The Avengers, Eternals, and X-Men collide as the Progenitor judges Earth.",
@@ -2520,6 +2561,177 @@
       ],
       "expect": 74,
       "timeline": null
+    },
+    {
+      "id": "fantastic-four-by-ryan-north",
+      "name": "Fantastic Four by Ryan North",
+      "description": "The Fantastic Four tackle strange scientific mysteries while trying to keep their family together.",
+      "type": "creator-run",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "adventure"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "fantastic-four-by-ryan-north.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+      "sourceLicense": null,
+      "out": "fantastic_four_by_ryan_north.json",
+      "characters": [
+        "Fantastic Four",
+        "Mister Fantastic",
+        "Invisible Woman",
+        "Human Torch",
+        "The Thing"
+      ],
+      "keywords": [
+        "Ryan North",
+        "Fantastic Four",
+        "Comic Book Herald"
+      ],
+      "expect": 33,
+      "timeline": 2022,
+      "coverIssueId": 98724
+    },
+    {
+      "id": "ultimate-spider-man-2024",
+      "name": "Ultimate Spider-Man (2024)",
+      "description": "Peter Parker gains his powers as an adult, with a wife and two children, in a world reshaped by a secret ruler.",
+      "type": "creator-run",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "ultimate-spider-man-2024.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+      "sourceLicense": null,
+      "out": "ultimate_spider_man_2024.json",
+      "characters": [
+        "Spider-Man",
+        "Peter Parker",
+        "Mary Jane Watson",
+        "The Maker"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Ultimate Spider-Man",
+        "Ultimate Universe",
+        "Comic Book Herald"
+      ],
+      "expect": 24,
+      "timeline": 2024,
+      "coverIssueId": 112985
+    },
+    {
+      "id": "the-ultimates-by-deniz-camp",
+      "name": "The Ultimates by Deniz Camp",
+      "description": "A new team of heroes fights to free a world secretly controlled by the Maker.",
+      "type": "creator-run",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "the-ultimates-by-deniz-camp.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+      "sourceLicense": null,
+      "out": "the_ultimates_by_deniz_camp.json",
+      "characters": [
+        "The Ultimates",
+        "Iron Man",
+        "Captain America",
+        "Thor",
+        "The Maker"
+      ],
+      "keywords": [
+        "Deniz Camp",
+        "Ultimates",
+        "Ultimate Universe",
+        "Comic Book Herald"
+      ],
+      "expect": 24,
+      "timeline": 2024,
+      "coverIssueId": 113211
+    },
+    {
+      "id": "doom-2024",
+      "name": "DOOM (2024)",
+      "description": "Doctor Doom faces Galactus at the end of the universe.",
+      "type": "creator-run",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "doom-2024.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+      "sourceLicense": null,
+      "out": "doom_2024.json",
+      "characters": [
+        "Doctor Doom",
+        "Galactus"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Sanford Greene",
+        "Doom",
+        "Comic Book Herald"
+      ],
+      "expect": 1,
+      "timeline": 2024,
+      "coverIssueId": 112131
+    },
+    {
+      "id": "aliens-vs-avengers",
+      "name": "Aliens vs Avengers",
+      "description": "Earth's surviving heroes face an alien infestation in a bleak future.",
+      "type": "creator-run",
+      "depth": "complete",
+      "storyTypes": [
+        "horror",
+        "science-fiction"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "aliens-vs-avengers.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+      "sourceLicense": null,
+      "out": "aliens_vs_avengers.json",
+      "characters": [
+        "Avengers",
+        "Xenomorphs"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Esad Ribic",
+        "Aliens",
+        "Avengers",
+        "Comic Book Herald"
+      ],
+      "expect": 4,
+      "timeline": 2024,
+      "coverIssueId": 106436
     },
     {
       "id": "blood-hunt",
@@ -5248,7 +5460,7 @@
     {
       "id": "agents-of-atlas-reading-order",
       "name": "Agents of Atlas",
-      "description": "Agents of Atlas from the 1950s background reading through Fear Itself and the New Agents of Atlas.",
+      "description": "Jimmy Woo reunites a forgotten 1950s team, with a robot, a talking gorilla and a goddess, and leads them from their first missions through Fear Itself.",
       "type": "character-run",
       "spotlightKind": "complete-guide",
       "depth": "complete",
@@ -5569,7 +5781,7 @@
     {
       "id": "rocket-raccoon-reading-order",
       "name": "Rocket Raccoon",
-      "description": "Rocket Raccoon from his Half-World debut through the modern Guardians, his solo adventures, and Avengers: No Road Home.",
+      "description": "Rocket Raccoon starts out keeping the peace on the strange world of Half-World, then becomes the galaxy's toughest raccoon, fighting beside the Guardians and later the Avengers.",
       "type": "character-run",
       "spotlightKind": "complete-guide",
       "depth": "complete",
@@ -5962,7 +6174,7 @@
     {
       "id": "groot-reading-order",
       "name": "Groot",
-      "description": "Groot from his first appearance through the modern Guardians, solo adventures, Rocket partnership, and his 2023 origin series.",
+      "description": "Groot starts out as a monster from space, then becomes the loyal tree who stands beside Rocket and the Guardians of the Galaxy.",
       "type": "character-run",
       "spotlightKind": "complete-guide",
       "depth": "complete",
@@ -6089,7 +6301,7 @@
     {
       "id": "star-lord-reading-order",
       "name": "Star-Lord",
-      "description": "Peter Quill from his earliest cosmic adventures through the Guardians, solo series, and Old Man Quill.",
+      "description": "Peter Quill leaves Earth to become Star-Lord and leads the Guardians of the Galaxy across the cosmos, all the way to a future as Old Man Quill.",
       "type": "character-run",
       "spotlightKind": "complete-guide",
       "depth": "complete",
@@ -6253,7 +6465,7 @@
       "id": "ant-man-reading-order",
       "file": "ant_man_reading_order.json",
       "name": "Ant-Man",
-      "description": "Ant-Man from Hank Pym’s first appearance through Scott Lang, Eric O’Grady, and the modern Ant-Man and the Wasp era.",
+      "description": "Scientist Hank Pym shrinks down to become Ant-Man, then the name passes to reformed thief Scott Lang and later to Eric O’Grady.",
       "type": "character-run",
       "spotlightKind": "complete-guide",
       "depth": "complete",
@@ -6504,7 +6716,7 @@
     {
       "id": "daredevil-reading-order",
       "name": "Daredevil",
-      "description": "The complete Daredevil guide, from the character origins through modern runs and team ups.",
+      "description": "Follow blind lawyer Matt Murdock from his first night as Daredevil through decades of fights for Hell's Kitchen against the Kingpin, Bullseye and the Hand.",
       "type": "character-run",
       "spotlightKind": "complete-guide",
       "depth": "complete",
@@ -6757,7 +6969,7 @@
     {
       "id": "moon-knight-reading-order",
       "name": "Moon Knight",
-      "description": "Moon Knight from his Werewolf by Night debut through his modern solo runs, Avengers appearances, and latest collected adventures.",
+      "description": "Moon Knight debuts as a mercenary hunting a werewolf, then becomes the fist of the moon god Khonshu in solo runs and Avengers adventures.",
       "type": "character-run",
       "spotlightKind": "complete-guide",
       "depth": "complete",
@@ -7214,7 +7426,7 @@
     {
       "id": "captain-marvel-ms-marvel-reading-order",
       "name": "Captain Marvel / Ms. Marvel",
-      "description": "A source-defined Captain Marvel / Ms. Marvel guide with exact issue links from Mar-Vell through Carol Danvers, Monica Rambeau, and the modern Captain Marvel runs.",
+      "description": "Follow everyone who has carried the name Captain Marvel, from the Kree soldier Mar-Vell to Monica Rambeau and Carol Danvers, Earth's mightiest hero.",
       "type": "character-run",
       "depth": "complete",
       "storyTypes": [
@@ -7296,7 +7508,7 @@
     {
       "id": "captain-america-best-of",
       "name": "The Best of Captain America",
-      "description": "Deliberately out of publication order, this opens in the spy-thriller years and later doubles back to the Red Skull's classics. That Captain America run leads through Reborn and Rebirth to Man Out of Time. Captain America and Bucky follows, then Tales of Suspense, The Life and Times of the Red Skull and The Captain.",
+      "description": "Captain America battles the Red Skull across the decades, from modern spy thrillers back to his classic wartime adventures with Bucky. It opens in the spy thriller years and later doubles back to the Red Skull's classics. That Captain America run leads through Reborn and Rebirth to Man Out of Time. Captain America and Bucky follows, then Tales of Suspense, The Life and Times of the Red Skull and The Captain.",
       "type": "character-run",
       "spotlightKind": "best-of",
       "depth": "essential",
@@ -7343,7 +7555,7 @@
     {
       "id": "captain-america-reading-order-modern-marvel-era",
       "name": "Captain America: Modern Marvel Era",
-      "description": "This modern-era stretch with Steve Rogers, Sam Wilson, Bucky Barnes, Sharon Carter and the Red Skull is mostly kept as provenance. Captain America (2004) #25 is the resolved issue; the collection and range entries around it are retained rather than guessed at, including the run toward Secret Empire.",
+      "description": "Steve Rogers takes on the Red Skull's long game in the modern era, with Sam Wilson and Sharon Carter at his side on the road to Secret Empire. For now it holds one comic, Captain America #25 from the 2004 series, and the other stories from this stretch are not yet listed issue by issue.",
       "type": "character-run",
       "spotlightKind": "complete-guide",
       "depth": "complete",
@@ -7435,7 +7647,7 @@
     {
       "id": "spider-man-best-of",
       "name": "10 Best Spider-Man (Peter Parker) Comics Reading List",
-      "description": "Across half a century of Peter Parker's life, these selections pick out standout stories, beginning with his origin. The Hobgoblin, the Jean DeWolff story, Kraven's Last Hunt, Harry Osborn, Coming Home, the Gauntlet and Superior Spider-Man lead to Life Story. Amazing Spider-Man #600, #606 and #611 and the Big Time issues #648 to 652 are optional preludes.",
+      "description": "Peter Parker grows up as Spider-Man over half a century, from the spider bite that changes his life to deadly duels with Kraven, the Hobgoblin and Doctor Octopus. The Hobgoblin, the Jean DeWolff story, Kraven's Last Hunt, Harry Osborn, Coming Home, the Gauntlet and Superior Spider-Man lead to Life Story. Amazing Spider-Man #600, #606 and #611 and the Big Time issues #648 to 652 are optional preludes.",
       "type": "character-run",
       "spotlightKind": "best-of",
       "depth": "essential",
@@ -7480,7 +7692,7 @@
     {
       "id": "thor-best-of",
       "name": "The Best of Thor",
-      "description": "As Journey into Mystery turns into Thor, Asgard's stories go cosmic, and these selections carry them to the War of the Realms. A cosmic run brings Ego, the High Evolutionary and Mangog, then Firelord and the Surtur Saga with Beta Ray Bill. Ragnarok, Asgard over Oklahoma, the God Butcher and Malekith stories and a new Thor's run lead to the finale.",
+      "description": "Thor fights for Asgard and Earth from his first days on Midgard to the War of the Realms, facing Surtur's fire, the God Butcher and Ragnarok. A cosmic run brings Ego, the High Evolutionary and Mangog, then Firelord and the Surtur Saga with Beta Ray Bill. Ragnarok, Asgard over Oklahoma, the God Butcher and Malekith stories and a new Thor's run lead to the finale.",
       "type": "character-run",
       "spotlightKind": "best-of",
       "depth": "essential",
@@ -7526,7 +7738,7 @@
     {
       "id": "deadpool-best-of",
       "name": "The Best Deadpool Comics To Start With!",
-      "description": "Across two decades of Deadpool, these starter groups gather solo runs, a Cable partnership and miniseries. Circle Chase and Deadpool (1997) lead to Cable & Deadpool, the 2008 run, Merc with a Mouth, Uncanny X-Force and the 2012 series. Killustrated, Kills Deadpool, Kills the Marvel Universe and Night of the Living Deadpool close it.",
+      "description": "Deadpool, the mercenary who never stops talking, jokes his way through two decades of solo runs, a team-up with Cable and a spree that kills the Marvel Universe. Circle Chase and Deadpool (1997) lead to Cable & Deadpool, the 2008 run, Merc with a Mouth, Uncanny X-Force and the 2012 series. Killustrated, Kills Deadpool, Kills the Marvel Universe and Night of the Living Deadpool close it.",
       "type": "character-run",
       "spotlightKind": "best-of",
       "depth": "essential",
@@ -7561,6 +7773,370 @@
       "expect": 38,
       "timeline": null,
       "coverIssueId": 8462
+    },
+    {
+      "id": "blade-best-of",
+      "name": "The Best of Blade",
+      "description": "Blade, the half vampire who hunts vampires, takes on the undead across the Marvel world, from a clash with Wolverine to a vampire war on the X-Men. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+      "type": "character-run",
+      "spotlightKind": "best-of",
+      "depth": "essential",
+      "beginner": true,
+      "coverIssueId": 5133,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "blade-best-of.md",
+      "sourcePage": "https://www.comicbookherald.com/the-best-5-modern-blade-comics/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "blade_best_of.json",
+      "characters": [
+        "Blade"
+      ],
+      "keywords": [
+        "Blade",
+        "Comic Book Herald",
+        "best-of"
+      ],
+      "expect": 16,
+      "timeline": null
+    },
+    {
+      "id": "carnage-best-of",
+      "name": "The Best of Carnage",
+      "description": "Serial killer Cletus Kasady bonds with an alien symbiote to become Carnage, then terrorizes a small town and hunts everyone who ever wore a symbiote. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+      "type": "character-run",
+      "spotlightKind": "best-of",
+      "depth": "essential",
+      "beginner": true,
+      "coverIssueId": 66388,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "carnage-best-of.md",
+      "sourcePage": "https://www.comicbookherald.com/the-best-carnage-comics-of-all-time/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "carnage_best_of.json",
+      "characters": [
+        "Carnage"
+      ],
+      "keywords": [
+        "Carnage",
+        "Comic Book Herald",
+        "best-of"
+      ],
+      "expect": 55,
+      "timeline": null
+    },
+    {
+      "id": "daredevil-best-of",
+      "name": "The Best of Daredevil",
+      "description": "Blind lawyer Matt Murdock defends Hell's Kitchen, from his brawl with Namor to a reunion with the assassin Elektra and the Kingpin's ruthless attack in Born Again. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+      "type": "character-run",
+      "spotlightKind": "best-of",
+      "depth": "essential",
+      "beginner": true,
+      "coverIssueId": 8420,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "daredevil-best-of.md",
+      "sourcePage": "https://www.comicbookherald.com/the-greatest-daredevil-stories-of-all-time/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "daredevil_best_of.json",
+      "characters": [
+        "Daredevil"
+      ],
+      "keywords": [
+        "Daredevil",
+        "Comic Book Herald",
+        "best-of"
+      ],
+      "expect": 110,
+      "timeline": null
+    },
+    {
+      "id": "ghost-rider-best-of",
+      "name": "The Best of Ghost Rider",
+      "description": "Robbie Reyes becomes a new Ghost Rider behind the wheel of a muscle car, and the Cosmic Ghost Rider tears a path of chaos through Marvel history. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+      "type": "character-run",
+      "spotlightKind": "best-of",
+      "depth": "essential",
+      "beginner": true,
+      "coverIssueId": 10262,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "ghost-rider-best-of.md",
+      "sourcePage": "https://www.comicbookherald.com/the-best-ghost-rider-comics/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "ghost_rider_best_of.json",
+      "characters": [
+        "Ghost Rider"
+      ],
+      "keywords": [
+        "Ghost Rider",
+        "Comic Book Herald",
+        "best-of"
+      ],
+      "expect": 88,
+      "timeline": null
+    },
+    {
+      "id": "hawkeye-best-of",
+      "name": "The Best of Hawkeye",
+      "description": "Clint Barton starts out as a villain fooled by the Black Widow, joins the Avengers, and later spends his days off protecting his neighbors with Kate Bishop. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+      "type": "character-run",
+      "spotlightKind": "best-of",
+      "depth": "essential",
+      "beginner": true,
+      "coverIssueId": 11300,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "hawkeye-best-of.md",
+      "sourcePage": "https://www.comicbookherald.com/best-5-hawkeye-marvel-comics-graphic-novels/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "hawkeye_best_of.json",
+      "characters": [
+        "Hawkeye"
+      ],
+      "keywords": [
+        "Hawkeye",
+        "Comic Book Herald",
+        "best-of"
+      ],
+      "expect": 35,
+      "timeline": null
+    },
+    {
+      "id": "hulk-best-of",
+      "name": "The Best of the Hulk",
+      "description": "Bruce Banner relives his first gray nights as the Hulk, wages war on the heroes who wronged him, and is pulled into a ruined future ruled by a tyrant called the Maestro. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+      "type": "character-run",
+      "spotlightKind": "best-of",
+      "depth": "essential",
+      "beginner": true,
+      "coverIssueId": 16088,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "hulk-best-of.md",
+      "sourcePage": "https://www.comicbookherald.com/all-smash-no-pass-the-best-hulk-comics-of-all-time/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "hulk_best_of.json",
+      "characters": [
+        "Hulk"
+      ],
+      "keywords": [
+        "Hulk",
+        "Comic Book Herald",
+        "best-of"
+      ],
+      "expect": 85,
+      "timeline": null
+    },
+    {
+      "id": "kang-best-of",
+      "name": "The Best of Kang the Conqueror",
+      "description": "Kang the Conqueror bends time to rule it, fighting heroes from King Arthur's court to the Old West and even facing a council of his other selves. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+      "type": "character-run",
+      "spotlightKind": "best-of",
+      "depth": "essential",
+      "beginner": true,
+      "coverIssueId": 11055,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "kang-best-of.md",
+      "sourcePage": "https://www.comicbookherald.com/the-best-kang-the-conqueror-comics-of-all-time/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "kang_best_of.json",
+      "characters": [
+        "Kang the Conqueror"
+      ],
+      "keywords": [
+        "Kang the Conqueror",
+        "Comic Book Herald",
+        "best-of"
+      ],
+      "expect": 57,
+      "timeline": null
+    },
+    {
+      "id": "loki-best-of",
+      "name": "The Best of Loki",
+      "description": "Thor's brother Loki, the god of mischief, schemes against Asgard, then sets out to prove the god of lies can change, even as a secret agent trying to rewrite his own story. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+      "type": "character-run",
+      "spotlightKind": "best-of",
+      "depth": "essential",
+      "beginner": true,
+      "coverIssueId": 11681,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "loki-best-of.md",
+      "sourcePage": "https://www.comicbookherald.com/the-best-loki-comics/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "loki_best_of.json",
+      "characters": [
+        "Loki"
+      ],
+      "keywords": [
+        "Loki",
+        "Comic Book Herald",
+        "best-of"
+      ],
+      "expect": 53,
+      "timeline": null
+    },
+    {
+      "id": "magneto-best-of",
+      "name": "The Best of Magneto",
+      "description": "Magneto survives Auschwitz and grows into the X-Men's greatest foe, a man whose fight to protect mutants keeps blurring the line between hero and villain. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+      "type": "character-run",
+      "spotlightKind": "best-of",
+      "depth": "essential",
+      "beginner": true,
+      "coverIssueId": 21976,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "magneto-best-of.md",
+      "sourcePage": "https://www.comicbookherald.com/the-best-magneto-stories-of-all-time/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "magneto_best_of.json",
+      "characters": [
+        "Magneto"
+      ],
+      "keywords": [
+        "Magneto",
+        "Comic Book Herald",
+        "best-of"
+      ],
+      "expect": 29,
+      "timeline": null
+    },
+    {
+      "id": "moon-knight-best-of",
+      "name": "The Best of Moon Knight",
+      "description": "Marc Spector, the fist of the moon god Khonshu, fights killers on the streets of New York while struggling to tell which of his lives is real. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+      "type": "character-run",
+      "spotlightKind": "best-of",
+      "depth": "essential",
+      "beginner": true,
+      "coverIssueId": 57854,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "moon-knight-best-of.md",
+      "sourcePage": "https://www.comicbookherald.com/the-best-moon-knight-comics-of-all-time/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "moon_knight_best_of.json",
+      "characters": [
+        "Moon Knight"
+      ],
+      "keywords": [
+        "Moon Knight",
+        "Comic Book Herald",
+        "best-of"
+      ],
+      "expect": 28,
+      "timeline": null
+    },
+    {
+      "id": "sinister-six-best-of",
+      "name": "The Best of the Sinister Six",
+      "description": "Spider-Man faces six of his deadliest enemies at once, from Doctor Octopus's first team in 1964 to the Ultimate Six. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+      "type": "character-run",
+      "spotlightKind": "best-of",
+      "depth": "essential",
+      "beginner": true,
+      "coverIssueId": 16883,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "sinister-six-best-of.md",
+      "sourcePage": "https://www.comicbookherald.com/spider-man-history-6-significant-sinister-six-squads/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "sinister_six_best_of.json",
+      "characters": [
+        "Sinister Six"
+      ],
+      "keywords": [
+        "Sinister Six",
+        "Comic Book Herald",
+        "best-of"
+      ],
+      "expect": 30,
+      "timeline": null
+    },
+    {
+      "id": "venom-best-of",
+      "name": "The Best of Venom",
+      "description": "Eddie Brock bonds with an alien symbiote to take revenge on Spider-Man, then becomes a protector who digs into the dark history of the symbiotes themselves. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+      "type": "character-run",
+      "spotlightKind": "best-of",
+      "depth": "essential",
+      "beginner": true,
+      "coverIssueId": 6702,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "venom-best-of.md",
+      "sourcePage": "https://www.comicbookherald.com/the-best-venom-comics/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "venom_best_of.json",
+      "characters": [
+        "Venom"
+      ],
+      "keywords": [
+        "Venom",
+        "Comic Book Herald",
+        "best-of"
+      ],
+      "expect": 41,
+      "timeline": null
+    },
+    {
+      "id": "wolverine-best-of",
+      "name": "The Best of Wolverine",
+      "description": "Follow Logan from the Weapon X experiment that laced his bones with metal to a fight for his life in the jungle, then watch Laura Kinney make her own way as X-23. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+      "type": "character-run",
+      "spotlightKind": "best-of",
+      "depth": "essential",
+      "beginner": true,
+      "coverIssueId": 14150,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "wolverine-best-of.md",
+      "sourcePage": "https://www.comicbookherald.com/best-wolverine-comics/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "wolverine_best_of.json",
+      "characters": [
+        "Wolverine"
+      ],
+      "keywords": [
+        "Wolverine",
+        "Comic Book Herald",
+        "best-of"
+      ],
+      "expect": 67,
+      "timeline": null
     },
     {
       "id": "scarlet-witch-best-of",
@@ -7649,7 +8225,7 @@
     {
       "id": "x-force-reading-order",
       "name": "X-Force",
-      "description": "X-Force from its early Cable-led missions through later team eras and Uncanny X-Force.",
+      "description": "Cable turns young mutants into a hard-hitting strike force, and later Wolverine leads a secret team that takes on the missions the X-Men won't.",
       "type": "character-run",
       "spotlightKind": "complete-guide",
       "depth": "complete",
@@ -11314,7 +11890,7 @@
     {
       "id": "miles-morales-best-of",
       "name": "Best Miles Morales Comics Reading List",
-      "description": "In 2011 a new Spider-Man emerges in the Ultimate Universe, and these highlights carry Miles Morales through his first years. Ultimate Comics Spider-Man and Spider-Men lead to Spider-Verse, Secret Wars and Sitting in a Tree across Spider-Man and Spider-Gwen. Gwenpool and Venom close the selection.",
+      "description": "Brooklyn teenager Miles Morales is bitten by a stolen spider and becomes a new Spider-Man, then learns what the name means while balancing school, family and friends. Ultimate Comics Spider-Man and Spider-Men lead to Spider-Verse, Secret Wars and Sitting in a Tree across Spider-Man and Spider-Gwen. Gwenpool and Venom close the selection.",
       "type": "character-run",
       "spotlightKind": "best-of",
       "depth": "selected",
