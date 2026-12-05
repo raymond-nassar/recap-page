@@ -401,6 +401,25 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...cbhPageViewers].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
     })));
+  // Only 105 links are new: the other matched Spotlight comics already had exact viewers.
+  const spotlightGuides = new Set(['blade', 'carnage', 'daredevil', 'ghost-rider', 'hawkeye', 'hulk',
+    'kang', 'loki', 'magneto', 'moon-knight', 'sinister-six', 'venom', 'wolverine'].map((id) => `${id}-best-of`));
+  const spotlightIds = new Set(read('catalog.json').lists.filter(({ id }) => spotlightGuides.has(id))
+    .flatMap(({ file }) => read(file).items.map(({ issueId }) => issueId)));
+  const spotlightAdded = new Set([
+    4491, 4815, 5104, 5133, 5258, 5288, 5596, 5713, 5849, 5898, 7001, 8719, 8720, 8721,
+    14153, 14154, 14155, 14156, 14157, 14158, 14160, 14161, 14162, 14163, 14165, 14166, 14167,
+    14168, 14169, 14171, 14172, 14173, 14174, 14176, 14177, 14178, 20566, 21976, 22301, 22507,
+    22641, 22652, 22663, 22674, 22685, 22696, 22707, 22913, 23113, 33841, 33843, 33844, 33848,
+    38758, 38759, 38760, 38761, 38762, 38763, 42276, 42277, 49488, 49495, 49502, 49509, 49516,
+    49520, 49524, 49528, 49532, 49535, 53529, 54907, 56601, 56603, 56604, 56605, 56606, 56607,
+    56608, 56609, 56610, 56611, 56612, 56613, 61364, 61365, 61366, 61585, 62506, 74823, 74824,
+    74825, 74826, 74827, 74828, 76985, 76986, 76987, 76988, 77668, 93311, 93312, 93313, 93314,
+  ]);
+  const spotlightLinks = links.links.filter(({ issueId }) => spotlightAdded.has(issueId));
+  assert.equal(spotlightLinks.length, 105);
+  assert.ok(spotlightLinks.every(({ issueId }) => spotlightIds.has(issueId)));
+  assert.equal(digest(spotlightLinks), '300e1a6c2b100a72e8c95c09fd63b72919f4396a0b360d771f305c6b129cd338');
   const slugLinks = links.links.filter(({ match }) => match === 'details-slug');
   assert.equal(slugLinks.length, 738);
   assert.equal(digest(slugLinks.map(({ issueId, viewer }) => [issueId, viewer])),
@@ -414,7 +433,7 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !modernTimeline189.has(issueId) && !earlyTimelineIds.has(issueId) && !empyreViewers.has(issueId)
     && !thorViewers.has(issueId) && !actsViewers.has(issueId) && !krakoaAdded.has(issueId)
     && !fullListViewers.has(issueId) && !wolverine1257Viewers.has(issueId) && !makerViewers.has(issueId)
-    && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId));
+    && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId) && !spotlightAdded.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;
@@ -429,8 +448,10 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   assert.ok(modernAdditionPending.every((id) => modernAdditionIds.has(id)));
   const cbhPagePending = [13776, 13777, 13778, 13779, 57668, 57669, 57670];
   assert.ok(cbhPagePending.every((id) => cbhPageIds.has(id)));
+  const spotlightPending = [5429, 65025, 74189];
+  assert.ok(spotlightPending.every((id) => spotlightIds.has(id)));
   const laterPending = new Set([
-    ...actsPending, ...krakoaPending, ...fullListPending, ...modernAdditionPending, ...cbhPagePending,
+    ...actsPending, ...krakoaPending, ...fullListPending, ...modernAdditionPending, ...cbhPagePending, ...spotlightPending,
   ]);
   assert.ok([...laterPending].every((id) => currentPending.includes(id)
     && !links.links.some(({ issueId }) => issueId === id) && !mu.issueIds.includes(id)));

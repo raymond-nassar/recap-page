@@ -1597,8 +1597,10 @@ test('the bundled orders really do contain issues no lookup can answer for', () 
   // without recording a provider refusal in either source payload. Winter Soldier's retired
   // placeholder disappears and its viewer key is already counted through Secret Wars. Issue 1257
   // retires ten more refused Wolverine placeholders in favor of provider records with details.
+  // Carnage adds one confirmed viewer-only comic with no provider identity to look up.
   assert.equal(refused.length, 1414 + xmenEraPlaceholderDelta + 36 + 41 - xgoldCorrections.length
-    - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length);
+    - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length + 1);
+  assert.equal(s.issues[-8000000000013474].detailsRefused, true);
   const infinity = JSON.parse(readFileSync(join(dataDir,
     'marvels_infinity_saga_gauntlet_wars_crusade_reading_order.json'), 'utf8'));
   assert.equal(infinity.items.filter((item) => item.detailsRefused && item.issueId > 0).length, 11);

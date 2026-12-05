@@ -4663,14 +4663,14 @@ const SCENARIOS = [
         complete: await readSubset('complete-guide'),
         bestOf: await readSubset('best-of'),
       };
-      // #897 moved the fifteen young readers' lists from All to Young readers; #981 adds a Best of.
+      // Young readers stays separate; the thirteen essential Spotlights add only Best of guides.
       t.check('desktop All, Complete, and Best of counts classify Adam exactly once',
-        desktop.all.readings === 74 && desktop.all.stories === 74
-        && desktop.all.cards === 74 && desktop.all.adamCards === 1
+        desktop.all.readings === 87 && desktop.all.stories === 87
+        && desktop.all.cards === 87 && desktop.all.adamCards === 1
         && desktop.complete.readings === 38 && desktop.complete.stories === 38
         && desktop.complete.cards === 38 && desktop.complete.adamCards === 1
-        && desktop.bestOf.readings === 10 && desktop.bestOf.stories === 10
-        && desktop.bestOf.cards === 10 && desktop.bestOf.adamCards === 0,
+        && desktop.bestOf.readings === 23 && desktop.bestOf.stories === 23
+        && desktop.bestOf.cards === 23 && desktop.bestOf.adamCards === 0,
         JSON.stringify(desktop));
 
       await page.setViewport({ width: 390, height: 844 });
@@ -4681,12 +4681,12 @@ const SCENARIOS = [
         overflow: await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),
       };
       t.check('narrow All, Complete, and Best of counts preserve Adam without horizontal overflow',
-        narrow.all.readings === 74 && narrow.all.stories === 74
-        && narrow.all.cards === 74 && narrow.all.adamCards === 1
+        narrow.all.readings === 87 && narrow.all.stories === 87
+        && narrow.all.cards === 87 && narrow.all.adamCards === 1
         && narrow.complete.readings === 38 && narrow.complete.stories === 38
         && narrow.complete.cards === 38 && narrow.complete.adamCards === 1
-        && narrow.bestOf.readings === 10 && narrow.bestOf.stories === 10
-        && narrow.bestOf.cards === 10 && narrow.bestOf.adamCards === 0
+        && narrow.bestOf.readings === 23 && narrow.bestOf.stories === 23
+        && narrow.bestOf.cards === 23 && narrow.bestOf.adamCards === 0
         && !narrow.overflow,
         JSON.stringify(narrow));
 
@@ -5880,6 +5880,21 @@ const SCENARIOS = [
         experienced.familiarity === 'experienced' && experienced.timeline && !experienced.starters && !experienced.match
           && experienced.optional.length === 0,
         JSON.stringify(experienced));
+
+      const subjects = await page.$$eval('#guide-start-favorite option', (options) =>
+        options.slice(1).map((option) => option.textContent.trim()));
+      const essentialSubjects = ['Blade', 'Carnage', 'Daredevil', 'Ghost Rider',
+        'Hawkeye (Clint Barton and Kate Bishop)', 'Hulk', 'Kang the Conqueror', 'Loki', 'Magneto',
+        'Moon Knight', 'Sinister Six', 'Venom', 'Wolverine'];
+      t.check('essential guides reuse one canonical subject per character, without guide titles in the question',
+        subjects.length === 74 && new Set(subjects).size === 74
+          && essentialSubjects.every((subject) => subjects.filter((name) => name === subject).length === 1)
+          && subjects.every((subject) => !/\bBest\b/.test(subject)), JSON.stringify(subjects));
+      await page.select('#guide-start-favorite', 'blade-best-of');
+      const blade = await answers();
+      t.check('the new Blade subject recommends its approved guide title and exactly one result',
+        blade.subject === 'Blade' && blade.match && blade.cards === 1 && blade.card.includes('The Best of Blade')
+          && !blade.starters && !blade.timeline && blade.optional.length === 0, JSON.stringify(blade));
 
       const value = await page.$$eval('#guide-start-favorite option', (options) => options
         .find((node) => node.textContent.trim() === 'Spider-Man (Peter Parker)')?.value ?? null);
