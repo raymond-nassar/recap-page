@@ -277,6 +277,15 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...thorViewers].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'maintainer-supplied', source: 'maintainer-issue-1618',
     })));
+  const armageddonViewers = new Map([
+    [130523, 36959], [132862, 25698],
+    [134097, 36240], [134098, 36241], [134099, 36383], [134100, 36862], [134101, 36924],
+    [134111, 25621], [134112, 36190], [134113, 25623], [134114, 36192], [135239, 25669],
+  ]);
+  assert.deepEqual(links.links.filter(({ source }) => source === 'maintainer-issue-1427'),
+    [...armageddonViewers].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'maintainer-supplied', source: 'maintainer-issue-1427',
+    })));
   // The Acts of Vengeance refresh matched exactly the 22 viewers its link sweep selected; the
   // Krakoa phases added 254 more. Neither may touch an earlier approval.
   const actsViewers = new Map([
@@ -438,7 +447,8 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !additions.has(issueId) && !xmenEra.has(issueId)
     && !reviewed2025.has(issueId) && !wolverine18.has(issueId) && issueId !== fcbd
     && !modernTimeline189.has(issueId) && !earlyTimelineIds.has(issueId) && !empyreViewers.has(issueId)
-    && !thorViewers.has(issueId) && !actsViewers.has(issueId) && !krakoaAdded.has(issueId)
+    && !thorViewers.has(issueId) && !armageddonViewers.has(issueId)
+    && !actsViewers.has(issueId) && !krakoaAdded.has(issueId)
     && !fullListViewers.has(issueId) && !wolverine1257Viewers.has(issueId) && !makerViewers.has(issueId)
     && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId) && !criticPickViewers.has(issueId)
     && !spotlightAdded.has(issueId));
