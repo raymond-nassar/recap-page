@@ -1999,8 +1999,8 @@
     "fp": "b7d36f9e697421d1",
     "head": "update(fn) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:1536-1540|0": {
-    "anchor": "src/js/views/add.js:1536-1540",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:1593-1597|0": {
+    "anchor": "src/js/views/add.js:1593-1597",
     "fp": "05a600aed3203ac7",
     "head": "globalThis.addEventListener('beforeunload', (event) => {"
   },
@@ -2009,13 +2009,13 @@
     "fp": "25b24212ed6208de",
     "head": "export function mergeSearchSelection(state, items, { listId = null, name = '' } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:392-435|0": {
-    "anchor": "src/js/views/add.js:392-435",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:396-439|0": {
+    "anchor": "src/js/views/add.js:396-439",
     "fp": "db2a727c16a4b4f7",
     "head": "function saveSelected(config) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:694-723|0": {
-    "anchor": "src/js/views/add.js:694-723",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:698-727|0": {
+    "anchor": "src/js/views/add.js:698-727",
     "fp": "955625acdb46c742",
     "head": "for (const config of searches) {"
   },
@@ -6879,8 +6879,8 @@
     "fp": "307982fb4a5a2d23",
     "head": "this.onProgress(this.status('running'));"
   },
-  "test/passive-announce.test.js|preamble|src/js/views/add.js:425-434|0": {
-    "anchor": "src/js/views/add.js:425-434",
+  "test/passive-announce.test.js|preamble|src/js/views/add.js:429-438|0": {
+    "anchor": "src/js/views/add.js:429-438",
     "fp": "ab21e79435cdec8a",
     "head": "notify(report, withSaveEducation(message, result.transition), result.added ? 'ok' : 'warn');"
   },
