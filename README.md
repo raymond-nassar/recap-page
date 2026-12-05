@@ -205,7 +205,8 @@ Some features make direct requests:
   comics from the database. Selecting comics and choosing where to save them stays on your device.
 - Background detail filling requests missing comics, with current unread issues first. The request
   order can hint at your reading progress.
-- Cover images load from Marvel's own image servers unless cover art is switched off in **Backup & settings**.
+- Cover images load from Marvel's own image servers, or for a few newer comics from Penguin Random
+  House, unless cover art is switched off in **Backup & settings**.
 - When a comic has a Marvel Comics app link, **Read** opens that link in the Marvel Comics app or in
   your browser. For a comic without one, before December 7, 2026, **Read** opens Marvel's web reader when its direct reader
   link is known. Otherwise it looks up the missing link or opens the recorded comic details page.

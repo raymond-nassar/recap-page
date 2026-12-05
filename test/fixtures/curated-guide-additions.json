@@ -513,6 +513,42 @@
       "surface": "modern-timeline"
     },
     {
+      "id": "x-men-red-2022",
+      "insertionAnchor": { "beforeId": "judgment-day" },
+      "rowCount": 18,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "fantastic-four-by-ryan-north",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 33,
+      "surface": "creators"
+    },
+    {
+      "id": "ultimate-spider-man-2024",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 24,
+      "surface": "creators"
+    },
+    {
+      "id": "the-ultimates-by-deniz-camp",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 24,
+      "surface": "creators"
+    },
+    {
+      "id": "doom-2024",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 1,
+      "surface": "creators"
+    },
+    {
+      "id": "aliens-vs-avengers",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 4,
+      "surface": "creators"
+    },
+    {
       "id": "blade-best-of",
       "insertionAnchor": {
         "beforeId": "scarlet-witch-best-of"

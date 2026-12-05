@@ -102,7 +102,8 @@ Consider these safeguards when preparing a report:
   never merges backups.
   On startup, the app asks the comics database whether it is reachable. Issue searches send the
   words you type; browsing a selected series or creator requests the comics it lists. Details
-  requests name the comic, and covers load from Marvel's own image servers. Those services see which
+  requests name the comic, and covers load from Marvel's own image servers or, for a few newer
+  comics, from Penguin Random House. Those services see which
   issues you request; the reachability check names none. Background detail filling requests missing
   comics, with current unread issues first. The request order can hint at your reading progress.
   Before December 7, 2026, **Read** opens the Marvel Unlimited web reader when a direct link is
@@ -116,9 +117,10 @@ Consider these safeguards when preparing a report:
   when you press the lookup button, with no cookie, referrer, or library data.
   Saved progress and notes are never sent by these service requests.
   The app has no software update check or download; Microsoft Store delivers Store package updates.
-- Covers are requested only from Marvel's image host. A metadata service could return a hostile
-  URL, so other hosts are rejected before any request. `src/js/lib/coverHost.js` supplies the
-  allowed host to both normalization and the server's `img-src` policy.
+- Covers are requested only from Marvel's image host, or from Penguin Random House's cover host for
+  an address that names nothing but a product code. A metadata service could return a hostile
+  URL, so other hosts and shapes are rejected before any request. `src/js/lib/coverHost.js`
+  supplies the allowed hosts to both normalization and the server's `img-src` policy.
 - The development server sends its content security policy on every application-generated
   response, built at `server.mjs:64-75`, alongside the three companion headers assembled at
   `server.mjs:79-84`. The server contract checks all seven application statuses at

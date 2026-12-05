@@ -1,0 +1,124 @@
+{
+  "id": "aliens-vs-avengers",
+  "name": "Aliens vs Avengers",
+  "description": "Earth's surviving heroes face an alien infestation in a bleak future.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
+  "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-05T05:06:00.841Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 4,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 106436,
+      "title": "Aliens Vs. Avengers (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/106436/aliens_vs_avengers_2024_1",
+      "seriesId": 36735,
+      "seriesName": "Aliens Vs. Avengers (2024 - Present)",
+      "onSale": "2024-08-28T00:00:00+0000",
+      "mu": "2024-08-28T00:00:00+0000",
+      "digitalId": 67533,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/66bb71252b20e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 106437,
+      "title": "Aliens Vs. Avengers (2024) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/106437/aliens_vs_avengers_2024_2",
+      "seriesId": 36735,
+      "seriesName": "Aliens Vs. Avengers (2024 - Present)",
+      "onSale": "2024-11-06T00:00:00+0000",
+      "mu": "2024-10-16T00:00:00+0000",
+      "digitalId": 68473,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/10/66c7218289831",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 106438,
+      "title": "Aliens Vs. Avengers (2024) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/106438/aliens_vs_avengers_2024_3",
+      "seriesId": 36735,
+      "seriesName": "Aliens Vs. Avengers (2024 - Present)",
+      "onSale": "2025-02-19T00:00:00+0000",
+      "mu": "2025-02-05T00:00:00+0000",
+      "digitalId": 69422,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/67ab71bba8997",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 106439,
+      "title": "Aliens Vs. Avengers (2024) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/106439/aliens_vs_avengers_2024_4",
+      "seriesId": 36735,
+      "seriesName": "Aliens Vs. Avengers (2024 - Present)",
+      "onSale": "2025-06-18T00:00:00+0000",
+      "mu": "2025-06-18T00:00:00+0000",
+      "digitalId": 73407,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/6841d05cf0421",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

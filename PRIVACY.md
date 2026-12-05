@@ -110,7 +110,8 @@ progress or backups.
   in the background, starting with the comics you will read next. The order of those requests can
   hint at where you are in a list.
 - Opening a series, creator or issue asks that service for its details.
-- Cover images load from Marvel's image servers. You can turn covers off.
+- Cover images load from Marvel's image servers, or for a few newer comics from Penguin Random
+  House. You can turn covers off.
 - The optional hand-entry lookup sends your title to the Marvel Fandom wiki, only when you press
   its button.
 - **Look for this book** opens that book's page on Hoopla or in Libby, in your browser or that service's app, only when you choose it.

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T03:51:31.990Z",
+  "generatedAt": "2026-12-05T05:38:30.000Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -2282,7 +2282,9 @@
         "epic"
       ],
       "contains": [
-        "new-ultimate-universe-trades"
+        "new-ultimate-universe-trades",
+        "ultimate-spider-man-2024",
+        "the-ultimates-by-deniz-camp"
       ],
       "count": 138,
       "placeholderCount": 0,
@@ -2336,6 +2338,10 @@
       ],
       "tones": [
         "epic"
+      ],
+      "contains": [
+        "ultimate-spider-man-2024",
+        "the-ultimates-by-deniz-camp"
       ],
       "count": 132,
       "placeholderCount": 0,
@@ -2472,6 +2478,64 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-22T17:20:43.010Z"
+    },
+    {
+      "id": "x-men-red-2022",
+      "file": "x_men_red_2022.json",
+      "name": "X-Men Red (2022)",
+      "description": "Storm and the mutants of Arakko struggle over the future of their new home on Mars.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Al Ewing"
+      ],
+      "count": 18,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Storm",
+        "Arakko",
+        "Magneto",
+        "Sunfire",
+        "Brotherhood"
+      ],
+      "keywords": [
+        "Al Ewing",
+        "X-Men Red",
+        "Arakko",
+        "Mars",
+        "Krakoa",
+        "Comic Book Herald"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2022,
+      "coverIssueId": 96265,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/62432e4f27fcd",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "The Best Comics of 2023!",
+          "url": "https://www.comicbookherald.com/best-comics-of-2023/"
+        }
+      ],
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-05T05:06:01.786Z"
     },
     {
       "id": "judgment-day",
@@ -3370,6 +3434,275 @@
       "updatedAt": "2026-12-04T05:06:52.684Z"
     },
     {
+      "id": "fantastic-four-by-ryan-north",
+      "file": "fantastic_four_by_ryan_north.json",
+      "name": "Fantastic Four by Ryan North",
+      "description": "The Fantastic Four tackle strange scientific mysteries while trying to keep their family together.",
+      "type": "creator-run",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "adventure"
+      ],
+      "writers": [
+        "Ryan North"
+      ],
+      "contains": [
+        "fantastic-four-whatever-happened"
+      ],
+      "count": 33,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Fantastic Four",
+        "Mister Fantastic",
+        "Invisible Woman",
+        "Human Torch",
+        "The Thing"
+      ],
+      "keywords": [
+        "Ryan North",
+        "Fantastic Four",
+        "Comic Book Herald"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2022,
+      "coverIssueId": 98724,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/60/63658b6566af9",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "50 Best Comic Books of 2024!",
+          "url": "https://www.comicbookherald.com/the-best-comics-of-2024/"
+        },
+        {
+          "site": "Comic Book Herald",
+          "title": "The Best Comics of 2025!",
+          "url": "https://www.comicbookherald.com/the-best-comics-of-2025/"
+        }
+      ],
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-05T05:05:56.984Z"
+    },
+    {
+      "id": "ultimate-spider-man-2024",
+      "file": "ultimate_spider_man_2024.json",
+      "name": "Ultimate Spider-Man (2024)",
+      "description": "Peter Parker gains his powers as an adult, with a wife and two children, in a world reshaped by a secret ruler.",
+      "type": "creator-run",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "count": 24,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Spider-Man",
+        "Peter Parker",
+        "Mary Jane Watson",
+        "The Maker"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Ultimate Spider-Man",
+        "Ultimate Universe",
+        "Comic Book Herald"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2024,
+      "coverIssueId": 112985,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/6596e0f7d0718",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "50 Best Comic Books of 2024!",
+          "url": "https://www.comicbookherald.com/the-best-comics-of-2024/"
+        },
+        {
+          "site": "Comic Book Herald",
+          "title": "The Best Comics of 2025!",
+          "url": "https://www.comicbookherald.com/the-best-comics-of-2025/"
+        }
+      ],
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-05T05:38:29.444Z"
+    },
+    {
+      "id": "the-ultimates-by-deniz-camp",
+      "file": "the_ultimates_by_deniz_camp.json",
+      "name": "The Ultimates by Deniz Camp",
+      "description": "A new team of heroes fights to free a world secretly controlled by the Maker.",
+      "type": "creator-run",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "writers": [
+        "Deniz Camp"
+      ],
+      "count": 24,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "The Ultimates",
+        "Iron Man",
+        "Captain America",
+        "Thor",
+        "The Maker"
+      ],
+      "keywords": [
+        "Deniz Camp",
+        "Ultimates",
+        "Ultimate Universe",
+        "Comic Book Herald"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2024,
+      "coverIssueId": 113211,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/66634dc363119",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "The Best Comics of 2025!",
+          "url": "https://www.comicbookherald.com/the-best-comics-of-2025/"
+        }
+      ],
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-05T05:38:30.000Z"
+    },
+    {
+      "id": "doom-2024",
+      "file": "doom_2024.json",
+      "name": "DOOM (2024)",
+      "description": "Doctor Doom faces Galactus at the end of the universe.",
+      "type": "creator-run",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "count": 1,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Doctor Doom",
+        "Galactus"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Sanford Greene",
+        "Doom",
+        "Comic Book Herald"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2024,
+      "coverIssueId": 112131,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/663e5c7f71819",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "50 Best Comic Books of 2024!",
+          "url": "https://www.comicbookherald.com/the-best-comics-of-2024/"
+        }
+      ],
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-05T05:05:59.869Z"
+    },
+    {
+      "id": "aliens-vs-avengers",
+      "file": "aliens_vs_avengers.json",
+      "name": "Aliens vs Avengers",
+      "description": "Earth's surviving heroes face an alien infestation in a bleak future.",
+      "type": "creator-run",
+      "depth": "complete",
+      "storyTypes": [
+        "horror",
+        "science-fiction"
+      ],
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "count": 4,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Avengers",
+        "Xenomorphs"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Esad Ribic",
+        "Aliens",
+        "Avengers",
+        "Comic Book Herald"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2024,
+      "coverIssueId": 106436,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/66bb71252b20e",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "The Best Comics of 2025!",
+          "url": "https://www.comicbookherald.com/the-best-comics-of-2025/"
+        }
+      ],
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-05T05:06:00.841Z"
+    },
+    {
       "id": "blood-hunt",
       "file": "blood_hunt.json",
       "name": "Blood Hunt",
@@ -3810,6 +4143,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/67ab71bd04cda",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "The Best Comics of 2025!",
+          "url": "https://www.comicbookherald.com/the-best-comics-of-2025/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/one-world-under-doom/",
       "sourceSection": "One World Under Doom Reading Order Checklist",
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
@@ -20518,6 +20858,7 @@
       ],
       "contains": [
         "immortal-hulk",
+        "x-men-red-2022",
         "immortal-thor-all-weather"
       ],
       "count": 222,

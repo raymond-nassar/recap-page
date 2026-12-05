@@ -1,0 +1,1071 @@
+{
+  "id": "fantastic-four-by-ryan-north",
+  "name": "Fantastic Four by Ryan North",
+  "description": "The Fantastic Four tackle strange scientific mysteries while trying to keep their family together.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
+  "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-05T05:05:56.984Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 33,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 98724,
+      "title": "Fantastic Four (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/98724/fantastic_four_2022_1",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2022-11-09T00:00:00+0000",
+      "mu": "2023-02-13T00:00:00+0000",
+      "digitalId": 60739,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/60/63658b6566af9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98725,
+      "title": "Fantastic Four (2022) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/98725/fantastic_four_2022_2",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2022-12-07T00:00:00+0000",
+      "mu": "2023-03-13T00:00:00+0000",
+      "digitalId": 61047,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/63863d165b28e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98726,
+      "title": "Fantastic Four (2022) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/98726/fantastic_four_2022_3",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2023-01-04T00:00:00+0000",
+      "mu": "2023-01-04T00:00:00+0000",
+      "digitalId": 61213,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/63b4782a80f83",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98727,
+      "title": "Fantastic Four (2022) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/98727/fantastic_four_2022_4",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2023-02-15T00:00:00+0000",
+      "mu": "2023-02-15T00:00:00+0000",
+      "digitalId": 61844,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/63ed38abc61b6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98728,
+      "title": "Fantastic Four (2022) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/98728/fantastic_four_2022_5",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2023-03-08T00:00:00+0000",
+      "mu": "2023-03-08T00:00:00+0000",
+      "digitalId": 61971,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/63f4e9453f236",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ivan Fiorelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98729,
+      "title": "Fantastic Four (2022) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/98729/fantastic_four_2022_6",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2023-04-12T00:00:00+0000",
+      "mu": "2023-03-30T17:31:00+0000",
+      "digitalId": 62194,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/64346af93831f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ivan Fiorelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98730,
+      "title": "Fantastic Four (2022) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/98730/fantastic_four_2022_7",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2023-05-17T00:00:00+0000",
+      "mu": "2023-08-21T00:00:00+0000",
+      "digitalId": 62505,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/64511073ac6e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98731,
+      "title": "Fantastic Four (2022) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/98731/fantastic_four_2022_8",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2023-06-07T00:00:00+0000",
+      "mu": "2023-05-19T14:19:00+0000",
+      "digitalId": 62762,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/646e1f83604f5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ivan Fiorelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98732,
+      "title": "Fantastic Four (2022) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/98732/fantastic_four_2022_9",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2023-07-05T00:00:00+0000",
+      "mu": "2023-06-16T11:45:00+0000",
+      "digitalId": 62989,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/6494a8aa183fa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ivan Fiorelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98733,
+      "title": "Fantastic Four (2022) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/98733/fantastic_four_2022_10",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2023-08-02T00:00:00+0000",
+      "mu": "2023-07-11T09:46:00+0000",
+      "digitalId": 63153,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/64d129ae05518",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leandro Fernandez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98734,
+      "title": "Fantastic Four (2022) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/98734/fantastic_four_2022_11",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2023-09-06T00:00:00+0000",
+      "mu": "2023-08-29T09:41:00+0000",
+      "digitalId": 63659,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/6529913cdf071",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98735,
+      "title": "Fantastic Four (2022) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/98735/fantastic_four_2022_12",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2023-10-04T00:00:00+0000",
+      "mu": "2023-09-21T09:12:00+0000",
+      "digitalId": 63824,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/65298fe52a8fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110797,
+      "title": "Fantastic Four (2022) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/110797/fantastic_four_2022_13",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2023-11-15T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64092,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/654bb079cd82d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110798,
+      "title": "Fantastic Four (2022) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/110798/fantastic_four_2022_14",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2023-12-06T00:00:00+0000",
+      "mu": "2023-11-29T00:00:00+0000",
+      "digitalId": 64313,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/6596e2b60ce7f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ivan Fiorelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110799,
+      "title": "Fantastic Four (2022) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/110799/fantastic_four_2022_15",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2024-01-03T00:00:00+0000",
+      "mu": "2023-12-08T00:00:00+0000",
+      "digitalId": 64506,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/6596e15518d9f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ivan Fiorelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110800,
+      "title": "Fantastic Four (2022) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/110800/fantastic_four_2022_16",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2024-01-17T00:00:00+0000",
+      "mu": "2024-01-11T00:00:00+0000",
+      "digitalId": 64507,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/20/65a00c6a12044",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mortarino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110801,
+      "title": "Fantastic Four (2022) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/110801/fantastic_four_2022_17",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2024-02-07T00:00:00+0000",
+      "mu": "2024-01-25T00:00:00+0000",
+      "digitalId": 64790,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/65b7d7ae47b95",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110802,
+      "title": "Fantastic Four (2022) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/110802/fantastic_four_2022_18",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2024-03-20T00:00:00+0000",
+      "mu": "2024-03-01T00:00:00+0000",
+      "digitalId": 65673,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/65f0747a457ac",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110803,
+      "title": "Fantastic Four (2022) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/110803/fantastic_four_2022_19",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2024-04-10T00:00:00+0000",
+      "mu": "2024-03-27T00:00:00+0000",
+      "digitalId": 66086,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/6615419449ac9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110804,
+      "title": "Fantastic Four (2022) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/110804/fantastic_four_2022_20",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2024-05-08T00:00:00+0000",
+      "mu": "2024-04-24T00:00:00+0000",
+      "digitalId": 66608,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/66300644cf76f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110805,
+      "title": "Fantastic Four (2022) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/110805/fantastic_four_2022_21",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2024-06-12T00:00:00+0000",
+      "mu": "2024-05-29T00:00:00+0000",
+      "digitalId": 67014,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/03/66634e59a0186",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ivan Fiorelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110806,
+      "title": "Fantastic Four (2022) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/110806/fantastic_four_2022_22",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2024-07-31T00:00:00+0000",
+      "mu": "2024-07-31T00:00:00+0000",
+      "digitalId": 67841,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/66212bd935aae",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ivan Fiorelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110807,
+      "title": "Fantastic Four (2022) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/110807/fantastic_four_2022_23",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2024-08-14T00:00:00+0000",
+      "mu": "2024-08-14T00:00:00+0000",
+      "digitalId": 67976,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/664ccf11bce9c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115133,
+      "title": "Fantastic Four (2022) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/115133/fantastic_four_2022_24",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2024-08-28T00:00:00+0000",
+      "mu": "2024-08-28T00:00:00+0000",
+      "digitalId": 67977,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/66bb71234e8ef",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115134,
+      "title": "Fantastic Four (2022) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/115134/fantastic_four_2022_25",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2024-09-11T00:00:00+0000",
+      "mu": "2024-08-29T00:00:00+0000",
+      "digitalId": 68489,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/66d0822ee25fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 119392,
+      "title": "Fantastic Four (2022) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/119392/fantastic_four_2022_26",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2024-10-09T00:00:00+0000",
+      "mu": "2024-09-10T00:00:00+0000",
+      "digitalId": 68912,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/66fc089e0ba86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ivan Fiorelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 119393,
+      "title": "Fantastic Four (2022) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/119393/fantastic_four_2022_27",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2024-12-18T00:00:00+0000",
+      "mu": "2024-12-05T00:00:00+0000",
+      "digitalId": 69895,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/676039c3bd0a1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steven Cummings",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 119394,
+      "title": "Fantastic Four (2022) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/119394/fantastic_four_2022_28",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2025-01-22T00:00:00+0000",
+      "mu": "2025-01-08T00:00:00+0000",
+      "digitalId": 71098,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/678030cc0d2df",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wayne Faucher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Steven Cummings",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 119395,
+      "title": "Fantastic Four (2022) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/119395/fantastic_four_2022_29",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2025-02-26T00:00:00+0000",
+      "mu": "2025-02-26T00:00:00+0000",
+      "digitalId": 69471,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/67b74aaae7b72",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 119396,
+      "title": "Fantastic Four (2022) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/119396/fantastic_four_2022_30",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2025-03-26T00:00:00+0000",
+      "mu": "2025-03-06T00:00:00+0000",
+      "digitalId": 71402,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/67d99f111bb60",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 119397,
+      "title": "Fantastic Four (2022) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/119397/fantastic_four_2022_31",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2025-04-30T00:00:00+0000",
+      "mu": "2025-04-25T00:00:00+0000",
+      "digitalId": 71403,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/680f8768b30db",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 119398,
+      "title": "Fantastic Four (2022) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/119398/fantastic_four_2022_32",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2025-05-21T00:00:00+0000",
+      "mu": "2025-05-08T00:00:00+0000",
+      "digitalId": 71404,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/6826064fdfcc8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wayne Faucher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 119399,
+      "title": "Fantastic Four (2022) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/119399/fantastic_four_2022_33",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2025-06-25T00:00:00+0000",
+      "mu": "2025-06-25T00:00:00+0000",
+      "digitalId": 72550,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/67dc404333d33",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wayne Faucher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

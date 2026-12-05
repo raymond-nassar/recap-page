@@ -7,7 +7,7 @@
 // Lists therefore hold ordered ID references only, and every issue's metadata is stored once.
 
 import { compareIssues } from './sort.js';
-import { allowedCoverUrl } from './coverHost.js';
+import { allowedCoverUrl, coverNamesItsImage } from './coverHost.js';
 import { taggedViewer } from './marvelComicsAppUrl.js';
 
 // Older schemas rebuild named fields and would silently discard ratings on their next save.
@@ -344,9 +344,13 @@ export function coverUrl(issue, variant = 'portrait_uncanny') {
 // before this fix holds the old address under a digest of it, and the restore check refuses a file
 // whose reading data does not come back byte for byte. Only an exact `/clean.jpg` path ending with
 // no query or fragment is read as its directory, after the host pin has admitted the address.
+//
+// A publisher cover already names its one image, so it is requested exactly as admitted at every
+// size; its stored ext is only the shape every cover takes and is never read for it.
 export function coverAddress(cover, variant) {
   const c = normalizeCover(cover);
-  return c ? `${coverBase(c.path)}/${variant}.${c.ext}` : null;
+  if (!c) return null;
+  return coverNamesItsImage(c.path) ? c.path : `${coverBase(c.path)}/${variant}.${c.ext}`;
 }
 
 const CLEAN_FILE = '/clean.jpg';

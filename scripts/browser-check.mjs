@@ -26172,9 +26172,10 @@ async function runLongCollectionNavigation(page, t) {
 
     enter('LC04 reusable long leaves and small exclusion');
     // The Krakoa phase lists (#1619) add two to Fresh Start and three to the current era; the Modern
-    // Timeline additions add three more to Fresh Start and nineteen to the current era.
+    // Timeline additions add three more to Fresh Start and nineteen to the current era, and the six
+    // owner-selected Critic's Picks lists add six more to the current era.
     for (const [key, count, last] of [
-      ['fresh-start', 19, 'king-in-black'], ['current', 44, 'avengers-armageddon'],
+      ['fresh-start', 19, 'king-in-black'], ['current', 50, 'avengers-armageddon'],
       ['early-modern', 18, 'operation-zero-tolerance'],
     ]) {
       await ageReady(key);
@@ -29699,7 +29700,7 @@ SCENARIOS.push({
     t.check('every creator list retains its own names, credits, lengths and native preview destinations',
       JSON.stringify(await cards()) === JSON.stringify(lists.map((list) => ({
         id: list.id, href: `#/preview/${list.id}`, name: list.name,
-        meta: `${list.writers.join(', ')} · ${list.count} comics`,
+        meta: `${list.writers.join(', ')} · ${list.count} comic${list.count === 1 ? '' : 's'}`,
       }))));
     t.check('every credited creator has a filter, including the coauthor',
       JSON.stringify(await page.$$eval('#creator-filters button', (buttons) => buttons.map((button) => button.textContent)))

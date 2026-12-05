@@ -11,6 +11,10 @@ import { parseChecklist } from '../src/js/lib/markdown.js';
 
 const ids = ['blade', 'carnage', 'daredevil', 'ghost-rider', 'hawkeye', 'hulk', 'kang',
   'loki', 'magneto', 'moon-knight', 'sinister-six', 'venom', 'wolverine'].map((id) => `${id}-best-of`);
+// Critic's Picks lists merged after this approval are local curated additions, which the
+// batch guide holds outside any frozen peer digest, so the replay leaves them out.
+const laterCuratedAdditions = ['x-men-red-2022', 'doom-2024', 'fantastic-four-by-ryan-north',
+  'ultimate-spider-man-2024', 'the-ultimates-by-deniz-camp', 'aliens-vs-avengers'];
 const json = async (file) => JSON.parse(await readFile(new URL(`../${file}`, import.meta.url), 'utf8'));
 const packets = await Promise.all(ids.map((id) => json(`scripts/data/cbh-packets/${id}.json`)));
 const mappings = await Promise.all(ids.map((id) => json(`scripts/data/cbh-mappings/${id}.json`)));
@@ -55,12 +59,12 @@ test('thirteen ranked Spotlights preserve 694 exact rows, four gaps, one repeat 
 test('all 5746 source, visible-child and peer relationships retain the actual independent approval', async () => {
   const library = await loadLibrarySnapshot();
   library.manifest = spotlightDescriptionLayer.undoManifest(library.manifest);
-  const digest = libraryDigestExcludingOrders(library, ids);
+  const digest = libraryDigestExcludingOrders(library, [...ids, ...laterCuratedAdditions]);
   assert.equal(digest, '1e901cda12e03ccc6df6d85d8de0404e1378deec37cc6f0639882ee15eea7c85');
   const allOrders = await Promise.all([
     ...catalog.lists.map((entry) => ({ id: entry.id, file: entry.file })),
     ...manifest.lists.filter((entry) => entry.catalog === false).map((entry) => ({ id: entry.id, file: entry.out })),
-  ].map(async (entry) => ({
+  ].filter((entry) => !laterCuratedAdditions.includes(entry.id)).map(async (entry) => ({
     orderId: entry.id, issueIds: (await json(`src/data/${entry.file}`)).items.map(({ issueId }) => String(issueId)),
   })));
   assert.equal(new Set(allOrders.map((order) => order.orderId)).size, 443);
@@ -71,8 +75,9 @@ test('all 5746 source, visible-child and peer relationships retain the actual in
     assertApprovedRelationshipReview({
       packet, mapping, report, currentLibraryDigest: digest,
       peerMappings: mappings.filter((peer) => peer.id !== packet.id),
-      expectedOrderIds: [...library.lists.filter((entry) => !ids.includes(entry.id)).map((entry) => entry.id),
-        ...ids.filter((id) => id !== packet.id)],
+      expectedOrderIds: [...library.lists.filter((entry) => !ids.includes(entry.id)
+        && !laterCuratedAdditions.includes(entry.id)).map((entry) => entry.id),
+      ...ids.filter((id) => id !== packet.id)],
       packetValidation: { inventoryRecord: inventory.find((row) => row.id === packet.inventoryId) },
     });
     assert.equal(mapping.relationshipReview.authorityType, 'stronger-model');

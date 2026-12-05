@@ -12,6 +12,24 @@
       "url": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
       "retrieved": "2026-12-03"
     },
+    "cbh-best-2025": {
+      "site": "Comic Book Herald",
+      "title": "The Best Comics of 2025!",
+      "url": "https://www.comicbookherald.com/the-best-comics-of-2025/",
+      "retrieved": "2026-12-04"
+    },
+    "cbh-best-2024": {
+      "site": "Comic Book Herald",
+      "title": "50 Best Comic Books of 2024!",
+      "url": "https://www.comicbookherald.com/the-best-comics-of-2024/",
+      "retrieved": "2026-12-04"
+    },
+    "cbh-best-2023": {
+      "site": "Comic Book Herald",
+      "title": "The Best Comics of 2023!",
+      "url": "https://www.comicbookherald.com/best-comics-of-2023/",
+      "retrieved": "2026-12-04"
+    },
     "cbh-best-2021": {
       "site": "Comic Book Herald",
       "title": "The Best Marvel Comics of 2021!",
@@ -238,6 +256,29 @@
     ],
     "wolverine-best-of": [
       "cbh-wolverine-best-of"
+    ],
+    "x-men-red-2022": [
+      "cbh-best-2023"
+    ],
+    "doom-2024": [
+      "cbh-best-2024"
+    ],
+    "fantastic-four-by-ryan-north": [
+      "cbh-best-2024",
+      "cbh-best-2025"
+    ],
+    "ultimate-spider-man-2024": [
+      "cbh-best-2024",
+      "cbh-best-2025"
+    ],
+    "the-ultimates-by-deniz-camp": [
+      "cbh-best-2025"
+    ],
+    "aliens-vs-avengers": [
+      "cbh-best-2025"
+    ],
+    "one-world-under-doom": [
+      "cbh-best-2025"
     ]
   }
 }

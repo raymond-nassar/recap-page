@@ -1829,6 +1829,47 @@
       "coverIssueId": 95798
     },
     {
+      "id": "x-men-red-2022",
+      "name": "X-Men Red (2022)",
+      "description": "Storm and the mutants of Arakko struggle over the future of their new home on Mars.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "x-men-red-2022.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "x_men_red_2022.json",
+      "characters": [
+        "Storm",
+        "Arakko",
+        "Magneto",
+        "Sunfire",
+        "Brotherhood"
+      ],
+      "keywords": [
+        "Al Ewing",
+        "X-Men Red",
+        "Arakko",
+        "Mars",
+        "Krakoa",
+        "Comic Book Herald"
+      ],
+      "expect": 18,
+      "timeline": 2022,
+      "coverIssueId": 96265
+    },
+    {
       "id": "judgment-day",
       "name": "A.X.E.: Judgment Day",
       "description": "The Avengers, Eternals, and X-Men collide as the Progenitor judges Earth.",
@@ -2520,6 +2561,177 @@
       ],
       "expect": 74,
       "timeline": null
+    },
+    {
+      "id": "fantastic-four-by-ryan-north",
+      "name": "Fantastic Four by Ryan North",
+      "description": "The Fantastic Four tackle strange scientific mysteries while trying to keep their family together.",
+      "type": "creator-run",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "adventure"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "fantastic-four-by-ryan-north.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+      "sourceLicense": null,
+      "out": "fantastic_four_by_ryan_north.json",
+      "characters": [
+        "Fantastic Four",
+        "Mister Fantastic",
+        "Invisible Woman",
+        "Human Torch",
+        "The Thing"
+      ],
+      "keywords": [
+        "Ryan North",
+        "Fantastic Four",
+        "Comic Book Herald"
+      ],
+      "expect": 33,
+      "timeline": 2022,
+      "coverIssueId": 98724
+    },
+    {
+      "id": "ultimate-spider-man-2024",
+      "name": "Ultimate Spider-Man (2024)",
+      "description": "Peter Parker gains his powers as an adult, with a wife and two children, in a world reshaped by a secret ruler.",
+      "type": "creator-run",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "ultimate-spider-man-2024.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+      "sourceLicense": null,
+      "out": "ultimate_spider_man_2024.json",
+      "characters": [
+        "Spider-Man",
+        "Peter Parker",
+        "Mary Jane Watson",
+        "The Maker"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Ultimate Spider-Man",
+        "Ultimate Universe",
+        "Comic Book Herald"
+      ],
+      "expect": 24,
+      "timeline": 2024,
+      "coverIssueId": 112985
+    },
+    {
+      "id": "the-ultimates-by-deniz-camp",
+      "name": "The Ultimates by Deniz Camp",
+      "description": "A new team of heroes fights to free a world secretly controlled by the Maker.",
+      "type": "creator-run",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "the-ultimates-by-deniz-camp.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+      "sourceLicense": null,
+      "out": "the_ultimates_by_deniz_camp.json",
+      "characters": [
+        "The Ultimates",
+        "Iron Man",
+        "Captain America",
+        "Thor",
+        "The Maker"
+      ],
+      "keywords": [
+        "Deniz Camp",
+        "Ultimates",
+        "Ultimate Universe",
+        "Comic Book Herald"
+      ],
+      "expect": 24,
+      "timeline": 2024,
+      "coverIssueId": 113211
+    },
+    {
+      "id": "doom-2024",
+      "name": "DOOM (2024)",
+      "description": "Doctor Doom faces Galactus at the end of the universe.",
+      "type": "creator-run",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "doom-2024.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+      "sourceLicense": null,
+      "out": "doom_2024.json",
+      "characters": [
+        "Doctor Doom",
+        "Galactus"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Sanford Greene",
+        "Doom",
+        "Comic Book Herald"
+      ],
+      "expect": 1,
+      "timeline": 2024,
+      "coverIssueId": 112131
+    },
+    {
+      "id": "aliens-vs-avengers",
+      "name": "Aliens vs Avengers",
+      "description": "Earth's surviving heroes face an alien infestation in a bleak future.",
+      "type": "creator-run",
+      "depth": "complete",
+      "storyTypes": [
+        "horror",
+        "science-fiction"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "aliens-vs-avengers.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+      "sourceLicense": null,
+      "out": "aliens_vs_avengers.json",
+      "characters": [
+        "Avengers",
+        "Xenomorphs"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Esad Ribic",
+        "Aliens",
+        "Avengers",
+        "Comic Book Herald"
+      ],
+      "expect": 4,
+      "timeline": 2024,
+      "coverIssueId": 106436
     },
     {
       "id": "blood-hunt",

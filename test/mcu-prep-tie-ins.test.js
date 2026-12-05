@@ -9,6 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { parseChecklist } from '../src/js/lib/markdown.js';
 import { addIssuesToList, createEmptyState, createList, markRead, setIssueNote } from '../src/js/lib/model.js';
 import { KEY, Store } from '../src/js/storage.js';
+import { appLinkFor } from '../src/js/lib/marvelComicsApp.js';
 import { buildComparisonReport } from '../scripts/lib/cbh-overlap.mjs';
 import { loadCurrentOwnerLibrary } from '../scripts/lib/owner-current-library.mjs';
 import {
@@ -410,6 +411,23 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...cbhPageViewers].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
     })));
+  // #1760: five exact matches and the owner's four Ultimate Spider-Man links for the Critic's Picks
+  // additions. #18 and #21 came on 5 December 2026, after their old catalog numbers proved to lead
+  // to no reader link.
+  const ownerSupplied = new Set([113895, 113898, 113900, 113901]);
+  const criticPickViewers = new Map([[106436, 35565], [106437, 35566], [106438, 35567], [106439, 35729],
+    [112131, 23978], [113895, 23747], [113898, 23750], [113900, 23756], [113901, 23763]]);
+  assert.deepEqual(links.links.filter(({ issueId }) => criticPickViewers.has(issueId)),
+    [...criticPickViewers].map(([issueId, viewer]) => (ownerSupplied.has(issueId)
+      ? { issueId, viewer, basis: 'maintainer-supplied', source: 'maintainer-issue-1760' }
+      : { issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19' })));
+  // Every comic in the six Critic's Picks lists opens directly through the resolver Read uses.
+  const criticPickFiles = ['aliens_vs_avengers', 'doom_2024', 'fantastic_four_by_ryan_north',
+    'the_ultimates_by_deniz_camp', 'ultimate_spider_man_2024', 'x_men_red_2022'];
+  const criticPickRows = criticPickFiles.flatMap((file) => read(`${file}.json`).items);
+  assert.equal(criticPickRows.length, 104);
+  assert.deepEqual(criticPickRows.filter((issue) => !/\/viewer\/\d+$/.test(appLinkFor(issue) ?? ''))
+    .map(({ issueId }) => issueId), []);
   // Only 105 links are new: the other matched Spotlight comics already had exact viewers.
   const spotlightGuides = new Set(['blade', 'carnage', 'daredevil', 'ghost-rider', 'hawkeye', 'hulk',
     'kang', 'loki', 'magneto', 'moon-knight', 'sinister-six', 'venom', 'wolverine'].map((id) => `${id}-best-of`));
@@ -443,7 +461,8 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !thorViewers.has(issueId) && !armageddonViewers.has(issueId)
     && !actsViewers.has(issueId) && !krakoaAdded.has(issueId)
     && !fullListViewers.has(issueId) && !wolverine1257Viewers.has(issueId) && !makerViewers.has(issueId)
-    && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId) && !spotlightAdded.has(issueId));
+    && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId) && !criticPickViewers.has(issueId)
+    && !spotlightAdded.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;

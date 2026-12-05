@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { applyCriticPicks, parseCriticPicks } from '../scripts/lib/critic-picks.mjs';
-import { groupCatalog, ROUTED_CATEGORIES } from '../src/js/lib/catalog.js';
+import { catalogListShelf, groupCatalog, ROUTED_CATEGORIES } from '../src/js/lib/catalog.js';
 
 const page = { site: 'Comic Book Herald', title: 'Best', url: 'https://example.test/best/', retrieved: '2026-12-03' };
 
@@ -51,7 +51,18 @@ test('applying critic picks credits only named lists, before their source, and r
   assert.throws(() => applyCriticPicks([entries[1]], picks), /does not have: a/);
 });
 
-test('the committed critic picks file is valid and names thirty-six lists', async () => {
+test('the committed critic picks file is valid and names forty-three lists', async () => {
   const raw = JSON.parse(await readFile(new URL('../scripts/data/critic-picks.json', import.meta.url), 'utf8'));
-  assert.equal(parseCriticPicks(raw).size, 36);
+  assert.equal(parseCriticPicks(raw).size, 43);
+});
+
+// #1760: these are whole runs and one-shots chosen for Critic's Picks, not character guides. Typed as
+// character runs, three of them joined Character Spotlights and the starting-point question then
+// offered "DOOM (2024)" beside "Doctor Doom" and "Aliens vs Avengers" as a character.
+test('the six Critic\'s Picks additions stay off Character Spotlights', async () => {
+  const catalog = JSON.parse(await readFile(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
+  const added = ['x-men-red-2022', 'fantastic-four-by-ryan-north', 'ultimate-spider-man-2024',
+    'the-ultimates-by-deniz-camp', 'doom-2024', 'aliens-vs-avengers'];
+  assert.deepEqual(added.map((id) => [id, catalogListShelf(catalog.lists, id)]),
+    added.map((id) => [id, id === 'x-men-red-2022' ? 'catalog' : 'lines']));
 });
