@@ -17,7 +17,7 @@ Releases are tagged `v<version>`. Quote the version shown under **About this app
 
 ### What's new for readers
 
-- Open Critic's Picks from Home to see every reading list Comic Book Herald recommends in one place. Lists it picked show a Critic's pick label, the catalog has a new Critic's picks filter, and each list says which Comic Book Herald page picked it.
+- Open Critic's Picks from Home to see the lists in this app that Comic Book Herald recommends, all in one place. Lists it picked show a Critic's pick label, the catalog has a new Critic's picks filter, and each list says which Comic Book Herald page picked it.
 - Three new lists follow Comic Book Herald's best-of pages: the 25 essential collections from 1961 to 2000, the 55 best comics of the 1980s, and the best cosmic stories. Where a page doesn't name an exact comic, that spot stays empty until it can be filled.
 - The Modern Timeline has 24 more stories from 2009 to 2025, including Immortal Hulk, Black Panther: Reign at Dusk, The 8 Deaths of Spider-Man, Imperial and X-Men: Age of Revelation. A few comics are missing until they can be matched exactly.
 - List descriptions now talk about the story instead of the people who made the comics, and reading lists for younger readers have new descriptions. A list already in your library keeps the description it had when you added it.
