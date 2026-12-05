@@ -4693,9 +4693,11 @@ the owner-external supplement rules above.
 
 After the catalog rebuild, the [comic reading-link refresh](MAINTAINING.md#refresh-comic-reading-links)
 matched five more comics exactly (Aliens vs Avengers #1-4 and DOOM #1), and the owner supplied reader
-links for Ultimate Spider-Man (2024) #23-24 in the source Issue. With the 97 already linked, every
-comic in the six lists has an app link. Comic image bytes and page prose are excluded, and existing
-saved data is unchanged.
+links for Ultimate Spider-Man (2024) #23-24 in the source Issue on 4 December 2026. On 5 December 2026
+the owner supplied links for #18 and #21 directly, after a check found their old catalog numbers led
+to no reader link; they are filed under the same source Issue. With the 95
+already linked, all 104 comics in the six lists have an app link. Comic image bytes and page prose are
+excluded, and existing saved data is unchanged.
 
 ## The Maker source boundary
 

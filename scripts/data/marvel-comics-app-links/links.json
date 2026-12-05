@@ -4,8 +4,8 @@
   "counts": {
     "exact": 19220,
     "coverYearShift": 30,
-    "maintainerSupplied": 18,
-    "total": 19268,
+    "maintainerSupplied": 20,
+    "total": 19270,
     "leftOut": {
       "conflict": 0,
       "severalNumbers": 1,
@@ -19161,8 +19161,10 @@
     {"issueId":113892,"viewer":23742,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":113893,"viewer":23745,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":113894,"viewer":23746,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
+    {"issueId":113895,"viewer":23747,"basis":"maintainer-supplied","source":"maintainer-issue-1760"},
     {"issueId":113896,"viewer":23748,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":113897,"viewer":23749,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
+    {"issueId":113898,"viewer":23750,"basis":"maintainer-supplied","source":"maintainer-issue-1760"},
     {"issueId":113899,"viewer":23755,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":113900,"viewer":23756,"basis":"maintainer-supplied","source":"maintainer-issue-1760"},
     {"issueId":113901,"viewer":23763,"basis":"maintainer-supplied","source":"maintainer-issue-1760"},
