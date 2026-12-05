@@ -1,16 +1,20 @@
 {
   "parentId": "marvel-knights-to-planet-x",
-  "generatedAt": "2026-11-17T04:17:43.354Z",
-  "pairCount": 94,
+  "generatedAt": "2026-12-05T03:51:05.739Z",
+  "pairCount": 97,
   "chapterCountWithOverlap": 56,
-  "existingListCount": 28,
-  "sharedOccurrenceCount": 492,
+  "existingListCount": 29,
+  "sharedOccurrenceCount": 511,
   "internalChildOverlapCount": 0,
-  "matrixSha256": "b73592859fde4a7690bcdd34def834a55c8b28556ac789666096fdc0f8df03f8",
+  "matrixSha256": "9b55a965ff7dd69f1c8a1f76aec2acbd0b4fbd925c2aa9776c0f823592dfe42d",
   "existingLists": [
     {
       "id": "amazing-spider-man-reading-order-modern-marvel-era",
       "sharedCount": 53
+    },
+    {
+      "id": "daredevil-best-of",
+      "sharedCount": 19
     },
     {
       "id": "daredevil-reading-order",
@@ -124,6 +128,21 @@
   "pairs": [
     {
       "chapterId": "marvel-knights-to-planet-x-01",
+      "existingListId": "daredevil-best-of",
+      "sharedCount": 8,
+      "sharedIssueIds": [
+        15609,
+        15620,
+        15631,
+        15642,
+        15653,
+        15664,
+        15675,
+        15686
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-01",
       "existingListId": "daredevil-reading-order",
       "sharedCount": 15,
       "sharedIssueIds": [
@@ -221,6 +240,19 @@
         14933,
         14934,
         14935
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-06",
+      "existingListId": "daredevil-best-of",
+      "sharedCount": 6,
+      "sharedIssueIds": [
+        4618,
+        4619,
+        4620,
+        4622,
+        4623,
+        4624
       ]
     },
     {
@@ -898,6 +930,18 @@
         17178,
         17179,
         17180
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-53",
+      "existingListId": "daredevil-best-of",
+      "sharedCount": 5,
+      "sharedIssueIds": [
+        15649,
+        15650,
+        15651,
+        15652,
+        15654
       ]
     },
     {

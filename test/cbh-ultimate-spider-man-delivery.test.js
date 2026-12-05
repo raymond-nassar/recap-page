@@ -23,7 +23,7 @@ import {
   buildHistoricalReadingChoiceReport as buildReportForMapping,
   loadHistoricalReadingChoiceLibrary as loadLibrarySnapshot,
 } from './helpers/reading-choice-history.mjs';
-import { creatorNameLayer, descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
+import { currentDescriptionLayers, descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
 import { execFileSync } from 'node:child_process';
 import {
   ultimateSelection, selectedUltimateRows, selectedUltimateEntry, selectedUltimatePayload,
@@ -365,7 +365,7 @@ test('Ultimate Spider-Man named checklist publishes the owner-selected 315 origi
 test('owner selection preserves retained metadata and restores Incursion #1-5 with one data flag', async () => {
   const baseline = ultimateSelectionHistory();
   const payload = await readJson(`src/data/${ultimateSelection.payloadFile}`);
-  assert.deepEqual(creatorNameLayer.undoEntry(payload), selectedUltimatePayload(baseline.payload));
+  assert.deepEqual(currentDescriptionLayers.undoEntry(payload), selectedUltimatePayload(baseline.payload));
   assert.deepEqual(payload.items, baseline.payload.items.slice(0, 316));
   assert.deepEqual(payload.items.slice(269), baseline.payload.items.slice(269, 316),
     'All 47 post-Secret-Wars Miles Morales comics stay in their original order.');

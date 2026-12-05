@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "issue": 1075,
+  "entries": [
+    {
+      "id": "captain-marvel-ms-marvel-reading-order",
+      "file": "captain_marvel_ms_marvel_reading_order.json",
+      "before": "A source-defined Captain Marvel / Ms. Marvel guide with exact issue links from Mar-Vell through Carol Danvers, Monica Rambeau, and the modern Captain Marvel runs.",
+      "after": "Follow everyone who has carried the name Captain Marvel, from the Kree soldier Mar-Vell to Monica Rambeau and Carol Danvers, Earth's mightiest hero."
+    },
+    {
+      "id": "daredevil-reading-order",
+      "file": "daredevil_reading_order.json",
+      "before": "The complete Daredevil guide, from the character origins through modern runs and team ups.",
+      "after": "Follow blind lawyer Matt Murdock from his first night as Daredevil through decades of fights for Hell's Kitchen against the Kingpin, Bullseye and the Hand."
+    },
+    {
+      "id": "captain-america-best-of",
+      "file": "captain_america_best_of.json",
+      "before": "Deliberately out of publication order, this opens in the spy-thriller years and later doubles back to the Red Skull's classics. That Captain America run leads through Reborn and Rebirth to Man Out of Time. Captain America and Bucky follows, then Tales of Suspense, The Life and Times of the Red Skull and The Captain.",
+      "after": "Captain America battles the Red Skull across the decades, from modern spy thrillers back to his classic wartime adventures with Bucky. It opens in the spy thriller years and later doubles back to the Red Skull's classics. That Captain America run leads through Reborn and Rebirth to Man Out of Time. Captain America and Bucky follows, then Tales of Suspense, The Life and Times of the Red Skull and The Captain."
+    },
+    {
+      "id": "captain-america-reading-order-modern-marvel-era",
+      "file": "captain_america_reading_order_modern_marvel_era.json",
+      "before": "This modern-era stretch with Steve Rogers, Sam Wilson, Bucky Barnes, Sharon Carter and the Red Skull is mostly kept as provenance. Captain America (2004) #25 is the resolved issue; the collection and range entries around it are retained rather than guessed at, including the run toward Secret Empire.",
+      "after": "Steve Rogers takes on the Red Skull's long game in the modern era, with Sam Wilson and Sharon Carter at his side on the road to Secret Empire. For now it holds one comic, Captain America #25 from the 2004 series, and the other stories from this stretch are not yet listed issue by issue."
+    },
+    {
+      "id": "agents-of-atlas-reading-order",
+      "file": "agents_of_atlas_reading_order.json",
+      "before": "Agents of Atlas from the 1950s background reading through Fear Itself and the New Agents of Atlas.",
+      "after": "Jimmy Woo reunites a forgotten 1950s team, with a robot, a talking gorilla and a goddess, and leads them from their first missions through Fear Itself."
+    },
+    {
+      "id": "rocket-raccoon-reading-order",
+      "file": "rocket_raccoon_reading_order.json",
+      "before": "Rocket Raccoon from his Half-World debut through the modern Guardians, his solo adventures, and Avengers: No Road Home.",
+      "after": "Rocket Raccoon starts out keeping the peace on the strange world of Half-World, then becomes the galaxy's toughest raccoon, fighting beside the Guardians and later the Avengers."
+    },
+    {
+      "id": "groot-reading-order",
+      "file": "groot_reading_order.json",
+      "before": "Groot from his first appearance through the modern Guardians, solo adventures, Rocket partnership, and his 2023 origin series.",
+      "after": "Groot starts out as a monster from space, then becomes the loyal tree who stands beside Rocket and the Guardians of the Galaxy."
+    },
+    {
+      "id": "star-lord-reading-order",
+      "file": "star_lord_reading_order.json",
+      "before": "Peter Quill from his earliest cosmic adventures through the Guardians, solo series, and Old Man Quill.",
+      "after": "Peter Quill leaves Earth to become Star-Lord and leads the Guardians of the Galaxy across the cosmos, all the way to a future as Old Man Quill."
+    },
+    {
+      "id": "ant-man-reading-order",
+      "file": "ant_man_reading_order.json",
+      "before": "Ant-Man from Hank Pym’s first appearance through Scott Lang, Eric O’Grady, and the modern Ant-Man and the Wasp era.",
+      "after": "Scientist Hank Pym shrinks down to become Ant-Man, then the name passes to reformed thief Scott Lang and later to Eric O’Grady."
+    },
+    {
+      "id": "moon-knight-reading-order",
+      "file": "moon_knight_reading_order.json",
+      "before": "Moon Knight from his Werewolf by Night debut through his modern solo runs, Avengers appearances, and latest collected adventures.",
+      "after": "Moon Knight debuts as a mercenary hunting a werewolf, then becomes the fist of the moon god Khonshu in solo runs and Avengers adventures."
+    },
+    {
+      "id": "x-force-reading-order",
+      "file": "x_force_reading_order.json",
+      "before": "X-Force from its early Cable-led missions through later team eras and Uncanny X-Force.",
+      "after": "Cable turns young mutants into a hard-hitting strike force, and later Wolverine leads a secret team that takes on the missions the X-Men won't."
+    },
+    {
+      "id": "deadpool-best-of",
+      "file": "deadpool_best_of.json",
+      "before": "Across two decades of Deadpool, these starter groups gather solo runs, a Cable partnership and miniseries. Circle Chase and Deadpool (1997) lead to Cable & Deadpool, the 2008 run, Merc with a Mouth, Uncanny X-Force and the 2012 series. Killustrated, Kills Deadpool, Kills the Marvel Universe and Night of the Living Deadpool close it.",
+      "after": "Deadpool, the mercenary who never stops talking, jokes his way through two decades of solo runs, a team-up with Cable and a spree that kills the Marvel Universe. Circle Chase and Deadpool (1997) lead to Cable & Deadpool, the 2008 run, Merc with a Mouth, Uncanny X-Force and the 2012 series. Killustrated, Kills Deadpool, Kills the Marvel Universe and Night of the Living Deadpool close it."
+    },
+    {
+      "id": "spider-man-best-of",
+      "file": "spider_man_best_of.json",
+      "before": "Across half a century of Peter Parker's life, these selections pick out standout stories, beginning with his origin. The Hobgoblin, the Jean DeWolff story, Kraven's Last Hunt, Harry Osborn, Coming Home, the Gauntlet and Superior Spider-Man lead to Life Story. Amazing Spider-Man #600, #606 and #611 and the Big Time issues #648 to 652 are optional preludes.",
+      "after": "Peter Parker grows up as Spider-Man over half a century, from the spider bite that changes his life to deadly duels with Kraven, the Hobgoblin and Doctor Octopus. The Hobgoblin, the Jean DeWolff story, Kraven's Last Hunt, Harry Osborn, Coming Home, the Gauntlet and Superior Spider-Man lead to Life Story. Amazing Spider-Man #600, #606 and #611 and the Big Time issues #648 to 652 are optional preludes."
+    },
+    {
+      "id": "thor-best-of",
+      "file": "thor_best_of.json",
+      "before": "As Journey into Mystery turns into Thor, Asgard's stories go cosmic, and these selections carry them to the War of the Realms. A cosmic run brings Ego, the High Evolutionary and Mangog, then Firelord and the Surtur Saga with Beta Ray Bill. Ragnarok, Asgard over Oklahoma, the God Butcher and Malekith stories and a new Thor's run lead to the finale.",
+      "after": "Thor fights for Asgard and Earth from his first days on Midgard to the War of the Realms, facing Surtur's fire, the God Butcher and Ragnarok. A cosmic run brings Ego, the High Evolutionary and Mangog, then Firelord and the Surtur Saga with Beta Ray Bill. Ragnarok, Asgard over Oklahoma, the God Butcher and Malekith stories and a new Thor's run lead to the finale."
+    },
+    {
+      "id": "miles-morales-best-of",
+      "file": "miles_morales_best_of.json",
+      "before": "In 2011 a new Spider-Man emerges in the Ultimate Universe, and these highlights carry Miles Morales through his first years. Ultimate Comics Spider-Man and Spider-Men lead to Spider-Verse, Secret Wars and Sitting in a Tree across Spider-Man and Spider-Gwen. Gwenpool and Venom close the selection.",
+      "after": "Brooklyn teenager Miles Morales is bitten by a stolen spider and becomes a new Spider-Man, then learns what the name means while balancing school, family and friends. Ultimate Comics Spider-Man and Spider-Men lead to Spider-Verse, Secret Wars and Sitting in a Tree across Spider-Man and Spider-Gwen. Gwenpool and Venom close the selection."
+    }
+  ],
+  "sha256": "a7ede167b360f582b069a5ea62932f9940998a5613b93e5e4038a6f37e57858b"
+}

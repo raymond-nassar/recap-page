@@ -1,0 +1,3196 @@
+{
+  "id": "hulk-best-of",
+  "name": "The Best of the Hulk",
+  "description": "Bruce Banner relives his first gray nights as the Hulk, wages war on the heroes who wronged him, and is pulled into a ruined future ruled by a tyrant called the Maestro. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+  "source": "https://www.comicbookherald.com/all-smash-no-pass-the-best-hulk-comics-of-all-time/",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-05T03:51:13.839Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 85,
+  "collections": 8,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 16088,
+      "title": "Hulk: Future Imperfect (1992) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/16088/hulk_future_imperfect_1992_1",
+      "seriesId": 2582,
+      "seriesName": "Hulk: Future Imperfect (1992 - 1993)",
+      "onSale": "1992-12-01T00:00:00+0000",
+      "mu": "1992-12-01T00:00:00+0000",
+      "digitalId": 9862,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/4bb87f7a4cc30",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "George Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Future Imperfect"
+    },
+    {
+      "issueId": 16089,
+      "title": "Hulk: Future Imperfect (1992) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/16089/hulk_future_imperfect_1992_2",
+      "seriesId": 2582,
+      "seriesName": "Hulk: Future Imperfect (1992 - 1993)",
+      "onSale": "1993-01-01T00:00:00+0000",
+      "mu": "1993-01-01T00:00:00+0000",
+      "digitalId": 10662,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/4d2779861dfa3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "George Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Future Imperfect"
+    },
+    {
+      "issueId": 792,
+      "title": "Hulk & Thing: Hard Knocks (2004) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/792/hulk_thing_hard_knocks_2004_1",
+      "seriesId": 792,
+      "seriesName": "Hulk & Thing: Hard Knocks (2004)",
+      "onSale": "2004-11-01T00:00:00+0000",
+      "mu": "2004-11-01T00:00:00+0000",
+      "digitalId": 1964,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/58dabd66d6615",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jae Lee",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bruce Jones",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Hard Knocks"
+    },
+    {
+      "issueId": 865,
+      "title": "Hulk & Thing: Hard Knocks (2004) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/865/hulk_thing_hard_knocks_2004_2",
+      "seriesId": 792,
+      "seriesName": "Hulk & Thing: Hard Knocks (2004)",
+      "onSale": "2004-10-06T00:00:00+0000",
+      "mu": "2004-10-06T00:00:00+0000",
+      "digitalId": 3957,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/58dabd92db76f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jae Lee",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bruce Jones",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Hard Knocks"
+    },
+    {
+      "issueId": 71,
+      "title": "Hulk & Thing: Hard Knocks (2004) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/71/hulk_thing_hard_knocks_2004_3",
+      "seriesId": 792,
+      "seriesName": "Hulk & Thing: Hard Knocks (2004)",
+      "onSale": "2004-11-03T00:00:00+0000",
+      "mu": "2004-11-03T00:00:00+0000",
+      "digitalId": 3958,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/58dabd5726e12",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jae Lee",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bruce Jones",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Hard Knocks"
+    },
+    {
+      "issueId": 1470,
+      "title": "Hulk & Thing: Hard Knocks (2004) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/1470/hulk_thing_hard_knocks_2004_4",
+      "seriesId": 792,
+      "seriesName": "Hulk & Thing: Hard Knocks (2004)",
+      "onSale": "2004-12-08T00:00:00+0000",
+      "mu": "2004-12-08T00:00:00+0000",
+      "digitalId": 3959,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/58dabd3e7ba07",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jae Lee",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bruce Jones",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Hard Knocks"
+    },
+    {
+      "issueId": 14424,
+      "title": "Hulk (1999) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/14424/hulk_1999_24",
+      "seriesId": 465,
+      "seriesName": "Hulk (1999 - 2008)",
+      "onSale": "2001-01-17T00:00:00+0000",
+      "mu": "2001-01-17T00:00:00+0000",
+      "digitalId": 46134,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/59824bbf0145a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dick Giordano",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Jenkins",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Hulk (1999) #24-25"
+    },
+    {
+      "issueId": 14425,
+      "title": "Hulk (1999) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/14425/hulk_1999_25",
+      "seriesId": 465,
+      "seriesName": "Hulk (1999 - 2008)",
+      "onSale": "2001-03-14T00:00:00+0000",
+      "mu": "2001-03-14T00:00:00+0000",
+      "digitalId": 6087,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/59823eac5c696",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Jenkins",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Hulk (1999) #24-25"
+    },
+    {
+      "issueId": 12398,
+      "title": "Incredible Hulk: The End (2002) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/12398/incredible_hulk_the_end_2002_1",
+      "seriesId": 2108,
+      "seriesName": "Incredible Hulk: The End (2002)",
+      "onSale": "2002-06-26T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3129,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/58a1efc12a086",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Weems",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Livesay",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The End"
+    },
+    {
+      "issueId": 15873,
+      "title": "World War Hulk (2007) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/15873/world_war_hulk_2007_1",
+      "seriesId": 2400,
+      "seriesName": "World War Hulk (2007)",
+      "onSale": "2007-06-13T00:00:00+0000",
+      "mu": "2008-05-09T00:00:00+0000",
+      "digitalId": 8799,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/4f674b7218168",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Finch",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "World War Hulk"
+    },
+    {
+      "issueId": 15984,
+      "title": "World War Hulk (2007) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/15984/world_war_hulk_2007_2",
+      "seriesId": 2400,
+      "seriesName": "World War Hulk (2007)",
+      "onSale": "2007-07-18T00:00:00+0000",
+      "mu": "2007-07-18T00:00:00+0000",
+      "digitalId": 8801,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/4f674bf82d748",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Finch",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "World War Hulk"
+    },
+    {
+      "issueId": 16168,
+      "title": "World War Hulk (2007) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/16168/world_war_hulk_2007_3",
+      "seriesId": 2400,
+      "seriesName": "World War Hulk (2007)",
+      "onSale": "2007-08-01T00:00:00+0000",
+      "mu": "2007-08-01T00:00:00+0000",
+      "digitalId": 8802,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/4f674e1b5b09e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Finch",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "World War Hulk"
+    },
+    {
+      "issueId": 16557,
+      "title": "World War Hulk (2007) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/16557/world_war_hulk_2007_4",
+      "seriesId": 2400,
+      "seriesName": "World War Hulk (2007)",
+      "onSale": "2007-09-19T00:00:00+0000",
+      "mu": "2007-09-19T00:00:00+0000",
+      "digitalId": 8804,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/10/4f674f3028099",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Finch",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "World War Hulk"
+    },
+    {
+      "issueId": 16560,
+      "title": "World War Hulk (2007) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/16560/world_war_hulk_2007_5",
+      "seriesId": 2400,
+      "seriesName": "World War Hulk (2007)",
+      "onSale": "2007-11-14T00:00:00+0000",
+      "mu": "2007-11-14T00:00:00+0000",
+      "digitalId": 8807,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/90/4f674f957277b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 64,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Finch",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "World War Hulk"
+    },
+    {
+      "issueId": 3530,
+      "title": "Hulk (1999) #92",
+      "number": "92",
+      "url": "https://www.marvel.com/comics/issue/3530/hulk_1999_92",
+      "seriesId": 465,
+      "seriesName": "Hulk (1999 - 2008)",
+      "onSale": "2006-02-08T00:00:00+0000",
+      "mu": "2008-01-01T00:00:00+0000",
+      "digitalId": 2016,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/4f6a2316f20a4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeffrey Huet",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlo Pagulayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Planet Hulk"
+    },
+    {
+      "issueId": 3955,
+      "title": "Hulk (1999) #93",
+      "number": "93",
+      "url": "https://www.marvel.com/comics/issue/3955/hulk_1999_93",
+      "seriesId": 465,
+      "seriesName": "Hulk (1999 - 2008)",
+      "onSale": "2006-03-22T00:00:00+0000",
+      "mu": "2006-03-22T00:00:00+0000",
+      "digitalId": 4886,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5b3e6cd253c2b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeffrey Huet",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlo Pagulayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Planet Hulk"
+    },
+    {
+      "issueId": 4081,
+      "title": "Hulk (1999) #94",
+      "number": "94",
+      "url": "https://www.marvel.com/comics/issue/4081/hulk_1999_94",
+      "seriesId": 465,
+      "seriesName": "Hulk (1999 - 2008)",
+      "onSale": "2006-04-26T00:00:00+0000",
+      "mu": "2006-04-26T00:00:00+0000",
+      "digitalId": 6130,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/5b3e75ab10b17",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Nino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeffrey Huet",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlo Pagulayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Michael Avon Oeming",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Planet Hulk"
+    },
+    {
+      "issueId": 4195,
+      "title": "Hulk (1999) #95",
+      "number": "95",
+      "url": "https://www.marvel.com/comics/issue/4195/hulk_1999_95",
+      "seriesId": 465,
+      "seriesName": "Hulk (1999 - 2008)",
+      "onSale": "2006-05-31T00:00:00+0000",
+      "mu": "2006-05-31T00:00:00+0000",
+      "digitalId": 6131,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5b3e7cd86203f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeffrey Huet",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlo Pagulayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Marshall Rogers",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Planet Hulk"
+    },
+    {
+      "issueId": 4446,
+      "title": "Hulk (1999) #96",
+      "number": "96",
+      "url": "https://www.marvel.com/comics/issue/4446/hulk_1999_96",
+      "seriesId": 465,
+      "seriesName": "Hulk (1999 - 2008)",
+      "onSale": "2006-07-05T00:00:00+0000",
+      "mu": "2006-07-05T00:00:00+0000",
+      "digitalId": 6132,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/5b3e8427cdf2f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aaron Lopresti",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Planet Hulk"
+    },
+    {
+      "issueId": 4764,
+      "title": "Hulk (1999) #97",
+      "number": "97",
+      "url": "https://www.marvel.com/comics/issue/4764/hulk_1999_97",
+      "seriesId": 465,
+      "seriesName": "Hulk (1999 - 2008)",
+      "onSale": "2006-08-09T00:00:00+0000",
+      "mu": "2006-08-09T00:00:00+0000",
+      "digitalId": 6133,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/5b3f7384664f8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aaron Lopresti",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Planet Hulk"
+    },
+    {
+      "issueId": 5055,
+      "title": "Hulk (1999) #98",
+      "number": "98",
+      "url": "https://www.marvel.com/comics/issue/5055/hulk_1999_98",
+      "seriesId": 465,
+      "seriesName": "Hulk (1999 - 2008)",
+      "onSale": "2006-09-13T00:00:00+0000",
+      "mu": "2006-09-13T00:00:00+0000",
+      "digitalId": 6134,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/5b3f7e2d0b6f7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sandu Florea",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aaron Lopresti",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Planet Hulk"
+    },
+    {
+      "issueId": 5207,
+      "title": "Hulk (1999) #99",
+      "number": "99",
+      "url": "https://www.marvel.com/comics/issue/5207/hulk_1999_99",
+      "seriesId": 465,
+      "seriesName": "Hulk (1999 - 2008)",
+      "onSale": "2006-10-04T00:00:00+0000",
+      "mu": "2006-10-04T00:00:00+0000",
+      "digitalId": 6135,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/70/5b3f862c002a0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sandu Florea",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aaron Lopresti",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Planet Hulk"
+    },
+    {
+      "issueId": 5414,
+      "title": "Hulk (1999) #100",
+      "number": "100",
+      "url": "https://www.marvel.com/comics/issue/5414/hulk_1999_100",
+      "seriesId": 465,
+      "seriesName": "Hulk (1999 - 2008)",
+      "onSale": "2006-11-01T00:00:00+0000",
+      "mu": "2006-11-01T00:00:00+0000",
+      "digitalId": 6083,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/5b3fa63895912",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 104,
+      "creators": [
+        {
+          "name": "Jeffrey Huet",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jonathan Sibal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlo Pagulayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Planet Hulk"
+    },
+    {
+      "issueId": 5671,
+      "title": "Hulk (1999) #101",
+      "number": "101",
+      "url": "https://www.marvel.com/comics/issue/5671/hulk_1999_101",
+      "seriesId": 465,
+      "seriesName": "Hulk (1999 - 2008)",
+      "onSale": "2006-12-06T00:00:00+0000",
+      "mu": "2006-12-06T00:00:00+0000",
+      "digitalId": 6084,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/5b3faaae437c1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeffrey Huet",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jonathan Sibal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlo Pagulayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Planet Hulk"
+    },
+    {
+      "issueId": 5811,
+      "title": "Hulk (1999) #102",
+      "number": "102",
+      "url": "https://www.marvel.com/comics/issue/5811/hulk_1999_102",
+      "seriesId": 465,
+      "seriesName": "Hulk (1999 - 2008)",
+      "onSale": "2007-01-03T00:00:00+0000",
+      "mu": "2007-01-03T00:00:00+0000",
+      "digitalId": 8250,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5b3fb30166b5d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sandu Florea",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aaron Lopresti",
+          "role": "penciler"
+        },
+        {
+          "name": "Jose Ladronn",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Planet Hulk"
+    },
+    {
+      "issueId": 27399,
+      "title": "Hulk (1999) #103",
+      "number": "103",
+      "url": "https://www.marvel.com/comics/issue/27399/hulk_1999_103",
+      "seriesId": 465,
+      "seriesName": "Hulk (1999 - 2008)",
+      "onSale": "2007-02-07T00:00:00+0000",
+      "mu": "2007-02-07T00:00:00+0000",
+      "digitalId": 16059,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/5b3fb885a0828",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sandu Florea",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aaron Lopresti",
+          "role": "penciler"
+        },
+        {
+          "name": "Jose Ladronn",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Planet Hulk"
+    },
+    {
+      "issueId": 6099,
+      "title": "Hulk (1999) #104",
+      "number": "104",
+      "url": "https://www.marvel.com/comics/issue/6099/hulk_1999_104",
+      "seriesId": 465,
+      "seriesName": "Hulk (1999 - 2008)",
+      "onSale": "2007-03-07T00:00:00+0000",
+      "mu": "2007-03-07T00:00:00+0000",
+      "digitalId": 8252,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5b3fd74b09152",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeffrey Huet",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlo Pagulayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Jose Ladronn",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Planet Hulk"
+    },
+    {
+      "issueId": 6245,
+      "title": "Hulk (1999) #105",
+      "number": "105",
+      "url": "https://www.marvel.com/comics/issue/6245/hulk_1999_105",
+      "seriesId": 465,
+      "seriesName": "Hulk (1999 - 2008)",
+      "onSale": "2007-04-04T00:00:00+0000",
+      "mu": "2007-04-04T00:00:00+0000",
+      "digitalId": 8253,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/5b4365838dc69",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeffrey Huet",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlo Pagulayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Jose Ladronn",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Planet Hulk"
+    },
+    {
+      "issueId": 4338,
+      "title": "GIANT-SIZE HULK 1 (2006) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/4338/giant-size_hulk_1_2006_1",
+      "seriesId": 1108,
+      "seriesName": "GIANT-SIZE HULK 1 (2006)",
+      "onSale": "2006-06-21T00:00:00+0000",
+      "mu": "2006-06-21T00:00:00+0000",
+      "digitalId": 6028,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/5b928ed8af2be",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 96,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Raul Fonts",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aaron Lopresti",
+          "role": "penciler"
+        },
+        {
+          "name": "Juan Santacruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Planet Hulk"
+    },
+    {
+      "issueId": 365,
+      "title": "Hulk: Gray (2003) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/365/hulk_gray_2003_1",
+      "seriesId": 704,
+      "seriesName": "Hulk: Gray (2003 - 2004)",
+      "onSale": "2003-10-15T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1969,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/5b980f0495d14",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tim Sale",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Hulk: Gray"
+    },
+    {
+      "issueId": 287,
+      "title": "Hulk: Gray (2003) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/287/hulk_gray_2003_2",
+      "seriesId": 704,
+      "seriesName": "Hulk: Gray (2003 - 2004)",
+      "onSale": "2003-10-29T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1970,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/5b98152f1f8d2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tim Sale",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Hulk: Gray"
+    },
+    {
+      "issueId": 340,
+      "title": "Hulk: Gray (2003) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/340/hulk_gray_2003_3",
+      "seriesId": 704,
+      "seriesName": "Hulk: Gray (2003 - 2004)",
+      "onSale": "2003-11-19T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1971,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/4bc32e691f112",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tim Sale",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Hulk: Gray"
+    },
+    {
+      "issueId": 317,
+      "title": "Hulk: Gray (2003) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/317/hulk_gray_2003_4",
+      "seriesId": 704,
+      "seriesName": "Hulk: Gray (2003 - 2004)",
+      "onSale": "2003-12-17T00:00:00+0000",
+      "mu": "2003-12-17T00:00:00+0000",
+      "digitalId": 1972,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5b9820f410dac",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tim Sale",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Hulk: Gray"
+    },
+    {
+      "issueId": 383,
+      "title": "Hulk: Gray (2003) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/383/hulk_gray_2003_5",
+      "seriesId": 704,
+      "seriesName": "Hulk: Gray (2003 - 2004)",
+      "onSale": "2004-01-21T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1973,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/5b9824e84c936",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marvel Knights",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Sale",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Hulk: Gray"
+    },
+    {
+      "issueId": 300,
+      "title": "Hulk: Gray (2003) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/300/hulk_gray_2003_6",
+      "seriesId": 704,
+      "seriesName": "Hulk: Gray (2003 - 2004)",
+      "onSale": "2004-02-18T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1974,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/5b991b2ae1462",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marvel Knights",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Sale",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Hulk: Gray"
+    },
+    {
+      "issueId": 68616,
+      "title": "Immortal Hulk (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/68616/immortal_hulk_2018_1",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2018-06-06T00:00:00+0000",
+      "mu": "2018-12-10T00:00:00+0000",
+      "digitalId": 48246,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/5b0f16d976240",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 68618,
+      "title": "Immortal Hulk (2018) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/68618/immortal_hulk_2018_2",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2018-07-04T00:00:00+0000",
+      "mu": "2019-01-07T00:00:00+0000",
+      "digitalId": 48544,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/5b34084f2d067",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 67134,
+      "title": "Immortal Hulk (2018) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/67134/immortal_hulk_2018_3",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2018-07-18T00:00:00+0000",
+      "mu": "2019-01-21T00:00:00+0000",
+      "digitalId": 48545,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/10/5b46744682079",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leonardo Romero",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Garry Brown",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Marguerite Sauvage",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Hornschemeier",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 67135,
+      "title": "Immortal Hulk (2018) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/67135/immortal_hulk_2018_4",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2018-08-01T00:00:00+0000",
+      "mu": "2019-02-04T00:00:00+0000",
+      "digitalId": 48940,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/5b58d1dc83727",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 67136,
+      "title": "Immortal Hulk (2018) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/67136/immortal_hulk_2018_5",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2018-09-05T00:00:00+0000",
+      "mu": "2019-03-11T00:00:00+0000",
+      "digitalId": 49114,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/10/5b8829c57f898",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 67137,
+      "title": "Immortal Hulk (2018) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/67137/immortal_hulk_2018_6",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2018-09-19T00:00:00+0000",
+      "mu": "2019-03-25T00:00:00+0000",
+      "digitalId": 49115,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/5b999d138b33b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Garbett",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 67138,
+      "title": "Immortal Hulk (2018) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/67138/immortal_hulk_2018_7",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2018-10-10T00:00:00+0000",
+      "mu": "2019-04-15T00:00:00+0000",
+      "digitalId": 49485,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5bb530c4eab58",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 67139,
+      "title": "Immortal Hulk (2018) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/67139/immortal_hulk_2018_8",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2018-11-07T00:00:00+0000",
+      "mu": "2019-05-13T00:00:00+0000",
+      "digitalId": 49724,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5bdb658da3c63",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 67140,
+      "title": "Immortal Hulk (2018) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/67140/immortal_hulk_2018_9",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2018-11-21T00:00:00+0000",
+      "mu": "2019-05-27T00:00:00+0000",
+      "digitalId": 49725,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/5becad462e9dc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 67141,
+      "title": "Immortal Hulk (2018) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/67141/immortal_hulk_2018_10",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2018-12-05T00:00:00+0000",
+      "mu": "2019-06-10T00:00:00+0000",
+      "digitalId": 50001,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/5bff080719340",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lebeau Underwood",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rafael Fonteriz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 67142,
+      "title": "Immortal Hulk (2018) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/67142/immortal_hulk_2018_11",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-01-02T00:00:00+0000",
+      "mu": "2019-07-08T00:00:00+0000",
+      "digitalId": 50330,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/5c23ed9d6a3ef",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 67143,
+      "title": "Immortal Hulk (2018) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/67143/immortal_hulk_2018_12",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-01-23T00:00:00+0000",
+      "mu": "2019-07-29T00:00:00+0000",
+      "digitalId": 50331,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5c3f94137e13b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Eric Nguyen",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 73817,
+      "title": "Immortal Hulk (2018) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/73817/immortal_hulk_2018_13",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-02-06T00:00:00+0000",
+      "mu": "2019-08-12T00:00:00+0000",
+      "digitalId": 50577,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/5c523b9e674c4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rafael Fonteriz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 73818,
+      "title": "Immortal Hulk (2018) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/73818/immortal_hulk_2018_14",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-03-06T00:00:00+0000",
+      "mu": "2019-09-09T00:00:00+0000",
+      "digitalId": 50876,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5c76fa3c251eb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kyle Hotz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 73819,
+      "title": "Immortal Hulk (2018) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/73819/immortal_hulk_2018_15",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-03-20T00:00:00+0000",
+      "mu": "2019-09-23T00:00:00+0000",
+      "digitalId": 50877,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/5c881288ac10a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 73820,
+      "title": "Immortal Hulk (2018) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/73820/immortal_hulk_2018_16",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-04-03T00:00:00+0000",
+      "mu": "2019-10-07T00:00:00+0000",
+      "digitalId": 51085,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5c9bfbb7a5286",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joe Bennett",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 73821,
+      "title": "Immortal Hulk (2018) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/73821/immortal_hulk_2018_17",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-05-15T00:00:00+0000",
+      "mu": "2019-11-18T00:00:00+0000",
+      "digitalId": 51424,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5cd446a3e137c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 73822,
+      "title": "Immortal Hulk (2018) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/73822/immortal_hulk_2018_18",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-05-29T00:00:00+0000",
+      "mu": "2019-12-02T00:00:00+0000",
+      "digitalId": 51425,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5ce4014d5df5c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 73823,
+      "title": "Immortal Hulk (2018) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/73823/immortal_hulk_2018_19",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-06-12T00:00:00+0000",
+      "mu": "2019-12-16T00:00:00+0000",
+      "digitalId": 51722,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/5cf7db2626cdb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 73824,
+      "title": "Immortal Hulk (2018) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/73824/immortal_hulk_2018_20",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-07-03T00:00:00+0000",
+      "mu": "2020-01-06T00:00:00+0000",
+      "digitalId": 51886,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/5d126deb7369c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Deering",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Level",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 73825,
+      "title": "Immortal Hulk (2018) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/73825/immortal_hulk_2018_21",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-07-17T00:00:00+0000",
+      "mu": "2020-01-20T00:00:00+0000",
+      "digitalId": 51887,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/5d25ef63f0e68",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ryan Bodenheim",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 73826,
+      "title": "Immortal Hulk (2018) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/73826/immortal_hulk_2018_22",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-08-07T00:00:00+0000",
+      "mu": "2020-02-10T00:00:00+0000",
+      "digitalId": 52317,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/03/5d404f3035383",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Land",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 73827,
+      "title": "Immortal Hulk (2018) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/73827/immortal_hulk_2018_23",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-09-04T00:00:00+0000",
+      "mu": "2020-03-09T00:00:00+0000",
+      "digitalId": 52493,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/5d63e474792a7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 73828,
+      "title": "Immortal Hulk (2018) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/73828/immortal_hulk_2018_24",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-10-02T00:00:00+0000",
+      "mu": "2020-04-06T00:00:00+0000",
+      "digitalId": 52494,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5d8a2ad3781f5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Deering",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roberto Poggi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 77339,
+      "title": "Immortal Hulk (2018) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/77339/immortal_hulk_2018_25",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-10-23T00:00:00+0000",
+      "mu": "2020-04-27T00:00:00+0000",
+      "digitalId": 52802,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5da4ca1385fa7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "German Garcia",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 77340,
+      "title": "Immortal Hulk (2018) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/77340/immortal_hulk_2018_26",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-11-06T00:00:00+0000",
+      "mu": "2020-05-11T00:00:00+0000",
+      "digitalId": 52997,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/5db841e6ddc7f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 77341,
+      "title": "Immortal Hulk (2018) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/77341/immortal_hulk_2018_27",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-11-20T00:00:00+0000",
+      "mu": "2020-05-25T00:00:00+0000",
+      "digitalId": 52998,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5dc98aaa12f92",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Deering",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 77342,
+      "title": "Immortal Hulk (2018) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/77342/immortal_hulk_2018_28",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2019-12-11T00:00:00+0000",
+      "mu": "2020-06-15T00:00:00+0000",
+      "digitalId": 53262,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/04/5de549bed4f8c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tom Reilly",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matias Bergara",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 77343,
+      "title": "Immortal Hulk (2018) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/77343/immortal_hulk_2018_29",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2020-01-08T00:00:00+0000",
+      "mu": "2020-07-13T00:00:00+0000",
+      "digitalId": 53559,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/5e0a6686b7e29",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 77344,
+      "title": "Immortal Hulk (2018) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/77344/immortal_hulk_2018_30",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2020-01-29T00:00:00+0000",
+      "mu": "2020-08-03T00:00:00+0000",
+      "digitalId": 53560,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/5e2890a59e121",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 77345,
+      "title": "Immortal Hulk (2018) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/77345/immortal_hulk_2018_31",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2020-02-12T00:00:00+0000",
+      "mu": "2020-08-17T00:00:00+0000",
+      "digitalId": 53980,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/5e3b3600ec922",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 77346,
+      "title": "Immortal Hulk (2018) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/77346/immortal_hulk_2018_32",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2020-03-11T00:00:00+0000",
+      "mu": "2020-09-14T00:00:00+0000",
+      "digitalId": 54269,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/5e5835ed7caf5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 77347,
+      "title": "Immortal Hulk (2018) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/77347/immortal_hulk_2018_33",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2020-03-25T00:00:00+0000",
+      "mu": "2020-09-28T00:00:00+0000",
+      "digitalId": 54270,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5e62aca662972",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Deering",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nicholas Pitarra",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 77348,
+      "title": "Immortal Hulk (2018) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/77348/immortal_hulk_2018_34",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2020-06-24T00:00:00+0000",
+      "mu": "2020-10-12T00:00:00+0000",
+      "digitalId": 54623,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/5e8653ebba47f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 77349,
+      "title": "Immortal Hulk (2018) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/77349/immortal_hulk_2018_35",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2020-07-15T00:00:00+0000",
+      "mu": "2020-10-19T00:00:00+0000",
+      "digitalId": 54898,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/5f0cbcd3464ed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 77350,
+      "title": "Immortal Hulk (2018) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/77350/immortal_hulk_2018_36",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2020-08-12T00:00:00+0000",
+      "mu": "2020-11-16T00:00:00+0000",
+      "digitalId": 54899,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5f2c347dc6cf8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 77351,
+      "title": "Immortal Hulk (2018) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/77351/immortal_hulk_2018_37",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2020-09-16T00:00:00+0000",
+      "mu": "2020-12-21T00:00:00+0000",
+      "digitalId": 55094,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5f594309d0eb5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 77352,
+      "title": "Immortal Hulk (2018) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/77352/immortal_hulk_2018_38",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2020-10-14T00:00:00+0000",
+      "mu": "2021-01-18T00:00:00+0000",
+      "digitalId": 55555,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/5f3ee08a68a7a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 77353,
+      "title": "Immortal Hulk (2018) #39",
+      "number": "39",
+      "url": "https://www.marvel.com/comics/issue/77353/immortal_hulk_2018_39",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2020-10-28T00:00:00+0000",
+      "mu": "2021-02-01T00:00:00+0000",
+      "digitalId": 55556,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/601967f0db2e3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 79395,
+      "title": "Immortal Hulk (2018) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/79395/immortal_hulk_2018_40",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2020-11-18T00:00:00+0000",
+      "mu": "2021-02-22T00:00:00+0000",
+      "digitalId": 55691,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/601af70944b56",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 79396,
+      "title": "Immortal Hulk (2018) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/79396/immortal_hulk_2018_41",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2020-12-16T00:00:00+0000",
+      "mu": "2021-03-22T00:00:00+0000",
+      "digitalId": 55803,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/5fcfb88a1bd49",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 89658,
+      "title": "Immortal Hulk (2018) #42",
+      "number": "42",
+      "url": "https://www.marvel.com/comics/issue/89658/immortal_hulk_2018_42",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2021-01-13T00:00:00+0000",
+      "mu": "2021-04-19T00:00:00+0000",
+      "digitalId": 55804,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/5ff32d6c030c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Gorham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Lins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachael Stott",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 89659,
+      "title": "Immortal Hulk (2018) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/89659/immortal_hulk_2018_43",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2021-02-03T00:00:00+0000",
+      "mu": "2021-05-10T00:00:00+0000",
+      "digitalId": 56020,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/6009e1e7e7ad7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 89660,
+      "title": "Immortal Hulk (2018) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/89660/immortal_hulk_2018_44",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2021-03-10T00:00:00+0000",
+      "mu": "2021-06-14T00:00:00+0000",
+      "digitalId": 56151,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/603d21e7aa99c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 89661,
+      "title": "Immortal Hulk (2018) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/89661/immortal_hulk_2018_45",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2021-04-07T00:00:00+0000",
+      "mu": "2021-07-12T00:00:00+0000",
+      "digitalId": 56502,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/605cee09c6523",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 89662,
+      "title": "Immortal Hulk (2018) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/89662/immortal_hulk_2018_46",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2021-05-05T00:00:00+0000",
+      "mu": "2021-08-09T00:00:00+0000",
+      "digitalId": 56806,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/608990cbba22b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 89663,
+      "title": "Immortal Hulk (2018) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/89663/immortal_hulk_2018_47",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2021-06-02T00:00:00+0000",
+      "mu": "2021-09-06T00:00:00+0000",
+      "digitalId": 56897,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/60afe2a391d91",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 89664,
+      "title": "Immortal Hulk (2018) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/89664/immortal_hulk_2018_48",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2021-07-07T00:00:00+0000",
+      "mu": "2021-10-11T00:00:00+0000",
+      "digitalId": 57052,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/60e72aacce57f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 89665,
+      "title": "Immortal Hulk (2018) #49",
+      "number": "49",
+      "url": "https://www.marvel.com/comics/issue/89665/immortal_hulk_2018_49",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2021-08-04T00:00:00+0000",
+      "mu": "2021-11-08T00:00:00+0000",
+      "digitalId": 57178,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/60/610411e244beb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    },
+    {
+      "issueId": 89666,
+      "title": "Immortal Hulk (2018) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/89666/immortal_hulk_2018_50",
+      "seriesId": 24278,
+      "seriesName": "Immortal Hulk (2018 - 2021)",
+      "onSale": "2021-10-13T00:00:00+0000",
+      "mu": "2022-01-17T00:00:00+0000",
+      "digitalId": 57786,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/60/6160b65827451",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 96,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Immortal Hulk"
+    }
+  ]
+}

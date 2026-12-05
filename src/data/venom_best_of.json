@@ -1,0 +1,1380 @@
+{
+  "id": "venom-best-of",
+  "name": "The Best of Venom",
+  "description": "Eddie Brock bonds with an alien symbiote to take revenge on Spider-Man, then becomes a protector who digs into the dark history of the symbiotes themselves. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+  "source": "https://www.comicbookherald.com/the-best-venom-comics/",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-05T03:51:29.495Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 41,
+  "collections": 5,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 6702,
+      "title": "The Amazing Spider-Man (1963) #298",
+      "number": "298",
+      "url": "https://www.marvel.com/comics/issue/6702/the_amazing_spider-man_1963_298",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1988-03-01T00:00:00+0000",
+      "mu": "1988-03-01T00:00:00+0000",
+      "digitalId": 4982,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/57f2617c727ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Mcleod",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Mcfarlane",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Amazing Spider-Man #298-300"
+    },
+    {
+      "issueId": 6703,
+      "title": "The Amazing Spider-Man (1963) #299",
+      "number": "299",
+      "url": "https://www.marvel.com/comics/issue/6703/the_amazing_spider-man_1963_299",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1988-04-01T00:00:00+0000",
+      "mu": "1988-04-01T00:00:00+0000",
+      "digitalId": 4983,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/57f26326d689b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Mcleod",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Mcfarlane",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Amazing Spider-Man #298-300"
+    },
+    {
+      "issueId": 6706,
+      "title": "The Amazing Spider-Man (1963) #300",
+      "number": "300",
+      "url": "https://www.marvel.com/comics/issue/6706/the_amazing_spider-man_1963_300",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1988-05-01T00:00:00+0000",
+      "mu": "1988-05-01T00:00:00+0000",
+      "digitalId": 4984,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/57ed7ecdb99be",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Todd Mcfarlane",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Amazing Spider-Man #298-300"
+    },
+    {
+      "issueId": 67577,
+      "title": "Venom (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/67577/venom_2018_1",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2018-05-09T00:00:00+0000",
+      "mu": "2018-11-12T00:00:00+0000",
+      "digitalId": 47964,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/5aea3123880ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 70036,
+      "title": "Venom (2018) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/70036/venom_2018_2",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2018-06-13T00:00:00+0000",
+      "mu": "2018-12-17T00:00:00+0000",
+      "digitalId": 48290,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/5b170645cd139",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 70045,
+      "title": "Venom (2018) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/70045/venom_2018_3",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2018-06-27T00:00:00+0000",
+      "mu": "2018-12-31T00:00:00+0000",
+      "digitalId": 48291,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5b2c18753dc80",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 70051,
+      "title": "Venom (2018) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/70051/venom_2018_4",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2018-07-25T00:00:00+0000",
+      "mu": "2019-01-28T00:00:00+0000",
+      "digitalId": 48624,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5b50b93347dae",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 67293,
+      "title": "Venom (2018) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/67293/venom_2018_5",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2018-08-22T00:00:00+0000",
+      "mu": "2019-02-25T00:00:00+0000",
+      "digitalId": 48902,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/5b748dca25006",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 67294,
+      "title": "Venom (2018) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/67294/venom_2018_6",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2018-09-19T00:00:00+0000",
+      "mu": "2019-03-25T00:00:00+0000",
+      "digitalId": 49192,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/0/04/5b999adc73adf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 67295,
+      "title": "Venom (2018) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/67295/venom_2018_7",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2018-10-10T00:00:00+0000",
+      "mu": "2018-10-10T00:00:00+0000",
+      "digitalId": 49505,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/5bb52fbf8585a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 67296,
+      "title": "Venom (2018) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/67296/venom_2018_8",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2018-11-14T00:00:00+0000",
+      "mu": "2018-11-14T00:00:00+0000",
+      "digitalId": 49773,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5be370c6634f0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 67297,
+      "title": "Venom (2018) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/67297/venom_2018_9",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2018-12-05T00:00:00+0000",
+      "mu": "2019-06-10T00:00:00+0000",
+      "digitalId": 50061,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/5bff099c48309",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 67298,
+      "title": "Venom (2018) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/67298/venom_2018_10",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2019-01-16T00:00:00+0000",
+      "mu": "2019-07-22T00:00:00+0000",
+      "digitalId": 50410,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/60/5c37960786519",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 67299,
+      "title": "Venom (2018) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/67299/venom_2018_11",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2019-02-20T00:00:00+0000",
+      "mu": "2019-08-26T00:00:00+0000",
+      "digitalId": 50624,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/5c6492ffa9691",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joshua Cassara",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 67300,
+      "title": "Venom (2018) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/67300/venom_2018_12",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2019-03-20T00:00:00+0000",
+      "mu": "2019-09-23T00:00:00+0000",
+      "digitalId": 50934,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/5c881ac2b8c39",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joshua Cassara",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 74065,
+      "title": "Venom (2018) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/74065/venom_2018_13",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2019-04-24T00:00:00+0000",
+      "mu": "2019-10-28T00:00:00+0000",
+      "digitalId": 51136,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/5cb89be01b360",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 74066,
+      "title": "Venom (2018) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/74066/venom_2018_14",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2019-05-22T00:00:00+0000",
+      "mu": "2019-11-25T00:00:00+0000",
+      "digitalId": 51409,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/5cd9cc2cd388f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 74067,
+      "title": "Venom (2018) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/74067/venom_2018_15",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2019-06-12T00:00:00+0000",
+      "mu": "2019-12-16T00:00:00+0000",
+      "digitalId": 51735,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/5cf7e066e7dbc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mobili",
+          "role": "cover artist"
+        },
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roberto Poggi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alberto Alburquerque",
+          "role": "penciler"
+        },
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Clay Chapman",
+          "role": "writer"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 74068,
+      "title": "Venom (2018) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/74068/venom_2018_16",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2019-07-10T00:00:00+0000",
+      "mu": "2020-01-13T00:00:00+0000",
+      "digitalId": 51940,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5d1bc37c279b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Gedeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 74069,
+      "title": "Venom (2018) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/74069/venom_2018_17",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2019-08-28T00:00:00+0000",
+      "mu": "2020-03-02T00:00:00+0000",
+      "digitalId": 52413,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/5d5d4c8c6e22f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 74070,
+      "title": "Venom (2018) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/74070/venom_2018_18",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2019-09-11T00:00:00+0000",
+      "mu": "2020-03-16T00:00:00+0000",
+      "digitalId": 52545,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5d700e9b7f01c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 77172,
+      "title": "Venom (2018) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/77172/venom_2018_19",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2019-10-30T00:00:00+0000",
+      "mu": "2020-05-04T00:00:00+0000",
+      "digitalId": 52817,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/5daf6973069e0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 77173,
+      "title": "Venom (2018) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/77173/venom_2018_20",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2019-11-27T00:00:00+0000",
+      "mu": "2020-06-01T00:00:00+0000",
+      "digitalId": 53036,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/5dc9db5fb7d42",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Ze Carlos",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 77174,
+      "title": "Venom (2018) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/77174/venom_2018_21",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2019-12-26T00:00:00+0000",
+      "mu": "2020-06-29T00:00:00+0000",
+      "digitalId": 53305,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5df907c12a5f6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Owens",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 77175,
+      "title": "Venom (2018) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/77175/venom_2018_22",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-01-08T00:00:00+0000",
+      "mu": "2020-01-08T00:00:00+0000",
+      "digitalId": 53604,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/5e0a65f02d524",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Owens",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 77176,
+      "title": "Venom (2018) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/77176/venom_2018_23",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-02-12T00:00:00+0000",
+      "mu": "2020-08-17T00:00:00+0000",
+      "digitalId": 54019,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5e28a42f5fe01",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Owens",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 77177,
+      "title": "Venom (2018) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/77177/venom_2018_24",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-03-11T00:00:00+0000",
+      "mu": "2020-09-14T00:00:00+0000",
+      "digitalId": 54354,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5e5835b67d2d0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Owens",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 77178,
+      "title": "Venom (2018) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/77178/venom_2018_25",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-05-27T00:00:00+0000",
+      "mu": "2020-10-05T00:00:00+0000",
+      "digitalId": 54663,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5e8653cc71ba6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Andy Owens",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 77179,
+      "title": "Venom (2018) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/77179/venom_2018_26",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-07-15T00:00:00+0000",
+      "mu": "2020-07-15T00:00:00+0000",
+      "digitalId": 54940,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/5f0d38097c556",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juan Gedeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 77180,
+      "title": "Venom (2018) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/77180/venom_2018_27",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-08-12T00:00:00+0000",
+      "mu": "2020-11-16T00:00:00+0000",
+      "digitalId": 55135,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/5f2c34775da49",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juan Gedeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 77181,
+      "title": "Venom (2018) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/77181/venom_2018_28",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-09-23T00:00:00+0000",
+      "mu": "2020-12-28T00:00:00+0000",
+      "digitalId": 55136,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/5f5942f05f5bd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Gedeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geoff Shaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 80615,
+      "title": "Venom (2018) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/80615/venom_2018_29",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-10-21T00:00:00+0000",
+      "mu": "2020-10-21T00:00:00+0000",
+      "digitalId": 55570,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/5f3ee0f9847d1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Luke Ross",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom #1-29 (2018)"
+    },
+    {
+      "issueId": 62594,
+      "title": "Venom: Separation Anxiety (1994) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/62594/venom_separation_anxiety_1994_1",
+      "seriesId": 22980,
+      "seriesName": "Venom: Separation Anxiety (1994 - 1995)",
+      "onSale": "1994-12-01T00:00:00+0000",
+      "mu": "2017-02-06T00:00:00+0000",
+      "digitalId": 44159,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/5893bbd25cdeb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Howard Mackie",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Randall",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "Venom: Separation Anxiety"
+    },
+    {
+      "issueId": 62595,
+      "title": "Venom: Separation Anxiety (1994) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/62595/venom_separation_anxiety_1994_2",
+      "seriesId": 22980,
+      "seriesName": "Venom: Separation Anxiety (1994 - 1995)",
+      "onSale": "1995-01-01T00:00:00+0000",
+      "mu": "2017-02-06T00:00:00+0000",
+      "digitalId": 44160,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/5893bf626862a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Ron Randall",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom: Separation Anxiety"
+    },
+    {
+      "issueId": 62596,
+      "title": "Venom: Separation Anxiety (1994) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/62596/venom_separation_anxiety_1994_3",
+      "seriesId": 22980,
+      "seriesName": "Venom: Separation Anxiety (1994 - 1995)",
+      "onSale": "1995-02-01T00:00:00+0000",
+      "mu": "2017-02-06T00:00:00+0000",
+      "digitalId": 44161,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/5893bfdeb8b50",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Ron Randall",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom: Separation Anxiety"
+    },
+    {
+      "issueId": 62597,
+      "title": "Venom: Separation Anxiety (1994) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/62597/venom_separation_anxiety_1994_4",
+      "seriesId": 22980,
+      "seriesName": "Venom: Separation Anxiety (1994 - 1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "2017-02-06T00:00:00+0000",
+      "digitalId": 44162,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/5893bff41fab2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Ron Randall",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom: Separation Anxiety"
+    },
+    {
+      "issueId": 73539,
+      "title": "Spider-Man: The Venom Agenda (1998) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/73539/spider-man_the_venom_agenda_1998_1",
+      "seriesId": 26502,
+      "seriesName": "Spider-Man: The Venom Agenda (1998)",
+      "onSale": "1998-01-01T00:00:00+0000",
+      "mu": "2018-10-29T00:00:00+0000",
+      "digitalId": 49694,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/5bd34b4c5c380",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Pajarillo",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Spider-Man: The Venom Agenda"
+    },
+    {
+      "issueId": 71993,
+      "title": "Venom: The Hunger (1996) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/71993/venom_the_hunger_1996_1",
+      "seriesId": 26242,
+      "seriesName": "Venom: The Hunger (1996)",
+      "onSale": "1996-08-01T00:00:00+0000",
+      "mu": "1996-08-01T00:00:00+0000",
+      "digitalId": 49434,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5b80735dc2a9d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Koblish",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ted Halsted",
+          "role": "penciler"
+        },
+        {
+          "name": "Len Kaminski",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom: The Hunger"
+    },
+    {
+      "issueId": 71994,
+      "title": "Venom: The Hunger (1996) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/71994/venom_the_hunger_1996_2",
+      "seriesId": 26242,
+      "seriesName": "Venom: The Hunger (1996)",
+      "onSale": "1996-09-01T00:00:00+0000",
+      "mu": "1996-09-01T00:00:00+0000",
+      "digitalId": 49435,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5b8073fb4eeb0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Koblish",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ted Halsted",
+          "role": "penciler"
+        },
+        {
+          "name": "Len Kaminski",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom: The Hunger"
+    },
+    {
+      "issueId": 71995,
+      "title": "Venom: The Hunger (1996) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/71995/venom_the_hunger_1996_3",
+      "seriesId": 26242,
+      "seriesName": "Venom: The Hunger (1996)",
+      "onSale": "1996-10-01T00:00:00+0000",
+      "mu": "1996-10-01T00:00:00+0000",
+      "digitalId": 49436,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5b80743eef380",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Koblish",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ted Halsted",
+          "role": "penciler"
+        },
+        {
+          "name": "Len Kaminski",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom: The Hunger"
+    },
+    {
+      "issueId": 71996,
+      "title": "Venom: The Hunger (1996) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/71996/venom_the_hunger_1996_4",
+      "seriesId": 26242,
+      "seriesName": "Venom: The Hunger (1996)",
+      "onSale": "1996-11-01T00:00:00+0000",
+      "mu": "1996-11-01T00:00:00+0000",
+      "digitalId": 49437,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/5b80742e5d67d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Koblish",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ted Halsted",
+          "role": "penciler"
+        },
+        {
+          "name": "Len Kaminski",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom: The Hunger"
+    }
+  ]
+}

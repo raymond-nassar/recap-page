@@ -483,7 +483,7 @@ test('critic picks keep only linked page credits, and the filter appears only fo
   assert.equal(catalogFacets(lists.slice(0, 1)).some((f) => f.key === 'critics'), false);
 });
 
-test('the shipped catalog labels exactly the twenty-three lists the owner approved', async () => {
+test('the shipped catalog labels exactly the thirty-six lists the owner approved', async () => {
   const raw = JSON.parse(await readFile(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
   const { lists } = parseCatalogRaw(raw);
   const picked = lists.filter((list) => list.recommendedBy).map((list) => list.id).sort();
@@ -494,7 +494,10 @@ test('the shipped catalog labels exactly the twenty-three lists the owner approv
     'marvel-knights-to-planet-x-02', 'marvel-super-heroes-secret-wars', 'marvels-1994',
     'mcu-prep-captain-america-the-winter-soldier-2014', 'phoenix-saga', 'planet-hulk', 'secret-war',
     'thanos-war', 'the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order', 'world-war-hulk',
-  ]);
+    'blade-best-of', 'carnage-best-of', 'daredevil-best-of', 'ghost-rider-best-of', 'hawkeye-best-of',
+    'hulk-best-of', 'kang-best-of', 'loki-best-of', 'magneto-best-of', 'moon-knight-best-of',
+    'sinister-six-best-of', 'venom-best-of', 'wolverine-best-of',
+  ].sort());
   // A story picked by more than one page carries every credit, in the order the record lists them.
   assert.deepEqual(lists.find((list) => list.id === 'planet-hulk').recommendedBy.map((page) => page.title), [
     'Best 100 Marvel Graphic Novels & Stories Since 2000', 'The Best Marvel Cosmic Stories Of All Time!',

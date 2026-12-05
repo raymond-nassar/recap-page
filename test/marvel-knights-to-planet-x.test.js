@@ -35,6 +35,7 @@ const currentOverlaps = [
   ...originalApprovedOverlaps.filter(([id]) => (
     id !== 'captain-america-reading-order-modern-marvel-era'
   )),
+  ['daredevil-best-of', 19],
   ['daredevil-reading-order', 73],
   ['doctor-octopus-otto-octavius-reading-order', 15],
   ['emma-frost-reading-order', 33],
