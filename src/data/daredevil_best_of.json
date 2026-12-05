@@ -1,0 +1,3276 @@
+{
+  "id": "daredevil-best-of",
+  "name": "The Best of Daredevil",
+  "description": "Blind lawyer Matt Murdock defends Hell's Kitchen, from his brawl with Namor to a reunion with the assassin Elektra and the Kingpin's ruthless attack in Born Again. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+  "source": "https://www.comicbookherald.com/the-greatest-daredevil-stories-of-all-time/",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-05T03:51:05.739Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 110,
+  "collections": 22,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 8420,
+      "title": "Daredevil (1964) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/8420/daredevil_1964_7",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1965-04-01T00:00:00+0000",
+      "mu": "1965-04-01T00:00:00+0000",
+      "digitalId": 4279,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/5722114a9c1c4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Wally Wood",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil #7"
+    },
+    {
+      "issueId": 4618,
+      "title": "Daredevil: Yellow (2001) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/4618/daredevil_yellow_2001_1",
+      "seriesId": 377,
+      "seriesName": "Daredevil: Yellow (2001 - 2002)",
+      "onSale": "2001-06-06T00:00:00+0000",
+      "mu": "2001-06-06T00:00:00+0000",
+      "digitalId": 527,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/5b59f7a9b1685",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tim Sale",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil: Yellow"
+    },
+    {
+      "issueId": 4619,
+      "title": "Daredevil: Yellow (2001) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/4619/daredevil_yellow_2001_2",
+      "seriesId": 377,
+      "seriesName": "Daredevil: Yellow (2001 - 2002)",
+      "onSale": "2001-07-04T00:00:00+0000",
+      "mu": "2001-07-04T00:00:00+0000",
+      "digitalId": 528,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/5b5a11e161555",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tim Sale",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil: Yellow"
+    },
+    {
+      "issueId": 4620,
+      "title": "Daredevil: Yellow (2001) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/4620/daredevil_yellow_2001_3",
+      "seriesId": 377,
+      "seriesName": "Daredevil: Yellow (2001 - 2002)",
+      "onSale": "2001-08-01T00:00:00+0000",
+      "mu": "2001-08-01T00:00:00+0000",
+      "digitalId": 529,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5b5a1a192c495",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tim Sale",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil: Yellow"
+    },
+    {
+      "issueId": 4622,
+      "title": "Daredevil: Yellow (2001) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/4622/daredevil_yellow_2001_4",
+      "seriesId": 377,
+      "seriesName": "Daredevil: Yellow (2001 - 2002)",
+      "onSale": "2001-09-05T00:00:00+0000",
+      "mu": "2001-09-05T00:00:00+0000",
+      "digitalId": 4086,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/5b5a231792a80",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tim Sale",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil: Yellow"
+    },
+    {
+      "issueId": 4623,
+      "title": "Daredevil: Yellow (2001) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/4623/daredevil_yellow_2001_5",
+      "seriesId": 377,
+      "seriesName": "Daredevil: Yellow (2001 - 2002)",
+      "onSale": "2001-11-21T00:00:00+0000",
+      "mu": "2001-11-21T00:00:00+0000",
+      "digitalId": 532,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5b5a28e2f357d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tim Sale",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil: Yellow"
+    },
+    {
+      "issueId": 4624,
+      "title": "Daredevil: Yellow (2001) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/4624/daredevil_yellow_2001_6",
+      "seriesId": 377,
+      "seriesName": "Daredevil: Yellow (2001 - 2002)",
+      "onSale": "2002-01-02T00:00:00+0000",
+      "mu": "2002-01-02T00:00:00+0000",
+      "digitalId": 533,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/5b5b131f512cf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tim Sale",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil: Yellow"
+    },
+    {
+      "issueId": 8149,
+      "title": "Daredevil (1964) #168",
+      "number": "168",
+      "url": "https://www.marvel.com/comics/issue/8149/daredevil_1964_168",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-01-01T00:00:00+0000",
+      "mu": "1981-01-01T00:00:00+0000",
+      "digitalId": 5559,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/5b4cded1df562",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "The Elektra Saga"
+    },
+    {
+      "issueId": 8156,
+      "title": "Daredevil (1964) #174",
+      "number": "174",
+      "url": "https://www.marvel.com/comics/issue/8156/daredevil_1964_174",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-09-01T00:00:00+0000",
+      "mu": "1981-09-01T00:00:00+0000",
+      "digitalId": 5565,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5b4e0993c6fbd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "The Elektra Saga"
+    },
+    {
+      "issueId": 8157,
+      "title": "Daredevil (1964) #175",
+      "number": "175",
+      "url": "https://www.marvel.com/comics/issue/8157/daredevil_1964_175",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-10-01T00:00:00+0000",
+      "mu": "1981-10-01T00:00:00+0000",
+      "digitalId": 5566,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5b4e156c7eee7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "The Elektra Saga"
+    },
+    {
+      "issueId": 8158,
+      "title": "Daredevil (1964) #176",
+      "number": "176",
+      "url": "https://www.marvel.com/comics/issue/8158/daredevil_1964_176",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-11-01T00:00:00+0000",
+      "mu": "1981-11-01T00:00:00+0000",
+      "digitalId": 5567,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/f0/5b4e1e5b73adb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "The Elektra Saga"
+    },
+    {
+      "issueId": 8159,
+      "title": "Daredevil (1964) #177",
+      "number": "177",
+      "url": "https://www.marvel.com/comics/issue/8159/daredevil_1964_177",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-12-01T00:00:00+0000",
+      "mu": "1981-12-01T00:00:00+0000",
+      "digitalId": 5568,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/5b4e377d16480",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "The Elektra Saga"
+    },
+    {
+      "issueId": 8160,
+      "title": "Daredevil (1964) #178",
+      "number": "178",
+      "url": "https://www.marvel.com/comics/issue/8160/daredevil_1964_178",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-01-01T00:00:00+0000",
+      "mu": "1982-01-01T00:00:00+0000",
+      "digitalId": 5569,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5b4e42f44f2d1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "The Elektra Saga"
+    },
+    {
+      "issueId": 8161,
+      "title": "Daredevil (1964) #179",
+      "number": "179",
+      "url": "https://www.marvel.com/comics/issue/8161/daredevil_1964_179",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-02-01T00:00:00+0000",
+      "mu": "1982-02-01T00:00:00+0000",
+      "digitalId": 5570,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5b4e4aa8143fa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "The Elektra Saga"
+    },
+    {
+      "issueId": 8163,
+      "title": "Daredevil (1964) #180",
+      "number": "180",
+      "url": "https://www.marvel.com/comics/issue/8163/daredevil_1964_180",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-03-01T00:00:00+0000",
+      "mu": "1982-03-01T00:00:00+0000",
+      "digitalId": 5572,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/5b4f3840bfe5c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "The Elektra Saga"
+    },
+    {
+      "issueId": 8164,
+      "title": "Daredevil (1964) #181",
+      "number": "181",
+      "url": "https://www.marvel.com/comics/issue/8164/daredevil_1964_181",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-04-01T00:00:00+0000",
+      "mu": "1982-04-01T00:00:00+0000",
+      "digitalId": 1672,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/4bc47aaa7154d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "The Elektra Saga"
+    },
+    {
+      "issueId": 8165,
+      "title": "Daredevil (1964) #182",
+      "number": "182",
+      "url": "https://www.marvel.com/comics/issue/8165/daredevil_1964_182",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-05-01T00:00:00+0000",
+      "mu": "1982-05-01T00:00:00+0000",
+      "digitalId": 5573,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/b0/4bb6eb3513be2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "The Elektra Saga"
+    },
+    {
+      "issueId": 8170,
+      "title": "Daredevil (1964) #187",
+      "number": "187",
+      "url": "https://www.marvel.com/comics/issue/8170/daredevil_1964_187",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-10-01T00:00:00+0000",
+      "mu": "1982-10-01T00:00:00+0000",
+      "digitalId": 5578,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/4bb6e96fac954",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Elektra Saga"
+    },
+    {
+      "issueId": 8171,
+      "title": "Daredevil (1964) #188",
+      "number": "188",
+      "url": "https://www.marvel.com/comics/issue/8171/daredevil_1964_188",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-11-10T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 5579,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/f0/58658fed6676f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Elektra Saga"
+    },
+    {
+      "issueId": 8172,
+      "title": "Daredevil (1964) #189",
+      "number": "189",
+      "url": "https://www.marvel.com/comics/issue/8172/daredevil_1964_189",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-12-01T00:00:00+0000",
+      "mu": "1982-12-01T00:00:00+0000",
+      "digitalId": 5580,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/4bb6e96a780db",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Elektra Saga"
+    },
+    {
+      "issueId": 8174,
+      "title": "Daredevil (1964) #190",
+      "number": "190",
+      "url": "https://www.marvel.com/comics/issue/8174/daredevil_1964_190",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1983-01-01T00:00:00+0000",
+      "mu": "1983-01-01T00:00:00+0000",
+      "digitalId": 5582,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/4bb6e9655a77e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Elektra Saga"
+    },
+    {
+      "issueId": 8175,
+      "title": "Daredevil (1964) #191",
+      "number": "191",
+      "url": "https://www.marvel.com/comics/issue/8175/daredevil_1964_191",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1983-02-01T00:00:00+0000",
+      "mu": "1983-02-01T00:00:00+0000",
+      "digitalId": 1673,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5b50ef4dd147c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Terry Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "Daredevil #191"
+    },
+    {
+      "issueId": 8245,
+      "title": "Daredevil (1964) #254",
+      "number": "254",
+      "url": "https://www.marvel.com/comics/issue/8245/daredevil_1964_254",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1988-05-01T00:00:00+0000",
+      "mu": "1988-05-01T00:00:00+0000",
+      "digitalId": 1691,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5b50b3e717b9b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil #254-260"
+    },
+    {
+      "issueId": 8246,
+      "title": "Daredevil (1964) #255",
+      "number": "255",
+      "url": "https://www.marvel.com/comics/issue/8246/daredevil_1964_255",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1988-06-01T00:00:00+0000",
+      "mu": "1988-06-01T00:00:00+0000",
+      "digitalId": 1692,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5b50db05e508c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil #254-260"
+    },
+    {
+      "issueId": 8247,
+      "title": "Daredevil (1964) #256",
+      "number": "256",
+      "url": "https://www.marvel.com/comics/issue/8247/daredevil_1964_256",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1988-07-01T00:00:00+0000",
+      "mu": "1988-07-01T00:00:00+0000",
+      "digitalId": 1693,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/5b50efbc619f1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil #254-260"
+    },
+    {
+      "issueId": 8248,
+      "title": "Daredevil (1964) #257",
+      "number": "257",
+      "url": "https://www.marvel.com/comics/issue/8248/daredevil_1964_257",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1988-08-01T00:00:00+0000",
+      "mu": "1988-08-01T00:00:00+0000",
+      "digitalId": 1694,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/5b51ddb18ab45",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil #254-260"
+    },
+    {
+      "issueId": 8249,
+      "title": "Daredevil (1964) #258",
+      "number": "258",
+      "url": "https://www.marvel.com/comics/issue/8249/daredevil_1964_258",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1988-09-01T00:00:00+0000",
+      "mu": "1988-09-01T00:00:00+0000",
+      "digitalId": 40825,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/5e2b43802dd33",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jim Sanders III",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil #254-260"
+    },
+    {
+      "issueId": 8250,
+      "title": "Daredevil (1964) #259",
+      "number": "259",
+      "url": "https://www.marvel.com/comics/issue/8250/daredevil_1964_259",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1988-10-01T00:00:00+0000",
+      "mu": "1988-10-01T00:00:00+0000",
+      "digitalId": 1695,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5b51e7730d62d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil #254-260"
+    },
+    {
+      "issueId": 8252,
+      "title": "Daredevil (1964) #260",
+      "number": "260",
+      "url": "https://www.marvel.com/comics/issue/8252/daredevil_1964_260",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1988-11-01T00:00:00+0000",
+      "mu": "1988-11-01T00:00:00+0000",
+      "digitalId": 1696,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/80/5b51fdaba53b2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil #254-260"
+    },
+    {
+      "issueId": 15649,
+      "title": "Daredevil (1998) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/15649/daredevil_1998_46",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-06-01T00:00:00+0000",
+      "mu": "2008-09-15T00:00:00+0000",
+      "digitalId": 5621,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/70/5727987d1991a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Daredevil (1998) #46-50"
+    },
+    {
+      "issueId": 15650,
+      "title": "Daredevil (1998) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/15650/daredevil_1998_47",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-07-01T00:00:00+0000",
+      "mu": "2008-10-06T00:00:00+0000",
+      "digitalId": 5623,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/e0/572781f025585",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Daredevil (1998) #46-50"
+    },
+    {
+      "issueId": 15651,
+      "title": "Daredevil (1998) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/15651/daredevil_1998_48",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-08-01T00:00:00+0000",
+      "mu": "2008-10-13T00:00:00+0000",
+      "digitalId": 5624,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/57277bedd6034",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Daredevil (1998) #46-50"
+    },
+    {
+      "issueId": 15652,
+      "title": "Daredevil (1998) #49",
+      "number": "49",
+      "url": "https://www.marvel.com/comics/issue/15652/daredevil_1998_49",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-09-01T00:00:00+0000",
+      "mu": "2008-10-20T00:00:00+0000",
+      "digitalId": 5625,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/20/572778d21d468",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Daredevil (1998) #46-50"
+    },
+    {
+      "issueId": 15654,
+      "title": "Daredevil (1998) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/15654/daredevil_1998_50",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-10-01T00:00:00+0000",
+      "mu": "2008-10-27T00:00:00+0000",
+      "digitalId": 5627,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/57277b6a37ce7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Daredevil (1998) #46-50"
+    },
+    {
+      "issueId": 3482,
+      "title": "Daredevil (1998) #82",
+      "number": "82",
+      "url": "https://www.marvel.com/comics/issue/3482/daredevil_1998_82",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2006-02-15T00:00:00+0000",
+      "mu": "2006-02-15T00:00:00+0000",
+      "digitalId": 1140,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/4d250ded85b05",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [],
+      "collectedIn": "Daredevil (1998) #82-87"
+    },
+    {
+      "issueId": 3946,
+      "title": "Daredevil (1998) #83",
+      "number": "83",
+      "url": "https://www.marvel.com/comics/issue/3946/daredevil_1998_83",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2006-03-22T00:00:00+0000",
+      "mu": "2006-03-22T00:00:00+0000",
+      "digitalId": 5650,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/572d0d4677b4a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "Daredevil (1998) #82-87"
+    },
+    {
+      "issueId": 4070,
+      "title": "Daredevil (1998) #84",
+      "number": "84",
+      "url": "https://www.marvel.com/comics/issue/4070/daredevil_1998_84",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2006-04-19T00:00:00+0000",
+      "mu": "2006-04-19T00:00:00+0000",
+      "digitalId": 5651,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/572d0ff0b338e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "Daredevil (1998) #82-87"
+    },
+    {
+      "issueId": 4183,
+      "title": "Daredevil (1998) #85",
+      "number": "85",
+      "url": "https://www.marvel.com/comics/issue/4183/daredevil_1998_85",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2006-05-24T00:00:00+0000",
+      "mu": "2006-05-24T00:00:00+0000",
+      "digitalId": 5652,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/e0/4d24e8acaadb6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "Daredevil (1998) #82-87"
+    },
+    {
+      "issueId": 4284,
+      "title": "Daredevil (1998) #86",
+      "number": "86",
+      "url": "https://www.marvel.com/comics/issue/4284/daredevil_1998_86",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2006-06-28T00:00:00+0000",
+      "mu": "2006-06-28T00:00:00+0000",
+      "digitalId": 5653,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/572d102cedd23",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "Daredevil (1998) #82-87"
+    },
+    {
+      "issueId": 4439,
+      "title": "Daredevil (1998) #87",
+      "number": "87",
+      "url": "https://www.marvel.com/comics/issue/4439/daredevil_1998_87",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2006-07-26T00:00:00+0000",
+      "mu": "2006-07-26T00:00:00+0000",
+      "digitalId": 5654,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/c0/4bb6abe28cd0d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "Daredevil (1998) #82-87"
+    },
+    {
+      "issueId": 40496,
+      "title": "Daredevil (2011) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/40496/daredevil_2011_23",
+      "seriesId": 12916,
+      "seriesName": "Daredevil (2011 - 2014)",
+      "onSale": "2013-02-20T00:00:00+0000",
+      "mu": "2013-08-12T00:00:00+0000",
+      "digitalId": 28568,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/5b522994c53d5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2011) #23-27"
+    },
+    {
+      "issueId": 40506,
+      "title": "Daredevil (2011) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/40506/daredevil_2011_24",
+      "seriesId": 12916,
+      "seriesName": "Daredevil (2011 - 2014)",
+      "onSale": "2013-03-20T00:00:00+0000",
+      "mu": "2013-09-19T00:00:00+0000",
+      "digitalId": 28984,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5b5236998bc0a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2011) #23-27"
+    },
+    {
+      "issueId": 40494,
+      "title": "Daredevil (2011) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/40494/daredevil_2011_25",
+      "seriesId": 12916,
+      "seriesName": "Daredevil (2011 - 2014)",
+      "onSale": "2013-04-17T00:00:00+0000",
+      "mu": "2013-10-21T00:00:00+0000",
+      "digitalId": 29364,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/30/5b5240bd0ba34",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2011) #23-27"
+    },
+    {
+      "issueId": 40501,
+      "title": "Daredevil (2011) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/40501/daredevil_2011_26",
+      "seriesId": 12916,
+      "seriesName": "Daredevil (2011 - 2014)",
+      "onSale": "2013-05-22T00:00:00+0000",
+      "mu": "2013-11-18T00:00:00+0000",
+      "digitalId": 29927,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/c0/518921a3ad51b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2011) #23-27"
+    },
+    {
+      "issueId": 40498,
+      "title": "Daredevil (2011) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/40498/daredevil_2011_27",
+      "seriesId": 12916,
+      "seriesName": "Daredevil (2011 - 2014)",
+      "onSale": "2013-06-26T00:00:00+0000",
+      "mu": "2013-12-23T00:00:00+0000",
+      "digitalId": 30332,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/5b50da715c7c5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jock",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2011) #23-27"
+    },
+    {
+      "issueId": 49038,
+      "title": "Daredevil (2014) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/49038/daredevil_2014_8",
+      "seriesId": 18457,
+      "seriesName": "Daredevil (2014 - 2015)",
+      "onSale": "2014-09-17T00:00:00+0000",
+      "mu": "2015-03-16T00:00:00+0000",
+      "digitalId": 34779,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/5410b863ae63a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2014) #8-10"
+    },
+    {
+      "issueId": 49039,
+      "title": "Daredevil (2014) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/49039/daredevil_2014_9",
+      "seriesId": 18457,
+      "seriesName": "Daredevil (2014 - 2015)",
+      "onSale": "2014-10-15T00:00:00+0000",
+      "mu": "2015-04-13T00:00:00+0000",
+      "digitalId": 34875,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/5432e703200d9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2014) #8-10"
+    },
+    {
+      "issueId": 49040,
+      "title": "Daredevil (2014) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/49040/daredevil_2014_10",
+      "seriesId": 18457,
+      "seriesName": "Daredevil (2014 - 2015)",
+      "onSale": "2014-11-19T00:00:00+0000",
+      "mu": "2015-05-18T00:00:00+0000",
+      "digitalId": 35350,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/546270ab50eb8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2014) #8-10"
+    },
+    {
+      "issueId": 71570,
+      "title": "Daredevil (2019) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/71570/daredevil_2019_11",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-09-11T00:00:00+0000",
+      "mu": "2020-03-16T00:00:00+0000",
+      "digitalId": 52526,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/5d700f319034f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2019) #11-18"
+    },
+    {
+      "issueId": 71571,
+      "title": "Daredevil (2019) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/71571/daredevil_2019_12",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-10-02T00:00:00+0000",
+      "mu": "2020-04-06T00:00:00+0000",
+      "digitalId": 52733,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5d49e6c205911",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2019) #11-18"
+    },
+    {
+      "issueId": 77123,
+      "title": "Daredevil (2019) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/77123/daredevil_2019_13",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-11-06T00:00:00+0000",
+      "mu": "2020-05-11T00:00:00+0000",
+      "digitalId": 52980,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5db8421555ca5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2019) #11-18"
+    },
+    {
+      "issueId": 77124,
+      "title": "Daredevil (2019) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/77124/daredevil_2019_14",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-12-04T00:00:00+0000",
+      "mu": "2020-06-08T00:00:00+0000",
+      "digitalId": 53225,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5ddc134c15267",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Francesco Mobili",
+          "role": "penciler"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2019) #11-18"
+    },
+    {
+      "issueId": 77125,
+      "title": "Daredevil (2019) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/77125/daredevil_2019_15",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-12-18T00:00:00+0000",
+      "mu": "2020-06-22T00:00:00+0000",
+      "digitalId": 53226,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/5defb2853c869",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mobili",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2019) #11-18"
+    },
+    {
+      "issueId": 77126,
+      "title": "Daredevil (2019) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/77126/daredevil_2019_16",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-01-01T00:00:00+0000",
+      "mu": "2020-07-06T00:00:00+0000",
+      "digitalId": 53542,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/00/5e00da0c5db11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Fornes",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2019) #11-18"
+    },
+    {
+      "issueId": 77127,
+      "title": "Daredevil (2019) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/77127/daredevil_2019_17",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-02-05T00:00:00+0000",
+      "mu": "2020-08-10T00:00:00+0000",
+      "digitalId": 53942,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5e2f0dc91ce11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jorge Fornes",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2019) #11-18"
+    },
+    {
+      "issueId": 77128,
+      "title": "Daredevil (2019) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/77128/daredevil_2019_18",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-02-19T00:00:00+0000",
+      "mu": "2020-08-24T00:00:00+0000",
+      "digitalId": 53943,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/5e28a303060b2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Fornes",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2019) #11-18"
+    },
+    {
+      "issueId": 8215,
+      "title": "Daredevil (1964) #227",
+      "number": "227",
+      "url": "https://www.marvel.com/comics/issue/8215/daredevil_1964_227",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-02-01T00:00:00+0000",
+      "mu": "1986-02-01T00:00:00+0000",
+      "digitalId": 610,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/a0/5b4f5ddbaa5b0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Born Again"
+    },
+    {
+      "issueId": 8216,
+      "title": "Daredevil (1964) #228",
+      "number": "228",
+      "url": "https://www.marvel.com/comics/issue/8216/daredevil_1964_228",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-03-01T00:00:00+0000",
+      "mu": "1986-03-01T00:00:00+0000",
+      "digitalId": 611,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/5b4f6a9f94309",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Born Again"
+    },
+    {
+      "issueId": 8217,
+      "title": "Daredevil (1964) #229",
+      "number": "229",
+      "url": "https://www.marvel.com/comics/issue/8217/daredevil_1964_229",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-04-01T00:00:00+0000",
+      "mu": "1986-04-01T00:00:00+0000",
+      "digitalId": 612,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/5b4f88f9d8a3c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Born Again"
+    },
+    {
+      "issueId": 8219,
+      "title": "Daredevil (1964) #230",
+      "number": "230",
+      "url": "https://www.marvel.com/comics/issue/8219/daredevil_1964_230",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-05-01T00:00:00+0000",
+      "mu": "1986-05-01T00:00:00+0000",
+      "digitalId": 613,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5b4f918732cb5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Born Again"
+    },
+    {
+      "issueId": 8220,
+      "title": "Daredevil (1964) #231",
+      "number": "231",
+      "url": "https://www.marvel.com/comics/issue/8220/daredevil_1964_231",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-06-01T00:00:00+0000",
+      "mu": "1986-06-01T00:00:00+0000",
+      "digitalId": 615,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5b4f9af44717f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Born Again"
+    },
+    {
+      "issueId": 8221,
+      "title": "Daredevil (1964) #232",
+      "number": "232",
+      "url": "https://www.marvel.com/comics/issue/8221/daredevil_1964_232",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-07-01T00:00:00+0000",
+      "mu": "1986-07-01T00:00:00+0000",
+      "digitalId": 619,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5b508b52cff26",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Born Again"
+    },
+    {
+      "issueId": 8222,
+      "title": "Daredevil (1964) #233",
+      "number": "233",
+      "url": "https://www.marvel.com/comics/issue/8222/daredevil_1964_233",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-08-01T00:00:00+0000",
+      "mu": "1986-08-01T00:00:00+0000",
+      "digitalId": 620,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5b50997a18a3e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Born Again"
+    },
+    {
+      "issueId": 8208,
+      "title": "Daredevil (1964) #220",
+      "number": "220",
+      "url": "https://www.marvel.com/comics/issue/8208/daredevil_1964_220",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1985-07-01T00:00:00+0000",
+      "mu": "1985-07-01T00:00:00+0000",
+      "digitalId": 1679,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/4bc335edd5e96",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dennis O'neil",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Fog"
+    },
+    {
+      "issueId": 8152,
+      "title": "Daredevil (1964) #170",
+      "number": "170",
+      "url": "https://www.marvel.com/comics/issue/8152/daredevil_1964_170",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-05-01T00:00:00+0000",
+      "mu": "1981-05-01T00:00:00+0000",
+      "digitalId": 5561,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/5b4cf8a36f895",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "Kingpin Must Die (honorable mention)"
+    },
+    {
+      "issueId": 8153,
+      "title": "Daredevil (1964) #171",
+      "number": "171",
+      "url": "https://www.marvel.com/comics/issue/8153/daredevil_1964_171",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-06-01T00:00:00+0000",
+      "mu": "1981-06-01T00:00:00+0000",
+      "digitalId": 5562,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/5b4de8203a067",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "Kingpin Must Die (honorable mention)"
+    },
+    {
+      "issueId": 8154,
+      "title": "Daredevil (1964) #172",
+      "number": "172",
+      "url": "https://www.marvel.com/comics/issue/8154/daredevil_1964_172",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-07-01T00:00:00+0000",
+      "mu": "1981-07-01T00:00:00+0000",
+      "digitalId": 5563,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5b4df571bc7e9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "Kingpin Must Die (honorable mention)"
+    },
+    {
+      "issueId": 8292,
+      "title": "Daredevil (1964) #297",
+      "number": "297",
+      "url": "https://www.marvel.com/comics/issue/8292/daredevil_1964_297",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1991-10-01T00:00:00+0000",
+      "mu": "1991-10-01T00:00:00+0000",
+      "digitalId": 55194,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/5fb57c56b68c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lee Weeks",
+          "role": "penciler"
+        },
+        {
+          "name": "D.G. Chichester",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Last Rites (honorable mention)"
+    },
+    {
+      "issueId": 8293,
+      "title": "Daredevil (1964) #298",
+      "number": "298",
+      "url": "https://www.marvel.com/comics/issue/8293/daredevil_1964_298",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1991-11-01T00:00:00+0000",
+      "mu": "1991-11-01T00:00:00+0000",
+      "digitalId": 55195,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5fb57c582c233",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lee Weeks",
+          "role": "penciler"
+        },
+        {
+          "name": "D.G. Chichester",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Last Rites (honorable mention)"
+    },
+    {
+      "issueId": 8294,
+      "title": "Daredevil (1964) #299",
+      "number": "299",
+      "url": "https://www.marvel.com/comics/issue/8294/daredevil_1964_299",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1991-12-01T00:00:00+0000",
+      "mu": "1991-12-01T00:00:00+0000",
+      "digitalId": 55196,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5fb57c585c63d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lee Weeks",
+          "role": "penciler"
+        },
+        {
+          "name": "D.G. Chichester",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Last Rites (honorable mention)"
+    },
+    {
+      "issueId": 8297,
+      "title": "Daredevil (1964) #300",
+      "number": "300",
+      "url": "https://www.marvel.com/comics/issue/8297/daredevil_1964_300",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1992-01-01T00:00:00+0000",
+      "mu": "1992-01-01T00:00:00+0000",
+      "digitalId": 55197,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5fb57c5a43515",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lee Weeks",
+          "role": "penciler"
+        },
+        {
+          "name": "D.G. Chichester",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Last Rites (honorable mention)"
+    },
+    {
+      "issueId": 20779,
+      "title": "Daredevil: Love and War (1986)",
+      "number": "0",
+      "url": "https://www.marvel.com/comics/issue/20779/daredevil_love_and_war_1986",
+      "seriesId": 3906,
+      "seriesName": "Daredevil: Love and War (1986)",
+      "onSale": "1986-10-01T00:00:00+0000",
+      "mu": "2009-10-09T00:00:00+0000",
+      "digitalId": 8108,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/4bb8472eaed8a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Love and War (honorable mention)"
+    },
+    {
+      "issueId": 8317,
+      "title": "Daredevil (1964) #319",
+      "number": "319",
+      "url": "https://www.marvel.com/comics/issue/8317/daredevil_1964_319",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1993-08-01T00:00:00+0000",
+      "mu": "1993-08-01T00:00:00+0000",
+      "digitalId": 39242,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/55784a7d04b7c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Harry Candelario",
+          "role": "cover artist"
+        },
+        {
+          "name": "Hector Collazo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Mcdaniel",
+          "role": "penciler"
+        },
+        {
+          "name": "D.G. Chichester",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Fall From Grace (honorable mention)"
+    },
+    {
+      "issueId": 8319,
+      "title": "Daredevil (1964) #320",
+      "number": "320",
+      "url": "https://www.marvel.com/comics/issue/8319/daredevil_1964_320",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1993-09-01T00:00:00+0000",
+      "mu": "1993-09-01T00:00:00+0000",
+      "digitalId": 39243,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/90/5b5245e8896f7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Michael Avon Oeming",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Mcdaniel",
+          "role": "penciler"
+        },
+        {
+          "name": "D.G. Chichester",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Fall From Grace (honorable mention)"
+    },
+    {
+      "issueId": 8320,
+      "title": "Daredevil (1964) #321",
+      "number": "321",
+      "url": "https://www.marvel.com/comics/issue/8320/daredevil_1964_321",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1993-10-01T00:00:00+0000",
+      "mu": "1993-10-01T00:00:00+0000",
+      "digitalId": 39244,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/55784c83a2505",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Hector Collazo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Mcdaniel",
+          "role": "penciler"
+        },
+        {
+          "name": "D.G. Chichester",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Fall From Grace (honorable mention)"
+    },
+    {
+      "issueId": 8321,
+      "title": "Daredevil (1964) #322",
+      "number": "322",
+      "url": "https://www.marvel.com/comics/issue/8321/daredevil_1964_322",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1993-11-01T00:00:00+0000",
+      "mu": "1993-11-01T00:00:00+0000",
+      "digitalId": 39245,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5b5247b2907cd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Hector Collazo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Richard Rankin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Mcdaniel",
+          "role": "penciler"
+        },
+        {
+          "name": "D.G. Chichester",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Fall From Grace (honorable mention)"
+    },
+    {
+      "issueId": 8322,
+      "title": "Daredevil (1964) #323",
+      "number": "323",
+      "url": "https://www.marvel.com/comics/issue/8322/daredevil_1964_323",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1993-12-01T00:00:00+0000",
+      "mu": "1993-12-01T00:00:00+0000",
+      "digitalId": 39246,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/03/5b5249114c459",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Hector Collazo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Richard Rankin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Mcdaniel",
+          "role": "penciler"
+        },
+        {
+          "name": "D.G. Chichester",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Fall From Grace (honorable mention)"
+    },
+    {
+      "issueId": 8323,
+      "title": "Daredevil (1964) #324",
+      "number": "324",
+      "url": "https://www.marvel.com/comics/issue/8323/daredevil_1964_324",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1994-01-01T00:00:00+0000",
+      "mu": "1994-01-01T00:00:00+0000",
+      "digitalId": 39247,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/55784db20e305",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Hector Collazo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Avon Oeming",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Mcdaniel",
+          "role": "penciler"
+        },
+        {
+          "name": "D.G. Chichester",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Fall From Grace (honorable mention)"
+    },
+    {
+      "issueId": 8324,
+      "title": "Daredevil (1964) #325",
+      "number": "325",
+      "url": "https://www.marvel.com/comics/issue/8324/daredevil_1964_325",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1994-02-01T00:00:00+0000",
+      "mu": "1994-02-01T00:00:00+0000",
+      "digitalId": 39248,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/55784e518a6d6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Hector Collazo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Mcdaniel",
+          "role": "penciler"
+        },
+        {
+          "name": "D.G. Chichester",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Fall From Grace (honorable mention)"
+    },
+    {
+      "issueId": 15609,
+      "title": "Daredevil (1998) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/15609/daredevil_1998_1",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "1998-11-01T00:00:00+0000",
+      "mu": "1998-11-01T00:00:00+0000",
+      "digitalId": 1093,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/57223eff00d5d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Quesada",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Smith",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Guardian Devil (honorable mention)"
+    },
+    {
+      "issueId": 15620,
+      "title": "Daredevil (1998) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/15620/daredevil_1998_2",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "1998-12-01T00:00:00+0000",
+      "mu": "1998-12-01T00:00:00+0000",
+      "digitalId": 5583,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/56326dced92e5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Quesada",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Smith",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Guardian Devil (honorable mention)"
+    },
+    {
+      "issueId": 15631,
+      "title": "Daredevil (1998) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/15631/daredevil_1998_3",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "1999-01-01T00:00:00+0000",
+      "mu": "1999-01-01T00:00:00+0000",
+      "digitalId": 5603,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/03/56326f5207b28",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Quesada",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Smith",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Guardian Devil (honorable mention)"
+    },
+    {
+      "issueId": 15642,
+      "title": "Daredevil (1998) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/15642/daredevil_1998_4",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "1999-02-01T00:00:00+0000",
+      "mu": "1999-02-01T00:00:00+0000",
+      "digitalId": 5614,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/56326fbd2422f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Quesada",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Smith",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Guardian Devil (honorable mention)"
+    },
+    {
+      "issueId": 15653,
+      "title": "Daredevil (1998) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/15653/daredevil_1998_5",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "1999-03-01T00:00:00+0000",
+      "mu": "1999-03-01T00:00:00+0000",
+      "digitalId": 5626,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/56327077ed70b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Quesada",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Smith",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Guardian Devil (honorable mention)"
+    },
+    {
+      "issueId": 15664,
+      "title": "Daredevil (1998) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/15664/daredevil_1998_6",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "1999-04-01T00:00:00+0000",
+      "mu": "1999-04-01T00:00:00+0000",
+      "digitalId": 5637,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/563270edb0835",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Quesada",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Smith",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Guardian Devil (honorable mention)"
+    },
+    {
+      "issueId": 15675,
+      "title": "Daredevil (1998) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/15675/daredevil_1998_7",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "1999-05-01T00:00:00+0000",
+      "mu": "1999-05-01T00:00:00+0000",
+      "digitalId": 5647,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/563271b9b470c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Quesada",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Smith",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Guardian Devil (honorable mention)"
+    },
+    {
+      "issueId": 15686,
+      "title": "Daredevil (1998) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/15686/daredevil_1998_8",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "1999-06-01T00:00:00+0000",
+      "mu": "1999-06-01T00:00:00+0000",
+      "digitalId": 5648,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/5632725b24f94",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Quesada",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Smith",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Guardian Devil (honorable mention)"
+    },
+    {
+      "issueId": 1757,
+      "title": "Daredevil (1998) #71",
+      "number": "71",
+      "url": "https://www.marvel.com/comics/issue/1757/daredevil_1998_71",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-03-23T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1703,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/572797fbcf1b4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "The Decalogue (honorable mention)"
+    },
+    {
+      "issueId": 1862,
+      "title": "Daredevil (1998) #72",
+      "number": "72",
+      "url": "https://www.marvel.com/comics/issue/1862/daredevil_1998_72",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-04-27T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1704,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/572798b44110b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "The Decalogue (honorable mention)"
+    },
+    {
+      "issueId": 1965,
+      "title": "Daredevil (1998) #73",
+      "number": "73",
+      "url": "https://www.marvel.com/comics/issue/1965/daredevil_1998_73",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-05-18T00:00:00+0000",
+      "mu": "2005-05-18T00:00:00+0000",
+      "digitalId": 1705,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/30/57279974d65a0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "The Decalogue (honorable mention)"
+    },
+    {
+      "issueId": 2067,
+      "title": "Daredevil (1998) #74",
+      "number": "74",
+      "url": "https://www.marvel.com/comics/issue/2067/daredevil_1998_74",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-06-15T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1706,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/30/57279a2961467",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "The Decalogue (honorable mention)"
+    },
+    {
+      "issueId": 2174,
+      "title": "Daredevil (1998) #75",
+      "number": "75",
+      "url": "https://www.marvel.com/comics/issue/2174/daredevil_1998_75",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-07-20T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1707,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/57279ac594c00",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "The Decalogue (honorable mention)"
+    },
+    {
+      "issueId": 23566,
+      "title": "Daredevil (1998) #116",
+      "number": "116",
+      "url": "https://www.marvel.com/comics/issue/23566/daredevil_1998_116",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2009-03-04T00:00:00+0000",
+      "mu": "2009-03-04T00:00:00+0000",
+      "digitalId": 13505,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/572d11b7b0138",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Gaudiano",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Return of the King (honorable mention)"
+    },
+    {
+      "issueId": 23737,
+      "title": "Daredevil (1998) #117",
+      "number": "117",
+      "url": "https://www.marvel.com/comics/issue/23737/daredevil_1998_117",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2009-03-25T00:00:00+0000",
+      "mu": "2009-03-25T00:00:00+0000",
+      "digitalId": 12820,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/572d11cb989b1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Gaudiano",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Lark",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Return of the King (honorable mention)"
+    },
+    {
+      "issueId": 23924,
+      "title": "Daredevil (1998) #118",
+      "number": "118",
+      "url": "https://www.marvel.com/comics/issue/23924/daredevil_1998_118",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2009-04-22T00:00:00+0000",
+      "mu": "2009-04-22T00:00:00+0000",
+      "digitalId": 12814,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/572d123880155",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Lucas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Lark",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Gaudiano",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Return of the King (honorable mention)"
+    },
+    {
+      "issueId": 24756,
+      "title": "Daredevil (1998) #119",
+      "number": "119",
+      "url": "https://www.marvel.com/comics/issue/24756/daredevil_1998_119",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2009-06-24T00:00:00+0000",
+      "mu": "2009-06-24T00:00:00+0000",
+      "digitalId": 12727,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/572d121454dd6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Gaudiano",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Lark",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Return of the King (honorable mention)"
+    },
+    {
+      "issueId": 24757,
+      "title": "Daredevil (1998) #500",
+      "number": "500",
+      "url": "https://www.marvel.com/comics/issue/24757/daredevil_1998_500",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2009-08-19T00:00:00+0000",
+      "mu": "2009-08-19T00:00:00+0000",
+      "digitalId": 13569,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/574ef7ee35439",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 104,
+      "creators": [
+        {
+          "name": "Brian Michael Bendis",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Aja",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geof Darrow",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Gaudiano",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Quesada",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Sr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Michael Lark",
+          "role": "penciler"
+        },
+        {
+          "name": "David Mack",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Return of the King (honorable mention)"
+    },
+    {
+      "issueId": 38759,
+      "title": "Daredevil: End of Days (2012) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38759/daredevil_end_of_days_2012_1",
+      "seriesId": 13944,
+      "seriesName": "Daredevil: End of Days (2012 - 2013)",
+      "onSale": "2012-10-03T00:00:00+0000",
+      "mu": "2012-10-03T00:00:00+0000",
+      "digitalId": 27760,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/537678d20a08d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        },
+        {
+          "name": "David Mack",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "End of Days (honorable mention)"
+    },
+    {
+      "issueId": 38762,
+      "title": "Daredevil: End of Days (2012) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/38762/daredevil_end_of_days_2012_2",
+      "seriesId": 13944,
+      "seriesName": "Daredevil: End of Days (2012 - 2013)",
+      "onSale": "2012-11-07T00:00:00+0000",
+      "mu": "2013-05-06T00:00:00+0000",
+      "digitalId": 27964,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/e0/537678df597b8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "penciler"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        },
+        {
+          "name": "David Mack",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "End of Days (honorable mention)"
+    },
+    {
+      "issueId": 38758,
+      "title": "Daredevil: End of Days (2012) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/38758/daredevil_end_of_days_2012_3",
+      "seriesId": 13944,
+      "seriesName": "Daredevil: End of Days (2012 - 2013)",
+      "onSale": "2012-12-05T00:00:00+0000",
+      "mu": "2013-06-03T00:00:00+0000",
+      "digitalId": 28166,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/70/537678e6346a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "End of Days (honorable mention)"
+    },
+    {
+      "issueId": 38761,
+      "title": "Daredevil: End of Days (2012) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/38761/daredevil_end_of_days_2012_4",
+      "seriesId": 13944,
+      "seriesName": "Daredevil: End of Days (2012 - 2013)",
+      "onSale": "2013-01-02T00:00:00+0000",
+      "mu": "2013-07-01T00:00:00+0000",
+      "digitalId": 28295,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/c0/537678f168f8d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        },
+        {
+          "name": "David Mack",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "End of Days (honorable mention)"
+    },
+    {
+      "issueId": 38763,
+      "title": "Daredevil: End of Days (2012) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/38763/daredevil_end_of_days_2012_5",
+      "seriesId": 13944,
+      "seriesName": "Daredevil: End of Days (2012 - 2013)",
+      "onSale": "2013-02-06T00:00:00+0000",
+      "mu": "2013-09-30T14:58:56+0000",
+      "digitalId": 28743,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/5376793fdf150",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        },
+        {
+          "name": "David Mack",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "End of Days (honorable mention)"
+    },
+    {
+      "issueId": 38760,
+      "title": "Daredevil: End of Days (2012) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/38760/daredevil_end_of_days_2012_6",
+      "seriesId": 13944,
+      "seriesName": "Daredevil: End of Days (2012 - 2013)",
+      "onSale": "2013-03-06T00:00:00+0000",
+      "mu": "2013-09-02T00:00:00+0000",
+      "digitalId": 28757,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/60/537679ce4186e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        },
+        {
+          "name": "David Mack",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "End of Days (honorable mention)"
+    },
+    {
+      "issueId": 42276,
+      "title": "Daredevil: End of Days (2012) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/42276/daredevil_end_of_days_2012_7",
+      "seriesId": 13944,
+      "seriesName": "Daredevil: End of Days (2012 - 2013)",
+      "onSale": "2013-04-17T00:00:00+0000",
+      "mu": "2013-10-21T00:00:00+0000",
+      "digitalId": 29365,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/03/537679241e61b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        },
+        {
+          "name": "David Mack",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "End of Days (honorable mention)"
+    },
+    {
+      "issueId": 42277,
+      "title": "Daredevil: End of Days (2012) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/42277/daredevil_end_of_days_2012_8",
+      "seriesId": 13944,
+      "seriesName": "Daredevil: End of Days (2012 - 2013)",
+      "onSale": "2013-06-05T00:00:00+0000",
+      "mu": "2013-12-02T00:00:00+0000",
+      "digitalId": 29848,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/5376794faf088",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "End of Days (honorable mention)"
+    },
+    {
+      "issueId": 36514,
+      "title": "Daredevil (2011) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/36514/daredevil_2011_7",
+      "seriesId": 12916,
+      "seriesName": "Daredevil (2011 - 2014)",
+      "onSale": "2011-12-21T00:00:00+0000",
+      "mu": "2012-09-10T00:00:00+0000",
+      "digitalId": 25100,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/56b8f42ca0de5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Daredevil (2011) #7 (honorable mention)"
+    },
+    {
+      "issueId": 8254,
+      "title": "Daredevil (1964) #262",
+      "number": "262",
+      "url": "https://www.marvel.com/comics/issue/8254/daredevil_1964_262",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1989-01-01T00:00:00+0000",
+      "mu": "1989-01-01T00:00:00+0000",
+      "digitalId": 1698,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5b522d85004ef",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inferno (honorable mention)"
+    },
+    {
+      "issueId": 8255,
+      "title": "Daredevil (1964) #263",
+      "number": "263",
+      "url": "https://www.marvel.com/comics/issue/8255/daredevil_1964_263",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1989-02-01T00:00:00+0000",
+      "mu": "1989-02-01T00:00:00+0000",
+      "digitalId": 1699,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5b52338c75b4c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inferno (honorable mention)"
+    },
+    {
+      "issueId": 8256,
+      "title": "Daredevil (1964) #264",
+      "number": "264",
+      "url": "https://www.marvel.com/comics/issue/8256/daredevil_1964_264",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1989-03-01T00:00:00+0000",
+      "mu": "1989-03-01T00:00:00+0000",
+      "digitalId": 40826,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5e3dd88a36e46",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Manley",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Ditko",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inferno (honorable mention)"
+    },
+    {
+      "issueId": 8257,
+      "title": "Daredevil (1964) #265",
+      "number": "265",
+      "url": "https://www.marvel.com/comics/issue/8257/daredevil_1964_265",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1989-04-01T00:00:00+0000",
+      "mu": "1989-04-01T00:00:00+0000",
+      "digitalId": 13821,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/5b523a587e927",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inferno (honorable mention)"
+    }
+  ]
+}

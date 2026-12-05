@@ -7,6 +7,7 @@ import { sourceCreditRevisions } from './source-credit-revisions.mjs';
 
 const ENTRY_KEYS = ['after', 'before', 'file', 'id', 'nonDescriptionSha256', 'sources', 'support'];
 const HEADER = /^ {2}"description": .+,\r?$/gm;
+const APPROVED_SPOTLIGHT_COPY = 'a7ede167b360f582b069a5ea62932f9940998a5613b93e5e4038a6f37e57858b';
 
 // Chapter copy is bound to the owner's attachment digest in the chapter ledger, so a record here
 // could never be the approval for it. Those lists are not in the manifest either.
@@ -272,13 +273,15 @@ export function createDescriptionLayer(value, extraEntries = []) {
   assert.ok(Number.isInteger(record.issue) && record.issue > 0, 'A description layer needs an owning Issue.');
   const byId = new Map();
   const byFile = new Map();
+  // Only this exact owner-approved copy passed the 320px and 200% zoom fit checks at 177 characters.
+  const openingLimit = sha256 === APPROVED_SPOTLIGHT_COPY ? 177 : 140;
   for (const entry of record.entries) {
     assert.deepEqual(Object.keys(entry).sort(), ['after', 'before', 'file', 'id'], `${entry.id}: unexpected layer fields.`);
     assert.ok(!byId.has(entry.id), `${entry.id}: duplicate layer entry.`);
     assert.ok(entry.file === null || /^[a-z0-9_]+\.json$/.test(entry.file), `${entry.id}: unsafe payload file.`);
     assert.notEqual(entry.before, entry.after, `${entry.id}: layer changes nothing.`);
     assert.doesNotMatch(entry.after, /[\u2011\u2013\u2014]/, `${entry.id}: layer copy contains a dash.`);
-    assert.ok(firstSentence(entry.after).length <= 140, `${entry.id}: card opening is too long.`);
+    assert.ok(firstSentence(entry.after).length <= openingLimit, `${entry.id}: card opening is too long.`);
     byId.set(entry.id, entry);
     if (entry.file) byFile.set(entry.file, entry);
   }
@@ -334,13 +337,24 @@ export const creatorNameLayer = createDescriptionLayer(readRecord('creator-name-
     return { id, file: revision.file ?? chapterFileFor(id), before: superseded, after: revision.after };
   }));
 
-// Undoing every copy revision also undoes the #1715 layer, which is always the latest.
+export const spotlightDescriptionLayer = createDescriptionLayer(readRecord('spotlight-description-layer.json'));
+export const currentDescriptionLayers = {
+  undoEntry: (entry) => creatorNameLayer.undoEntry(spotlightDescriptionLayer.undoEntry(entry)),
+  redoEntry: (entry) => spotlightDescriptionLayer.redoEntry(creatorNameLayer.redoEntry(entry)),
+  undoManifest: (manifest) => creatorNameLayer.undoManifest(spotlightDescriptionLayer.undoManifest(manifest)),
+  undoPayloadText: (file, text) =>
+    creatorNameLayer.undoPayloadText(file, spotlightDescriptionLayer.undoPayloadText(file, text)),
+};
+
+// Undo the latest editorial layers before reconstructing the older reviewed copy.
 export const descriptionRevisions = {
   ...baseDescriptionRevisions,
-  undoEntry: (entry) => baseDescriptionRevisions.undoEntry(creatorNameLayer.undoEntry(entry)),
-  undoManifest: (manifest) => baseDescriptionRevisions.undoManifest(creatorNameLayer.undoManifest(manifest)),
+  afterEntry: (entry) => spotlightDescriptionLayer.redoEntry(
+    baseDescriptionRevisions.afterEntry(spotlightDescriptionLayer.undoEntry(entry))),
+  undoEntry: (entry) => baseDescriptionRevisions.undoEntry(currentDescriptionLayers.undoEntry(entry)),
+  undoManifest: (manifest) => baseDescriptionRevisions.undoManifest(currentDescriptionLayers.undoManifest(manifest)),
   undoPayloadText: (file, text) =>
-    baseDescriptionRevisions.undoPayloadText(file, creatorNameLayer.undoPayloadText(file, text)),
+    baseDescriptionRevisions.undoPayloadText(file, currentDescriptionLayers.undoPayloadText(file, text)),
 };
 
 export function describeDescriptionRevision({ id, file, before, after, support, sources = [] }, payload) {

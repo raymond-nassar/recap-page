@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { libraryDigestFor } from '../../scripts/lib/cbh-inventory.mjs';
-import { creatorNameLayer, descriptionRevisions } from '../../scripts/lib/description-revisions.mjs';
+import { currentDescriptionLayers, descriptionRevisions } from '../../scripts/lib/description-revisions.mjs';
 import { READING_ORDER_REVISIONS } from '../../src/js/lib/readingOrderRevisions.js';
 import {
   beforeUltimateIntroCatalogEntry, beforeUltimateIntroEntry, beforeUltimateIntroIssueIds,
@@ -130,7 +130,7 @@ export function beforeYoungReadersDescriptionEntry(entry) {
 
 export function descriptionManifestAtReview(current, vectors, expectedDigest) {
   // Every recorded review predates the creator-name removal, so its copy comes back first.
-  const manifest = creatorNameLayer.undoManifest(current);
+  const manifest = currentDescriptionLayers.undoManifest(current);
   // Some reviews saw the earlier copy revisions but predate the Setup guide's new sentence.
   const beforeYoungReaders = { ...manifest, lists: manifest.lists.map(beforeYoungReadersDescriptionEntry) };
   const beforePointer = { ...beforeYoungReaders, lists: beforeYoungReaders.lists.map(beforeKrakoaPointerEntry) };
@@ -145,7 +145,7 @@ export function descriptionManifestAtReview(current, vectors, expectedDigest) {
 }
 
 export function beforeReadingListCorrectionEntry(entry) {
-  entry = creatorNameLayer.undoEntry(entry);
+  entry = currentDescriptionLayers.undoEntry(entry);
   entry = beforeUltimateIntroEntry(entry);
   entry = beforeAvengersSideTrimEntry(entry);
   entry = beforeHickmanInterleaveEntry(entry);
@@ -165,7 +165,7 @@ export function beforeReadingListCorrectionOrders(orders) {
 }
 
 export function beforeReadingListCorrectionCatalogEntry(entry) {
-  entry = creatorNameLayer.undoEntry(entry);
+  entry = currentDescriptionLayers.undoEntry(entry);
   entry = beforeUltimateIntroCatalogEntry(entry);
   entry = beforeAvengersSideTrimCatalogEntry(entry);
   if (entry.id === hickman.id) {
@@ -180,7 +180,7 @@ export function beforeReadingListCorrectionCatalogEntry(entry) {
 }
 
 export function beforeReadingListCorrectionPayloadText(file, text) {
-  text = creatorNameLayer.undoPayloadText(file, text);
+  text = currentDescriptionLayers.undoPayloadText(file, text);
   text = beforeUltimateIntroPayloadText(path.basename(file), text);
   text = beforeAvengersSideTrimPayloadText(file, text);
   if (path.basename(file) === 'thor_best_of.json') {
