@@ -232,6 +232,13 @@
       "sourceRevision": "0adcd05b8a2350766c39e354b2267a5b4d284d95",
       "sourceTree": "9b45db3bd6cace5eb4fb63b9e16f21804fff96c1",
       "artifact": null
+    },
+    {
+      "versionCode": 3000028,
+      "productVersion": "5.2.0",
+      "sourceRevision": "500288cb4cdccd8f615c898a54d3c4e4089b9719",
+      "sourceTree": "74b0af70bba30870c96085dbcbe0afd999fda821",
+      "artifact": null
     }
   ]
 }
