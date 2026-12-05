@@ -19,6 +19,10 @@ export const RECENT_RELEASES = 5;
 // new release note cannot publish without someone deciding what its label should say.
 export const PLATFORM_LABELS = new Map([
   [
+    'The Android app is a little smaller to download.',
+    'Android only.',
+  ],
+  [
     "If you choose to search for more comics, the service receives the series names and years needed for that search, not your file or saved progress. If you've turned on cloud backup, your imported list and unfinished import can be included in those backups. Your saved progress is not affected.",
     'Cloud backup: Windows, Android, iPhone and iPad.',
   ],

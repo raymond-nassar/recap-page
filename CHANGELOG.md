@@ -13,6 +13,52 @@ Releases are tagged `v<version>`. Quote the version shown under **About this app
 
 ## Unreleased
 
+## 5.2.0
+
+### What's new for readers
+
+- Open Critic's Picks from Home to see every reading list Comic Book Herald recommends in one place. Lists it picked show a Critic's pick label, the catalog has a new Critic's picks filter, and each list says which Comic Book Herald page picked it.
+- Three new lists follow Comic Book Herald's best-of pages: the 25 essential collections from 1961 to 2000, the 55 best comics of the 1980s, and the best cosmic stories. Where a page doesn't name an exact comic, that spot stays empty until it can be filled.
+- The Modern Timeline has 24 more stories from 2009 to 2025, including Immortal Hulk, Black Panther: Reign at Dusk, The 8 Deaths of Spider-Man, Imperial and X-Men: Age of Revelation. A few comics are missing until they can be matched exactly.
+- List descriptions now talk about the story instead of the people who made the comics, and reading lists for younger readers have new descriptions. A list already in your library keeps the description it had when you added it.
+- Reviewing an imported reading list file now shows which comics still need attention and why. Switch to All positions to see every comic in its original order. Find match also now searches without the punctuation that was making searches fail.
+- Screen readers can now reach every comic in your search results without scrolling first. On a phone, searching from the Top tab no longer jumps the page down to the comic results.
+- After Mark All Read, the app tells you when Undo is no longer available, and you can end Undo yourself.
+- On a computer, a collapsed side menu now opens collapsed instead of sliding shut when the app loads. When you zoom in, the hint for the button you're on comes back when the button scrolls back into view.
+- The Android app is a little smaller to download.
+
+### Saved data and upgrading
+
+Your saved lists, progress, notes, ratings and backups carry forward from 5.1.0 unchanged. You
+don't need to export, reinstall or rebuild anything. A list already in your library keeps the
+description it had when you added it. If you go back to 5.1.0, it can still open everything you
+saved in 5.2.0.
+
+### Release scope
+
+This minor version adds compatible features and interface changes within the 5.0 generation.
+Reading data remains schema 4, the complete backup remains format 1, and storage keys and the
+import-draft format are unchanged.
+
+The merged records since the v5.1.0 tag are #1668 (Android test fixture), #1669 and #1671
+(Android 5.1.0 code reservation and seal), #1670 and #1673 (temporary Google Play notes), #1709
+(Android launcher check), #1721 (development tool security update), #1724 (Modern Timeline
+guides and story descriptions), #1723 (smaller Android release builds), #1718 (search, Undo and
+Find match fixes), #1727 (reading list file conversion tool for maintainers), #1749 and #1754
+(Critic's pick credits and three best-of lists), #1750 (side menu and zoom hints), #1759 (import
+review) and #1758 (Critic's Picks on Home).
+The Unreleased section contained no additional notes.
+
+Unresolved source positions remain recorded in #1678 to #1684 and #1751 to #1753, rather than
+being guessed or treated as unavailable. The real-phone check of app start and OneDrive backup
+on the smaller Android release build remains open in #1672.
+
+The Android test, release-number, development-tool and reading-list conversion updates change
+maintainer tooling, not reader features. This record prepares shared app version 5.2.0 and
+Windows package version 5.2.0.0.
+Android and iOS build numbers, exact packages, channel availability and publication approvals
+remain separate decisions.
+
 ## 5.1.0
 
 ### What's new for readers
