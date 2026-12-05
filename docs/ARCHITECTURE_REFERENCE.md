@@ -327,7 +327,7 @@ comics in memory, rejects invalid issue identities, and reports incomplete loads
 total, at `src/js/views/add.js:98-190`. Cancellation retires the run before aborting its request;
 late responses cannot replace a newer preview. Received partial results remain selectable, with
 an explicit stopped or failed notice. When a focused Cancel action disappears, its search field
-receives focus, at `src/js/views/add.js:694-723`. Search announces comic progress only while the
+receives focus, at `src/js/views/add.js:698-727`. Search announces comic progress only while the
 query still matches its box and Top or Comics is pressed; Enter in a local scope stays local.
 
 The shared selection survives searches and issue-detail navigation, but not a document reload.
@@ -335,8 +335,8 @@ A named new list is the default destination. The explicit save composes creation
 and activation in one Store update, at `src/js/views/add.js:34-71` and `src/js/views/add.js:73-96`.
 An existing destination keeps its prior order, skips duplicate membership, and retains shared progress.
 A refused write leaves the selection and intended destination intact; only a successful addition
-starts hydration, at `src/js/views/add.js:392-435`. The browser warns before leaving with an unsaved
-selection, at `src/js/views/add.js:1536-1540`. Manual entry keeps its existing path.
+starts hydration, at `src/js/views/add.js:396-439`. The browser warns before leaving with an unsaved
+selection, at `src/js/views/add.js:1593-1597`. Manual entry keeps its existing path.
 
 **Pasted imports have a separate durable source journal.** The storage-owned import draft keeps
 verbatim source (including original full-paste line endings), recognized physical positions,

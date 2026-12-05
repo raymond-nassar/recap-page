@@ -353,7 +353,9 @@ and **Add a comic by hand** beneath it.
 file** or by pasting its text. The file is read on this device. If you confirm the list holds only Marvel
 comics, positions that exactly match a bundled reading guide are saved; the rest stay in the
 unfinished import until you pick a comic. Nothing is looked up
-online until you choose **Search for more comics** and agree to the series names and years it will send.
+online just by opening the import or switching views. **Needs attention** shows the positions still to
+review. **All positions** also shows saved comics and repeats, in their original order. Choose **Find
+match** for one comic, or **Search for more comics** to review the series names and years before searching.
 
 Keep one tab or window of the app open while importing. The import refuses a change when it can tell
 that another tab has already changed the saved data, but in a browser two open tabs can still save over

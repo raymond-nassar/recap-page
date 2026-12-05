@@ -36,7 +36,7 @@ test('CBL import text follows the approved wording', () => {
     'Imported \u201cCivil War\u201d from a pasted reading list on November 19, 2026.',
   );
   assert.equal(cblSummary(3, 2), '3 comics added. 2 positions still need a match. Your reading progress is unchanged.');
-  assert.deepEqual(cblRowText({ index: 4, title: 'X-Men #1' }, {}), { title: 'Position 5: X-Men #1.', meta: 'No match yet.' });
+  assert.deepEqual(cblRowText({ index: 4, title: 'X-Men #1' }, {}), { title: 'Position 5: X-Men #1.', meta: 'Not checked' });
   assert.equal(cblRowText({ index: 0, title: 'A' }, { nonMarvel: true }).meta, 'This comic could not be matched.');
   assert.equal(cblRowText({ index: 0, title: 'A' }, { lossy: true }).meta, 'This comic could not be matched.');
 });
@@ -46,6 +46,20 @@ test('pasted text routes to the CBL reader only when it starts with markup', () 
   assert.equal(looksLikeCbl('<ReadingList>'), true);
   assert.equal(looksLikeCbl('- [ ] [One](https://www.marvel.com/comics/issue/1/)'), false);
   assert.equal(looksLikeCbl(null), false);
+});
+
+test('CBL review counts each saved identity once and keeps gaps and unconfirmed saves in source order', async () => {
+  const { cblReviewPositions } = await import('../src/js/lib/cblImport.js');
+  const selected = (index, issueId, applied) => ({ index, title: 'Same title', choice: { issueId }, applied });
+  const draft = { destination: { created: 3 }, occurrences: [
+    selected(0, 7, true), { index: 1 }, selected(2, 8, true), selected(3, 7, true),
+    selected(4, 9, false), selected(5, 10, true),
+  ] };
+  const saved = { created: 3, itemIds: [7, 8, 9] };
+  const expected = { saved: 2, repeated: 1, attention: 3, firstPositions: [1, null, 3, 1, null, null] };
+  assert.deepEqual(cblReviewPositions(draft, saved), expected);
+  assert.equal(cblReviewPositions(draft, { ...saved, created: 4 }).attention, 6);
+  assert.equal(cblReviewPositions(draft, null).saved, 0);
 });
 
 test('a late catalog load keeps a running CBL search cancellable and its Search disabled', async (t) => {
@@ -88,7 +102,7 @@ test('a late catalog load keeps a running CBL search cancellable and its Search 
   const box = new Node();
   const view = createAddView({
     $: (selector) => (selector === '#import-text' ? field : box), el, importDraft: drafts,
-    askConfirm: async () => true, announce() {}, ymd: (value) => value,
+    askConfirm: async () => true, announce() {}, ymd: (value) => value, getState: () => reader.state,
     search: {
       catalogLists: async () => [{ file: 'fixture.json' }],
       cblService: {

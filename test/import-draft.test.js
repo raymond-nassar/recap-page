@@ -436,6 +436,7 @@ test('CBL series lookup waits for consent, batches exact pairs, and discards sta
       return true;
     },
   });
+
   assert.equal(completed.phase, 'partial');
   assert.equal(completed.candidates.get(0).length, 8);
   assert.equal(completed.candidates.has(1), false);
@@ -452,6 +453,36 @@ test('CBL series lookup waits for consent, batches exact pairs, and discards sta
   });
   assert.equal(stale.phase, 'stale');
   assert.equal(stale.candidates.size, 0);
+});
+
+test('CBL review distinguishes completed, incomplete and unattempted positions without touching the draft', async () => {
+  const { encodeCblSource } = await import('../src/js/lib/cblImport.js');
+  const { runCblLookup } = await import('../src/js/lib/cblLookup.js');
+  const rows = ['Choice', 'Empty', 'Limited', 'Failure', 'Later'].map((series) => ({
+    series, number: '1', start: '2021', year: null, lossy: false, nonMarvel: false,
+  }));
+  const draft = sample(encodeCblSource({ filename: null, name: 'Test', date: '2026-12-04', description: 'Fixture.' }, rows));
+  const before = structuredClone(draft);
+  const calls = [];
+  const opts = {
+    locks: { request: async (_key, _opts, run) => run({}) },
+    isCurrent: () => true,
+    service: { baseUrl: 'https://example.test', searchCblIssues: async (q) => {
+      calls.push(q);
+      if (q === 'Failure 2021') throw new TypeError('Fixture service offline');
+      const items = q === 'Choice 2021' ? [{ issueId: 7, number: '1', title: 'Choice #1', seriesName: 'Choice (2021)' }] : [];
+      return { items, partial: q === 'Limited 2021' };
+    } },
+  };
+  const cancelled = await runCblLookup(draft, { ...opts, confirm: async () => false });
+  assert.deepEqual(calls, []);
+  assert.deepEqual(cancelled.outcomes, new Map());
+  const result = await runCblLookup(draft, { ...opts, confirm: async () => true });
+  assert.equal(result.phase, 'failed');
+  assert.deepEqual([...result.outcomes], [[0, 'choice'], [1, 'empty'], [2, 'incomplete'], [3, 'incomplete']]);
+  assert.equal(result.candidates.get(0)[0].issueId, 7);
+  assert.deepEqual(calls, ['Choice 2021', 'Empty 2021', 'Limited 2021', 'Failure 2021']);
+  assert.deepEqual(draft, before);
 });
 
 test('CBL lookup uses service-safe queries but filters candidates by unchanged exact identities', async () => {
