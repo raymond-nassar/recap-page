@@ -2601,8 +2601,7 @@
       "id": "ultimate-spider-man-2024",
       "name": "Ultimate Spider-Man (2024)",
       "description": "Peter Parker gains his powers as an adult, with a wife and two children, in a world reshaped by a secret ruler.",
-      "type": "character-run",
-      "spotlightKind": "other",
+      "type": "creator-run",
       "depth": "complete",
       "storyTypes": [
         "science-fiction"
@@ -2672,8 +2671,7 @@
       "id": "doom-2024",
       "name": "DOOM (2024)",
       "description": "Doctor Doom faces Galactus at the end of the universe.",
-      "type": "character-run",
-      "spotlightKind": "other",
+      "type": "creator-run",
       "depth": "complete",
       "storyTypes": [
         "space-opera"
@@ -2705,8 +2703,7 @@
       "id": "aliens-vs-avengers",
       "name": "Aliens vs Avengers",
       "description": "Earth's surviving heroes face an alien infestation in a bleak future.",
-      "type": "character-run",
-      "spotlightKind": "other",
+      "type": "creator-run",
       "depth": "complete",
       "storyTypes": [
         "horror",

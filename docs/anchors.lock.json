@@ -6039,13 +6039,13 @@
     "fp": "ff9ba71742d8b8c0",
     "head": "\"chapterCount\": 78,"
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:22011-22148|0": {
-    "anchor": "src/data/catalog.json:22011-22148",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:22008-22145|0": {
+    "anchor": "src/data/catalog.json:22008-22145",
     "fp": "83cf4c463ae12fcd",
     "head": "\"paths\": ["
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:13259-13310|0": {
-    "anchor": "src/data/curated-lists.json:13259-13310",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:13256-13307|0": {
+    "anchor": "src/data/curated-lists.json:13256-13307",
     "fp": "e9d6db0efa235099",
     "head": "\"paths\": ["
   },

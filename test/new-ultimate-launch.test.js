@@ -24,7 +24,8 @@ test('1601 the 29 owner-confirmed originals keep their issue pages and only laun
   assert.equal(new Set(order.items.map((item) => item.collectedIn)).size, 23);
   assert.equal(sibling.items.length, 138);
   assert.equal(missing.length, 29);
-  assert.equal(missing.filter((item) => appViewerFor(item)).length, 20);
+  // #1760 added the owner's links for Ultimate Spider-Man #23 and #24.
+  assert.equal(missing.filter((item) => appViewerFor(item)).length, 22);
   const siblings = new Map(sibling.items.map((item) => [item.issueId, item]));
   for (const item of missing) {
     assert.equal(issuePageUrl(item.url, item.issueId), item.url, item.title);

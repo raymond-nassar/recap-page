@@ -445,7 +445,8 @@
     {
       "id": "ultimate-spider-man-2024",
       "insertionAnchor": { "beforeId": "blood-hunt" },
-      "rowCount": 24
+      "rowCount": 24,
+      "surface": "creators"
     },
     {
       "id": "the-ultimates-by-deniz-camp",
@@ -456,12 +457,14 @@
     {
       "id": "doom-2024",
       "insertionAnchor": { "beforeId": "blood-hunt" },
-      "rowCount": 1
+      "rowCount": 1,
+      "surface": "creators"
     },
     {
       "id": "aliens-vs-avengers",
       "insertionAnchor": { "beforeId": "blood-hunt" },
-      "rowCount": 4
+      "rowCount": 4,
+      "surface": "creators"
     }
   ]
 }

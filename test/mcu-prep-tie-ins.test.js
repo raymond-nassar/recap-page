@@ -401,6 +401,13 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...cbhPageViewers].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
     })));
+  // #1760: five exact matches and the owner's two Ultimate Spider-Man links for the Critic's Picks additions.
+  const criticPickViewers = new Map([[106436, 35565], [106437, 35566], [106438, 35567], [106439, 35729],
+    [112131, 23978], [113900, 23756], [113901, 23763]]);
+  assert.deepEqual(links.links.filter(({ issueId }) => criticPickViewers.has(issueId)),
+    [...criticPickViewers].map(([issueId, viewer]) => (issueId >= 113900
+      ? { issueId, viewer, basis: 'maintainer-supplied', source: 'maintainer-issue-1760' }
+      : { issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19' })));
   const slugLinks = links.links.filter(({ match }) => match === 'details-slug');
   assert.equal(slugLinks.length, 738);
   assert.equal(digest(slugLinks.map(({ issueId, viewer }) => [issueId, viewer])),
@@ -414,7 +421,7 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !modernTimeline189.has(issueId) && !earlyTimelineIds.has(issueId) && !empyreViewers.has(issueId)
     && !thorViewers.has(issueId) && !actsViewers.has(issueId) && !krakoaAdded.has(issueId)
     && !fullListViewers.has(issueId) && !wolverine1257Viewers.has(issueId) && !makerViewers.has(issueId)
-    && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId));
+    && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId) && !criticPickViewers.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;
