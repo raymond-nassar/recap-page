@@ -229,8 +229,14 @@ export const essentialSpotlights = {
       t.check(`${entry.id}: Preview keeps the complete approved text`, description === entry.description, description);
       if (!ids.includes(entry.id)) continue;
       const vector = orders[entry.file].items.map((item) => item.issueId);
-      const preview = await page.$$eval('#preview-body .preview-issue-link', (nodes) => nodes.map((node) => Number(node.dataset.issueId)));
-      t.check(`${entry.id}: Preview follows the approved order`, JSON.stringify(preview) === JSON.stringify(vector));
+      // The description is written as Preview opens, but the comic list replaces a loading line only
+      // after the order file loads (#1776), so wait for the full list before reading its order.
+      const links = '#preview-body .preview-issue-link';
+      await page.waitForFunction((sel, count) => document.querySelectorAll(sel).length >= count,
+        { timeout: 15000 }, links, vector.length).catch(() => {});
+      const preview = await page.$$eval(links, (nodes) => nodes.map((node) => Number(node.dataset.issueId)));
+      t.check(`${entry.id}: Preview follows the approved order`, JSON.stringify(preview) === JSON.stringify(vector),
+        JSON.stringify({ expected: vector, seen: preview }));
       await page.$eval('#preview-add button[data-act="main"]', (button) => button.click());
       await page.waitForSelector('#preview-add a[data-act="main"]');
       await page.$eval('#preview-add a[data-act="main"]', (link) => link.click());

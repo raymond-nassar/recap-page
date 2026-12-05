@@ -16317,6 +16317,10 @@ const SCENARIOS = [
     id: 'sidebar-transitions',
     title: 'sidebar transitions keep desktop preference persistence and narrow state separate',
     async run(page, t) {
+      // GitHub's hosted Windows runner reports reduced motion, under which the site removes every
+      // transition, so the deliberate toggles there counted 0 and 0 column transitions on two of two
+      // hosted runs (#1774) while passing locally. Counting transitions needs motion allowed.
+      await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'no-preference' }]);
       await page.evaluateOnNewDocument(() => {
         window.__mrtSidebarTransitions1413 = [];
         document.addEventListener('transitionrun', (event) => {
@@ -16411,11 +16415,12 @@ const SCENARIOS = [
       await afterFrame();
       const deliberateTransitions = await page.evaluate(() => window.__mrtSidebarTransitions1413.length);
       const deliberateState = await sidebarState();
+      const reducedMotion = await page.evaluate(() => matchMedia('(prefers-reduced-motion: reduce)').matches);
       t.check('deliberate desktop toggles still animate and restore the saved collapsed state',
         firstToggleTransitions === startupTransitions + 1
         && deliberateTransitions === startupTransitions + 2 && deliberateState.railedClass
         && deliberateState.stored === 'true',
-        JSON.stringify({ firstToggleTransitions, deliberateTransitions, deliberateState }));
+        JSON.stringify({ firstToggleTransitions, deliberateTransitions, reducedMotion, deliberateState }));
       await installWriteCounter();
       await resizeTo(1280, { narrow: false, railed: true, panelHidden: false });
       const savedTrueWide = await sidebarState();
