@@ -416,8 +416,8 @@ orders: **null means nobody granted anything for this file, not that the file is
 
 ### Reading orders, pinned
 
-There are 447 pinned reading-order payloads under
-[`src/data/`](../src/data): 441 active visible catalog files, two active internal parents,
+There are 453 pinned reading-order payloads under
+[`src/data/`](../src/data): 447 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
 discovery but stay readable for saved lists and offline copies. The 449 active files hold
