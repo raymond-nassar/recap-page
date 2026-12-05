@@ -63,6 +63,9 @@ import {
 import { findOnlyChecklistTitle } from './lib/cbh-checklist-title.mjs';
 import { loadReviewedVendorFields, parseReviewedVendorFields } from './lib/reviewed-vendor-fields.mjs';
 import { applyCriticPicks, parseCriticPicks } from './lib/critic-picks.mjs';
+import {
+  assertTranscribedDetailsConsumed, loadOwnerTranscribedDetails, transcribedDetailsFor,
+} from './lib/owner-transcribed-details.mjs';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const API = 'https://marvel.emreparker.com/v1';
 const MANIFEST = join(ROOT, 'src', 'data', 'curated-lists.json');
@@ -898,8 +901,11 @@ async function main() {
     );
   };
 
+  const transcribedDetails = await loadOwnerTranscribedDetails(join(SCRIPT_DATA_DIR, 'owner-transcribed-marvel-details.json'));
+  const transcribedUsed = new Set();
   for (const { order, parsedOrder } of parsed) {
     const { entries, unresolved } = parsedOrder;
+    const transcribed = transcribedDetailsFor(transcribedDetails, order.id, entries, refused);
     let missingDigital = 0;
     let missingCover = 0;
     const { supplements, ownMappedIds } = await loadOwnerSupplements(order);
@@ -918,7 +924,9 @@ async function main() {
 
     const issueItems = entries.map((e) => {
       const ownerConfirmed = e.identityEvidenceKind === 'owner-confirmed-identity';
-      const d = ownerConfirmed || taggedViewer(e) ? {} : (meta.get(e.issueId) ?? {});
+      const d = ownerConfirmed || taggedViewer(e) ? {}
+        : (transcribed.get(e.issueId) ?? meta.get(e.issueId) ?? {});
+      if (transcribed.has(e.issueId)) transcribedUsed.add(e.issueId);
       const item = vendorIssueItem(e, d, {
         orderId: order.id,
         supplement: ownerConfirmed ? supplementFor(e.issueId) : undefined,
@@ -1021,6 +1029,7 @@ async function main() {
     });
     addCatalogOutputs(order, parsedOrder, payload);
   }
+  assertTranscribedDetailsConsumed(transcribedDetails, new Set(parsed.map(({ order }) => order.id)), transcribedUsed);
 
   // Lists we did not rebuild still have to appear in the catalog, so their entries are derived
   // from the pinned file already on disk. Omitting them would make --only quietly delete lists.

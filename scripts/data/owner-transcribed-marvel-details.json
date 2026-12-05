@@ -1,0 +1,174 @@
+{
+  "note": "Publication facts for nine comics the metadata provider answered 404 for, transcribed by the owner from Marvel's comic catalog and approved for these two orders only. Cover, digital id, Marvel Unlimited date and description stay empty.",
+  "source": "https://www.marvel.com/comics/series",
+  "sourceIssue": "https://github.com/raymond-nassar/recap-page/issues/1760",
+  "transcribedBy": "raymond-nassar",
+  "received": "2026-12-04",
+  "orders": [
+    "ultimate-spider-man-2024",
+    "the-ultimates-by-deniz-camp"
+  ],
+  "records": [
+    {
+      "issueId": 113900,
+      "seriesId": 38809,
+      "seriesName": "Ultimate Spider-Man (2024 - Present)",
+      "onSale": "2025-12-10T00:00:00+0000",
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "David Messina",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 113901,
+      "seriesId": 38809,
+      "seriesName": "Ultimate Spider-Man (2024 - Present)",
+      "onSale": "2026-02-18T00:00:00+0000",
+      "pageCount": 47,
+      "creators": [
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "David Messina",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 113935,
+      "seriesId": 38865,
+      "seriesName": "Ultimates (2024 - Present)",
+      "onSale": "2025-11-19T00:00:00+0000",
+      "pageCount": 26,
+      "creators": [
+        {
+          "name": "Deniz Camp",
+          "role": "writer"
+        },
+        {
+          "name": "Juan Frigeri",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 113936,
+      "seriesId": 38865,
+      "seriesName": "Ultimates (2024 - Present)",
+      "onSale": "2025-12-31T00:00:00+0000",
+      "pageCount": 26,
+      "creators": [
+        {
+          "name": "Deniz Camp",
+          "role": "writer"
+        },
+        {
+          "name": "Juan Frigeri",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 113937,
+      "seriesId": 38865,
+      "seriesName": "Ultimates (2024 - Present)",
+      "onSale": "2026-01-14T00:00:00+0000",
+      "pageCount": 26,
+      "creators": [
+        {
+          "name": "Deniz Camp",
+          "role": "writer"
+        },
+        {
+          "name": "Phil Noto",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 113938,
+      "seriesId": 38865,
+      "seriesName": "Ultimates (2024 - Present)",
+      "onSale": "2026-02-25T00:00:00+0000",
+      "pageCount": 28,
+      "creators": [
+        {
+          "name": "Deniz Camp",
+          "role": "writer"
+        },
+        {
+          "name": "Pere Perez",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 113939,
+      "seriesId": 38865,
+      "seriesName": "Ultimates (2024 - Present)",
+      "onSale": "2026-03-18T00:00:00+0000",
+      "pageCount": 28,
+      "creators": [
+        {
+          "name": "Deniz Camp",
+          "role": "writer"
+        },
+        {
+          "name": "Juan Frigeri",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 113940,
+      "seriesId": 38865,
+      "seriesName": "Ultimates (2024 - Present)",
+      "onSale": "2026-04-29T00:00:00+0000",
+      "pageCount": 26,
+      "creators": [
+        {
+          "name": "Deniz Camp",
+          "role": "writer"
+        },
+        {
+          "name": "Stipan Morian",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 113941,
+      "seriesId": 38865,
+      "seriesName": "Ultimates (2024 - Present)",
+      "onSale": "2026-05-27T00:00:00+0000",
+      "pageCount": 28,
+      "creators": [
+        {
+          "name": "Deniz Camp",
+          "role": "writer"
+        },
+        {
+          "name": "Juan Frigeri",
+          "role": "penciler"
+        }
+      ]
+    }
+  ]
+}

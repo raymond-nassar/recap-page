@@ -1919,8 +1919,8 @@
     "fp": "c8320ca66b9a1b3f",
     "head": "static func marvelComicsAppAddress(for url: URL) -> URL? {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:1025-1140|0": {
-    "anchor": "scripts/vendor-orders.mjs:1025-1140",
+  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:1034-1149|0": {
+    "anchor": "scripts/vendor-orders.mjs:1034-1149",
     "fp": "a396866c132e4c25",
     "head": "// Lists we did not rebuild still have to appear in the catalog, so their entries are derived"
   },
@@ -5929,8 +5929,8 @@
     "fp": "40c251c4ae5eb17d",
     "head": "async function assertRegisteredLaterPeer(id, later, { contracts, json, candidateIds, currentCandidat"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|integrate-serially-against-fresh-evidence|scripts/vendor-orders.mjs:784-805|0": {
-    "anchor": "scripts/vendor-orders.mjs:784-805",
+  "docs/BATCH_READING_LIST_DELIVERY.md|integrate-serially-against-fresh-evidence|scripts/vendor-orders.mjs:787-808|0": {
+    "anchor": "scripts/vendor-orders.mjs:787-808",
     "fp": "a134aada39ad4af0",
     "head": "if (metadataCacheDir && (catalogOnly || only.size === 0)) {"
   },
@@ -5994,20 +5994,30 @@
     "fp": "ceccab946c09b48f",
     "head": "function ownerIdentityParts(identity) {"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:452-461|0": {
-    "anchor": "scripts/vendor-orders.mjs:452-461",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:455-464|0": {
+    "anchor": "scripts/vendor-orders.mjs:455-464",
     "fp": "77fdbd63627b9e30",
     "head": "export function providerIssueIdsFor(entries) {"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:480-525|0": {
-    "anchor": "scripts/vendor-orders.mjs:480-525",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:483-528|0": {
+    "anchor": "scripts/vendor-orders.mjs:483-528",
     "fp": "18d898560df689e1",
     "head": "const ownerConfirmed = entry.identityEvidenceKind === 'owner-confirmed-identity';"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:919-927|0": {
-    "anchor": "scripts/vendor-orders.mjs:919-927",
-    "fp": "5367a3cc2922eee9",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:925-935|0": {
+    "anchor": "scripts/vendor-orders.mjs:925-935",
+    "fp": "a2878ae97b017539",
     "head": "const issueItems = entries.map((e) => {"
+  },
+  "docs/DATA_PROVENANCE.md|owner-selected-critic-s-picks-additions|scripts/lib/owner-transcribed-details.mjs:45-63|0": {
+    "anchor": "scripts/lib/owner-transcribed-details.mjs:45-63",
+    "fp": "0db918de13dd8d86",
+    "head": "export function transcribedDetailsFor(details, orderId, entries, refused) {"
+  },
+  "docs/DATA_PROVENANCE.md|owner-selected-critic-s-picks-additions|scripts/vendor-orders.mjs:904-908|0": {
+    "anchor": "scripts/vendor-orders.mjs:904-908",
+    "fp": "6158960fe8e2eda2",
+    "head": "const transcribedDetails = await loadOwnerTranscribedDetails(join(SCRIPT_DATA_DIR, 'owner-transcribe"
   },
   "docs/DATA_PROVENANCE.md|owner-selected-shang-chi-compilation|scripts/data/mcu-prep-source-ledgers/mcu-prep-shang-chi-and-the-legend-of-the-ten-rings.json:578-583|0": {
     "anchor": "scripts/data/mcu-prep-source-ledgers/mcu-prep-shang-chi-and-the-legend-of-the-ten-rings.json:578-583",
@@ -6029,13 +6039,13 @@
     "fp": "ff9ba71742d8b8c0",
     "head": "\"chapterCount\": 78,"
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:21667-21804|0": {
-    "anchor": "src/data/catalog.json:21667-21804",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:22011-22148|0": {
+    "anchor": "src/data/catalog.json:22011-22148",
     "fp": "83cf4c463ae12fcd",
     "head": "\"paths\": ["
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:13044-13095|0": {
-    "anchor": "src/data/curated-lists.json:13044-13095",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:13259-13310|0": {
+    "anchor": "src/data/curated-lists.json:13259-13310",
     "fp": "e9d6db0efa235099",
     "head": "\"paths\": ["
   },

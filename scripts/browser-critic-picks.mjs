@@ -4,7 +4,7 @@ import { parseRoute } from '../src/js/lib/route.js';
 
 // Owner decisions Q60 to Q62 (2026-12-03): picked lists carry a Critic's pick label on their
 // card, the catalog's filter row offers Critic's picks, and Preview and the saved list page name
-// and link each page that picked the list. Later checks of three more pages widened the picks to twenty-three.
+// and link each page that picked the list. Later checks of three more pages widened the picks to twenty-three, and the owner's 2023 to 2025 selections (#1760) to thirty.
 const catalog = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
 const picked = catalog.lists.filter(isCriticsPick);
 // Unpicked lists keep the filter meaningful: a facet that matches every list is dropped by design,

@@ -2,10 +2,10 @@
   "source": "https://comicbookreadingorders.com/marvel/event-timeline/",
   "matchedAt": "2026-11-18T06:24:38.533Z",
   "counts": {
-    "exact": 19110,
+    "exact": 19115,
     "coverYearShift": 30,
-    "maintainerSupplied": 4,
-    "total": 19144,
+    "maintainerSupplied": 6,
+    "total": 19151,
     "leftOut": {
       "conflict": 0,
       "severalNumbers": 1,
@@ -301,6 +301,11 @@
       "kind": "maintainer-supplied",
       "issue": "https://github.com/raymond-nassar/recap-page/issues/1618",
       "receivedAt": "2026-11-30"
+    },
+    "maintainer-issue-1760": {
+      "kind": "maintainer-supplied",
+      "issue": "https://github.com/raymond-nassar/recap-page/issues/1760",
+      "receivedAt": "2026-12-04"
     }
   },
   "exportSelection": {
@@ -18599,6 +18604,10 @@
     {"issueId":106189,"viewer":35042,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":106190,"viewer":35694,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":106223,"viewer":33445,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
+    {"issueId":106436,"viewer":35565,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
+    {"issueId":106437,"viewer":35566,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
+    {"issueId":106438,"viewer":35567,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
+    {"issueId":106439,"viewer":35729,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":106445,"viewer":35131,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":106449,"viewer":35722,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":106466,"viewer":35342,"basis":"exact","pages":[20,118]},
@@ -18899,6 +18908,7 @@
     {"issueId":112127,"viewer":23663,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":112128,"viewer":23659,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":112129,"viewer":23667,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
+    {"issueId":112131,"viewer":23978,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":112140,"viewer":23272,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":112141,"viewer":23273,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":112142,"viewer":23274,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
@@ -19044,6 +19054,8 @@
     {"issueId":113896,"viewer":23748,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":113897,"viewer":23749,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":113899,"viewer":23755,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
+    {"issueId":113900,"viewer":23756,"basis":"maintainer-supplied","source":"maintainer-issue-1760"},
+    {"issueId":113901,"viewer":23763,"basis":"maintainer-supplied","source":"maintainer-issue-1760"},
     {"issueId":113902,"viewer":23868,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":113903,"viewer":36027,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":113904,"viewer":23872,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},

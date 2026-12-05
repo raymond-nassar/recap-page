@@ -429,6 +429,39 @@
       "insertionAnchor": { "beforeId": "captain-america-2025-dooms-shadow" },
       "rowCount": 20,
       "surface": "modern-timeline"
+    },
+    {
+      "id": "x-men-red-2022",
+      "insertionAnchor": { "beforeId": "judgment-day" },
+      "rowCount": 18,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "fantastic-four-by-ryan-north",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 33,
+      "surface": "creators"
+    },
+    {
+      "id": "ultimate-spider-man-2024",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 24
+    },
+    {
+      "id": "the-ultimates-by-deniz-camp",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 24,
+      "surface": "creators"
+    },
+    {
+      "id": "doom-2024",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 1
+    },
+    {
+      "id": "aliens-vs-avengers",
+      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "rowCount": 4
     }
   ]
 }

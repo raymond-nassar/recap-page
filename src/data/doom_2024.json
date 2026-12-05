@@ -1,0 +1,43 @@
+{
+  "id": "doom-2024",
+  "name": "DOOM (2024)",
+  "description": "Doctor Doom faces Galactus at the end of the universe.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
+  "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-05T05:05:59.869Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 1,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 112131,
+      "title": "DOOM (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/112131/doom_2024_1",
+      "seriesId": 38649,
+      "seriesName": "DOOM (2024 - Present)",
+      "onSale": "2024-05-15T00:00:00+0000",
+      "mu": "2024-05-01T00:00:00+0000",
+      "digitalId": 66604,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/663e5c7f71819",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Sanford Greene",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}
