@@ -918,9 +918,17 @@ public final class NativeIntegrationTest {
         waitFor("Idle launcher loads its fallback", WAIT_MS,
                 () -> truth(popup, "location.pathname==='/open.html' && !!document.querySelector('#fallback')"));
         String escape = "https://www.marvelcomicsapp.com/viewer/900000004";
-        asyncJs(popup, "const a=document.querySelector('#fallback');a.href=" + quote(escape)
-                + ";a.hidden=false;return true;");
-        tapClosingPopup(popup, "#fallback", escape, "com.android.chrome");
+        // Candidate 3000027 tapped a launcher whose link still held open.html's default address and
+        // was still visible, so the rewrite had landed on a document that was no longer the one
+        // tapped. Rewrite only once open.js has run on a loaded document, re-arm on every poll so a
+        // replacement document is rewritten too, and tap only the rewritten link.
+        waitFor("Idle launcher settles with its escape link armed", WAIT_MS, () -> truth(popup,
+                "(() => {if(document.readyState!=='complete'"
+                        + " || document.documentElement.getAttribute('data-state')!=='missing-reference')return false;"
+                        + "const a=document.querySelector('#fallback');if(!a)return false;"
+                        + "a.href=" + quote(escape) + ";a.hidden=false;"
+                        + "return a.href===" + quote(escape) + " && a.getBoundingClientRect().width>0;})()"));
+        tapClosingPopup(popup, "#fallback[href=" + quote(escape) + "]", escape, "com.android.chrome");
         waitFor("Explicit browser escape closes the popup", WAIT_MS, () -> popupViews().isEmpty());
         assertEquals("Open in browser never tries the app", 0L, Intents.getIntents().stream()
                 .filter(intent -> "marvelcomicsapp://viewer?issueId=900000004".equals(intent.getDataString())).count());
