@@ -1,10 +1,11 @@
 import { readFileSync } from 'node:fs';
-import { isCriticsPick } from '../src/js/lib/catalog.js';
+import { firstSentence, isCriticsPick } from '../src/js/lib/catalog.js';
+import { spotlightDescriptionLayer } from './lib/description-revisions.mjs';
 import { parseRoute } from '../src/js/lib/route.js';
 
 // Owner decisions Q60 to Q62 (2026-12-03): picked lists carry a Critic's pick label on their
 // card, the catalog's filter row offers Critic's picks, and Preview and the saved list page name
-// and link each page that picked the list. Later checks of three more pages widened the picks to twenty-three, and the owner's 2023 to 2025 selections (#1760) to thirty.
+// and link each page that picked the list. Reviewed later additions retain their own page credits.
 const catalog = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
 const picked = catalog.lists.filter(isCriticsPick);
 // Unpicked lists keep the filter meaningful: a facet that matches every list is dropped by design,
@@ -186,5 +187,61 @@ export const criticPicks = {
     t.check('the picks address reopens with the same full catalog selection', await shown() === expected);
     await page.goBack();
     await page.waitForSelector(shortcut, { visible: true });
+  },
+};
+
+export const essentialSpotlights = {
+  id: 'essential-spotlights',
+  title: 'Thirteen actual ranked Spotlights and fifteen exact description rewrites',
+  async run(page, t) {
+    const ids = ['blade', 'carnage', 'daredevil', 'ghost-rider', 'hawkeye', 'hulk', 'kang',
+      'loki', 'magneto', 'moon-knight', 'sinister-six', 'venom', 'wolverine'].map((id) => `${id}-best-of`);
+    const affected = [...ids, ...spotlightDescriptionLayer.entries.map((entry) => entry.id)]
+      .map((id) => catalog.lists.find((entry) => entry.id === id));
+    await page.setViewport({ width: 1280, height: 900 });
+    await page.goto(`${page.__origin}/?catalog=actual&covers=off#/spotlights`, { waitUntil: 'load' });
+    await page.waitForSelector('#spotlights-results .catalog-card');
+    const cards = await page.$$eval('#spotlights-results .catalog-card', (nodes) => nodes.map((node) => ({
+      id: node.dataset.story?.slice(5),
+      description: node.querySelector('.catalog-card-desc')?.textContent.trim(),
+      credit: node.querySelector('.critic-badge')?.textContent,
+    })));
+    for (const entry of affected) {
+      const card = cards.find((candidate) => candidate.id === entry.id);
+      t.check(`${entry.id}: actual card has only the approved opening`,
+        card?.description === firstSentence(entry.description), JSON.stringify(card));
+      if (ids.includes(entry.id)) t.check(`${entry.id}: actual card is a Critic's pick`,
+        card?.credit === "Critic's pick", JSON.stringify(card));
+    }
+    await page.$eval('input[name="spotlights-kind"][value="best-of"]', (input) => input.click());
+    await page.waitForFunction(() => document.querySelectorAll('#spotlights-results .catalog-card').length === 23);
+    const shown = await page.$$eval('#spotlights-results .catalog-card', (nodes) => nodes.map((node) => node.dataset.story?.slice(5)));
+    t.check('Best of includes all thirteen new guides exactly once', ids.every((id) => shown.filter((x) => x === id).length === 1));
+    for (const entry of affected) {
+      await page.goto(`${page.__origin}/?catalog=actual&covers=off#/spotlights`, { waitUntil: 'load' });
+      await page.waitForSelector('input[name="spotlights-kind"][value="all"]');
+      await page.$eval('input[name="spotlights-kind"][value="all"]', (input) => input.click());
+      const selector = `#spotlights-results [data-story="list:${entry.id}"] [data-act="preview"]`;
+      await page.waitForSelector(selector);
+      await page.$eval(selector, (button) => button.click());
+      await page.waitForSelector('#preview[open]');
+      const description = await page.$eval('#preview-desc', (node) => node.textContent.trim());
+      t.check(`${entry.id}: Preview keeps the complete approved text`, description === entry.description, description);
+      if (!ids.includes(entry.id)) continue;
+      const vector = orders[entry.file].items.map((item) => item.issueId);
+      const preview = await page.$$eval('#preview-body .preview-issue-link', (nodes) => nodes.map((node) => Number(node.dataset.issueId)));
+      t.check(`${entry.id}: Preview follows the approved order`, JSON.stringify(preview) === JSON.stringify(vector));
+      await page.$eval('#preview-add button[data-act="main"]', (button) => button.click());
+      await page.waitForSelector('#preview-add a[data-act="main"]');
+      await page.$eval('#preview-add a[data-act="main"]', (link) => link.click());
+      await page.waitForSelector('#view-read:not([hidden])');
+      await page.$eval('#full', (node) => { node.open = true; });
+      await page.waitForSelector('#rows .rt');
+      const saved = await page.$$eval('#rows .rt', (nodes) => nodes.map((node) => Number(node.dataset.issueId)));
+      const readDescription = await page.$eval('#order-desc-text', (node) => node.textContent.trim());
+      t.check(`${entry.id}: reading page keeps the description and exact order`,
+        readDescription === entry.description && JSON.stringify(saved) === JSON.stringify(vector),
+        JSON.stringify({ readDescription, saved }));
+    }
   },
 };

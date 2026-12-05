@@ -1,0 +1,915 @@
+{
+  "id": "sinister-six-best-of",
+  "name": "The Best of the Sinister Six",
+  "description": "Spider-Man faces six of his deadliest enemies at once, from Doctor Octopus's first team in 1964 to the Ultimate Six. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+  "source": "https://www.comicbookherald.com/spider-man-history-6-significant-sinister-six-squads/",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-05T03:51:26.966Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 30,
+  "collections": 9,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 16883,
+      "title": "Amazing Spider-Man Annual (1964) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/16883/amazing_spider-man_annual_1964_1",
+      "seriesId": 2984,
+      "seriesName": "Amazing Spider-Man Annual (1964 - 2018)",
+      "onSale": "1964-01-01T00:00:00+0000",
+      "mu": "1964-01-01T00:00:00+0000",
+      "digitalId": 4730,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/580e72b3258a0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Ditko",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The original Sinister Six"
+    },
+    {
+      "issueId": 6743,
+      "title": "The Amazing Spider-Man (1963) #334",
+      "number": "334",
+      "url": "https://www.marvel.com/comics/issue/6743/the_amazing_spider-man_1963_334",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1990-07-01T00:00:00+0000",
+      "mu": "1990-07-01T00:00:00+0000",
+      "digitalId": 16052,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/03/57f50143d1319",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Machlan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Erik Larsen",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Erik Larsen's Sinister Six (Amazing Spider-Man)"
+    },
+    {
+      "issueId": 6744,
+      "title": "The Amazing Spider-Man (1963) #335",
+      "number": "335",
+      "url": "https://www.marvel.com/comics/issue/6744/the_amazing_spider-man_1963_335",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1990-07-01T00:00:00+0000",
+      "mu": "1990-07-01T00:00:00+0000",
+      "digitalId": 16053,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/57f50b0be287f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Terry Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Erik Larsen",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Erik Larsen's Sinister Six (Amazing Spider-Man)"
+    },
+    {
+      "issueId": 6745,
+      "title": "The Amazing Spider-Man (1963) #336",
+      "number": "336",
+      "url": "https://www.marvel.com/comics/issue/6745/the_amazing_spider-man_1963_336",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1990-08-01T00:00:00+0000",
+      "mu": "1990-08-01T00:00:00+0000",
+      "digitalId": 16054,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/10/57f5174f66902",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Machlan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Erik Larsen",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Erik Larsen's Sinister Six (Amazing Spider-Man)"
+    },
+    {
+      "issueId": 6746,
+      "title": "The Amazing Spider-Man (1963) #337",
+      "number": "337",
+      "url": "https://www.marvel.com/comics/issue/6746/the_amazing_spider-man_1963_337",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1990-08-01T00:00:00+0000",
+      "mu": "1990-08-01T00:00:00+0000",
+      "digitalId": 16055,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/57f526caedcb4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Terry Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Erik Larsen",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Erik Larsen's Sinister Six (Amazing Spider-Man)"
+    },
+    {
+      "issueId": 6747,
+      "title": "The Amazing Spider-Man (1963) #338",
+      "number": "338",
+      "url": "https://www.marvel.com/comics/issue/6747/the_amazing_spider-man_1963_338",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1990-09-01T00:00:00+0000",
+      "mu": "1990-09-01T00:00:00+0000",
+      "digitalId": 16056,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/30/57f53ede0aace",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Machlan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Erik Larsen",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Erik Larsen's Sinister Six (Amazing Spider-Man)"
+    },
+    {
+      "issueId": 6748,
+      "title": "The Amazing Spider-Man (1963) #339",
+      "number": "339",
+      "url": "https://www.marvel.com/comics/issue/6748/the_amazing_spider-man_1963_339",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1990-09-01T00:00:00+0000",
+      "mu": "1990-09-01T00:00:00+0000",
+      "digitalId": 16057,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/57f54a166f349",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Romita Sr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Machlan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Randy Emberlin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Erik Larsen",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Erik Larsen's Sinister Six (Amazing Spider-Man)"
+    },
+    {
+      "issueId": 10776,
+      "title": "Spider-Man (1990) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/10776/spider-man_1990_18",
+      "seriesId": 2069,
+      "seriesName": "Spider-Man (1990 - 1998)",
+      "onSale": "1992-01-10T00:00:00+0000",
+      "mu": "2017-01-30T00:00:00+0000",
+      "digitalId": 29826,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/5833598edae73",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Erik Larsen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Erik Larsen's Sinister Six (Spider-Man)"
+    },
+    {
+      "issueId": 10777,
+      "title": "Spider-Man (1990) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/10777/spider-man_1990_19",
+      "seriesId": 2069,
+      "seriesName": "Spider-Man (1990 - 1998)",
+      "onSale": "1992-02-10T00:00:00+0000",
+      "mu": "2017-01-30T00:00:00+0000",
+      "digitalId": 29827,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/58335a93a1580",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Erik Larsen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Erik Larsen's Sinister Six (Spider-Man)"
+    },
+    {
+      "issueId": 10779,
+      "title": "Spider-Man (1990) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/10779/spider-man_1990_20",
+      "seriesId": 2069,
+      "seriesName": "Spider-Man (1990 - 1998)",
+      "onSale": "1992-03-10T00:00:00+0000",
+      "mu": "2017-01-30T00:00:00+0000",
+      "digitalId": 29832,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/58335b2fa6afa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Erik Larsen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Erik Larsen's Sinister Six (Spider-Man)"
+    },
+    {
+      "issueId": 10780,
+      "title": "Spider-Man (1990) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/10780/spider-man_1990_21",
+      "seriesId": 2069,
+      "seriesName": "Spider-Man (1990 - 1998)",
+      "onSale": "1992-04-10T00:00:00+0000",
+      "mu": "2017-01-30T00:00:00+0000",
+      "digitalId": 29833,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/10/58335c3986a91",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Erik Larsen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Erik Larsen's Sinister Six (Spider-Man)"
+    },
+    {
+      "issueId": 10781,
+      "title": "Spider-Man (1990) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/10781/spider-man_1990_22",
+      "seriesId": 2069,
+      "seriesName": "Spider-Man (1990 - 1998)",
+      "onSale": "1992-05-10T00:00:00+0000",
+      "mu": "2017-01-30T00:00:00+0000",
+      "digitalId": 29834,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/58335cf594d30",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Erik Larsen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Erik Larsen's Sinister Six (Spider-Man)"
+    },
+    {
+      "issueId": 10782,
+      "title": "Spider-Man (1990) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/10782/spider-man_1990_23",
+      "seriesId": 2069,
+      "seriesName": "Spider-Man (1990 - 1998)",
+      "onSale": "1992-06-10T00:00:00+0000",
+      "mu": "2017-01-30T00:00:00+0000",
+      "digitalId": 29822,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/58335d943f43f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Erik Larsen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Erik Larsen's Sinister Six (Spider-Man)"
+    },
+    {
+      "issueId": 43455,
+      "title": "Amazing Spider-Man (1999) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/43455/amazing_spider-man_1999_11",
+      "seriesId": 454,
+      "seriesName": "Amazing Spider-Man (1999 - 2013)",
+      "onSale": "1999-11-01T00:00:00+0000",
+      "mu": "1999-11-01T00:00:00+0000",
+      "digitalId": 27265,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/80/57e960337678e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The One with Venom (Amazing Spider-Man)"
+    },
+    {
+      "issueId": 10520,
+      "title": "Peter Parker: Spider-Man (1999) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/10520/peter_parker_spider-man_1999_12",
+      "seriesId": 2060,
+      "seriesName": "Peter Parker: Spider-Man (1999 - 2003)",
+      "onSale": "1999-12-01T00:00:00+0000",
+      "mu": "1999-12-01T00:00:00+0000",
+      "digitalId": 46867,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5bc0fa4669d33",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rodney Ramos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geof Isherwood",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        },
+        {
+          "name": "Tom Brevoort",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The One with Venom (Peter Parker: Spider-Man)"
+    },
+    {
+      "issueId": 18478,
+      "title": "Ultimate Six (2003) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18478/ultimate_six_2003_1",
+      "seriesId": 419,
+      "seriesName": "Ultimate Six (2003 - 2004)",
+      "onSale": "2003-09-01T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 7322,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/a0/58911bb7d7999",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "The Ultimate Six"
+    },
+    {
+      "issueId": 157,
+      "title": "Ultimate Six (2003) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/157/ultimate_six_2003_2",
+      "seriesId": 419,
+      "seriesName": "Ultimate Six (2003 - 2004)",
+      "onSale": "2003-10-01T00:00:00+0000",
+      "mu": "2003-10-01T00:00:00+0000",
+      "digitalId": 7323,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/55d25184c6a76",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Hairsine",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Ultimate Six"
+    },
+    {
+      "issueId": 156,
+      "title": "Ultimate Six (2003) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/156/ultimate_six_2003_3",
+      "seriesId": 419,
+      "seriesName": "Ultimate Six (2003 - 2004)",
+      "onSale": "2003-10-08T00:00:00+0000",
+      "mu": "2003-10-08T00:00:00+0000",
+      "digitalId": 7324,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/4bc6aad4280c6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Hairsine",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Ultimate Six"
+    },
+    {
+      "issueId": 155,
+      "title": "Ultimate Six (2003) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/155/ultimate_six_2003_4",
+      "seriesId": 419,
+      "seriesName": "Ultimate Six (2003 - 2004)",
+      "onSale": "2003-11-12T00:00:00+0000",
+      "mu": "2003-11-12T00:00:00+0000",
+      "digitalId": 7325,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/55d252511440e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Hairsine",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Ultimate Six"
+    },
+    {
+      "issueId": 165,
+      "title": "Ultimate Six (2003) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/165/ultimate_six_2003_5",
+      "seriesId": 419,
+      "seriesName": "Ultimate Six (2003 - 2004)",
+      "onSale": "2003-12-17T00:00:00+0000",
+      "mu": "2003-12-17T00:00:00+0000",
+      "digitalId": 7326,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/55d252eea04a3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Hairsine",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Ultimate Six"
+    },
+    {
+      "issueId": 153,
+      "title": "Ultimate Six (2003) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/153/ultimate_six_2003_6",
+      "seriesId": 419,
+      "seriesName": "Ultimate Six (2003 - 2004)",
+      "onSale": "2004-01-28T00:00:00+0000",
+      "mu": "2004-01-28T00:00:00+0000",
+      "digitalId": 7327,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/70/55d253a150eb0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Hairsine",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Ultimate Six"
+    },
+    {
+      "issueId": 152,
+      "title": "Ultimate Six (2003) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/152/ultimate_six_2003_7",
+      "seriesId": 419,
+      "seriesName": "Ultimate Six (2003 - 2004)",
+      "onSale": "2004-04-28T00:00:00+0000",
+      "mu": "2004-04-28T00:00:00+0000",
+      "digitalId": 7328,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/55d2541c5cb9c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Hairsine",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Ultimate Six"
+    },
+    {
+      "issueId": 1427,
+      "title": "Marvel Knights Spider-Man (2004) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/1427/marvel_knights_spider-man_2004_9",
+      "seriesId": 721,
+      "seriesName": "Marvel Knights Spider-Man (2004 - 2006)",
+      "onSale": "2004-12-08T00:00:00+0000",
+      "mu": "2004-12-08T00:00:00+0000",
+      "digitalId": 2184,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/57ae49e59093b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Millar",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Sinister Twelve"
+    },
+    {
+      "issueId": 1523,
+      "title": "Marvel Knights Spider-Man (2004) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/1523/marvel_knights_spider-man_2004_10",
+      "seriesId": 721,
+      "seriesName": "Marvel Knights Spider-Man (2004 - 2006)",
+      "onSale": "2005-01-12T00:00:00+0000",
+      "mu": "2005-01-12T00:00:00+0000",
+      "digitalId": 2165,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/57ae4a10d1508",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Millar",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Sinister Twelve"
+    },
+    {
+      "issueId": 1622,
+      "title": "Marvel Knights Spider-Man (2004) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/1622/marvel_knights_spider-man_2004_11",
+      "seriesId": 721,
+      "seriesName": "Marvel Knights Spider-Man (2004 - 2006)",
+      "onSale": "2005-02-09T00:00:00+0000",
+      "mu": "2005-02-09T00:00:00+0000",
+      "digitalId": 2166,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/57ae491def2f8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Millar",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Sinister Twelve"
+    },
+    {
+      "issueId": 1715,
+      "title": "Marvel Knights Spider-Man (2004) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/1715/marvel_knights_spider-man_2004_12",
+      "seriesId": 721,
+      "seriesName": "Marvel Knights Spider-Man (2004 - 2006)",
+      "onSale": "2005-03-30T00:00:00+0000",
+      "mu": "2005-03-30T00:00:00+0000",
+      "digitalId": 2167,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/40/57ae494738851",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Millar",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Sinister Twelve"
+    },
+    {
+      "issueId": 46462,
+      "title": "Superior Spider-Man (2013) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/46462/superior_spider-man_2013_1",
+      "seriesId": 17554,
+      "seriesName": "Superior Spider-Man (2013 - 2014)",
+      "onSale": "2013-01-09T00:00:00+0000",
+      "mu": "2013-07-15T00:00:00+0000",
+      "digitalId": 28085,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/510c6db822ef4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ryan Stegman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Superior Six (first appearance)"
+    },
+    {
+      "issueId": 47921,
+      "title": "Superior Spider-Man Team-Up (2013) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/47921/superior_spider-man_team-up_2013_5",
+      "seriesId": 18102,
+      "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+      "onSale": "2013-10-23T00:00:00+0000",
+      "mu": "2014-04-21T00:00:00+0000",
+      "digitalId": 31747,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/525d9e2b0b9d1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paolo Rivera",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Superior Six (team-up arc)"
+    },
+    {
+      "issueId": 47922,
+      "title": "Superior Spider-Man Team-Up (2013) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/47922/superior_spider-man_team-up_2013_6",
+      "seriesId": 18102,
+      "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+      "onSale": "2013-11-20T00:00:00+0000",
+      "mu": "2014-05-19T00:00:00+0000",
+      "digitalId": 31985,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/5281297fe19db",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paolo Rivera",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Superior Six (team-up arc)"
+    },
+    {
+      "issueId": 48827,
+      "title": "Superior Spider-Man Team-Up (2013) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/48827/superior_spider-man_team-up_2013_7",
+      "seriesId": 18102,
+      "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+      "onSale": "2013-12-04T00:00:00+0000",
+      "mu": "2014-06-09T00:00:00+0000",
+      "digitalId": 32444,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/80/668ff5b97a55e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paolo Rivera",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Superior Six (team-up arc)"
+    }
+  ]
+}

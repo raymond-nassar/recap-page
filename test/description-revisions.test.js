@@ -2,8 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import {
-  createDescriptionRevisions, creatorNameLayer, describeDescriptionRevision, descriptionRevisions, planDescriptionRevisions,
-  sealChapterDescriptionRevisions, sealDescriptionRevisions, validateChapterDescriptionRevisions,
+  createDescriptionLayer, createDescriptionRevisions, creatorNameLayer, describeDescriptionRevision, descriptionRevisions, planDescriptionRevisions,
+  sealChapterDescriptionRevisions, sealDescriptionRevisions, spotlightDescriptionLayer, validateChapterDescriptionRevisions,
   validateDescriptionRevisions,
 } from '../scripts/lib/description-revisions.mjs';
 import { loadLibrarySnapshot } from '../scripts/report-order-overlap.mjs';
@@ -22,6 +22,42 @@ const ID = 'house-of-m';
 const FILE = 'house_of_m.json';
 const AFTER = 'Wanda Maximoff reshapes reality, and the heroes wake in a world that should not exist. Preview text follows.';
 
+test('the approved Spotlight copy has a bounded allowance without changing other layer limits', async () => {
+  const record = await json('scripts/data/spotlight-description-layer.json');
+  const layer = createDescriptionLayer(record);
+  assert.equal(layer.entries.length, 15);
+  const revised = structuredClone(record);
+  revised.entries[0].after = `${'a'.repeat(140)}.`;
+  const body = { ...revised };
+  delete body.sha256;
+  revised.sha256 = digestCanonicalJson(body);
+  assert.throws(() => createDescriptionLayer(revised),
+    /card opening is too long/);
+  const entry = { ...record.entries[0], description: record.entries[0].after, saved: true };
+  assert.equal(layer.undoEntry(entry).description, record.entries[0].before);
+  assert.equal(layer.undoEntry(entry).saved, true);
+  assert.equal(layer.redoEntry(layer.undoEntry(entry)).description, entry.description);
+  const unknown = { ...entry, description: 'Unrecorded copy.' };
+  assert.equal(layer.undoEntry(unknown), unknown);
+});
+
+test('the fifteen Spotlight descriptions reach every surface without losing the prior reviewed copy', async () => {
+  const [manifest, catalog] = await Promise.all([
+    json('src/data/curated-lists.json'), json('src/data/catalog.json'),
+  ]);
+  for (const edit of spotlightDescriptionLayer.entries) {
+    const source = await text(`src/data/${edit.file}`);
+    const current = JSON.parse(source);
+    assert.equal(current.description, edit.after, `${edit.id}: payload`);
+    assert.equal(manifest.lists.find(({ id }) => id === edit.id).description, edit.after, `${edit.id}: manifest`);
+    assert.equal(catalog.lists.find(({ id }) => id === edit.id).description, edit.after, `${edit.id}: catalog`);
+    const prior = JSON.parse(spotlightDescriptionLayer.undoPayloadText(edit.file, source));
+    assert.deepEqual(prior, { ...current, description: edit.before }, `${edit.id}: only copy is reversed`);
+    assert.deepEqual(descriptionRevisions.undoEntry(current),
+      descriptionRevisions.undoEntry(prior), `${edit.id}: old review sees the same entry`);
+  }
+});
+
 async function fixture(overrides = {}) {
   const payload = await json(`src/data/${FILE}`);
   const entry = describeDescriptionRevision({
@@ -31,12 +67,13 @@ async function fixture(overrides = {}) {
 }
 
 test('the committed description revision record is sealed and matches published copy', async () => {
-  const manifest = await json('src/data/curated-lists.json');
-  const catalog = await json('src/data/catalog.json');
+  const manifest = spotlightDescriptionLayer.undoManifest(await json('src/data/curated-lists.json'));
+  const catalog = spotlightDescriptionLayer.undoManifest(await json('src/data/catalog.json'));
   for (const edit of descriptionRevisions.entries) {
     // Histories before #1715 return its replaced copy, which is what they last saw.
     const shown = creatorNameLayer.undoEntry({ id: edit.id, description: edit.after }).description;
-    const payload = JSON.parse(beforeUltimateSelectionPayloadText(edit.file, await text(`src/data/${edit.file}`)));
+    const payload = JSON.parse(beforeUltimateSelectionPayloadText(edit.file,
+      spotlightDescriptionLayer.undoPayloadText(edit.file, await text(`src/data/${edit.file}`))));
     assert.equal(payload.description, shown, `${edit.id}: payload copy`);
     const retired = retiredXmenEntry(edit.id);
     if (retired) {
@@ -122,11 +159,12 @@ test('no description outside the creator lists names a creator, and history stil
   }
   assert.equal(creatorNameLayer.record.issue, 1715);
   for (const entry of creatorNameLayer.byId.values()) {
-    const card = catalog.lists.find((item) => item.id === entry.id) ?? catalog.paths.find((item) => item.id === entry.id);
+    const card = spotlightDescriptionLayer.undoEntry(catalog.lists.find((item) => item.id === entry.id)
+      ?? catalog.paths.find((item) => item.id === entry.id));
     assert.equal(card.description, entry.after, `${entry.id}: card`);
     assert.deepEqual(creatorNameLayer.undoEntry(card).description, entry.before, `${entry.id}: history`);
     if (!entry.file) continue;
-    const payloadText = await text(`src/data/${entry.file}`);
+    const payloadText = spotlightDescriptionLayer.undoPayloadText(entry.file, await text(`src/data/${entry.file}`));
     assert.equal(JSON.parse(payloadText).description, entry.after, `${entry.id}: payload`);
     assert.equal(JSON.parse(creatorNameLayer.undoPayloadText(entry.file, payloadText)).description, entry.before);
   }

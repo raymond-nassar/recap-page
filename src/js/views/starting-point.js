@@ -29,6 +29,12 @@ const SUBJECT_BY_LIST = new Map([
   ['captain-america-reading-order-modern-marvel-era', 'Captain America'],
   ['doctor-doom-primer', 'Doctor Doom'],
   ['deadpool-best-of', 'Deadpool'],
+  ['blade-best-of', 'Blade'],
+  ['carnage-best-of', 'Carnage'],
+  ['ghost-rider-best-of', 'Ghost Rider'],
+  ['hawkeye-best-of', 'Hawkeye (Clint Barton and Kate Bishop)'],
+  ['kang-best-of', 'Kang the Conqueror'],
+  ['sinister-six-best-of', 'Sinister Six'],
 ]);
 
 function subjectOf(story) {

@@ -1,0 +1,504 @@
+{
+  "id": "blade-best-of",
+  "name": "The Best of Blade",
+  "description": "Blade, the half vampire who hunts vampires, takes on the undead across the Marvel world, from a clash with Wolverine to a vampire war on the X-Men. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+  "source": "https://www.comicbookherald.com/the-best-5-modern-blade-comics/",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-05T03:51:00.660Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 16,
+  "collections": 5,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 5133,
+      "title": "Blade (2006) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/5133/blade_2006_1",
+      "seriesId": 1123,
+      "seriesName": "Blade (2006 - 2007)",
+      "onSale": "2006-09-20T00:00:00+0000",
+      "mu": "2006-09-20T00:00:00+0000",
+      "digitalId": 1559,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/40/5b3bce9d9a1af",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Blade Vol 1: Undead Again (2006), 12 issues"
+    },
+    {
+      "issueId": 5288,
+      "title": "Blade (2006) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/5288/blade_2006_2",
+      "seriesId": 1123,
+      "seriesName": "Blade (2006 - 2007)",
+      "onSale": "2006-10-18T00:00:00+0000",
+      "mu": "2006-10-18T00:00:00+0000",
+      "digitalId": 5327,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/56c38cfacb69a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Blade Vol 1: Undead Again (2006), 12 issues"
+    },
+    {
+      "issueId": 5596,
+      "title": "Blade (2006) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/5596/blade_2006_3",
+      "seriesId": 1123,
+      "seriesName": "Blade (2006 - 2007)",
+      "onSale": "2006-11-15T00:00:00+0000",
+      "mu": "2006-11-15T00:00:00+0000",
+      "digitalId": 5328,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/56c38ca5e493e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Blade Vol 1: Undead Again (2006), 12 issues"
+    },
+    {
+      "issueId": 5713,
+      "title": "Blade (2006) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/5713/blade_2006_4",
+      "seriesId": 1123,
+      "seriesName": "Blade (2006 - 2007)",
+      "onSale": "2006-12-13T00:00:00+0000",
+      "mu": "2006-12-13T00:00:00+0000",
+      "digitalId": 5329,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/56c38c6cbf8f8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Blade Vol 1: Undead Again (2006), 12 issues"
+    },
+    {
+      "issueId": 5849,
+      "title": "Blade (2006) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/5849/blade_2006_5",
+      "seriesId": 1123,
+      "seriesName": "Blade (2006 - 2007)",
+      "onSale": "2007-01-10T00:00:00+0000",
+      "mu": "2008-07-17T00:00:00+0000",
+      "digitalId": 8021,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/5c0178c58e8b9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "Blade Vol 1: Undead Again (2006), 12 issues"
+    },
+    {
+      "issueId": 6002,
+      "title": "Blade (2006) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/6002/blade_2006_6",
+      "seriesId": 1123,
+      "seriesName": "Blade (2006 - 2007)",
+      "onSale": "2007-02-14T00:00:00+0000",
+      "mu": "2007-02-14T00:00:00+0000",
+      "digitalId": 8023,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/4d251c55c442f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Blade Vol 1: Undead Again (2006), 12 issues"
+    },
+    {
+      "issueId": 6129,
+      "title": "Blade (2006) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/6129/blade_2006_7",
+      "seriesId": 1123,
+      "seriesName": "Blade (2006 - 2007)",
+      "onSale": "2007-03-14T00:00:00+0000",
+      "mu": "2007-03-14T00:00:00+0000",
+      "digitalId": 8024,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/60/6467a9546df56",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Blade Vol 1: Undead Again (2006), 12 issues"
+    },
+    {
+      "issueId": 6267,
+      "title": "Blade (2006) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/6267/blade_2006_8",
+      "seriesId": 1123,
+      "seriesName": "Blade (2006 - 2007)",
+      "onSale": "2007-04-11T00:00:00+0000",
+      "mu": "2007-04-11T00:00:00+0000",
+      "digitalId": 8025,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/56c3903f7b93b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Blade Vol 1: Undead Again (2006), 12 issues"
+    },
+    {
+      "issueId": 13475,
+      "title": "Blade (2006) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/13475/blade_2006_9",
+      "seriesId": 1123,
+      "seriesName": "Blade (2006 - 2007)",
+      "onSale": "2007-05-09T00:00:00+0000",
+      "mu": "2007-05-09T00:00:00+0000",
+      "digitalId": 8026,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/56c3901631c0b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Blade Vol 1: Undead Again (2006), 12 issues"
+    },
+    {
+      "issueId": 15854,
+      "title": "Blade (2006) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/15854/blade_2006_10",
+      "seriesId": 1123,
+      "seriesName": "Blade (2006 - 2007)",
+      "onSale": "2007-06-13T00:00:00+0000",
+      "mu": "2007-06-13T00:00:00+0000",
+      "digitalId": 8027,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/56c390ddc7cf6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Blade Vol 1: Undead Again (2006), 12 issues"
+    },
+    {
+      "issueId": 15964,
+      "title": "Blade (2006) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/15964/blade_2006_11",
+      "seriesId": 1123,
+      "seriesName": "Blade (2006 - 2007)",
+      "onSale": "2007-07-11T00:00:00+0000",
+      "mu": "2007-07-11T00:00:00+0000",
+      "digitalId": 8028,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/56c38d292d68b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Blade Vol 1: Undead Again (2006), 12 issues"
+    },
+    {
+      "issueId": 16149,
+      "title": "Blade (2006) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/16149/blade_2006_12",
+      "seriesId": 1123,
+      "seriesName": "Blade (2006 - 2007)",
+      "onSale": "2007-08-08T00:00:00+0000",
+      "mu": "2007-08-08T00:00:00+0000",
+      "digitalId": 8029,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/56c390b814a6b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gene Colan",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Blade Vol 1: Undead Again (2006), 12 issues"
+    },
+    {
+      "issueId": 77668,
+      "title": "Wolverine Vs. Blade Special (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/77668/wolverine_vs_blade_special_2019_1",
+      "seriesId": 27827,
+      "seriesName": "Wolverine Vs. Blade Special (2019)",
+      "onSale": "2019-07-10T00:00:00+0000",
+      "mu": "2020-01-13T00:00:00+0000",
+      "digitalId": 52066,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5d1bc374b6bd7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Dave Wilkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Wolverine vs. Blade Special #1 (2019)"
+    },
+    {
+      "issueId": 61585,
+      "title": "Blade the Vampire Hunter (1994) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/61585/blade_the_vampire_hunter_1994_1",
+      "seriesId": 22633,
+      "seriesName": "Blade the Vampire Hunter (1994 - 1995)",
+      "onSale": "1994-07-01T00:00:00+0000",
+      "mu": "1994-07-01T00:00:00+0000",
+      "digitalId": 42536,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5d4dd131743e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Ivy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Doug Wheatley",
+          "role": "penciler"
+        },
+        {
+          "name": "Ian Edginton",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Blade: The Vampire Hunter (1994)"
+    },
+    {
+      "issueId": 36112,
+      "title": "X-Men: Curse of the Mutants - Blade (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/36112/x-men_curse_of_the_mutants_-_blade_2010_1",
+      "seriesId": 12667,
+      "seriesName": "X-Men: Curse of the Mutants - Blade (2010)",
+      "onSale": "2010-08-25T00:00:00+0000",
+      "mu": "2017-03-13T00:00:00+0000",
+      "digitalId": 15815,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/f0/58bda93ba3da3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dave Wilkins",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "X-Men: Curse of the Mutants - Blade (2010)"
+    },
+    {
+      "issueId": 74189,
+      "title": "BLADE: SINS OF THE FATHER 1 (1998) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/74189/blade_sins_of_the_father_1_1998_1",
+      "seriesId": 26710,
+      "seriesName": "BLADE: SINS OF THE FATHER 1 (1998)",
+      "onSale": "1998-10-01T00:00:00+0000",
+      "mu": "1998-10-01T00:00:00+0000",
+      "digitalId": 49976,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5ba52f9dac228",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Pennington",
+          "role": "cover artist"
+        },
+        {
+          "name": "Randy Elliott",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ray Kryssing",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bart Sears",
+          "role": "penciler"
+        },
+        {
+          "name": "Marc Andreyko",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Blade: Sins of the Father (1998)"
+    }
+  ]
+}

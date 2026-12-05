@@ -1,0 +1,904 @@
+{
+  "id": "magneto-best-of",
+  "name": "The Best of Magneto",
+  "description": "Magneto survives Auschwitz and grows into the X-Men's greatest foe, a man whose fight to protect mutants keeps blurring the line between hero and villain. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+  "source": "https://www.comicbookherald.com/the-best-magneto-stories-of-all-time/",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-05T03:51:21.767Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 29,
+  "collections": 11,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 21976,
+      "title": "X-Men: Magneto Testament (2008) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/21976/x-men_magneto_testament_2008_1",
+      "seriesId": 5613,
+      "seriesName": "X-Men: Magneto Testament (2008 - 2009)",
+      "onSale": "2008-09-10T00:00:00+0000",
+      "mu": "2008-09-10T00:00:00+0000",
+      "digitalId": 11881,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/4e5ea7c9cc9ef",
+        "ext": "png"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carmine DI Giandomenico",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Magneto: Testament"
+    },
+    {
+      "issueId": 22301,
+      "title": "X-Men: Magneto Testament (2008) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/22301/x-men_magneto_testament_2008_2",
+      "seriesId": 5613,
+      "seriesName": "X-Men: Magneto Testament (2008 - 2009)",
+      "onSale": "2008-10-08T00:00:00+0000",
+      "mu": "2008-10-08T00:00:00+0000",
+      "digitalId": 11882,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/4f7de65e13671",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carmine DI Giandomenico",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Magneto: Testament"
+    },
+    {
+      "issueId": 22507,
+      "title": "X-Men: Magneto Testament (2008) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/22507/x-men_magneto_testament_2008_3",
+      "seriesId": 5613,
+      "seriesName": "X-Men: Magneto Testament (2008 - 2009)",
+      "onSale": "2008-11-12T00:00:00+0000",
+      "mu": "2008-11-12T00:00:00+0000",
+      "digitalId": 11883,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/5b033f3eaa76e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carmine DI Giandomenico",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Magneto: Testament"
+    },
+    {
+      "issueId": 22913,
+      "title": "X-Men: Magneto Testament (2008) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/22913/x-men_magneto_testament_2008_4",
+      "seriesId": 5613,
+      "seriesName": "X-Men: Magneto Testament (2008 - 2009)",
+      "onSale": "2008-12-31T00:00:00+0000",
+      "mu": "2008-12-31T00:00:00+0000",
+      "digitalId": 11884,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/4f7de60000c83",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carmine DI Giandomenico",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Magneto: Testament"
+    },
+    {
+      "issueId": 23113,
+      "title": "X-Men: Magneto Testament (2008) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/23113/x-men_magneto_testament_2008_5",
+      "seriesId": 5613,
+      "seriesName": "X-Men: Magneto Testament (2008 - 2009)",
+      "onSale": "2009-02-04T00:00:00+0000",
+      "mu": "2009-02-04T00:00:00+0000",
+      "digitalId": 25951,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5b033f1dee623",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carmine DI Giandomenico",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Magneto: Testament"
+    },
+    {
+      "issueId": 13691,
+      "title": "Uncanny X-Men (1963) #150",
+      "number": "150",
+      "url": "https://www.marvel.com/comics/issue/13691/uncanny_x-men_1963_150",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1981-10-01T00:00:00+0000",
+      "mu": "2009-07-01T00:00:00+0000",
+      "digitalId": 11732,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/4bb587f206b9d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Wiacek",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dave Cockrum",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Uncanny X-Men #150: I, Magneto"
+    },
+    {
+      "issueId": 48913,
+      "title": "Magneto (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/48913/magneto_2014_1",
+      "seriesId": 18407,
+      "seriesName": "Magneto (2014 - 2015)",
+      "onSale": "2014-03-05T00:00:00+0000",
+      "mu": "2014-09-01T00:00:00+0000",
+      "digitalId": 33409,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/530f81bcd7519",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paolo Rivera",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Magneto #1-3"
+    },
+    {
+      "issueId": 48914,
+      "title": "Magneto (2014) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/48914/magneto_2014_2",
+      "seriesId": 18407,
+      "seriesName": "Magneto (2014 - 2015)",
+      "onSale": "2014-04-02T00:00:00+0000",
+      "mu": "2014-10-06T00:00:00+0000",
+      "digitalId": 33475,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/5334681e6b255",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Magneto #1-3"
+    },
+    {
+      "issueId": 48915,
+      "title": "Magneto (2014) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/48915/magneto_2014_3",
+      "seriesId": 18407,
+      "seriesName": "Magneto (2014 - 2015)",
+      "onSale": "2014-05-07T00:00:00+0000",
+      "mu": "2014-11-03T00:00:00+0000",
+      "digitalId": 33782,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/535ffe7bcef15",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Declan Shalvey",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Magneto #1-3"
+    },
+    {
+      "issueId": 10372,
+      "title": "New Mutants (1983) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/10372/new_mutants_1983_35",
+      "seriesId": 2055,
+      "seriesName": "New Mutants (1983 - 1991)",
+      "onSale": "1986-01-01T00:00:00+0000",
+      "mu": "1986-01-01T00:00:00+0000",
+      "digitalId": 14012,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/50ad624cb7283",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mary Wilshire",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "New Mutants #35: The Times, They Are A-Changin"
+    },
+    {
+      "issueId": 72984,
+      "title": "House of X (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/72984/house_of_x_2019_1",
+      "seriesId": 26338,
+      "seriesName": "House of X (2019)",
+      "onSale": "2019-07-24T00:00:00+0000",
+      "mu": "2020-01-27T00:00:00+0000",
+      "digitalId": 51975,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5d2c9219cea44",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "House of X"
+    },
+    {
+      "issueId": 72985,
+      "title": "House of X (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/72985/house_of_x_2019_2",
+      "seriesId": 26338,
+      "seriesName": "House of X (2019)",
+      "onSale": "2019-08-07T00:00:00+0000",
+      "mu": "2020-02-10T00:00:00+0000",
+      "digitalId": 52316,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5d404f03e956c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "House of X"
+    },
+    {
+      "issueId": 72986,
+      "title": "House of X (2019) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/72986/house_of_x_2019_3",
+      "seriesId": 26338,
+      "seriesName": "House of X (2019)",
+      "onSale": "2019-08-28T00:00:00+0000",
+      "mu": "2020-03-02T00:00:00+0000",
+      "digitalId": 52403,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5d5d4cb71428f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "House of X"
+    },
+    {
+      "issueId": 72987,
+      "title": "House of X (2019) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/72987/house_of_x_2019_4",
+      "seriesId": 26338,
+      "seriesName": "House of X (2019)",
+      "onSale": "2019-09-04T00:00:00+0000",
+      "mu": "2020-03-09T00:00:00+0000",
+      "digitalId": 52491,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5d63e46315cfb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "House of X"
+    },
+    {
+      "issueId": 72988,
+      "title": "House of X (2019) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/72988/house_of_x_2019_5",
+      "seriesId": 26338,
+      "seriesName": "House of X (2019)",
+      "onSale": "2019-09-18T00:00:00+0000",
+      "mu": "2020-03-23T00:00:00+0000",
+      "digitalId": 52492,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/5d7671b846bbf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "House of X"
+    },
+    {
+      "issueId": 72989,
+      "title": "House of X (2019) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/72989/house_of_x_2019_6",
+      "seriesId": 26338,
+      "seriesName": "House of X (2019)",
+      "onSale": "2019-10-02T00:00:00+0000",
+      "mu": "2020-04-06T00:00:00+0000",
+      "digitalId": 52801,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/5d8a2ac99618d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "House of X"
+    },
+    {
+      "issueId": 72991,
+      "title": "Powers of X (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/72991/powers_of_x_2019_1",
+      "seriesId": 26340,
+      "seriesName": "Powers of X (2019)",
+      "onSale": "2019-07-31T00:00:00+0000",
+      "mu": "2020-02-03T00:00:00+0000",
+      "digitalId": 51997,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/5d3881009cf09",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Powers of X"
+    },
+    {
+      "issueId": 72992,
+      "title": "Powers of X (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/72992/powers_of_x_2019_2",
+      "seriesId": 26340,
+      "seriesName": "Powers of X (2019)",
+      "onSale": "2019-08-14T00:00:00+0000",
+      "mu": "2020-02-17T00:00:00+0000",
+      "digitalId": 52353,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/10/5d4c2c000a550",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Powers of X"
+    },
+    {
+      "issueId": 72993,
+      "title": "Powers of X (2019) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/72993/powers_of_x_2019_3",
+      "seriesId": 26340,
+      "seriesName": "Powers of X (2019)",
+      "onSale": "2019-08-21T00:00:00+0000",
+      "mu": "2020-02-24T00:00:00+0000",
+      "digitalId": 52382,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5d5422c0d398c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Powers of X"
+    },
+    {
+      "issueId": 72994,
+      "title": "Powers of X (2019) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/72994/powers_of_x_2019_4",
+      "seriesId": 26340,
+      "seriesName": "Powers of X (2019)",
+      "onSale": "2019-09-11T00:00:00+0000",
+      "mu": "2020-03-16T00:00:00+0000",
+      "digitalId": 52537,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/5d700f767292d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Powers of X"
+    },
+    {
+      "issueId": 72995,
+      "title": "Powers of X (2019) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/72995/powers_of_x_2019_5",
+      "seriesId": 26340,
+      "seriesName": "Powers of X (2019)",
+      "onSale": "2019-09-25T00:00:00+0000",
+      "mu": "2020-03-30T00:00:00+0000",
+      "digitalId": 52538,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/5d7f92faf2652",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Powers of X"
+    },
+    {
+      "issueId": 72996,
+      "title": "Powers of X (2019) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/72996/powers_of_x_2019_6",
+      "seriesId": 26340,
+      "seriesName": "Powers of X (2019)",
+      "onSale": "2019-10-09T00:00:00+0000",
+      "mu": "2020-04-13T00:00:00+0000",
+      "digitalId": 52701,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/5d924cee0554e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Powers of X"
+    },
+    {
+      "issueId": 7748,
+      "title": "Captain America (1968) #367",
+      "number": "367",
+      "url": "https://www.marvel.com/comics/issue/7748/captain_america_1968_367",
+      "seriesId": 1996,
+      "seriesName": "Captain America (1968 - 1996)",
+      "onSale": "1990-02-01T00:00:00+0000",
+      "mu": "1990-02-01T00:00:00+0000",
+      "digitalId": 30092,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/90/5193b4a22a118",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danilo Bulanadi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Donald Hudson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kieron Dwyer",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Captain America #367: Magnetic Repulsion"
+    },
+    {
+      "issueId": 39850,
+      "title": "Uncanny X-Men (1963) #534.1",
+      "number": "534.1",
+      "url": "https://www.marvel.com/comics/issue/39850/uncanny_x-men_1963_534.1",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2011-04-06T00:00:00+0000",
+      "mu": "2011-07-12T09:01:17+0000",
+      "digitalId": 20376,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/80/5a2ff2e6d6e1f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Uncanny X-Men #534.1"
+    },
+    {
+      "issueId": 20566,
+      "title": "Classic X-Men (1986) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/20566/classic_x-men_1986_12",
+      "seriesId": 3751,
+      "seriesName": "Classic X-Men (1986 - 1990)",
+      "onSale": "1987-08-01T00:00:00+0000",
+      "mu": "1987-08-01T00:00:00+0000",
+      "digitalId": 5510,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/5e149a15e3516",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sam Grainger",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Bolton",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Classic X-Men #12: A Fire in the Night"
+    },
+    {
+      "issueId": 13741,
+      "title": "Uncanny X-Men (1963) #200",
+      "number": "200",
+      "url": "https://www.marvel.com/comics/issue/13741/uncanny_x-men_1963_200",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1985-12-01T00:00:00+0000",
+      "mu": "2014-07-16T10:05:39+0000",
+      "digitalId": 22045,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/590899aae5de3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Uncanny X-Men #200: The Trial of Magneto"
+    },
+    {
+      "issueId": 10375,
+      "title": "New Mutants (1983) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/10375/new_mutants_1983_38",
+      "seriesId": 2055,
+      "seriesName": "New Mutants (1983 - 1991)",
+      "onSale": "1986-04-01T00:00:00+0000",
+      "mu": "1986-04-01T00:00:00+0000",
+      "digitalId": 22879,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5a04796028da7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Leonardi",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "New Mutants #38-40"
+    },
+    {
+      "issueId": 10376,
+      "title": "New Mutants (1983) #39",
+      "number": "39",
+      "url": "https://www.marvel.com/comics/issue/10376/new_mutants_1983_39",
+      "seriesId": 2055,
+      "seriesName": "New Mutants (1983 - 1991)",
+      "onSale": "1986-05-01T00:00:00+0000",
+      "mu": "1986-05-01T00:00:00+0000",
+      "digitalId": 22902,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/d0/5a047ffcdbd11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Pollard",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "New Mutants #38-40"
+    },
+    {
+      "issueId": 10378,
+      "title": "New Mutants (1983) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/10378/new_mutants_1983_40",
+      "seriesId": 2055,
+      "seriesName": "New Mutants (1983 - 1991)",
+      "onSale": "1986-06-01T00:00:00+0000",
+      "mu": "1986-06-01T00:00:00+0000",
+      "digitalId": 22953,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5a0486afc65c1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Kyle Baker",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "New Mutants #38-40"
+    }
+  ]
+}

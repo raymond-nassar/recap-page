@@ -75,7 +75,12 @@ test('the favorite question names each character or team once, most popular firs
     ['Spider-Man (Peter Parker)', 'Wolverine', 'Iron Man', 'Captain America']);
   const names = options.slice(1).map(({ text }) => text);
   assert.equal(new Set(names).size, names.length, 'each subject is offered once');
-  assert.equal(names.length, 69, 'the 74 Character spotlights name 69 different subjects');
+  for (const subject of ['Blade', 'Carnage', 'Daredevil', 'Ghost Rider',
+    'Hawkeye (Clint Barton and Kate Bishop)', 'Hulk', 'Kang the Conqueror', 'Loki', 'Magneto',
+    'Moon Knight', 'Sinister Six', 'Venom', 'Wolverine']) {
+    assert.equal(names.filter((name) => name === subject).length, 1, `${subject} is one canonical choice`);
+  }
+  assert.equal(names.length, 74, 'the 87 Character spotlights name 74 different subjects');
   for (const name of names) {
     assert.doesNotMatch(name, /Reading (List|Order)|\bBest\b|Comics|Essential|Primer|Fast Track|Only Doom/,
       `${name} is a subject, not a guide title`);
@@ -96,6 +101,12 @@ test('a chosen subject recommends its guide under the guide\'s own title', async
     ['Doctor Doom', 'doctor-doom-primer', 'There is Only Doom'],
     ['X-Men', 'xmen-silver-age', 'X-Men: Silver Age Reading Order'],
     ['Miles Morales', 'miles-morales-best-of', 'Best Miles Morales Comics Reading List'],
+    ['Hawkeye (Clint Barton and Kate Bishop)', 'hawkeye-reading-order', 'Hawkeye (Clint Barton and Kate Bishop)'],
+    ['Blade', 'blade-best-of', 'The Best of Blade'],
+    ['Carnage', 'carnage-best-of', 'The Best of Carnage'],
+    ['Ghost Rider', 'ghost-rider-best-of', 'The Best of Ghost Rider'],
+    ['Kang the Conqueror', 'kang-best-of', 'The Best of Kang the Conqueror'],
+    ['Sinister Six', 'sinister-six-best-of', 'The Best of the Sinister Six'],
   ]) {
     assert.equal(byName.get(subject), id, `${subject} leads to its first guide`);
     h.answer.favorite(id);
@@ -192,7 +203,7 @@ test('a catalog that cannot load keeps both no-preference results and recovers o
   h.setLoader(async () => catalog);
   await h.calls.failures[0].retry();
   assert.equal(h.calls.cleared, 1);
-  assert.equal(h.nodes.favorite.children.length, 70);
+  assert.equal(h.nodes.favorite.children.length, 75);
   assert.deepEqual(h.shown(), ['timeline'], 'the answer given while offline is kept');
 });
 

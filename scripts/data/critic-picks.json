@@ -59,38 +59,226 @@
       "title": "The Best Marvel Cosmic Stories Of All Time!",
       "url": "https://www.comicbookherald.com/the-best-marvel-cosmic-stories-of-all-time/",
       "retrieved": "2026-12-03"
+    },
+    "cbh-blade-best-of": {
+      "site": "Comic Book Herald",
+      "title": "The Best 5 Modern Blade Comics!",
+      "url": "https://www.comicbookherald.com/the-best-5-modern-blade-comics/",
+      "retrieved": "2026-12-04"
+    },
+    "cbh-carnage-best-of": {
+      "site": "Comic Book Herald",
+      "title": "The Best Carnage Comics of All Time!",
+      "url": "https://www.comicbookherald.com/the-best-carnage-comics-of-all-time/",
+      "retrieved": "2026-12-04"
+    },
+    "cbh-daredevil-best-of": {
+      "site": "Comic Book Herald",
+      "title": "The Greatest Daredevil Stories of All Time!",
+      "url": "https://www.comicbookherald.com/the-greatest-daredevil-stories-of-all-time/",
+      "retrieved": "2026-12-04"
+    },
+    "cbh-ghost-rider-best-of": {
+      "site": "Comic Book Herald",
+      "title": "The Best Ghost Rider Comics!",
+      "url": "https://www.comicbookherald.com/the-best-ghost-rider-comics/",
+      "retrieved": "2026-12-04"
+    },
+    "cbh-hawkeye-best-of": {
+      "site": "Comic Book Herald",
+      "title": "Best 5 Hawkeye (Marvel) Comics & Graphic Novels!",
+      "url": "https://www.comicbookherald.com/best-5-hawkeye-marvel-comics-graphic-novels/",
+      "retrieved": "2026-12-04"
+    },
+    "cbh-hulk-best-of": {
+      "site": "Comic Book Herald",
+      "title": "All Smash, No Pass: The Best Hulk Comics Of All Time!",
+      "url": "https://www.comicbookherald.com/all-smash-no-pass-the-best-hulk-comics-of-all-time/",
+      "retrieved": "2026-12-04"
+    },
+    "cbh-kang-best-of": {
+      "site": "Comic Book Herald",
+      "title": "The Best Kang the Conqueror Comics of All Time!",
+      "url": "https://www.comicbookherald.com/the-best-kang-the-conqueror-comics-of-all-time/",
+      "retrieved": "2026-12-04"
+    },
+    "cbh-loki-best-of": {
+      "site": "Comic Book Herald",
+      "title": "The Best Loki Comics!",
+      "url": "https://www.comicbookherald.com/the-best-loki-comics/",
+      "retrieved": "2026-12-04"
+    },
+    "cbh-magneto-best-of": {
+      "site": "Comic Book Herald",
+      "title": "The Best Magneto Stories Of All Time!",
+      "url": "https://www.comicbookherald.com/the-best-magneto-stories-of-all-time/",
+      "retrieved": "2026-12-04"
+    },
+    "cbh-moon-knight-best-of": {
+      "site": "Comic Book Herald",
+      "title": "The Best Moon Knight Comics Of All Time!",
+      "url": "https://www.comicbookherald.com/the-best-moon-knight-comics-of-all-time/",
+      "retrieved": "2026-12-04"
+    },
+    "cbh-sinister-six-best-of": {
+      "site": "Comic Book Herald",
+      "title": "Spider-Man History: 6 Significant Sinister Six Squads!",
+      "url": "https://www.comicbookherald.com/spider-man-history-6-significant-sinister-six-squads/",
+      "retrieved": "2026-12-04"
+    },
+    "cbh-venom-best-of": {
+      "site": "Comic Book Herald",
+      "title": "The Best Venom Comics!",
+      "url": "https://www.comicbookherald.com/the-best-venom-comics/",
+      "retrieved": "2026-12-04"
+    },
+    "cbh-wolverine-best-of": {
+      "site": "Comic Book Herald",
+      "title": "The 10 Best Wolverine Comics!",
+      "url": "https://www.comicbookherald.com/best-wolverine-comics/",
+      "retrieved": "2026-12-04"
     }
   },
   "lists": {
-    "krakoa-house-of-x-powers-of-x": ["cbh-decade-2010s"],
-    "marvel-knights-to-planet-x-02": ["cbh-top-100-since-2000"],
-    "secret-war": ["cbh-top-100-since-2000"],
-    "mcu-prep-captain-america-the-winter-soldier-2014": ["cbh-top-100-since-2000"],
-    "house-of-m-essential": ["cbh-top-100-since-2000"],
-    "planet-hulk": ["cbh-top-100-since-2000", "cbh-best-cosmic"],
-    "civil-war-essential": ["cbh-top-100-since-2000"],
-    "immortal-hulk": ["cbh-decade-2010s", "cbh-best-2021", "cbh-best-2020"],
-    "hickman-x-men": ["cbh-decade-2010s", "cbh-best-2021", "cbh-best-2020"],
-    "fantastic-four-hickman": ["cbh-decade-2010s", "cbh-top-100-since-2000"],
-    "annihilation": ["cbh-top-100-since-2000"],
-    "world-war-hulk": ["cbh-top-100-since-2000"],
-    "captain-marvel-in-pursuit-of-flight": ["cbh-top-100-since-2000"],
-    "kree-skrull-war": ["cbh-essential-trades-1961-2000", "cbh-best-cosmic"],
-    "marvel-super-heroes-secret-wars": ["cbh-essential-trades-1961-2000", "cbh-best-1980s"],
-    "kravens-last-hunt": ["cbh-essential-trades-1961-2000", "cbh-best-1980s"],
-    "marvels-1994": ["cbh-essential-trades-1961-2000"],
-    "dark-phoenix-saga": ["cbh-best-1980s"],
-    "days-of-future-past": ["cbh-best-1980s"],
-    "inferno": ["cbh-best-1980s"],
-    "thanos-war": ["cbh-best-cosmic"],
-    "phoenix-saga": ["cbh-best-cosmic"],
-    "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order": ["cbh-essential-trades-1961-2000"],
-    "x-men-red-2022": ["cbh-best-2023"],
-    "doom-2024": ["cbh-best-2024"],
-    "fantastic-four-by-ryan-north": ["cbh-best-2024", "cbh-best-2025"],
-    "ultimate-spider-man-2024": ["cbh-best-2024", "cbh-best-2025"],
-    "the-ultimates-by-deniz-camp": ["cbh-best-2025"],
-    "aliens-vs-avengers": ["cbh-best-2025"],
-    "one-world-under-doom": ["cbh-best-2025"]
+    "krakoa-house-of-x-powers-of-x": [
+      "cbh-decade-2010s"
+    ],
+    "marvel-knights-to-planet-x-02": [
+      "cbh-top-100-since-2000"
+    ],
+    "secret-war": [
+      "cbh-top-100-since-2000"
+    ],
+    "mcu-prep-captain-america-the-winter-soldier-2014": [
+      "cbh-top-100-since-2000"
+    ],
+    "house-of-m-essential": [
+      "cbh-top-100-since-2000"
+    ],
+    "planet-hulk": [
+      "cbh-top-100-since-2000",
+      "cbh-best-cosmic"
+    ],
+    "civil-war-essential": [
+      "cbh-top-100-since-2000"
+    ],
+    "immortal-hulk": [
+      "cbh-decade-2010s",
+      "cbh-best-2021",
+      "cbh-best-2020"
+    ],
+    "hickman-x-men": [
+      "cbh-decade-2010s",
+      "cbh-best-2021",
+      "cbh-best-2020"
+    ],
+    "fantastic-four-hickman": [
+      "cbh-decade-2010s",
+      "cbh-top-100-since-2000"
+    ],
+    "annihilation": [
+      "cbh-top-100-since-2000"
+    ],
+    "world-war-hulk": [
+      "cbh-top-100-since-2000"
+    ],
+    "captain-marvel-in-pursuit-of-flight": [
+      "cbh-top-100-since-2000"
+    ],
+    "kree-skrull-war": [
+      "cbh-essential-trades-1961-2000",
+      "cbh-best-cosmic"
+    ],
+    "marvel-super-heroes-secret-wars": [
+      "cbh-essential-trades-1961-2000",
+      "cbh-best-1980s"
+    ],
+    "kravens-last-hunt": [
+      "cbh-essential-trades-1961-2000",
+      "cbh-best-1980s"
+    ],
+    "marvels-1994": [
+      "cbh-essential-trades-1961-2000"
+    ],
+    "dark-phoenix-saga": [
+      "cbh-best-1980s"
+    ],
+    "days-of-future-past": [
+      "cbh-best-1980s"
+    ],
+    "inferno": [
+      "cbh-best-1980s"
+    ],
+    "thanos-war": [
+      "cbh-best-cosmic"
+    ],
+    "phoenix-saga": [
+      "cbh-best-cosmic"
+    ],
+    "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order": [
+      "cbh-essential-trades-1961-2000"
+    ],
+    "blade-best-of": [
+      "cbh-blade-best-of"
+    ],
+    "carnage-best-of": [
+      "cbh-carnage-best-of"
+    ],
+    "daredevil-best-of": [
+      "cbh-daredevil-best-of"
+    ],
+    "ghost-rider-best-of": [
+      "cbh-ghost-rider-best-of"
+    ],
+    "hawkeye-best-of": [
+      "cbh-hawkeye-best-of"
+    ],
+    "hulk-best-of": [
+      "cbh-hulk-best-of"
+    ],
+    "kang-best-of": [
+      "cbh-kang-best-of"
+    ],
+    "loki-best-of": [
+      "cbh-loki-best-of"
+    ],
+    "magneto-best-of": [
+      "cbh-magneto-best-of"
+    ],
+    "moon-knight-best-of": [
+      "cbh-moon-knight-best-of"
+    ],
+    "sinister-six-best-of": [
+      "cbh-sinister-six-best-of"
+    ],
+    "venom-best-of": [
+      "cbh-venom-best-of"
+    ],
+    "wolverine-best-of": [
+      "cbh-wolverine-best-of"
+    ],
+    "x-men-red-2022": [
+      "cbh-best-2023"
+    ],
+    "doom-2024": [
+      "cbh-best-2024"
+    ],
+    "fantastic-four-by-ryan-north": [
+      "cbh-best-2024",
+      "cbh-best-2025"
+    ],
+    "ultimate-spider-man-2024": [
+      "cbh-best-2024",
+      "cbh-best-2025"
+    ],
+    "the-ultimates-by-deniz-camp": [
+      "cbh-best-2025"
+    ],
+    "aliens-vs-avengers": [
+      "cbh-best-2025"
+    ],
+    "one-world-under-doom": [
+      "cbh-best-2025"
+    ]
   }
 }
