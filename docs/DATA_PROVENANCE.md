@@ -1031,7 +1031,7 @@ The first is that displaying a description and shipping a copy of one are differ
 those terms rather than two degrees of one act. Using Content inside an App is what the licence is
 for, on a condition the attribution page states plainly: "You must attribute Marvel as the source
 of data whenever you display any results from the Marvel Comics API". The app now names both the
-Marvel origin and its actual route in About at `src/index.html:1445-1449`. Redistributing Content outside an App, and sublicensing it onward, are the
+Marvel origin and its actual route in About at `src/index.html:1447-1451`. Redistributing Content outside an App, and sublicensing it onward, are the
 two things sections 4 and 5 name. An MIT grant is a sublicence to everyone who receives a copy, and
 offers them "sublicense, and/or sell".
 
@@ -4681,10 +4681,14 @@ artist credits from [Marvel's comic catalog](https://www.marvel.com/comics/serie
 Issue records them. They are pinned in `scripts/data/owner-transcribed-marvel-details.json`, which
 names the two lists it applies to. The vendor uses a record only in those lists and only for a
 comic the provider refused, and fails if a record goes unused or the provider later answers for it
-(`scripts/lib/owner-transcribed-details.mjs:45-63`, `scripts/vendor-orders.mjs:904-908`). These rows
-keep `detailsRefused` true, and their cover, digital id, Unlimited date and description stay empty,
-so availability stays unknown. No marvel.com or read.marvel.com page was read for them, and no
-Grand Comics Database record was used. This is a narrow approval for nine comics, not a change to
+(`scripts/lib/owner-transcribed-details.mjs:83-103`, `scripts/vendor-orders.mjs:904-908`). These rows
+keep `detailsRefused` true, and their digital id, Unlimited date and description stay empty, so
+availability stays unknown. The owner also supplied a cover address for each. Six are
+[Penguin Random House](https://www.penguinrandomhouse.com/) product-code addresses, admitted only
+in that exact shape. The other three are Marvel CDN files. Header-only checks, which read no image
+body, showed each is served identically from `i.annihil.us`, so that address is stored instead.
+Only the addresses are stored. No marvel.com or read.marvel.com page was read for them, and
+no Grand Comics Database record was used. This is a narrow approval for nine comics, not a change to
 the owner-external supplement rules above.
 
 After the catalog rebuild, the [comic reading-link refresh](MAINTAINING.md#refresh-comic-reading-links)

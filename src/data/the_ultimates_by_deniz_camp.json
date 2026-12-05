@@ -5,7 +5,7 @@
   "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
   "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
   "sourceLicense": null,
-  "generatedAt": "2026-12-05T05:05:58.915Z",
+  "generatedAt": "2026-12-05T05:38:30.000Z",
   "apiBase": "https://marvel.emreparker.com/v1",
   "count": 24,
   "collections": 0,
@@ -545,7 +545,10 @@
       "onSale": "2025-11-19T00:00:00+0000",
       "mu": null,
       "digitalId": null,
-      "cover": null,
+      "cover": {
+        "path": "https://images.penguinrandomhouse.com/cover/d/75960620830201811",
+        "ext": "jpg"
+      },
       "description": null,
       "pageCount": 26,
       "creators": [
@@ -570,7 +573,10 @@
       "onSale": "2025-12-31T00:00:00+0000",
       "mu": null,
       "digitalId": null,
-      "cover": null,
+      "cover": {
+        "path": "https://images.penguinrandomhouse.com/cover/d/75960620830201911",
+        "ext": "jpg"
+      },
       "description": null,
       "pageCount": 26,
       "creators": [
@@ -595,7 +601,10 @@
       "onSale": "2026-01-14T00:00:00+0000",
       "mu": null,
       "digitalId": null,
-      "cover": null,
+      "cover": {
+        "path": "https://images.penguinrandomhouse.com/cover/d/75960620830202011",
+        "ext": "jpg"
+      },
       "description": null,
       "pageCount": 26,
       "creators": [
@@ -620,7 +629,10 @@
       "onSale": "2026-02-25T00:00:00+0000",
       "mu": null,
       "digitalId": null,
-      "cover": null,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/90/691c965993ae6",
+        "ext": "jpg"
+      },
       "description": null,
       "pageCount": 28,
       "creators": [
@@ -645,7 +657,10 @@
       "onSale": "2026-03-18T00:00:00+0000",
       "mu": null,
       "digitalId": null,
-      "cover": null,
+      "cover": {
+        "path": "https://images.penguinrandomhouse.com/cover/d/75960620830202211",
+        "ext": "jpg"
+      },
       "description": null,
       "pageCount": 28,
       "creators": [
@@ -670,7 +685,10 @@
       "onSale": "2026-04-29T00:00:00+0000",
       "mu": null,
       "digitalId": null,
-      "cover": null,
+      "cover": {
+        "path": "https://images.penguinrandomhouse.com/cover/d/75960620830202311",
+        "ext": "jpg"
+      },
       "description": null,
       "pageCount": 26,
       "creators": [
@@ -695,7 +713,10 @@
       "onSale": "2026-05-27T00:00:00+0000",
       "mu": null,
       "digitalId": null,
-      "cover": null,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/019e183edd30",
+        "ext": "jpg"
+      },
       "description": null,
       "pageCount": 28,
       "creators": [

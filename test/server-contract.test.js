@@ -216,7 +216,7 @@ test('the served policy is the one the app is built against', async () => {
     // The directives that carry the two decisions this project has measured. script-src is what
     // makes a hostile metadata field inert, and img-src is the cover host pin.
     assert.match(sent, /(^|; )script-src 'self'(;|$)/);
-    assert.match(sent, /(^|; )img-src 'self' https:\/\/i\.annihil\.us data:(;|$)/);
+    assert.match(sent, /(^|; )img-src 'self' https:\/\/i\.annihil\.us https:\/\/images\.penguinrandomhouse\.com data:(;|$)/);
     assert.match(sent, /(^|; )frame-ancestors 'none'(;|$)/);
   });
 });

@@ -9,7 +9,7 @@ source can be reviewed alongside the prose.
 ## The three entry points
 
 The desktop source has three pages at one origin, each loading one module: the tracker at
-`src/index.html:1777`, the reader launch tab at `src/open.html:24`, and the development-only fault
+`src/index.html:1780`, the reader launch tab at `src/open.html:24`, and the development-only fault
 harness at `src/dev-faults.html:137`.
 
 The tracker entry calls `boot()`, then wires optional installation and the Store app's question
@@ -281,7 +281,7 @@ sequenceDiagram
 
 **The transform is pure; the Store writes.** The shared read action at `src/js/views/reading.js:1405-1423` passes
 a function to the Store. That transform returns new state without side effects at
-`src/js/lib/model.js:826-828`. The write, result, and notification are handled together at
+`src/js/lib/model.js:830-832`. The write, result, and notification are handled together at
 `src/js/storage.js:816-843`.
 
 **The repaint is synchronous.** Before `update` returns, its callback has repainted the result.

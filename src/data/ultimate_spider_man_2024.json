@@ -5,7 +5,7 @@
   "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
   "sourceOrigin": "Selected by raymond-nassar for Critic's Picks",
   "sourceLicense": null,
-  "generatedAt": "2026-12-05T05:08:00.186Z",
+  "generatedAt": "2026-12-05T05:38:29.444Z",
   "apiBase": "https://marvel.emreparker.com/v1",
   "count": 24,
   "collections": 0,
@@ -648,7 +648,10 @@
       "onSale": "2025-12-10T00:00:00+0000",
       "mu": null,
       "digitalId": null,
-      "cover": null,
+      "cover": {
+        "path": "https://images.penguinrandomhouse.com/cover/d/75960620796102311",
+        "ext": "jpg"
+      },
       "description": null,
       "pageCount": 36,
       "creators": [
@@ -677,7 +680,10 @@
       "onSale": "2026-02-18T00:00:00+0000",
       "mu": null,
       "digitalId": null,
-      "cover": null,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/e0/68c9cfbeae1f6",
+        "ext": "jpg"
+      },
       "description": null,
       "pageCount": 47,
       "creators": [

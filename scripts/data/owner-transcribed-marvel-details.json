@@ -1,5 +1,5 @@
 {
-  "note": "Publication facts for nine comics the metadata provider answered 404 for, transcribed by the owner from Marvel's comic catalog and approved for these two orders only. Cover, digital id, Marvel Unlimited date and description stay empty.",
+  "note": "Publication facts for nine comics the metadata provider answered 404 for, transcribed by the owner from Marvel's comic catalog and approved for these two orders only. Each cover is the address the owner supplied: a Penguin Random House address is kept as supplied, and a Marvel address is kept as the same file on the pinned cover host, with the two header-only checks that showed both hosts serve the same image. Digital id, Marvel Unlimited date and description stay empty.",
   "source": "https://www.marvel.com/comics/series",
   "sourceIssue": "https://github.com/raymond-nassar/recap-page/issues/1760",
   "transcribedBy": "raymond-nassar",
@@ -28,7 +28,11 @@
           "name": "David Messina",
           "role": "penciler"
         }
-      ]
+      ],
+      "cover": {
+        "supplied": "https://images.penguinrandomhouse.com/cover/d/75960620796102311",
+        "path": "https://images.penguinrandomhouse.com/cover/d/75960620796102311"
+      }
     },
     {
       "issueId": 113901,
@@ -49,7 +53,41 @@
           "name": "David Messina",
           "role": "penciler"
         }
-      ]
+      ],
+      "cover": {
+        "supplied": "https://cdn.marvel.com/u/prod/marvel/i/mg/2/e0/68c9cfbeae1f6/portrait_uncanny.jpg",
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/e0/68c9cfbeae1f6",
+        "headerChecks": [
+          {
+            "url": "https://cdn.marvel.com/u/prod/marvel/i/mg/2/e0/68c9cfbeae1f6/portrait_uncanny.jpg",
+            "checkedAt": "2026-12-05T05:35:29.913Z",
+            "method": "HEAD",
+            "status": 200,
+            "headers": {
+              "content-type": "image/jpeg",
+              "content-length": "42563",
+              "etag": "\"1c00725fae8dc58d9fba6ede37a81532\"",
+              "last-modified": "Tue, 16 Sep 2025 21:00:02 GMT",
+              "location": null
+            },
+            "bodyRead": false
+          },
+          {
+            "url": "https://i.annihil.us/u/prod/marvel/i/mg/2/e0/68c9cfbeae1f6/portrait_uncanny.jpg",
+            "checkedAt": "2026-12-05T05:35:31.817Z",
+            "method": "HEAD",
+            "status": 200,
+            "headers": {
+              "content-type": "image/jpeg",
+              "content-length": "42563",
+              "etag": "\"1c00725fae8dc58d9fba6ede37a81532\"",
+              "last-modified": "Tue, 16 Sep 2025 21:00:02 GMT",
+              "location": null
+            },
+            "bodyRead": false
+          }
+        ]
+      }
     },
     {
       "issueId": 113935,
@@ -66,7 +104,11 @@
           "name": "Juan Frigeri",
           "role": "penciler"
         }
-      ]
+      ],
+      "cover": {
+        "supplied": "https://images.penguinrandomhouse.com/cover/d/75960620830201811",
+        "path": "https://images.penguinrandomhouse.com/cover/d/75960620830201811"
+      }
     },
     {
       "issueId": 113936,
@@ -83,7 +125,11 @@
           "name": "Juan Frigeri",
           "role": "penciler"
         }
-      ]
+      ],
+      "cover": {
+        "supplied": "https://images.penguinrandomhouse.com/cover/d/75960620830201911",
+        "path": "https://images.penguinrandomhouse.com/cover/d/75960620830201911"
+      }
     },
     {
       "issueId": 113937,
@@ -100,7 +146,11 @@
           "name": "Phil Noto",
           "role": "penciler"
         }
-      ]
+      ],
+      "cover": {
+        "supplied": "https://images.penguinrandomhouse.com/cover/d/75960620830202011",
+        "path": "https://images.penguinrandomhouse.com/cover/d/75960620830202011"
+      }
     },
     {
       "issueId": 113938,
@@ -117,7 +167,41 @@
           "name": "Pere Perez",
           "role": "penciler"
         }
-      ]
+      ],
+      "cover": {
+        "supplied": "https://cdn.marvel.com/u/prod/marvel/i/mg/4/90/691c965993ae6/clean.jpg",
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/90/691c965993ae6",
+        "headerChecks": [
+          {
+            "url": "https://cdn.marvel.com/u/prod/marvel/i/mg/4/90/691c965993ae6/clean.jpg",
+            "checkedAt": "2026-12-05T05:35:33.398Z",
+            "method": "HEAD",
+            "status": 200,
+            "headers": {
+              "content-type": "image/jpeg",
+              "content-length": "423002",
+              "etag": "\"0c5fbedb5703dd132160e957a309426f\"",
+              "last-modified": "Tue, 18 Nov 2025 15:53:11 GMT",
+              "location": null
+            },
+            "bodyRead": false
+          },
+          {
+            "url": "https://i.annihil.us/u/prod/marvel/i/mg/4/90/691c965993ae6/clean.jpg",
+            "checkedAt": "2026-12-05T05:35:35.181Z",
+            "method": "HEAD",
+            "status": 200,
+            "headers": {
+              "content-type": "image/jpeg",
+              "content-length": "423002",
+              "etag": "\"0c5fbedb5703dd132160e957a309426f\"",
+              "last-modified": "Tue, 18 Nov 2025 15:53:11 GMT",
+              "location": null
+            },
+            "bodyRead": false
+          }
+        ]
+      }
     },
     {
       "issueId": 113939,
@@ -134,7 +218,11 @@
           "name": "Juan Frigeri",
           "role": "penciler"
         }
-      ]
+      ],
+      "cover": {
+        "supplied": "https://images.penguinrandomhouse.com/cover/d/75960620830202211",
+        "path": "https://images.penguinrandomhouse.com/cover/d/75960620830202211"
+      }
     },
     {
       "issueId": 113940,
@@ -151,7 +239,11 @@
           "name": "Stipan Morian",
           "role": "penciler"
         }
-      ]
+      ],
+      "cover": {
+        "supplied": "https://images.penguinrandomhouse.com/cover/d/75960620830202311",
+        "path": "https://images.penguinrandomhouse.com/cover/d/75960620830202311"
+      }
     },
     {
       "issueId": 113941,
@@ -168,7 +260,41 @@
           "name": "Juan Frigeri",
           "role": "penciler"
         }
-      ]
+      ],
+      "cover": {
+        "supplied": "https://cdn.marvel.com/u/prod/marvel/i/mg/2/c0/019e183edd30/clean.jpg",
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/019e183edd30",
+        "headerChecks": [
+          {
+            "url": "https://cdn.marvel.com/u/prod/marvel/i/mg/2/c0/019e183edd30/clean.jpg",
+            "checkedAt": "2026-12-05T05:35:36.731Z",
+            "method": "HEAD",
+            "status": 200,
+            "headers": {
+              "content-type": "image/jpeg",
+              "content-length": "597784",
+              "etag": "\"f38d36bc70b0e605797f2304b1b5c931\"",
+              "last-modified": "Mon, 11 May 2026 18:13:54 GMT",
+              "location": null
+            },
+            "bodyRead": false
+          },
+          {
+            "url": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/019e183edd30/clean.jpg",
+            "checkedAt": "2026-12-05T05:35:38.485Z",
+            "method": "HEAD",
+            "status": 200,
+            "headers": {
+              "content-type": "image/jpeg",
+              "content-length": "597784",
+              "etag": "\"f38d36bc70b0e605797f2304b1b5c931\"",
+              "last-modified": "Mon, 11 May 2026 18:13:54 GMT",
+              "location": null
+            },
+            "bodyRead": false
+          }
+        ]
+      }
     }
   ]
 }

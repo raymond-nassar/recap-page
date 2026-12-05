@@ -42,9 +42,10 @@ test('each transcribed comic is published with its facts and nothing the owner d
       assert.equal(item.pageCount, r.pageCount);
       assert.deepEqual(item.creators, r.creators);
       assert.equal(item.detailsRefused, true);
-      for (const field of ['cover', 'digitalId', 'mu', 'description']) {
+      for (const field of ['digitalId', 'mu', 'description']) {
         assert.equal(item[field], null, `${item.issueId} ${field}`);
       }
+      assert.deepEqual(item.cover, { path: r.cover, ext: 'jpg' }, `${item.issueId} cover`);
     }
   }
   const covered = Object.values(payloads).flatMap((p) => p.items)
@@ -52,11 +53,46 @@ test('each transcribed comic is published with its facts and nothing the owner d
   assert.equal(covered, 9);
 });
 
-test('fields beyond the approved set are refused, including cover addresses and synopses', () => {
-  assert.throws(() => fixture([record({ cover: 'https://example.invalid/c.jpg' })]), /malformed/);
+test('fields beyond the approved set are refused, including synopses', () => {
+  assert.throws(() => fixture([record({ description: 'A synopsis.' })]), /malformed/);
   assert.throws(() => fixture([record({ creators: [{ name: 'Inker', role: 'inker' }] })]), /malformed/);
   assert.throws(() => fixture([record({ onSale: '2025-01-01' })]), /malformed/);
   assert.throws(() => fixture([record(), record()]), /duplicated/);
+});
+
+// Each supplied cover is kept as the owner gave it, or as the same file on the pinned host only
+// with the two header answers that showed both hosts serve one image.
+const cdnBase = '/u/prod/marvel/i/mg/2/e0/68c9cfbeae1f6';
+const check = (host, overrides = {}) => ({
+  url: `https://${host}${cdnBase}/portrait_uncanny.jpg`, checkedAt: '2026-12-05T05:35:29.913Z', method: 'HEAD', status: 200,
+  headers: { 'content-type': 'image/jpeg', 'content-length': '42563', etag: '"e"', 'last-modified': 'x', location: null },
+  bodyRead: false, ...overrides,
+});
+const marvelCover = (overrides = {}) => ({
+  supplied: `https://cdn.marvel.com${cdnBase}/portrait_uncanny.jpg`, path: `https://i.annihil.us${cdnBase}`,
+  headerChecks: [check('cdn.marvel.com'), check('i.annihil.us')], ...overrides,
+});
+
+test('a supplied cover is kept only in the shape its evidence supports', () => {
+  const prh = 'https://images.penguinrandomhouse.com/cover/d/75960620830201811';
+  assert.equal(fixture([record({ cover: { supplied: prh, path: prh } })]).records.get(1).cover, prh);
+  assert.deepEqual(transcribedDetailsFor(fixture([record({ cover: marvelCover() })]), 'listed', [{ issueId: 1 }], new Set([1]))
+    .get(1).cover, { path: `https://i.annihil.us${cdnBase}`, extension: 'jpg' });
+  for (const cover of [
+    'https://example.invalid/c.jpg',
+    { supplied: 'https://example.invalid/c.jpg', path: 'https://example.invalid/c.jpg' },
+    { supplied: `${prh}?w=1`, path: prh },
+    { supplied: prh, path: prh, headerChecks: [] },
+    marvelCover({ headerChecks: undefined }),
+    marvelCover({ headerChecks: [check('cdn.marvel.com')] }),
+    marvelCover({ headerChecks: [check('cdn.marvel.com'), check('i.annihil.us', { status: 404 })] }),
+    marvelCover({ headerChecks: [check('cdn.marvel.com'), check('i.annihil.us', { bodyRead: true })] }),
+    marvelCover({ headerChecks: [check('cdn.marvel.com'), { ...check('i.annihil.us'), headers: { ...check('i.annihil.us').headers, etag: '"other"' } }] }),
+    marvelCover({ path: 'https://i.annihil.us/u/prod/marvel/i/mg/9/99/other' }),
+    marvelCover({ supplied: `https://tracker.example${cdnBase}/portrait_uncanny.jpg` }),
+  ]) {
+    assert.throws(() => fixture([record({ cover })]), /cover|malformed/, JSON.stringify(cover));
+  }
 });
 
 test('a record applies only to a listed order and only where the provider refused the comic', () => {
