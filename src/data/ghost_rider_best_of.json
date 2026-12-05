@@ -1,0 +1,2748 @@
+{
+  "id": "ghost-rider-best-of",
+  "name": "The Best of Ghost Rider",
+  "description": "Robbie Reyes becomes a new Ghost Rider behind the wheel of a muscle car, and the Cosmic Ghost Rider tears a path of chaos through Marvel history. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+  "source": "https://www.comicbookherald.com/the-best-ghost-rider-comics/",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-05T03:51:08.504Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 88,
+  "collections": 10,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 10262,
+      "title": "Marvel Spotlight (1971) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/10262/marvel_spotlight_1971_5",
+      "seriesId": 3717,
+      "seriesName": "Marvel Spotlight (1971 - 1977)",
+      "onSale": "1972-08-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 2195,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/4bc35ee8cc081",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Morrie Kuramoto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Ditko",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Ploog",
+          "role": "penciler"
+        },
+        {
+          "name": "Marv Wolfman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Ghost Rider: Origins"
+    },
+    {
+      "issueId": 80687,
+      "title": "Marvel Spotlight (1971) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/80687/marvel_spotlight_1971_6",
+      "seriesId": 3717,
+      "seriesName": "Marvel Spotlight (1971 - 1977)",
+      "onSale": "1972-10-01T00:00:00+0000",
+      "mu": "2019-09-30T00:00:00+0000",
+      "digitalId": 52744,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/5d8e5ffe93252",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Frank Chiaramonte",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Ploog",
+          "role": "penciler"
+        },
+        {
+          "name": "Gary Friedrich",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Ghost Rider: Origins"
+    },
+    {
+      "issueId": 19755,
+      "title": "Marvel Spotlight (1971) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/19755/marvel_spotlight_1971_7",
+      "seriesId": 3717,
+      "seriesName": "Marvel Spotlight (1971 - 1977)",
+      "onSale": "1972-12-01T00:00:00+0000",
+      "mu": "2019-09-30T00:00:00+0000",
+      "digitalId": 52269,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/04/5d8e5fbdce865",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Ploog",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "Ghost Rider: Origins"
+    },
+    {
+      "issueId": 19756,
+      "title": "Marvel Spotlight (1971) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/19756/marvel_spotlight_1971_8",
+      "seriesId": 3717,
+      "seriesName": "Marvel Spotlight (1971 - 1977)",
+      "onSale": "1973-02-01T00:00:00+0000",
+      "mu": "1973-02-01T00:00:00+0000",
+      "digitalId": 52270,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/04/5d8e5ff4dc7c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Ploog",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "Ghost Rider: Origins"
+    },
+    {
+      "issueId": 80688,
+      "title": "Marvel Spotlight (1971) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/80688/marvel_spotlight_1971_9",
+      "seriesId": 3717,
+      "seriesName": "Marvel Spotlight (1971 - 1977)",
+      "onSale": "1973-04-01T00:00:00+0000",
+      "mu": "1973-04-01T00:00:00+0000",
+      "digitalId": 52747,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/5d8e5fcfc273d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chic Stone",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Ploog",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Sutton",
+          "role": "penciler"
+        },
+        {
+          "name": "Gary Friedrich",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Ghost Rider: Origins"
+    },
+    {
+      "issueId": 80689,
+      "title": "Marvel Spotlight (1971) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/80689/marvel_spotlight_1971_10",
+      "seriesId": 3717,
+      "seriesName": "Marvel Spotlight (1971 - 1977)",
+      "onSale": "1973-06-01T00:00:00+0000",
+      "mu": "2019-09-30T00:00:00+0000",
+      "digitalId": 52748,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/a0/5d8e5fd9a96f5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Frank Giacoia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Mooney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Herb Trimpe",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Sutton",
+          "role": "penciler"
+        },
+        {
+          "name": "Gary Friedrich",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Ghost Rider: Origins"
+    },
+    {
+      "issueId": 80690,
+      "title": "Marvel Spotlight (1971) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/80690/marvel_spotlight_1971_11",
+      "seriesId": 3717,
+      "seriesName": "Marvel Spotlight (1971 - 1977)",
+      "onSale": "1973-08-01T00:00:00+0000",
+      "mu": "2019-09-30T00:00:00+0000",
+      "digitalId": 52749,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/5d8e5feb1ed6c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Esposito",
+          "role": "cover artist"
+        },
+        {
+          "name": "Syd Shores",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rich Buckler",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Sutton",
+          "role": "penciler"
+        },
+        {
+          "name": "Gary Friedrich",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Ghost Rider: Origins"
+    },
+    {
+      "issueId": 19728,
+      "title": "Marvel Spotlight (1971) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/19728/marvel_spotlight_1971_12",
+      "seriesId": 3717,
+      "seriesName": "Marvel Spotlight (1971 - 1977)",
+      "onSale": "1973-10-01T00:00:00+0000",
+      "mu": "1973-10-01T00:00:00+0000",
+      "digitalId": 43534,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/5d604386a9d74",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Herb Trimpe",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "Ghost Rider: Origins"
+    },
+    {
+      "issueId": 8719,
+      "title": "Ghost Rider (1973) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/8719/ghost_rider_1973_14",
+      "seriesId": 2013,
+      "seriesName": "Ghost Rider (1973 - 1983)",
+      "onSale": "1975-10-01T00:00:00+0000",
+      "mu": "1975-10-01T00:00:00+0000",
+      "digitalId": 55905,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/50/5fecf5c527aac",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Vince Colletta",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Tuska",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Wilson",
+          "role": "penciler"
+        },
+        {
+          "name": "Tony Isabella",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Ghost Rider Gets Weirder"
+    },
+    {
+      "issueId": 8720,
+      "title": "Ghost Rider (1973) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/8720/ghost_rider_1973_15",
+      "seriesId": 2013,
+      "seriesName": "Ghost Rider (1973 - 1983)",
+      "onSale": "1975-12-01T00:00:00+0000",
+      "mu": "1975-12-01T00:00:00+0000",
+      "digitalId": 55906,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/5fecf5c53efd3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Don Heck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Brown",
+          "role": "penciler"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Tony Isabella",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Ghost Rider Gets Weirder"
+    },
+    {
+      "issueId": 8721,
+      "title": "Ghost Rider (1973) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/8721/ghost_rider_1973_16",
+      "seriesId": 2013,
+      "seriesName": "Ghost Rider (1973 - 1983)",
+      "onSale": "1976-02-01T00:00:00+0000",
+      "mu": "2020-12-31T00:00:00+0000",
+      "digitalId": 55907,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/70/5fecf5c54cbe2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Vince Colletta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Brown",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Hannigan",
+          "role": "penciler"
+        },
+        {
+          "name": "George Tuska",
+          "role": "penciler"
+        },
+        {
+          "name": "Bill Mantlo",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Ghost Rider Gets Weirder"
+    },
+    {
+      "issueId": 22641,
+      "title": "Ghost Rider (1990) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/22641/ghost_rider_1990_1",
+      "seriesId": 6255,
+      "seriesName": "Ghost Rider (1990 - 1998)",
+      "onSale": "1990-05-01T00:00:00+0000",
+      "mu": "2009-11-14T00:00:00+0000",
+      "digitalId": 13544,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/4d24f356a5e9d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 52,
+      "creators": [
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Introducing Danny Ketch"
+    },
+    {
+      "issueId": 22652,
+      "title": "Ghost Rider (1990) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/22652/ghost_rider_1990_2",
+      "seriesId": 6255,
+      "seriesName": "Ghost Rider (1990 - 1998)",
+      "onSale": "1990-06-01T00:00:00+0000",
+      "mu": "1990-06-01T00:00:00+0000",
+      "digitalId": 17422,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5c2e48e5ed1d7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Texeira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Introducing Danny Ketch"
+    },
+    {
+      "issueId": 22663,
+      "title": "Ghost Rider (1990) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/22663/ghost_rider_1990_3",
+      "seriesId": 6255,
+      "seriesName": "Ghost Rider (1990 - 1998)",
+      "onSale": "1990-07-01T00:00:00+0000",
+      "mu": "1990-07-01T00:00:00+0000",
+      "digitalId": 17423,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5c2e4f3a5c606",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Texeira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Introducing Danny Ketch"
+    },
+    {
+      "issueId": 22674,
+      "title": "Ghost Rider (1990) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/22674/ghost_rider_1990_4",
+      "seriesId": 6255,
+      "seriesName": "Ghost Rider (1990 - 1998)",
+      "onSale": "1990-08-01T00:00:00+0000",
+      "mu": "1990-08-01T00:00:00+0000",
+      "digitalId": 17424,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5c2e6267b8d61",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Texeira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Introducing Danny Ketch"
+    },
+    {
+      "issueId": 22685,
+      "title": "Ghost Rider (1990) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/22685/ghost_rider_1990_5",
+      "seriesId": 6255,
+      "seriesName": "Ghost Rider (1990 - 1998)",
+      "onSale": "1990-09-01T00:00:00+0000",
+      "mu": "1990-09-01T00:00:00+0000",
+      "digitalId": 17425,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/5c2e6b2248164",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Texeira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Introducing Danny Ketch"
+    },
+    {
+      "issueId": 22696,
+      "title": "Ghost Rider (1990) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/22696/ghost_rider_1990_6",
+      "seriesId": 6255,
+      "seriesName": "Ghost Rider (1990 - 1998)",
+      "onSale": "1990-10-01T00:00:00+0000",
+      "mu": "2009-11-06T00:00:00+0000",
+      "digitalId": 18126,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5c2e73c78a25d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Mark Texeira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Introducing Danny Ketch"
+    },
+    {
+      "issueId": 22707,
+      "title": "Ghost Rider (1990) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/22707/ghost_rider_1990_7",
+      "seriesId": 6255,
+      "seriesName": "Ghost Rider (1990 - 1998)",
+      "onSale": "1990-11-01T00:00:00+0000",
+      "mu": "2016-12-12T00:00:00+0000",
+      "digitalId": 18127,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5c2e75c8eeb37",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Mark Texeira",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Introducing Danny Ketch"
+    },
+    {
+      "issueId": 62400,
+      "title": "Ghost Rider/Blaze: Spirits of Vengeance (1992) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/62400/ghost_riderblaze_spirits_of_vengeance_1992_1",
+      "seriesId": 22916,
+      "seriesName": "Ghost Rider/Blaze: Spirits of Vengeance (1992 - 1994)",
+      "onSale": "1992-08-01T00:00:00+0000",
+      "mu": "1992-08-01T00:00:00+0000",
+      "digitalId": 43352,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/5cacb835674fb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Spirits of Vengeance"
+    },
+    {
+      "issueId": 62401,
+      "title": "Ghost Rider/Blaze: Spirits of Vengeance (1992) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/62401/ghost_riderblaze_spirits_of_vengeance_1992_2",
+      "seriesId": 22916,
+      "seriesName": "Ghost Rider/Blaze: Spirits of Vengeance (1992 - 1994)",
+      "onSale": "1992-09-01T00:00:00+0000",
+      "mu": "1992-09-01T00:00:00+0000",
+      "digitalId": 43353,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/d0/5cacb7bc583b0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Warner",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Spirits of Vengeance"
+    },
+    {
+      "issueId": 62402,
+      "title": "Ghost Rider/Blaze: Spirits of Vengeance (1992) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/62402/ghost_riderblaze_spirits_of_vengeance_1992_3",
+      "seriesId": 22916,
+      "seriesName": "Ghost Rider/Blaze: Spirits of Vengeance (1992 - 1994)",
+      "onSale": "1992-10-01T00:00:00+0000",
+      "mu": "1992-10-01T00:00:00+0000",
+      "digitalId": 43354,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/b0/5cacb7a8cca4a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Warner",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Spirits of Vengeance"
+    },
+    {
+      "issueId": 62403,
+      "title": "Ghost Rider/Blaze: Spirits of Vengeance (1992) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/62403/ghost_riderblaze_spirits_of_vengeance_1992_4",
+      "seriesId": 22916,
+      "seriesName": "Ghost Rider/Blaze: Spirits of Vengeance (1992 - 1994)",
+      "onSale": "1992-11-01T00:00:00+0000",
+      "mu": "1992-11-01T00:00:00+0000",
+      "digitalId": 43355,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/5cacb7164fad5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Arthur Adams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Kubert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Mandrake",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Spirits of Vengeance"
+    },
+    {
+      "issueId": 62404,
+      "title": "Ghost Rider/Blaze: Spirits of Vengeance (1992) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/62404/ghost_riderblaze_spirits_of_vengeance_1992_5",
+      "seriesId": 22916,
+      "seriesName": "Ghost Rider/Blaze: Spirits of Vengeance (1992 - 1994)",
+      "onSale": "1992-12-01T00:00:00+0000",
+      "mu": "1992-12-01T00:00:00+0000",
+      "digitalId": 43356,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/5cacb6ff27382",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Spirits of Vengeance"
+    },
+    {
+      "issueId": 62405,
+      "title": "Ghost Rider/Blaze: Spirits of Vengeance (1992) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/62405/ghost_riderblaze_spirits_of_vengeance_1992_6",
+      "seriesId": 22916,
+      "seriesName": "Ghost Rider/Blaze: Spirits of Vengeance (1992 - 1994)",
+      "onSale": "1993-01-01T00:00:00+0000",
+      "mu": "1993-01-01T00:00:00+0000",
+      "digitalId": 43357,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/5cacb6e24d3a6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Spirits of Vengeance"
+    },
+    {
+      "issueId": 5898,
+      "title": "Ghost Rider Finale (2007) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/5898/ghost_rider_finale_2007_1",
+      "seriesId": 1157,
+      "seriesName": "Ghost Rider Finale (2007)",
+      "onSale": "2007-01-31T00:00:00+0000",
+      "mu": "2008-08-13T00:00:00+0000",
+      "digitalId": 10233,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/4c361e0b84920",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Texeira",
+          "role": "penciler"
+        },
+        {
+          "name": "Ivan Velez Jr.",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Finale"
+    },
+    {
+      "issueId": 4491,
+      "title": "Ghost Rider (2006) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/4491/ghost_rider_2006_1",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2006-07-12T00:00:00+0000",
+      "mu": "2006-07-12T00:00:00+0000",
+      "digitalId": 4147,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/590c7a84ec312",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Texeira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 4815,
+      "title": "Ghost Rider (2006) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/4815/ghost_rider_2006_2",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2006-08-16T00:00:00+0000",
+      "mu": "2006-08-16T00:00:00+0000",
+      "digitalId": 6008,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/590c7aed71b26",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Texeira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 5104,
+      "title": "Ghost Rider (2006) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/5104/ghost_rider_2006_3",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2006-09-20T00:00:00+0000",
+      "mu": "2006-09-20T00:00:00+0000",
+      "digitalId": 6010,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/60/590c7bb2f0010",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Texeira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 5258,
+      "title": "Ghost Rider (2006) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/5258/ghost_rider_2006_4",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2006-10-18T00:00:00+0000",
+      "mu": "2006-10-18T00:00:00+0000",
+      "digitalId": 6012,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/04/590c7c4fef9fe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Texeira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 5429,
+      "title": "Ghost Rider (2006) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/5429/ghost_rider_2006_5",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2006-11-15T00:00:00+0000",
+      "mu": "2006-11-15T00:00:00+0000",
+      "digitalId": 6015,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/590c7cb676476",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Mark Texeira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 5686,
+      "title": "Ghost Rider (2006) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/5686/ghost_rider_2006_6",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2006-12-13T00:00:00+0000",
+      "mu": "2006-12-13T00:00:00+0000",
+      "digitalId": 9987,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/590c968eb4c5d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Richard Corben",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 5824,
+      "title": "Ghost Rider (2006) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/5824/ghost_rider_2006_7",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2007-01-17T00:00:00+0000",
+      "mu": "2007-01-17T00:00:00+0000",
+      "digitalId": 8214,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/590c96f8f3234",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Richard Corben",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 5977,
+      "title": "Ghost Rider (2006) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/5977/ghost_rider_2006_8",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2007-02-14T00:00:00+0000",
+      "mu": "2007-02-14T00:00:00+0000",
+      "digitalId": 8215,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/593ae5b6c509e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Texeira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Arthur Suydam",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 6117,
+      "title": "Ghost Rider (2006) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/6117/ghost_rider_2006_9",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2007-03-14T00:00:00+0000",
+      "mu": "2007-03-14T00:00:00+0000",
+      "digitalId": 8216,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/593ae646c73a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Texeira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Arthur Suydam",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 6274,
+      "title": "Ghost Rider (2006) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/6274/ghost_rider_2006_10",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2007-04-11T00:00:00+0000",
+      "mu": "2007-04-11T00:00:00+0000",
+      "digitalId": 8217,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/593ae6e5b2f20",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Texeira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Arthur Suydam",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 13469,
+      "title": "Ghost Rider (2006) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/13469/ghost_rider_2006_11",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2007-05-09T00:00:00+0000",
+      "mu": "2007-05-09T00:00:00+0000",
+      "digitalId": 8218,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/593ae78e4715b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Texeira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Arthur Suydam",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 15850,
+      "title": "Ghost Rider (2006) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/15850/ghost_rider_2006_12",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2007-06-20T00:00:00+0000",
+      "mu": "2008-05-15T00:00:00+0000",
+      "digitalId": 8219,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/03/6489e18a77013",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 15960,
+      "title": "Ghost Rider (2006) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/15960/ghost_rider_2006_13",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2007-07-18T00:00:00+0000",
+      "mu": "2008-06-12T00:00:00+0000",
+      "digitalId": 8220,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/593af0b97fc2b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gabriele Dell'otto",
+          "role": "penciler"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 16146,
+      "title": "Ghost Rider (2006) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/16146/ghost_rider_2006_14",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2007-08-08T00:00:00+0000",
+      "mu": "2007-08-08T00:00:00+0000",
+      "digitalId": 8221,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/c0/6489e18a76f68",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 16509,
+      "title": "Ghost Rider (2006) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/16509/ghost_rider_2006_15",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2007-09-12T00:00:00+0000",
+      "mu": "2007-09-12T00:00:00+0000",
+      "digitalId": 8222,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/593ea04d759c3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 16510,
+      "title": "Ghost Rider (2006) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/16510/ghost_rider_2006_16",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2007-10-10T00:00:00+0000",
+      "mu": "2007-10-10T00:00:00+0000",
+      "digitalId": 8223,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/593ea17cd55c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 17244,
+      "title": "Ghost Rider (2006) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/17244/ghost_rider_2006_17",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2007-11-14T00:00:00+0000",
+      "mu": "2007-11-14T00:00:00+0000",
+      "digitalId": 8224,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/593ea214c4e46",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 17380,
+      "title": "Ghost Rider (2006) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/17380/ghost_rider_2006_18",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2007-12-12T00:00:00+0000",
+      "mu": "2007-12-12T00:00:00+0000",
+      "digitalId": 8225,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/593ea292ddc35",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tony Moore",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 17620,
+      "title": "Ghost Rider (2006) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/17620/ghost_rider_2006_19",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2008-01-09T00:00:00+0000",
+      "mu": "2008-01-09T00:00:00+0000",
+      "digitalId": 10805,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/593ea2eb93158",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Johnny Blaze Is Dead"
+    },
+    {
+      "issueId": 20665,
+      "title": "Ghost Rider (2006) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/20665/ghost_rider_2006_20",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2008-02-13T00:00:00+0000",
+      "mu": "2008-11-07T00:00:00+0000",
+      "digitalId": 10634,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/40/5947f576a8144",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 20860,
+      "title": "Ghost Rider (2006) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/20860/ghost_rider_2006_21",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2008-03-19T00:00:00+0000",
+      "mu": "2009-02-05T00:00:00+0000",
+      "digitalId": 10810,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/60/5947f5f145eff",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 20995,
+      "title": "Ghost Rider (2006) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/20995/ghost_rider_2006_22",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2008-04-16T00:00:00+0000",
+      "mu": "2009-03-05T00:00:00+0000",
+      "digitalId": 10812,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/b0/5947f6a5dfd98",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 21207,
+      "title": "Ghost Rider (2006) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/21207/ghost_rider_2006_23",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2008-05-21T00:00:00+0000",
+      "mu": "2009-05-28T00:00:00+0000",
+      "digitalId": 10813,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/60/5947f78facd81",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 21351,
+      "title": "Ghost Rider (2006) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/21351/ghost_rider_2006_24",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2008-06-18T00:00:00+0000",
+      "mu": "2008-11-04T00:00:00+0000",
+      "digitalId": 10817,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/596d0cbb57719",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 21532,
+      "title": "Ghost Rider (2006) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/21532/ghost_rider_2006_25",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2008-07-16T00:00:00+0000",
+      "mu": "2009-06-11T00:00:00+0000",
+      "digitalId": 10820,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/596d0d4599a34",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 21731,
+      "title": "Ghost Rider (2006) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/21731/ghost_rider_2006_26",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2008-08-20T00:00:00+0000",
+      "mu": "2008-08-20T00:00:00+0000",
+      "digitalId": 10822,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/596d0ddd84766",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 21963,
+      "title": "Ghost Rider (2006) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/21963/ghost_rider_2006_27",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2008-09-17T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 10824,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/596d0e929fe09",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 22286,
+      "title": "Ghost Rider (2006) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/22286/ghost_rider_2006_28",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2008-10-15T00:00:00+0000",
+      "mu": "2008-10-15T00:00:00+0000",
+      "digitalId": 11038,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/596d17790d8e0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Top Cow Marc Silvestri",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 22493,
+      "title": "Ghost Rider (2006) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/22493/ghost_rider_2006_29",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2008-11-19T00:00:00+0000",
+      "mu": "2008-11-19T00:00:00+0000",
+      "digitalId": 11039,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/596d1d51678d8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 22898,
+      "title": "Ghost Rider (2006) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/22898/ghost_rider_2006_30",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2008-12-17T00:00:00+0000",
+      "mu": "2008-12-17T00:00:00+0000",
+      "digitalId": 11040,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/596d2370c380f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gerald Parel",
+          "role": "penciler"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 23104,
+      "title": "Ghost Rider (2006) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/23104/ghost_rider_2006_31",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2009-01-21T00:00:00+0000",
+      "mu": "2009-01-21T00:00:00+0000",
+      "digitalId": 12940,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5970c41f4b47e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roland Boschi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Arthur Suydam",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 23599,
+      "title": "Ghost Rider (2006) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/23599/ghost_rider_2006_32",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2009-02-18T00:00:00+0000",
+      "mu": "2009-02-18T00:00:00+0000",
+      "digitalId": 12943,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/5970cc47a5f79",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Arthur Suydam",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 23760,
+      "title": "Ghost Rider (2006) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/23760/ghost_rider_2006_33",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2009-03-11T00:00:00+0000",
+      "mu": "2009-06-24T00:00:00+0000",
+      "digitalId": 12790,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/5970cfc51e70f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tony Moore",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 23958,
+      "title": "Ghost Rider (2006) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/23958/ghost_rider_2006_34",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2009-04-22T00:00:00+0000",
+      "mu": "2010-09-14T00:00:00+0000",
+      "digitalId": 15769,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/5b2c0050d7596",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Arthur Suydam",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 24158,
+      "title": "Ghost Rider (2006) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/24158/ghost_rider_2006_35",
+      "seriesId": 1104,
+      "seriesName": "Ghost Rider (2006 - 2009)",
+      "onSale": "2009-05-28T00:00:00+0000",
+      "mu": "2010-10-08T00:00:00+0000",
+      "digitalId": 12486,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/d0/5b2c00a13f104",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tony Moore",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 25289,
+      "title": "Ghost Riders: Heaven's on Fire (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/25289/ghost_riders_heavens_on_fire_2009_1",
+      "seriesId": 7821,
+      "seriesName": "Ghost Riders: Heaven's on Fire (2009)",
+      "onSale": "2009-08-05T00:00:00+0000",
+      "mu": "2009-08-05T00:00:00+0000",
+      "digitalId": 13815,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/5c364e03cbf2e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jae Lee",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roland Boschi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 25290,
+      "title": "Ghost Riders: Heaven's on Fire (2009) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/25290/ghost_riders_heavens_on_fire_2009_2",
+      "seriesId": 7821,
+      "seriesName": "Ghost Riders: Heaven's on Fire (2009)",
+      "onSale": "2009-09-02T00:00:00+0000",
+      "mu": "2011-03-31T00:00:00+0000",
+      "digitalId": 16775,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5c365abbf29a7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Phil Jimenez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roland Boschi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 25291,
+      "title": "Ghost Riders: Heaven's on Fire (2009) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/25291/ghost_riders_heavens_on_fire_2009_3",
+      "seriesId": 7821,
+      "seriesName": "Ghost Riders: Heaven's on Fire (2009)",
+      "onSale": "2009-10-07T00:00:00+0000",
+      "mu": "2011-04-07T00:00:00+0000",
+      "digitalId": 18192,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/5c3660af05a36",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Das Pastoras",
+          "role": "penciler"
+        },
+        {
+          "name": "Roland Boschi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 25292,
+      "title": "Ghost Riders: Heaven's on Fire (2009) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/25292/ghost_riders_heavens_on_fire_2009_4",
+      "seriesId": 7821,
+      "seriesName": "Ghost Riders: Heaven's on Fire (2009)",
+      "onSale": "2009-11-04T00:00:00+0000",
+      "mu": "2011-04-14T00:00:00+0000",
+      "digitalId": 17238,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/5c3669a782a31",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Land",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roland Boschi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 25293,
+      "title": "Ghost Riders: Heaven's on Fire (2009) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/25293/ghost_riders_heavens_on_fire_2009_5",
+      "seriesId": 7821,
+      "seriesName": "Ghost Riders: Heaven's on Fire (2009)",
+      "onSale": "2009-12-09T00:00:00+0000",
+      "mu": "2011-04-21T00:00:00+0000",
+      "digitalId": 18258,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/5c3671812c4d8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Land",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 25294,
+      "title": "Ghost Riders: Heaven's on Fire (2009) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/25294/ghost_riders_heavens_on_fire_2009_6",
+      "seriesId": 7821,
+      "seriesName": "Ghost Riders: Heaven's on Fire (2009)",
+      "onSale": "2010-02-03T00:00:00+0000",
+      "mu": "2011-04-28T00:00:00+0000",
+      "digitalId": 13760,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5c376057d3dab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Christian Nauck",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The War for Heaven"
+    },
+    {
+      "issueId": 49488,
+      "title": "All-New Ghost Rider (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/49488/all-new_ghost_rider_2014_1",
+      "seriesId": 18621,
+      "seriesName": "All-New Ghost Rider (2014 - 2015)",
+      "onSale": "2014-03-26T00:00:00+0000",
+      "mu": "2014-09-22T00:00:00+0000",
+      "digitalId": 33436,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/5318ca7b2e78e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tradd Moore",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "All-New Ghost Rider"
+    },
+    {
+      "issueId": 49495,
+      "title": "All-New Ghost Rider (2014) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/49495/all-new_ghost_rider_2014_2",
+      "seriesId": 18621,
+      "seriesName": "All-New Ghost Rider (2014 - 2015)",
+      "onSale": "2014-04-09T00:00:00+0000",
+      "mu": "2014-10-06T00:00:00+0000",
+      "digitalId": 33503,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/533d74e13f700",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "All-New Ghost Rider"
+    },
+    {
+      "issueId": 49502,
+      "title": "All-New Ghost Rider (2014) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/49502/all-new_ghost_rider_2014_3",
+      "seriesId": 18621,
+      "seriesName": "All-New Ghost Rider (2014 - 2015)",
+      "onSale": "2014-05-14T00:00:00+0000",
+      "mu": "2014-11-10T00:00:00+0000",
+      "digitalId": 33829,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/5368fd12e21a5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tradd Moore",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "All-New Ghost Rider"
+    },
+    {
+      "issueId": 49509,
+      "title": "All-New Ghost Rider (2014) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/49509/all-new_ghost_rider_2014_4",
+      "seriesId": 18621,
+      "seriesName": "All-New Ghost Rider (2014 - 2015)",
+      "onSale": "2014-06-25T00:00:00+0000",
+      "mu": "2014-12-22T00:00:00+0000",
+      "digitalId": 33902,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/20/53975f8217b37",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tradd Moore",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "All-New Ghost Rider"
+    },
+    {
+      "issueId": 49516,
+      "title": "All-New Ghost Rider (2014) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/49516/all-new_ghost_rider_2014_5",
+      "seriesId": 18621,
+      "seriesName": "All-New Ghost Rider (2014 - 2015)",
+      "onSale": "2014-07-30T00:00:00+0000",
+      "mu": "2015-01-26T00:00:00+0000",
+      "digitalId": 34267,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/53cd362414ec7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tradd Moore",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "All-New Ghost Rider"
+    },
+    {
+      "issueId": 49520,
+      "title": "All-New Ghost Rider (2014) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/49520/all-new_ghost_rider_2014_6",
+      "seriesId": 18621,
+      "seriesName": "All-New Ghost Rider (2014 - 2015)",
+      "onSale": "2014-08-20T00:00:00+0000",
+      "mu": "2014-08-20T00:00:00+0000",
+      "digitalId": 34654,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/53f262705e76b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rob Campanella",
+          "role": "cover artist"
+        },
+        {
+          "name": "Damion Scott",
+          "role": "penciler"
+        },
+        {
+          "name": "Tradd Moore",
+          "role": "penciler"
+        },
+        {
+          "name": "Felipe Smith",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "All-New Ghost Rider"
+    },
+    {
+      "issueId": 49524,
+      "title": "All-New Ghost Rider (2014) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/49524/all-new_ghost_rider_2014_7",
+      "seriesId": 18621,
+      "seriesName": "All-New Ghost Rider (2014 - 2015)",
+      "onSale": "2014-09-24T00:00:00+0000",
+      "mu": "2015-03-23T00:00:00+0000",
+      "digitalId": 34840,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/5417102b7424a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Damion Scott",
+          "role": "penciler"
+        },
+        {
+          "name": "Felipe Smith",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "All-New Ghost Rider"
+    },
+    {
+      "issueId": 49528,
+      "title": "All-New Ghost Rider (2014) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/49528/all-new_ghost_rider_2014_8",
+      "seriesId": 18621,
+      "seriesName": "All-New Ghost Rider (2014 - 2015)",
+      "onSale": "2014-10-22T00:00:00+0000",
+      "mu": "2015-04-20T00:00:00+0000",
+      "digitalId": 34963,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/54382de767dac",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Damion Scott",
+          "role": "penciler"
+        },
+        {
+          "name": "Felipe Smith",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "All-New Ghost Rider"
+    },
+    {
+      "issueId": 49532,
+      "title": "All-New Ghost Rider (2014) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/49532/all-new_ghost_rider_2014_9",
+      "seriesId": 18621,
+      "seriesName": "All-New Ghost Rider (2014 - 2015)",
+      "onSale": "2014-11-26T00:00:00+0000",
+      "mu": "2015-05-25T00:00:00+0000",
+      "digitalId": 35362,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/546b73a9e4586",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Damion Scott",
+          "role": "penciler"
+        },
+        {
+          "name": "Felipe Smith",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "All-New Ghost Rider"
+    },
+    {
+      "issueId": 49535,
+      "title": "All-New Ghost Rider (2014) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/49535/all-new_ghost_rider_2014_10",
+      "seriesId": 18621,
+      "seriesName": "All-New Ghost Rider (2014 - 2015)",
+      "onSale": "2015-01-14T00:00:00+0000",
+      "mu": "2015-07-13T00:00:00+0000",
+      "digitalId": 36293,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/54aad6816e466",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Damion Scott",
+          "role": "penciler"
+        },
+        {
+          "name": "Felipe Smith",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "All-New Ghost Rider"
+    },
+    {
+      "issueId": 53529,
+      "title": "All-New Ghost Rider (2014) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/53529/all-new_ghost_rider_2014_11",
+      "seriesId": 18621,
+      "seriesName": "All-New Ghost Rider (2014 - 2015)",
+      "onSale": "2015-02-11T00:00:00+0000",
+      "mu": "2015-08-10T00:00:00+0000",
+      "digitalId": 36668,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/54cbeeef9e6d3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Fiona Staples",
+          "role": "penciler"
+        },
+        {
+          "name": "Felipe Smith",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "All-New Ghost Rider"
+    },
+    {
+      "issueId": 54907,
+      "title": "All-New Ghost Rider (2014) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/54907/all-new_ghost_rider_2014_12",
+      "seriesId": 18621,
+      "seriesName": "All-New Ghost Rider (2014 - 2015)",
+      "onSale": "2015-03-25T00:00:00+0000",
+      "mu": "2015-09-28T00:00:00+0000",
+      "digitalId": 37048,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/55032ee5ea9ed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Felipe Smith",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "All-New Ghost Rider"
+    },
+    {
+      "issueId": 74823,
+      "title": "Cosmic Ghost Rider Destroys Marvel History (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/74823/cosmic_ghost_rider_destroys_marvel_history_2019_1",
+      "seriesId": 26922,
+      "seriesName": "Cosmic Ghost Rider Destroys Marvel History (2019)",
+      "onSale": "2019-03-06T00:00:00+0000",
+      "mu": "2019-09-09T00:00:00+0000",
+      "digitalId": 50871,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/5c76f7fe2753c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gerardo Sandoval",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Nava",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gerardo Zaffino",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Giovannetti",
+          "role": "writer"
+        },
+        {
+          "name": "Paul Scheer",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Cosmic Ghost Rider Destroys Marvel History"
+    },
+    {
+      "issueId": 74824,
+      "title": "Cosmic Ghost Rider Destroys Marvel History (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/74824/cosmic_ghost_rider_destroys_marvel_history_2019_2",
+      "seriesId": 26922,
+      "seriesName": "Cosmic Ghost Rider Destroys Marvel History (2019)",
+      "onSale": "2019-04-03T00:00:00+0000",
+      "mu": "2019-10-07T00:00:00+0000",
+      "digitalId": 51079,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/04/5c9bfbe96d29c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gerardo Sandoval",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Nauck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gerardo Zaffino",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Giovannetti",
+          "role": "writer"
+        },
+        {
+          "name": "Paul Scheer",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Cosmic Ghost Rider Destroys Marvel History"
+    },
+    {
+      "issueId": 74825,
+      "title": "Cosmic Ghost Rider Destroys Marvel History (2019) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/74825/cosmic_ghost_rider_destroys_marvel_history_2019_3",
+      "seriesId": 26922,
+      "seriesName": "Cosmic Ghost Rider Destroys Marvel History (2019)",
+      "onSale": "2019-05-01T00:00:00+0000",
+      "mu": "2019-11-04T00:00:00+0000",
+      "digitalId": 51354,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/5cc0cd6d5de83",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nathan Stockman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gerardo Zaffino",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Giovannetti",
+          "role": "writer"
+        },
+        {
+          "name": "Paul Scheer",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Cosmic Ghost Rider Destroys Marvel History"
+    },
+    {
+      "issueId": 74826,
+      "title": "Cosmic Ghost Rider Destroys Marvel History (2019) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/74826/cosmic_ghost_rider_destroys_marvel_history_2019_4",
+      "seriesId": 26922,
+      "seriesName": "Cosmic Ghost Rider Destroys Marvel History (2019)",
+      "onSale": "2019-06-05T00:00:00+0000",
+      "mu": "2019-12-09T00:00:00+0000",
+      "digitalId": 51669,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/50/5ced5dcc6d23e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Todd Nauck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gerardo Zaffino",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Giovannetti",
+          "role": "writer"
+        },
+        {
+          "name": "Paul Scheer",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Cosmic Ghost Rider Destroys Marvel History"
+    },
+    {
+      "issueId": 74827,
+      "title": "Cosmic Ghost Rider Destroys Marvel History (2019) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/74827/cosmic_ghost_rider_destroys_marvel_history_2019_5",
+      "seriesId": 26922,
+      "seriesName": "Cosmic Ghost Rider Destroys Marvel History (2019)",
+      "onSale": "2019-07-03T00:00:00+0000",
+      "mu": "2020-01-06T00:00:00+0000",
+      "digitalId": 51883,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5d126d9b3c16e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nathan Stockman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gerardo Zaffino",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Giovannetti",
+          "role": "writer"
+        },
+        {
+          "name": "Paul Scheer",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Cosmic Ghost Rider Destroys Marvel History"
+    },
+    {
+      "issueId": 74828,
+      "title": "Cosmic Ghost Rider Destroys Marvel History (2019) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/74828/cosmic_ghost_rider_destroys_marvel_history_2019_6",
+      "seriesId": 26922,
+      "seriesName": "Cosmic Ghost Rider Destroys Marvel History (2019)",
+      "onSale": "2019-08-07T00:00:00+0000",
+      "mu": "2020-02-10T00:00:00+0000",
+      "digitalId": 52310,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/5d404f492518d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Todd Nauck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gerardo Zaffino",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Giovannetti",
+          "role": "writer"
+        },
+        {
+          "name": "Paul Scheer",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Cosmic Ghost Rider Destroys Marvel History"
+    },
+    {
+      "issueId": 76985,
+      "title": "Ghost Rider (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/76985/ghost_rider_2019_1",
+      "seriesId": 27621,
+      "seriesName": "Ghost Rider (2019 - 2020)",
+      "onSale": "2019-10-02T00:00:00+0000",
+      "mu": "2020-04-06T00:00:00+0000",
+      "digitalId": 52860,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5d8a2b454f256",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Juan Frigeri",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aaron Kuder",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "King of Hell"
+    },
+    {
+      "issueId": 76986,
+      "title": "Ghost Rider (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/76986/ghost_rider_2019_2",
+      "seriesId": 27621,
+      "seriesName": "Ghost Rider (2019 - 2020)",
+      "onSale": "2019-11-06T00:00:00+0000",
+      "mu": "2020-05-11T00:00:00+0000",
+      "digitalId": 52992,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5db841f97a3fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Lucas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Luciano Vecchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aaron Kuder",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "King of Hell"
+    },
+    {
+      "issueId": 76987,
+      "title": "Ghost Rider (2019) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/76987/ghost_rider_2019_3",
+      "seriesId": 27621,
+      "seriesName": "Ghost Rider (2019 - 2020)",
+      "onSale": "2019-12-11T00:00:00+0000",
+      "mu": "2020-06-15T00:00:00+0000",
+      "digitalId": 53253,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5de549c7204f3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Frigeri",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aaron Kuder",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "King of Hell"
+    },
+    {
+      "issueId": 76988,
+      "title": "Ghost Rider (2019) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/76988/ghost_rider_2019_4",
+      "seriesId": 27621,
+      "seriesName": "Ghost Rider (2019 - 2020)",
+      "onSale": "2020-01-08T00:00:00+0000",
+      "mu": "2020-01-08T00:00:00+0000",
+      "digitalId": 53554,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/40/5e149e6608936",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Aaron Kuder",
+          "role": "penciler"
+        },
+        {
+          "name": "Juan Frigeri",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "King of Hell"
+    }
+  ]
+}

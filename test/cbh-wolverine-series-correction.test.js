@@ -13,7 +13,7 @@ import {
   sourcePositionsForPacket,
 } from '../scripts/lib/cbh-inventory.mjs';
 import { preparePublishedCbhGapDelta } from '../scripts/lib/cbh-gap-delta.mjs';
-import { creatorNameLayer, descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
+import { currentDescriptionLayers, descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
 import {
   beforeWolverineCorrectionIssueIds, readPreSuccessorWolverinePublication, readPublishedWolverineSuccessor,
   readPublishedWolverineV2, wolverineGapResolutions, wolverineIssue1257Resolutions,
@@ -392,7 +392,7 @@ test('issue 1257 changes only its ten approved Wolverine slots from the publishe
   assert.equal(v3Plan.planDigest, '42c36a6548b2dc6be6c0ce095c7566c776c1c1fcd9038a0b579e66e899e0ab39');
   assert.equal(sha256(previousText), v3Plan.payloadSha256);
   assert.equal(sha256(previousChecklist), v3Plan.checklistSha256);
-  assert.equal(sha256(creatorNameLayer.undoPayloadText(prior.files.payload, payloadText)), '30ee0af23c6aecda300b3d8b08a025ec8b4709cd52a29fb67693e8e965f3bf8f');
+  assert.equal(sha256(currentDescriptionLayers.undoPayloadText(prior.files.payload, payloadText)), '30ee0af23c6aecda300b3d8b08a025ec8b4709cd52a29fb67693e8e965f3bf8f');
   assert.equal(sha256(checklistText), '66bf7dea6397320f8c933d2dff73ee6805a1f623c246cb1f21ef07aeaedcd98d');
   const previous = JSON.parse(previousText);
   const current = JSON.parse(payloadText);

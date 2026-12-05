@@ -1,0 +1,1829 @@
+{
+  "id": "carnage-best-of",
+  "name": "The Best of Carnage",
+  "description": "Serial killer Cletus Kasady bonds with an alien symbiote to become Carnage, then terrorizes a small town and hunts everyone who ever wore a symbiote. These comics follow the order of Comic Book Herald's list, not the order they came out.",
+  "source": "https://www.comicbookherald.com/the-best-carnage-comics-of-all-time/",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-05T03:51:03.184Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 55,
+  "collections": 9,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 66388,
+      "title": "The Amazing Spider-Man (2017) #797",
+      "number": "797",
+      "url": "https://www.marvel.com/comics/issue/66388/the_amazing_spider-man_2017_797",
+      "seriesId": 20432,
+      "seriesName": "The Amazing Spider-Man (2017 - 2018)",
+      "onSale": "2018-03-07T00:00:00+0000",
+      "mu": "2018-09-10T00:00:00+0000",
+      "digitalId": 47486,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/5a972a11195d5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Amazing Spider-Man: Red Goblin"
+    },
+    {
+      "issueId": 66663,
+      "title": "The Amazing Spider-Man (2017) #798",
+      "number": "798",
+      "url": "https://www.marvel.com/comics/issue/66663/the_amazing_spider-man_2017_798",
+      "seriesId": 20432,
+      "seriesName": "The Amazing Spider-Man (2017 - 2018)",
+      "onSale": "2018-04-04T00:00:00+0000",
+      "mu": "2018-10-08T00:00:00+0000",
+      "digitalId": 47706,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/70/5abd6487e6598",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Amazing Spider-Man: Red Goblin"
+    },
+    {
+      "issueId": 66825,
+      "title": "The Amazing Spider-Man (2017) #799",
+      "number": "799",
+      "url": "https://www.marvel.com/comics/issue/66825/the_amazing_spider-man_2017_799",
+      "seriesId": 20432,
+      "seriesName": "The Amazing Spider-Man (2017 - 2018)",
+      "onSale": "2018-04-18T00:00:00+0000",
+      "mu": "2018-10-22T00:00:00+0000",
+      "digitalId": 47757,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5ace680a0e628",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Amazing Spider-Man: Red Goblin"
+    },
+    {
+      "issueId": 67304,
+      "title": "The Amazing Spider-Man (2017) #800",
+      "number": "800",
+      "url": "https://www.marvel.com/comics/issue/67304/the_amazing_spider-man_2017_800",
+      "seriesId": 20432,
+      "seriesName": "The Amazing Spider-Man (2017 - 2018)",
+      "onSale": "2018-05-30T00:00:00+0000",
+      "mu": "2018-12-03T00:00:00+0000",
+      "digitalId": 48011,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/50/5b05c16121eda",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 96,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marcos Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Bradshaw",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Humberto Ramos",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Amazing Spider-Man: Red Goblin"
+    },
+    {
+      "issueId": 56601,
+      "title": "Carnage (2015) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/56601/carnage_2015_1",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2015-11-11T00:00:00+0000",
+      "mu": "2016-05-09T00:00:00+0000",
+      "digitalId": 40464,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/563bb7cb4cd3f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage (2015), sixteen issues"
+    },
+    {
+      "issueId": 56603,
+      "title": "Carnage (2015) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/56603/carnage_2015_2",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2015-11-25T00:00:00+0000",
+      "mu": "2016-05-23T00:00:00+0000",
+      "digitalId": 40536,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/564b704cf1587",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage (2015), sixteen issues"
+    },
+    {
+      "issueId": 56604,
+      "title": "Carnage (2015) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/56604/carnage_2015_3",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2015-12-30T00:00:00+0000",
+      "mu": "2016-06-27T00:00:00+0000",
+      "digitalId": 40736,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/b0/5682c16272079",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage (2015), sixteen issues"
+    },
+    {
+      "issueId": 56605,
+      "title": "Carnage (2015) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/56605/carnage_2015_4",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-01-27T00:00:00+0000",
+      "mu": "2016-07-25T00:00:00+0000",
+      "digitalId": 40994,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/569996b081ea7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage (2015), sixteen issues"
+    },
+    {
+      "issueId": 56606,
+      "title": "Carnage (2015) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/56606/carnage_2015_5",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-02-17T00:00:00+0000",
+      "mu": "2016-08-22T00:00:00+0000",
+      "digitalId": 41185,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/56bb6aa3455df",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage (2015), sixteen issues"
+    },
+    {
+      "issueId": 56607,
+      "title": "Carnage (2015) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/56607/carnage_2015_6",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-03-23T00:00:00+0000",
+      "mu": "2016-09-19T00:00:00+0000",
+      "digitalId": 41451,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/56e707c9121cf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alexander Lozano",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage (2015), sixteen issues"
+    },
+    {
+      "issueId": 56608,
+      "title": "Carnage (2015) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/56608/carnage_2015_7",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-04-27T00:00:00+0000",
+      "mu": "2016-10-24T00:00:00+0000",
+      "digitalId": 41944,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/571141f16be94",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage (2015), sixteen issues"
+    },
+    {
+      "issueId": 56609,
+      "title": "Carnage (2015) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/56609/carnage_2015_8",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-05-25T00:00:00+0000",
+      "mu": "2016-11-28T00:00:00+0000",
+      "digitalId": 41593,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/573497f96ab2f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage (2015), sixteen issues"
+    },
+    {
+      "issueId": 56610,
+      "title": "Carnage (2015) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/56610/carnage_2015_9",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-06-22T00:00:00+0000",
+      "mu": "2016-12-26T00:00:00+0000",
+      "digitalId": 41792,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/5755bffa3af7b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage (2015), sixteen issues"
+    },
+    {
+      "issueId": 56611,
+      "title": "Carnage (2015) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/56611/carnage_2015_10",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-07-27T00:00:00+0000",
+      "mu": "2017-01-30T00:00:00+0000",
+      "digitalId": 42110,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/30/57912b1105584",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage (2015), sixteen issues"
+    },
+    {
+      "issueId": 56612,
+      "title": "Carnage (2015) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/56612/carnage_2015_11",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-08-31T00:00:00+0000",
+      "mu": "2017-03-06T00:00:00+0000",
+      "digitalId": 42335,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/57bb65ec36faf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage (2015), sixteen issues"
+    },
+    {
+      "issueId": 56613,
+      "title": "Carnage (2015) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/56613/carnage_2015_12",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-09-21T00:00:00+0000",
+      "mu": "2017-03-27T00:00:00+0000",
+      "digitalId": 42662,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/57d2c2c906bb5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Walsh",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage (2015), sixteen issues"
+    },
+    {
+      "issueId": 61364,
+      "title": "Carnage (2015) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/61364/carnage_2015_13",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-10-19T00:00:00+0000",
+      "mu": "2017-04-24T00:00:00+0000",
+      "digitalId": 42914,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/57fe4b9e2cfce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Walsh",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage (2015), sixteen issues"
+    },
+    {
+      "issueId": 61365,
+      "title": "Carnage (2015) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/61365/carnage_2015_14",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-11-16T00:00:00+0000",
+      "mu": "2017-05-22T00:00:00+0000",
+      "digitalId": 43218,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5820b748c51c1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Walsh",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage (2015), sixteen issues"
+    },
+    {
+      "issueId": 61366,
+      "title": "Carnage (2015) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/61366/carnage_2015_15",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-12-28T00:00:00+0000",
+      "mu": "2017-07-03T00:00:00+0000",
+      "digitalId": 43409,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/584b0daf6ce87",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Walsh",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage (2015), sixteen issues"
+    },
+    {
+      "issueId": 62506,
+      "title": "Carnage (2015) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/62506/carnage_2015_16",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2017-01-25T00:00:00+0000",
+      "mu": "2017-07-31T00:00:00+0000",
+      "digitalId": 43886,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/70/5878fb6f9b2ed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage (2015), sixteen issues"
+    },
+    {
+      "issueId": 40355,
+      "title": "Carnage, U.S.A. (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/40355/carnage_usa_2011_1",
+      "seriesId": 14984,
+      "seriesName": "Carnage, U.S.A. (2011 - 2012)",
+      "onSale": "2011-12-14T00:00:00+0000",
+      "mu": "2013-02-01T00:00:00+0000",
+      "digitalId": 24993,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/51d3262cd6f69",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Clayton Crain",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage, U.S.A."
+    },
+    {
+      "issueId": 40353,
+      "title": "Carnage, U.S.A. (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/40353/carnage_usa_2011_2",
+      "seriesId": 14984,
+      "seriesName": "Carnage, U.S.A. (2011 - 2012)",
+      "onSale": "2012-01-11T00:00:00+0000",
+      "mu": "2013-02-04T00:00:00+0000",
+      "digitalId": 25214,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/30/51d3262389878",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage, U.S.A."
+    },
+    {
+      "issueId": 40356,
+      "title": "Carnage, U.S.A. (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/40356/carnage_usa_2011_3",
+      "seriesId": 14984,
+      "seriesName": "Carnage, U.S.A. (2011 - 2012)",
+      "onSale": "2012-02-08T00:00:00+0000",
+      "mu": "2013-02-05T00:00:00+0000",
+      "digitalId": 25429,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/51d326196ed9b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage, U.S.A."
+    },
+    {
+      "issueId": 40352,
+      "title": "Carnage, U.S.A. (2011) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/40352/carnage_usa_2011_4",
+      "seriesId": 14984,
+      "seriesName": "Carnage, U.S.A. (2011 - 2012)",
+      "onSale": "2012-03-14T00:00:00+0000",
+      "mu": "2013-02-06T00:00:00+0000",
+      "digitalId": 25788,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/80/56bcac0e470c0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage, U.S.A."
+    },
+    {
+      "issueId": 40354,
+      "title": "Carnage, U.S.A. (2011) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/40354/carnage_usa_2011_5",
+      "seriesId": 14984,
+      "seriesName": "Carnage, U.S.A. (2011 - 2012)",
+      "onSale": "2012-04-11T00:00:00+0000",
+      "mu": "2013-02-07T00:00:00+0000",
+      "digitalId": 26074,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5984bb5cba903",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Clayton Crain",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage, U.S.A."
+    },
+    {
+      "issueId": 93311,
+      "title": "Carnage: Black, White & Blood (2021) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/93311/carnage_black_white_blood_2021_1",
+      "seriesId": 31897,
+      "seriesName": "Carnage: Black, White & Blood (2021)",
+      "onSale": "2021-03-24T00:00:00+0000",
+      "mu": "2021-06-28T00:00:00+0000",
+      "digitalId": 56393,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/60464e4f5da08",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "John Mccrea",
+          "role": "penciler"
+        },
+        {
+          "name": "Ken Lashley",
+          "role": "penciler"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage: Black, White & Blood"
+    },
+    {
+      "issueId": 93312,
+      "title": "Carnage: Black, White & Blood (2021) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/93312/carnage_black_white_blood_2021_2",
+      "seriesId": 31897,
+      "seriesName": "Carnage: Black, White & Blood (2021)",
+      "onSale": "2021-04-21T00:00:00+0000",
+      "mu": "2021-07-26T00:00:00+0000",
+      "digitalId": 56492,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/607717f1d97a1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Kyle Hotz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Fernandez",
+          "role": "penciler"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        },
+        {
+          "name": "Ram. V.",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage: Black, White & Blood"
+    },
+    {
+      "issueId": 93313,
+      "title": "Carnage: Black, White & Blood (2021) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/93313/carnage_black_white_blood_2021_3",
+      "seriesId": 31897,
+      "seriesName": "Carnage: Black, White & Blood (2021)",
+      "onSale": "2021-05-05T00:00:00+0000",
+      "mu": "2021-08-09T00:00:00+0000",
+      "digitalId": 56788,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/30/608990df8dfea",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Christopher Mooneyham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Nava",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gerardo Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Smallwood",
+          "role": "penciler"
+        },
+        {
+          "name": "Alyssa Wong",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        },
+        {
+          "name": "Karla Pacheco",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage: Black, White & Blood"
+    },
+    {
+      "issueId": 93314,
+      "title": "Carnage: Black, White & Blood (2021) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/93314/carnage_black_white_blood_2021_4",
+      "seriesId": 31897,
+      "seriesName": "Carnage: Black, White & Blood (2021)",
+      "onSale": "2021-07-14T00:00:00+0000",
+      "mu": "2021-10-18T00:00:00+0000",
+      "digitalId": 57038,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/60e72a765be6b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hepburn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Mooney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Declan Shalvey",
+          "role": "writer"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage: Black, White & Blood"
+    },
+    {
+      "issueId": 576,
+      "title": "Venom Vs. Carnage (2004) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/576/venom_vs_carnage_2004_1",
+      "seriesId": 780,
+      "seriesName": "Venom Vs. Carnage (2004)",
+      "onSale": "2004-07-28T00:00:00+0000",
+      "mu": "2004-07-28T00:00:00+0000",
+      "digitalId": 883,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/51d327d2795eb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Clayton Crain",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom vs. Carnage"
+    },
+    {
+      "issueId": 778,
+      "title": "Venom Vs. Carnage (2004) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/778/venom_vs_carnage_2004_2",
+      "seriesId": 780,
+      "seriesName": "Venom Vs. Carnage (2004)",
+      "onSale": "2004-08-25T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3632,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/51d327cd3cd4d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Clayton Crain",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom vs. Carnage"
+    },
+    {
+      "issueId": 841,
+      "title": "Venom Vs. Carnage (2004) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/841/venom_vs_carnage_2004_3",
+      "seriesId": 780,
+      "seriesName": "Venom Vs. Carnage (2004)",
+      "onSale": "2004-09-22T00:00:00+0000",
+      "mu": "2004-09-22T00:00:00+0000",
+      "digitalId": 3633,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/51d327c29f41e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Clayton Crain",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom vs. Carnage"
+    },
+    {
+      "issueId": 929,
+      "title": "Venom Vs. Carnage (2004) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/929/venom_vs_carnage_2004_4",
+      "seriesId": 780,
+      "seriesName": "Venom Vs. Carnage (2004)",
+      "onSale": "2004-11-03T00:00:00+0000",
+      "mu": "2004-11-03T00:00:00+0000",
+      "digitalId": 3634,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/51d327bd4be7f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Clayton Crain",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Venom vs. Carnage"
+    },
+    {
+      "issueId": 76012,
+      "title": "Absolute Carnage (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/76012/absolute_carnage_2019_1",
+      "seriesId": 27272,
+      "seriesName": "Absolute Carnage (2019)",
+      "onSale": "2019-08-07T00:00:00+0000",
+      "mu": "2020-02-10T00:00:00+0000",
+      "digitalId": 52303,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/5d4050d57ee1a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 72,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Absolute Carnage"
+    },
+    {
+      "issueId": 76014,
+      "title": "Absolute Carnage (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/76014/absolute_carnage_2019_2",
+      "seriesId": 27272,
+      "seriesName": "Absolute Carnage (2019)",
+      "onSale": "2019-08-28T00:00:00+0000",
+      "mu": "2020-03-02T00:00:00+0000",
+      "digitalId": 52304,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5d5d4d0c5091a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Absolute Carnage"
+    },
+    {
+      "issueId": 76015,
+      "title": "Absolute Carnage (2019) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/76015/absolute_carnage_2019_3",
+      "seriesId": 27272,
+      "seriesName": "Absolute Carnage (2019)",
+      "onSale": "2019-09-18T00:00:00+0000",
+      "mu": "2020-03-23T00:00:00+0000",
+      "digitalId": 52561,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/5d7671d1734f1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Absolute Carnage"
+    },
+    {
+      "issueId": 76016,
+      "title": "Absolute Carnage (2019) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/76016/absolute_carnage_2019_4",
+      "seriesId": 27272,
+      "seriesName": "Absolute Carnage (2019)",
+      "onSale": "2019-10-16T00:00:00+0000",
+      "mu": "2020-04-20T00:00:00+0000",
+      "digitalId": 52709,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/03/5d97b14423818",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Absolute Carnage"
+    },
+    {
+      "issueId": 78960,
+      "title": "Absolute Carnage (2019) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/78960/absolute_carnage_2019_5",
+      "seriesId": 27272,
+      "seriesName": "Absolute Carnage (2019)",
+      "onSale": "2019-11-20T00:00:00+0000",
+      "mu": "2020-05-25T00:00:00+0000",
+      "digitalId": 52961,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5dc98b39e30c8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Absolute Carnage"
+    },
+    {
+      "issueId": 38033,
+      "title": "Spider-Man Unlimited (1993) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38033/spider-man_unlimited_1993_1",
+      "seriesId": 13695,
+      "seriesName": "Spider-Man Unlimited (1993)",
+      "onSale": "1993-05-01T00:00:00+0000",
+      "mu": "1993-05-01T00:00:00+0000",
+      "digitalId": 18358,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/80/5b7ed121ea303",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jerry Bingham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Sanders III",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike W. Barr",
+          "role": "writer"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Carnage (14 parts, owner order)"
+    },
+    {
+      "issueId": 11976,
+      "title": "Web of Spider-Man (1985) #101",
+      "number": "101",
+      "url": "https://www.marvel.com/comics/issue/11976/web_of_spider-man_1985_101",
+      "seriesId": 2092,
+      "seriesName": "Web of Spider-Man (1985 - 1995)",
+      "onSale": "1993-06-01T00:00:00+0000",
+      "mu": "1993-06-01T00:00:00+0000",
+      "digitalId": 7546,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/5cc06fef1f7b8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Donald Hudson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Saviuk",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Carnage (14 parts, owner order)"
+    },
+    {
+      "issueId": 6791,
+      "title": "The Amazing Spider-Man (1963) #378",
+      "number": "378",
+      "url": "https://www.marvel.com/comics/issue/6791/the_amazing_spider-man_1963_378",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1993-06-01T00:00:00+0000",
+      "mu": "1993-06-01T00:00:00+0000",
+      "digitalId": 5009,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/03/51d3321265d75",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Randy Emberlin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Carnage (14 parts, owner order)"
+    },
+    {
+      "issueId": 10795,
+      "title": "Spider-Man (1990) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/10795/spider-man_1990_35",
+      "seriesId": 2069,
+      "seriesName": "Spider-Man (1990 - 1998)",
+      "onSale": "1993-06-01T00:00:00+0000",
+      "mu": "1993-06-01T00:00:00+0000",
+      "digitalId": 6948,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/5bc8b01e0069b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Lyle",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Carnage (14 parts, owner order)"
+    },
+    {
+      "issueId": 14656,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #201",
+      "number": "201",
+      "url": "https://www.marvel.com/comics/issue/14656/peter_parker_the_spectacular_spider-man_1976_201",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1993-06-01T00:00:00+0000",
+      "mu": "1993-06-01T00:00:00+0000",
+      "digitalId": 6677,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/4bb68922269f6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "J.M. DeMatteis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Carnage (14 parts, owner order)"
+    },
+    {
+      "issueId": 11977,
+      "title": "Web of Spider-Man (1985) #102",
+      "number": "102",
+      "url": "https://www.marvel.com/comics/issue/11977/web_of_spider-man_1985_102",
+      "seriesId": 2092,
+      "seriesName": "Web of Spider-Man (1985 - 1995)",
+      "onSale": "1993-07-01T00:00:00+0000",
+      "mu": "1993-07-01T00:00:00+0000",
+      "digitalId": 7547,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/5cc08190198d7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Donald Hudson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Saviuk",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Carnage (14 parts, owner order)"
+    },
+    {
+      "issueId": 6792,
+      "title": "The Amazing Spider-Man (1963) #379",
+      "number": "379",
+      "url": "https://www.marvel.com/comics/issue/6792/the_amazing_spider-man_1963_379",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1993-07-01T00:00:00+0000",
+      "mu": "1993-07-01T00:00:00+0000",
+      "digitalId": 5010,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/a0/57fe7fc55993c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Randy Emberlin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Carnage (14 parts, owner order)"
+    },
+    {
+      "issueId": 10796,
+      "title": "Spider-Man (1990) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/10796/spider-man_1990_36",
+      "seriesId": 2069,
+      "seriesName": "Spider-Man (1990 - 1998)",
+      "onSale": "1993-07-01T00:00:00+0000",
+      "mu": "1993-07-01T00:00:00+0000",
+      "digitalId": 6949,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/5bc8b666dd9ad",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Lyle",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Carnage (14 parts, owner order)"
+    },
+    {
+      "issueId": 14657,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #202",
+      "number": "202",
+      "url": "https://www.marvel.com/comics/issue/14657/peter_parker_the_spectacular_spider-man_1976_202",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1993-07-01T00:00:00+0000",
+      "mu": "1993-07-01T00:00:00+0000",
+      "digitalId": 6678,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/4bb68296a6c96",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "J.M. DeMatteis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Carnage (14 parts, owner order)"
+    },
+    {
+      "issueId": 11978,
+      "title": "Web of Spider-Man (1985) #103",
+      "number": "103",
+      "url": "https://www.marvel.com/comics/issue/11978/web_of_spider-man_1985_103",
+      "seriesId": 2092,
+      "seriesName": "Web of Spider-Man (1985 - 1995)",
+      "onSale": "1993-08-01T00:00:00+0000",
+      "mu": "1993-08-01T00:00:00+0000",
+      "digitalId": 7548,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/5cc0af04a5d5e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Donald Hudson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Saviuk",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Carnage (14 parts, owner order)"
+    },
+    {
+      "issueId": 6794,
+      "title": "The Amazing Spider-Man (1963) #380",
+      "number": "380",
+      "url": "https://www.marvel.com/comics/issue/6794/the_amazing_spider-man_1963_380",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1993-08-01T00:00:00+0000",
+      "mu": "1993-08-01T00:00:00+0000",
+      "digitalId": 5011,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/0/04/57fe82a6ae8cf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Randy Emberlin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Carnage (14 parts, owner order)"
+    },
+    {
+      "issueId": 10797,
+      "title": "Spider-Man (1990) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/10797/spider-man_1990_37",
+      "seriesId": 2069,
+      "seriesName": "Spider-Man (1990 - 1998)",
+      "onSale": "1993-08-01T00:00:00+0000",
+      "mu": "1993-08-01T00:00:00+0000",
+      "digitalId": 6950,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/5bc8b717e98f0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Lyle",
+          "role": "penciler"
+        },
+        {
+          "name": "J.M. DeMatteis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Carnage (14 parts, owner order)"
+    },
+    {
+      "issueId": 14658,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #203",
+      "number": "203",
+      "url": "https://www.marvel.com/comics/issue/14658/peter_parker_the_spectacular_spider-man_1976_203",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1993-08-01T00:00:00+0000",
+      "mu": "1993-08-01T00:00:00+0000",
+      "digitalId": 6679,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/4bb6845900213",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "J.M. DeMatteis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Carnage (14 parts, owner order)"
+    },
+    {
+      "issueId": -8000000000013474,
+      "appViewer": "13474",
+      "title": "Spider-Man Unlimited (1993) #2",
+      "number": "2",
+      "url": "https://www.marvelcomicsapp.com/viewer/13474",
+      "seriesId": null,
+      "seriesName": null,
+      "onSale": null,
+      "mu": null,
+      "digitalId": null,
+      "cover": null,
+      "description": null,
+      "pageCount": null,
+      "creators": [],
+      "collectedIn": "Maximum Carnage part 14"
+    },
+    {
+      "issueId": 6773,
+      "title": "The Amazing Spider-Man (1963) #361",
+      "number": "361",
+      "url": "https://www.marvel.com/comics/issue/6773/the_amazing_spider-man_1963_361",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1992-04-01T00:00:00+0000",
+      "mu": "1992-04-01T00:00:00+0000",
+      "digitalId": 29556,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/57d04279039c9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Randy Emberlin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage Classic"
+    },
+    {
+      "issueId": 6774,
+      "title": "The Amazing Spider-Man (1963) #362",
+      "number": "362",
+      "url": "https://www.marvel.com/comics/issue/6774/the_amazing_spider-man_1963_362",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1992-05-01T00:00:00+0000",
+      "mu": "1992-05-01T00:00:00+0000",
+      "digitalId": 29557,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/57d05a26d2526",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Randy Emberlin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage Classic"
+    },
+    {
+      "issueId": 6775,
+      "title": "The Amazing Spider-Man (1963) #363",
+      "number": "363",
+      "url": "https://www.marvel.com/comics/issue/6775/the_amazing_spider-man_1963_363",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1992-06-01T00:00:00+0000",
+      "mu": "1992-06-01T00:00:00+0000",
+      "digitalId": 29560,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/57d0656a71193",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Randy Emberlin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Carnage Classic"
+    }
+  ]
+}

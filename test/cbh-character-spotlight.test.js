@@ -906,7 +906,7 @@ test('Abomination preserves the unresolved Hulk annual and selects the exact 198
   }
 });
 
-test('the character inventory preserves every central disposition, ships 62 character runs, two creators and two era guides, and records five approved reuses', async () => {
+test('the character inventory preserves every central disposition, ships 75 character runs, two creators and two era guides, and records five approved reuses', async () => {
 
   const inventory = await readJson('scripts/data/cbh-character-inventory.json');
   assert.doesNotThrow(() => validateInventoryState(inventory));
@@ -928,7 +928,7 @@ test('the character inventory preserves every central disposition, ships 62 char
   const shipped = inventory.filter((record) => record.deliveryStatus === 'shipped');
   assert.deepEqual(shipped.reduce((counts, record) => ({
     ...counts, [record.guideType]: (counts[record.guideType] ?? 0) + 1,
-  }), {}), { 'character-run': 62, 'creator-run': 2, era: 2, event: 1 });
+  }), {}), { 'character-run': 75, 'creator-run': 2, era: 2, event: 1 });
   assert.deepEqual(shipped.map((record) => record.id), [
     abominationCandidateId,
     'adam-warlock-reading-order',
@@ -996,6 +996,12 @@ test('the character inventory preserves every central disposition, ships 62 char
     'doctor-octopus-otto-octavius-reading-order',
     'thunderbolts-reading-order',
     'silk-cindy-moon-reading-order',
+    'the-best-5-modern-blade-comics', 'the-best-carnage-comics-of-all-time',
+    'the-greatest-daredevil-stories-of-all-time', 'the-best-ghost-rider-comics',
+    'best-5-hawkeye-marvel-comics-graphic-novels', 'all-smash-no-pass-the-best-hulk-comics-of-all-time',
+    'the-best-kang-the-conqueror-comics-of-all-time', 'the-best-loki-comics',
+    'the-best-magneto-stories-of-all-time', 'the-best-moon-knight-comics-of-all-time',
+    'spider-man-history-6-significant-sinister-six-squads', 'the-best-venom-comics', 'best-wolverine-comics',
   ]);
   assert.equal(shipped.find((record) => record.id === 'marvel-zombies-reading-order').guideType, 'era');
   const ready = inventory.find((record) => record.id === 'black-panther-reading-order');
@@ -2335,7 +2341,8 @@ test('the Doctor Strange guide preserves its complete source ledger through publ
   assert.equal(manifest.lists[doctorIndex + 14].id, 'spider-man-best-of');
   assert.equal(manifest.lists[doctorIndex + 15].id, 'thor-best-of');
   assert.equal(manifest.lists[doctorIndex + 16].id, 'deadpool-best-of');
-  assert.equal(manifest.lists[doctorIndex + 17].id, 'scarlet-witch-best-of');
+  assert.equal(manifest.lists[doctorIndex + 17].id, 'blade-best-of');
+  assert.equal(manifest.lists[doctorIndex + 30].id, 'scarlet-witch-best-of');
 });
 
 test('the Loki source ledger preserves every occurrence and boundary decision', async () => {
@@ -4758,9 +4765,9 @@ test('the first character batch stays exact through evidence, catalog, and gener
   assert.equal(new Set(allBatchIds).size, 81);
   assert.equal(catalog.lists.length, currentReadingCensus.visible);
   const characterRuns = catalog.lists.filter((entry) => entry.type === 'character-run');
-  assert.equal(characterRuns.length, 89);
+  assert.equal(characterRuns.length, 102);
   // The retired X-Men pair shared one group; its replacements are two separately addable guides.
-  assert.equal(new Set(characterRuns.map((entry) => entry.group ?? entry.id)).size, 89);
+  assert.equal(new Set(characterRuns.map((entry) => entry.group ?? entry.id)).size, 102);
 
 });
 

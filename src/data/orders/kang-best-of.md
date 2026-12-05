@@ -1,0 +1,75 @@
+# The Best of Kang the Conqueror: Issue-by-Issue Reading Checklist
+
+Generated for this project by scripts/author-cbh-packet.mjs from the reviewed and frozen kang-best-of issue mapping.
+The mapping transcribes only issue-bearing references from Comic Book Herald's exact guide, expands its ranges, and preserves its source order.
+No source commentary or images are copied. Issue identities, titles, and exact links come from Marvel metadata or reviewed official Marvel issue pages after the packet resolution and overlap gates passed.
+See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permission boundary and review method.
+
+## Strange Tales #134
+- [ ] [Strange Tales (1951) #134 <!-- mrt:source-occurrence=1 -->](https://www.marvel.com/comics/issue/11055/strange_tales_1951_134)
+## Avengers #23-24
+- [ ] [Avengers (1963) #23 <!-- mrt:source-occurrence=2 -->](https://www.marvel.com/comics/issue/7097/avengers_1963_23)
+- [ ] [Avengers (1963) #24 <!-- mrt:source-occurrence=3 -->](https://www.marvel.com/comics/issue/7108/avengers_1963_24)
+## Avengers #69-71
+- [ ] [Avengers (1963) #69 <!-- mrt:source-occurrence=4 -->](https://www.marvel.com/comics/issue/7320/avengers_1963_69)
+- [ ] [Avengers (1963) #70 <!-- mrt:source-occurrence=5 -->](https://www.marvel.com/comics/issue/7322/avengers_1963_70)
+- [ ] [Avengers (1963) #71 <!-- mrt:source-occurrence=6 -->](https://www.marvel.com/comics/issue/7323/avengers_1963_71)
+## Celestial Madonna (Avengers)
+- [ ] [Avengers (1963) #123 <!-- mrt:source-occurrence=7 -->](https://www.marvel.com/comics/issue/6979/avengers_1963_123)
+- [ ] [Avengers (1963) #124 <!-- mrt:source-occurrence=8 -->](https://www.marvel.com/comics/issue/6980/avengers_1963_124)
+- [ ] [Avengers (1963) #125 <!-- mrt:source-occurrence=9 -->](https://www.marvel.com/comics/issue/6981/avengers_1963_125)
+- [ ] [Avengers (1963) #129 <!-- mrt:source-occurrence=10 -->](https://www.marvel.com/comics/issue/6985/avengers_1963_129)
+- [ ] [Avengers (1963) #130 <!-- mrt:source-occurrence=11 -->](https://www.marvel.com/comics/issue/6987/avengers_1963_130)
+- [ ] [Avengers (1963) #131 <!-- mrt:source-occurrence=12 -->](https://www.marvel.com/comics/issue/6988/avengers_1963_131)
+- [ ] [Avengers (1963) #132 <!-- mrt:source-occurrence=13 -->](https://www.marvel.com/comics/issue/6989/avengers_1963_132)
+- [ ] [Avengers (1963) #133 <!-- mrt:source-occurrence=14 -->](https://www.marvel.com/comics/issue/6990/avengers_1963_133)
+- [ ] [Avengers (1963) #134 <!-- mrt:source-occurrence=15 -->](https://www.marvel.com/comics/issue/6991/avengers_1963_134)
+- [ ] [Avengers (1963) #135 <!-- mrt:source-occurrence=16 -->](https://www.marvel.com/comics/issue/6992/avengers_1963_135)
+## Celestial Madonna (Giant-Size Avengers)
+- [ ] [Giant-Size Avengers (1974) #2 <!-- mrt:source-occurrence=17 -->](https://www.marvel.com/comics/issue/20021/giant-size_avengers_1974_2)
+- [ ] [Giant-Size Avengers (1974) #3 <!-- mrt:source-occurrence=18 -->](https://www.marvel.com/comics/issue/20022/giant-size_avengers_1974_3)
+- [ ] [Giant-Size Avengers (1974) #4 <!-- mrt:source-occurrence=19 -->](https://www.marvel.com/comics/issue/20023/giant-size_avengers_1974_4)
+## Avengers #143
+- [ ] [Avengers (1963) #143 <!-- mrt:source-occurrence=20 -->](https://www.marvel.com/comics/issue/7001/avengers_1963_143)
+## Avengers #267-269
+- [ ] [Avengers (1963) #267 <!-- mrt:source-occurrence=21 -->](https://www.marvel.com/comics/issue/7138/avengers_1963_267)
+- [ ] [Avengers (1963) #268 <!-- mrt:source-occurrence=22 -->](https://www.marvel.com/comics/issue/7139/avengers_1963_268)
+- [ ] [Avengers (1963) #269 <!-- mrt:source-occurrence=23 -->](https://www.marvel.com/comics/issue/7140/avengers_1963_269)
+## Avengers Forever
+- [ ] [Avengers Forever (1998) #1 <!-- mrt:source-occurrence=24 -->](https://www.marvel.com/comics/issue/6946/avengers_forever_1998_1)
+- [ ] [Avengers Forever (1998) #2 <!-- mrt:source-occurrence=25 -->](https://www.marvel.com/comics/issue/12405/avengers_forever_1998_2)
+- [ ] [Avengers Forever (1998) #3 <!-- mrt:source-occurrence=26 -->](https://www.marvel.com/comics/issue/12406/avengers_forever_1998_3)
+- [ ] [Avengers Forever (1998) #4 <!-- mrt:source-occurrence=27 -->](https://www.marvel.com/comics/issue/12407/avengers_forever_1998_4)
+- [ ] [Avengers Forever (1998) #5 <!-- mrt:source-occurrence=28 -->](https://www.marvel.com/comics/issue/12408/avengers_forever_1998_5)
+- [ ] [Avengers Forever (1998) #6 <!-- mrt:source-occurrence=29 -->](https://www.marvel.com/comics/issue/12409/avengers_forever_1998_6)
+- [ ] [Avengers Forever (1998) #7 <!-- mrt:source-occurrence=30 -->](https://www.marvel.com/comics/issue/12410/avengers_forever_1998_7)
+- [ ] [Avengers Forever (1998) #8 <!-- mrt:source-occurrence=31 -->](https://www.marvel.com/comics/issue/12411/avengers_forever_1998_8)
+- [ ] [Avengers Forever (1998) #9 <!-- mrt:source-occurrence=32 -->](https://www.marvel.com/comics/issue/12412/avengers_forever_1998_9)
+- [ ] [Avengers Forever (1998) #10 <!-- mrt:source-occurrence=33 -->](https://www.marvel.com/comics/issue/12402/avengers_forever_1998_10)
+- [ ] [Avengers Forever (1998) #11 <!-- mrt:source-occurrence=34 -->](https://www.marvel.com/comics/issue/12403/avengers_forever_1998_11)
+- [ ] [Avengers Forever (1998) #12 <!-- mrt:source-occurrence=35 -->](https://www.marvel.com/comics/issue/12404/avengers_forever_1998_12)
+## The Kang Dynasty (Avengers)
+- [ ] [Avengers (1998) #41 <!-- mrt:source-occurrence=36 -->](https://www.marvel.com/comics/issue/17525/avengers_1998_41)
+- [ ] [Avengers (1998) #42 <!-- mrt:source-occurrence=37 -->](https://www.marvel.com/comics/issue/17526/avengers_1998_42)
+- [ ] [Avengers (1998) #43 <!-- mrt:source-occurrence=38 -->](https://www.marvel.com/comics/issue/17527/avengers_1998_43)
+- [ ] [Avengers (1998) #44 <!-- mrt:source-occurrence=39 -->](https://www.marvel.com/comics/issue/17528/avengers_1998_44)
+- [ ] [Avengers (1998) #45 <!-- mrt:source-occurrence=40 -->](https://www.marvel.com/comics/issue/17529/avengers_1998_45)
+- [ ] [Avengers (1998) #46 <!-- mrt:source-occurrence=41 -->](https://www.marvel.com/comics/issue/17530/avengers_1998_46)
+- [ ] [Avengers (1998) #47 <!-- mrt:source-occurrence=42 -->](https://www.marvel.com/comics/issue/17531/avengers_1998_47)
+- [ ] [Avengers (1998) #48 <!-- mrt:source-occurrence=43 -->](https://www.marvel.com/comics/issue/17532/avengers_1998_48)
+- [ ] [Avengers (1998) #49 <!-- mrt:source-occurrence=44 -->](https://www.marvel.com/comics/issue/17533/avengers_1998_49)
+- [ ] [Avengers (1998) #50 <!-- mrt:source-occurrence=45 -->](https://www.marvel.com/comics/issue/17535/avengers_1998_50)
+- [ ] [Avengers (1998) #51 <!-- mrt:source-occurrence=46 -->](https://www.marvel.com/comics/issue/17536/avengers_1998_51)
+- [ ] [Avengers (1998) #52 <!-- mrt:source-occurrence=47 -->](https://www.marvel.com/comics/issue/17537/avengers_1998_52)
+- [ ] [Avengers (1998) #53 <!-- mrt:source-occurrence=48 -->](https://www.marvel.com/comics/issue/17538/avengers_1998_53)
+- [ ] [Avengers (1998) #54 <!-- mrt:source-occurrence=49 -->](https://www.marvel.com/comics/issue/17539/avengers_1998_54)
+- [ ] [Avengers (1998) #55 <!-- mrt:source-occurrence=50 -->](https://www.marvel.com/comics/issue/17540/avengers_1998_55)
+## The Kang Dynasty (Annual)
+- [ ] [Avengers Annual (2001) #1 <!-- mrt:source-occurrence=51 -->](https://www.marvel.com/comics/issue/20628/avengers_annual_2001_1)
+## Young Avengers #1-6
+- [ ] [Young Avengers (2005) #1 <!-- mrt:source-occurrence=52 -->](https://www.marvel.com/comics/issue/1629/young_avengers_2005_1)
+- [ ] [Young Avengers (2005) #2 <!-- mrt:source-occurrence=53 -->](https://www.marvel.com/comics/issue/1721/young_avengers_2005_2)
+- [ ] [Young Avengers (2005) #3 <!-- mrt:source-occurrence=54 -->](https://www.marvel.com/comics/issue/1830/young_avengers_2005_3)
+- [ ] [Young Avengers (2005) #4 <!-- mrt:source-occurrence=55 -->](https://www.marvel.com/comics/issue/1941/young_avengers_2005_4)
+- [ ] [Young Avengers (2005) #5 <!-- mrt:source-occurrence=56 -->](https://www.marvel.com/comics/issue/2049/young_avengers_2005_5)
+- [ ] [Young Avengers (2005) #6 <!-- mrt:source-occurrence=57 -->](https://www.marvel.com/comics/issue/2162/young_avengers_2005_6)

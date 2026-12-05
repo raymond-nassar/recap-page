@@ -25454,6 +25454,7 @@ SCENARIOS.push((await import('./browser-dialog-announcements.mjs')).dialogAnnoun
 SCENARIOS.push((await import('./browser-preview-scroll-452.mjs')).previewScroll452);
 SCENARIOS.push((await import('./browser-source-credits.mjs')).sourceCredits);
 SCENARIOS.push((await import('./browser-critic-picks.mjs')).criticPicks);
+SCENARIOS.push((await import('./browser-critic-picks.mjs')).essentialSpotlights);
 SCENARIOS.push((await import('./browser-collected-editions.mjs')).collectedEditions);
 const libraryLinksModule = await import('./browser-library-links.mjs');
 SCENARIOS.push(libraryLinksModule.libraryLinks);
