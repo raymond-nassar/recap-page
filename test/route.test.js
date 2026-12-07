@@ -858,14 +858,16 @@ test('a list id naming a prototype member cannot be adopted from an address', ()
   // simplification removed one redundant lookup from renderAll and left the shared formatter's
   // lookup in place, reducing this count from seven without changing which ids can reach storage.
   // Progress and Reading now receive the stored id and state from the controller, so their
-  // equivalent lookups are counted in the extracted views rather than in main.js alone.
+  // equivalent lookups are counted in the extracted views rather than in main.js alone. A fresh
+  // launch now opens Home without asking whether the stored list exists, which removed the boot
+  // fallback's lookup and reduced this count from six.
   const bare = [...main.matchAll(/store\.state\.lists\[activeListId\(\)\]/g)];
   const addBare = [...add.matchAll(/getState\(\)\.lists\[getActiveListId\(\)\]/g)];
   const progressBare = [...progress.matchAll(/state\.lists\[activeId\]/g)];
   const readingBare = [...reading.matchAll(/getState\(\)\.lists\[activeListId\(\)\]/g)];
   assert.equal(
     bare.length + addBare.length + progressBare.length + readingBare.length,
-    6,
+    5,
     'a bare list lookup was added or removed without deciding about BL-068',
   );
 });
