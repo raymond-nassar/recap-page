@@ -17251,14 +17251,11 @@ const SCENARIOS = [
   },
   {
     id: 'issue-action-names',
-    title: 'issue action names contain their labels and track every availability override',
+    title: 'issue action names contain their labels and rows show no retired Marvel Unlimited record',
     async run(page, t) {
       const actions = [
         ['up', 'Move up'],
         ['down', 'Move down'],
-        ['override-available', 'Record as available in Unlimited'],
-        ['override-unavailable', 'Record as unavailable in Unlimited'],
-        ['override-clear', 'Clear your Unlimited record'],
         ['remove', 'Remove from list'],
       ];
       const metadata = [
@@ -17266,7 +17263,6 @@ const SCENARIOS = [
         { mu: '2999-01-01', badge: 'scheduled' },
         { mu: '2000-01-01', badge: 'expected' },
       ];
-      const choices = ['override-available', 'override-unavailable', 'override-clear'];
       const normalize = (text) => text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
       // The observed round trip changed only these write stamps, not any saved user content.
       const userState = ({ writeToken: _token, exportedAt: _stamp, ...content }) => content;
@@ -17292,16 +17288,21 @@ const SCENARIOS = [
             && [...document.querySelectorAll('#rows .row .cb')].map((button) => Number(button.dataset.key)).join(',') === ids.join(','),
           { timeout: 15000 }, saved.lists.fixture.itemIds);
           const before = userState(await readState(page));
-          for (let step = 0; step <= choices.length; step += 1) {
-            const scope = `${width}px ${badge} step ${step}`;
+          {
+            const scope = `${width}px ${badge}`;
             const row = '#rows .row:first-of-type';
-            const expectedBadge = step === 1 ? 'override-available' : step === 2 ? 'override-unavailable' : badge;
-            await page.waitForSelector(`${row} .badge-${expectedBadge}`, { timeout: 15000 });
             await revealReadingControl(page, `${row} [data-act="up"]`);
+            const retired = await page.$eval('#rows', (node) => ({
+              records: node.querySelectorAll('.availability-record, .availability-choice, [data-act^="override"]').length,
+              text: /Unlimited/.test(`${node.textContent} ${[...node.querySelectorAll('[aria-label], [data-tooltip]')]
+                .map((entry) => `${entry.getAttribute('aria-label') ?? ''} ${entry.dataset.tooltip ?? ''}`).join(' ')}`),
+            }));
+            t.check(`${scope}: rows show no Marvel Unlimited record, choice or wording`,
+              retired.records === 0 && !retired.text, JSON.stringify(retired));
             t.check(`${scope}: the first-row disclosure is open`,
               await page.$eval(`${row} [data-act="more"]`, (button) => button.getAttribute('aria-expanded') === 'true'));
             await page.$eval(row, (element) => element.scrollIntoView({ block: 'start' }));
-            for (const [act, phrase] of step === 0 ? actions : actions.filter(([act]) => act.startsWith('override-'))) {
+            for (const [act, phrase] of actions) {
               const button = await page.$(`${row} [data-act="${act}"]`);
               await button.focus();
               await page.waitForFunction((text) => {
@@ -17335,10 +17336,9 @@ const SCENARIOS = [
                 && rendered.hasTooltip && rendered.tooltip.includes(phrase) && rendered.tooltipContent.includes(phrase),
                 JSON.stringify(rendered));
             }
-            if (step < choices.length) await click(page, `${row} [data-act="${choices[step]}"]`);
           }
           const after = userState(await readState(page));
-          t.check(`${width}px ${badge}: clearing explicit overrides restores metadata without changing list or progress`,
+          t.check(`${width}px ${badge}: reading the commands keeps the saved override, list and progress`,
             JSON.stringify(after) === JSON.stringify(before), JSON.stringify({ before, after }));
           await revealReadingControl(page, `#rows [data-key="${second.issueId}"][data-act="up"]`);
           const other = await page.$(`#rows [data-key="${second.issueId}"][data-act="up"]`);
@@ -17416,23 +17416,19 @@ SCENARIOS.push({
     const filters = await page.$$eval('input[name="filter"]', (inputs) => inputs.map((input) => input.parentElement.textContent.trim()));
     t.check('the reading filters are All, Unread, Deferred and Read only (owner, 19 Nov 2026)',
       filters.join('|') === 'All|Unread|Deferred|Read', filters.join('|'));
-    for (const [act, badge, text] of [
-      ['override-unavailable', 'override-unavailable', 'You marked it unavailable in Unlimited'],
-      ['override-available', 'override-available', 'You marked it available in Unlimited'],
-      ['override-clear', 'expected', `Unlimited date: ${first.mu.slice(0, 10)} (passed)`],
-    ]) {
-      await click(page, row(first.issueId, act));
-      const visible = await page.$eval(`#rows .row .badge-${badge}`, (node) => node.textContent);
-      const hero = await page.$eval('#hero-facts', (node) => node.textContent);
-      // #1061: the record moved off the reading card into Comic details, which the next check reads.
-      t.check(`${act} is explicit in the row and the reading card leaves the record to Comic details`,
-        visible === text && !hero.includes('Unlimited'), `${visible} / ${hero}`);
-    }
+    // The owner retired every Marvel Unlimited reference on 2026-12-07, so a saved date shows nowhere.
+    const retired = await page.evaluate(() => ({
+      records: document.querySelectorAll('#rows .availability-record, #rows [data-act^="override"]').length,
+      rows: document.querySelector('#rows').textContent.includes('Unlimited'),
+      hero: document.querySelector('#hero-facts').textContent.includes('Unlimited'),
+    }));
+    t.check('rows and the reading card show no Marvel Unlimited record for a saved date',
+      retired.records === 0 && !retired.rows && !retired.hero, JSON.stringify(retired));
 
     await click(page, '#btn-hero-inspect');
     await page.waitForSelector('#view-issue:not([hidden]) #issue-focus-card:not([hidden])');
-    t.check('availability is visible normal metadata with no troubleshooting disclosure',
-      await page.$eval('#issue-focus-facts', (node, date) => node.textContent.includes(`Unlimited date: ${date} (passed)`), first.mu.slice(0, 10))
+    t.check('Comic details show no Marvel Unlimited record and no troubleshooting disclosure',
+      await page.$eval('#issue-focus-facts', (node) => !node.textContent.includes('Unlimited'))
       && !await page.$eval('#reader-link-help', (node) => node.open));
     t.check('metadata hydration does not claim the story summary has already been fetched',
       await page.$eval('#issue-focus-desc', (node) => node.textContent === 'Story summary has not been loaded.'));
@@ -17520,9 +17516,9 @@ SCENARIOS.push({
     await page.waitForFunction(() => !document.querySelector('#btn-complete-list').hidden);
     await openFullOrder(page);
     await click(page, row(second.issueId, 'more'));
-    t.check('explicit availability choices remain visible and fit at phone width',
-      await page.$$eval(`#rows .row [data-key="${second.issueId}"].availability-choice`, (buttons) => (
-        buttons.length === 3 && buttons.every((button) => {
+    t.check('the row commands remain visible and fit at phone width',
+      await page.$eval(`#rows .row-actions [data-key="${second.issueId}"][data-act]`, (buttons) => (
+        buttons.length > 0 && buttons.every((button) => {
           const bounds = button.getBoundingClientRect();
           return button.checkVisibility() && bounds.left >= 0 && bounds.right <= innerWidth;
         })
@@ -18078,8 +18074,7 @@ SCENARIOS.push({
         const panel = `${row} .ract`;
         const hasOptions = await page.$(`${panel} [data-act="reading-options"]`) !== null;
         const actions = [
-          'open', ...(hasOptions ? ['reading-options'] : []), 'info', 'up', 'down',
-          'override-available', 'override-unavailable', 'override-clear', 'defer', 'remove',
+          'open', ...(hasOptions ? ['reading-options'] : []), 'info', 'up', 'down', 'defer', 'remove',
         ];
         await page.$eval(panel, (el) => el.scrollIntoView({ block: 'center' }));
         const panelBounds = await page.$eval(panel, (el) => {
@@ -18166,7 +18161,7 @@ SCENARIOS.push({
       row.querySelector('.rt').textContent = 'AnUnbrokenIssueTitle'.repeat(8);
       row.querySelector('.rnote').textContent = 'AnUnbrokenIssueNote'.repeat(12);
       row.querySelector('.rm > span').textContent = 'AnUnbrokenSeriesName'.repeat(8);
-      const extra = row.querySelector('.badge').cloneNode(true);
+      const extra = row.querySelector('.badge')?.cloneNode(true) ?? Object.assign(document.createElement('span'), { className: 'badge' });
       extra.textContent = 'details pending';
       row.querySelector('.rm').append(extra);
     });
@@ -18179,12 +18174,12 @@ SCENARIOS.push({
   },
 });
 
-// UX-13 (#830): a row's commands come in named groups set apart by a rule: Open, Order, Availability,
-// then Defer, then Remove from list last and alone in the danger colour. The availability choice in
-// force reports itself pressed, and pressing it again clears it.
+// UX-13 (#830): a row's commands come in named groups set apart by a rule: Open, Order, then Defer,
+// then Remove from list last and alone in the danger colour. The Marvel Unlimited record group was
+// retired on 2026-12-07 at the owner's direction.
 SCENARIOS.push({
   id: 'row-action-groups',
-  title: 'a row\'s commands come in named groups, the override in force reads as pressed, and Remove stands apart and last',
+  title: 'a row\'s commands come in named groups and Remove stands apart and last',
   async run(page, t) {
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
@@ -18211,9 +18206,9 @@ SCENARIOS.push({
       };
     }));
     const groups = (await layout()).filter((group) => group.shown);
-    t.check('the panel holds Open, Order, Availability, Defer and Remove in that order, each group after the first ruled apart',
+    t.check('the panel holds Open, Order, Defer and Remove in that order, each group after the first ruled apart',
       JSON.stringify(groups.map((group) => group.acts.filter((act) => act !== 'open' && act !== 'info')))
-        === JSON.stringify([[], ['up', 'down'], ['override-available', 'override-unavailable', 'override-clear'], ['defer'], ['remove']])
+        === JSON.stringify([[], ['up', 'down'], ['defer'], ['remove']])
       && groups[0].acts.length > 0 && groups[0].acts.every((act) => act === 'open' || act === 'info')
       && groups[0].rule === 0 && groups.slice(1).every((group) => group.rule >= 1),
       JSON.stringify(groups));
@@ -18224,69 +18219,8 @@ SCENARIOS.push({
       for (const child of node?.children ?? []) visit(child);
     };
     visit(ax);
-    t.check('assistive technology meets the groups by name', JSON.stringify(named) === JSON.stringify(['Open', 'Order', 'Marvel Unlimited record']),
+    t.check('assistive technology meets the groups by name', JSON.stringify(named) === JSON.stringify(['Open', 'Order']),
       JSON.stringify(named));
-
-    const pressed = async () => {
-      const states = [];
-      for (const act of ['override-available', 'override-unavailable', 'override-clear']) {
-        const node = await page.accessibility.snapshot({ root: await page.$(command(act)), interestingOnly: false });
-        states.push(node?.pressed ?? null);
-      }
-      return states;
-    };
-    const saved = async () => (await readState(page)).overrides[first.issueId] ?? null;
-    const focusedAct = () => page.evaluate(() => document.activeElement?.dataset?.act ?? null);
-    const rowBadge = (state) => page.waitForFunction((issueId, name) => {
-      const row = document.querySelector(`#rows [data-key="${issueId}"][data-act="more"]`)?.closest('.row');
-      return name ? !!row?.querySelector(`.badge-${name}`) : !row?.querySelector('[class*="badge-override-"]');
-    }, { timeout: 15000 }, first.issueId, state);
-    t.check('with no override in force, neither choice is pressed and Clear reports no state',
-      JSON.stringify(await pressed()) === JSON.stringify([false, false, null]), JSON.stringify(await pressed()));
-
-    await page.focus(command('override-unavailable'));
-    await page.keyboard.press('Enter');
-    await rowBadge('override-unavailable');
-    const marked = await page.$eval(command('override-unavailable'), (node) => {
-      const icon = node.querySelector('.mini-icon');
-      const probe = document.createElement('span');
-      probe.style.setProperty('color', 'var(--accent-text)');
-      node.closest('.ract').append(probe);
-      const accent = getComputedStyle(probe).color;
-      probe.remove();
-      return { icon: icon.textContent, iconShown: icon.checkVisibility(), weight: Number(getComputedStyle(node).fontWeight),
-        edge: getComputedStyle(node).borderTopColor === accent };
-    });
-    t.check('Enter on Mark as unavailable saves it, reports it pressed, and keeps focus on it through the row\'s rebuild',
-      await saved() === 'unavailable' && JSON.stringify(await pressed()) === JSON.stringify([false, true, null])
-      && await focusedAct() === 'override-unavailable', JSON.stringify({ saved: await saved(), pressed: await pressed() }));
-    t.check('the choice in force shows a check mark, a heavier label and the brand edge, so it is not colour alone',
-      marked.icon === '✓' && marked.iconShown && marked.weight >= 600 && marked.edge, JSON.stringify(marked));
-
-    await page.keyboard.press('Enter');
-    await rowBadge(null);
-    const said = await page.waitForFunction(() => document.querySelector('#announcer')?.textContent
-      .includes(': availability override cleared.'), { timeout: 5000 }).then(() => true, () => false);
-    t.check('pressing the choice in force again clears the override, says so, and leaves focus where it was',
-      await saved() === null && JSON.stringify(await pressed()) === JSON.stringify([false, false, null])
-      && await focusedAct() === 'override-unavailable' && said,
-      JSON.stringify({ saved: await saved(), pressed: await pressed(), said }));
-
-    const tap = async (act) => {
-      const box = await page.$eval(command(act), (node) => {
-        const rect = node.getBoundingClientRect();
-        return { x: rect.left + rect.width / 2, y: rect.top + rect.height / 2 };
-      });
-      await page.mouse.click(box.x, box.y);
-    };
-    await tap('override-available');
-    await rowBadge('override-available');
-    const available = await pressed();
-    await tap('override-clear');
-    await rowBadge(null);
-    t.check('a pointer press on Mark as available shows it pressed, and Clear removes the override without a state of its own',
-      JSON.stringify(available) === JSON.stringify([true, false, null]) && await saved() === null
-      && JSON.stringify(await pressed()) === JSON.stringify([false, false, null]), JSON.stringify({ available }));
 
     await page.mouse.move(0, 0);
     const danger = [];
@@ -18306,7 +18240,7 @@ SCENARIOS.push({
     t.check('Remove from list is the last command and reads as danger at rest in both themes',
       danger.every((entry) => entry.color === entry.expected && entry.last), JSON.stringify(danger));
 
-    await page.focus(command('override-available'));
+    await page.focus(command('defer'));
     // The first Escape takes down a showing hint and keeps focus in the menu (#449); the next closes it.
     if (await page.evaluate(() => !document.querySelector('#action-tip')?.hidden)) await page.keyboard.press('Escape');
     await page.keyboard.press('Escape');
@@ -18317,15 +18251,13 @@ SCENARIOS.push({
     await page.$eval(toggle, (node) => { node.scrollIntoView({ block: 'center' }); node.click(); });
     await page.waitForFunction((selector) => document.querySelector(selector)?.checkVisibility(), {}, panel);
     const narrow = await page.$eval(panel, (node) => {
-      const choices = [...node.querySelectorAll('.availability-choice')].map((choice) => choice.getBoundingClientRect());
       const controls = [...node.querySelectorAll('[data-act]')].filter((control) => control.checkVisibility())
         .map((control) => control.getBoundingClientRect());
-      return { lefts: [...new Set(choices.map((rect) => Math.round(rect.left)))].length,
-        inside: controls.every((rect) => rect.left >= 0 && rect.right <= document.documentElement.clientWidth + 0.5),
+      return { inside: controls.every((rect) => rect.left >= 0 && rect.right <= document.documentElement.clientWidth + 0.5),
         targets: controls.every((rect) => rect.height >= 43.5) };
     });
-    t.check('at 390 pixels each group stacks in one column, inside the screen, with 44px targets',
-      narrow.lefts === 1 && narrow.inside && narrow.targets, JSON.stringify(narrow));
+    t.check('at 390 pixels every command stays inside the screen with 44px targets',
+      narrow.inside && narrow.targets, JSON.stringify(narrow));
     t.check('the groups raise no page errors', errors.length === 0, errors.join('; '));
   },
 });
@@ -24816,7 +24748,6 @@ SCENARIOS.push(
 
       await switchRemovalList(page, 'other');
       await click(page, `#rows [data-key="${removedId}"][data-act="read"]`);
-      await click(page, `#rows [data-key="${removedId}"][data-act="override-unavailable"]`);
       await editRemovalText(page, `#rows [data-key="${removedId}"][data-act="note"]`, '#ask-area', 'Later shared issue note');
       await switchRemovalList(page, 'fixture');
       await editRemovalText(page, '#btn-rename-list', '#ask-input', 'Renamed after removal');
@@ -24825,7 +24756,7 @@ SCENARIOS.push(
       const edited = await readState(page);
       t.check('navigation, local shared changes, rename, list note and filter retain the offer',
         (await removalNotice(page)).buttons[0] === 'Undo remove'
-        && edited.notes[removedId] === 'Later shared issue note' && edited.overrides[removedId] === 'unavailable'
+        && edited.notes[removedId] === 'Later shared issue note'
         && !!edited.read[removedId] && edited.lists.fixture.note === 'Later list note');
       await clickNoticeButton(page, 'Undo remove');
       const restored = await readState(page);
@@ -25267,7 +25198,7 @@ SCENARIOS.push({
     // The first Escape must not invoke the row menu's focus rescue; the second still must.
     await page.setViewport({ width: 320, height: 900 });
     await click(page, '#rows .row:first-child [data-act="more"]');
-    const rowAction = '#rows .row:first-child [data-act="override-available"]';
+    const rowAction = '#rows .row:first-child [data-act="down"]';
     await page.focus(rowAction);
     await page.keyboard.press('Escape');
     t.check('first Escape keeps focus in the open narrow row menu',

@@ -1,5 +1,4 @@
 import { readFile } from 'node:fs/promises';
-import { RECORD_HEADING, RECORD_NOTE } from '../src/js/lib/availability.js';
 import { HOME_UPDATES_SEEN_KEY } from '../src/js/lib/homeUpdatesSeen.js';
 
 const APPROVED_NOTICE = 'Read opens a comic directly in the Marvel Comics app. If there\u2019s no direct link, use Find on Marvel Comics to open the website.';
@@ -472,33 +471,6 @@ async function listReadingOptions(page, t, { listId, unlinkedId }) {
   await page.setViewport({ width: 1280, height: 900 });
 }
 
-// The note sits inside the record's term so it is read with its label, and there it took on the
-// label's capitals (#978). Edge put those capitals in the accessibility tree as well, so the
-// rendered text and the term's accessible name are both read here, not only the computed style.
-async function recordNote(page, t, facts) {
-  const seen = await page.$eval(facts, (node) => {
-    const term = node.querySelector('dt');
-    const note = term.querySelector('.rail-hint');
-    const label = getComputedStyle(term), sentence = getComputedStyle(note);
-    return {
-      label: [term.firstChild.textContent, label.textTransform],
-      note: [note.innerText, sentence.textTransform, sentence.letterSpacing, sentence.fontWeight],
-    };
-  });
-  t.check(`${facts} keeps the record label in capitals and sets its note as a sentence`,
-    JSON.stringify(seen) === JSON.stringify({
-      label: [RECORD_HEADING, 'uppercase'], note: [RECORD_NOTE, 'none', 'normal', '400'],
-    }), JSON.stringify(seen));
-  const ax = await page.createCDPSession();
-  const { nodes } = await ax.send('Accessibility.getFullAXTree');
-  await ax.detach();
-  const terms = nodes.filter((node) => !node.ignored && node.role?.value === 'term'
-    && node.name?.value?.toLowerCase().startsWith(RECORD_HEADING.toLowerCase()));
-  t.check(`${facts} names the record's term with its label and then the note as a sentence`,
-    terms.length === 1 && terms[0].name.value === `${RECORD_HEADING.toUpperCase()} ${RECORD_NOTE}`,
-    JSON.stringify(terms.map((node) => node.name.value)));
-}
-
 export async function linkedReadingOptions(page, t, { listId, sourceIssueId }) {
   // Once the MU-number route was approved, every comic of the Android reading list gained an app
   // link, so the unlinked row is a negative stand-in, which can never carry one.
@@ -774,17 +746,12 @@ export async function retiredReaderHelp(page, t, { seedFixtureState, click, open
     return rect.width > 0 && rect.left >= 0 && rect.right <= innerWidth && document.documentElement.scrollWidth <= innerWidth;
   }));
   await page.setViewport({ width: 1280, height: 900 });
-  await recordNote(page, t, '#issue-focus-facts');
+  t.check('Comic details show no Marvel Unlimited record', await page.$eval('#issue-focus-facts',
+    (node) => !node.textContent.includes('Unlimited')));
   await route(page, '#/read/fixture', '#view-read:not([hidden])');
-  t.check('#1061 the reading card leaves the record to Comic details', await page.$eval('#hero-facts',
-    (node, heading) => !node.textContent.includes(heading), RECORD_HEADING));
-  const historical = [
-    'No recorded Unlimited date',
-    'Unlimited date: 2027-01-01 (future)',
-    'Unlimited date: 2026-01-01 (passed)',
-    'You marked it available in Unlimited',
-    'You marked it unavailable in Unlimited',
-  ];
+  t.check('the reading card shows no Marvel Unlimited record', await page.$eval('#hero-facts',
+    (node) => !node.textContent.includes('Unlimited')));
+  // The owner retired the record on 2026-12-07; all five saved states must now show nothing.
   await page.evaluate((ids) => {
     const state = JSON.parse(localStorage.getItem('mrt.state.v2'));
     while (ids.length < 5) {
@@ -803,26 +770,12 @@ export async function retiredReaderHelp(page, t, { seedFixtureState, click, open
   await page.reload({ waitUntil: 'load' });
   await route(page, '#/read/fixture', '#view-read:not([hidden])');
   await openFullOrder(page);
-  const labels = await page.$$eval('#rows .availability-record', (nodes) => nodes.slice(0, 5).map((node) => node.textContent));
-  t.check('all five full historical states use the exact approved distinct labels',
-    JSON.stringify(labels) === JSON.stringify(historical), JSON.stringify(labels));
-  const ax = await page.createCDPSession();
-  const tree = await ax.send('Accessibility.getFullAXTree');
-  for (const label of historical) {
-    t.check(`browser accessibility tree distinguishes ${label}`,
-      tree.nodes.some((node) => !node.ignored && node.name?.value === label));
-  }
-  await ax.detach();
-  for (const width of [640, 390]) {
-    await page.setViewport({ width, height: 900 });
-    t.check(`historical labels wrap without page overflow at ${width}px`, await page.evaluate(() => (
-      document.documentElement.scrollWidth <= innerWidth
-      && [...document.querySelectorAll('#rows .availability-record')].slice(0, 5).every((node) => {
-        const rect = node.getBoundingClientRect();
-        return rect.left >= 0 && rect.right <= innerWidth && node.scrollWidth <= node.clientWidth;
-      })
-    )));
-  }
+  const retired = await page.$eval('#rows', (node) => ({
+    records: node.querySelectorAll('.availability-record').length,
+    text: node.textContent.includes('Unlimited'),
+  }));
+  t.check('rows show no Marvel Unlimited record for any of the five saved states',
+    retired.records === 0 && !retired.text, JSON.stringify(retired));
   await page.setViewport({ width: 1280, height: 900 });
   await linkedReadingOptions(page, t, { listId: 'fixture', sourceIssueId: first.issueId });
 }

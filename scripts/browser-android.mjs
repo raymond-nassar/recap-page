@@ -2250,7 +2250,7 @@ async function readingEvidence(page, profile, id = profile.id) {
   console.log(`READING ${id}: ${JSON.stringify(result)}`);
   check(result.title === state.lists[READING_LIST].name && result.byline === presentation.byline
     && result.count === `3 of ${readingOrder.items.length} read`, `${id}: full title, byline and progress preserved`);
-  // #1061 keeps the Marvel Unlimited record and the position for the comic's own page.
+  // #1061 keeps the position for the comic's own page.
   check(JSON.stringify(result.facts) === JSON.stringify(presentation.facts.filter((fact) => !fact.detailsOnly)
     .map(({ key, value }) => ({ key, value }))),
   `${id}: every exact factual value retained`);
@@ -2512,17 +2512,16 @@ async function readingSemantics(page) {
     state.issues[readingIssue.issueId].mu = mu;
     if (override) state = setOverride(state, readingIssue.issueId, override);
     await readingReplaceState(page, state);
-    // #1061: the record lives in Comic details, so each state is read there rather than on the card.
+    // The owner retired the Marvel Unlimited record on 2026-12-07, so no saved date or override shows.
     await page.evaluate((id) => { location.hash = `#/issue/${id}`; }, readingIssue.issueId);
     await page.waitForSelector('#view-issue:not([hidden]) #issue-focus-card:not([hidden])');
-    await page.waitForFunction((expected) => document.querySelector('#issue-focus-facts dd')?.textContent === expected, {}, label);
-    check(await page.$eval('#issue-focus-facts dt', (node) => node.textContent === 'Marvel Unlimited recordThis is a historical record, not availability in Marvel Comics.'),
-      `M01 ${label}: factual label retained`);
+    check(await page.$eval('#issue-focus-facts', (node) => !node.textContent.includes('Unlimited')),
+      `M01 ${label}: Comic details show no Marvel Unlimited record`);
     check(await page.$eval('#issue-focus-card', (node) => node.scrollWidth <= node.clientWidth
-      && document.documentElement.scrollWidth <= innerWidth), `M01 ${label}: readable status, not a boolean`);
+      && document.documentElement.scrollWidth <= innerWidth), `M01 ${label}: Comic details fit`);
     await route(page, 'read');
     check(await page.$eval('#hero-facts', (node) => !node.textContent.includes('Unlimited')),
-      `M01 ${label}: #1061 the reading card leaves the record to Comic details`);
+      `M01 ${label}: the reading card shows no Marvel Unlimited record`);
   }
 }
 
