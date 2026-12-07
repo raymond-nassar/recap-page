@@ -692,8 +692,8 @@ source occurrences. The manifest expectation and generated checklist count disti
 For a trade-level guide whose anthology expansion follows an independently numbered index, record
 `sourceExpansion` in the frozen packet with `kind: trade-anthology-index`, the index `name`, exact
 HTTPS `url` and `retrievedAt` date. The mapping retains the same digest-bound evidence and its
-checklist credits the index without claiming the numbering is verified physical book order. This
-field records the selected basis; it does not approve the anthology boundary, order or repeats.
+checklist credits the index without claiming physical book order. This field does not approve the
+anthology boundary, order or repeats. [Decimation backup indexes](#index-decimation-backup-stories) follow a separate route.
 
 For a `complete-guide`, list every source-defined whole issue. Exclude prose-only recommendations
 or collected editions only when the source does not place them in the issue sequence.
@@ -2122,3 +2122,26 @@ the current parent identity and issue sequence. These checks permit only that pa
 share the page. Other duplicate pages, sections, IDs, outputs and exact issue sequences still fail.
 The child needs its own independent source and current-library relationship reviews; the parent's
 historical approval does not grant them. Any changed binding or evidence requires fresh child review.
+
+## Index Decimation backup stories
+
+The Decimation source names the Endangered Species one-shot and an unspecified span of backup
+stories. The owner selected the 16 complete comics in the order identified by
+[Comic Book Reading Orders](https://comicbookreadingorders.com/marvel/events/x-men-endangered-species-reading-order/)
+and [UncannyXMen.net](https://uncannyxmen.net/story-arc/endangered-species). Do not attribute those
+16 individual positions to Comic Book Herald.
+
+Record `sourceExpansion` with `kind: "backup-story-index"`, the approved `note`,
+`oneShotSourcePosition: 57`, `backupSourcePositions` from 58 through 73, and an `indexes` array
+containing the two names, exact HTTPS URLs and `retrievedAt` dates. The approved note is:
+"Endangered Species continues in the backup stories of the 16 comics after its one-shot. Their main
+stories are separate." The one-shot and all 16 following rows must retain the selected issue IDs and
+the source's exact backup-span reference. The packet and mapping retain the same digest-bound
+expansion, and gaps and repeats elsewhere remain explicit. Indexed backup comics cannot be
+published as ordinary Comic Book Herald rows by omitting the expansion evidence.
+
+This evidence and its generated checklist credit are not displayed to readers. Both indexes need
+reader-visible credit, and the approved note must appear in the guide context. Comic Book Reading
+Orders also requires its name and exact source link on the list card. Authoring blocks publication
+until an approved reader-visible treatment is available. The normal independent source, mapping
+and current-library relationship reviews remain mandatory; an index record is not an approval.
