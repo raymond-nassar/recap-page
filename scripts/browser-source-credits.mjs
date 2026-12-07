@@ -32,6 +32,21 @@ const lists = cases.map(([, , id]) => {
 const maker = catalog.lists.find((entry) => entry.id === 'the-maker-reading-order');
 if (!maker?.picksSource) throw new Error('Missing two-source credit fixture: the-maker-reading-order');
 lists.push(maker);
+// No shipped list credits several sites yet, so a synthetic one proves the approved rendering: three
+// credited sites in order, a reading note kept off cards, and a separate picks site still credited.
+const multi = {
+  ...maker,
+  id: 'synthetic-multi-source',
+  name: 'Synthetic Multi Source',
+  sourceCredits: [
+    { name: 'Comic Book Herald', url: maker.source },
+    { name: 'UncannyXMen.net', url: 'https://uncannyxmen.net/story-arc/endangered-species' },
+    { name: 'Comic Book Reading Orders', url: 'https://comicbookreadingorders.com/marvel/events/x-men-endangered-species-reading-order/' },
+  ],
+  readingNote: 'Endangered Species continues in the backup stories of the 16 comics after its one-shot. Their main stories are separate.',
+  picksSource: 'https://www.cbr.com/synthetic-picks/',
+};
+lists.push(multi);
 const orders = Object.fromEntries(lists.map((list) => [
   list.file, JSON.parse(readFileSync(new URL(`../src/data/${list.file}`, import.meta.url), 'utf8')),
 ]));
@@ -171,6 +186,58 @@ export const sourceCredits = {
       && makerPreview.links.slice(0, 2).every((link) => link.fits && link.target === '_blank' && link.rel === 'noopener noreferrer'),
       JSON.stringify(makerPreview));
     await page.keyboard.press('Escape');
+
+    const multiCard = `#spotlights-results [data-story="list:${multi.id}"]`;
+    const multiHrefs = [...multi.sourceCredits.map((credit) => credit.url), multi.picksSource];
+    const multiLinks = (links) => links.length === 4
+      && JSON.stringify(links.map((link) => link.href)) === JSON.stringify(multiHrefs)
+      && links.slice(0, 3).every((link, i) => link.text === multi.sourceCredits[i].name
+        && link.label === `Source of ${multi.name}: ${multi.sourceCredits[i].name}`)
+      && links[3].label === `Picks for ${multi.name}: ${links[3].text}`
+      && links.every((link) => link.fits && link.target === '_blank' && link.rel === 'noopener noreferrer');
+    const multiText = 'Sources: Comic Book Herald, UncannyXMen.net, Comic Book Reading Orders, with picks from ';
+    for (const width of [1280, 360]) {
+      await page.setViewport({ width, height: 900 });
+      await page.waitForSelector(multiCard, { visible: true });
+      const credit = await page.$eval(multiCard, (card, fn, note) => ({
+        text: card.querySelector('.result-source').textContent,
+        links: new Function(`return (${fn})`)()(card.querySelector('.result-source')),
+        note: card.textContent.includes(note),
+        overflow: document.documentElement.scrollWidth > innerWidth,
+      }), linksOf.toString(), multi.readingNote);
+      t.check(`${width}px: multi-source card links every credited site and the picks site, with no reading note`,
+        credit.text.startsWith(multiText) && multiLinks(credit.links) && !credit.note && !credit.overflow,
+        JSON.stringify(credit));
+    }
+    await page.setViewport({ width: 1280, height: 900 });
+    await page.$eval(`${multiCard} [data-act="preview"]`, (button) => button.click());
+    await page.waitForSelector('#preview[open]');
+    const multiAbout = (holder) => page.$eval(holder, (node, fn, note) => {
+      const credit = node.querySelector('.result-source');
+      const first = node.firstElementChild;
+      return {
+        first: first?.className, firstText: first?.textContent,
+        noteCount: [...node.querySelectorAll('.list-reading-note')].filter((p) => p.textContent === note).length,
+        visible: first?.checkVisibility(),
+        text: credit?.textContent, links: credit ? new Function(`return (${fn})`)()(credit) : [],
+      };
+    }, linksOf.toString(), multi.readingNote);
+    const aboutOk = (about) => about.first === 'rail-hint list-reading-note' && about.firstText === multi.readingNote
+      && about.noteCount === 1 && about.visible && about.text.startsWith(multiText) && multiLinks(about.links);
+    const preview = await multiAbout('#preview-source');
+    const description = await page.$eval('#preview-desc', (node) => node.textContent).catch(() => '');
+    t.check('multi-source Preview shows the reading note first, apart from the plot description, then every credit',
+      aboutOk(preview) && !description.includes(multi.readingNote), JSON.stringify(preview));
+    await page.$eval('#preview-add button[data-act="main"]', (button) => button.click());
+    await page.waitForSelector('#preview-add a[data-act="main"]');
+    await page.$eval('#preview-add a[data-act="main"]', (link) => link.click());
+    await page.waitForFunction((note) => [...document.querySelectorAll('#view-read:not([hidden]) #order-source .list-reading-note')]
+      .some((node) => node.textContent === note), {}, multi.readingNote);
+    const saved = await multiAbout('#order-source');
+    const catalogId = await page.evaluate(() => Object.values(JSON.parse(localStorage.getItem('mrt.state.v2')).lists)
+      .map((list) => list.catalogId));
+    t.check('saved multi-source list looks up its catalog entry for the note and every credit',
+      aboutOk(saved) && catalogId.includes(multi.id), JSON.stringify({ saved, catalogId }));
 
     await page.goto(`${page.__origin}/#/catalog`, { waitUntil: 'load' });
     await page.waitForSelector('#catalog-results .catalog-card');

@@ -107,6 +107,80 @@ async function syntheticEmptyYear(page, rawCatalog, primary, check, route) {
     await page.waitForSelector(primary);
   }
 }
+
+// No shipped list credits several sites yet, so a synthetic one shows that three credited sites, a
+// separate picks site and a reading note stay readable on a phone at large text.
+async function syntheticMultiSource(page, rawCatalog, primary, check, route, click) {
+  const maker = rawCatalog.lists.find((list) => list.id === 'the-maker-reading-order');
+  assert.ok(maker, 'Synthetic multi-source card needs The Maker as its base');
+  const multi = {
+    ...maker,
+    id: 'synthetic-multi-source',
+    name: 'Synthetic Multi Source',
+    sourceCredits: [
+      { name: 'Comic Book Herald', url: maker.source },
+      { name: 'UncannyXMen.net', url: 'https://uncannyxmen.net/story-arc/endangered-species' },
+      { name: 'Comic Book Reading Orders', url: 'https://comicbookreadingorders.com/marvel/events/x-men-endangered-species-reading-order/' },
+    ],
+    readingNote: 'Endangered Species continues in the backup stories of the 16 comics after its one-shot. Their main stories are separate.',
+    picksSource: 'https://www.cbr.com/synthetic-picks/',
+  };
+  const hrefs = [...multi.sourceCredits.map((credit) => credit.url), multi.picksSource];
+  const progress = await page.evaluate((key) => localStorage.getItem(key), KEY);
+  const script = await page.evaluateOnNewDocument((catalog) => {
+    const fetch = window.fetch;
+    window.fetch = async (...args) => {
+      const response = await fetch(...args);
+      return new URL(response.url).pathname.endsWith('/catalog.json')
+        ? new Response(JSON.stringify(catalog), { status: 200, headers: { 'Content-Type': 'application/json' } })
+        : response;
+    };
+  }, { ...rawCatalog, lists: [...rawCatalog.lists, multi] });
+  const credits = (holder) => page.$eval(holder, (node) => {
+    const line = node.querySelector('.result-source');
+    const box = line?.getBoundingClientRect();
+    return {
+      text: line?.textContent,
+      note: node.querySelector('.list-reading-note')?.textContent ?? null,
+      first: node.firstElementChild?.className,
+      overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth,
+      links: [...(line?.querySelectorAll('a') ?? [])].map((link) => {
+        const rects = [...link.getClientRects()];
+        return {
+          href: link.href, target: link.target, rel: link.rel,
+          inside: rects.length > 0 && rects.every((rect) => rect.left >= box.left - 1 && rect.right <= box.right + 1),
+        };
+      }),
+    };
+  });
+  const linked = (item) => JSON.stringify(item.links.map((link) => link.href)) === JSON.stringify(hrefs)
+    && item.links.every((link) => link.inside && link.target === '_blank' && link.rel === 'noopener noreferrer')
+    && item.text.startsWith('Sources: Comic Book Herald, UncannyXMen.net, Comic Book Reading Orders, with picks from ')
+    && !item.overflow;
+  try {
+    await page.reload({ waitUntil: 'networkidle0' });
+    await route(page, 'spotlights');
+    const card = `#view-spotlights .catalog-card[data-story="${catalogEntryKey(multi)}"]`;
+    await page.waitForSelector(card);
+    await page.evaluate(() => document.fonts.ready);
+    const onCard = await credits(card);
+    check(linked(onCard) && onCard.note === null,
+      `M12: synthetic multi-source card links all four sites inside its box, without the reading note ${JSON.stringify(onCard)}`);
+    await click(page, `${card} [data-act="preview"]`);
+    await page.waitForSelector('#preview[open]');
+    const inPreview = await credits('#preview-source');
+    check(linked(inPreview) && inPreview.note === multi.readingNote && inPreview.first === 'rail-hint list-reading-note',
+      `M12: synthetic multi-source Preview leads with the reading note and links all four sites ${JSON.stringify(inPreview)}`);
+    await click(page, '#preview-close');
+    check(await page.evaluate((key) => localStorage.getItem(key), KEY) === progress,
+      'M12: synthetic multi-source card does not write reading progress');
+  } finally {
+    await page.removeScriptToEvaluateOnNewDocument(script.identifier);
+    await page.reload({ waitUntil: 'networkidle0' });
+    await route(page, 'spotlights');
+    await page.waitForSelector(primary);
+  }
+}
 export const catalogCardProfiles = [
   ...[320, 360, 412].map((width, index) => ({
     id: `M0${index + 1}`, width, height: width === 320 ? 740 : width === 360 ? 800 : 915,
@@ -1020,5 +1094,8 @@ export async function catalogCardReadability({
   }
   if (profile.id === 'M13' && !mutation) {
     await readingOptionInteractions(page, primary, catalog, check, click, route);
+  }
+  if (profile.id === 'M12' && !mutation) {
+    await syntheticMultiSource(page, rawCatalog, primary, check, route, click);
   }
 }
