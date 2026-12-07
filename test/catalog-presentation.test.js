@@ -424,6 +424,24 @@ test('cards and Preview name and link every credited site, and only Preview show
   assert.match(text(presentation.attributionLine(list, { compact: true })), /^Source: /);
 });
 
+test('a multi-source list keeps its distinct picks site credited and linked after every source', () => {
+  const picks = 'https://www.cbr.com/marvel-x-men-picks/';
+  const sourceCredits = [
+    { name: 'Comic Book Herald', url: list.source },
+    { name: 'UncannyXMen.net', url: 'https://uncannyxmen.net/story-arc/endangered-species' },
+  ];
+  const both = { ...list, sourceCredits, picksSource: picks };
+  for (const line of [
+    presentation.attributionLine(both, { compact: true }),
+    presentation.attributionLine(both),
+  ]) {
+    assert.match(text(line), /^Sources: Comic Book Herald, UncannyXMen\.net, with picks from /);
+    const links = descendants(line).filter((node) => node.tag === 'a');
+    assert.deepEqual(links.map((node) => node.href), [...sourceCredits.map((credit) => credit.url), picks]);
+    assert.match(links[2]['aria-label'], new RegExp(`^Picks for ${list.name}: `));
+  }
+});
+
 test('cards, search rows and Preview credit and link a second picks site after the main source', () => {
   const picks = 'https://comicbookreadingorders.com/marvel/characters/the-maker-reading-order/';
   const mixed = { ...list, picksSource: picks };
