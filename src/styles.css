@@ -1289,37 +1289,12 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
   margin: 0 0 var(--space-6); padding: var(--space-4) var(--space-5); border-left: var(--stroke-2) solid var(--line);
   color: var(--text); font-size: var(--t-body); white-space: pre-wrap; max-width: 70ch;
 }
-/* These outlines are faint on purpose, and that is a recorded decision rather than an
-   oversight. Composited over the backdrop they actually render against, none of the five
-   reaches the 3:1 non-text floor: `expected` and `override-available` 1.58:1, `scheduled`
-   1.71:1, `override-unavailable` 1.43:1, `unknown` and `pending` 1.29:1. Measured in all
-   four rendered row contexts, the worst case is the `unknown` pair at 1.22:1 under
-   `.row:hover`. The read state is not a factor either way; a badge computes identically
-   whether or not its row is read.
-
-   WCAG 2.2 1.4.11 does not govern them. A badge is a non-interactive span, not a user
-   interface component, so the first bullet does not reach it: the states that bullet
-   protects are a control's own, like checked or disabled. Under the graphical-objects
-   bullet the protected part is the one REQUIRED to understand the content, and every
-   availability state is written out in words inside the pill, with the full sentence carried
-   in a visually-hidden span beside the short label. Hide the outline entirely and nothing is
-   lost, because it bounds the label
-   rather than carrying it, which makes it a container edge like a card border. The label
-   itself measures 5.94:1 at worst against the 4.5:1 text floor, and because the five
-   states are named rather than only tinted, 1.4.1 holds without the border too.
-
-   Two things would overturn this. A badge conveying a state its own text does not: cut
-   these labels back to the bare glyphs in `SHORT` and the outline becomes the state
-   indicator, at which point it has to reach 3:1. Or a second theme: every figure above is
-   composited against this dark palette, so BL-032's light theme would void all of them and
-   the measurement would have to be redone per theme. Measured twice now, for BL-030 and
-   BL-049. */
+/* These outlines are faint on purpose. A badge is a non-interactive span whose state is written out
+   in words inside the pill, so WCAG 2.2 1.4.11 does not require its outline to reach 3:1: hide it
+   and nothing is lost. Cut a label back to a bare glyph and the outline becomes the state indicator,
+   at which point it has to reach 3:1. */
 .badge { font-size: var(--t-caption); border: var(--stroke-1) solid var(--line); border-radius: var(--radius-pill); padding: var(--space-1) var(--space-3); white-space: nowrap; }
-.badge-expected, .badge-override-available { color: var(--teal); border-color: rgb(var(--teal-line) / 25.098%); }
-.badge-scheduled { color: var(--amber); border-color: rgb(var(--amber-line) / 25.098%); }
-.badge-unknown, .badge-pending, .badge-norecord { color: var(--muted); }
-.badge-override-unavailable { color: var(--red-fg); border-color: rgb(var(--red-line) / 33.333%); }
-.badge.availability-record { white-space: normal; overflow-wrap: anywhere; }
+.badge-unknown { color: var(--muted); }
 
 .row-actions { position: relative; justify-self: end; text-align: right; }
 .row-actions-toggle { display: inline-flex; align-items: center; min-height: var(--target); padding: var(--space-3) var(--space-4); }
@@ -1332,12 +1307,9 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
   background: var(--card-2); box-shadow: var(--elev-row-actions);
 }
 /* UX-13 (#830): each group is a row of equal columns, and a hairline sets every group after the
-   first shown apart, so Remove from list stands alone and last. The three availability choices share
-   one row wherever the menu has two columns. Measured at 640x450, giving Clear a row of its own made
-   the menu a sixth row taller and put its first group under the sticky filters once centred; a rule
-   with 6px either side still sets groups further apart than the 8px between commands within one. */
+   first shown apart, so Remove from list stands alone and last. A rule with 6px either side still sets
+   groups further apart than the 8px between commands within one. */
 .ract-group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
-.ract-availability { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: var(--space-3); }
 .ract-group[hidden] { display: none; }
 .ract-group:not([hidden]) ~ .ract-group { border-top: var(--stroke-1) solid var(--line); padding-top: var(--space-3); }
 .row-actions .ract-group > .rail-hint { grid-column: 1 / -1; margin: 0; text-align: left; }
@@ -1346,12 +1318,6 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
   border-radius: var(--radius-compact); padding: var(--space-1) var(--space-4); font-size: var(--t-caption); text-decoration: none;
 }
 .mini-label { display: none; }
-.availability-choice .mini-label { display: inline; }
-.availability-choice .mini-icon { display: none; }
-/* The choice in force carries a check mark and a heavier label as well as the brand edge, so it is not
-   told apart by colour alone. */
-.availability-choice[aria-pressed="true"] { color: var(--text); font-weight: 600; border-color: var(--accent-text); }
-.availability-choice[aria-pressed="true"] .mini-icon { display: inline; }
 .ract .mini-danger { color: var(--red-fg-2); }
 .mini:hover { color: var(--text); background: rgb(var(--tint-base) / 5.098%); }
 .mini-danger:hover { color: var(--red-fg); }
@@ -1361,7 +1327,7 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
 }
 .row-actions .mini-label { display: inline; }
 @media (max-width: 620px) {
-  .ract-group, .ract-availability { grid-template-columns: minmax(0, 1fr); }
+  .ract-group { grid-template-columns: minmax(0, 1fr); }
 }
 /* At 640x450 the historical note pushed Remove under the bottom navigation. Sharing the first
    row keeps both named groups intact and every command between the filters and navigation. */
@@ -2856,7 +2822,6 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
   .row.now { border: var(--stroke-2) solid Highlight; box-shadow: none; }
   #reading-filters { background: Canvas; }
   details.full, details.full > summary { border-color: CanvasText; background: Canvas; }
-  .availability-choice[aria-pressed="true"] { border-color: Highlight; }
   .search-scope, .order-choice { border-color: ButtonText; }
   .search-scope[aria-pressed="true"], .order-choice[aria-pressed="true"] { border: var(--stroke-2) solid Highlight; }
 }
