@@ -35,6 +35,28 @@ test('every catalog description matches the payload saved when adding its list',
   }
 });
 
+const correctedBestOfDepths = [
+  ...['captain-america', 'spider-man', 'blade', 'carnage', 'daredevil', 'ghost-rider', 'hawkeye', 'hulk',
+    'kang', 'loki', 'magneto', 'moon-knight', 'sinister-six', 'venom']
+    .map((name) => [`${name}-best-of`, 'selected']),
+  ...['thor', 'deadpool', 'wolverine', 'scarlet-witch'].map((name) => [`${name}-best-of`, 'partial']),
+  ['doctor-doom-primer', 'partial'],
+];
+
+for (const [surface, file] of [['authored', 'curated-lists.json'], ['published', 'catalog.json']]) {
+  test(`best-of guides show their corrected reading depth in the ${surface} catalog`, async () => {
+    const raw = JSON.parse(await readFile(new URL(`../src/data/${file}`, import.meta.url), 'utf8'));
+    const actual = correctedBestOfDepths.map(([id]) => [id, raw.lists.find((entry) => entry.id === id)?.depth]);
+    assert.deepEqual(actual, correctedBestOfDepths);
+    for (const [, depth] of actual) {
+      assert.equal(depthLabel(depth), depth === 'selected' ? 'Selected comics' : 'Partial reading');
+    }
+    for (const id of ['house-of-m-essential', 'civil-war-essential']) {
+      assert.equal(raw.lists.find((entry) => entry.id === id)?.depth, 'essential');
+    }
+  });
+}
+
 // Most fixtures predate catalog gap disclosure and are about an unrelated field. Keep their setup
 // small while the raw parser tests below remain responsible for requiring the generated counts.
 function parseCatalog(raw) {

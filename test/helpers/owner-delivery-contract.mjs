@@ -11,6 +11,7 @@ import {
 import { buildComparisonReport } from '../../scripts/lib/cbh-overlap.mjs';
 import { loadCurrentOwnerLibrary } from '../../scripts/lib/owner-current-library.mjs';
 import { OWNER_PROVIDER } from '../../scripts/lib/owner-guide.mjs';
+import { depthRevisions } from '../../scripts/lib/classification-depth-revisions.mjs';
 import { OWNER_EVENT_PROVIDER } from '../../scripts/lib/owner-guide-registry.mjs';
 import { parseChecklist } from '../../src/js/lib/markdown.js';
 import { normalizeCover, OWNER_GCD_SUPPLEMENT } from '../../src/js/lib/model.js';
@@ -41,6 +42,13 @@ import { descriptionManifestAtReview } from './reading-list-correction-history.m
 import { assertInstallmentLaterPeer, beforeInstallmentOwnerManifest } from './modern-timeline-installment-history.mjs';
 
 const hash = (value) => createHash('sha256').update(value).digest('hex');
+function digestAtRecordedDepth(manifest, expectedDigest, calculate) {
+  const current = calculate(manifest);
+  if (expectedDigest == null || current === expectedDigest) return current;
+  const previous = calculate(depthRevisions.undoManifest(manifest));
+  return previous === expectedDigest ? previous : current;
+}
+
 const libraryAtTieInApproval = (library, contract) => ({
   ...library,
   manifest: tieInManifestAtApproval(library.manifest, contract),
@@ -244,17 +252,23 @@ export async function assertOwnerDeliveryContract(contract, {
   const recordedManifest = review.matchedManifest
     ?? descriptionRevisions.undoManifest(beforeAmazingSpiderManSupplementManifest(liveRecordedManifest));
   const digestLibrary = contract.libraryDigest == null
-    ? historicalSpiderManSelectionLibraryDigest : recordedEditorialDigest;
+    ? historicalSpiderManSelectionLibraryDigest
+    : (manifest, orders) => digestAtRecordedDepth(manifest, contract.libraryDigest,
+      (candidate) => recordedEditorialDigest(candidate, orders));
   const recordedVectors = vectorsFor(recordedOrders);
   const identityUpdate = identityRevisions.guides.some((entry) => entry.id === id);
   const cutoff = identityUpdate ? mapping.relationshipReview.reviewedAt : '';
-  const recordedCurrentDigest = libraryDigestFor({
+  const identityManifest = {
     ...recordedManifest, lists: recordedManifest.lists.map((entry) => beforeIdentityEntry(entry, cutoff)),
-  }, beforeIdentityOrders(recordedVectors, cutoff));
+  };
+  const identityVectors = beforeIdentityOrders(recordedVectors, cutoff);
+  const recordedCurrentDigest = expandedReview ? null : digestAtRecordedDepth(identityManifest, contract.libraryDigest,
+    (candidate) => libraryDigestFor(candidate, identityVectors));
   // A guide reviewed after every recorded identity and editorial revision saw today's library as it
   // stood, so its recorded subset needs no historical reconstruction. Only its own stated digest can
   // select this, and the digest must still match.
-  const plainRecordedDigest = libraryDigestFor(recordedManifest, recordedVectors);
+  const plainRecordedDigest = expandedReview ? null : digestAtRecordedDepth(recordedManifest, contract.libraryDigest,
+    (candidate) => libraryDigestFor(candidate, recordedVectors));
   const currentLibraryDigest = expandedReview ? report.libraryDigest : registeredOwnerBaselineRows.has(id)
     ? report.libraryDigest
     : (contract.libraryDigest === recordedCurrentDigest
@@ -380,10 +394,11 @@ async function assertCbhOwnerBaselineContract(contract, { root, text, json, peer
   const orders = expandedReview ? liveRecordedOrders : beforeAmazingSpiderManSupplementOrders(liveRecordedOrders);
   const recordedManifest = matchedManifest
     ?? descriptionRevisions.undoManifest(beforeAmazingSpiderManSupplementManifest(liveRecordedManifest));
+  const recordedVectors = orders.map((entry) => ({ id: entry.orderId, issueIds: entry.issueIds.map(String) }));
   const current = {
     candidateId: id, packetDigest: mapping.packetDigest, mappingDigest: mapping.mappingDigest,
-    libraryDigest: libraryDigestFor(recordedManifest,
-      orders.map((entry) => ({ id: entry.orderId, issueIds: entry.issueIds.map(String) }))),
+    libraryDigest: digestAtRecordedDepth(recordedManifest, report.libraryDigest,
+      (candidate) => libraryDigestFor(candidate, recordedVectors)),
     peerDigests: {}, sourceCounts: sourceCountsForPacket(mapping),
     ...buildComparisonReport({ candidateIds: mapping.rows.map((row) => row.selectedIssueId), orders }),
   };

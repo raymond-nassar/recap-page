@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { assertApprovedRelationshipReview, buildMarkdown } from '../scripts/author-cbh-packet.mjs';
 import { libraryDigestExcludingOrders, withoutDiscoveryTags } from '../scripts/lib/cbh-inventory.mjs';
+import { depthRevisions } from '../scripts/lib/classification-depth-revisions.mjs';
 import { buildComparisonReport } from '../scripts/lib/cbh-overlap.mjs';
 import { mappedTrackingId } from '../scripts/lib/cbh-service-identity.mjs';
 import { spotlightDescriptionLayer } from '../scripts/lib/description-revisions.mjs';
@@ -33,7 +34,7 @@ test('thirteen ranked Spotlights preserve 694 exact rows, four gaps, one repeat 
     const payload = await json(`src/data/${entry.out}`);
     const markdown = await readFile(new URL(`../src/data/orders/${entry.sourceFile}`, import.meta.url), 'utf8');
     const parsed = parseChecklist(markdown);
-    assert.deepEqual(withoutDiscoveryTags(entry), packet.proposedManifest);
+    assert.deepEqual(depthRevisions.undoEntry(withoutDiscoveryTags(entry)), packet.proposedManifest);
     assert.equal(card.spotlightKind, 'best-of');
     assert.equal(card.type, 'character-run');
     assert.equal(card.recommendedBy.length, 1);
@@ -58,7 +59,7 @@ test('thirteen ranked Spotlights preserve 694 exact rows, four gaps, one repeat 
 
 test('all 5746 source, visible-child and peer relationships retain the actual independent approval', async () => {
   const library = await loadLibrarySnapshot();
-  library.manifest = spotlightDescriptionLayer.undoManifest(library.manifest);
+  library.manifest = depthRevisions.undoManifest(spotlightDescriptionLayer.undoManifest(library.manifest));
   const digest = libraryDigestExcludingOrders(library, [...ids, ...laterCuratedAdditions]);
   assert.equal(digest, '1e901cda12e03ccc6df6d85d8de0404e1378deec37cc6f0639882ee15eea7c85');
   const allOrders = await Promise.all([

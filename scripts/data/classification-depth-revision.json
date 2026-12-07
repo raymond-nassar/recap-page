@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "issue": 1780,
+  "entries": [
+    {
+      "id": "captain-america-best-of",
+      "file": "captain_america_best_of.json",
+      "before": "essential",
+      "after": "selected",
+      "support": "The reader's outline in src/data/orders/captain-america-best-of.md selects stories, not a shortest route through one story."
+    },
+    {
+      "id": "spider-man-best-of",
+      "file": "spider_man_best_of.json",
+      "before": "essential",
+      "after": "selected",
+      "support": "The owner-selected stories in src/data/orders/spider-man-best-of.md use the guide as a reference, not as proof that the guide selected every issue."
+    },
+    {
+      "id": "blade-best-of",
+      "file": "blade_best_of.json",
+      "before": "essential",
+      "after": "selected",
+      "support": "The reviewed ranked selection in scripts/data/cbh-packets/blade-best-of.json has no recorded comic gaps."
+    },
+    {
+      "id": "carnage-best-of",
+      "file": "carnage_best_of.json",
+      "before": "essential",
+      "after": "selected",
+      "support": "The reviewed ranked selection in scripts/data/cbh-packets/carnage-best-of.json has no recorded comic gaps; its service-only item has an exact identity."
+    },
+    {
+      "id": "daredevil-best-of",
+      "file": "daredevil_best_of.json",
+      "before": "essential",
+      "after": "selected",
+      "support": "The reviewed ranked selection in scripts/data/cbh-packets/daredevil-best-of.json has no recorded comic gaps."
+    },
+    {
+      "id": "ghost-rider-best-of",
+      "file": "ghost_rider_best_of.json",
+      "before": "essential",
+      "after": "selected",
+      "support": "The reviewed ranked selection in scripts/data/cbh-packets/ghost-rider-best-of.json has no recorded comic gaps."
+    },
+    {
+      "id": "hawkeye-best-of",
+      "file": "hawkeye_best_of.json",
+      "before": "essential",
+      "after": "selected",
+      "support": "The reviewed ranked selection in scripts/data/cbh-packets/hawkeye-best-of.json has no recorded comic gaps."
+    },
+    {
+      "id": "hulk-best-of",
+      "file": "hulk_best_of.json",
+      "before": "essential",
+      "after": "selected",
+      "support": "The reviewed ranked selection in scripts/data/cbh-packets/hulk-best-of.json has no recorded comic gaps."
+    },
+    {
+      "id": "kang-best-of",
+      "file": "kang_best_of.json",
+      "before": "essential",
+      "after": "selected",
+      "support": "The reviewed ranked selection in scripts/data/cbh-packets/kang-best-of.json has no recorded comic gaps; its excluded row names three animated episodes, not comics."
+    },
+    {
+      "id": "loki-best-of",
+      "file": "loki_best_of.json",
+      "before": "essential",
+      "after": "selected",
+      "support": "The reviewed ranked selection in scripts/data/cbh-packets/loki-best-of.json has no recorded comic gaps."
+    },
+    {
+      "id": "magneto-best-of",
+      "file": "magneto_best_of.json",
+      "before": "essential",
+      "after": "selected",
+      "support": "The reviewed ranked selection in scripts/data/cbh-packets/magneto-best-of.json has no recorded comic gaps."
+    },
+    {
+      "id": "moon-knight-best-of",
+      "file": "moon_knight_best_of.json",
+      "before": "essential",
+      "after": "selected",
+      "support": "The reviewed ranked selection in scripts/data/cbh-packets/moon-knight-best-of.json records its repeated source position and has no comic gaps."
+    },
+    {
+      "id": "sinister-six-best-of",
+      "file": "sinister_six_best_of.json",
+      "before": "essential",
+      "after": "selected",
+      "support": "The reviewed ranked selection in scripts/data/cbh-packets/sinister-six-best-of.json has no recorded comic gaps."
+    },
+    {
+      "id": "venom-best-of",
+      "file": "venom_best_of.json",
+      "before": "essential",
+      "after": "selected",
+      "support": "The reviewed ranked selection in scripts/data/cbh-packets/venom-best-of.json has no recorded comic gaps."
+    },
+    {
+      "id": "thor-best-of",
+      "file": "thor_best_of.json",
+      "before": "essential",
+      "after": "partial",
+      "support": "The reader's outline in src/data/orders/thor-best-of.md omits Thor (1966) #338-347 and #354 from Simonson's first 19 issues, and Thor (1998) #80-84 from the six-issue Ragnarok story. The guide at https://www.comicbookherald.com/best-10-thor-comics-of-all-time/ and the named collection at https://books.google.com/books/about/Thor.html?id=2aQuDwAAQBAJ were read on 2026-12-07."
+    },
+    {
+      "id": "deadpool-best-of",
+      "file": "deadpool_best_of.json",
+      "before": "essential",
+      "after": "partial",
+      "support": "The reviewed selection in scripts/data/cbh-packets/deadpool-best-of.json records the owner-authorized exclusion of Deadpool MAX (2010) #1-2."
+    },
+    {
+      "id": "wolverine-best-of",
+      "file": "wolverine_best_of.json",
+      "before": "essential",
+      "after": "partial",
+      "support": "The reviewed selection in scripts/data/cbh-packets/wolverine-best-of.json records gaps for Havok & Wolverine: Meltdown #1-4."
+    },
+    {
+      "id": "scarlet-witch-best-of",
+      "file": "scarlet_witch_best_of.json",
+      "before": "essential",
+      "after": "partial",
+      "support": "The reader's outline in src/data/orders/scarlet-witch-best-of.md records the omitted Scarlet Witch (1994) #1-4."
+    },
+    {
+      "id": "doctor-doom-primer",
+      "file": "doctor_doom_primer.json",
+      "before": "essential",
+      "after": "partial",
+      "support": "The reader's outline in src/data/orders/doctor-doom-primer.md records the omitted Astonishing Tales (1970) #8, Doctor Strange & Doctor Doom: Triumph and Torment, and Marvel Graphic Novel #27."
+    }
+  ],
+  "sha256": "69a8e396a34160febfb8223e12b15ce44188091d57d297be3a9845439410d8f6"
+}

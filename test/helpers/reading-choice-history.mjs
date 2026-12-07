@@ -10,13 +10,15 @@ import { issueIdsFromValue } from '../../scripts/lib/cbh-overlap.mjs';
 import { buildReportForMapping, loadLibrarySnapshot } from '../../scripts/report-order-overlap.mjs';
 import { registeredOwnerAdditionIds } from '../../scripts/lib/owner-guide-registry.mjs';
 import { libraryDigestFor, withoutDiscoveryTags } from '../../scripts/lib/cbh-inventory.mjs';
+import { depthRevisions } from '../../scripts/lib/classification-depth-revisions.mjs';
 import { sourceCreditRevisions } from '../../scripts/lib/source-credit-revisions.mjs';
 import { currentDescriptionLayers } from '../../scripts/lib/description-revisions.mjs';
 import {
   beforeMcuEditorialEntry, beforeMcuEditorialManifest, beforeMcuEditorialPayloadText,
 } from '../../scripts/lib/mcu-editorial.mjs';
 import {
-  beforeIdentityCatalogEntry, beforeIdentityEntry, beforeIdentityOrders, beforeIdentityPayload, identityRevisions,
+  beforeIdentityCatalogEntry, beforeIdentityEntry, beforeIdentityJson, beforeIdentityOrders, beforeIdentityPayload,
+  identityRevisions,
 } from './owner-identity-history.mjs';
 import {
   amazingSpiderManGuideId, beforeAmazingSpiderManSupplementCatalogEntry,
@@ -88,6 +90,7 @@ export const spiderManSelectionItemDelta = spiderRevision.currentIssueIds.length
 const tempDirs = new Set();
 let snapshotPromise;
 const capturedReviewLibraries = new Map();
+let identityBaselineDepthEntries;
 
 after(async () => {
   await Promise.all([...tempDirs].map((dir) => rm(dir, { recursive: true, force: true })));
@@ -156,6 +159,7 @@ export function pathsWithinLists(paths, lists, presentIds = []) {
 
 // Source approvals bind the original names and vectors, not the later catalog's renamed choices.
 export function historicalReadingChoiceManifest(manifest) {
+  manifest = depthRevisions.undoManifest(manifest);
   manifest = beforeXmenEraManifest(beforeFirstInstallmentManifest(manifest));
   const beforeSupplement = {
     ...manifest, lists: manifest.lists.map((entry) =>
@@ -207,6 +211,21 @@ export function historicalReadingChoiceIssueIds(id, currentIds) {
 }
 
 export function historicalSpiderManSelectionLibraryDigest(manifest, orders, { presentIds = [] } = {}) {
+  const revisions = new Map(depthRevisions.entries.map((entry) => [entry.id, entry]));
+  manifest = {
+    ...manifest,
+    lists: manifest.lists.map((entry) => {
+      const revision = revisions.get(entry.id);
+      if (!revision || entry.depth !== revision.before) return depthRevisions.undoEntry(entry);
+      identityBaselineDepthEntries ??= new Map(beforeIdentityJson(
+        'src/data/curated-lists.json', 'f3a614417b22733cc68e15946e894fba8263454c',
+      ).lists.map((item) => [item.id, item]));
+      if (JSON.stringify(entry) !== JSON.stringify(identityBaselineDepthEntries.get(entry.id))) {
+        throw new Error(`${entry.id}: historical depth entry differs from the captured identity baseline.`);
+      }
+      return entry;
+    }),
+  };
   manifest = beforeWolverineCorrectionManifest(beforeFirstInstallmentManifest(manifest));
   orders = beforeWolverineCorrectionOrders(beforeFirstInstallmentOrders(orders));
   manifest = {
@@ -306,6 +325,7 @@ export function capturedReviewLibraryDigest(orders, expectedDigest) {
 }
 
 export function historicalReadingChoiceCatalogEntry(entry) {
+  entry = depthRevisions.undoEntry(entry);
   entry = beforeUltimateIntroCatalogEntry(entry);
   entry = beforeIronManCoverCatalogEntry(beforeWolverineCorrectionCatalogEntry(entry));
   entry = beforeIdentityCatalogEntry(beforeAmazingSpiderManSupplementCatalogEntry(entry));
@@ -382,6 +402,7 @@ export async function loadHistoricalReadingChoiceLibrary(options = {}) {
 }
 
 export async function loadBeforeAmazingSpiderManSupplementLibrary(currentManifest) {
+  currentManifest = depthRevisions.undoManifest(currentManifest);
   const manifest = beforeWolverineCorrectionManifest(beforeAmazingSpiderManSupplementManifest(
     beforeXmenEraManifest(beforeTieInManifest(beforeFirstInstallmentManifest(currentManifest)))));
   const dir = await mkdtemp(path.join(os.tmpdir(), 'amazing-spider-man-history-'));
@@ -411,7 +432,8 @@ export async function loadBeforeWolverineCorrectionLibrary() {
   // This library predates the #1715 creator-name removal as well.
   const live = currentDescriptionLayers.undoManifest(
     JSON.parse(await readFile(path.join(root, 'src', 'data', 'curated-lists.json'), 'utf8')));
-  const manifest = beforeWolverineCorrectionManifest(beforeXmenEraManifest(beforeTieInManifest(beforeFirstInstallmentManifest(live))));
+  const manifest = beforeWolverineCorrectionManifest(beforeXmenEraManifest(beforeTieInManifest(
+    beforeFirstInstallmentManifest(depthRevisions.undoManifest(live)))));
   const dir = await mkdtemp(path.join(os.tmpdir(), 'wolverine-history-'));
   tempDirs.add(dir);
   const payloadDir = path.join(dir, 'payloads');
