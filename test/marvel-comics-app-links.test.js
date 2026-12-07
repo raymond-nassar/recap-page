@@ -139,6 +139,24 @@ test('new catalog matcher reuses exact title, number and sale-year rules across 
 
 const details = (id, slug) => `https://www.marvel.com/comics/issue/${id}/${slug}`;
 
+test('catalog matching fills a field an earlier appearance left blank only when the others agree', () => {
+  // Avengers (1963) #1 first appears with no series name, which hid its exact export row.
+  const comics = catalogComics([
+    { issueId: 1, number: '1', onSale: '1963-09-01' },
+    { issueId: 1, seriesName: 'Avengers (1963 - 1996)', number: '1', onSale: '1963-09-01' },
+    { issueId: 2, number: '8', onSale: '1964-09-01' },
+    { issueId: 2, seriesName: 'Avengers (1963 - 1996)' },
+    { issueId: 2, seriesName: 'Avengers (1998 - 2004)' },
+  ]);
+  assert.equal(comics[0].seriesName, 'Avengers (1963 - 1996)');
+  assert.equal(comics[1].seriesName, undefined, 'disagreeing appearances leave the series unknown');
+  const rows = matchExportCsv(csv([
+    [2536, 'Avengers (1963 - 1996)', '1', '9/1/1963'],
+    [2549, 'Avengers (1963 - 1996)', '8', '9/1/1964'],
+  ]), comics);
+  assert.deepEqual(rows.map(({ issueId, status }) => [issueId, status]), [[1, 'exact'], [undefined, 'unmatched']]);
+});
+
 test('exact details slug supplies a missing viewer without needing a catalog title or date', () => {
   const items = [{ issueId: 1 }, { issueId: 2, findOnly: true }];
   const occurrences = [...items,

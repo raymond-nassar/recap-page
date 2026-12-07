@@ -353,8 +353,16 @@ function* catalogOccurrences() {
   }
 }
 
+// The fields the export match keys on. A comic's first appearance can lack them: Avengers (1963) #1
+// first appears in the Iron Man order with no series name, so it was indexed under an empty series
+// and its exact export row went unmatched. A later appearance fills a missing field only when every
+// appearance that records it agrees, so a disagreement still leaves the comic unmatched.
+const MATCH_FIELDS = ['seriesName', 'number', 'onSale'];
+const blank = (value) => value == null || value === '';
+
 export function catalogComics(occurrences = catalogOccurrences()) {
   const comics = new Map();
+  const recorded = new Map();
   for (const item of occurrences) {
     if (!Number.isInteger(item.issueId)) continue;
     const current = comics.get(item.issueId);
@@ -364,6 +372,16 @@ export function catalogComics(occurrences = catalogOccurrences()) {
       if (current.digitalId == null && item.digitalId != null) current.digitalId = item.digitalId;
       if (item.findOnly === true) current.findOnly = true;
     }
+    if (!recorded.has(item.issueId)) recorded.set(item.issueId, MATCH_FIELDS.map(() => new Set()));
+    MATCH_FIELDS.forEach((field, i) => {
+      if (!blank(item[field])) recorded.get(item.issueId)[i].add(String(item[field]));
+    });
+  }
+  for (const [issueId, comic] of comics) {
+    MATCH_FIELDS.forEach((field, i) => {
+      const values = recorded.get(issueId)[i];
+      if (blank(comic[field]) && values.size === 1) [comic[field]] = values;
+    });
   }
   return [...comics.values()];
 }
