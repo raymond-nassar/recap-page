@@ -1475,7 +1475,7 @@ export function createAddView({
     }
     if (url && (!isSafeMarvelUrl(url) || isReaderUrl(url))) {
       manualUrlValidation.fail(isReaderUrl(url)
-        ? 'Use a comic details address or leave it blank.'
+        ? 'This link can\'t be used. Use a comic details address or leave it blank.'
         : 'That URL is not a marvel.com address. Leave it blank if you do not have one.');
       return;
     }

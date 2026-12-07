@@ -811,7 +811,7 @@ export async function retiredManualLink(page, t, { open, click, addByHand, manua
   await addByHand(page, 'Old reader comic', 'https://read.marvel.com/#/book/129648');
   const refusal = await manualReport(page);
   t.check('reader paste is explicitly refused without naming Marvel Unlimited',
-    refusal.includes('Use a comic details address or leave it blank.') && !/Unlimited/.test(refusal), refusal);
+    refusal.includes('This link can\'t be used. Use a comic details address or leave it blank.') && !/Unlimited/.test(refusal), refusal);
   t.check('the invalid URL and title remain, with an associated focused field error', await page.evaluate(() => {
     const field = document.querySelector('#manual-url');
     return field.value === 'https://read.marvel.com/#/book/129648'
@@ -879,7 +879,7 @@ export async function legacyReaderBackup(page, t, { seedFixtureState, click, ope
     document.querySelector('#import-new-list').checked = true;
     document.querySelector('#form-import').requestSubmit();
   }, markdown);
-  await page.waitForFunction(() => document.querySelector('#import-report').textContent.includes('Find the comic by title to review a match.'));
+  await page.waitForFunction(() => document.querySelector('#import-report').textContent.includes('This link can\'t be used. Find the comic by title to review a match.'));
   t.check('the import report no longer names Marvel Unlimited',
     await page.evaluate(() => !/Unlimited/.test(document.querySelector('#import-report').textContent)));
   t.check('previously exported reader rows remain explicit review positions with title and read mark', await page.evaluate(() => {
