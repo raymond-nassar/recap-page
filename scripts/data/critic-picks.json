@@ -12,6 +12,12 @@
       "url": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
       "retrieved": "2026-12-03"
     },
+    "cbh-best-80-years": {
+      "site": "Comic Book Herald",
+      "title": "The 80 Best Marvel Comics In 80 Years!",
+      "url": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "retrieved": "2026-12-07"
+    },
     "cbh-best-2025": {
       "site": "Comic Book Herald",
       "title": "The Best Comics of 2025!",
@@ -213,7 +219,8 @@
       "cbh-best-1980s"
     ],
     "marvels-1994": [
-      "cbh-essential-trades-1961-2000"
+      "cbh-essential-trades-1961-2000",
+      "cbh-best-80-years"
     ],
     "dark-phoenix-saga": [
       "cbh-best-1980s"

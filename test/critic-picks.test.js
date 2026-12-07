@@ -56,6 +56,17 @@ test('the committed critic picks file is valid and names forty-seven lists', asy
   assert.equal(parseCriticPicks(raw).size, 47);
 });
 
+test('Marvels credits both articles that pick its original four issues', async () => {
+  const raw = JSON.parse(await readFile(new URL('../scripts/data/critic-picks.json', import.meta.url), 'utf8'));
+  const credits = parseCriticPicks(raw).get('marvels-1994');
+  assert.deepEqual(credits.map(({ url }) => url), [
+    'https://www.comicbookherald.com/the-25-essential-trades-to-marvel-comics-from-1961-to-2000/',
+    'https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/',
+  ]);
+  const payload = JSON.parse(await readFile(new URL('../src/data/marvels_1994.json', import.meta.url), 'utf8'));
+  assert.deepEqual(payload.items.map(({ issueId }) => issueId), [10280, 10281, 10282, 10283]);
+});
+
 for (const [id, title, url] of [
   [
     'the-25-essential-trades-to-marvel-comics-from-1961-to-2000',

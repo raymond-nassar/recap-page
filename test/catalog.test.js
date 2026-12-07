@@ -502,6 +502,21 @@ for (const [surface, select] of [
   });
 }
 
+test('the Marvels catalog card preserves its first credit and links the 80-year selection', async () => {
+  const raw = JSON.parse(await readFile(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
+  const card = parseCatalogRaw(raw).lists.find(({ id }) => id === 'marvels-1994');
+  assert.deepEqual(card.recommendedBy.map(({ title, url }) => ({ title, url })), [
+    {
+      title: 'The 25 Essential Trades to Marvel Comics From 1961 to 2000',
+      url: 'https://www.comicbookherald.com/the-25-essential-trades-to-marvel-comics-from-1961-to-2000/',
+    },
+    {
+      title: 'The 80 Best Marvel Comics In 80 Years!',
+      url: 'https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/',
+    },
+  ]);
+});
+
 test('the shipped catalog labels exactly the forty-seven lists the owner approved', async () => {
   const raw = JSON.parse(await readFile(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
   const { lists } = parseCatalogRaw(raw);
