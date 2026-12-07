@@ -6,20 +6,25 @@ import { fileURLToPath } from 'node:url';
 import { createJsonFetcher } from './lib/fetch-json.mjs';
 import { resolveMapping } from './resolve-cbh-order.mjs';
 import { mappedTrackingId, serviceIdentityFor } from './lib/cbh-service-identity.mjs';
+import { issueIdsFromValue } from './lib/cbh-overlap.mjs';
 import { normalizeTitle } from '../src/js/lib/markdown.js';
 import {
+  assertParentSourceMapping,
   mappingDigestFor,
   sourceOccurrenceCountFor,
   sourcePositionsForPacket,
   validateFrozenPacket,
   validateInventory,
   validateInventoryState,
+  validateParentSourceBinding,
+  validateParentSourceInventoryPeers,
 } from './lib/cbh-inventory.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const API = 'https://marvel.emreparker.com/v1';
 const OUTPUT_DIR = path.join(ROOT, 'scripts', 'data', 'cbh-mappings');
 const PACKETS_DIR = path.join(ROOT, 'scripts', 'data', 'cbh-packets');
+const OVERLAPS_DIR = path.join(ROOT, 'scripts', 'data', 'cbh-overlaps');
 const INVENTORY_PATHS = Object.freeze([
   path.join(ROOT, 'scripts', 'data', 'cbh-modern-inventory.json'),
   path.join(ROOT, 'scripts', 'data', 'cbh-supplemental-inventory.json'),
@@ -2859,11 +2864,15 @@ export async function selectPreparationGuides(onlyIds, {
   inventoryPaths = INVENTORY_PATHS,
   manifestPath = MANIFEST_PATH,
   mappingsDir = OUTPUT_DIR,
+  overlapsDir = OVERLAPS_DIR,
+  payloadDir = path.dirname(manifestPath),
 } = {}) {
   const requestedIds = onlyIds == null ? null : (Array.isArray(onlyIds) ? onlyIds : [...onlyIds]);
   const legacyById = new Map(GUIDES.map((guide) => [guide.id, guide]));
   let inventory = null;
   let catalogEntries = null;
+  let packetIndex = null;
+  const parentSourceProofs = new Map();
   const selected = [];
   const selectedIds = new Set();
   const select = (guide) => {
@@ -2872,18 +2881,16 @@ export async function selectPreparationGuides(onlyIds, {
     selected.push(guide);
   };
 
+  const loadPackets = async () => {
+    packetIndex ??= await indexFrozenPackets(packetsDir);
+    return packetIndex;
+  };
   const loadInventories = async () => {
     if (inventory == null) {
       const selectedPaths = inventoryPath == null ? inventoryPaths : [inventoryPath];
-      const inventories = await Promise.all(selectedPaths.map(async (candidatePath) => {
-        const records = JSON.parse(await readFile(candidatePath, 'utf8'));
-        if (path.resolve(candidatePath) === path.resolve(INVENTORY_PATHS[0])) {
-          validateInventory(records);
-        } else {
-          validateInventoryState(records);
-        }
-        return records;
-      }));
+      const inventories = await Promise.all(selectedPaths.map(async (candidatePath) => (
+        JSON.parse(await readFile(candidatePath, 'utf8'))
+      )));
       inventory = inventories.flat();
       const inventoryIds = new Set();
       for (const record of inventory) {
@@ -2892,6 +2899,46 @@ export async function selectPreparationGuides(onlyIds, {
             throw new Error(`Inventory id ${sourceId} exists in multiple maintained inventories`);
           }
           inventoryIds.add(sourceId);
+        }
+      }
+      const childRecords = inventory.filter((record) => record.parentSource != null);
+      if (childRecords.length > 0) {
+        const packets = await loadPackets();
+        const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));
+        catalogEntries = Array.isArray(manifest?.lists) ? manifest.lists : [];
+        for (const record of childRecords) {
+          validateParentSourceBinding(record.parentSource, record.id);
+          const parentId = record.parentSource.id;
+          const parents = inventory.filter((candidate) => candidate.id === parentId);
+          const entries = catalogEntries.filter((candidate) => candidate.id === parentId);
+          const parentPacket = packets.byId.get(parentId);
+          const childPacket = packets.byId.get(record.id);
+          if (parents.length !== 1 || entries.length !== 1 || !parentPacket || !childPacket
+            || entries[0].out !== parentPacket.proposedManifest?.out
+            || entries[0].out !== `${parentId.replaceAll('-', '_')}.json`) {
+            throw new Error(`${record.id} parent source proof requires one published parent and both frozen packets`);
+          }
+          const [parentMapping, parentReport, parentPayload] = await Promise.all([
+            readFile(path.join(mappingsDir, `${parentId}.json`), 'utf8'),
+            readFile(path.join(overlapsDir, `${parentId}.json`), 'utf8'),
+            readFile(path.join(payloadDir, entries[0].out), 'utf8'),
+          ].map(async (promise) => JSON.parse(await promise)));
+          parentSourceProofs.set(record.id, {
+            childPacket,
+            parentPacket,
+            parentMapping,
+            parentReport,
+            parentInventoryRecord: parents[0],
+            parentCatalogEntry: entries[0],
+            parentIssueIds: issueIdsFromValue(parentPayload).map(String),
+          });
+        }
+      }
+      for (const [index, records] of inventories.entries()) {
+        if (path.resolve(selectedPaths[index]) === path.resolve(INVENTORY_PATHS[0])) {
+          validateInventory(records);
+        } else {
+          validateInventoryState(records, { parentSourceProofs, allInventoryRecords: inventory });
         }
       }
     }
@@ -2908,7 +2955,7 @@ export async function selectPreparationGuides(onlyIds, {
     }
     return GUIDES;
   }
-  const packets = await indexFrozenPackets(packetsDir);
+  const packets = await loadPackets();
 
   for (const id of requestedIds) {
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)) {
@@ -2956,9 +3003,16 @@ export async function selectPreparationGuides(onlyIds, {
       inventoryRecord,
       catalogEntries,
       containedChildMappings,
+      parentSourceProof: parentSourceProofs.get(packet.id),
     });
+    if (packet.parentSource != null) {
+      validateParentSourceInventoryPeers(
+        packet, inventory, inventoryRecord, parentSourceProofs.get(packet.id).parentInventoryRecord,
+      );
+    }
     select({
       ...packet,
+      ...(packet.parentSource == null ? {} : { parentSourceProof: parentSourceProofs.get(packet.id) }),
       isFrozenPacket: true,
       approvedSourceCount: sourceOccurrenceCountFor(packet),
       sourceUnavailable: false,
@@ -3152,6 +3206,7 @@ async function main() {
       ...(guide.packetDigest ? { packetDigest: guide.packetDigest } : {}),
       sourceUrl: guide.sourceUrl,
       ...(guide.sourceSection ? { sourceSection: guide.sourceSection } : {}),
+      ...(guide.parentSource ? { parentSource: guide.parentSource } : {}),
       sourceRetrievedAt: guide.sourceRetrievedAt ?? RETRIEVED_AT,
       ...(Object.hasOwn(guide, 'sourceContentSha256')
         ? { sourceContentSha256: guide.sourceContentSha256 }
@@ -3190,6 +3245,9 @@ async function main() {
     const digestedMapping = guide.packetDigest
       ? { ...preparedMapping, mappingDigest: mappingDigestFor(preparedMapping) }
       : preparedMapping;
+    if (guide.parentSource && !hasResolutionBlocker) {
+      assertParentSourceMapping(guide, digestedMapping, guide.parentSourceProof);
+    }
     let outputMapping = digestedMapping;
     if (existingMapping?.reviewStatus === 'approved' && refreshApproved) {
       if (hasResolutionBlocker) {
