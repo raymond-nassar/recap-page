@@ -946,14 +946,14 @@ export function createReadingView({
         if (eventFocusIssue !== null) {
           rowCache.get(eventFocusIssue)?.node.querySelector('.row-focus-title')?.focus();
         } else {
-          rows.querySelector(`[data-act="event-order"][data-key="${mode}"]`)?.focus();
+          rows.querySelector('[data-act="event-order"]')?.focus();
         }
         return true;
       };
       if (eventLayout) {
         const key = `event-order:${eventMode}`;
         if (!rowCache.has(key)) {
-          const controls = eventOrderControls(el, eventMode, (mode) => chooseEventMode(mode));
+          const controls = eventOrderControls(el, eventMode, (mode) => chooseEventMode(mode), 'event-order-reading');
           rowCache.set(key, { node: el('li', { class: 'row-group' }, [controls]) });
         }
         desired.push(rowCache.get(key).node);

@@ -25783,7 +25783,7 @@ SCENARIOS.push({
     t.check('Preview lists the 36 kept comics with every pointer in source order',
       preview.comics === 36 && pointers.length > 0 && JSON.stringify(preview.pointers) === JSON.stringify(pointers),
       JSON.stringify({ preview, pointers }));
-    await click(page, '#preview-body [data-act="event-order"][data-key="book"]');
+    await page.select('#preview-body select[data-act="event-order"]', 'book');
     const previewLinks = await links('#preview-body');
     t.check('every Preview book link names the current comic at its position',
       previewLinks.length === 24 && previewLinks.every(({ key, href }) => {
@@ -25792,7 +25792,7 @@ SCENARIOS.push({
       }), JSON.stringify(previewLinks.slice(0, 3)));
 
     await seed(old);
-    await click(page, '#rows [data-act="event-order"][data-key="book"]');
+    await page.select('#rows select[data-act="event-order"]', 'book');
     const oldLinks = await links('#rows');
     const misses = oldLinks.filter(({ key, href }) => {
       const route = parseRoute(href);
@@ -25810,7 +25810,7 @@ SCENARIOS.push({
     }));
     t.check('a plain click still opens the position in the saved list',
       plain.hash.startsWith('#/read/road') && plain.focused === String(old[1]), JSON.stringify(plain));
-    await click(page, '#rows [data-act="event-order"][data-key="book"]');
+    await page.select('#rows select[data-act="event-order"]', 'book');
     const context = page.browserContext();
     for (const link of [second, last]) {
       const label = `Road comic ${old[link.key - 1]}`;

@@ -56,11 +56,13 @@ test('event Preview uses distinct book placements and links to the exact issue p
     presentation: { attributionLine: () => null }, restoreFocus: () => {},
   });
   await view.open({ ...list(id), count: items.length });
-  const controls = () => nodes.body.children.find((child) => child.class === 'order-choices');
+  const controls = () => nodes.body.children.find((child) => child.class?.includes('order-select')).children[1];
+  const choose = (value) => { const select = controls(); select.value = value; select.onchange(); };
   const rows = () => nodes.body.children.find((child) => child.tag === 'ol').children;
-  assert.equal(controls().children[0]['aria-pressed'], 'true');
-  controls().children[1].onclick();
-  assert.equal(controls().children[1]['aria-pressed'], 'true');
+  assert.equal(controls().value, 'issue');
+  assert.equal(controls().id, 'event-order-preview');
+  choose('book');
+  assert.equal(controls().value, 'book');
   assert.deepEqual(rows().filter((row) => row.dataset?.sectionalPosition)
     .map((row) => row.dataset.sectionalPosition), [1, 6, 19, 22, 26, 36]);
   const [, links] = rows().at(-1).children[0].children;
@@ -68,11 +70,11 @@ test('event Preview uses distinct book placements and links to the exact issue p
   const link = links.children[0].children[0];
   assert.equal(link.href, '#/preview/world-war-hulk?position=2');
   link.onclick({ button: 0, ctrlKey: true, preventDefault: () => assert.fail('modified click intercepted') });
-  assert.equal(controls().children[1]['aria-pressed'], 'true');
+  assert.equal(controls().value, 'book');
   let intercepted = false;
   link.onclick({ button: 0, preventDefault: () => { intercepted = true; } });
   assert.equal(intercepted, true);
-  assert.equal(controls().children[0]['aria-pressed'], 'true');
+  assert.equal(controls().value, 'issue');
   assert.equal(positions.at(-1), '[data-sectional-position="2"] a');
   assert.equal(JSON.stringify(items), initial);
 });
@@ -148,9 +150,10 @@ test('Secret Empire Preview links to the separate Road and preserves both exact 
     [road, 14, Array.from({ length: 12 }, (_, index) => 9 + index), 24],
   ]) {
     await view.open(entry);
-    const book = all(nodes.body).find(({ dataset }) => dataset?.act === 'event-order' && dataset.key === 'book');
+    const book = all(nodes.body).find(({ dataset }) => dataset?.act === 'event-order');
     assert.ok(book, 'real generated issue vector must enable the book view');
-    book.onclick();
+    book.value = 'book';
+    book.onchange();
     const rows = nodes.body.children.find((child) => child.tag === 'ol').children;
     const titles = rows.filter(({ class: className }) => className === 'preview-group rail-hint');
     assert.equal(titles.length, titleCount);

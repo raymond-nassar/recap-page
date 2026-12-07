@@ -420,10 +420,10 @@ export function createPreviewView({
           });
           if (sectional) addSteps(sectional.after);
         }
-        const controls = eventLayout ? [eventOrderControls(el, mode, (chosen) => show(chosen, undefined, true))] : [];
+        const controls = eventLayout ? [eventOrderControls(el, mode, (chosen) => show(chosen, undefined, true), 'event-order-preview')] : [];
         nodes.body.replaceChildren(...notice, ...credit, ...related, ...controls, el('ol', { class: 'preview-list' }, rows));
         if (at !== undefined) nodes.body.querySelector(`[data-sectional-position="${at}"] a`)?.focus();
-        else if (holdMode) nodes.body.querySelector(`[data-act="event-order"][data-key="${mode}"]`)?.focus();
+        else if (holdMode) nodes.body.querySelector('[data-act="event-order"]')?.focus();
         return true;
       }
       show('issue', position);

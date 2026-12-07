@@ -274,10 +274,13 @@ test('saved event book view opens the exact linked comic without saving or chang
       walk(h.nodes.rows, (entry) => { if (!found && predicate(entry)) found = entry; });
       return found;
     };
-    const book = find((entry) => entry.dataset?.act === 'event-order' && entry.dataset.key === 'book');
+    const book = find((entry) => entry.dataset?.act === 'event-order');
     assert.ok(book, 'exact saved issue order has a book presentation');
+    assert.deepEqual(book.childNodes.map((option) => [option.value, option.textContent]),
+      [['issue', 'Issue by issue'], ['book', 'Book by book']]);
     assert.equal(find((entry) => entry.dataset?.issueId === String(targetId)), undefined);
-    book.fire('click');
+    book.value = 'book';
+    book.onchange();
     const positions = [];
     walk(h.nodes.rows, (entry) => { if (entry.dataset?.act === 'event-position') positions.push(entry); });
     const [reference, ...links] = positions;
@@ -286,7 +289,9 @@ test('saved event book view opens the exact linked comic without saving or chang
     assert.deepEqual(links.map((entry) => entry.dataset.key), linked);
     links[0].fire('click', { button: 0, preventDefault() {} });
     assert.equal(globalThis.document.activeElement.dataset.issueId, String(targetId));
-    find((entry) => entry.dataset?.act === 'event-order' && entry.dataset.key === 'book').fire('click');
+    const again = find((entry) => entry.dataset?.act === 'event-order');
+    again.value = 'book';
+    again.onchange();
     find((entry) => entry.dataset?.act === 'event-position' && entry.dataset.key === 138)
       .fire('click', { button: 0, preventDefault() {} });
     assert.equal(globalThis.document.activeElement.dataset.issueId, '52489');
@@ -313,10 +318,11 @@ test('a Road to Secret Empire copy saved before or after #1594 keeps its book vi
       h.view.render();
       let book;
       walk(h.nodes.rows, (entry) => {
-        if (!book && entry.dataset?.act === 'event-order' && entry.dataset.key === 'book') book = entry;
+        if (!book && entry.dataset?.act === 'event-order') book = entry;
       });
       assert.ok(book, `a ${issueOrder.length}-comic copy has a book presentation`);
-      book.fire('click');
+      book.value = 'book';
+      book.onchange();
       const links = [];
       walk(h.nodes.rows, (entry) => { if (entry.dataset?.act === 'event-position') links.push(entry); });
       assert.equal(links.length, linkCount);
