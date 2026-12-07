@@ -1177,10 +1177,11 @@ test('an open row command disclosure survives its own saved-state rerender', () 
     h.view.renderRows();
     findAction('more').fire('click');
     assert.equal(findAction('more').getAttribute('aria-expanded'), 'true');
-    findAction('override-available').fire('click');
+    const before = JSON.stringify(h.state());
+    findAction('defer').fire('click');
     h.view.renderRows();
     assert.equal(findAction('more').getAttribute('aria-expanded'), 'true');
-    assert.equal(h.state().overrides[2], 'available');
+    assert.notEqual(JSON.stringify(h.state()), before, 'Defer saved a change');
   } finally {
     h.restore();
   }
@@ -1384,36 +1385,36 @@ test('UX05 reorder announces the persisted comic position and never claims a fai
   } finally { h.restore(); }
 });
 
-test('UX05 rows keep expected access hedged and offer explicit yes no and clear choices', () => {
+test('rows show no Marvel Unlimited date or choices, and keep a saved override untouched', () => {
   const h = harness();
   try {
     h.state().issues[2].mu = '2000-01-01';
+    h.state().overrides[2] = 'unavailable';
     h.view.renderRows();
-    let badge;
-    const actions = [];
+    const texts = [];
+    const acts = [];
     walk(h.nodes.rows, (entry) => {
-      if (entry.className?.includes('badge-expected')) badge = entry;
-      if (entry.dataset?.key === 2 && entry.dataset?.act?.startsWith('override')) actions.push(entry);
+      for (const child of entry.childNodes ?? []) if (typeof child === 'string') texts.push(child);
+      if (entry?.textContent) texts.push(entry.textContent);
+      if (entry?.className?.includes?.('availability-record')) acts.push('badge');
+      if (entry?.dataset?.act?.startsWith('override')) acts.push(entry.dataset.act);
+      for (const name of ['aria-label', 'data-tooltip']) {
+        const value = entry?.getAttribute?.(name);
+        if (value) texts.push(value);
+      }
     });
-    assert.equal(badge.childNodes[0], 'Unlimited date: 2000-01-01 (passed)');
-    assert.deepEqual(actions.map((entry) => entry.dataset.act), ['override-available', 'override-unavailable', 'override-clear']);
-    const before = structuredClone(h.state().read);
-    actions[1].fire('click');
+    assert.deepEqual(acts, []);
+    assert.doesNotMatch(texts.join(' '), /Unlimited/);
     assert.equal(h.state().overrides[2], 'unavailable');
-    actions[0].fire('click');
-    assert.equal(h.state().overrides[2], 'available');
-    actions[2].fire('click');
-    assert.equal(Object.hasOwn(h.state().overrides, 2), false);
-    assert.deepEqual(h.state().read, before);
   } finally { h.restore(); }
 });
 
-test('UX-13 row commands come in named groups, show the override in force as pressed, and keep Remove apart and last', () => {
+test('UX-13 row commands come in named groups and keep Remove apart and last', () => {
   const h = harness();
   try {
-    const panel = () => {
+    const panel = (id) => {
       let found;
-      walk(h.nodes.rows, (entry) => { if (entry.id === 'row-actions-2') found = entry; });
+      walk(h.nodes.rows, (entry) => { if (entry.id === `row-actions-${id}`) found = entry; });
       return found;
     };
     const acts = (entry) => {
@@ -1421,54 +1422,22 @@ test('UX-13 row commands come in named groups, show the override in force as pre
       walk(entry, (child) => { if (child.dataset?.act) out.push(child.dataset.act); });
       return out;
     };
-    const command = (act) => {
-      let found;
-      walk(panel(), (child) => { if (child.dataset?.act === act) found = child; });
-      return found;
-    };
-    const pressed = () => ['override-available', 'override-unavailable', 'override-clear']
-      .map((act) => command(act).getAttribute('aria-pressed') ?? null);
     h.view.renderRows();
-    const groups = panel().childNodes;
+    const groups = panel(2).childNodes;
     assert.deepEqual(groups.map((group) => [group.role ?? null, group.getAttribute('aria-label') ?? null, acts(group)]), [
       ['group', 'Open', ['open', 'info']],
       ['group', 'Order', ['up', 'down']],
-      ['group', 'Marvel Unlimited record', ['override-available', 'override-unavailable', 'override-clear']],
       [null, null, ['defer']],
       [null, null, ['remove']],
-    ]);
+    ], 'the retired Marvel Unlimited group is gone');
     assert.ok(groups.every((group) => group.className.split(' ')[0] === 'ract-group'));
-    assert.equal(groups[2].className, 'ract-group ract-availability', 'the three choices are marked to share one row');
-    assert.ok(command('remove').className.split(' ').includes('mini-danger'), 'Remove keeps its danger treatment');
-    assert.deepEqual(pressed(), ['false', 'false', null], 'no override is in force, and Clear reports no state');
-
-    command('override-unavailable').fire('click');
-    assert.equal(h.state().overrides[2], 'unavailable');
-    h.view.renderRows();
-    assert.deepEqual(pressed(), ['false', 'true', null]);
-    assert.equal(command('override-unavailable').childNodes[0].textContent, '✓', 'the choice in force shows a check mark');
-
-    // Pressing the choice in force again clears it, and says so.
-    command('override-unavailable').fire('click');
-    assert.equal(Object.hasOwn(h.state().overrides, 2), false);
-    assert.equal(h.calls.announce.at(-1), 'Issue Two: availability override cleared.');
-    h.view.renderRows();
-    assert.deepEqual(pressed(), ['false', 'false', null]);
-
-    command('override-available').fire('click');
-    h.view.renderRows();
-    assert.deepEqual(pressed(), ['true', 'false', null]);
-    command('override-clear').fire('click');
-    h.view.renderRows();
-    assert.deepEqual(pressed(), ['false', 'false', null]);
-    assert.equal(Object.hasOwn(h.state().overrides, 2), false);
+    let remove;
+    walk(panel(2), (child) => { if (child.dataset?.act === 'remove') remove = child; });
+    assert.ok(remove.className.split(' ').includes('mini-danger'), 'Remove keeps its danger treatment');
 
     // A read row offers no Defer, so its groups close up rather than leaving an empty one. The stub
     // keeps the null child the app's el() skips, so it is filtered here.
-    let readPanel;
-    walk(h.nodes.rows, (entry) => { if (entry.id === 'row-actions-1') readPanel = entry; });
-    assert.deepEqual(readPanel.childNodes.filter(Boolean).map(acts), [['open', 'info'], ['up', 'down'],
-      ['override-available', 'override-unavailable', 'override-clear'], ['remove']]);
+    assert.deepEqual(panel(1).childNodes.filter(Boolean).map(acts), [['open', 'info'], ['up', 'down'], ['remove']]);
   } finally { h.restore(); }
 });
 

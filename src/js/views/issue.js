@@ -102,9 +102,7 @@ export function createIssueView({
     }
 
     const context = result.context;
-    const override = context?.override ?? getState().overrides[issue.issueId] ?? null;
     const presentation = issuePresentation(issue, {
-      override,
       description: synopsisFallback(issue, getSynopsis(issue.issueId)),
     });
     nodes.heading.textContent = presentation.title;

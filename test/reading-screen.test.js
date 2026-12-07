@@ -274,7 +274,6 @@ test('icon-only controls expose their meaning on hover and keyboard focus', () =
   ]) {
     assert.ok(reading.includes(`tooltip: '${tooltip}'`), `the row controls are missing the ${tooltip} tooltip`);
   }
-  assert.match(reading, /tooltip: label/);
 });
 
 test('reading rows use a labeled disclosure at every width instead of hover-only commands', () => {
@@ -291,7 +290,7 @@ test('reading rows use a labeled disclosure at every width instead of hover-only
     assert.ok(reading.includes(`class: 'mini-label', text: '${label}'`), `the mobile actions are missing ${label}`);
   }
   for (const label of ['Record as available in Unlimited', 'Record as unavailable in Unlimited', 'Clear your Unlimited record']) {
-    assert.ok(reading.includes(`'${label}'`), `the explicit availability actions are missing ${label}`);
+    assert.ok(!reading.includes(`'${label}'`), `the retired Marvel Unlimited action ${label} is still offered`);
   }
 
   assert.match(css, /\.row-actions-toggle \{\s*display: inline-flex/);
