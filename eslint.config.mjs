@@ -164,6 +164,7 @@ export default [
       'scripts/browser-preview-scroll-452.mjs',
       'scripts/browser-reading-list-choices.mjs',
       'scripts/browser-source-credits.mjs',
+      'scripts/browser-series-credits.mjs',
       'scripts/browser-critic-picks.mjs',
       'scripts/browser-dialog-announcements.mjs',
       'scripts/browser-collected-editions.mjs',
