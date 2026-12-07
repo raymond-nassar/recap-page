@@ -3136,7 +3136,9 @@
       "lookup": "https://marvel.emreparker.com/v1/series/466/issues?limit=200",
       "note": "Not listed in provider series 466 and not shipped. Explicit unresolved gap.",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "No placement evidence gathered; position pending review.",
+      "placementEvidence": null
     }
   ],
   "resolvedVector": [
@@ -3304,5 +3306,5 @@
     37457
   ],
   "repeats": [],
-  "ledgerDigest": "7d41345b2abb10f5c928a07879b9906f00de7d963ccd16f771dee1de3d94ee0b"
+  "ledgerDigest": "0a9437fa773d6887cdeec30db2280797deca9288e12399083e11e26de7592bc7"
 }

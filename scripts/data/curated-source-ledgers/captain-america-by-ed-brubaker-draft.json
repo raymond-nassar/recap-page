@@ -1855,7 +1855,9 @@
       "reference": "Captain America 65th Anniversary Special (2006) #1",
       "lookup": "HTTP 200 on 2026-12-07, no matching hit",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "Window: between Captain America (2004) #15 and #21; no exact position.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): Ultimate Collection Red Menace collects #15-21 and includes the special; the Brubaker Omnibus collects #1-25 with it."
     },
     {
       "reference": "Winter Soldier: Winter Kills (2006) #1",
@@ -1865,7 +1867,9 @@
         "retrievedAt": "2026-12-07T22:42:13.228Z"
       },
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "Window: between Captain America (2004) #22 and #25; no exact position.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): The Death of Captain America Complete Collection (#22-42) and the Brubaker Omnibus (#1-25) both include it; their overlap is #22-25."
     },
     {
       "reference": "Captain America: Reborn Prelude (2009, free digital)",
@@ -1875,155 +1879,205 @@
         "retrievedAt": "2026-12-07T22:42:13.402Z"
       },
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "Immediately before Captain America: Reborn (2009) #1.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): the Reborn collection lists the Prelude first, then #1-6; Captain America Lives! Omnibus lists #600-601, the Prelude, then Reborn #1-6."
     },
     {
       "reference": "Steve Rogers: Super-Soldier (2010) #1",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "Window: alongside Captain America (2004) #602-619; no exact position. Kept in issue order #1-4.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): The Trial of Captain America Omnibus includes #602-619, 615.1 and Super-Soldier #1-4."
     },
     {
       "reference": "Steve Rogers: Super-Soldier (2010) #2",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "Window: alongside Captain America (2004) #602-619; no exact position. Kept in issue order #1-4.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): The Trial of Captain America Omnibus includes #602-619, 615.1 and Super-Soldier #1-4."
     },
     {
       "reference": "Steve Rogers: Super-Soldier (2010) #3",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "Window: alongside Captain America (2004) #602-619; no exact position. Kept in issue order #1-4.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): The Trial of Captain America Omnibus includes #602-619, 615.1 and Super-Soldier #1-4."
     },
     {
       "reference": "Steve Rogers: Super-Soldier (2010) #4",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "Window: alongside Captain America (2004) #602-619; no exact position. Kept in issue order #1-4.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): The Trial of Captain America Omnibus includes #602-619, 615.1 and Super-Soldier #1-4."
     },
     {
       "reference": "Fear Itself: Book of the Skull (2011) #1",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "Immediately before Fear Itself (2010) #7.1, after Captain America and Bucky #628; contents order, not a stated reading order.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): Return of the Winter Soldier Omnibus lists #620-628, Book of the Skull, then Fear Itself #7.1."
     },
     {
       "reference": "Captain America (2011) #1",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #2",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #3",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #4",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #5",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #6",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #7",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #8",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #9",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #10",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #11",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #12",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #13",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #14",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #15",
       "lookup": "HTTP 500 on 2026-12-07",
       "credit": "Co-written by Ed Brubaker and Cullen Bunn.",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #16",
       "lookup": "HTTP 500 on 2026-12-07",
       "credit": "Co-written by Ed Brubaker and Cullen Bunn.",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #17",
       "lookup": "HTTP 500 on 2026-12-07",
       "credit": "Co-written by Ed Brubaker and Cullen Bunn.",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #18",
       "lookup": "HTTP 500 on 2026-12-07",
       "credit": "Co-written by Ed Brubaker and Cullen Bunn.",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     },
     {
       "reference": "Captain America (2011) #19",
       "lookup": "HTTP 500 on 2026-12-07",
       "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review"
+      "placement": "pending-review",
+      "proposedPlacement": "After Fear Itself (2010) #7.1 as one block in issue order. No source interleaves it with Captain America and Bucky #620-628, which overlap it in publication.",
+      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): collected separately as Captain America by Ed Brubaker Volumes 1-4 (#1-5, #6-10, #11-14, #15-19)."
     }
   ],
   "resolvedVector": [
@@ -2117,5 +2171,5 @@
     38938
   ],
   "repeats": [],
-  "ledgerDigest": "70116301bcabd8a19d73858cca1b3a88b7a578761b90f38216fe9136ca97459f"
+  "ledgerDigest": "069b8380f944b67ff33f788c0bddfdc22b379d842c15fba3609801563db87f0b"
 }

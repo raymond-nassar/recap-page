@@ -6,6 +6,7 @@
   "source": {
     "provider": "project-curated",
     "orderSource": "No shipped reading order covers this run. Proposed order is by on-sale date; ties keep issue order. Pending source review.",
+    "orderEvidence": "Checked against the collected editions in https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis_bibliography&action=raw (read 2026-12-07). Consistent: #16.1 is collected with #17-23. Annual #1 is collected with Avengers (2010) #31-34 and Annual #1, a crossover the collection does not place relative to New Avengers #16; date order is the only evidence for its slot.",
     "creditSources": [
       {
         "url": "https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis&action=raw",
@@ -739,5 +740,5 @@
     40746
   ],
   "repeats": [],
-  "ledgerDigest": "cc0f2595440fdc75ade68bd86b5d5c8856f35960bd74fbfbb3cea9e3ac79b2bc"
+  "ledgerDigest": "ce39930cdb9ecc8120235d8febc352c25c7e8f0efbc81ac29c404514edab1f04"
 }
