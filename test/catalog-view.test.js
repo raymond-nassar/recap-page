@@ -990,3 +990,70 @@ test('Character spotlights narrow by category from a named dropdown the Android 
   assert.equal(find(nodes.filters, 'label').textContent, 'Category');
   assert.equal(select.value, 'all');
 });
+
+test('Character spotlights Sort and Show become dropdowns that keep their caption, wording and saved sort', async () => {
+  const { parseCatalog } = await import('../src/js/lib/catalog.js');
+  const shipped = parseCatalog(JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8')));
+  const radioGroup = (name, caption, choices) => {
+    const group = keptNode('fieldset');
+    group.querySelector = (selector) => (selector === 'legend' ? { textContent: caption } : null);
+    const radios = choices.map(([value, text], index) => ({
+      name, value, checked: index === 0, closest: () => group, nextElementSibling: { textContent: text },
+    }));
+    return { group, radios };
+  };
+  const sort = radioGroup('spotlights-sort', 'Sort', [['current-order', 'Current order'], ['popularity', 'Popularity']]);
+  const kind = radioGroup('spotlights-kind', 'Show', [['all', 'All'], ['best-of', 'Best of'], ['complete-guide', 'Complete guides']]);
+  const nodes = {
+    clear: keptNode('button'),
+    filters: keptNode('fieldset'),
+    query: keptNode('input'),
+    results: keptNode('div'),
+    search: keptNode('form'),
+  };
+  let sortChanges = 0;
+  const view = createCatalogView({
+    announce: () => {},
+    clearLoadNotice: () => {},
+    el: keptNode,
+    elements: { shelf: () => nodes, spotlightKinds: () => kind.radios, spotlightSorts: () => sort.radios },
+    getState: () => savedState(),
+    isCurrent: (key) => key === 'spotlights',
+    loadCatalog: async () => shipped,
+    notifyDropped: () => {},
+    onLoadFailure: () => {},
+    onSortChange: () => { sortChanges += 1; },
+    presentation: {
+      catalogCard: (entry) => keptNode('article', { text: entry.name ?? entry.lists[0].name }),
+      chosenPath: () => null,
+      ensureSetupGuideFeature: () => {},
+    },
+  });
+  view.wire('spotlights');
+  const find = (item, tag) => (item?.tag === tag ? item : (item?.children ?? []).map((child) => find(child, tag)).find(Boolean));
+  for (const [{ group }, name, caption, texts] of [
+    [sort, 'spotlights-sort', 'Sort', ['Current order', 'Popularity']],
+    [kind, 'spotlights-kind', 'Show', ['All', 'Best of', 'Complete guides']],
+  ]) {
+    const select = find(group, 'select');
+    assert.ok(select, `${caption} is a dropdown`);
+    assert.equal(select.name, name, `${caption} keeps its group name`);
+    assert.equal(find(group, 'label').textContent, caption);
+    assert.deepEqual(select.children.map((option) => option.textContent), texts, `${caption} keeps its wording`);
+  }
+  await view.render('spotlights');
+  const count = (item = nodes.results) => (item?.tag === 'article' ? 1 : (item?.children ?? []).reduce((sum, child) => sum + count(child), 0));
+  const all = count();
+  const kindSelect = find(kind.group, 'select');
+  kindSelect.value = 'best-of';
+  kindSelect.onchange();
+  await view.render('spotlights');
+  assert.ok(count() < all, 'choosing Best of narrows the results');
+  const sortSelect = find(sort.group, 'select');
+  sortSelect.value = 'popularity';
+  sortSelect.onchange();
+  assert.equal(sortChanges, 1, 'choosing a sort updates the address');
+  view.setSort(null);
+  await view.render('spotlights');
+  assert.equal(sortSelect.value, 'current-order', 'a restored address resets the dropdown');
+});

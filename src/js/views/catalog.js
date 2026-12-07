@@ -143,6 +143,7 @@ export function createCatalogView({
   ]));
   const generationByShelf = new Map();
   const categoryPickers = new Map();
+  const spotlightPickers = { kind: null, sort: null };
   const clearByShelf = new Map();
   const syncClear = (key) => clearByShelf.get(key)?.sync();
   let announceTimer = null;
@@ -324,13 +325,31 @@ export function createCatalogView({
     }
     picker.setOptions(options.map(({ key: facet, label, count }) => ({ value: facet, text: `${label} (${count})` })), state.facet);
   }
+  // The page carries Sort and Show as rows of radios. Each row becomes one dropdown built from its own
+  // caption, values and wording, so no choice is renamed, and keeps its group name so the Android sheet
+  // can summarize, restore and reset it (owner direction, 2026-12-07).
+  function spotlightPicker(controls, onChange) {
+    const radios = [...controls];
+    const group = radios[0]?.closest?.('fieldset');
+    if (!group) return null;
+    const picker = createFilterSelect({
+      el,
+      id: radios[0].name,
+      label: group.querySelector('legend')?.textContent.trim() ?? '',
+      onChange,
+    });
+    picker.select.name = radios[0].name;
+    picker.setOptions(
+      radios.map((radio) => ({ value: radio.value, text: radio.nextElementSibling?.textContent.trim() || radio.value })),
+      radios.find((radio) => radio.checked)?.value,
+    );
+    group.replaceChildren(picker.root);
+    return picker;
+  }
+
   function syncSpotlightControls() {
     const state = stateByShelf.get('spotlights');
-    const checked = state.sort === 'popularity' ? 'popularity' : 'current-order';
-    for (const control of elements.spotlightSorts()) {
-      if (control.tagName === 'SELECT') control.value = checked;
-      else control.checked = control.value === checked;
-    }
+    if (spotlightPickers.sort) spotlightPickers.sort.select.value = state.sort === 'popularity' ? 'popularity' : 'current-order';
   }
 
   // The path an address follows, and the way back to the whole timeline, kept outside the results so
@@ -788,21 +807,15 @@ export function createCatalogView({
       linkFilter?.mount(key, nodes.links, { onChange: () => void render(key) });
     }
     if (key === 'spotlights') {
-      // Each control is a radio today and a dropdown once the page markup changes; both report the
-      // reader's choice as their value when they change.
-      for (const control of elements.spotlightKinds()) {
-        control.addEventListener('change', () => {
-          state.spotlight = control.value;
-          void render(key);
-        });
-      }
-      for (const control of elements.spotlightSorts()) {
-        control.addEventListener('change', () => {
-          state.sort = control.value === 'popularity' ? 'popularity' : null;
-          void render(key);
-          onSortChange();
-        });
-      }
+      spotlightPickers.kind = spotlightPicker(elements.spotlightKinds(), (value) => {
+        state.spotlight = value;
+        void render(key);
+      });
+      spotlightPickers.sort = spotlightPicker(elements.spotlightSorts(), (value) => {
+        state.sort = value === 'popularity' ? 'popularity' : null;
+        void render(key);
+        onSortChange();
+      });
     }
   }
 

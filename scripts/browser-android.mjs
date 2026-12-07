@@ -1013,8 +1013,15 @@ async function spotlightControlCheck(page, profile) {
   }
   raw.keyboard = {};
   await spotlightKeyboardCycle(page, '#android-spotlight-sheet', '#spotlights-q', raw.keyboard, label);
-  await page.focus('input[name="spotlights-sort"][value="current-order"]');
-  await page.keyboard.press('ArrowRight');
+  const sortSelect = await page.$('select[name="spotlights-sort"]');
+  if (sortSelect) {
+    // A closed native select takes ArrowDown to its next option, as a radio row takes ArrowRight.
+    await sortSelect.focus();
+    await page.keyboard.press('ArrowDown');
+  } else {
+    await page.focus('input[name="spotlights-sort"][value="current-order"]');
+    await page.keyboard.press('ArrowRight');
+  }
   state.sort = 'popularity';
   await settled();
   const lastFacet = facets.at(-1).key;
@@ -1136,7 +1143,7 @@ async function spotlightControlCheck(page, profile) {
   const wide = await rememberResize('wide after sheet closes');
   check(!wide.triggerVisible && wide.sorts.every((radio) => radio.visible)
     && wide.facets.every((radio) => radio.visible), `${label}: widening exposes every original control`);
-  requireSpotlightCheck(await page.$eval('input[name="spotlights-sort"]:checked', (node) => document.activeElement === node),
+  requireSpotlightCheck(await page.$eval('select[name="spotlights-sort"], input[name="spotlights-sort"]:checked', (node) => document.activeElement === node),
     `${label}: widening the open sheet focuses the checked sort`);
   await page.setViewport({ width: 360, height: 800, isMobile: true, hasTouch: true });
   await rememberResize('narrow before trigger focus wait');
@@ -1147,11 +1154,11 @@ async function spotlightControlCheck(page, profile) {
   await page.setViewport({ width: 1280, height: 900, isMobile: true, hasTouch: true });
   await rememberResize('closed trigger widened before focus wait');
   await page.waitForFunction(() => {
-    const radio = document.querySelector('input[name="spotlights-sort"]:checked');
+    const radio = document.querySelector('select[name="spotlights-sort"], input[name="spotlights-sort"]:checked');
     return radio !== null && document.activeElement === radio;
   }, { timeout: 5000 });
   await rememberResize('closed trigger handed focus to wide checked sort');
-  requireSpotlightCheck(await page.$eval('input[name="spotlights-sort"]:checked', (node) => document.activeElement === node),
+  requireSpotlightCheck(await page.$eval('select[name="spotlights-sort"], input[name="spotlights-sort"]:checked', (node) => document.activeElement === node),
     `${label}: widening the closed focused trigger focuses the checked sort`);
   await page.setViewport({ width: 360, height: 800, isMobile: true, hasTouch: true });
   await page.waitForFunction(() => document.activeElement?.id === 'android-spotlight-options', { timeout: 5000 });

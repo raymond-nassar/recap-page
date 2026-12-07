@@ -3225,10 +3225,10 @@ const SCENARIOS = [
         (nodes) => nodes.map((node) => node.textContent.trim()),
       );
       const chooseKind = async (value) => {
-        await click(page, `input[name="spotlights-kind"][value="${value}"]`);
+        await page.select('select[name="spotlights-kind"]', value);
         await page.waitForFunction(
           (expected) => (
-            document.querySelector('input[name="spotlights-kind"]:checked')?.value === expected
+            document.querySelector('select[name="spotlights-kind"]')?.value === expected
             && !document.querySelector('#spotlights-results')?.textContent.includes('Loading the catalog')
           ),
           {},
@@ -3236,10 +3236,10 @@ const SCENARIOS = [
         );
       };
       const chooseSort = async (value) => {
-        await click(page, `input[name="spotlights-sort"][value="${value}"]`);
+        await page.select('select[name="spotlights-sort"]', value);
         await page.waitForFunction(
           (expected) => (
-            document.querySelector('input[name="spotlights-sort"]:checked')?.value === expected
+            document.querySelector('select[name="spotlights-sort"]')?.value === expected
            && !document.querySelector('#spotlights-results')?.textContent.includes('Loading the catalog')
           ),
           {},
@@ -3281,14 +3281,14 @@ const SCENARIOS = [
       ];
 
       const initial = await page.evaluate(() => ({
-        kindLabels: [...document.querySelectorAll('input[name="spotlights-kind"]')]
-          .map((input) => input.nextElementSibling.textContent.trim()),
-        kindChecked: document.querySelector('input[name="spotlights-kind"]:checked')?.value ?? null,
-        kindLegend: document.querySelector('.spotlight-filters legend')?.textContent.trim() ?? null,
-        sortLabels: [...document.querySelectorAll('input[name="spotlights-sort"]')]
-          .map((input) => input.nextElementSibling.textContent.trim()),
-        sortChecked: document.querySelector('input[name="spotlights-sort"]:checked')?.value ?? null,
-        sortLegend: document.querySelector('.spotlight-sort legend')?.textContent.trim() ?? null,
+        kindLabels: [...document.querySelectorAll('select[name="spotlights-kind"] option')]
+          .map((option) => option.textContent.trim()),
+        kindChecked: document.querySelector('select[name="spotlights-kind"]')?.value ?? null,
+        kindLegend: document.querySelector('.spotlight-filters label')?.textContent.trim() ?? null,
+        sortLabels: [...document.querySelectorAll('select[name="spotlights-sort"] option')]
+          .map((option) => option.textContent.trim()),
+        sortChecked: document.querySelector('select[name="spotlights-sort"]')?.value ?? null,
+        sortLegend: document.querySelector('.spotlight-sort label')?.textContent.trim() ?? null,
       }));
       t.check('the header exposes the popularity sort and the three requested choices with Current order selected',
         initial.kindLabels.join('/') === 'All/Best of/Complete guides'
@@ -3318,12 +3318,12 @@ const SCENARIOS = [
 
       await page.reload({ waitUntil: 'load' });
       await page.waitForFunction(() => (
-        document.querySelector('input[name="spotlights-sort"]:checked')?.value === 'popularity'
+        document.querySelector('select[name="spotlights-sort"]')?.value === 'popularity'
        && !document.querySelector('#spotlights-results')?.textContent.includes('Loading the catalog')
       ));
       t.check('Reload keeps the popularity sort and its URL',
         await page.evaluate(() => location.hash) === hashAfterPopularity
-       && await page.$eval('input[name="spotlights-sort"]:checked', (input) => input.value) === 'popularity'
+       && await page.$eval('select[name="spotlights-sort"]', (input) => input.value) === 'popularity'
        && JSON.stringify(await cardTitles()) === JSON.stringify(popularityTitles),
         JSON.stringify({ hash: await page.evaluate(() => location.hash), titles: await cardTitles() }));
 
@@ -3335,13 +3335,13 @@ const SCENARIOS = [
 
       await page.goBack({ waitUntil: 'load' }).catch(() => {});
       await page.waitForFunction(() => (
-        document.querySelector('input[name="spotlights-sort"]:checked')?.value === 'popularity'
+        document.querySelector('select[name="spotlights-sort"]')?.value === 'popularity'
        && !document.querySelector('#spotlights-results')?.textContent.includes('Loading the catalog')
       )).catch(() => {});
       t.check('Back returns to the popularity sort',
         await page.evaluate(() => location.hash) === hashAfterPopularity
-       && await page.$eval('input[name="spotlights-sort"]:checked', (input) => input.value) === 'popularity',
-        JSON.stringify({ hash: await page.evaluate(() => location.hash), checked: await page.$eval('input[name="spotlights-sort"]:checked', (input) => input.value) }));
+       && await page.$eval('select[name="spotlights-sort"]', (input) => input.value) === 'popularity',
+        JSON.stringify({ hash: await page.evaluate(() => location.hash), checked: await page.$eval('select[name="spotlights-sort"]', (input) => input.value) }));
 
       await chooseKind('best-of');
       await page.$eval('#spotlights-q', (input) => {
@@ -3351,8 +3351,8 @@ const SCENARIOS = [
       await page.waitForFunction(() => document.querySelectorAll('#spotlights-results .catalog-card').length === 1);
       t.check('search composes with the selected subset',
         (await cardTitles()).join('/') === 'Phoenix'
-       && await page.$eval('input[name="spotlights-kind"]:checked', (input) => input.value) === 'best-of'
-       && await page.$eval('input[name="spotlights-sort"]:checked', (input) => input.value) === 'popularity',
+       && await page.$eval('select[name="spotlights-kind"]', (input) => input.value) === 'best-of'
+       && await page.$eval('select[name="spotlights-sort"]', (input) => input.value) === 'popularity',
         JSON.stringify(await cardTitles()));
       await click(page, '#spotlights-q ~ .field-clear');
       await page.waitForFunction(() => (
@@ -3362,18 +3362,18 @@ const SCENARIOS = [
         (await cardTitles()).length === 5, JSON.stringify(await cardTitles()));
 
       await chooseKind('all');
-      await page.focus('input[name="spotlights-kind"][value="all"]');
-      await page.keyboard.press('ArrowRight');
+      await page.focus('select[name="spotlights-kind"]');
+      await page.keyboard.press('ArrowDown');
       await page.waitForFunction(() => (
-        document.querySelector('input[name="spotlights-kind"]:checked')?.value === 'best-of'
+        document.querySelector('select[name="spotlights-kind"]')?.value === 'best-of'
        && !document.querySelector('#spotlights-results')?.textContent.includes('Loading the catalog')
       ));
       const keyboard = await page.evaluate(() => ({
-        checked: document.querySelector('input[name="spotlights-kind"]:checked')?.value ?? null,
+        checked: document.querySelector('select[name="spotlights-kind"]')?.value ?? null,
         focused: document.activeElement?.value ?? null,
         cards: document.querySelectorAll('#spotlights-results .catalog-card').length,
       }));
-      t.check('native arrow-key selection renders Best of and keeps focus on the selected radio',
+      t.check('native arrow-key selection renders Best of and keeps focus on the dropdown',
         keyboard.checked === 'best-of' && keyboard.focused === 'best-of' && keyboard.cards === 5,
         JSON.stringify(keyboard));
 
@@ -3382,43 +3382,39 @@ const SCENARIOS = [
       await client.send('Emulation.setEmulatedMedia', {
         features: [{ name: 'forced-colors', value: 'active' }],
       });
-      const forced = await page.$eval('input[name="spotlights-kind"]:checked + span', (span) => {
-        const sample = document.createElement('span');
-        sample.style.color = 'Highlight';
-        document.body.append(sample);
-        const style = getComputedStyle(span);
-        const highlight = getComputedStyle(sample).color;
-        sample.remove();
+      const forced = await page.$eval('select[name="spotlights-kind"]', (select) => {
+        const style = getComputedStyle(select);
         return {
           active: matchMedia('(forced-colors: active)').matches,
           borderWidth: style.borderLeftWidth,
           borderColor: style.borderLeftColor,
-          highlight,
+          shown: select.selectedOptions[0]?.textContent.trim() ?? null,
         };
       });
-      t.check('forced colors keeps the checked radio marked by a Highlight border',
-        forced.active && forced.borderWidth === '2px' && forced.borderColor === forced.highlight,
+      t.check('forced colors keeps the dropdown outlined and showing Complete guides',
+        forced.active && parseFloat(forced.borderWidth) >= 1 && forced.borderColor !== 'rgba(0, 0, 0, 0)'
+        && forced.shown === 'Complete guides',
         JSON.stringify(forced));
       await client.send('Emulation.setEmulatedMedia', { features: [] });
-      const restored = await page.$eval('input[name="spotlights-kind"]:checked + span', (span) => ({
+      const restored = await page.$eval('select[name="spotlights-kind"]', (select) => ({
         active: matchMedia('(forced-colors: active)').matches,
-        borderWidth: getComputedStyle(span).borderLeftWidth,
+        borderWidth: getComputedStyle(select).borderLeftWidth,
       }));
       t.check('normal media styling returns after forced colors is restored',
-        !restored.active && restored.borderWidth === '1px',
+        !restored.active && parseFloat(restored.borderWidth) >= 1,
         JSON.stringify(restored));
 
       await openBrowseCategory(page, 'genres');
       await page.waitForSelector('#genres-results .catalog-card', { timeout: 15000 });
       await click(page, '[data-view="spotlights"]');
       await page.waitForFunction(() => (
-        document.querySelector('input[name="spotlights-kind"]:checked')?.value === 'complete-guide'
-        && document.querySelector('input[name="spotlights-sort"]:checked')?.value === 'popularity'
+        document.querySelector('select[name="spotlights-kind"]')?.value === 'complete-guide'
+        && document.querySelector('select[name="spotlights-sort"]')?.value === 'popularity'
         && !document.querySelector('#spotlights-results')?.textContent.includes('Loading the catalog')
       ));
       t.check('ordinary shelf navigation preserves Complete guides and popularity sort',
-        await page.$eval('input[name="spotlights-kind"]:checked', (input) => input.value) === 'complete-guide'
-        && await page.$eval('input[name="spotlights-sort"]:checked', (input) => input.value) === 'popularity'
+        await page.$eval('select[name="spotlights-kind"]', (input) => input.value) === 'complete-guide'
+        && await page.$eval('select[name="spotlights-sort"]', (input) => input.value) === 'popularity'
         && (await page.evaluate(() => location.hash)).includes('sort=popularity'));
 
       await page.setViewport({ width: 360, height: 800 });
@@ -3440,7 +3436,7 @@ const SCENARIOS = [
       t.check('the spotlight controls and their group labels wrap below the heading at 360 by 800 without horizontal overflow',
         narrow.scrollWidth <= narrow.viewport
         && narrow.controlsTop >= narrow.headingBottom
-        && narrow.labels === 7 && narrow.labelsVisible,
+        && narrow.labels === 2 && narrow.labelsVisible,
         JSON.stringify(narrow));
 
       // Each group names itself beside its own pills, so sorting reads apart from filtering and
@@ -4633,10 +4629,10 @@ const SCENARIOS = [
 
       const cardSelector = '#spotlights-results [data-story="list:adam-warlock-reading-order"]';
       const readSubset = async (kind) => {
-        await click(page, `input[name="spotlights-kind"][value="${kind}"]`);
+        await page.select('select[name="spotlights-kind"]', kind);
         await page.waitForFunction(
           (expected) => (
-            document.querySelector('input[name="spotlights-kind"]:checked')?.value === expected
+            document.querySelector('select[name="spotlights-kind"]')?.value === expected
             && !document.querySelector('#spotlights-results')?.textContent.includes('Loading the catalog')
           ),
           {},
@@ -4648,7 +4644,7 @@ const SCENARIOS = [
           const all = mod.shelfLists(mod.parseCatalog(catalog).lists, 'spotlights');
           const shown = mod.filterBySpotlightKind(all, selectedKind);
           return {
-            kind: document.querySelector('input[name="spotlights-kind"]:checked')?.value,
+            kind: document.querySelector('select[name="spotlights-kind"]')?.value,
             readings: shown.length,
             stories: mod.groupCatalog(shown).length,
             cards: document.querySelectorAll('#spotlights-results .catalog-card').length,
