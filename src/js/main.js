@@ -1225,7 +1225,9 @@ function wireMobileNavigation() {
   let previousY = window.scrollY;
   let distance = 0;
   let frame = null;
-  const editable = () => document.activeElement?.matches('input, textarea, select, [contenteditable="true"]');
+  // A native select opens a picker rather than the on-screen keyboard, so it must leave the bar in
+  // place. Measured on the phone Search layout, a focused scope select hid the bar until a scroll.
+  const editable = () => document.activeElement?.matches('input, textarea, [contenteditable="true"]');
   const obscuredViewport = () => Boolean(window.visualViewport
     && window.visualViewport.height < window.innerHeight * 0.75);
   const paint = (hide = false) => {
