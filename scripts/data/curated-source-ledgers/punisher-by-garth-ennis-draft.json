@@ -1,0 +1,1026 @@
+{
+  "schemaVersion": 1,
+  "id": "punisher-by-garth-ennis-draft",
+  "status": "draft-not-reviewed",
+  "guideIssue": null,
+  "source": {
+    "provider": "project-curated",
+    "orderSource": "src/data/punisher_reading_order.json (shipped Comic Book Herald Punisher reading order).",
+    "creditSources": [
+      {
+        "url": "https://en.wikipedia.org/w/index.php?title=Garth_Ennis&action=raw",
+        "retrievedAt": "2026-12-07",
+        "finding": "Punisher vol. 6 #7 by Steve Dillon; the Ennis omnibus collects #1-7 and #13-37, so #8-12 are not by Ennis."
+      }
+    ],
+    "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
+  },
+  "ownerDecision": "Owner-approved boundary 2026-12-07 14:40 PT (coordinator snapshot shown-creator-boundaries-2026-12-07.md, SHA-256 696C08086A5147D045AFEB40978D70D2ACBF43C2BEFDE9E1CDCEB1F2089BF434). Source, relationship and inventory registration remain review-gated. Option B, Marvel Knights: Punisher (2000) #1-12 and Punisher (2001) #1-37, retaining guest-written issues. MAX excluded by the owner (not on Marvel Comics).",
+  "counts": {
+    "orderedPositions": 49,
+    "exactShipped": 49,
+    "exactProviderListing": 0,
+    "unresolvedGaps": 0,
+    "repeats": 0
+  },
+  "sourceRows": [
+    {
+      "sourcePosition": 1,
+      "sourceKey": "punisher-by-garth-ennis-draft-1",
+      "sourceIssueReference": "Punisher (2000) #1",
+      "issueNumber": "1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18977,
+      "resolvedIssueTitle": "Punisher (2000) #1",
+      "seriesId": 3698,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18977/punisher_2000_1",
+      "onSale": "2000-04-01T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_02.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18977"
+    },
+    {
+      "sourcePosition": 2,
+      "sourceKey": "punisher-by-garth-ennis-draft-2",
+      "sourceIssueReference": "Punisher (2000) #2",
+      "issueNumber": "2",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18978,
+      "resolvedIssueTitle": "Punisher (2000) #2",
+      "seriesId": 3698,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18978/punisher_2000_2",
+      "onSale": "2000-05-01T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_02.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18978"
+    },
+    {
+      "sourcePosition": 3,
+      "sourceKey": "punisher-by-garth-ennis-draft-3",
+      "sourceIssueReference": "Punisher (2000) #3",
+      "issueNumber": "3",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18979,
+      "resolvedIssueTitle": "Punisher (2000) #3",
+      "seriesId": 3698,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18979/punisher_2000_3",
+      "onSale": "2000-06-01T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_02.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18979"
+    },
+    {
+      "sourcePosition": 4,
+      "sourceKey": "punisher-by-garth-ennis-draft-4",
+      "sourceIssueReference": "Punisher (2000) #4",
+      "issueNumber": "4",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18980,
+      "resolvedIssueTitle": "Punisher (2000) #4",
+      "seriesId": 3698,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18980/punisher_2000_4",
+      "onSale": "2000-07-01T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_02.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18980"
+    },
+    {
+      "sourcePosition": 5,
+      "sourceKey": "punisher-by-garth-ennis-draft-5",
+      "sourceIssueReference": "Punisher (2000) #5",
+      "issueNumber": "5",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18981,
+      "resolvedIssueTitle": "Punisher (2000) #5",
+      "seriesId": 3698,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18981/punisher_2000_5",
+      "onSale": "2000-08-01T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_02.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18981"
+    },
+    {
+      "sourcePosition": 6,
+      "sourceKey": "punisher-by-garth-ennis-draft-6",
+      "sourceIssueReference": "Punisher (2000) #6",
+      "issueNumber": "6",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18982,
+      "resolvedIssueTitle": "Punisher (2000) #6",
+      "seriesId": 3698,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18982/punisher_2000_6",
+      "onSale": "2000-09-01T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_02.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18982"
+    },
+    {
+      "sourcePosition": 7,
+      "sourceKey": "punisher-by-garth-ennis-draft-7",
+      "sourceIssueReference": "Punisher (2000) #7",
+      "issueNumber": "7",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18983,
+      "resolvedIssueTitle": "Punisher (2000) #7",
+      "seriesId": 3698,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18983/punisher_2000_7",
+      "onSale": "2000-10-01T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_02.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Garth Ennis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18983"
+    },
+    {
+      "sourcePosition": 8,
+      "sourceKey": "punisher-by-garth-ennis-draft-8",
+      "sourceIssueReference": "Punisher (2000) #8",
+      "issueNumber": "8",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18984,
+      "resolvedIssueTitle": "Punisher (2000) #8",
+      "seriesId": 3698,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18984/punisher_2000_8",
+      "onSale": "2000-11-01T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_02.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18984"
+    },
+    {
+      "sourcePosition": 9,
+      "sourceKey": "punisher-by-garth-ennis-draft-9",
+      "sourceIssueReference": "Punisher (2000) #9",
+      "issueNumber": "9",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18985,
+      "resolvedIssueTitle": "Punisher (2000) #9",
+      "seriesId": 3698,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18985/punisher_2000_9",
+      "onSale": "2000-12-01T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_02.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18985"
+    },
+    {
+      "sourcePosition": 10,
+      "sourceKey": "punisher-by-garth-ennis-draft-10",
+      "sourceIssueReference": "Punisher (2000) #10",
+      "issueNumber": "10",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18986,
+      "resolvedIssueTitle": "Punisher (2000) #10",
+      "seriesId": 3698,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18986/punisher_2000_10",
+      "onSale": "2001-01-01T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_02.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18986"
+    },
+    {
+      "sourcePosition": 11,
+      "sourceKey": "punisher-by-garth-ennis-draft-11",
+      "sourceIssueReference": "Punisher (2000) #11",
+      "issueNumber": "11",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 22447,
+      "resolvedIssueTitle": "Punisher (2000) #11",
+      "seriesId": 3698,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/22447/punisher_2000_11",
+      "onSale": "2001-02-01T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_02.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Garth Ennis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/22447"
+    },
+    {
+      "sourcePosition": 12,
+      "sourceKey": "punisher-by-garth-ennis-draft-12",
+      "sourceIssueReference": "Punisher (2000) #12",
+      "issueNumber": "12",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 22448,
+      "resolvedIssueTitle": "Punisher (2000) #12",
+      "seriesId": 3698,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/22448/punisher_2000_12",
+      "onSale": "2001-03-01T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_02.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Garth Ennis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/22448"
+    },
+    {
+      "sourcePosition": 13,
+      "sourceKey": "punisher-by-garth-ennis-draft-13",
+      "sourceIssueReference": "Punisher (2001) #1",
+      "issueNumber": "1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18958,
+      "resolvedIssueTitle": "Punisher (2001) #1",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18958/punisher_2001_1",
+      "onSale": "2001-06-13T00:00:00+0000",
+      "shippedIn": [
+        "daredevil_reading_order.json",
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_13.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18958"
+    },
+    {
+      "sourcePosition": 14,
+      "sourceKey": "punisher-by-garth-ennis-draft-14",
+      "sourceIssueReference": "Punisher (2001) #2",
+      "issueNumber": "2",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18959,
+      "resolvedIssueTitle": "Punisher (2001) #2",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18959/punisher_2001_2",
+      "onSale": "2001-07-11T00:00:00+0000",
+      "shippedIn": [
+        "daredevil_reading_order.json",
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_13.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18959"
+    },
+    {
+      "sourcePosition": 15,
+      "sourceKey": "punisher-by-garth-ennis-draft-15",
+      "sourceIssueReference": "Punisher (2001) #3",
+      "issueNumber": "3",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18960,
+      "resolvedIssueTitle": "Punisher (2001) #3",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18960/punisher_2001_3",
+      "onSale": "2001-08-08T00:00:00+0000",
+      "shippedIn": [
+        "daredevil_reading_order.json",
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_13.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18960"
+    },
+    {
+      "sourcePosition": 16,
+      "sourceKey": "punisher-by-garth-ennis-draft-16",
+      "sourceIssueReference": "Punisher (2001) #4",
+      "issueNumber": "4",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18961,
+      "resolvedIssueTitle": "Punisher (2001) #4",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18961/punisher_2001_4",
+      "onSale": "2001-09-12T00:00:00+0000",
+      "shippedIn": [
+        "daredevil_reading_order.json",
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_13.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18961"
+    },
+    {
+      "sourcePosition": 17,
+      "sourceKey": "punisher-by-garth-ennis-draft-17",
+      "sourceIssueReference": "Punisher (2001) #5",
+      "issueNumber": "5",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18962,
+      "resolvedIssueTitle": "Punisher (2001) #5",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18962/punisher_2001_5",
+      "onSale": "2001-10-10T00:00:00+0000",
+      "shippedIn": [
+        "daredevil_reading_order.json",
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_13.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18962"
+    },
+    {
+      "sourcePosition": 18,
+      "sourceKey": "punisher-by-garth-ennis-draft-18",
+      "sourceIssueReference": "Punisher (2001) #6",
+      "issueNumber": "6",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18963,
+      "resolvedIssueTitle": "Punisher (2001) #6",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18963/punisher_2001_6",
+      "onSale": "2001-11-21T00:00:00+0000",
+      "shippedIn": [
+        "daredevil_reading_order.json",
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_19.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18963"
+    },
+    {
+      "sourcePosition": 19,
+      "sourceKey": "punisher-by-garth-ennis-draft-19",
+      "sourceIssueReference": "Punisher (2001) #7",
+      "issueNumber": "7",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18964,
+      "resolvedIssueTitle": "Punisher (2001) #7",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18964/punisher_2001_7",
+      "onSale": "2001-12-12T00:00:00+0000",
+      "shippedIn": [
+        "daredevil_reading_order.json",
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_19.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18964",
+      "creditNote": "Guest issue: Steve Dillon per the cited bibliography; no writer credit in shipped payloads."
+    },
+    {
+      "sourcePosition": 20,
+      "sourceKey": "punisher-by-garth-ennis-draft-20",
+      "sourceIssueReference": "Punisher (2001) #8",
+      "issueNumber": "8",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18965,
+      "resolvedIssueTitle": "Punisher (2001) #8",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18965/punisher_2001_8",
+      "onSale": "2002-01-30T00:00:00+0000",
+      "shippedIn": [
+        "daredevil_reading_order.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ron Zimmerman"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18965",
+      "creditNote": "Guest-written; shipped payload credits Ron Zimmerman."
+    },
+    {
+      "sourcePosition": 21,
+      "sourceKey": "punisher-by-garth-ennis-draft-21",
+      "sourceIssueReference": "Punisher (2001) #9",
+      "issueNumber": "9",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18966,
+      "resolvedIssueTitle": "Punisher (2001) #9",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18966/punisher_2001_9",
+      "onSale": "2002-02-13T00:00:00+0000",
+      "shippedIn": [
+        "daredevil_reading_order.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Tom Peyer"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18966",
+      "creditNote": "Guest-written; shipped payload credits Tom Peyer."
+    },
+    {
+      "sourcePosition": 22,
+      "sourceKey": "punisher-by-garth-ennis-draft-22",
+      "sourceIssueReference": "Punisher (2001) #10",
+      "issueNumber": "10",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18967,
+      "resolvedIssueTitle": "Punisher (2001) #10",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18967/punisher_2001_10",
+      "onSale": "2002-03-13T00:00:00+0000",
+      "shippedIn": [
+        "daredevil_reading_order.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Tom Peyer"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18967",
+      "creditNote": "Guest-written; shipped payload credits Tom Peyer."
+    },
+    {
+      "sourcePosition": 23,
+      "sourceKey": "punisher-by-garth-ennis-draft-23",
+      "sourceIssueReference": "Punisher (2001) #11",
+      "issueNumber": "11",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18968,
+      "resolvedIssueTitle": "Punisher (2001) #11",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18968/punisher_2001_11",
+      "onSale": "2002-04-17T00:00:00+0000",
+      "shippedIn": [
+        "daredevil_reading_order.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Tom Peyer"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18968",
+      "creditNote": "Guest-written; shipped payload credits Tom Peyer."
+    },
+    {
+      "sourcePosition": 24,
+      "sourceKey": "punisher-by-garth-ennis-draft-24",
+      "sourceIssueReference": "Punisher (2001) #12",
+      "issueNumber": "12",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18969,
+      "resolvedIssueTitle": "Punisher (2001) #12",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18969/punisher_2001_12",
+      "onSale": "2002-05-15T00:00:00+0000",
+      "shippedIn": [
+        "daredevil_reading_order.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Tom Peyer"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18969",
+      "creditNote": "Guest-written; shipped payload credits Tom Peyer."
+    },
+    {
+      "sourcePosition": 25,
+      "sourceKey": "punisher-by-garth-ennis-draft-25",
+      "sourceIssueReference": "Punisher (2001) #13",
+      "issueNumber": "13",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18970,
+      "resolvedIssueTitle": "Punisher (2001) #13",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18970/punisher_2001_13",
+      "onSale": "2002-06-12T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_35.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18970"
+    },
+    {
+      "sourcePosition": 26,
+      "sourceKey": "punisher-by-garth-ennis-draft-26",
+      "sourceIssueReference": "Punisher (2001) #14",
+      "issueNumber": "14",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18971,
+      "resolvedIssueTitle": "Punisher (2001) #14",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18971/punisher_2001_14",
+      "onSale": "2002-08-28T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_35.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18971"
+    },
+    {
+      "sourcePosition": 27,
+      "sourceKey": "punisher-by-garth-ennis-draft-27",
+      "sourceIssueReference": "Punisher (2001) #15",
+      "issueNumber": "15",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18972,
+      "resolvedIssueTitle": "Punisher (2001) #15",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18972/punisher_2001_15",
+      "onSale": "2002-09-04T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_35.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18972"
+    },
+    {
+      "sourcePosition": 28,
+      "sourceKey": "punisher-by-garth-ennis-draft-28",
+      "sourceIssueReference": "Punisher (2001) #16",
+      "issueNumber": "16",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18973,
+      "resolvedIssueTitle": "Punisher (2001) #16",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18973/punisher_2001_16",
+      "onSale": "2002-10-02T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_35.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18973"
+    },
+    {
+      "sourcePosition": 29,
+      "sourceKey": "punisher-by-garth-ennis-draft-29",
+      "sourceIssueReference": "Punisher (2001) #17",
+      "issueNumber": "17",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18974,
+      "resolvedIssueTitle": "Punisher (2001) #17",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18974/punisher_2001_17",
+      "onSale": "2002-10-30T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_35.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18974"
+    },
+    {
+      "sourcePosition": 30,
+      "sourceKey": "punisher-by-garth-ennis-draft-30",
+      "sourceIssueReference": "Punisher (2001) #18",
+      "issueNumber": "18",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18975,
+      "resolvedIssueTitle": "Punisher (2001) #18",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18975/punisher_2001_18",
+      "onSale": "2002-11-13T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_44.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18975"
+    },
+    {
+      "sourcePosition": 31,
+      "sourceKey": "punisher-by-garth-ennis-draft-31",
+      "sourceIssueReference": "Punisher (2001) #19",
+      "issueNumber": "19",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 18976,
+      "resolvedIssueTitle": "Punisher (2001) #19",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18976/punisher_2001_19",
+      "onSale": "2002-12-11T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_44.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18976"
+    },
+    {
+      "sourcePosition": 32,
+      "sourceKey": "punisher-by-garth-ennis-draft-32",
+      "sourceIssueReference": "Punisher (2001) #20",
+      "issueNumber": "20",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 17174,
+      "resolvedIssueTitle": "Punisher (2001) #20",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17174/punisher_2001_20",
+      "onSale": "2003-01-01T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_44.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17174"
+    },
+    {
+      "sourcePosition": 33,
+      "sourceKey": "punisher-by-garth-ennis-draft-33",
+      "sourceIssueReference": "Punisher (2001) #21",
+      "issueNumber": "21",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 17175,
+      "resolvedIssueTitle": "Punisher (2001) #21",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17175/punisher_2001_21",
+      "onSale": "2003-02-05T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_44.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17175"
+    },
+    {
+      "sourcePosition": 34,
+      "sourceKey": "punisher-by-garth-ennis-draft-34",
+      "sourceIssueReference": "Punisher (2001) #22",
+      "issueNumber": "22",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 17176,
+      "resolvedIssueTitle": "Punisher (2001) #22",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17176/punisher_2001_22",
+      "onSale": "2003-02-19T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_44.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17176"
+    },
+    {
+      "sourcePosition": 35,
+      "sourceKey": "punisher-by-garth-ennis-draft-35",
+      "sourceIssueReference": "Punisher (2001) #23",
+      "issueNumber": "23",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 17177,
+      "resolvedIssueTitle": "Punisher (2001) #23",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17177/punisher_2001_23",
+      "onSale": "2003-03-19T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_52.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17177"
+    },
+    {
+      "sourcePosition": 36,
+      "sourceKey": "punisher-by-garth-ennis-draft-36",
+      "sourceIssueReference": "Punisher (2001) #24",
+      "issueNumber": "24",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 17178,
+      "resolvedIssueTitle": "Punisher (2001) #24",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17178/punisher_2001_24",
+      "onSale": "2003-04-09T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_52.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17178"
+    },
+    {
+      "sourcePosition": 37,
+      "sourceKey": "punisher-by-garth-ennis-draft-37",
+      "sourceIssueReference": "Punisher (2001) #25",
+      "issueNumber": "25",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 17179,
+      "resolvedIssueTitle": "Punisher (2001) #25",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17179/punisher_2001_25",
+      "onSale": "2003-04-23T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_52.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17179"
+    },
+    {
+      "sourcePosition": 38,
+      "sourceKey": "punisher-by-garth-ennis-draft-38",
+      "sourceIssueReference": "Punisher (2001) #26",
+      "issueNumber": "26",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 17180,
+      "resolvedIssueTitle": "Punisher (2001) #26",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17180/punisher_2001_26",
+      "onSale": "2003-05-14T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_52.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17180"
+    },
+    {
+      "sourcePosition": 39,
+      "sourceKey": "punisher-by-garth-ennis-draft-39",
+      "sourceIssueReference": "Punisher (2001) #27",
+      "issueNumber": "27",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 17155,
+      "resolvedIssueTitle": "Punisher (2001) #27",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17155/punisher_2001_27",
+      "onSale": "2003-05-28T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_55.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17155"
+    },
+    {
+      "sourcePosition": 40,
+      "sourceKey": "punisher-by-garth-ennis-draft-40",
+      "sourceIssueReference": "Punisher (2001) #28",
+      "issueNumber": "28",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 17156,
+      "resolvedIssueTitle": "Punisher (2001) #28",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17156/punisher_2001_28",
+      "onSale": "2003-06-11T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_55.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17156"
+    },
+    {
+      "sourcePosition": 41,
+      "sourceKey": "punisher-by-garth-ennis-draft-41",
+      "sourceIssueReference": "Punisher (2001) #29",
+      "issueNumber": "29",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 34318,
+      "resolvedIssueTitle": "Punisher (2001) #29",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/34318/punisher_2001_29",
+      "onSale": "2003-07-09T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_55.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Garth Ennis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/34318"
+    },
+    {
+      "sourcePosition": 42,
+      "sourceKey": "punisher-by-garth-ennis-draft-42",
+      "sourceIssueReference": "Punisher (2001) #30",
+      "issueNumber": "30",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 34319,
+      "resolvedIssueTitle": "Punisher (2001) #30",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/34319/punisher_2001_30",
+      "onSale": "2003-08-13T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_55.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Garth Ennis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/34319"
+    },
+    {
+      "sourcePosition": 43,
+      "sourceKey": "punisher-by-garth-ennis-draft-43",
+      "sourceIssueReference": "Punisher (2001) #31",
+      "issueNumber": "31",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 34320,
+      "resolvedIssueTitle": "Punisher (2001) #31",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/34320/punisher_2001_31",
+      "onSale": "2003-09-10T00:00:00+0000",
+      "shippedIn": [
+        "marvel_knights_to_planet_x.json",
+        "marvel_knights_to_planet_x_55.json",
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Garth Ennis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/34320"
+    },
+    {
+      "sourcePosition": 44,
+      "sourceKey": "punisher-by-garth-ennis-draft-44",
+      "sourceIssueReference": "Punisher (2001) #32",
+      "issueNumber": "32",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 34321,
+      "resolvedIssueTitle": "Punisher (2001) #32",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/34321/punisher_2001_32",
+      "onSale": "2003-09-24T00:00:00+0000",
+      "shippedIn": [
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Garth Ennis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/34321"
+    },
+    {
+      "sourcePosition": 45,
+      "sourceKey": "punisher-by-garth-ennis-draft-45",
+      "sourceIssueReference": "Punisher (2001) #33",
+      "issueNumber": "33",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 114,
+      "resolvedIssueTitle": "Punisher (2001) #33",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/114/punisher_2001_33",
+      "onSale": "2003-10-08T00:00:00+0000",
+      "shippedIn": [
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/114"
+    },
+    {
+      "sourcePosition": 46,
+      "sourceKey": "punisher-by-garth-ennis-draft-46",
+      "sourceIssueReference": "Punisher (2001) #34",
+      "issueNumber": "34",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 113,
+      "resolvedIssueTitle": "Punisher (2001) #34",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/113/punisher_2001_34",
+      "onSale": "2003-10-22T00:00:00+0000",
+      "shippedIn": [
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/113"
+    },
+    {
+      "sourcePosition": 47,
+      "sourceKey": "punisher-by-garth-ennis-draft-47",
+      "sourceIssueReference": "Punisher (2001) #35",
+      "issueNumber": "35",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 112,
+      "resolvedIssueTitle": "Punisher (2001) #35",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/112/punisher_2001_35",
+      "onSale": "2003-11-12T00:00:00+0000",
+      "shippedIn": [
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/112"
+    },
+    {
+      "sourcePosition": 48,
+      "sourceKey": "punisher-by-garth-ennis-draft-48",
+      "sourceIssueReference": "Punisher (2001) #36",
+      "issueNumber": "36",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 111,
+      "resolvedIssueTitle": "Punisher (2001) #36",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/111/punisher_2001_36",
+      "onSale": "2003-11-26T00:00:00+0000",
+      "shippedIn": [
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/111"
+    },
+    {
+      "sourcePosition": 49,
+      "sourceKey": "punisher-by-garth-ennis-draft-49",
+      "sourceIssueReference": "Punisher (2001) #37",
+      "issueNumber": "37",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 97,
+      "resolvedIssueTitle": "Punisher (2001) #37",
+      "seriesId": 436,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/97/punisher_2001_37",
+      "onSale": "2003-12-24T00:00:00+0000",
+      "shippedIn": [
+        "punisher_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/97"
+    }
+  ],
+  "unresolvedGaps": [],
+  "resolvedVector": [
+    18977,
+    18978,
+    18979,
+    18980,
+    18981,
+    18982,
+    18983,
+    18984,
+    18985,
+    18986,
+    22447,
+    22448,
+    18958,
+    18959,
+    18960,
+    18961,
+    18962,
+    18963,
+    18964,
+    18965,
+    18966,
+    18967,
+    18968,
+    18969,
+    18970,
+    18971,
+    18972,
+    18973,
+    18974,
+    18975,
+    18976,
+    17174,
+    17175,
+    17176,
+    17177,
+    17178,
+    17179,
+    17180,
+    17155,
+    17156,
+    34318,
+    34319,
+    34320,
+    34321,
+    114,
+    113,
+    112,
+    111,
+    97
+  ],
+  "repeats": [],
+  "ledgerDigest": "e0abe46b7a704a2f03e446f1338e9ca04d0a05acd0494455741d30adebb86c1d"
+}

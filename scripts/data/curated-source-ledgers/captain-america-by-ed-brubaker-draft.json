@@ -1,0 +1,2121 @@
+{
+  "schemaVersion": 1,
+  "id": "captain-america-by-ed-brubaker-draft",
+  "status": "draft-not-reviewed",
+  "guideIssue": null,
+  "source": {
+    "provider": "project-curated",
+    "orderSource": "src/data/winter_soldier_bucky_barnes_reading_order.json (shipped Comic Book Herald Winter Soldier reading order); relative order of 87 titles, with #10 inserted after #9.",
+    "creditSources": [
+      {
+        "url": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw",
+        "retrievedAt": "2026-12-07",
+        "finding": "Bibliography: Captain America vol. 5; #620-624 co-written with Marc Andreyko and #625-628 with James Asmus (Captain America and Bucky); vol. 6 #1-19, #15-18 co-written with Cullen Bunn; the listed specials."
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?title=Fear_Itself_(comics)&action=raw",
+        "retrievedAt": "2026-12-07",
+        "finding": "Cites IGN (Erik Norris) reviewing Fear Itself #7.1: Captain America as by Ed Brubaker and Jackson Guice. Verifies the #7.1 writing credit."
+      }
+    ],
+    "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
+  },
+  "ownerDecision": "Owner-approved boundary 2026-12-07 14:40 PT (coordinator snapshot shown-creator-boundaries-2026-12-07.md, SHA-256 696C08086A5147D045AFEB40978D70D2ACBF43C2BEFDE9E1CDCEB1F2089BF434). Source, relationship and inventory registration remain review-gated. Broader run: 2004 series #1-50, #600-619, #615.1; Reborn #1-6 and its digital Prelude; Who Will Wield the Shield?; Winter Soldier: Winter Kills; Fear Itself #7.1; Captain America and Bucky #620-628; Captain America (2011) #1-19; Steve Rogers: Super-Soldier #1-4; 65th Anniversary Special; Fear Itself: Book of the Skull. Winter Soldier (2012) excluded.",
+  "counts": {
+    "orderedPositions": 88,
+    "exactShipped": 88,
+    "exactProviderListing": 0,
+    "unresolvedGaps": 27,
+    "repeats": 0
+  },
+  "sourceRows": [
+    {
+      "sourcePosition": 1,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-1",
+      "sourceIssueReference": "Captain America (2004) #1",
+      "issueNumber": "1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 91,
+      "resolvedIssueTitle": "Captain America (2004) #1",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/91/captain_america_2004_1",
+      "onSale": "2004-11-17T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_the_winter_soldier_2014.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/91"
+    },
+    {
+      "sourcePosition": 2,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-2",
+      "sourceIssueReference": "Captain America (2004) #2",
+      "issueNumber": "2",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 1492,
+      "resolvedIssueTitle": "Captain America (2004) #2",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1492/captain_america_2004_2",
+      "onSale": "2005-01-05T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_the_winter_soldier_2014.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1492"
+    },
+    {
+      "sourcePosition": 3,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-3",
+      "sourceIssueReference": "Captain America (2004) #3",
+      "issueNumber": "3",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 1579,
+      "resolvedIssueTitle": "Captain America (2004) #3",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1579/captain_america_2004_3",
+      "onSale": "2005-02-09T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_the_winter_soldier_2014.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1579"
+    },
+    {
+      "sourcePosition": 4,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-4",
+      "sourceIssueReference": "Captain America (2004) #4",
+      "issueNumber": "4",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 1668,
+      "resolvedIssueTitle": "Captain America (2004) #4",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1668/captain_america_2004_4",
+      "onSale": "2005-03-16T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_the_winter_soldier_2014.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1668"
+    },
+    {
+      "sourcePosition": 5,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-5",
+      "sourceIssueReference": "Captain America (2004) #5",
+      "issueNumber": "5",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 1764,
+      "resolvedIssueTitle": "Captain America (2004) #5",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1764/captain_america_2004_5",
+      "onSale": "2005-04-27T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_the_winter_soldier_2014.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1764"
+    },
+    {
+      "sourcePosition": 6,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-6",
+      "sourceIssueReference": "Captain America (2004) #6",
+      "issueNumber": "6",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 1870,
+      "resolvedIssueTitle": "Captain America (2004) #6",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1870/captain_america_2004_6",
+      "onSale": "2005-05-25T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_the_winter_soldier_2014.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1870"
+    },
+    {
+      "sourcePosition": 7,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-7",
+      "sourceIssueReference": "Captain America (2004) #7",
+      "issueNumber": "7",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 1978,
+      "resolvedIssueTitle": "Captain America (2004) #7",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1978/captain_america_2004_7",
+      "onSale": "2005-06-22T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_the_winter_soldier_2014.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1978"
+    },
+    {
+      "sourcePosition": 8,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-8",
+      "sourceIssueReference": "Captain America (2004) #8",
+      "issueNumber": "8",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 2190,
+      "resolvedIssueTitle": "Captain America (2004) #8",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/2190/captain_america_2004_8",
+      "onSale": "2005-08-10T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_the_winter_soldier_2014.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/2190"
+    },
+    {
+      "sourcePosition": 9,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-9",
+      "sourceIssueReference": "Captain America (2004) #9",
+      "issueNumber": "9",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 2308,
+      "resolvedIssueTitle": "Captain America (2004) #9",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/2308/captain_america_2004_9",
+      "onSale": "2005-08-31T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_the_winter_soldier_2014.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/2308"
+    },
+    {
+      "sourcePosition": 10,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-10",
+      "sourceIssueReference": "Captain America (2004) #10",
+      "issueNumber": "10",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 2420,
+      "resolvedIssueTitle": "Captain America (2004) #10",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/2420/captain_america_2004_10",
+      "onSale": "2005-09-21T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/2420",
+      "orderBasis": "Inserted in issue-number order within its own series; the parent reading order omits it."
+    },
+    {
+      "sourcePosition": 11,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-11",
+      "sourceIssueReference": "Captain America (2004) #11",
+      "issueNumber": "11",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 2421,
+      "resolvedIssueTitle": "Captain America (2004) #11",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/2421/captain_america_2004_11",
+      "onSale": "2005-10-26T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_the_winter_soldier_2014.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/2421"
+    },
+    {
+      "sourcePosition": 12,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-12",
+      "sourceIssueReference": "Captain America (2004) #12",
+      "issueNumber": "12",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 2422,
+      "resolvedIssueTitle": "Captain America (2004) #12",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/2422/captain_america_2004_12",
+      "onSale": "2005-11-23T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_the_winter_soldier_2014.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/2422"
+    },
+    {
+      "sourcePosition": 13,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-13",
+      "sourceIssueReference": "Captain America (2004) #13",
+      "issueNumber": "13",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 3084,
+      "resolvedIssueTitle": "Captain America (2004) #13",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/3084/captain_america_2004_13",
+      "onSale": "2005-12-21T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_the_winter_soldier_2014.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/3084"
+    },
+    {
+      "sourcePosition": 14,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-14",
+      "sourceIssueReference": "Captain America (2004) #14",
+      "issueNumber": "14",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 3188,
+      "resolvedIssueTitle": "Captain America (2004) #14",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/3188/captain_america_2004_14",
+      "onSale": "2006-02-01T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_the_winter_soldier_2014.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/3188"
+    },
+    {
+      "sourcePosition": 15,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-15",
+      "sourceIssueReference": "Captain America (2004) #15",
+      "issueNumber": "15",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 3503,
+      "resolvedIssueTitle": "Captain America (2004) #15",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/3503/captain_america_2004_15",
+      "onSale": "2006-02-22T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_civil_war_2016.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/3503"
+    },
+    {
+      "sourcePosition": 16,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-16",
+      "sourceIssueReference": "Captain America (2004) #16",
+      "issueNumber": "16",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 3910,
+      "resolvedIssueTitle": "Captain America (2004) #16",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/3910/captain_america_2004_16",
+      "onSale": "2006-03-22T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_civil_war_2016.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/3910"
+    },
+    {
+      "sourcePosition": 17,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-17",
+      "sourceIssueReference": "Captain America (2004) #17",
+      "issueNumber": "17",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 4040,
+      "resolvedIssueTitle": "Captain America (2004) #17",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4040/captain_america_2004_17",
+      "onSale": "2006-04-19T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_civil_war_2016.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4040"
+    },
+    {
+      "sourcePosition": 18,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-18",
+      "sourceIssueReference": "Captain America (2004) #18",
+      "issueNumber": "18",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 4152,
+      "resolvedIssueTitle": "Captain America (2004) #18",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4152/captain_america_2004_18",
+      "onSale": "2006-05-17T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_civil_war_2016.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4152"
+    },
+    {
+      "sourcePosition": 19,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-19",
+      "sourceIssueReference": "Captain America (2004) #19",
+      "issueNumber": "19",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 4326,
+      "resolvedIssueTitle": "Captain America (2004) #19",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4326/captain_america_2004_19",
+      "onSale": "2006-06-21T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_civil_war_2016.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4326"
+    },
+    {
+      "sourcePosition": 20,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-20",
+      "sourceIssueReference": "Captain America (2004) #20",
+      "issueNumber": "20",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 4482,
+      "resolvedIssueTitle": "Captain America (2004) #20",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4482/captain_america_2004_20",
+      "onSale": "2006-07-26T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_civil_war_2016.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4482"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-21",
+      "sourceIssueReference": "Captain America (2004) #21",
+      "issueNumber": "21",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 4798,
+      "resolvedIssueTitle": "Captain America (2004) #21",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4798/captain_america_2004_21",
+      "onSale": "2006-09-13T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_civil_war_2016.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4798"
+    },
+    {
+      "sourcePosition": 22,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-22",
+      "sourceIssueReference": "Captain America (2004) #22",
+      "issueNumber": "22",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 5086,
+      "resolvedIssueTitle": "Captain America (2004) #22",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/5086/captain_america_2004_22",
+      "onSale": "2006-09-27T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_civil_war_2016.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/5086"
+    },
+    {
+      "sourcePosition": 23,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-23",
+      "sourceIssueReference": "Captain America (2004) #23",
+      "issueNumber": "23",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 5239,
+      "resolvedIssueTitle": "Captain America (2004) #23",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/5239/captain_america_2004_23",
+      "onSale": "2006-10-25T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_civil_war_2016.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/5239"
+    },
+    {
+      "sourcePosition": 24,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-24",
+      "sourceIssueReference": "Captain America (2004) #24",
+      "issueNumber": "24",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 5402,
+      "resolvedIssueTitle": "Captain America (2004) #24",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/5402/captain_america_2004_24",
+      "onSale": "2006-11-29T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "mcu_prep_captain_america_civil_war_2016.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/5402"
+    },
+    {
+      "sourcePosition": 25,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-25",
+      "sourceIssueReference": "Captain America (2004) #25",
+      "issueNumber": "25",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 6010,
+      "resolvedIssueTitle": "Captain America (2004) #25",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6010/captain_america_2004_25",
+      "onSale": "2007-03-21T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "captain_america_reading_order_modern_marvel_era.json",
+        "falcon_sam_wilson_captain_america_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/6010"
+    },
+    {
+      "sourcePosition": 26,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-26",
+      "sourceIssueReference": "Captain America (2004) #26",
+      "issueNumber": "26",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 6152,
+      "resolvedIssueTitle": "Captain America (2004) #26",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6152/captain_america_2004_26",
+      "onSale": "2007-05-23T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/6152"
+    },
+    {
+      "sourcePosition": 27,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-27",
+      "sourceIssueReference": "Captain America (2004) #27",
+      "issueNumber": "27",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 15824,
+      "resolvedIssueTitle": "Captain America (2004) #27",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15824/captain_america_2004_27",
+      "onSale": "2007-06-20T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/15824"
+    },
+    {
+      "sourcePosition": 28,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-28",
+      "sourceIssueReference": "Captain America (2004) #28",
+      "issueNumber": "28",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 15941,
+      "resolvedIssueTitle": "Captain America (2004) #28",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15941/captain_america_2004_28",
+      "onSale": "2007-07-18T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/15941"
+    },
+    {
+      "sourcePosition": 29,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-29",
+      "sourceIssueReference": "Captain America (2004) #29",
+      "issueNumber": "29",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 16125,
+      "resolvedIssueTitle": "Captain America (2004) #29",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16125/captain_america_2004_29",
+      "onSale": "2007-08-15T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/16125"
+    },
+    {
+      "sourcePosition": 30,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-30",
+      "sourceIssueReference": "Captain America (2004) #30",
+      "issueNumber": "30",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 16475,
+      "resolvedIssueTitle": "Captain America (2004) #30",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16475/captain_america_2004_30",
+      "onSale": "2007-09-19T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/16475"
+    },
+    {
+      "sourcePosition": 31,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-31",
+      "sourceIssueReference": "Captain America (2004) #31",
+      "issueNumber": "31",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 16476,
+      "resolvedIssueTitle": "Captain America (2004) #31",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16476/captain_america_2004_31",
+      "onSale": "2007-10-17T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/16476"
+    },
+    {
+      "sourcePosition": 32,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-32",
+      "sourceIssueReference": "Captain America (2004) #32",
+      "issueNumber": "32",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 17227,
+      "resolvedIssueTitle": "Captain America (2004) #32",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17227/captain_america_2004_32",
+      "onSale": "2007-11-21T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17227"
+    },
+    {
+      "sourcePosition": 33,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-33",
+      "sourceIssueReference": "Captain America (2004) #33",
+      "issueNumber": "33",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 17359,
+      "resolvedIssueTitle": "Captain America (2004) #33",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17359/captain_america_2004_33",
+      "onSale": "2007-12-26T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17359"
+    },
+    {
+      "sourcePosition": 34,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-34",
+      "sourceIssueReference": "Captain America (2004) #34",
+      "issueNumber": "34",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 17600,
+      "resolvedIssueTitle": "Captain America (2004) #34",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17600/captain_america_2004_34",
+      "onSale": "2008-01-30T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17600"
+    },
+    {
+      "sourcePosition": 35,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-35",
+      "sourceIssueReference": "Captain America (2004) #35",
+      "issueNumber": "35",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 20647,
+      "resolvedIssueTitle": "Captain America (2004) #35",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20647/captain_america_2004_35",
+      "onSale": "2008-02-27T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20647"
+    },
+    {
+      "sourcePosition": 36,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-36",
+      "sourceIssueReference": "Captain America (2004) #36",
+      "issueNumber": "36",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 20842,
+      "resolvedIssueTitle": "Captain America (2004) #36",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20842/captain_america_2004_36",
+      "onSale": "2008-03-19T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20842"
+    },
+    {
+      "sourcePosition": 37,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-37",
+      "sourceIssueReference": "Captain America (2004) #37",
+      "issueNumber": "37",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 20977,
+      "resolvedIssueTitle": "Captain America (2004) #37",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20977/captain_america_2004_37",
+      "onSale": "2008-04-16T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20977"
+    },
+    {
+      "sourcePosition": 38,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-38",
+      "sourceIssueReference": "Captain America (2004) #38",
+      "issueNumber": "38",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 21185,
+      "resolvedIssueTitle": "Captain America (2004) #38",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/21185/captain_america_2004_38",
+      "onSale": "2008-05-21T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/21185"
+    },
+    {
+      "sourcePosition": 39,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-39",
+      "sourceIssueReference": "Captain America (2004) #39",
+      "issueNumber": "39",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 21337,
+      "resolvedIssueTitle": "Captain America (2004) #39",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/21337/captain_america_2004_39",
+      "onSale": "2008-06-25T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/21337"
+    },
+    {
+      "sourcePosition": 40,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-40",
+      "sourceIssueReference": "Captain America (2004) #40",
+      "issueNumber": "40",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 21516,
+      "resolvedIssueTitle": "Captain America (2004) #40",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/21516/captain_america_2004_40",
+      "onSale": "2008-07-16T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/21516"
+    },
+    {
+      "sourcePosition": 41,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-41",
+      "sourceIssueReference": "Captain America (2004) #41",
+      "issueNumber": "41",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 21718,
+      "resolvedIssueTitle": "Captain America (2004) #41",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/21718/captain_america_2004_41",
+      "onSale": "2008-08-20T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/21718"
+    },
+    {
+      "sourcePosition": 42,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-42",
+      "sourceIssueReference": "Captain America (2004) #42",
+      "issueNumber": "42",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 21945,
+      "resolvedIssueTitle": "Captain America (2004) #42",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/21945/captain_america_2004_42",
+      "onSale": "2008-09-24T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/21945"
+    },
+    {
+      "sourcePosition": 43,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-43",
+      "sourceIssueReference": "Captain America (2004) #43",
+      "issueNumber": "43",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 22273,
+      "resolvedIssueTitle": "Captain America (2004) #43",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/22273/captain_america_2004_43",
+      "onSale": "2008-10-22T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/22273"
+    },
+    {
+      "sourcePosition": 44,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-44",
+      "sourceIssueReference": "Captain America (2004) #44",
+      "issueNumber": "44",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 22482,
+      "resolvedIssueTitle": "Captain America (2004) #44",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/22482/captain_america_2004_44",
+      "onSale": "2008-11-26T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/22482"
+    },
+    {
+      "sourcePosition": 45,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-45",
+      "sourceIssueReference": "Captain America (2004) #45",
+      "issueNumber": "45",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 22883,
+      "resolvedIssueTitle": "Captain America (2004) #45",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/22883/captain_america_2004_45",
+      "onSale": "2008-12-31T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/22883"
+    },
+    {
+      "sourcePosition": 46,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-46",
+      "sourceIssueReference": "Captain America (2004) #46",
+      "issueNumber": "46",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 23090,
+      "resolvedIssueTitle": "Captain America (2004) #46",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23090/captain_america_2004_46",
+      "onSale": "2009-01-28T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/23090"
+    },
+    {
+      "sourcePosition": 47,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-47",
+      "sourceIssueReference": "Captain America (2004) #47",
+      "issueNumber": "47",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 23586,
+      "resolvedIssueTitle": "Captain America (2004) #47",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23586/captain_america_2004_47",
+      "onSale": "2009-02-25T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/23586"
+    },
+    {
+      "sourcePosition": 48,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-48",
+      "sourceIssueReference": "Captain America (2004) #48",
+      "issueNumber": "48",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 23750,
+      "resolvedIssueTitle": "Captain America (2004) #48",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23750/captain_america_2004_48",
+      "onSale": "2009-03-25T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/23750"
+    },
+    {
+      "sourcePosition": 49,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-49",
+      "sourceIssueReference": "Captain America (2004) #49",
+      "issueNumber": "49",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 23941,
+      "resolvedIssueTitle": "Captain America (2004) #49",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23941/captain_america_2004_49",
+      "onSale": "2009-04-15T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/23941"
+    },
+    {
+      "sourcePosition": 50,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-50",
+      "sourceIssueReference": "Captain America (2004) #50",
+      "issueNumber": "50",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 24148,
+      "resolvedIssueTitle": "Captain America (2004) #50",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24148/captain_america_2004_50",
+      "onSale": "2009-05-20T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/24148"
+    },
+    {
+      "sourcePosition": 51,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-51",
+      "sourceIssueReference": "Captain America (2004) #600",
+      "issueNumber": "600",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 24660,
+      "resolvedIssueTitle": "Captain America (2004) #600",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24660/captain_america_2004_600",
+      "onSale": "2009-06-17T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Roger Stern"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/24660"
+    },
+    {
+      "sourcePosition": 52,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-52",
+      "sourceIssueReference": "Captain America (2004) #601",
+      "issueNumber": "601",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 24661,
+      "resolvedIssueTitle": "Captain America (2004) #601",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24661/captain_america_2004_601",
+      "onSale": "2009-07-15T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/24661"
+    },
+    {
+      "sourcePosition": 53,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-53",
+      "sourceIssueReference": "Captain America: Reborn (2009) #1",
+      "issueNumber": "1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 26195,
+      "resolvedIssueTitle": "Captain America: Reborn (2009) #1",
+      "seriesId": 8213,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26195/captain_america_reborn_2009_1",
+      "onSale": "2009-07-01T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/26195"
+    },
+    {
+      "sourcePosition": 54,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-54",
+      "sourceIssueReference": "Captain America: Reborn (2009) #2",
+      "issueNumber": "2",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 26196,
+      "resolvedIssueTitle": "Captain America: Reborn (2009) #2",
+      "seriesId": 8213,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26196/captain_america_reborn_2009_2",
+      "onSale": "2009-08-05T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/26196"
+    },
+    {
+      "sourcePosition": 55,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-55",
+      "sourceIssueReference": "Captain America: Reborn (2009) #3",
+      "issueNumber": "3",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 26197,
+      "resolvedIssueTitle": "Captain America: Reborn (2009) #3",
+      "seriesId": 8213,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26197/captain_america_reborn_2009_3",
+      "onSale": "2009-09-16T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/26197"
+    },
+    {
+      "sourcePosition": 56,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-56",
+      "sourceIssueReference": "Captain America: Reborn (2009) #4",
+      "issueNumber": "4",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 26198,
+      "resolvedIssueTitle": "Captain America: Reborn (2009) #4",
+      "seriesId": 8213,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26198/captain_america_reborn_2009_4",
+      "onSale": "2009-11-04T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/26198"
+    },
+    {
+      "sourcePosition": 57,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-57",
+      "sourceIssueReference": "Captain America: Reborn (2009) #5",
+      "issueNumber": "5",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 26199,
+      "resolvedIssueTitle": "Captain America: Reborn (2009) #5",
+      "seriesId": 8213,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26199/captain_america_reborn_2009_5",
+      "onSale": "2009-12-16T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/26199"
+    },
+    {
+      "sourcePosition": 58,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-58",
+      "sourceIssueReference": "Captain America: Reborn (2009) #6",
+      "issueNumber": "6",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 30718,
+      "resolvedIssueTitle": "Captain America: Reborn (2009) #6",
+      "seriesId": 8213,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30718/captain_america_reborn_2009_6",
+      "onSale": "2010-01-27T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/30718"
+    },
+    {
+      "sourcePosition": 59,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-59",
+      "sourceIssueReference": "Captain America: Who Will Wield the Shield? (2009) #1",
+      "issueNumber": "1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 29717,
+      "resolvedIssueTitle": "Captain America: Who Will Wield the Shield? (2009) #1",
+      "seriesId": 9121,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29717/captain_america_who_will_wield_the_shield_2009_1",
+      "onSale": "2009-12-23T00:00:00+0000",
+      "shippedIn": [
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29717"
+    },
+    {
+      "sourcePosition": 60,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-60",
+      "sourceIssueReference": "Captain America (2004) #602",
+      "issueNumber": "602",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 24662,
+      "resolvedIssueTitle": "Captain America (2004) #602",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24662/captain_america_2004_602",
+      "onSale": "2010-01-20T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/24662"
+    },
+    {
+      "sourcePosition": 61,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-61",
+      "sourceIssueReference": "Captain America (2004) #603",
+      "issueNumber": "603",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 24663,
+      "resolvedIssueTitle": "Captain America (2004) #603",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24663/captain_america_2004_603",
+      "onSale": "2010-02-17T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/24663"
+    },
+    {
+      "sourcePosition": 62,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-62",
+      "sourceIssueReference": "Captain America (2004) #604",
+      "issueNumber": "604",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 30348,
+      "resolvedIssueTitle": "Captain America (2004) #604",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30348/captain_america_2004_604",
+      "onSale": "2010-03-24T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/30348"
+    },
+    {
+      "sourcePosition": 63,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-63",
+      "sourceIssueReference": "Captain America (2004) #605",
+      "issueNumber": "605",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 30349,
+      "resolvedIssueTitle": "Captain America (2004) #605",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30349/captain_america_2004_605",
+      "onSale": "2010-04-28T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/30349"
+    },
+    {
+      "sourcePosition": 64,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-64",
+      "sourceIssueReference": "Captain America (2004) #606",
+      "issueNumber": "606",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 30350,
+      "resolvedIssueTitle": "Captain America (2004) #606",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30350/captain_america_2004_606",
+      "onSale": "2010-06-09T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/30350"
+    },
+    {
+      "sourcePosition": 65,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-65",
+      "sourceIssueReference": "Captain America (2004) #607",
+      "issueNumber": "607",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 30351,
+      "resolvedIssueTitle": "Captain America (2004) #607",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30351/captain_america_2004_607",
+      "onSale": "2010-06-30T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/30351"
+    },
+    {
+      "sourcePosition": 66,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-66",
+      "sourceIssueReference": "Captain America (2004) #608",
+      "issueNumber": "608",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 29225,
+      "resolvedIssueTitle": "Captain America (2004) #608",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29225/captain_america_2004_608",
+      "onSale": "2010-08-04T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29225"
+    },
+    {
+      "sourcePosition": 67,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-67",
+      "sourceIssueReference": "Captain America (2004) #609",
+      "issueNumber": "609",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 29226,
+      "resolvedIssueTitle": "Captain America (2004) #609",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29226/captain_america_2004_609",
+      "onSale": "2010-08-25T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29226"
+    },
+    {
+      "sourcePosition": 68,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-68",
+      "sourceIssueReference": "Captain America (2004) #610",
+      "issueNumber": "610",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 29227,
+      "resolvedIssueTitle": "Captain America (2004) #610",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29227/captain_america_2004_610",
+      "onSale": "2010-09-29T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29227"
+    },
+    {
+      "sourcePosition": 69,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-69",
+      "sourceIssueReference": "Captain America (2004) #611",
+      "issueNumber": "611",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 29228,
+      "resolvedIssueTitle": "Captain America (2004) #611",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29228/captain_america_2004_611",
+      "onSale": "2010-10-27T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29228"
+    },
+    {
+      "sourcePosition": 70,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-70",
+      "sourceIssueReference": "Captain America (2004) #612",
+      "issueNumber": "612",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 29229,
+      "resolvedIssueTitle": "Captain America (2004) #612",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29229/captain_america_2004_612",
+      "onSale": "2010-11-24T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29229"
+    },
+    {
+      "sourcePosition": 71,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-71",
+      "sourceIssueReference": "Captain America (2004) #613",
+      "issueNumber": "613",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 29230,
+      "resolvedIssueTitle": "Captain America (2004) #613",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29230/captain_america_2004_613",
+      "onSale": "2010-12-29T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29230"
+    },
+    {
+      "sourcePosition": 72,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-72",
+      "sourceIssueReference": "Captain America (2004) #614",
+      "issueNumber": "614",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35795,
+      "resolvedIssueTitle": "Captain America (2004) #614",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35795/captain_america_2004_614",
+      "onSale": "2011-01-26T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35795"
+    },
+    {
+      "sourcePosition": 73,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-73",
+      "sourceIssueReference": "Captain America (2004) #615",
+      "issueNumber": "615",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35779,
+      "resolvedIssueTitle": "Captain America (2004) #615",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35779/captain_america_2004_615",
+      "onSale": "2011-02-23T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35779"
+    },
+    {
+      "sourcePosition": 74,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-74",
+      "sourceIssueReference": "Captain America (2004) #616",
+      "issueNumber": "616",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35762,
+      "resolvedIssueTitle": "Captain America (2004) #616",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35762/captain_america_2004_616",
+      "onSale": "2011-03-30T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Alec Siegel",
+        "Cullen Bunn",
+        "Ed Brubaker",
+        "Frank Tieri",
+        "Howard Chaykin",
+        "Kyle Higgins",
+        "Mike Benson"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35762"
+    },
+    {
+      "sourcePosition": 75,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-75",
+      "sourceIssueReference": "Captain America (2004) #617",
+      "issueNumber": "617",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 39017,
+      "resolvedIssueTitle": "Captain America (2004) #617",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39017/captain_america_2004_617",
+      "onSale": "2011-04-27T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/39017"
+    },
+    {
+      "sourcePosition": 76,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-76",
+      "sourceIssueReference": "Captain America (2004) #618",
+      "issueNumber": "618",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35774,
+      "resolvedIssueTitle": "Captain America (2004) #618",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35774/captain_america_2004_618",
+      "onSale": "2011-05-25T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35774"
+    },
+    {
+      "sourcePosition": 77,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-77",
+      "sourceIssueReference": "Captain America (2004) #619",
+      "issueNumber": "619",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35769,
+      "resolvedIssueTitle": "Captain America (2004) #619",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35769/captain_america_2004_619",
+      "onSale": "2011-06-22T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35769"
+    },
+    {
+      "sourcePosition": 78,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-78",
+      "sourceIssueReference": "Captain America (2004) #615.1",
+      "issueNumber": "615.1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 39706,
+      "resolvedIssueTitle": "Captain America (2004) #615.1",
+      "seriesId": 832,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39706/captain_america_2004_615.1",
+      "onSale": "2011-03-23T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/39706"
+    },
+    {
+      "sourcePosition": 79,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-79",
+      "sourceIssueReference": "Captain America and Bucky (2011) #620",
+      "issueNumber": "620",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35789,
+      "resolvedIssueTitle": "Captain America and Bucky (2011) #620",
+      "seriesId": 16325,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35789/captain_america_and_bucky_2011_620",
+      "onSale": "2011-07-27T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Marc Andreyko"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35789",
+      "creditNote": "Co-written by Ed Brubaker and Marc Andreyko."
+    },
+    {
+      "sourcePosition": 80,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-80",
+      "sourceIssueReference": "Captain America and Bucky (2011) #621",
+      "issueNumber": "621",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35788,
+      "resolvedIssueTitle": "Captain America and Bucky (2011) #621",
+      "seriesId": 16325,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35788/captain_america_and_bucky_2011_621",
+      "onSale": "2011-08-24T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35788",
+      "creditNote": "Co-written by Ed Brubaker and Marc Andreyko."
+    },
+    {
+      "sourcePosition": 81,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-81",
+      "sourceIssueReference": "Captain America and Bucky (2011) #622",
+      "issueNumber": "622",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 36117,
+      "resolvedIssueTitle": "Captain America and Bucky (2011) #622",
+      "seriesId": 16325,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36117/captain_america_and_bucky_2011_622",
+      "onSale": "2011-09-28T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Marc Andreyko"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/36117",
+      "creditNote": "Co-written by Ed Brubaker and Marc Andreyko."
+    },
+    {
+      "sourcePosition": 82,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-82",
+      "sourceIssueReference": "Captain America and Bucky (2011) #623",
+      "issueNumber": "623",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35793,
+      "resolvedIssueTitle": "Captain America and Bucky (2011) #623",
+      "seriesId": 16325,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35793/captain_america_and_bucky_2011_623",
+      "onSale": "2011-10-26T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Marc Andreyko"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35793",
+      "creditNote": "Co-written by Ed Brubaker and Marc Andreyko."
+    },
+    {
+      "sourcePosition": 83,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-83",
+      "sourceIssueReference": "Captain America and Bucky (2011) #624",
+      "issueNumber": "624",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35791,
+      "resolvedIssueTitle": "Captain America and Bucky (2011) #624",
+      "seriesId": 16325,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35791/captain_america_and_bucky_2011_624",
+      "onSale": "2011-11-23T00:00:00+0000",
+      "shippedIn": [
+        "captain_america_best_of.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35791",
+      "creditNote": "Co-written by Ed Brubaker and Marc Andreyko."
+    },
+    {
+      "sourcePosition": 84,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-84",
+      "sourceIssueReference": "Captain America and Bucky (2011) #625",
+      "issueNumber": "625",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35786,
+      "resolvedIssueTitle": "Captain America and Bucky (2011) #625",
+      "seriesId": 16325,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35786/captain_america_and_bucky_2011_625",
+      "onSale": "2011-12-28T00:00:00+0000",
+      "shippedIn": [
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "James Asmus"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35786",
+      "creditNote": "Co-written by Ed Brubaker and James Asmus."
+    },
+    {
+      "sourcePosition": 85,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-85",
+      "sourceIssueReference": "Captain America and Bucky (2011) #626",
+      "issueNumber": "626",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 40379,
+      "resolvedIssueTitle": "Captain America and Bucky (2011) #626",
+      "seriesId": 16325,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40379/captain_america_and_bucky_2011_626",
+      "onSale": "2012-01-25T00:00:00+0000",
+      "shippedIn": [
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "James Asmus"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40379",
+      "creditNote": "Co-written by Ed Brubaker and James Asmus."
+    },
+    {
+      "sourcePosition": 86,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-86",
+      "sourceIssueReference": "Captain America and Bucky (2011) #627",
+      "issueNumber": "627",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 40539,
+      "resolvedIssueTitle": "Captain America and Bucky (2011) #627",
+      "seriesId": 16325,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40539/captain_america_and_bucky_2011_627",
+      "onSale": "2012-02-22T00:00:00+0000",
+      "shippedIn": [
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "James Asmus"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40539",
+      "creditNote": "Co-written by Ed Brubaker and James Asmus."
+    },
+    {
+      "sourcePosition": 87,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-87",
+      "sourceIssueReference": "Captain America and Bucky (2011) #628",
+      "issueNumber": "628",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 40533,
+      "resolvedIssueTitle": "Captain America and Bucky (2011) #628",
+      "seriesId": 16325,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40533/captain_america_and_bucky_2011_628",
+      "onSale": "2012-03-28T00:00:00+0000",
+      "shippedIn": [
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "James Asmus"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40533",
+      "creditNote": "Co-written by Ed Brubaker and James Asmus."
+    },
+    {
+      "sourcePosition": 88,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-88",
+      "sourceIssueReference": "Fear Itself (2010) #7.1",
+      "issueNumber": "7.1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 38938,
+      "resolvedIssueTitle": "Fear Itself (2010) #7.1",
+      "seriesId": 13691,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38938/fear_itself_2010_7.1",
+      "onSale": "2011-11-02T00:00:00+0000",
+      "shippedIn": [
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38938"
+    }
+  ],
+  "unresolvedGaps": [
+    {
+      "reference": "Captain America 65th Anniversary Special (2006) #1",
+      "lookup": "HTTP 200 on 2026-12-07, no matching hit",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Winter Soldier: Winter Kills (2006) #1",
+      "lookup": {
+        "url": "https://marvel.emreparker.com/v1/search/issues?q=Winter%20Soldier%3A%20Winter%20Kills&limit=100",
+        "status": 500,
+        "retrievedAt": "2026-12-07T22:42:13.228Z"
+      },
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America: Reborn Prelude (2009, free digital)",
+      "lookup": {
+        "url": "https://marvel.emreparker.com/v1/search/issues?q=Captain%20America%3A%20Reborn%20Prelude&limit=100",
+        "status": 500,
+        "retrievedAt": "2026-12-07T22:42:13.402Z"
+      },
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Steve Rogers: Super-Soldier (2010) #1",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Steve Rogers: Super-Soldier (2010) #2",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Steve Rogers: Super-Soldier (2010) #3",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Steve Rogers: Super-Soldier (2010) #4",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Fear Itself: Book of the Skull (2011) #1",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #1",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #2",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #3",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #4",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #5",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #6",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #7",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #8",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #9",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #10",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #11",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #12",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #13",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #14",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #15",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "credit": "Co-written by Ed Brubaker and Cullen Bunn.",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #16",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "credit": "Co-written by Ed Brubaker and Cullen Bunn.",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #17",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "credit": "Co-written by Ed Brubaker and Cullen Bunn.",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #18",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "credit": "Co-written by Ed Brubaker and Cullen Bunn.",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    },
+    {
+      "reference": "Captain America (2011) #19",
+      "lookup": "HTTP 500 on 2026-12-07",
+      "resolutionStatus": "unresolved-gap",
+      "placement": "pending-review"
+    }
+  ],
+  "resolvedVector": [
+    91,
+    1492,
+    1579,
+    1668,
+    1764,
+    1870,
+    1978,
+    2190,
+    2308,
+    2420,
+    2421,
+    2422,
+    3084,
+    3188,
+    3503,
+    3910,
+    4040,
+    4152,
+    4326,
+    4482,
+    4798,
+    5086,
+    5239,
+    5402,
+    6010,
+    6152,
+    15824,
+    15941,
+    16125,
+    16475,
+    16476,
+    17227,
+    17359,
+    17600,
+    20647,
+    20842,
+    20977,
+    21185,
+    21337,
+    21516,
+    21718,
+    21945,
+    22273,
+    22482,
+    22883,
+    23090,
+    23586,
+    23750,
+    23941,
+    24148,
+    24660,
+    24661,
+    26195,
+    26196,
+    26197,
+    26198,
+    26199,
+    30718,
+    29717,
+    24662,
+    24663,
+    30348,
+    30349,
+    30350,
+    30351,
+    29225,
+    29226,
+    29227,
+    29228,
+    29229,
+    29230,
+    35795,
+    35779,
+    35762,
+    39017,
+    35774,
+    35769,
+    39706,
+    35789,
+    35788,
+    36117,
+    35793,
+    35791,
+    35786,
+    40379,
+    40539,
+    40533,
+    38938
+  ],
+  "repeats": [],
+  "ledgerDigest": "70116301bcabd8a19d73858cca1b3a88b7a578761b90f38216fe9136ca97459f"
+}
