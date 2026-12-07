@@ -1,6 +1,7 @@
 import { catalogEntries } from '../lib/catalog.js';
 import { mcuPrepSections, parseMcuPrep, releaseDateLabel } from '../lib/mcuPrep.js';
 import { linkNarrower } from './shared/library-link-filter.js';
+import { attachClearButton } from './shared/clear-field.js';
 
 const ROUTE = 'marvel-on-screen';
 
@@ -17,7 +18,6 @@ export function createMcuPrepView({
   let sort = 'oldest';
   let controlsRoot;
   let input;
-  let clear;
   let order;
   let retry;
 
@@ -28,17 +28,6 @@ export function createMcuPrepView({
       placeholder: 'Characters or titles',
       oninput: () => {
         query = input.value.trim();
-        clear.hidden = !query;
-        paint();
-      },
-    });
-    clear = el('button', {
-      id: `${ROUTE}-clear`, type: 'button', class: 'btn search-clear', hidden: true, text: 'Clear',
-      onclick: () => {
-        query = '';
-        input.value = '';
-        clear.hidden = true;
-        input.focus();
         paint();
       },
     });
@@ -62,10 +51,12 @@ export function createMcuPrepView({
         void render(catalog, { isCurrent: requestIsCurrent });
       },
     });
+    const field = el('div', { class: 'field-row' }, [input]);
+    attachClearButton({ el, input }).button.id = `${ROUTE}-clear`;
     controlsRoot = el('div', { class: 'mcu-prep-controls' }, [
       el('form', { class: 'stack mcu-prep-search', role: 'search', onsubmit: (event) => event.preventDefault() }, [
         el('label', { for: input.id, text: 'Search MCU Prep by character or title' }),
-        el('div', { class: 'field-row' }, [input, clear]),
+        field,
       ]),
       el('div', { class: 'stack mcu-prep-sort' }, [
         el('label', { for: order.id, text: 'Release order' }),

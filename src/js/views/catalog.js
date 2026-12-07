@@ -33,6 +33,7 @@ import { coverageMatches, coverageText, DEFAULT_LINK_FILTER, storyCoverage } fro
 import { createCollectionNavigation } from './shared/collection-navigation.js';
 import { linkNarrowing } from './shared/library-link-filter.js';
 import { createFilterSelect } from './shared/filter-select.js';
+import { attachClearButton } from './shared/clear-field.js';
 
 const FILTER_THRESHOLD = 12;
 
@@ -142,6 +143,8 @@ export function createCatalogView({
   ]));
   const generationByShelf = new Map();
   const categoryPickers = new Map();
+  const clearByShelf = new Map();
+  const syncClear = (key) => clearByShelf.get(key)?.sync();
   let announceTimer = null;
   let followFirst = false;
   let stopOpener = null;
@@ -487,7 +490,7 @@ export function createCatalogView({
     nodes.results.replaceChildren(el('p', { class: 'rail-hint', text: 'Loading the catalog…' }));
     presentation.setSetupGuideVisibility?.(key, false);
     clearLoadNotice();
-    nodes.clear.hidden = !state.query;
+    syncClear(key);
 
     let catalog;
     try {
@@ -576,7 +579,7 @@ export function createCatalogView({
     if (!searchable && state.query) {
       state.query = '';
       nodes.query.value = '';
-      nodes.clear.hidden = true;
+      syncClear(key);
     }
     renderFilters(key, mine, searchable);
     if (nodes.links) {
@@ -778,14 +781,12 @@ export function createCatalogView({
     const state = stateByShelf.get(key);
     const nodes = elements.shelf(key);
     nodes.search.addEventListener('submit', (event) => event.preventDefault());
+    // The X inside the field replaces the separate Clear button, which stays hidden until the markup
+    // that still carries it is removed.
+    if (nodes.clear) nodes.clear.hidden = true;
+    clearByShelf.set(key, attachClearButton({ el, input: nodes.query }));
     nodes.query.addEventListener('input', () => {
       state.query = nodes.query.value.trim();
-      void render(key);
-    });
-    nodes.clear.addEventListener('click', () => {
-      nodes.query.value = '';
-      state.query = '';
-      nodes.query.focus();
       void render(key);
     });
     const follow = key === 'catalog' ? elements.follow?.() : null;
@@ -797,7 +798,7 @@ export function createCatalogView({
       state.facet = 'all';
       state.query = '';
       nodes.query.value = '';
-      nodes.clear.hidden = true;
+      syncClear(key);
       linkFilter?.reset(key, { silent: true });
       const drawn = render(key);
       onFollowChange();
@@ -836,7 +837,7 @@ export function createCatalogView({
     state.facet = 'all';
     state.query = '';
     nodes.query.value = '';
-    nodes.clear.hidden = true;
+    syncClear('catalog');
     linkFilter?.reset('catalog', { silent: true });
     await render('catalog');
     const target = nodes.results.querySelector('[aria-current="step"] .catalog-card-preview')

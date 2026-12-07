@@ -1028,7 +1028,7 @@ async function spotlightControlCheck(page, profile) {
     // A stop's path link once reset these as it arrived. It left the cards (UX-11, #830), so the
     // search is cleared here instead, and the choices below reset kind and category themselves.
     state.query = '';
-    await click(page, '#spotlights-clear');
+    await click(page, '#spotlights-q ~ .field-clear');
     await settled();
     if (spotlightCase === 'summary') return;
   }
@@ -1046,7 +1046,7 @@ async function spotlightControlCheck(page, profile) {
     }, state.query);
     await settled({ announce: true });
     state.query = '';
-    await click(page, '#spotlights-clear');
+    await click(page, '#spotlights-q ~ .field-clear');
     await settled();
     state.query = 'no-such-spotlight-618-fixture';
     await page.$eval('#spotlights-q', (input, value) => {
@@ -1054,7 +1054,7 @@ async function spotlightControlCheck(page, profile) {
     }, state.query);
     await settled({ announce: true });
     state.query = '';
-    await click(page, '#spotlights-clear');
+    await click(page, '#spotlights-q ~ .field-clear');
     await settled();
     console.log(`SPOTLIGHT AXES ${JSON.stringify({ sorts: 2, kinds: 3, facets: facets.length, queries: 3 })}`);
   }
@@ -3430,7 +3430,7 @@ async function mobileLayout(page, label, narrow) {
     && getComputedStyle(heading).outlineStyle === 'none'),
   `${label}: touch after typing returns to Home's category cards without a heading rectangle`);
   await route(page, 'catalog');
-  await click(page, '#catalog-clear');
+  await click(page, '#catalog-q ~ .field-clear');
   // Genres replaced Storylines (#1060). The Hickman fast track is not among its starting lists, so
   // reach it through a genre it carries.
   await route(page, 'genres');

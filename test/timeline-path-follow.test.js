@@ -20,6 +20,7 @@ function node(props = {}, children = []) {
     textContent: props.text ?? '',
     listeners: {},
     addEventListener(name, listener) { this.listeners[name] = listener; },
+    before() {},
     setAttribute(name, value) { this[name] = value; },
     focus() { this.focused = true; },
     scrollIntoView(options) { this.scrolled = options; },

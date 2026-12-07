@@ -3354,7 +3354,7 @@ const SCENARIOS = [
        && await page.$eval('input[name="spotlights-kind"]:checked', (input) => input.value) === 'best-of'
        && await page.$eval('input[name="spotlights-sort"]:checked', (input) => input.value) === 'popularity',
         JSON.stringify(await cardTitles()));
-      await click(page, '#spotlights-clear');
+      await click(page, '#spotlights-q ~ .field-clear');
       await page.waitForFunction(() => (
         !document.querySelector('#spotlights-results')?.textContent.includes('Loading the catalog')
       ));
@@ -6603,7 +6603,7 @@ const SCENARIOS = [
         )),
         emptyMarkers: document.querySelectorAll('#catalog-results .timeline-year-marker.is-empty').length,
       }));
-      await click(page, '#catalog-clear');
+      await click(page, '#catalog-q ~ .field-clear');
       await page.waitForFunction((count) => document.querySelectorAll('#catalog-results .catalog-card').length === count, {}, cardCount);
       await page.$eval('#catalog-category', (select) => {
         select.value = [...select.options].find((option) => option.value !== 'all').value;
@@ -6768,7 +6768,7 @@ const SCENARIOS = [
             && result.savedCount === representatives[index].count
         )),
         JSON.stringify(representativeResults));
-      await click(page, '#catalog-clear');
+      await click(page, '#catalog-q ~ .field-clear');
       await page.waitForFunction((count) => document.querySelectorAll('#catalog-results .catalog-card').length === count, {}, cardCount);
 
       const excluded = [
@@ -7419,7 +7419,7 @@ const SCENARIOS = [
           && hidden.status.includes('Browser Check Order')
           && hidden.visibleTitle === 'Second Stop',
         JSON.stringify(hidden));
-      await click(page, '#catalog-clear');
+      await click(page, '#catalog-q ~ .field-clear');
       await page.waitForFunction(() => document.querySelector(
         '#catalog-results .catalog-card[aria-current="step"]',
       )?.dataset.story === 'list:browser-check');
@@ -8894,7 +8894,7 @@ const SCENARIOS = [
         searched.sentence === null && searched.title === 'Second Stop' && searched.focus === 'catalog-q',
         JSON.stringify(searched));
 
-      await click(page, '#catalog-clear');
+      await click(page, '#catalog-q ~ .field-clear');
       await page.waitForSelector('#catalog-results .shelf-orientation', { timeout: 15000 });
       await page.select('#catalog-category', 'trade');
       await page.waitForFunction(() => document.querySelectorAll('#catalog-results .catalog-card').length === 1);
@@ -9021,7 +9021,7 @@ const SCENARIOS = [
   },
   {
     id: 'search-clear',
-    title: 'each search keeps its Clear quiet beside the field (UX-24)',
+    title: 'each search keeps its clear X quiet inside the field (UX-24)',
     async run(page, t) {
       await page.setViewport({ width: 1280, height: 900 });
       await open(page, '/?catalog=actual#/home');
@@ -9039,7 +9039,7 @@ const SCENARIOS = [
           input.value = value;
           input.dispatchEvent(new Event('input', { bubbles: true }));
         }, query);
-        const clear = `#${route}-clear`;
+        const clear = `#${route}-q ~ .field-clear`;
         await page.waitForSelector(`${clear}:not([hidden])`, { visible: true, timeout: 15000 });
         await page.mouse.move(0, 0);
         seen.push(await page.$eval(clear, (button) => {
@@ -9049,11 +9049,14 @@ const SCENARIOS = [
           const fill = getComputedStyle(primary).backgroundColor;
           primary.remove();
           const style = getComputedStyle(button);
+          const field = button.parentElement.querySelector('input').getBoundingClientRect();
+          const box = button.getBoundingClientRect();
           return {
-            id: button.id,
-            text: button.textContent.trim(),
+            name: button.getAttribute('aria-label'),
+            inside: box.left >= field.left && box.right <= field.right + 1,
+            width: Math.round(box.width),
             background: style.backgroundColor,
-            border: style.borderTopColor,
+            border: style.borderTopWidth,
             primaryFill: fill,
             height: Math.round(button.getBoundingClientRect().height),
           };
@@ -9062,12 +9065,12 @@ const SCENARIOS = [
         await page.waitForFunction((selector) => document.querySelector(selector)?.value === ''
           && document.activeElement === document.querySelector(selector), {}, field);
       }
-      t.check('every search Clear is unfilled and borderless at rest, never the primary fill',
-        seen.length === 4 && seen.every((entry) => entry.text === 'Clear'
-          && entry.background === 'rgba(0, 0, 0, 0)' && entry.border === 'rgba(0, 0, 0, 0)'
+      t.check('every search X is named Clear search, sits inside its field, and is unfilled and borderless at rest',
+        seen.length === 4 && seen.every((entry) => entry.name === 'Clear search' && entry.inside && entry.width >= 24
+          && entry.background === 'rgba(0, 0, 0, 0)' && entry.border === '0px'
           && entry.primaryFill !== entry.background && entry.height >= 24),
         JSON.stringify(seen));
-      t.check('and each still empties its field and returns focus there', true);
+      t.check('and each X empties its field and returns focus there', true);
     },
   },
   {
@@ -21764,7 +21767,7 @@ SCENARIOS.push(responsiveOwner({
       setupVisible: Boolean(document.querySelector('#modern-timeline-feature')?.checkVisibility()),
       cards: document.querySelectorAll('#catalog-results .catalog-card').length,
     }));
-    await click(page, '#catalog-clear');
+    await click(page, '#catalog-q ~ .field-clear');
     await page.waitForSelector('#catalog-results .catalog-card');
     const cleared = await page.evaluate(() => Boolean(document.querySelector('#modern-timeline-feature')?.checkVisibility()));
     await page.evaluate(() => localStorage.setItem('mrt.list-history.v1', 'synthetic corrupt history'));

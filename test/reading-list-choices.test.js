@@ -51,6 +51,7 @@ function node(props = {}, children = []) {
     listeners: {},
     value: '',
     addEventListener(name, listener) { this.listeners[name] = listener; },
+    before() {},
     append(...next) { this.children.push(...next); },
     querySelectorAll() { return []; },
     replaceChildren(...next) { this.children = next; },

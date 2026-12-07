@@ -132,6 +132,7 @@ function node(props = {}) {
     value: '',
     addEventListener(name, listener) { this.listeners[name] = listener; },
     append(...children) { this.children.push(...children); },
+    before(sibling) { this.wrappedBy = sibling; },
     querySelectorAll() { return []; },
     replaceChildren(...children) { this.children = children; },
     ...props,
@@ -467,7 +468,11 @@ test('Catalog owns shelf narrowing and delegates presentation through its inject
   nodes.query.value = '  avengers  ';
   nodes.query.listeners.input();
   await new Promise((resolve) => setImmediate(resolve));
-  assert.equal(nodes.clear.hidden, false);
+  const [field, x] = nodes.query.wrappedBy.children;
+  assert.equal(field, nodes.query, 'the X sits inside the search field');
+  assert.equal(x['aria-label'], 'Clear search');
+  assert.equal(x.hidden, false);
+  assert.equal(nodes.clear.hidden, true, 'the separate Clear button is retired');
   assert.equal(nodes.results.children.length, 1);
   assert.equal(rendered.length, 0);
 });
@@ -486,6 +491,7 @@ function keptNode(tag, props = {}, children = []) {
     value: props.value ?? '',
     addEventListener(name, listener) { this.listeners[name] = listener; },
     append(...more) { this.children.push(...more); },
+    before(sibling) { this.wrappedBy = sibling; },
     querySelector() { return null; },
     querySelectorAll() { return []; },
     replaceChildren(...next) { this.children = next; },
