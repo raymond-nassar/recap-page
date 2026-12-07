@@ -17517,7 +17517,7 @@ SCENARIOS.push({
     await openFullOrder(page);
     await click(page, row(second.issueId, 'more'));
     t.check('the row commands remain visible and fit at phone width',
-      await page.$eval(`#rows .row-actions [data-key="${second.issueId}"][data-act]`, (buttons) => (
+      await page.$$eval(`#rows .row-actions [data-key="${second.issueId}"][data-act]`, (buttons) => (
         buttons.length > 0 && buttons.every((button) => {
           const bounds = button.getBoundingClientRect();
           return button.checkVisibility() && bounds.left >= 0 && bounds.right <= innerWidth;
