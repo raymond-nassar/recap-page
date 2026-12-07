@@ -18,6 +18,11 @@
       "src/data/modern_x_men_fast_track.json"
     ],
     "sourceNotes": "The current article is the selection authority. Separate credit evidence does not establish a different selection. Comic Vine identifies Morrison as writer of issues 114 through 154; issues 155 and 156 have Chuck Austen as writer in the shipped payload.",
+    "independentWriterSource": {
+      "url": "https://comics.overstreetaccess.com/volumes/84726/new-x-men-2001",
+      "retrievedAt": "2026-12-07",
+      "basis": "The series page credits Grant Morrison as writer of issues 114 to 154 and Chuck Austen as writer of issues 155 and 156. It does not establish the annual's credit or this guide's source order."
+    },
     "secondaryCreditSource": {
       "url": "https://comicvine.gamespot.com/new-x-men/4050-9121/",
       "retrievedAt": "2026-12-07",
