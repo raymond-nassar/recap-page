@@ -25737,6 +25737,7 @@ const { mcuPrepOrganization, mcuPrepOrganizationMutation } = await import('./bro
 SCENARIOS.push(mcuPrepOrganization);
 MUTATIONS.push(mcuPrepOrganizationMutation);
 SCENARIOS.push((await import('./browser-young-readers.mjs')).youngReadersActualData);
+SCENARIOS.push(...Object.values(await import('./browser-fresh-launch.mjs')));
 SCENARIOS.push({
   id: 'road-book-links',
   title: 'Road to Secret Empire pointers and book links reach the comic they name',

@@ -192,6 +192,7 @@ export default [
       'scripts/browser-owner-no-way-home.mjs',
       'scripts/browser-owner-guide.mjs',
       'scripts/browser-young-readers.mjs',
+      'scripts/browser-fresh-launch.mjs',
       'scripts/browser-marvel-interim.mjs',
       'scripts/browser-selection-bar.mjs',
       'scripts/browser-category-accents.mjs',

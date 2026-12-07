@@ -2054,8 +2054,8 @@
     "fp": "4ad2f2fc1913954d",
     "head": "function renderAll() {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:4615-4661|0": {
-    "anchor": "src/js/main.js:4615-4661",
+  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:4616-4662|0": {
+    "anchor": "src/js/main.js:4616-4662",
     "fp": "5a64a89ba9d4628f",
     "head": "const catalogView = createCatalogView({"
   },
@@ -2089,8 +2089,8 @@
     "fp": "ffcf7e8ddf1cdadb",
     "head": "return {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:2009-2062|0": {
-    "anchor": "src/js/lib/catalog.js:2009-2062",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:2011-2064|0": {
+    "anchor": "src/js/lib/catalog.js:2011-2064",
     "fp": "2993ccc8e75ae0bb",
     "head": "// The shelf placement map deliberately keeps only the first path that reaches a story. This model"
   },
@@ -2114,23 +2114,23 @@
     "fp": "ae55a874d470b605",
     "head": "catalogView.refreshProgress();"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4370-4389|0": {
-    "anchor": "src/js/main.js:4370-4389",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4371-4390|0": {
+    "anchor": "src/js/main.js:4371-4390",
     "fp": "361fd1a361de6372",
     "head": "function openSavedCatalogList(list, saved, report, { fromCard = false } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4391-4756|0": {
-    "anchor": "src/js/main.js:4391-4756",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4392-4757|0": {
+    "anchor": "src/js/main.js:4392-4757",
     "fp": "0abed507edf3b9a4",
     "head": "const catalogPresentation = createCatalogPresentation({"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4630-4638|0": {
-    "anchor": "src/js/main.js:4630-4638",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4631-4639|0": {
+    "anchor": "src/js/main.js:4631-4639",
     "fp": "c5f1b8ddd5524aab",
     "head": "follow: () => ({"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4659-4660|0": {
-    "anchor": "src/js/main.js:4659-4660",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4660-4661|0": {
+    "anchor": "src/js/main.js:4660-4661",
     "fp": "2e75d57bd558e1f6",
     "head": "onFollowChange: () => syncHash({ push: true }),"
   },
@@ -6269,8 +6269,8 @@
     "fp": "55a4cabc45fcfd0d",
     "head": "webView.reload()"
   },
-  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/lib/catalog.js:1666|0": {
-    "anchor": "src/js/lib/catalog.js:1666",
+  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/lib/catalog.js:1668|0": {
+    "anchor": "src/js/lib/catalog.js:1668",
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
@@ -6304,8 +6304,8 @@
     "fp": "55a4cabc45fcfd0d",
     "head": "webView.reload()"
   },
-  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/lib/catalog.js:1666|0": {
-    "anchor": "src/js/lib/catalog.js:1666",
+  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/lib/catalog.js:1668|0": {
+    "anchor": "src/js/lib/catalog.js:1668",
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
@@ -6831,7 +6831,7 @@
   },
   "SECURITY.md|about-the-app|package.json:65-71|0": {
     "anchor": "package.json:65-71",
-    "fp": "f2a3962d260bc0e5",
+    "fp": "bdc4f1ca212890b6",
     "head": "\"devDependencies\": {"
   },
   "SECURITY.md|in-scope|.github/workflows/ci.yml:38-39|0": {

@@ -3726,11 +3726,12 @@ export function boot() {
   completionView.wire();
   listHistory.load();
   renderAll();
-  // A reader with nothing to read has no reading view to show, so the landing page is where
-  // they start. One with an active list resumes it, which is the whole point of the app.
-  // An address that names a view wins over both, which is what makes a bookmark, a shared link and
-  // a reload land where they say they will. focus:false either way, so arriving at the page never
-  // takes focus off the document the reader has not started interacting with yet.
+  // A fresh launch, which is an address naming no view, starts on Home whether or not a list is
+  // active. Resuming the active list sent the owner to a list untouched for weeks, and Home already
+  // offers that list under Continue reading. An address that names a view wins, which is what makes
+  // a bookmark, a shared link and a reload land where they say they will; every view writes one, and
+  // a return from the reader or another app keeps the page as it was. focus:false either way, so
+  // arriving at the page never takes focus off the document the reader has not started using yet.
   const bootRoute = parseRoute(location.hash);
   const startRoute = () => {
     // The address bar is now allowed to be written, but not before: renderAll has just run once, and
@@ -3739,7 +3740,7 @@ export function boot() {
     acknowledgedHash = location.hash;
     const aboutTraversal = typeof history.state?.aboutOpen === 'boolean';
     if (bootRoute) applyRoute(bootRoute, { focus: false, filterIfAbsent: readingView.currentFilter(), aboutTraversal });
-    else showView(store.state.lists[activeListId()] ? 'read' : 'home', { focus: false, aboutTraversal });
+    else showView('home', { focus: false, aboutTraversal });
   };
   // An address naming a list other than the active one saves that choice, so it waits for the tab
   // lock's answer like every other write, with the address left exactly as it arrived until then.
