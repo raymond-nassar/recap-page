@@ -407,23 +407,31 @@ async function spotlightSnapshot(page) {
     const shown = (node) => !!node?.getClientRects().length;
     const roots = [sheet?.open ? sheet : document.querySelector('#view-spotlights')].filter(Boolean);
     const targets = roots.flatMap((root) => [...root.querySelectorAll(
-      sheet?.open ? 'button, .fp > span' : '#android-spotlight-options, .spotlight-controls .fp > span, #spotlights-filters .fp > span',
+      sheet?.open ? 'button, .fp > span, select' : '#android-spotlight-options, .spotlight-controls .fp > span, .spotlight-controls select, #spotlights-filters .fp > span, #spotlights-filters select',
     )])
       .filter(shown).map((node) => ({
-      text: node.textContent.trim(), box: box(node),
+      text: node.tagName === 'SELECT' ? node.selectedOptions[0]?.textContent.trim() : node.textContent.trim(), box: box(node),
       clipped: node.scrollWidth > node.clientWidth + 1,
       align: getComputedStyle(node).textAlign,
     }));
-    const values = (name) => [...document.querySelectorAll(`input[name="${name}"]`)]
-      .map((node) => ({ value: node.value, checked: node.checked, visible: shown(node),
-        label: node.nextElementSibling?.textContent.trim() }));
+    // A group is a row of radios or one dropdown; either reads as its options and the current choice.
+    const values = (name) => {
+      const select = document.querySelector(`select[name="${name}"]`);
+      if (select) {
+        return [...select.options].map((option) => ({ value: option.value, checked: option.selected,
+          visible: shown(select), label: option.textContent.trim() }));
+      }
+      return [...document.querySelectorAll(`input[name="${name}"]`)]
+        .map((node) => ({ value: node.value, checked: node.checked, visible: shown(node),
+          label: node.nextElementSibling?.textContent.trim() }));
+    };
     return {
       hash: location.hash, active: active?.id || active?.outerHTML.slice(0, 180),
       viewport: { width: innerWidth, height: innerHeight },
       compact: document.documentElement.classList.contains('android-spotlight-compact'),
       focus: {
         tag: active?.tagName, id: active?.id, name: active?.getAttribute('name'),
-        value: active?.getAttribute('value'),
+        value: active?.tagName === 'SELECT' ? active.value : active?.getAttribute('value'),
         checked: active?.matches('input[type="radio"]') ? active.checked : null,
         documentFocused: document.hasFocus(),
       },
@@ -443,6 +451,7 @@ async function spotlightSnapshot(page) {
       keys: [...document.querySelectorAll('#spotlights-results .catalog-card')].map((node) => node.dataset.story),
       report: document.querySelector('#spotlights-report')?.textContent,
       sorts: values('spotlights-sort'), kinds: values('spotlights-kind'), facets: values('spotlights-category'),
+      selects: [...document.querySelectorAll('select[name^="spotlights-"]')].map((node) => node.name),
       targets, dialogs: [...document.querySelectorAll('dialog[open]')].map((node) => node.id),
     };
   });
@@ -458,11 +467,13 @@ async function spotlightKeyboardFocus(page, selector = '#android-spotlight-sheet
       ancestors.push({ tag: parent.tagName, id: parent.id, class: parent.className });
     }
     return {
-      tag: node?.tagName, name: node?.getAttribute('name'), value: node?.getAttribute('value'),
+      tag: node?.tagName, name: node?.getAttribute('name'),
+      value: node?.tagName === 'SELECT' ? node.value : node?.getAttribute('value'),
       id: node?.id, text: node?.tagName === 'BUTTON' ? node.textContent : null,
       role: node?.getAttribute('role') || (node?.matches('input[type="radio"]') ? 'radio'
-        : node?.tagName === 'BUTTON' ? 'button' : node?.tagName === 'DIALOG' ? 'dialog'
-          : node?.tagName === 'BODY' ? 'generic' : null),
+        : node?.tagName === 'SELECT' ? 'combobox'
+          : node?.tagName === 'BUTTON' ? 'button' : node?.tagName === 'DIALOG' ? 'dialog'
+            : node?.tagName === 'BODY' ? 'generic' : null),
       ancestors, documentFocused: document.hasFocus(),
       open: sheet?.open === true, modal: sheet?.matches(':modal') === true, inside,
       dialogId: sheet?.id,
@@ -620,12 +631,12 @@ async function spotlightKeyboardCycle(target, selector, background, record, labe
   requireSpotlightCheck(layout?.overflowY === 'auto' && layout.clientHeight > 0
     && layout.tabindexAttribute === null, `${label}: bounded native dialog without authored tabindex`);
   record.scrollable = layout.scrollHeight > layout.clientHeight;
-  record.checked = await target.$$eval(`${selector} input:checked`, (nodes) => nodes
+  record.checked = await target.$$eval(`${selector} input:checked, ${selector} select`, (nodes) => nodes
     .map((node) => ({ name: node.name, value: node.value, type: node.type })));
   const groups = ['spotlights-sort', 'spotlights-kind', 'spotlights-category'];
   requireSpotlightCheck(record.checked.length === groups.length && groups.every((name) => (
-    record.checked.filter((node) => node.name === name && node.type === 'radio').length === 1
-  )), `${label}: exactly the three original checked radio groups`);
+    record.checked.filter((node) => node.name === name && ['radio', 'select-one'].includes(node.type)).length === 1
+  )), `${label}: exactly one current choice in each of the three original groups`);
   const order = ['close', ...groups.map((name) => `${name}:${record.checked.find((node) => node.name === name).value}`)];
   if (record.scrollable) order.unshift('dialog');
   record.order = order;
@@ -694,7 +705,7 @@ async function spotlightNativeKeyboardComparison(page, raw) {
     { name: 'spotlights-sort', radios: raw.before.sorts },
     { name: 'spotlights-kind', radios: raw.before.kinds },
     { name: 'spotlights-category', radios: raw.before.facets },
-  ];
+  ].map((group) => ({ ...group, select: raw.before.selects.includes(group.name) }));
   try {
     await reference.setViewport(page.viewport());
     await reference.setRequestInterception(true);
@@ -712,6 +723,19 @@ async function spotlightNativeKeyboardComparison(page, raw) {
         const legend = document.createElement('legend');
         legend.textContent = group.name;
         fieldset.append(legend);
+        if (group.select) {
+          const select = document.createElement('select');
+          select.name = group.name;
+          select.setAttribute('aria-label', group.name);
+          for (const radio of group.radios) {
+            const option = document.createElement('option');
+            option.value = radio.value; option.textContent = radio.label; option.selected = radio.checked;
+            select.append(option);
+          }
+          fieldset.append(select);
+          sheet.append(fieldset);
+          continue;
+        }
         for (const radio of group.radios) {
           const label = document.createElement('label');
           const input = document.createElement('input');
@@ -736,8 +760,16 @@ async function spotlightNativeKeyboardComparison(page, raw) {
     await reference.close();
   }
   await page.bringToFront();
+  // With category as one dropdown the sheet fits a 360 by 800 screen, so it is held to the native
+  // reference's own 160px bound; the pairing exists to compare the scroll boundary, not the screen size.
+  record.appCap = await page.$eval('#android-spotlight-sheet', (sheet) => {
+    if (sheet.scrollHeight > sheet.clientHeight) return null;
+    sheet.style.maxHeight = '160px';
+    return sheet.style.maxHeight;
+  });
   await page.focus('#android-spotlight-sheet .android-sheet-header button');
   await spotlightKeyboardCycle(page, '#android-spotlight-sheet', '#spotlights-q', record.app, 'Spotlight app');
+  await page.$eval('#android-spotlight-sheet', (sheet) => sheet.style.removeProperty('max-height'));
   requireSpotlightCheck(record.app.scrollable, 'Spotlight app is genuinely scrollable for the paired confirmation');
   const signature = (steps) => steps.map((step) => ({
     identity: step.identity, documentFocused: step.after.documentFocused,
@@ -806,7 +838,9 @@ async function spotlightControlCheck(page, profile) {
     await page.waitForFunction(() => document.querySelector('#android-spotlight-sheet')?.open === false, { timeout: 5000 });
   };
   const choose = async (name, value) => {
-    await click(page, `input[name="${name}"][value=${JSON.stringify(value)}]`);
+    const select = `select[name="${name}"]`;
+    if (await page.$(select)) await page.select(select, value);
+    else await click(page, `input[name="${name}"][value=${JSON.stringify(value)}]`);
     if (name === 'spotlights-sort') state.sort = value === 'popularity' ? value : null;
     if (name === 'spotlights-kind') state.kind = value;
     if (name === 'spotlights-category') state.facet = value;
@@ -875,7 +909,7 @@ async function spotlightControlCheck(page, profile) {
   await page.evaluate(() => {
     window.__spotlightNodes = {
       controls: document.querySelector('.spotlight-controls'), categories: document.querySelector('#spotlights-filters'),
-      radios: [...document.querySelectorAll('input[name^="spotlights-"]')],
+      radios: [...document.querySelectorAll('input[name^="spotlights-"], select[name^="spotlights-"]')],
     };
   });
   await page.focus('#android-spotlight-options');
@@ -901,10 +935,12 @@ async function spotlightControlCheck(page, profile) {
   const captions = await page.evaluate(() => [...document.querySelectorAll('#android-spotlight-sheet fieldset')]
     .filter((set) => set.getClientRects().length)
     .map((set) => {
-      const legend = set.querySelector(':scope > legend');
+      // A dropdown group hides its legend for screen readers and shows its own label instead.
+      const shownLegend = set.querySelector(':scope > legend:not(.visually-hidden)');
+      const legend = shownLegend || set.querySelector('.filter-select label');
       const style = getComputedStyle(legend);
       const group = getComputedStyle(set);
-      const option = set.querySelector('.fp');
+      const option = set.querySelector('.fp, select');
       return {
         text: legend.textContent.trim(), float: style.float,
         size: style.fontSize === group.fontSize, color: style.color === group.color,
@@ -935,7 +971,7 @@ async function spotlightControlCheck(page, profile) {
     raw.geometryLabels = await page.evaluate(() => {
       const sheet = document.querySelector('#android-spotlight-sheet');
       const viewport = window.visualViewport;
-      const rows = [...sheet.querySelectorAll('h2, button, legend, .fp > span')]
+      const rows = [...sheet.querySelectorAll('h2, button, legend:not(.visually-hidden), .filter-select label, .fp > span')]
         .filter((node) => node.getClientRects().length)
         .map((node) => {
           node.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
@@ -982,14 +1018,24 @@ async function spotlightControlCheck(page, profile) {
   state.sort = 'popularity';
   await settled();
   const lastFacet = facets.at(-1).key;
-  await page.focus(`input[name="spotlights-category"][value=${JSON.stringify(lastFacet)}]`);
-  await page.keyboard.press('Space');
+  const categorySelect = await page.$('select[name="spotlights-category"]');
+  if (categorySelect) {
+    // A closed native select takes End to move to its last option, as a radio row takes Space.
+    await categorySelect.focus();
+    await page.keyboard.press('End');
+  } else {
+    await page.focus(`input[name="spotlights-category"][value=${JSON.stringify(lastFacet)}]`);
+    await page.keyboard.press('Space');
+  }
   state.facet = lastFacet;
   await settled();
-  check(await page.$eval('input[name="spotlights-category"]:checked', (input) => {
-    const box = input.closest('.fp').getBoundingClientRect();
+  check(await page.evaluate((last) => {
+    const select = document.querySelector('select[name="spotlights-category"]');
+    const node = select || document.querySelector('input[name="spotlights-category"]:checked')?.closest('.fp');
+    if (select && select.value !== last) return false;
+    const box = node.getBoundingClientRect();
     return box.top >= 0 && box.bottom <= innerHeight + 1;
-  }), `${label}: final category is reachable by keyboard within the scrolling sheet`);
+  }, lastFacet), `${label}: final category is reachable by keyboard within the scrolling sheet`);
   const longFacet = [...facets].filter((facet) => facet.key !== 'all').sort((a, b) => b.label.length - a.label.length)[0];
   if (profile.textScale) {
     await choose('spotlights-kind', 'complete-guide');
@@ -1004,7 +1050,7 @@ async function spotlightControlCheck(page, profile) {
     `${label}: long summary grows without clipping or width loss`);
   check(closed.targets.every((target) => !target.clipped), `${label}: entire selection summary remains readable`);
   await page.keyboard.press('Tab');
-  check(await page.evaluate(() => !document.activeElement?.matches('input[name^="spotlights-"]')
+  check(await page.evaluate(() => !document.activeElement?.matches('input[name^="spotlights-"], select[name^="spotlights-"]')
     && document.activeElement !== document.body), `${label}: collapsed choice rows are skipped by Tab`);
   if (profile.width !== 360 || profile.textScale) return;
 
@@ -1062,7 +1108,7 @@ async function spotlightControlCheck(page, profile) {
   async function restored() {
     const result = await page.evaluate(() => {
       const old = window.__spotlightNodes;
-      const all = [...document.querySelectorAll('input[name^="spotlights-"]')];
+      const all = [...document.querySelectorAll('input[name^="spotlights-"], select[name^="spotlights-"]')];
       return {
         nodes: old.controls === document.querySelector('#view-spotlights .spotlight-controls')
           && old.categories === document.querySelector('#view-spotlights > #spotlights-filters'),

@@ -952,3 +952,41 @@ test('Modern Timeline and Young readers narrow by category from a dropdown, not 
   assert.ok(count(nodes.results) < all, 'choosing a category narrows the results');
   assert.equal(find(nodes.filters, 'select'), select, 'the same dropdown is kept across repaints');
 });
+
+test('Character spotlights narrow by category from a named dropdown the Android sheet can read', async () => {
+  const { parseCatalog } = await import('../src/js/lib/catalog.js');
+  const shipped = parseCatalog(JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8')));
+  const nodes = {
+    clear: keptNode('button'),
+    filters: keptNode('fieldset'),
+    query: keptNode('input'),
+    results: keptNode('div'),
+    search: keptNode('form'),
+  };
+  const view = createCatalogView({
+    announce: () => {},
+    clearLoadNotice: () => {},
+    el: keptNode,
+    elements: { shelf: () => nodes, spotlightKinds: () => [], spotlightSorts: () => [] },
+    getState: () => savedState(),
+    isCurrent: (key) => key === 'spotlights',
+    loadCatalog: async () => shipped,
+    notifyDropped: () => {},
+    onLoadFailure: () => {},
+    onSortChange: () => {},
+    presentation: {
+      catalogCard: (entry) => keptNode('article', { text: entry.name ?? entry.lists[0].name }),
+      chosenPath: () => null,
+      ensureSetupGuideFeature: () => {},
+    },
+  });
+  view.wire('spotlights');
+  await view.render('spotlights');
+  const find = (item, tag) => (item?.tag === tag ? item : (item?.children ?? []).map((child) => find(child, tag)).find(Boolean));
+  const select = find(nodes.filters, 'select');
+  assert.ok(select, 'the categories are a dropdown');
+  assert.equal(find(nodes.filters, 'input'), undefined, 'no radio pills remain');
+  assert.equal(select.name, 'spotlights-category');
+  assert.equal(find(nodes.filters, 'label').textContent, 'Category');
+  assert.equal(select.value, 'all');
+});

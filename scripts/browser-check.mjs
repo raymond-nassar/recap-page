@@ -3448,13 +3448,15 @@ const SCENARIOS = [
       // that group, so the bundled catalog shows all three.
       await page.setViewport({ width: 1280, height: 900 });
       await open(page, '/?catalog=actual#/spotlights');
-      await page.waitForSelector('#spotlights-filters:not([hidden]) .fp > span', { timeout: 15000 });
+      await page.waitForSelector('#spotlights-filters:not([hidden]) :is(.fp > span, select)', { timeout: 15000 });
       const groups = await page.evaluate(() => [
         ['sort', '.spotlight-sort'], ['kind', '.spotlight-filters'], ['category', '#spotlights-filters'],
       ].map(([name, selector]) => {
-        const legend = document.querySelector(`${selector} > legend`);
+        // A dropdown group shows its own label and keeps the legend for screen readers only.
+        const legend = document.querySelector(`${selector} > legend:not(.visually-hidden)`)
+          || document.querySelector(`${selector} .filter-select label`);
         const box = legend?.getBoundingClientRect();
-        const first = document.querySelector(`${selector} .fp > span`)?.getBoundingClientRect();
+        const first = document.querySelector(`${selector} :is(.fp > span, select)`)?.getBoundingClientRect();
         return {
           name,
           text: legend?.textContent.trim() ?? null,

@@ -302,60 +302,35 @@ export function createCatalogView({
       announceResult('That filter includes every Reading List here. Showing all.', key);
     }
     if (nodes.filters.hidden) return;
-    if (key !== 'spotlights') {
-      // A dropdown rather than a row of pills, as on every other page (owner direction, 2026-12-07).
-      let picker = categoryPickers.get(key);
-      if (!picker) {
-        picker = createFilterSelect({
-          el,
-          id: `${key}-category`,
-          label: 'Category',
-          onChange: (facet) => {
-            stateByShelf.get(key).facet = facet;
-            void render(key);
-          },
-        });
-        categoryPickers.set(key, picker);
-        nodes.filters.replaceChildren(
-          el('legend', { class: 'visually-hidden', text: 'Filter the catalog by category' }),
-          picker.root,
-        );
-      }
-      picker.setOptions(options.map(({ key: facet, label, count }) => ({ value: facet, text: `${label} (${count})` })), state.facet);
-      return;
+    // A dropdown rather than a row of pills, as on every other page (owner direction, 2026-12-07).
+    let picker = categoryPickers.get(key);
+    if (!picker) {
+      picker = createFilterSelect({
+        el,
+        id: `${key}-category`,
+        label: 'Category',
+        onChange: (facet) => {
+          stateByShelf.get(key).facet = facet;
+          void render(key);
+        },
+      });
+      // The group name lets the Android filter sheet summarize this choice like the radios it sits beside.
+      picker.select.name = `${key}-category`;
+      categoryPickers.set(key, picker);
+      nodes.filters.replaceChildren(
+        el('legend', { class: 'visually-hidden', text: 'Filter the catalog by category' }),
+        picker.root,
+      );
     }
-    const existing = [...nodes.filters.querySelectorAll(`input[name="${key}-category"]`)];
-    if (existing.length === options.length
-      && existing.every((radio, index) => radio.value === options[index].key)) {
-      for (const radio of existing) radio.checked = radio.value === state.facet;
-      return;
-    }
-    nodes.filters.replaceChildren(
-      // Character spotlights shows three groups of pills, so each names itself where a reader can
-      // see it (UX-14, #830). Elsewhere the categories are the only group and keep a hidden legend.
-      key === 'spotlights'
-        ? el('legend', { class: 'filter-legend', text: 'Category' })
-        : el('legend', { class: 'visually-hidden', text: 'Filter the catalog by category' }),
-      ...options.map(({ key: facet, label, count }) => el('label', { class: 'fp' }, [
-        el('input', {
-          type: 'radio',
-          name: `${key}-category`,
-          value: facet,
-          checked: facet === state.facet,
-          onchange: () => {
-            state.facet = facet;
-            void render(key);
-          },
-        }),
-        el('span', { text: `${label} (${count})` }),
-      ])),
-    );
+    picker.setOptions(options.map(({ key: facet, label, count }) => ({ value: facet, text: `${label} (${count})` })), state.facet);
   }
-
   function syncSpotlightControls() {
     const state = stateByShelf.get('spotlights');
     const checked = state.sort === 'popularity' ? 'popularity' : 'current-order';
-    for (const radio of elements.spotlightSorts()) radio.checked = radio.value === checked;
+    for (const control of elements.spotlightSorts()) {
+      if (control.tagName === 'SELECT') control.value = checked;
+      else control.checked = control.value === checked;
+    }
   }
 
   // The path an address follows, and the way back to the whole timeline, kept outside the results so
@@ -813,15 +788,17 @@ export function createCatalogView({
       linkFilter?.mount(key, nodes.links, { onChange: () => void render(key) });
     }
     if (key === 'spotlights') {
-      for (const radio of elements.spotlightKinds()) {
-        radio.addEventListener('change', () => {
-          state.spotlight = radio.value;
+      // Each control is a radio today and a dropdown once the page markup changes; both report the
+      // reader's choice as their value when they change.
+      for (const control of elements.spotlightKinds()) {
+        control.addEventListener('change', () => {
+          state.spotlight = control.value;
           void render(key);
         });
       }
-      for (const radio of elements.spotlightSorts()) {
-        radio.addEventListener('change', () => {
-          state.sort = radio.value === 'popularity' ? 'popularity' : null;
+      for (const control of elements.spotlightSorts()) {
+        control.addEventListener('change', () => {
+          state.sort = control.value === 'popularity' ? 'popularity' : null;
           void render(key);
           onSortChange();
         });

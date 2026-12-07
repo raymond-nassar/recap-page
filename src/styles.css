@@ -3431,6 +3431,9 @@ select, input[type="search"], input[type="text"], input[type="url"] {
    caption label, and is capped so one short choice does not stretch across a wide page. */
 .filter-row { grid-template-columns: minmax(0, 20rem); margin-top: var(--space-5); }
 .filter-select select { width: 100%; max-width: 100%; }
+/* Beside Character spotlights' Sort and Show pills, the category caption sits on the same row as
+   its dropdown, as their floated legends do (UX-14, #830). */
+#spotlights-filters .filter-select { grid-template-columns: auto minmax(0, 20rem); align-items: center; }
 /* The clear button sits inside the field's right edge. The field reserves room for it so typed
    text never runs underneath, and the button keeps the full pointer target even though its mark
    is small. */

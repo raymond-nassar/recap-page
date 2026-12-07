@@ -153,6 +153,9 @@ body:has(#android-list-sheet[open], #android-spotlight-sheet[open], #more-sheet[
   float: none; margin: 0 0 var(--space-4); color: inherit; font-size: inherit; font-weight: 600;
   text-align: start;
 }
+#android-spotlight-sheet #spotlights-filters .filter-select { grid-template-columns: minmax(0, 1fr); }
+#android-spotlight-sheet .filter-select label { color: inherit; font-size: inherit; font-weight: 600; }
+#android-spotlight-sheet select { min-height: var(--target-touch); }
 #android-spotlight-sheet .fp { position: relative; }
 #android-spotlight-sheet .fp > span {
   width: 100%; font-size: var(--t-body); text-align: start; white-space: normal;
