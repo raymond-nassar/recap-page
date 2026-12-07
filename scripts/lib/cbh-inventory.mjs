@@ -263,8 +263,8 @@ function assertNonEmptyString(value, label) {
   }
 }
 
-export function validateSourceExpansion(expansion, label = 'sourceExpansion') {
-  if (!isPlainObject(expansion)) throw new Error(`${label} must be an object`);
+export function validateSourceExpansion(expansion, label = 'sourceExpansion', source = null, isMapping = false) {
+  if (!isPlainObject(expansion) || expansion.kind === 'backup-story-index') return validateBackupStoryExpansion(expansion, label, source, isMapping);
   const fields = ['kind', 'name', 'url', 'retrievedAt'];
   const unexpected = Object.keys(expansion).filter((field) => !fields.includes(field));
   if (unexpected.length > 0) throw new Error(`${label} has unsupported fields: ${unexpected.join(', ')}`);
@@ -1169,7 +1169,7 @@ export function assertMappingMatchesPacketOccurrences(packet, mapping) {
     !== canonicalJson(mapping?.sourceExpansion ?? null)) {
     throw new Error(`${packetId} mapping source expansion differs from its frozen packet`);
   }
-  const expectedPositions = sourcePositionsForPacket(packet);
+  const expectedPositions = expansionAwarePositions(packet, mapping);
   const expectedCount = sourceOccurrenceCountFor(packet);
   const packetReferences = packet.repeatedSourceReferences ?? null;
   const mappingReferences = mapping?.repeatedSourceReferences ?? null;
@@ -2034,7 +2034,7 @@ export function validatePacketProposal(packet, {
   }
   assertNonEmptyString(packet.sourceBoundary, `${packet.id} sourceBoundary`);
   if (Object.hasOwn(packet, 'sourceExpansion')) {
-    validateSourceExpansion(packet.sourceExpansion, `${packet.id} sourceExpansion`);
+    validateSourceExpansion(packet.sourceExpansion, `${packet.id} sourceExpansion`, packet);
   }
   if (!Array.isArray(packet.excludedSourceReferences)
     || packet.excludedSourceReferences.some((entry) => typeof entry !== 'string' || !entry.trim())) {
@@ -2047,7 +2047,7 @@ export function validatePacketProposal(packet, {
     throw new Error(`${packet.id} rows must be a non-empty array`);
   }
   packet.rows.forEach((row, index) => assertPacketRow(row, index));
-  sourcePositionsForPacket(packet, { allowLegacySourceGapResolutions });
+  sourcePositionsWithExpansion(packet, { allowLegacySourceGapResolutions });
   const approvedResolutionDigest = APPROVED_SOURCE_GAP_RESOLUTION_DIGESTS[packet.id];
   if (enforceApprovedResolutionDigest
     && approvedResolutionDigest
@@ -2669,3 +2669,88 @@ export function validateInventoryState(records, {
 
 export const validateLiveInventory = validateInventoryState;
 export const validateInventorySchema = validateInventoryState;
+
+const DECIMATION_BACKUP_IDS = Object.freeze([
+  15874, 15800, 15921, 15958, 15937, 15920, 16102, 16142, 16120,
+  16101, 16442, 16504, 16467, 16440, 16443, 16505, 16441,
+]);
+const DECIMATION_BACKUP_RANGE = 'X-Men: Endangered Species (One-shot, back-up issues)';
+
+function validateBackupStoryExpansion(expansion, label, source, isMapping) {
+  if (!isPlainObject(expansion)) throw new Error(`${label} must be an object`);
+  const fields = ['kind', 'note', 'oneShotSourcePosition', 'backupSourcePositions', 'indexes'];
+  const unexpected = Object.keys(expansion).filter((field) => !fields.includes(field));
+  if (unexpected.length > 0) throw new Error(`${label} has unsupported fields: ${unexpected.join(', ')}`);
+  const sourceUrl = 'https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/';
+  if (source?.id !== 'decimation' || source.sourceUrl !== sourceUrl) {
+    throw new Error(`${label} is restricted to the specified Decimation source`);
+  }
+  const note = 'Endangered Species continues in the backup stories of the 16 comics after its one-shot. Their main stories are separate.';
+  if (expansion.note !== note || expansion.oneShotSourcePosition !== 57
+    || canonicalJson(expansion.backupSourcePositions)
+      !== canonicalJson(Array.from({ length: 16 }, (_, index) => index + 58))) {
+    throw new Error(`${label} must retain the approved note and exact source positions`);
+  }
+  const indexes = new Map([
+    ['Comic Book Reading Orders', 'https://comicbookreadingorders.com/marvel/events/x-men-endangered-species-reading-order/'],
+    ['UncannyXMen.net', 'https://uncannyxmen.net/story-arc/endangered-species'],
+  ]);
+  if (!Array.isArray(expansion.indexes) || expansion.indexes.length !== 2) {
+    throw new Error(`${label} requires both reviewed indexes`);
+  }
+  for (const [index, entry] of expansion.indexes.entries()) {
+    if (!isPlainObject(entry) || Object.keys(entry).some((field) => !['name', 'url', 'retrievedAt'].includes(field))) {
+      throw new Error(`${label} index ${index + 1} has unsupported fields`);
+    }
+    validateSourceExpansion({
+      kind: 'trade-anthology-index', name: entry.name, url: entry.url, retrievedAt: entry.retrievedAt,
+    }, `${label} index ${index + 1}`);
+    if (indexes.get(entry.name) !== entry.url) throw new Error(`${label} index ${index + 1} is not selected`);
+    indexes.delete(entry.name);
+  }
+  if (indexes.size !== 0) throw new Error(`${label} indexes must be distinct`);
+  for (const [index, id] of DECIMATION_BACKUP_IDS.entries()) {
+    const position = index + 57;
+    const rows = Array.isArray(source.rows)
+      ? source.rows.filter((row) => row?.sourcePosition === position) : [];
+    if (rows.length !== 1 || rows[0].candidateIssueId !== id
+      || rows[0].sourceRangeReference !== DECIMATION_BACKUP_RANGE
+      || (isMapping && (rows[0].resolutionStatus !== 'exact' || rows[0].selectedIssueId !== id
+        || (Object.hasOwn(rows[0], 'selectedIssueIds')
+          && canonicalJson(rows[0].selectedIssueIds) !== canonicalJson([id]))))) {
+      throw new Error(`${label} source position ${position} must be the selected canonical comic`);
+    }
+  }
+}
+
+function sourcePositionsWithExpansion(packet, options = {}) {
+  const positions = sourcePositionsForPacket(packet, options);
+  if (packet.id === 'decimation' && packet.rows.some((row, index) => (
+    (positions[index] !== 57 && row.sourceRangeReference === DECIMATION_BACKUP_RANGE)
+    || DECIMATION_BACKUP_IDS.indexOf(row.candidateIssueId) > 0
+  )) && packet.sourceExpansion?.kind !== 'backup-story-index') {
+    throw new Error(`${packet.id} sourceExpansion is required for indexed backup comics`);
+  }
+  return positions;
+}
+
+function expansionAwarePositions(packet, mapping) {
+  const positions = sourcePositionsWithExpansion(packet);
+  if (packet.sourceExpansion?.kind === 'backup-story-index') {
+    validateSourceExpansion(packet.sourceExpansion, `${packet.id} sourceExpansion`, packet);
+    validateSourceExpansion(mapping?.sourceExpansion, `${packet.id} sourceExpansion`, mapping, true);
+    const fields = [
+      'sourceIssueReference', 'sourceRangeReference', 'sourceGroup', 'normalizedSeriesTitle',
+      'seriesYear', 'issueNumber', 'metadataIssueNumber', 'seriesId', 'candidateIssueId',
+      'manualSeriesSelectionApproved',
+    ];
+    for (let position = 57; position <= 73; position += 1) {
+      const source = packet.rows.find((row) => row.sourcePosition === position);
+      const mapped = mapping.rows.find((row) => row.sourcePosition === position);
+      if (fields.some((field) => canonicalJson(source[field] ?? null) !== canonicalJson(mapped[field] ?? null))) {
+        throw new Error(`${packet.id} sourceExpansion mapping differs at source position ${position}`);
+      }
+    }
+  }
+  return positions;
+}

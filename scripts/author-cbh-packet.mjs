@@ -370,7 +370,7 @@ export function buildMarkdown(mapping, options) {
   }]));
   const sourceGaps = mapping.sourceGaps ?? [];
   if (Object.hasOwn(mapping, 'sourceExpansion')) {
-    validateSourceExpansion(mapping.sourceExpansion, `${mapping.id} sourceExpansion`);
+    validateSourceExpansion(mapping.sourceExpansion, `${mapping.id} sourceExpansion`, mapping, true);
   }
   // Older reviewed guides count placeholders; a count of exact rows omits them.
   const omitGaps = sourceGaps.length > 0 && manifest.expect === mapping.rows.length;
@@ -388,7 +388,7 @@ export function buildMarkdown(mapping, options) {
     `Generated for this project by scripts/author-cbh-packet.mjs from the reviewed and frozen ${mapping.id} issue mapping.`,
     ...(Object.hasOwn(mapping, 'sourceExpansion')
       ? [
-        `Comic Book Herald presents collected editions rather than a complete issue sequence. The anthology expansion follows the numbered [${escapeLinkText(mapping.sourceExpansion.name, true)}](${mapping.sourceExpansion.url}) index, retrieved ${mapping.sourceExpansion.retrievedAt}; its order is not verified as the physical order in the book.`,
+        expansionProvenance(mapping.sourceExpansion),
       ]
       : [
         offlineOrderSource ?? `The mapping transcribes only issue-bearing references from Comic Book Herald's exact guide, expands its ranges, and preserves its source order.`,
@@ -890,6 +890,8 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
         expectedOrderIds,
       });
     }
+    assert(mapping.sourceExpansion?.kind !== 'backup-story-index',
+      `${id} requires approved reader-visible source credits and the backup note before publication`);
     entries.push(manifestEntryForMapping(mapping, { sectional: sectionalGuides.has(id) }));
     issueIds.push(...ids);
   }
@@ -1082,4 +1084,14 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(thisFile))
     console.error(error.message);
     process.exitCode = error.exitCode ?? 1;
   });
+}
+
+function expansionProvenance(expansion) {
+  if (expansion.kind === 'trade-anthology-index') {
+    return `Comic Book Herald presents collected editions rather than a complete issue sequence. The anthology expansion follows the numbered [${escapeLinkText(expansion.name, true)}](${expansion.url}) index, retrieved ${expansion.retrievedAt}; its order is not verified as the physical order in the book.`;
+  }
+  const indexes = expansion.indexes.map((entry) => (
+    `[${escapeLinkText(entry.name, true)}](${entry.url}), retrieved ${entry.retrievedAt}`
+  )).join(' and ');
+  return `Comic Book Herald identifies a one-shot and an unspecified span of backup stories, not an issue-by-issue list. The ${indexes} indexes identify the 16 whole comics and their order. ${expansion.note}`;
 }
