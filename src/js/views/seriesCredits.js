@@ -6,8 +6,8 @@ import {
   ROW_STATUS, filterRows, hasActiveFilters, loadSeriesCredits, nameOptions,
 } from '../lib/seriesCredits.js';
 
-// TEMPORARY: placeholder wording, pending the owner's approval of the proposed text. Every string
-// a reader can see lives here so the approved wording can replace it in one place.
+// Wording approved by the owner on 2026-12-07, as shown in the Advanced search proposal. Every
+// string a reader can see lives here, so a later wording change stays in one place.
 export const COPY = Object.freeze({
   seriesLabel: 'Series name',
   find: 'Find series',
