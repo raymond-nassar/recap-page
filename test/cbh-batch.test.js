@@ -48,6 +48,7 @@ import {
   withoutDiscoveryTags,
 } from '../scripts/lib/cbh-inventory.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
+import { parseManifest } from '../src/js/lib/curated.js';
 import { CBH_LATER_ORDER_IDS } from '../scripts/lib/cbro-evidence.mjs';
 import {
   historicalReadingChoiceManifest,
@@ -2373,7 +2374,33 @@ test('Decimation backup checklist credits both indexes without attributing their
   assert.equal(parsed.entries.some((entry) => entry.sourceKey === '28' || entry.sourceKey === '29'), false);
 });
 
-test('Decimation backup authoring waits for reader-visible source credit', async (t) => {
+test('Decimation reader credits and note come from its reviewed expansion', () => {
+  const { mapping } = decimationBackupEvidence();
+  const entry = manifestEntryForMapping(mapping);
+  assert.deepEqual(entry.sourceCredits, [
+    { name: 'Comic Book Herald', url: mapping.sourceUrl },
+    {
+      name: 'UncannyXMen.net',
+      url: 'https://uncannyxmen.net/story-arc/endangered-species',
+    },
+    {
+      name: 'Comic Book Reading Orders',
+      url: 'https://comicbookreadingorders.com/marvel/events/x-men-endangered-species-reading-order/',
+    },
+  ]);
+  assert.equal(entry.readingNote, mapping.sourceExpansion.note);
+  assert.equal(Object.hasOwn(mapping.approvedManifest, 'sourceCredits'), false);
+  assert.equal(Object.hasOwn(mapping.approvedManifest, 'readingNote'), false);
+
+  const invalid = structuredClone(mapping);
+  invalid.sourceExpansion.indexes[0].url = 'https://example.test/unreviewed';
+  assert.throws(() => manifestEntryForMapping(invalid), /sourceExpansion/i);
+  const ordinary = manifestEntryForMapping(genericEvidence().mapping);
+  assert.equal(Object.hasOwn(ordinary, 'sourceCredits'), false);
+  assert.equal(Object.hasOwn(ordinary, 'readingNote'), false);
+});
+
+test('Decimation backup authoring carries the reviewed credits and note through the manifest', async (t) => {
   const tmp = await mkdtemp(path.join(tmpdir(), 'decimation-credit-'));
   t.after(() => rm(tmp, { recursive: true, force: true }));
   const options = {
@@ -2440,7 +2467,17 @@ test('Decimation backup authoring waits for reader-visible source credit', async
     put(path.join(options.overlapsDir, 'decimation.json'), report),
   ]);
 
-  await assert.rejects(() => authorPacket(['decimation'], options), /reader-visible source credit/i);
-  assert.deepEqual(await readJson(options.manifestFile), manifest);
-  await assert.rejects(() => readFile(path.join(options.ordersDir, 'decimation.md')), { code: 'ENOENT' });
+  await authorPacket(['decimation'], options);
+  const authored = await readJson(options.manifestFile);
+  const entry = authored.lists.find((list) => list.id === 'decimation');
+  const expected = manifestEntryForMapping(mapping);
+  assert.deepEqual(entry.sourceCredits, expected.sourceCredits);
+  assert.equal(entry.readingNote, mapping.sourceExpansion.note);
+  const parsed = parseManifest(authored);
+  assert.deepEqual(parsed.errors, []);
+  const normalized = parsed.entries.find((list) => list.id === 'decimation');
+  assert.deepEqual(normalized.sourceCredits, expected.sourceCredits);
+  assert.equal(normalized.readingNote, mapping.sourceExpansion.note);
+  const checklist = await readFile(path.join(options.ordersDir, 'decimation.md'), 'utf8');
+  for (const index of mapping.sourceExpansion.indexes) assert.ok(checklist.includes(index.url));
 });

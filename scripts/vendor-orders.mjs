@@ -731,6 +731,8 @@ function catalogEntry(order, payload) {
     coverIssueId,
     cover,
     source: payload.source,
+    ...(Object.hasOwn(order, 'sourceCredits') ? { sourceCredits: order.sourceCredits } : {}),
+    ...(Object.hasOwn(order, 'readingNote') ? { readingNote: order.readingNote } : {}),
     ...(order.picksSource ? { picksSource: order.picksSource } : {}),
     ...(payload.sourceSection ? { sourceSection: payload.sourceSection } : {}),
     sourceOrigin: payload.sourceOrigin,

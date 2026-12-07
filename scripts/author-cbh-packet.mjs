@@ -244,6 +244,18 @@ function assert(condition, message) {
   if (!condition) throw new Error(message);
 }
 
+function backupStoryCredits(mapping) {
+  validateSourceExpansion(mapping.sourceExpansion, `${mapping.id} sourceExpansion`, mapping, true);
+  const indexes = mapping.sourceExpansion.indexes;
+  return [
+    { name: 'Comic Book Herald', url: mapping.sourceUrl },
+    ...['UncannyXMen.net', 'Comic Book Reading Orders'].map((name) => {
+      const index = indexes.find((item) => item.name === name);
+      return { name: index.name, url: index.url };
+    }),
+  ];
+}
+
 export function manifestEntryForMapping(mapping, { sectional = false } = {}) {
   assert(mapping?.reviewStatus === 'approved', `${mapping?.id ?? 'mapping'} is not approved`);
   assert(mapping?.packetReview, `${mapping.id} has no packet review`);
@@ -264,6 +276,10 @@ export function manifestEntryForMapping(mapping, { sectional = false } = {}) {
   assert(entry.expect === mapping.rows.length
     || entry.expect === mapping.rows.length + (mapping.sourceGaps?.length ?? 0),
   `${mapping.id} expected count differs from its published mapping or published mapping and gaps`);
+  if (mapping.sourceExpansion?.kind === 'backup-story-index') {
+    entry.sourceCredits = backupStoryCredits(mapping);
+    entry.readingNote = mapping.sourceExpansion.note;
+  }
   return entry;
 }
 
@@ -890,8 +906,6 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
         expectedOrderIds,
       });
     }
-    assert(mapping.sourceExpansion?.kind !== 'backup-story-index',
-      `${id} requires approved reader-visible source credits and the backup note before publication`);
     entries.push(manifestEntryForMapping(mapping, { sectional: sectionalGuides.has(id) }));
     issueIds.push(...ids);
   }
@@ -930,6 +944,14 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
   const parsed = parseManifest(nextManifest);
   assert(parsed.errors.length === 0, `Authored manifest is invalid:\n${parsed.errors.join('\n')}`);
   assert(parsed.entries.length === existing.length + packetIds.length, 'Authored manifest lost an order');
+  for (const entry of entries) {
+    const mapping = mappingById.get(entry.id);
+    if (mapping.sourceExpansion?.kind !== 'backup-story-index') continue;
+    const normalized = parsed.entries.find((candidate) => candidate.id === entry.id);
+    assert(isDeepStrictEqual(normalized?.sourceCredits, backupStoryCredits(mapping))
+      && normalized?.readingNote === mapping.sourceExpansion.note,
+    `${entry.id} requires approved reader-visible source credits and the backup note before publication`);
+  }
 
   let outputs;
   if (gapDeltaPaths) {
