@@ -3454,3 +3454,26 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 .series-credits-table tbody th { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .series-credits-missing { color: var(--muted); font-style: italic; }
 /* ---------------------------------------- end series credits */
+/* ---------------------------------------------------------- filter dropdowns and clear buttons */
+/* A single dropdown takes the place of a row of pressed buttons. It keeps the ratings page's
+   caption label, and is capped so one short choice does not stretch across a wide page. */
+.filter-row { grid-template-columns: minmax(0, 20rem); margin-top: var(--space-5); }
+.filter-select select { width: 100%; max-width: 100%; }
+/* The clear button sits inside the field's right edge. The field reserves room for it so typed
+   text never runs underneath, and the button keeps the full pointer target even though its mark
+   is small. */
+.field-clear-wrap { position: relative; display: flex; flex: 1 1 16rem; min-width: 0; }
+.field-clear-wrap > input { flex: 1 1 auto; width: 100%; padding-inline-end: var(--target); }
+.field-clear-wrap > input::-webkit-search-cancel-button { appearance: none; display: none; }
+.field-clear {
+  position: absolute; inset-block: 0; inset-inline-end: 0; width: var(--target); min-height: var(--target);
+  display: grid; place-items: center; padding: 0; border: 0; border-radius: var(--radius-md);
+  background: none; color: var(--muted); font-size: var(--t-subtitle); line-height: 1; cursor: pointer;
+}
+.field-clear[hidden] { display: none; }
+.field-clear:hover { color: var(--text); }
+.field-clear:focus-visible { outline-offset: calc(-1 * var(--focus-width)); }
+@media (forced-colors: active) {
+  .field-clear { color: ButtonText; }
+}
+/* ---------------------------------------------------------- end filter dropdowns and clear buttons */

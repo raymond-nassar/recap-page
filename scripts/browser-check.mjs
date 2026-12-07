@@ -29715,22 +29715,22 @@ SCENARIOS.push({
         id: list.id, href: `#/preview/${list.id}`, name: list.name,
         meta: `${list.writers.join(', ')} · ${list.count} comic${list.count === 1 ? '' : 's'}`,
       }))));
-    t.check('every credited creator has a filter, including the coauthor',
-      JSON.stringify(await page.$$eval('#creator-filters button', (buttons) => buttons.map((button) => button.textContent)))
-        === JSON.stringify(['All creators', ...writers]));
+    t.check('one labelled dropdown offers every credited creator, including the coauthor',
+      JSON.stringify(await page.$eval('#creator-filters select', (select) => [...select.options].map((option) => option.textContent)))
+        === JSON.stringify(['All creators', ...writers])
+      && await page.$eval('#creator-filters select', (select) => select.labels.length === 1
+        && select.labels[0].textContent === 'Creator'
+        && document.querySelectorAll('#creator-filters button').length === 0));
+    const picker = '#creator-filter';
     for (const writer of writers) {
-      const index = writers.indexOf(writer) + 2;
-      const selector = `#creator-filters button:nth-child(${index})`;
-      await page.focus(selector);
-      await page.keyboard.press(index % 2 ? 'Enter' : 'Space');
+      await page.focus(picker);
+      await page.select(picker, writer);
       t.check(`${writer} filters only the credited runs and keeps keyboard focus`,
         JSON.stringify((await cards()).map((card) => card.id))
           === JSON.stringify(lists.filter((list) => list.writers.includes(writer)).map((list) => list.id))
-        && await page.$eval(selector, (button) => document.activeElement === button
-          && button.getAttribute('aria-pressed') === 'true'
-          && document.querySelectorAll('#creator-filters [aria-pressed="true"]').length === 1));
+        && await page.$eval(picker, (select) => document.activeElement === select));
     }
-    await click(page, '#creator-filters button');
+    await page.select(picker, '');
     t.check('All creators restores every separate run and filtering never writes reading progress',
       (await cards()).length === lists.length
       && await page.evaluate((saved) => localStorage.getItem('mrt.state.v2') === saved, before));
@@ -29741,7 +29741,7 @@ SCENARIOS.push({
         await page.setViewport({ width, height });
         await page.evaluate((value) => document.documentElement.setAttribute('data-theme', value), theme);
         const layout = await page.$eval('#view-creators', (root) => {
-          const controls = [...root.querySelectorAll('#creator-filters button, [data-creator-run]')];
+          const controls = [...root.querySelectorAll('#creator-filters select, [data-creator-run]')];
           return {
             overflow: document.documentElement.scrollWidth > innerWidth,
             clipped: controls.some((node) => {
@@ -29749,8 +29749,6 @@ SCENARIOS.push({
               return rect.left < 0 || rect.right > innerWidth + 1 || rect.width < 24 || rect.height < 24;
             }),
             cards: root.querySelectorAll('[data-creator-run]').length,
-            weight: getComputedStyle(root.querySelector('[aria-pressed="true"]')).fontWeight,
-            otherWeight: getComputedStyle(root.querySelector('[aria-pressed="false"]')).fontWeight,
           };
         });
         layouts.push({ theme, width, ...layout });
@@ -29780,37 +29778,37 @@ SCENARIOS.push({
       }
     }
     t.check('both themes wrap every card and filter at desktop and phone widths with no page overflow',
-      layouts.every((row) => !row.overflow && !row.clipped && row.cards === lists.length
-        && Number(row.weight) > Number(row.otherWeight)), JSON.stringify(layouts));
+      layouts.every((row) => !row.overflow && !row.clipped && row.cards === lists.length), JSON.stringify(layouts));
     await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
     t.check('200 percent text preserves wrapping and pointer targets on the narrow phone',
       await page.$eval('#view-creators', (root) => document.documentElement.scrollWidth <= innerWidth
-        && [...root.querySelectorAll('#creator-filters button, [data-creator-run]')].every((node) => {
+        && [...root.querySelectorAll('#creator-filters select, [data-creator-run]')].every((node) => {
           const box = node.getBoundingClientRect();
           return box.left >= 0 && box.right <= innerWidth + 1 && box.width >= 24 && box.height >= 24;
         })));
     await page.evaluate(() => { document.documentElement.style.fontSize = ''; });
     await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
-    await page.focus('#creator-filters button');
+    await page.focus('[data-creator-run]');
+    await page.keyboard.down('Shift');
     await page.keyboard.press('Tab');
+    await page.keyboard.up('Shift');
     t.check('keyboard focus stays visibly outlined with reduced motion',
       await page.evaluate(() => {
         const target = document.activeElement;
-        return target.closest('#creator-filters')
+        return target.id === 'creator-filter'
           && getComputedStyle(target).outlineStyle !== 'none';
       }));
     const cdp = await page.createCDPSession();
     await cdp.send('Emulation.setEmulatedMedia', { features: [{ name: 'forced-colors', value: 'active' }] });
-    t.check('forced colors retains a distinct selected filter and focus outline',
-      await page.$eval('#creator-filters [aria-pressed="true"]', (button) =>
-        getComputedStyle(button).borderTopWidth === '2px'
+    t.check('forced colors retains the dropdown border and focus outline',
+      await page.$eval(picker, (select) => getComputedStyle(select).borderTopStyle !== 'none'
         && getComputedStyle(document.activeElement).outlineStyle !== 'none'));
     await cdp.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: 'light' }] });
     await cdp.detach();
     await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
     await page.evaluate(() => document.documentElement.removeAttribute('data-theme'));
     t.check('system light theme uses the same readable filter and card styles',
-      await page.$eval('#creator-filters button', (button) => {
+      await page.$eval(picker, (button) => {
         const color = getComputedStyle(button).color;
         return matchMedia('(prefers-color-scheme: light)').matches
           && color !== getComputedStyle(button).backgroundColor;
@@ -29874,7 +29872,7 @@ SCENARIOS.push({
       await page.evaluate(() => !document.querySelector('#creators-status').hidden
         && !document.querySelector('#creators-empty-home').hidden
         && document.querySelector('#creators-empty-home').getAttribute('href') === '#/browse'
-        && document.querySelectorAll('#creator-filters button, [data-creator-run]').length === 0));
+        && document.querySelectorAll('#creator-filters select, [data-creator-run]').length === 0));
     t.check('the journey has no browser errors', errors.length === 0, JSON.stringify(errors));
   },
 });
@@ -29882,7 +29880,7 @@ SCENARIOS.push({
 MUTATIONS.push({
   id: 'creator-filter-ignored',
   breaks: 'creator-runs',
-  why: 'a creator selection must narrow the runs rather than only painting its button',
+  why: 'a creator selection must narrow the runs rather than only changing the dropdown',
   rewriteCreators: (source) => source.replace(
     '.filter((list) => !creator || list.writers.includes(creator)).map(creatorCard)',
     '.filter(() => true).map(creatorCard)',

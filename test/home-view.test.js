@@ -235,7 +235,7 @@ test('Creators includes every existing run without grouping away variants or cha
   assert.equal(JSON.stringify(h.catalog), original);
 });
 
-test('Creators filters keep both coauthors, preserve the pressed button and open native preview links', async () => {
+test('Creators dropdown keeps both coauthors, keeps its choice and open native preview links', async () => {
   const h = creatorHarness();
   h.catalog.lists = [
     { id: 'one', name: 'One run', type: 'creator-run', writers: ['Alpha', 'Beta'], count: 6 },
@@ -243,13 +243,16 @@ test('Creators filters keep both coauthors, preserve the pressed button and open
     { id: 'event', name: 'Not a creator run', type: 'event', writers: ['Alpha'], count: 2 },
   ];
   await h.view.render();
-  const filters = h.nodes.filters.children;
-  assert.deepEqual(filters.map((button) => button.textContent), ['All creators', 'Alpha', 'Beta', 'Gamma']);
-  const beta = filters[2];
-  beta.onclick();
-  assert.equal(h.nodes.filters.children[2], beta);
-  assert.equal(beta.attributes['aria-pressed'], 'true');
-  assert.equal(filters[0].attributes['aria-pressed'], 'false');
+  const [field] = h.nodes.filters.children;
+  const [label, select] = field.children;
+  assert.equal(select.tag, 'select');
+  assert.equal(label.for, select.id);
+  assert.deepEqual(select.children.map((option) => [option.value, option.textContent]),
+    [['', 'All creators'], ['Alpha', 'Alpha'], ['Beta', 'Beta'], ['Gamma', 'Gamma']]);
+  assert.equal(select.value, '');
+  select.value = 'Beta';
+  select.onchange();
+  assert.equal(h.nodes.filters.children[0], field);
   assert.equal(h.nodes.results.children.length, 1);
   const link = h.nodes.results.children[0].children[0];
   assert.equal(link.tag, 'a');
@@ -258,17 +261,20 @@ test('Creators filters keep both coauthors, preserve the pressed button and open
   assert.deepEqual(h.calls.previews, []);
   link.onclick({ button: 0, preventDefault() {} });
   assert.deepEqual(h.calls.previews, ['one']);
-  filters[0].onclick();
+  select.value = '';
+  select.onchange();
   assert.equal(h.nodes.results.children.length, 2);
-  assert.equal(filters[0].attributes['aria-pressed'], 'true');
+  select.value = 'Beta';
+  select.onchange();
   const opener = h.nodes.results.children[0].children[0];
   await h.view.render();
-  assert.equal(h.nodes.filters.children[2], beta,
-    'a saved-data refresh does not detach the focused filter or preview opener');
+  assert.equal(h.nodes.filters.children[0].children[1], select,
+    'a saved-data refresh does not detach the focused dropdown or preview opener');
+  assert.equal(select.value, 'Beta');
   assert.equal(h.nodes.results.children[0].children[0], opener);
   h.calls.covers.length = 0;
   h.view.refreshCovers();
-  assert.equal(h.calls.covers.length, 2, 'cover preference repaints only the two displayed runs');
+  assert.equal(h.calls.covers.length, 1, 'cover preference repaints only the displayed run');
   assert.equal(h.nodes.results.children[0].children[0], opener, 'cover changes do not replace the opener');
 });
 
