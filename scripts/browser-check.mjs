@@ -10348,7 +10348,7 @@ const SCENARIOS = [
         const wrong = join(directory, 'wrong.json');
         await writeFile(wrong, corrupt.replace('newer', 'other'));
         await verify.uploadFile(wrong);
-        await page.waitForFunction(() => document.querySelector('#save-report').textContent.includes('does not match'));
+        await page.waitForFunction(() => document.querySelector('#save-report').textContent.includes('doesn\'t match'));
         await click(page, '#btn-start-fresh');
         await page.waitForSelector('#ask[open]');
         await click(page, '#ask-ok');
@@ -10358,7 +10358,7 @@ const SCENARIOS = [
         await verify.uploadFile(savedPath);
         await page.waitForFunction(() => document.querySelector('#save-report').textContent.includes('Verified the saved file')
           || document.querySelector('#save-report').textContent.includes('We couldn\'t check that file')
-          || document.querySelector('#save-report').textContent.includes('does not match'));
+          || document.querySelector('#save-report').textContent.includes('doesn\'t match'));
         const verificationReport = await page.$eval('#save-report', (el) => el.textContent);
         t.check('the saved file is explicitly verified before replacement',
           verificationReport.includes('Verified the saved file'), verificationReport);
@@ -25047,7 +25047,7 @@ SCENARIOS.push(
         writes: window.__removalFault444.writes,
       }));
       t.check('the unknown-restore fault reaches one main write while keeping the old in-memory list',
-        unknown.writes === 1 && unknown.report.includes('Restore did not finish')
+        unknown.writes === 1 && unknown.report.includes('Restore didn\'t finish')
         && unknown.ring.includes('of 2 read')
         && JSON.parse(unknown.raw).lists.fixture.itemIds.length === 3, JSON.stringify(unknown));
       t.check('unknown durable state withdraws Undo immediately despite retained source references',

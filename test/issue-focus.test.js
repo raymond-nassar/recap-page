@@ -333,7 +333,7 @@ test('every issue-bearing surface uses the shared focus route while retaining re
 
   const library = read('src/js/views/library.js');
   assert.match(library, /view\.value === 'library-read'/);
-  assert.match(library, /surface: view\.value === 'library-read' \? 'everything-read' : 'added-by-hand'/);
+  assert.match(library, /surface: view\.value === 'library-read' \? 'everything-read'\s*: view\.value === 'library-missing' \? 'missing-details' : 'added-by-hand'/);
   assert.doesNotMatch(library, /kind: 'list'/);
 });
 
