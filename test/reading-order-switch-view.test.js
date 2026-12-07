@@ -234,3 +234,10 @@ test('the order picker shows the pick while the question is open and goes back t
     assert.equal(f.nodes['reading-order-select'].attributes['aria-disabled'], 'false');
   } finally { delete globalThis.document; }
 });
+
+// Owner wording (2026-12-07): the hidden option shown for a hand-arranged list reads "Your order".
+test('the reading order menu names a hand-arranged list Your order', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const html = await readFile(new URL('../src/index.html', import.meta.url), 'utf8');
+  assert.match(html, /<option value="custom" disabled hidden>Your order<\/option>/);
+});
