@@ -485,7 +485,14 @@ test('an empty Top search gives a next step when all local groups were searched'
   const h = harness({ loadCatalog: emptyCatalog, nameResults: () => ({ items: [], matched: 0 }) });
   await h.view.update('unfindable');
   assert.equal(h.nodes.empty.hidden, false);
-  assert.match(h.nodes.empty.textContent, /Try another/i);
+  const parts = descendants(h.nodes.empty);
+  assert.ok(parts.some((node) => /Try another/i.test(node.text ?? '')), 'the existing message stays');
+  assert.deepEqual(
+    parts.filter((node) => node.tag === 'a').map((node) => [node.text, node.href]),
+    [['Import a Reading List', '#/add-import'], ['Add a comic by hand', '#/add-manual']],
+  );
+  await h.view.update('still unfindable');
+  assert.equal(descendants(h.nodes.empty).filter((node) => node.tag === 'a').length, 2, 'the links are not duplicated');
 });
 
 test('typing and switching make no network request and write no storage or history entry', async () => {

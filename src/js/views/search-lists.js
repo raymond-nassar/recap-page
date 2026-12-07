@@ -249,7 +249,15 @@ export function createSearchListsView({
     nodes.empty.hidden = !(active && settled && scope === 'top'
       && ['lists', 'universes', 'series', 'creators'].every((kind) => !found.error[kind] && total(kind) === 0)
       && !(comicsHere() && comic.phase === 'complete' && comic.count > 0));
-    nodes.empty.textContent = 'No local results match. Try another name or Earth designation.';
+    if (!nodes.empty.children.length) {
+      nodes.empty.replaceChildren(
+        el('p', { class: 'rail-hint', text: 'No local results match. Try another name or Earth designation.' }),
+        el('p', { class: 'search-quiet-links' }, [
+          el('a', { href: '#/add-import', dataset: { view: 'add-import' }, text: 'Import a Reading List' }),
+          el('a', { href: '#/add-manual', dataset: { view: 'add-manual' }, text: 'Add a comic by hand' }),
+        ]),
+      );
+    }
     const comicsShown = active && comicsHere() && (scope === 'top' ? comic.phase !== 'cancelled' : scope === 'comics');
     nodes.comics.section.hidden = !comicsShown;
     nodes.comics.more.hidden = scope !== 'top' || !(comic.phase === 'complete' && comic.count > TOP_PER_GROUP);
