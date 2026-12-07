@@ -775,9 +775,6 @@ export function createCatalogView({
     const state = stateByShelf.get(key);
     const nodes = elements.shelf(key);
     nodes.search.addEventListener('submit', (event) => event.preventDefault());
-    // The X inside the field replaces the separate Clear button, which stays hidden until the markup
-    // that still carries it is removed.
-    if (nodes.clear) nodes.clear.hidden = true;
     clearByShelf.set(key, attachClearButton({ el, input: nodes.query }));
     nodes.query.addEventListener('input', () => {
       state.query = nodes.query.value.trim();

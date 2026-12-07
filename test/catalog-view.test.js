@@ -437,7 +437,6 @@ test('Catalog commits live position context only for the current completed rende
 
 test('Catalog owns shelf narrowing and delegates presentation through its injected contract', async () => {
   const nodes = {
-    clear: node(),
     filters: node(),
     query: node(),
     results: node(),
@@ -472,7 +471,6 @@ test('Catalog owns shelf narrowing and delegates presentation through its inject
   assert.equal(field, nodes.query, 'the X sits inside the search field');
   assert.equal(x['aria-label'], 'Clear search');
   assert.equal(x.hidden, false);
-  assert.equal(nodes.clear.hidden, true, 'the separate Clear button is retired');
   assert.equal(nodes.results.children.length, 1);
   assert.equal(rendered.length, 0);
 });

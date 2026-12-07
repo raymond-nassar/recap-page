@@ -347,13 +347,15 @@
                 <div class="list-visit" id="order-visit" hidden></div>
                 <!-- Only lists whose source publishes both orders over the same comics show this. -->
                 <div class="reading-order" id="reading-order" hidden>
-                  <span class="reading-order-label" id="reading-order-label">Reading order</span>
-                  <div class="order-choices" role="group" aria-labelledby="reading-order-label">
-                    <button type="button" class="order-choice has-tooltip" id="reading-order-issue" data-order="issue" aria-pressed="false" aria-describedby="reading-order-issue-tip" data-tooltip="Every comic in the order it happens in the story.">Issue by issue</button>
-                    <button type="button" class="order-choice has-tooltip" id="reading-order-book" data-order="book" aria-pressed="false" aria-describedby="reading-order-book-tip" data-tooltip="Finish each collected book before starting the next.">Book by book</button>
+                  <!-- The hint below describes whichever order is chosen, which the old per-button tooltips did. -->
+                  <div class="rated-field filter-select">
+                    <label for="reading-order-select">Reading order</label>
+                    <select id="reading-order-select" aria-describedby="reading-order-hint">
+                      <option value="issue">Issue by issue</option>
+                      <option value="book">Book by book</option>
+                      <option value="custom" disabled hidden>Arranged by you</option>
+                    </select>
                   </div>
-                  <span class="visually-hidden" id="reading-order-issue-tip">Every comic in the order it happens in the story.</span>
-                  <span class="visually-hidden" id="reading-order-book-tip">Finish each collected book before starting the next.</span>
                   <p class="rail-hint reading-order-hint" id="reading-order-hint">Switching keeps everything you have read, your notes and your ratings.</p>
                   <p class="rail-hint reading-order-status" id="reading-order-status" role="status"></p>
                 </div>
@@ -895,7 +897,6 @@
               <label for="catalog-q">Search the catalog by title or character</label>
               <div class="field-row">
                 <input type="search" id="catalog-q" placeholder="e.g. Secret Wars, Black Panther" autocomplete="off" />
-                <button type="button" class="btn search-clear" id="catalog-clear" hidden>Clear</button>
               </div>
             </form>
             <fieldset class="filters" id="catalog-filters" hidden>
@@ -943,7 +944,6 @@
               <label for="spotlights-q">Search the catalog by title or character</label>
               <div class="field-row">
                 <input type="search" id="spotlights-q" placeholder="e.g. Secret Wars, Black Panther" autocomplete="off" />
-                <button type="button" class="btn search-clear" id="spotlights-clear" hidden>Clear</button>
               </div>
             </form>
             <fieldset class="filters" id="spotlights-filters" hidden>
@@ -961,7 +961,6 @@
               <label for="young-readers-q">Search the catalog by title or character</label>
               <div class="field-row">
                 <input type="search" id="young-readers-q" placeholder="e.g. Spidey, Squirrel Girl" autocomplete="off" />
-                <button type="button" class="btn search-clear" id="young-readers-clear" hidden>Clear</button>
               </div>
             </form>
             <fieldset class="filters" id="young-readers-filters" hidden>

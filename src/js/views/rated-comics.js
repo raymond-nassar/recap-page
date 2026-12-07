@@ -25,6 +25,7 @@ export function createRatedComicsView({
   emptyAction,
   getState,
   isBlocked = () => false,
+  attachClear = null,
   blockedMessage = () => null,
   issueFocusAnchor,
   listUi,
@@ -48,6 +49,7 @@ export function createRatedComicsView({
   let ticket = null;
   let last = { rows: [], key: '' };
   let wired = false;
+  let clearQuery = null;
   const shownByKey = new Map();
 
   // The pending return is a promise to put the reader back on the comic they opened, made only
@@ -143,12 +145,16 @@ export function createRatedComicsView({
       });
     });
     els.clear.addEventListener('click', () => commit({}));
+    // Like typing, the X only empties the draft and Apply filters still commits it, so it never
+    // changes the results while the other drafts are waiting for Apply.
+    clearQuery = attachClear?.({ el, input: els.q }) ?? null;
   }
 
   function writeDrafts() {
     const els = elements();
     els.min.value = committed.min == null ? '' : String(committed.min);
     els.q.value = committed.q;
+    clearQuery?.sync();
     els.sort.value = committed.sort;
     syncCharacterOptions(els.character, loader?.loaded, ratedComics(getState()), committed.character);
   }

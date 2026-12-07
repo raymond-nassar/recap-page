@@ -8,7 +8,7 @@ import { labelledName, labelWords, shownName } from '../src/js/lib/accname.js';
 import {
   catalogCoverUrl, catalogEntryKey, defaultPath, eraSections, filterBySpotlightKind, firstSentence, groupCatalog,
   modernTimelineEntries, modernTimelineFeaturedCard, modernTimelineLists, parseCatalog, searchCatalog,
-  shelfLists, sortSpotlightStories, sourceLabel, sourceLink, storyYear,
+  shelfLists, sortSpotlightStories, sourceLabel, titleMatchesFirst, sourceLink, storyYear,
 } from '../src/js/lib/catalog.js';
 import { createEmptyState } from '../src/js/lib/model.js';
 import { KEY } from '../src/js/storage.js';
@@ -682,17 +682,19 @@ async function spotlightInteractions(page, catalog, check, click) {
   // so the in-page radios this step clicked were never visible at M05's 360px and it timed out.
   await click(page, '#android-spotlight-options');
   await page.waitForSelector('#android-spotlight-sheet[open]', { timeout: 5000 });
-  await click(page, 'input[name="spotlights-sort"][value="popularity"]');
-  await click(page, 'input[name="spotlights-kind"][value="complete-guide"]');
+  // Sort and Show are dropdowns now, so the sheet holds one select each rather than radios.
+  await page.select('select[name="spotlights-sort"]', 'popularity');
+  await page.select('select[name="spotlights-kind"]', 'complete-guide');
   await click(page, '#android-spotlight-sheet .android-sheet-header button');
   await page.waitForFunction(() => document.querySelector('#android-spotlight-sheet')?.open === false, { timeout: 5000 });
   await page.type('#spotlights-q', 'Spider');
-  const expected = sortSpotlightStories(groupCatalog(searchCatalog(filterBySpotlightKind(mine, 'complete-guide'), 'Spider')), 'popularity').map((story) => story.key);
+  // Lists named for the search come before lists that only carry it as a tag, popularity within each.
+  const expected = titleMatchesFirst(sortSpotlightStories(groupCatalog(searchCatalog(filterBySpotlightKind(mine, 'complete-guide'), 'Spider')), 'popularity'), 'Spider').map((story) => story.key);
   assert.ok(expected.length > 0);
   const actual = await page.evaluate(() => ({
     query: document.querySelector('#spotlights-q').value,
-    kind: document.querySelector('input[name="spotlights-kind"]:checked').value,
-    sort: document.querySelector('input[name="spotlights-sort"]:checked').value,
+    kind: document.querySelector('select[name="spotlights-kind"]').value,
+    sort: document.querySelector('select[name="spotlights-sort"]').value,
     keys: [...document.querySelectorAll('#spotlights-results .catalog-card')].map((node) => node.dataset.story),
   }));
   console.log(`CATALOG M05 interaction before wait: ${JSON.stringify({ expected, actual })}`);

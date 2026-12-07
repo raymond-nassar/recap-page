@@ -17,7 +17,7 @@ import {
   parseCatalog, catalogEntries,
   availableHomeCategories, HOME_CATEGORIES,
   availablePublishingCategories, isPublishingCategoryLeaf, publishingAgeGroups, publishingCategoryStories,
-  timelineYears,
+  timelineYears, searchCatalog,
   catalogListBrowseRoute, CATALOG_SHELVES, PUBLISHING_CATEGORIES,
   modernTimelineFeaturedCard, LIBRARY_LINKS_ROUTE, ROUTED_CATEGORIES,
 } from './lib/catalog.js';
@@ -87,6 +87,10 @@ import { universeResolver } from './lib/universes.js';
 import { parseMcuPrep } from './lib/mcuPrep.js';
 import { createOfflineContent } from './lib/offlineContent.js';
 import { createCollectionNavigation } from './views/shared/collection-navigation.js';
+import { attachClearButton } from './views/shared/clear-field.js';
+import { createFilterSelect } from './views/shared/filter-select.js';
+import { createReturnToTop } from './views/shared/return-to-top.js';
+import { criticPickNameOptions, filterByCriticPickName } from './lib/criticPickNames.js';
 import { createAddView, persistSearchSelection } from './views/add.js';
 import { createSeriesCreditsPanel } from './views/seriesCredits.js';
 import { isCblSource } from './lib/cblImport.js';
@@ -3313,6 +3317,50 @@ function friendly(err) {
 
 let publishingCategoryGeneration = 0;
 
+// Critic's Picks narrows by one character or team and by its own search. Both live here rather
+// than in the catalog's filter state, so choosing Hulk on this page never narrows another page.
+const CRITICS_PICKS_ROUTE = 'critics-picks';
+const criticPicks = { name: '', query: '', picker: null, input: null, root: null };
+
+function criticPicksControls() {
+  if (criticPicks.root) return criticPicks.root;
+  const rerender = () => void renderPublishingCategory(CRITICS_PICKS_ROUTE);
+  criticPicks.picker = createFilterSelect({
+    el, id: `${CRITICS_PICKS_ROUTE}-name`, label: 'Character or team',
+    onChange: (value) => { criticPicks.name = value; rerender(); },
+  });
+  criticPicks.input = el('input', {
+    id: `${CRITICS_PICKS_ROUTE}-q`, type: 'search', autocomplete: 'off', spellcheck: 'false',
+    oninput: () => { criticPicks.query = criticPicks.input.value.trim(); rerender(); },
+  });
+  const field = el('div', { class: 'field-row' }, [criticPicks.input]);
+  attachClearButton({ el, input: criticPicks.input });
+  criticPicks.root = el('div', { class: 'mcu-prep-controls critics-picks-controls' }, [
+    el('form', { class: 'stack mcu-prep-search', role: 'search', onsubmit: (event) => event.preventDefault() }, [
+      el('label', { for: criticPicks.input.id, text: "Search Critic's Picks" }),
+      field,
+    ]),
+    criticPicks.picker.root,
+  ]);
+  return criticPicks.root;
+}
+
+// Options come from the bundled lists each time, so a pick added later is offered without an edit
+// here, and a choice that stops being offered falls back to every character and team.
+function narrowCriticPicks(stories, lists) {
+  criticPicks.name = criticPicks.picker.setOptions([
+    { value: '', text: 'All characters and teams' },
+    ...criticPickNameOptions(lists).map(({ name, count }) => ({ value: name, text: `${name} (${count})` })),
+  ], criticPicks.name);
+  if (!criticPicks.name && !criticPicks.query) return stories;
+  return stories
+    .map((story) => ({
+      ...story,
+      lists: searchCatalog(filterByCriticPickName(story.lists, criticPicks.name), criticPicks.query),
+    }))
+    .filter((story) => story.lists.length);
+}
+
 // Category panels are generated from the same registry the router reads. Repeating twelve hidden
 // sections in the document would create a second list of routes, headings and ids that could drift
 // while still leaving every individual panel looking valid.
@@ -3345,6 +3393,7 @@ function ensurePublishingViews() {
       el('div', { id: `${category.route}-report`, class: 'report' }),
       ...(category.route === 'marvel-on-screen' ? [mcuPrepView.controls()] : []),
       ...(category.route === 'genres' ? [storyTypesView.controls()] : []),
+      ...(category.route === CRITICS_PICKS_ROUTE ? [criticPicksControls()] : []),
       ...(category.kind === 'publishing-index' ? [] : [el('section', {
         id: `${category.route}-categories`,
         class: 'publishing-periods',
@@ -3492,7 +3541,8 @@ async function renderPublishingCategory(route, { isCurrent = () => view === rout
     ? category.select(allStories)
     : publishingCategoryStories(allStories, category.key);
   const narrower = linkNarrower(linksBox ? libraryLinkFilter.current(route) : null);
-  const stories = inCategory.filter(narrower.keep);
+  const picked = route === CRITICS_PICKS_ROUTE ? narrowCriticPicks(inCategory, catalog.lists) : inCategory;
+  const stories = picked.filter(narrower.keep);
   const count = stories.reduce((total, story) => total + story.lists.length, 0);
   const countText = `${count} ${count === 1 ? 'Reading List' : 'Reading Lists'}${narrower.narrowing}`;
 
@@ -3520,6 +3570,15 @@ async function renderPublishingCategory(route, { isCurrent = () => view === rout
   box.replaceChildren();
   $(`#${route}-count`).textContent = countText;
   showLinks(route === LIBRARY_LINKS_ROUTE || inCategory.length > 0);
+  if (!stories.length && route === CRITICS_PICKS_ROUTE && inCategory.length) {
+    box.append(el('p', {
+      class: 'rail-hint publishing-empty',
+      text: criticPicks.query
+        ? `No Reading Lists match “${criticPicks.query}” in ${category.heading}.`
+        : "No Critic's Picks feature this character or team.",
+    }));
+    return;
+  }
   if (!stories.length) {
     if (narrower.linking && (route === LIBRARY_LINKS_ROUTE || inCategory.length)) {
       box.append(el('p', {
@@ -3649,6 +3708,8 @@ export function boot() {
   applyThemeSetting();
   applyReadingShortcutSetting();
   ensurePublishingViews();
+  // Inside the shell, so it is inert with everything else while a restore is still settling.
+  (shell ?? document.body).append(createReturnToTop({ el, focusHeading: () => focusViewHeading(view) }).button);
   wireSidebar();
   wireNav();
   readingView.wireShortcuts();
@@ -4358,6 +4419,7 @@ const libraryView = createLibraryView({
 
 const ratedView = createRatedComicsView({
   el,
+  attachClear: attachClearButton,
   elements: () => ({
     shelfStatus: $('#library-rated-shelf-status'),
     shelfList: $('#library-rated-shelf-list'),
@@ -4523,6 +4585,7 @@ const creatorsView = createCreatorsView({
 
 const universeView = createUniversesView({
   el,
+  attachClear: attachClearButton,
   elements: () => ({
     index: {
       form: $('#universes-form'), query: $('#universes-q'), sort: $('#universes-sort'),
@@ -4639,7 +4702,6 @@ const catalogView = createCatalogView({
   el,
   elements: {
     shelf: (key) => ({
-      clear: $(`#${key}-clear`),
       filters: $(`#${key}-filters`),
       links: $(`#${key}-links`),
       query: $(`#${key}-q`),

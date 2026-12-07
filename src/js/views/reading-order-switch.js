@@ -31,7 +31,6 @@ export function createReadingOrderSwitch({
   let request = null;
   let shownListId = null;
 
-  const buttons = () => [$('#reading-order-issue'), $('#reading-order-book')];
   const status = (text) => {
     $('#reading-order-status').textContent = text;
     $('#reading-order-status').hidden = !text;
@@ -67,11 +66,11 @@ export function createReadingOrderSwitch({
     if (order === null && box.contains(document.activeElement)) $('#order-name')?.focus();
     box.hidden = order === null;
     const disabled = !canSave();
-    for (const button of buttons()) {
-      button.setAttribute('aria-pressed', String(button.dataset.order === order));
-      button.disabled = disabled;
-      button.setAttribute('aria-disabled', String(disabled || Boolean(request)));
-    }
+    const select = $('#reading-order-select');
+    // While a question is open the reader's pick stays shown; a refusal or failure repaints the saved order.
+    if (order !== null) select.value = request?.target ?? order;
+    select.disabled = disabled;
+    select.setAttribute('aria-disabled', String(disabled || Boolean(request)));
     $('#reading-order-hint').textContent = order === 'custom'
       ? `${CUSTOM} ${KEEPS}`
       : order ? `${READING_ORDERS[order].description} ${KEEPS}` : KEEPS;
@@ -91,7 +90,7 @@ export function createReadingOrderSwitch({
     if (from === null || from === target) return;
     const held = request = {
       id: list.id, epoch: getDatasetEpoch(), signature: JSON.stringify(list),
-      controller: new AbortController(), applying: false,
+      controller: new AbortController(), applying: false, target,
     };
     render();
     try {
@@ -148,12 +147,11 @@ export function createReadingOrderSwitch({
   }
 
   function wire() {
-    for (const button of buttons()) {
-      button.addEventListener('click', () => {
-        if (button.getAttribute('aria-pressed') === 'true') return;
-        void choose(button.dataset.order);
-      });
-    }
+    const select = $('#reading-order-select');
+    select.addEventListener('change', () => {
+      if (request) { render(); return; }
+      void choose(select.value).then(render);
+    });
   }
 
   return { render, wire };

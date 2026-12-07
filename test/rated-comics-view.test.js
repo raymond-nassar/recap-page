@@ -75,7 +75,9 @@ function deferredLoader() {
   return loader;
 }
 
-function harness({ ratings = {}, issues = {}, cap = 120, loader = null, blocked = false, pauseMessage = null } = {}) {
+function harness({
+  ratings = {}, issues = {}, cap = 120, loader = null, blocked = false, pauseMessage = null, attachClear = null,
+} = {}) {
   const state = { ratings, issues };
   const els = {
     shelfStatus: { textContent: '' },
@@ -121,6 +123,7 @@ function harness({ ratings = {}, issues = {}, cap = 120, loader = null, blocked 
     onCommit: () => { log.commits += 1; },
     nextFrame: (fn) => fn(),
     doc,
+    attachClear,
   });
   return { view, els, log, state, docListeners, doc };
 }
@@ -168,6 +171,27 @@ test('applying and clearing commits the drafts once, rewrites the address and an
   assert.equal(h.els.q.value, '');
   assert.equal(h.els.count.textContent, '3 rated comics.');
   assert.equal(h.log.commits, 2);
+});
+
+test('the title search gets a clear button that follows applied and cleared filters', () => {
+  const attached = [];
+  const h = harness({
+    ratings: { 1: 5 },
+    issues: { 1: issue(1, 'Amazing') },
+    attachClear: ({ input }) => {
+      const record = { input, shown: null, sync() { record.shown = Boolean(input.value); } };
+      attached.push(record);
+      return record;
+    },
+  });
+  h.view.renderBrowser();
+  assert.equal(attached.length, 1);
+  assert.equal(attached[0].input, h.els.q);
+  h.els.q.value = 'amaz';
+  h.els.form.fire('submit');
+  assert.equal(attached[0].shown, true);
+  h.els.clear.fire('click');
+  assert.equal(attached[0].shown, false, 'Clear filters empties the field, so the X hides');
 });
 
 test('a title search reports rated comics with no saved details instead of hiding them silently', () => {

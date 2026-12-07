@@ -898,8 +898,6 @@ main { min-width: 0; }
 /* The reading order switch sits with the list's own links under the title, so it takes their spacing. */
 .reading-order { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-5); margin-top: var(--space-4); }
 .reading-order[hidden], .reading-order-status[hidden] { display: none; }
-.reading-order-label { font-weight: 600; }
-.order-choices { display: flex; flex-wrap: wrap; gap: var(--space-3); }
 .reading-order-hint, .reading-order-status { margin: 0; flex-basis: 100%; }
 .save-education { max-width: 72ch; margin-top: var(--space-6); }
 .save-education .rail-hint { margin: 0 0 var(--space-5); }
@@ -1612,7 +1610,6 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
 .search-scope[aria-pressed="true"], .order-choice[aria-pressed="true"] {
   background: rgb(var(--accent-line) / 10%); color: var(--accent-text); border-color: var(--accent-text); font-weight: 700;
 }
-.order-choice:disabled { cursor: not-allowed; opacity: .6; }
 .search-count { margin: 0 0 var(--space-4); color: var(--dim); font-size: var(--t-body); font-variant-numeric: tabular-nums; }
 .search-panes { display: grid; gap: var(--space-6); }
 .search-scopes[hidden], .search-panes[hidden] { display: none; }
@@ -2803,8 +2800,6 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
 /* A search's Clear only empties its field, so it stays quiet beside it instead of being the most
    prominent control on the screen (UX-24, #830). It keeps the button's size, its edge comes back on
    hover, and forced colours give it the system border every button has. */
-.search-clear { background: none; color: var(--muted); border-color: transparent; }
-.search-clear:hover { color: var(--text); border-color: var(--line-2); filter: none; }
 
 @media (min-width: 1100px) { .hero-in { grid-template-columns: 248px 1fr; } }
 /* #1061: beside the text, the reading card's cover grows with the window's height up to 320px, which
