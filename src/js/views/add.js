@@ -1475,7 +1475,7 @@ export function createAddView({
     }
     if (url && (!isSafeMarvelUrl(url) || isReaderUrl(url))) {
       manualUrlValidation.fail(isReaderUrl(url)
-        ? 'Marvel Unlimited reader links are no longer accepted. Use a comic details address or leave it blank.'
+        ? 'Use a comic details address or leave it blank.'
         : 'That URL is not a marvel.com address. Leave it blank if you do not have one.');
       return;
     }

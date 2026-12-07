@@ -2101,6 +2101,8 @@ test('arriving with no list leaves focus alone, while removing the active list s
   try {
     arrival.nodes.viewRead.hidden = true;
     arrival.view.render();
+    assert.equal(arrival.nodes.orderSub.textContent, 'Curated Reading Lists, tracked locally.',
+      'Marvel Unlimited is gone, so the subtitle no longer promises its reader');
     assert.deepEqual(arrival.calls.showView.filter((call) => call.name), [{ name: 'home', opts: { focus: false } }],
       'boot renders before any view is shown, so there is no reading view to leave');
   } finally {

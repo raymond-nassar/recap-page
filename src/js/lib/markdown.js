@@ -247,7 +247,7 @@ export function parseChecklist(text, { legacyReaderLinks = false, legacyIdentity
       // A title we could not map to a Marvel issue id. Never silently dropped.
       unresolved.push({
         title, url: url && isSafeMarvelUrl(url) && (legacyReaderLinks || !isReaderUrl(url)) ? url : null, read, index: at, section,
-        ...(!legacyReaderLinks && isReaderUrl(url) ? { reason: 'Marvel Unlimited reader links are no longer accepted. Find the comic by title to review a match.' } : {}),
+        ...(!legacyReaderLinks && isReaderUrl(url) ? { reason: 'Find the comic by title to review a match.' } : {}),
         ...(identified.sourceKey ? { sourceKey: identified.sourceKey } : {}),
         ...(identified.legacyIdentityKey != null ? { legacyIdentityKey: identified.legacyIdentityKey } : {}),
       });
