@@ -1919,8 +1919,8 @@
     "fp": "c8320ca66b9a1b3f",
     "head": "static func marvelComicsAppAddress(for url: URL) -> URL? {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:1034-1149|0": {
-    "anchor": "scripts/vendor-orders.mjs:1034-1149",
+  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:1036-1151|0": {
+    "anchor": "scripts/vendor-orders.mjs:1036-1151",
     "fp": "a396866c132e4c25",
     "head": "// Lists we did not rebuild still have to appear in the catalog, so their entries are derived"
   },
@@ -5929,8 +5929,8 @@
     "fp": "40c251c4ae5eb17d",
     "head": "async function assertRegisteredLaterPeer(id, later, { contracts, json, candidateIds, currentCandidat"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|integrate-serially-against-fresh-evidence|scripts/vendor-orders.mjs:787-808|0": {
-    "anchor": "scripts/vendor-orders.mjs:787-808",
+  "docs/BATCH_READING_LIST_DELIVERY.md|integrate-serially-against-fresh-evidence|scripts/vendor-orders.mjs:789-810|0": {
+    "anchor": "scripts/vendor-orders.mjs:789-810",
     "fp": "a134aada39ad4af0",
     "head": "if (metadataCacheDir && (catalogOnly || only.size === 0)) {"
   },
@@ -6004,8 +6004,8 @@
     "fp": "18d898560df689e1",
     "head": "const ownerConfirmed = entry.identityEvidenceKind === 'owner-confirmed-identity';"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:925-935|0": {
-    "anchor": "scripts/vendor-orders.mjs:925-935",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:927-937|0": {
+    "anchor": "scripts/vendor-orders.mjs:927-937",
     "fp": "a2878ae97b017539",
     "head": "const issueItems = entries.map((e) => {"
   },
@@ -6014,8 +6014,8 @@
     "fp": "5fab7c189727dc6e",
     "head": "export function transcribedDetailsFor(details, orderId, entries, refused) {"
   },
-  "docs/DATA_PROVENANCE.md|owner-selected-critic-s-picks-additions|scripts/vendor-orders.mjs:904-908|0": {
-    "anchor": "scripts/vendor-orders.mjs:904-908",
+  "docs/DATA_PROVENANCE.md|owner-selected-critic-s-picks-additions|scripts/vendor-orders.mjs:906-910|0": {
+    "anchor": "scripts/vendor-orders.mjs:906-910",
     "fp": "6158960fe8e2eda2",
     "head": "const transcribedDetails = await loadOwnerTranscribedDetails(join(SCRIPT_DATA_DIR, 'owner-transcribe"
   },

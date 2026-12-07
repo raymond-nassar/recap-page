@@ -2140,8 +2140,8 @@ the source's exact backup-span reference. The packet and mapping retain the same
 expansion, and gaps and repeats elsewhere remain explicit. Indexed backup comics cannot be
 published as ordinary Comic Book Herald rows by omitting the expansion evidence.
 
-This evidence and its generated checklist credit are not displayed to readers. Both indexes need
-reader-visible credit, and the approved note must appear in the guide context. Comic Book Reading
-Orders also requires its name and exact source link on the list card. Authoring blocks publication
-until an approved reader-visible treatment is available. The normal independent source, mapping
-and current-library relationship reviews remain mandatory; an index record is not an approval.
+The authoring step derives `sourceCredits` and `readingNote` from the reviewed expansion and refuses
+publication if the manifest cannot retain them. Cards and guide details link Comic Book Herald and
+both indexes, and Preview and the open list show the approved note. Comic Book Reading Orders requires
+its name and exact source link on the list card. The normal independent source, mapping and
+current-library relationship reviews remain mandatory; an index record is not an approval.
