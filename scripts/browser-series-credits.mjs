@@ -85,6 +85,19 @@ export const seriesCredits = {
     await page.$eval('#search-advanced summary', (node) => node.click());
     await page.waitForSelector('#series-credits-q', { visible: true });
 
+    const clearing = await page.evaluate(() => ['#search-q', '#series-credits-q'].map((selector) => {
+      const input = document.querySelector(selector);
+      const button = input.parentElement.querySelector('.field-clear');
+      const before = Boolean(button) && button.hidden;
+      input.value = 'Gen';
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      const shown = Boolean(button) && !button.hidden && button.getAttribute('aria-label') === 'Clear search';
+      button?.click();
+      return { selector, before, shown, emptied: input.value === '', hidden: Boolean(button?.hidden), focused: document.activeElement === input };
+    }));
+    t.check('Search and the series field each get a Clear search button that empties the field and keeps focus there',
+      clearing.every((c) => c.before && c.shown && c.emptied && c.hidden && c.focused), JSON.stringify(clearing));
+
     const find = async (query) => {
       await page.$eval('#series-credits-q', (node, value) => { node.value = value; }, query);
       await page.$eval('.series-credits-find', (node) => node.requestSubmit());

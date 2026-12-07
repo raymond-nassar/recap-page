@@ -2,8 +2,17 @@ import { listSearchTerms, rankLists } from '../lib/listSearch.js';
 import { foldName } from '../lib/nameIndex.js';
 import { suggestNames } from '../lib/searchSpelling.js';
 import { universeResolver } from '../lib/universes.js';
+import { createFilterSelect } from './shared/filter-select.js';
 
 export const SCOPES = ['top', 'lists', 'universes', 'series', 'creators', 'comics'];
+const SCOPE_OPTIONS = [
+  { value: 'top', text: 'Top' },
+  { value: 'lists', text: 'Reading Lists' },
+  { value: 'universes', text: 'Universes' },
+  { value: 'series', text: 'Series' },
+  { value: 'creators', text: 'Creators' },
+  { value: 'comics', text: 'Comics' },
+];
 export const TOP_PER_GROUP = 3;
 export const NAME_PAGE = 40;
 export const COMICS_SHOWN_CAP = 50;
@@ -90,6 +99,12 @@ export function createSearchListsView({
   };
   // The comic lookup the results pane currently holds, as reported by the add view's runner.
   let comic = { query: null, phase: null, count: 0 };
+  // One dropdown for the whole life of the page. Choosing a scope only shows and hides groups that
+  // are already built, so the node, its focus and the reader's choice survive every repaint.
+  const scopePicker = createFilterSelect({
+    el, id: 'search-scope', label: 'Show results for', onChange: (value) => setScope(value),
+  });
+  let scopeHost = null;
 
   function quiet() {
     clearTimer(timer);
@@ -236,9 +251,11 @@ export function createSearchListsView({
     nodes.card.dataset.scope = scope;
     nodes.browse.hidden = active || scope !== 'top';
     nodes.scopes.hidden = !active && scope === 'top';
-    for (const button of nodes.scopes.querySelectorAll('[data-scope]')) {
-      button.setAttribute('aria-pressed', String(button.dataset.scope === scope));
+    if (scopeHost !== nodes.scopes) {
+      nodes.scopes.replaceChildren(scopePicker.root);
+      scopeHost = nodes.scopes;
     }
+    scopePicker.setOptions(SCOPE_OPTIONS, scope);
     nodes.count.hidden = nodes.scopes.hidden;
     nodes.count.textContent = countText();
     renderSuggestions(nodes);
@@ -329,10 +346,10 @@ export function createSearchListsView({
     const started = scope === 'comics' && terms() && !comicsHere() && isOnline();
     if (started) comics.lookup(query.trim());
     const nodes = render();
-    // Top with an empty box hides the scope buttons, so the pressed one cannot keep focus and the
-    // box takes it rather than letting it fall to the page.
+    // Top with an empty box hides the scope dropdown, so it cannot keep focus and the box takes it
+    // rather than letting it fall to the page.
     if (focus) {
-      const target = nodes.scopes.hidden ? nodes.input : nodes.scopes.querySelector(`[data-scope="${scope}"]`);
+      const target = nodes.scopes.hidden ? nodes.input : scopePicker.select;
       target?.focus({ preventScroll: true });
     }
     quiet();
@@ -357,7 +374,7 @@ export function createSearchListsView({
     if (!comicsHere() || comic.phase === 'failed' || comic.phase === 'cancelled') comics.lookup(q, { reveal: scope === 'comics' });
   }
 
-  // A Browse tile for a local scope: press the scope and hand the reader the box.
+  // A Browse tile for a local scope: choose the scope and hand the reader the box.
   function startScope(next, input) {
     setScope(next, { focus: false });
     input.focus();

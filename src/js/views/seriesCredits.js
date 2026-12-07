@@ -5,6 +5,7 @@
 import {
   ROW_STATUS, filterRows, hasActiveFilters, loadSeriesCredits, nameOptions,
 } from '../lib/seriesCredits.js';
+import { attachClearButton } from './shared/clear-field.js';
 
 // Wording approved by the owner on 2026-12-07, as shown in the Advanced search proposal. Every
 // string a reader can see lives here, so a later wording change stays in one place.
@@ -103,6 +104,7 @@ export function createSeriesCreditsPanel({ host, el, search, announce = () => {}
 
   host.replaceChildren(findForm, choices, heading, progress, status,
     el('div', { class: 'series-credits-actions' }, [stopButton, retryButton]), filterBox, tables);
+  attachClearButton({ el, input: seriesField });
 
   function fillSelect(control, names, key) {
     const keep = filters[key].name;
