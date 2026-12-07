@@ -10,12 +10,15 @@ import { escapeLinkText } from '../src/js/lib/markdown.js';
 import {
   assertFindOnlySourcePositions,
   assertMappingMatchesPacketOccurrences,
+  assertParentSourceMapping,
   canonicalJson,
   containedChildSourceIds,
   libraryDigestExcludingOrders,
   validateApprovalDigest,
   validateFrozenPacket,
   validateMappingDigest,
+  validateParentSourceBinding,
+  validateParentSourceInventoryPeers,
   validateReportDigest,
   sourceCountsForPacket,
   validateSourceExpansion,
@@ -505,6 +508,9 @@ export function assertApprovedRelationshipReview({
     `${candidateId} mapping manifest proposal differs from its frozen packet`);
   validateMappingDigest(mapping);
   assertMappingMatchesPacketOccurrences(packet, mapping);
+  if (packet.parentSource != null) {
+    assertParentSourceMapping(packet, mapping, packetValidation.parentSourceProof);
+  }
   validateReportDigest(report);
   assert(report.candidateId === candidateId, `${candidateId} report names a different candidate`);
   assert(report.packetDigest === packet.packetDigest, `${candidateId} report packet digest is stale`);
@@ -692,6 +698,18 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
   const hasFrozenPacket = packetIds.some((id) => (
     initialInputs.json(mappingPath(id)).packetDigest
   ));
+  const initialParentSources = new Map();
+  for (const id of packetIds) {
+    const mapping = initialInputs.json(mappingPath(id));
+    if (mapping.parentSource == null) continue;
+    validateParentSourceBinding(mapping.parentSource, id);
+    validateMappingDigest(mapping);
+    assert(mapping.packetDigest, `${id} parent source requires a frozen packet`);
+    assert(!packetIdSet.has(mapping.parentSource.id),
+      `${id} parent source must already be published and cannot be authored in this batch`);
+    initialParentSources.set(id, mapping.parentSource);
+  }
+  const parentIds = [...new Set([...initialParentSources.values()].map((binding) => binding.id))];
   const sectionalSourcePages = new Set(packetIds.flatMap((id) => {
     const entry = initialInputs.json(mappingPath(id)).proposedManifest;
     return entry?.catalog === false && typeof entry.sourcePage === 'string' ? [entry.sourcePage] : [];
@@ -709,6 +727,11 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
       ...initialPaths,
       ...Object.values(gapDeltaPaths ?? {}),
       ...possibleContainedMappings,
+      ...parentIds.flatMap((id) => [
+        mappingPath(id),
+        path.join(packetsDir, `${id}.json`),
+        path.join(overlapsDir, `${id}.json`),
+      ]),
       ...(hasFrozenPacket ? inventoryPaths : []),
       ...initialManifest.lists.map((entry) => path.join(payloadDir, entry.out || `${entry.id}.json`)),
       ...packetIds.flatMap((id) => [
@@ -764,9 +787,13 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
   const insertionAnchors = {};
   const sectionalGuides = new Map();
   const containedByParent = new Map();
+  const parentByChild = new Map();
 
   for (const { id, mapping, report, packet } of mappings) {
     assert(mapping.id === id, `${id} mapping id changed`);
+    assert(canonicalJson(mapping.parentSource ?? null)
+      === canonicalJson(initialParentSources.get(id) ?? null),
+    `${id} parent source changed while preparing authoring inputs`);
     const ids = selectedIssueIds(mapping);
     assert(new Set(ids).size === ids.length, `${id} contains a duplicate selected issue id`);
     const expectedOrderIds = [
@@ -800,7 +827,30 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
         .map((peerId) => mappingById.get(peerId))
         .concat(externalPeerMappings);
       let packetValidation = inventoryRecord ? { inventoryRecord } : {};
+      if (mapping.parentSource != null) {
+        const parentId = mapping.parentSource.id;
+        const parentRecords = inventoryRecords.filter((record) => record.id === parentId);
+        const parentEntries = currentLists.filter((entry) => entry.id === parentId);
+        const parentOrders = library.orderIssueIds.filter((entry) => entry.id === parentId);
+        assert(parentRecords.length === 1 && parentEntries.length === 1 && parentOrders.length === 1,
+          `${id} parent source requires one published parent and inventory record`);
+        packetValidation = {
+          inventoryRecord,
+          catalogEntries: existing,
+          parentSourceProof: {
+            parentPacket: inputs.json(path.join(packetsDir, `${parentId}.json`)),
+            parentMapping: inputs.json(mappingPath(parentId)),
+            parentReport: inputs.json(path.join(overlapsDir, `${parentId}.json`)),
+            parentInventoryRecord: parentRecords[0],
+            parentCatalogEntry: parentEntries[0],
+            parentIssueIds: parentOrders[0].issueIds,
+          },
+        };
+        parentByChild.set(id, parentId);
+      }
       if (packet.sectionalGuide) {
+        assert(mapping.parentSource == null,
+          `${id} sectional authoring cannot use a parent source exception`);
         const containedChildMappings = existing
           .filter((entry) => entry.sourcePage === packet.sourceUrl)
           .map((entry) => inputs.json(mappingPath(entry.id)));
@@ -827,6 +877,11 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
         expectedOrderIds,
         packetValidation,
       });
+      if (packet.parentSource != null) {
+        validateParentSourceInventoryPeers(
+          packet, inventoryRecords, inventoryRecord, packetValidation.parentSourceProof.parentInventoryRecord,
+        );
+      }
       insertionAnchors[id] = packet.insertionAnchor;
     } else {
       assertCompleteOverlapReport(report, {
@@ -844,7 +899,10 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
   validateSourceIdentities(entries);
   for (const entry of entries) {
     const contained = containedByParent.get(entry.id);
-    validateSourceIdentities([entry], contained ? existing.filter(({ id }) => !contained.has(id)) : existing);
+    const parentId = parentByChild.get(entry.id);
+    validateSourceIdentities([entry], existing.filter(({ id }) => (
+      id !== parentId && !contained?.has(id)
+    )));
   }
   assertNoDuplicates(entries.map((entry) => entry.out), 'packet output');
   assertNoDuplicates(entries.map((entry) => entry.sourceFile), 'packet source file');

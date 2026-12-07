@@ -3149,7 +3149,7 @@ URL and the wiki source is a pinned revision, and only when the cover is on the 
 Grand Comics Database source, approved on 2026-11-16 and described below, may supply only the
 on-sale date and credits, never alongside a wiki source, and only values equal to its pinned record
 (`scripts/lib/owner-external-supplement.mjs:47-123`). The inventory refuses a supplement anywhere
-else (`scripts/lib/cbh-inventory.mjs:1374-1380`).
+else (`scripts/lib/cbh-inventory.mjs:1379-1385`).
 
 The vendored item copies exactly those fields and adds `metadataSourceKind:
 "owner-external-supplement"`, a closed value recorded per comic. It still keeps `seriesId`,

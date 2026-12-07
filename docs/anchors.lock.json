@@ -5954,8 +5954,8 @@
     "fp": "0bb29b094f001eac",
     "head": "if (appUrl) {"
   },
-  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|scripts/lib/cbh-inventory.mjs:1374-1380|0": {
-    "anchor": "scripts/lib/cbh-inventory.mjs:1374-1380",
+  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|scripts/lib/cbh-inventory.mjs:1379-1385|0": {
+    "anchor": "scripts/lib/cbh-inventory.mjs:1379-1385",
     "fp": "ee83bead50989c2c",
     "head": "if (Object.hasOwn(row, 'externalMetadataSupplement')) {"
   },

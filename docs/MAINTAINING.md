@@ -767,7 +767,7 @@ or any overlap.
 
 When a page has several guides, keep its exact URL and set `sourceSection` to each guide's stable
 visible heading. Page and section together identify the source. Without `sourceSection`, the URL
-alone must be unique. Never invent a URL fragment or DOM id.
+alone must be unique. See [verified parent sections](#share-a-reviewed-page-with-a-focused-section); never invent a URL fragment or DOM id.
 
 ### Resolve issue IDs deterministically
 
@@ -2089,3 +2089,36 @@ Run `node --test test/import-draft.test.js test/api.test.js` and the `cbl-import
 `cbl-import-file` and `cbl-import-late-catalog` browser owners when changing these paths.
 Matched comics already use the shared verified app-link table through their saved comic ID.
 Do not derive an app viewer number from a lookup-service ID or add an unverified link.
+
+## Share a reviewed page with a focused section
+
+This route applies only to a complete, uniquely visible section of an already published whole-page
+guide. Independently review the heading and its full boundary on the source page. Keep the parent
+guide and its saved copies unchanged.
+
+Put the same `parentSource` object in the child inventory record and frozen child packet:
+
+```json
+{
+  "id": "<parent-guide-id>",
+  "packetDigest": "<parent-packet-digest>",
+  "mappingDigest": "<parent-mapping-digest>",
+  "reportDigest": "<parent-overlap-report-digest>",
+  "approvalDigest": "<parent-relationship-approval-digest>",
+  "sourceGroup": "<exact-visible-heading>",
+  "positions": [1, 2, 3]
+}
+```
+
+Use the parent's actual ordered positions, not the example numbers. The child `sourceSection` is
+the same heading, and each child occurrence in order corresponds to one listed parent position.
+Copy exact rows, gaps, gap evidence and repeats; renumber child positions and recompute each gap's
+evidence digest. A repeat must still point to the corresponding earlier child occurrence. An
+ambiguous section boundary, a selection spanning groups, an exclusion, a non-counting reference
+or a previously resolved gap requires a separate reviewed route.
+
+Preparation and authoring verify the pinned parent packet, mapping, report and approval against
+the current parent identity and issue sequence. These checks permit only that parent and child to
+share the page. Other duplicate pages, sections, IDs, outputs and exact issue sequences still fail.
+The child needs its own independent source and current-library relationship reviews; the parent's
+historical approval does not grant them. Any changed binding or evidence requires fresh child review.
