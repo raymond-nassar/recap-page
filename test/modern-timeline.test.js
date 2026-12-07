@@ -482,7 +482,7 @@ test('Jump to a section offers every CBH period in source order, each at its own
     ['Marvel Knights to Planet X', 1998], ['Avengers Disassembled', 2004], ['Civil War', 2006],
     ['The Initiative', 2007], ['Secret Invasion', 2008], ['Dark Reign', 2008], ['The Heroic Age', 2010],
     ['Marvel NOW!', 2012], ['All-New, All-Different Marvel', 2016], ['Marvel NOW! 2.0', 2016],
-    ['Marvel Legacy', 2018], ['Fresh Start', 2018],
+    ['Marvel Legacy', 2018], ['Fresh Start Part 1', 2018], ['Fresh Start Part 2', 2021],
   ]);
   assert.equal(targets.length, MODERN_TIMELINE_CHECKPOINTS.length, 'every period start is on the timeline');
   const rank = (key) => whole.findIndex((entry) => entry.key === key);
@@ -507,9 +507,15 @@ test('Jump to a section offers every CBH period in source order, each at its own
   assert.ok(members.every((at, index) => at > (members[index - 1] ?? -1) && at < invasion),
     'every bridge storyline reads inside The Initiative, in the guide\'s order');
   assert.equal(rank('placement:civil-war-to-secret-invasion'), -1, 'the retired chooser is not drawn');
-  const fresh = rank(targets.at(-1).before);
-  assert.ok(whole.slice(fresh).some((entry) => Number(entry.lists[0].timeline) >= 2025),
+  const fresh = rank(targets.find((target) => target.key === 'fresh-start').before);
+  const later = rank(targets.at(-1).before);
+  assert.ok(whole.slice(fresh, later).every((entry) => storyYear(entry) < 2022),
+    'Fresh Start closes before the 2022 stops, as the source\'s first part does');
+  assert.ok(whole.slice(later).some((entry) => Number(entry.lists[0].timeline) >= 2025),
     'the timeline carries on past Fresh Start');
+  const last = whole.at(-1);
+  assert.deepEqual(timelineCheckpointTargets(whole, [last]).map((target) => target.key), ['fresh-start-2'],
+    'the latest stop on the timeline sits in a section, so no stop is past the last jump');
 });
 
 test('the Civil War to Secret Invasion heading leads its storylines on the whole timeline only (#1594)', () => {
@@ -534,11 +540,14 @@ test('a search or filter moves a period\'s marker within it, or drops only that 
     { key: 'two', name: 'Two', year: 2008, start: 'c' },
     { key: 'three', name: 'Three', year: 2008, start: 'e' },
   ];
-  const keys = (drawn) => timelineCheckpointTargets(order, drawn, checkpoints).map((t) => [t.key, t.before]);
+  const keys = (drawn) => timelineCheckpointTargets(order, drawn, checkpoints, { year: 2025, start: null })
+    .map((t) => [t.key, t.before]);
   assert.deepEqual(keys(order), [['one', 'a'], ['two', 'c'], ['three', 'e']]);
   assert.deepEqual(keys([order[1], order[3], order[5]]), [['one', 'b'], ['two', 'd']],
     'a marker moves to the next stop in its period, and an emptied period is left out');
-  assert.deepEqual(keys([order[5]]), [], 'a stop past the last period never takes its marker');
+  assert.deepEqual(keys([order[5]]), [], 'a stop past a closed last period never takes its marker');
+  assert.deepEqual(timelineCheckpointTargets(order, [order[5]], checkpoints).map((t) => t.key), ['three'],
+    'an open last period runs to the end of the timeline');
   assert.deepEqual(timelineCheckpointTargets(order, order, [
     checkpoints[0], { ...checkpoints[1], start: 'missing' }, checkpoints[2],
   ]).map((t) => [t.key, t.before]), [['one', 'a'], ['three', 'e']], 'a period missing its start is no dead jump');

@@ -88,6 +88,7 @@ import { parseMcuPrep } from './lib/mcuPrep.js';
 import { createOfflineContent } from './lib/offlineContent.js';
 import { createCollectionNavigation } from './views/shared/collection-navigation.js';
 import { createAddView, persistSearchSelection } from './views/add.js';
+import { createSeriesCreditsPanel } from './views/seriesCredits.js';
 import { isCblSource } from './lib/cblImport.js';
 import { createDataView, createCompleteBackupView, eraseOutcome } from './views/data.js';
 import { createRecoveryView } from './views/recovery.js';
@@ -1224,7 +1225,9 @@ function wireMobileNavigation() {
   let previousY = window.scrollY;
   let distance = 0;
   let frame = null;
-  const editable = () => document.activeElement?.matches('input, textarea, select, [contenteditable="true"]');
+  // A native select opens a picker rather than the on-screen keyboard, so it must leave the bar in
+  // place. Measured on the phone Search layout, a focused scope select hid the bar until a scroll.
+  const editable = () => document.activeElement?.matches('input, textarea, [contenteditable="true"]');
   const obscuredViewport = () => Boolean(window.visualViewport
     && window.visualViewport.height < window.innerHeight * 0.75);
   const paint = (hide = false) => {
@@ -3659,9 +3662,6 @@ export function boot() {
     event.preventDefault();
     searchListsView.submit($('#search-q').value);
   });
-  for (const button of document.querySelectorAll('#search-scopes [data-scope]')) {
-    button.addEventListener('click', () => searchListsView.setScope(button.dataset.scope));
-  }
   for (const tile of document.querySelectorAll('#search-browse [data-scope-tile]')) {
     tile.addEventListener('click', () => searchListsView.startScope(tile.dataset.scopeTile, $('#search-q')));
   }
@@ -3726,11 +3726,12 @@ export function boot() {
   completionView.wire();
   listHistory.load();
   renderAll();
-  // A reader with nothing to read has no reading view to show, so the landing page is where
-  // they start. One with an active list resumes it, which is the whole point of the app.
-  // An address that names a view wins over both, which is what makes a bookmark, a shared link and
-  // a reload land where they say they will. focus:false either way, so arriving at the page never
-  // takes focus off the document the reader has not started interacting with yet.
+  // A fresh launch, which is an address naming no view, starts on Home whether or not a list is
+  // active. Resuming the active list sent the owner to a list untouched for weeks, and Home already
+  // offers that list under Continue reading. An address that names a view wins, which is what makes
+  // a bookmark, a shared link and a reload land where they say they will; every view writes one, and
+  // a return from the reader or another app keeps the page as it was. focus:false either way, so
+  // arriving at the page never takes focus off the document the reader has not started using yet.
   const bootRoute = parseRoute(location.hash);
   const startRoute = () => {
     // The address bar is now allowed to be written, but not before: renderAll has just run once, and
@@ -3739,7 +3740,7 @@ export function boot() {
     acknowledgedHash = location.hash;
     const aboutTraversal = typeof history.state?.aboutOpen === 'boolean';
     if (bootRoute) applyRoute(bootRoute, { focus: false, filterIfAbsent: readingView.currentFilter(), aboutTraversal });
-    else showView(store.state.lists[activeListId()] ? 'read' : 'home', { focus: false, aboutTraversal });
+    else showView('home', { focus: false, aboutTraversal });
   };
   // An address naming a list other than the active one saves that choice, so it waits for the tab
   // lock's answer like every other write, with the address left exactly as it arrived until then.
@@ -3972,6 +3973,23 @@ const addView = createAddView({
   canReportComicStatus: (status) => ['add', 'add-search'].includes(view) && searchListsView.canReportComicStatus(status),
   noticeEl,
 });
+
+const seriesCreditsHost = $('#series-credits');
+if (seriesCreditsHost) {
+  createSeriesCreditsPanel({
+    host: seriesCreditsHost,
+    el,
+    announce,
+    search: {
+      series: (query, options) => api.searchSeries(query, options),
+      seriesIssuesWithStatus: (id, options) => api.seriesIssuesWithStatus(id, options),
+      issue: (id, options) => api.issue(id, options),
+    },
+  });
+  $('#search-advanced')?.addEventListener('toggle', (event) => {
+    if (event.currentTarget.open) void api.warmNameIndex('series');
+  });
+}
 
 const bulkReadView = createBulkReadView({
   store,

@@ -5467,8 +5467,8 @@ async function selectionBarCheck(page, label, viewport) {
   await route(page, 'add-search');
   await page.type('#search-q', 'Selection');
   await page.$eval('#form-search', (form) => form.requestSubmit());
-  // #1204: Top shows the comic count; the list itself is under the pressed Comics scope.
-  await page.$eval('#search-scopes [data-scope="comics"]', (button) => button.click());
+  // #1204: Top shows the comic count; the list itself is under the Comics scope.
+  await page.select('#search-scope', 'comics');
   await page.waitForFunction(() => document.querySelectorAll('#search-results input[data-comic-id]').length === 50);
   check(await page.$eval(BAR, (bar) => bar.hidden), `${label}: no bar before anything is selected`);
   await tap('#search-results input[data-comic-id="900445"]');
@@ -6075,6 +6075,22 @@ try {
       });
     }, readingComposition, spotlightControls || alignment || phoneHeader || homeUpdates || selectionBar || milestoneMode || saveNotice || homeContinue || progressGlance || issuePoster || storyTypesOnly, viewport.nearEnd === true);
     await page.goto(origin, { waitUntil: 'networkidle0' });
+    const fresh = await page.evaluate((key) => {
+      const saved = JSON.parse(localStorage.getItem(key) ?? 'null');
+      return {
+        homeShown: !document.querySelector('#view-home').hidden,
+        hash: location.hash,
+        active: saved && Object.hasOwn(saved.lists ?? {}, saved.active ?? '') ? saved.active : null,
+      };
+    }, KEY);
+    check(fresh.homeShown, `${viewport.width}x${viewport.height}: a fresh launch opens Home even with a saved active Reading List (${JSON.stringify(fresh)})`);
+    // The modes below were written when a launch resumed the active list, so the fixture's list is
+    // reopened by its own address. A reload of that address is how a reader returns to it, and it
+    // leaves one history entry, as the old resume did, so the Back checks count the same entries.
+    if (fresh.active) {
+      await page.evaluate((id) => history.replaceState(null, '', `#/read/${encodeURIComponent(id)}`), fresh.active);
+      await page.reload({ waitUntil: 'networkidle0' });
+    }
     if (touchFeedback) {
       await touchFeedbackCheck(page, check, `${viewport.width}x${viewport.height} Android assets`);
       check(errors.length === 0, `touch feedback has no page errors: ${errors.join('; ')}`);
@@ -6164,12 +6180,11 @@ try {
         })(),
       };
     }, KEY);
-    // The app resumes an active Reading List at launch instead of showing Home, so a mode whose
-    // fixture saves one starts on that list's reading view, where Home has no box. Edge then reports
-    // the masthead's transform as none whatever its rule says, which failed every such profile in
-    // seven modes (#882). The masthead is checked wherever a mode starts on Home. Elsewhere the check
-    // is that resuming the fixture's list is the only reason Home is hidden, so a mode that lands
-    // anywhere else still fails here.
+    // The harness reopens the fixture's active Reading List after launch, so a mode whose fixture
+    // saves one stands on that list's reading view, where Home has no box. Edge then reports the
+    // masthead's transform as none whatever its rule says (#882). The masthead is checked wherever
+    // the page is on Home. Elsewhere the check is that the reopened list is the only reason Home is
+    // hidden, so a mode that lands anywhere else still fails here.
     if (homeBranding.homeShown) {
       check(homeBranding.heading === 'Recap Page' && homeBranding.transform === 'none'
         && !homeBranding.taglinePresent && homeBranding.homeName === 'Home',
@@ -6178,7 +6193,7 @@ try {
       const route = parseRoute(homeBranding.resumed.hash);
       check(homeBranding.resumed.saved && homeBranding.resumed.readShown
         && route?.view === 'read' && route.listId === homeBranding.resumed.active,
-      `${label}: Home is hidden only because the app resumed the fixture's active Reading List (${JSON.stringify(homeBranding.resumed)})`);
+      `${label}: Home is hidden only because the harness reopened the fixture's active Reading List (${JSON.stringify(homeBranding.resumed)})`);
     }
     // At 880px and below the brand is a bottom-bar destination, and styles.css sizes its mark
     // with the other bar icons at 20px; wider windows keep the 28px rail mark.

@@ -3426,6 +3426,34 @@ select, input[type="search"], input[type="text"], input[type="url"] {
   .search-scope, .order-choice { min-width: var(--target); padding-inline: var(--space-4); }
 }
 .shell:not(.sidebar-ready) { transition: none; }
+
+/* ---------------------------------------- series credits (Advanced search) */
+.search-advanced { max-width: 48rem; margin-top: var(--space-8); }
+.series-credits { display: grid; gap: var(--space-5); padding: var(--space-2) 0 var(--space-6); }
+.series-credits label { display: block; font-weight: 600; margin-bottom: var(--space-2); }
+.series-credits-row { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; }
+.series-credits-row input { flex: 1 1 16rem; min-width: 0; }
+.series-credits-row select, .series-credits-row input, .series-credits .btn { min-height: var(--target); }
+.series-credits-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); }
+.series-credits-list .btn { width: 100%; justify-content: flex-start; text-align: start; }
+.series-credits h3 { margin: 0; font-size: var(--t-subtitle); }
+.series-credits-status { margin: 0; }
+.series-credits-progress { width: 100%; }
+.series-credits-actions { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+.series-credits-actions:not(:has(:not([hidden]))) { display: none; }
+.series-credits-filters { display: flex; flex-wrap: wrap; gap: var(--space-5); align-items: end; }
+.series-credits-filters[hidden] { display: none; }
+.series-credits-tables { display: grid; gap: var(--space-6); overflow-x: auto; }
+.series-credits-table { width: 100%; border-collapse: collapse; font-size: var(--t-body); }
+.series-credits-table caption { text-align: start; font-weight: 600; padding-bottom: var(--space-3); }
+.series-credits-table th, .series-credits-table td {
+  text-align: start; vertical-align: top; padding: var(--space-3) var(--space-4);
+  border-bottom: var(--stroke-1) solid var(--line);
+}
+.series-credits-table thead th { color: var(--muted); font-size: var(--t-caption); border-bottom-color: var(--line-2); }
+.series-credits-table tbody th { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.series-credits-missing { color: var(--muted); font-style: italic; }
+/* ---------------------------------------- end series credits */
 /* ---------------------------------------------------------- filter dropdowns and clear buttons */
 /* A single dropdown takes the place of a row of pressed buttons. It keeps the ratings page's
    caption label, and is capped so one short choice does not stretch across a wide page. */

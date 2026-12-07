@@ -1193,8 +1193,9 @@ export const SECRET_WARS_2015_EVENT_ID = 'secret-wars-2015-event-tie-ins';
 // at the first story the whole timeline draws for it, named by a reading id so a grouped story is
 // found by any of its readings, and `year` is the year that story is drawn in. Siege sits inside
 // Dark Reign and is never a start, so no jump calls it Dark Reign. The owner chose broad periods only
-// on 2026-11-25; family eras stay stops inside the timeline. Secret Wars (2015) closes Marvel NOW!,
-// and Fresh Start ends where the 2025 stops begin, so neither period's marker can reach past them.
+// on 2026-11-25; family eras stay stops inside the timeline. Secret Wars (2015) closes Marvel NOW!.
+// The last period is open, as the source's is ("Complete Fresh Start Pt. 2", 2022 onward), so it runs
+// to the end of the timeline and every stop past Fresh Start sits in a section.
 export const MODERN_TIMELINE_CHECKPOINTS = Object.freeze([
   Object.freeze({ key: 'marvel-knights-to-planet-x', name: 'Marvel Knights to Planet X', year: 1998, start: 'marvel-knights-to-planet-x-01' }),
   Object.freeze({ key: 'avengers-disassembled', name: 'Avengers Disassembled', year: 2004, start: 'avengers-disassembled-tie-ins' }),
@@ -1207,9 +1208,10 @@ export const MODERN_TIMELINE_CHECKPOINTS = Object.freeze([
   Object.freeze({ key: 'all-new-all-different', name: 'All-New, All-Different Marvel', year: 2016, start: 'apocalypse-wars' }),
   Object.freeze({ key: 'marvel-now-2', name: 'Marvel NOW! 2.0', year: 2016, start: 'clone-conspiracy' }),
   Object.freeze({ key: 'marvel-legacy', name: 'Marvel Legacy', year: 2018, start: 'infinity-countdown-wars' }),
-  Object.freeze({ key: 'fresh-start', name: 'Fresh Start', year: 2018, start: 'spider-geddon' }),
+  Object.freeze({ key: 'fresh-start', name: 'Fresh Start Part 1', year: 2018, start: 'spider-geddon' }),
+  Object.freeze({ key: 'fresh-start-2', name: 'Fresh Start Part 2', year: 2021, start: 'devils-reign' }),
 ]);
-const CHECKPOINTS_END = Object.freeze({ year: 2025, start: null });
+const CHECKPOINTS_END = Object.freeze({ year: Infinity, start: null });
 
 // The family eras Comic Book Herald lists among its Earth-616 events, each drawn as a stop in the
 // whole timeline rather than a jump (#1603). No guide exists for either, so each is a marker with
@@ -1255,7 +1257,7 @@ function storyIds(story) {
 // and drops a period with none left, rather than offering a jump to nothing. A period whose start is
 // missing from the catalog is dropped, and the one before it then ends at the first story of the
 // missing period's year, which can only end it early, never let it run into a later period.
-export function timelineCheckpointTargets(order, drawn, checkpoints = MODERN_TIMELINE_CHECKPOINTS) {
+export function timelineCheckpointTargets(order, drawn, checkpoints = MODERN_TIMELINE_CHECKPOINTS, end = CHECKPOINTS_END) {
   const rankOf = new Map();
   (Array.isArray(order) ? order : []).forEach((story, rank) => {
     for (const id of storyIds(story)) if (!rankOf.has(id)) rankOf.set(id, rank);
@@ -1273,7 +1275,7 @@ export function timelineCheckpointTargets(order, drawn, checkpoints = MODERN_TIM
   return checkpoints.flatMap((checkpoint, index) => {
     if (!rankOf.has(checkpoint.start)) return [];
     const from = rankOf.get(checkpoint.start);
-    const until = boundary(checkpoints[index + 1] ?? CHECKPOINTS_END);
+    const until = boundary(checkpoints[index + 1] ?? end);
     const first = shown.find(({ rank }) => rank >= from && rank < until);
     return first ? [{ ...checkpoint, before: first.story.key }] : [];
   });

@@ -87,7 +87,7 @@ For an ordinary addition, require genuine `event` classification and an integer 
 year of at least 2004. Every variant in a story group must qualify. Hell's Angel is excluded from
 Modern Timeline by owner decision, and so are the shorter readings of House of M, Civil War and
 Secret Invasion and Doom's Shadow (#1627), which leave their stories rather than taking the stories
-with them. These inclusion rules are in `src/js/lib/catalog.js:1076-1133`,
+with them. These inclusion rules are in `src/js/lib/catalog.js:1056-1113`,
 not a classification to assign just to make a list appear.
 The fixed `marvel-knights-to-planet-x-01` through `-78` opening chapters have their own earlier
 boundary; do not reuse their IDs or the featured setup entry as exemptions.
