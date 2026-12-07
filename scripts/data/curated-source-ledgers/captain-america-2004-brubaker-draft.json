@@ -1,0 +1,1217 @@
+{
+  "schemaVersion": 1,
+  "id": "captain-america-2004-brubaker-draft",
+  "status": "draft-not-reviewed",
+  "guideIssue": null,
+  "source": {
+    "provider": "project-curated",
+    "url": "https://mycomicscollection.com/en/author/ed-brubaker/",
+    "secondSource": "https://en.wikipedia.org/wiki/Captain_America_(vol._5)",
+    "retrievedAt": "2026-12-07",
+    "boundary": "Provisional single-series portion: Captain America (2004) #1 to #50, then #600 to #619.",
+    "sourceReconciliation": "The biography names #1 to #50 and #600 to #619; the series article describes renumbering after #50. The 2011 series and related specials need separate source and scope decisions. Comic Book Herald selects subsets #1 to #9, #11 to #14 and #25 to #42, not this full draft; its exclusion of #10 must remain explicit in its own selection. Individual credits come from shipped payloads only and can include multiple writers or be absent.",
+    "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
+  },
+  "ownerDecision": "Pending: final scope, later series and related specials, guide identity, placement and overlap relationships.",
+  "creditEvidence": {
+    "shippedPayloads": [
+      "src/data/winter_soldier_bucky_barnes_reading_order.json",
+      "src/data/captain_america_best_of.json",
+      "src/data/mcu_prep_captain_america_the_winter_soldier_2014.json",
+      "src/data/falcon_sam_wilson_captain_america_reading_order.json"
+    ],
+    "note": "Writer credits are as observed in the shipped payloads; empty arrays are not evidence of authorship."
+  },
+  "counts": {
+    "sourcePositions": 70,
+    "resolved": 70,
+    "gaps": 0,
+    "repeats": 0
+  },
+  "sourceRows": [
+    {
+      "sourcePosition": 1,
+      "sourceKey": "captain-america-2004-brubaker-draft-1",
+      "sourceIssueReference": "Captain America (2004) #1",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "1",
+      "selectedIssueId": 91,
+      "resolvedIssueTitle": "Captain America (2004) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/91/captain_america_2004_1",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/91"
+    },
+    {
+      "sourcePosition": 2,
+      "sourceKey": "captain-america-2004-brubaker-draft-2",
+      "sourceIssueReference": "Captain America (2004) #2",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "2",
+      "selectedIssueId": 1492,
+      "resolvedIssueTitle": "Captain America (2004) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1492/captain_america_2004_2",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1492"
+    },
+    {
+      "sourcePosition": 3,
+      "sourceKey": "captain-america-2004-brubaker-draft-3",
+      "sourceIssueReference": "Captain America (2004) #3",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "3",
+      "selectedIssueId": 1579,
+      "resolvedIssueTitle": "Captain America (2004) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1579/captain_america_2004_3",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1579"
+    },
+    {
+      "sourcePosition": 4,
+      "sourceKey": "captain-america-2004-brubaker-draft-4",
+      "sourceIssueReference": "Captain America (2004) #4",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "4",
+      "selectedIssueId": 1668,
+      "resolvedIssueTitle": "Captain America (2004) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1668/captain_america_2004_4",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1668"
+    },
+    {
+      "sourcePosition": 5,
+      "sourceKey": "captain-america-2004-brubaker-draft-5",
+      "sourceIssueReference": "Captain America (2004) #5",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "5",
+      "selectedIssueId": 1764,
+      "resolvedIssueTitle": "Captain America (2004) #5",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1764/captain_america_2004_5",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1764"
+    },
+    {
+      "sourcePosition": 6,
+      "sourceKey": "captain-america-2004-brubaker-draft-6",
+      "sourceIssueReference": "Captain America (2004) #6",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "6",
+      "selectedIssueId": 1870,
+      "resolvedIssueTitle": "Captain America (2004) #6",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1870/captain_america_2004_6",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1870"
+    },
+    {
+      "sourcePosition": 7,
+      "sourceKey": "captain-america-2004-brubaker-draft-7",
+      "sourceIssueReference": "Captain America (2004) #7",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "7",
+      "selectedIssueId": 1978,
+      "resolvedIssueTitle": "Captain America (2004) #7",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1978/captain_america_2004_7",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1978"
+    },
+    {
+      "sourcePosition": 8,
+      "sourceKey": "captain-america-2004-brubaker-draft-8",
+      "sourceIssueReference": "Captain America (2004) #8",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "8",
+      "selectedIssueId": 2190,
+      "resolvedIssueTitle": "Captain America (2004) #8",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/2190/captain_america_2004_8",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/2190"
+    },
+    {
+      "sourcePosition": 9,
+      "sourceKey": "captain-america-2004-brubaker-draft-9",
+      "sourceIssueReference": "Captain America (2004) #9",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "9",
+      "selectedIssueId": 2308,
+      "resolvedIssueTitle": "Captain America (2004) #9",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/2308/captain_america_2004_9",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/2308"
+    },
+    {
+      "sourcePosition": 10,
+      "sourceKey": "captain-america-2004-brubaker-draft-10",
+      "sourceIssueReference": "Captain America (2004) #10",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "10",
+      "selectedIssueId": 2420,
+      "resolvedIssueTitle": "Captain America (2004) #10",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/2420/captain_america_2004_10",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/2420"
+    },
+    {
+      "sourcePosition": 11,
+      "sourceKey": "captain-america-2004-brubaker-draft-11",
+      "sourceIssueReference": "Captain America (2004) #11",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "11",
+      "selectedIssueId": 2421,
+      "resolvedIssueTitle": "Captain America (2004) #11",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/2421/captain_america_2004_11",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/2421"
+    },
+    {
+      "sourcePosition": 12,
+      "sourceKey": "captain-america-2004-brubaker-draft-12",
+      "sourceIssueReference": "Captain America (2004) #12",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "12",
+      "selectedIssueId": 2422,
+      "resolvedIssueTitle": "Captain America (2004) #12",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/2422/captain_america_2004_12",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/2422"
+    },
+    {
+      "sourcePosition": 13,
+      "sourceKey": "captain-america-2004-brubaker-draft-13",
+      "sourceIssueReference": "Captain America (2004) #13",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "13",
+      "selectedIssueId": 3084,
+      "resolvedIssueTitle": "Captain America (2004) #13",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/3084/captain_america_2004_13",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/3084"
+    },
+    {
+      "sourcePosition": 14,
+      "sourceKey": "captain-america-2004-brubaker-draft-14",
+      "sourceIssueReference": "Captain America (2004) #14",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "14",
+      "selectedIssueId": 3188,
+      "resolvedIssueTitle": "Captain America (2004) #14",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/3188/captain_america_2004_14",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/3188"
+    },
+    {
+      "sourcePosition": 15,
+      "sourceKey": "captain-america-2004-brubaker-draft-15",
+      "sourceIssueReference": "Captain America (2004) #15",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "15",
+      "selectedIssueId": 3503,
+      "resolvedIssueTitle": "Captain America (2004) #15",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/3503/captain_america_2004_15",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/3503"
+    },
+    {
+      "sourcePosition": 16,
+      "sourceKey": "captain-america-2004-brubaker-draft-16",
+      "sourceIssueReference": "Captain America (2004) #16",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "16",
+      "selectedIssueId": 3910,
+      "resolvedIssueTitle": "Captain America (2004) #16",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/3910/captain_america_2004_16",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/3910"
+    },
+    {
+      "sourcePosition": 17,
+      "sourceKey": "captain-america-2004-brubaker-draft-17",
+      "sourceIssueReference": "Captain America (2004) #17",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "17",
+      "selectedIssueId": 4040,
+      "resolvedIssueTitle": "Captain America (2004) #17",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4040/captain_america_2004_17",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4040"
+    },
+    {
+      "sourcePosition": 18,
+      "sourceKey": "captain-america-2004-brubaker-draft-18",
+      "sourceIssueReference": "Captain America (2004) #18",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "18",
+      "selectedIssueId": 4152,
+      "resolvedIssueTitle": "Captain America (2004) #18",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4152/captain_america_2004_18",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4152"
+    },
+    {
+      "sourcePosition": 19,
+      "sourceKey": "captain-america-2004-brubaker-draft-19",
+      "sourceIssueReference": "Captain America (2004) #19",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "19",
+      "selectedIssueId": 4326,
+      "resolvedIssueTitle": "Captain America (2004) #19",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4326/captain_america_2004_19",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4326"
+    },
+    {
+      "sourcePosition": 20,
+      "sourceKey": "captain-america-2004-brubaker-draft-20",
+      "sourceIssueReference": "Captain America (2004) #20",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "20",
+      "selectedIssueId": 4482,
+      "resolvedIssueTitle": "Captain America (2004) #20",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4482/captain_america_2004_20",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4482"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceKey": "captain-america-2004-brubaker-draft-21",
+      "sourceIssueReference": "Captain America (2004) #21",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "21",
+      "selectedIssueId": 4798,
+      "resolvedIssueTitle": "Captain America (2004) #21",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4798/captain_america_2004_21",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4798"
+    },
+    {
+      "sourcePosition": 22,
+      "sourceKey": "captain-america-2004-brubaker-draft-22",
+      "sourceIssueReference": "Captain America (2004) #22",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "22",
+      "selectedIssueId": 5086,
+      "resolvedIssueTitle": "Captain America (2004) #22",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/5086/captain_america_2004_22",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/5086"
+    },
+    {
+      "sourcePosition": 23,
+      "sourceKey": "captain-america-2004-brubaker-draft-23",
+      "sourceIssueReference": "Captain America (2004) #23",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "23",
+      "selectedIssueId": 5239,
+      "resolvedIssueTitle": "Captain America (2004) #23",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/5239/captain_america_2004_23",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/5239"
+    },
+    {
+      "sourcePosition": 24,
+      "sourceKey": "captain-america-2004-brubaker-draft-24",
+      "sourceIssueReference": "Captain America (2004) #24",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "24",
+      "selectedIssueId": 5402,
+      "resolvedIssueTitle": "Captain America (2004) #24",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/5402/captain_america_2004_24",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/5402"
+    },
+    {
+      "sourcePosition": 25,
+      "sourceKey": "captain-america-2004-brubaker-draft-25",
+      "sourceIssueReference": "Captain America (2004) #25",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "25",
+      "selectedIssueId": 6010,
+      "resolvedIssueTitle": "Captain America (2004) #25",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6010/captain_america_2004_25",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/6010"
+    },
+    {
+      "sourcePosition": 26,
+      "sourceKey": "captain-america-2004-brubaker-draft-26",
+      "sourceIssueReference": "Captain America (2004) #26",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "26",
+      "selectedIssueId": 6152,
+      "resolvedIssueTitle": "Captain America (2004) #26",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6152/captain_america_2004_26",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/6152"
+    },
+    {
+      "sourcePosition": 27,
+      "sourceKey": "captain-america-2004-brubaker-draft-27",
+      "sourceIssueReference": "Captain America (2004) #27",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "27",
+      "selectedIssueId": 15824,
+      "resolvedIssueTitle": "Captain America (2004) #27",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15824/captain_america_2004_27",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/15824"
+    },
+    {
+      "sourcePosition": 28,
+      "sourceKey": "captain-america-2004-brubaker-draft-28",
+      "sourceIssueReference": "Captain America (2004) #28",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "28",
+      "selectedIssueId": 15941,
+      "resolvedIssueTitle": "Captain America (2004) #28",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15941/captain_america_2004_28",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/15941"
+    },
+    {
+      "sourcePosition": 29,
+      "sourceKey": "captain-america-2004-brubaker-draft-29",
+      "sourceIssueReference": "Captain America (2004) #29",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "29",
+      "selectedIssueId": 16125,
+      "resolvedIssueTitle": "Captain America (2004) #29",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16125/captain_america_2004_29",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/16125"
+    },
+    {
+      "sourcePosition": 30,
+      "sourceKey": "captain-america-2004-brubaker-draft-30",
+      "sourceIssueReference": "Captain America (2004) #30",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "30",
+      "selectedIssueId": 16475,
+      "resolvedIssueTitle": "Captain America (2004) #30",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16475/captain_america_2004_30",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/16475"
+    },
+    {
+      "sourcePosition": 31,
+      "sourceKey": "captain-america-2004-brubaker-draft-31",
+      "sourceIssueReference": "Captain America (2004) #31",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "31",
+      "selectedIssueId": 16476,
+      "resolvedIssueTitle": "Captain America (2004) #31",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16476/captain_america_2004_31",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/16476"
+    },
+    {
+      "sourcePosition": 32,
+      "sourceKey": "captain-america-2004-brubaker-draft-32",
+      "sourceIssueReference": "Captain America (2004) #32",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "32",
+      "selectedIssueId": 17227,
+      "resolvedIssueTitle": "Captain America (2004) #32",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17227/captain_america_2004_32",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17227"
+    },
+    {
+      "sourcePosition": 33,
+      "sourceKey": "captain-america-2004-brubaker-draft-33",
+      "sourceIssueReference": "Captain America (2004) #33",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "33",
+      "selectedIssueId": 17359,
+      "resolvedIssueTitle": "Captain America (2004) #33",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17359/captain_america_2004_33",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17359"
+    },
+    {
+      "sourcePosition": 34,
+      "sourceKey": "captain-america-2004-brubaker-draft-34",
+      "sourceIssueReference": "Captain America (2004) #34",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "34",
+      "selectedIssueId": 17600,
+      "resolvedIssueTitle": "Captain America (2004) #34",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17600/captain_america_2004_34",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17600"
+    },
+    {
+      "sourcePosition": 35,
+      "sourceKey": "captain-america-2004-brubaker-draft-35",
+      "sourceIssueReference": "Captain America (2004) #35",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "35",
+      "selectedIssueId": 20647,
+      "resolvedIssueTitle": "Captain America (2004) #35",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20647/captain_america_2004_35",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20647"
+    },
+    {
+      "sourcePosition": 36,
+      "sourceKey": "captain-america-2004-brubaker-draft-36",
+      "sourceIssueReference": "Captain America (2004) #36",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "36",
+      "selectedIssueId": 20842,
+      "resolvedIssueTitle": "Captain America (2004) #36",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20842/captain_america_2004_36",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20842"
+    },
+    {
+      "sourcePosition": 37,
+      "sourceKey": "captain-america-2004-brubaker-draft-37",
+      "sourceIssueReference": "Captain America (2004) #37",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "37",
+      "selectedIssueId": 20977,
+      "resolvedIssueTitle": "Captain America (2004) #37",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20977/captain_america_2004_37",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20977"
+    },
+    {
+      "sourcePosition": 38,
+      "sourceKey": "captain-america-2004-brubaker-draft-38",
+      "sourceIssueReference": "Captain America (2004) #38",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "38",
+      "selectedIssueId": 21185,
+      "resolvedIssueTitle": "Captain America (2004) #38",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/21185/captain_america_2004_38",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/21185"
+    },
+    {
+      "sourcePosition": 39,
+      "sourceKey": "captain-america-2004-brubaker-draft-39",
+      "sourceIssueReference": "Captain America (2004) #39",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "39",
+      "selectedIssueId": 21337,
+      "resolvedIssueTitle": "Captain America (2004) #39",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/21337/captain_america_2004_39",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/21337"
+    },
+    {
+      "sourcePosition": 40,
+      "sourceKey": "captain-america-2004-brubaker-draft-40",
+      "sourceIssueReference": "Captain America (2004) #40",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "40",
+      "selectedIssueId": 21516,
+      "resolvedIssueTitle": "Captain America (2004) #40",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/21516/captain_america_2004_40",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/21516"
+    },
+    {
+      "sourcePosition": 41,
+      "sourceKey": "captain-america-2004-brubaker-draft-41",
+      "sourceIssueReference": "Captain America (2004) #41",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "41",
+      "selectedIssueId": 21718,
+      "resolvedIssueTitle": "Captain America (2004) #41",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/21718/captain_america_2004_41",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/21718"
+    },
+    {
+      "sourcePosition": 42,
+      "sourceKey": "captain-america-2004-brubaker-draft-42",
+      "sourceIssueReference": "Captain America (2004) #42",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "42",
+      "selectedIssueId": 21945,
+      "resolvedIssueTitle": "Captain America (2004) #42",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/21945/captain_america_2004_42",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/21945"
+    },
+    {
+      "sourcePosition": 43,
+      "sourceKey": "captain-america-2004-brubaker-draft-43",
+      "sourceIssueReference": "Captain America (2004) #43",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "43",
+      "selectedIssueId": 22273,
+      "resolvedIssueTitle": "Captain America (2004) #43",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/22273/captain_america_2004_43",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/22273"
+    },
+    {
+      "sourcePosition": 44,
+      "sourceKey": "captain-america-2004-brubaker-draft-44",
+      "sourceIssueReference": "Captain America (2004) #44",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "44",
+      "selectedIssueId": 22482,
+      "resolvedIssueTitle": "Captain America (2004) #44",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/22482/captain_america_2004_44",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/22482"
+    },
+    {
+      "sourcePosition": 45,
+      "sourceKey": "captain-america-2004-brubaker-draft-45",
+      "sourceIssueReference": "Captain America (2004) #45",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "45",
+      "selectedIssueId": 22883,
+      "resolvedIssueTitle": "Captain America (2004) #45",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/22883/captain_america_2004_45",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/22883"
+    },
+    {
+      "sourcePosition": 46,
+      "sourceKey": "captain-america-2004-brubaker-draft-46",
+      "sourceIssueReference": "Captain America (2004) #46",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "46",
+      "selectedIssueId": 23090,
+      "resolvedIssueTitle": "Captain America (2004) #46",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23090/captain_america_2004_46",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/23090"
+    },
+    {
+      "sourcePosition": 47,
+      "sourceKey": "captain-america-2004-brubaker-draft-47",
+      "sourceIssueReference": "Captain America (2004) #47",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "47",
+      "selectedIssueId": 23586,
+      "resolvedIssueTitle": "Captain America (2004) #47",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23586/captain_america_2004_47",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/23586"
+    },
+    {
+      "sourcePosition": 48,
+      "sourceKey": "captain-america-2004-brubaker-draft-48",
+      "sourceIssueReference": "Captain America (2004) #48",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "48",
+      "selectedIssueId": 23750,
+      "resolvedIssueTitle": "Captain America (2004) #48",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23750/captain_america_2004_48",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/23750"
+    },
+    {
+      "sourcePosition": 49,
+      "sourceKey": "captain-america-2004-brubaker-draft-49",
+      "sourceIssueReference": "Captain America (2004) #49",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "49",
+      "selectedIssueId": 23941,
+      "resolvedIssueTitle": "Captain America (2004) #49",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23941/captain_america_2004_49",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/23941"
+    },
+    {
+      "sourcePosition": 50,
+      "sourceKey": "captain-america-2004-brubaker-draft-50",
+      "sourceIssueReference": "Captain America (2004) #50",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "50",
+      "selectedIssueId": 24148,
+      "resolvedIssueTitle": "Captain America (2004) #50",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24148/captain_america_2004_50",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/24148"
+    },
+    {
+      "sourcePosition": 51,
+      "sourceKey": "captain-america-2004-brubaker-draft-600",
+      "sourceIssueReference": "Captain America (2004) #600",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "600",
+      "selectedIssueId": 24660,
+      "resolvedIssueTitle": "Captain America (2004) #600",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24660/captain_america_2004_600",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Roger Stern"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/24660"
+    },
+    {
+      "sourcePosition": 52,
+      "sourceKey": "captain-america-2004-brubaker-draft-601",
+      "sourceIssueReference": "Captain America (2004) #601",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "601",
+      "selectedIssueId": 24661,
+      "resolvedIssueTitle": "Captain America (2004) #601",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24661/captain_america_2004_601",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/24661"
+    },
+    {
+      "sourcePosition": 53,
+      "sourceKey": "captain-america-2004-brubaker-draft-602",
+      "sourceIssueReference": "Captain America (2004) #602",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "602",
+      "selectedIssueId": 24662,
+      "resolvedIssueTitle": "Captain America (2004) #602",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24662/captain_america_2004_602",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/24662"
+    },
+    {
+      "sourcePosition": 54,
+      "sourceKey": "captain-america-2004-brubaker-draft-603",
+      "sourceIssueReference": "Captain America (2004) #603",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "603",
+      "selectedIssueId": 24663,
+      "resolvedIssueTitle": "Captain America (2004) #603",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24663/captain_america_2004_603",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/24663"
+    },
+    {
+      "sourcePosition": 55,
+      "sourceKey": "captain-america-2004-brubaker-draft-604",
+      "sourceIssueReference": "Captain America (2004) #604",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "604",
+      "selectedIssueId": 30348,
+      "resolvedIssueTitle": "Captain America (2004) #604",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30348/captain_america_2004_604",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/30348"
+    },
+    {
+      "sourcePosition": 56,
+      "sourceKey": "captain-america-2004-brubaker-draft-605",
+      "sourceIssueReference": "Captain America (2004) #605",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "605",
+      "selectedIssueId": 30349,
+      "resolvedIssueTitle": "Captain America (2004) #605",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30349/captain_america_2004_605",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/30349"
+    },
+    {
+      "sourcePosition": 57,
+      "sourceKey": "captain-america-2004-brubaker-draft-606",
+      "sourceIssueReference": "Captain America (2004) #606",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "606",
+      "selectedIssueId": 30350,
+      "resolvedIssueTitle": "Captain America (2004) #606",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30350/captain_america_2004_606",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/30350"
+    },
+    {
+      "sourcePosition": 58,
+      "sourceKey": "captain-america-2004-brubaker-draft-607",
+      "sourceIssueReference": "Captain America (2004) #607",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "607",
+      "selectedIssueId": 30351,
+      "resolvedIssueTitle": "Captain America (2004) #607",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/30351/captain_america_2004_607",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/30351"
+    },
+    {
+      "sourcePosition": 59,
+      "sourceKey": "captain-america-2004-brubaker-draft-608",
+      "sourceIssueReference": "Captain America (2004) #608",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "608",
+      "selectedIssueId": 29225,
+      "resolvedIssueTitle": "Captain America (2004) #608",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29225/captain_america_2004_608",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29225"
+    },
+    {
+      "sourcePosition": 60,
+      "sourceKey": "captain-america-2004-brubaker-draft-609",
+      "sourceIssueReference": "Captain America (2004) #609",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "609",
+      "selectedIssueId": 29226,
+      "resolvedIssueTitle": "Captain America (2004) #609",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29226/captain_america_2004_609",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29226"
+    },
+    {
+      "sourcePosition": 61,
+      "sourceKey": "captain-america-2004-brubaker-draft-610",
+      "sourceIssueReference": "Captain America (2004) #610",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "610",
+      "selectedIssueId": 29227,
+      "resolvedIssueTitle": "Captain America (2004) #610",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29227/captain_america_2004_610",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29227"
+    },
+    {
+      "sourcePosition": 62,
+      "sourceKey": "captain-america-2004-brubaker-draft-611",
+      "sourceIssueReference": "Captain America (2004) #611",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "611",
+      "selectedIssueId": 29228,
+      "resolvedIssueTitle": "Captain America (2004) #611",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29228/captain_america_2004_611",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29228"
+    },
+    {
+      "sourcePosition": 63,
+      "sourceKey": "captain-america-2004-brubaker-draft-612",
+      "sourceIssueReference": "Captain America (2004) #612",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "612",
+      "selectedIssueId": 29229,
+      "resolvedIssueTitle": "Captain America (2004) #612",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29229/captain_america_2004_612",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29229"
+    },
+    {
+      "sourcePosition": 64,
+      "sourceKey": "captain-america-2004-brubaker-draft-613",
+      "sourceIssueReference": "Captain America (2004) #613",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "613",
+      "selectedIssueId": 29230,
+      "resolvedIssueTitle": "Captain America (2004) #613",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29230/captain_america_2004_613",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker",
+        "Sean Mckeever"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29230"
+    },
+    {
+      "sourcePosition": 65,
+      "sourceKey": "captain-america-2004-brubaker-draft-614",
+      "sourceIssueReference": "Captain America (2004) #614",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "614",
+      "selectedIssueId": 35795,
+      "resolvedIssueTitle": "Captain America (2004) #614",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35795/captain_america_2004_614",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35795"
+    },
+    {
+      "sourcePosition": 66,
+      "sourceKey": "captain-america-2004-brubaker-draft-615",
+      "sourceIssueReference": "Captain America (2004) #615",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "615",
+      "selectedIssueId": 35779,
+      "resolvedIssueTitle": "Captain America (2004) #615",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35779/captain_america_2004_615",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35779"
+    },
+    {
+      "sourcePosition": 67,
+      "sourceKey": "captain-america-2004-brubaker-draft-616",
+      "sourceIssueReference": "Captain America (2004) #616",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "616",
+      "selectedIssueId": 35762,
+      "resolvedIssueTitle": "Captain America (2004) #616",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35762/captain_america_2004_616",
+      "writerCreditsInShippedPayloads": [
+        "Alec Siegel",
+        "Cullen Bunn",
+        "Ed Brubaker",
+        "Frank Tieri",
+        "Howard Chaykin",
+        "Kyle Higgins",
+        "Mike Benson"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35762"
+    },
+    {
+      "sourcePosition": 68,
+      "sourceKey": "captain-america-2004-brubaker-draft-617",
+      "sourceIssueReference": "Captain America (2004) #617",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "617",
+      "selectedIssueId": 39017,
+      "resolvedIssueTitle": "Captain America (2004) #617",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39017/captain_america_2004_617",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/39017"
+    },
+    {
+      "sourcePosition": 69,
+      "sourceKey": "captain-america-2004-brubaker-draft-618",
+      "sourceIssueReference": "Captain America (2004) #618",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "618",
+      "selectedIssueId": 35774,
+      "resolvedIssueTitle": "Captain America (2004) #618",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35774/captain_america_2004_618",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35774"
+    },
+    {
+      "sourcePosition": 70,
+      "sourceKey": "captain-america-2004-brubaker-draft-619",
+      "sourceIssueReference": "Captain America (2004) #619",
+      "seriesId": 832,
+      "seriesYear": 2004,
+      "issueNumber": "619",
+      "selectedIssueId": 35769,
+      "resolvedIssueTitle": "Captain America (2004) #619",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35769/captain_america_2004_619",
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35769"
+    }
+  ],
+  "resolvedVector": [
+    91,
+    1492,
+    1579,
+    1668,
+    1764,
+    1870,
+    1978,
+    2190,
+    2308,
+    2420,
+    2421,
+    2422,
+    3084,
+    3188,
+    3503,
+    3910,
+    4040,
+    4152,
+    4326,
+    4482,
+    4798,
+    5086,
+    5239,
+    5402,
+    6010,
+    6152,
+    15824,
+    15941,
+    16125,
+    16475,
+    16476,
+    17227,
+    17359,
+    17600,
+    20647,
+    20842,
+    20977,
+    21185,
+    21337,
+    21516,
+    21718,
+    21945,
+    22273,
+    22482,
+    22883,
+    23090,
+    23586,
+    23750,
+    23941,
+    24148,
+    24660,
+    24661,
+    24662,
+    24663,
+    30348,
+    30349,
+    30350,
+    30351,
+    29225,
+    29226,
+    29227,
+    29228,
+    29229,
+    29230,
+    35795,
+    35779,
+    35762,
+    39017,
+    35774,
+    35769
+  ],
+  "repeats": [],
+  "ledgerDigest": "ae514ed46f844ec31c348b1657e83500622b28526751857097d86a841a7692bc"
+}
