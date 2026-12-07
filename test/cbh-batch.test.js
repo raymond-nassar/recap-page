@@ -2125,3 +2125,51 @@ test('authoring rejects disposition or approved-manifest drift after approval', 
   manifestDrift.mapping.approvedManifest.name = 'Changed later';
   assert.throws(() => assertApprovedRelationshipReview(manifestDrift), /approved manifest differs/i);
 });
+
+test('checklist and vendoring preserve the distinct Age of Ultron #10AI epilogue', async () => {
+  const { vendorIssueItem } = await import('../scripts/vendor-orders.mjs');
+  const mapping = genericEvidence().mapping;
+  for (const [index, issueId, issueNumber] of [[0, 45908, '10'], [1, 47072, '10AI']]) {
+    Object.assign(mapping.rows[index], {
+      issueNumber,
+      metadataIssueNumber: '10',
+      candidateIssueId: issueId,
+      candidateIssueIds: [String(issueId)],
+      selectedIssueId: issueId,
+      marvelIssueUrl: `https://www.marvel.com/comics/issue/${issueId}/age_of_ultron_2013_10`,
+      resolvedIssueTitle: `Age of Ultron (2013) #${issueNumber}`,
+    });
+  }
+  const parsed = parseChecklist(buildMarkdown(mapping));
+  assert.deepEqual(parsed.entries.map(({ issueId, title }) => [Number(issueId), title]), [
+    [45908, 'Age of Ultron (2013) #10'],
+    [47072, 'Age of Ultron (2013) #10AI'],
+  ]);
+  const provider = {
+    title: 'Age of Ultron (2013) #10',
+    issueNumber: '10',
+    seriesId: 900,
+  };
+  const items = parsed.entries.map((entry) => vendorIssueItem(entry, provider));
+  assert.deepEqual(items.map(({ issueId, title, number }) => [issueId, title, number]), [
+    [45908, 'Age of Ultron (2013) #10', '10'],
+    [47072, 'Age of Ultron (2013) #10AI', '10AI'],
+  ]);
+  assert.equal(provider.title, 'Age of Ultron (2013) #10');
+  assert.equal(provider.issueNumber, '10');
+});
+
+test('checklist title translations retain reviewed source and provider-number forms', async () => {
+  const { checklistTitleForRow } = await import('../scripts/lib/cbh-checklist-title.mjs');
+  for (const [file, issueId, expected] of [
+    ['monsters-unleashed', 62507, 'Avengers (2016) #1.MU'],
+    ['star-lord-reading-order', 62818, 'Free Comic Book Day (All-New Guardians of the Galaxy) (2017) #0'],
+    ['falcon-sam-wilson-captain-america-reading-order', 45879, 'Avengers Assemble (2012) #15'],
+    ['question-of-the-week-do-you-have-a-hulk-reading-order', 48652, 'Indestructible Hulk (2012) #17'],
+  ]) {
+    const mapping = await readJson(path.join(mappingsDir, `${file}.json`));
+    const row = mapping.rows.find((entry) => entry.selectedIssueId === issueId);
+    assert.ok(row, `${file} issue ${issueId} is missing`);
+    assert.equal(checklistTitleForRow(row), expected);
+  }
+});
