@@ -100,10 +100,9 @@ export function createSearchListsView({
   // The comic lookup the results pane currently holds, as reported by the add view's runner.
   let comic = { query: null, phase: null, count: 0 };
   // One dropdown for the whole life of the page. Choosing a scope only shows and hides groups that
-  // are already built, so the node, its focus and the reader's choice survive every repaint.
-  const scopePicker = createFilterSelect({
-    el, id: 'search-scope', label: 'Show results for', onChange: (value) => setScope(value),
-  });
+  // are already built, so the node, its focus and the reader's choice survive every repaint. It is
+  // built on first paint, not here, because the app module is imported by tests with no document.
+  let scopePicker = null;
   let scopeHost = null;
 
   function quiet() {
@@ -251,6 +250,9 @@ export function createSearchListsView({
     nodes.card.dataset.scope = scope;
     nodes.browse.hidden = active || scope !== 'top';
     nodes.scopes.hidden = !active && scope === 'top';
+    scopePicker ??= createFilterSelect({
+      el, id: 'search-scope', label: 'Show results for', onChange: (value) => setScope(value),
+    });
     if (scopeHost !== nodes.scopes) {
       nodes.scopes.replaceChildren(scopePicker.root);
       scopeHost = nodes.scopes;
@@ -349,7 +351,7 @@ export function createSearchListsView({
     // Top with an empty box hides the scope dropdown, so it cannot keep focus and the box takes it
     // rather than letting it fall to the page.
     if (focus) {
-      const target = nodes.scopes.hidden ? nodes.input : scopePicker.select;
+      const target = nodes.scopes.hidden || !scopePicker ? nodes.input : scopePicker.select;
       target?.focus({ preventScroll: true });
     }
     quiet();

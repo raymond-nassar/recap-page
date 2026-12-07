@@ -3657,6 +3657,7 @@ export function boot() {
   readerLinkView.wire();
   globalThis.addEventListener('pagehide', () => readerLinkView.clearDocument());
   addView.wire();
+  wireSeriesCredits();
   $('#search-q').addEventListener('input', (event) => void searchListsView.update(event.target.value));
   $('#form-search').addEventListener('submit', (event) => {
     event.preventDefault();
@@ -3974,10 +3975,12 @@ const addView = createAddView({
   noticeEl,
 });
 
-const seriesCreditsHost = $('#series-credits');
-if (seriesCreditsHost) {
+// Wired from boot() rather than at import: tests import this module with no document to query.
+function wireSeriesCredits() {
+  const host = $('#series-credits');
+  if (!host) return;
   createSeriesCreditsPanel({
-    host: seriesCreditsHost,
+    host,
     el,
     announce,
     search: {
