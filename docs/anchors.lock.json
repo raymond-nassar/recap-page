@@ -6331,7 +6331,7 @@
   },
   "docs/UX_STUDY.md|information-architecture-review|src/index.html:651-713|0": {
     "anchor": "src/index.html:651-713",
-    "fp": "a7ebee437b9b3e38",
+    "fp": "97a2ca23d47688fe",
     "head": "<section id=\"view-library\" class=\"view\" hidden aria-labelledby=\"library-h\">"
   },
   "docs/UX_STUDY.md|information-architecture-review|src/js/lib/route.js:25-34|0": {
@@ -6731,7 +6731,7 @@
   },
   "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/index.html:651-713|0": {
     "anchor": "src/index.html:651-713",
-    "fp": "a7ebee437b9b3e38",
+    "fp": "97a2ca23d47688fe",
     "head": "<section id=\"view-library\" class=\"view\" hidden aria-labelledby=\"library-h\">"
   },
   "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/js/views/reading.js:1139|0": {
