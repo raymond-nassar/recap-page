@@ -386,8 +386,11 @@ test('a cached row is keyed by the whole item, not by a list of fields', () => {
     /const today = localDayString\(\);/,
     'renderRows no longer reads the day once, so rows in one pass can be judged against different days',
   );
-  for (const call of [/availability\(item, \{ override, today \}\)/, /describe\(item, \{ override, today \}\)/]) {
-    assert.match(reading, call, `a row no longer passes the day it was keyed on into ${call}`);
+  // The owner retired the Marvel Unlimited record on 2026-12-07, so rows no longer judge an
+  // availability date. The day stays in the key so a later day-dependent row cannot freeze, and
+  // a row must not quietly start judging availability again.
+  for (const call of [/\bavailability\(item\b/, /\bdescribe\(item\b/]) {
+    assert.doesNotMatch(reading, call, `a row renders the retired Marvel Unlimited judgement again through ${call}`);
   }
 });
 
