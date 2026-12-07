@@ -169,26 +169,30 @@ test('Modern Timeline names both choices that start the path they share', async 
   assert.equal(orientation?.text, `Start Route with ${fast.name} or ${full.name}.`);
 });
 
-// Character spotlights shows three groups of pills, so its category group names itself on the page
-// as Sort and Show do (UX-14, #830). Modern Timeline and Young readers, whose categories are their
-// only group, keep the hidden legend.
+// Character spotlights shows three groups of controls, so its category group names itself on the
+// page as Sort and Show do (UX-14, #830): by the dropdown's visible caption, with no second hidden
+// name. Modern Timeline and Young readers, whose categories are their only group, keep the hidden
+// legend.
 test('Character spotlights labels its category group visibly, and other shelves keep the hidden legend', async () => {
   const lists = (type, extra) => Array.from({ length: 14 }, (_, index) => entry(`${type}-${index}`, {
     type, beginner: index < 3, ...extra,
   }));
-  const hidden = { class: 'visually-hidden', text: 'Filter the catalog by category' };
+  const hidden = { tag: 'legend', class: 'visually-hidden', text: 'Filter the catalog by category' };
   for (const [key, shelf, legend] of [
-    ['spotlights', lists('character-run', { timeline: null, spotlightKind: 'other' }), {
-      class: 'filter-legend', text: 'Category',
-    }],
+    ['spotlights', lists('character-run', { timeline: null, spotlightKind: 'other' }), null],
     ['catalog', lists('event', { timeline: 2012 }), hidden],
     ['young-readers', lists('creator-run', { audience: 'young-readers' }), hidden],
   ]) {
     const fixture = viewFixture(shelf);
     await fixture.view.render(key);
     assert.equal(fixture.nodes.filters.hidden, false, key);
-    const [first] = fixture.nodes.filters.children;
-    assert.deepEqual({ tag: first?.tag, class: first?.class, text: first?.text }, { tag: 'legend', ...legend }, key);
+    const children = fixture.nodes.filters.children;
+    const legends = children.filter(({ tag }) => tag === 'legend')
+      .map(({ tag, class: name, text }) => ({ tag, class: name, text }));
+    assert.deepEqual(legends, legend ? [legend] : [], key);
+    const picker = children.find(({ class: name }) => name === 'rated-field filter-select');
+    const caption = picker?.children.find(({ tag }) => tag === 'label');
+    assert.equal(caption?.text, 'Category', key);
   }
 });
 

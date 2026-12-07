@@ -318,10 +318,11 @@ export function createCatalogView({
       // The group name lets the Android filter sheet summarize this choice like the radios it sits beside.
       picker.select.name = `${key}-category`;
       categoryPickers.set(key, picker);
-      nodes.filters.replaceChildren(
+      // Character spotlights names the group with the dropdown's visible caption, as Sort and Show
+      // beside it do (UX-14, #830), so a second, hidden name would only repeat it there.
+      nodes.filters.replaceChildren(...(key === 'spotlights' ? [] : [
         el('legend', { class: 'visually-hidden', text: 'Filter the catalog by category' }),
-        picker.root,
-      );
+      ]), picker.root);
     }
     picker.setOptions(options.map(({ key: facet, label, count }) => ({ value: facet, text: `${label} (${count})` })), state.facet);
   }

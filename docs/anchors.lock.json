@@ -2139,18 +2139,18 @@
     "fp": "31db5df35eb23cd1",
     "head": "// A bundled path's stops as the stories the follow mode shows, in the path's order. Each leads with"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:429-453|0": {
-    "anchor": "src/js/views/catalog.js:429-453",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:430-454|0": {
+    "anchor": "src/js/views/catalog.js:430-454",
     "fp": "fcf3ae561a3e2b46",
     "head": "// The jump the path's own page had, moved with it (#897): to any stop by name, or to the next"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:455-466|0": {
-    "anchor": "src/js/views/catalog.js:455-466",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:456-467|0": {
+    "anchor": "src/js/views/catalog.js:456-467",
     "fp": "b43c3c1cfef221b1",
     "head": "// Back to a path from a stop opened or previewed on it returns focus to that stop's Open or Preview"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:468-471|0": {
-    "anchor": "src/js/views/catalog.js:468-471",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:469-472|0": {
+    "anchor": "src/js/views/catalog.js:469-472",
     "fp": "79a8f31c93434de4",
     "head": "async function render(key, { isCurrent: isRequestCurrent = () => true } = {}) {"
   },
@@ -2159,13 +2159,13 @@
     "fp": "19194659e851e7da",
     "head": "// The reading a stop is shown and counted by, and whether it is finished: its first saved reading,"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:515-529|0": {
-    "anchor": "src/js/views/catalog.js:515-529",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:516-530|0": {
+    "anchor": "src/js/views/catalog.js:516-530",
     "fp": "7dacc66641a02fed",
     "head": "// Following a bundled path narrows the Modern Timeline to that path's stops, every one of them"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:787-802|0": {
-    "anchor": "src/js/views/catalog.js:787-802",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:788-803|0": {
+    "anchor": "src/js/views/catalog.js:788-803",
     "fp": "a1dd047f945fd80a",
     "head": "follow?.whole?.addEventListener('click', async () => {"
   },
@@ -6449,8 +6449,8 @@
     "fp": "74f08e8cc2c18652",
     "head": "<form id=\"form-catalog-search\" class=\"stack\" role=\"search\">"
   },
-  "docs/UX_STUDY.md|sweep-result|src/js/views/catalog.js:774-817|0": {
-    "anchor": "src/js/views/catalog.js:774-817",
+  "docs/UX_STUDY.md|sweep-result|src/js/views/catalog.js:775-818|0": {
+    "anchor": "src/js/views/catalog.js:775-818",
     "fp": "91213cc1c273a869",
     "head": "function wire(key) {"
   },

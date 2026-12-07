@@ -1072,11 +1072,11 @@ page's addresses parse to the Timeline following the path they name, with the fi
 page's own fallback, at `src/js/lib/route.js:395-401`.
 
 The catalog view owns the followed path with the rest of its narrowing, under the async generation
-that rejects stale or hidden continuations at `src/js/views/catalog.js:468-471`. It lets a path that
+that rejects stale or hidden continuations at `src/js/views/catalog.js:469-472`. It lets a path that
 no longer resolves go, follows the first path for a retired address naming none, and asks the
-controller to canonically replace that route at `src/js/views/catalog.js:515-529`. Choosing **Show
+controller to canonically replace that route at `src/js/views/catalog.js:516-530`. Choosing **Show
 the whole timeline** instead lets the path and its narrowing go and asks the controller to push
-history, at `src/js/views/catalog.js:787-802`.
+history, at `src/js/views/catalog.js:788-803`.
 
 Progress is a projection of reader state and completion onto each stop, by the Timeline's own rule:
 a stop is finished when the saved copy it is counted by is marked completed or read in full, so
@@ -1089,10 +1089,10 @@ and their DOM identities.
 
 Each stop is the Timeline's own card, with its Preview and its Add or Open. A followed path keeps the
 retired page's jump, to any stop by name or to **Next unfinished stop**, which is the stop marked
-**You are here**, at `src/js/views/catalog.js:429-453`; a jump opens, saves and marks nothing.
+**You are here**, at `src/js/views/catalog.js:430-454`; a jump opens, saves and marks nothing.
 Opening or previewing a stop records the path and that control in the current history entry, after
 any selection has settled, while its source address is retained, at `src/js/main.js:4453-4472`. After Back renders that path,
-focus returns to the control and brings it into view at `src/js/views/catalog.js:455-466`; there is
+focus returns to the control and brings it into view at `src/js/views/catalog.js:456-467`; there is
 no scroll position in saved reading data. Shared history-entry positions yield to this explicit
 opener so the focused control remains in view.
 
