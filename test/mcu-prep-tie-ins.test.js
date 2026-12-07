@@ -454,6 +454,15 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   assert.ok(slugLinks.every(({ basis, source }) =>
     basis === 'exact' && source === 'continuity-guide-discord-2026-11-19'));
   const slugIds = new Set(slugLinks.map(({ issueId }) => issueId));
+  // 2026-12-07: nine comics whose first catalog appearance had a blank series, Avengers (1963) #1
+  // among them, matched the approved export once later appearances filled the gap. They are new
+  // links, not changes to the earlier ones held below.
+  const blankFirstAppearance = new Set([5783, 5948, 6101, 6213, 6951, 7332, 13461, 13507, 15843]);
+  const blankLinks = links.links.filter(({ issueId }) => blankFirstAppearance.has(issueId));
+  assert.deepEqual(blankLinks.map(({ issueId, viewer }) => [issueId, viewer]).sort((a, b) => a[0] - b[0]), [
+    [5783, 2433], [5948, 2436], [6101, 2435], [6213, 2437], [6951, 2536],
+    [7332, 2549], [13461, 9937], [13507, 21499], [15843, 9938],
+  ]);
   const previous = links.links.filter(({ issueId }) => !slugIds.has(issueId)
     && !additions.has(issueId) && !xmenEra.has(issueId)
     && !reviewed2025.has(issueId) && !wolverine18.has(issueId) && issueId !== fcbd
@@ -462,7 +471,7 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !actsViewers.has(issueId) && !krakoaAdded.has(issueId)
     && !fullListViewers.has(issueId) && !wolverine1257Viewers.has(issueId) && !makerViewers.has(issueId)
     && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId) && !criticPickViewers.has(issueId)
-    && !spotlightAdded.has(issueId));
+    && !spotlightAdded.has(issueId) && !blankFirstAppearance.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;
@@ -484,7 +493,10 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   ]);
   assert.ok([...laterPending].every((id) => currentPending.includes(id)
     && !links.links.some(({ issueId }) => issueId === id) && !mu.issueIds.includes(id)));
-  const unapprovedIssueIds = currentPending.filter((id) => !laterPending.has(id));
+  // World War Hulk Prologue: World Breaker #1 left the pending list when it gained its viewer on
+  // 2026-12-07, so it is restored here to reconstruct the earlier approval.
+  const unapprovedIssueIds = [...currentPending.filter((id) => !laterPending.has(id)), 13507].sort((a, b) => a - b);
+  assert.ok(!currentPending.includes(13507));
   // Only these reviewed comics moved from MU to direct viewers; reconstruct the earlier approval
   // rather than replacing its digest with one that could hide an unrelated edit.
   assert.equal(new Set(mu.issueIds).size, mu.issueIds.length);
