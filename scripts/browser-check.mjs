@@ -876,8 +876,8 @@ const MUTATIONS = [
     breaks: 'library-view-extraction',
     why: 'Everything read invents saved-list context for an issue-wide result',
     rewriteLibrary: (source) => source.replace(
-      "surface: view.value === 'library-read' ? 'everything-read' : 'added-by-hand',",
-      "surface: view.value === 'library-read' ? 'everything-read' : 'added-by-hand', context: { kind: 'list', id: 'first' },",
+      "surface: view.value === 'library-read' ? 'everything-read'",
+      "context: { kind: 'list', id: 'first' }, surface: view.value === 'library-read' ? 'everything-read'",
     ),
   },
   {
@@ -8694,11 +8694,13 @@ const SCENARIOS = [
 
       await click(page, '.ri[data-view="library"]');
       await page.waitForFunction(() => document.querySelector('#view-library')?.hidden === false);
-      const libraryChoices = await page.$$eval('#view-library .library-tools [data-view]', (buttons) => (
+      const libraryChoices = await page.$$eval('#library-reading [data-view], #library-tools [data-view]', (buttons) => (
         buttons.map((button) => button.dataset.view)
       ));
-      t.check('Library groups its four library-wide destinations',
-        JSON.stringify(libraryChoices) === JSON.stringify(['library-read', 'progress', 'library-manual', 'library-rated']),
+      t.check('Library groups personal reading separately from the other library views',
+        JSON.stringify(libraryChoices) === JSON.stringify([
+          'library-read', 'library-rated', 'completed', 'progress', 'library-manual', 'library-missing',
+        ]),
         JSON.stringify(libraryChoices));
       await click(page, '#view-library [data-view="progress"]');
       const libraryChild = await page.evaluate(() => ({
@@ -10350,7 +10352,7 @@ const SCENARIOS = [
         const wrong = join(directory, 'wrong.json');
         await writeFile(wrong, corrupt.replace('newer', 'other'));
         await verify.uploadFile(wrong);
-        await page.waitForFunction(() => document.querySelector('#save-report').textContent.includes('does not match'));
+        await page.waitForFunction(() => document.querySelector('#save-report').textContent.includes('doesn\'t match'));
         await click(page, '#btn-start-fresh');
         await page.waitForSelector('#ask[open]');
         await click(page, '#ask-ok');
@@ -10360,7 +10362,7 @@ const SCENARIOS = [
         await verify.uploadFile(savedPath);
         await page.waitForFunction(() => document.querySelector('#save-report').textContent.includes('Verified the saved file')
           || document.querySelector('#save-report').textContent.includes('We couldn\'t check that file')
-          || document.querySelector('#save-report').textContent.includes('does not match'));
+          || document.querySelector('#save-report').textContent.includes('doesn\'t match'));
         const verificationReport = await page.$eval('#save-report', (el) => el.textContent);
         t.check('the saved file is explicitly verified before replacement',
           verificationReport.includes('Verified the saved file'), verificationReport);
@@ -19412,6 +19414,24 @@ SCENARIOS.push({
       JSON.stringify(manualRow));
     t.check('manual collection title identifies its view and app',
       manualRow.title === 'Added by hand | Recap Page', manualRow.title);
+    await open(page, '/#/library-missing');
+    const missingRow = await page.evaluate(() => {
+      const root = document.querySelector('#view-library-missing .results');
+      return {
+        href: root.querySelector('a.result-focus')?.getAttribute('href'),
+        text: root.querySelector('a.result-focus')?.textContent,
+        title: document.title,
+      };
+    });
+    t.check('missing details show the saved comic and the absent fields',
+      missingRow.href === '#/issue/-9001'
+      && missingRow.text.includes('Missing: series, release date, credits')
+      && missingRow.title === 'Missing details | Recap Page', JSON.stringify(missingRow));
+    await click(page, '#view-library-missing a.result-focus');
+    await page.waitForSelector('#issue-focus-card:not([hidden])');
+    await page.evaluate(() => history.back());
+    await page.waitForFunction(() => document.activeElement?.dataset.focusSource === 'missing-details');
+    t.check('Back restores focus to the missing-details comic', true);
     await click(page, '.brand[data-view="home"]');
     await page.waitForSelector('#home-primary-paths .home-path');
     const links = await page.evaluate(() => {
@@ -19608,7 +19628,7 @@ SCENARIOS.push({
       === JSON.stringify([
         'Collapse sidebar', 'Library', 'Search', 'Backup & settings', 'About this app', 'Find a starting point.',
         'Enjoyed', 'Did not enjoy',
-        'Everything read', 'Progress by series', 'Added by hand', 'Your ratings', 'Modern Timeline', 'Marvel Ages', 'Look up comics',
+        'Everything read', 'Your ratings', 'Progress by series', 'Added by hand', 'Modern Timeline', 'Marvel Ages', 'Look up comics',
         'Reading guides', 'Characters', 'Series', 'Creators', 'Genres', 'Marvel Ages', 'Universes',
         'Find a series', 'Find a creator',
       ]), JSON.stringify(inventory));
@@ -25037,7 +25057,7 @@ SCENARIOS.push(
         writes: window.__removalFault444.writes,
       }));
       t.check('the unknown-restore fault reaches one main write while keeping the old in-memory list',
-        unknown.writes === 1 && unknown.report.includes('Restore did not finish')
+        unknown.writes === 1 && unknown.report.includes('Restore didn\'t finish')
         && unknown.ring.includes('of 2 read')
         && JSON.parse(unknown.raw).lists.fixture.itemIds.length === 3, JSON.stringify(unknown));
       t.check('unknown durable state withdraws Undo immediately despite retained source references',

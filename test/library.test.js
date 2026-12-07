@@ -5,6 +5,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { LIBRARY_VIEWS, libraryView, isLibraryView, libraryViewProblems } from '../src/js/lib/library.js';
+import * as library from '../src/js/lib/library.js';
 import { ADD_VIEWS, HOME_CARDS, VIEWS, formatRoute } from '../src/js/lib/route.js';
 import { ROUTED_CATEGORIES, PUBLISHING_CATEGORIES } from '../src/js/lib/catalog.js';
 import {
@@ -33,7 +34,7 @@ function seeded() {
 
 test('the list the rail buttons and sections are built from has to be self-consistent', () => {
   assert.deepEqual(libraryViewProblems(LIBRARY_VIEWS), []);
-  assert.equal(LIBRARY_VIEWS.length, 2);
+  assert.equal(LIBRARY_VIEWS.length, 3);
   assert.equal(isLibraryView('library-read'), true);
   assert.equal(isLibraryView('progress'), false);
   assert.equal(libraryView('nope'), null);
@@ -437,4 +438,63 @@ test('the reconciler drops unwanted nodes before it places the wanted ones', () 
   const place = fn.indexOf('container.insertBefore(node');
   assert.ok(drop !== -1 && place !== -1, 'commitRows no longer both drops and places nodes');
   assert.ok(drop < place, 'commitRows places nodes before dropping the stale ones, which moves every later row');
+});
+
+test('missing details distinguish absent series, release date and credits', () => {
+  const complete = {
+    seriesName: 'Avengers',
+    onSale: '2020-01-01',
+    creators: [{ name: 'Writer', role: 'writer' }],
+  };
+  assert.deepEqual(library.missingDetailFields(complete), []);
+  assert.deepEqual(library.missingDetailFields({
+    seriesName: ' ', onSale: null, creators: [{ name: ' ' }],
+  }), ['series', 'onSale', 'creators']);
+  assert.deepEqual(library.missingDetailFields({ ...complete, creators: [] }), ['creators']);
+  assert.deepEqual(library.missingDetailFields(null), ['series', 'onSale', 'creators']);
+});
+
+test('missing-details candidates include tracked, read and hand-added comics once without changing state', () => {
+  const state = {
+    issues: {
+      1: { issueId: 1, title: 'Alpha', seriesName: 'Series', onSale: '2020-01-01', creators: [], detailsRefused: true },
+      2: { issueId: 2, title: 'Complete', seriesName: 'Series', onSale: '2020-01-01', creators: [{ name: 'Creator' }] },
+      3: { issueId: 3, title: 'Unread retained', seriesName: null, onSale: null, creators: null },
+      '-1': { issueId: -1, title: 'Manual', source: 'manual', seriesName: null, onSale: null, creators: null },
+    },
+    lists: {
+      first: { name: 'First', itemIds: [1, 2, 4] },
+      second: { name: 'Second', itemIds: [1] },
+    },
+    listOrder: ['second', 'first'],
+    read: { 1: 100, 5: 200 },
+  };
+  const before = structuredClone(state);
+  const rows = library.missingDetailIssues(state);
+  assert.deepEqual(rows.map(({ issueId }) => issueId), [1, 4, 5, -1]);
+  assert.deepEqual(rows[0].missing, ['creators']);
+  assert.deepEqual(rows[0].lists, ['Second', 'First']);
+  assert.equal(rows[0].read, true);
+  assert.equal(rows[0].readAt, 100);
+  assert.deepEqual(rows[1].lists, ['First']);
+  assert.equal(rows[1].title, 'Issue 4');
+  assert.deepEqual(rows[2].lists, []);
+  assert.equal(rows[2].read, true);
+  assert.equal(rows[3].source, 'manual');
+  assert.deepEqual(state, before);
+});
+
+test('Library groups personal reading separately and exposes add and missing-details destinations', () => {
+  const html = read('src/index.html');
+  const hub = html.slice(html.indexOf('id="view-library"'), html.indexOf('id="view-progress"'));
+  const section = (id) => hub.match(new RegExp(`<section[^>]*id="${id}"[\\s\\S]*?</section>`))?.[0] ?? '';
+  const destinations = (content) => [...content.matchAll(/data-view="([^"]+)"/g)].map((match) => match[1]);
+  assert.match(section('library-reading'), />Your reading</);
+  assert.deepEqual(destinations(section('library-reading')), ['library-read', 'library-rated', 'completed']);
+  assert.match(section('library-tools'), />Across your library</);
+  assert.deepEqual(destinations(section('library-tools')), ['progress', 'library-manual', 'library-missing']);
+  assert.match(section('library-add'), />Add to your library</);
+  assert.deepEqual(destinations(section('library-add')), ['add-import', 'add-manual']);
+  assert.match(hub, />Your top-rated comics</);
+  assert.equal(formatRoute({ view: 'library-missing' }), '#/library-missing');
 });

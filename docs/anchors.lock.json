@@ -2224,8 +2224,8 @@
     "fp": "0c6537943c08c527",
     "head": "<script type=\"module\" src=\"./dev-faults.js\"></script>"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|the-three-entry-points|src/index.html:1780|0": {
-    "anchor": "src/index.html:1780",
+  "docs/ARCHITECTURE_REFERENCE.md|the-three-entry-points|src/index.html:1801|0": {
+    "anchor": "src/index.html:1801",
     "fp": "9f74c3a9fa356fa2",
     "head": "<script type=\"module\" src=\"./js/app.js\"></script>"
   },
@@ -6064,8 +6064,8 @@
     "fp": "4facbee243e08cfd",
     "head": "description: synopsisFallback(issue, getSynopsis(issue.issueId), noSynopsisMarker),"
   },
-  "docs/DATA_PROVENANCE.md|what-the-first-hand-s-own-terms-said|src/index.html:1447-1451|0": {
-    "anchor": "src/index.html:1447-1451",
+  "docs/DATA_PROVENANCE.md|what-the-first-hand-s-own-terms-said|src/index.html:1468-1472|0": {
+    "anchor": "src/index.html:1468-1472",
     "fp": "fcca1b9ce2478dad",
     "head": "Comic, series, and creator metadata comes from the community"
   },
@@ -6314,8 +6314,8 @@
     "fp": "182990f15d2fff5a",
     "head": "el('p', { class: 'sub publishing-description', text: category.description }),"
   },
-  "docs/UX_STUDY.md|as-is-journey-map#checking-progress|src/index.html:701-704|0": {
-    "anchor": "src/index.html:701-704",
+  "docs/UX_STUDY.md|as-is-journey-map#checking-progress|src/index.html:717-720|0": {
+    "anchor": "src/index.html:717-720",
     "fp": "304cd20dbf0268d7",
     "head": "<div class=\"head\"><div class=\"head-left\"><h1 id=\"progress-h\">Progress by series</h1></div></div>"
   },
@@ -6329,9 +6329,9 @@
     "fp": "3377f80fe0c004ac",
     "head": "<nav id=\"sidebar-nav\" aria-label=\"Main\">"
   },
-  "docs/UX_STUDY.md|information-architecture-review|src/index.html:651-697|0": {
-    "anchor": "src/index.html:651-697",
-    "fp": "4bf6e9f8eefa237d",
+  "docs/UX_STUDY.md|information-architecture-review|src/index.html:651-713|0": {
+    "anchor": "src/index.html:651-713",
+    "fp": "97a2ca23d47688fe",
     "head": "<section id=\"view-library\" class=\"view\" hidden aria-labelledby=\"library-h\">"
   },
   "docs/UX_STUDY.md|information-architecture-review|src/js/lib/route.js:25-34|0": {
@@ -6364,13 +6364,13 @@
     "fp": "04989906fb44dcf9",
     "head": "<button type=\"button\" class=\"btn btn-g has-tooltip\" id=\"btn-hero-done\" data-tooltip=\"Mark as read an"
   },
-  "docs/UX_STUDY.md|job-stories|src/index.html:701-704|0": {
-    "anchor": "src/index.html:701-704",
+  "docs/UX_STUDY.md|job-stories|src/index.html:717-720|0": {
+    "anchor": "src/index.html:717-720",
     "fp": "304cd20dbf0268d7",
     "head": "<div class=\"head\"><div class=\"head-left\"><h1 id=\"progress-h\">Progress by series</h1></div></div>"
   },
-  "docs/UX_STUDY.md|job-stories|src/index.html:703-707|0": {
-    "anchor": "src/index.html:703-707",
+  "docs/UX_STUDY.md|job-stories|src/index.html:719-723|0": {
+    "anchor": "src/index.html:719-723",
     "fp": "2318f8472fc086b9",
     "head": "<fieldset class=\"filters\" id=\"progress-scope\" aria-describedby=\"progress-subject\">"
   },
@@ -6449,8 +6449,8 @@
     "fp": "e4a8a4c444dd83ef",
     "head": "<!-- Shown only when saved data could not be read. Saving stays paused until the"
   },
-  "docs/UX_STUDY.md|sweep-result|src/index.html:873-879|0": {
-    "anchor": "src/index.html:873-879",
+  "docs/UX_STUDY.md|sweep-result|src/index.html:894-900|0": {
+    "anchor": "src/index.html:894-900",
     "fp": "ed4359c1c4354a5b",
     "head": "<form id=\"form-catalog-search\" class=\"stack\" role=\"search\">"
   },
@@ -6564,8 +6564,8 @@
     "fp": "2d25420743119414",
     "head": ".row-actions { position: relative; justify-self: end; text-align: right; }"
   },
-  "docs/UX_STUDY.md|ux-a-006-status-messages-are-announced-twice|src/index.html:1015|0": {
-    "anchor": "src/index.html:1015",
+  "docs/UX_STUDY.md|ux-a-006-status-messages-are-announced-twice|src/index.html:1036|0": {
+    "anchor": "src/index.html:1036",
     "fp": "7a1f8a1e2c6321e7",
     "head": "<div id=\"search-results\" class=\"results\"></div>"
   },
@@ -6694,8 +6694,8 @@
     "fp": "355fcaaa3ff55b6c",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/index.html:1472-1483|0": {
-    "anchor": "src/index.html:1472-1483",
+  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/index.html:1493-1504|0": {
+    "anchor": "src/index.html:1493-1504",
     "fp": "06889f6018b854e0",
     "head": "<h3>Keyboard shortcuts</h3>"
   },
@@ -6729,9 +6729,9 @@
     "fp": "4b2c34e3e004c761",
     "head": "<h3>Library</h3>"
   },
-  "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/index.html:651-697|0": {
-    "anchor": "src/index.html:651-697",
-    "fp": "4bf6e9f8eefa237d",
+  "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/index.html:651-713|0": {
+    "anchor": "src/index.html:651-713",
+    "fp": "97a2ca23d47688fe",
     "head": "<section id=\"view-library\" class=\"view\" hidden aria-labelledby=\"library-h\">"
   },
   "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/js/views/reading.js:1139|0": {

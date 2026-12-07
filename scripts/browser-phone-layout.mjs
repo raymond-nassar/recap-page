@@ -47,7 +47,7 @@ export const androidPhoneProfiles = [
   { width: 412, height: 915, platform: 'android' },
 ];
 const directEntryCases = [
-  ...['read/phone-layout', 'progress', 'completed', 'library-read', 'library-manual', 'library-rated']
+  ...['read/phone-layout', 'progress', 'completed', 'library-read', 'library-manual', 'library-missing', 'library-rated']
     .map((route) => [route, 'library']),
   ...['add-search', 'add-series', 'add-creator', 'add-import', 'add-manual']
     .map((route) => [route, 'add']),

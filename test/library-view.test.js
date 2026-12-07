@@ -5,6 +5,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { createLibraryView } from '../src/js/views/library.js';
+import { LIBRARY_VIEWS } from '../src/js/lib/library.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -157,4 +158,69 @@ test('orphan manual rows retain Comic details without fabricating a saved list o
   assert.equal(focused[0].issue.issueId, -7);
   assert.equal(focused[0].issue.url, undefined);
   assert.equal(focused[0].issue.seriesId, undefined);
+});
+
+test('missing-details rows show only absent fields and return focus to their own view', () => {
+  const results = resultsBox();
+  const focused = [];
+  const library = createLibraryView({
+    el: element, elements: () => ({ heading: {}, results }),
+    emptyAction: () => null, getState: () => ({ listOrder: [], lists: {} }),
+    issueFocusAnchor: (issue, options) => {
+      focused.push({ issue, options });
+      return { kind: 'focus', issue, options };
+    },
+    listUi: { cap: 100, summaryBand: () => { throw new Error('Empty summary must not render'); } },
+    paintCover: () => {}, preservingFocus: (_box, rebuild) => rebuild(),
+    seriesOnly: (name) => name,
+    views: [{
+      value: 'library-missing', label: 'Missing details', sort: 'Title order',
+      select: () => [{ issueId: 1, title: 'Comic', missing: ['series', 'onSale', 'creators'] }],
+      summarise: () => [],
+    }],
+  });
+  library.render();
+  assert.equal(focused[0].options.surface, 'missing-details');
+  const body = focused[0].options.children[1];
+  assert.equal(body.children.at(-1).props.text, 'Missing: series, release date, credits');
+});
+
+test('missing details renders an empty state and pages grouped results', () => {
+  const results = resultsBox();
+  const heading = {};
+  const state = { listOrder: ['saved'], lists: { saved: { name: 'Saved', itemIds: [] } }, issues: {}, read: {} };
+  const view = LIBRARY_VIEWS.find(({ value }) => value === 'library-missing');
+  const listUi = {
+    cap: 2,
+    summaryBand: () => { throw new Error('Empty summary must not render'); },
+    shownLine: (shown, total) => ({ kind: 'shown', shown, total }),
+    groupSection: (group, renderRow) => ({ kind: 'group', rows: group.rows.map(renderRow) }),
+    moreButton: (key, rest, rerender, shown) => ({
+      kind: 'more', rest, onclick() { shown.set(key, 4); rerender(); },
+    }),
+  };
+  const library = createLibraryView({
+    el: element, elements: () => ({ heading, results }), emptyAction: () => null,
+    getState: () => state,
+    issueFocusAnchor: (issue, options) => ({ kind: 'focus', issue, options }),
+    listUi, paintCover: () => {}, preservingFocus: (_box, rebuild) => rebuild(),
+    seriesOnly: (name) => name, views: [view],
+  });
+  library.render();
+  assert.equal(heading.textContent, 'Missing details');
+  assert.equal(results.children[0].children[1].props.text, 'Your comics have the details shown here.');
+
+  for (let id = 1; id <= 13; id += 1) {
+    state.lists.saved.itemIds.push(id);
+    state.issues[id] = { issueId: id, title: `Comic ${String(id).padStart(2, '0')}` };
+  }
+  const before = JSON.stringify(state);
+  library.render();
+  assert.deepEqual(results.children[1], { kind: 'shown', shown: 2, total: 13 });
+  assert.equal(results.children[2].rows.length, 2);
+  assert.equal(results.children[3].rest, 11);
+  results.children[3].onclick();
+  assert.deepEqual(results.children[1], { kind: 'shown', shown: 4, total: 13 });
+  assert.equal(results.children[2].rows.length, 4);
+  assert.equal(JSON.stringify(state), before);
 });

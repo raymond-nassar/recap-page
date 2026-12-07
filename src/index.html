@@ -670,29 +670,45 @@
 
             <section class="sec" id="library-rated-shelf" aria-labelledby="library-rated-shelf-h">
               <div class="sec-h">
-                <h2 id="library-rated-shelf-h">Top-rated comics</h2>
+                <h2 id="library-rated-shelf-h">Your top-rated comics</h2>
                 <a href="#/library-rated" class="btn btn-g" data-view="library-rated">See all ratings</a>
               </div>
               <p class="rail-hint" id="library-rated-shelf-status"></p>
               <div class="results rated-shelf" id="library-rated-shelf-list"></div>
             </section>
 
-            <section class="search-hub library-tools" aria-labelledby="library-tools-h">
-              <h2 id="library-tools-h">Across your library</h2>
+            <section class="search-hub library-tools" id="library-reading" aria-labelledby="library-reading-h">
+              <h2 id="library-reading-h">Your reading</h2>
               <div class="search-hub-grid">
                 <a href="#/library-read" class="search-hub-card" data-view="library-read">
                   <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#check"/></svg><span>Everything read</span>
                 </a>
+                <a href="#/library-rated" class="search-hub-card" data-view="library-rated">
+                  <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#star"/></svg><span>Your ratings</span>
+                </a>
+                <a href="#/completed" class="search-hub-card" data-view="completed">
+                  <span>Completed lists</span>
+                </a>
+              </div>
+            </section>
+
+            <section class="search-hub library-tools" id="library-tools" aria-labelledby="library-tools-h">
+              <h2 id="library-tools-h">Across your library</h2>
+              <div class="search-hub-grid">
                 <a href="#/progress" class="search-hub-card" data-view="progress">
                   <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#progress"/></svg><span>Progress by series</span>
                 </a>
                 <a href="#/library-manual" class="search-hub-card" data-view="library-manual">
                   <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#edit"/></svg><span>Added by hand</span>
                 </a>
-                <a href="#/library-rated" class="search-hub-card" data-view="library-rated">
-                  <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#star"/></svg><span>Your ratings</span>
+                <a href="#/library-missing" class="search-hub-card" data-view="library-missing">
+                  <span>Missing details</span>
                 </a>
               </div>
+            </section>
+            <section class="search-hub library-tools" id="library-add" aria-labelledby="library-add-h">
+              <h2 id="library-add-h">Add to your library</h2>
+              <p class="search-quiet-links"><a href="#/add-import" data-view="add-import">Import a Reading List</a><a href="#/add-manual" data-view="add-manual">Add a comic by hand</a></p>
             </section>
           </section>
 
@@ -723,6 +739,11 @@
 
           <section id="view-library-manual" class="view view-wide" hidden aria-labelledby="library-manual-h">
             <div class="head"><div class="head-left"><h1 id="library-manual-h"></h1></div></div>
+            <div class="results"></div>
+          </section>
+
+          <section id="view-library-missing" class="view view-wide" hidden aria-labelledby="library-missing-h">
+            <div class="head"><div class="head-left"><h1 id="library-missing-h"></h1></div></div>
             <div class="results"></div>
           </section>
 
