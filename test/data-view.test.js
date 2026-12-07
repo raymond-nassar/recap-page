@@ -278,7 +278,27 @@ test('unknown or changed restore outcomes never claim unchanged reading data', a
     nodes.restoreFile.files = [{ text: async () => 'backup' }];
     await nodes.restoreFile._fire({ target: nodes.restoreFile });
     assert.doesNotMatch(notices[0], /unchanged|nothing was changed/i);
-    assert.match(notices[0], changed === null ? /unknown/ : /Reading data changed/);
+    assert.match(notices[0], changed === null ? /we can't tell what was saved/ : /Reading data changed/);
+  }
+});
+
+test('unknown restore results use platform-specific guidance and retain error details', async () => {
+  for (const isIos of [false, true]) {
+    const nodes = stubElements();
+    const notices = [];
+    const view = createDataView(stubDeps({
+      elements: () => nodes, isIos,
+      askConfirm: async () => true,
+      onRestore: () => ({ ok: false, changed: null, errors: ['Verification failed'] }),
+      notify: (_target, message) => notices.push(message),
+    }));
+    view.wire();
+    nodes.restoreFile.files = [{ text: async () => 'backup' }];
+    await nodes.restoreFile._fire({ target: nodes.restoreFile });
+    const instruction = isIos
+      ? 'Keep this app open, download any saved copy, then close and reopen it to check your library.'
+      : 'Keep this page open, download any saved copy, then reload and check your library.';
+    assert.equal(notices[0], `Restore didn't finish, and we can't tell what was saved. ${instruction} Verification failed`);
   }
 });
 

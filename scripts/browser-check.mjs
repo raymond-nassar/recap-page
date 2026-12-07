@@ -876,8 +876,8 @@ const MUTATIONS = [
     breaks: 'library-view-extraction',
     why: 'Everything read invents saved-list context for an issue-wide result',
     rewriteLibrary: (source) => source.replace(
-      "surface: view.value === 'library-read' ? 'everything-read' : 'added-by-hand',",
-      "surface: view.value === 'library-read' ? 'everything-read' : 'added-by-hand', context: { kind: 'list', id: 'first' },",
+      "surface: view.value === 'library-read' ? 'everything-read'",
+      "context: { kind: 'list', id: 'first' }, surface: view.value === 'library-read' ? 'everything-read'",
     ),
   },
   {
@@ -8693,11 +8693,13 @@ const SCENARIOS = [
 
       await click(page, '.ri[data-view="library"]');
       await page.waitForFunction(() => document.querySelector('#view-library')?.hidden === false);
-      const libraryChoices = await page.$$eval('#view-library .library-tools [data-view]', (buttons) => (
+      const libraryChoices = await page.$$eval('#library-reading [data-view], #library-tools [data-view]', (buttons) => (
         buttons.map((button) => button.dataset.view)
       ));
-      t.check('Library groups its four library-wide destinations',
-        JSON.stringify(libraryChoices) === JSON.stringify(['library-read', 'progress', 'library-manual', 'library-rated']),
+      t.check('Library groups personal reading separately from the other library views',
+        JSON.stringify(libraryChoices) === JSON.stringify([
+          'library-read', 'library-rated', 'completed', 'progress', 'library-manual', 'library-missing',
+        ]),
         JSON.stringify(libraryChoices));
       await click(page, '#view-library [data-view="progress"]');
       const libraryChild = await page.evaluate(() => ({
@@ -19407,6 +19409,24 @@ SCENARIOS.push({
       JSON.stringify(manualRow));
     t.check('manual collection title identifies its view and app',
       manualRow.title === 'Added by hand | Recap Page', manualRow.title);
+    await open(page, '/#/library-missing');
+    const missingRow = await page.evaluate(() => {
+      const root = document.querySelector('#view-library-missing .results');
+      return {
+        href: root.querySelector('a.result-focus')?.getAttribute('href'),
+        text: root.querySelector('a.result-focus')?.textContent,
+        title: document.title,
+      };
+    });
+    t.check('missing details show the saved comic and the absent fields',
+      missingRow.href === '#/issue/-9001'
+      && missingRow.text.includes('Missing: series, release date, credits')
+      && missingRow.title === 'Missing details | Recap Page', JSON.stringify(missingRow));
+    await click(page, '#view-library-missing a.result-focus');
+    await page.waitForSelector('#issue-focus-card:not([hidden])');
+    await page.evaluate(() => history.back());
+    await page.waitForFunction(() => document.activeElement?.dataset.focusSource === 'missing-details');
+    t.check('Back restores focus to the missing-details comic', true);
     await click(page, '.brand[data-view="home"]');
     await page.waitForSelector('#home-primary-paths .home-path');
     const links = await page.evaluate(() => {

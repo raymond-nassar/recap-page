@@ -180,7 +180,7 @@ test('file verification grants permission only for exact locally readable incide
       ? 'We couldn\'t check that file, and nothing was cleared. Select the downloaded copy and try again.'
       : outcome === 'exact'
         ? 'Verified the saved file matches this unreadable data. You can now start fresh.'
-        : 'That file does not match the unreadable data. Nothing was cleared. Download this incident\'s copy and try again.';
+        : 'That file doesn\'t match your saved data. Download a new copy and try again; nothing was cleared.';
     assert.deepEqual(reports.at(-1), ['#save-report', message, outcome === 'exact' ? 'ok' : failed ? 'error' : 'warn', 'recovery-copy'], outcome);
   }
 });
@@ -207,6 +207,7 @@ test('late file verification cannot confirm changed incidents or replace a newer
   await pending;
   await nodes.btnStartFresh._fire();
   assert.equal(starts.at(-1).verifiedCopyRaw, null);
+  assert.equal(reports.at(-1)[1], 'Your saved data changed while we checked the file. Download a new copy and try again; nothing was cleared.');
   const old = nodes.verifySalvage._fire({ target: { files: [file] } });
   await nodes.verifySalvage._fire({
     target: { files: [{ size: 8, arrayBuffer: async () => new TextEncoder().encode('incident').buffer }] },

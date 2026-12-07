@@ -402,6 +402,7 @@ test('every routable view has one stable hierarchy and Home has none', () => {
     ['completed', ['Home', 'Library', 'Completed lists']],
     ['library-read', ['Home', 'Library', 'Everything read']],
     ['library-manual', ['Home', 'Library', 'Added by hand']],
+    ['library-missing', ['Home', 'Library', 'Missing details']],
     ['library-rated', ['Home', 'Library', 'Your ratings']],
     ['add', ['Home', 'Search']],
     ['data', ['Home', 'Backup & settings']],

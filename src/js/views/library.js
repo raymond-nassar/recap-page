@@ -39,10 +39,17 @@ export function createLibraryView({
       el('div', { class: 'result-main' }, [
         el('div', { class: 'result-title', text: issue.title }),
         el('div', { class: 'result-meta' }, [el('span', { text: meta }), ...badge]),
+        ...(view.value === 'library-missing' ? [el('div', {
+          class: 'result-meta',
+          text: `Missing: ${issue.missing.map((field) => ({
+            series: 'series', onSale: 'release date', creators: 'credits',
+          })[field]).join(', ')}`,
+        })] : []),
       ]),
     ];
     const details = issueFocusAnchor(issue, {
-      surface: view.value === 'library-read' ? 'everything-read' : 'added-by-hand',
+      surface: view.value === 'library-read' ? 'everything-read'
+        : view.value === 'library-missing' ? 'missing-details' : 'added-by-hand',
       className: 'result result-cov result-focus',
       children: contents,
     });
@@ -79,7 +86,8 @@ export function createLibraryView({
         const shown = Math.min(shownByKey.get(view.value) ?? listUi.cap, rows.length);
         const slice = rows.slice(0, shown);
         results.append(el('p', { class: 'library-sort', text: view.sort }));
-        results.append(listUi.summaryBand(view.summarise(rows)));
+        const summary = view.summarise(rows);
+        if (summary.length) results.append(listUi.summaryBand(summary));
         if (rows.length > listUi.cap) {
           countLine = results.appendChild(listUi.shownLine(shown, rows.length));
         }
