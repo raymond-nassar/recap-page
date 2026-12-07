@@ -88,6 +88,7 @@ import { parseMcuPrep } from './lib/mcuPrep.js';
 import { createOfflineContent } from './lib/offlineContent.js';
 import { createCollectionNavigation } from './views/shared/collection-navigation.js';
 import { createAddView, persistSearchSelection } from './views/add.js';
+import { createSeriesCreditsPanel } from './views/seriesCredits.js';
 import { isCblSource } from './lib/cblImport.js';
 import { createDataView, createCompleteBackupView, eraseOutcome } from './views/data.js';
 import { createRecoveryView } from './views/recovery.js';
@@ -3659,9 +3660,6 @@ export function boot() {
     event.preventDefault();
     searchListsView.submit($('#search-q').value);
   });
-  for (const button of document.querySelectorAll('#search-scopes [data-scope]')) {
-    button.addEventListener('click', () => searchListsView.setScope(button.dataset.scope));
-  }
   for (const tile of document.querySelectorAll('#search-browse [data-scope-tile]')) {
     tile.addEventListener('click', () => searchListsView.startScope(tile.dataset.scopeTile, $('#search-q')));
   }
@@ -3973,6 +3971,23 @@ const addView = createAddView({
   canReportComicStatus: (status) => ['add', 'add-search'].includes(view) && searchListsView.canReportComicStatus(status),
   noticeEl,
 });
+
+const seriesCreditsHost = $('#series-credits');
+if (seriesCreditsHost) {
+  createSeriesCreditsPanel({
+    host: seriesCreditsHost,
+    el,
+    announce,
+    search: {
+      series: (query, options) => api.searchSeries(query, options),
+      seriesIssuesWithStatus: (id, options) => api.seriesIssuesWithStatus(id, options),
+      issue: (id, options) => api.issue(id, options),
+    },
+  });
+  $('#search-advanced')?.addEventListener('toggle', (event) => {
+    if (event.currentTarget.open) void api.warmNameIndex('series');
+  });
+}
 
 const bulkReadView = createBulkReadView({
   store,

@@ -224,25 +224,39 @@ export class MarvelApi {
   }
 
   // Pages to completion. Guarded so a misbehaving `has_next` cannot loop forever.
-  async allPages(path, { signal, onPage, onProgress, maxPages = 60 } = {}) {
+  async allPages(path, options = {}) {
+    return (await this.pagesWithStatus(path, options)).items;
+  }
+
+  // The same paging, reporting whether the list is whole. A volume table that called a short
+  // list complete would tell the reader a creator never worked on issues it simply never loaded.
+  async pagesWithStatus(path, { signal, onPage, onProgress, maxPages = 60 } = {}) {
     const out = [];
     let offset = 0;
+    let total = null;
+    let ended = false;
     for (let page = 0; page < maxPages; page += 1) {
       if (signal?.aborted) throw abortError();
       const sep = path.includes('?') ? '&' : '?';
       const data = await this.get(`${path}${sep}limit=${MAX_LIMIT}&offset=${offset}`, { signal });
       const items = data.items ?? [];
       out.push(...items);
+      if (data.total != null) total = data.total;
       const progress = { loaded: out.length, total: data.total ?? null };
       if (signal?.aborted) throw abortError();
       await onPage?.(items, progress);
       if (signal?.aborted) throw abortError();
       onProgress?.(progress);
-      if (!data.has_next || items.length === 0) break;
+      if (!data.has_next || items.length === 0) { ended = true; break; }
       offset += items.length;
-      if (data.total != null && out.length >= data.total) break;
+      if (data.total != null && out.length >= data.total) { ended = true; break; }
     }
-    return out;
+    return { items: out, total, complete: ended && (total == null || out.length >= total) };
+  }
+
+  async seriesIssuesWithStatus(seriesId, opts = {}) {
+    const { items, total, complete } = await this.pagesWithStatus(`/series/${Number(seriesId)}/issues`, opts);
+    return { issues: items.map(toIssue).filter(Boolean), total, complete };
   }
 
   async seriesIssues(seriesId, opts = {}) {
