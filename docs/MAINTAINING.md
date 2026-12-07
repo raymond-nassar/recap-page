@@ -2043,7 +2043,7 @@ The import only adds links for identities without an existing viewer. A verified
 match supersedes any matching legacy number approval or exclusion: the source approval stays
 intact, but its generated number list omits that comic. Earlier viewer links are not revised, and
 the runtime reads only the verified viewer table, not the legacy number list
-(`scripts/marvel-comics-app-links.mjs:225-254`, `scripts/marvel-comics-app-links.mjs:397-464`,
+(`scripts/marvel-comics-app-links.mjs:225-254`, `scripts/marvel-comics-app-links.mjs:415-482`,
 `src/js/lib/marvelComicsApp.js:8-24`). Repeated runs make no further changes unless the catalog
 or unresolved match changes.
 
