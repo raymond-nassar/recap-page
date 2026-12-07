@@ -51,23 +51,23 @@ export const criticPicks = {
     }, lists, orders);
     await page.goto(`${page.__origin}/#/catalog`, { waitUntil: 'load' });
     await page.waitForSelector('#catalog-results .catalog-card', { visible: true });
-    const facet = 'input[name="catalog-category"][value="critics"]';
-    const pill = await page.$eval(facet, (input) => ({
-      label: input.closest('label').textContent, visible: input.closest('label').checkVisibility(),
+    const facet = '#catalog-category option[value="critics"]';
+    const pill = await page.$eval(facet, (option) => ({
+      label: option.textContent, visible: option.closest('select').checkVisibility(),
     })).catch(() => null);
     const count = Number(pill?.label?.match(/\((\d+)\)$/)?.[1]);
-    t.check('the catalog filter row offers Critic\'s picks with its count',
+    t.check('the catalog category dropdown offers Critic\'s picks with its count',
       pill?.visible && /^Critic's picks \(\d+\)$/.test(pill.label) && count > 0 && count <= picked.length, JSON.stringify(pill));
 
-    // Keyboard reach: the filter is a radio in the existing group, chosen with arrow keys and Space.
-    await page.focus('input[name="catalog-category"][value="all"]');
+    // Keyboard reach: the category is a native select, so arrow keys change it once it has focus.
+    await page.focus('#catalog-category');
     let reached = false;
     for (let step = 0; step < 4 && !reached; step++) {
-      await page.keyboard.press('ArrowRight');
-      reached = await page.evaluate((selector) => document.activeElement.matches(selector), facet);
+      await page.keyboard.press('ArrowDown');
+      reached = await page.evaluate(() => document.querySelector('#catalog-category').value === 'critics');
     }
-    t.check('Critic\'s picks is reached from the filter group by keyboard', reached);
-    if (!reached) await page.$eval(facet, (input) => input.click());
+    t.check('Critic\'s picks is reached in the category dropdown by keyboard', reached);
+    if (!reached) await page.select('#catalog-category', 'critics');
     await page.waitForFunction(() => {
       const cards = [...document.querySelectorAll('#catalog-results [data-story^="list:"]')];
       return cards.length > 0 && cards.every((card) => card.querySelector('.critic-badge'));

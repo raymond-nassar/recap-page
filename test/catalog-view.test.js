@@ -900,3 +900,49 @@ test('Character spotlights search lists stories titled with the character or tea
   const hulk = await names('hulk');
   assert.ok(hulk.indexOf('The Best of the Hulk') < hulk.indexOf('Thunderbolts'));
 });
+
+test('Modern Timeline and Young readers narrow by category from a dropdown, not a row of pills', async () => {
+  const { parseCatalog } = await import('../src/js/lib/catalog.js');
+  const shipped = parseCatalog(JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8')));
+  const nodes = {
+    clear: keptNode('button'),
+    filters: keptNode('fieldset'),
+    query: keptNode('input'),
+    results: keptNode('div'),
+    search: keptNode('form'),
+  };
+  const view = createCatalogView({
+    announce: () => {},
+    clearLoadNotice: () => {},
+    el: keptNode,
+    elements: { shelf: () => nodes, spotlightKinds: () => [], spotlightSorts: () => [] },
+    getState: () => savedState(),
+    isCurrent: (key) => key === 'young-readers',
+    loadCatalog: async () => shipped,
+    notifyDropped: () => {},
+    onLoadFailure: () => {},
+    onSortChange: () => {},
+    presentation: {
+      catalogCard: (entry) => keptNode('article', { text: entry.name ?? entry.lists[0].name }),
+      chosenPath: () => null,
+      ensureSetupGuideFeature: () => {},
+    },
+  });
+  view.wire('young-readers');
+  await view.render('young-readers');
+  const find = (item, tag) => (item?.tag === tag ? item : (item?.children ?? []).map((child) => find(child, tag)).find(Boolean));
+  const count = (item) => (item?.tag === 'article' ? 1 : (item?.children ?? []).reduce((sum, child) => sum + count(child), 0));
+  const select = find(nodes.filters, 'select');
+  assert.ok(select, 'the categories are a dropdown');
+  assert.equal(find(nodes.filters, 'input'), undefined, 'no radio pills remain');
+  assert.equal(select.id, 'young-readers-category');
+  assert.equal(find(nodes.filters, 'label').textContent, 'Category');
+  assert.equal(select.children[0].value, 'all');
+  assert.equal(select.value, 'all');
+  const all = count(nodes.results);
+  select.value = select.children[1].value;
+  select.onchange();
+  await view.render('young-readers');
+  assert.ok(count(nodes.results) < all, 'choosing a category narrows the results');
+  assert.equal(find(nodes.filters, 'select'), select, 'the same dropdown is kept across repaints');
+});

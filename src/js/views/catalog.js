@@ -32,6 +32,7 @@ import { completionState, listForCatalogId, listProgress } from '../lib/model.js
 import { coverageMatches, coverageText, DEFAULT_LINK_FILTER, storyCoverage } from '../lib/libraryLinks.js';
 import { createCollectionNavigation } from './shared/collection-navigation.js';
 import { linkNarrowing } from './shared/library-link-filter.js';
+import { createFilterSelect } from './shared/filter-select.js';
 
 const FILTER_THRESHOLD = 12;
 
@@ -140,6 +141,7 @@ export function createCatalogView({
     { facet: 'all', query: '', spotlight: 'all', sort: null, path: null },
   ]));
   const generationByShelf = new Map();
+  const categoryPickers = new Map();
   let announceTimer = null;
   let followFirst = false;
   let stopOpener = null;
@@ -297,6 +299,28 @@ export function createCatalogView({
       announceResult('That filter includes every Reading List here. Showing all.', key);
     }
     if (nodes.filters.hidden) return;
+    if (key !== 'spotlights') {
+      // A dropdown rather than a row of pills, as on every other page (owner direction, 2026-12-07).
+      let picker = categoryPickers.get(key);
+      if (!picker) {
+        picker = createFilterSelect({
+          el,
+          id: `${key}-category`,
+          label: 'Category',
+          onChange: (facet) => {
+            stateByShelf.get(key).facet = facet;
+            void render(key);
+          },
+        });
+        categoryPickers.set(key, picker);
+        nodes.filters.replaceChildren(
+          el('legend', { class: 'visually-hidden', text: 'Filter the catalog by category' }),
+          picker.root,
+        );
+      }
+      picker.setOptions(options.map(({ key: facet, label, count }) => ({ value: facet, text: `${label} (${count})` })), state.facet);
+      return;
+    }
     const existing = [...nodes.filters.querySelectorAll(`input[name="${key}-category"]`)];
     if (existing.length === options.length
       && existing.every((radio, index) => radio.value === options[index].key)) {
@@ -478,6 +502,7 @@ export function createCatalogView({
       nodes.results.replaceChildren();
       nodes.filters.hidden = true;
       nodes.filters.replaceChildren();
+      categoryPickers.delete(key);
       nodes.search.hidden = true;
       await onLoadFailure({
         error,

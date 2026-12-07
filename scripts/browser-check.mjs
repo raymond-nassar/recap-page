@@ -6605,10 +6605,13 @@ const SCENARIOS = [
       }));
       await click(page, '#catalog-clear');
       await page.waitForFunction((count) => document.querySelectorAll('#catalog-results .catalog-card').length === count, {}, cardCount);
-      await page.$eval('#catalog-filters input:not([value="all"])', (input) => input.click());
+      await page.$eval('#catalog-category', (select) => {
+        select.value = [...select.options].find((option) => option.value !== 'all').value;
+        select.dispatchEvent(new Event('change', { bubbles: true }));
+      });
       const filtered = await page.evaluate(() => ({
         featureVisible: Boolean(document.querySelector('#modern-timeline-feature')),
-        checked: document.querySelector('#catalog-filters input:checked')?.value ?? '',
+        checked: document.querySelector('#catalog-category')?.value ?? '',
         setupCard: Boolean(document.querySelector(
           '#catalog-results [data-story="list:setup-to-modern-timeline"]',
         )),
@@ -6620,7 +6623,7 @@ const SCENARIOS = [
         && filtered.featureVisible && filtered.checked !== 'all' && !filtered.setupCard
         && filtered.emptyMarkers === 0,
         JSON.stringify({ searched, filtered }));
-      await page.$eval('#catalog-filters input[value="all"]', (input) => input.click());
+      await page.select('#catalog-category', 'all');
       await page.waitForFunction((count) => document.querySelectorAll('#catalog-results .catalog-card').length === count, {}, cardCount);
 
       await page.setViewport({ width: 320, height: 900 });
@@ -8893,7 +8896,7 @@ const SCENARIOS = [
 
       await click(page, '#catalog-clear');
       await page.waitForSelector('#catalog-results .shelf-orientation', { timeout: 15000 });
-      await click(page, 'input[name="catalog-category"][value="trade"]');
+      await page.select('#catalog-category', 'trade');
       await page.waitForFunction(() => document.querySelectorAll('#catalog-results .catalog-card').length === 1);
       const faceted = await page.evaluate(() => ({
         sentence: document.querySelector('#catalog-results .shelf-orientation')?.textContent ?? null,
@@ -8903,7 +8906,7 @@ const SCENARIOS = [
         faceted.sentence === null && faceted.title === 'Fixture Event 1',
         JSON.stringify(faceted));
 
-      await click(page, 'input[name="catalog-category"][value="all"]');
+      await page.select('#catalog-category', 'all');
       await page.waitForSelector('#catalog-results .shelf-orientation', { timeout: 15000 });
       await page.$eval('#catalog-q', (input) => {
         input.value = 'nothing-here';

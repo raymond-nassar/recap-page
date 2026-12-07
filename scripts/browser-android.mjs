@@ -3388,7 +3388,7 @@ async function mobileLayout(page, label, narrow) {
   check(await page.$eval('#catalog-h', (heading) => (
     document.activeElement === heading && getComputedStyle(heading).outlineStyle !== 'none'
   )), `${label}: keyboard navigation retains visible heading focus`);
-  await page.waitForSelector('#catalog-filters:not([hidden]) .fp');
+  await page.waitForSelector('#catalog-filters:not([hidden]) #catalog-category');
   const navigation = await page.evaluate(() => ({
     parents: [...document.querySelectorAll('.breadcrumb a')].filter((link) => link.getClientRects().length).map((link) => link.hash),
     current: !!document.querySelector('.breadcrumb [aria-current]')?.getClientRects().length,
@@ -3402,29 +3402,24 @@ async function mobileLayout(page, label, narrow) {
     : navigation.parents.length === 1 && navigation.parents[0] === '#/browse' && navigation.current,
   `${label}: ${narrow ? 'direct entry shows Back without a visible trail' : 'wide breadcrumb hierarchy retained'} ${JSON.stringify(navigation)}`);
   if (narrow) {
-    const filters = await page.$eval('#catalog-filters', (group) => {
-      const boxes = [...group.querySelectorAll('.fp')].map((node) => node.getBoundingClientRect());
-      return { count: boxes.length, oneRow: boxes.every((box) => Math.abs(box.top - boxes[0].top) < 1) };
+    const filters = await page.$eval('#catalog-category', (select) => {
+      const box = select.getBoundingClientRect();
+      return { options: select.options.length, height: box.height, right: box.right, width: innerWidth };
     });
-    check(filters.count > 2 && filters.oneRow, `${label}: catalog facets occupy one scrollable row`);
-    await page.focus('#catalog-filters .fp:last-child input');
-    check(await page.$eval('#catalog-filters .fp:last-child', (node) => {
-      const box = node.getBoundingClientRect();
-      const group = node.closest('.filters').getBoundingClientRect();
-      return box.left >= group.left - 1 && box.right <= group.right + 1;
-    }), `${label}: keyboard focus reveals the last offscreen filter`);
+    check(filters.options > 2 && filters.height >= 44 && filters.right <= filters.width + 1,
+      `${label}: catalog categories fit one dropdown with a full touch target ${JSON.stringify(filters)}`);
   }
   await measure(page, `${label} catalog filters`);
   await screenshot(page, label, 'catalog');
   const allCards = await page.$$eval('#catalog-results .catalog-card', (cards) => cards.length);
-  await click(page, '#catalog-filters input[value="beginner"]');
+  await page.select('#catalog-category', 'beginner');
   await page.waitForFunction((total) => {
     const count = document.querySelectorAll('#catalog-results .catalog-card').length;
     return count > 0 && count < total;
   }, {}, allCards);
-  check(await page.$eval('#catalog-filters input[value="beginner"]', (node) => node.checked),
+  check(await page.$eval('#catalog-category', (node) => node.value === 'beginner'),
     `${label}: existing catalog filter still affects results`);
-  await click(page, '#catalog-filters input[value="all"]');
+  await page.select('#catalog-category', 'all');
   await page.type('#catalog-q', 'Secret Wars');
   const historyLength = await page.evaluate(() => history.length);
   await page.tap(narrow ? '.breadcrumb button.app-back' : '.breadcrumb li:nth-last-child(2) a');
