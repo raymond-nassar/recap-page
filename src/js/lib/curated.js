@@ -29,6 +29,7 @@ import {
 } from './catalog.js';
 import { copyUniverseListFields, universeListProblems } from './universeSchema.js';
 import { READ_ELSEWHERE_COPY } from './sectionalGuide.js';
+import { copySourceCredits, readingNoteProblem, sourceCreditsProblem } from './sourceCredits.js';
 
 const str = (v) => (typeof v === 'string' && v.trim() ? v.trim() : null);
 
@@ -139,6 +140,14 @@ function checkEntry(raw, index, seen, sectionalIds) {
     && (!httpsUrl(raw.picksSource) || raw.picksSource !== raw.picksSource.trim()
       || raw.picksSource === (httpsUrl(raw.sourcePage) ?? sourceUrl))) {
     at('picksSource must be an https page other than the main source when present');
+  }
+  if (Object.hasOwn(raw, 'sourceCredits')) {
+    const problem = sourceCreditsProblem(raw.sourceCredits, httpsUrl(raw.sourcePage) ?? sourceUrl);
+    if (problem) at(problem);
+  }
+  if (Object.hasOwn(raw, 'readingNote')) {
+    const problem = readingNoteProblem(raw.readingNote);
+    if (problem) at(problem);
   }
   // Origin and licence are different claims and were one field until BL-099. Ten of the twelve
   // values that field held were prose about where an order came from, which is not a grant of
@@ -272,6 +281,8 @@ function checkEntry(raw, index, seen, sectionalIds) {
       // is credited by sourceOrigin alone rather than given a link that goes nowhere.
       sourcePage: httpsUrl(raw.sourcePage) ?? sourceUrl,
       ...(Object.hasOwn(raw, 'picksSource') ? { picksSource: raw.picksSource } : {}),
+      ...(Object.hasOwn(raw, 'sourceCredits') ? { sourceCredits: copySourceCredits(raw.sourceCredits) } : {}),
+      ...(Object.hasOwn(raw, 'readingNote') ? { readingNote: raw.readingNote } : {}),
       sourceSection,
       ...(Object.hasOwn(raw, 'sectionKind') ? { sectionKind: raw.sectionKind } : {}),
       sourceOrigin: str(raw.sourceOrigin),

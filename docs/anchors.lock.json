@@ -2029,13 +2029,13 @@
     "fp": "b2df7c6a7a91153d",
     "head": "export class ComicSearchRunner {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1355-1373|0": {
-    "anchor": "src/js/views/reading.js:1355-1373",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1357-1375|0": {
+    "anchor": "src/js/views/reading.js:1357-1375",
     "fp": "836cd067a6aef5d3",
     "head": "function toggleSavedRead(item, isCurrent = () => true) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1712-1726|0": {
-    "anchor": "src/js/views/reading.js:1712-1726",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1714-1728|0": {
+    "anchor": "src/js/views/reading.js:1714-1728",
     "fp": "c25557f274159486",
     "head": "function doneContext(listId, issueId, state = getState(), surface = 'hero') {"
   },
@@ -2044,8 +2044,8 @@
     "fp": "2ce9cb5e784ef76c",
     "head": "export function commitRows(container, desired) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:904|0": {
-    "anchor": "src/js/views/reading.js:904",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:906|0": {
+    "anchor": "src/js/views/reading.js:906",
     "fp": "931bd75b9e4067fe",
     "head": "preservingFocus(rows, () => {"
   },
@@ -2054,8 +2054,8 @@
     "fp": "4ad2f2fc1913954d",
     "head": "function renderAll() {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:4699-4744|0": {
-    "anchor": "src/js/main.js:4699-4744",
+  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:4700-4745|0": {
+    "anchor": "src/js/main.js:4700-4745",
     "fp": "f0b1fc1595343f43",
     "head": "const catalogView = createCatalogView({"
   },
@@ -2069,8 +2069,8 @@
     "fp": "da02c5953a2ee9c2",
     "head": "// One index preserves listForCatalogId's first-listOrder answer without repeating its linear scan"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/views/shared/catalog-presentation.js:356-421|0": {
-    "anchor": "src/js/views/shared/catalog-presentation.js:356-421",
+  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/views/shared/catalog-presentation.js:378-443|0": {
+    "anchor": "src/js/views/shared/catalog-presentation.js:378-443",
     "fp": "a9c2113aa7db31e3",
     "head": "function paintTimelinePosition(root, position, {"
   },
@@ -2089,13 +2089,13 @@
     "fp": "ffcf7e8ddf1cdadb",
     "head": "return {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:2031-2084|0": {
-    "anchor": "src/js/lib/catalog.js:2031-2084",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:2038-2091|0": {
+    "anchor": "src/js/lib/catalog.js:2038-2091",
     "fp": "2993ccc8e75ae0bb",
     "head": "// The shelf placement map deliberately keeps only the first path that reaches a story. This model"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:870-888|0": {
-    "anchor": "src/js/lib/catalog.js:870-888",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:877-895|0": {
+    "anchor": "src/js/lib/catalog.js:877-895",
     "fp": "c223b522bd950f07",
     "head": "stops.forEach((stop, i) => {"
   },
@@ -2114,23 +2114,23 @@
     "fp": "ae55a874d470b605",
     "head": "catalogView.refreshProgress();"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4453-4472|0": {
-    "anchor": "src/js/main.js:4453-4472",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4454-4473|0": {
+    "anchor": "src/js/main.js:4454-4473",
     "fp": "361fd1a361de6372",
     "head": "function openSavedCatalogList(list, saved, report, { fromCard = false } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4474-4839|0": {
-    "anchor": "src/js/main.js:4474-4839",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4475-4840|0": {
+    "anchor": "src/js/main.js:4475-4840",
     "fp": "168e3bca3932cfac",
     "head": "const catalogPresentation = createCatalogPresentation({"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4713-4721|0": {
-    "anchor": "src/js/main.js:4713-4721",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4714-4722|0": {
+    "anchor": "src/js/main.js:4714-4722",
     "fp": "c5f1b8ddd5524aab",
     "head": "follow: () => ({"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4742-4743|0": {
-    "anchor": "src/js/main.js:4742-4743",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4743-4744|0": {
+    "anchor": "src/js/main.js:4743-4744",
     "fp": "2e75d57bd558e1f6",
     "head": "onFollowChange: () => syncHash({ push: true }),"
   },
@@ -5909,13 +5909,13 @@
     "fp": "1e32540f481bdd17",
     "head": "test('every stop is listed on the screen its own link names', () => {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:1076-1133|0": {
-    "anchor": "src/js/lib/catalog.js:1076-1133",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:1083-1140|0": {
+    "anchor": "src/js/lib/catalog.js:1083-1140",
     "fp": "8b68a90da05965d2",
     "head": "export const MODERN_TIMELINE_CHAPTER_COUNT = 78;"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:351-357|0": {
-    "anchor": "src/js/lib/catalog.js:351-357",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:358-364|0": {
+    "anchor": "src/js/lib/catalog.js:358-364",
     "fp": "3a6bffed9d7bfbb0",
     "head": "export function sortCatalog(lists) {"
   },
@@ -6059,8 +6059,8 @@
     "fp": "36eedf872f4e8756",
     "head": "export function synopsisFallback(issue, sessionEntry = null, noSynopsisMarker = undefined) {"
   },
-  "docs/DATA_PROVENANCE.md|the-size-of-the-question-measured-and-what-was-d|src/js/views/reading.js:775|0": {
-    "anchor": "src/js/views/reading.js:775",
+  "docs/DATA_PROVENANCE.md|the-size-of-the-question-measured-and-what-was-d|src/js/views/reading.js:777|0": {
+    "anchor": "src/js/views/reading.js:777",
     "fp": "4facbee243e08cfd",
     "head": "description: synopsisFallback(issue, getSynopsis(issue.issueId), noSynopsisMarker),"
   },
@@ -6269,8 +6269,8 @@
     "fp": "55a4cabc45fcfd0d",
     "head": "webView.reload()"
   },
-  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/lib/catalog.js:1688|0": {
-    "anchor": "src/js/lib/catalog.js:1688",
+  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/lib/catalog.js:1695|0": {
+    "anchor": "src/js/lib/catalog.js:1695",
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
@@ -6304,8 +6304,8 @@
     "fp": "55a4cabc45fcfd0d",
     "head": "webView.reload()"
   },
-  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/lib/catalog.js:1688|0": {
-    "anchor": "src/js/lib/catalog.js:1688",
+  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/lib/catalog.js:1695|0": {
+    "anchor": "src/js/lib/catalog.js:1695",
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
@@ -6379,9 +6379,9 @@
     "fp": "ec402d5548694459",
     "head": "export function validateBackup(raw) {"
   },
-  "docs/UX_STUDY.md|job-stories|src/js/views/preview.js:319-348|0": {
-    "anchor": "src/js/views/preview.js:319-348",
-    "fp": "12055b6c6fd6473b",
+  "docs/UX_STUDY.md|job-stories|src/js/views/preview.js:319-349|0": {
+    "anchor": "src/js/views/preview.js:319-349",
+    "fp": "007df9e45472470c",
     "head": "function paint(list) {"
   },
   "docs/UX_STUDY.md|job-stories|src/js/views/progress.js:51-111|0": {
@@ -6389,13 +6389,13 @@
     "fp": "215f5b1a4ede1790",
     "head": "function render() {"
   },
-  "docs/UX_STUDY.md|job-stories|src/js/views/reading.js:1122-1123|0": {
-    "anchor": "src/js/views/reading.js:1122-1123",
+  "docs/UX_STUDY.md|job-stories|src/js/views/reading.js:1124-1125|0": {
+    "anchor": "src/js/views/reading.js:1124-1125",
     "fp": "24b19dfd5a6977eb",
     "head": "detailsBadge(el, item),"
   },
-  "docs/UX_STUDY.md|keyboard|src/js/views/reading.js:441-444|0": {
-    "anchor": "src/js/views/reading.js:441-444",
+  "docs/UX_STUDY.md|keyboard|src/js/views/reading.js:443-446|0": {
+    "anchor": "src/js/views/reading.js:443-446",
     "fp": "94990e1841fd1e69",
     "head": "$('#reading-filters').append(...READING_FILTERS.map((option) => el('label', { class: 'fp' }, ["
   },
@@ -6419,8 +6419,8 @@
     "fp": "facef7270dd9a47e",
     "head": "// Each issue opens in its own tab. Single-tab reuse was tested on 2026-08-03 against a live"
   },
-  "docs/UX_STUDY.md|proto-persona#tolerance-for-missing-metadata|src/js/views/reading.js:1122-1123|0": {
-    "anchor": "src/js/views/reading.js:1122-1123",
+  "docs/UX_STUDY.md|proto-persona#tolerance-for-missing-metadata|src/js/views/reading.js:1124-1125|0": {
+    "anchor": "src/js/views/reading.js:1124-1125",
     "fp": "24b19dfd5a6977eb",
     "head": "detailsBadge(el, item),"
   },
@@ -6549,8 +6549,8 @@
     "fp": "c2ca4aa4ff10907b",
     "head": "--target-min: 24px;"
   },
-  "docs/UX_STUDY.md|ux-a-005-row-actions-are-invisible-until-hover-s|src/js/views/reading.js:1226-1352|0": {
-    "anchor": "src/js/views/reading.js:1226-1352",
+  "docs/UX_STUDY.md|ux-a-005-row-actions-are-invisible-until-hover-s|src/js/views/reading.js:1228-1354|0": {
+    "anchor": "src/js/views/reading.js:1228-1354",
     "fp": "e29f95e85f040f7a",
     "head": "function issueRowActions(item, listId, expanded = false, optionsExpanded = false) {"
   },
@@ -6634,8 +6634,8 @@
     "fp": "0c13bbed47c568da",
     "head": "export function isTextEntry(el) {"
   },
-  "docs/UX_STUDY.md|ux-d-003-the-advertised-keyboard-shortcut-stops-|src/js/views/reading.js:1424-1444|0": {
-    "anchor": "src/js/views/reading.js:1424-1444",
+  "docs/UX_STUDY.md|ux-d-003-the-advertised-keyboard-shortcut-stops-|src/js/views/reading.js:1426-1446|0": {
+    "anchor": "src/js/views/reading.js:1426-1446",
     "fp": "2ce6e2593dd4bccc",
     "head": "function wireShortcuts() {"
   },
@@ -6659,13 +6659,13 @@
     "fp": "38cfb1c5d0e1620d",
     "head": "// `report` is where a failure is written. This used to be alert(), which was the only path in"
   },
-  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:528-536|0": {
-    "anchor": "src/js/views/reading.js:528-536",
+  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:530-538|0": {
+    "anchor": "src/js/views/reading.js:530-538",
     "fp": "b88dc597b86a6fbe",
     "head": "$('#btn-rename-list').addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:553-567|0": {
-    "anchor": "src/js/views/reading.js:553-567",
+  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:555-569|0": {
+    "anchor": "src/js/views/reading.js:555-569",
     "fp": "355fcaaa3ff55b6c",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
@@ -6679,8 +6679,8 @@
     "fp": "3b6c0c221341c6b6",
     "head": "nodes.undoRestore.addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/reading.js:553-567|0": {
-    "anchor": "src/js/views/reading.js:553-567",
+  "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/reading.js:555-569|0": {
+    "anchor": "src/js/views/reading.js:555-569",
     "fp": "355fcaaa3ff55b6c",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
@@ -6694,8 +6694,8 @@
     "fp": "04989906fb44dcf9",
     "head": "<button type=\"button\" class=\"btn btn-g has-tooltip\" id=\"btn-hero-done\" data-tooltip=\"Mark as read an"
   },
-  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/js/views/reading.js:1424-1444|0": {
-    "anchor": "src/js/views/reading.js:1424-1444",
+  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/js/views/reading.js:1426-1446|0": {
+    "anchor": "src/js/views/reading.js:1426-1446",
     "fp": "2ce6e2593dd4bccc",
     "head": "function wireShortcuts() {"
   },
@@ -6709,8 +6709,8 @@
     "fp": "5a4e4c63d108f659",
     "head": "export const READING_FILTERS = ["
   },
-  "docs/UX_STUDY.md|ux-i-002-the-filter-selection-resets-on-every-re|src/js/views/reading.js:194|0": {
-    "anchor": "src/js/views/reading.js:194",
+  "docs/UX_STUDY.md|ux-i-002-the-filter-selection-resets-on-every-re|src/js/views/reading.js:195|0": {
+    "anchor": "src/js/views/reading.js:195",
     "fp": "b7554b1d675a5f56",
     "head": "let filter = DEFAULT_FILTER;"
   },
@@ -6724,8 +6724,8 @@
     "fp": "97a2ca23d47688fe",
     "head": "<section id=\"view-library\" class=\"view\" hidden aria-labelledby=\"library-h\">"
   },
-  "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/js/views/reading.js:1123|0": {
-    "anchor": "src/js/views/reading.js:1123",
+  "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/js/views/reading.js:1125|0": {
+    "anchor": "src/js/views/reading.js:1125",
     "fp": "bd66076a7b8dce19",
     "head": "item.source === 'manual' ? el('span', { class: 'badge badge-unknown' }, 'by hand') : null,"
   },

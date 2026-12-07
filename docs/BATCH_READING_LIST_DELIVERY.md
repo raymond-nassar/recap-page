@@ -87,7 +87,7 @@ For an ordinary addition, require genuine `event` classification and an integer 
 year of at least 2004. Every variant in a story group must qualify. Hell's Angel is excluded from
 Modern Timeline by owner decision, and so are the shorter readings of House of M, Civil War and
 Secret Invasion and Doom's Shadow (#1627), which leave their stories rather than taking the stories
-with them. These inclusion rules are in `src/js/lib/catalog.js:1076-1133`,
+with them. These inclusion rules are in `src/js/lib/catalog.js:1083-1140`,
 not a classification to assign just to make a list appear.
 The fixed `marvel-knights-to-planet-x-01` through `-78` opening chapters have their own earlier
 boundary; do not reuse their IDs or the featured setup entry as exemptions.
@@ -97,7 +97,7 @@ a named 2017 selector exception, not a general admission rule for eras. Its ordi
 card uses the same preview and add actions, before the separate Secret Empire event.
 
 Review chronology from source evidence, not merely the earliest publication date. Equal years
-retain manifest order (`src/js/lib/catalog.js:351-357`), so approve an intentional insertion anchor
+retain manifest order (`src/js/lib/catalog.js:358-364`), so approve an intentional insertion anchor
 and review the order among same-year stories.
 
 | Hypothetical input | Placement decision |

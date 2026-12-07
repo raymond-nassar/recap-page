@@ -153,6 +153,7 @@ export function createReadingView({
   loadCatalog = null,
   listAttribution = () => null,
   listCriticCredit = () => null,
+  listReadingNote = () => null,
   listUniverseLines,
   noSynopsisMarker,
   notify,
@@ -321,6 +322,7 @@ export function createReadingView({
       const held = document.activeElement === retry;
       const entry = catalog.lists.find((candidate) => candidate.id === list.catalogId);
       const content = entry ? [
+        listReadingNote(entry),
         listAttribution(entry),
         listCriticCredit(entry),
         ...(entry.universeIds?.length ? listUniverseLines(entry) : []),

@@ -330,6 +330,7 @@ export function createPreviewView({
     nodes.description.textContent = list.description || '';
     nodes.description.hidden = !list.description;
     const source = [
+      presentation.readingNote?.(list),
       presentation.attributionLine(list),
       presentation.criticCredit?.(list),
       ...(list.universeIds?.length ? presentation.listUniverseLines(list) : []),

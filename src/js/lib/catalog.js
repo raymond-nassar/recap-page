@@ -11,6 +11,7 @@ import { copyUniverseListFields, universeListProblems } from './universeSchema.j
 import { universeDefinitions } from '../../data/universeCatalog.js';
 import { filterStoriesByLinks } from './libraryLinks.js';
 import { readElsewherePart, sectionalCatalogGroups } from './sectionalGuide.js';
+import { copySourceCredits, readingNoteProblem, sourceCreditsProblem } from './sourceCredits.js';
 
 export const LIST_TYPES = ['event', 'character-run', 'creator-run', 'era', 'screen-companion'];
 export const READING_DEPTHS = ['essential', 'complete', 'partial', 'tie-ins', 'selected'];
@@ -269,6 +270,10 @@ function normalizeEntry(raw) {
     }
     if (readElsewhere.issueIds.length !== count) return null;
   }
+  // Present credits or a note are shown exactly or the entry is dropped, never shown as the
+  // single-source credit, which would leave out a site whose terms ask for its name and link.
+  if (Object.hasOwn(raw, 'sourceCredits') && sourceCreditsProblem(raw.sourceCredits, raw.source)) return null;
+  if (Object.hasOwn(raw, 'readingNote') && readingNoteProblem(raw.readingNote)) return null;
 
   return {
     id,
@@ -306,6 +311,8 @@ function normalizeEntry(raw) {
     ...(httpsLink(raw.picksSource) ? { picksSource: httpsLink(raw.picksSource) } : {}),
     ...(recommendedByEntries(raw.recommendedBy).length
       ? { recommendedBy: recommendedByEntries(raw.recommendedBy) } : {}),
+    ...(Object.hasOwn(raw, 'sourceCredits') ? { sourceCredits: copySourceCredits(raw.sourceCredits) } : {}),
+    ...(Object.hasOwn(raw, 'readingNote') ? { readingNote: raw.readingNote } : {}),
     sourceSection: str(raw.sourceSection),
     sourceOrigin: str(raw.sourceOrigin),
     sourceLicense: str(raw.sourceLicense),
