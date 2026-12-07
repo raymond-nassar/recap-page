@@ -10,6 +10,7 @@ import {
 } from '../src/js/lib/criticPickNames.js';
 import { attachClearButton } from '../src/js/views/shared/clear-field.js';
 import { createFilterSelect } from '../src/js/views/shared/filter-select.js';
+import { createReturnToTop } from '../src/js/views/shared/return-to-top.js';
 
 const ROOT = join(fileURLToPath(new URL('.', import.meta.url)), '..');
 const catalog = JSON.parse(readFileSync(join(ROOT, 'src/data/catalog.json'), 'utf8'));
@@ -127,4 +128,39 @@ test('clear button shows only with text, clears through an input event and retur
   input.value = 'set in code';
   sync();
   assert.equal(button.hidden, false);
+});
+
+test('return to top appears a screen down, scrolls up, lands focus on the heading and hides', () => {
+  const listeners = {};
+  const calls = [];
+  const frames = [];
+  const win = {
+    scrollY: 0, innerHeight: 800,
+    addEventListener(name, fn, options) { listeners[name] = [fn, options]; },
+    requestAnimationFrame(fn) { frames.push(fn); },
+    matchMedia: () => ({ matches: false }),
+    scrollTo(options) { calls.push(['scroll', options]); },
+  };
+  const { button, sync } = createReturnToTop({ el: fakeEl, win, focusHeading: () => calls.push(['focus']) });
+  assert.equal(button.type, 'button');
+  assert.equal(button.attributes['aria-label'], 'Return to top');
+  assert.equal(button.hidden, true);
+  assert.equal(listeners.scroll[1].passive, true);
+  win.scrollY = 801;
+  listeners.scroll[0]();
+  listeners.scroll[0]();
+  assert.equal(frames.length, 1, 'one check per frame');
+  frames.shift()();
+  assert.equal(button.hidden, false);
+  win.scrollY = 800;
+  sync();
+  assert.equal(button.hidden, true, 'not shown within the first screen');
+  win.scrollY = 2000;
+  sync();
+  button.listeners.click();
+  assert.deepEqual(calls, [['scroll', { top: 0, behavior: 'smooth' }], ['focus']]);
+  assert.equal(button.hidden, true);
+  win.matchMedia = () => ({ matches: true });
+  button.listeners.click();
+  assert.deepEqual(calls[2], ['scroll', { top: 0, behavior: 'auto' }], 'no smooth scroll when motion is reduced');
 });

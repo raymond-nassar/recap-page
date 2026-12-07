@@ -3452,4 +3452,31 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 @media (forced-colors: active) {
   .field-clear { color: ButtonText; }
 }
+/* Return to top floats in the lower corner once the reader is a screen down. It is a full 44px
+   target, stays above the phone navigation bar while that shows, and steps above the comic
+   selection bar so neither covers the other. */
+.return-to-top {
+  position: fixed; z-index: 15; inset-inline-end: var(--space-4); bottom: var(--space-4);
+  width: var(--target); height: var(--target); display: grid; place-items: center; padding: 0;
+  border: var(--stroke-1) solid var(--line-2); border-radius: var(--radius-pill); background: var(--card); color: var(--text);
+  font-size: var(--t-subtitle); line-height: 1; box-shadow: var(--elev-row-actions); cursor: pointer;
+}
+.return-to-top[hidden] { display: none; }
+.return-to-top:hover { border-color: var(--muted); }
+:root:has(.view:not([hidden]) .comic-builder:not([hidden])) .return-to-top {
+  bottom: calc(var(--comic-selection-height) + var(--space-4) + var(--space-4));
+}
+@media (max-width: 880px) {
+  .return-to-top { bottom: calc(var(--mobile-nav-height, 80px) + var(--space-4)); transition: bottom var(--motion-fast) ease; }
+  body:has(.rail-header.mobile-nav-hidden:not(:focus-within)) .return-to-top { bottom: var(--space-4); }
+  :root:has(.view:not([hidden]) .comic-builder:not([hidden])) .return-to-top {
+    bottom: calc(var(--mobile-nav-height, 80px) + var(--comic-selection-height) + var(--space-4) + var(--space-4));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .return-to-top { transition: none; }
+}
+@media (forced-colors: active) {
+  .return-to-top { border-color: ButtonText; color: ButtonText; }
+}
 /* ---------------------------------------------------------- end filter dropdowns and clear buttons */
