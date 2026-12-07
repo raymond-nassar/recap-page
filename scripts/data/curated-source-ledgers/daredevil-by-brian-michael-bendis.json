@@ -7,14 +7,14 @@
     "url": "https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_series)",
     "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Daredevil_(Marvel_Comics_series)&oldid=1388261519",
     "retrievedAt": "2026-12-07",
-    "boundary": "Brian Michael Bendis as writer on Daredevil (1998): Wake Up, issues 16 through 19, and his run from issue 26 through issue 81, excluding issues 51 through 55.",
-    "sourceReconciliation": "The series infobox credits Bendis as writer on volume 2 issues 16 to 19, 26 to 50 and 56 to 81, and David Mack on 51 to 55. The article text says Mack brought Bendis in to co-write Wake Up in 16 to 19 and that Bendis resumed at 26. Shipped provider credits carry no writer credit on 26, 27, 29 to 37, 41 to 50, 56 to 60 and 65 to 81, and name Terry Dodson as penciler on 40; those are provider credit gaps and a guest art credit, not authorship evidence. Ascending issue order is this project's ordering.",
+    "boundary": "Brian Michael Bendis as writer on Daredevil (1998): Wake Up, issues 16 through 19, and issues 26 through 81, including David Mack's Vision Quest in issues 51 through 55, 60 issues.",
+    "sourceReconciliation": "The series infobox credits Bendis as writer on volume 2 issues 16 to 19, 26 to 50 and 56 to 81, and David Mack on 51 to 55. The article text says Mack brought Bendis in to co-write Wake Up in 16 to 19 and that Bendis resumed at 26. Issues 51 to 55 are written by David Mack, not Bendis, and are included with that credit by owner decision. Shipped provider credits carry no writer credit on 26, 27, 29 to 37, 41 to 50, 56 to 60 and 65 to 81, and name Terry Dodson as penciler on 40; those are provider credit gaps and a guest art credit, not authorship evidence. Ascending issue order is this project's ordering.",
     "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
   },
-  "ownerDecision": "Pending owner decision: issues 16 to 19, 26 to 50 and 56 to 81, without Vision Quest (Recommended)",
+  "ownerDecision": "Owner approved 2026-12-07: one shared 60-issue list, 16 to 19 and 26 to 81, with David Mack's 51 to 55 credited to Mack. Source and relationship approval pending.",
   "proposedPlacement": {
-    "name": "Daredevil by Brian Michael Bendis",
-    "description": "Brian Michael Bendis and Alex Maleev turn Daredevil into a crime story as Matt Murdock's secret identity is exposed.",
+    "name": "Brian Michael Bendis's Daredevil",
+    "description": "Bendis and Alex Maleev turn Daredevil into a crime story as Matt Murdock's secret identity is exposed.",
     "type": "creator-run",
     "depth": "complete",
     "timeline": null,
@@ -23,8 +23,8 @@
     "reason": "Brian Michael Bendis's run as writer on one title, as a reading list. It is not a Modern Timeline event."
   },
   "counts": {
-    "sourcePositions": 55,
-    "resolved": 55,
+    "sourcePositions": 60,
+    "resolved": 60,
     "gaps": 0,
     "repeats": 0
   },
@@ -408,6 +408,71 @@
     },
     {
       "sourcePosition": 30,
+      "sourceKey": "daredevil-by-brian-michael-bendis-51",
+      "sourceIssueReference": "Daredevil (1998) #51",
+      "seriesId": 449,
+      "seriesYear": 1998,
+      "issueNumber": "51",
+      "selectedIssueId": 15655,
+      "resolvedIssueTitle": "Daredevil (1998) #51",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15655/daredevil_1998_51",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/15655"
+    },
+    {
+      "sourcePosition": 31,
+      "sourceKey": "daredevil-by-brian-michael-bendis-52",
+      "sourceIssueReference": "Daredevil (1998) #52",
+      "seriesId": 449,
+      "seriesYear": 1998,
+      "issueNumber": "52",
+      "selectedIssueId": 15656,
+      "resolvedIssueTitle": "Daredevil (1998) #52",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15656/daredevil_1998_52",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/15656"
+    },
+    {
+      "sourcePosition": 32,
+      "sourceKey": "daredevil-by-brian-michael-bendis-53",
+      "sourceIssueReference": "Daredevil (1998) #53",
+      "seriesId": 449,
+      "seriesYear": 1998,
+      "issueNumber": "53",
+      "selectedIssueId": 326,
+      "resolvedIssueTitle": "Daredevil (1998) #53",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/326/daredevil_1998_53",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/326"
+    },
+    {
+      "sourcePosition": 33,
+      "sourceKey": "daredevil-by-brian-michael-bendis-54",
+      "sourceIssueReference": "Daredevil (1998) #54",
+      "seriesId": 449,
+      "seriesYear": 1998,
+      "issueNumber": "54",
+      "selectedIssueId": 358,
+      "resolvedIssueTitle": "Daredevil (1998) #54",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/358/daredevil_1998_54",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/358"
+    },
+    {
+      "sourcePosition": 34,
+      "sourceKey": "daredevil-by-brian-michael-bendis-55",
+      "sourceIssueReference": "Daredevil (1998) #55",
+      "seriesId": 449,
+      "seriesYear": 1998,
+      "issueNumber": "55",
+      "selectedIssueId": 327,
+      "resolvedIssueTitle": "Daredevil (1998) #55",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/327/daredevil_1998_55",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/327"
+    },
+    {
+      "sourcePosition": 35,
       "sourceKey": "daredevil-by-brian-michael-bendis-56",
       "sourceIssueReference": "Daredevil (1998) #56",
       "seriesId": 449,
@@ -420,7 +485,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/389"
     },
     {
-      "sourcePosition": 31,
+      "sourcePosition": 36,
       "sourceKey": "daredevil-by-brian-michael-bendis-57",
       "sourceIssueReference": "Daredevil (1998) #57",
       "seriesId": 449,
@@ -433,7 +498,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/294"
     },
     {
-      "sourcePosition": 32,
+      "sourcePosition": 37,
       "sourceKey": "daredevil-by-brian-michael-bendis-58",
       "sourceIssueReference": "Daredevil (1998) #58",
       "seriesId": 449,
@@ -446,7 +511,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/415"
     },
     {
-      "sourcePosition": 33,
+      "sourcePosition": 38,
       "sourceKey": "daredevil-by-brian-michael-bendis-59",
       "sourceIssueReference": "Daredevil (1998) #59",
       "seriesId": 449,
@@ -459,7 +524,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/481"
     },
     {
-      "sourcePosition": 34,
+      "sourcePosition": 39,
       "sourceKey": "daredevil-by-brian-michael-bendis-60",
       "sourceIssueReference": "Daredevil (1998) #60",
       "seriesId": 449,
@@ -472,7 +537,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/647"
     },
     {
-      "sourcePosition": 35,
+      "sourcePosition": 40,
       "sourceKey": "daredevil-by-brian-michael-bendis-61",
       "sourceIssueReference": "Daredevil (1998) #61",
       "seriesId": 449,
@@ -485,7 +550,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/708"
     },
     {
-      "sourcePosition": 36,
+      "sourcePosition": 41,
       "sourceKey": "daredevil-by-brian-michael-bendis-62",
       "sourceIssueReference": "Daredevil (1998) #62",
       "seriesId": 449,
@@ -498,7 +563,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/542"
     },
     {
-      "sourcePosition": 37,
+      "sourcePosition": 42,
       "sourceKey": "daredevil-by-brian-michael-bendis-63",
       "sourceIssueReference": "Daredevil (1998) #63",
       "seriesId": 449,
@@ -511,7 +576,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/513"
     },
     {
-      "sourcePosition": 38,
+      "sourcePosition": 43,
       "sourceKey": "daredevil-by-brian-michael-bendis-64",
       "sourceIssueReference": "Daredevil (1998) #64",
       "seriesId": 449,
@@ -524,7 +589,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/831"
     },
     {
-      "sourcePosition": 39,
+      "sourcePosition": 44,
       "sourceKey": "daredevil-by-brian-michael-bendis-65",
       "sourceIssueReference": "Daredevil (1998) #65",
       "seriesId": 449,
@@ -537,7 +602,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/853"
     },
     {
-      "sourcePosition": 40,
+      "sourcePosition": 45,
       "sourceKey": "daredevil-by-brian-michael-bendis-66",
       "sourceIssueReference": "Daredevil (1998) #66",
       "seriesId": 449,
@@ -550,7 +615,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/909"
     },
     {
-      "sourcePosition": 41,
+      "sourcePosition": 46,
       "sourceKey": "daredevil-by-brian-michael-bendis-67",
       "sourceIssueReference": "Daredevil (1998) #67",
       "seriesId": 449,
@@ -563,7 +628,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/18"
     },
     {
-      "sourcePosition": 42,
+      "sourcePosition": 47,
       "sourceKey": "daredevil-by-brian-michael-bendis-68",
       "sourceIssueReference": "Daredevil (1998) #68",
       "seriesId": 449,
@@ -576,7 +641,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/1420"
     },
     {
-      "sourcePosition": 43,
+      "sourcePosition": 48,
       "sourceKey": "daredevil-by-brian-michael-bendis-69",
       "sourceIssueReference": "Daredevil (1998) #69",
       "seriesId": 449,
@@ -589,7 +654,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/1518"
     },
     {
-      "sourcePosition": 44,
+      "sourcePosition": 49,
       "sourceKey": "daredevil-by-brian-michael-bendis-70",
       "sourceIssueReference": "Daredevil (1998) #70",
       "seriesId": 449,
@@ -602,7 +667,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/1618"
     },
     {
-      "sourcePosition": 45,
+      "sourcePosition": 50,
       "sourceKey": "daredevil-by-brian-michael-bendis-71",
       "sourceIssueReference": "Daredevil (1998) #71",
       "seriesId": 449,
@@ -615,7 +680,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/1757"
     },
     {
-      "sourcePosition": 46,
+      "sourcePosition": 51,
       "sourceKey": "daredevil-by-brian-michael-bendis-72",
       "sourceIssueReference": "Daredevil (1998) #72",
       "seriesId": 449,
@@ -628,7 +693,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/1862"
     },
     {
-      "sourcePosition": 47,
+      "sourcePosition": 52,
       "sourceKey": "daredevil-by-brian-michael-bendis-73",
       "sourceIssueReference": "Daredevil (1998) #73",
       "seriesId": 449,
@@ -641,7 +706,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/1965"
     },
     {
-      "sourcePosition": 48,
+      "sourcePosition": 53,
       "sourceKey": "daredevil-by-brian-michael-bendis-74",
       "sourceIssueReference": "Daredevil (1998) #74",
       "seriesId": 449,
@@ -654,7 +719,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/2067"
     },
     {
-      "sourcePosition": 49,
+      "sourcePosition": 54,
       "sourceKey": "daredevil-by-brian-michael-bendis-75",
       "sourceIssueReference": "Daredevil (1998) #75",
       "seriesId": 449,
@@ -667,7 +732,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/2174"
     },
     {
-      "sourcePosition": 50,
+      "sourcePosition": 55,
       "sourceKey": "daredevil-by-brian-michael-bendis-76",
       "sourceIssueReference": "Daredevil (1998) #76",
       "seriesId": 449,
@@ -680,7 +745,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/2298"
     },
     {
-      "sourcePosition": 51,
+      "sourcePosition": 56,
       "sourceKey": "daredevil-by-brian-michael-bendis-77",
       "sourceIssueReference": "Daredevil (1998) #77",
       "seriesId": 449,
@@ -693,7 +758,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/2483"
     },
     {
-      "sourcePosition": 52,
+      "sourcePosition": 57,
       "sourceKey": "daredevil-by-brian-michael-bendis-78",
       "sourceIssueReference": "Daredevil (1998) #78",
       "seriesId": 449,
@@ -706,7 +771,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/2484"
     },
     {
-      "sourcePosition": 53,
+      "sourcePosition": 58,
       "sourceKey": "daredevil-by-brian-michael-bendis-79",
       "sourceIssueReference": "Daredevil (1998) #79",
       "seriesId": 449,
@@ -719,7 +784,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/3042"
     },
     {
-      "sourcePosition": 54,
+      "sourcePosition": 59,
       "sourceKey": "daredevil-by-brian-michael-bendis-80",
       "sourceIssueReference": "Daredevil (1998) #80",
       "seriesId": 449,
@@ -732,7 +797,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/3146"
     },
     {
-      "sourcePosition": 55,
+      "sourcePosition": 60,
       "sourceKey": "daredevil-by-brian-michael-bendis-81",
       "sourceIssueReference": "Daredevil (1998) #81",
       "seriesId": 449,
@@ -775,6 +840,11 @@
     15651,
     15652,
     15654,
+    15655,
+    15656,
+    326,
+    358,
+    327,
     389,
     294,
     415,
@@ -803,5 +873,5 @@
     3369
   ],
   "repeats": [],
-  "ledgerDigest": "8db1425d6735caffcbc9e43d6f843ef2d7143a897304083a811b3df98390f352"
+  "ledgerDigest": "648a8d1e390478d83529b68ddf09ddfba86615469f2e09ca489242241108e672"
 }

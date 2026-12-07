@@ -7,13 +7,13 @@
     "url": "https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_series)",
     "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Daredevil_(Marvel_Comics_series)&oldid=1388261519",
     "retrievedAt": "2026-12-07",
-    "boundary": "Frank Miller as writer on Daredevil (1964): his first run, issues 168 through 191, and his return for Born Again, issues 227 through 233.",
-    "sourceReconciliation": "The series infobox credits Miller as writer on volume 1 issues 168 to 191, 219 and 226 to 233, and McKenzie on 151 to 161, 163 to 166 and 183. The Frank Miller article (revision 1387245901) lists him as artist only on 158 to 161 and 163 to 167 and writer and artist from 168 to 191, says McKenzie's unproduced script for 167 was reworked by Miller into 183 to 184, credits 219 Badlands as Miller writing with John Buscema drawing, and says 226 was co-written with Dennis O'Neil before Born Again 227 to 233 with David Mazzucchelli. Issue 162 is not a Miller issue and is absent from shipped payloads. Shipped provider credits name McKenzie as writer on 158 to 161 and 163 to 166, Michelinie on 167, Miller on 185 to 190 and 227 to 233, and carry no writer credit on 168 to 184 or 191; those are provider credit gaps, not authorship evidence. Draft boundary: 168 to 191 and 227 to 233; 219 and 226 await an owner decision. Ascending issue order is this project's ordering.",
+    "boundary": "Frank Miller as writer on Daredevil (1964): issues 168 through 191, issue 219, and issues 226 through 233 including Born Again, 33 issues.",
+    "sourceReconciliation": "The series infobox credits Miller as writer on volume 1 issues 168 to 191, 219 and 226 to 233, and McKenzie on 151 to 161, 163 to 166 and 183. The Frank Miller article (revision 1387245901) lists him as artist only on 158 to 161 and 163 to 167 and writer and artist from 168 to 191, says McKenzie's unproduced script for 167 was reworked by Miller into 183 to 184, credits 219 Badlands as Miller writing with John Buscema drawing, and says 226 was co-written with Dennis O'Neil before Born Again 227 to 233 with David Mazzucchelli. Issue 162 is not a Miller issue and is absent from shipped payloads. Shipped provider credits name McKenzie as writer on 158 to 161 and 163 to 166, Michelinie on 167, Miller on 185 to 190 and 227 to 233, and carry no writer credit on 168 to 184 or 191; those are provider credit gaps, not authorship evidence. Issue 219 is written by Miller and drawn by John Buscema; issue 226 is co-written with Dennis O'Neil; both are included with those credits. Issues 158 to 161 and 163 to 167 are art-only and excluded. Ascending issue order is this project's ordering.",
     "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
   },
-  "ownerDecision": "Pending owner decision: writer run 168 to 191 plus Born Again 227 to 233 (Recommended)",
+  "ownerDecision": "Owner approved 2026-12-07: all 33 writing issues, 168 to 191, 219 and 226 to 233, with Born Again in the same list. Source and relationship approval pending.",
   "proposedPlacement": {
-    "name": "Daredevil by Frank Miller",
+    "name": "Frank Miller's Daredevil",
     "description": "Frank Miller writes and draws Daredevil, adding Elektra, the Hand and Bullseye's rivalry, then returns for Born Again.",
     "type": "creator-run",
     "depth": "complete",
@@ -23,8 +23,8 @@
     "reason": "Frank Miller's run as writer on one title, with his Born Again return, as a reading list. It is not a Modern Timeline event."
   },
   "counts": {
-    "sourcePositions": 31,
-    "resolved": 31,
+    "sourcePositions": 33,
+    "resolved": 33,
     "gaps": 0,
     "repeats": 0
   },
@@ -343,6 +343,32 @@
     },
     {
       "sourcePosition": 25,
+      "sourceKey": "daredevil-by-frank-miller-219",
+      "sourceIssueReference": "Daredevil (1964) #219",
+      "seriesId": 2002,
+      "seriesYear": 1964,
+      "issueNumber": "219",
+      "selectedIssueId": 8206,
+      "resolvedIssueTitle": "Daredevil (1964) #219",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/8206/daredevil_1964_219",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/8206"
+    },
+    {
+      "sourcePosition": 26,
+      "sourceKey": "daredevil-by-frank-miller-226",
+      "sourceIssueReference": "Daredevil (1964) #226",
+      "seriesId": 2002,
+      "seriesYear": 1964,
+      "issueNumber": "226",
+      "selectedIssueId": 8214,
+      "resolvedIssueTitle": "Daredevil (1964) #226",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/8214/daredevil_1964_226",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/8214"
+    },
+    {
+      "sourcePosition": 27,
       "sourceKey": "daredevil-by-frank-miller-227",
       "sourceIssueReference": "Daredevil (1964) #227",
       "seriesId": 2002,
@@ -355,7 +381,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/8215"
     },
     {
-      "sourcePosition": 26,
+      "sourcePosition": 28,
       "sourceKey": "daredevil-by-frank-miller-228",
       "sourceIssueReference": "Daredevil (1964) #228",
       "seriesId": 2002,
@@ -368,7 +394,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/8216"
     },
     {
-      "sourcePosition": 27,
+      "sourcePosition": 29,
       "sourceKey": "daredevil-by-frank-miller-229",
       "sourceIssueReference": "Daredevil (1964) #229",
       "seriesId": 2002,
@@ -381,7 +407,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/8217"
     },
     {
-      "sourcePosition": 28,
+      "sourcePosition": 30,
       "sourceKey": "daredevil-by-frank-miller-230",
       "sourceIssueReference": "Daredevil (1964) #230",
       "seriesId": 2002,
@@ -394,7 +420,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/8219"
     },
     {
-      "sourcePosition": 29,
+      "sourcePosition": 31,
       "sourceKey": "daredevil-by-frank-miller-231",
       "sourceIssueReference": "Daredevil (1964) #231",
       "seriesId": 2002,
@@ -407,7 +433,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/8220"
     },
     {
-      "sourcePosition": 30,
+      "sourcePosition": 32,
       "sourceKey": "daredevil-by-frank-miller-232",
       "sourceIssueReference": "Daredevil (1964) #232",
       "seriesId": 2002,
@@ -420,7 +446,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/8221"
     },
     {
-      "sourcePosition": 31,
+      "sourcePosition": 33,
       "sourceKey": "daredevil-by-frank-miller-233",
       "sourceIssueReference": "Daredevil (1964) #233",
       "seriesId": 2002,
@@ -458,6 +484,8 @@
     8172,
     8174,
     8175,
+    8206,
+    8214,
     8215,
     8216,
     8217,
@@ -467,5 +495,5 @@
     8222
   ],
   "repeats": [],
-  "ledgerDigest": "ba39ab80c5bac41adfa05174d539e4b756db0518a07ac4d12159d199c8b62dc9"
+  "ledgerDigest": "8544edb8dcffeeabb1719c11e55e0f658c43bb89783ff86dfbcb77e9f28ac553"
 }
