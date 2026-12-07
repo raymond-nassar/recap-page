@@ -851,3 +851,52 @@ test('Catalog-family modules have constructed boundaries without concrete contro
     assert.doesNotMatch(source, /from ['"].*(?:main|storage|views\/(?:catalog|preview))\.js['"]/);
   }
 });
+
+test('Character spotlights search lists stories titled with the character or team ahead of tag-only matches', async () => {
+  const { parseCatalog } = await import('../src/js/lib/catalog.js');
+  const shipped = parseCatalog(JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8')));
+  const nodes = {
+    clear: keptNode('button'),
+    filters: keptNode('fieldset'),
+    query: keptNode('input'),
+    results: keptNode('div'),
+    search: keptNode('form'),
+  };
+  const view = createCatalogView({
+    announce: () => {},
+    clearLoadNotice: () => {},
+    el: keptNode,
+    elements: { shelf: () => nodes, spotlightKinds: () => [], spotlightSorts: () => [] },
+    getState: () => savedState(),
+    isCurrent: (key) => key === 'spotlights',
+    loadCatalog: async () => shipped,
+    notifyDropped: () => {},
+    onLoadFailure: () => {},
+    onSortChange: () => {},
+    presentation: {
+      catalogCard: (entry) => keptNode('article', { dataset: { story: entry.key }, text: entry.name ?? entry.lists[0].name }),
+      chosenPath: () => null,
+      ensureSetupGuideFeature: () => {},
+    },
+  });
+  view.wire('spotlights');
+  const names = async (query) => {
+    nodes.query.value = query;
+    nodes.query.listeners.input();
+    await new Promise((resolve) => setImmediate(resolve));
+    await view.render('spotlights');
+    const cards = [];
+    const walk = (item) => {
+      if (item?.tag === 'article') cards.push(item.textContent);
+      for (const child of item?.children ?? []) walk(child);
+    };
+    walk(nodes.results);
+    return cards;
+  };
+  const xmen = await names('x-men');
+  assert.ok(xmen.length > 4);
+  assert.match(xmen[0], /X-Men/);
+  assert.ok(xmen.indexOf('X-Men: Claremont Reading Order') < xmen.indexOf('Emma Frost'));
+  const hulk = await names('hulk');
+  assert.ok(hulk.indexOf('The Best of the Hulk') < hulk.indexOf('Thunderbolts'));
+});

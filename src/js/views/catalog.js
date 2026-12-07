@@ -19,6 +19,7 @@ import {
   searchCatalog,
   shelfLists,
   sortSpotlightStories,
+  titleMatchesFirst,
   spotlightKindLabel,
   spotlightSortLabel,
   timelineCheckpointTargets,
@@ -641,7 +642,7 @@ export function createCatalogView({
     const entries = (key === 'catalog' && !followed ? modernTimelineEntries : catalogEntries)(shown)
       .filter((story) => !story.lists.some((list) => placedStopIds.has(list.id)));
     const listed = key === 'spotlights'
-      ? sortSpotlightStories(entries, state.sort)
+      ? titleMatchesFirst(sortSpotlightStories(entries, state.sort), state.query)
       : entries;
     const stories = [...listed, ...placed];
     const shownLists = listed.length + placed.reduce((sum, placement) => sum + placement.options.length, 0);

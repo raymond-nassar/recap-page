@@ -716,6 +716,26 @@ export function searchCatalog(lists, query) {
   });
 }
 
+// A search for a character or team on Character spotlights matched the name anywhere in a list's
+// tags, so "x-men" put Emma Frost, Phalanx and Phoenix above the X-Men orders themselves. Stories
+// whose own title carries every term now come first; the rest keep their order beneath them, so a
+// tag-only match stays findable and an empty query changes nothing.
+function titleMatches(story, terms) {
+  const text = fold((story?.lists ?? []).flatMap((list) => [list.name, list.groupName]).filter(Boolean).join(' '));
+  const squeezed = squeeze(text);
+  return terms.every((term) => text.includes(term) || squeezed.includes(term));
+}
+
+export function titleMatchesFirst(stories, query) {
+  const all = Array.isArray(stories) ? stories : [];
+  const terms = fold(query).split(' ').filter(Boolean);
+  if (!terms.length) return all;
+  const titled = [];
+  const tagged = [];
+  for (const story of all) (titleMatches(story, terms) ? titled : tagged).push(story);
+  return [...titled, ...tagged];
+}
+
 // ------------------------------------------------------------------ variants
 
 // Different readings remain one logical stop even though each has its own visible card.
