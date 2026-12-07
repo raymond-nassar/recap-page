@@ -5924,8 +5924,8 @@
     "fp": "4ba77d0d26624b70",
     "head": "const { captureSha256, ...baseline } = JSON.parse(readFileSync("
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:291-320|0": {
-    "anchor": "test/helpers/owner-delivery-contract.mjs:291-320",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:305-334|0": {
+    "anchor": "test/helpers/owner-delivery-contract.mjs:305-334",
     "fp": "40c251c4ae5eb17d",
     "head": "async function assertRegisteredLaterPeer(id, later, { contracts, json, candidateIds, currentCandidat"
   },
@@ -5984,8 +5984,8 @@
     "fp": "1894fdf77af94db4",
     "head": "'owner-confirmed': {"
   },
-  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|test/helpers/owner-delivery-contract.mjs:128-156|0": {
-    "anchor": "test/helpers/owner-delivery-contract.mjs:128-156",
+  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|test/helpers/owner-delivery-contract.mjs:136-164|0": {
+    "anchor": "test/helpers/owner-delivery-contract.mjs:136-164",
     "fp": "dbe332822758972a",
     "head": "if (row.identityEvidenceKind === 'owner-confirmed-identity') {"
   },
@@ -6831,7 +6831,7 @@
   },
   "SECURITY.md|about-the-app|package.json:65-71|0": {
     "anchor": "package.json:65-71",
-    "fp": "f2a3962d260bc0e5",
+    "fp": "bdc4f1ca212890b6",
     "head": "\"devDependencies\": {"
   },
   "SECURITY.md|in-scope|.github/workflows/ci.yml:38-39|0": {
