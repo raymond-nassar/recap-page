@@ -3435,7 +3435,8 @@ select, input[type="search"], input[type="text"], input[type="url"] {
    text never runs underneath, and the button keeps the full pointer target even though its mark
    is small. */
 .field-clear-wrap { position: relative; display: flex; flex: 1 1 16rem; min-width: 0; }
-.field-clear-wrap > input { flex: 1 1 auto; width: 100%; padding-inline-end: var(--target); }
+/* The reserve is the 44px X target spelled in spacing steps, which the spacing gate requires of padding. */
+.field-clear-wrap > input { flex: 1 1 auto; width: 100%; padding-inline-end: calc(var(--space-10) + var(--space-2)); }
 .field-clear-wrap > input::-webkit-search-cancel-button { appearance: none; display: none; }
 .field-clear {
   position: absolute; inset-block: 0; inset-inline-end: 0; width: var(--target); min-height: var(--target);
