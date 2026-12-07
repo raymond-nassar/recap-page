@@ -2059,13 +2059,13 @@
     "fp": "5a64a89ba9d4628f",
     "head": "const catalogView = createCatalogView({"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/views/catalog.js:218-276|0": {
-    "anchor": "src/js/views/catalog.js:218-276",
+  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/views/catalog.js:225-283|0": {
+    "anchor": "src/js/views/catalog.js:225-283",
     "fp": "0845c7fdeb88f4bb",
     "head": "function paintTimelineContext(context, { announceChange = false } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/views/catalog.js:37-79|0": {
-    "anchor": "src/js/views/catalog.js:37-79",
+  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/views/catalog.js:40-82|0": {
+    "anchor": "src/js/views/catalog.js:40-82",
     "fp": "da02c5953a2ee9c2",
     "head": "// One index preserves listForCatalogId's first-listOrder answer without repeating its linear scan"
   },
@@ -2089,13 +2089,13 @@
     "fp": "ffcf7e8ddf1cdadb",
     "head": "return {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:2009-2062|0": {
-    "anchor": "src/js/lib/catalog.js:2009-2062",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:2029-2082|0": {
+    "anchor": "src/js/lib/catalog.js:2029-2082",
     "fp": "2993ccc8e75ae0bb",
     "head": "// The shelf placement map deliberately keeps only the first path that reaches a story. This model"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:850-868|0": {
-    "anchor": "src/js/lib/catalog.js:850-868",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:870-888|0": {
+    "anchor": "src/js/lib/catalog.js:870-888",
     "fp": "c223b522bd950f07",
     "head": "stops.forEach((stop, i) => {"
   },
@@ -2134,43 +2134,43 @@
     "fp": "2e75d57bd558e1f6",
     "head": "onFollowChange: () => syncHash({ push: true }),"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:106-118|0": {
-    "anchor": "src/js/views/catalog.js:106-118",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:109-121|0": {
+    "anchor": "src/js/views/catalog.js:109-121",
     "fp": "31db5df35eb23cd1",
     "head": "// A bundled path's stops as the stories the follow mode shows, in the path's order. Each leads with"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:407-431|0": {
-    "anchor": "src/js/views/catalog.js:407-431",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:429-453|0": {
+    "anchor": "src/js/views/catalog.js:429-453",
     "fp": "fcf3ae561a3e2b46",
     "head": "// The jump the path's own page had, moved with it (#897): to any stop by name, or to the next"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:433-444|0": {
-    "anchor": "src/js/views/catalog.js:433-444",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:455-466|0": {
+    "anchor": "src/js/views/catalog.js:455-466",
     "fp": "b43c3c1cfef221b1",
     "head": "// Back to a path from a stop opened or previewed on it returns focus to that stop's Open or Preview"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:446-449|0": {
-    "anchor": "src/js/views/catalog.js:446-449",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:468-471|0": {
+    "anchor": "src/js/views/catalog.js:468-471",
     "fp": "79a8f31c93434de4",
     "head": "async function render(key, { isCurrent: isRequestCurrent = () => true } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:48-62|0": {
-    "anchor": "src/js/views/catalog.js:48-62",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:51-65|0": {
+    "anchor": "src/js/views/catalog.js:51-65",
     "fp": "19194659e851e7da",
     "head": "// The reading a stop is shown and counted by, and whether it is finished: its first saved reading,"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:492-506|0": {
-    "anchor": "src/js/views/catalog.js:492-506",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:515-529|0": {
+    "anchor": "src/js/views/catalog.js:515-529",
     "fp": "7dacc66641a02fed",
     "head": "// Following a bundled path narrows the Modern Timeline to that path's stops, every one of them"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:769-784|0": {
-    "anchor": "src/js/views/catalog.js:769-784",
-    "fp": "fa5dc7703f994c80",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:790-805|0": {
+    "anchor": "src/js/views/catalog.js:790-805",
+    "fp": "a1dd047f945fd80a",
     "head": "follow?.whole?.addEventListener('click', async () => {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:82-104|0": {
-    "anchor": "src/js/views/catalog.js:82-104",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/views/catalog.js:85-107|0": {
+    "anchor": "src/js/views/catalog.js:85-107",
     "fp": "3261c3d6fcb283cd",
     "head": "// Where the reader is on one bundled path: its first unfinished stop, and how many of its stops are"
   },
@@ -5909,8 +5909,8 @@
     "fp": "1e32540f481bdd17",
     "head": "test('every stop is listed on the screen its own link names', () => {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:1056-1113|0": {
-    "anchor": "src/js/lib/catalog.js:1056-1113",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:1076-1133|0": {
+    "anchor": "src/js/lib/catalog.js:1076-1133",
     "fp": "8b68a90da05965d2",
     "head": "export const MODERN_TIMELINE_CHAPTER_COUNT = 78;"
   },
@@ -6269,8 +6269,8 @@
     "fp": "55a4cabc45fcfd0d",
     "head": "webView.reload()"
   },
-  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/lib/catalog.js:1666|0": {
-    "anchor": "src/js/lib/catalog.js:1666",
+  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/lib/catalog.js:1686|0": {
+    "anchor": "src/js/lib/catalog.js:1686",
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
@@ -6304,8 +6304,8 @@
     "fp": "55a4cabc45fcfd0d",
     "head": "webView.reload()"
   },
-  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/lib/catalog.js:1666|0": {
-    "anchor": "src/js/lib/catalog.js:1666",
+  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/lib/catalog.js:1686|0": {
+    "anchor": "src/js/lib/catalog.js:1686",
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
@@ -6454,9 +6454,9 @@
     "fp": "ed4359c1c4354a5b",
     "head": "<form id=\"form-catalog-search\" class=\"stack\" role=\"search\">"
   },
-  "docs/UX_STUDY.md|sweep-result|src/js/views/catalog.js:751-803|0": {
-    "anchor": "src/js/views/catalog.js:751-803",
-    "fp": "5e7088ca767a81ab",
+  "docs/UX_STUDY.md|sweep-result|src/js/views/catalog.js:774-820|0": {
+    "anchor": "src/js/views/catalog.js:774-820",
+    "fp": "9cecfa03227be82f",
     "head": "function wire(key) {"
   },
   "docs/UX_STUDY.md|sweep-result|src/styles.css:2647-2649|0": {
@@ -6831,7 +6831,7 @@
   },
   "SECURITY.md|about-the-app|package.json:65-71|0": {
     "anchor": "package.json:65-71",
-    "fp": "f2a3962d260bc0e5",
+    "fp": "bdc4f1ca212890b6",
     "head": "\"devDependencies\": {"
   },
   "SECURITY.md|in-scope|.github/workflows/ci.yml:38-39|0": {
