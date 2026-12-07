@@ -9931,7 +9931,7 @@
       "name": "The Best of Captain America",
       "description": "Captain America battles the Red Skull across the decades, from modern spy thrillers back to his classic wartime adventures with Bucky. It opens in the spy thriller years and later doubles back to the Red Skull's classics. That Captain America run leads through Reborn and Rebirth to Man Out of Time. Captain America and Bucky follows, then Tales of Suspense, The Life and Times of the Red Skull and The Captain.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "selected",
       "spotlightKind": "best-of",
       "storyTypes": [
         "espionage",
@@ -10050,7 +10050,7 @@
       "name": "There is Only Doom",
       "description": "Doom's legend is built here in layers: his origin and its retellings, his sieges of the Fantastic Four, and his bids for cosmic power. It moves from Fantastic Four to the Ultimate retelling, Books of Doom and Werner von Doom. Doomquest in Iron Man, the Silver Surfer and the Power Cosmic, Secret Wars, Infinity Gauntlet and Infamous Iron Man follow.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "partial",
       "spotlightKind": "other",
       "storyTypes": [
         "political",
@@ -10108,7 +10108,7 @@
       "name": "10 Best Spider-Man (Peter Parker) Comics Reading List",
       "description": "Peter Parker grows up as Spider-Man over half a century, from the spider bite that changes his life to deadly duels with Kraven, the Hobgoblin and Doctor Octopus. The Hobgoblin, the Jean DeWolff story, Kraven's Last Hunt, Harry Osborn, Coming Home, the Gauntlet and Superior Spider-Man lead to Life Story. Amazing Spider-Man #600, #606 and #611 and the Big Time issues #648 to 652 are optional preludes.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "selected",
       "spotlightKind": "best-of",
       "storyTypes": [
         "crime-noir"
@@ -10167,7 +10167,7 @@
       "name": "The Best of Thor",
       "description": "Thor fights for Asgard and Earth from his first days on Midgard to the War of the Realms, facing Surtur's fire, the God Butcher and Ragnarok. A cosmic run brings Ego, the High Evolutionary and Mangog, then Firelord and the Surtur Saga with Beta Ray Bill. Ragnarok, Asgard over Oklahoma, the God Butcher and Malekith stories and a new Thor's run lead to the finale.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "partial",
       "spotlightKind": "best-of",
       "storyTypes": [
         "myth-fantasy"
@@ -10227,7 +10227,7 @@
       "name": "The Best Deadpool Comics To Start With!",
       "description": "Deadpool, the mercenary who never stops talking, jokes his way through two decades of solo runs, a team-up with Cable and a spree that kills the Marvel Universe. Circle Chase and Deadpool (1997) lead to Cable & Deadpool, the 2008 run, Merc with a Mouth, Uncanny X-Force and the 2012 series. Killustrated, Kills Deadpool, Kills the Marvel Universe and Night of the Living Deadpool close it.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "partial",
       "spotlightKind": "best-of",
       "storyTypes": [
         "comedy"
@@ -10283,7 +10283,7 @@
       "name": "The Best of Blade",
       "description": "Blade, the half vampire who hunts vampires, takes on the undead across the Marvel world, from a clash with Wolverine to a vampire war on the X-Men. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "selected",
       "spotlightKind": "best-of",
       "writers": [
         "Marc Guggenheim"
@@ -10328,7 +10328,7 @@
       "name": "The Best of Carnage",
       "description": "Serial killer Cletus Kasady bonds with an alien symbiote to become Carnage, then terrorizes a small town and hunts everyone who ever wore a symbiote. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "selected",
       "spotlightKind": "best-of",
       "writers": [
         "Gerry Conway"
@@ -10373,7 +10373,7 @@
       "name": "The Best of Daredevil",
       "description": "Blind lawyer Matt Murdock defends Hell's Kitchen, from his brawl with Namor to a reunion with the assassin Elektra and the Kingpin's ruthless attack in Born Again. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "selected",
       "spotlightKind": "best-of",
       "contains": [
         "marvel-knights-to-planet-x-53"
@@ -10418,7 +10418,7 @@
       "name": "The Best of Ghost Rider",
       "description": "Robbie Reyes becomes a new Ghost Rider behind the wheel of a muscle car, and the Cosmic Ghost Rider tears a path of chaos through Marvel history. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "selected",
       "spotlightKind": "best-of",
       "count": 88,
       "placeholderCount": 0,
@@ -10460,7 +10460,7 @@
       "name": "The Best of Hawkeye",
       "description": "Clint Barton starts out as a villain fooled by the Black Widow, joins the Avengers, and later spends his days off protecting his neighbors with Kate Bishop. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "selected",
       "spotlightKind": "best-of",
       "writers": [
         "Matt Fraction"
@@ -10505,7 +10505,7 @@
       "name": "The Best of the Hulk",
       "description": "Bruce Banner relives his first gray nights as the Hulk, wages war on the heroes who wronged him, and is pulled into a ruined future ruled by a tyrant called the Maestro. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "selected",
       "spotlightKind": "best-of",
       "writers": [
         "Al Ewing"
@@ -10554,7 +10554,7 @@
       "name": "The Best of Kang the Conqueror",
       "description": "Kang the Conqueror bends time to rule it, fighting heroes from King Arthur's court to the Old West and even facing a council of his other selves. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "selected",
       "spotlightKind": "best-of",
       "writers": [
         "Kurt Busiek"
@@ -10599,7 +10599,7 @@
       "name": "The Best of Loki",
       "description": "Thor's brother Loki, the god of mischief, schemes against Asgard, then sets out to prove the god of lies can change, even as a secret agent trying to rewrite his own story. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "selected",
       "spotlightKind": "best-of",
       "writers": [
         "Kieron Gillen",
@@ -10645,7 +10645,7 @@
       "name": "The Best of Magneto",
       "description": "Magneto survives Auschwitz and grows into the X-Men's greatest foe, a man whose fight to protect mutants keeps blurring the line between hero and villain. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "selected",
       "spotlightKind": "best-of",
       "writers": [
         "Jonathan Hickman"
@@ -10693,7 +10693,7 @@
       "name": "The Best of Moon Knight",
       "description": "Marc Spector, the fist of the moon god Khonshu, fights killers on the streets of New York while struggling to tell which of his lives is real. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "selected",
       "spotlightKind": "best-of",
       "writers": [
         "Jeff Lemire"
@@ -10738,7 +10738,7 @@
       "name": "The Best of the Sinister Six",
       "description": "Spider-Man faces six of his deadliest enemies at once, from Doctor Octopus's first team in 1964 to the Ultimate Six. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "selected",
       "spotlightKind": "best-of",
       "count": 30,
       "placeholderCount": 0,
@@ -10780,7 +10780,7 @@
       "name": "The Best of Venom",
       "description": "Eddie Brock bonds with an alien symbiote to take revenge on Spider-Man, then becomes a protector who digs into the dark history of the symbiotes themselves. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "selected",
       "spotlightKind": "best-of",
       "writers": [
         "Donny Cates"
@@ -10825,7 +10825,7 @@
       "name": "The Best of Wolverine",
       "description": "Follow Logan from the Weapon X experiment that laced his bones with metal to a fight for his life in the jungle, then watch Laura Kinney make her own way as X-23. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "partial",
       "spotlightKind": "best-of",
       "writers": [
         "Larry Hama"
@@ -10870,7 +10870,7 @@
       "name": "The Best of the Scarlet Witch",
       "description": "After an origin story and a first meeting with Agatha Harkness, the Scarlet Witch's power is tested by Chthon and by her own inner world. Vision and the Scarlet Witch leads to Children's Crusade and Ragnarok Now. A solo series and Quicksilver: No Surrender lead to No Road Home.",
       "type": "character-run",
-      "depth": "essential",
+      "depth": "partial",
       "spotlightKind": "best-of",
       "storyTypes": [
         "magic-supernatural"
