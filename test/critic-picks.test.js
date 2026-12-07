@@ -51,10 +51,39 @@ test('applying critic picks credits only named lists, before their source, and r
   assert.throws(() => applyCriticPicks([entries[1]], picks), /does not have: a/);
 });
 
-test('the committed critic picks file is valid and names forty-three lists', async () => {
+test('the committed critic picks file is valid and names forty-seven lists', async () => {
   const raw = JSON.parse(await readFile(new URL('../scripts/data/critic-picks.json', import.meta.url), 'utf8'));
-  assert.equal(parseCriticPicks(raw).size, 43);
+  assert.equal(parseCriticPicks(raw).size, 47);
 });
+
+for (const [id, title, url] of [
+  [
+    'the-25-essential-trades-to-marvel-comics-from-1961-to-2000',
+    'The 25 Essential Trades to Marvel Comics From 1961 to 2000',
+    'https://www.comicbookherald.com/the-25-essential-trades-to-marvel-comics-from-1961-to-2000/',
+  ],
+  [
+    'the-55-best-marvel-comics-of-the-1980s',
+    'The 55 Best Marvel Comics of the 1980s',
+    'https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/',
+  ],
+  [
+    'the-best-marvel-cosmic-stories-of-all-time',
+    'The Best Marvel Cosmic Stories Of All Time!',
+    'https://www.comicbookherald.com/the-best-marvel-cosmic-stories-of-all-time/',
+  ],
+  [
+    'deadpool-best-of',
+    'Deadpool Reading Order',
+    'https://www.comicbookherald.com/deadpool-reading-order/',
+  ],
+]) {
+  test(`${id} is credited to its own best-of source`, async () => {
+    const raw = JSON.parse(await readFile(new URL('../scripts/data/critic-picks.json', import.meta.url), 'utf8'));
+    const credits = parseCriticPicks(raw).get(id);
+    assert.ok(credits?.some((credit) => credit.site === 'Comic Book Herald' && credit.title === title && credit.url === url));
+  });
+}
 
 // #1760: these are whole runs and one-shots chosen for Critic's Picks, not character guides. Typed as
 // character runs, three of them joined Character Spotlights and the starting-point question then

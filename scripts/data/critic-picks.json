@@ -60,6 +60,12 @@
       "url": "https://www.comicbookherald.com/the-best-marvel-cosmic-stories-of-all-time/",
       "retrieved": "2026-12-03"
     },
+    "cbh-deadpool-best-of": {
+      "site": "Comic Book Herald",
+      "title": "Deadpool Reading Order",
+      "url": "https://www.comicbookherald.com/deadpool-reading-order/",
+      "retrieved": "2026-12-07"
+    },
     "cbh-blade-best-of": {
       "site": "Comic Book Herald",
       "title": "The Best 5 Modern Blade Comics!",
@@ -185,6 +191,15 @@
     "captain-marvel-in-pursuit-of-flight": [
       "cbh-top-100-since-2000"
     ],
+    "the-25-essential-trades-to-marvel-comics-from-1961-to-2000": [
+      "cbh-essential-trades-1961-2000"
+    ],
+    "the-55-best-marvel-comics-of-the-1980s": [
+      "cbh-best-1980s"
+    ],
+    "the-best-marvel-cosmic-stories-of-all-time": [
+      "cbh-best-cosmic"
+    ],
     "kree-skrull-war": [
       "cbh-essential-trades-1961-2000",
       "cbh-best-cosmic"
@@ -217,6 +232,9 @@
     ],
     "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order": [
       "cbh-essential-trades-1961-2000"
+    ],
+    "deadpool-best-of": [
+      "cbh-deadpool-best-of"
     ],
     "blade-best-of": [
       "cbh-blade-best-of"

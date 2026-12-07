@@ -15,7 +15,7 @@ import {
   readingTimeLabel, MINUTES_PER_ISSUE, SHORT_ORDER_MAX, collectionsLabel, isTradeOrder, sortCatalog,
   countStories, shelfKey, shelfSections, CATALOG_SHELVES, pathPlacements,
   filterBySpotlightKind, spotlightKindLabel, resetCatalogNarrowing, SPOTLIGHT_KINDS,
-  visibleFirstStopGuides, catalogGapLabels, STORY_TYPES, STORY_TONES,
+  visibleFirstStopGuides, catalogGapLabels, STORY_TYPES, STORY_TONES, ROUTED_CATEGORIES,
 } from '../src/js/lib/catalog.js';
 import { countOrderGaps } from '../src/js/lib/model.js';
 
@@ -483,7 +483,26 @@ test('critic picks keep only linked page credits, and the filter appears only fo
   assert.equal(catalogFacets(lists.slice(0, 1)).some((f) => f.key === 'critics'), false);
 });
 
-test('the shipped catalog labels exactly the forty-three lists the owner approved', async () => {
+for (const [surface, select] of [
+  ['route', (lists) => ROUTED_CATEGORIES.find(({ route }) => route === 'critics-picks')
+    .select(groupCatalog(lists)).flatMap((story) => story.lists)],
+  ['filter', (lists) => filterByFacet(lists, 'critics')],
+]) {
+  test(`the verified best-of lists appear in the critic picks ${surface}`, async () => {
+    const raw = JSON.parse(await readFile(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
+    const { lists } = parseCatalogRaw(raw);
+    const selected = new Set(select(lists).map((list) => list.id));
+    const expected = [
+      'the-25-essential-trades-to-marvel-comics-from-1961-to-2000',
+      'the-55-best-marvel-comics-of-the-1980s',
+      'the-best-marvel-cosmic-stories-of-all-time',
+      'deadpool-best-of',
+    ];
+    assert.deepEqual(expected.filter((id) => selected.has(id)), expected);
+  });
+}
+
+test('the shipped catalog labels exactly the forty-seven lists the owner approved', async () => {
   const raw = JSON.parse(await readFile(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
   const { lists } = parseCatalogRaw(raw);
   const picked = lists.filter((list) => list.recommendedBy).map((list) => list.id).sort();
@@ -493,9 +512,11 @@ test('the shipped catalog labels exactly the forty-three lists the owner approve
     'inferno', 'krakoa-house-of-x-powers-of-x', 'kravens-last-hunt', 'kree-skrull-war',
     'marvel-knights-to-planet-x-02', 'marvel-super-heroes-secret-wars', 'marvels-1994',
     'mcu-prep-captain-america-the-winter-soldier-2014', 'phoenix-saga', 'planet-hulk', 'secret-war',
-    'thanos-war', 'the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order', 'world-war-hulk',
+    'thanos-war', 'the-25-essential-trades-to-marvel-comics-from-1961-to-2000',
+    'the-55-best-marvel-comics-of-the-1980s', 'the-best-marvel-cosmic-stories-of-all-time',
+    'the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order', 'world-war-hulk',
     'one-world-under-doom', 'the-ultimates-by-deniz-camp', 'ultimate-spider-man-2024', 'x-men-red-2022',
-    'blade-best-of', 'carnage-best-of', 'daredevil-best-of', 'ghost-rider-best-of', 'hawkeye-best-of',
+    'blade-best-of', 'carnage-best-of', 'daredevil-best-of', 'deadpool-best-of', 'ghost-rider-best-of', 'hawkeye-best-of',
     'hulk-best-of', 'kang-best-of', 'loki-best-of', 'magneto-best-of', 'moon-knight-best-of',
     'sinister-six-best-of', 'venom-best-of', 'wolverine-best-of',
   ].sort());
