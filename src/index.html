@@ -965,19 +965,13 @@
                 <p id="search-hint" class="rail-hint">Lists, universes, series and creators match as you type. Press Enter to look up comics online.</p>
               </form>
               <!--
-                Pressed-state buttons rather than tabs (#1204): each scope shows or hides result
-                groups that are already built, so a switch never rebuilds the comics or their
-                checkboxes and never sends a request. The count for the pressed scope is the one
-                announcement, sent through #announcer.
+                A "Show results for" dropdown, filled by the Search view, replaced the pressed-state
+                buttons of #1204 when the owner moved every secondary picker to a dropdown. Each
+                choice still only shows or hides result groups that are already built, so a switch
+                never rebuilds the comics or their checkboxes and never sends a request. The count
+                for the chosen scope is the one announcement, sent through #announcer.
               -->
-              <div id="search-scopes" class="search-scopes" role="group" aria-label="Show results for" hidden>
-                <button type="button" class="search-scope" data-scope="top" aria-pressed="true">Top</button>
-                <button type="button" class="search-scope" data-scope="lists" aria-pressed="false">Reading Lists</button>
-                <button type="button" class="search-scope" data-scope="universes" aria-pressed="false">Universes</button>
-                <button type="button" class="search-scope" data-scope="series" aria-pressed="false">Series</button>
-                <button type="button" class="search-scope" data-scope="creators" aria-pressed="false">Creators</button>
-                <button type="button" class="search-scope" data-scope="comics" aria-pressed="false">Comics</button>
-              </div>
+              <div id="search-scopes" class="search-scopes rated-controls filter-row" hidden></div>
               <p id="search-count" class="search-count" hidden></p>
               <div id="search-suggestions" class="search-suggestions" hidden></div>
               <!--

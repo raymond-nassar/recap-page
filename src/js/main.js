@@ -3660,9 +3660,6 @@ export function boot() {
     event.preventDefault();
     searchListsView.submit($('#search-q').value);
   });
-  for (const button of document.querySelectorAll('#search-scopes [data-scope]')) {
-    button.addEventListener('click', () => searchListsView.setScope(button.dataset.scope));
-  }
   for (const tile of document.querySelectorAll('#search-browse [data-scope-tile]')) {
     tile.addEventListener('click', () => searchListsView.startScope(tile.dataset.scopeTile, $('#search-q')));
   }

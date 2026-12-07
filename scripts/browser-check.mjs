@@ -11228,7 +11228,7 @@ const SCENARIOS = [
           await page.waitForSelector(`#view-add-${prefix}:not([hidden])`);
           await query(prefix, value);
           // Top stacks comics under the local groups, so the comic layout is measured in its own scope.
-          if (prefix === 'search') await click(page, '#search-scopes [data-scope="comics"]');
+          if (prefix === 'search') await chooseScope(page, 'comics');
           const compact = await page.evaluate((mode) => {
             const form = document.querySelector(`#${mode}-selection-form`);
             const first = document.querySelector(`#${mode}-results .comic-choice`).getBoundingClientRect();
@@ -11360,7 +11360,7 @@ const SCENARIOS = [
 
       await page.setViewport({ width: 390, height: 844 });
       await query('search', 'AX Fixture');
-      await click(page, '#search-scopes [data-scope="comics"]');
+      await chooseScope(page, 'comics');
       await page.waitForFunction(() => document.querySelectorAll('#search-results .comic-choice').length === 50);
       await page.evaluate(() => new Promise((resolve) => {
         window.scrollTo(0, 0);
@@ -11437,7 +11437,7 @@ const SCENARIOS = [
       };
       const comicRequests = () => page.evaluate(() => window.__mrtListSearchFetches.filter((url) => url.includes('/search/issues')).length);
       const state = () => page.evaluate(() => ({
-        pressed: [...document.querySelectorAll('#search-scopes [aria-pressed="true"]')].map((node) => node.dataset.scope),
+        pressed: [document.querySelector('#search-scope')?.value].filter(Boolean),
         scopes: document.querySelector('#search-scopes').checkVisibility(),
         panes: document.querySelector('#search-panes').checkVisibility(),
         count: document.querySelector('#search-count').textContent,
@@ -11449,7 +11449,8 @@ const SCENARIOS = [
         comics: document.querySelector('#search-comics').checkVisibility(),
         listRows: document.querySelectorAll('#search-lists-results .catalog-row').length,
         shownComics: [...document.querySelectorAll('#search-results .comic-choice')].filter((row) => row.checkVisibility()).length,
-        focus: document.activeElement?.id || document.activeElement?.dataset?.scope || document.activeElement?.tagName,
+        focus: document.activeElement?.id === 'search-scope' ? document.activeElement.value
+          : document.activeElement?.id || document.activeElement?.tagName,
       }));
       const snapshot = () => page.evaluate(() => ({
         local: JSON.stringify(Object.entries(localStorage).sort()),
@@ -11494,12 +11495,12 @@ const SCENARIOS = [
 
       await page.evaluate(() => { window.__mrtAnnounced = []; });
       await click(page, '#search-lists-more');
-      await page.waitForFunction(() => document.querySelector('#search-scopes [data-scope="lists"]').getAttribute('aria-pressed') === 'true');
+      await page.waitForFunction(() => document.querySelector('#search-scope')?.value === 'lists');
       await page.waitForFunction(() => window.__mrtAnnounced.length > 0);
       await new Promise((resolve) => setTimeout(resolve, 700));
       const lists = await state();
       const listsAnnounced = await page.evaluate(() => window.__mrtAnnounced);
-      t.check('See all presses the Reading Lists scope, shows all 14 with its count, and keeps focus on that scope',
+      t.check('See all chooses the Reading Lists scope, shows all 14 with its count, and keeps focus on the scope dropdown',
         lists.pressed.join() === 'lists' && lists.listRows === 14 && lists.count === '14 Reading Lists'
           && !lists.series && !lists.creators && !lists.comics && lists.focus === 'lists'
           && listsAnnounced.join('|') === '14 Reading Lists', JSON.stringify({ lists, listsAnnounced }));
@@ -11510,9 +11511,9 @@ const SCENARIOS = [
       await page.waitForFunction(() => document.querySelector('#search-count').textContent === '14 Reading Lists');
       await page.focus('#search-q');
       await page.keyboard.press('Enter');
-      await click(page, '#search-scopes [data-scope="comics"]');
+      await chooseScope(page, 'comics');
       const offline = await state();
-      await click(page, '#search-scopes [data-scope="lists"]');
+      await chooseScope(page, 'lists');
       const offlineLists = await state();
       const offlineRequests = await comicRequests();
       await page.setOfflineMode(false);
@@ -11522,7 +11523,7 @@ const SCENARIOS = [
         JSON.stringify({ offline, offlineLists, offlineRequests, requestsBeforeOffline }));
 
       await type('Fixture Event');
-      await click(page, '#search-scopes [data-scope="top"]');
+      await chooseScope(page, 'top');
       await page.evaluate(() => window.scrollTo(0, 0));
       const requestsBefore = await comicRequests();
       await page.focus('#search-q');
@@ -11543,7 +11544,7 @@ const SCENARIOS = [
       const requestsAfterLookup = await comicRequests();
       const switches = [];
       for (const scope of ['lists', 'universes', 'series', 'creators', 'comics', 'top']) {
-        await click(page, `#search-scopes [data-scope="${scope}"]`);
+        await chooseScope(page, scope);
         switches.push({ scope, ...await page.evaluate(() => ({
           same: document.querySelector('#search-results input[type="checkbox"]') === window.__mrtPicked,
           checked: window.__mrtPicked.checked,
@@ -11560,7 +11561,7 @@ const SCENARIOS = [
       await page.evaluate(() => document.querySelector('#search-results input[type="checkbox"]').click());
       await type('Fixture Events');
       const requestsNewQuery = await comicRequests();
-      await click(page, '#search-scopes [data-scope="comics"]');
+      await chooseScope(page, 'comics');
       await page.waitForFunction(() => /comics? shown|No comics match/.test(document.querySelector('#search-count').textContent));
       await page.focus('#search-q');
       await page.keyboard.press('Enter');
@@ -11572,7 +11573,7 @@ const SCENARIOS = [
       // last on the page, and left the focused box off screen. Comics alone still brings them up.
       await page.setViewport({ width: 390, height: 450 });
       const phoneEnter = async (scope, text) => {
-        await click(page, `#search-scopes [data-scope="${scope}"]`);
+        await chooseScope(page, scope);
         await type(text);
         await page.evaluate(() => window.scrollTo(0, 0));
         await page.focus('#search-q');
@@ -11593,12 +11594,12 @@ const SCENARIOS = [
         JSON.stringify({ phoneTop, phoneComics }));
       await page.setViewport({ width: 1280, height: 900 });
 
-      await click(page, '#search-scopes [data-scope="top"]');
+      await chooseScope(page, 'top');
       await type('');
       await page.waitForFunction(() => document.querySelector('#search-browse').checkVisibility());
       await click(page, '#search-browse [data-scope-tile="series"]');
       const seriesTile = await state();
-      t.check('the Series tile presses the Series scope, focuses the box and shows a short hint',
+      t.check('the Series tile chooses the Series scope, focuses the box and shows a short hint',
         seriesTile.pressed.join() === 'series' && seriesTile.focus === 'search-q' && seriesTile.scopes
           && seriesTile.count === 'Type a series name to find it.' && !seriesTile.browse, JSON.stringify(seriesTile));
       await type('House');
@@ -11613,17 +11614,17 @@ const SCENARIOS = [
 
       await click(page, '[data-view="add"]');
       await page.waitForSelector('#view-add:not([hidden])');
-      await click(page, '#search-scopes [data-scope="top"]');
+      await chooseScope(page, 'top');
       await type('');
       await click(page, '#search-browse [data-scope-tile="creators"]');
       const creatorsTile = await state();
-      t.check('the Creators tile presses the Creators scope, focuses the box and shows a short hint',
+      t.check('the Creators tile chooses the Creators scope, focuses the box and shows a short hint',
         creatorsTile.pressed.join() === 'creators' && creatorsTile.focus === 'search-q'
           && creatorsTile.count === 'Type a creator’s name to find them.', JSON.stringify(creatorsTile));
-      await click(page, '#search-scopes [data-scope="top"]');
+      await chooseScope(page, 'top');
 
       for (const scope of ['lists', 'series', 'creators']) {
-        await click(page, `#search-scopes [data-scope="${scope}"]`);
+        await chooseScope(page, scope);
         await type(`Fixture Event local ${scope}`);
         await new Promise((resolve) => setTimeout(resolve, 700));
         const beforeEnter = await comicRequests();
@@ -11639,7 +11640,7 @@ const SCENARIOS = [
       }
 
       for (const [index, action] of ['typing', 'row focus', 'Preview', 'local scope'].entries()) {
-        await click(page, '#search-scopes [data-scope="top"]');
+        await chooseScope(page, 'top');
         await type(`Fixture Event${'!'.repeat(index + 1)}`);
         await page.waitForFunction(() => document.querySelectorAll('#search-lists-results .catalog-row').length === 3);
         await page.evaluate(() => {
@@ -11658,7 +11659,7 @@ const SCENARIOS = [
         } else if (action === 'row focus') {
           await page.focus('#search-lists-results .catalog-row [data-act="import"]');
         } else if (action === 'local scope') {
-          await click(page, '#search-scopes [data-scope="lists"]');
+          await chooseScope(page, 'lists');
         } else {
           await page.focus('#search-lists-results .catalog-row .catalog-card-preview');
           await page.keyboard.press('Enter');
@@ -11684,7 +11685,7 @@ const SCENARIOS = [
         const focus = await page.evaluate(() => {
           const rect = document.activeElement.getBoundingClientRect();
           return { top: rect.top, bottom: rect.bottom, id: document.activeElement.id,
-            scope: document.activeElement.dataset.scope,
+            scope: document.activeElement.id === 'search-scope' ? document.activeElement.value : undefined,
             preview: document.activeElement.classList.contains('catalog-card-preview'),
             import: document.activeElement.dataset.act === 'import' };
         });
@@ -11695,7 +11696,7 @@ const SCENARIOS = [
           JSON.stringify({ scrollBefore, scrollAfter, focus }));
       }
 
-      await click(page, '#search-scopes [data-scope="top"]');
+      await chooseScope(page, 'top');
       await type('Fixture Event');
       await page.waitForFunction(() => document.querySelectorAll('#search-lists-results .catalog-row').length === 3);
       await page.evaluate(() => { window.scrollTo(0, 0); window.__mrtListImportOffline = true; });
@@ -11760,19 +11761,19 @@ const SCENARIOS = [
           const box = document.querySelector('#search-lists').getBoundingClientRect();
           const row = document.querySelector('#search-lists-results .catalog-row');
           const action = row.querySelector('.btn').getBoundingClientRect();
-          const scopes = [...document.querySelectorAll('#search-scopes .search-scope')].map((node) => node.getBoundingClientRect());
+          const scopes = [...document.querySelectorAll('#search-scopes #search-scope')].map((node) => node.getBoundingClientRect());
           return {
             overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth,
             full: Math.abs(more.width - box.width) < 1,
             action: action.right <= row.getBoundingClientRect().right + 0.5 && action.height >= 24,
-            scopes: scopes.every((rect) => rect.height >= 44 && rect.width >= 44),
+            scopes: scopes.length === 1 && scopes.every((rect) => rect.height >= 44 && rect.width >= 44),
           };
         });
       };
       const phone = await layout(390, 844);
       const narrow = await layout(700, 900);
       const wide = await layout(701, 900);
-      t.check('at 390 and 700px the rows fit and See all spans the group; at 701px it sizes to its words; every scope is 44px',
+      t.check('at 390 and 700px the rows fit and See all spans the group; at 701px it sizes to its words; the scope dropdown is 44px',
         !phone.overflow && phone.full && phone.action && phone.scopes && !narrow.overflow && narrow.full && narrow.action
           && !wide.overflow && !wide.full && wide.action && wide.scopes, JSON.stringify({ phone, narrow, wide }));
 
@@ -11849,7 +11850,7 @@ const SCENARIOS = [
         document.documentElement.style.setProperty('--ios-text-scale', '1');
         window.__mrtAnnounced = [];
       });
-      await click(page, '#search-scopes [data-scope="top"]');
+      await chooseScope(page, 'top');
       const beforeSpelling = await comicRequests();
       const selectedBefore = await page.$eval('#search-selection-form .comic-selection-count', (node) => node.textContent);
       await type('Fixture Evnet');
@@ -11895,12 +11896,12 @@ const SCENARIOS = [
       t.check('keyboard choice keeps Top, focuses the filled box, preserves comic picks and makes no lookup',
         await page.evaluate((name) => document.activeElement?.id === 'search-q'
           && document.querySelector('#search-q').value === name
-          && document.querySelector('#search-scopes [data-scope="top"]').getAttribute('aria-pressed') === 'true',
+          && document.querySelector('#search-scope').value === 'top',
         spelling.names[0]) && await comicRequests() === beforeSpelling
           && await page.$eval('#search-selection-form .comic-selection-count', (node) => node.textContent) === selectedBefore);
 
       await page.evaluate(() => Object.defineProperty(navigator, 'onLine', { configurable: true, value: false }));
-      await click(page, '#search-scopes [data-scope="creators"]');
+      await chooseScope(page, 'creators');
       await type('hickamn');
       await page.waitForFunction(() => !document.querySelector('#search-suggestions').hidden);
       await page.emulateMediaFeatures([
@@ -11916,7 +11917,7 @@ const SCENARIOS = [
       await page.keyboard.press('Enter');
       await page.waitForFunction(() => document.querySelectorAll('#search-creators-results article').length > 0);
       t.check('offline choice shows the creator in its retained scope without a comic request',
-        await page.$eval('#search-scopes [data-scope="creators"]', (button) => button.getAttribute('aria-pressed') === 'true')
+        await page.$eval('#search-scope', (select) => select.value === 'creators')
           && await comicRequests() === beforeSpelling);
       await type('');
       t.check('clearing the query withdraws suggestions', await page.$eval('#search-suggestions', (node) => node.hidden));
@@ -20030,6 +20031,11 @@ async function revealReadingControl(page, selector) {
 async function click(page, selector) {
   await revealReadingControl(page, selector);
   await page.evaluate((s) => document.querySelector(s).click(), selector);
+}
+
+// The Search scopes are one dropdown now, and page.select sends the change event a reader's choice does.
+async function chooseScope(page, scope) {
+  await page.select('#search-scope', scope);
 }
 
 // Browse's cards were Home's, and #831 removed the copy, so a category is reached through Home.
@@ -29083,7 +29089,7 @@ SCENARIOS.push({
       await page.$eval('#search-browse a[href="#/universes"]', (node) => node.checkVisibility()));
     await input('#search-q', 'Earth1610');
     await page.waitForSelector('#search-universes-results [data-universe-id="ultimate-marvel"]');
-    await click(page, '#search-scopes [data-scope="universes"]');
+    await chooseScope(page, 'universes');
     const examples = [
       ['Earth-1610', 'ultimate-marvel'], ['Ultimate Marvel', 'ultimate-marvel'],
       ['MC2', 'mc2'], ['Marvel Comics 2', 'mc2'], ['Earth-982', 'mc2'],
@@ -29132,7 +29138,7 @@ SCENARIOS.push({
     t.check('Back from a Search result restores the selected Universe link',
       await page.evaluate(() => document.activeElement?.dataset.universeId === 'ultimate-marvel'));
     await input('#search-q', 'Marvel');
-    await click(page, '#search-scopes [data-scope="top"]');
+    await chooseScope(page, 'top');
     const top = await page.evaluate(() => ({
       rows: document.querySelectorAll('#search-universes-results [data-universe-id]').length,
       more: document.querySelector('#search-universes-more').textContent,
@@ -29142,7 +29148,7 @@ SCENARIOS.push({
     const all = await page.evaluate(() => ({
       count: document.querySelector('#search-count').textContent,
       rows: document.querySelectorAll('#search-universes-results [data-universe-id]').length,
-      focus: document.activeElement?.dataset.scope,
+      focus: document.activeElement?.id === 'search-scope' ? document.activeElement.value : undefined,
     }));
     t.check('Top caps Universe results and See all shows and counts the complete scope',
       top.rows === 3 && top.shown && all.rows > 3 && all.count === `${all.rows} universes`
