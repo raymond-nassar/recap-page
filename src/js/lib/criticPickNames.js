@@ -34,11 +34,19 @@ export const CRITIC_PICK_TITLE_LABELS = Object.freeze({
   ])),
 });
 
+// The owner's grouping of one pick's label under a broader team, decided on 2026-12-07. It files
+// X-Men Red's Brotherhood under X-Men for that pick only; it does not claim the two are one team.
+// The Kree-Skrull War sits under Avengers through the Avengers label it already carries, so the
+// Kree and Skrulls stay peoples rather than becoming Avengers names.
+export const CRITIC_PICK_GROUPS = Object.freeze({
+  'x-men-red-2022': Object.freeze({ Brotherhood: 'X-Men' }),
+});
+
 export function criticPickName(label, listId) {
   const name = String(label ?? '').trim();
   if (!name || CRITIC_PICK_NOT_NAMES.has(name)) return null;
   if (CRITIC_PICK_TITLE_LABELS[listId]?.has(name)) return null;
-  return CRITIC_PICK_ALIASES[name] ?? name;
+  return CRITIC_PICK_GROUPS[listId]?.[name] ?? CRITIC_PICK_ALIASES[name] ?? name;
 }
 
 export function criticPickNames(list) {

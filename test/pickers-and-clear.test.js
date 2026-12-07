@@ -5,8 +5,8 @@ import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { isCriticsPick } from '../src/js/lib/catalog.js';
 import {
-  CRITIC_PICK_ALIASES, CRITIC_PICK_NOT_NAMES, CRITIC_PICK_TITLE_LABELS, criticPickName, criticPickNameOptions,
-  filterByCriticPickName,
+  CRITIC_PICK_ALIASES, CRITIC_PICK_GROUPS, CRITIC_PICK_NOT_NAMES, CRITIC_PICK_TITLE_LABELS, criticPickName,
+  criticPickNameOptions, filterByCriticPickName,
 } from '../src/js/lib/criticPickNames.js';
 import { attachClearButton } from '../src/js/views/shared/clear-field.js';
 import { createFilterSelect } from '../src/js/views/shared/filter-select.js';
@@ -20,7 +20,7 @@ const pick = (id, characters) => ({
 // The reviewed list of names the Critic's Picks dropdown offers today. A pick added or relabelled
 // later changes this list, which fails here so the new label is classified before it ships.
 const REVIEWED_NAMES = [
-  'Annihilus', 'Apocalypse', 'Avengers', 'Blade', 'Brotherhood', 'Caiera', 'Captain America',
+  'Annihilus', 'Apocalypse', 'Avengers', 'Blade', 'Caiera', 'Captain America',
   'Captain Marvel', 'Carnage', 'Carol Danvers', 'Cyclops', 'Daredevil', 'Destiny', 'Doctor Doom',
   'Doctor Strange', 'Drax the Destroyer', 'Emma Frost', 'Fantastic Four', 'Future Foundation',
   'Galactus', 'Gamma Flight', 'Gamora', 'Ghost Rider', 'Hawkeye', 'Heroes for Hire', 'Hulk', 'Human Torch',
@@ -56,9 +56,17 @@ test('Critic\'s Picks names merge only verified aliases and set aside places, pe
 test('every label on the bundled Critic\'s Picks is reviewed as a name, an alias or not a name', () => {
   const labels = new Set(catalog.lists.filter(isCriticsPick).flatMap((list) => list.characters ?? []));
   const titles = Object.values(CRITIC_PICK_TITLE_LABELS).flatMap((set) => [...set]);
-  const reviewed = new Set([...REVIEWED_NAMES, ...Object.keys(CRITIC_PICK_ALIASES), ...CRITIC_PICK_NOT_NAMES, ...titles]);
+  const grouped = Object.values(CRITIC_PICK_GROUPS).flatMap((group) => Object.keys(group));
+  const reviewed = new Set([
+    ...REVIEWED_NAMES, ...Object.keys(CRITIC_PICK_ALIASES), ...CRITIC_PICK_NOT_NAMES, ...titles, ...grouped,
+  ]);
   assert.deepEqual([...labels].filter((label) => !reviewed.has(label)), []);
   assert.deepEqual(criticPickNameOptions(catalog.lists).map((option) => option.name), REVIEWED_NAMES);
+  const picks = catalog.lists.filter(isCriticsPick);
+  const under = (name) => filterByCriticPickName(picks, name).map((list) => list.id);
+  assert.ok(under('X-Men').includes('x-men-red-2022'), 'the owner files Brotherhood under X-Men');
+  assert.ok(under('Avengers').includes('kree-skrull-war'), 'the owner files the Kree-Skrull War under Avengers');
+  assert.equal(criticPickName('Brotherhood', 'another-pick'), 'Brotherhood', 'a grouping holds for its pick only');
 });
 
 function fakeEl(tag, props = {}, children = []) {
