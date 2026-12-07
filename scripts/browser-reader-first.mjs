@@ -221,9 +221,8 @@ try {
       check(await page.evaluate(() => !document.querySelector('#reader-link-edit')), prefix('retired reader-link controls are absent'));
       check(await page.evaluate(() => {
         const facts = document.querySelector('#issue-focus-facts');
-        return facts.textContent.includes('Marvel Unlimited record')
-          && facts.textContent.includes('This is a historical record, not availability in Marvel Comics.');
-      }), prefix('historical availability stays visible in the main facts'));
+        return !facts.textContent.includes('Unlimited');
+      }), prefix('the retired Marvel Unlimited record stays out of the main facts'));
       await click(page, '#reader-link-heading');
       check(await page.$eval('#reader-link-help', (node) => node.open && !node.querySelector('input, form, button')),
         prefix('reader help describes the destination without accepting links'));

@@ -51,7 +51,7 @@ test('pasted retired reader URLs remain explicit unresolved rows, preserving che
   assert.equal(parsed.unresolved[0].read, true);
   assert.equal(parsed.unresolved[0].index, 1);
   assert.equal(parsed.unresolved[0].url, null);
-  assert.match(parsed.unresolved[0].reason, /reader links are no longer accepted/);
+  assert.equal(parsed.unresolved[0].reason, 'This link can\'t be used. Find the comic by title to review a match.');
 });
 
 test('parses the upstream checklist format', () => {

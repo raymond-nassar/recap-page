@@ -13,14 +13,13 @@ import {
   setActive,
   setIssueNote,
   setListNote,
-  setOverride,
   toggleRead,
   upNext,
   coverUrl,
   isDeferred, setDeferred, queuedIssueIds, listReadingProgress, issueRating,
   OWNER_EXTERNAL_SUPPLEMENT, OWNER_GCD_SUPPLEMENT,
 } from '../lib/model.js';
-import { availability, describe, localDayString, RECORD_HEADING, RECORD_NOTE, STATE } from '../lib/availability.js';
+import { localDayString } from '../lib/availability.js';
 import { readerAction, readerName } from '../lib/readerDestination.js';
 import { appLinkFor } from '../lib/marvelComicsApp.js';
 import { savedReaderIssue } from '../lib/temporaryReaderLink.js';
@@ -711,7 +710,7 @@ export function createReadingView({
     if (!list) {
       renderAbout();
       $('#order-name').textContent = 'Recap Page';
-      $('#order-sub').textContent = 'Curated Reading Lists, tracked locally, linked into the Unlimited reader.';
+      $('#order-sub').textContent = 'Curated Reading Lists, tracked locally.';
       // Boot passes through here before it has shown any view whenever there is no list to resume,
       // and isCurrent() already answers yes because the reading view is where the app starts out.
       // The default focus move then put a ring around the Home logotype on every first launch.
@@ -772,9 +771,7 @@ export function createReadingView({
       return;
     }
 
-    const override = getState().overrides[issue.issueId];
     const presentation = issuePresentation(issue, {
-      override,
       description: synopsisFallback(issue, getSynopsis(issue.issueId), noSynopsisMarker),
     });
 
@@ -1078,16 +1075,6 @@ export function createReadingView({
         const cached = entry?.readerKey === readerKey && entry.catalogId === list.catalogId ? entry : null;
         if (cached && cached.key === rowKey) { addIssueRow(item, cached.node); continue; }
 
-        const override = item.override;
-        const av = availability(item, { override, today });
-        const badgeClass = {
-          [STATE.EXPECTED]: 'badge-expected',
-          [STATE.SCHEDULED]: 'badge-scheduled',
-          [STATE.UNKNOWN]: 'badge-unknown',
-          [STATE.OVERRIDE_AVAILABLE]: 'badge-override-available',
-          [STATE.OVERRIDE_UNAVAILABLE]: 'badge-override-unavailable',
-        }[av.state];
-
         const img = el('img', { alt: '', loading: 'lazy' });
         const fb = el('div', { class: 'rf cover-fallback', 'aria-hidden': true });
         paintCover(img, fb, item, 'portrait_incredible');
@@ -1132,9 +1119,6 @@ export function createReadingView({
                 ? 'Read; deferral kept if marked unread' : 'Deferred in this list') : null,
               item.seriesName ? el('span', { text: seriesOnly(item.seriesName) }) : null,
               tieInRatingLabels(el, list.catalogId, item),
-              el('span', { class: `badge availability-record ${badgeClass}` }, [
-                describe(item, { override, today }),
-              ]),
               detailsBadge(el, item),
               item.source === 'manual' ? el('span', { class: 'badge badge-unknown' }, 'by hand') : null,
               ymd(item.onSale) ? el('span', { text: ymd(item.onSale) }) : null,
@@ -1328,40 +1312,6 @@ export function createReadingView({
           el('span', { class: 'mini-label', text: 'Move down' }),
         ]),
       ]),
-      group(RECORD_HEADING, [
-        el('p', { class: 'rail-hint' }, [
-          el('strong', { text: RECORD_HEADING }), el('br'), RECORD_NOTE,
-        ]),
-        ...[
-          ['available', 'Record as available in Unlimited'],
-          ['unavailable', 'Record as unavailable in Unlimited'],
-          [null, 'Clear your Unlimited record'],
-        ].map(([value, label]) => el('button', {
-          type: 'button',
-          class: 'mini has-tooltip availability-choice',
-          'aria-label': labelledName(label, item.title),
-          // The choice in force reports itself pressed, and pressing it again clears it, as the enjoyment
-          // thumbs do. Clear is an action rather than a state, so it reports none.
-          'aria-pressed': value ? String((item.override ?? null) === value) : null,
-          dataset: {
-            key: item.issueId,
-            act: `override-${value ?? 'clear'}`,
-            tooltip: label,
-          },
-          onclick: () => {
-            if (!getState().lists[listId]?.itemIds.includes(item.issueId)) {
-              announce('That comic is no longer in this Reading List.');
-              return;
-            }
-            const next = value !== null && (getState().overrides[item.issueId] ?? null) === value ? null : value;
-            const { ok } = updateState((state) => setOverride(state, item.issueId, next));
-            if (ok) announce(`${item.title}: ${next ? `you marked ${next}` : 'availability override cleared'}.`);
-          },
-        }, [
-          el('span', { class: 'mini-icon', 'aria-hidden': 'true', text: value ? '✓' : '⚑' }),
-          el('span', { class: 'mini-label', text: label }),
-        ])),
-      ], { class: 'ract-group ract-availability' }),
       !item.read || item.deferred ? group(null, [el('button', {
         type: 'button',
         class: 'mini',

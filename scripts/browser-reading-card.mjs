@@ -366,7 +366,8 @@ export const readingCardPhoneOverview = {
 };
 
 // #1061, the owner's request on 2026-11-01: the cover is centered and takes more of the screen, Read
-// and Done stay visible without scrolling, and the Marvel Unlimited record moves to Comic details. Before
+// and Done stay visible without scrolling, and the Marvel Unlimited record moved to Comic details until
+// the owner retired it on 2026-12-07. Before
 // it, a phone showed the cover floated left at 96px. The owner's 2026-11-02 choices then put Read and
 // Done side by side on phones and made the list's heading compact on short screens, so at default text
 // both open above the bottom bar on every phone here, 375x667 and 360x800 included, where before #1061
@@ -469,8 +470,8 @@ export const readingCardPoster = {
     await page.waitForSelector('#view-issue:not([hidden]) #issue-focus-card:not([hidden])');
     const details = await page.$eval('#issue-focus-facts', (node) => node.textContent);
     const context = await page.$eval('#issue-focus-context', (node) => node.textContent);
-    t.check('Comic details shows the Unlimited record and, by the owner\'s 2026-11-02 choice, no position',
-      /Marvel Unlimited record/.test(details) && !/Position|\d+ of \d+/.test(details) && !/\d+ of \d+/.test(context),
+    t.check('Comic details shows no Unlimited record and, by the owner\'s 2026-11-02 choice, no position',
+      !/Unlimited/.test(details) && !/Position|\d+ of \d+/.test(details) && !/\d+ of \d+/.test(context),
       JSON.stringify({ details, context }));
     await page.evaluate(() => localStorage.clear());
     t.check('the passes raise no page errors', errors.length === 0, errors.join(' / '));
