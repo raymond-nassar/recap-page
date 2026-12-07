@@ -1188,7 +1188,7 @@ export const MODERN_TIMELINE_CHECKPOINTS = Object.freeze([
   Object.freeze({ key: 'all-new-all-different', name: 'All-New, All-Different Marvel', year: 2016, start: 'apocalypse-wars' }),
   Object.freeze({ key: 'marvel-now-2', name: 'Marvel NOW! 2.0', year: 2016, start: 'clone-conspiracy' }),
   Object.freeze({ key: 'marvel-legacy', name: 'Marvel Legacy', year: 2018, start: 'infinity-countdown-wars' }),
-  Object.freeze({ key: 'fresh-start', name: 'Fresh Start', year: 2018, start: 'spider-geddon' }),
+  Object.freeze({ key: 'fresh-start', name: 'Fresh Start Part 1', year: 2018, start: 'spider-geddon' }),
   Object.freeze({ key: 'fresh-start-2', name: 'Fresh Start Part 2', year: 2021, start: 'devils-reign' }),
 ]);
 const CHECKPOINTS_END = Object.freeze({ year: Infinity, start: null });

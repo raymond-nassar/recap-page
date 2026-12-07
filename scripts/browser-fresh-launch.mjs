@@ -98,7 +98,7 @@ export const timelineSectionsPastFreshStart = {
     await page.waitForSelector('#catalog-section-jump', { visible: true });
     const sections = await page.$$eval('#catalog-section-jump option', (options) => options.map((option) => option.textContent.trim()));
     t.check('the section jump reaches past Fresh Start', sections.at(-1)?.startsWith('Fresh Start Part 2')
-      && sections.at(-2)?.startsWith('Fresh Start ('), JSON.stringify(sections.slice(-3)));
+      && sections.at(-2)?.startsWith('Fresh Start Part 1'), JSON.stringify(sections.slice(-3)));
     await page.select('#catalog-section-jump', 'entry:fresh-start-2');
     await page.focus('#catalog-section-jump');
     await page.keyboard.press('Tab');

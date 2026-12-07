@@ -482,7 +482,7 @@ test('Jump to a section offers every CBH period in source order, each at its own
     ['Marvel Knights to Planet X', 1998], ['Avengers Disassembled', 2004], ['Civil War', 2006],
     ['The Initiative', 2007], ['Secret Invasion', 2008], ['Dark Reign', 2008], ['The Heroic Age', 2010],
     ['Marvel NOW!', 2012], ['All-New, All-Different Marvel', 2016], ['Marvel NOW! 2.0', 2016],
-    ['Marvel Legacy', 2018], ['Fresh Start', 2018], ['Fresh Start Part 2', 2021],
+    ['Marvel Legacy', 2018], ['Fresh Start Part 1', 2018], ['Fresh Start Part 2', 2021],
   ]);
   assert.equal(targets.length, MODERN_TIMELINE_CHECKPOINTS.length, 'every period start is on the timeline');
   const rank = (key) => whole.findIndex((entry) => entry.key === key);
