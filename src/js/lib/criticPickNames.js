@@ -3,6 +3,7 @@ import { isCriticsPick } from './catalog.js';
 // A pick's `characters` labels were written for search, so they mix people and teams with places,
 // species and the tie-in series titles of World War Hulk. The dropdown offers only character and
 // team names, so each label a pick carries is either a name, an alias of one, or set aside here.
+// Nothing is inferred: a pick matches only names it carries, never a team's members.
 // A label in none of the three is still offered as written, and a test fails on it, so a later pick
 // is reviewed rather than silently dropped.
 
@@ -19,22 +20,30 @@ export const CRITIC_PICK_NOT_NAMES = Object.freeze(new Set([
   'Arakko', 'Krakoa',
   // Peoples and species rather than characters or teams.
   'Kree', 'Skrulls', 'Xenomorphs',
-  // Series titles in World War Hulk's reading order, not the characters in them.
-  'Avengers: The Initiative', 'Heroes for Hire', 'Punisher War Journal', 'The Invincible Iron Man',
-  'The Irredeemable Ant-Man', 'World War Hulk', 'World War Hulk Prologue: World Breaker',
-  'World War Hulk: Front Line', 'World War Hulk: Gamma Corps', 'World War Hulk: X-Men',
-  'WORLD WAR HULK: AFTERSMASH 1',
 ]));
 
-export function criticPickName(label) {
+// Series titles one pick carries as labels, set aside for that pick only. A title can also be a
+// team's name: Heroes for Hire is both a World War Hulk tie-in and the team starring in it, so it
+// stays a name here, and none of these titles is excluded from any other pick.
+export const CRITIC_PICK_TITLE_LABELS = Object.freeze({
+  'world-war-hulk': Object.freeze(new Set([
+    'Avengers: The Initiative', 'Punisher War Journal', 'The Invincible Iron Man',
+    'The Irredeemable Ant-Man', 'World War Hulk', 'World War Hulk Prologue: World Breaker',
+    'World War Hulk: Front Line', 'World War Hulk: Gamma Corps', 'World War Hulk: X-Men',
+    'WORLD WAR HULK: AFTERSMASH 1',
+  ])),
+});
+
+export function criticPickName(label, listId) {
   const name = String(label ?? '').trim();
   if (!name || CRITIC_PICK_NOT_NAMES.has(name)) return null;
+  if (CRITIC_PICK_TITLE_LABELS[listId]?.has(name)) return null;
   return CRITIC_PICK_ALIASES[name] ?? name;
 }
 
 export function criticPickNames(list) {
   return [...new Set((Array.isArray(list?.characters) ? list.characters : [])
-    .map(criticPickName).filter(Boolean))];
+    .map((label) => criticPickName(label, list?.id)).filter(Boolean))];
 }
 
 const collator = new Intl.Collator('en', { sensitivity: 'base', numeric: true });

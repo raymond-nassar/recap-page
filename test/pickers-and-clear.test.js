@@ -5,7 +5,8 @@ import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { isCriticsPick } from '../src/js/lib/catalog.js';
 import {
-  CRITIC_PICK_ALIASES, CRITIC_PICK_NOT_NAMES, criticPickName, criticPickNameOptions, filterByCriticPickName,
+  CRITIC_PICK_ALIASES, CRITIC_PICK_NOT_NAMES, CRITIC_PICK_TITLE_LABELS, criticPickName, criticPickNameOptions,
+  filterByCriticPickName,
 } from '../src/js/lib/criticPickNames.js';
 import { attachClearButton } from '../src/js/views/shared/clear-field.js';
 import { createFilterSelect } from '../src/js/views/shared/filter-select.js';
@@ -22,7 +23,7 @@ const REVIEWED_NAMES = [
   'Annihilus', 'Apocalypse', 'Avengers', 'Blade', 'Brotherhood', 'Caiera', 'Captain America',
   'Captain Marvel', 'Carnage', 'Carol Danvers', 'Cyclops', 'Daredevil', 'Destiny', 'Doctor Doom',
   'Doctor Strange', 'Drax the Destroyer', 'Emma Frost', 'Fantastic Four', 'Future Foundation',
-  'Galactus', 'Gamma Flight', 'Gamora', 'Ghost Rider', 'Hawkeye', 'Hulk', 'Human Torch',
+  'Galactus', 'Gamma Flight', 'Gamora', 'Ghost Rider', 'Hawkeye', 'Heroes for Hire', 'Hulk', 'Human Torch',
   'Invisible Woman', 'Iron Man', 'Jean Grey', 'Kang the Conqueror', 'Kitty Pryde', 'Korg',
   'Kraven the Hunter', 'Layla Miller', 'Legion', 'Loki', 'Magneto', 'Mary Jane Watson', 'Miek',
   'Mister Fantastic', 'Moira X', 'Moon Knight', 'Mystique', 'New Mutants', 'Nick Fury', 'Nova',
@@ -36,7 +37,10 @@ test('Critic\'s Picks names merge only verified aliases and set aside places, pe
   assert.equal(criticPickName('Bruce Banner'), 'Hulk');
   assert.equal(criticPickName('Peter Parker'), 'Spider-Man');
   assert.equal(criticPickName('Krakoa'), null);
-  assert.equal(criticPickName('World War Hulk: X-Men'), null);
+  assert.equal(criticPickName('World War Hulk: X-Men', 'world-war-hulk'), null);
+  assert.equal(criticPickName('Heroes for Hire', 'world-war-hulk'), 'Heroes for Hire', 'a team, not only a title');
+  assert.equal(criticPickName('Punisher War Journal', 'another-pick'), 'Punisher War Journal',
+    'a title is set aside only on the pick that carries it as one');
   assert.equal(criticPickName('Carol Danvers'), 'Carol Danvers', 'Captain Marvel is Mar-Vell in two picks');
   const lists = [
     pick('a', ['Bruce Banner', 'Hulk', 'Krakoa']),
@@ -51,7 +55,8 @@ test('Critic\'s Picks names merge only verified aliases and set aside places, pe
 
 test('every label on the bundled Critic\'s Picks is reviewed as a name, an alias or not a name', () => {
   const labels = new Set(catalog.lists.filter(isCriticsPick).flatMap((list) => list.characters ?? []));
-  const reviewed = new Set([...REVIEWED_NAMES, ...Object.keys(CRITIC_PICK_ALIASES), ...CRITIC_PICK_NOT_NAMES]);
+  const titles = Object.values(CRITIC_PICK_TITLE_LABELS).flatMap((set) => [...set]);
+  const reviewed = new Set([...REVIEWED_NAMES, ...Object.keys(CRITIC_PICK_ALIASES), ...CRITIC_PICK_NOT_NAMES, ...titles]);
   assert.deepEqual([...labels].filter((label) => !reviewed.has(label)), []);
   assert.deepEqual(criticPickNameOptions(catalog.lists).map((option) => option.name), REVIEWED_NAMES);
 });
