@@ -16,6 +16,13 @@
     "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
   },
   "ownerDecision": "Owner-approved boundary 2026-12-07 14:40 PT (coordinator snapshot shown-creator-boundaries-2026-12-07.md, SHA-256 696C08086A5147D045AFEB40978D70D2ACBF43C2BEFDE9E1CDCEB1F2089BF434). Source, relationship and inventory registration remain review-gated. Full writing selection: #220-221, #232-294 and Annuals #17-19.",
+  "approvedCopy": {
+    "title": "John Byrne's Fantastic Four",
+    "description": "John Byrne's run takes the Fantastic Four from Galactus's hunger to She-Hulk joining the team.",
+    "receipt": "Owner-approved 2026-12-07 (coordinator snapshot shown-creator-order-copy-2026-12-07.md, SHA-256 27FEF43A35846B00960632258796A0856A285675FD00C356AC85FCF8CE95A9A2)."
+  },
+  "publicationDepth": "pending-registration",
+  "ledgerCompletion": "not-claimed",
   "counts": {
     "orderedPositions": 68,
     "exactShipped": 68,
@@ -1312,5 +1319,5 @@
     8697
   ],
   "repeats": [],
-  "ledgerDigest": "3a2494067822803e12896d551b3b382d7234ab078c26ac53932bef1cfa4c76af"
+  "ledgerDigest": "c20db4f0f4c1a95445f112222906857e6836ec591c3036f499bd7a061334f245"
 }

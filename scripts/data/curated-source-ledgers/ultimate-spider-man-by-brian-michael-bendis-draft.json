@@ -16,6 +16,13 @@
     "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
   },
   "ownerDecision": "Owner-approved boundary 2026-12-07 14:40 PT (coordinator snapshot shown-creator-boundaries-2026-12-07.md, SHA-256 696C08086A5147D045AFEB40978D70D2ACBF43C2BEFDE9E1CDCEB1F2089BF434). Source, relationship and inventory registration remain review-gated. Peter Parker list: 2000 series #1-133, #1/2 and Annuals #1-3, then 2009 series #1-15 and #150-160.",
+  "approvedCopy": {
+    "title": "Ultimate Spider-Man by Brian Michael Bendis",
+    "description": "Teenage Peter Parker becomes Spider-Man in a fresh universe, balancing school, Mary Jane and his first villains.",
+    "receipt": "Owner-approved 2026-12-07 (coordinator snapshot shown-creator-order-copy-2026-12-07.md, SHA-256 27FEF43A35846B00960632258796A0856A285675FD00C356AC85FCF8CE95A9A2)."
+  },
+  "publicationDepth": "partial",
+  "ledgerCompletion": "not-claimed",
   "counts": {
     "orderedPositions": 162,
     "exactShipped": 154,
@@ -3306,5 +3313,5 @@
     37457
   ],
   "repeats": [],
-  "ledgerDigest": "0a9437fa773d6887cdeec30db2280797deca9288e12399083e11e26de7592bc7"
+  "ledgerDigest": "99b46fbac1d52c8640980e6146d60f194c6e7ba3144c29decc3229da853c8af5"
 }

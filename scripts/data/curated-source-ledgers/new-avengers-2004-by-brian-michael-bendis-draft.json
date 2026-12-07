@@ -5,8 +5,9 @@
   "guideIssue": null,
   "source": {
     "provider": "project-curated",
-    "orderSource": "No shipped reading order covers this run. Proposed order is by on-sale date from shipped payloads or provider listings; ties keep issue order. Pending source review.",
-    "orderEvidence": "Checked against the collected editions in https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis_bibliography&action=raw (read 2026-12-07). Consistent: Annual #1 with #11-20, Annual #2 with #32-37, Annual #3 and the Finale with #55-64. Conflict: the date order interleaves Illuminati #1-5 between #26 and #36, while Volume 4 groups the miniseries with #32-37 and Annual #2. Neither is a stated reading order; owner or reviewer decision needed.",
+    "orderSource": "No shipped reading order covers this run. Order is by on-sale date from shipped payloads or provider listings; ties keep issue order. Source review pending.",
+    "orderDecision": "Owner-approved 2026-12-07: release-date order including Illuminati #1-5 at their release positions (after #26, after #27, between #30 and #31, between #32 and #33, between #35 and #36). The collection-listing alternative was shown and not chosen. Owner-approved 2026-12-07 (coordinator snapshot shown-creator-order-copy-2026-12-07.md, SHA-256 27FEF43A35846B00960632258796A0856A285675FD00C356AC85FCF8CE95A9A2).",
+    "orderEvidence": "Checked against the collected editions in https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis_bibliography&action=raw (read 2026-12-07). Consistent: Annual #1 with #11-20, Annual #2 with #32-37, Annual #3 and the Finale with #55-64. Conflict: the date order interleaves Illuminati #1-5 between #26 and #36, while Volume 4 groups the miniseries with #32-37 and Annual #2. Neither is a stated reading order; the owner chose release-date order (see orderDecision).",
     "creditSources": [
       {
         "url": "https://en.wikipedia.org/wiki/New_Avengers_(comics)",
@@ -22,6 +23,13 @@
     "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
   },
   "ownerDecision": "Owner-approved boundary 2026-12-07 14:40 PT (coordinator snapshot shown-creator-boundaries-2026-12-07.md, SHA-256 696C08086A5147D045AFEB40978D70D2ACBF43C2BEFDE9E1CDCEB1F2089BF434). Source, relationship and inventory registration remain review-gated. First volume #1-64, Annuals #1-3, Finale, plus the Illuminati one-shot and Illuminati #1-5 with Brian Reed credited.",
+  "approvedCopy": {
+    "title": "New Avengers (2004)",
+    "description": "After the Avengers fall apart, Captain America and Iron Man gather a new team whose secrets lead into Civil War and the Skrull invasion.",
+    "receipt": "Owner-approved 2026-12-07 (coordinator snapshot shown-creator-order-copy-2026-12-07.md, SHA-256 27FEF43A35846B00960632258796A0856A285675FD00C356AC85FCF8CE95A9A2)."
+  },
+  "publicationDepth": "partial",
+  "ledgerCompletion": "not-claimed",
   "counts": {
     "orderedPositions": 73,
     "exactShipped": 56,
@@ -1535,5 +1543,5 @@
     31473
   ],
   "repeats": [],
-  "ledgerDigest": "ca42dc0aafc344bc6c905ebda3b1a961c7cfab6035b359bbc72878faab1046e2"
+  "ledgerDigest": "a44371d66d278606e06294d6752827bc7dacc0cad482d08a45d7a2e32375dac6"
 }

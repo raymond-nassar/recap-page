@@ -16,6 +16,13 @@
     "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
   },
   "ownerDecision": "Owner-approved boundary 2026-12-07 14:40 PT (coordinator snapshot shown-creator-boundaries-2026-12-07.md, SHA-256 696C08086A5147D045AFEB40978D70D2ACBF43C2BEFDE9E1CDCEB1F2089BF434). Source, relationship and inventory registration remain review-gated. Option B, Marvel Knights: Punisher (2000) #1-12 and Punisher (2001) #1-37, retaining guest-written issues. MAX excluded by the owner (not on Marvel Comics).",
+  "approvedCopy": {
+    "title": "Garth Ennis's Punisher",
+    "description": "Frank Castle returns to New York for a dark, often funny war on organized crime.",
+    "receipt": "Owner-approved 2026-12-07 (coordinator snapshot shown-creator-order-copy-2026-12-07.md, SHA-256 27FEF43A35846B00960632258796A0856A285675FD00C356AC85FCF8CE95A9A2)."
+  },
+  "publicationDepth": "pending-registration",
+  "ledgerCompletion": "not-claimed",
   "counts": {
     "orderedPositions": 49,
     "exactShipped": 49,
@@ -1022,5 +1029,5 @@
     97
   ],
   "repeats": [],
-  "ledgerDigest": "e0abe46b7a704a2f03e446f1338e9ca04d0a05acd0494455741d30adebb86c1d"
+  "ledgerDigest": "457ebaba4c272259b12fedafbaead069b39175898463f24ccec31ef4961df002"
 }

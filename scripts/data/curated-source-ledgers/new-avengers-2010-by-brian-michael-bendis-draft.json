@@ -17,6 +17,13 @@
     "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
   },
   "ownerDecision": "Owner-approved boundary 2026-12-07 14:40 PT (coordinator snapshot shown-creator-boundaries-2026-12-07.md, SHA-256 696C08086A5147D045AFEB40978D70D2ACBF43C2BEFDE9E1CDCEB1F2089BF434). Source, relationship and inventory registration remain review-gated. Second volume #1-34, #16.1 and Annual #1.",
+  "approvedCopy": {
+    "title": "New Avengers (2010)",
+    "description": "Luke Cage leads his own team of Avengers, protecting New York while raising a family with Jessica Jones.",
+    "receipt": "Owner-approved 2026-12-07 (coordinator snapshot shown-creator-order-copy-2026-12-07.md, SHA-256 27FEF43A35846B00960632258796A0856A285675FD00C356AC85FCF8CE95A9A2)."
+  },
+  "publicationDepth": "pending-registration",
+  "ledgerCompletion": "not-claimed",
   "counts": {
     "orderedPositions": 36,
     "exactShipped": 31,
@@ -740,5 +747,5 @@
     40746
   ],
   "repeats": [],
-  "ledgerDigest": "ce39930cdb9ecc8120235d8febc352c25c7e8f0efbc81ac29c404514edab1f04"
+  "ledgerDigest": "f6530e2c4f8413b3d4fb968957586903556677cafbc85e8fde915a8837ffbb22"
 }

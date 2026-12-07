@@ -16,6 +16,13 @@
     "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
   },
   "ownerDecision": "Owner-approved boundary 2026-12-07 14:40 PT (coordinator snapshot shown-creator-boundaries-2026-12-07.md, SHA-256 696C08086A5147D045AFEB40978D70D2ACBF43C2BEFDE9E1CDCEB1F2089BF434). Source, relationship and inventory registration remain review-gated. Separate Miles Morales list: Ultimate Comics Spider-Man (2011) #1-28 and #16.1.",
+  "approvedCopy": {
+    "title": "Miles Morales: Ultimate Comics Spider-Man",
+    "description": "Teenager Miles Morales gains spider powers and takes up the name Spider-Man.",
+    "receipt": "Owner correction 2026-12-07 removing a spoiler (coordinator receipt creator-copy-miles-correction-2026-12-07.md, SHA-256 5C4163EBF854E39460A1548A2E99A4E2EA8F2B32D646A1BA1569A584FD21662B), superseding only this description in the snapshot."
+  },
+  "publicationDepth": "pending-registration",
+  "ledgerCompletion": "not-claimed",
   "counts": {
     "orderedPositions": 29,
     "exactShipped": 29,
@@ -651,5 +658,5 @@
     46553
   ],
   "repeats": [],
-  "ledgerDigest": "d9074633fa8f026461c198c7c2ded96fd1617f45a07d9a0eec7d750b02bddcec"
+  "ledgerDigest": "d9de6f89238e23b8af593d994898937a4e788e4ef7d3b45068a87f9c7a2f8551"
 }

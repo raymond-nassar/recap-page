@@ -21,6 +21,13 @@
     "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
   },
   "ownerDecision": "Owner-approved boundary 2026-12-07 14:40 PT (coordinator snapshot shown-creator-boundaries-2026-12-07.md, SHA-256 696C08086A5147D045AFEB40978D70D2ACBF43C2BEFDE9E1CDCEB1F2089BF434). Source, relationship and inventory registration remain review-gated. Broader run: 2004 series #1-50, #600-619, #615.1; Reborn #1-6 and its digital Prelude; Who Will Wield the Shield?; Winter Soldier: Winter Kills; Fear Itself #7.1; Captain America and Bucky #620-628; Captain America (2011) #1-19; Steve Rogers: Super-Soldier #1-4; 65th Anniversary Special; Fear Itself: Book of the Skull. Winter Soldier (2012) excluded.",
+  "approvedCopy": {
+    "title": "Ed Brubaker's Captain America",
+    "description": "Captain America learns his old partner Bucky survived as the Winter Soldier, and a war with the Red Skull changes who carries the shield.",
+    "receipt": "Owner-approved 2026-12-07 (coordinator snapshot shown-creator-order-copy-2026-12-07.md, SHA-256 27FEF43A35846B00960632258796A0856A285675FD00C356AC85FCF8CE95A9A2)."
+  },
+  "publicationDepth": "partial",
+  "ledgerCompletion": "not-claimed",
   "counts": {
     "orderedPositions": 88,
     "exactShipped": 88,
@@ -2171,5 +2178,5 @@
     38938
   ],
   "repeats": [],
-  "ledgerDigest": "069b8380f944b67ff33f788c0bddfdc22b379d842c15fba3609801563db87f0b"
+  "ledgerDigest": "be5f3dfceb948a8052d4b2f770c74abf59171c85b000fffd7a6e53504bae5044"
 }
