@@ -5,7 +5,9 @@
   "guideIssue": null,
   "source": {
     "provider": "project-curated",
-    "orderSource": "src/data/ultimate_spider_man_reading_order.json (shipped Comic Book Herald Ultimate Spider-Man reading order), with the eight provider-listed issues inserted in number order.",
+    "orderSource": "src/data/ultimate_spider_man_reading_order.json (shipped Comic Book Herald Ultimate Spider-Man reading order), with the eight provider-listed issues inserted in number order and #1/2 at its publication-date position (see orderDecision).",
+    "orderDecision": "Owner decision 2026-12-07, user-directed (coordinator scope record shown-remaining-reading-order-choices-2026-12-07.md, SHA-256 2469AD25559B7A0D03F69CC5CFD2EF36A814687EF48765F3F5C1751BED3829B7): newly resolved additions take publication-date positions. Existing source rows keep their places and relative order; each addition goes before the first row with a later on-sale date, so a same-day tie keeps the existing row first. This is an editorial ordering choice, not a claim of story chronology and not identity approval. It does not extend the separate New Avengers (2004) decision. Unknown dates and identities stay unresolved.",
+    "orderEvidence": "Ultimate Spider-Man (2000) #1/2 is issue 4373 (provider title ULTIMATE SPIDER-MAN 1/2 (2002) #0.5), resolved by lookup R4 (series 29432). Its position comes from its on-sale date alone. https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis_bibliography&action=raw (read 2026-12-07): \"Ultimate Collection Vol 3 collects #1/2, 28-39\" shows which collection holds it, not its printed order and not that it follows #27; it is not used as placement evidence.",
     "creditSources": [
       {
         "url": "https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis&action=raw",
@@ -16,18 +18,19 @@
     "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
   },
   "ownerDecision": "Owner-approved boundary 2026-12-07 14:40 PT (coordinator snapshot shown-creator-boundaries-2026-12-07.md, SHA-256 696C08086A5147D045AFEB40978D70D2ACBF43C2BEFDE9E1CDCEB1F2089BF434). Source, relationship and inventory registration remain review-gated. Peter Parker list: 2000 series #1-133, #1/2 and Annuals #1-3, then 2009 series #1-15 and #150-160.",
+  "resolvedByLookups": "Lookup R4 (series 29432) resolved the earlier #1/2 gap; the earlier failed listing (series 466) stays recorded in the 35cd7aa4 freeze and is not replayed.",
   "approvedCopy": {
     "title": "Ultimate Spider-Man by Brian Michael Bendis",
     "description": "Teenage Peter Parker becomes Spider-Man in a fresh universe, balancing school, Mary Jane and his first villains.",
     "receipt": "Owner-approved 2026-12-07 (coordinator snapshot shown-creator-order-copy-2026-12-07.md, SHA-256 27FEF43A35846B00960632258796A0856A285675FD00C356AC85FCF8CE95A9A2)."
   },
-  "publicationDepth": "partial",
+  "publicationDepth": "pending-registration",
   "ledgerCompletion": "not-claimed",
   "counts": {
-    "orderedPositions": 162,
+    "orderedPositions": 163,
     "exactShipped": 154,
-    "exactProviderListing": 8,
-    "unresolvedGaps": 1,
+    "exactProviderListing": 9,
+    "unresolvedGaps": 0,
     "repeats": 0
   },
   "sourceRows": [
@@ -466,6 +469,29 @@
     {
       "sourcePosition": 22,
       "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-22",
+      "sourceIssueReference": "Ultimate Spider-Man (2000) #1/2",
+      "issueNumber": "1/2",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 4373,
+      "resolvedIssueTitle": "ULTIMATE SPIDER-MAN 1/2 (2002) #0.5",
+      "seriesId": 29432,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4373/ultimate_spider-man_12_2002_0.5",
+      "onSale": "2002-04-24T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/29432/issues?limit=200&offset=0",
+      "providerWitness": {
+        "request": "R4",
+        "url": "https://marvel.emreparker.com/v1/series/29432/issues?limit=200&offset=0",
+        "status": 200,
+        "retrievedAt": "2026-12-08T01:33:01.754Z",
+        "sha256": "6b22c76461267f4bcadcc60e28b20edac44267348fa164f85d252655ccb9a8f7"
+      },
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4373",
+      "orderBasis": "Publication-date placement (owner decision, see orderDecision): on sale 2002-04-24, after Ultimate Spider-Man (2000) #21 (2002-04-03) and before Ultimate Spider-Man (2000) #22 (2002-05-01). Date and identity from lookup R4 https://marvel.emreparker.com/v1/series/29432/issues?limit=200&offset=0 (2026-12-08T01:33:01.754Z, SHA-256 6b22c76461267f4bcadcc60e28b20edac44267348fa164f85d252655ccb9a8f7). An editorial ordering choice, not a story-chronology claim."
+    },
+    {
+      "sourcePosition": 23,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-23",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #22",
       "issueNumber": "22",
       "resolutionStatus": "exact-shipped",
@@ -484,8 +510,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14849"
     },
     {
-      "sourcePosition": 23,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-23",
+      "sourcePosition": 24,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-24",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #23",
       "issueNumber": "23",
       "resolutionStatus": "exact-shipped",
@@ -504,8 +530,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14850"
     },
     {
-      "sourcePosition": 24,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-24",
+      "sourcePosition": 25,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-25",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #24",
       "issueNumber": "24",
       "resolutionStatus": "exact-shipped",
@@ -524,8 +550,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14851"
     },
     {
-      "sourcePosition": 25,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-25",
+      "sourcePosition": 26,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-26",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #25",
       "issueNumber": "25",
       "resolutionStatus": "exact-shipped",
@@ -544,8 +570,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14852"
     },
     {
-      "sourcePosition": 26,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-26",
+      "sourcePosition": 27,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-27",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #26",
       "issueNumber": "26",
       "resolutionStatus": "exact-shipped",
@@ -564,8 +590,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14853"
     },
     {
-      "sourcePosition": 27,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-27",
+      "sourcePosition": 28,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-28",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #27",
       "issueNumber": "27",
       "resolutionStatus": "exact-shipped",
@@ -584,8 +610,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14854"
     },
     {
-      "sourcePosition": 28,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-28",
+      "sourcePosition": 29,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-29",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #28",
       "issueNumber": "28",
       "resolutionStatus": "exact-shipped",
@@ -604,8 +630,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14855"
     },
     {
-      "sourcePosition": 29,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-29",
+      "sourcePosition": 30,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-30",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #29",
       "issueNumber": "29",
       "resolutionStatus": "exact-shipped",
@@ -624,8 +650,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14856"
     },
     {
-      "sourcePosition": 30,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-30",
+      "sourcePosition": 31,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-31",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #30",
       "issueNumber": "30",
       "resolutionStatus": "exact-shipped",
@@ -644,8 +670,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14858"
     },
     {
-      "sourcePosition": 31,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-31",
+      "sourcePosition": 32,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-32",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #31",
       "issueNumber": "31",
       "resolutionStatus": "exact-shipped",
@@ -664,8 +690,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14859"
     },
     {
-      "sourcePosition": 32,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-32",
+      "sourcePosition": 33,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-33",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #32",
       "issueNumber": "32",
       "resolutionStatus": "exact-shipped",
@@ -684,8 +710,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14860"
     },
     {
-      "sourcePosition": 33,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-33",
+      "sourcePosition": 34,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-34",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #33",
       "issueNumber": "33",
       "resolutionStatus": "exact-shipped",
@@ -704,8 +730,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14861"
     },
     {
-      "sourcePosition": 34,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-34",
+      "sourcePosition": 35,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-35",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #34",
       "issueNumber": "34",
       "resolutionStatus": "exact-shipped",
@@ -724,8 +750,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14862"
     },
     {
-      "sourcePosition": 35,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-35",
+      "sourcePosition": 36,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-36",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #35",
       "issueNumber": "35",
       "resolutionStatus": "exact-shipped",
@@ -744,8 +770,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14863"
     },
     {
-      "sourcePosition": 36,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-36",
+      "sourcePosition": 37,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-37",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #36",
       "issueNumber": "36",
       "resolutionStatus": "exact-shipped",
@@ -764,8 +790,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14864"
     },
     {
-      "sourcePosition": 37,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-37",
+      "sourcePosition": 38,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-38",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #37",
       "issueNumber": "37",
       "resolutionStatus": "exact-shipped",
@@ -784,8 +810,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14865"
     },
     {
-      "sourcePosition": 38,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-38",
+      "sourcePosition": 39,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-39",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #38",
       "issueNumber": "38",
       "resolutionStatus": "exact-shipped",
@@ -804,8 +830,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14866"
     },
     {
-      "sourcePosition": 39,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-39",
+      "sourcePosition": 40,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-40",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #39",
       "issueNumber": "39",
       "resolutionStatus": "exact-shipped",
@@ -824,8 +850,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14867"
     },
     {
-      "sourcePosition": 40,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-40",
+      "sourcePosition": 41,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-41",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #40",
       "issueNumber": "40",
       "resolutionStatus": "exact-shipped",
@@ -843,8 +869,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14869"
     },
     {
-      "sourcePosition": 41,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-41",
+      "sourcePosition": 42,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-42",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #41",
       "issueNumber": "41",
       "resolutionStatus": "exact-shipped",
@@ -862,8 +888,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14870"
     },
     {
-      "sourcePosition": 42,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-42",
+      "sourcePosition": 43,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-43",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #42",
       "issueNumber": "42",
       "resolutionStatus": "exact-shipped",
@@ -881,8 +907,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14871"
     },
     {
-      "sourcePosition": 43,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-43",
+      "sourcePosition": 44,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-44",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #43",
       "issueNumber": "43",
       "resolutionStatus": "exact-shipped",
@@ -900,8 +926,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14872"
     },
     {
-      "sourcePosition": 44,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-44",
+      "sourcePosition": 45,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-45",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #44",
       "issueNumber": "44",
       "resolutionStatus": "exact-shipped",
@@ -919,8 +945,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14873"
     },
     {
-      "sourcePosition": 45,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-45",
+      "sourcePosition": 46,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-46",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #45",
       "issueNumber": "45",
       "resolutionStatus": "exact-shipped",
@@ -938,8 +964,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14874"
     },
     {
-      "sourcePosition": 46,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-46",
+      "sourcePosition": 47,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-47",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #46",
       "issueNumber": "46",
       "resolutionStatus": "exact-shipped",
@@ -957,8 +983,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/14875"
     },
     {
-      "sourcePosition": 47,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-47",
+      "sourcePosition": 48,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-48",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #47",
       "issueNumber": "47",
       "resolutionStatus": "exact-provider-listing",
@@ -973,8 +999,8 @@
       "orderBasis": "Inserted in issue-number order within its own series; the parent reading order omits it."
     },
     {
-      "sourcePosition": 48,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-48",
+      "sourcePosition": 49,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-49",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #48",
       "issueNumber": "48",
       "resolutionStatus": "exact-provider-listing",
@@ -989,8 +1015,8 @@
       "orderBasis": "Inserted in issue-number order within its own series; the parent reading order omits it."
     },
     {
-      "sourcePosition": 49,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-49",
+      "sourcePosition": 50,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-50",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #49",
       "issueNumber": "49",
       "resolutionStatus": "exact-provider-listing",
@@ -1005,8 +1031,8 @@
       "orderBasis": "Inserted in issue-number order within its own series; the parent reading order omits it."
     },
     {
-      "sourcePosition": 50,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-50",
+      "sourcePosition": 51,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-51",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #50",
       "issueNumber": "50",
       "resolutionStatus": "exact-provider-listing",
@@ -1021,8 +1047,8 @@
       "orderBasis": "Inserted in issue-number order within its own series; the parent reading order omits it."
     },
     {
-      "sourcePosition": 51,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-51",
+      "sourcePosition": 52,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-52",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #51",
       "issueNumber": "51",
       "resolutionStatus": "exact-provider-listing",
@@ -1037,8 +1063,8 @@
       "orderBasis": "Inserted in issue-number order within its own series; the parent reading order omits it."
     },
     {
-      "sourcePosition": 52,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-52",
+      "sourcePosition": 53,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-53",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #52",
       "issueNumber": "52",
       "resolutionStatus": "exact-provider-listing",
@@ -1053,8 +1079,8 @@
       "orderBasis": "Inserted in issue-number order within its own series; the parent reading order omits it."
     },
     {
-      "sourcePosition": 53,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-53",
+      "sourcePosition": 54,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-54",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #53",
       "issueNumber": "53",
       "resolutionStatus": "exact-provider-listing",
@@ -1069,8 +1095,8 @@
       "orderBasis": "Inserted in issue-number order within its own series; the parent reading order omits it."
     },
     {
-      "sourcePosition": 54,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-54",
+      "sourcePosition": 55,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-55",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #54",
       "issueNumber": "54",
       "resolutionStatus": "exact-shipped",
@@ -1088,8 +1114,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/399"
     },
     {
-      "sourcePosition": 55,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-55",
+      "sourcePosition": 56,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-56",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #55",
       "issueNumber": "55",
       "resolutionStatus": "exact-shipped",
@@ -1107,8 +1133,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/426"
     },
     {
-      "sourcePosition": 56,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-56",
+      "sourcePosition": 57,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-57",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #56",
       "issueNumber": "56",
       "resolutionStatus": "exact-shipped",
@@ -1126,8 +1152,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/462"
     },
     {
-      "sourcePosition": 57,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-57",
+      "sourcePosition": 58,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-58",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #57",
       "issueNumber": "57",
       "resolutionStatus": "exact-shipped",
@@ -1145,8 +1171,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/488"
     },
     {
-      "sourcePosition": 58,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-58",
+      "sourcePosition": 59,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-59",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #58",
       "issueNumber": "58",
       "resolutionStatus": "exact-shipped",
@@ -1164,8 +1190,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/627"
     },
     {
-      "sourcePosition": 59,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-59",
+      "sourcePosition": 60,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-60",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #59",
       "issueNumber": "59",
       "resolutionStatus": "exact-shipped",
@@ -1183,8 +1209,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/657"
     },
     {
-      "sourcePosition": 60,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-60",
+      "sourcePosition": 61,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-61",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #60",
       "issueNumber": "60",
       "resolutionStatus": "exact-shipped",
@@ -1202,8 +1228,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/687"
     },
     {
-      "sourcePosition": 61,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-61",
+      "sourcePosition": 62,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-62",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #61",
       "issueNumber": "61",
       "resolutionStatus": "exact-shipped",
@@ -1221,8 +1247,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/717"
     },
     {
-      "sourcePosition": 62,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-62",
+      "sourcePosition": 63,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-63",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #62",
       "issueNumber": "62",
       "resolutionStatus": "exact-shipped",
@@ -1240,8 +1266,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/600"
     },
     {
-      "sourcePosition": 63,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-63",
+      "sourcePosition": 64,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-64",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #63",
       "issueNumber": "63",
       "resolutionStatus": "exact-shipped",
@@ -1259,8 +1285,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/538"
     },
     {
-      "sourcePosition": 64,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-64",
+      "sourcePosition": 65,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-65",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #64",
       "issueNumber": "64",
       "resolutionStatus": "exact-shipped",
@@ -1278,8 +1304,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/759"
     },
     {
-      "sourcePosition": 65,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-65",
+      "sourcePosition": 66,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-66",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #65",
       "issueNumber": "65",
       "resolutionStatus": "exact-shipped",
@@ -1297,8 +1323,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/787"
     },
     {
-      "sourcePosition": 66,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-66",
+      "sourcePosition": 67,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-67",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #66",
       "issueNumber": "66",
       "resolutionStatus": "exact-shipped",
@@ -1316,8 +1342,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/876"
     },
     {
-      "sourcePosition": 67,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-67",
+      "sourcePosition": 68,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-68",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #67",
       "issueNumber": "67",
       "resolutionStatus": "exact-shipped",
@@ -1335,8 +1361,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/899"
     },
     {
-      "sourcePosition": 68,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-68",
+      "sourcePosition": 69,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-69",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #68",
       "issueNumber": "68",
       "resolutionStatus": "exact-shipped",
@@ -1354,8 +1380,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/12"
     },
     {
-      "sourcePosition": 69,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-69",
+      "sourcePosition": 70,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-70",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #69",
       "issueNumber": "69",
       "resolutionStatus": "exact-shipped",
@@ -1373,8 +1399,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/13"
     },
     {
-      "sourcePosition": 70,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-70",
+      "sourcePosition": 71,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-71",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #70",
       "issueNumber": "70",
       "resolutionStatus": "exact-shipped",
@@ -1392,8 +1418,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/1416"
     },
     {
-      "sourcePosition": 71,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-71",
+      "sourcePosition": 72,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-72",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #71",
       "issueNumber": "71",
       "resolutionStatus": "exact-shipped",
@@ -1411,8 +1437,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/1515"
     },
     {
-      "sourcePosition": 72,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-72",
+      "sourcePosition": 73,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-73",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #72",
       "issueNumber": "72",
       "resolutionStatus": "exact-shipped",
@@ -1430,8 +1456,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/1665"
     },
     {
-      "sourcePosition": 73,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-73",
+      "sourcePosition": 74,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-74",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #73",
       "issueNumber": "73",
       "resolutionStatus": "exact-shipped",
@@ -1449,8 +1475,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/1759"
     },
     {
-      "sourcePosition": 74,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-74",
+      "sourcePosition": 75,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-75",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #74",
       "issueNumber": "74",
       "resolutionStatus": "exact-shipped",
@@ -1468,8 +1494,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/1760"
     },
     {
-      "sourcePosition": 75,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-75",
+      "sourcePosition": 76,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-76",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #75",
       "issueNumber": "75",
       "resolutionStatus": "exact-shipped",
@@ -1487,8 +1513,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/1865"
     },
     {
-      "sourcePosition": 76,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-76",
+      "sourcePosition": 77,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-77",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #76",
       "issueNumber": "76",
       "resolutionStatus": "exact-shipped",
@@ -1506,8 +1532,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/1866"
     },
     {
-      "sourcePosition": 77,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-77",
+      "sourcePosition": 78,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-78",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #77",
       "issueNumber": "77",
       "resolutionStatus": "exact-shipped",
@@ -1525,8 +1551,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/1973"
     },
     {
-      "sourcePosition": 78,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-78",
+      "sourcePosition": 79,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-79",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #78",
       "issueNumber": "78",
       "resolutionStatus": "exact-shipped",
@@ -1544,8 +1570,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/2078"
     },
     {
-      "sourcePosition": 79,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-79",
+      "sourcePosition": 80,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-80",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #79",
       "issueNumber": "79",
       "resolutionStatus": "exact-shipped",
@@ -1563,8 +1589,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/2184"
     },
     {
-      "sourcePosition": 80,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-80",
+      "sourcePosition": 81,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-81",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #80",
       "issueNumber": "80",
       "resolutionStatus": "exact-shipped",
@@ -1582,8 +1608,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/2185"
     },
     {
-      "sourcePosition": 81,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-81",
+      "sourcePosition": 82,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-82",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #81",
       "issueNumber": "81",
       "resolutionStatus": "exact-shipped",
@@ -1601,8 +1627,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/2304"
     },
     {
-      "sourcePosition": 82,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-82",
+      "sourcePosition": 83,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-83",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #82",
       "issueNumber": "82",
       "resolutionStatus": "exact-shipped",
@@ -1620,8 +1646,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/2816"
     },
     {
-      "sourcePosition": 83,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-83",
+      "sourcePosition": 84,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-84",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #83",
       "issueNumber": "83",
       "resolutionStatus": "exact-shipped",
@@ -1639,8 +1665,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/2415"
     },
     {
-      "sourcePosition": 84,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-84",
+      "sourcePosition": 85,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-85",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #84",
       "issueNumber": "84",
       "resolutionStatus": "exact-shipped",
@@ -1658,8 +1684,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/2416"
     },
     {
-      "sourcePosition": 85,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-85",
+      "sourcePosition": 86,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-86",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #85",
       "issueNumber": "85",
       "resolutionStatus": "exact-shipped",
@@ -1677,8 +1703,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/3002"
     },
     {
-      "sourcePosition": 86,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-86",
+      "sourcePosition": 87,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-87",
       "sourceIssueReference": "Ultimate Spider-Man Annual (2005) #1",
       "issueNumber": "1",
       "resolutionStatus": "exact-shipped",
@@ -1696,8 +1722,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/13539"
     },
     {
-      "sourcePosition": 87,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-87",
+      "sourcePosition": 88,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-88",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #86",
       "issueNumber": "86",
       "resolutionStatus": "exact-shipped",
@@ -1715,8 +1741,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/3003"
     },
     {
-      "sourcePosition": 88,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-88",
+      "sourcePosition": 89,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-89",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #87",
       "issueNumber": "87",
       "resolutionStatus": "exact-shipped",
@@ -1734,8 +1760,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/3121"
     },
     {
-      "sourcePosition": 89,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-89",
+      "sourcePosition": 90,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-90",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #88",
       "issueNumber": "88",
       "resolutionStatus": "exact-shipped",
@@ -1753,8 +1779,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/3194"
     },
     {
-      "sourcePosition": 90,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-90",
+      "sourcePosition": 91,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-91",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #89",
       "issueNumber": "89",
       "resolutionStatus": "exact-shipped",
@@ -1772,8 +1798,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/3399"
     },
     {
-      "sourcePosition": 91,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-91",
+      "sourcePosition": 92,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-92",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #90",
       "issueNumber": "90",
       "resolutionStatus": "exact-shipped",
@@ -1791,8 +1817,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/3514"
     },
     {
-      "sourcePosition": 92,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-92",
+      "sourcePosition": 93,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-93",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #91",
       "issueNumber": "91",
       "resolutionStatus": "exact-shipped",
@@ -1810,8 +1836,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/3917"
     },
     {
-      "sourcePosition": 93,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-93",
+      "sourcePosition": 94,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-94",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #92",
       "issueNumber": "92",
       "resolutionStatus": "exact-shipped",
@@ -1829,8 +1855,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/3918"
     },
     {
-      "sourcePosition": 94,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-94",
+      "sourcePosition": 95,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-95",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #93",
       "issueNumber": "93",
       "resolutionStatus": "exact-shipped",
@@ -1848,8 +1874,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/4045"
     },
     {
-      "sourcePosition": 95,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-95",
+      "sourcePosition": 96,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-96",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #94",
       "issueNumber": "94",
       "resolutionStatus": "exact-shipped",
@@ -1867,8 +1893,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/4158"
     },
     {
-      "sourcePosition": 96,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-96",
+      "sourcePosition": 97,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-97",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #95",
       "issueNumber": "95",
       "resolutionStatus": "exact-shipped",
@@ -1886,8 +1912,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/4159"
     },
     {
-      "sourcePosition": 97,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-97",
+      "sourcePosition": 98,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-98",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #96",
       "issueNumber": "96",
       "resolutionStatus": "exact-shipped",
@@ -1905,8 +1931,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/4267"
     },
     {
-      "sourcePosition": 98,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-98",
+      "sourcePosition": 99,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-99",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #97",
       "issueNumber": "97",
       "resolutionStatus": "exact-shipped",
@@ -1924,8 +1950,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/4426"
     },
     {
-      "sourcePosition": 99,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-99",
+      "sourcePosition": 100,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-100",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #98",
       "issueNumber": "98",
       "resolutionStatus": "exact-shipped",
@@ -1943,8 +1969,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/4744"
     },
     {
-      "sourcePosition": 100,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-100",
+      "sourcePosition": 101,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-101",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #99",
       "issueNumber": "99",
       "resolutionStatus": "exact-shipped",
@@ -1962,8 +1988,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/4745"
     },
     {
-      "sourcePosition": 101,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-101",
+      "sourcePosition": 102,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-102",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #100",
       "issueNumber": "100",
       "resolutionStatus": "exact-shipped",
@@ -1981,8 +2007,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/5042"
     },
     {
-      "sourcePosition": 102,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-102",
+      "sourcePosition": 103,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-103",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #101",
       "issueNumber": "101",
       "resolutionStatus": "exact-shipped",
@@ -2000,8 +2026,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/5218"
     },
     {
-      "sourcePosition": 103,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-103",
+      "sourcePosition": 104,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-104",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #102",
       "issueNumber": "102",
       "resolutionStatus": "exact-shipped",
@@ -2019,8 +2045,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/5374"
     },
     {
-      "sourcePosition": 104,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-104",
+      "sourcePosition": 105,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-105",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #103",
       "issueNumber": "103",
       "resolutionStatus": "exact-shipped",
@@ -2038,8 +2064,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/5642"
     },
     {
-      "sourcePosition": 105,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-105",
+      "sourcePosition": 106,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-106",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #104",
       "issueNumber": "104",
       "resolutionStatus": "exact-shipped",
@@ -2057,8 +2083,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/5788"
     },
     {
-      "sourcePosition": 106,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-106",
+      "sourcePosition": 107,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-107",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #105",
       "issueNumber": "105",
       "resolutionStatus": "exact-shipped",
@@ -2076,8 +2102,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/5951"
     },
     {
-      "sourcePosition": 107,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-107",
+      "sourcePosition": 108,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-108",
       "sourceIssueReference": "Ultimate Spider-Man Annual (2005) #2",
       "issueNumber": "2",
       "resolutionStatus": "exact-shipped",
@@ -2095,8 +2121,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/4781"
     },
     {
-      "sourcePosition": 108,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-108",
+      "sourcePosition": 109,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-109",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #106",
       "issueNumber": "106",
       "resolutionStatus": "exact-shipped",
@@ -2114,8 +2140,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/6079"
     },
     {
-      "sourcePosition": 109,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-109",
+      "sourcePosition": 110,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-110",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #107",
       "issueNumber": "107",
       "resolutionStatus": "exact-shipped",
@@ -2133,8 +2159,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/6166"
     },
     {
-      "sourcePosition": 110,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-110",
+      "sourcePosition": 111,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-111",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #108",
       "issueNumber": "108",
       "resolutionStatus": "exact-shipped",
@@ -2152,8 +2178,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/6282"
     },
     {
-      "sourcePosition": 111,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-111",
+      "sourcePosition": 112,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-112",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #109",
       "issueNumber": "109",
       "resolutionStatus": "exact-shipped",
@@ -2171,8 +2197,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/13427"
     },
     {
-      "sourcePosition": 112,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-112",
+      "sourcePosition": 113,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-113",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #110",
       "issueNumber": "110",
       "resolutionStatus": "exact-shipped",
@@ -2190,8 +2216,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/15809"
     },
     {
-      "sourcePosition": 113,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-113",
+      "sourcePosition": 114,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-114",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #111",
       "issueNumber": "111",
       "resolutionStatus": "exact-shipped",
@@ -2209,8 +2235,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/15926"
     },
     {
-      "sourcePosition": 114,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-114",
+      "sourcePosition": 115,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-115",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #112",
       "issueNumber": "112",
       "resolutionStatus": "exact-shipped",
@@ -2228,8 +2254,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/16108"
     },
     {
-      "sourcePosition": 115,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-115",
+      "sourcePosition": 116,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-116",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #113",
       "issueNumber": "113",
       "resolutionStatus": "exact-shipped",
@@ -2247,8 +2273,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/16450"
     },
     {
-      "sourcePosition": 116,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-116",
+      "sourcePosition": 117,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-117",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #114",
       "issueNumber": "114",
       "resolutionStatus": "exact-shipped",
@@ -2266,8 +2292,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/16451"
     },
     {
-      "sourcePosition": 117,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-117",
+      "sourcePosition": 118,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-118",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #115",
       "issueNumber": "115",
       "resolutionStatus": "exact-shipped",
@@ -2285,8 +2311,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/16452"
     },
     {
-      "sourcePosition": 118,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-118",
+      "sourcePosition": 119,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-119",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #116",
       "issueNumber": "116",
       "resolutionStatus": "exact-shipped",
@@ -2304,8 +2330,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/17213"
     },
     {
-      "sourcePosition": 119,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-119",
+      "sourcePosition": 120,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-120",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #117",
       "issueNumber": "117",
       "resolutionStatus": "exact-shipped",
@@ -2323,8 +2349,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/17343"
     },
     {
-      "sourcePosition": 120,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-120",
+      "sourcePosition": 121,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-121",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #118",
       "issueNumber": "118",
       "resolutionStatus": "exact-shipped",
@@ -2342,8 +2368,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/17584"
     },
     {
-      "sourcePosition": 121,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-121",
+      "sourcePosition": 122,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-122",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #119",
       "issueNumber": "119",
       "resolutionStatus": "exact-shipped",
@@ -2361,8 +2387,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/20637"
     },
     {
-      "sourcePosition": 122,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-122",
+      "sourcePosition": 123,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-123",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #120",
       "issueNumber": "120",
       "resolutionStatus": "exact-shipped",
@@ -2380,8 +2406,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/20829"
     },
     {
-      "sourcePosition": 123,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-123",
+      "sourcePosition": 124,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-124",
       "sourceIssueReference": "Ultimate Spider-Man Annual (2005) #3",
       "issueNumber": "3",
       "resolutionStatus": "exact-shipped",
@@ -2399,8 +2425,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/22373"
     },
     {
-      "sourcePosition": 124,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-124",
+      "sourcePosition": 125,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-125",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #121",
       "issueNumber": "121",
       "resolutionStatus": "exact-shipped",
@@ -2418,8 +2444,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/20966"
     },
     {
-      "sourcePosition": 125,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-125",
+      "sourcePosition": 126,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-126",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #122",
       "issueNumber": "122",
       "resolutionStatus": "exact-shipped",
@@ -2437,8 +2463,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/21176"
     },
     {
-      "sourcePosition": 126,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-126",
+      "sourcePosition": 127,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-127",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #123",
       "issueNumber": "123",
       "resolutionStatus": "exact-shipped",
@@ -2456,8 +2482,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/21325"
     },
     {
-      "sourcePosition": 127,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-127",
+      "sourcePosition": 128,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-128",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #124",
       "issueNumber": "124",
       "resolutionStatus": "exact-shipped",
@@ -2475,8 +2501,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/21506"
     },
     {
-      "sourcePosition": 128,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-128",
+      "sourcePosition": 129,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-129",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #125",
       "issueNumber": "125",
       "resolutionStatus": "exact-shipped",
@@ -2494,8 +2520,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/21708"
     },
     {
-      "sourcePosition": 129,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-129",
+      "sourcePosition": 130,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-130",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #126",
       "issueNumber": "126",
       "resolutionStatus": "exact-shipped",
@@ -2513,8 +2539,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/21936"
     },
     {
-      "sourcePosition": 130,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-130",
+      "sourcePosition": 131,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-131",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #127",
       "issueNumber": "127",
       "resolutionStatus": "exact-shipped",
@@ -2532,8 +2558,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/22265"
     },
     {
-      "sourcePosition": 131,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-131",
+      "sourcePosition": 132,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-132",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #128",
       "issueNumber": "128",
       "resolutionStatus": "exact-shipped",
@@ -2551,8 +2577,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/22471"
     },
     {
-      "sourcePosition": 132,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-132",
+      "sourcePosition": 133,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-133",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #129",
       "issueNumber": "129",
       "resolutionStatus": "exact-shipped",
@@ -2570,8 +2596,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/22868"
     },
     {
-      "sourcePosition": 133,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-133",
+      "sourcePosition": 134,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-134",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #130",
       "issueNumber": "130",
       "resolutionStatus": "exact-shipped",
@@ -2589,8 +2615,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/23080"
     },
     {
-      "sourcePosition": 134,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-134",
+      "sourcePosition": 135,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-135",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #131",
       "issueNumber": "131",
       "resolutionStatus": "exact-shipped",
@@ -2608,8 +2634,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/23571"
     },
     {
-      "sourcePosition": 135,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-135",
+      "sourcePosition": 136,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-136",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #132",
       "issueNumber": "132",
       "resolutionStatus": "exact-shipped",
@@ -2627,8 +2653,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/23741"
     },
     {
-      "sourcePosition": 136,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-136",
+      "sourcePosition": 137,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-137",
       "sourceIssueReference": "Ultimate Spider-Man (2000) #133",
       "issueNumber": "133",
       "resolutionStatus": "exact-shipped",
@@ -2646,8 +2672,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/23931"
     },
     {
-      "sourcePosition": 137,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-137",
+      "sourcePosition": 138,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-138",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #1",
       "issueNumber": "1",
       "resolutionStatus": "exact-shipped",
@@ -2665,8 +2691,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/26854"
     },
     {
-      "sourcePosition": 138,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-138",
+      "sourcePosition": 139,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-139",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #2",
       "issueNumber": "2",
       "resolutionStatus": "exact-shipped",
@@ -2684,8 +2710,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/26859"
     },
     {
-      "sourcePosition": 139,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-139",
+      "sourcePosition": 140,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-140",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #3",
       "issueNumber": "3",
       "resolutionStatus": "exact-shipped",
@@ -2703,8 +2729,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/27951"
     },
     {
-      "sourcePosition": 140,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-140",
+      "sourcePosition": 141,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-141",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #4",
       "issueNumber": "4",
       "resolutionStatus": "exact-shipped",
@@ -2722,8 +2748,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/27952"
     },
     {
-      "sourcePosition": 141,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-141",
+      "sourcePosition": 142,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-142",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #5",
       "issueNumber": "5",
       "resolutionStatus": "exact-shipped",
@@ -2741,8 +2767,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/27953"
     },
     {
-      "sourcePosition": 142,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-142",
+      "sourcePosition": 143,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-143",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #6",
       "issueNumber": "6",
       "resolutionStatus": "exact-shipped",
@@ -2760,8 +2786,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/27954"
     },
     {
-      "sourcePosition": 143,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-143",
+      "sourcePosition": 144,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-144",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #7",
       "issueNumber": "7",
       "resolutionStatus": "exact-shipped",
@@ -2779,8 +2805,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/27955"
     },
     {
-      "sourcePosition": 144,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-144",
+      "sourcePosition": 145,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-145",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #8",
       "issueNumber": "8",
       "resolutionStatus": "exact-shipped",
@@ -2798,8 +2824,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/27956"
     },
     {
-      "sourcePosition": 145,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-145",
+      "sourcePosition": 146,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-146",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #9",
       "issueNumber": "9",
       "resolutionStatus": "exact-shipped",
@@ -2817,8 +2843,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/27957"
     },
     {
-      "sourcePosition": 146,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-146",
+      "sourcePosition": 147,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-147",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #10",
       "issueNumber": "10",
       "resolutionStatus": "exact-shipped",
@@ -2836,8 +2862,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/27948"
     },
     {
-      "sourcePosition": 147,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-147",
+      "sourcePosition": 148,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-148",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #11",
       "issueNumber": "11",
       "resolutionStatus": "exact-shipped",
@@ -2855,8 +2881,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/27949"
     },
     {
-      "sourcePosition": 148,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-148",
+      "sourcePosition": 149,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-149",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #12",
       "issueNumber": "12",
       "resolutionStatus": "exact-shipped",
@@ -2874,8 +2900,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/27950"
     },
     {
-      "sourcePosition": 149,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-149",
+      "sourcePosition": 150,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-150",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #13",
       "issueNumber": "13",
       "resolutionStatus": "exact-shipped",
@@ -2893,8 +2919,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/28480"
     },
     {
-      "sourcePosition": 150,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-150",
+      "sourcePosition": 151,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-151",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #14",
       "issueNumber": "14",
       "resolutionStatus": "exact-shipped",
@@ -2912,8 +2938,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/28481"
     },
     {
-      "sourcePosition": 151,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-151",
+      "sourcePosition": 152,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-152",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #15",
       "issueNumber": "15",
       "resolutionStatus": "exact-provider-listing",
@@ -2928,8 +2954,8 @@
       "orderBasis": "Inserted in issue-number order within its own series; the parent reading order omits it."
     },
     {
-      "sourcePosition": 152,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-152",
+      "sourcePosition": 153,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-153",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #150",
       "issueNumber": "150",
       "resolutionStatus": "exact-shipped",
@@ -2947,8 +2973,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/37461"
     },
     {
-      "sourcePosition": 153,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-153",
+      "sourcePosition": 154,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-154",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #151",
       "issueNumber": "151",
       "resolutionStatus": "exact-shipped",
@@ -2966,8 +2992,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/37460"
     },
     {
-      "sourcePosition": 154,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-154",
+      "sourcePosition": 155,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-155",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #152",
       "issueNumber": "152",
       "resolutionStatus": "exact-shipped",
@@ -2985,8 +3011,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/37462"
     },
     {
-      "sourcePosition": 155,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-155",
+      "sourcePosition": 156,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-156",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #153",
       "issueNumber": "153",
       "resolutionStatus": "exact-shipped",
@@ -3004,8 +3030,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/37459"
     },
     {
-      "sourcePosition": 156,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-156",
+      "sourcePosition": 157,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-157",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #154",
       "issueNumber": "154",
       "resolutionStatus": "exact-shipped",
@@ -3023,8 +3049,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/37466"
     },
     {
-      "sourcePosition": 157,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-157",
+      "sourcePosition": 158,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-158",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #155",
       "issueNumber": "155",
       "resolutionStatus": "exact-shipped",
@@ -3042,8 +3068,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/37463"
     },
     {
-      "sourcePosition": 158,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-158",
+      "sourcePosition": 159,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-159",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #156",
       "issueNumber": "156",
       "resolutionStatus": "exact-shipped",
@@ -3061,8 +3087,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/37465"
     },
     {
-      "sourcePosition": 159,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-159",
+      "sourcePosition": 160,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-160",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #157",
       "issueNumber": "157",
       "resolutionStatus": "exact-shipped",
@@ -3080,8 +3106,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/37464"
     },
     {
-      "sourcePosition": 160,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-160",
+      "sourcePosition": 161,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-161",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #158",
       "issueNumber": "158",
       "resolutionStatus": "exact-shipped",
@@ -3099,8 +3125,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/37458"
     },
     {
-      "sourcePosition": 161,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-161",
+      "sourcePosition": 162,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-162",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #159",
       "issueNumber": "159",
       "resolutionStatus": "exact-shipped",
@@ -3118,8 +3144,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/37454"
     },
     {
-      "sourcePosition": 162,
-      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-162",
+      "sourcePosition": 163,
+      "sourceKey": "ultimate-spider-man-by-brian-michael-bendis-draft-163",
       "sourceIssueReference": "Ultimate Spider-Man (2009) #160",
       "issueNumber": "160",
       "resolutionStatus": "exact-shipped",
@@ -3137,17 +3163,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/37457"
     }
   ],
-  "unresolvedGaps": [
-    {
-      "reference": "Ultimate Spider-Man (2000) #1/2",
-      "lookup": "https://marvel.emreparker.com/v1/series/466/issues?limit=200",
-      "note": "Not listed in provider series 466 and not shipped. Explicit unresolved gap.",
-      "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review",
-      "proposedPlacement": "No placement evidence gathered; position pending review.",
-      "placementEvidence": null
-    }
-  ],
+  "unresolvedGaps": [],
   "resolvedVector": [
     4372,
     14846,
@@ -3170,6 +3186,7 @@
     14845,
     14847,
     14848,
+    4373,
     14849,
     14850,
     14851,
@@ -3313,5 +3330,5 @@
     37457
   ],
   "repeats": [],
-  "ledgerDigest": "99b46fbac1d52c8640980e6146d60f194c6e7ba3144c29decc3229da853c8af5"
+  "ledgerDigest": "8ace0d5c394dbc5dfc73c96f93bdf5eafc2cde4727c53769c9e4711fddf452d6"
 }
