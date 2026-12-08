@@ -54,6 +54,8 @@ function harness(loadMetadata = async () => metadata) {
         for (const listener of this.listeners?.[event.type] ?? []) listener(event);
       },
       replaceChildren(...next) { this.children = []; this.append(...next); },
+      removeAttribute(attribute) { delete this[attribute]; },
+      setAttribute(attribute, value) { this[attribute] = value; },
       querySelector(selector) {
         return descendants(this).find((child) => child.class === selector.slice(1));
       },
