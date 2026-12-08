@@ -76,6 +76,8 @@ function fakeEl(tag, props = {}, children = []) {
     addEventListener(name, fn) { this.listeners[name] = fn; },
     append(...next) { this.children.push(...next); },
     replaceChildren(...next) { this.children = next; },
+    setAttribute(name, value) { this.attributes[name] = String(value); },
+    removeAttribute(name) { delete this.attributes[name]; },
   };
   for (const [name, value] of Object.entries(props)) if (name.startsWith('aria-')) node.attributes[name] = value;
   return node;
@@ -116,18 +118,24 @@ test('clear button shows only with text, clears through an input event and retur
   assert.deepEqual(wrap.children, [input, button]);
   assert.equal(button.type, 'button');
   assert.equal(button.attributes['aria-label'], 'Clear search');
-  assert.equal(button.hidden, true);
+  // iOS 18 WebKit still exposed the display:none button to VoiceOver as a 10-point target, so an
+  // empty field must also keep it out of the accessibility tree.
+  const shown = (expected) => {
+    assert.equal(button.hidden, !expected);
+    assert.equal(button.attributes['aria-hidden'], expected ? undefined : 'true');
+  };
+  shown(false);
   input.value = 'hulk';
   input.dispatchEvent(new Event('input'));
-  assert.equal(button.hidden, false);
+  shown(true);
   button.listeners.click();
   assert.equal(input.value, '');
   assert.deepEqual(events.at(-1), ['input', true]);
-  assert.equal(button.hidden, true);
+  shown(false);
   assert.equal(focused, 1);
   input.value = 'set in code';
   sync();
-  assert.equal(button.hidden, false);
+  shown(true);
 });
 
 test('return to top appears a screen down, scrolls up, lands focus on the heading and hides', () => {

@@ -2539,6 +2539,10 @@ final class PresentationUITests: XCTestCase {
                 ])
                 XCTAssertGreaterThanOrEqual(skipLinkWidth, 44, "the skip link meets the 44-point width")
                 XCTAssertGreaterThanOrEqual(skipLinkHeight, 44, "the skip link meets the 44-point height")
+                if name == "search" {
+                    // iOS 18 WebKit exposed the display:none clear button as a 10-point native button.
+                    XCTAssertFalse(app.buttons["Clear search"].exists, "the empty search field exposes no clear button")
+                }
                 let acceptedTexts = try verifyPassiveAuditTexts(in: app, homeVisible: name == "home")
                 if name == "data" {
                     try prepareDataAuditHeading(in: app)

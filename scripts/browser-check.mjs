@@ -8966,6 +8966,7 @@ const SCENARIOS = [
       await page.setViewport({ width: 1280, height: 900 });
       await open(page, '/?catalog=actual#/home');
       const seen = [];
+      const hiddenStates = [];
       for (const [route, form, query] of [
         ['catalog', '#form-catalog-search', 'Avengers'],
         ['spotlights', '#form-spotlights-search', 'Spider'],
@@ -8975,12 +8976,15 @@ const SCENARIOS = [
         await page.evaluate((hash) => { location.hash = hash; }, `#/${route}`);
         const field = `${form} input[type="search"]`;
         await page.waitForSelector(field, { visible: true, timeout: 15000 });
+        const clear = `#${route}-q ~ .field-clear`;
+        const ariaHiddenOf = () => page.$eval(clear, (button) => button.getAttribute('aria-hidden'));
+        const ariaEmpty = await ariaHiddenOf();
         await page.$eval(field, (input, value) => {
           input.value = value;
           input.dispatchEvent(new Event('input', { bubbles: true }));
         }, query);
-        const clear = `#${route}-q ~ .field-clear`;
         await page.waitForSelector(`${clear}:not([hidden])`, { visible: true, timeout: 15000 });
+        const ariaShown = await ariaHiddenOf();
         await page.mouse.move(0, 0);
         seen.push(await page.$eval(clear, (button) => {
           // A primary button drawn here for comparison, so the check needs no copy of the palette.
@@ -9004,6 +9008,7 @@ const SCENARIOS = [
         await click(page, clear);
         await page.waitForFunction((selector) => document.querySelector(selector)?.value === ''
           && document.activeElement === document.querySelector(selector), {}, field);
+        hiddenStates.push({ route, ariaEmpty, ariaShown, ariaCleared: await ariaHiddenOf() });
       }
       t.check('every search X is named Clear search, sits inside its field, and is unfilled and borderless at rest',
         seen.length === 4 && seen.every((entry) => entry.name === 'Clear search' && entry.inside && entry.width >= 24
@@ -9011,6 +9016,11 @@ const SCENARIOS = [
           && entry.primaryFill !== entry.background && entry.height >= 24),
         JSON.stringify(seen));
       t.check('and each X empties its field and returns focus there', true);
+      // iOS 18 WebKit exposed the display:none X to VoiceOver as a 10-point button on an empty field.
+      t.check('an empty field keeps its X out of the accessibility tree, and text brings it back',
+        hiddenStates.length === 4 && hiddenStates.every((entry) => entry.ariaEmpty === 'true'
+          && entry.ariaShown === null && entry.ariaCleared === 'true'),
+        JSON.stringify(hiddenStates));
     },
   },
   {
