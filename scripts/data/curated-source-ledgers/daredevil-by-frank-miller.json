@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "id": "daredevil-by-frank-miller",
-  "guideIssue": null,
   "source": {
     "provider": "project-curated",
     "url": "https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_series)",
@@ -495,5 +494,5 @@
     8222
   ],
   "repeats": [],
-  "ledgerDigest": "8544edb8dcffeeabb1719c11e55e0f658c43bb89783ff86dfbcb77e9f28ac553"
+  "ledgerDigest": "739ac740449a2e370dd23d582d5c27c977626c98aa88b9178676eb96aa222aa1"
 }
