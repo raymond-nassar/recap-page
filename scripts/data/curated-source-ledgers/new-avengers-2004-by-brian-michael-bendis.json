@@ -4,7 +4,7 @@
   "source": {
     "provider": "project-curated",
     "url": "https://en.wikipedia.org/wiki/New_Avengers_(comics)",
-    "boundary": "#1-64, Annuals 1-3, Finale, Illuminati one-shot",
+    "boundary": "#1-64, Annuals 1-3, Finale, Illuminati one-shot, Illuminati #1-5",
     "orderSource": "No shipped reading order covers this run. Order is by on-sale date from shipped payloads or provider listings; ties keep issue order. Source review pending.",
     "orderDecision": "Owner-approved 2026-12-07: release-date order including Illuminati #1-5 at their release positions (after #26, after #27, between #30 and #31, between #32 and #33, between #35 and #36). The collection-listing alternative was shown and not chosen. Owner-approved 2026-12-07 (coordinator snapshot shown-creator-order-copy-2026-12-07.md, SHA-256 27FEF43A35846B00960632258796A0856A285675FD00C356AC85FCF8CE95A9A2).",
     "orderEvidence": "Checked against the collected editions in https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis_bibliography&action=raw (read 2026-12-07). Consistent: Annual #1 with #11-20, Annual #2 with #32-37, Annual #3 and the Finale with #55-64. Conflict: the date order interleaves Illuminati #1-5 between #26 and #36, while Volume 4 groups the miniseries with #32-37 and Annual #2.     Neither is a stated reading order; the owner chose release-date order (see orderDecision). The Illuminati one-shot (on sale 2006-04-19, the same day as #18) takes its release position after #18 and before Annual #1 (2006-04-26); Volume 3 collects it with #21-31.",
@@ -1549,5 +1549,5 @@
     31473
   ],
   "repeats": [],
-  "ledgerDigest": "5617bc90e34e66ffd1257c26b9ac0acc7274800c09244d1493dd4ce38b3fb7b7"
+  "ledgerDigest": "4b9f47144052ed03d12c9e8318429ef9434c60bd96c4bd1c386c4d91d8037270"
 }
