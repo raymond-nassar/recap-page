@@ -3330,7 +3330,7 @@ async function undoEnding(page, label) {
   await page.waitForFunction(() => [...document.querySelectorAll('#app-report button')]
     .some((node) => node.textContent === 'End Undo'));
   const offer = await measure('End Undo');
-  check(offer?.fits, `${label}: the Mark All Read offer fits with its End Undo control ${JSON.stringify(offer)}`);
+  check(offer?.fits, `${label}: the Mark all read offer fits with its End Undo control ${JSON.stringify(offer)}`);
   await page.evaluate(() => [...document.querySelectorAll('#app-report button')]
     .find((node) => node.textContent === 'End Undo').click());
   await page.waitForFunction((text) => document.querySelector('#app-report').textContent.includes(text), {}, ended);
@@ -3376,7 +3376,7 @@ async function mobileLayout(page, label, narrow) {
       viewportWidth: innerWidth,
       overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth };
   });
-  const guideUsable = guideEntry?.visible && guideEntry.text === 'Find a starting point.'
+  const guideUsable = guideEntry?.visible && guideEntry.text === 'Find a starting point'
     && guideEntry.heading === 'New to comics?' && guideEntry.headingVisible && guideEntry.headingWhole
     && guideEntry.below && guideEntry.beforeExplore
     && guideEntry.width > 0 && guideEntry.height >= 44

@@ -371,11 +371,38 @@ test('Home offers the newcomer guide as its own card after saved lists and befor
     .filter(([, attrs]) => /href="#\/new-to-comics"/.test(attrs));
   assert.equal(links.length, 1, 'the card replaces the small link beside Explore');
   assert.ok(card.includes(links[0][0]), 'the one guide link is the card button');
-  assert.equal(links[0][2].replace(/<svg\b[\s\S]*?<\/svg>/, '').trim(), 'Find a starting point.');
+  assert.equal(links[0][2].replace(/<svg\b[\s\S]*?<\/svg>/, '').trim(), 'Find a starting point');
   assert.match(links[0][1], /class="btn primary\b/);
   assert.match(links[0][1], /data-view="new-to-comics"/);
+  const picks = card.match(/<a href="#\/critics-picks" class="([^"]*)"/);
+  assert.match(picks?.[1] ?? '', /^btn btn-g\b/, "Critic's Picks keeps the secondary button");
+  const css = readFileSync(join(ROOT, 'src/styles.css'), 'utf8');
+  const picksRules = [...css.matchAll(/[^{}]*\.home-picks-link[^{]*\{([^}]*)\}/g)].map(([, body]) => body).join(';');
+  assert.doesNotMatch(picksRules, /background|border-color|color:/,
+    "no fill competes with the starting point, so Critic's Picks reads as the quieter action");
   const explore = home.slice(home.indexOf('id="home-categories"'));
   assert.match(explore, /<div class="sec-h">\s*<h2 id="home-cat-h">Explore<\/h2>\s*<\/div>/);
+});
+
+test('the shared el() helper writes aria-hidden="true" for a true ARIA value and an empty value for HTML booleans', () => {
+  const main = readFileSync(join(ROOT, 'src/js/main.js'), 'utf8');
+  const source = main.match(/\nfunction el\(tag, props = \{\}, children = \[\]\) \{[\s\S]*?\n\}\r?\n/)?.[0];
+  assert.ok(source, 'main.js keeps its el() helper');
+  const document = {
+    createElement: (tag) => ({
+      tag, attributes: {}, dataset: {}, style: {}, children: [],
+      setAttribute(name, value) { this.attributes[name] = value; },
+      append(child) { this.children.push(child); },
+      addEventListener() {},
+    }),
+    createTextNode: (text) => ({ text }),
+  };
+  const el = new Function('document', `${source}; return el;`)(document);
+  const node = el('span', { class: 'init', 'aria-hidden': true, hidden: true, disabled: true, 'aria-label': 'Cover' });
+  assert.equal(node.attributes['aria-hidden'], 'true', 'aria-hidden="" does not hide decorative cover letters');
+  assert.equal(node.attributes.hidden, '');
+  assert.equal(node.attributes.disabled, '');
+  assert.equal(node.attributes['aria-label'], 'Cover');
 });
 
 test('the no-list Library state owns the guide link, not an empty saved list', () => {

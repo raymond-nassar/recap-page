@@ -44,7 +44,7 @@ export const OFFLINE_LINE = 'Comics need a connection. Lists, universes, series 
 
 const EMPTY_HINTS = {
   lists: 'Type a Reading List name to find it.',
-  universes: 'Type a universe name or Earth designation to find it.',
+  universes: 'Type a universe name or number to find it.',
   series: 'Type a series name to find it.',
   creators: 'Type a creator’s name to find them.',
   comics: 'Type a comic title, then press Enter to look it up.',
@@ -148,7 +148,7 @@ export function createSearchListsView({
   function countText() {
     if (!terms()) return EMPTY_HINTS[scope] ?? '';
     if (scope === 'top') return `Top results for “${query.trim()}”`;
-    if (scope === 'universes' && !total('universes')) return 'No universes match. Try another name or Earth designation.';
+    if (scope === 'universes' && !total('universes')) return 'No universes match. Try another name or universe number.';
     return lineFor(scope);
   }
 
@@ -270,7 +270,7 @@ export function createSearchListsView({
       && !(comicsHere() && comic.phase === 'complete' && comic.count > 0));
     if (!nodes.empty.children.length) {
       nodes.empty.replaceChildren(
-        el('p', { class: 'rail-hint', text: 'No local results match. Try another name or Earth designation.' }),
+        el('p', { class: 'rail-hint', text: 'No local results match. Try another name or universe number.' }),
         el('p', { class: 'search-quiet-links' }, [
           el('a', { href: '#/add-import', dataset: { view: 'add-import' }, text: 'Import a Reading List' }),
           el('a', { href: '#/add-manual', dataset: { view: 'add-manual' }, text: 'Add a comic by hand' }),

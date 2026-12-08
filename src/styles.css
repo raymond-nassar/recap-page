@@ -242,7 +242,7 @@
   --cyan-line: 91 208 233;
   --jade-line: 78 208 182;
   /* The placeholder shown where a cover has not loaded. The hue comes from the series name at
-     `src/js/main.js:859`; these pairs supply saturation and lightness where that local hue is
+     `src/js/main.js:861`; these pairs supply saturation and lightness where that local hue is
      consumed. Keeping the hue reference on the cover avoids resolving it before the cover exists. */
   --fallback-a: 42% 26%;
   --fallback-b: 38% 14%;
@@ -891,6 +891,10 @@ main { min-width: 0; }
 /* UX-19 (#830): a hairline also sets Mark as Completed apart at the head of Reading List options, and goes with
    it when it moves out or hides. */
 .list-actions-body > .tool-sep:first-child, #btn-complete-list[hidden] + .tool-sep { display: none; }
+/* Remove from library takes a line of its own under a full-width rule, so it never sits in a row of
+   reversible commands. A width rather than a 100% flex basis, because Android's sheet stacks the
+   commands in a column, where that basis measured the rule at zero height. */
+.list-actions-body > .tool-sep-row { flex: none; width: 100%; height: var(--stroke-1); align-self: auto; margin: var(--space-2) 0; }
 /* The order's blurb sits under the title, so it needs the header's own left edge rather than the
    inset a settings card gives it. */
 .order-desc { margin-top: var(--space-4); }
@@ -2235,14 +2239,8 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 }
 #home-new-reader .btn { flex: none; max-inline-size: 100%; }
 #home-new-reader p { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
-.home-picks-link {
-  min-height: var(--target-touch); border-color: var(--blue);
-  color: hsl(from var(--blue) h 62% 18%); background: hsl(from var(--blue) h 92% 79%);
-}
-.home-picks-link:hover { background: hsl(from var(--blue) h 94% 74%); filter: none; text-decoration: underline; }
-@media (forced-colors: active) {
-  .home-picks-link, .home-picks-link:hover { color: LinkText; border-color: LinkText; background: Canvas; }
-}
+/* Critic's Picks keeps the secondary treatment so the starting point stays the one primary action. */
+.home-picks-link { min-height: var(--target-touch); }
 #home-new-reader .btn .gi {
   box-sizing: content-box; padding-inline-start: var(--space-4);
   border-inline-start: var(--stroke-1) solid currentColor;

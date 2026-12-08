@@ -276,7 +276,9 @@ function el(tag, props = {}, children = []) {
     // attribute is what `style-src-attr` blocks under the Content-Security-Policy the
     // server sends, so `style` here takes an object of declarations.
     else if (k === 'style') for (const [p, pv] of Object.entries(v)) node.style.setProperty(p, pv);
-    else node.setAttribute(k, v === true ? '' : String(v));
+    // An empty value is how HTML spells a true boolean attribute, but ARIA reads aria-hidden=""
+    // as undefined, so decorative cover letters were read out inside card names.
+    else node.setAttribute(k, v === true ? (k.startsWith('aria-') ? 'true' : '') : String(v));
   }
   for (const c of [].concat(children)) {
     if (c == null) continue;

@@ -325,6 +325,16 @@ test('UX-19 Reading List options opens with a hairline for Mark as Completed, an
     'the sheet draws the same hairline rather than a border from where Complete used to stand');
 });
 
+test('Remove from library sits on its own line under a full-width rule, after Mark all read', () => {
+  const body = html.match(/<div class="list-actions-body">\s*([\s\S]*?)<\/div>\s*<\/details>\s*<\/div>/)?.[1] ?? '';
+  assert.match(body, /<button type="button" class="quiet" id="btn-mark-all-read">Mark all read<\/button>/);
+  assert.match(body, /<span class="tool-sep tool-sep-row" aria-hidden="true"><\/span>\s*<button type="button" class="quiet quiet-danger" id="btn-delete-list">Remove from library<\/button>\s*$/);
+  const rule = css.match(/\.list-actions-body > \.tool-sep-row \{([^}]*)\}/)?.[1] ?? '';
+  assert.match(rule, /flex: none; width: 100%/, 'the rule fills the row, so Remove wraps onto a line of its own');
+  assert.doesNotMatch(rule, /flex: \d+ \d+ 100%/, 'a 100% basis collapses the rule to zero height in the Android column sheet');
+  assert.match(rule, /height: var\(--stroke-1\)/, 'a horizontal hairline rather than the inline vertical one');
+});
+
 test('Coming up precedes the one native full Reading List disclosure', () => {
   const fullAt = html.indexOf('id="full"');
   const shelfAt = html.indexOf('id="shelf-sec"');

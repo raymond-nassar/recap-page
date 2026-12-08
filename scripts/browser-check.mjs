@@ -1847,7 +1847,7 @@ async function checkOfflineHomeUpdates(browser, origin, t) {
         catalogCards: document.querySelectorAll('#home-primary-paths .home-path').length };
     });
     const available = responses.get('/') === true && offlineGuide.visible
-      && offlineGuide.text === 'Find a starting point.';
+      && offlineGuide.text === 'Find a starting point';
     t.check('a worker-served shell exposes the guide with its catalog unavailable',
       available, JSON.stringify({ offlineGuide, responses: [...responses] }));
     if (available) {
@@ -4043,7 +4043,7 @@ const SCENARIOS = [
           return { ...rendered, name: accessible?.name ?? null };
         };
         const valid = (card) => card.count === 1 && card.visible && card.tag === 'A'
-          && card.text === 'Find a starting point.' && card.name === card.text
+          && card.text === 'Find a starting point' && card.name === card.text
           && card.heading === 'New to comics?'
           && card.paragraphs === 1
           && card.headingVisible && card.beforeExplore && card.otherEntries === 0 && card.linkHeight >= 44
@@ -5989,7 +5989,7 @@ const SCENARIOS = [
         const ax = await ios.accessibility.snapshot({ root: handle });
         await handle.dispose();
         t.check(`on iOS the guide button is one 44px link named by its words at ${scale === '1' ? 'default' : 'largest'} text`,
-          target.adapted && target.name === 'Find a starting point.' && target.text === 'Find a starting point.'
+          target.adapted && target.name === 'Find a starting point' && target.text === 'Find a starting point'
             && target.hiddenChildren && target.width >= 44 && target.height >= 44
             && ax?.role === 'link' && ax.name === target.name && !ax.children?.length,
           JSON.stringify({ target, ax }));
@@ -19558,7 +19558,7 @@ SCENARIOS.push({
     }));
     t.check('all 24 static controls retain their meaningful names', JSON.stringify(inventory.filter((i) => !i.gateway).map((i) => i.name))
       === JSON.stringify([
-        'Collapse sidebar', 'Library', 'Search', 'Backup & settings', 'About this app', 'Find a starting point.',
+        'Collapse sidebar', 'Library', 'Search', 'Backup & settings', 'About this app', 'Find a starting point',
         'Enjoyed', 'Did not enjoy',
         'Everything read', 'Your ratings', 'Progress by series', 'Added by hand', 'Modern Timeline', 'Marvel Ages', 'Look up comics',
         'Reading guides', 'Characters', 'Series', 'Creators', 'Genres', 'Marvel Ages', 'Universes',
@@ -29111,7 +29111,7 @@ SCENARIOS.push({
       && all.focus === 'universes', JSON.stringify({ top, all }));
     await input('#search-q', 'no matching reality xyz');
     t.check('an empty Universe search offers a useful next step',
-      await page.$eval('#search-count', (node) => node.textContent.includes('Try another name or Earth designation')));
+      await page.$eval('#search-count', (node) => node.textContent.includes('Try another name or universe number')));
     const after = await page.evaluate(() => ({
       saved: localStorage.getItem('mrt.state.v2'),
       settings: localStorage.getItem('mrt.settings'),

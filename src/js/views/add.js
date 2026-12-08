@@ -550,7 +550,9 @@ export function createAddView({
         : `Could not load all the comics. ${partial} loaded. ${friendly(status.error)}`;
       box.append(el('p', {
         class: `notice notice-${status.phase === 'failed' ? 'error' : 'warn'}`,
-        text: `${message} Search again to load the rest, or choose from the comics below.`,
+        text: items.length
+          ? `${message} Search again to load the rest, or choose from the comics below.`
+          : `${message} Search again to try once more.`,
       }));
       if (reportable(config, status)) announce(message);
     }

@@ -111,6 +111,18 @@ const emptyNames = (kind, query) => ({
   suggestions: kind === 'series' && query === 'avengres' ? ['Avengers'] : [],
 });
 
+test('universe hints name the universe number rather than an Earth designation', async () => {
+  const h = harness({ loadCatalog: emptyCatalog, nameResults: emptyNames });
+  await h.view.update('');
+  h.view.setScope('universes');
+  assert.equal(h.nodes.count.textContent, 'Type a universe name or number to find it.');
+  await h.view.update('zzqx');
+  assert.equal(h.nodes.count.textContent, 'No universes match. Try another name or universe number.');
+  h.view.setScope('top');
+  h.comicStatus('complete', 'zzqx', 0);
+  assert.equal(h.nodes.empty.children[0]?.text, 'No local results match. Try another name or universe number.');
+});
+
 test('empty local scopes offer optional names once and an online Top choice stays local with input focus', async () => {
   const h = harness({ loadCatalog: emptyCatalog, nameResults: emptyNames });
   await h.view.update('avengres');

@@ -137,7 +137,7 @@ export function createBulkReadView({
         undo = null;
         // A Store refusal wrote nothing; anything else could not be verified either way.
         report(result.storeReported
-          ? `Undo could not be saved for "${record.name}". You can no longer undo that Mark All Read action.`
+          ? `Undo could not be saved for "${record.name}". You can no longer undo that Mark all read action.`
           : `We couldn't confirm whether Undo was saved for "${record.name}". Undo is no longer available, so check your reading progress before making more changes.`);
       }
       render();
@@ -168,13 +168,13 @@ export function createBulkReadView({
       const yes = await askConfirm({
         title: `Mark all comics in "${list.name}" as read?`,
         body: `This marks ${ids.length} unread comic${ids.length === 1 ? '' : 's'} as read. Read progress is shared with every list containing those comics.`,
-        confirmLabel: 'Mark All Read',
+        confirmLabel: 'Mark all read',
       });
       if (!yes) return;
       if (!isCurrent() || getListId() !== id || !canWrite()
         || listScope(store.state, id) !== scope
         || JSON.stringify(unreadIds(store.state, id)) !== JSON.stringify(ids)) {
-        report('The Reading List or its progress changed while the question was open. Review it and choose Mark All Read again.');
+        report('The Reading List or its progress changed while the question was open. Review it and choose Mark all read again.');
         return;
       }
       const at = Date.now();
