@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
@@ -227,7 +228,12 @@ test('Emma metadata reconstruction preserves pinned covers and independently rec
     const value = pending.pop();
     if (!value || typeof value !== 'object') continue;
     if (value.file && value.fileSha256) {
-      assert.equal(fileHash(await historicalReadingChoicePayloadText(value.file)), value.fileSha256);
+      // The v3 Avengers vs. X-Men mapping superseded the bytes this delivery recorded, so read them
+      // from a main commit that still holds them rather than re-blessing the delivery record.
+      const text = value.file === 'scripts/data/cbh-mappings/avengers-vs-x-men.json'
+        ? execFileSync('git', ['show', `6c218f01a45ddb62ff81c7a90d59a50327cdfb0d:${value.file}`], { encoding: 'utf8' })
+        : await historicalReadingChoicePayloadText(value.file);
+      assert.equal(fileHash(text), value.fileSha256);
       assert.match(value.observedFileSha256, /^[a-f0-9]{64}$/);
     }
     for (const child of Object.values(value)) if (child && typeof child === 'object') pending.push(child);
