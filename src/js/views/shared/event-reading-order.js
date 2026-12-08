@@ -9,15 +9,21 @@ export function eventReadingLayout(catalogId, items) {
     && items.every(({ issueId }, index) => issueId === layout.issueOrder[index])) ?? null;
 }
 
-export function eventOrderControls(el, mode, choose) {
-  return el('div', { class: 'order-choices', role: 'group', 'aria-label': 'Reading order' },
-    Object.entries(READING_ORDERS).map(([order, { label }]) => el('button', {
-      type: 'button',
-      class: 'order-choice',
-      'aria-pressed': String(mode === order),
-      dataset: { act: 'event-order', key: order },
-      onclick: () => { if (mode !== order) choose(order); },
-    }, label)));
+// A labelled native select, matching the app's other page-narrowing dropdowns. The two choices keep
+// their published labels and order, and choosing the shown one again changes nothing.
+export function eventOrderControls(el, mode, choose, id = 'event-order') {
+  const select = el('select', {
+    id,
+    dataset: { act: 'event-order' },
+    onchange: () => { if (select.value !== mode) choose(select.value); },
+  }, Object.entries(READING_ORDERS).map(([order, { label }]) => el('option', {
+    value: order, selected: mode === order, text: label,
+  })));
+  select.value = mode;
+  return el('div', { class: 'rated-field filter-select order-select' }, [
+    el('label', { for: id, text: 'Reading order' }),
+    select,
+  ]);
 }
 
 export function eventBookRows(el, layout, items, {

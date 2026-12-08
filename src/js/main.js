@@ -12,12 +12,12 @@ import {
 import { chooseMarkdownExport } from './views/markdown-export.js';
 import { serializeReadingOrder, markdownFilename } from './lib/markdown.js';
 import { legacyReadingOrder } from './lib/legacyReadingOrders.js';
-import { DEFAULT_LIST_NAME, LIBRARY_VIEWS } from './lib/library.js';
+import { DEFAULT_LIST_NAME, LIBRARY_VIEWS, libraryShortcutsWithContent } from './lib/library.js';
 import {
   parseCatalog, catalogEntries,
   availableHomeCategories, HOME_CATEGORIES,
   availablePublishingCategories, isPublishingCategoryLeaf, publishingAgeGroups, publishingCategoryStories,
-  timelineYears,
+  timelineYears, searchCatalog,
   catalogListBrowseRoute, CATALOG_SHELVES, PUBLISHING_CATEGORIES,
   modernTimelineFeaturedCard, LIBRARY_LINKS_ROUTE, ROUTED_CATEGORIES,
 } from './lib/catalog.js';
@@ -87,7 +87,12 @@ import { universeResolver } from './lib/universes.js';
 import { parseMcuPrep } from './lib/mcuPrep.js';
 import { createOfflineContent } from './lib/offlineContent.js';
 import { createCollectionNavigation } from './views/shared/collection-navigation.js';
+import { attachClearButton } from './views/shared/clear-field.js';
+import { createFilterSelect } from './views/shared/filter-select.js';
+import { createReturnToTop } from './views/shared/return-to-top.js';
+import { criticPickNameOptions, filterByCriticPickName } from './lib/criticPickNames.js';
 import { createAddView, persistSearchSelection } from './views/add.js';
+import { createSeriesCreditsPanel } from './views/seriesCredits.js';
 import { isCblSource } from './lib/cblImport.js';
 import { createDataView, createCompleteBackupView, eraseOutcome } from './views/data.js';
 import { createRecoveryView } from './views/recovery.js';
@@ -96,7 +101,7 @@ import { saveDownload, downloadMessage } from './lib/download.js';
 import { setIssueRating } from './lib/model.js';
 import { createIssueRatingView } from './views/issue-rating.js';
 import { holdDialogEdges } from './lib/dialogShell.js';
-import { CompleteRestore, PRIOR_COPY_FILENAME, RESTORE_MESSAGES } from './lib/completeRestore.js';
+import { CompleteRestore, PRIOR_COPY_FILENAME, RESTORE_MESSAGES, reconcileAtStart } from './lib/completeRestore.js';
 import {
   CAPTURE_KEYS, captureCompleteBackup, parseCompleteBackup, completeBackupFileRefusal, completeBackupSummary, COMPLETE_BACKUP_FILENAME,
 } from './lib/completeBackup.js';
@@ -271,7 +276,9 @@ function el(tag, props = {}, children = []) {
     // attribute is what `style-src-attr` blocks under the Content-Security-Policy the
     // server sends, so `style` here takes an object of declarations.
     else if (k === 'style') for (const [p, pv] of Object.entries(v)) node.style.setProperty(p, pv);
-    else node.setAttribute(k, v === true ? '' : String(v));
+    // An empty value is how HTML spells a true boolean attribute, but ARIA reads aria-hidden=""
+    // as undefined, so decorative cover letters were read out inside card names.
+    else node.setAttribute(k, v === true ? (k.startsWith('aria-') ? 'true' : '') : String(v));
   }
   for (const c of [].concat(children)) {
     if (c == null) continue;
@@ -529,9 +536,9 @@ let settingsSaveDeferred = null;
 
 function saveSettings() {
   if (completeRestore.state.phase === 'pending') {
-    settingsSaveDeferred ??= completeRestore.settled.then(() => {
+    settingsSaveDeferred ??= completeRestore.checkedAtStart().then(() => {
       settingsSaveDeferred = null;
-      if (completeRestore.writable()) saveSettings();
+      if (completeRestore.writable() && completeRestore.mayRewriteAtStart()) saveSettings();
     });
     return true;
   }
@@ -761,10 +768,10 @@ function reportBlockedLegacyCleanup({ activeCleared }) {
 }
 
 async function runCachePurge() {
-  // Its first write can come before the tab lock answers, so it waits for the answer, and a start
-  // that is paused for a restore leaves the cleanup to the next one.
-  await completeRestore.settled;
-  if (!completeRestore.writable()) return;
+  // Its first write can come before the tab lock answers, so it waits for the startup check, and a
+  // start that may not rewrite saved data leaves the cleanup to the next one.
+  await completeRestore.checkedAtStart();
+  if (!completeRestore.writable() || !completeRestore.mayRewriteAtStart()) return;
   const marker = cachePurgeMark(localStorage);
   sanitizeStoredIssueDescriptions(store, localStorage.getItem(STATE_KEY), {
     adoptCurrent: true,
@@ -1224,7 +1231,9 @@ function wireMobileNavigation() {
   let previousY = window.scrollY;
   let distance = 0;
   let frame = null;
-  const editable = () => document.activeElement?.matches('input, textarea, select, [contenteditable="true"]');
+  // A native select opens a picker rather than the on-screen keyboard, so it must leave the bar in
+  // place. Measured on the phone Search layout, a focused scope select hid the bar until a scroll.
+  const editable = () => document.activeElement?.matches('input, textarea, [contenteditable="true"]');
   const obscuredViewport = () => Boolean(window.visualViewport
     && window.visualViewport.height < window.innerHeight * 0.75);
   const paint = (hide = false) => {
@@ -1749,7 +1758,7 @@ function rememberAbout() {
 // during module evaluation, which left the hashchange listener unregistered. `Object.hasOwn` asks
 // the question the guard means. BL-068 has since given the map a null prototype, so this now holds
 // twice over, and it stays because it states the question rather than relying on the map's type.
-function applyRoute(route, { focus, filterIfAbsent, aboutTraversal = false, preparedOrder }) {
+function applyRoute(route, { focus, filterIfAbsent, aboutTraversal = false, preparedOrder, keepList = false }) {
   const departedPreviewId = routedPreviewId;
   const departedPreviewHref = departedPreviewId
     ? formatRoute({ view: 'new-to-comics', previewId: departedPreviewId, previewPosition: routedPreviewPosition }) : null;
@@ -1817,8 +1826,8 @@ function applyRoute(route, { focus, filterIfAbsent, aboutTraversal = false, prep
       return;
     }
     if (route.listId && route.listId !== activeListId() && Object.hasOwn(store.state.lists, route.listId)) {
-      store.update((s) => setActive(s, route.listId));
-      if (!store.lastUpdateOk) {
+      if (!keepList) store.update((s) => setActive(s, route.listId));
+      if (keepList || !store.lastUpdateOk) {
         applyingRoute = false;
         showView(view, { focus });
         return;
@@ -3310,6 +3319,50 @@ function friendly(err) {
 
 let publishingCategoryGeneration = 0;
 
+// Critic's Picks narrows by one character or team and by its own search. Both live here rather
+// than in the catalog's filter state, so choosing Hulk on this page never narrows another page.
+const CRITICS_PICKS_ROUTE = 'critics-picks';
+const criticPicks = { name: '', query: '', picker: null, input: null, root: null };
+
+function criticPicksControls() {
+  if (criticPicks.root) return criticPicks.root;
+  const rerender = () => void renderPublishingCategory(CRITICS_PICKS_ROUTE);
+  criticPicks.picker = createFilterSelect({
+    el, id: `${CRITICS_PICKS_ROUTE}-name`, label: 'Character or team',
+    onChange: (value) => { criticPicks.name = value; rerender(); },
+  });
+  criticPicks.input = el('input', {
+    id: `${CRITICS_PICKS_ROUTE}-q`, type: 'search', autocomplete: 'off', spellcheck: 'false',
+    oninput: () => { criticPicks.query = criticPicks.input.value.trim(); rerender(); },
+  });
+  const field = el('div', { class: 'field-row' }, [criticPicks.input]);
+  attachClearButton({ el, input: criticPicks.input });
+  criticPicks.root = el('div', { class: 'mcu-prep-controls critics-picks-controls' }, [
+    el('form', { class: 'stack mcu-prep-search', role: 'search', onsubmit: (event) => event.preventDefault() }, [
+      el('label', { for: criticPicks.input.id, text: "Search Critic's Picks" }),
+      field,
+    ]),
+    criticPicks.picker.root,
+  ]);
+  return criticPicks.root;
+}
+
+// Options come from the bundled lists each time, so a pick added later is offered without an edit
+// here, and a choice that stops being offered falls back to every character and team.
+function narrowCriticPicks(stories, lists) {
+  criticPicks.name = criticPicks.picker.setOptions([
+    { value: '', text: 'All characters and teams' },
+    ...criticPickNameOptions(lists).map(({ name, count }) => ({ value: name, text: `${name} (${count})` })),
+  ], criticPicks.name);
+  if (!criticPicks.name && !criticPicks.query) return stories;
+  return stories
+    .map((story) => ({
+      ...story,
+      lists: searchCatalog(filterByCriticPickName(story.lists, criticPicks.name), criticPicks.query),
+    }))
+    .filter((story) => story.lists.length);
+}
+
 // Category panels are generated from the same registry the router reads. Repeating twelve hidden
 // sections in the document would create a second list of routes, headings and ids that could drift
 // while still leaving every individual panel looking valid.
@@ -3342,6 +3395,7 @@ function ensurePublishingViews() {
       el('div', { id: `${category.route}-report`, class: 'report' }),
       ...(category.route === 'marvel-on-screen' ? [mcuPrepView.controls()] : []),
       ...(category.route === 'genres' ? [storyTypesView.controls()] : []),
+      ...(category.route === CRITICS_PICKS_ROUTE ? [criticPicksControls()] : []),
       ...(category.kind === 'publishing-index' ? [] : [el('section', {
         id: `${category.route}-categories`,
         class: 'publishing-periods',
@@ -3368,6 +3422,20 @@ function renderLibraryHub() {
   const yours = $('#library-yours');
   savedLists.render(yours, $('#library-yours-list'), { ids: listHistory.activeIds(store.state) });
   $('#library-empty').hidden = store.state.listOrder.length !== 0;
+  const empty = store.state.listOrder.length === 0;
+  // The empty state's Browse is the one filled button, so New empty list steps back to outlined
+  // until there is a list.
+  $('#btn-new-list').classList.toggle('primary', !empty);
+  $('#btn-new-list').classList.toggle('btn-g', empty);
+  const shown = libraryShortcutsWithContent(store.state, listHistory.counts(store.state)?.completed ?? null);
+  for (const section of document.querySelectorAll('#library-reading, #library-tools')) {
+    let any = false;
+    for (const tile of section.querySelectorAll('.search-hub-card')) {
+      tile.hidden = !shown.has(tile.dataset.view);
+      any ||= !tile.hidden;
+    }
+    section.hidden = !any;
+  }
   ratedView.renderShelf();
 }
 
@@ -3489,7 +3557,8 @@ async function renderPublishingCategory(route, { isCurrent = () => view === rout
     ? category.select(allStories)
     : publishingCategoryStories(allStories, category.key);
   const narrower = linkNarrower(linksBox ? libraryLinkFilter.current(route) : null);
-  const stories = inCategory.filter(narrower.keep);
+  const picked = route === CRITICS_PICKS_ROUTE ? narrowCriticPicks(inCategory, catalog.lists) : inCategory;
+  const stories = picked.filter(narrower.keep);
   const count = stories.reduce((total, story) => total + story.lists.length, 0);
   const countText = `${count} ${count === 1 ? 'Reading List' : 'Reading Lists'}${narrower.narrowing}`;
 
@@ -3517,6 +3586,15 @@ async function renderPublishingCategory(route, { isCurrent = () => view === rout
   box.replaceChildren();
   $(`#${route}-count`).textContent = countText;
   showLinks(route === LIBRARY_LINKS_ROUTE || inCategory.length > 0);
+  if (!stories.length && route === CRITICS_PICKS_ROUTE && inCategory.length) {
+    box.append(el('p', {
+      class: 'rail-hint publishing-empty',
+      text: criticPicks.query
+        ? `No Reading Lists match “${criticPicks.query}” in ${category.heading}.`
+        : "No Critic's Picks feature this character or team.",
+    }));
+    return;
+  }
   if (!stories.length) {
     if (narrower.linking && (route === LIBRARY_LINKS_ROUTE || inCategory.length)) {
       box.append(el('p', {
@@ -3646,6 +3724,8 @@ export function boot() {
   applyThemeSetting();
   applyReadingShortcutSetting();
   ensurePublishingViews();
+  // Inside the shell, so it is inert with everything else while a restore is still settling.
+  (shell ?? document.body).append(createReturnToTop({ el, focusHeading: () => focusViewHeading(view) }).button);
   wireSidebar();
   wireNav();
   readingView.wireShortcuts();
@@ -3654,14 +3734,12 @@ export function boot() {
   readerLinkView.wire();
   globalThis.addEventListener('pagehide', () => readerLinkView.clearDocument());
   addView.wire();
+  wireSeriesCredits();
   $('#search-q').addEventListener('input', (event) => void searchListsView.update(event.target.value));
   $('#form-search').addEventListener('submit', (event) => {
     event.preventDefault();
     searchListsView.submit($('#search-q').value);
   });
-  for (const button of document.querySelectorAll('#search-scopes [data-scope]')) {
-    button.addEventListener('click', () => searchListsView.setScope(button.dataset.scope));
-  }
   for (const tile of document.querySelectorAll('#search-browse [data-scope-tile]')) {
     tile.addEventListener('click', () => searchListsView.startScope(tile.dataset.scopeTile, $('#search-q')));
   }
@@ -3726,40 +3804,40 @@ export function boot() {
   completionView.wire();
   listHistory.load();
   renderAll();
-  // A reader with nothing to read has no reading view to show, so the landing page is where
-  // they start. One with an active list resumes it, which is the whole point of the app.
-  // An address that names a view wins over both, which is what makes a bookmark, a shared link and
-  // a reload land where they say they will. focus:false either way, so arriving at the page never
-  // takes focus off the document the reader has not started interacting with yet.
+  // A fresh launch, which is an address naming no view, starts on Home whether or not a list is
+  // active. Resuming the active list sent the owner to a list untouched for weeks, and Home already
+  // offers that list under Continue reading. An address that names a view wins, which is what makes
+  // a bookmark, a shared link and a reload land where they say they will; every view writes one, and
+  // a return from the reader or another app keeps the page as it was. focus:false either way, so
+  // arriving at the page never takes focus off the document the reader has not started using yet.
   const bootRoute = parseRoute(location.hash);
-  const startRoute = () => {
+  const startRoute = ({ keepList = false } = {}) => {
     // The address bar is now allowed to be written, but not before: renderAll has just run once, and
     // an ungated sync inside it would have overwritten the incoming hash before it was read.
     routeReady = true;
     acknowledgedHash = location.hash;
     const aboutTraversal = typeof history.state?.aboutOpen === 'boolean';
-    if (bootRoute) applyRoute(bootRoute, { focus: false, filterIfAbsent: readingView.currentFilter(), aboutTraversal });
-    else showView(store.state.lists[activeListId()] ? 'read' : 'home', { focus: false, aboutTraversal });
+    if (bootRoute) applyRoute(bootRoute, { focus: false, filterIfAbsent: readingView.currentFilter(), aboutTraversal, keepList });
+    else showView('home', { focus: false, aboutTraversal });
   };
-  // An address naming a list other than the active one saves that choice, so it waits for the tab
-  // lock's answer like every other write, with the address left exactly as it arrived until then.
+  // An address naming a list other than the active one saves that choice, so it waits for the startup
+  // check like every other automatic write, with the address left exactly as it arrived until then. A
+  // start that may not rewrite saved data shows the page without saving the choice.
   const choosesList = Boolean(bootRoute?.listId) && bootRoute.listId !== activeListId()
     && Object.hasOwn(store.state.lists, bootRoute.listId);
   if (choosesList && completeRestore.state.phase === 'pending') {
     // A page that has to reload because another tab changed saved data writes nothing first.
-    void completeRestore.settled.then(() => { if (!completeRestore.state.reloading) startRoute(); });
+    void completeRestore.checkedAtStart().then(() => {
+      if (!completeRestore.state.reloading) startRoute({ keepList: !completeRestore.mayRewriteAtStart() });
+    });
   } else startRoute();
   // #1601: saved comics move to this release's identities once saving is open, before cloud backup
-  // compares anything. A restore that is about to reload the page writes nothing first.
-  void completeRestore.settled.then(() => {
-    const { phase, reloading } = completeRestore.state;
-    if ((phase === 'open' || phase === 'unavailable') && !reloading) store.reconcileIdentities();
-  });
-  // The deferred journal read, after the first render, so a start with nothing pending never waits.
-  void completeRestore.settled.then(() => completeRestore.inspect());
+  // compares anything. The deferred journal read, after the first render, comes first, so a retained
+  // restore is judged on the bytes it left; a restore that is about to reload writes nothing.
+  const startupMove = reconcileAtStart(completeRestore, store);
   // Cloud backup goes on only where this browser already agreed, once saving is open and the page is
   // idle, so its first comparison is never part of the first render (#810).
-  void completeRestore.settled.then(() => whenIdle(() => cloudBackup.resume()));
+  void startupMove.finally(() => whenIdle(() => cloudBackup.resume()));
   const restoreNotice = takeRestoreNotice();
   if (restoreNotice) notify('#complete-backup-report', restoreNotice, 'ok');
 
@@ -3973,6 +4051,25 @@ const addView = createAddView({
   noticeEl,
 });
 
+// Wired from boot() rather than at import: tests import this module with no document to query.
+function wireSeriesCredits() {
+  const host = $('#series-credits');
+  if (!host) return;
+  createSeriesCreditsPanel({
+    host,
+    el,
+    announce,
+    search: {
+      series: (query, options) => api.searchSeries(query, options),
+      seriesIssuesWithStatus: (id, options) => api.seriesIssuesWithStatus(id, options),
+      issue: (id, options) => api.issue(id, options),
+    },
+  });
+  $('#search-advanced')?.addEventListener('toggle', (event) => {
+    if (event.currentTarget.open) void api.warmNameIndex('series');
+  });
+}
+
 const bulkReadView = createBulkReadView({
   store,
   canSave: () => completeRestore.writable(),
@@ -4024,6 +4121,7 @@ const readingView = createReadingView({
   loadCatalog,
   listAttribution: (list) => catalogPresentation.attributionLine(list),
   listCriticCredit: (list) => catalogPresentation.criticCredit(list),
+  listReadingNote: (list) => catalogPresentation.readingNote(list),
   listUniverseLines: (list) => catalogPresentation.listUniverseLines(list),
   focusCurrentView: () => {
     focusViewHeading(view);
@@ -4337,6 +4435,7 @@ const libraryView = createLibraryView({
 
 const ratedView = createRatedComicsView({
   el,
+  attachClear: attachClearButton,
   elements: () => ({
     shelfStatus: $('#library-rated-shelf-status'),
     shelfList: $('#library-rated-shelf-list'),
@@ -4502,6 +4601,7 @@ const creatorsView = createCreatorsView({
 
 const universeView = createUniversesView({
   el,
+  attachClear: attachClearButton,
   elements: () => ({
     index: {
       form: $('#universes-form'), query: $('#universes-q'), sort: $('#universes-sort'),
@@ -4591,6 +4691,7 @@ const startingPointView = createStartingPointView({
   elements: () => ({
     familiarity: document.querySelectorAll('input[name="guide-start-familiarity"]'),
     favorite: $('#guide-start-favorite'),
+    hint: $('#guide-start-hint'),
     starters: $('#guide-start-starters'),
     timeline: $('#guide-start-timeline'),
     match: $('#guide-start-match'),
@@ -4618,7 +4719,6 @@ const catalogView = createCatalogView({
   el,
   elements: {
     shelf: (key) => ({
-      clear: $(`#${key}-clear`),
       filters: $(`#${key}-filters`),
       links: $(`#${key}-links`),
       query: $(`#${key}-q`),
@@ -4686,6 +4786,7 @@ const previewView = createPreviewView({
   issueFocusAnchor,
   loadOrder: loadBundledOrder,
   offlineContent,
+  paintCover,
   onAbandonCopy: (list) => {
     const key = `import-copy:${list.id}`;
     if (notices.has(key)) clearNotice(key);

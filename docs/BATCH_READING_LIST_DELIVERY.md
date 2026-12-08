@@ -87,7 +87,7 @@ For an ordinary addition, require genuine `event` classification and an integer 
 year of at least 2004. Every variant in a story group must qualify. Hell's Angel is excluded from
 Modern Timeline by owner decision, and so are the shorter readings of House of M, Civil War and
 Secret Invasion and Doom's Shadow (#1627), which leave their stories rather than taking the stories
-with them. These inclusion rules are in `src/js/lib/catalog.js:1056-1113`,
+with them. These inclusion rules are in `src/js/lib/catalog.js:1114-1171`,
 not a classification to assign just to make a list appear.
 The fixed `marvel-knights-to-planet-x-01` through `-78` opening chapters have their own earlier
 boundary; do not reuse their IDs or the featured setup entry as exemptions.
@@ -97,7 +97,7 @@ a named 2017 selector exception, not a general admission rule for eras. Its ordi
 card uses the same preview and add actions, before the separate Secret Empire event.
 
 Review chronology from source evidence, not merely the earliest publication date. Equal years
-retain manifest order (`src/js/lib/catalog.js:351-357`), so approve an intentional insertion anchor
+retain manifest order (`src/js/lib/catalog.js:371-377`), so approve an intentional insertion anchor
 and review the order among same-year stories.
 
 | Hypothetical input | Placement decision |
@@ -314,7 +314,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Selected-list vendoring failed; stop shared in
 
 The cache must contain genuine request-bound responses, not hand-built metadata projections;
 follow [the cache contract](MAINTAINING.md#add-a-curated-reading-order). Cache-only vending accepts
-exactly one source order (`scripts/vendor-orders.mjs:789-810`). Live `--only=id1,id2` can select
+exactly one source order (`scripts/vendor-orders.mjs:819-840`). Live `--only=id1,id2` can select
 multiple orders and share metadata requests, but is not a multi-ID offline mode. Do not refresh
 approved metadata silently. Prefer the serial path for varying providers and overlapping lists.
 

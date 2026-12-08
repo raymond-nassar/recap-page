@@ -34,11 +34,13 @@ import { mappedTrackingId, serviceIdentityFor } from './lib/cbh-service-identity
 import { checklistTitleForRow, findOnlyChecklistLine } from './lib/cbh-checklist-title.mjs';
 import { deriveSectionalPartMappings } from './lib/cbh-sectional-parts.mjs';
 import { buildSectionalFamily } from './lib/sectional-orders.mjs';
+import { APPROVED_OWNER_ADDITIONS, composeOwnerAdditions, ownerAdditionNoteProblems } from './lib/cbh-owner-additions.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const MAPPINGS_DIR = path.join(ROOT, 'scripts', 'data', 'cbh-mappings');
 const OVERLAPS_DIR = path.join(ROOT, 'scripts', 'data', 'cbh-overlaps');
 const PACKETS_DIR = path.join(ROOT, 'scripts', 'data', 'cbh-packets');
+const OWNER_ADDITIONS_DIR = path.join(ROOT, 'scripts', 'data', 'cbh-owner-additions');
 const ORDERS_DIR = path.join(ROOT, 'src', 'data', 'orders');
 const MANIFEST_PATH = path.join(ROOT, 'src', 'data', 'curated-lists.json');
 const WOLVERINE_18_PEER_IDS = Object.freeze([
@@ -256,7 +258,7 @@ function backupStoryCredits(mapping) {
   ];
 }
 
-export function manifestEntryForMapping(mapping, { sectional = false } = {}) {
+export function manifestEntryForMapping(mapping, { sectional = false, ownerAdditions = null } = {}) {
   assert(mapping?.reviewStatus === 'approved', `${mapping?.id ?? 'mapping'} is not approved`);
   assert(mapping?.packetReview, `${mapping.id} has no packet review`);
   const approved = mapping.approvedManifest;
@@ -273,6 +275,17 @@ export function manifestEntryForMapping(mapping, { sectional = false } = {}) {
   assert(entry.sourcePage === mapping.sourceUrl, `${mapping.id} source page differs from its mapping`);
   assert((entry.sourceSection ?? null) === (mapping.sourceSection ?? null),
     `${mapping.id} source section differs from its mapping`);
+  if (ownerAdditions) {
+    assert(!mapping.sourceExpansion && !(mapping.sourceGaps?.length) && !sectional,
+      `${mapping.id} owner additions cannot combine with another source composition`);
+    // The sealed approved manifest keeps the base count its frozen proposal reviewed; the composed
+    // count is derived here, and the registry already pins the exact composed vector.
+    assert(entry.expect === mapping.rows.length,
+      `${mapping.id} approved manifest must keep the sealed published count under owner additions`);
+    entry.expect = mapping.rows.length + ownerAdditions.addedCount;
+    entry.readingNote = ownerAdditions.readingNote;
+    return entry;
+  }
   assert(entry.expect === mapping.rows.length
     || entry.expect === mapping.rows.length + (mapping.sourceGaps?.length ?? 0),
   `${mapping.id} expected count differs from its published mapping or published mapping and gaps`);
@@ -370,9 +383,17 @@ function earlyOfflineOrderSource({ id, sourceUrl, sourceRetrievedAt }) {
   return null;
 }
 
-export function buildMarkdown(mapping, options) {
+export function buildMarkdown(mapping, options = {}) {
   const manifest = manifestEntryForMapping(mapping, options);
   selectedIssueIds(mapping);
+  const ownerRowsAfter = new Map();
+  for (const [index, entry] of (options.ownerAdditions?.rows ?? []).entries()) {
+    if (entry.kind !== 'owner') continue;
+    const anchor = options.ownerAdditions.rows.slice(0, index).findLast(({ kind }) => kind === 'source');
+    const list = ownerRowsAfter.get(anchor.row.sourcePosition) ?? [];
+    list.push(entry.row);
+    ownerRowsAfter.set(anchor.row.sourcePosition, list);
+  }
   const findOnly = new Set(assertFindOnlySourcePositions(mapping));
   const placeholderIdentityMode = mapping.placeholderIdentityMode ?? 'source-occurrence';
   assert(
@@ -416,6 +437,9 @@ export function buildMarkdown(mapping, options) {
       ? 'No source commentary or images are copied. Provider identities and available issue details use retained provider and published data. Service-only identities and viewer addresses use the offline export credited to werhsdnas of the Continuity Guide Discord.'
       : 'No source commentary or images are copied. Issue identities, titles, and exact links come from Marvel metadata or reviewed official Marvel issue pages after the packet resolution and overlap gates passed.',
     'See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permission boundary and review method.',
+    ...(ownerRowsAfter.size === 0 ? [] : [
+      `Owner additions: the repository owner, not Comic Book Herald, chose ${options.ownerAdditions.addedCount} more comics to finish stories the guide begins. Each follows the source occurrence it completes, and the frozen source mapping is unchanged.`,
+    ]),
     ...(mapping.id === ultimateSelection.id ? [
       `Owner selection (#${ultimateSelection.issue}): ${ultimateSelection.provenance}`,
       `Enabled exclusions: ${ultimateSelection.exclusions.filter((block) => block.enabled).map((block) => block.name).join('; ')}.`,
@@ -433,9 +457,11 @@ export function buildMarkdown(mapping, options) {
         : [];
       currentGroup = sourceGroup;
       if (entry.kind === 'exact') {
+        const owned = (ownerRowsAfter.get(entry.value.sourcePosition) ?? [])
+          .map((row) => `- [ ] [${escapeLinkText(row.resolvedIssueTitle)}](${row.marvelIssueUrl})`);
         return [...heading, mappedIssueCheckbox(entry.value, {
           findOnly: findOnly.has(entry.value.sourcePosition),
-        })];
+        }), ...owned];
       }
       const sourceKey = placeholderIdentityMode === 'source-occurrence'
         ? String(entry.value.sourcePosition)
@@ -644,6 +670,8 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
   mappingsDir = MAPPINGS_DIR,
   overlapsDir = OVERLAPS_DIR,
   packetsDir = PACKETS_DIR,
+  ownerAdditionsDir = OWNER_ADDITIONS_DIR,
+  ownerAdditionApprovals = APPROVED_OWNER_ADDITIONS,
   ordersDir = ORDERS_DIR,
   manifestFile = MANIFEST_PATH,
   payloadDir = path.dirname(MANIFEST_PATH),
@@ -754,6 +782,7 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
         path.join(overlapsDir, `${id}.json`),
         ...(initialInputs.json(path.join(mappingsDir, `${id}.json`)).packetDigest
           ? [path.join(packetsDir, `${id}.json`)] : []),
+        ...(Object.hasOwn(ownerAdditionApprovals, id) ? [path.join(ownerAdditionsDir, `${id}.json`)] : []),
       ]),
     ])],
   });
@@ -797,6 +826,14 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
       : null;
     return { id, mapping, report, packet };
   }));
+  const ownerAdditionsById = new Map(mappings
+    .filter(({ id }) => Object.hasOwn(ownerAdditionApprovals, id))
+    .map(({ id, mapping }) => [id, composeOwnerAdditions(
+      mapping, inputs.json(path.join(ownerAdditionsDir, `${id}.json`)), {
+        approvals: ownerAdditionApprovals,
+        otherOrders: library.orderIssueIds,
+      },
+    )]));
   const mappingById = new Map(mappings.map(({ id, mapping }) => [id, mapping]));
   const entries = [];
   const issueIds = [];
@@ -906,8 +943,10 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
         expectedOrderIds,
       });
     }
-    entries.push(manifestEntryForMapping(mapping, { sectional: sectionalGuides.has(id) }));
-    issueIds.push(...ids);
+    entries.push(manifestEntryForMapping(mapping, {
+      sectional: sectionalGuides.has(id), ownerAdditions: ownerAdditionsById.get(id) ?? null,
+    }));
+    issueIds.push(...(ownerAdditionsById.get(id)?.vector ?? ids));
   }
 
   assertNoDuplicates(issueIds, 'packet issue id');
@@ -952,6 +991,9 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
       && normalized?.readingNote === mapping.sourceExpansion.note,
     `${entry.id} requires approved reader-visible source credits and the backup note before publication`);
   }
+  const [authoredNoteProblem] = ownerAdditionNoteProblems(parsed.entries.filter(({ id }) => ownerAdditionsById.has(id)),
+    ownerAdditionApprovals);
+  assert(!authoredNoteProblem, authoredNoteProblem);
 
   let outputs;
   if (gapDeltaPaths) {
@@ -989,7 +1031,10 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
       const entry = entries.find((candidate) => candidate.id === mapping.id);
       return {
         file: path.join(ordersDir, entry.sourceFile),
-        content: buildMarkdown(mapping, { sectional: sectionalGuides.has(mapping.id) }),
+        content: buildMarkdown(mapping, {
+          sectional: sectionalGuides.has(mapping.id),
+          ownerAdditions: ownerAdditionsById.get(mapping.id) ?? null,
+        }),
       };
     });
     outputs.push({ file: manifestFile, content: `${JSON.stringify(nextManifest, null, 2)}\n` });

@@ -20,6 +20,7 @@ function node(props = {}, children = []) {
     textContent: props.text ?? '',
     listeners: {},
     addEventListener(name, listener) { this.listeners[name] = listener; },
+    before() {},
     setAttribute(name, value) { this[name] = value; },
     focus() { this.focused = true; },
     scrollIntoView(options) { this.scrolled = options; },
@@ -395,6 +396,7 @@ test('the whole timeline offers Jump to a section, and a jump moves focus to the
   assert.deepEqual(select.children.filter((option) => option.value).map((option) => option.value.slice(6)), [
     'marvel-knights-to-planet-x', 'avengers-disassembled', 'civil-war', 'the-initiative', 'secret-invasion',
     'dark-reign', 'heroic-age', 'marvel-now', 'all-new-all-different', 'marvel-now-2', 'marvel-legacy', 'fresh-start',
+    'fresh-start-2',
   ]);
   const marked = [];
   const marker = (name) => node({ focus() { marked.push(name); } });
@@ -406,8 +408,8 @@ test('the whole timeline offers Jump to a section, and a jump moves focus to the
     form.onsubmit({ preventDefault() {} });
     return status.textContent;
   };
-  assert.equal(jump('entry:secret-invasion'), 'Jumped to Secret Invasion (5 of 12).');
-  assert.equal(jump('entry:dark-reign'), 'Jumped to Dark Reign (6 of 12).');
+  assert.equal(jump('entry:secret-invasion'), 'Jumped to Secret Invasion (5 of 13).');
+  assert.equal(jump('entry:dark-reign'), 'Jumped to Dark Reign (6 of 13).');
   assert.deepEqual(marked, ['secret-invasion', 'dark-reign'], 'the two 2008 periods land on different markers');
   assert.equal(jump('entry:heroic-age'), 'That stop or Reading List is no longer available.');
   assert.equal(jump(''), 'Choose a destination');

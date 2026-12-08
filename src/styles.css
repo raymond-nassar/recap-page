@@ -242,7 +242,7 @@
   --cyan-line: 91 208 233;
   --jade-line: 78 208 182;
   /* The placeholder shown where a cover has not loaded. The hue comes from the series name at
-     `src/js/main.js:854`; these pairs supply saturation and lightness where that local hue is
+     `src/js/main.js:861`; these pairs supply saturation and lightness where that local hue is
      consumed. Keeping the hue reference on the cover avoids resolving it before the cover exists. */
   --fallback-a: 42% 26%;
   --fallback-b: 38% 14%;
@@ -891,6 +891,10 @@ main { min-width: 0; }
 /* UX-19 (#830): a hairline also sets Mark as Completed apart at the head of Reading List options, and goes with
    it when it moves out or hides. */
 .list-actions-body > .tool-sep:first-child, #btn-complete-list[hidden] + .tool-sep { display: none; }
+/* Remove from library takes a line of its own under a full-width rule, so it never sits in a row of
+   reversible commands. A width rather than a 100% flex basis, because Android's sheet stacks the
+   commands in a column, where that basis measured the rule at zero height. */
+.list-actions-body > .tool-sep-row { flex: none; width: 100%; height: var(--stroke-1); align-self: auto; margin: var(--space-2) 0; }
 /* The order's blurb sits under the title, so it needs the header's own left edge rather than the
    inset a settings card gives it. */
 .order-desc { margin-top: var(--space-4); }
@@ -898,10 +902,10 @@ main { min-width: 0; }
 /* The reading order switch sits with the list's own links under the title, so it takes their spacing. */
 .reading-order { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-5); margin-top: var(--space-4); }
 .reading-order[hidden], .reading-order-status[hidden] { display: none; }
-.reading-order-label { font-weight: 600; }
-.order-choices { display: flex; flex-wrap: wrap; gap: var(--space-3); }
 .reading-order-hint, .reading-order-status { margin: 0; flex-basis: 100%; }
-.save-education { max-width: 72ch; margin-top: var(--space-6); }
+/* Inside Reading List options the note takes a line of its own, as the Remove rule below it does, and a
+   width rather than a flex basis for the same reason: Android's sheet stacks the commands in a column. */
+.save-education { flex: none; width: 100%; max-width: 72ch; margin: var(--space-2) 0; }
 .save-education .rail-hint { margin: 0 0 var(--space-5); }
 
 .quiet {
@@ -1116,7 +1120,6 @@ details.full > summary::-webkit-details-marker { display: none; }
 details.full > summary:hover { background: var(--card-2); }
 #full-heading { flex: 1 0 100%; font-size: var(--t-subtitle); font-weight: 600; }
 #full-action { flex: 1 1 auto; font-weight: 600; }
-#full-count { color: var(--muted); }
 .chev { display: inline-block; flex: 0 0 auto; transition: transform var(--motion-fast); }
 details.full[open] > summary .chev { transform: rotate(90deg); }
 details.full[open] > summary { border-bottom: var(--stroke-1) solid var(--line); border-radius: var(--radius-card) var(--radius-card) 0 0; }
@@ -1291,37 +1294,12 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
   margin: 0 0 var(--space-6); padding: var(--space-4) var(--space-5); border-left: var(--stroke-2) solid var(--line);
   color: var(--text); font-size: var(--t-body); white-space: pre-wrap; max-width: 70ch;
 }
-/* These outlines are faint on purpose, and that is a recorded decision rather than an
-   oversight. Composited over the backdrop they actually render against, none of the five
-   reaches the 3:1 non-text floor: `expected` and `override-available` 1.58:1, `scheduled`
-   1.71:1, `override-unavailable` 1.43:1, `unknown` and `pending` 1.29:1. Measured in all
-   four rendered row contexts, the worst case is the `unknown` pair at 1.22:1 under
-   `.row:hover`. The read state is not a factor either way; a badge computes identically
-   whether or not its row is read.
-
-   WCAG 2.2 1.4.11 does not govern them. A badge is a non-interactive span, not a user
-   interface component, so the first bullet does not reach it: the states that bullet
-   protects are a control's own, like checked or disabled. Under the graphical-objects
-   bullet the protected part is the one REQUIRED to understand the content, and every
-   availability state is written out in words inside the pill, with the full sentence carried
-   in a visually-hidden span beside the short label. Hide the outline entirely and nothing is
-   lost, because it bounds the label
-   rather than carrying it, which makes it a container edge like a card border. The label
-   itself measures 5.94:1 at worst against the 4.5:1 text floor, and because the five
-   states are named rather than only tinted, 1.4.1 holds without the border too.
-
-   Two things would overturn this. A badge conveying a state its own text does not: cut
-   these labels back to the bare glyphs in `SHORT` and the outline becomes the state
-   indicator, at which point it has to reach 3:1. Or a second theme: every figure above is
-   composited against this dark palette, so BL-032's light theme would void all of them and
-   the measurement would have to be redone per theme. Measured twice now, for BL-030 and
-   BL-049. */
+/* These outlines are faint on purpose. A badge is a non-interactive span whose state is written out
+   in words inside the pill, so WCAG 2.2 1.4.11 does not require its outline to reach 3:1: hide it
+   and nothing is lost. Cut a label back to a bare glyph and the outline becomes the state indicator,
+   at which point it has to reach 3:1. */
 .badge { font-size: var(--t-caption); border: var(--stroke-1) solid var(--line); border-radius: var(--radius-pill); padding: var(--space-1) var(--space-3); white-space: nowrap; }
-.badge-expected, .badge-override-available { color: var(--teal); border-color: rgb(var(--teal-line) / 25.098%); }
-.badge-scheduled { color: var(--amber); border-color: rgb(var(--amber-line) / 25.098%); }
-.badge-unknown, .badge-pending, .badge-norecord { color: var(--muted); }
-.badge-override-unavailable { color: var(--red-fg); border-color: rgb(var(--red-line) / 33.333%); }
-.badge.availability-record { white-space: normal; overflow-wrap: anywhere; }
+.badge-unknown { color: var(--muted); }
 
 .row-actions { position: relative; justify-self: end; text-align: right; }
 .row-actions-toggle { display: inline-flex; align-items: center; min-height: var(--target); padding: var(--space-3) var(--space-4); }
@@ -1334,12 +1312,9 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
   background: var(--card-2); box-shadow: var(--elev-row-actions);
 }
 /* UX-13 (#830): each group is a row of equal columns, and a hairline sets every group after the
-   first shown apart, so Remove from list stands alone and last. The three availability choices share
-   one row wherever the menu has two columns. Measured at 640x450, giving Clear a row of its own made
-   the menu a sixth row taller and put its first group under the sticky filters once centred; a rule
-   with 6px either side still sets groups further apart than the 8px between commands within one. */
+   first shown apart, so Remove from list stands alone and last. A rule with 6px either side still sets
+   groups further apart than the 8px between commands within one. */
 .ract-group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
-.ract-availability { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: var(--space-3); }
 .ract-group[hidden] { display: none; }
 .ract-group:not([hidden]) ~ .ract-group { border-top: var(--stroke-1) solid var(--line); padding-top: var(--space-3); }
 .row-actions .ract-group > .rail-hint { grid-column: 1 / -1; margin: 0; text-align: left; }
@@ -1348,12 +1323,6 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
   border-radius: var(--radius-compact); padding: var(--space-1) var(--space-4); font-size: var(--t-caption); text-decoration: none;
 }
 .mini-label { display: none; }
-.availability-choice .mini-label { display: inline; }
-.availability-choice .mini-icon { display: none; }
-/* The choice in force carries a check mark and a heavier label as well as the brand edge, so it is not
-   told apart by colour alone. */
-.availability-choice[aria-pressed="true"] { color: var(--text); font-weight: 600; border-color: var(--accent-text); }
-.availability-choice[aria-pressed="true"] .mini-icon { display: inline; }
 .ract .mini-danger { color: var(--red-fg-2); }
 .mini:hover { color: var(--text); background: rgb(var(--tint-base) / 5.098%); }
 .mini-danger:hover { color: var(--red-fg); }
@@ -1363,7 +1332,7 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
 }
 .row-actions .mini-label { display: inline; }
 @media (max-width: 620px) {
-  .ract-group, .ract-availability { grid-template-columns: minmax(0, 1fr); }
+  .ract-group { grid-template-columns: minmax(0, 1fr); }
 }
 /* At 640x450 the historical note pushed Remove under the bottom navigation. Sharing the first
    row keeps both named groups intact and every command between the filters and navigation. */
@@ -1407,17 +1376,28 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
 .guide-copy p:last-child { margin-bottom: 0; }
 .guide-copy ul { margin: 0; padding-inline-start: var(--space-7); }
 .guide-copy li + li { margin-top: var(--space-3); }
+.guide-copy ul + h3 { margin-top: var(--space-5); }
+.guide-copy h3:first-child { margin-top: 0; }
 #view-data .card-static h3 { font-size: var(--t-subtitle); margin: 0 0 var(--space-4); font-weight: 600; }
 /* Each backup group names its file field with a visible label, set where the group's restore
    sub-heading used to be, and the restore warning beneath it lines up with the label it qualifies. */
 #view-data .backup-restore-label { display: block; font-size: var(--t-body); margin: var(--space-7) 0 var(--space-3); font-weight: 600; }
 #view-data .backup-restore-label + .rail-hint { margin: 0 0 var(--space-4); max-width: 62ch; }
 .setgroup { margin-bottom: var(--space-8); }
-#view-data .setgroup > h2 {
+#view-data .setgroup > h2, #view-data .setgroup-disclosure > summary > h2 {
   font-size: var(--t-subtitle); font-weight: 600; margin: var(--space-8) var(--space-1) var(--space-5); padding-bottom: var(--space-3); overflow-wrap: anywhere; hyphens: auto;
 }
 #view-data .setgroup > .setgroup-note { margin: 0 var(--space-1) var(--space-5); max-width: 64ch; }
 .card-danger { border-color: rgb(var(--red-line) / 20%); }
+/* Advanced and the danger zone start closed. Their headings stay the summaries, so the page outline
+   and the names a screen reader lists are unchanged; only the content waits to be asked for. */
+.setgroup-disclosure > summary {
+  display: flex; align-items: center; gap: var(--space-4); min-height: var(--target-touch); cursor: pointer;
+}
+.setgroup-disclosure > summary::after { content: "›"; content: "›" / ""; margin-left: auto; font-size: var(--t-body-lg); color: var(--dim); }
+.setgroup-disclosure[open] > summary::after { transform: rotate(90deg); }
+#danger-zone > summary > h2 { margin: 0; }
+#danger-zone[open] > summary { margin-bottom: var(--space-4); }
 
 /* Cloud backup (#810). Its rows and its switch set their own display, which would otherwise defeat the
    hidden attribute that keeps each out of the states it does not belong to. Each backup found in the
@@ -1539,20 +1519,15 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
    Forced colors still replace both with the system pair, and iOS draws its own picker. */
 select option, select optgroup { background-color: var(--card-2); color: var(--text); }
 select option:disabled { color: var(--muted); }
+/* The platform's "Choose File" control, drawn as the app's outlined button (.btn-g) wherever a file
+   is chosen, so the salvage banner's check matches the Backup page's restores. */
 input[type="file"]::file-selector-button {
-  background: none; color: var(--muted); border: var(--stroke-1) solid var(--line-2);
-  border-radius: var(--radius-md); padding: var(--space-3) var(--space-5); font: inherit; font-size: var(--t-body);
-  margin-right: var(--space-4); cursor: pointer;
-}
-input[type="file"]::file-selector-button:hover { color: var(--text); background: rgb(var(--tint-base) / 5.098%); }
-#view-data input[type="file"] { max-width: 100%; min-width: 0; }
-#view-data input[type="file"]::file-selector-button {
   min-height: var(--target); padding: var(--space-5) var(--space-7); border-radius: var(--radius-lg);
-  background: rgb(var(--tint-base) / 5.882%); color: var(--text); font-weight: 600;
+  border: var(--stroke-1) solid var(--line-2); background: rgb(var(--tint-base) / 5.882%); color: var(--text);
+  font: inherit; font-size: var(--t-body); font-weight: 600; margin-right: var(--space-4); cursor: pointer;
 }
-#view-data input[type="file"]::file-selector-button:hover {
-  background: rgb(var(--tint-base) / 9.804%);
-}
+input[type="file"]::file-selector-button:hover { background: rgb(var(--tint-base) / 9.804%); }
+#view-data input[type="file"] { max-width: 100%; min-width: 0; }
 
 .addpri { border-color: rgb(var(--tint-base) / 20%); background: rgb(var(--tint-base) / 3.922%); }
 .addpri h2, #view-data .addpri h3 { font-size: var(--t-subtitle); }
@@ -1612,7 +1587,6 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
 .search-scope[aria-pressed="true"], .order-choice[aria-pressed="true"] {
   background: rgb(var(--accent-line) / 10%); color: var(--accent-text); border-color: var(--accent-text); font-weight: 700;
 }
-.order-choice:disabled { cursor: not-allowed; opacity: .6; }
 .search-count { margin: 0 0 var(--space-4); color: var(--dim); font-size: var(--t-body); font-variant-numeric: tabular-nums; }
 .search-panes { display: grid; gap: var(--space-6); }
 .search-scopes[hidden], .search-panes[hidden] { display: none; }
@@ -1686,6 +1660,11 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
 }
 .search-hub-card .gi { color: var(--dim); font-size: 1.35rem; }
 .search-hub-card:hover { border-color: var(--accent-text); background: var(--card-2); }
+.search-hub-card[hidden], .search-hub[hidden] { display: none; }
+/* Series and Creators open a filter in place, so they are buttons, but they read as the same kind of
+   destination as the link tiles around them: measured in Edge, the only differences were the link
+   underline and the native button appearance. */
+button.search-hub-card { appearance: none; text-decoration: underline; }
 .library-tools { margin-top: var(--space-9); }
 .search-suggestions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); margin-bottom: var(--space-5); }
 .search-suggestions[hidden] { display: none; }
@@ -2272,14 +2251,8 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 }
 #home-new-reader .btn { flex: none; max-inline-size: 100%; }
 #home-new-reader p { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
-.home-picks-link {
-  min-height: var(--target-touch); border-color: var(--blue);
-  color: hsl(from var(--blue) h 62% 18%); background: hsl(from var(--blue) h 92% 79%);
-}
-.home-picks-link:hover { background: hsl(from var(--blue) h 94% 74%); filter: none; text-decoration: underline; }
-@media (forced-colors: active) {
-  .home-picks-link, .home-picks-link:hover { color: LinkText; border-color: LinkText; background: Canvas; }
-}
+/* Critic's Picks keeps the secondary treatment so the starting point stays the one primary action. */
+.home-picks-link { min-height: var(--target-touch); }
 #home-new-reader .btn .gi {
   box-sizing: content-box; padding-inline-start: var(--space-4);
   border-inline-start: var(--stroke-1) solid currentColor;
@@ -2670,7 +2643,7 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
   .pbar i, .ri .bar i { background: Highlight; }
   .rail-tip { border: var(--stroke-1) solid CanvasText; background: Canvas; }
   .addpri, .pill-held, .res-head, .comic-builder { border-color: CanvasText; }
-  #view-data .setgroup > h2 { border-bottom: var(--stroke-1) solid CanvasText; }
+  #view-data .setgroup > h2, #view-data .setgroup-disclosure > summary > h2 { border-bottom: var(--stroke-1) solid CanvasText; }
   .notice { border: var(--stroke-1) solid CanvasText; }
   .timeline-era-head { border-color: CanvasText; border-left-color: Highlight; }
   .timeline-era-head .shelf-section-blurb { color: CanvasText; }
@@ -2803,8 +2776,6 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
 /* A search's Clear only empties its field, so it stays quiet beside it instead of being the most
    prominent control on the screen (UX-24, #830). It keeps the button's size, its edge comes back on
    hover, and forced colours give it the system border every button has. */
-.search-clear { background: none; color: var(--muted); border-color: transparent; }
-.search-clear:hover { color: var(--text); border-color: var(--line-2); filter: none; }
 
 @media (min-width: 1100px) { .hero-in { grid-template-columns: 248px 1fr; } }
 /* #1061: beside the text, the reading card's cover grows with the window's height up to 320px, which
@@ -2861,7 +2832,6 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
   .row.now { border: var(--stroke-2) solid Highlight; box-shadow: none; }
   #reading-filters { background: Canvas; }
   details.full, details.full > summary { border-color: CanvasText; background: Canvas; }
-  .availability-choice[aria-pressed="true"] { border-color: Highlight; }
   .search-scope, .order-choice { border-color: ButtonText; }
   .search-scope[aria-pressed="true"], .order-choice[aria-pressed="true"] { border: var(--stroke-2) solid Highlight; }
 }
@@ -3333,7 +3303,7 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 /* The Data page's groups and the About page's topics are signposts, so they take a blue edge. The
    danger zone's heading sits inside its own card rather than directly under a group, so it keeps
    its red and never meets the blue. */
-#view-data .setgroup > h2, #view-about .card-static h3 {
+#view-data .setgroup > h2, #view-data .setgroup-disclosure > summary > h2, #view-about .card-static h3 {
   border-inline-start: var(--stroke-3) solid var(--brand-blue); padding-inline-start: var(--space-4) !important;
 }
 
@@ -3390,7 +3360,7 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 @media (forced-colors: active) {
   #view-home .sec-h > :is(h2, h3), #view-read .sec-h > h2, #issue-focus-h,
   #view-library .sec-h > h2, #view-library .library-tools > h2 { --heading-bar: CanvasText; }
-  #view-data .setgroup > h2, #view-about .card-static h3 { border-inline-start-color: CanvasText; }
+  #view-data .setgroup > h2, #view-data .setgroup-disclosure > summary > h2, #view-about .card-static h3 { border-inline-start-color: CanvasText; }
   .empty-state { border-color: CanvasText; }
   .empty-state .empty-glyph { color: CanvasText; }
   :is(#view-catalog, #view-genres, #view-spotlights, #view-marvel-on-screen, #view-marvel-ages, #view-young-readers, #view-universes, #view-creators) > .head { background: none; }
@@ -3426,3 +3396,113 @@ select, input[type="search"], input[type="text"], input[type="url"] {
   .search-scope, .order-choice { min-width: var(--target); padding-inline: var(--space-4); }
 }
 .shell:not(.sidebar-ready) { transition: none; }
+
+/* ---------------------------------------- series credits (Advanced search) */
+.search-advanced { max-width: 48rem; margin-top: var(--space-8); }
+.series-credits { display: grid; gap: var(--space-5); padding: var(--space-2) 0 var(--space-6); }
+.series-credits label { display: block; font-weight: 600; margin-bottom: var(--space-2); }
+.series-credits-row { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; }
+.series-credits-row input { flex: 1 1 16rem; min-width: 0; }
+.series-credits-row select, .series-credits-row input, .series-credits .btn { min-height: var(--target); }
+.series-credits-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); }
+.series-credits-list .btn { width: 100%; justify-content: flex-start; text-align: start; }
+.series-credits h3 { margin: 0; font-size: var(--t-subtitle); }
+.series-credits-status { margin: 0; }
+.series-credits-progress { width: 100%; }
+.series-credits-actions { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+.series-credits-actions:not(:has(:not([hidden]))) { display: none; }
+.series-credits-filters { display: flex; flex-wrap: wrap; gap: var(--space-5); align-items: end; }
+.series-credits-filters[hidden] { display: none; }
+.series-credits-tables { display: grid; gap: var(--space-6); overflow-x: auto; }
+.series-credits-table { width: 100%; border-collapse: collapse; font-size: var(--t-body); }
+.series-credits-table caption { text-align: start; font-weight: 600; padding-bottom: var(--space-3); }
+.series-credits-table th, .series-credits-table td {
+  text-align: start; vertical-align: top; padding: var(--space-3) var(--space-4);
+  border-bottom: var(--stroke-1) solid var(--line);
+}
+.series-credits-table thead th { color: var(--muted); font-size: var(--t-caption); border-bottom-color: var(--line-2); }
+.series-credits-table tbody th { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.series-credits-missing { color: var(--muted); font-style: italic; }
+/* ---------------------------------------- end series credits */
+/* ---------------------------------------------------------- filter dropdowns and clear buttons */
+/* A single dropdown takes the place of a row of pressed buttons. It keeps the ratings page's
+   caption label, and is capped so one short choice does not stretch across a wide page. */
+.filter-row { grid-template-columns: minmax(0, 20rem); margin-top: var(--space-5); }
+.filter-select select { width: 100%; max-width: 100%; }
+/* Character spotlights' Sort, Show and Category captions each sit on the same row as their
+   dropdown, as the floated legends of the old pill rows did (UX-14, #830). */
+.spotlight-controls .filter-select, #spotlights-filters .filter-select { grid-template-columns: auto minmax(0, 20rem); align-items: center; }
+/* The clear button sits inside the field's right edge. The field reserves room for it so typed
+   text never runs underneath, and the button keeps the full pointer target even though its mark
+   is small. */
+.field-clear-wrap { position: relative; display: flex; flex: 1 1 16rem; min-width: 0; }
+/* The reserve is the 44px X target spelled in spacing steps, which the spacing gate requires of padding. */
+.field-clear-wrap > input { flex: 1 1 auto; width: 100%; padding-inline-end: calc(var(--space-10) + var(--space-2)); }
+.field-clear-wrap > input::-webkit-search-cancel-button { appearance: none; display: none; }
+.field-clear {
+  position: absolute; inset-block: 0; inset-inline-end: 0; width: var(--target); min-height: var(--target);
+  display: grid; place-items: center; padding: 0; border: 0; border-radius: var(--radius-md);
+  background: none; color: var(--muted); font-size: var(--t-subtitle); line-height: 1; cursor: pointer;
+}
+.field-clear[hidden] { display: none; }
+.field-clear:hover { color: var(--text); }
+.field-clear:focus-visible { outline-offset: calc(-1 * var(--focus-width)); }
+@media (forced-colors: active) {
+  .field-clear { color: ButtonText; }
+}
+/* Return to top floats in the lower corner once the reader is a screen down. It is a full 44px
+   target, stays above the phone navigation bar while that shows, and steps above the comic
+   selection bar so neither covers the other. */
+.return-to-top {
+  position: fixed; z-index: 15; inset-inline-end: var(--space-4); bottom: var(--space-4);
+  width: var(--target); height: var(--target); display: grid; place-items: center; padding: 0;
+  border: var(--stroke-1) solid var(--line-2); border-radius: var(--radius-pill); background: var(--card); color: var(--text);
+  font-size: var(--t-subtitle); line-height: 1; box-shadow: var(--elev-row-actions); cursor: pointer;
+}
+.return-to-top[hidden] { display: none; }
+.return-to-top:hover { border-color: var(--muted); }
+:root:has(.view:not([hidden]) .comic-builder:not([hidden])) .return-to-top {
+  bottom: calc(var(--comic-selection-height) + var(--space-4) + var(--space-4));
+}
+@media (max-width: 880px) {
+  .return-to-top { bottom: calc(var(--mobile-nav-height, 80px) + var(--space-4)); transition: bottom var(--motion-fast) ease; }
+  body:has(.rail-header.mobile-nav-hidden:not(:focus-within)) .return-to-top { bottom: var(--space-4); }
+  :root:has(.view:not([hidden]) .comic-builder:not([hidden])) .return-to-top {
+    bottom: calc(var(--mobile-nav-height, 80px) + var(--comic-selection-height) + var(--space-4) + var(--space-4));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .return-to-top { transition: none; }
+}
+@media (forced-colors: active) {
+  .return-to-top { border-color: ButtonText; color: ButtonText; }
+}
+/* The hero's title and cover open the comic's details. The title keeps the heading's look and
+   shows it is a link only on hover, so the card does not read as a page of underlined text. */
+.hero-title-link { color: inherit; text-decoration: none; }
+.hero-title-link[href]:hover { text-decoration: underline; text-underline-offset: .12em; }
+.hero-cover-link { display: block; color: inherit; }
+.hero-cover-link[href] { cursor: pointer; }
+/* `.ring` sets a display, which beats the hidden attribute, and the ring stays hidden while the
+   comic panel carries the count: in Edge the progress-glance check spoke "3 of 12 read" twice. */
+.ring[hidden] { display: none; }
+/* Preview rows carry a small decorative cover and, for a comic already read, a check mark and
+   "Read". The cover is the reading row's 2:3 tile at a smaller size and leaves with the Covers
+   setting, as the cover column of a saved list does. Long titles stop at two lines; the hidden
+   remainder stays in the link's name. */
+.preview-list li:has(> .preview-cov) { align-items: center; }
+.preview-cov { flex: 0 0 auto; width: 32px; }
+.preview-cov-i { width: 32px; aspect-ratio: 2/3; object-fit: cover; border-radius: var(--radius-compact); border: var(--stroke-1) solid var(--line); display: block; }
+.preview-cov-f { display: none; width: 32px; aspect-ratio: 2/3; border-radius: var(--radius-compact); border: var(--stroke-1) solid var(--line-2); }
+.preview-cov-f.show { display: block; }
+body.nocovers .preview-cov { display: none; }
+.preview-issue-link { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.preview-read { display: block; font-size: var(--t-caption); color: var(--teal); font-weight: 600; }
+.preview-read-summary { margin: 0 0 var(--space-3); font-size: var(--t-caption); color: var(--muted); }
+@media (max-width: 880px) {
+  .preview-cov, .preview-cov-i, .preview-cov-f { width: 28px; }
+}
+@media (forced-colors: active) {
+  .preview-read { color: CanvasText; }
+}
+/* ---------------------------------------------------------- end filter dropdowns and clear buttons */

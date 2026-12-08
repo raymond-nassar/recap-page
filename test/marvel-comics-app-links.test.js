@@ -139,6 +139,48 @@ test('new catalog matcher reuses exact title, number and sale-year rules across 
 
 const details = (id, slug) => `https://www.marvel.com/comics/issue/${id}/${slug}`;
 
+test('catalog matching fills a field an earlier appearance left blank only when the others agree', () => {
+  // Avengers (1963) #1 first appears with no series name, which hid its exact export row.
+  const comics = catalogComics([
+    { issueId: 1, number: '1', onSale: '1963-09-01' },
+    { issueId: 1, seriesName: 'Avengers (1963 - 1996)', number: '1', onSale: '1963-09-01' },
+    { issueId: 2, number: '8', onSale: '1964-09-01' },
+    { issueId: 2, seriesName: 'Avengers (1963 - 1996)' },
+    { issueId: 2, seriesName: 'Avengers (1998 - 2004)' },
+  ]);
+  assert.equal(comics[0].seriesName, 'Avengers (1963 - 1996)');
+  assert.equal(comics[1].seriesName, undefined, 'disagreeing appearances leave the series unknown');
+  const rows = matchExportCsv(csv([
+    [2536, 'Avengers (1963 - 1996)', '1', '9/1/1963'],
+    [2549, 'Avengers (1963 - 1996)', '8', '9/1/1964'],
+  ]), comics);
+  assert.deepEqual(rows.map(({ issueId, status }) => [issueId, status]), [[1, 'exact'], [undefined, 'unmatched']]);
+});
+
+for (const [name, later] of [
+  ['number', { number: '2', onSale: '1963-09-01' }],
+  ['year', { number: '1', onSale: '1964-09-01' }],
+]) {
+  test(`a later appearance with a conflicting ${name} fills nothing`, () => {
+    const occurrences = [
+      { issueId: 1, number: '1', onSale: '1963-09-01' },
+      { issueId: 1, seriesName: 'Avengers (1963 - 1996)', ...later },
+    ];
+    const comics = catalogComics(occurrences);
+    assert.equal(comics[0].seriesName, undefined);
+    const rows = matchExportCsv(csv([[2536, 'Avengers (1963 - 1996)', '1', '9/1/1963']]), comics, occurrences);
+    assert.deepEqual(rows.map(({ status }) => status), ['unmatched']);
+  });
+}
+
+test('a date written with a time of day is not a conflicting date', () => {
+  const [comic] = catalogComics([
+    { issueId: 1, number: '1', onSale: '2007-06-20T00:00:00+0000' },
+    { issueId: 1, seriesName: 'Star-Team (2007)', number: '1', onSale: '2007-06-20' },
+  ]);
+  assert.equal(comic.seriesName, 'Star-Team (2007)');
+});
+
 test('exact details slug supplies a missing viewer without needing a catalog title or date', () => {
   const items = [{ issueId: 1 }, { issueId: 2, findOnly: true }];
   const occurrences = [...items,

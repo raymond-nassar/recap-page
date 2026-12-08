@@ -17,9 +17,6 @@ function descendants(node) {
 }
 
 function matches(node, selector) {
-  const scope = /^\[data-scope="(.+)"\]$/.exec(selector);
-  if (scope) return node.dataset?.scope === scope[1];
-  if (selector === '[data-scope]') return node.dataset?.scope !== undefined;
   return node.tag === selector;
 }
 
@@ -44,14 +41,13 @@ function harness({
     node.append(...[].concat(children));
     return node;
   };
-  const scopeButton = (scope) => el('button', { dataset: { scope } });
   const group = () => ({ section: el('section', { hidden: true }), grid: el('div'), more: el('button', { hidden: true }) });
   const input = el('input');
   const nodes = {
     card: el('section', { dataset: { scope: 'top' } }),
     input,
     browse: el('section'),
-    scopes: el('div', { hidden: true }, ['top', 'lists', 'universes', 'series', 'creators', 'comics'].map(scopeButton)),
+    scopes: el('div', { hidden: true }),
     count: el('p', { hidden: true }),
     suggestions: el('div', { hidden: true }),
     empty: el('p', { hidden: true }),
@@ -97,8 +93,13 @@ function harness({
     view, nodes, announced, lookups, opened, input, comicStatus,
     rows: (kind) => nodes[kind].grid.children,
     focused: () => focused,
-    pressed: () => nodes.scopes.querySelectorAll('[data-scope]')
-      .filter((button) => button.attributes['aria-pressed'] === 'true').map((button) => button.dataset.scope),
+    scopeSelect: () => nodes.scopes.querySelector('select'),
+    chosen: () => nodes.scopes.querySelector('select')?.value,
+    choose: (value) => {
+      const select = nodes.scopes.querySelector('select');
+      select.value = value;
+      select.onchange();
+    },
     flush: () => { for (const timer of timers.splice(0)) if (timer.live) timer.fn(); },
     timers,
   };
@@ -108,6 +109,18 @@ const emptyCatalog = async () => ({ lists: [] });
 const emptyNames = (kind, query) => ({
   items: [], matched: 0,
   suggestions: kind === 'series' && query === 'avengres' ? ['Avengers'] : [],
+});
+
+test('universe hints name the universe number rather than an Earth designation', async () => {
+  const h = harness({ loadCatalog: emptyCatalog, nameResults: emptyNames });
+  await h.view.update('');
+  h.view.setScope('universes');
+  assert.equal(h.nodes.count.textContent, 'Type a universe name or number to find it.');
+  await h.view.update('zzqx');
+  assert.equal(h.nodes.count.textContent, 'No universes match. Try another name or universe number.');
+  h.view.setScope('top');
+  h.comicStatus('complete', 'zzqx', 0);
+  assert.equal(h.nodes.empty.children[0]?.text, 'No local results match. Try another name or universe number.');
 });
 
 test('empty local scopes offer optional names once and an online Top choice stays local with input focus', async () => {
@@ -252,7 +265,7 @@ test('an empty box shows Browse by and no scopes, and typing shows Top with thre
   await h.view.update('mcu prep');
   assert.equal(h.nodes.browse.hidden, true);
   assert.equal(h.nodes.scopes.hidden, false);
-  assert.deepEqual(h.pressed(), ['top']);
+  assert.equal(h.chosen(), 'top');
   assert.equal(h.nodes.card.dataset.scope, 'top');
   assert.equal(h.nodes.count.textContent, 'Top results for “mcu prep”');
   for (const kind of ['lists', 'series']) {
@@ -268,13 +281,13 @@ test('an empty box shows Browse by and no scopes, and typing shows Top with thre
   assert.equal(h.rows('lists')[0].options.level, 'h3');
 });
 
-test('a scope switch shows the full group, keeps focus on the pressed scope and announces its count once', async () => {
+test('a scope switch shows the full group, keeps focus on the scope dropdown and announces its count once', async () => {
   const h = harness();
   await h.view.update('mcu prep');
   assert.equal(h.timers.filter((timer) => timer.live).length, 1, 'the typing announcement is pending');
   h.view.setScope('lists');
-  assert.deepEqual(h.pressed(), ['lists']);
-  assert.equal(h.focused()?.dataset.scope, 'lists');
+  assert.equal(h.chosen(), 'lists');
+  assert.equal(h.focused(), h.scopeSelect());
   assert.equal(h.nodes.count.textContent, `${LISTS} Reading Lists`);
   assert.equal(h.rows('lists').length, LISTS);
   assert.equal(h.nodes.series.section.hidden, true);
@@ -286,6 +299,28 @@ test('a scope switch shows the full group, keeps focus on the pressed scope and 
   assert.equal(h.nodes.count.textContent, '12 series');
   assert.equal(h.nodes.series.more.hidden, true, 'every series fits in one page');
   assert.deepEqual(h.lookups, [], 'no local scope sends a comic request');
+});
+
+test('the scopes are one labelled dropdown with the existing names, kept across repaints', async () => {
+  const h = harness();
+  await h.view.update('mcu prep');
+  const select = h.scopeSelect();
+  const label = h.nodes.scopes.querySelector('label');
+  assert.equal(label.text, 'Show results for');
+  assert.equal(label.for, select.id);
+  assert.deepEqual(select.children.map((option) => [option.value, option.text]), [
+    ['top', 'Top'], ['lists', 'Reading Lists'], ['universes', 'Universes'],
+    ['series', 'Series'], ['creators', 'Creators'], ['comics', 'Comics'],
+  ]);
+  h.choose('series');
+  assert.equal(h.nodes.card.dataset.scope, 'series');
+  assert.equal(h.nodes.count.textContent, '12 series');
+  assert.deepEqual(h.lookups, [], 'a local scope chosen from the dropdown sends nothing');
+  await h.view.update('mcu prep x');
+  assert.equal(h.scopeSelect(), select, 'typing repaints without replacing the dropdown');
+  assert.equal(h.chosen(), 'series');
+  h.choose('comics');
+  assert.deepEqual(h.lookups.map((lookup) => lookup.query), ['mcu prep x'], 'opening Comics looks the query up once');
 });
 
 test('a comic lookup settling leaves the local rows standing, so a reader working down them keeps focus', async () => {
@@ -372,19 +407,19 @@ test('local scopes keep Enter local, and only the visible current comic query ma
   assert.equal(h.view.canReportComicStatus({ item: { name: 'spider-man' } }), true);
 });
 
-test('a Browse tile presses its scope, gives the reader the box and shows a hint rather than nothing', async () => {
+test('a Browse tile chooses its scope, gives the reader the box and shows a hint rather than nothing', async () => {
   const h = harness();
   await h.view.update('');
   h.view.startScope('series', h.input);
   assert.equal(h.focused(), h.input);
-  assert.deepEqual(h.pressed(), ['series']);
+  assert.equal(h.chosen(), 'series');
   assert.equal(h.nodes.scopes.hidden, false);
   assert.equal(h.nodes.browse.hidden, true);
   assert.equal(h.nodes.count.textContent, 'Type a series name to find it.');
   assert.deepEqual(h.announced, []);
   h.view.setScope('top');
   assert.equal(h.nodes.scopes.hidden, true, 'Top with an empty box returns to Browse by');
-  assert.equal(h.focused(), h.input, 'focus goes to the box, not to the hidden Top button');
+  assert.equal(h.focused(), h.input, 'focus goes to the box, not to the hidden scope dropdown');
   h.view.startScope('series', h.input);
   await h.view.update('spi');
   assert.equal(h.nodes.count.textContent, '12 series');
@@ -485,7 +520,14 @@ test('an empty Top search gives a next step when all local groups were searched'
   const h = harness({ loadCatalog: emptyCatalog, nameResults: () => ({ items: [], matched: 0 }) });
   await h.view.update('unfindable');
   assert.equal(h.nodes.empty.hidden, false);
-  assert.match(h.nodes.empty.textContent, /Try another/i);
+  const parts = descendants(h.nodes.empty);
+  assert.ok(parts.some((node) => /Try another/i.test(node.text ?? '')), 'the existing message stays');
+  assert.deepEqual(
+    parts.filter((node) => node.tag === 'a').map((node) => [node.text, node.href]),
+    [['Import a Reading List', '#/add-import'], ['Add a comic by hand', '#/add-manual']],
+  );
+  await h.view.update('still unfindable');
+  assert.equal(descendants(h.nodes.empty).filter((node) => node.tag === 'a').length, 2, 'the links are not duplicated');
 });
 
 test('typing and switching make no network request and write no storage or history entry', async () => {

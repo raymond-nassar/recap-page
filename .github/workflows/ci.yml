@@ -118,7 +118,7 @@ jobs:
 
       # setup-node v7 drops only `always-auth` from v4's inputs, which this file never
       # used. The two it does use are unchanged.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         timeout-minutes: 4
         with:
           node-version: ${{ matrix.node }}
@@ -171,7 +171,7 @@ jobs:
           # This job reads more history than any other and still never writes.
           persist-credentials: false
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         timeout-minutes: 4
         with:
           node-version: '24'
@@ -293,7 +293,7 @@ jobs:
           # Nothing in this job pushes.
           persist-credentials: false
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         timeout-minutes: 4
         with:
           node-version: '24'
@@ -452,7 +452,7 @@ jobs:
           persist-credentials: false
           fetch-depth: 0
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         timeout-minutes: 4
         with:
           node-version: '24'

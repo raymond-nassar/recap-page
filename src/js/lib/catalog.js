@@ -10,7 +10,8 @@ import { coverAddress, normalizeCover } from './model.js';
 import { copyUniverseListFields, universeListProblems } from './universeSchema.js';
 import { universeDefinitions } from '../../data/universeCatalog.js';
 import { filterStoriesByLinks } from './libraryLinks.js';
-import { readElsewherePart, sectionalCatalogGroups } from './sectionalGuide.js';
+import { readElsewherePart, relatedGuidePart, sectionalCatalogGroups } from './sectionalGuide.js';
+import { copySourceCredits, readingNoteProblem, sourceCreditsProblem } from './sourceCredits.js';
 
 export const LIST_TYPES = ['event', 'character-run', 'creator-run', 'era', 'screen-companion'];
 export const READING_DEPTHS = ['essential', 'complete', 'partial', 'tie-ins', 'selected'];
@@ -226,7 +227,7 @@ function knownTags(value, vocabulary, max) {
   return kept.slice(0, max);
 }
 
-function normalizeEntry(raw) {
+function normalizeEntry(raw, invalid = () => {}) {
   if (!raw || typeof raw !== 'object') return null;
   if (Object.hasOwn(raw, 'storylines') && typeof raw.storylines !== 'boolean') {
     throw new Error(`Catalog list "${raw.id ?? '(unnamed)'}" has invalid storylines metadata`);
@@ -269,6 +270,22 @@ function normalizeEntry(raw) {
     }
     if (readElsewhere.issueIds.length !== count) return null;
   }
+  // Present credits or a note are shown exactly or the entry is dropped, never shown as the
+  // single-source credit, which would leave out a site whose terms ask for its name and link.
+  if (Object.hasOwn(raw, 'sourceCredits') && sourceCreditsProblem(raw.sourceCredits, raw.source)) return null;
+  if (Object.hasOwn(raw, 'readingNote') && readingNoteProblem(raw.readingNote)) return null;
+  // A related link is optional, so a malformed one costs only the link: the list keeps every comic
+  // and the problem is reported rather than passed off as a list with nothing to link.
+  let relatedGuide = null;
+  if (raw.relatedGuides !== undefined) {
+    try {
+      relatedGuide = readElsewhere ? null : relatedGuidePart(raw.relatedGuides);
+      if (!relatedGuide || relatedGuide.issueIds.length !== count) throw new Error('mismatched comics');
+    } catch {
+      relatedGuide = null;
+      invalid(id, 'relatedGuides');
+    }
+  }
 
   return {
     id,
@@ -306,6 +323,8 @@ function normalizeEntry(raw) {
     ...(httpsLink(raw.picksSource) ? { picksSource: httpsLink(raw.picksSource) } : {}),
     ...(recommendedByEntries(raw.recommendedBy).length
       ? { recommendedBy: recommendedByEntries(raw.recommendedBy) } : {}),
+    ...(Object.hasOwn(raw, 'sourceCredits') ? { sourceCredits: copySourceCredits(raw.sourceCredits) } : {}),
+    ...(Object.hasOwn(raw, 'readingNote') ? { readingNote: raw.readingNote } : {}),
     sourceSection: str(raw.sourceSection),
     sourceOrigin: str(raw.sourceOrigin),
     sourceLicense: str(raw.sourceLicense),
@@ -333,6 +352,7 @@ function normalizeEntry(raw) {
     // than sitting at a point on it. What the catalog is ordered by; see sortCatalog.
     timeline: Number.isInteger(raw.timeline) && raw.timeline >= 1939 ? raw.timeline : null,
     ...(readElsewhere ? { readElsewherePart: readElsewhere } : {}),
+    ...(relatedGuide ? { relatedGuidePart: relatedGuide } : {}),
   };
 }
 
@@ -358,21 +378,35 @@ export function sortCatalog(lists) {
 }
 
 // Returns the usable entries plus a count of entries that had to be dropped, so the view can
-// tell the reader that the catalog is incomplete instead of quietly showing fewer lists.
-export function parseCatalog(raw) {
+// tell the reader that the catalog is incomplete instead of quietly showing fewer lists. Optional
+// details that were left off a kept list are listed in `invalidMetadata` and logged.
+export function parseCatalog(raw, { warn = console.warn } = {}) {
   const entries = Array.isArray(raw?.lists) ? raw.lists : [];
   const lists = [];
   const seen = new Set();
+  const invalidMetadata = [];
+  const invalid = (id, field) => {
+    invalidMetadata.push({ id, field });
+    warn(`Catalog list "${id}" has invalid ${field}; it was left off`);
+  };
   let dropped = 0;
 
   for (const entry of entries) {
-    const list = normalizeEntry(entry);
+    const list = normalizeEntry(entry, invalid);
     if (!list || seen.has(list.id)) {
       dropped += 1;
       continue;
     }
     seen.add(list.id);
     lists.push(list);
+  }
+  const kept = new Set(lists.map((list) => list.id));
+  for (const list of lists) {
+    const steps = list.relatedGuidePart?.steps ?? [];
+    if (steps.some((step) => step.kind === 'guide-link' && (step.catalogId === list.id || !kept.has(step.catalogId)))) {
+      delete list.relatedGuidePart;
+      invalid(list.id, 'relatedGuides');
+    }
   }
   for (const story of groupCatalog(lists)) {
     if (new Set(story.lists.map((list) => list.storylines)).size > 1) {
@@ -390,6 +424,7 @@ export function parseCatalog(raw) {
   const sectionalGroups = sectionalCatalogGroups(raw?.sectionalGuides, lists);
   return {
     lists: sortCatalog(lists), paths: Array.isArray(raw?.paths) ? raw.paths : [], dropped,
+    ...(invalidMetadata.length ? { invalidMetadata } : {}),
     ...(sectionalGroups.length ? { sectionalGroups } : {}),
   };
 }
@@ -716,6 +751,26 @@ export function searchCatalog(lists, query) {
   });
 }
 
+// A search for a character or team on Character spotlights matched the name anywhere in a list's
+// tags, so "x-men" put Emma Frost, Phalanx and Phoenix above the X-Men orders themselves. Stories
+// whose own title carries every term now come first; the rest keep their order beneath them, so a
+// tag-only match stays findable and an empty query changes nothing.
+function titleMatches(story, terms) {
+  const text = fold((story?.lists ?? []).flatMap((list) => [list.name, list.groupName]).filter(Boolean).join(' '));
+  const squeezed = squeeze(text);
+  return terms.every((term) => text.includes(term) || squeezed.includes(term));
+}
+
+export function titleMatchesFirst(stories, query) {
+  const all = Array.isArray(stories) ? stories : [];
+  const terms = fold(query).split(' ').filter(Boolean);
+  if (!terms.length) return all;
+  const titled = [];
+  const tagged = [];
+  for (const story of all) (titleMatches(story, terms) ? titled : tagged).push(story);
+  return [...titled, ...tagged];
+}
+
 // ------------------------------------------------------------------ variants
 
 // Different readings remain one logical stop even though each has its own visible card.
@@ -1034,6 +1089,9 @@ export function catalogListShelf(lists, id) {
 // The internal shelf is not always an active browse screen: fallback readings and older events
 // are reached through Genres, and MCU Prep companions through their own screen.
 export function catalogListBrowseRoute(lists, id) {
+  // The Setup reading is featured at the top of Modern Timeline and previewed from there, so a comic
+  // opened from that preview names Modern Timeline rather than the Genres shelf its type implies.
+  if (id === MODERN_TIMELINE_FEATURED_ID && modernTimelineFeaturedList(lists)) return 'catalog';
   const shelf = catalogListShelf(lists, id);
   if (!shelf) return null;
   const list = lists.find((candidate) => candidate?.id === id);
@@ -1173,8 +1231,9 @@ export const SECRET_WARS_2015_EVENT_ID = 'secret-wars-2015-event-tie-ins';
 // at the first story the whole timeline draws for it, named by a reading id so a grouped story is
 // found by any of its readings, and `year` is the year that story is drawn in. Siege sits inside
 // Dark Reign and is never a start, so no jump calls it Dark Reign. The owner chose broad periods only
-// on 2026-11-25; family eras stay stops inside the timeline. Secret Wars (2015) closes Marvel NOW!,
-// and Fresh Start ends where the 2025 stops begin, so neither period's marker can reach past them.
+// on 2026-11-25; family eras stay stops inside the timeline. Secret Wars (2015) closes Marvel NOW!.
+// The last period is open, as the source's is ("Complete Fresh Start Pt. 2", 2022 onward), so it runs
+// to the end of the timeline and every stop past Fresh Start sits in a section.
 export const MODERN_TIMELINE_CHECKPOINTS = Object.freeze([
   Object.freeze({ key: 'marvel-knights-to-planet-x', name: 'Marvel Knights to Planet X', year: 1998, start: 'marvel-knights-to-planet-x-01' }),
   Object.freeze({ key: 'avengers-disassembled', name: 'Avengers Disassembled', year: 2004, start: 'avengers-disassembled-tie-ins' }),
@@ -1187,9 +1246,10 @@ export const MODERN_TIMELINE_CHECKPOINTS = Object.freeze([
   Object.freeze({ key: 'all-new-all-different', name: 'All-New, All-Different Marvel', year: 2016, start: 'apocalypse-wars' }),
   Object.freeze({ key: 'marvel-now-2', name: 'Marvel NOW! 2.0', year: 2016, start: 'clone-conspiracy' }),
   Object.freeze({ key: 'marvel-legacy', name: 'Marvel Legacy', year: 2018, start: 'infinity-countdown-wars' }),
-  Object.freeze({ key: 'fresh-start', name: 'Fresh Start', year: 2018, start: 'spider-geddon' }),
+  Object.freeze({ key: 'fresh-start', name: 'Fresh Start Part 1', year: 2018, start: 'spider-geddon' }),
+  Object.freeze({ key: 'fresh-start-2', name: 'Fresh Start Part 2', year: 2021, start: 'devils-reign' }),
 ]);
-const CHECKPOINTS_END = Object.freeze({ year: 2025, start: null });
+const CHECKPOINTS_END = Object.freeze({ year: Infinity, start: null });
 
 // The family eras Comic Book Herald lists among its Earth-616 events, each drawn as a stop in the
 // whole timeline rather than a jump (#1603). No guide exists for either, so each is a marker with
@@ -1235,7 +1295,7 @@ function storyIds(story) {
 // and drops a period with none left, rather than offering a jump to nothing. A period whose start is
 // missing from the catalog is dropped, and the one before it then ends at the first story of the
 // missing period's year, which can only end it early, never let it run into a later period.
-export function timelineCheckpointTargets(order, drawn, checkpoints = MODERN_TIMELINE_CHECKPOINTS) {
+export function timelineCheckpointTargets(order, drawn, checkpoints = MODERN_TIMELINE_CHECKPOINTS, end = CHECKPOINTS_END) {
   const rankOf = new Map();
   (Array.isArray(order) ? order : []).forEach((story, rank) => {
     for (const id of storyIds(story)) if (!rankOf.has(id)) rankOf.set(id, rank);
@@ -1253,7 +1313,7 @@ export function timelineCheckpointTargets(order, drawn, checkpoints = MODERN_TIM
   return checkpoints.flatMap((checkpoint, index) => {
     if (!rankOf.has(checkpoint.start)) return [];
     const from = rankOf.get(checkpoint.start);
-    const until = boundary(checkpoints[index + 1] ?? CHECKPOINTS_END);
+    const until = boundary(checkpoints[index + 1] ?? end);
     const first = shown.find(({ rank }) => rank >= from && rank < until);
     return first ? [{ ...checkpoint, before: first.story.key }] : [];
   });

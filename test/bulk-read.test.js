@@ -105,7 +105,7 @@ test('bulk read saves every unread comic once, preserving existing dates and unr
   assert.equal(h.data.get('mrt.list-history.v1'), 'history witness');
   assert.equal(h.calls.asks[0].body,
     'This marks 2 unread comics as read. Read progress is shared with every list containing those comics.');
-  assert.equal(h.calls.asks[0].confirmLabel, 'Mark All Read');
+  assert.equal(h.calls.asks[0].confirmLabel, 'Mark all read');
   assert.equal(h.control['aria-disabled'], 'true');
   const reloaded = new Store({ storage: h.storage });
   reloaded.load();
@@ -420,7 +420,7 @@ test('a Store-reported Undo conflict gets a short outcome without a retry', asyn
   other.load();
   other.update((s) => setListNote(s, 'bulk', 'From another tab'));
   action.onClick();
-  assert.equal(h.notice().message, 'Undo could not be saved for "Already read". You can no longer undo that Mark All Read action.');
+  assert.equal(h.notice().message, 'Undo could not be saved for "Already read". You can no longer undo that Mark all read action.');
   assert.equal(h.notice().action, null);
   assert.equal(h.store.state.lists.bulk.note, 'From another tab');
 });

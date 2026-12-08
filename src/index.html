@@ -250,7 +250,7 @@
             <section class="sec" id="home-new-reader" aria-labelledby="home-new-reader-h">
               <div class="card card-static guide-copy">
                 <h2 id="home-new-reader-h">New to comics?</h2>
-                <p><a href="#/new-to-comics" class="btn primary btn-lg" data-view="new-to-comics">Find a starting point.
+                <p><a href="#/new-to-comics" class="btn primary btn-lg" data-view="new-to-comics">Find a starting point
                   <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#arrow-right"/></svg>
                 </a>
                 <a href="#/critics-picks" class="btn btn-g home-picks-link" data-view="critics-picks">Critic's Picks</a></p>
@@ -273,19 +273,6 @@
 
           <section id="view-new-to-comics" class="view" hidden aria-labelledby="new-to-comics-h">
             <div class="head"><div class="head-left"><h1 id="new-to-comics-h">New to comics?</h1></div></div>
-            <section class="card card-static guide-copy guide-basics" aria-labelledby="guide-basics-h">
-              <h2 id="guide-basics-h">The basics</h2>
-              <div>
-                <p>You don't need decades of backstory to enjoy Marvel.</p>
-                <ul>
-                  <li><strong>A shared world.</strong> Marvel's main universe began in 1961 and continues today. Its long history is not perfectly consistent.</li>
-                  <li><strong>Start anywhere.</strong> Tens of thousands of issues tell many stories, not one required reading order.</li>
-                  <li><strong>Try a run.</strong> A run is a creative team's stretch of a series, often like a season of TV.</li>
-                  <li><strong>Follow your interests.</strong> Pick a character, creator, movie, or Reading List.</li>
-                  <li><strong>Events are optional.</strong> Crossovers connect series, but you can enjoy stories without them.</li>
-                </ul>
-              </div>
-            </section>
             <section class="card card-static guide-copy" aria-labelledby="guide-start-h">
               <h2 id="guide-start-h">Find a starting point</h2>
               <fieldset class="filters guide-familiarity">
@@ -302,15 +289,17 @@
               <div class="story-type-choices">
                 <div class="story-type-group">
                   <label for="guide-start-favorite" class="story-type-label">Who would you like to read about?</label>
-                  <select id="guide-start-favorite"><option value="">No preference</option></select>
+                  <select id="guide-start-favorite" aria-describedby="guide-start-favorite-order"><option value="">No preference</option></select>
+                  <p id="guide-start-favorite-order" class="rail-hint">Most popular first</p>
                 </div>
               </div>
               <div id="guide-start-result">
-                <p id="guide-start-starters"><a href="#/genres" class="btn primary" data-view="genres" data-guide-starters>Explore the ten starter picks</a></p>
+                <p id="guide-start-hint" class="rail-hint">Answer a question above to see where to start.</p>
+                <p id="guide-start-starters" hidden><a href="#/genres" class="btn primary" data-view="genres" data-guide-starters>Explore the ten starter picks</a></p>
                 <p id="guide-start-timeline" hidden><a href="#/catalog" class="btn primary" data-view="catalog">Start the Modern Timeline</a></p>
                 <div id="guide-start-match" class="catalog-grid publishing-grid" hidden></div>
                 <div id="guide-start-optional" hidden>
-                  <p>Optional:</p>
+                  <p>Want the big picture first?</p>
                   <div id="guide-start-optional-cards" class="catalog-grid publishing-grid"></div>
                 </div>
               </div>
@@ -318,18 +307,36 @@
               <p id="guide-preview-status" role="status" aria-live="polite" hidden>Loading the Reading List...</p>
               <div id="guide-preview-report" class="report"></div>
             </section>
+            <section class="card card-static guide-copy guide-basics" aria-labelledby="guide-basics-h">
+              <h2 id="guide-basics-h">The basics</h2>
+              <div>
+                <p>You don't need decades of backstory to enjoy Marvel.</p>
+                <ul>
+                  <li><strong>A shared world.</strong> Marvel's main universe began in 1961 and continues today. Its long history is not perfectly consistent.</li>
+                  <li><strong>Start anywhere.</strong> Tens of thousands of issues tell many stories, not one required reading order.</li>
+                  <li><strong>Try a run.</strong> A run is a creative team's stretch of a series, often like a season of TV.</li>
+                  <li><strong>Follow your interests.</strong> Pick a character, creator, movie, or Reading List.</li>
+                  <li><strong>Events are optional.</strong> Crossovers connect series, but you can enjoy stories without them.</li>
+                </ul>
+              </div>
+            </section>
             <section class="card card-static guide-copy" aria-labelledby="guide-more-h">
               <h2 id="guide-more-h">Learn more</h2>
               <div>
+                <h3>Where to read</h3>
                 <ul>
                   <li><a href="https://www.marvelcomicsapp.com/" target="_blank" rel="noopener noreferrer">Subscribe to Marvel Comics</a></li>
                   <li><a href="https://www.hoopladigital.com/search?kindId=10&amp;publisherName=Marvel" target="_blank" rel="noopener noreferrer">Search Marvel on hoopla</a></li>
                   <li><a href="https://resources.overdrive.com/library/libby-features/comics-graphic-novels/" target="_blank" rel="noopener noreferrer">Comics &amp; Graphic Novels in Libby</a></li>
                 </ul>
+                <h3>Guides</h3>
                 <ul>
                   <li><a href="https://www.reddit.com/r/Marvel/wiki/faq/#wiki_introduction_to_comics" target="_blank" rel="noopener noreferrer">Introduction to comics</a></li>
                   <li><a href="https://www.reddit.com/r/Marvel/wiki/faq#wiki_starter_recommendations" target="_blank" rel="noopener noreferrer">Starter recommendations</a></li>
                   <li><a href="https://www.reddit.com/r/Marvel/wiki/faq/#wiki_events.2Fcrossovers" target="_blank" rel="noopener noreferrer">Events and crossovers</a></li>
+                                  </ul>
+                                  <h3>Videos</h3>
+                                  <ul>
                   <li><a href="https://www.youtube.com/watch?v=FYnkpCfKuDw" target="_blank" rel="noopener noreferrer">How to Get Into Comic Books</a>, a video by Patrick Willems</li>
                   <li><a href="https://www.youtube.com/watch?v=XnBG7-4-k00" target="_blank" rel="noopener noreferrer">Where To Start With Marvel Comics Right Now! (2025!)</a>, a video by Comic Book Herald</li>
                 </ul>
@@ -347,13 +354,15 @@
                 <div class="list-visit" id="order-visit" hidden></div>
                 <!-- Only lists whose source publishes both orders over the same comics show this. -->
                 <div class="reading-order" id="reading-order" hidden>
-                  <span class="reading-order-label" id="reading-order-label">Reading order</span>
-                  <div class="order-choices" role="group" aria-labelledby="reading-order-label">
-                    <button type="button" class="order-choice has-tooltip" id="reading-order-issue" data-order="issue" aria-pressed="false" aria-describedby="reading-order-issue-tip" data-tooltip="Every comic in the order it happens in the story.">Issue by issue</button>
-                    <button type="button" class="order-choice has-tooltip" id="reading-order-book" data-order="book" aria-pressed="false" aria-describedby="reading-order-book-tip" data-tooltip="Finish each collected book before starting the next.">Book by book</button>
+                  <!-- The hint below describes whichever order is chosen, which the old per-button tooltips did. -->
+                  <div class="rated-field filter-select">
+                    <label for="reading-order-select">Reading order</label>
+                    <select id="reading-order-select" aria-describedby="reading-order-hint">
+                      <option value="issue">Issue by issue</option>
+                      <option value="book">Book by book</option>
+                      <option value="custom" disabled hidden>Your order</option>
+                    </select>
                   </div>
-                  <span class="visually-hidden" id="reading-order-issue-tip">Every comic in the order it happens in the story.</span>
-                  <span class="visually-hidden" id="reading-order-book-tip">Finish each collected book before starting the next.</span>
                   <p class="rail-hint reading-order-hint" id="reading-order-hint">Switching keeps everything you have read, your notes and your ratings.</p>
                   <p class="rail-hint reading-order-status" id="reading-order-status" role="status"></p>
                 </div>
@@ -400,19 +409,23 @@
                 <div class="hero-fade" aria-hidden="true"></div>
                 <div class="hero-in">
                   <div class="art">
-                    <img id="hero-img" alt="" />
-                    <div class="fallback cover-fallback" id="hero-fb" aria-hidden="true">
-                      <span class="fs" id="hero-fs"></span>
-                      <span class="fn" id="hero-fn"></span>
-                    </div>
+                    <!-- The cover is a second way into the comic's details for a pointer. The
+                         title link below is the one keyboard and screen reader stop. -->
+                    <a class="hero-cover-link" id="hero-cover-link" tabindex="-1" aria-hidden="true">
+                      <img id="hero-img" alt="" />
+                      <div class="fallback cover-fallback" id="hero-fb" aria-hidden="true">
+                        <span class="fs" id="hero-fs"></span>
+                        <span class="fn" id="hero-fn"></span>
+                      </div>
+                    </a>
                   </div>
                   <div class="hero-body">
                     <!-- Carries real text before the first render. An empty heading is a
                          WCAG 1.3.1 failure whether or not its section is on screen, and this
                          one labels the hero, so it cannot simply be dropped. renderHero
                          replaces it with the issue title and puts it back when a list runs
-                         out. -->
-                    <h2 id="hero-title">Nothing up next</h2>
+                         out. The link has no address until there is a comic to open. -->
+                    <h2 id="hero-title"><a class="hero-title-link" id="hero-title-link">Nothing up next</a></h2>
                     <p class="byline" id="hero-by"></p>
                     <div class="cta" id="hero-primary-actions">
                       <div id="hero-tooltip-group" data-tooltip-group>
@@ -428,14 +441,14 @@
                         <ul class="reading-options-list" id="hero-reading-options-list" hidden></ul>
                       </div>
                     </div>
-                    <!-- The ring reads progress once. This visual row moves with it on a phone. -->
-                    <div class="glance" id="hero-progress" aria-hidden="true">
+                    <!-- The only progress display while a comic is up next. The ring replaces it
+                         once every comic is read or deferred. -->
+                    <div class="glance" id="hero-progress">
                       <p class="glance-count" id="hero-progress-count"></p>
                       <div class="glance-bar"><i id="hero-progress-fill"></i></div>
                     </div>
                     <dl class="facts" id="hero-facts"></dl>
                     <div class="reading-comic-actions">
-                      <button type="button" class="btn btn-link" id="btn-hero-inspect">About this comic</button>
                       <details class="field-disclosure action-disclosure comic-options" id="hero-more-actions">
                         <summary>More comic actions</summary>
                         <div class="cta">
@@ -452,28 +465,6 @@
               </section>
 
               <div id="reading-overview"></div>
-
-              <!-- The one-time note that saving is automatic follows the hero rather than leading it.
-                   Above the hero it was 238px tall on a phone's first visit and put Read under the
-                   bottom bar, and when the first Done retired it the hero moved up 174px under the
-                   pointer on a desktop (UX-10, #836). It still shows from the first saved list until
-                   the first saved progress. -->
-              <aside id="save-education" class="card card-static save-education" hidden>
-                <!-- The privacy sentences come in two variants (#810, P02-T06): data-cloud-copy="off" is what a
-                     build without cloud backup says, and "on", hidden until the page learns this build has
-                     cloud backup, replaces it there. js/views/cloud.js switches them; the words are pinned in
-                     test/privacy-copy.test.js. -->
-                <p class="rail-hint">
-                  Your lists and progress save automatically in this browser.
-                  <span data-cloud-copy="off">This is browser storage, not cookies, an account, or a cloud
-                  copy, and nothing is uploaded.</span><span data-cloud-copy="on" hidden>This is browser
-                  storage, not cookies or an account. Your lists and progress are uploaded only if you turn
-                  on cloud backup, and then only to your own OneDrive.</span>
-                  Use the JSON backup in Backup &amp; settings to protect your progress or move it to another
-                  browser profile or computer.
-                </p>
-                <a href="#/data" class="quiet" id="save-education-settings">Backup &amp; settings</a>
-              </aside>
 
               <section id="reading-empty" class="empty-state" hidden aria-labelledby="reading-empty-h">
                 <h2 id="reading-empty-h">No comics yet</h2>
@@ -523,7 +514,7 @@
                       <button type="button" class="quiet" id="btn-duplicate-list">Duplicate</button>
                       <button type="button" class="quiet" id="list-revision-check">Compare with the latest published order</button>
                       <button type="button" class="quiet" id="list-offline-action" hidden>Make published order available offline</button>
-                      <button type="button" class="quiet" id="btn-mark-all-read">Mark All Read</button>
+                      <button type="button" class="quiet" id="btn-mark-all-read">Mark all read</button>
                       <details id="list-export">
                         <summary class="quiet">Export</summary>
                         <div class="field-row">
@@ -534,8 +525,28 @@
                       <span class="grow"></span>
                       <button type="button" class="quiet" id="btn-hydrate" hidden>Fetch missing details</button>
                       <button type="button" class="quiet" id="btn-synopsis">Fetch synopses</button>
+                      <!-- The one-time note that saving is automatic shows from the first saved list until the
+                           first saved progress. Above the hero it put Read under a phone's bottom bar (UX-10,
+                           #836); below it, the first Done retired it and moved Coming up under the pointer. In
+                           here it waits with the list's own commands and moves nothing when it goes. -->
+                      <aside id="save-education" class="card card-static save-education" hidden>
+                        <!-- The privacy sentences come in two variants (#810, P02-T06): data-cloud-copy="off" is what a
+                             build without cloud backup says, and "on", hidden until the page learns this build has
+                             cloud backup, replaces it there. js/views/cloud.js switches them; the words are pinned in
+                             test/privacy-copy.test.js. -->
+                        <p class="rail-hint">
+                          Your lists and progress save automatically in this browser.
+                          <span data-cloud-copy="off">This is browser storage, not cookies, an account, or a cloud
+                          copy, and nothing is uploaded.</span><span data-cloud-copy="on" hidden>This is browser
+                          storage, not cookies or an account. Your lists and progress are uploaded only if you turn
+                          on cloud backup, and then only to your own OneDrive.</span>
+                          Use the JSON backup in Backup &amp; settings to protect your progress or move it to another
+                          browser profile or computer.
+                        </p>
+                        <a href="#/data" class="quiet" id="save-education-settings">Backup &amp; settings</a>
+                      </aside>
                       <!-- Removal keeps comic progress but removes the reader's own order and note. -->
-                      <span class="tool-sep" aria-hidden="true"></span>
+                      <span class="tool-sep tool-sep-row" aria-hidden="true"></span>
                       <button type="button" class="quiet quiet-danger" id="btn-delete-list">Remove from library</button>
                     </div>
                   </details>
@@ -545,7 +556,7 @@
               <section class="sec" id="shelf-sec" aria-labelledby="shelf-h">
                 <div class="sec-h">
                   <h2 id="shelf-h">Coming up</h2>
-                  <span id="shelf-note">8 comics</span>
+                  <span id="shelf-note">4 comics</span>
                 </div>
                 <ol class="shelf" id="shelf"></ol>
               </section>
@@ -555,7 +566,6 @@
                 <summary>
                   <span id="full-heading">Full Reading List</span>
                   <span id="full-action">View all comics</span>
-                  <span id="full-count"></span>
                   <span class="chev" aria-hidden="true">›</span>
                 </summary>
 
@@ -663,36 +673,52 @@
               <h2>No Reading Lists yet</h2>
               <div class="actions">
                 <a href="#/browse" class="btn primary" data-view="home" data-at="categories">Browse</a>
-                <a href="#/add" class="btn" data-view="add">Search</a>
+                <a href="#/add" class="btn btn-g" data-view="add">Search</a>
               </div>
               <p><a href="#/new-to-comics" class="home-guide-link" data-view="new-to-comics">New to comics? Start here</a></p>
             </section>
 
             <section class="sec" id="library-rated-shelf" aria-labelledby="library-rated-shelf-h">
               <div class="sec-h">
-                <h2 id="library-rated-shelf-h">Top-rated comics</h2>
+                <h2 id="library-rated-shelf-h">Your top-rated comics</h2>
                 <a href="#/library-rated" class="btn btn-g" data-view="library-rated">See all ratings</a>
               </div>
               <p class="rail-hint" id="library-rated-shelf-status"></p>
               <div class="results rated-shelf" id="library-rated-shelf-list"></div>
             </section>
 
-            <section class="search-hub library-tools" aria-labelledby="library-tools-h">
-              <h2 id="library-tools-h">Across your library</h2>
+            <section class="search-hub library-tools" id="library-reading" aria-labelledby="library-reading-h">
+              <h2 id="library-reading-h">Your reading</h2>
               <div class="search-hub-grid">
                 <a href="#/library-read" class="search-hub-card" data-view="library-read">
                   <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#check"/></svg><span>Everything read</span>
                 </a>
+                <a href="#/library-rated" class="search-hub-card" data-view="library-rated">
+                  <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#star"/></svg><span>Your ratings</span>
+                </a>
+                <a href="#/completed" class="search-hub-card" data-view="completed">
+                  <span>Completed lists</span>
+                </a>
+              </div>
+            </section>
+
+            <section class="search-hub library-tools" id="library-tools" aria-labelledby="library-tools-h">
+              <h2 id="library-tools-h">Across your library</h2>
+              <div class="search-hub-grid">
                 <a href="#/progress" class="search-hub-card" data-view="progress">
                   <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#progress"/></svg><span>Progress by series</span>
                 </a>
                 <a href="#/library-manual" class="search-hub-card" data-view="library-manual">
                   <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#edit"/></svg><span>Added by hand</span>
                 </a>
-                <a href="#/library-rated" class="search-hub-card" data-view="library-rated">
-                  <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#star"/></svg><span>Your ratings</span>
+                <a href="#/library-missing" class="search-hub-card" data-view="library-missing">
+                  <span>Missing details</span>
                 </a>
               </div>
+            </section>
+            <section class="search-hub library-tools" id="library-add" aria-labelledby="library-add-h">
+              <h2 id="library-add-h">Add to your library</h2>
+              <p class="search-quiet-links"><a href="#/add-import" data-view="add-import">Import a Reading List</a><a href="#/add-manual" data-view="add-manual">Add a comic by hand</a></p>
             </section>
           </section>
 
@@ -723,6 +749,11 @@
 
           <section id="view-library-manual" class="view view-wide" hidden aria-labelledby="library-manual-h">
             <div class="head"><div class="head-left"><h1 id="library-manual-h"></h1></div></div>
+            <div class="results"></div>
+          </section>
+
+          <section id="view-library-missing" class="view view-wide" hidden aria-labelledby="library-missing-h">
+            <div class="head"><div class="head-left"><h1 id="library-missing-h"></h1></div></div>
             <div class="results"></div>
           </section>
 
@@ -782,7 +813,7 @@
               <div class="sec-h"><h2 id="creator-runs-h">Creator runs</h2></div>
               <p id="creators-status" class="rail-hint" role="status"></p>
               <a id="creators-empty-home" href="#/browse" hidden>Home</a>
-              <div id="creator-filters" class="search-scopes" role="group" aria-labelledby="creator-runs-h"></div>
+              <div id="creator-filters" class="rated-controls filter-row"></div>
               <ul id="creator-run-results" class="catalog-grid creator-run-cards" aria-live="polite" aria-relevant="additions"></ul>
             </section>
           </section>
@@ -874,7 +905,6 @@
               <label for="catalog-q">Search the catalog by title or character</label>
               <div class="field-row">
                 <input type="search" id="catalog-q" placeholder="e.g. Secret Wars, Black Panther" autocomplete="off" />
-                <button type="button" class="btn search-clear" id="catalog-clear" hidden>Clear</button>
               </div>
             </form>
             <fieldset class="filters" id="catalog-filters" hidden>
@@ -922,7 +952,6 @@
               <label for="spotlights-q">Search the catalog by title or character</label>
               <div class="field-row">
                 <input type="search" id="spotlights-q" placeholder="e.g. Secret Wars, Black Panther" autocomplete="off" />
-                <button type="button" class="btn search-clear" id="spotlights-clear" hidden>Clear</button>
               </div>
             </form>
             <fieldset class="filters" id="spotlights-filters" hidden>
@@ -940,7 +969,6 @@
               <label for="young-readers-q">Search the catalog by title or character</label>
               <div class="field-row">
                 <input type="search" id="young-readers-q" placeholder="e.g. Spidey, Squirrel Girl" autocomplete="off" />
-                <button type="button" class="btn search-clear" id="young-readers-clear" hidden>Clear</button>
               </div>
             </form>
             <fieldset class="filters" id="young-readers-filters" hidden>
@@ -965,19 +993,13 @@
                 <p id="search-hint" class="rail-hint">Lists, universes, series and creators match as you type. Press Enter to look up comics online.</p>
               </form>
               <!--
-                Pressed-state buttons rather than tabs (#1204): each scope shows or hides result
-                groups that are already built, so a switch never rebuilds the comics or their
-                checkboxes and never sends a request. The count for the pressed scope is the one
-                announcement, sent through #announcer.
+                A "Show results for" dropdown, filled by the Search view, replaced the pressed-state
+                buttons of #1204 when the owner moved every secondary picker to a dropdown. Each
+                choice still only shows or hides result groups that are already built, so a switch
+                never rebuilds the comics or their checkboxes and never sends a request. The count
+                for the chosen scope is the one announcement, sent through #announcer.
               -->
-              <div id="search-scopes" class="search-scopes" role="group" aria-label="Show results for" hidden>
-                <button type="button" class="search-scope" data-scope="top" aria-pressed="true">Top</button>
-                <button type="button" class="search-scope" data-scope="lists" aria-pressed="false">Reading Lists</button>
-                <button type="button" class="search-scope" data-scope="universes" aria-pressed="false">Universes</button>
-                <button type="button" class="search-scope" data-scope="series" aria-pressed="false">Series</button>
-                <button type="button" class="search-scope" data-scope="creators" aria-pressed="false">Creators</button>
-                <button type="button" class="search-scope" data-scope="comics" aria-pressed="false">Comics</button>
-              </div>
+              <div id="search-scopes" class="search-scopes rated-controls filter-row" hidden></div>
               <p id="search-count" class="search-count" hidden></p>
               <div id="search-suggestions" class="search-suggestions" hidden></div>
               <!--
@@ -1009,7 +1031,7 @@
                     <div id="search-creators-results" class="results"></div>
                     <button type="button" id="search-creators-more" class="btn btn-g search-more" hidden>Show more creators</button>
                   </section>
-                  <p id="search-empty" class="rail-hint" hidden></p>
+                  <div id="search-empty" class="search-empty" hidden></div>
                 </div>
                 <section id="search-comics" class="search-group search-comics" aria-label="Comics" hidden>
                   <div id="search-results" class="results"></div>
@@ -1021,7 +1043,7 @@
                 <h2 id="search-browse-h">Browse by</h2>
                 <div class="search-hub-grid">
                   <a href="#/catalog" class="search-hub-card" data-view="catalog">
-                    <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#timeline"/></svg><span>Reading guides</span>
+                    <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#timeline"/></svg><span>Modern Timeline</span>
                   </a>
                   <a href="#/spotlights" class="search-hub-card" data-view="spotlights">
                     <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#characters"/></svg><span>Characters</span>
@@ -1044,6 +1066,10 @@
                 </div>
                 <p class="search-quiet-links"><a href="#/add-import" data-view="add-import">Import a Reading List</a><a href="#/add-manual" data-view="add-manual">Add a comic by hand</a></p>
               </section>
+              <details id="search-advanced" class="field-disclosure search-advanced">
+                <summary>Advanced search</summary>
+                <div id="series-credits" class="series-credits"></div>
+              </details>
             </section>
           </section>
 
@@ -1137,7 +1163,7 @@
                       <label for="manual-url">marvel.com comic details address</label>
                       <input type="url" id="manual-url" aria-describedby="manual-url-hint" placeholder="https://www.marvel.com/comics/issue/…" />
                       <p class="rail-hint" id="manual-url-hint">
-                        Marvel Unlimited reader links are no longer accepted. The title alone is enough to add a comic.
+                        The title alone is enough to add a comic.
                       </p>
                     </div>
                   </details>
@@ -1226,7 +1252,7 @@
               <div class="card card-static addpri">
                 <h3>Reading data</h3>
                 <div class="field-row">
-                  <button type="button" id="btn-export-json" class="btn">Download reading-data backup</button>
+                  <button type="button" id="btn-export-json" class="btn btn-g">Download reading-data backup</button>
                 </div>
                 <label class="backup-restore-label" for="restore-file">Restore a reading-data backup</label>
                 <p class="rail-hint" id="restore-file-hint">Restoring replaces all reading data after confirmation and keeps a saved copy of what it replaces.</p>
@@ -1373,7 +1399,8 @@
             </section>
 
             <section class="setgroup">
-              <h2>Advanced</h2>
+              <details class="setgroup-disclosure" id="advanced-settings">
+              <summary><h2>Advanced</h2></summary>
               <div class="card card-static">
                 <details class="field-disclosure action-disclosure" id="metadata-settings">
                   <summary><h3>Metadata source</h3></summary>
@@ -1403,12 +1430,17 @@
                 </details>
                 <div id="cache-report" class="results"></div>
               </div>
+              </details>
             </section>
 
-            <div class="card card-static card-danger setting">
-              <h2>Danger zone</h2>
-              <p class="rail-hint setting-desc" id="erase-contents"></p>
-              <button type="button" id="btn-wipe" class="btn btn-danger setting-ctl setting-action">Erase all local data</button>
+            <div class="card card-static card-danger">
+              <details class="setgroup-disclosure" id="danger-zone">
+                <summary><h2>Danger zone</h2></summary>
+                <div class="setting">
+                  <p class="rail-hint setting-desc" id="erase-contents"></p>
+                  <button type="button" id="btn-wipe" class="btn btn-danger setting-ctl setting-action">Erase all local data</button>
+                </div>
+              </details>
             </div>
           </section>
 
@@ -1425,7 +1457,7 @@
               <h2>An unofficial fan project</h2>
               <p class="rail-hint">
                 Not made by, endorsed by, or affiliated with Marvel or The Walt Disney Company.
-                Marvel, Marvel Unlimited, and all related names, characters, and logos are trademarks
+                Marvel and all related names, characters, and logos are trademarks
                 of Marvel Characters, Inc.
               </p>
 
@@ -1435,8 +1467,7 @@
                 have read and links out to Marvel's own services. Read opens a comic directly in the
                 Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.
                 Access is determined by Marvel, not this tracker.
-                Availability badges are historical Marvel Unlimited records, not proof of access
-                to Marvel Comics. Cover images load directly from Marvel's own servers, or for a
+                Cover images load directly from Marvel's own servers, or for a
                 few newer comics from Penguin Random House, and an address on any other host is
                 refused rather than requested.
                 Switching cover art off stops them being requested.

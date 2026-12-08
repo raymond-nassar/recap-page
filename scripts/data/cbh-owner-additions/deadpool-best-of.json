@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "deadpool-best-of",
+  "packetDigest": "81d99a978e0439b26ce66f9b68b202153d1daa023c56b55c7168c834850f6834",
+  "mappingDigest": "da5906b87e04edff0f992d7160aa09e9a4c6e063f70b5210fa50e37ad95d0037",
+  "ownerDecision": {
+    "authorityType": "human",
+    "authorityIdentity": "repository owner",
+    "reference": "https://github.com/raymond-nassar/recap-page/issues/1778 artifact 2",
+    "decidedAt": "2026-12-07"
+  },
+  "readingNote": "We added seven comics to Comic Book Herald's picks to finish three stories.",
+  "groups": [
+    {
+      "afterSourcePosition": 9,
+      "story": "Deadpool: The Circle Chase",
+      "rows": [
+        {
+          "sourceIssueReference": "Deadpool: The Circle Chase (1993) #4",
+          "normalizedSeriesTitle": "Deadpool: The Circle Chase",
+          "seriesYear": 1993,
+          "issueNumber": "4",
+          "resolutionStatus": "exact",
+          "selectedIssueId": 8456,
+          "marvelIssueUrl": "https://www.marvel.com/comics/issue/8456/deadpool_the_circle_chase_1993_4",
+          "resolvedIssueTitle": "Deadpool: The Circle Chase (1993) #4"
+        }
+      ]
+    },
+    {
+      "afterSourcePosition": 20,
+      "story": "Uncanny X-Force: The Apocalypse Solution",
+      "rows": [
+        {
+          "sourceIssueReference": "#1 – #35 (Oct 2010 – Dec 2012)",
+          "normalizedSeriesTitle": "Uncanny X-Force",
+          "seriesYear": 2010,
+          "issueNumber": "3",
+          "resolutionStatus": "exact",
+          "selectedIssueId": 32585,
+          "marvelIssueUrl": "https://www.marvel.com/comics/issue/32585/uncanny_x-force_2010_3",
+          "resolvedIssueTitle": "Uncanny X-Force (2010) #3"
+        },
+        {
+          "sourceIssueReference": "#1 – #35 (Oct 2010 – Dec 2012)",
+          "normalizedSeriesTitle": "Uncanny X-Force",
+          "seriesYear": 2010,
+          "issueNumber": "4",
+          "resolutionStatus": "exact",
+          "selectedIssueId": 32586,
+          "marvelIssueUrl": "https://www.marvel.com/comics/issue/32586/uncanny_x-force_2010_4",
+          "resolvedIssueTitle": "Uncanny X-Force (2010) #4"
+        }
+      ]
+    },
+    {
+      "afterSourcePosition": 24,
+      "story": "Deadpool (2012): Dead Presidents",
+      "rows": [
+        {
+          "sourceIssueReference": "Deadpool (2012) #3",
+          "normalizedSeriesTitle": "Deadpool",
+          "seriesYear": 2012,
+          "issueNumber": "3",
+          "resolutionStatus": "exact",
+          "selectedIssueId": 44870,
+          "marvelIssueUrl": "https://www.marvel.com/comics/issue/44870/deadpool_2012_3",
+          "resolvedIssueTitle": "Deadpool (2012) #3"
+        },
+        {
+          "sourceIssueReference": "Deadpool (2012) #4",
+          "normalizedSeriesTitle": "Deadpool",
+          "seriesYear": 2012,
+          "issueNumber": "4",
+          "resolutionStatus": "exact",
+          "selectedIssueId": 46038,
+          "marvelIssueUrl": "https://www.marvel.com/comics/issue/46038/deadpool_2012_4",
+          "resolvedIssueTitle": "Deadpool (2012) #4"
+        },
+        {
+          "sourceIssueReference": "Deadpool (2012) #5",
+          "normalizedSeriesTitle": "Deadpool",
+          "seriesYear": 2012,
+          "issueNumber": "5",
+          "resolutionStatus": "exact",
+          "selectedIssueId": 46040,
+          "marvelIssueUrl": "https://www.marvel.com/comics/issue/46040/deadpool_2012_5",
+          "resolvedIssueTitle": "Deadpool (2012) #5"
+        },
+        {
+          "sourceIssueReference": "Deadpool (2012) #6",
+          "normalizedSeriesTitle": "Deadpool",
+          "seriesYear": 2012,
+          "issueNumber": "6",
+          "resolutionStatus": "exact",
+          "selectedIssueId": 46042,
+          "marvelIssueUrl": "https://www.marvel.com/comics/issue/46042/deadpool_2012_6",
+          "resolvedIssueTitle": "Deadpool (2012) #6"
+        }
+      ]
+    }
+  ],
+  "sharedWith": {
+    "magneto-reading-order": [
+      "32585",
+      "32586"
+    ],
+    "mcu-prep-deadpool-and-wolverine": [
+      "44870",
+      "46038",
+      "46040",
+      "46042",
+      "8456"
+    ],
+    "modern-x-men-fast-track": [
+      "32585",
+      "32586"
+    ],
+    "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order": [
+      "32585",
+      "32586"
+    ],
+    "wolverine-reading-order": [
+      "32585",
+      "32586"
+    ],
+    "x-force-reading-order": [
+      "8456",
+      "32585",
+      "32586"
+    ]
+  },
+  "composedVectorDigest": "820d8090aaa60c037c1001997acdf030e5bc873275e01cdd50e5c39b54d27058",
+  "additionsDigest": "68d68b9039fd2913ff0d85f8726514487d1858c342414b1b910cbe38367d775a"
+}

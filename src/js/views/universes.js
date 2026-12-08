@@ -3,10 +3,11 @@ import { formatRoute, isPlainNavigation } from '../lib/route.js';
 
 export function createUniversesView({
   el, elements, resolver, loadCatalog, isCurrent, onNavigate, onIndexChange, onRetry, presentation, listCover,
-  announce, issueFocusAnchor, loadSeriesIndex, onSeries, savedIssue,
+  announce, issueFocusAnchor, loadSeriesIndex, onSeries, savedIssue, attachClear = null,
   setTimer = setTimeout, clearTimer = clearTimeout,
 }) {
   let universeQuery = '';
+  let clearQuery = null;
   let universeSort = DEFAULT_UNIVERSE_SORT;
   let universeId = null;
   let generation = 0;
@@ -53,6 +54,7 @@ export function createUniversesView({
     announceTimer = null;
     const nodes = elements().index;
     nodes.query.value = universeQuery;
+    clearQuery?.sync();
     nodes.sort.value = universeSort;
     const matches = resolver.sortUniverses(resolver.searchUniverses(universeQuery), universeSort);
     nodes.count.textContent = matches.length
@@ -212,6 +214,7 @@ export function createUniversesView({
   function wire() {
     const nodes = elements();
     nodes.index.form.addEventListener('submit', (event) => event.preventDefault());
+    clearQuery = attachClear?.({ el, input: nodes.index.query }) ?? null;
     nodes.index.query.addEventListener('input', () => {
       universeQuery = nodes.index.query.value;
       renderIndex({ announceChange: true });

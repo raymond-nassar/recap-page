@@ -1060,6 +1060,28 @@ test('a second picks source is linked only when it is a different https page', (
   assert.equal(Object.hasOwn(dropped, 'picksSource'), false);
 });
 
+// Unlike a bad picks page, a malformed credit list or note drops the whole entry: showing it with
+// the single "Source:" credit would leave out a site whose terms ask for its name and link.
+test('source credits and a reading note are kept exactly, and a malformed one drops the list', () => {
+  const source = 'https://www.comicbookherald.com/decimation/';
+  const sourceCredits = [
+    { name: 'Comic Book Herald', url: source },
+    { name: 'UncannyXMen.net', url: 'https://uncannyxmen.net/story-arc/endangered-species' },
+  ];
+  const base = { name: 'Decimation', file: 'd.json', count: 1, source };
+  const lists = parseCatalog({ lists: [
+    { ...base, id: 'kept', sourceCredits, readingNote: 'Read the backup stories.' },
+    { ...base, id: 'plain' },
+    { ...base, id: 'reordered', sourceCredits: [...sourceCredits].reverse() },
+    { ...base, id: 'single', sourceCredits: [sourceCredits[0]] },
+    { ...base, id: 'blank-note', readingNote: ' ' },
+  ] }).lists;
+  assert.deepEqual(lists.map((list) => list.id), ['kept', 'plain']);
+  assert.deepEqual(lists[0].sourceCredits, sourceCredits);
+  assert.equal(lists[0].readingNote, 'Read the backup stories.');
+  assert.equal(Object.hasOwn(lists[1], 'sourceCredits') || Object.hasOwn(lists[1], 'readingNote'), false);
+});
+
 test('attribution prefers the origin, and never goes blank while any credit exists', () => {
   assert.equal(
     sourceLabel({ sourceOrigin: 'Compiled for this project', sourceLicense: 'MIT', source: 'https://example.com' }),

@@ -840,6 +840,50 @@ test('every repeated Add view row action keeps the paired grey secondary classes
   for (const [site, rx] of sites) assert.match(add, rx, `${site} no longer uses the paired grey button classes`);
 });
 
+test('a failed comic search asks for another try when no comics loaded, and keeps the partial sentence otherwise', async (t) => {
+  const oldDocument = Object.getOwnPropertyDescriptor(globalThis, 'document');
+  Object.defineProperty(globalThis, 'document', { configurable: true, writable: true, value: { activeElement: null, body: {}, querySelectorAll: () => [] } });
+  t.after(() => {
+    if (oldDocument) Object.defineProperty(globalThis, 'document', oldDocument); else delete globalThis.document;
+  });
+  const texts = (node) => (typeof node === 'object' && node ? [node.text, ...node.children.flatMap(texts)] : []);
+  const node = (attrs = {}, children = []) => ({
+    value: '', dataset: {}, ...attrs, children: [].concat(children),
+    append(...next) { this.children.push(...next); },
+    replaceChildren(...next) { this.children = next; },
+    querySelector() { return null; },
+    querySelectorAll() { return []; },
+    contains() { return false; },
+    before() {}, after() {}, remove() {}, addEventListener() {}, setAttribute() {}, removeAttribute() {},
+    classList: { add() {}, remove() {}, toggle() {} },
+    focus() {},
+  });
+  const box = node();
+  const field = node({ value: '' });
+  let fail;
+  const view = createAddView({
+    $: (selector) => (selector === '#search-q' ? field : box),
+    el: (_tag, attrs, children) => node(attrs, children),
+    announce() {}, notify() {}, friendly: () => 'You are offline.', issueFocusAnchor: () => node(),
+    seriesUniverseLines: () => [], noticeEl: () => node(), getState: () => ({ lists: {}, listOrder: [], issues: {} }),
+    search: { issues: (_name, { onPage }) => fail(onPage) },
+  });
+  const run = async (query, pages) => {
+    fail = async (onPage) => {
+      for (const page of pages) await onPage(page, { loaded: page.length, total: 5 });
+      throw new TypeError('offline');
+    };
+    view.lookupComics(query);
+    await new Promise((resolve) => setImmediate(resolve));
+    return texts(box).find((text) => /^Could not load all the comics/.test(text ?? ''));
+  };
+  const none = await run('Nothing', []);
+  assert.match(none, / Search again to try once more\.$/);
+  assert.doesNotMatch(none, /comics below/);
+  const some = await run('Some', [[{ issueId: 1, title: 'Some #1', seriesName: 'Some (2020)', number: '1' }]]);
+  assert.match(some, / Search again to load the rest, or choose from the comics below\.$/);
+});
+
 test('composition constructs one Add boundary and delegates its lifecycle', () => {
   assert.equal((main.match(/createAddView\(\{/g) ?? []).length, 1);
   for (const method of ['enter', 'renderDestination', 'wire']) {

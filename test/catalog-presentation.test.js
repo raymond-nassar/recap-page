@@ -399,6 +399,49 @@ test('mixed-source cards and search rows credit owner-selected additions separat
   assert.equal(text(presentation.attributionLine(mixed)).includes(mixed.sourceOrigin), true);
 });
 
+test('cards and Preview name and link every credited site, and only Preview shows the reading note', () => {
+  const sourceCredits = [
+    { name: 'Comic Book Herald', url: list.source },
+    { name: 'UncannyXMen.net', url: 'https://uncannyxmen.net/story-arc/endangered-species' },
+    { name: 'Comic Book Reading Orders', url: 'https://comicbookreadingorders.com/marvel/events/x/' },
+  ];
+  const credited = { ...list, sourceCredits, readingNote: 'Read the backup stories.' };
+  const card = presentation.catalogCard({ key: 'decimation', lists: [credited] });
+  for (const line of [
+    descendants(card).find((node) => node.tag === 'p' && node.class.includes('result-source')),
+    presentation.attributionLine(credited),
+  ]) {
+    assert.match(text(line), /^Sources: Comic Book Herald, UncannyXMen\.net, Comic Book Reading Orders/);
+    const links = descendants(line).filter((node) => node.tag === 'a');
+    assert.deepEqual(links.map((node) => node.href), sourceCredits.map((credit) => credit.url));
+    assert.deepEqual(links.map((node) => node['aria-label']),
+      sourceCredits.map((credit) => `Source of ${list.name}: ${credit.name}`));
+    assert.equal(links.every((node) => node.target === '_blank' && node.rel === 'noopener noreferrer'), true);
+  }
+  assert.equal(descendants(card).some((node) => text(node) === credited.readingNote), false);
+  assert.equal(text(presentation.readingNote(credited)), credited.readingNote);
+  assert.equal(presentation.readingNote(list), null);
+  assert.match(text(presentation.attributionLine(list, { compact: true })), /^Source: /);
+});
+
+test('a multi-source list keeps its distinct picks site credited and linked after every source', () => {
+  const picks = 'https://www.cbr.com/marvel-x-men-picks/';
+  const sourceCredits = [
+    { name: 'Comic Book Herald', url: list.source },
+    { name: 'UncannyXMen.net', url: 'https://uncannyxmen.net/story-arc/endangered-species' },
+  ];
+  const both = { ...list, sourceCredits, picksSource: picks };
+  for (const line of [
+    presentation.attributionLine(both, { compact: true }),
+    presentation.attributionLine(both),
+  ]) {
+    assert.match(text(line), /^Sources: Comic Book Herald, UncannyXMen\.net, with picks from /);
+    const links = descendants(line).filter((node) => node.tag === 'a');
+    assert.deepEqual(links.map((node) => node.href), [...sourceCredits.map((credit) => credit.url), picks]);
+    assert.match(links[2]['aria-label'], new RegExp(`^Picks for ${list.name}: `));
+  }
+});
+
 test('cards, search rows and Preview credit and link a second picks site after the main source', () => {
   const picks = 'https://comicbookreadingorders.com/marvel/characters/the-maker-reading-order/';
   const mixed = { ...list, picksSource: picks };

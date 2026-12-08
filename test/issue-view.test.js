@@ -148,7 +148,7 @@ function issue(issueId = 42) {
   };
 }
 
-test('comic availability stays intact in normal metadata instead of troubleshooting', async () => {
+test('the comic page shows no Marvel Unlimited record for any saved date or override', async () => {
   const variants = [
     { unlimitedDate: null, override: null },
     { unlimitedDate: '2999-01-01', override: null },
@@ -156,7 +156,6 @@ test('comic availability stays intact in normal metadata instead of troubleshoot
     { unlimitedDate: null, override: 'available' },
     { unlimitedDate: null, override: 'unavailable' },
   ];
-  const labels = [];
   for (const { unlimitedDate, override } of variants) {
     const saved = { ...issue(), unlimitedDate };
     const state = { issues: { 42: saved }, lists: {}, read: {}, notes: {}, overrides: override ? { 42: override } : {} };
@@ -165,10 +164,10 @@ test('comic availability stays intact in normal metadata instead of troubleshoot
     // #1601: issue 42 has no Marvel Comics app link, so Read offers the website on every date.
     assert.equal(h.nodes.read.textContent, 'Find on Marvel Comics');
     assert.equal(h.nodes.read.attributes['aria-label'], 'Find on Marvel Comics: Marvel Comics website to find Issue title (not a single-comic link)');
-    assert.equal(h.nodes.facts.children.filter((item) => item.key === 'Marvel Unlimited record').length, 1);
-    labels.push(h.nodes.facts.children.find((item) => item.key === 'Marvel Unlimited record').value);
+    const shown = h.nodes.facts.children.map((item) => `${item.key} ${item.value} ${item.hint ?? ''}`).join(' ');
+    assert.doesNotMatch(shown, /Unlimited|historical record/);
+    assert.deepEqual(state.overrides, override ? { 42: override } : {}, 'the saved override is kept');
   }
-  assert.equal(new Set(labels).size, 5, 'The five availability meanings must remain distinct');
 });
 
 test('UX05 saved Issue actions bind to the actual saved comic and refresh shared read and note state', async () => {

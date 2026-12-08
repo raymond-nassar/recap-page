@@ -5,6 +5,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { LIBRARY_VIEWS, libraryView, isLibraryView, libraryViewProblems } from '../src/js/lib/library.js';
+import * as library from '../src/js/lib/library.js';
 import { ADD_VIEWS, HOME_CARDS, VIEWS, formatRoute } from '../src/js/lib/route.js';
 import { ROUTED_CATEGORIES, PUBLISHING_CATEGORIES } from '../src/js/lib/catalog.js';
 import {
@@ -31,9 +32,23 @@ function seeded() {
   return s;
 }
 
+// An empty library showed six shortcut tiles that each opened onto nothing.
+test('library shortcuts are offered only once they have something to open', () => {
+  assert.deepEqual([...library.libraryShortcutsWithContent(createEmptyState(), 0)], []);
+  // An unknown finished count is not evidence of none, so that shortcut stays.
+  assert.deepEqual([...library.libraryShortcutsWithContent(createEmptyState(), null)], ['completed']);
+
+  const shown = library.libraryShortcutsWithContent(markRead(seeded(), 10), 0);
+  assert.equal(shown.has('library-read'), true);
+  assert.equal(shown.has('progress'), true);
+  assert.equal(shown.has('library-manual'), true);
+  assert.equal(shown.has('completed'), false);
+  assert.equal(shown.has('library-rated'), false);
+});
+
 test('the list the rail buttons and sections are built from has to be self-consistent', () => {
   assert.deepEqual(libraryViewProblems(LIBRARY_VIEWS), []);
-  assert.equal(LIBRARY_VIEWS.length, 2);
+  assert.equal(LIBRARY_VIEWS.length, 3);
   assert.equal(isLibraryView('library-read'), true);
   assert.equal(isLibraryView('progress'), false);
   assert.equal(libraryView('nope'), null);
@@ -334,24 +349,23 @@ test('the full order is skipped while closed and filled when it is opened', () =
   );
 });
 
-// The count sits in the <summary>, which stays on screen when the order below it is closed, so it
-// has to be written on the side of the guard that still runs. Moving it back below the return
-// would freeze it at whatever it read when the reader last had the order open.
-test('the unread count is written before the closed-order return, not after it', () => {
+// The action text sits in the <summary>, which stays on screen when the order below it is closed, so
+// it has to be written on the side of the guard that still runs. Moving it back below the return
+// would freeze "View all N comics" at whatever it read when the reader last had the order open.
+test('the full Reading List summary is written before the closed-order return, not after it', () => {
   const body = reading.slice(reading.indexOf('function renderRows()'));
-  const count = body.indexOf('writeFullSummary(all, unread)');
+  const count = body.indexOf('writeFullSummary(all)');
   const guard = body.indexOf("if (!$('#full').open)");
-  assert.ok(count !== -1 && guard !== -1, 'renderRows no longer holds both the count and the guard');
-  assert.ok(count < guard, 'the unread count is now written after the return that skips a closed order');
+  assert.ok(count !== -1 && guard !== -1, 'renderRows no longer holds both the summary write and the guard');
+  assert.ok(count < guard, 'the summary is now written after the return that skips a closed order');
 });
 
-test('the full Reading List summary keeps action and state copy separate', () => {
+// The read count lives once, in the main comic panel; the summary only names what opening it does.
+test('the full Reading List summary carries action copy only', () => {
   const body = reading.slice(reading.indexOf('function writeFullSummary'), reading.indexOf('function writeOrderStrip'));
   assert.match(body, /Hide full Reading List/);
   assert.match(body, /View all \$\{total\} comic/);
-  assert.match(body, /No comics yet/);
-  assert.match(body, /\$\{unread\} unread/);
-  assert.match(body, /All read/);
+  assert.doesNotMatch(body, /No comics yet|unread|All read/);
 });
 
 // The cache key is the whole item on purpose. An enumerated list of the fields a row happens to
@@ -385,8 +399,11 @@ test('a cached row is keyed by the whole item, not by a list of fields', () => {
     /const today = localDayString\(\);/,
     'renderRows no longer reads the day once, so rows in one pass can be judged against different days',
   );
-  for (const call of [/availability\(item, \{ override, today \}\)/, /describe\(item, \{ override, today \}\)/]) {
-    assert.match(reading, call, `a row no longer passes the day it was keyed on into ${call}`);
+  // The owner retired the Marvel Unlimited record on 2026-12-07, so rows no longer judge an
+  // availability date. The day stays in the key so a later day-dependent row cannot freeze, and
+  // a row must not quietly start judging availability again.
+  for (const call of [/\bavailability\(item\b/, /\bdescribe\(item\b/]) {
+    assert.doesNotMatch(reading, call, `a row renders the retired Marvel Unlimited judgement again through ${call}`);
   }
 });
 
@@ -437,4 +454,63 @@ test('the reconciler drops unwanted nodes before it places the wanted ones', () 
   const place = fn.indexOf('container.insertBefore(node');
   assert.ok(drop !== -1 && place !== -1, 'commitRows no longer both drops and places nodes');
   assert.ok(drop < place, 'commitRows places nodes before dropping the stale ones, which moves every later row');
+});
+
+test('missing details distinguish absent series, release date and credits', () => {
+  const complete = {
+    seriesName: 'Avengers',
+    onSale: '2020-01-01',
+    creators: [{ name: 'Writer', role: 'writer' }],
+  };
+  assert.deepEqual(library.missingDetailFields(complete), []);
+  assert.deepEqual(library.missingDetailFields({
+    seriesName: ' ', onSale: null, creators: [{ name: ' ' }],
+  }), ['series', 'onSale', 'creators']);
+  assert.deepEqual(library.missingDetailFields({ ...complete, creators: [] }), ['creators']);
+  assert.deepEqual(library.missingDetailFields(null), ['series', 'onSale', 'creators']);
+});
+
+test('missing-details candidates include tracked, read and hand-added comics once without changing state', () => {
+  const state = {
+    issues: {
+      1: { issueId: 1, title: 'Alpha', seriesName: 'Series', onSale: '2020-01-01', creators: [], detailsRefused: true },
+      2: { issueId: 2, title: 'Complete', seriesName: 'Series', onSale: '2020-01-01', creators: [{ name: 'Creator' }] },
+      3: { issueId: 3, title: 'Unread retained', seriesName: null, onSale: null, creators: null },
+      '-1': { issueId: -1, title: 'Manual', source: 'manual', seriesName: null, onSale: null, creators: null },
+    },
+    lists: {
+      first: { name: 'First', itemIds: [1, 2, 4] },
+      second: { name: 'Second', itemIds: [1] },
+    },
+    listOrder: ['second', 'first'],
+    read: { 1: 100, 5: 200 },
+  };
+  const before = structuredClone(state);
+  const rows = library.missingDetailIssues(state);
+  assert.deepEqual(rows.map(({ issueId }) => issueId), [1, 4, 5, -1]);
+  assert.deepEqual(rows[0].missing, ['creators']);
+  assert.deepEqual(rows[0].lists, ['Second', 'First']);
+  assert.equal(rows[0].read, true);
+  assert.equal(rows[0].readAt, 100);
+  assert.deepEqual(rows[1].lists, ['First']);
+  assert.equal(rows[1].title, 'Issue 4');
+  assert.deepEqual(rows[2].lists, []);
+  assert.equal(rows[2].read, true);
+  assert.equal(rows[3].source, 'manual');
+  assert.deepEqual(state, before);
+});
+
+test('Library groups personal reading separately and exposes add and missing-details destinations', () => {
+  const html = read('src/index.html');
+  const hub = html.slice(html.indexOf('id="view-library"'), html.indexOf('id="view-progress"'));
+  const section = (id) => hub.match(new RegExp(`<section[^>]*id="${id}"[\\s\\S]*?</section>`))?.[0] ?? '';
+  const destinations = (content) => [...content.matchAll(/data-view="([^"]+)"/g)].map((match) => match[1]);
+  assert.match(section('library-reading'), />Your reading</);
+  assert.deepEqual(destinations(section('library-reading')), ['library-read', 'library-rated', 'completed']);
+  assert.match(section('library-tools'), />Across your library</);
+  assert.deepEqual(destinations(section('library-tools')), ['progress', 'library-manual', 'library-missing']);
+  assert.match(section('library-add'), />Add to your library</);
+  assert.deepEqual(destinations(section('library-add')), ['add-import', 'add-manual']);
+  assert.match(hub, />Your top-rated comics</);
+  assert.equal(formatRoute({ view: 'library-missing' }), '#/library-missing');
 });

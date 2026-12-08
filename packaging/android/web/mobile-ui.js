@@ -244,16 +244,26 @@ function wireSpotlightUi(narrow, arrivalHeading) {
   sheet.append(header, help);
   document.body.append(sheet);
 
+  // Each choice is a radio group or a dropdown; read whichever the page holds.
+  const chosen = (scope, name) => {
+    const select = scope.querySelector(name ? `select[name="${name}"]` : 'select');
+    if (select) {
+      const option = select.selectedOptions[0];
+      return option ? { value: option.value, text: option.textContent.trim() } : null;
+    }
+    const input = scope.querySelector(name ? `input[name="${name}"]:checked` : 'input:checked');
+    return input ? { value: input.value, text: input.nextElementSibling?.textContent.trim() } : null;
+  };
+
   function refreshSummary() {
-    const sort = controls.querySelector('input[name="spotlights-sort"]:checked');
-    const kind = controls.querySelector('input[name="spotlights-kind"]:checked');
-    const facet = categories.hidden ? null : categories.querySelector('input:checked');
-    const text = (input) => input?.nextElementSibling?.textContent.trim();
+    const sort = chosen(controls, 'spotlights-sort');
+    const kind = chosen(controls, 'spotlights-kind');
+    const facet = categories.hidden ? null : chosen(categories, null);
     const filters = [];
-    if (kind?.value !== 'all') filters.push(text(kind) || 'Guide kind unavailable');
+    if (kind?.value !== 'all') filters.push(kind?.text || 'Guide kind unavailable');
     if (!facet) filters.push('Categories unavailable');
-    else if (facet.value !== 'all') filters.push(text(facet));
-    summary.textContent = `${text(sort) || 'Sort unavailable'}; ${filters.join('; ') || 'no filters'}`;
+    else if (facet.value !== 'all') filters.push(facet.text);
+    summary.textContent = `${sort?.text || 'Sort unavailable'}; ${filters.join('; ') || 'no filters'}`;
   }
 
   controls.addEventListener('change', refreshSummary);
@@ -322,7 +332,8 @@ function wireSpotlightUi(narrow, arrivalHeading) {
     if (!narrow.matches) dismiss({ returnFocus: false });
     root.classList.toggle('android-spotlight-compact', narrow.matches);
     if (rescue && !view.hidden) {
-      const target = narrow.matches ? trigger : controls.querySelector('input[name="spotlights-sort"]:checked');
+      const target = narrow.matches ? trigger : controls.querySelector(
+        'select[name="spotlights-sort"], input[name="spotlights-sort"]:checked');
       target?.focus({ preventScroll: true });
     }
   });

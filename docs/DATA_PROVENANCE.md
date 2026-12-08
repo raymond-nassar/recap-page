@@ -1031,7 +1031,7 @@ The first is that displaying a description and shipping a copy of one are differ
 those terms rather than two degrees of one act. Using Content inside an App is what the licence is
 for, on a condition the attribution page states plainly: "You must attribute Marvel as the source
 of data whenever you display any results from the Marvel Comics API". The app now names both the
-Marvel origin and its actual route in About at `src/index.html:1447-1451`. Redistributing Content outside an App, and sublicensing it onward, are the
+Marvel origin and its actual route in About at `src/index.html:1478-1482`. Redistributing Content outside an App, and sublicensing it onward, are the
 two things sections 4 and 5 name. An MIT grant is a sublicence to everyone who receives a copy, and
 offers them "sublicense, and/or sell".
 
@@ -1076,9 +1076,9 @@ app encounters that state rather than hypothetically. At removal, 606 carried a 
 id and 69 held neither. Neither metadata shape proves that a synopsis request has completed.
 The interface now distinguishes a summary that has not been loaded from a completed request with
 no synopsis and from prose held only in memory after explicit consent. The shared presentation
-reaches the interface in the reading hero at `src/js/views/reading.js:778` and the issue-details view at
-`src/js/views/issue.js:108`. The function behind both already answers for the absence at
-`src/js/views/reading.js:114-125`, with a test asserting the sentence it returns. It is also reversible:
+reaches the interface in the reading hero at `src/js/views/reading.js:787` and the issue-details view at
+`src/js/views/issue.js:106`. The function behind both already answers for the absence at
+`src/js/views/reading.js:113-124`, with a test asserting the sentence it returns. It is also reversible:
 the project this repository fetched from still serves the field,
 the contract check having run on 2026-08-15 with 33 of 33 assumptions holding, so the vendoring
 script can fetch it again if a review comes back permissive.
@@ -3117,10 +3117,10 @@ Hell's Angel remains in Marvel Ages, not Modern Timeline; its visible source cre
 The owner-guide contract requires a positive ID, exact matching owner-supplied Marvel URL, named
 confirming actor, confirmation date and linked repository comment (`scripts/lib/owner-guide.mjs:898-920`).
 The vendor excludes these entries from metadata lookup and passes an empty detail object to the
-item mapper (`scripts/vendor-orders.mjs:455-464`, `scripts/vendor-orders.mjs:927-937`).
+item mapper (`scripts/vendor-orders.mjs:456-465`, `scripts/vendor-orders.mjs:957-967`).
 Unless a row carries the external supplement described below, the published rows carry only their
 confirmed identity, issue ID, URL and refusal state; optional provider details and covers remain
-empty (`scripts/vendor-orders.mjs:483-528`). The ten One World Under Doom rows are of that kind.
+empty (`scripts/vendor-orders.mjs:484-529`). The ten One World Under Doom rows are of that kind.
 No comic image bytes are stored and no Unlimited availability is inferred.
 
 ### Owner-approved external supplement for owner-confirmed comics
@@ -3162,7 +3162,7 @@ shape (`test/helpers/owner-delivery-contract.mjs:136-164`).
 The app carries only the optional `identityEvidenceKind` marker in the existing normalized issue
 record so the reading view can distinguish an owner-confirmed identity from an ordinary missing
 provider record after import and reload (`src/js/lib/model.js:267-269`,
-`src/js/views/reading.js:71-74`, `src/js/views/reading.js:85-96`). It keeps `metadataSourceKind` the
+`src/js/views/reading.js:70-73`, `src/js/views/reading.js:84-95`). It keeps `metadataSourceKind` the
 same way, only as one of the closed values and only beside an owner-confirmed identity, so a
 supplemented comic's badge hint, gap sentence and catalog label credit marvel.com and whichever
 outside source supplied its details instead of claiming it has no cover. The actor, date, URL and confirmation
@@ -4681,7 +4681,7 @@ artist credits from [Marvel's comic catalog](https://www.marvel.com/comics/serie
 Issue records them. They are pinned in `scripts/data/owner-transcribed-marvel-details.json`, which
 names the two lists it applies to. The vendor uses a record only in those lists and only for a
 comic the provider refused, and fails if a record goes unused or the provider later answers for it
-(`scripts/lib/owner-transcribed-details.mjs:83-103`, `scripts/vendor-orders.mjs:906-910`). These rows
+(`scripts/lib/owner-transcribed-details.mjs:83-103`, `scripts/vendor-orders.mjs:936-940`). These rows
 keep `detailsRefused` true, and their digital id, Unlimited date and description stay empty, so
 availability stays unknown. The owner also supplied a cover address for each. Six are
 [Penguin Random House](https://www.penguinrandomhouse.com/) product-code addresses, admitted only

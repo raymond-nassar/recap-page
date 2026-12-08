@@ -61,7 +61,7 @@ test('the line holds the room its figure will need, so it keeps one width from n
   }
 });
 
-test('each bar repeats a count read once elsewhere, so the bars are hidden from assistive technology', () => {
+test('each progress count is spoken once and its bar adds nothing to it', () => {
   const html = read('src/index.html');
   const tag = (id) => html.match(new RegExp(`<[a-z]+\\b[^>]*\\bid="${id}"[^>]*>`))?.[0] ?? '';
   // Home's count is the card's one reading. The bar after it was a named progress bar, read straight
@@ -70,10 +70,13 @@ test('each bar repeats a count read once elsewhere, so the bars are hidden from 
   assert.doesNotMatch(tag('chero-bar'), /\brole=|aria-value|aria-label/);
   assert.doesNotMatch(tag('chero-count'), /aria-hidden/);
   assert.ok(html.indexOf('id="chero-count"') < html.indexOf('id="chero-bar"'), 'the figure leads its bar');
-  // On the reading screen the header's ring is the reading, and it stays when the hero does not, so the
-  // hero's row is hidden whole. It sits after Read and Done, which keeps them where #836 put them on a
-  // phone, and before the comic's facts.
-  assert.match(tag('hero-progress'), /\baria-hidden="true"/);
+  // On the reading screen the hero's row is the one progress display while a comic is up next, and the
+  // header's ring is hidden meanwhile (owner, 2026-12-07), so the row's count is spoken and only its bar
+  // is decorative. It sits after Read and Done, which keeps them where #836 put them on a phone, and
+  // before the comic's facts.
+  assert.doesNotMatch(tag('hero-progress'), /aria-hidden/);
+  assert.doesNotMatch(tag('hero-progress-count'), /aria-hidden/);
+  assert.doesNotMatch(html, /id="full-count"/, 'the full Reading List summary repeats the count again');
   const at = (needle) => html.indexOf(needle);
   assert.ok(at('id="hero-primary-actions"') < at('id="hero-progress"') && at('id="hero-progress"') < at('id="hero-facts"'));
   assert.ok(at('id="hero-progress"') < at('id="hero-progress-count"') && at('id="hero-progress-count"') < at('id="hero-progress-fill"'));

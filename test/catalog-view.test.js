@@ -132,6 +132,7 @@ function node(props = {}) {
     value: '',
     addEventListener(name, listener) { this.listeners[name] = listener; },
     append(...children) { this.children.push(...children); },
+    before(sibling) { this.wrappedBy = sibling; },
     querySelectorAll() { return []; },
     replaceChildren(...children) { this.children = children; },
     ...props,
@@ -436,7 +437,6 @@ test('Catalog commits live position context only for the current completed rende
 
 test('Catalog owns shelf narrowing and delegates presentation through its injected contract', async () => {
   const nodes = {
-    clear: node(),
     filters: node(),
     query: node(),
     results: node(),
@@ -467,7 +467,10 @@ test('Catalog owns shelf narrowing and delegates presentation through its inject
   nodes.query.value = '  avengers  ';
   nodes.query.listeners.input();
   await new Promise((resolve) => setImmediate(resolve));
-  assert.equal(nodes.clear.hidden, false);
+  const [field, x] = nodes.query.wrappedBy.children;
+  assert.equal(field, nodes.query, 'the X sits inside the search field');
+  assert.equal(x['aria-label'], 'Clear search');
+  assert.equal(x.hidden, false);
   assert.equal(nodes.results.children.length, 1);
   assert.equal(rendered.length, 0);
 });
@@ -486,6 +489,7 @@ function keptNode(tag, props = {}, children = []) {
     value: props.value ?? '',
     addEventListener(name, listener) { this.listeners[name] = listener; },
     append(...more) { this.children.push(...more); },
+    before(sibling) { this.wrappedBy = sibling; },
     querySelector() { return null; },
     querySelectorAll() { return []; },
     replaceChildren(...next) { this.children = next; },
@@ -850,4 +854,204 @@ test('Catalog-family modules have constructed boundaries without concrete contro
     const source = readFileSync(new URL(path, import.meta.url), 'utf8');
     assert.doesNotMatch(source, /from ['"].*(?:main|storage|views\/(?:catalog|preview))\.js['"]/);
   }
+});
+
+test('Character spotlights search lists stories titled with the character or team ahead of tag-only matches', async () => {
+  const { parseCatalog } = await import('../src/js/lib/catalog.js');
+  const shipped = parseCatalog(JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8')));
+  const nodes = {
+    clear: keptNode('button'),
+    filters: keptNode('fieldset'),
+    query: keptNode('input'),
+    results: keptNode('div'),
+    search: keptNode('form'),
+  };
+  const view = createCatalogView({
+    announce: () => {},
+    clearLoadNotice: () => {},
+    el: keptNode,
+    elements: { shelf: () => nodes, spotlightKinds: () => [], spotlightSorts: () => [] },
+    getState: () => savedState(),
+    isCurrent: (key) => key === 'spotlights',
+    loadCatalog: async () => shipped,
+    notifyDropped: () => {},
+    onLoadFailure: () => {},
+    onSortChange: () => {},
+    presentation: {
+      catalogCard: (entry) => keptNode('article', { dataset: { story: entry.key }, text: entry.name ?? entry.lists[0].name }),
+      chosenPath: () => null,
+      ensureSetupGuideFeature: () => {},
+    },
+  });
+  view.wire('spotlights');
+  const names = async (query) => {
+    nodes.query.value = query;
+    nodes.query.listeners.input();
+    await new Promise((resolve) => setImmediate(resolve));
+    await view.render('spotlights');
+    const cards = [];
+    const walk = (item) => {
+      if (item?.tag === 'article') cards.push(item.textContent);
+      for (const child of item?.children ?? []) walk(child);
+    };
+    walk(nodes.results);
+    return cards;
+  };
+  const xmen = await names('x-men');
+  assert.ok(xmen.length > 4);
+  assert.match(xmen[0], /X-Men/);
+  assert.ok(xmen.indexOf('X-Men: Claremont Reading Order') < xmen.indexOf('Emma Frost'));
+  const hulk = await names('hulk');
+  assert.ok(hulk.indexOf('The Best of the Hulk') < hulk.indexOf('Thunderbolts'));
+});
+
+test('Modern Timeline and Young readers narrow by category from a dropdown, not a row of pills', async () => {
+  const { parseCatalog } = await import('../src/js/lib/catalog.js');
+  const shipped = parseCatalog(JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8')));
+  const nodes = {
+    clear: keptNode('button'),
+    filters: keptNode('fieldset'),
+    query: keptNode('input'),
+    results: keptNode('div'),
+    search: keptNode('form'),
+  };
+  const view = createCatalogView({
+    announce: () => {},
+    clearLoadNotice: () => {},
+    el: keptNode,
+    elements: { shelf: () => nodes, spotlightKinds: () => [], spotlightSorts: () => [] },
+    getState: () => savedState(),
+    isCurrent: (key) => key === 'young-readers',
+    loadCatalog: async () => shipped,
+    notifyDropped: () => {},
+    onLoadFailure: () => {},
+    onSortChange: () => {},
+    presentation: {
+      catalogCard: (entry) => keptNode('article', { text: entry.name ?? entry.lists[0].name }),
+      chosenPath: () => null,
+      ensureSetupGuideFeature: () => {},
+    },
+  });
+  view.wire('young-readers');
+  await view.render('young-readers');
+  const find = (item, tag) => (item?.tag === tag ? item : (item?.children ?? []).map((child) => find(child, tag)).find(Boolean));
+  const count = (item) => (item?.tag === 'article' ? 1 : (item?.children ?? []).reduce((sum, child) => sum + count(child), 0));
+  const select = find(nodes.filters, 'select');
+  assert.ok(select, 'the categories are a dropdown');
+  assert.equal(find(nodes.filters, 'input'), undefined, 'no radio pills remain');
+  assert.equal(select.id, 'young-readers-category');
+  assert.equal(find(nodes.filters, 'label').textContent, 'Category');
+  assert.equal(select.children[0].value, 'all');
+  assert.equal(select.value, 'all');
+  const all = count(nodes.results);
+  select.value = select.children[1].value;
+  select.onchange();
+  await view.render('young-readers');
+  assert.ok(count(nodes.results) < all, 'choosing a category narrows the results');
+  assert.equal(find(nodes.filters, 'select'), select, 'the same dropdown is kept across repaints');
+});
+
+test('Character spotlights narrow by category from a named dropdown the Android sheet can read', async () => {
+  const { parseCatalog } = await import('../src/js/lib/catalog.js');
+  const shipped = parseCatalog(JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8')));
+  const nodes = {
+    clear: keptNode('button'),
+    filters: keptNode('fieldset'),
+    query: keptNode('input'),
+    results: keptNode('div'),
+    search: keptNode('form'),
+  };
+  const view = createCatalogView({
+    announce: () => {},
+    clearLoadNotice: () => {},
+    el: keptNode,
+    elements: { shelf: () => nodes, spotlightKinds: () => [], spotlightSorts: () => [] },
+    getState: () => savedState(),
+    isCurrent: (key) => key === 'spotlights',
+    loadCatalog: async () => shipped,
+    notifyDropped: () => {},
+    onLoadFailure: () => {},
+    onSortChange: () => {},
+    presentation: {
+      catalogCard: (entry) => keptNode('article', { text: entry.name ?? entry.lists[0].name }),
+      chosenPath: () => null,
+      ensureSetupGuideFeature: () => {},
+    },
+  });
+  view.wire('spotlights');
+  await view.render('spotlights');
+  const find = (item, tag) => (item?.tag === tag ? item : (item?.children ?? []).map((child) => find(child, tag)).find(Boolean));
+  const select = find(nodes.filters, 'select');
+  assert.ok(select, 'the categories are a dropdown');
+  assert.equal(find(nodes.filters, 'input'), undefined, 'no radio pills remain');
+  assert.equal(select.name, 'spotlights-category');
+  assert.equal(find(nodes.filters, 'label').textContent, 'Category');
+  assert.equal(select.value, 'all');
+});
+
+test('Character spotlights Sort and Show become dropdowns that keep their caption, wording and saved sort', async () => {
+  const { parseCatalog } = await import('../src/js/lib/catalog.js');
+  const shipped = parseCatalog(JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8')));
+  const radioGroup = (name, caption, choices) => {
+    const group = keptNode('fieldset');
+    group.querySelector = (selector) => (selector === 'legend' ? { textContent: caption } : null);
+    const radios = choices.map(([value, text], index) => ({
+      name, value, checked: index === 0, closest: () => group, nextElementSibling: { textContent: text },
+    }));
+    return { group, radios };
+  };
+  const sort = radioGroup('spotlights-sort', 'Sort', [['current-order', 'Current order'], ['popularity', 'Popularity']]);
+  const kind = radioGroup('spotlights-kind', 'Show', [['all', 'All'], ['best-of', 'Best of'], ['complete-guide', 'Complete guides']]);
+  const nodes = {
+    clear: keptNode('button'),
+    filters: keptNode('fieldset'),
+    query: keptNode('input'),
+    results: keptNode('div'),
+    search: keptNode('form'),
+  };
+  let sortChanges = 0;
+  const view = createCatalogView({
+    announce: () => {},
+    clearLoadNotice: () => {},
+    el: keptNode,
+    elements: { shelf: () => nodes, spotlightKinds: () => kind.radios, spotlightSorts: () => sort.radios },
+    getState: () => savedState(),
+    isCurrent: (key) => key === 'spotlights',
+    loadCatalog: async () => shipped,
+    notifyDropped: () => {},
+    onLoadFailure: () => {},
+    onSortChange: () => { sortChanges += 1; },
+    presentation: {
+      catalogCard: (entry) => keptNode('article', { text: entry.name ?? entry.lists[0].name }),
+      chosenPath: () => null,
+      ensureSetupGuideFeature: () => {},
+    },
+  });
+  view.wire('spotlights');
+  const find = (item, tag) => (item?.tag === tag ? item : (item?.children ?? []).map((child) => find(child, tag)).find(Boolean));
+  for (const [{ group }, name, caption, texts] of [
+    [sort, 'spotlights-sort', 'Sort', ['Current order', 'Popularity']],
+    [kind, 'spotlights-kind', 'Show', ['All', 'Best of', 'Complete guides']],
+  ]) {
+    const select = find(group, 'select');
+    assert.ok(select, `${caption} is a dropdown`);
+    assert.equal(select.name, name, `${caption} keeps its group name`);
+    assert.equal(find(group, 'label').textContent, caption);
+    assert.deepEqual(select.children.map((option) => option.textContent), texts, `${caption} keeps its wording`);
+  }
+  await view.render('spotlights');
+  const count = (item = nodes.results) => (item?.tag === 'article' ? 1 : (item?.children ?? []).reduce((sum, child) => sum + count(child), 0));
+  const all = count();
+  const kindSelect = find(kind.group, 'select');
+  kindSelect.value = 'best-of';
+  kindSelect.onchange();
+  await view.render('spotlights');
+  assert.ok(count() < all, 'choosing Best of narrows the results');
+  const sortSelect = find(sort.group, 'select');
+  sortSelect.value = 'popularity';
+  sortSelect.onchange();
+  assert.equal(sortChanges, 1, 'choosing a sort updates the address');
+  view.setSort(null);
+  await view.render('spotlights');
+  assert.equal(sortSelect.value, 'current-order', 'a restored address resets the dropdown');
 });

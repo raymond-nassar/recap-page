@@ -471,6 +471,28 @@ test('settings actions use full-size buttons while preserving their hierarchy', 
   assert.match(ALL_SOURCE, /class: 'btn btn-danger',\s+dataset: \{ act: 'forget'/);
 });
 
+test('only the complete backup download is filled; every other download is outlined', () => {
+  const downloads = openingTags(VIEW, 'button')
+    .filter((entry) => /^<button\b[^>]*>\s*Download/.test(sliceElement(VIEW, 'button', entry.start)));
+  assert.ok(downloads.length > 1, 'expected more than one download button');
+  const filled = downloads.filter((entry) => !hasClass(entry.open, 'btn-g')).map((entry) => getAttribute(entry.open, 'id'));
+  assert.deepEqual(filled, ['btn-export-complete']);
+});
+
+test('Advanced and the danger zone start closed, with their own headings as the summaries', () => {
+  for (const [id, heading, controls] of [
+    ['advanced-settings', 'Advanced', ['metadata-settings', 'api-report', 'btn-clear-cache', 'cache-report']],
+    ['danger-zone', 'Danger zone', ['erase-contents', 'btn-wipe']],
+  ]) {
+    const disclosure = openingTags(VIEW, 'details').find((entry) => getAttribute(entry.open, 'id') === id);
+    assert.ok(disclosure, `expected #${id}`);
+    assert.doesNotMatch(disclosure.open, /\sopen\b/, `#${id} should start closed`);
+    const html = sliceElement(VIEW, 'details', disclosure.start);
+    assert.match(html, new RegExp(`^<details\\b[^>]*>\\s*<summary><h2>${heading}</h2></summary>`));
+    for (const control of controls) assert.match(html, new RegExp(`id="${control}"`), `#${control} should sit inside #${id}`);
+  }
+});
+
 test('every settings binding id still appears exactly once in the shipped markup', () => {
   for (const id of REQUIRED_IDS) {
     const count = [...VIEW.matchAll(new RegExp(`id="${escapeRegExp(id)}"`, 'g'))].length;

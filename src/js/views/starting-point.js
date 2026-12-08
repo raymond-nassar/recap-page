@@ -82,6 +82,7 @@ export function createStartingPointView({
   function outcome() {
     const story = chosenStory();
     if (story) return { kind: 'match', story };
+    if (!familiarity && !favorite) return { kind: 'unanswered' };
     return { kind: familiarity === 'experienced' ? 'timeline' : 'starters' };
   }
 
@@ -99,13 +100,14 @@ export function createStartingPointView({
   function paintResult() {
     const nodes = elements();
     const result = outcome();
+    nodes.hint.hidden = result.kind !== 'unanswered';
     nodes.starters.hidden = result.kind !== 'starters';
     nodes.timeline.hidden = result.kind !== 'timeline';
     nodes.match.hidden = result.kind !== 'match';
     nodes.match.replaceChildren(...(result.kind === 'match'
       ? [presentation.catalogCard(result.story, GUIDE_CARD)]
       : []));
-    const optionalLists = catalog && familiarity === 'new' && !favorite
+    const optionalLists = catalog && familiarity === 'new'
       ? OPTIONAL_GUIDES.map((id) => catalog.lists.find((list) => list.id === id)).filter(Boolean)
       : [];
     nodes.optional.hidden = optionalLists.length === 0;
@@ -123,7 +125,7 @@ export function createStartingPointView({
     const nodes = elements();
     announce(result.kind === 'match'
       ? result.story.lists[0].name
-      : (result.kind === 'timeline' ? nodes.timeline : nodes.starters).textContent.trim());
+      : nodes[result.kind === 'unanswered' ? 'hint' : result.kind].textContent.trim());
   }
 
   function wire() {

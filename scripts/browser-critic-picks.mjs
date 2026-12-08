@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { firstSentence, isCriticsPick } from '../src/js/lib/catalog.js';
+import { criticPickNameOptions, filterByCriticPickName } from '../src/js/lib/criticPickNames.js';
 import { spotlightDescriptionLayer } from './lib/description-revisions.mjs';
 import { parseRoute } from '../src/js/lib/route.js';
 
@@ -51,23 +52,23 @@ export const criticPicks = {
     }, lists, orders);
     await page.goto(`${page.__origin}/#/catalog`, { waitUntil: 'load' });
     await page.waitForSelector('#catalog-results .catalog-card', { visible: true });
-    const facet = 'input[name="catalog-category"][value="critics"]';
-    const pill = await page.$eval(facet, (input) => ({
-      label: input.closest('label').textContent, visible: input.closest('label').checkVisibility(),
+    const facet = '#catalog-category option[value="critics"]';
+    const pill = await page.$eval(facet, (option) => ({
+      label: option.textContent, visible: option.closest('select').checkVisibility(),
     })).catch(() => null);
     const count = Number(pill?.label?.match(/\((\d+)\)$/)?.[1]);
-    t.check('the catalog filter row offers Critic\'s picks with its count',
+    t.check('the catalog category dropdown offers Critic\'s picks with its count',
       pill?.visible && /^Critic's picks \(\d+\)$/.test(pill.label) && count > 0 && count <= picked.length, JSON.stringify(pill));
 
-    // Keyboard reach: the filter is a radio in the existing group, chosen with arrow keys and Space.
-    await page.focus('input[name="catalog-category"][value="all"]');
+    // Keyboard reach: the category is a native select, so arrow keys change it once it has focus.
+    await page.focus('#catalog-category');
     let reached = false;
     for (let step = 0; step < 4 && !reached; step++) {
-      await page.keyboard.press('ArrowRight');
-      reached = await page.evaluate((selector) => document.activeElement.matches(selector), facet);
+      await page.keyboard.press('ArrowDown');
+      reached = await page.evaluate(() => document.querySelector('#catalog-category').value === 'critics');
     }
-    t.check('Critic\'s picks is reached from the filter group by keyboard', reached);
-    if (!reached) await page.$eval(facet, (input) => input.click());
+    t.check('Critic\'s picks is reached in the category dropdown by keyboard', reached);
+    if (!reached) await page.select('#catalog-category', 'critics');
     await page.waitForFunction(() => {
       const cards = [...document.querySelectorAll('#catalog-results [data-story^="list:"]')];
       return cards.length > 0 && cards.every((card) => card.querySelector('.critic-badge'));
@@ -185,10 +186,75 @@ export const criticPicks = {
     await page.reload({ waitUntil: 'load' });
     await page.waitForSelector(cards, { visible: true });
     t.check('the picks address reopens with the same full catalog selection', await shown() === expected);
+    await criticPickControls(page, t, shown, expected);
+    await returnToTop(page, t);
     await page.goBack();
     await page.waitForSelector(shortcut, { visible: true });
   },
 };
+
+// The owner asked for a character and team dropdown plus a search on this page (2026-12-07). Both
+// narrow only this page, and the search's X empties it and hands focus back to the field.
+async function criticPickControls(page, t, shown, expected) {
+  const options = criticPickNameOptions(picked);
+  const offered = await page.$$eval('#critics-picks-name option', (nodes) => nodes.map((n) => [n.value, n.textContent]));
+  t.check('the picker resets to every character and team and then lists names with their counts',
+    JSON.stringify(offered) === JSON.stringify([['', 'All characters and teams'],
+      ...options.map(({ name, count }) => [name, `${name} (${count})`])]), JSON.stringify(offered));
+  t.check('the picker is labeled Character or team', await page.$eval('label[for="critics-picks-name"]',
+    (label) => label.textContent.trim()) === 'Character or team');
+  const hulk = options.find(({ name }) => name === 'Hulk') ?? options[0];
+  await page.select('#critics-picks-name', hulk.name);
+  const narrowed = filterByCriticPickName(picked, hulk.name).map(({ id }) => id).sort().join();
+  await page.waitForFunction((cards, want) => [...document.querySelectorAll(cards)]
+    .map((n) => n.dataset.story.slice(5)).sort().join() === want, { timeout: 5000 },
+  '#critics-picks-results .catalog-card', narrowed).catch(() => null);
+  t.check(`choosing ${hulk.name} shows only the picks that name it`, await shown() === narrowed && narrowed.length > 0,
+    JSON.stringify({ shown: await shown(), narrowed }));
+  await page.select('#critics-picks-name', '');
+  await page.waitForFunction((cards, n) => document.querySelectorAll(cards).length === n, { timeout: 5000 },
+    '#critics-picks-results .catalog-card', picked.length).catch(() => null);
+  t.check('All characters and teams brings every pick back', await shown() === expected);
+  t.check('the search is labeled Search Critic\'s Picks', await page.$eval('label[for="critics-picks-q"]',
+    (label) => label.textContent.trim()) === "Search Critic's Picks");
+  const clear = '#critics-picks-q + .field-clear';
+  t.check('the X stays hidden while the search is empty', await page.$eval(clear, (b) => b.hidden));
+  const first = picked.find((list) => list.id === expected.split(',')[0]);
+  await page.type('#critics-picks-q', first.name);
+  await page.waitForFunction((cards, n) => document.querySelectorAll(cards).length < n, { timeout: 5000 },
+    '#critics-picks-results .catalog-card', picked.length).catch(() => null);
+  const searched = await shown();
+  t.check('typing a name narrows the picks and keeps the match', searched.split(',').includes(first.id)
+    && searched !== expected, searched);
+  t.check('the X appears with an accessible name once there is text', await page.$eval(clear,
+    (b) => !b.hidden && b.getAttribute('aria-label') === 'Clear search'));
+  await page.$eval(clear, (b) => b.click());
+  await page.waitForFunction((cards, n) => document.querySelectorAll(cards).length === n, { timeout: 5000 },
+    '#critics-picks-results .catalog-card', picked.length).catch(() => null);
+  t.check('the X empties the search, restores every pick and returns focus to the field',
+    await page.$eval('#critics-picks-q', (q) => q.value === '' && q === document.activeElement) && await shown() === expected);
+}
+
+// The owner chose an arrow-only floating button named Return to top (2026-12-07).
+async function returnToTop(page, t) {
+  await page.setViewport({ width: 1280, height: 500 });
+  const button = '.return-to-top';
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await new Promise((done) => setTimeout(done, 150));
+  t.check('Return to top is hidden at the top of the page', await page.$eval(button, (b) => b.hidden).catch(() => null) === true);
+  await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+  await page.waitForFunction((sel) => document.querySelector(sel)?.hidden === false, { timeout: 5000 }, button).catch(() => null);
+  const shownButton = await page.$eval(button, (b) => ({ hidden: b.hidden, name: b.getAttribute('aria-label'),
+    title: b.title, text: b.textContent.trim(), visible: b.checkVisibility() })).catch(() => null);
+  t.check('Return to top appears after scrolling, named Return to top with an arrow only',
+    shownButton && !shownButton.hidden && shownButton.visible && shownButton.name === 'Return to top'
+    && shownButton.title === 'Return to top' && !/[a-z]/i.test(shownButton.text), JSON.stringify(shownButton));
+  await page.$eval(button, (b) => b.click());
+  await page.waitForFunction(() => window.scrollY === 0, { timeout: 5000 }).catch(() => null);
+  t.check('Return to top scrolls up and moves focus to the page heading', await page.evaluate(() => window.scrollY === 0
+    && document.activeElement?.id === 'critics-picks-h'));
+  await page.setViewport({ width: 1280, height: 900 });
+}
 
 export const essentialSpotlights = {
   id: 'essential-spotlights',
@@ -213,14 +279,14 @@ export const essentialSpotlights = {
       if (ids.includes(entry.id)) t.check(`${entry.id}: actual card is a Critic's pick`,
         card?.credit === "Critic's pick", JSON.stringify(card));
     }
-    await page.$eval('input[name="spotlights-kind"][value="best-of"]', (input) => input.click());
+    await page.select('select[name="spotlights-kind"]', 'best-of');
     await page.waitForFunction(() => document.querySelectorAll('#spotlights-results .catalog-card').length === 23);
     const shown = await page.$$eval('#spotlights-results .catalog-card', (nodes) => nodes.map((node) => node.dataset.story?.slice(5)));
     t.check('Best of includes all thirteen new guides exactly once', ids.every((id) => shown.filter((x) => x === id).length === 1));
     for (const entry of affected) {
       await page.goto(`${page.__origin}/?catalog=actual&covers=off#/spotlights`, { waitUntil: 'load' });
-      await page.waitForSelector('input[name="spotlights-kind"][value="all"]');
-      await page.$eval('input[name="spotlights-kind"][value="all"]', (input) => input.click());
+      await page.waitForSelector('select[name="spotlights-kind"]');
+      await page.select('select[name="spotlights-kind"]', 'all');
       const selector = `#spotlights-results [data-story="list:${entry.id}"] [data-act="preview"]`;
       await page.waitForSelector(selector);
       await page.$eval(selector, (button) => button.click());

@@ -56,11 +56,13 @@ test('event Preview uses distinct book placements and links to the exact issue p
     presentation: { attributionLine: () => null }, restoreFocus: () => {},
   });
   await view.open({ ...list(id), count: items.length });
-  const controls = () => nodes.body.children.find((child) => child.class === 'order-choices');
+  const controls = () => nodes.body.children.find((child) => child.class?.includes('order-select')).children[1];
+  const choose = (value) => { const select = controls(); select.value = value; select.onchange(); };
   const rows = () => nodes.body.children.find((child) => child.tag === 'ol').children;
-  assert.equal(controls().children[0]['aria-pressed'], 'true');
-  controls().children[1].onclick();
-  assert.equal(controls().children[1]['aria-pressed'], 'true');
+  assert.equal(controls().value, 'issue');
+  assert.equal(controls().id, 'event-order-preview');
+  choose('book');
+  assert.equal(controls().value, 'book');
   assert.deepEqual(rows().filter((row) => row.dataset?.sectionalPosition)
     .map((row) => row.dataset.sectionalPosition), [1, 6, 19, 22, 26, 36]);
   const [, links] = rows().at(-1).children[0].children;
@@ -68,11 +70,11 @@ test('event Preview uses distinct book placements and links to the exact issue p
   const link = links.children[0].children[0];
   assert.equal(link.href, '#/preview/world-war-hulk?position=2');
   link.onclick({ button: 0, ctrlKey: true, preventDefault: () => assert.fail('modified click intercepted') });
-  assert.equal(controls().children[1]['aria-pressed'], 'true');
+  assert.equal(controls().value, 'book');
   let intercepted = false;
   link.onclick({ button: 0, preventDefault: () => { intercepted = true; } });
   assert.equal(intercepted, true);
-  assert.equal(controls().children[0]['aria-pressed'], 'true');
+  assert.equal(controls().value, 'issue');
   assert.equal(positions.at(-1), '[data-sectional-position="2"] a');
   assert.equal(JSON.stringify(items), initial);
 });
@@ -148,9 +150,10 @@ test('Secret Empire Preview links to the separate Road and preserves both exact 
     [road, 14, Array.from({ length: 12 }, (_, index) => 9 + index), 24],
   ]) {
     await view.open(entry);
-    const book = all(nodes.body).find(({ dataset }) => dataset?.act === 'event-order' && dataset.key === 'book');
+    const book = all(nodes.body).find(({ dataset }) => dataset?.act === 'event-order');
     assert.ok(book, 'real generated issue vector must enable the book view');
-    book.onclick();
+    book.value = 'book';
+    book.onchange();
     const rows = nodes.body.children.find((child) => child.tag === 'ol').children;
     const titles = rows.filter(({ class: className }) => className === 'preview-group rail-hint');
     assert.equal(titles.length, titleCount);
@@ -521,4 +524,58 @@ test('Preview puts its offline status above the held actions, not among them', a
   } finally {
     delete globalThis.document;
   }
+});
+
+test('Preview rows show a decorative cover, a Read mark only on read comics and a read summary only once one is read', async (t) => {
+  const previous = globalThis.document;
+  globalThis.document = { activeElement: null, body: {} };
+  t.after(() => { if (previous) globalThis.document = previous; else delete globalThis.document; });
+  const items = [
+    { issueId: 1, title: 'Comic 1' }, { issueId: 2, title: 'Comic 2' },
+    { issueId: 3, title: 'Comic 3' }, { issueId: 2, title: 'Comic 2' },
+  ];
+  const painted = [];
+  let state = { lists: {}, listOrder: [], read: {} };
+  const nodes = Object.fromEntries([
+    'add', 'secondary', 'body', 'close', 'description', 'dialog', 'heading', 'meta', 'paths', 'source',
+  ].map((key) => [key, node()]));
+  nodes.body.querySelector = () => null;
+  const view = createPreviewView({
+    captureFocus: () => null, createIcon: () => null, el: element, elements: () => nodes,
+    getState: () => state, isInLibrary: () => null,
+    issueFocusAnchor: (item, { children }) => element('a', { class: 'preview-issue-link' }, [children]),
+    loadOrder: async () => ({ id: 'house-of-m', items }),
+    onAdd: () => assert.fail('Preview must not save'),
+    onIssueLoadFailure: ({ error }) => { throw error; },
+    paintCover: (img, fallback, item, variant) => painted.push([img, fallback, item.issueId, variant]),
+    presentation: { attributionLine: () => null }, restoreFocus: () => {},
+  });
+  const all = ({ children = [] }) => children
+    .filter((child) => child && typeof child === 'object').flatMap((child) => [child, ...all(child)]);
+  const text = (n) => (typeof n === 'string' ? n : (n.text ?? '') + (n.children ?? []).map(text).join(''));
+  const rows = () => nodes.body.children.find((child) => child.tag === 'ol').children;
+  const summary = () => nodes.body.children.find((child) => child.class === 'preview-read-summary');
+
+  await view.open({ ...list('house-of-m'), count: items.length });
+  assert.equal(summary(), undefined, 'no summary before anything is read');
+  assert.equal(rows().length, 4);
+  for (const row of rows()) {
+    assert.equal(all(row).filter((child) => child.tag === 'a').length, 1, 'one keyboard stop per row');
+    const cover = all(row).find((child) => child.class === 'preview-cov');
+    assert.equal(cover['aria-hidden'], true, 'the cover is decorative');
+    assert.equal(all(cover).find((child) => child.tag === 'img').alt, '');
+    assert.equal(all(row).some((child) => child.class === 'preview-read'), false, 'an unread comic has no mark');
+  }
+  assert.deepEqual(painted.map(([, , id, variant]) => [id, variant]),
+    items.map(({ issueId }) => [issueId, 'portrait_incredible']));
+
+  state = { ...state, read: { 2: '2026-12-01T00:00:00.000Z' } };
+  await view.open({ ...list('house-of-m'), count: items.length });
+  assert.equal(text(summary()), '2 of 4 read');
+  const marked = rows().map((row) => all(row).find((child) => child.class === 'preview-read'));
+  assert.deepEqual(marked.map(Boolean), [false, true, false, true], 'a repeat shows the same read state');
+  const [check, label] = marked[1].children;
+  assert.equal(check['aria-hidden'], true);
+  assert.equal(text(check), '\u2713');
+  assert.equal(label, ' Read');
 });

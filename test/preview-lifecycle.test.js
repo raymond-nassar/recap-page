@@ -19,6 +19,7 @@ function node(props = {}, children = []) {
   return {
     children: [].concat(children), listeners: {}, open: false,
     addEventListener(name, listener) { this.listeners[name] = listener; },
+    before() {},
     append(...next) { this.children.push(...next); },
     replaceChildren(...next) { this.children = next; },
     querySelectorAll() { return []; },

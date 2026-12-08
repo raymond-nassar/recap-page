@@ -197,7 +197,6 @@ test('presentation derives shared facts without up-next or progress actions', ()
   assert.equal(shown.byline, 'Test Series', '#1061: credited creators move out of the byline');
   assert.equal(shown.description, 'Held for this tab.');
   assert.deepEqual(shown.facts.map(({ key, value }) => [key, value]), [
-    ['Marvel Unlimited record', `Unlimited date: ${futureMuDate} (future)`],
     ['Writer', 'Writer One'],
     ['Penciler', 'Artist One'],
     ['Pages', '24'],
@@ -207,8 +206,8 @@ test('presentation derives shared facts without up-next or progress actions', ()
   assert.equal(shown.detailUrl, 'https://www.marvel.com/comics/issue/42/test');
   assert.equal('done' in shown, false);
   assert.equal('upNext' in shown, false);
-  assert.deepEqual(shown.facts.filter((fact) => fact.detailsOnly).map(({ key }) => key),
-    ['Marvel Unlimited record'], '#1061: the reading card leaves the record to Comic details');
+  assert.ok(shown.facts.every(({ key, value, hint }) => !/Unlimited/.test(`${key} ${value} ${hint ?? ''}`)),
+    'the retired Marvel Unlimited record is gone even when a saved date exists');
   assert.equal(issuePresentation(issue(45), { position: 2, total: 5 }).facts.some(({ key }) => key === 'Position'), false,
     'an older caller passing a position still gets no Position fact');
 });
@@ -333,7 +332,7 @@ test('every issue-bearing surface uses the shared focus route while retaining re
 
   const library = read('src/js/views/library.js');
   assert.match(library, /view\.value === 'library-read'/);
-  assert.match(library, /surface: view\.value === 'library-read' \? 'everything-read' : 'added-by-hand'/);
+  assert.match(library, /surface: view\.value === 'library-read' \? 'everything-read'\s*: view\.value === 'library-missing' \? 'missing-details' : 'added-by-hand'/);
   assert.doesNotMatch(library, /kind: 'list'/);
 });
 

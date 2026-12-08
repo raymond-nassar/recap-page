@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 import {
   completeRestoreQuestion, createDataView, eraseDialogBody, eraseOutcome, keepCurrentQuestion,
+  revealReportedDisclosures,
 } from '../src/js/views/data.js';
 import {
   cloudBackupStatus, cloudCardStatus, cloudEraseNote, cloudSyncQuestion, createCloudBackupView,
@@ -14,6 +15,30 @@ import {
 import { createEmptyState, createList, exportBackup } from '../src/js/lib/model.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+
+// A cache warning written at startup into closed Advanced would be announced and never seen.
+test('a closed settings section opens when one of its reports is written, and stays as left otherwise', () => {
+  const observers = [];
+  class Observer {
+    constructor(callback) { this.callback = callback; observers.push(this); }
+    observe() {}
+  }
+  const quiet = { childNodes: [] };
+  const report = { childNodes: [] };
+  const withReport = { open: false, querySelectorAll: () => [quiet, report] };
+  const withoutReports = { open: false, querySelectorAll: () => [] };
+  const doc = {
+    defaultView: { MutationObserver: Observer },
+    querySelectorAll: () => [withReport, withoutReports],
+  };
+
+  revealReportedDisclosures(doc);
+  assert.equal(withReport.open, false, 'an empty report should leave the section closed');
+  report.childNodes.push({});
+  for (const observer of observers) observer.callback();
+  assert.equal(withReport.open, true);
+  assert.equal(withoutReports.open, false);
+});
 
 // -- pure exports importable from data.js --
 
@@ -278,7 +303,27 @@ test('unknown or changed restore outcomes never claim unchanged reading data', a
     nodes.restoreFile.files = [{ text: async () => 'backup' }];
     await nodes.restoreFile._fire({ target: nodes.restoreFile });
     assert.doesNotMatch(notices[0], /unchanged|nothing was changed/i);
-    assert.match(notices[0], changed === null ? /unknown/ : /Reading data changed/);
+    assert.match(notices[0], changed === null ? /we can't tell what was saved/ : /Reading data changed/);
+  }
+});
+
+test('unknown restore results use platform-specific guidance and retain error details', async () => {
+  for (const isIos of [false, true]) {
+    const nodes = stubElements();
+    const notices = [];
+    const view = createDataView(stubDeps({
+      elements: () => nodes, isIos,
+      askConfirm: async () => true,
+      onRestore: () => ({ ok: false, changed: null, errors: ['Verification failed'] }),
+      notify: (_target, message) => notices.push(message),
+    }));
+    view.wire();
+    nodes.restoreFile.files = [{ text: async () => 'backup' }];
+    await nodes.restoreFile._fire({ target: nodes.restoreFile });
+    const instruction = isIos
+      ? 'Keep this app open, download any saved copy, then close and reopen it to check your library.'
+      : 'Keep this page open, download any saved copy, then reload and check your library.';
+    assert.equal(notices[0], `Restore didn't finish, and we can't tell what was saved. ${instruction} Verification failed`);
   }
 });
 

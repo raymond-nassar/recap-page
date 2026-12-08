@@ -143,6 +143,24 @@ export function eraseOutcome(snapshotKept, copies, {
 
 // ------------------------------------------------------------------ view factory
 
+// Advanced starts closed, but its reports are also written without the reader asking: cache cleanup
+// warns from startup. A warning inside a closed section is announced and then never seen, so a
+// section opens as soon as one of its reports holds anything.
+export function revealReportedDisclosures(doc) {
+  const Observer = doc?.defaultView?.MutationObserver;
+  if (!Observer) return;
+  for (const section of doc.querySelectorAll('details.setgroup-disclosure')) {
+    const panes = [...section.querySelectorAll('.results')];
+    if (!panes.length) continue;
+    const reveal = () => {
+      if (!section.open && panes.some((pane) => pane.childNodes.length)) section.open = true;
+    };
+    reveal();
+    const watch = new Observer(reveal);
+    for (const pane of panes) watch.observe(pane, { childList: true });
+  }
+}
+
 export function createDataView({
   elements,
   getApiBase,
@@ -217,8 +235,8 @@ export function createDataView({
     else {
       const lead = res.changed === null
         ? isIos
-          ? 'Restore did not finish. The saved reading-data outcome is unknown. Keep this app open, download any retained copy, then close and reopen it to check your library.'
-          : 'Restore did not finish. The saved reading-data outcome is unknown. Keep this page open, download any retained copy, then reload and check your library.'
+          ? 'Restore didn\'t finish, and we can\'t tell what was saved. Keep this app open, download any saved copy, then close and reopen it to check your library.'
+          : 'Restore didn\'t finish, and we can\'t tell what was saved. Keep this page open, download any saved copy, then reload and check your library.'
         : res.changed === true ? 'Reading data changed, but restore did not finish. Check your library and retained copy.'
           : 'Reading data is unchanged. Choose a reading-data JSON backup from this app and try again.';
       notify('#restore-report', `${lead} ${res.errors.join(' ')}`, 'error');
@@ -256,6 +274,7 @@ export function createDataView({
 
   function wire() {
     const nodes = elements();
+    revealReportedDisclosures(nodes.apiBase?.ownerDocument);
     const apiValidation = wireFieldValidation({
       field: nodes.apiBase,
       reportId: 'api-report',

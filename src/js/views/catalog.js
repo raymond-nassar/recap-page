@@ -19,6 +19,7 @@ import {
   searchCatalog,
   shelfLists,
   sortSpotlightStories,
+  titleMatchesFirst,
   spotlightKindLabel,
   spotlightSortLabel,
   timelineCheckpointTargets,
@@ -31,6 +32,8 @@ import { completionState, listForCatalogId, listProgress } from '../lib/model.js
 import { coverageMatches, coverageText, DEFAULT_LINK_FILTER, storyCoverage } from '../lib/libraryLinks.js';
 import { createCollectionNavigation } from './shared/collection-navigation.js';
 import { linkNarrowing } from './shared/library-link-filter.js';
+import { createFilterSelect } from './shared/filter-select.js';
+import { attachClearButton } from './shared/clear-field.js';
 
 const FILTER_THRESHOLD = 12;
 
@@ -139,6 +142,10 @@ export function createCatalogView({
     { facet: 'all', query: '', spotlight: 'all', sort: null, path: null },
   ]));
   const generationByShelf = new Map();
+  const categoryPickers = new Map();
+  const spotlightPickers = { kind: null, sort: null };
+  const clearByShelf = new Map();
+  const syncClear = (key) => clearByShelf.get(key)?.sync();
   let announceTimer = null;
   let followFirst = false;
   let stopOpener = null;
@@ -296,38 +303,54 @@ export function createCatalogView({
       announceResult('That filter includes every Reading List here. Showing all.', key);
     }
     if (nodes.filters.hidden) return;
-    const existing = [...nodes.filters.querySelectorAll(`input[name="${key}-category"]`)];
-    if (existing.length === options.length
-      && existing.every((radio, index) => radio.value === options[index].key)) {
-      for (const radio of existing) radio.checked = radio.value === state.facet;
-      return;
+    // A dropdown rather than a row of pills, as on every other page (owner direction, 2026-12-07).
+    let picker = categoryPickers.get(key);
+    if (!picker) {
+      picker = createFilterSelect({
+        el,
+        id: `${key}-category`,
+        label: 'Category',
+        onChange: (facet) => {
+          stateByShelf.get(key).facet = facet;
+          void render(key);
+        },
+      });
+      // The group name lets the Android filter sheet summarize this choice like the radios it sits beside.
+      picker.select.name = `${key}-category`;
+      categoryPickers.set(key, picker);
+      // Character spotlights names the group with the dropdown's visible caption, as Sort and Show
+      // beside it do (UX-14, #830), so a second, hidden name would only repeat it there.
+      nodes.filters.replaceChildren(...(key === 'spotlights' ? [] : [
+        el('legend', { class: 'visually-hidden', text: 'Filter the catalog by category' }),
+      ]), picker.root);
     }
-    nodes.filters.replaceChildren(
-      // Character spotlights shows three groups of pills, so each names itself where a reader can
-      // see it (UX-14, #830). Elsewhere the categories are the only group and keep a hidden legend.
-      key === 'spotlights'
-        ? el('legend', { class: 'filter-legend', text: 'Category' })
-        : el('legend', { class: 'visually-hidden', text: 'Filter the catalog by category' }),
-      ...options.map(({ key: facet, label, count }) => el('label', { class: 'fp' }, [
-        el('input', {
-          type: 'radio',
-          name: `${key}-category`,
-          value: facet,
-          checked: facet === state.facet,
-          onchange: () => {
-            state.facet = facet;
-            void render(key);
-          },
-        }),
-        el('span', { text: `${label} (${count})` }),
-      ])),
+    picker.setOptions(options.map(({ key: facet, label, count }) => ({ value: facet, text: `${label} (${count})` })), state.facet);
+  }
+  // The page carries Sort and Show as rows of radios. Each row becomes one dropdown built from its own
+  // caption, values and wording, so no choice is renamed, and keeps its group name so the Android sheet
+  // can summarize, restore and reset it (owner direction, 2026-12-07).
+  function spotlightPicker(controls, onChange) {
+    const radios = [...controls];
+    const group = radios[0]?.closest?.('fieldset');
+    if (!group) return null;
+    const picker = createFilterSelect({
+      el,
+      id: radios[0].name,
+      label: group.querySelector('legend')?.textContent.trim() ?? '',
+      onChange,
+    });
+    picker.select.name = radios[0].name;
+    picker.setOptions(
+      radios.map((radio) => ({ value: radio.value, text: radio.nextElementSibling?.textContent.trim() || radio.value })),
+      radios.find((radio) => radio.checked)?.value,
     );
+    group.replaceChildren(picker.root);
+    return picker;
   }
 
   function syncSpotlightControls() {
     const state = stateByShelf.get('spotlights');
-    const checked = state.sort === 'popularity' ? 'popularity' : 'current-order';
-    for (const radio of elements.spotlightSorts()) radio.checked = radio.value === checked;
+    if (spotlightPickers.sort) spotlightPickers.sort.select.value = state.sort === 'popularity' ? 'popularity' : 'current-order';
   }
 
   // The path an address follows, and the way back to the whole timeline, kept outside the results so
@@ -462,7 +485,7 @@ export function createCatalogView({
     nodes.results.replaceChildren(el('p', { class: 'rail-hint', text: 'Loading the catalog…' }));
     presentation.setSetupGuideVisibility?.(key, false);
     clearLoadNotice();
-    nodes.clear.hidden = !state.query;
+    syncClear(key);
 
     let catalog;
     try {
@@ -477,6 +500,7 @@ export function createCatalogView({
       nodes.results.replaceChildren();
       nodes.filters.hidden = true;
       nodes.filters.replaceChildren();
+      categoryPickers.delete(key);
       nodes.search.hidden = true;
       await onLoadFailure({
         error,
@@ -550,7 +574,7 @@ export function createCatalogView({
     if (!searchable && state.query) {
       state.query = '';
       nodes.query.value = '';
-      nodes.clear.hidden = true;
+      syncClear(key);
     }
     renderFilters(key, mine, searchable);
     if (nodes.links) {
@@ -641,7 +665,7 @@ export function createCatalogView({
     const entries = (key === 'catalog' && !followed ? modernTimelineEntries : catalogEntries)(shown)
       .filter((story) => !story.lists.some((list) => placedStopIds.has(list.id)));
     const listed = key === 'spotlights'
-      ? sortSpotlightStories(entries, state.sort)
+      ? titleMatchesFirst(sortSpotlightStories(entries, state.sort), state.query)
       : entries;
     const stories = [...listed, ...placed];
     const shownLists = listed.length + placed.reduce((sum, placement) => sum + placement.options.length, 0);
@@ -752,14 +776,9 @@ export function createCatalogView({
     const state = stateByShelf.get(key);
     const nodes = elements.shelf(key);
     nodes.search.addEventListener('submit', (event) => event.preventDefault());
+    clearByShelf.set(key, attachClearButton({ el, input: nodes.query }));
     nodes.query.addEventListener('input', () => {
       state.query = nodes.query.value.trim();
-      void render(key);
-    });
-    nodes.clear.addEventListener('click', () => {
-      nodes.query.value = '';
-      state.query = '';
-      nodes.query.focus();
       void render(key);
     });
     const follow = key === 'catalog' ? elements.follow?.() : null;
@@ -771,7 +790,7 @@ export function createCatalogView({
       state.facet = 'all';
       state.query = '';
       nodes.query.value = '';
-      nodes.clear.hidden = true;
+      syncClear(key);
       linkFilter?.reset(key, { silent: true });
       const drawn = render(key);
       onFollowChange();
@@ -786,19 +805,15 @@ export function createCatalogView({
       linkFilter?.mount(key, nodes.links, { onChange: () => void render(key) });
     }
     if (key === 'spotlights') {
-      for (const radio of elements.spotlightKinds()) {
-        radio.addEventListener('change', () => {
-          state.spotlight = radio.value;
-          void render(key);
-        });
-      }
-      for (const radio of elements.spotlightSorts()) {
-        radio.addEventListener('change', () => {
-          state.sort = radio.value === 'popularity' ? 'popularity' : null;
-          void render(key);
-          onSortChange();
-        });
-      }
+      spotlightPickers.kind = spotlightPicker(elements.spotlightKinds(), (value) => {
+        state.spotlight = value;
+        void render(key);
+      });
+      spotlightPickers.sort = spotlightPicker(elements.spotlightSorts(), (value) => {
+        state.sort = value === 'popularity' ? 'popularity' : null;
+        void render(key);
+        onSortChange();
+      });
     }
   }
 
@@ -810,7 +825,7 @@ export function createCatalogView({
     state.facet = 'all';
     state.query = '';
     nodes.query.value = '';
-    nodes.clear.hidden = true;
+    syncClear('catalog');
     linkFilter?.reset('catalog', { silent: true });
     await render('catalog');
     const target = nodes.results.querySelector('[aria-current="step"] .catalog-card-preview')

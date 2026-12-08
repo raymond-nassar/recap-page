@@ -259,6 +259,14 @@ function check(value, message) {
   assertions++;
 }
 async function click(page, selector) {
+  // Advanced and the danger zone start closed; a reader opens one before reaching inside it.
+  await page.waitForSelector(selector);
+  await page.$eval(selector, (node) => {
+    const section = node.closest('details.setgroup-disclosure');
+    if (section && !section.open && !section.querySelector(':scope > summary').contains(node)) {
+      section.querySelector(':scope > summary').click();
+    }
+  });
   await page.waitForSelector(selector, { visible: true });
   await page.$eval(selector, (node) => node.click());
 }
@@ -407,23 +415,31 @@ async function spotlightSnapshot(page) {
     const shown = (node) => !!node?.getClientRects().length;
     const roots = [sheet?.open ? sheet : document.querySelector('#view-spotlights')].filter(Boolean);
     const targets = roots.flatMap((root) => [...root.querySelectorAll(
-      sheet?.open ? 'button, .fp > span' : '#android-spotlight-options, .spotlight-controls .fp > span, #spotlights-filters .fp > span',
+      sheet?.open ? 'button, .fp > span, select' : '#android-spotlight-options, .spotlight-controls .fp > span, .spotlight-controls select, #spotlights-filters .fp > span, #spotlights-filters select',
     )])
       .filter(shown).map((node) => ({
-      text: node.textContent.trim(), box: box(node),
+      text: node.tagName === 'SELECT' ? node.selectedOptions[0]?.textContent.trim() : node.textContent.trim(), box: box(node),
       clipped: node.scrollWidth > node.clientWidth + 1,
       align: getComputedStyle(node).textAlign,
     }));
-    const values = (name) => [...document.querySelectorAll(`input[name="${name}"]`)]
-      .map((node) => ({ value: node.value, checked: node.checked, visible: shown(node),
-        label: node.nextElementSibling?.textContent.trim() }));
+    // A group is a row of radios or one dropdown; either reads as its options and the current choice.
+    const values = (name) => {
+      const select = document.querySelector(`select[name="${name}"]`);
+      if (select) {
+        return [...select.options].map((option) => ({ value: option.value, checked: option.selected,
+          visible: shown(select), label: option.textContent.trim() }));
+      }
+      return [...document.querySelectorAll(`input[name="${name}"]`)]
+        .map((node) => ({ value: node.value, checked: node.checked, visible: shown(node),
+          label: node.nextElementSibling?.textContent.trim() }));
+    };
     return {
       hash: location.hash, active: active?.id || active?.outerHTML.slice(0, 180),
       viewport: { width: innerWidth, height: innerHeight },
       compact: document.documentElement.classList.contains('android-spotlight-compact'),
       focus: {
         tag: active?.tagName, id: active?.id, name: active?.getAttribute('name'),
-        value: active?.getAttribute('value'),
+        value: active?.tagName === 'SELECT' ? active.value : active?.getAttribute('value'),
         checked: active?.matches('input[type="radio"]') ? active.checked : null,
         documentFocused: document.hasFocus(),
       },
@@ -443,6 +459,7 @@ async function spotlightSnapshot(page) {
       keys: [...document.querySelectorAll('#spotlights-results .catalog-card')].map((node) => node.dataset.story),
       report: document.querySelector('#spotlights-report')?.textContent,
       sorts: values('spotlights-sort'), kinds: values('spotlights-kind'), facets: values('spotlights-category'),
+      selects: [...document.querySelectorAll('select[name^="spotlights-"]')].map((node) => node.name),
       targets, dialogs: [...document.querySelectorAll('dialog[open]')].map((node) => node.id),
     };
   });
@@ -458,11 +475,13 @@ async function spotlightKeyboardFocus(page, selector = '#android-spotlight-sheet
       ancestors.push({ tag: parent.tagName, id: parent.id, class: parent.className });
     }
     return {
-      tag: node?.tagName, name: node?.getAttribute('name'), value: node?.getAttribute('value'),
+      tag: node?.tagName, name: node?.getAttribute('name'),
+      value: node?.tagName === 'SELECT' ? node.value : node?.getAttribute('value'),
       id: node?.id, text: node?.tagName === 'BUTTON' ? node.textContent : null,
       role: node?.getAttribute('role') || (node?.matches('input[type="radio"]') ? 'radio'
-        : node?.tagName === 'BUTTON' ? 'button' : node?.tagName === 'DIALOG' ? 'dialog'
-          : node?.tagName === 'BODY' ? 'generic' : null),
+        : node?.tagName === 'SELECT' ? 'combobox'
+          : node?.tagName === 'BUTTON' ? 'button' : node?.tagName === 'DIALOG' ? 'dialog'
+            : node?.tagName === 'BODY' ? 'generic' : null),
       ancestors, documentFocused: document.hasFocus(),
       open: sheet?.open === true, modal: sheet?.matches(':modal') === true, inside,
       dialogId: sheet?.id,
@@ -620,12 +639,12 @@ async function spotlightKeyboardCycle(target, selector, background, record, labe
   requireSpotlightCheck(layout?.overflowY === 'auto' && layout.clientHeight > 0
     && layout.tabindexAttribute === null, `${label}: bounded native dialog without authored tabindex`);
   record.scrollable = layout.scrollHeight > layout.clientHeight;
-  record.checked = await target.$$eval(`${selector} input:checked`, (nodes) => nodes
+  record.checked = await target.$$eval(`${selector} input:checked, ${selector} select`, (nodes) => nodes
     .map((node) => ({ name: node.name, value: node.value, type: node.type })));
   const groups = ['spotlights-sort', 'spotlights-kind', 'spotlights-category'];
   requireSpotlightCheck(record.checked.length === groups.length && groups.every((name) => (
-    record.checked.filter((node) => node.name === name && node.type === 'radio').length === 1
-  )), `${label}: exactly the three original checked radio groups`);
+    record.checked.filter((node) => node.name === name && ['radio', 'select-one'].includes(node.type)).length === 1
+  )), `${label}: exactly one current choice in each of the three original groups`);
   const order = ['close', ...groups.map((name) => `${name}:${record.checked.find((node) => node.name === name).value}`)];
   if (record.scrollable) order.unshift('dialog');
   record.order = order;
@@ -694,7 +713,7 @@ async function spotlightNativeKeyboardComparison(page, raw) {
     { name: 'spotlights-sort', radios: raw.before.sorts },
     { name: 'spotlights-kind', radios: raw.before.kinds },
     { name: 'spotlights-category', radios: raw.before.facets },
-  ];
+  ].map((group) => ({ ...group, select: raw.before.selects.includes(group.name) }));
   try {
     await reference.setViewport(page.viewport());
     await reference.setRequestInterception(true);
@@ -712,6 +731,19 @@ async function spotlightNativeKeyboardComparison(page, raw) {
         const legend = document.createElement('legend');
         legend.textContent = group.name;
         fieldset.append(legend);
+        if (group.select) {
+          const select = document.createElement('select');
+          select.name = group.name;
+          select.setAttribute('aria-label', group.name);
+          for (const radio of group.radios) {
+            const option = document.createElement('option');
+            option.value = radio.value; option.textContent = radio.label; option.selected = radio.checked;
+            select.append(option);
+          }
+          fieldset.append(select);
+          sheet.append(fieldset);
+          continue;
+        }
         for (const radio of group.radios) {
           const label = document.createElement('label');
           const input = document.createElement('input');
@@ -736,8 +768,16 @@ async function spotlightNativeKeyboardComparison(page, raw) {
     await reference.close();
   }
   await page.bringToFront();
+  // With category as one dropdown the sheet fits a 360 by 800 screen, so it is held to the native
+  // reference's own 160px bound; the pairing exists to compare the scroll boundary, not the screen size.
+  record.appCap = await page.$eval('#android-spotlight-sheet', (sheet) => {
+    if (sheet.scrollHeight > sheet.clientHeight) return null;
+    sheet.style.maxHeight = '160px';
+    return sheet.style.maxHeight;
+  });
   await page.focus('#android-spotlight-sheet .android-sheet-header button');
   await spotlightKeyboardCycle(page, '#android-spotlight-sheet', '#spotlights-q', record.app, 'Spotlight app');
+  await page.$eval('#android-spotlight-sheet', (sheet) => sheet.style.removeProperty('max-height'));
   requireSpotlightCheck(record.app.scrollable, 'Spotlight app is genuinely scrollable for the paired confirmation');
   const signature = (steps) => steps.map((step) => ({
     identity: step.identity, documentFocused: step.after.documentFocused,
@@ -806,7 +846,9 @@ async function spotlightControlCheck(page, profile) {
     await page.waitForFunction(() => document.querySelector('#android-spotlight-sheet')?.open === false, { timeout: 5000 });
   };
   const choose = async (name, value) => {
-    await click(page, `input[name="${name}"][value=${JSON.stringify(value)}]`);
+    const select = `select[name="${name}"]`;
+    if (await page.$(select)) await page.select(select, value);
+    else await click(page, `input[name="${name}"][value=${JSON.stringify(value)}]`);
     if (name === 'spotlights-sort') state.sort = value === 'popularity' ? value : null;
     if (name === 'spotlights-kind') state.kind = value;
     if (name === 'spotlights-category') state.facet = value;
@@ -875,7 +917,7 @@ async function spotlightControlCheck(page, profile) {
   await page.evaluate(() => {
     window.__spotlightNodes = {
       controls: document.querySelector('.spotlight-controls'), categories: document.querySelector('#spotlights-filters'),
-      radios: [...document.querySelectorAll('input[name^="spotlights-"]')],
+      radios: [...document.querySelectorAll('input[name^="spotlights-"], select[name^="spotlights-"]')],
     };
   });
   await page.focus('#android-spotlight-options');
@@ -901,10 +943,12 @@ async function spotlightControlCheck(page, profile) {
   const captions = await page.evaluate(() => [...document.querySelectorAll('#android-spotlight-sheet fieldset')]
     .filter((set) => set.getClientRects().length)
     .map((set) => {
-      const legend = set.querySelector(':scope > legend');
+      // A dropdown group hides its legend for screen readers and shows its own label instead.
+      const shownLegend = set.querySelector(':scope > legend:not(.visually-hidden)');
+      const legend = shownLegend || set.querySelector('.filter-select label');
       const style = getComputedStyle(legend);
       const group = getComputedStyle(set);
-      const option = set.querySelector('.fp');
+      const option = set.querySelector('.fp, select');
       return {
         text: legend.textContent.trim(), float: style.float,
         size: style.fontSize === group.fontSize, color: style.color === group.color,
@@ -935,7 +979,7 @@ async function spotlightControlCheck(page, profile) {
     raw.geometryLabels = await page.evaluate(() => {
       const sheet = document.querySelector('#android-spotlight-sheet');
       const viewport = window.visualViewport;
-      const rows = [...sheet.querySelectorAll('h2, button, legend, .fp > span')]
+      const rows = [...sheet.querySelectorAll('h2, button, legend:not(.visually-hidden), .filter-select label, .fp > span')]
         .filter((node) => node.getClientRects().length)
         .map((node) => {
           node.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
@@ -977,19 +1021,36 @@ async function spotlightControlCheck(page, profile) {
   }
   raw.keyboard = {};
   await spotlightKeyboardCycle(page, '#android-spotlight-sheet', '#spotlights-q', raw.keyboard, label);
-  await page.focus('input[name="spotlights-sort"][value="current-order"]');
-  await page.keyboard.press('ArrowRight');
+  const sortSelect = await page.$('select[name="spotlights-sort"]');
+  if (sortSelect) {
+    // A closed native select takes ArrowDown to its next option, as a radio row takes ArrowRight.
+    await sortSelect.focus();
+    await page.keyboard.press('ArrowDown');
+  } else {
+    await page.focus('input[name="spotlights-sort"][value="current-order"]');
+    await page.keyboard.press('ArrowRight');
+  }
   state.sort = 'popularity';
   await settled();
   const lastFacet = facets.at(-1).key;
-  await page.focus(`input[name="spotlights-category"][value=${JSON.stringify(lastFacet)}]`);
-  await page.keyboard.press('Space');
+  const categorySelect = await page.$('select[name="spotlights-category"]');
+  if (categorySelect) {
+    // A closed native select takes End to move to its last option, as a radio row takes Space.
+    await categorySelect.focus();
+    await page.keyboard.press('End');
+  } else {
+    await page.focus(`input[name="spotlights-category"][value=${JSON.stringify(lastFacet)}]`);
+    await page.keyboard.press('Space');
+  }
   state.facet = lastFacet;
   await settled();
-  check(await page.$eval('input[name="spotlights-category"]:checked', (input) => {
-    const box = input.closest('.fp').getBoundingClientRect();
+  check(await page.evaluate((last) => {
+    const select = document.querySelector('select[name="spotlights-category"]');
+    const node = select || document.querySelector('input[name="spotlights-category"]:checked')?.closest('.fp');
+    if (select && select.value !== last) return false;
+    const box = node.getBoundingClientRect();
     return box.top >= 0 && box.bottom <= innerHeight + 1;
-  }), `${label}: final category is reachable by keyboard within the scrolling sheet`);
+  }, lastFacet), `${label}: final category is reachable by keyboard within the scrolling sheet`);
   const longFacet = [...facets].filter((facet) => facet.key !== 'all').sort((a, b) => b.label.length - a.label.length)[0];
   if (profile.textScale) {
     await choose('spotlights-kind', 'complete-guide');
@@ -1004,7 +1065,7 @@ async function spotlightControlCheck(page, profile) {
     `${label}: long summary grows without clipping or width loss`);
   check(closed.targets.every((target) => !target.clipped), `${label}: entire selection summary remains readable`);
   await page.keyboard.press('Tab');
-  check(await page.evaluate(() => !document.activeElement?.matches('input[name^="spotlights-"]')
+  check(await page.evaluate(() => !document.activeElement?.matches('input[name^="spotlights-"], select[name^="spotlights-"]')
     && document.activeElement !== document.body), `${label}: collapsed choice rows are skipped by Tab`);
   if (profile.width !== 360 || profile.textScale) return;
 
@@ -1028,7 +1089,7 @@ async function spotlightControlCheck(page, profile) {
     // A stop's path link once reset these as it arrived. It left the cards (UX-11, #830), so the
     // search is cleared here instead, and the choices below reset kind and category themselves.
     state.query = '';
-    await click(page, '#spotlights-clear');
+    await click(page, '#spotlights-q ~ .field-clear');
     await settled();
     if (spotlightCase === 'summary') return;
   }
@@ -1046,7 +1107,7 @@ async function spotlightControlCheck(page, profile) {
     }, state.query);
     await settled({ announce: true });
     state.query = '';
-    await click(page, '#spotlights-clear');
+    await click(page, '#spotlights-q ~ .field-clear');
     await settled();
     state.query = 'no-such-spotlight-618-fixture';
     await page.$eval('#spotlights-q', (input, value) => {
@@ -1054,7 +1115,7 @@ async function spotlightControlCheck(page, profile) {
     }, state.query);
     await settled({ announce: true });
     state.query = '';
-    await click(page, '#spotlights-clear');
+    await click(page, '#spotlights-q ~ .field-clear');
     await settled();
     console.log(`SPOTLIGHT AXES ${JSON.stringify({ sorts: 2, kinds: 3, facets: facets.length, queries: 3 })}`);
   }
@@ -1062,7 +1123,7 @@ async function spotlightControlCheck(page, profile) {
   async function restored() {
     const result = await page.evaluate(() => {
       const old = window.__spotlightNodes;
-      const all = [...document.querySelectorAll('input[name^="spotlights-"]')];
+      const all = [...document.querySelectorAll('input[name^="spotlights-"], select[name^="spotlights-"]')];
       return {
         nodes: old.controls === document.querySelector('#view-spotlights .spotlight-controls')
           && old.categories === document.querySelector('#view-spotlights > #spotlights-filters'),
@@ -1090,7 +1151,7 @@ async function spotlightControlCheck(page, profile) {
   const wide = await rememberResize('wide after sheet closes');
   check(!wide.triggerVisible && wide.sorts.every((radio) => radio.visible)
     && wide.facets.every((radio) => radio.visible), `${label}: widening exposes every original control`);
-  requireSpotlightCheck(await page.$eval('input[name="spotlights-sort"]:checked', (node) => document.activeElement === node),
+  requireSpotlightCheck(await page.$eval('select[name="spotlights-sort"], input[name="spotlights-sort"]:checked', (node) => document.activeElement === node),
     `${label}: widening the open sheet focuses the checked sort`);
   await page.setViewport({ width: 360, height: 800, isMobile: true, hasTouch: true });
   await rememberResize('narrow before trigger focus wait');
@@ -1101,11 +1162,11 @@ async function spotlightControlCheck(page, profile) {
   await page.setViewport({ width: 1280, height: 900, isMobile: true, hasTouch: true });
   await rememberResize('closed trigger widened before focus wait');
   await page.waitForFunction(() => {
-    const radio = document.querySelector('input[name="spotlights-sort"]:checked');
+    const radio = document.querySelector('select[name="spotlights-sort"], input[name="spotlights-sort"]:checked');
     return radio !== null && document.activeElement === radio;
   }, { timeout: 5000 });
   await rememberResize('closed trigger handed focus to wide checked sort');
-  requireSpotlightCheck(await page.$eval('input[name="spotlights-sort"]:checked', (node) => document.activeElement === node),
+  requireSpotlightCheck(await page.$eval('select[name="spotlights-sort"], input[name="spotlights-sort"]:checked', (node) => document.activeElement === node),
     `${label}: widening the closed focused trigger focuses the checked sort`);
   await page.setViewport({ width: 360, height: 800, isMobile: true, hasTouch: true });
   await page.waitForFunction(() => document.activeElement?.id === 'android-spotlight-options', { timeout: 5000 });
@@ -2250,7 +2311,7 @@ async function readingEvidence(page, profile, id = profile.id) {
   console.log(`READING ${id}: ${JSON.stringify(result)}`);
   check(result.title === state.lists[READING_LIST].name && result.byline === presentation.byline
     && result.count === `3 of ${readingOrder.items.length} read`, `${id}: full title, byline and progress preserved`);
-  // #1061 keeps the Marvel Unlimited record and the position for the comic's own page.
+  // #1061 keeps the position for the comic's own page.
   check(JSON.stringify(result.facts) === JSON.stringify(presentation.facts.filter((fact) => !fact.detailsOnly)
     .map(({ key, value }) => ({ key, value }))),
   `${id}: every exact factual value retained`);
@@ -2271,7 +2332,7 @@ async function readingEvidence(page, profile, id = profile.id) {
   const heroOptions = (appLinkFor(readingIssue.issueId) ? 1 : 0) + libraryLinks >= 2
     ? ['#btn-hero-reading-options'] : [];
   check(JSON.stringify(result.controls.map(({ selector }) => selector)) === JSON.stringify([
-    '#btn-hero-read', '#btn-hero-done', ...heroOptions, '#btn-hero-inspect', '#hero-more-actions > summary',
+    '#btn-hero-read', '#btn-hero-done', ...heroOptions, '#hero-more-actions > summary',
     '#btn-hero-defer', '#btn-hero-info',
   ])
     && result.controls.every(({ box }) => box.width >= 48 && box.height >= (profile.desktop ? 44 : 48)),
@@ -2387,7 +2448,7 @@ async function readingAccessibility(page, result, id) {
   }
   if (disclose) await click(page, '#hero-more-actions > summary');
   await page.focus('#order-name');
-  const controls = result.controls.map((control) => control.selector);
+  const controls = ['#hero-title-link', ...result.controls.map((control) => control.selector)];
   const phone = await page.evaluate(() => matchMedia('(max-width: 700px)').matches);
   // The visit button follows the list's introduction, ahead of About, on every Reading List.
   const visit = await page.$eval('#order-visit', (node) => !node.hidden && node.querySelector('a') ? ['#order-visit a'] : []);
@@ -2410,8 +2471,15 @@ async function readingAccessibility(page, result, id) {
           hit: hit ? { tag: hit.tagName, id: hit.id, text: hit.textContent.trim().slice(0, 100) } : null,
         };
       });
+      const shown = (rect) => rect.top >= 0 && rect.bottom <= innerHeight && rect.unobscured;
+      // At M06's largest text the comic title link wraps to eleven lines, 789px, which cannot fit above
+      // the 704px bottom bar. Focus scrolls it to its start, so accept a control that begins at the top
+      // with an unbroken visible run and only its trailing lines past the bar; anything else stays strict.
+      const firstHidden = fragments.findIndex((rect) => !shown(rect));
+      const tooTall = firstHidden > 0 && fragments[0].top >= 0 && fragments[0].top <= 1
+        && fragments.slice(firstHidden).every((rect) => rect.top >= fragments[firstHidden - 1].top);
       return {
-        ok: fragments.length > 0 && fragments.every((rect) => rect.top >= 0 && rect.bottom <= innerHeight && rect.unobscured)
+        ok: fragments.length > 0 && (fragments.every(shown) || tooTall)
           && node.matches(':focus-visible') && style.outlineStyle !== 'none',
         control: node.id || node.textContent.trim(), fragments, viewport: innerHeight,
         focusVisible: node.matches(':focus-visible'), outline: style.outlineStyle,
@@ -2449,13 +2517,13 @@ async function readingSemantics(page) {
   await backDialog(page);
   check(await page.$eval('#android-list-options', (node) => document.activeElement === node),
     'M01: list-sheet Back restores focus');
-  await page.focus('#btn-hero-inspect');
-  await click(page, '#btn-hero-inspect');
+  await page.focus('#hero-title-link');
+  await click(page, '#hero-title-link');
   await page.waitForFunction((title) => document.querySelector('#view-issue')?.hidden === false
     && document.querySelector('#issue-focus-h')?.textContent === title, {}, readingIssue.title);
   await page.goBack();
   await page.waitForFunction(() => document.querySelector('#view-read')?.hidden === false
-    && document.activeElement?.id === 'btn-hero-inspect');
+    && document.activeElement?.id === 'hero-title-link');
   await click(page, '#btn-hero-read');
   check(await page.evaluate((key, before) => localStorage.getItem(key) === before
     && window.__readingTest.opens.length === 1 && window.__readingTest.requests.length === 0, KEY, saved),
@@ -2495,8 +2563,11 @@ async function readingSemantics(page) {
       `M01 ${kind}: intended hero visibility`);
     if (kind === 'manual') {
       // Defer is reached through More comic actions, so it is opened before reachability is measured.
+      // The title link replaced About this comic as the way into the comic's details.
       await click(page, '#hero-more-actions > summary');
-      for (const control of ['inspect', 'done', 'defer']) check(await page.$eval(`#btn-hero-${control}`,
+      check(await page.$eval('#hero-title-link', (node) => node.checkVisibility() && !!node.getAttribute('href')),
+        'M01 manual: the title still opens the comic details');
+      for (const control of ['done', 'defer']) check(await page.$eval(`#btn-hero-${control}`,
         (node) => node.checkVisibility()), `M01 manual: ${control} remains reachable`);
     }
     const before = await page.evaluate((key) => localStorage.getItem(key), KEY);
@@ -2512,17 +2583,16 @@ async function readingSemantics(page) {
     state.issues[readingIssue.issueId].mu = mu;
     if (override) state = setOverride(state, readingIssue.issueId, override);
     await readingReplaceState(page, state);
-    // #1061: the record lives in Comic details, so each state is read there rather than on the card.
+    // The owner retired the Marvel Unlimited record on 2026-12-07, so no saved date or override shows.
     await page.evaluate((id) => { location.hash = `#/issue/${id}`; }, readingIssue.issueId);
     await page.waitForSelector('#view-issue:not([hidden]) #issue-focus-card:not([hidden])');
-    await page.waitForFunction((expected) => document.querySelector('#issue-focus-facts dd')?.textContent === expected, {}, label);
-    check(await page.$eval('#issue-focus-facts dt', (node) => node.textContent === 'Marvel Unlimited recordThis is a historical record, not availability in Marvel Comics.'),
-      `M01 ${label}: factual label retained`);
+    check(await page.$eval('#issue-focus-facts', (node) => !node.textContent.includes('Unlimited')),
+      `M01 ${label}: Comic details show no Marvel Unlimited record`);
     check(await page.$eval('#issue-focus-card', (node) => node.scrollWidth <= node.clientWidth
-      && document.documentElement.scrollWidth <= innerWidth), `M01 ${label}: readable status, not a boolean`);
+      && document.documentElement.scrollWidth <= innerWidth), `M01 ${label}: Comic details fit`);
     await route(page, 'read');
     check(await page.$eval('#hero-facts', (node) => !node.textContent.includes('Unlimited')),
-      `M01 ${label}: #1061 the reading card leaves the record to Comic details`);
+      `M01 ${label}: the reading card shows no Marvel Unlimited record`);
   }
 }
 
@@ -2577,8 +2647,8 @@ async function readingCompositionCheck(page, profile) {
     return;
   }
   if (profile.id === 'M05') {
-    await page.focus('#btn-hero-inspect');
-    await click(page, '#btn-hero-inspect');
+    await page.focus('#hero-title-link');
+    await click(page, '#hero-title-link');
     await page.waitForFunction((title) => document.querySelector('#view-issue')?.hidden === false
       && document.querySelector('#issue-focus-h')?.textContent === title, {}, readingIssue.title);
     await click(page, '#btn-issue-synopsis');
@@ -2590,7 +2660,7 @@ async function readingCompositionCheck(page, profile) {
       'M05: exactly one on-demand issue request, no bulk synopsis run');
     await page.goBack();
     await page.waitForFunction(() => document.querySelector('#view-read')?.hidden === false
-      && document.activeElement?.id === 'btn-hero-inspect');
+      && document.activeElement?.id === 'hero-title-link');
     assert.ok(await page.$eval('#hero-desc', (node, text) => !node.hidden && node.textContent === text, READING_SYNOPSIS),
       'M05: #1061 the loaded description shows in full on the reading card');
   }
@@ -3278,7 +3348,7 @@ async function undoEnding(page, label) {
   await page.waitForFunction(() => [...document.querySelectorAll('#app-report button')]
     .some((node) => node.textContent === 'End Undo'));
   const offer = await measure('End Undo');
-  check(offer?.fits, `${label}: the Mark All Read offer fits with its End Undo control ${JSON.stringify(offer)}`);
+  check(offer?.fits, `${label}: the Mark all read offer fits with its End Undo control ${JSON.stringify(offer)}`);
   await page.evaluate(() => [...document.querySelectorAll('#app-report button')]
     .find((node) => node.textContent === 'End Undo').click());
   await page.waitForFunction((text) => document.querySelector('#app-report').textContent.includes(text), {}, ended);
@@ -3324,7 +3394,7 @@ async function mobileLayout(page, label, narrow) {
       viewportWidth: innerWidth,
       overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth };
   });
-  const guideUsable = guideEntry?.visible && guideEntry.text === 'Find a starting point.'
+  const guideUsable = guideEntry?.visible && guideEntry.text === 'Find a starting point'
     && guideEntry.heading === 'New to comics?' && guideEntry.headingVisible && guideEntry.headingWhole
     && guideEntry.below && guideEntry.beforeExplore
     && guideEntry.width > 0 && guideEntry.height >= 44
@@ -3388,7 +3458,7 @@ async function mobileLayout(page, label, narrow) {
   check(await page.$eval('#catalog-h', (heading) => (
     document.activeElement === heading && getComputedStyle(heading).outlineStyle !== 'none'
   )), `${label}: keyboard navigation retains visible heading focus`);
-  await page.waitForSelector('#catalog-filters:not([hidden]) .fp');
+  await page.waitForSelector('#catalog-filters:not([hidden]) #catalog-category');
   const navigation = await page.evaluate(() => ({
     parents: [...document.querySelectorAll('.breadcrumb a')].filter((link) => link.getClientRects().length).map((link) => link.hash),
     current: !!document.querySelector('.breadcrumb [aria-current]')?.getClientRects().length,
@@ -3402,29 +3472,24 @@ async function mobileLayout(page, label, narrow) {
     : navigation.parents.length === 1 && navigation.parents[0] === '#/browse' && navigation.current,
   `${label}: ${narrow ? 'direct entry shows Back without a visible trail' : 'wide breadcrumb hierarchy retained'} ${JSON.stringify(navigation)}`);
   if (narrow) {
-    const filters = await page.$eval('#catalog-filters', (group) => {
-      const boxes = [...group.querySelectorAll('.fp')].map((node) => node.getBoundingClientRect());
-      return { count: boxes.length, oneRow: boxes.every((box) => Math.abs(box.top - boxes[0].top) < 1) };
+    const filters = await page.$eval('#catalog-category', (select) => {
+      const box = select.getBoundingClientRect();
+      return { options: select.options.length, height: box.height, right: box.right, width: innerWidth };
     });
-    check(filters.count > 2 && filters.oneRow, `${label}: catalog facets occupy one scrollable row`);
-    await page.focus('#catalog-filters .fp:last-child input');
-    check(await page.$eval('#catalog-filters .fp:last-child', (node) => {
-      const box = node.getBoundingClientRect();
-      const group = node.closest('.filters').getBoundingClientRect();
-      return box.left >= group.left - 1 && box.right <= group.right + 1;
-    }), `${label}: keyboard focus reveals the last offscreen filter`);
+    check(filters.options > 2 && filters.height >= 44 && filters.right <= filters.width + 1,
+      `${label}: catalog categories fit one dropdown with a full touch target ${JSON.stringify(filters)}`);
   }
   await measure(page, `${label} catalog filters`);
   await screenshot(page, label, 'catalog');
   const allCards = await page.$$eval('#catalog-results .catalog-card', (cards) => cards.length);
-  await click(page, '#catalog-filters input[value="beginner"]');
+  await page.select('#catalog-category', 'beginner');
   await page.waitForFunction((total) => {
     const count = document.querySelectorAll('#catalog-results .catalog-card').length;
     return count > 0 && count < total;
   }, {}, allCards);
-  check(await page.$eval('#catalog-filters input[value="beginner"]', (node) => node.checked),
+  check(await page.$eval('#catalog-category', (node) => node.value === 'beginner'),
     `${label}: existing catalog filter still affects results`);
-  await click(page, '#catalog-filters input[value="all"]');
+  await page.select('#catalog-category', 'all');
   await page.type('#catalog-q', 'Secret Wars');
   const historyLength = await page.evaluate(() => history.length);
   await page.tap(narrow ? '.breadcrumb button.app-back' : '.breadcrumb li:nth-last-child(2) a');
@@ -3435,7 +3500,7 @@ async function mobileLayout(page, label, narrow) {
     && getComputedStyle(heading).outlineStyle === 'none'),
   `${label}: touch after typing returns to Home's category cards without a heading rectangle`);
   await route(page, 'catalog');
-  await click(page, '#catalog-clear');
+  await click(page, '#catalog-q ~ .field-clear');
   // Genres replaced Storylines (#1060). The Hickman fast track is not among its starting lists, so
   // reach it through a genre it carries.
   await route(page, 'genres');
@@ -4224,13 +4289,17 @@ async function saveNoticeCheck(page, label, viewport) {
       const { top, bottom } = node.getBoundingClientRect();
       return { top: Math.round(top), bottom: Math.round(bottom), page: Math.round(top + scrollY) };
     };
-    // The bar slides while focus moves, so content is measured against where it rests when shown.
+    // The bar slides while focus moves, so content is measured against where it rests when shown. A modal
+    // sheet hides it.
     const rail = document.querySelector('.rail-header');
     const bar = rail.getBoundingClientRect();
-    const barred = getComputedStyle(rail).position === 'fixed' && bar.top > innerHeight / 2;
+    const railStyle = getComputedStyle(rail);
+    const barred = railStyle.position === 'fixed' && railStyle.visibility !== 'hidden' && bar.top > innerHeight / 2;
     return {
-      shown: !notice.hidden && notice.getClientRects().length > 0,
-      follows: Boolean(hero.compareDocumentPosition(notice) & Node.DOCUMENT_POSITION_FOLLOWING),
+      unhidden: !notice.hidden,
+      // A closed disclosure hides its body with content-visibility, which leaves client rects in place.
+      shown: !notice.hidden && notice.checkVisibility(),
+      inOptions: Boolean(notice.closest('#list-actions .list-actions-body')),
       hero: box(hero), notice: notice.hidden ? null : box(notice), read: box(document.querySelector('#btn-hero-read')),
       fold: barred ? Math.round(innerHeight - bar.height) : innerHeight, scrollY: Math.round(scrollY),
       education: localStorage.getItem(educationKey),
@@ -4238,27 +4307,30 @@ async function saveNoticeCheck(page, label, viewport) {
     };
   }, SAVE_EDUCATION_KEY);
   const first = await measure();
-  check(first.shown && first.follows && first.notice.top >= first.hero.bottom && first.cover === (viewport.covers === true),
-    `${label}: a first visit shows the save note after the reading card ${JSON.stringify(first)}`);
+  check(first.unhidden && first.inOptions && !first.shown && first.cover === (viewport.covers === true),
+    `${label}: a first visit keeps the save note in the closed Reading List options ${JSON.stringify(first)}`);
   if (viewport.readAbove) {
     check(first.scrollY === 0 && first.read.top >= 0 && first.read.bottom <= first.fold,
       `${label}: Read is fully visible above the bottom bar on a first visit ${JSON.stringify({ read: first.read, fold: first.fold })}`);
   }
-  // Tab from the card's last control onto the note's link, parked first inside the band the bottom bar
-  // covers. Focus scrolls a control that is off screen to the middle anyway, so that band is the one
-  // place focus could leave the link hidden (WCAG 2.4.11, focus not obscured).
-  await page.evaluate(() => {
-    const link = document.querySelector('#save-education-settings');
-    const rail = document.querySelector('.rail-header');
-    const bar = rail.getBoundingClientRect();
-    const barred = getComputedStyle(rail).position === 'fixed' && bar.top > innerHeight / 2;
-    const { top, height } = link.getBoundingClientRect();
-    window.scrollBy(0, top - (barred ? innerHeight - bar.height / 2 - height / 2 : innerHeight - height - 8));
-  });
+  // A phone opens Reading List options as a sheet from its own button; a desktop window opens the
+  // disclosure in the page. Either way, Tab goes on through the list's commands onto the note's link,
+  // which must be in view and clear of the bottom bar (WCAG 2.4.11, focus not obscured).
+  const sheet = await page.evaluate(() => document.querySelector('#android-list-options')?.checkVisibility() === true);
+  if (sheet) {
+    await page.$eval('#android-list-options', (node) => node.focus());
+    await page.keyboard.press('Enter');
+    await page.waitForFunction(() => document.querySelector('#android-list-sheet').open, { timeout: 5000 });
+  } else {
+    await page.$eval('#list-actions > summary', (node) => node.focus());
+    await page.keyboard.press('Enter');
+    await page.waitForFunction(() => document.querySelector('#list-actions').open, { timeout: 5000 });
+  }
   await settle();
-  await page.$eval('#hero-more-actions > summary', (node) => node.focus({ preventScroll: true }));
+  const opened = await measure();
+  check(opened.shown, `${label}: opening Reading List options shows the save note ${JSON.stringify({ sheet, notice: opened.notice })}`);
   const path = [];
-  for (let step = 0; step < 8 && await page.evaluate(() => document.activeElement?.id) !== 'save-education-settings'; step += 1) {
+  for (let step = 0; step < 16 && await page.evaluate(() => document.activeElement?.id) !== 'save-education-settings'; step += 1) {
     await page.keyboard.press('Tab');
     path.push(await page.evaluate(() => document.activeElement?.id || document.activeElement?.tagName));
   }
@@ -4268,11 +4340,18 @@ async function saveNoticeCheck(page, label, viewport) {
     const { top, bottom } = node.getBoundingClientRect();
     const rail = document.querySelector('.rail-header');
     const bar = rail.getBoundingClientRect();
-    const fold = getComputedStyle(rail).position === 'fixed' && bar.top > innerHeight / 2 ? innerHeight - bar.height : innerHeight;
+    const railStyle = getComputedStyle(rail);
+    const fold = railStyle.position === 'fixed' && railStyle.visibility !== 'hidden' && bar.top > innerHeight / 2
+      ? innerHeight - bar.height : innerHeight;
     return { focused: document.activeElement === node, top: Math.round(top), bottom: Math.round(bottom), fold: Math.round(fold) };
   });
   check(link.focused && link.top >= 0 && link.bottom <= link.fold,
     `${label}: Tab reaches the note's Backup & settings link in view, clear of the bottom bar ${JSON.stringify({ link, path })}`);
+  // Escape closes the sheet, as Back does, so the card is reachable again.
+  if (sheet) {
+    await page.keyboard.press('Escape');
+    await page.waitForFunction(() => !document.querySelector('#android-list-sheet').open, { timeout: 5000 });
+  }
   // Done is brought to the middle first, as a reader would scroll to it, so the bar cannot take the tap.
   await page.$eval('#btn-hero-done', (node) => node.scrollIntoView({ block: 'center' }));
   await settle();
@@ -4290,7 +4369,7 @@ async function saveNoticeCheck(page, label, viewport) {
   const after = await measure();
   check(after.education === SAVE_EDUCATION_STATE.COMPLETE && !after.shown && Math.abs(after.hero.page - first.hero.page) <= 1,
     `${label}: the first Done retires the note without moving the reading card ${JSON.stringify({ before: first.hero, after: after.hero, education: after.education })}`);
-  console.log(`CHECKED ${label}: first-visit save note ${JSON.stringify({ notice: first.notice, read: first.read, fold: first.fold, link })}`);
+  console.log(`CHECKED ${label}: first-visit save note ${JSON.stringify({ notice: opened.notice, read: first.read, fold: first.fold, link })}`);
 }
 
 // #857: Home's Continue reading on a phone, opened from the bar as a reader leaving a list does. The
@@ -5419,8 +5498,8 @@ async function selectionBarCheck(page, label, viewport) {
   await route(page, 'add-search');
   await page.type('#search-q', 'Selection');
   await page.$eval('#form-search', (form) => form.requestSubmit());
-  // #1204: Top shows the comic count; the list itself is under the pressed Comics scope.
-  await page.$eval('#search-scopes [data-scope="comics"]', (button) => button.click());
+  // #1204: Top shows the comic count; the list itself is under the Comics scope.
+  await page.select('#search-scope', 'comics');
   await page.waitForFunction(() => document.querySelectorAll('#search-results input[data-comic-id]').length === 50);
   check(await page.$eval(BAR, (bar) => bar.hidden), `${label}: no bar before anything is selected`);
   await tap('#search-results input[data-comic-id="900445"]');
@@ -5930,6 +6009,7 @@ try {
       }, viewport.theme || 'light');
     }
     await page.setRequestInterception(true);
+    let harnessReload = false;
     page.on('request', (request) => {
       if (launcherOnly && request.isNavigationRequest() && new URL(request.url()).origin !== origin) {
         browserIntents.push(request.url());
@@ -5954,8 +6034,11 @@ try {
         imageRequests.push(request.url());
         return request.respond({ status: 200, contentType: 'image/svg+xml', body: POSTER_COVER_SVG });
       }
+      // harnessReload: reloading a page that shows a cover makes Edge re-request it as type other
+      // with max-age=0 rather than image, measured on the reload below. That request is the
+      // harness's own doing, so it is answered like any cover; the app's requests keep the rule.
       if (((readingComposition || placeholderAx || saveNotice || homeContinue || progressGlance)
-        && (request.resourceType() === 'image' || viewport.nearEnd)
+        && (request.resourceType() === 'image' || viewport.nearEnd || harnessReload)
         || storyTypesOnly) && new URL(request.url()).host === 'i.annihil.us') {
         return request.respond({
           status: 200, contentType: 'image/svg+xml',
@@ -6027,6 +6110,24 @@ try {
       });
     }, readingComposition, spotlightControls || alignment || phoneHeader || homeUpdates || selectionBar || milestoneMode || saveNotice || homeContinue || progressGlance || issuePoster || storyTypesOnly, viewport.nearEnd === true);
     await page.goto(origin, { waitUntil: 'networkidle0' });
+    const fresh = await page.evaluate((key) => {
+      const saved = JSON.parse(localStorage.getItem(key) ?? 'null');
+      return {
+        homeShown: !document.querySelector('#view-home').hidden,
+        hash: location.hash,
+        active: saved && Object.hasOwn(saved.lists ?? {}, saved.active ?? '') ? saved.active : null,
+      };
+    }, KEY);
+    check(fresh.homeShown, `${viewport.width}x${viewport.height}: a fresh launch opens Home even with a saved active Reading List (${JSON.stringify(fresh)})`);
+    // The modes below were written when a launch resumed the active list, so the fixture's list is
+    // reopened by its own address. A reload of that address is how a reader returns to it, and it
+    // leaves one history entry, as the old resume did, so the Back checks count the same entries.
+    if (fresh.active) {
+      await page.evaluate((id) => history.replaceState(null, '', `#/read/${encodeURIComponent(id)}`), fresh.active);
+      harnessReload = true;
+      await page.reload({ waitUntil: 'networkidle0' });
+      harnessReload = false;
+    }
     if (touchFeedback) {
       await touchFeedbackCheck(page, check, `${viewport.width}x${viewport.height} Android assets`);
       check(errors.length === 0, `touch feedback has no page errors: ${errors.join('; ')}`);
@@ -6116,12 +6217,11 @@ try {
         })(),
       };
     }, KEY);
-    // The app resumes an active Reading List at launch instead of showing Home, so a mode whose
-    // fixture saves one starts on that list's reading view, where Home has no box. Edge then reports
-    // the masthead's transform as none whatever its rule says, which failed every such profile in
-    // seven modes (#882). The masthead is checked wherever a mode starts on Home. Elsewhere the check
-    // is that resuming the fixture's list is the only reason Home is hidden, so a mode that lands
-    // anywhere else still fails here.
+    // The harness reopens the fixture's active Reading List after launch, so a mode whose fixture
+    // saves one stands on that list's reading view, where Home has no box. Edge then reports the
+    // masthead's transform as none whatever its rule says (#882). The masthead is checked wherever
+    // the page is on Home. Elsewhere the check is that the reopened list is the only reason Home is
+    // hidden, so a mode that lands anywhere else still fails here.
     if (homeBranding.homeShown) {
       check(homeBranding.heading === 'Recap Page' && homeBranding.transform === 'none'
         && !homeBranding.taglinePresent && homeBranding.homeName === 'Home',
@@ -6130,7 +6230,7 @@ try {
       const route = parseRoute(homeBranding.resumed.hash);
       check(homeBranding.resumed.saved && homeBranding.resumed.readShown
         && route?.view === 'read' && route.listId === homeBranding.resumed.active,
-      `${label}: Home is hidden only because the app resumed the fixture's active Reading List (${JSON.stringify(homeBranding.resumed)})`);
+      `${label}: Home is hidden only because the harness reopened the fixture's active Reading List (${JSON.stringify(homeBranding.resumed)})`);
     }
     // At 880px and below the brand is a bottom-bar destination, and styles.css sizes its mark
     // with the other bar icons at 20px; wider windows keep the 28px rail mark.

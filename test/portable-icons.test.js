@@ -11,7 +11,7 @@ const css = read('../src/styles.css');
 const sprite = read('../src/icons/ui.svg');
 const expected = [
   'menu', 'books', 'search', 'settings', 'info', 'arrow-right',
-  'check', 'progress', 'edit', 'star', 'timeline', 'ages', 'search',
+  'check', 'star', 'progress', 'edit', 'timeline', 'ages', 'search',
   'timeline', 'characters', 'series', 'creator', 'story-types', 'ages', 'universes', 'search', 'search',
 ];
 

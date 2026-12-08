@@ -121,11 +121,11 @@ export const bulkRead = {
     t.check('read filter hides both unread comics before the whole-list action', await page.$$eval('#rows .row', (rows) => rows.length === 1));
     const history = await page.evaluate(() => localStorage.getItem('mrt.list-history.v1'));
     await question(page);
-    t.check('both actions use Mark All Read and confirmation uses the concise shared-progress message',
+    t.check('both actions use Mark all read and confirmation uses the concise shared-progress message',
       await page.$eval('#ask-body', (node) => node.textContent
         === 'This marks 2 unread comics as read. Read progress is shared with every list containing those comics.')
-      && await page.$eval('#ask-ok', (node) => node.textContent === 'Mark All Read')
-      && await page.$eval('#btn-mark-all-read', (node) => node.textContent === 'Mark All Read'));
+      && await page.$eval('#ask-ok', (node) => node.textContent === 'Mark all read')
+      && await page.$eval('#btn-mark-all-read', (node) => node.textContent === 'Mark all read'));
     await page.keyboard.press('Escape');
     await page.waitForFunction(() => !document.querySelector('#ask').open);
     const cancelled = await page.evaluate(() => ({

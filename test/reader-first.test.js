@@ -251,7 +251,8 @@ test('reading groups Read and Done together, with comic details and infrequent a
   assert.doesNotMatch(reading, /hero-reader-temporary|Temporary reader link/i);
   assert.doesNotMatch(primary, /id="btn-hero-(inspect|defer|info)"/);
   assert.equal((primary.match(/\bbtn-lg\b/g) ?? []).length, 1);
-  assert.match(reading, /id="btn-hero-inspect"[^>]*>\s*About this comic\s*</);
+  assert.match(reading, /<h2 id="hero-title"><a class="hero-title-link" id="hero-title-link">/, 'the title opens the comic details');
+  assert.doesNotMatch(reading, /id="btn-hero-inspect"/);
   assert.match(read('../src/js/views/reading.js'), /ariaLabel: `About this comic: \$\{item\.title\}`/);
   const more = disclosure(reading, 'hero-more-actions');
   assert.match(more, /<summary>More comic actions<\/summary>/);
@@ -293,8 +294,18 @@ test('a completed list has a Browse action without replacing deferred continuati
 
 test('Search leads with one box while Browse by and two quiet links keep every other route reachable', () => {
   const adding = view('add');
-  assert.doesNotMatch(adding, /<details\b/, 'design B (#1204) folds nothing behind a disclosure');
+  // Design B (#1204) folds nothing behind a disclosure, except the owner-approved Advanced search,
+  // which holds only the series credits table and opens after the ordinary box.
+  const folds = adding.match(/<details\b[^>]*>/g) ?? [];
+  assert.deepEqual(folds, ['<details id="search-advanced" class="field-disclosure search-advanced">'],
+    'Advanced search is the only disclosure, and it starts closed');
+  const advanced = disclosure(adding, 'search-advanced');
+  assert.equal(advanced.replace(/\s+/g, ''),
+    '<detailsid="search-advanced"class="field-disclosuresearch-advanced"><summary>Advancedsearch</summary>'
+      + '<divid="series-credits"class="series-credits"></div></details>',
+    'Advanced search hides nothing but the series credits panel');
   const box = adding.indexOf('id="search-q"');
+  assert.ok(box >= 0 && box < adding.indexOf(advanced), 'the ordinary box comes before Advanced search');
   const browse = adding.indexOf('id="search-browse"');
   assert.ok(box >= 0 && box < adding.indexOf('id="search-results"') && adding.indexOf('id="search-results"') < browse);
   const tiles = adding.slice(browse);

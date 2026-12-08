@@ -181,7 +181,7 @@ try {
 
     if (selectedCases.includes('reading')) {
       await load('read', `#/read/${listId}`);
-      const geometry = await capture('read', ['#btn-hero-read', '#btn-hero-done', '#btn-hero-inspect', '#hero-more-actions > summary']);
+      const geometry = await capture('read', ['#btn-hero-read', '#btn-hero-done', '#hero-cover-link', '#hero-more-actions > summary']);
       if (profile.height === 844) {
         check(geometry.controls.slice(0, 2).every((node) => node.y >= 0 && node.bottom <= profile.height),
           prefix('Read and Done are fully in the first viewport'), geometry);
@@ -221,9 +221,8 @@ try {
       check(await page.evaluate(() => !document.querySelector('#reader-link-edit')), prefix('retired reader-link controls are absent'));
       check(await page.evaluate(() => {
         const facts = document.querySelector('#issue-focus-facts');
-        return facts.textContent.includes('Marvel Unlimited record')
-          && facts.textContent.includes('This is a historical record, not availability in Marvel Comics.');
-      }), prefix('historical availability stays visible in the main facts'));
+        return !facts.textContent.includes('Unlimited');
+      }), prefix('the retired Marvel Unlimited record stays out of the main facts'));
       await click(page, '#reader-link-heading');
       check(await page.$eval('#reader-link-help', (node) => node.open && !node.querySelector('input, form, button')),
         prefix('reader help describes the destination without accepting links'));
@@ -239,17 +238,17 @@ try {
 
     if (selectedCases.includes('adding')) {
       await load('add');
-      await capture('add', ['#form-search button', '#search-browse [data-scope-tile="series"]', '#search-browse [data-view="catalog"]']);
+      await capture('add', ['#form-search button[type="submit"]', '#search-browse [data-scope-tile="series"]', '#search-browse [data-view="catalog"]']);
       check(await page.$$eval('#search-browse .search-hub-card, #search-browse .search-quiet-links a', (nodes) => nodes.length === 8
         && nodes.every((node) => node.getClientRects().length)), prefix('every Browse destination and both quieter adding routes show without opening anything'));
       await load('add-search');
-      await capture('add-search', ['#form-search button']);
+      await capture('add-search', ['#form-search button[type="submit"]']);
       const before = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
       await page.$eval('#search-q', (node) => {
         node.value = 'Reader-first no-match fixture';
         node.dispatchEvent(new Event('input', { bubbles: true }));
       });
-      await click(page, '#form-search button');
+      await click(page, '#form-search button[type="submit"]');
       await page.waitForFunction(() => [...document.querySelectorAll('#search-results .notice-act button')]
         .some((node) => node.textContent === 'Add a comic by hand'));
       await click(page, '#search-results .notice-act button');
@@ -278,7 +277,7 @@ try {
 
     if (selectedCases.includes('settings')) {
       await load('data');
-      await capture('data', ['#btn-export-json', '#backup-export-options > summary', '#metadata-settings > summary']);
+      await capture('data', ['#btn-export-json', '#backup-export-options > summary', '#advanced-settings > summary', '#danger-zone > summary']);
       if (profile.width <= 700) {
         // The install and Cloud backup cards start hidden, so their three summaries measured 0 pixels on
         // a 390px phone while every visible one was 48. No other check measures them once shown, so
@@ -319,13 +318,15 @@ try {
         const optional = document.querySelector('#backup-export-options');
         return !!restore.getClientRects().length && !!backup.getClientRects().length && !optional.open
           && restore.getBoundingClientRect().top < optional.getBoundingClientRect().top
-          && !document.querySelector('#metadata-settings').open;
-      }), prefix('backup and restore lead; exports and metadata configuration start closed'));
+          && !document.querySelector('#metadata-settings').open
+          && !document.querySelector('#advanced-settings').open && !document.querySelector('#danger-zone').open;
+      }), prefix('backup and restore lead; exports, Advanced and the danger zone start closed'));
       check(await page.evaluate(() => ['restore-report', 'btn-undo-restore', 'salvage-list', 'salvage-report', 'api-report', 'cache-report', 'btn-wipe']
         .every((id) => !document.getElementById(id).closest('#backup-export-options, #metadata-settings'))),
       prefix('recovery, undo and error regions stay outside optional disclosures'));
       await click(page, '#backup-export-options > summary');
       check(await page.$eval('#btn-export-order-2', (node) => !!node.getClientRects().length), prefix('order-only export remains reachable'));
+      await click(page, '#advanced-settings > summary');
       await click(page, '#metadata-settings > summary');
       await page.focus('#api-base');
       check(await page.$eval('#api-base', (node) => document.activeElement === node && !!node.getClientRects().length),
