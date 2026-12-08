@@ -451,7 +451,7 @@ opening a curated list. The builder path can also hydrate previously pending
 issues elsewhere in the library. hydrationOrder prioritizes up to six unread
 pending comics (lookahead 5 plus the next comic), then the other pending issues.
 A reader can use bundled curated lists without importing, building a list,
-or choosing Fetch details. Synopsis requests are separately confirmed. Thus
+or choosing Fetch details. The app no longer requests synopses (#1789). Thus
 App interactions collection is optional, not required for all users.
 
 Names and email display hints are received and stored locally for account display;

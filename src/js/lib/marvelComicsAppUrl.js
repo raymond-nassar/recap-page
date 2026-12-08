@@ -17,6 +17,16 @@ export function appViewerUrl(value) {
   return n ? `${MARVEL_COMICS_APP_VIEWER}${n}` : null;
 }
 
+// #1789: the app's details page for a comic takes the same number as its viewer, so the story
+// summary is linked by swapping viewer for issues and nothing else. Read keeps the viewer address.
+// Checked by the owner on 2026-12-08: issues/22129 is Invincible Iron Man (2008) #20.
+export const MARVEL_COMICS_APP_ISSUES = 'https://www.marvelcomicsapp.com/issues/';
+
+export function appIssuesUrl(value) {
+  const n = viewerNumber(value);
+  return n ? `${MARVEL_COMICS_APP_ISSUES}${n}` : null;
+}
+
 export function appViewerFromUrl(url) {
   if (typeof url !== 'string' || !url.startsWith(MARVEL_COMICS_APP_VIEWER)) return null;
   const viewer = url.slice(MARVEL_COMICS_APP_VIEWER.length);

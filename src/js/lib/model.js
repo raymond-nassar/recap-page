@@ -243,8 +243,7 @@ export function normalizeIssue(input) {
     // This is the single issue-level write gate: upsertIssue() reaches it on every write and
     // coerce() reaches it on every load, so dropping the field here stops new writes, drops what a
     // tracker saved before this existed, and drops what a restored backup carries, all at once.
-    // A synopsis fetched at runtime lives in memory for the session and is passed to the view
-    // separately (see src/js/synopsis.js).
+    // Story summaries are no longer loaded at all (#1789), so nothing reads prose here either.
     pageCount: Number(input.pageCount) > 0 ? Number(input.pageCount) : null,
     creators: Array.isArray(input.creators)
       ? input.creators
@@ -1039,38 +1038,6 @@ export function hydrationOrder(state, listId, lookahead = 5) {
   const unread = list ? list.itemIds.filter((id) => !isRead(state, id)) : [];
   const priority = lookaheadPriority(unread, (id) => pending.has(id), lookahead);
   const rest = [...pending].filter((id) => !priority.includes(id));
-  return [...priority, ...rest];
-}
-
-// The order a synopsis run works through, which is not the hydration order and cannot reuse it.
-//
-// Hydration's queue is every pending issue in the library, because a missing digitalId is missing
-// wherever it sits. A synopsis run is bounded by one list: it is started from that list's tool bar,
-// its progress is reported there, and its results are thrown away at the end of the session, so
-// fetching prose for an order the reader is not reading spends their request budget on text nothing
-// will show.
-//
-// Read items are included, after the unread ones. A reader does look back at an issue they have
-// already finished, and by then the run that would have fetched it has ended.
-//
-// `wanted` decides what is still worth asking for. It is supplied rather than computed here because
-// what the session already knows is not part of saved state and must not become part of it.
-export function synopsisOrder(state, listId, wanted, lookahead = 8) {
-  const list = state.lists[listId];
-  if (!list) return [];
-  // A hand-added issue is by definition newer than the metadata snapshot, so the service has no
-  // record of it: either it carries a synthetic negative id the service has never seen, or it
-  // carries a real id the service answers 404 for. Asking about one spends a request either way.
-  const ids = list.itemIds.filter((id) => state.issues[id] && state.issues[id].source !== 'manual');
-  const unread = ids.filter((id) => !isRead(state, id));
-  const priority = lookaheadPriority(unread, wanted, lookahead);
-  // The tail is rebuilt unread-first rather than filtered out of list order, which is the same
-  // mistake lookaheadPriority was written to fix, one step further down the queue. Filtering `ids`
-  // keeps list order, so a reader a hundred issues into an order would have spent the first two
-  // minutes of the run on prose for issues they had already finished before it reached the tenth
-  // issue ahead of them, and nothing survives the tab to make that back.
-  const tail = [...unread, ...ids.filter((id) => isRead(state, id))];
-  const rest = tail.filter((id) => wanted(id) && !priority.includes(id));
   return [...priority, ...rest];
 }
 

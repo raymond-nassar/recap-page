@@ -473,9 +473,7 @@ test('main retains API replacement and service rebinding in the onApiBaseSubmit 
   assert.match(block, /new ResponseCache/);
   assert.match(block, /new MarvelApi/);
   assert.match(block, /hydrator\.api\s*=\s*api/);
-  assert.match(block, /synopsisRunner\.api\s*=\s*api/);
-  assert.match(block, /synopsisRunner\.cancel/);
-  assert.match(block, /sessionSynopsis\.clear/);
+  assert.doesNotMatch(src, /synopsisRunner|sessionSynopsis/, 'story summaries are no longer loaded (#1789)');
 });
 
 test('a restored import draft sends the reader to Search to resume it', async () => {

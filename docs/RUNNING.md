@@ -410,16 +410,13 @@ repair a reading-data quota failure. Download and check a backup before removing
 recovery copies or reading lists. After the same change saves successfully, its earlier
 not-saved warning disappears; unrelated warnings remain.
 
-### Loading story summaries
+### Story summaries
 
-**Fetch synopses** asks permission to load a Reading List's story summaries, and **Load story
-summary** on Issue Details asks the same for one comic. Each load uses your request allowance. Once
-loaded, a summary shows in full on Reading and Issue Details, with nothing to reveal first. Neither
-action is needed to open the official reader.
-
-Reloading or saving the metadata-source setting clears loaded summaries. They are never saved in
-lists or backups, and loading one does not change progress or notes. Titles, covers and
-cross-story references may still contain spoilers.
+The app no longer loads story summaries. When a comic has a verified Marvel Comics app link,
+**Story Summary** on Reading and Issue Details opens that comic's page in the Marvel Comics app,
+where its summary is shown. Comics without a verified link show no Story Summary link. Summaries are
+never saved in lists or backups. Titles, covers and cross-story references may still contain
+spoilers.
 
 Earlier versions had a setting to hide summaries until revealed. A saved choice from that setting,
 in this browser or in a backup, is ignored.

@@ -101,7 +101,7 @@ function handoffPage() {
 test('shared reader handoff visibly distinguishes conditional intent and exact refusals without writes or focus', () => {
   const source = read('../src/js/main.js');
   const start = source.indexOf('function retireReaderHelp(');
-  const end = source.indexOf('\n// ------------------------------------------------------------------ synopsis', start);
+  const end = source.indexOf('\n// ------------------------------------------------------------------ curated orders', start);
   assert.ok(start >= 0 && end > start && source.indexOf('function openInReader(', start) < end,
     'Actual shared functions must be extractable');
   const dom = handoffPage();
@@ -258,6 +258,7 @@ test('reading groups Read and Done together, with comic details and infrequent a
   assert.match(more, /<summary>More comic actions<\/summary>/);
   assert.match(more, /id="btn-hero-defer"/);
   assert.match(more, /<a[^>]*id="btn-hero-info"[^>]*target="_blank"[^>]*rel="noopener noreferrer"/);
+  assert.match(more, /<a[^>]*id="btn-hero-summary"[^>]*target="_blank"[^>]*rel="noopener noreferrer"/);
   assert.doesNotMatch(reading, /Read this next|btn-hero-description/, '#1061 retired the label and the reveal');
 });
 
@@ -281,7 +282,7 @@ test('comic details put Read before artwork and destination help without retired
   assert.doesNotMatch(help, /id="reader-link-temporary"/);
   assert.doesNotMatch(help, /id="issue-focus-facts"/);
   assert.ok(issue.indexOf('id="issue-focus-facts"') < helpAt, 'Normal availability belongs with the other metadata');
-  assert.match(issue, /id="btn-issue-synopsis"[^>]*>\s*Load story summary\s*</);
+  assert.match(issue, /id="btn-issue-summary"[^>]*>\s*Story Summary\s*</);
 });
 
 test('a completed list has a Browse action without replacing deferred continuation', () => {
@@ -402,8 +403,25 @@ test('#1061 story summaries have no reveal controls, setting or spoiler label', 
   const html = read('../src/index.html');
   assert.doesNotMatch(html, /btn-(hero|issue)-description|opt-description-hiding|description-hiding/);
   assert.doesNotMatch(html, /may contain spoilers/i);
-  assert.match(html, /id="btn-issue-synopsis"[^>]*>\s*Load story summary\s*</);
   assert.equal(existsSync(new URL('../src/js/lib/synopsisDisclosure.js', import.meta.url)), false);
+});
+
+test('#1789 story summaries are linked, never loaded: no loading controls, and both Story Summary links ship hidden', () => {
+  const html = read('../src/index.html');
+  for (const id of ['synopsis-status', 'btn-cancel-synopsis', 'btn-synopsis', 'issue-synopsis-status',
+    'btn-issue-synopsis', 'btn-cancel-issue-synopsis']) {
+    assert.doesNotMatch(html, new RegExp(`id="${id}"`), `${id} would load summaries`);
+  }
+  assert.doesNotMatch(html, /Load story summary|Fetch synopses/);
+  for (const id of ['btn-hero-summary', 'btn-issue-summary']) {
+    const link = html.match(new RegExp(`<a\\b([^>]*\\bid="${id}"[^>]*)>([\\s\\S]*?)<\\/a>`));
+    assert.ok(link, `${id} exists as a link`);
+    assert.match(link[1], /\btarget="_blank"/);
+    assert.match(link[1], /\brel="noopener noreferrer"/);
+    // Hidden until the view paints a verified address, so a comic with none never shows a dead link.
+    assert.match(link[1], /\shidden(?=[\s>]|$)/);
+    assert.equal(link[2].trim(), 'Story Summary');
+  }
 });
 
 test('Coming up Read buttons carry their name once, with no title repeating it', () => {

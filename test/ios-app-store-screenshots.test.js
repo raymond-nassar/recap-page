@@ -6,7 +6,6 @@ import { join } from 'node:path';
 import { runInNewContext } from 'node:vm';
 import { deflateSync } from 'node:zlib';
 import { crc32 } from '../scripts/build-icons.mjs';
-import { FICTIONAL_SYNOPSIS, installSynopsisFixture } from '../scripts/listing-fixtures.mjs';
 import { FIXTURE_API, previewResponse } from '../scripts/play-assets.mjs';
 import { DEFAULT_BASE } from '../src/js/api.js';
 import {
@@ -130,10 +129,9 @@ test('the seed is the fictional Play listing state with covers off and no notes'
   assert.ok(list.state.lists['play-lantern']);
   assert.equal(list.state.issues['-4'].description, undefined);
   const reading = fixtures('ipad-13', 'dark').find(({ name }) => name === '03-reading-list');
-  assert.match(reading.probe, /SessionSynopsis/);
-  assert.match(reading.probe, /A lighthouse keeper follows a strange signal across the harbor\./);
-  assert.ok(reading.probe.includes(installSynopsisFixture.toString()));
-  assert.ok(SCREENS.find(({ name }) => name === '03-reading-list').text.includes(FICTIONAL_SYNOPSIS));
+  // #1789: no story summary is loaded any more, so the capture stages none.
+  assert.doesNotMatch(reading.probe, /SessionSynopsis|synopsis\.js/);
+  assert.match(reading.probe, /"heroFrame":true/);
 });
 
 test('the iPad capture mixes collapsed and expanded sidebars without changing phone navigation', () => {
@@ -256,7 +254,7 @@ test('finish writes each set with its own manifest rows and refuses a wrong size
     assert.equal(manifest.files.some(({ file }) => file.includes('08-about-your-data.png')), false);
     assert.match(manifest.framing.footer, /visibility.*hidden.*layout/i);
     assert.match(manifest.framing.omitted, /About.*credit/i);
-    assert.match(manifest.data.method, /fictional.*synopsis/i);
+    assert.doesNotMatch(manifest.data.method, /synopsis/i);
     assert.deepEqual(manifest.files.filter(({ set }) => set === 'ipad-13').map(({ sidebar }) => sidebar), [
       'expanded', 'collapsed', 'collapsed', 'collapsed', 'expanded', 'expanded', 'collapsed',
     ]);

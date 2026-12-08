@@ -29,7 +29,6 @@ import { MarvelApi, DEFAULT_BASE } from './api.js';
 import { ResponseCache } from './cache.js';
 import { RateLimiter } from './lib/limiter.js';
 import { Hydrator } from './hydrate.js';
-import { NO_SYNOPSIS, SessionSynopsis, SynopsisRunner } from './synopsis.js';
 import { openIssue as openIssueTab, detailUrl, isLaunchable } from './reader.js';
 import { readerAction, readerClosureNotice } from './lib/readerDestination.js';
 import { guardIdentityImport } from './lib/identityReconcile.js';
@@ -60,7 +59,7 @@ import { createProgressView } from './views/progress.js';
 import { createSavedListsPresenter } from './views/shared/saved-lists.js';
 import { createFeedback, watchNoticeOverflow } from './views/shared/feedback.js';
 import { createIssueView } from './views/issue.js';
-import { createReadingView, synopsisFallback } from './views/reading.js';
+import { createReadingView, detailsHint } from './views/reading.js';
 import { createListRevisions } from './views/list-revisions.js';
 import { createReadingOrderSwitch } from './views/reading-order-switch.js';
 import { isListRevisionVerificationPaused, saveListRevision } from './lib/listRevisionSave.js';
@@ -182,11 +181,6 @@ const homeUpdatesFirstLaunch = (() => {
   }
 })();
 const hydrator = new Hydrator({ api, store, onProgress: onHydrationStatus });
-// One store for the tab, deliberately module-level and deliberately not persisted. It is passed to
-// the runner rather than owned by it so the view can read a fetched synopsis without importing the
-// thing that fetches it.
-const sessionSynopsis = new SessionSynopsis();
-const synopsisRunner = new SynopsisRunner({ api, store, session: sessionSynopsis, onProgress: onSynopsisStatus });
 
 // One key, every tab. A save in another tab is news here, and taking it is what keeps two tabs
 // ordinary: this tab re-renders on their save, so its next edit is built on what is actually stored
@@ -256,7 +250,6 @@ globalThis.addEventListener?.('storage', dispatchStorageEvent);
 
 let view = 'read';
 let issueRoute = null;
-let issueSynopsisId = null;
 // Set while Home is open at its category cards, the place Browse's old address names (#831).
 let homeAt = null;
 
@@ -1767,10 +1760,6 @@ function applyRoute(route, { focus, filterIfAbsent, aboutTraversal = false, prep
   applyingRoute = true;
   try {
     if (route.view !== 'add-series' || !route.seriesId) clearRoutedSeries();
-    if (issueSynopsisId != null && (route.view !== 'issue' || route.issueId !== issueSynopsisId)) {
-      synopsisRunner.cancel();
-      issueSynopsisId = null;
-    }
     if (route.view === 'issue') {
       readingView.endFilterRun({ commit: false });
       issueRoute = route;
@@ -1920,10 +1909,6 @@ function showView(next, {
   if (next !== 'issue' && view === 'issue') {
     issueView.cancel();
     issueRoute = null;
-    if (issueSynopsisId != null) {
-      synopsisRunner.cancel();
-      issueSynopsisId = null;
-    }
   }
   setNarrowOpen(false, { rescueFocus: !focus });
 
@@ -2360,88 +2345,6 @@ function openInReader(issue, event, source, control = event?.currentTarget, { ap
     : `If nothing opens, allow pop-ups for this site and choose ${action} again.`);
 }
 
-// ------------------------------------------------------------------ synopsis fetching
-
-export function synopsisDisclaimer({ single = false, isIos = iosApp } = {}) {
-  return {
-    title: single ? 'Load this story summary?' : 'Fetch synopses from the community metadata service?',
-    body: "Marvel's synopses come from an unaffiliated community service, "
-      + `and stay in ${isIos ? 'this app until you close it' : 'this tab until reload'}. `
-      + (single
-        ? 'Loading one uses your request allowance.'
-        : 'Fetching a whole Reading List takes a few minutes and uses your request allowance.'),
-    confirmLabel: single ? 'Load summary' : 'Fetch synopses',
-  };
-}
-
-export function synopsisAnnouncement(status, isIos = iosApp) {
-  const phase = !status || status.phase === 'idle' ? 'idle' : status.phase;
-  if (phase === 'idle') return { state: 'idle', msg: null };
-  if (phase === 'running') {
-    const n = Number(status.total ?? 0);
-    return { state: 'running', msg: `Fetching synopses for ${n} comic${n === 1 ? '' : 's'}.` };
-  }
-  if (phase === 'cancelled') {
-    const failed = Number(status.failed ?? 0);
-    const unreached = failed ? ` ${failed} comic${failed === 1 ? '' : 's'} could not be reached.` : '';
-    return { state: 'cancelled', msg: `Synopsis fetching stopped.${unreached} What arrived is held for ${isIos ? 'this app' : 'this tab'} only.` };
-  }
-  if (phase === 'partial') {
-    const failed = Number(status.failed ?? 0);
-    return {
-      state: 'partial',
-      msg: `Synopsis fetching finished. ${failed} comic${failed === 1 ? '' : 's'} could not be reached. What arrived is held for ${isIos ? 'this app' : 'this tab'} only.`,
-    };
-  }
-  return { state: 'complete', msg: `All synopses fetched. They are held for ${isIos ? 'this app' : 'this tab'} only.` };
-}
-
-export function synopsisStatusLine(status, isIos = iosApp) {
-  const phase = status?.phase;
-  if (!status || phase === 'idle') return '';
-  if (phase === 'running') {
-    const failed = Number(status.failed ?? 0);
-    const line = `Fetching synopses ${status.done - failed} of ${status.total}…`;
-    return failed ? `${line} ${failed} could not be reached.` : line;
-  }
-  if (phase === 'cancelled') {
-    const failed = Number(status.failed ?? 0);
-    if (!failed) return `Stopped after ${status.done} of ${status.total}.`;
-    return `Stopped after ${status.done - failed} of ${status.total}. ${failed} could not be reached.`;
-  }
-  if (phase === 'partial') {
-    return `Fetched ${status.total - status.failed} of ${status.total}, for ${isIos ? 'this app' : 'this tab'} only. ${status.failed} could not be reached.`;
-  }
-  return `All synopses fetched, for ${isIos ? 'this app' : 'this tab'} only.`;
-}
-
-function onSynopsisStatus(status) {
-  readingView.renderSynopsis(status);
-  if (view === 'issue') issueView.repaintSynopsis(status);
-}
-
-async function startSynopsisRun() {
-  const list = store.state.lists[activeListId()];
-  if (!list) return;
-  const yes = await askConfirm(synopsisDisclaimer());
-  if (!yes) return;
-  synopsisRunner.start(list.id);
-}
-
-async function startIssueSynopsis(isCurrent) {
-  const issueId = issueView.result()?.issue?.issueId;
-  if (!Number.isInteger(issueId) || issueId < 1 || synopsisRunner.active) return false;
-  const requestApi = api;
-  const yes = await askConfirm(synopsisDisclaimer({ single: true }));
-  if (!yes || !isCurrent() || api !== requestApi || synopsisRunner.active
-    || view !== 'issue' || issueRoute?.issueId !== issueId) return false;
-  issueSynopsisId = issueId;
-  await synopsisRunner.startIssue(issueId);
-  if (!isCurrent() || api !== requestApi || issueSynopsisId !== issueId) return false;
-  if (!synopsisRunner.active) issueSynopsisId = null;
-  return !!sessionSynopsis.text(issueId);
-}
-
 // ------------------------------------------------------------------ curated orders
 
 let catalogLoad = null;
@@ -2816,17 +2719,6 @@ const dataView = createDataView({
     cache = new ResponseCache({ baseUrl: value });
     api = new MarvelApi({ baseUrl: value, limiter, cache, onStatus: onApiStatus });
     hydrator.api = api;
-    // The synopsis runner holds its own reference for the same reason the hydrator does, so it
-    // needs the same rebinding. A run already in flight is stopped rather than switched, and what
-    // it fetched is dropped: changing services must not mix prose from different sources or
-    // carry the reader's existing synopsis consent over to a new source.
-    issueSynopsisId = null;
-    if (synopsisRunner.active) synopsisRunner.cancel();
-    synopsisRunner.api = api;
-    sessionSynopsis.clear();
-    issueView.resetSynopsis();
-    readingView.resetSynopsis();
-    readingView.renderSynopsis(null);
     readingView.renderHero();
     notify('#api-report', 'API URL saved. Cached data from the previous URL is kept separate.', 'ok');
     checkHealth();
@@ -3064,7 +2956,6 @@ function renderCompleteRestore(state) {
   // Background fetches save as they go, and every one of those saves would be refused while paused.
   if (state.phase === 'paused') {
     hydrator.cancel();
-    synopsisRunner.cancel();
   }
 }
 
@@ -4129,25 +4020,20 @@ const readingView = createReadingView({
   },
   getSettings: () => settings,
   getState: () => store.state,
-  getSynopsis: (issueId) => sessionSynopsis.get(issueId),
   hydrationAnnouncement,
   isCurrent: () => view === 'read',
   isHydrationActive: () => hydrator.active,
   isStateBlocked: () => store.blocked,
   isCompleted: (state, id) => listHistory.isCompleted(state, id),
-  isSynopsisActive: () => synopsisRunner.active,
   issueFocusAnchor,
   launch: openInReader,
-  noSynopsisMarker: NO_SYNOPSIS,
   notify,
   onCancelHydrate: () => hydrator.cancel(),
-  onCancelSynopsis: () => synopsisRunner.cancel(),
   onExportMarkdown: exportMarkdown,
   onExportOrder: exportReadingOrder,
   onFollowSectional: openSectionalDestination,
   onHydrate: (listId) => hydrator.start(listId),
   onMarkAllRead: () => bulkReadView.markAllRead(),
-  onStartSynopsis: startSynopsisRun,
   openIssueFocus,
   paintCover,
   paintHeroBackground,
@@ -4163,8 +4049,6 @@ const readingView = createReadingView({
   shortTitle,
   showView,
   syncHash,
-  synopsisAnnouncement,
-  synopsisStatusLine,
   updateState: (updater) => {
     const state = store.update(updater);
     return { ok: store.lastUpdateOk, state };
@@ -4221,7 +4105,6 @@ const issueView = createIssueView({
   elements: () => ({
     background: $('#issue-focus-bg'),
     byline: $('#issue-focus-by'),
-    cancelSynopsis: $('#btn-cancel-issue-synopsis'),
     card: $('#issue-focus-card'),
     context: $('#issue-focus-context'),
     description: $('#issue-focus-desc'),
@@ -4239,8 +4122,7 @@ const issueView = createIssueView({
     retry: $('#btn-issue-retry'),
     series: $('#issue-focus-fs'),
     status: $('#issue-focus-status'),
-    synopsis: $('#btn-issue-synopsis'),
-    synopsisStatus: $('#issue-synopsis-status'),
+    summary: $('#btn-issue-summary'),
     universes: $('#issue-focus-universes'),
     savedActions: $('#issue-saved-actions'),
     markRead: $('#btn-issue-mark-read'),
@@ -4249,14 +4131,8 @@ const issueView = createIssueView({
   fact,
   getApi: () => api,
   getState: () => store.state,
-  getSynopsis: (issueId) => sessionSynopsis.get(issueId),
-  isSynopsisActive: () => synopsisRunner.active,
   loadCatalog,
   loadOrder: loadBundledOrder,
-  onCancelSynopsis: () => {
-    issueSynopsisId = null;
-    synopsisRunner.cancel();
-  },
   onRead: openInReader,
   onToggleRead: readingView.toggleSavedRead,
   onEditNote: readingView.editIssueNote,
@@ -4274,14 +4150,12 @@ const issueView = createIssueView({
     issueRoute = { ...route, context: null };
     syncHash();
   },
-  onStartSynopsis: startIssueSynopsis,
   paintBackground: paintHeroBackground,
   paintCover,
   renderBreadcrumbs,
   readerPresentation,
   seriesOnly,
-  synopsisFallback,
-  synopsisStatusLine,
+  detailsHint,
   issueUniverseLines: (issue) => catalogPresentation.issueUniverseLines(issue),
 });
 

@@ -393,8 +393,6 @@
               <div class="list-work">
                 <span id="hydration-status" class="rail-hint" hidden></span>
                 <button type="button" class="quiet" id="btn-cancel-hydrate" hidden>Stop</button>
-                <span id="synopsis-status" class="rail-hint" hidden></span>
-                <button type="button" class="quiet" id="btn-cancel-synopsis" hidden>Stop synopses</button>
                 <span id="list-offline-status" class="rail-hint" role="status" aria-live="polite" hidden></span>
                 <button type="button" class="quiet" id="list-offline-cancel" hidden>Cancel</button>
               </div>
@@ -455,6 +453,9 @@
                           <button type="button" class="btn btn-g" id="btn-hero-defer">Defer for later</button>
                           <a class="btn btn-link" id="btn-hero-info" target="_blank" rel="noopener noreferrer">
                             Comic page ↗
+                          </a>
+                          <a class="btn btn-link" id="btn-hero-summary" target="_blank" rel="noopener noreferrer" hidden>
+                            Story Summary
                           </a>
                         </div>
                       </details>
@@ -524,7 +525,6 @@
                       </details>
                       <span class="grow"></span>
                       <button type="button" class="quiet" id="btn-hydrate" hidden>Fetch missing details</button>
-                      <button type="button" class="quiet" id="btn-synopsis">Fetch synopses</button>
                       <!-- The one-time note that saving is automatic shows from the first saved list until the
                            first saved progress. Above the hero it put Read under a phone's bottom bar (UX-10,
                            #836); below it, the first Done retired it and moved Coming up under the pointer. In
@@ -632,16 +632,12 @@
                   <dl class="facts" id="issue-focus-facts"></dl>
                   <div id="issue-focus-universes" hidden></div>
                   <p class="issue-focus-note" id="issue-focus-note" hidden></p>
-                  <p class="rail-hint" id="issue-synopsis-status" role="status" hidden></p>
                   <div class="cta">
-                    <button type="button" class="btn btn-g" id="btn-issue-synopsis">
-                      Load story summary
-                    </button>
-                    <button type="button" class="btn btn-g" id="btn-cancel-issue-synopsis" hidden>
-                      Stop loading summary
-                    </button>
                     <a class="btn btn-link" id="btn-issue-info" target="_blank" rel="noopener noreferrer">
                       Comic page ↗
+                    </a>
+                    <a class="btn btn-link" id="btn-issue-summary" target="_blank" rel="noopener noreferrer" hidden>
+                      Story Summary
                     </a>
                   </div>
                   <section id="reader-link-root" class="reader-link" aria-labelledby="reader-link-heading" hidden>
