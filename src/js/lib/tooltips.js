@@ -123,6 +123,11 @@ export function wireTooltips({ resolve, document: doc = document, window: win = 
     const keep = [...doc.querySelectorAll('[data-keep-uncovered]')]
       .filter((node) => node.getClientRects().length).map((node) => node.getBoundingClientRect());
     const group = trigger.closest('[data-tooltip-group]');
+    // A pass-through group keeps every hint showing and lets clicks fall through to a command it covers.
+    // The reading row's actions stack full width at 320px, so no side clears a neighbour and giving way
+    // would hide every hint there. Measured at 320x900 on row 19, Info's hint lay over Open and Move up's
+    // over Info, and pointer clicks meant for those commands landed on the hint instead.
+    const passThrough = group?.dataset.tooltipGroup === 'pass-through';
     const neighbours = group ? [...group.querySelectorAll('button, a[href]')]
       .filter((node) => node !== trigger && node.getClientRects().length).map((node) => node.getBoundingClientRect()) : [];
     const size = (region) => {
@@ -148,12 +153,15 @@ export function wireTooltips({ resolve, document: doc = document, window: win = 
         fits: content.scrollWidth <= content.clientWidth && content.scrollHeight <= content.clientHeight,
         spot: spot(region),
       };
-    }, keep, neighbours);
+    }, keep, passThrough ? [] : neighbours);
     if (!chosen) return dismiss();
     size(chosen);
-    const { left, top } = spot(chosen);
+    const placed = spot(chosen);
+    const { left, top } = placed;
     tip.style.left = `${left}px`;
     tip.style.top = `${top}px`;
+    tip.toggleAttribute('data-pass-through', passThrough && neighbours.some((other) => placed.left < other.right
+      && other.left < placed.right && placed.top < other.bottom && other.top < placed.bottom));
     tip.dataset.side = chosen.side;
   }
 

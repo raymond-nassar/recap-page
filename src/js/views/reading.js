@@ -1283,7 +1283,7 @@ export function createReadingView({
     const group = (name, children, props = {}) => el('div', {
       class: 'ract-group', role: name ? 'group' : null, 'aria-label': name, ...props,
     }, children);
-    const panel = el('div', { class: 'ract', id: panelId }, [
+    const panel = el('div', { class: 'ract', id: panelId, dataset: { tooltipGroup: 'pass-through' } }, [
       group('Open', [
         el('button', {
           type: 'button', class: 'mini',

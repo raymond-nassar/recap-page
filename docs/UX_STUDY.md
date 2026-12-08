@@ -358,7 +358,7 @@ Backlog item: BL-028
 Current responsive behavior: the read toggle is now 24 by 24 pixels, and 44 by 44 at the narrow
 row breakpoint, with matching allocated grid space and no overlap. The measurements above remain
 the original audit baseline, not the current target size. The current rules are
-`src/styles.css:1260-1263` and `src/styles.css:3083-3084`, sizing both from `src/styles.css:81-82`.
+`src/styles.css:1260-1263` and `src/styles.css:3084-3085`, sizing both from `src/styles.css:81-82`.
 
 #### UX-A-005: Row actions are invisible until hover, so a touch user cannot see them
 

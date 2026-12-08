@@ -10111,6 +10111,43 @@ const SCENARIOS = [
         JSON.stringify({ unavailableRecorded, unavailableReport }));
       await unavailable.close();
 
+      // The same denied browser with a saved description: the rewrite is held back while the journal is
+      // unreadable, so the marker must stay unwritten for a later start to finish the cleanup. Its own
+      // context, because a tab without the restore lock, as beside this scenario's page, never reads the
+      // journal and goes ahead by design.
+      const owed = fixtureReadingState();
+      owed.issues[ORDER.items[0].issueId].description = 'Saved before descriptions were retired';
+      const heldBackContext = await page.browser().createBrowserContext();
+      const heldBack = await heldBackContext.newPage();
+      await preparePage(heldBack, page.__origin, page.__mutation);
+      await heldBack.evaluateOnNewDocument((state) => {
+        localStorage.removeItem('mrt.cache-purge.v1');
+        localStorage.setItem('mrt.settings', JSON.stringify({ cachePurge: 1 }));
+        localStorage.setItem('mrt.state.v2', state);
+        const denied = () => {
+          throw new DOMException('Storage access denied by the browser.', 'SecurityError');
+        };
+        Object.defineProperty(globalThis, 'indexedDB', {
+          configurable: true,
+          value: { open: denied, deleteDatabase: denied },
+        });
+      }, JSON.stringify(owed));
+      await open(heldBack, '/#/settings');
+      const markedAnyway = await heldBack.waitForFunction(
+        () => localStorage.getItem('mrt.cache-purge.v1') !== null,
+        { polling: 100, timeout: 5000 },
+      ).then(() => true, () => false);
+      const heldState = await heldBack.evaluate(() => ({
+        marker: localStorage.getItem('mrt.cache-purge.v1'),
+        description: Object.values(JSON.parse(localStorage.getItem('mrt.state.v2')).issues)
+          .some((issue) => Object.hasOwn(issue, 'description')),
+        report: document.querySelector('#cache-report').textContent,
+      }));
+      t.check('an unreadable journal with saved descriptions leaves the marker unwritten and the state untouched',
+        !markedAnyway && heldState.marker === null && heldState.description
+        && !/could not|unavailable/i.test(heldState.report), JSON.stringify(heldState));
+      await heldBackContext.close();
+
       const partlyDenied = await page.browserContext().newPage();
       await preparePage(partlyDenied, page.__origin, page.__mutation);
       await partlyDenied.evaluateOnNewDocument(() => {
@@ -16784,6 +16821,17 @@ const SCENARIOS = [
                 const tip = document.querySelector('#action-tip');
                 return tip && !tip.hidden && tip.textContent === text;
               }, {}, await button.evaluate((element) => element.dataset.tooltip));
+              const covered = await button.evaluate((element) => [...element.closest('.ract').querySelectorAll('button, a[href]')]
+                .filter((other) => other !== element && other.getClientRects().length).flatMap((other) => {
+                const box = other.getBoundingClientRect();
+                const x = box.left + box.width / 2;
+                const y = box.top + box.height / 2;
+                if (y < 0 || y > innerHeight) return [];
+                const hit = document.elementFromPoint(x, y);
+                return other.contains(hit) ? [] : [`${other.dataset.act ?? other.textContent.trim()} under ${hit?.className}`];
+              }));
+              t.check(`${scope}: ${phrase}'s hint leaves the row's other commands clickable`,
+                covered.length === 0, JSON.stringify(covered));
               const computed = await page.accessibility.snapshot({ root: button, interestingOnly: false });
               const rendered = await button.evaluate((element) => {
                 const label = element.querySelector('.mini-label');
