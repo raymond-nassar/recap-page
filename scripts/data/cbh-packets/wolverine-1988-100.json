@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "wolverine-1988-100",
+  "inventoryId": "wolverine-1988-100",
+  "sourceUrl": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+  "sourceSection": "1996:",
+  "sourceRetrievedAt": "2026-12-07",
+  "sourceBoundary": "The selection at 1996: is Wolverine 100 and ends before 1997:.",
+  "excludedSourceReferences": [],
+  "expectedCount": 1,
+  "proposedManifest": {
+    "id": "wolverine-1988-100",
+    "name": "Wolverine (1988) #100",
+    "description": "Genesis captures Wolverine and tries to put metal back on his bones.",
+    "type": "character-run",
+    "spotlightKind": "other",
+    "depth": "selected",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "wolverine-1988-100.md",
+    "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1996:",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "wolverine_1988_100.json",
+    "characters": [
+      "Wolverine"
+    ],
+    "keywords": [
+      "Wolverine",
+      "Genesis"
+    ],
+    "expect": 1,
+    "timeline": 1996,
+    "coverIssueId": 14038,
+    "storyTypes": [
+      "science-fiction"
+    ]
+  },
+  "insertionAnchor": {
+    "beforeId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order"
+  },
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Exact source extent matches the retained Comic Book Herald window (SHA-256 301932D2...) for 1996:; 1 rows in source order, every candidate issue ID confirmed against the retained provider caches by series and issue number, no repeats, excludedSourceReferences is empty, attribution \"Compiled for this project from Comic Book Herald's guide\". Proposal file SHA-256 bffe822e9c80e1d1b20de382fcdfab0e227f94dc107783a8de1473d638608072.",
+    "reviewedAt": "2026-12-08T11:32:02.9242049-08:00"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Wolverine 100",
+      "sourceRangeReference": "Wolverine 100",
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1988,
+      "issueNumber": "100",
+      "seriesId": 2262,
+      "candidateIssueId": 14038,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed source does not name a series year; the captured exact issue details support this identity."
+    }
+  ],
+  "packetDigest": "dbf1422f34ce6f83e23f4cbdf90273f7d588517225cdb4afb0a2438460a4b426"
+}

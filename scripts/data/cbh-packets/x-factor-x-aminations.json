@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "x-factor-x-aminations",
+  "inventoryId": "x-factor-x-aminations",
+  "sourceUrl": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+  "sourceSection": "1993:",
+  "sourceRetrievedAt": "2026-12-07",
+  "sourceBoundary": "The selection at 1993: is X Factor #87 and ends before 1994:.",
+  "excludedSourceReferences": [],
+  "expectedCount": 1,
+  "proposedManifest": {
+    "id": "x-factor-x-aminations",
+    "name": "X-Factor: X-Aminations",
+    "description": "The members of X-Factor meet with a counselor and open up about their lives.",
+    "type": "character-run",
+    "spotlightKind": "other",
+    "depth": "selected",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "x-factor-x-aminations.md",
+    "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1993:",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "x_factor_x_aminations.json",
+    "characters": [
+      "X-Factor"
+    ],
+    "keywords": [
+      "X-Factor",
+      "X-Aminations"
+    ],
+    "expect": 1,
+    "timeline": 1993,
+    "coverIssueId": 12309,
+    "storyTypes": [
+      "everyday-life"
+    ]
+  },
+  "insertionAnchor": {
+    "beforeId": "mys-tech-wars"
+  },
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Exact source extent matches the retained Comic Book Herald window (SHA-256 301932D2...) for 1993:; 1 rows in source order, every candidate issue ID confirmed against the retained provider caches by series and issue number, no repeats, excludedSourceReferences is empty, attribution \"Compiled for this project from Comic Book Herald's guide\". Proposal file SHA-256 0237357ee65ffb2f0f2cef8fb0d9f709b38ab546f8576c3024784503fbc0f8a7.",
+    "reviewedAt": "2026-12-08T11:32:02.9242049-08:00"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "X Factor #87",
+      "sourceRangeReference": "X Factor #87",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 1986,
+      "issueNumber": "87",
+      "seriesId": 2098,
+      "candidateIssueId": 12309,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed source does not name a series year; the captured exact issue details support this identity."
+    }
+  ],
+  "packetDigest": "182b24c66ee42917dc251a5d7dce9b7db6e427e1842f3e935cf9fec2435e4281"
+}

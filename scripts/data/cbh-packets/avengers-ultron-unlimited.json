@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "avengers-ultron-unlimited",
+  "inventoryId": "avengers-ultron-unlimited",
+  "sourceUrl": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+  "sourceSection": "1999:",
+  "sourceRetrievedAt": "2026-12-07",
+  "sourceBoundary": "The selection at 1999: begins with Avengers #19 to #22 and ends before 2000:.",
+  "excludedSourceReferences": [],
+  "expectedCount": 4,
+  "proposedManifest": {
+    "id": "avengers-ultron-unlimited",
+    "name": "Avengers: Ultron Unlimited",
+    "description": "The Avengers face Ultron and his robot army after he takes over a small nation.",
+    "type": "event",
+    "depth": "complete",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "avengers-ultron-unlimited.md",
+    "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1999:",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "avengers_ultron_unlimited.json",
+    "characters": [
+      "Avengers",
+      "Ultron"
+    ],
+    "keywords": [
+      "Avengers",
+      "Ultron Unlimited",
+      "Ultron"
+    ],
+    "expect": 4,
+    "timeline": 1999,
+    "coverIssueId": 17500,
+    "storyTypes": [
+      "science-fiction"
+    ]
+  },
+  "insertionAnchor": {
+    "beforeId": "ultimate-marvel-intro"
+  },
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Exact source extent matches the retained Comic Book Herald window (SHA-256 301932D2...) for 1999:; 4 rows in source order, every candidate issue ID confirmed against the retained provider caches by series and issue number, no repeats, excludedSourceReferences is empty, attribution \"Compiled for this project from Comic Book Herald's guide\". Proposal file SHA-256 f64cc8c3a7d426b1cec9c7adf0014eafd65b27a9ba2156a63d0be21168fc7b2a.",
+    "reviewedAt": "2026-12-08T11:32:02.9242049-08:00"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Avengers #19",
+      "sourceRangeReference": "Avengers #19 to #22",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 1998,
+      "issueNumber": "19",
+      "seriesId": 354,
+      "candidateIssueId": 17500,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Avengers #20",
+      "sourceRangeReference": "Avengers #19 to #22",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 1998,
+      "issueNumber": "20",
+      "seriesId": 354,
+      "candidateIssueId": 17502,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Avengers #21",
+      "sourceRangeReference": "Avengers #19 to #22",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 1998,
+      "issueNumber": "21",
+      "seriesId": 354,
+      "candidateIssueId": 17503,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Avengers #22",
+      "sourceRangeReference": "Avengers #19 to #22",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 1998,
+      "issueNumber": "22",
+      "seriesId": 354,
+      "candidateIssueId": 17504,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    }
+  ],
+  "packetDigest": "fe0b6b3aa7dbd239667a5b08341ee0b55597c4ed4b0037f2f94d17b25c656981"
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "hulk-future-imperfect-1992",
+  "inventoryId": "hulk-future-imperfect-1992",
+  "sourceUrl": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+  "sourceSection": "1992:",
+  "sourceRetrievedAt": "2026-12-07",
+  "sourceBoundary": "The selection at 1992: begins with Hulk: Future Imperfect #1 to #2 and ends before 1993:.",
+  "excludedSourceReferences": [],
+  "expectedCount": 2,
+  "proposedManifest": {
+    "id": "hulk-future-imperfect-1992",
+    "name": "Hulk: Future Imperfect (1992)",
+    "description": "The Hulk is pulled into a ruined future where the tyrant Maestro rules.",
+    "type": "character-run",
+    "depth": "complete",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "hulk-future-imperfect-1992.md",
+    "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1992:",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "hulk_future_imperfect_1992.json",
+    "characters": [
+      "Hulk",
+      "Maestro"
+    ],
+    "keywords": [
+      "Hulk",
+      "Future Imperfect",
+      "Maestro"
+    ],
+    "expect": 2,
+    "timeline": 1992,
+    "coverIssueId": 16088,
+    "storyTypes": [
+      "science-fiction"
+    ],
+    "spotlightKind": "other"
+  },
+  "insertionAnchor": {
+    "beforeId": "dead-mans-hand"
+  },
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Exact source extent matches the retained Comic Book Herald window (SHA-256 301932D2...) for 1992:; 2 rows in source order, every candidate issue ID confirmed against the retained provider caches by series and issue number, no repeats, excludedSourceReferences is empty, attribution \"Compiled for this project from Comic Book Herald's guide\". Proposal file SHA-256 1f7b2b84a602b70422b61aa185c381079040f90286a76d553257fdc39c701a6e.",
+    "reviewedAt": "2026-12-08T11:32:02.9242049-08:00"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Hulk: Future Imperfect #1",
+      "sourceRangeReference": "Hulk: Future Imperfect #1 to #2",
+      "normalizedSeriesTitle": "Hulk: Future Imperfect",
+      "seriesYear": 1992,
+      "issueNumber": "1",
+      "seriesId": 2582,
+      "candidateIssueId": 16088,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Hulk: Future Imperfect #2",
+      "sourceRangeReference": "Hulk: Future Imperfect #1 to #2",
+      "normalizedSeriesTitle": "Hulk: Future Imperfect",
+      "seriesYear": 1992,
+      "issueNumber": "2",
+      "seriesId": 2582,
+      "candidateIssueId": 16089,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    }
+  ],
+  "packetDigest": "ba671616ef0e048152e5178b68389a0ff3caac73a811fea61c2c66985a0128c9"
+}

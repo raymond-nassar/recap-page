@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "silver-surfer-thanos-quest",
+  "inventoryId": "silver-surfer-thanos-quest",
+  "sourceUrl": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+  "sourceSection": "1990:",
+  "sourceRetrievedAt": "2026-12-07",
+  "sourceBoundary": "The selection at 1990: is Silver Surfer / Thanos Quest #34 to #38 / #1 to #2 and ends before 1991:.",
+  "excludedSourceReferences": [],
+  "expectedCount": 7,
+  "proposedManifest": {
+    "id": "silver-surfer-thanos-quest",
+    "name": "Silver Surfer and The Thanos Quest",
+    "description": "The Silver Surfer confronts a returned Thanos, who is searching for the Infinity Gems.",
+    "type": "character-run",
+    "spotlightKind": "other",
+    "depth": "selected",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "silver-surfer-thanos-quest.md",
+    "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1990:",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "silver_surfer_thanos_quest.json",
+    "characters": [
+      "Silver Surfer",
+      "Thanos"
+    ],
+    "keywords": [
+      "Silver Surfer",
+      "Thanos",
+      "Infinity Gems"
+    ],
+    "expect": 7,
+    "timeline": 1990,
+    "coverIssueId": 15169,
+    "storyTypes": [
+      "space-opera"
+    ]
+  },
+  "insertionAnchor": {
+    "beforeId": "x-tinction-agenda"
+  },
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Exact source extent matches the retained Comic Book Herald window (SHA-256 301932D2...) for 1990:; 7 rows in source order, every candidate issue ID confirmed against the retained provider caches by series and issue number, no repeats, excludedSourceReferences is empty, attribution \"Compiled for this project from Comic Book Herald's guide\". Proposal file SHA-256 820d9ff0e628aac8f9f959819505489e44764bf52d151ec0e88d7e89d51032e6.",
+    "reviewedAt": "2026-12-08T11:32:02.9242049-08:00"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Silver Surfer #34",
+      "sourceRangeReference": "Silver Surfer / Thanos Quest #34 to #38 / #1 to #2",
+      "normalizedSeriesTitle": "Silver Surfer",
+      "seriesYear": 1987,
+      "issueNumber": "34",
+      "seriesId": 2288,
+      "candidateIssueId": 15169,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed source does not name a series year; the captured exact issue details support this identity."
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Silver Surfer #35",
+      "sourceRangeReference": "Silver Surfer / Thanos Quest #34 to #38 / #1 to #2",
+      "normalizedSeriesTitle": "Silver Surfer",
+      "seriesYear": 1987,
+      "issueNumber": "35",
+      "seriesId": 2288,
+      "candidateIssueId": 15170,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed source does not name a series year; the captured exact issue details support this identity."
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Silver Surfer #36",
+      "sourceRangeReference": "Silver Surfer / Thanos Quest #34 to #38 / #1 to #2",
+      "normalizedSeriesTitle": "Silver Surfer",
+      "seriesYear": 1987,
+      "issueNumber": "36",
+      "seriesId": 2288,
+      "candidateIssueId": 15171,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed source does not name a series year; the captured exact issue details support this identity."
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Silver Surfer #37",
+      "sourceRangeReference": "Silver Surfer / Thanos Quest #34 to #38 / #1 to #2",
+      "normalizedSeriesTitle": "Silver Surfer",
+      "seriesYear": 1987,
+      "issueNumber": "37",
+      "seriesId": 2288,
+      "candidateIssueId": 15172,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed source does not name a series year; the captured exact issue details support this identity."
+    },
+    {
+      "sourcePosition": 5,
+      "sourceIssueReference": "Silver Surfer #38",
+      "sourceRangeReference": "Silver Surfer / Thanos Quest #34 to #38 / #1 to #2",
+      "normalizedSeriesTitle": "Silver Surfer",
+      "seriesYear": 1987,
+      "issueNumber": "38",
+      "seriesId": 2288,
+      "candidateIssueId": 15173,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed source does not name a series year; the captured exact issue details support this identity."
+    },
+    {
+      "sourcePosition": 6,
+      "sourceIssueReference": "Thanos Quest #1",
+      "sourceRangeReference": "Silver Surfer / Thanos Quest #34 to #38 / #1 to #2",
+      "normalizedSeriesTitle": "Thanos Quest",
+      "seriesYear": 1990,
+      "issueNumber": "1",
+      "seriesId": 2081,
+      "candidateIssueId": 11448,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed source does not name a series year; the captured exact issue details support this identity."
+    },
+    {
+      "sourcePosition": 7,
+      "sourceIssueReference": "Thanos Quest #2",
+      "sourceRangeReference": "Silver Surfer / Thanos Quest #34 to #38 / #1 to #2",
+      "normalizedSeriesTitle": "Thanos Quest",
+      "seriesYear": 1990,
+      "issueNumber": "2",
+      "seriesId": 2081,
+      "candidateIssueId": 11449,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed source does not name a series year; the captured exact issue details support this identity."
+    }
+  ],
+  "packetDigest": "503e80b436e85687c157ac98feb4faf15614b8e61b9b1135478f730794fd7a78"
+}

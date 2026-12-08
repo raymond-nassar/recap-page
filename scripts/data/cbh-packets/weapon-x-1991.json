@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "weapon-x-1991",
+  "inventoryId": "weapon-x-1991",
+  "sourceUrl": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+  "sourceSection": "1991:",
+  "sourceRetrievedAt": "2026-12-07",
+  "sourceBoundary": "The selection at 1991: begins with Marvel Comics Presents #72 to #84 and ends before 1992:.",
+  "excludedSourceReferences": [],
+  "expectedCount": 13,
+  "proposedManifest": {
+    "id": "weapon-x-1991",
+    "name": "Weapon X (1991)",
+    "description": "A secret program experiments on Wolverine, bonding metal to his bones and turning him into a weapon.",
+    "type": "event",
+    "depth": "complete",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "weapon-x-1991.md",
+    "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1991:",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "weapon_x_1991.json",
+    "characters": [
+      "Wolverine"
+    ],
+    "keywords": [
+      "Weapon X",
+      "Wolverine"
+    ],
+    "expect": 13,
+    "timeline": 1991,
+    "coverIssueId": 10155,
+    "storyTypes": [
+      "science-fiction"
+    ]
+  },
+  "insertionAnchor": {
+    "beforeId": "operation-galactic-storm"
+  },
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Exact source extent matches the retained Comic Book Herald window (SHA-256 301932D2...) for 1991:; 13 rows in source order, every candidate issue ID confirmed against the retained provider caches by series and issue number, no repeats, excludedSourceReferences is empty, attribution \"Compiled for this project from Comic Book Herald's guide\". Proposal file SHA-256 4aa3df52d89047c5ab7fef1d6b2f6f59ff73236d0efd849cf11de7343354f768.",
+    "reviewedAt": "2026-12-08T11:32:02.9242049-08:00"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Marvel Comics Presents #72",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "72",
+      "seriesId": 2039,
+      "candidateIssueId": 10155,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Marvel Comics Presents #73",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "73",
+      "seriesId": 2039,
+      "candidateIssueId": 10156,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Marvel Comics Presents #74",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "74",
+      "seriesId": 2039,
+      "candidateIssueId": 10157,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Marvel Comics Presents #75",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "75",
+      "seriesId": 2039,
+      "candidateIssueId": 10158,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 5,
+      "sourceIssueReference": "Marvel Comics Presents #76",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "76",
+      "seriesId": 2039,
+      "candidateIssueId": 10159,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 6,
+      "sourceIssueReference": "Marvel Comics Presents #77",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "77",
+      "seriesId": 2039,
+      "candidateIssueId": 10160,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 7,
+      "sourceIssueReference": "Marvel Comics Presents #78",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "78",
+      "seriesId": 2039,
+      "candidateIssueId": 10161,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 8,
+      "sourceIssueReference": "Marvel Comics Presents #79",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "79",
+      "seriesId": 2039,
+      "candidateIssueId": 10162,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 9,
+      "sourceIssueReference": "Marvel Comics Presents #80",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "80",
+      "seriesId": 2039,
+      "candidateIssueId": 10164,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 10,
+      "sourceIssueReference": "Marvel Comics Presents #81",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "81",
+      "seriesId": 2039,
+      "candidateIssueId": 10165,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 11,
+      "sourceIssueReference": "Marvel Comics Presents #82",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "82",
+      "seriesId": 2039,
+      "candidateIssueId": 10166,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "Marvel Comics Presents #83",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "83",
+      "seriesId": 2039,
+      "candidateIssueId": 10167,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 13,
+      "sourceIssueReference": "Marvel Comics Presents #84",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "84",
+      "seriesId": 2039,
+      "candidateIssueId": 10168,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    }
+  ],
+  "packetDigest": "37c3841309ebd15f25e6b320b105531283c7e20561fb773ee18bd77680f6a610"
+}
