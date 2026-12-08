@@ -4674,6 +4674,7 @@ const startingPointView = createStartingPointView({
   elements: () => ({
     familiarity: document.querySelectorAll('input[name="guide-start-familiarity"]'),
     favorite: $('#guide-start-favorite'),
+    hint: $('#guide-start-hint'),
     starters: $('#guide-start-starters'),
     timeline: $('#guide-start-timeline'),
     match: $('#guide-start-match'),

@@ -5841,6 +5841,7 @@ const SCENARIOS = [
           familiarity: document.querySelector('input[name="guide-start-familiarity"]:checked')?.value ?? null,
           favorite: select.value,
           subject: select.selectedOptions[0]?.textContent.trim(),
+          hint: visible('guide-start-hint'),
           starters: visible('guide-start-starters'),
           timeline: visible('guide-start-timeline'),
           match: visible('guide-start-match'),
@@ -5856,9 +5857,9 @@ const SCENARIOS = [
       await page.waitForFunction(() => location.hash === '#/new-to-comics'
         && document.activeElement?.id === 'new-to-comics-h');
       await page.waitForFunction(() => document.querySelectorAll('#guide-start-favorite option').length > 1);
-      t.check('the Home card opens the guide by keyboard with nothing preselected and the starter picks shown',
+      t.check('the Home card opens the guide by keyboard with nothing preselected and the answer hint shown',
         JSON.stringify(await answers()) === JSON.stringify({ familiarity: null, favorite: '', subject: 'No preference',
-          starters: true, timeline: false, match: false, optional: [], card: '', cards: 0 }), JSON.stringify(await answers()));
+          hint: true, starters: false, timeline: false, match: false, optional: [], card: '', cards: 0 }), JSON.stringify(await answers()));
 
       const familiarityRows = await page.$$eval('input[name="guide-start-familiarity"]', (inputs) =>
         inputs.map((input) => input.closest('label').getBoundingClientRect().toJSON()));
@@ -5928,7 +5929,7 @@ const SCENARIOS = [
       await page.waitForFunction(() => document.querySelectorAll('#guide-start-favorite option').length > 1);
       const reloaded = await answers();
       t.check('a reload starts the questions again',
-        reloaded.familiarity === null && reloaded.favorite === '' && reloaded.starters && !reloaded.match
+        reloaded.familiarity === null && reloaded.favorite === '' && reloaded.hint && !reloaded.starters && !reloaded.match
           && reloaded.optional.length === 0,
         JSON.stringify(reloaded));
 
@@ -5942,12 +5943,13 @@ const SCENARIOS = [
         heading: document.querySelector('#new-to-comics-h').textContent.trim(),
         familiarity: document.querySelector('input[name="guide-start-familiarity"]:checked')?.value ?? null,
         favorite: document.querySelector('#guide-start-favorite').value,
+        hint: !document.getElementById('guide-start-hint').hidden,
         starters: !document.getElementById('guide-start-starters').hidden,
         optional: !document.getElementById('guide-start-optional').hidden,
       }));
       await tab.close();
       t.check('a new tab opened at the guide shows it with no earlier answers',
-        fresh.heading === 'New to comics?' && fresh.familiarity === null && fresh.favorite === '' && fresh.starters
+        fresh.heading === 'New to comics?' && fresh.familiarity === null && fresh.favorite === '' && fresh.hint && !fresh.starters
           && !fresh.optional,
         JSON.stringify(fresh));
 

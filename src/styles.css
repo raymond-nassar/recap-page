@@ -1376,6 +1376,8 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
 .guide-copy p:last-child { margin-bottom: 0; }
 .guide-copy ul { margin: 0; padding-inline-start: var(--space-7); }
 .guide-copy li + li { margin-top: var(--space-3); }
+.guide-copy ul + h3 { margin-top: var(--space-5); }
+.guide-copy h3:first-child { margin-top: 0; }
 #view-data .card-static h3 { font-size: var(--t-subtitle); margin: 0 0 var(--space-4); font-weight: 600; }
 /* Each backup group names its file field with a visible label, set where the group's restore
    sub-heading used to be, and the restore warning beneath it lines up with the label it qualifies. */
