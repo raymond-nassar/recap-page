@@ -7,7 +7,7 @@
     "provider": "project-curated",
     "orderSource": "No shipped reading order covers this run. Order is by on-sale date from shipped payloads or provider listings; ties keep issue order. Source review pending.",
     "orderDecision": "Owner-approved 2026-12-07: release-date order including Illuminati #1-5 at their release positions (after #26, after #27, between #30 and #31, between #32 and #33, between #35 and #36). The collection-listing alternative was shown and not chosen. Owner-approved 2026-12-07 (coordinator snapshot shown-creator-order-copy-2026-12-07.md, SHA-256 27FEF43A35846B00960632258796A0856A285675FD00C356AC85FCF8CE95A9A2).",
-    "orderEvidence": "Checked against the collected editions in https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis_bibliography&action=raw (read 2026-12-07). Consistent: Annual #1 with #11-20, Annual #2 with #32-37, Annual #3 and the Finale with #55-64. Conflict: the date order interleaves Illuminati #1-5 between #26 and #36, while Volume 4 groups the miniseries with #32-37 and Annual #2. Neither is a stated reading order; the owner chose release-date order (see orderDecision).",
+    "orderEvidence": "Checked against the collected editions in https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis_bibliography&action=raw (read 2026-12-07). Consistent: Annual #1 with #11-20, Annual #2 with #32-37, Annual #3 and the Finale with #55-64. Conflict: the date order interleaves Illuminati #1-5 between #26 and #36, while Volume 4 groups the miniseries with #32-37 and Annual #2.     Neither is a stated reading order; the owner chose release-date order (see orderDecision). The Illuminati one-shot (on sale 2006-04-19, the same day as #18) takes its release position after #18 and before Annual #1 (2006-04-26); Volume 3 collects it with #21-31.",
     "creditSources": [
       {
         "url": "https://en.wikipedia.org/wiki/New_Avengers_(comics)",
@@ -23,18 +23,19 @@
     "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
   },
   "ownerDecision": "Owner-approved boundary 2026-12-07 14:40 PT (coordinator snapshot shown-creator-boundaries-2026-12-07.md, SHA-256 696C08086A5147D045AFEB40978D70D2ACBF43C2BEFDE9E1CDCEB1F2089BF434). Source, relationship and inventory registration remain review-gated. First volume #1-64, Annuals #1-3, Finale, plus the Illuminati one-shot and Illuminati #1-5 with Brian Reed credited.",
+  "reviewCorrection": "Independent review creator-source-review-f5c5a87c.md (2026-12-07), finding M1: the Illuminati one-shot is exact shipped issue 3984 (shipped title NEW AVENGERS: ILLUMINATI ONE-SHOT 1 (2006) #1, writer Brian Michael Bendis), so the f5c5a87c unresolved gap (search-illuminati) is superseded. The earlier gap record stays in the f5c5a87c freeze.",
   "approvedCopy": {
     "title": "New Avengers (2004)",
     "description": "After the Avengers fall apart, Captain America and Iron Man gather a new team whose secrets lead into Civil War and the Skrull invasion.",
     "receipt": "Owner-approved 2026-12-07 (coordinator snapshot shown-creator-order-copy-2026-12-07.md, SHA-256 27FEF43A35846B00960632258796A0856A285675FD00C356AC85FCF8CE95A9A2)."
   },
-  "publicationDepth": "partial",
+  "publicationDepth": "pending-registration",
   "ledgerCompletion": "not-claimed",
   "counts": {
-    "orderedPositions": 73,
-    "exactShipped": 56,
+    "orderedPositions": 74,
+    "exactShipped": 57,
     "exactProviderListing": 17,
-    "unresolvedGaps": 1,
+    "unresolvedGaps": 0,
     "repeats": 0
   },
   "sourceRows": [
@@ -366,6 +367,26 @@
     {
       "sourcePosition": 19,
       "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-19",
+      "sourceIssueReference": "New Avengers: Illuminati (2006) one-shot #1",
+      "issueNumber": "1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 3984,
+      "resolvedIssueTitle": "NEW AVENGERS: ILLUMINATI ONE-SHOT 1 (2006) #1",
+      "seriesId": 43504,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/3984/new_avengers_illuminati_one-shot_1_2006_1",
+      "onSale": "2006-04-19T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_to_secret_invasion_avengers_before_secret_invasion.json",
+        "planet_hulk_reading_order_and_greg_pak_hulk_comics_guide.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/3984"
+    },
+    {
+      "sourcePosition": 20,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-20",
       "sourceIssueReference": "New Avengers Annual (2006) #1",
       "issueNumber": "1",
       "resolutionStatus": "exact-provider-listing",
@@ -379,8 +400,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/4107"
     },
     {
-      "sourcePosition": 20,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-20",
+      "sourcePosition": 21,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-21",
       "sourceIssueReference": "New Avengers (2004) #19",
       "issueNumber": "19",
       "resolutionStatus": "exact-shipped",
@@ -398,8 +419,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/4182"
     },
     {
-      "sourcePosition": 21,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-21",
+      "sourcePosition": 22,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-22",
       "sourceIssueReference": "New Avengers (2004) #20",
       "issueNumber": "20",
       "resolutionStatus": "exact-shipped",
@@ -417,8 +438,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/4282"
     },
     {
-      "sourcePosition": 22,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-22",
+      "sourcePosition": 23,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-23",
       "sourceIssueReference": "New Avengers (2004) #21",
       "issueNumber": "21",
       "resolutionStatus": "exact-shipped",
@@ -436,8 +457,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/4283"
     },
     {
-      "sourcePosition": 23,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-23",
+      "sourcePosition": 24,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-24",
       "sourceIssueReference": "New Avengers (2004) #22",
       "issueNumber": "22",
       "resolutionStatus": "exact-shipped",
@@ -455,8 +476,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/4438"
     },
     {
-      "sourcePosition": 24,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-24",
+      "sourcePosition": 25,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-25",
       "sourceIssueReference": "New Avengers (2004) #23",
       "issueNumber": "23",
       "resolutionStatus": "exact-shipped",
@@ -474,8 +495,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/4807"
     },
     {
-      "sourcePosition": 25,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-25",
+      "sourcePosition": 26,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-26",
       "sourceIssueReference": "New Avengers (2004) #24",
       "issueNumber": "24",
       "resolutionStatus": "exact-shipped",
@@ -494,8 +515,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/5096"
     },
     {
-      "sourcePosition": 26,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-26",
+      "sourcePosition": 27,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-27",
       "sourceIssueReference": "New Avengers (2004) #25",
       "issueNumber": "25",
       "resolutionStatus": "exact-shipped",
@@ -514,8 +535,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/5248"
     },
     {
-      "sourcePosition": 27,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-27",
+      "sourcePosition": 28,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-28",
       "sourceIssueReference": "New Avengers (2004) #26",
       "issueNumber": "26",
       "resolutionStatus": "exact-shipped",
@@ -535,8 +556,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/5413"
     },
     {
-      "sourcePosition": 28,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-28",
+      "sourcePosition": 29,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-29",
       "sourceIssueReference": "New Avengers: Illuminati (2006) #1",
       "issueNumber": "1",
       "resolutionStatus": "exact-shipped",
@@ -555,8 +576,8 @@
       "creditNote": "Co-written by Brian Michael Bendis and Brian Reed."
     },
     {
-      "sourcePosition": 29,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-29",
+      "sourcePosition": 30,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-30",
       "sourceIssueReference": "New Avengers (2004) #27",
       "issueNumber": "27",
       "resolutionStatus": "exact-shipped",
@@ -576,8 +597,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/5963"
     },
     {
-      "sourcePosition": 30,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-30",
+      "sourcePosition": 31,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-31",
       "sourceIssueReference": "New Avengers: Illuminati (2006) #2",
       "issueNumber": "2",
       "resolutionStatus": "exact-shipped",
@@ -600,8 +621,8 @@
       "creditNote": "Co-written by Brian Michael Bendis and Brian Reed."
     },
     {
-      "sourcePosition": 31,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-31",
+      "sourcePosition": 32,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-32",
       "sourceIssueReference": "New Avengers (2004) #28",
       "issueNumber": "28",
       "resolutionStatus": "exact-shipped",
@@ -621,8 +642,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/6122"
     },
     {
-      "sourcePosition": 32,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-32",
+      "sourcePosition": 33,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-33",
       "sourceIssueReference": "New Avengers (2004) #29",
       "issueNumber": "29",
       "resolutionStatus": "exact-shipped",
@@ -642,8 +663,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/6265"
     },
     {
-      "sourcePosition": 33,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-33",
+      "sourcePosition": 34,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-34",
       "sourceIssueReference": "New Avengers (2004) #30",
       "issueNumber": "30",
       "resolutionStatus": "exact-shipped",
@@ -663,8 +684,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/13437"
     },
     {
-      "sourcePosition": 34,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-34",
+      "sourcePosition": 35,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-35",
       "sourceIssueReference": "New Avengers: Illuminati (2006) #3",
       "issueNumber": "3",
       "resolutionStatus": "exact-shipped",
@@ -687,8 +708,8 @@
       "creditNote": "Co-written by Brian Michael Bendis and Brian Reed."
     },
     {
-      "sourcePosition": 35,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-35",
+      "sourcePosition": 36,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-36",
       "sourceIssueReference": "New Avengers (2004) #31",
       "issueNumber": "31",
       "resolutionStatus": "exact-shipped",
@@ -708,8 +729,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/15819"
     },
     {
-      "sourcePosition": 36,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-36",
+      "sourcePosition": 37,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-37",
       "sourceIssueReference": "New Avengers (2004) #32",
       "issueNumber": "32",
       "resolutionStatus": "exact-shipped",
@@ -729,8 +750,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/15938"
     },
     {
-      "sourcePosition": 37,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-37",
+      "sourcePosition": 38,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-38",
       "sourceIssueReference": "New Avengers: Illuminati (2006) #4",
       "issueNumber": "4",
       "resolutionStatus": "exact-shipped",
@@ -753,8 +774,8 @@
       "creditNote": "Co-written by Brian Michael Bendis and Brian Reed."
     },
     {
-      "sourcePosition": 38,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-38",
+      "sourcePosition": 39,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-39",
       "sourceIssueReference": "New Avengers (2004) #33",
       "issueNumber": "33",
       "resolutionStatus": "exact-shipped",
@@ -774,8 +795,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/16121"
     },
     {
-      "sourcePosition": 39,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-39",
+      "sourcePosition": 40,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-40",
       "sourceIssueReference": "New Avengers (2004) #34",
       "issueNumber": "34",
       "resolutionStatus": "exact-shipped",
@@ -795,8 +816,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/16469"
     },
     {
-      "sourcePosition": 40,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-40",
+      "sourcePosition": 41,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-41",
       "sourceIssueReference": "New Avengers (2004) #35",
       "issueNumber": "35",
       "resolutionStatus": "exact-shipped",
@@ -816,8 +837,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/16470"
     },
     {
-      "sourcePosition": 41,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-41",
+      "sourcePosition": 42,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-42",
       "sourceIssueReference": "New Avengers: Illuminati (2006) #5",
       "issueNumber": "5",
       "resolutionStatus": "exact-shipped",
@@ -840,8 +861,8 @@
       "creditNote": "Co-written by Brian Michael Bendis and Brian Reed."
     },
     {
-      "sourcePosition": 42,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-42",
+      "sourcePosition": 43,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-43",
       "sourceIssueReference": "New Avengers (2004) #36",
       "issueNumber": "36",
       "resolutionStatus": "exact-shipped",
@@ -861,8 +882,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/17225"
     },
     {
-      "sourcePosition": 43,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-43",
+      "sourcePosition": 44,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-44",
       "sourceIssueReference": "New Avengers (2004) #37",
       "issueNumber": "37",
       "resolutionStatus": "exact-shipped",
@@ -882,8 +903,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/17357"
     },
     {
-      "sourcePosition": 44,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-44",
+      "sourcePosition": 45,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-45",
       "sourceIssueReference": "New Avengers Annual (2006) #2",
       "issueNumber": "2",
       "resolutionStatus": "exact-shipped",
@@ -903,8 +924,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/17633"
     },
     {
-      "sourcePosition": 45,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-45",
+      "sourcePosition": 46,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-46",
       "sourceIssueReference": "New Avengers (2004) #38",
       "issueNumber": "38",
       "resolutionStatus": "exact-provider-listing",
@@ -918,8 +939,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/20646"
     },
     {
-      "sourcePosition": 46,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-46",
+      "sourcePosition": 47,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-47",
       "sourceIssueReference": "New Avengers (2004) #39",
       "issueNumber": "39",
       "resolutionStatus": "exact-provider-listing",
@@ -933,8 +954,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/20837"
     },
     {
-      "sourcePosition": 47,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-47",
+      "sourcePosition": 48,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-48",
       "sourceIssueReference": "New Avengers (2004) #40",
       "issueNumber": "40",
       "resolutionStatus": "exact-provider-listing",
@@ -948,8 +969,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/20975"
     },
     {
-      "sourcePosition": 48,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-48",
+      "sourcePosition": 49,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-49",
       "sourceIssueReference": "New Avengers (2004) #41",
       "issueNumber": "41",
       "resolutionStatus": "exact-provider-listing",
@@ -963,8 +984,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/21183"
     },
     {
-      "sourcePosition": 49,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-49",
+      "sourcePosition": 50,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-50",
       "sourceIssueReference": "New Avengers (2004) #42",
       "issueNumber": "42",
       "resolutionStatus": "exact-provider-listing",
@@ -978,8 +999,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/21333"
     },
     {
-      "sourcePosition": 50,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-50",
+      "sourcePosition": 51,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-51",
       "sourceIssueReference": "New Avengers (2004) #43",
       "issueNumber": "43",
       "resolutionStatus": "exact-provider-listing",
@@ -993,8 +1014,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/21512"
     },
     {
-      "sourcePosition": 51,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-51",
+      "sourcePosition": 52,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-52",
       "sourceIssueReference": "New Avengers (2004) #44",
       "issueNumber": "44",
       "resolutionStatus": "exact-provider-listing",
@@ -1008,8 +1029,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/21715"
     },
     {
-      "sourcePosition": 52,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-52",
+      "sourcePosition": 53,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-53",
       "sourceIssueReference": "New Avengers (2004) #45",
       "issueNumber": "45",
       "resolutionStatus": "exact-provider-listing",
@@ -1023,8 +1044,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/21942"
     },
     {
-      "sourcePosition": 53,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-53",
+      "sourcePosition": 54,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-54",
       "sourceIssueReference": "New Avengers (2004) #46",
       "issueNumber": "46",
       "resolutionStatus": "exact-provider-listing",
@@ -1038,8 +1059,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/22271"
     },
     {
-      "sourcePosition": 54,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-54",
+      "sourcePosition": 55,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-55",
       "sourceIssueReference": "New Avengers (2004) #47",
       "issueNumber": "47",
       "resolutionStatus": "exact-provider-listing",
@@ -1053,8 +1074,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/22479"
     },
     {
-      "sourcePosition": 55,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-55",
+      "sourcePosition": 56,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-56",
       "sourceIssueReference": "New Avengers (2004) #48",
       "issueNumber": "48",
       "resolutionStatus": "exact-shipped",
@@ -1074,8 +1095,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/22880"
     },
     {
-      "sourcePosition": 56,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-56",
+      "sourcePosition": 57,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-57",
       "sourceIssueReference": "New Avengers (2004) #49",
       "issueNumber": "49",
       "resolutionStatus": "exact-shipped",
@@ -1095,8 +1116,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/23088"
     },
     {
-      "sourcePosition": 57,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-57",
+      "sourcePosition": 58,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-58",
       "sourceIssueReference": "New Avengers (2004) #50",
       "issueNumber": "50",
       "resolutionStatus": "exact-shipped",
@@ -1116,8 +1137,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/23583"
     },
     {
-      "sourcePosition": 58,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-58",
+      "sourcePosition": 59,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-59",
       "sourceIssueReference": "New Avengers (2004) #51",
       "issueNumber": "51",
       "resolutionStatus": "exact-shipped",
@@ -1137,8 +1158,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/23747"
     },
     {
-      "sourcePosition": 59,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-59",
+      "sourcePosition": 60,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-60",
       "sourceIssueReference": "New Avengers (2004) #52",
       "issueNumber": "52",
       "resolutionStatus": "exact-shipped",
@@ -1158,8 +1179,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/23938"
     },
     {
-      "sourcePosition": 60,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-60",
+      "sourcePosition": 61,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-61",
       "sourceIssueReference": "New Avengers (2004) #53",
       "issueNumber": "53",
       "resolutionStatus": "exact-shipped",
@@ -1179,8 +1200,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/24145"
     },
     {
-      "sourcePosition": 61,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-61",
+      "sourcePosition": 62,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-62",
       "sourceIssueReference": "New Avengers (2004) #54",
       "issueNumber": "54",
       "resolutionStatus": "exact-shipped",
@@ -1200,8 +1221,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/26031"
     },
     {
-      "sourcePosition": 62,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-62",
+      "sourcePosition": 63,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-63",
       "sourceIssueReference": "New Avengers (2004) #55",
       "issueNumber": "55",
       "resolutionStatus": "exact-shipped",
@@ -1221,8 +1242,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/26033"
     },
     {
-      "sourcePosition": 63,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-63",
+      "sourcePosition": 64,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-64",
       "sourceIssueReference": "New Avengers (2004) #56",
       "issueNumber": "56",
       "resolutionStatus": "exact-shipped",
@@ -1242,8 +1263,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/26035"
     },
     {
-      "sourcePosition": 64,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-64",
+      "sourcePosition": 65,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-65",
       "sourceIssueReference": "New Avengers (2004) #57",
       "issueNumber": "57",
       "resolutionStatus": "exact-shipped",
@@ -1263,8 +1284,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/26036"
     },
     {
-      "sourcePosition": 65,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-65",
+      "sourcePosition": 66,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-66",
       "sourceIssueReference": "New Avengers (2004) #58",
       "issueNumber": "58",
       "resolutionStatus": "exact-shipped",
@@ -1284,8 +1305,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/26037"
     },
     {
-      "sourcePosition": 66,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-66",
+      "sourcePosition": 67,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-67",
       "sourceIssueReference": "New Avengers (2004) #59",
       "issueNumber": "59",
       "resolutionStatus": "exact-shipped",
@@ -1305,8 +1326,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/26038"
     },
     {
-      "sourcePosition": 67,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-67",
+      "sourcePosition": 68,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-68",
       "sourceIssueReference": "New Avengers Annual (2009) #3",
       "issueNumber": "3",
       "resolutionStatus": "exact-shipped",
@@ -1326,8 +1347,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/26024"
     },
     {
-      "sourcePosition": 68,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-68",
+      "sourcePosition": 69,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-69",
       "sourceIssueReference": "New Avengers (2004) #60",
       "issueNumber": "60",
       "resolutionStatus": "exact-shipped",
@@ -1347,8 +1368,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/26039"
     },
     {
-      "sourcePosition": 69,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-69",
+      "sourcePosition": 70,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-70",
       "sourceIssueReference": "New Avengers (2004) #61",
       "issueNumber": "61",
       "resolutionStatus": "exact-shipped",
@@ -1368,8 +1389,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/29016"
     },
     {
-      "sourcePosition": 70,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-70",
+      "sourcePosition": 71,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-71",
       "sourceIssueReference": "New Avengers (2004) #62",
       "issueNumber": "62",
       "resolutionStatus": "exact-shipped",
@@ -1389,8 +1410,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/29017"
     },
     {
-      "sourcePosition": 71,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-71",
+      "sourcePosition": 72,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-72",
       "sourceIssueReference": "New Avengers (2004) #63",
       "issueNumber": "63",
       "resolutionStatus": "exact-shipped",
@@ -1410,8 +1431,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/29018"
     },
     {
-      "sourcePosition": 72,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-72",
+      "sourcePosition": 73,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-73",
       "sourceIssueReference": "New Avengers (2004) #64",
       "issueNumber": "64",
       "resolutionStatus": "exact-shipped",
@@ -1431,8 +1452,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/29944"
     },
     {
-      "sourcePosition": 73,
-      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-73",
+      "sourcePosition": 74,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-74",
       "sourceIssueReference": "New Avengers Finale (2010) #1",
       "issueNumber": "1",
       "resolutionStatus": "exact-shipped",
@@ -1452,21 +1473,7 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/31473"
     }
   ],
-  "unresolvedGaps": [
-    {
-      "reference": "New Avengers: Illuminati (2006) one-shot, May 2006",
-      "lookup": {
-        "url": "https://marvel.emreparker.com/v1/search/issues?q=New%20Avengers%3A%20Illuminati&limit=100",
-        "status": 500,
-        "retrievedAt": "2026-12-07T22:42:13.578Z"
-      },
-      "note": "Provider series 1137 lists only #1-5 (#1 on sale 2006-12-20), so the one-shot has no resolved identity. Corrects the earlier claim that it was shipped.",
-      "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review",
-      "proposedPlacement": "Window: between New Avengers (2004) #21 and #31; no exact position.",
-      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis_bibliography&action=raw (read 2026-12-07): Volume 3 collects #21-31 and the Illuminati one-shot; Alex Maleev drew the one-shot and #26."
-    }
-  ],
+  "unresolvedGaps": [],
   "resolvedVector": [
     40,
     1438,
@@ -1486,6 +1493,7 @@
     3464,
     3882,
     4069,
+    3984,
     4107,
     4182,
     4282,
@@ -1543,5 +1551,5 @@
     31473
   ],
   "repeats": [],
-  "ledgerDigest": "a44371d66d278606e06294d6752827bc7dacc0cad482d08a45d7a2e32375dac6"
+  "ledgerDigest": "78c37a18b90c9de0c33cac53ce7878d75a05439ac063aaf76f88b8ca996bc91a"
 }

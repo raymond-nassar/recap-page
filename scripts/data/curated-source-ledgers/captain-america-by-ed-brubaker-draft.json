@@ -5,7 +5,7 @@
   "guideIssue": null,
   "source": {
     "provider": "project-curated",
-    "orderSource": "src/data/winter_soldier_bucky_barnes_reading_order.json (shipped Comic Book Herald Winter Soldier reading order); relative order of 87 titles, with #10 inserted after #9.",
+    "orderSource": "src/data/winter_soldier_bucky_barnes_reading_order.json (shipped Comic Book Herald Winter Soldier reading order); relative order of 88 titles, with #10 inserted after #9 and Winter Kills at the parent position after #24.",
     "creditSources": [
       {
         "url": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw",
@@ -21,6 +21,7 @@
     "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
   },
   "ownerDecision": "Owner-approved boundary 2026-12-07 14:40 PT (coordinator snapshot shown-creator-boundaries-2026-12-07.md, SHA-256 696C08086A5147D045AFEB40978D70D2ACBF43C2BEFDE9E1CDCEB1F2089BF434). Source, relationship and inventory registration remain review-gated. Broader run: 2004 series #1-50, #600-619, #615.1; Reborn #1-6 and its digital Prelude; Who Will Wield the Shield?; Winter Soldier: Winter Kills; Fear Itself #7.1; Captain America and Bucky #620-628; Captain America (2011) #1-19; Steve Rogers: Super-Soldier #1-4; 65th Anniversary Special; Fear Itself: Book of the Skull. Winter Soldier (2012) excluded.",
+  "reviewCorrection": "Independent review creator-source-review-f5c5a87c.md (2026-12-07), finding M2: Winter Soldier: Winter Kills (2006) #1 is exact shipped issue 5731, so the f5c5a87c unresolved gap (search-winter-kills) is superseded. The earlier gap record stays in the f5c5a87c freeze.",
   "approvedCopy": {
     "title": "Ed Brubaker's Captain America",
     "description": "Captain America learns his old partner Bucky survived as the Winter Soldier, and a war with the Red Skull changes who carries the shield.",
@@ -29,10 +30,10 @@
   "publicationDepth": "partial",
   "ledgerCompletion": "not-claimed",
   "counts": {
-    "orderedPositions": 88,
-    "exactShipped": 88,
+    "orderedPositions": 89,
+    "exactShipped": 89,
     "exactProviderListing": 0,
-    "unresolvedGaps": 27,
+    "unresolvedGaps": 26,
     "repeats": 0
   },
   "sourceRows": [
@@ -528,6 +529,27 @@
     {
       "sourcePosition": 25,
       "sourceKey": "captain-america-by-ed-brubaker-draft-25",
+      "sourceIssueReference": "Winter Soldier: Winter Kills (2006) #1",
+      "issueNumber": "1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 5731,
+      "resolvedIssueTitle": "WINTER SOLDIER: WINTER KILLS 1 (2006) #1",
+      "seriesId": 1145,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/5731/winter_soldier_winter_kills_1_2006_1",
+      "onSale": "2006-12-27T00:00:00+0000",
+      "shippedIn": [
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "winter_soldier_bucky_barnes_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Ed Brubaker"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/5731",
+      "orderBasis": "The parent order lists this issue (shipped title WINTER SOLDIER: WINTER KILLS 1 (2006) #1, issue 5731) directly after Captain America (2004) #24 and before #25. Independent review creator-source-review-f5c5a87c.md (2026-12-07), finding M2."
+    },
+    {
+      "sourcePosition": 26,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-26",
       "sourceIssueReference": "Captain America (2004) #25",
       "issueNumber": "25",
       "resolutionStatus": "exact-shipped",
@@ -545,8 +567,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/6010"
     },
     {
-      "sourcePosition": 26,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-26",
+      "sourcePosition": 27,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-27",
       "sourceIssueReference": "Captain America (2004) #26",
       "issueNumber": "26",
       "resolutionStatus": "exact-shipped",
@@ -564,8 +586,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/6152"
     },
     {
-      "sourcePosition": 27,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-27",
+      "sourcePosition": 28,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-28",
       "sourceIssueReference": "Captain America (2004) #27",
       "issueNumber": "27",
       "resolutionStatus": "exact-shipped",
@@ -583,8 +605,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/15824"
     },
     {
-      "sourcePosition": 28,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-28",
+      "sourcePosition": 29,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-29",
       "sourceIssueReference": "Captain America (2004) #28",
       "issueNumber": "28",
       "resolutionStatus": "exact-shipped",
@@ -602,8 +624,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/15941"
     },
     {
-      "sourcePosition": 29,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-29",
+      "sourcePosition": 30,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-30",
       "sourceIssueReference": "Captain America (2004) #29",
       "issueNumber": "29",
       "resolutionStatus": "exact-shipped",
@@ -621,8 +643,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/16125"
     },
     {
-      "sourcePosition": 30,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-30",
+      "sourcePosition": 31,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-31",
       "sourceIssueReference": "Captain America (2004) #30",
       "issueNumber": "30",
       "resolutionStatus": "exact-shipped",
@@ -640,8 +662,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/16475"
     },
     {
-      "sourcePosition": 31,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-31",
+      "sourcePosition": 32,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-32",
       "sourceIssueReference": "Captain America (2004) #31",
       "issueNumber": "31",
       "resolutionStatus": "exact-shipped",
@@ -661,8 +683,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/16476"
     },
     {
-      "sourcePosition": 32,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-32",
+      "sourcePosition": 33,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-33",
       "sourceIssueReference": "Captain America (2004) #32",
       "issueNumber": "32",
       "resolutionStatus": "exact-shipped",
@@ -682,8 +704,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/17227"
     },
     {
-      "sourcePosition": 33,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-33",
+      "sourcePosition": 34,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-34",
       "sourceIssueReference": "Captain America (2004) #33",
       "issueNumber": "33",
       "resolutionStatus": "exact-shipped",
@@ -703,8 +725,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/17359"
     },
     {
-      "sourcePosition": 34,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-34",
+      "sourcePosition": 35,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-35",
       "sourceIssueReference": "Captain America (2004) #34",
       "issueNumber": "34",
       "resolutionStatus": "exact-shipped",
@@ -724,8 +746,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/17600"
     },
     {
-      "sourcePosition": 35,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-35",
+      "sourcePosition": 36,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-36",
       "sourceIssueReference": "Captain America (2004) #35",
       "issueNumber": "35",
       "resolutionStatus": "exact-shipped",
@@ -745,8 +767,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/20647"
     },
     {
-      "sourcePosition": 36,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-36",
+      "sourcePosition": 37,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-37",
       "sourceIssueReference": "Captain America (2004) #36",
       "issueNumber": "36",
       "resolutionStatus": "exact-shipped",
@@ -766,8 +788,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/20842"
     },
     {
-      "sourcePosition": 37,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-37",
+      "sourcePosition": 38,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-38",
       "sourceIssueReference": "Captain America (2004) #37",
       "issueNumber": "37",
       "resolutionStatus": "exact-shipped",
@@ -787,8 +809,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/20977"
     },
     {
-      "sourcePosition": 38,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-38",
+      "sourcePosition": 39,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-39",
       "sourceIssueReference": "Captain America (2004) #38",
       "issueNumber": "38",
       "resolutionStatus": "exact-shipped",
@@ -808,8 +830,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/21185"
     },
     {
-      "sourcePosition": 39,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-39",
+      "sourcePosition": 40,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-40",
       "sourceIssueReference": "Captain America (2004) #39",
       "issueNumber": "39",
       "resolutionStatus": "exact-shipped",
@@ -829,8 +851,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/21337"
     },
     {
-      "sourcePosition": 40,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-40",
+      "sourcePosition": 41,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-41",
       "sourceIssueReference": "Captain America (2004) #40",
       "issueNumber": "40",
       "resolutionStatus": "exact-shipped",
@@ -850,8 +872,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/21516"
     },
     {
-      "sourcePosition": 41,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-41",
+      "sourcePosition": 42,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-42",
       "sourceIssueReference": "Captain America (2004) #41",
       "issueNumber": "41",
       "resolutionStatus": "exact-shipped",
@@ -871,8 +893,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/21718"
     },
     {
-      "sourcePosition": 42,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-42",
+      "sourcePosition": 43,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-43",
       "sourceIssueReference": "Captain America (2004) #42",
       "issueNumber": "42",
       "resolutionStatus": "exact-shipped",
@@ -892,8 +914,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/21945"
     },
     {
-      "sourcePosition": 43,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-43",
+      "sourcePosition": 44,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-44",
       "sourceIssueReference": "Captain America (2004) #43",
       "issueNumber": "43",
       "resolutionStatus": "exact-shipped",
@@ -913,8 +935,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/22273"
     },
     {
-      "sourcePosition": 44,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-44",
+      "sourcePosition": 45,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-45",
       "sourceIssueReference": "Captain America (2004) #44",
       "issueNumber": "44",
       "resolutionStatus": "exact-shipped",
@@ -934,8 +956,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/22482"
     },
     {
-      "sourcePosition": 45,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-45",
+      "sourcePosition": 46,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-46",
       "sourceIssueReference": "Captain America (2004) #45",
       "issueNumber": "45",
       "resolutionStatus": "exact-shipped",
@@ -955,8 +977,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/22883"
     },
     {
-      "sourcePosition": 46,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-46",
+      "sourcePosition": 47,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-47",
       "sourceIssueReference": "Captain America (2004) #46",
       "issueNumber": "46",
       "resolutionStatus": "exact-shipped",
@@ -976,8 +998,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/23090"
     },
     {
-      "sourcePosition": 47,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-47",
+      "sourcePosition": 48,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-48",
       "sourceIssueReference": "Captain America (2004) #47",
       "issueNumber": "47",
       "resolutionStatus": "exact-shipped",
@@ -997,8 +1019,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/23586"
     },
     {
-      "sourcePosition": 48,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-48",
+      "sourcePosition": 49,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-49",
       "sourceIssueReference": "Captain America (2004) #48",
       "issueNumber": "48",
       "resolutionStatus": "exact-shipped",
@@ -1018,8 +1040,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/23750"
     },
     {
-      "sourcePosition": 49,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-49",
+      "sourcePosition": 50,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-50",
       "sourceIssueReference": "Captain America (2004) #49",
       "issueNumber": "49",
       "resolutionStatus": "exact-shipped",
@@ -1039,8 +1061,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/23941"
     },
     {
-      "sourcePosition": 50,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-50",
+      "sourcePosition": 51,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-51",
       "sourceIssueReference": "Captain America (2004) #50",
       "issueNumber": "50",
       "resolutionStatus": "exact-shipped",
@@ -1060,8 +1082,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/24148"
     },
     {
-      "sourcePosition": 51,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-51",
+      "sourcePosition": 52,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-52",
       "sourceIssueReference": "Captain America (2004) #600",
       "issueNumber": "600",
       "resolutionStatus": "exact-shipped",
@@ -1082,8 +1104,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/24660"
     },
     {
-      "sourcePosition": 52,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-52",
+      "sourcePosition": 53,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-53",
       "sourceIssueReference": "Captain America (2004) #601",
       "issueNumber": "601",
       "resolutionStatus": "exact-shipped",
@@ -1103,8 +1125,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/24661"
     },
     {
-      "sourcePosition": 53,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-53",
+      "sourcePosition": 54,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-54",
       "sourceIssueReference": "Captain America: Reborn (2009) #1",
       "issueNumber": "1",
       "resolutionStatus": "exact-shipped",
@@ -1124,8 +1146,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/26195"
     },
     {
-      "sourcePosition": 54,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-54",
+      "sourcePosition": 55,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-55",
       "sourceIssueReference": "Captain America: Reborn (2009) #2",
       "issueNumber": "2",
       "resolutionStatus": "exact-shipped",
@@ -1145,8 +1167,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/26196"
     },
     {
-      "sourcePosition": 55,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-55",
+      "sourcePosition": 56,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-56",
       "sourceIssueReference": "Captain America: Reborn (2009) #3",
       "issueNumber": "3",
       "resolutionStatus": "exact-shipped",
@@ -1166,8 +1188,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/26197"
     },
     {
-      "sourcePosition": 56,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-56",
+      "sourcePosition": 57,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-57",
       "sourceIssueReference": "Captain America: Reborn (2009) #4",
       "issueNumber": "4",
       "resolutionStatus": "exact-shipped",
@@ -1187,8 +1209,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/26198"
     },
     {
-      "sourcePosition": 57,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-57",
+      "sourcePosition": 58,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-58",
       "sourceIssueReference": "Captain America: Reborn (2009) #5",
       "issueNumber": "5",
       "resolutionStatus": "exact-shipped",
@@ -1208,8 +1230,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/26199"
     },
     {
-      "sourcePosition": 58,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-58",
+      "sourcePosition": 59,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-59",
       "sourceIssueReference": "Captain America: Reborn (2009) #6",
       "issueNumber": "6",
       "resolutionStatus": "exact-shipped",
@@ -1229,8 +1251,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/30718"
     },
     {
-      "sourcePosition": 59,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-59",
+      "sourcePosition": 60,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-60",
       "sourceIssueReference": "Captain America: Who Will Wield the Shield? (2009) #1",
       "issueNumber": "1",
       "resolutionStatus": "exact-shipped",
@@ -1249,8 +1271,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/29717"
     },
     {
-      "sourcePosition": 60,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-60",
+      "sourcePosition": 61,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-61",
       "sourceIssueReference": "Captain America (2004) #602",
       "issueNumber": "602",
       "resolutionStatus": "exact-shipped",
@@ -1270,8 +1292,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/24662"
     },
     {
-      "sourcePosition": 61,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-61",
+      "sourcePosition": 62,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-62",
       "sourceIssueReference": "Captain America (2004) #603",
       "issueNumber": "603",
       "resolutionStatus": "exact-shipped",
@@ -1291,8 +1313,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/24663"
     },
     {
-      "sourcePosition": 62,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-62",
+      "sourcePosition": 63,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-63",
       "sourceIssueReference": "Captain America (2004) #604",
       "issueNumber": "604",
       "resolutionStatus": "exact-shipped",
@@ -1313,8 +1335,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/30348"
     },
     {
-      "sourcePosition": 63,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-63",
+      "sourcePosition": 64,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-64",
       "sourceIssueReference": "Captain America (2004) #605",
       "issueNumber": "605",
       "resolutionStatus": "exact-shipped",
@@ -1335,8 +1357,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/30349"
     },
     {
-      "sourcePosition": 64,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-64",
+      "sourcePosition": 65,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-65",
       "sourceIssueReference": "Captain America (2004) #606",
       "issueNumber": "606",
       "resolutionStatus": "exact-shipped",
@@ -1356,8 +1378,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/30350"
     },
     {
-      "sourcePosition": 65,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-65",
+      "sourcePosition": 66,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-66",
       "sourceIssueReference": "Captain America (2004) #607",
       "issueNumber": "607",
       "resolutionStatus": "exact-shipped",
@@ -1377,8 +1399,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/30351"
     },
     {
-      "sourcePosition": 66,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-66",
+      "sourcePosition": 67,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-67",
       "sourceIssueReference": "Captain America (2004) #608",
       "issueNumber": "608",
       "resolutionStatus": "exact-shipped",
@@ -1398,8 +1420,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/29225"
     },
     {
-      "sourcePosition": 67,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-67",
+      "sourcePosition": 68,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-68",
       "sourceIssueReference": "Captain America (2004) #609",
       "issueNumber": "609",
       "resolutionStatus": "exact-shipped",
@@ -1419,8 +1441,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/29226"
     },
     {
-      "sourcePosition": 68,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-68",
+      "sourcePosition": 69,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-69",
       "sourceIssueReference": "Captain America (2004) #610",
       "issueNumber": "610",
       "resolutionStatus": "exact-shipped",
@@ -1439,8 +1461,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/29227"
     },
     {
-      "sourcePosition": 69,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-69",
+      "sourcePosition": 70,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-70",
       "sourceIssueReference": "Captain America (2004) #611",
       "issueNumber": "611",
       "resolutionStatus": "exact-shipped",
@@ -1460,8 +1482,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/29228"
     },
     {
-      "sourcePosition": 70,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-70",
+      "sourcePosition": 71,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-71",
       "sourceIssueReference": "Captain America (2004) #612",
       "issueNumber": "612",
       "resolutionStatus": "exact-shipped",
@@ -1481,8 +1503,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/29229"
     },
     {
-      "sourcePosition": 71,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-71",
+      "sourcePosition": 72,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-72",
       "sourceIssueReference": "Captain America (2004) #613",
       "issueNumber": "613",
       "resolutionStatus": "exact-shipped",
@@ -1502,8 +1524,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/29230"
     },
     {
-      "sourcePosition": 72,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-72",
+      "sourcePosition": 73,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-73",
       "sourceIssueReference": "Captain America (2004) #614",
       "issueNumber": "614",
       "resolutionStatus": "exact-shipped",
@@ -1522,8 +1544,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/35795"
     },
     {
-      "sourcePosition": 73,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-73",
+      "sourcePosition": 74,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-74",
       "sourceIssueReference": "Captain America (2004) #615",
       "issueNumber": "615",
       "resolutionStatus": "exact-shipped",
@@ -1542,8 +1564,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/35779"
     },
     {
-      "sourcePosition": 74,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-74",
+      "sourcePosition": 75,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-75",
       "sourceIssueReference": "Captain America (2004) #616",
       "issueNumber": "616",
       "resolutionStatus": "exact-shipped",
@@ -1568,8 +1590,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/35762"
     },
     {
-      "sourcePosition": 75,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-75",
+      "sourcePosition": 76,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-76",
       "sourceIssueReference": "Captain America (2004) #617",
       "issueNumber": "617",
       "resolutionStatus": "exact-shipped",
@@ -1588,8 +1610,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/39017"
     },
     {
-      "sourcePosition": 76,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-76",
+      "sourcePosition": 77,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-77",
       "sourceIssueReference": "Captain America (2004) #618",
       "issueNumber": "618",
       "resolutionStatus": "exact-shipped",
@@ -1608,8 +1630,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/35774"
     },
     {
-      "sourcePosition": 77,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-77",
+      "sourcePosition": 78,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-78",
       "sourceIssueReference": "Captain America (2004) #619",
       "issueNumber": "619",
       "resolutionStatus": "exact-shipped",
@@ -1628,8 +1650,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/35769"
     },
     {
-      "sourcePosition": 78,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-78",
+      "sourcePosition": 79,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-79",
       "sourceIssueReference": "Captain America (2004) #615.1",
       "issueNumber": "615.1",
       "resolutionStatus": "exact-shipped",
@@ -1648,8 +1670,8 @@
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/39706"
     },
     {
-      "sourcePosition": 79,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-79",
+      "sourcePosition": 80,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-80",
       "sourceIssueReference": "Captain America and Bucky (2011) #620",
       "issueNumber": "620",
       "resolutionStatus": "exact-shipped",
@@ -1670,8 +1692,8 @@
       "creditNote": "Co-written by Ed Brubaker and Marc Andreyko."
     },
     {
-      "sourcePosition": 80,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-80",
+      "sourcePosition": 81,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-81",
       "sourceIssueReference": "Captain America and Bucky (2011) #621",
       "issueNumber": "621",
       "resolutionStatus": "exact-shipped",
@@ -1689,8 +1711,8 @@
       "creditNote": "Co-written by Ed Brubaker and Marc Andreyko."
     },
     {
-      "sourcePosition": 81,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-81",
+      "sourcePosition": 82,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-82",
       "sourceIssueReference": "Captain America and Bucky (2011) #622",
       "issueNumber": "622",
       "resolutionStatus": "exact-shipped",
@@ -1711,8 +1733,8 @@
       "creditNote": "Co-written by Ed Brubaker and Marc Andreyko."
     },
     {
-      "sourcePosition": 82,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-82",
+      "sourcePosition": 83,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-83",
       "sourceIssueReference": "Captain America and Bucky (2011) #623",
       "issueNumber": "623",
       "resolutionStatus": "exact-shipped",
@@ -1733,8 +1755,8 @@
       "creditNote": "Co-written by Ed Brubaker and Marc Andreyko."
     },
     {
-      "sourcePosition": 83,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-83",
+      "sourcePosition": 84,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-84",
       "sourceIssueReference": "Captain America and Bucky (2011) #624",
       "issueNumber": "624",
       "resolutionStatus": "exact-shipped",
@@ -1754,8 +1776,8 @@
       "creditNote": "Co-written by Ed Brubaker and Marc Andreyko."
     },
     {
-      "sourcePosition": 84,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-84",
+      "sourcePosition": 85,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-85",
       "sourceIssueReference": "Captain America and Bucky (2011) #625",
       "issueNumber": "625",
       "resolutionStatus": "exact-shipped",
@@ -1775,8 +1797,8 @@
       "creditNote": "Co-written by Ed Brubaker and James Asmus."
     },
     {
-      "sourcePosition": 85,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-85",
+      "sourcePosition": 86,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-86",
       "sourceIssueReference": "Captain America and Bucky (2011) #626",
       "issueNumber": "626",
       "resolutionStatus": "exact-shipped",
@@ -1796,8 +1818,8 @@
       "creditNote": "Co-written by Ed Brubaker and James Asmus."
     },
     {
-      "sourcePosition": 86,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-86",
+      "sourcePosition": 87,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-87",
       "sourceIssueReference": "Captain America and Bucky (2011) #627",
       "issueNumber": "627",
       "resolutionStatus": "exact-shipped",
@@ -1817,8 +1839,8 @@
       "creditNote": "Co-written by Ed Brubaker and James Asmus."
     },
     {
-      "sourcePosition": 87,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-87",
+      "sourcePosition": 88,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-88",
       "sourceIssueReference": "Captain America and Bucky (2011) #628",
       "issueNumber": "628",
       "resolutionStatus": "exact-shipped",
@@ -1838,8 +1860,8 @@
       "creditNote": "Co-written by Ed Brubaker and James Asmus."
     },
     {
-      "sourcePosition": 88,
-      "sourceKey": "captain-america-by-ed-brubaker-draft-88",
+      "sourcePosition": 89,
+      "sourceKey": "captain-america-by-ed-brubaker-draft-89",
       "sourceIssueReference": "Fear Itself (2010) #7.1",
       "issueNumber": "7.1",
       "resolutionStatus": "exact-shipped",
@@ -1865,18 +1887,6 @@
       "placement": "pending-review",
       "proposedPlacement": "Window: between Captain America (2004) #15 and #21; no exact position.",
       "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): Ultimate Collection Red Menace collects #15-21 and includes the special; the Brubaker Omnibus collects #1-25 with it."
-    },
-    {
-      "reference": "Winter Soldier: Winter Kills (2006) #1",
-      "lookup": {
-        "url": "https://marvel.emreparker.com/v1/search/issues?q=Winter%20Soldier%3A%20Winter%20Kills&limit=100",
-        "status": 500,
-        "retrievedAt": "2026-12-07T22:42:13.228Z"
-      },
-      "resolutionStatus": "unresolved-gap",
-      "placement": "pending-review",
-      "proposedPlacement": "Window: between Captain America (2004) #22 and #25; no exact position.",
-      "placementEvidence": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw (read 2026-12-07): The Death of Captain America Complete Collection (#22-42) and the Brubaker Omnibus (#1-25) both include it; their overlap is #22-25."
     },
     {
       "reference": "Captain America: Reborn Prelude (2009, free digital)",
@@ -2112,6 +2122,7 @@
     5086,
     5239,
     5402,
+    5731,
     6010,
     6152,
     15824,
@@ -2178,5 +2189,5 @@
     38938
   ],
   "repeats": [],
-  "ledgerDigest": "be5f3dfceb948a8052d4b2f770c74abf59171c85b000fffd7a6e53504bae5044"
+  "ledgerDigest": "83701494c1e82553b85b0ee8e3df3ddb70a8971243d66fd64d493f997c92b79f"
 }
