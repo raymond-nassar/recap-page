@@ -5,7 +5,7 @@
   "guideIssue": null,
   "source": {
     "provider": "project-curated",
-    "orderSource": "src/data/fantastic_four_reading_order.json (shipped Comic Book Herald Fantastic Four reading order); its relative order of these 68 titles, including annual placement, pending source review.",
+    "orderSource": "src/data/fantastic_four_reading_order.json (shipped Comic Book Herald Fantastic Four reading order); its relative order of these 68 titles, including annual placement. Independent source review of the f5c5a87c freeze (Addendum A1) found this order follows the parent with zero inversions and discharged the annual-placement review.",
     "creditSources": [
       {
         "url": "https://en.wikipedia.org/w/index.php?title=Fantastic_Four_(comic_book)&action=raw",
@@ -1209,7 +1209,19 @@
       ],
       "writerCreditsInShippedPayloads": [],
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/13110",
-      "creditNote": "Co-written by John Byrne and Roger Stern; pencils by Jerry Ordway."
+      "creditNote": "Co-written by John Byrne and Roger Stern; pencils by Jerry Ordway.",
+      "creditEvidence": {
+        "url": "https://en.wikipedia.org/w/index.php?title=Fantastic_Four_(comic_book)&action=raw",
+        "retrievedAt": "2026-12-08T01:11:11.770Z",
+        "sha256": "00ef4f0fc748022b4c762e53568690a42be86811b896217a2b19e5c3f07d0ca0",
+        "section": "Contributors, Vol. 1, Writers and Pencilers tables",
+        "rows": [
+          "Writers: John Byrne \"#220-221, #232-294, Annual 17-19\"",
+          "Writers: Roger Stern \"#183, #294-295, #297-302\"",
+          "Pencilers: John Byrne \"#209-218, #220-221, #232-293, Annual #17, #19\"",
+          "Pencilers: Jerry Ordway \"#294-296\""
+        ]
+      }
     },
     {
       "sourcePosition": 67,
@@ -1227,7 +1239,17 @@
       ],
       "writerCreditsInShippedPayloads": [],
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/8696",
-      "creditNote": "Written by John Byrne; not penciled by him."
+      "creditNote": "Written by John Byrne; not penciled by him.",
+      "creditEvidence": {
+        "url": "https://en.wikipedia.org/w/index.php?title=Fantastic_Four_(comic_book)&action=raw",
+        "retrievedAt": "2026-12-08T01:11:11.770Z",
+        "sha256": "00ef4f0fc748022b4c762e53568690a42be86811b896217a2b19e5c3f07d0ca0",
+        "section": "Contributors, Vol. 1, Writers and Pencilers tables",
+        "rows": [
+          "Writers: John Byrne \"#220-221, #232-294, Annual 17-19\"",
+          "Pencilers: John Byrne \"#209-218, #220-221, #232-293, Annual #17, #19\" (Annual #18 absent)"
+        ]
+      }
     },
     {
       "sourcePosition": 68,
@@ -1319,5 +1341,5 @@
     8697
   ],
   "repeats": [],
-  "ledgerDigest": "c20db4f0f4c1a95445f112222906857e6836ec591c3036f499bd7a061334f245"
+  "ledgerDigest": "204b07b0f011d9690cfd359fbdaf3ce4db979f05db0718fc502db7cec9e1a932"
 }
