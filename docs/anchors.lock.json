@@ -6074,8 +6074,8 @@
     "fp": "22883d716899bf33",
     "head": "export function importNewCatalog(input, muInput, items, rows) {"
   },
-  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:415-482|0": {
-    "anchor": "scripts/marvel-comics-app-links.mjs:415-482",
+  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:421-488|0": {
+    "anchor": "scripts/marvel-comics-app-links.mjs:421-488",
     "fp": "8ce0d62ef8c0eeb3",
     "head": "export function buildMuModule(input, items, viewerLinks) {"
   },
