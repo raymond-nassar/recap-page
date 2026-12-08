@@ -7257,6 +7257,11 @@ const SCENARIOS = [
       const peer = await page.browserContext().newPage();
       await preparePage(peer, page.__origin, null);
       await open(peer, '/');
+      // A fresh launch starts on Home (#1788), so the sibling opens the active list by its address.
+      await peer.waitForSelector('#view-home:not([hidden])', { timeout: 15000 });
+      await peer.evaluate(() => {
+        location.hash = `#/read/${JSON.parse(localStorage.getItem('mrt.state.v2')).active}`;
+      });
       await peer.waitForSelector('#view-read:not([hidden])', { timeout: 15000 });
       await openFullOrder(peer);
       await click(peer, '#rows [data-act="read"][data-key="900001"]');
