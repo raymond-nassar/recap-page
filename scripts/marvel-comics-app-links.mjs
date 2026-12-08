@@ -355,10 +355,13 @@ function* catalogOccurrences() {
 
 // The fields the export match keys on. A comic's first appearance can lack them: Avengers (1963) #1
 // first appears in the Iron Man order with no series name, so it was indexed under an empty series
-// and its exact export row went unmatched. A later appearance fills a missing field only when every
-// appearance that records it agrees, so a disagreement still leaves the comic unmatched.
+// and its exact export row went unmatched. A later appearance fills a missing field only when the
+// appearances agree on every match field, so a series supplied beside a different number or year
+// cannot join it to the first appearance's evidence. Dates compare by day: the catalog writes some
+// with a time of day, which is the same date rather than a conflicting one.
 const MATCH_FIELDS = ['seriesName', 'number', 'onSale'];
 const blank = (value) => value == null || value === '';
+const sameKey = (field, value) => (field === 'onSale' ? String(value).slice(0, 10) : String(value));
 
 export function catalogComics(occurrences = catalogOccurrences()) {
   const comics = new Map();
@@ -372,15 +375,18 @@ export function catalogComics(occurrences = catalogOccurrences()) {
       if (current.digitalId == null && item.digitalId != null) current.digitalId = item.digitalId;
       if (item.findOnly === true) current.findOnly = true;
     }
-    if (!recorded.has(item.issueId)) recorded.set(item.issueId, MATCH_FIELDS.map(() => new Set()));
+    if (!recorded.has(item.issueId)) recorded.set(item.issueId, MATCH_FIELDS.map(() => new Map()));
     MATCH_FIELDS.forEach((field, i) => {
-      if (!blank(item[field])) recorded.get(item.issueId)[i].add(String(item[field]));
+      const values = recorded.get(item.issueId)[i];
+      const key = blank(item[field]) ? null : sameKey(field, item[field]);
+      if (key !== null && !values.has(key)) values.set(key, String(item[field]));
     });
   }
   for (const [issueId, comic] of comics) {
+    const fields = recorded.get(issueId);
+    if (fields.some((values) => values.size > 1)) continue;
     MATCH_FIELDS.forEach((field, i) => {
-      const values = recorded.get(issueId)[i];
-      if (blank(comic[field]) && values.size === 1) [comic[field]] = values;
+      if (blank(comic[field]) && fields[i].size === 1) [comic[field]] = fields[i].values();
     });
   }
   return [...comics.values()];
