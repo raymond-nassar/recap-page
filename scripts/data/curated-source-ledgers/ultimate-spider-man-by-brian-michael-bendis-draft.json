@@ -6,8 +6,8 @@
   "source": {
     "provider": "project-curated",
     "orderSource": "src/data/ultimate_spider_man_reading_order.json (shipped Comic Book Herald Ultimate Spider-Man reading order), with the eight provider-listed issues inserted in number order and #1/2 at its publication-date position (see orderDecision).",
-    "orderDecision": "Owner decision 2026-12-07, user-directed (coordinator scope record shown-remaining-reading-order-choices-2026-12-07.md, SHA-256 2469AD25559B7A0D03F69CC5CFD2EF36A814687EF48765F3F5C1751BED3829B7): newly resolved additions take publication-date positions. Existing source rows keep their places and relative order; each addition goes before the first row with a later on-sale date, so a same-day tie keeps the existing row first. This is an editorial ordering choice, not a claim of story chronology and not identity approval. It does not extend the separate New Avengers (2004) decision. Unknown dates and identities stay unresolved.",
-    "orderEvidence": "Ultimate Spider-Man (2000) #1/2 is issue 4373 (provider title ULTIMATE SPIDER-MAN 1/2 (2002) #0.5), resolved by lookup R4 (series 29432). Its position comes from its on-sale date alone. https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis_bibliography&action=raw (read 2026-12-07): \"Ultimate Collection Vol 3 collects #1/2, 28-39\" shows which collection holds it, not its printed order and not that it follows #27; it is not used as placement evidence.",
+    "orderDecision": "Owner decision 2026-12-07, user-directed (coordinator scope record shown-remaining-reading-order-choices-2026-12-07.md: SHA-256 2469AD25559B7A0D03F69CC5CFD2EF36A814687EF48765F3F5C1751BED3829B7 identifies the question text shown to the owner, that file without its Owner approval section; SHA-256 1AC9F22C6E321DA8BBF19C755DF5406048FA66AFD5483F607D497E7374BBF010 identifies the file with the recorded answer): newly resolved additions take publication-date positions. Existing source rows keep their places and relative order; each addition goes before the first row with a later on-sale date, so a same-day tie keeps the existing row first. This is an editorial ordering choice, not a claim of story chronology and not identity approval. It does not extend the separate New Avengers (2004) decision. Unknown dates and identities stay unresolved.",
+    "orderEvidence": "Ultimate Spider-Man (2000) #1/2 is resolved by lookup R4 (series 29432) as issue 4373, matched on the captured series and item titles recorded in its providerAliasBasis, not on issue-ID adjacency. Its position comes from its on-sale date alone. https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis_bibliography&action=raw (read 2026-12-07): \"Ultimate Collection Vol 3 collects #1/2, 28-39\" shows which collection holds it, not its printed order and not that it follows #27; it is not used as placement evidence.",
     "creditSources": [
       {
         "url": "https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis&action=raw",
@@ -485,6 +485,7 @@
         "retrievedAt": "2026-12-08T01:33:01.754Z",
         "sha256": "6b22c76461267f4bcadcc60e28b20edac44267348fa164f85d252655ccb9a8f7"
       },
+      "providerAliasBasis": "Identity assumption for independent acceptance, not approved by the order decision: the source reference \"Ultimate Spider-Man (2000) #1/2\" is matched to the captured provider item \"ULTIMATE SPIDER-MAN 1/2 (2002) #0.5\" (issueNumber \"0.5\") in series 29432 \"ULTIMATE SPIDER-MAN 1/2 (2002 - Present)\", which lists 1 item(s) in lookup R4. The match rests on those captured titles, not on issue-ID adjacency. The source numbers it #1/2 within the 2000 series; the provider files it as #0.5 under its own one-issue 2002 series, whose name carries \"1/2\".",
       "writerCreditsInShippedPayloads": [],
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/4373",
       "orderBasis": "Publication-date placement (owner decision, see orderDecision): on sale 2002-04-24, after Ultimate Spider-Man (2000) #21 (2002-04-03) and before Ultimate Spider-Man (2000) #22 (2002-05-01). Date and identity from lookup R4 https://marvel.emreparker.com/v1/series/29432/issues?limit=200&offset=0 (2026-12-08T01:33:01.754Z, SHA-256 6b22c76461267f4bcadcc60e28b20edac44267348fa164f85d252655ccb9a8f7). An editorial ordering choice, not a story-chronology claim."
@@ -3330,5 +3331,5 @@
     37457
   ],
   "repeats": [],
-  "ledgerDigest": "8ace0d5c394dbc5dfc73c96f93bdf5eafc2cde4727c53769c9e4711fddf452d6"
+  "ledgerDigest": "adf089aa100c3cdea738bcacecb1b9868ff6fbd78889d58f3633e8f32a2073bd"
 }

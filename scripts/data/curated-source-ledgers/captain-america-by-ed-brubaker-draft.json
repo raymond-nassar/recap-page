@@ -6,8 +6,9 @@
   "source": {
     "provider": "project-curated",
     "orderSource": "src/data/winter_soldier_bucky_barnes_reading_order.json (shipped Comic Book Herald Winter Soldier reading order); relative order of 88 titles, with #10 inserted after #9 and Winter Kills at the parent position after #24. The 24 additions resolved by lookups R1-R3 take publication-date positions (see orderDecision); the parent rows keep their relative order.",
-    "orderDecision": "Owner decision 2026-12-07, user-directed (coordinator scope record shown-remaining-reading-order-choices-2026-12-07.md, SHA-256 2469AD25559B7A0D03F69CC5CFD2EF36A814687EF48765F3F5C1751BED3829B7): newly resolved additions take publication-date positions. Existing source rows keep their places and relative order; each addition goes before the first row with a later on-sale date, so a same-day tie keeps the existing row first. This is an editorial ordering choice, not a claim of story chronology and not identity approval. It does not extend the separate New Avengers (2004) decision. Unknown dates and identities stay unresolved.",
-    "orderEvidence": "The parent order is not strictly by date in two places, and both are kept: Captain America (2004) #615.1 (on sale 2011-03-23) follows #619 (2011-06-22), and Fear Itself (2010) #7.1 (2011-11-02) follows Captain America and Bucky #628 (2012-03-28). Additions are placed against the rows as ordered, so Captain America (2011) #4-9 sit among #624-628 ahead of #7.1, and #10-19 follow #7.1.",
+    "orderDecision": "Owner decision 2026-12-07, user-directed (coordinator scope record shown-remaining-reading-order-choices-2026-12-07.md: SHA-256 2469AD25559B7A0D03F69CC5CFD2EF36A814687EF48765F3F5C1751BED3829B7 identifies the question text shown to the owner, that file without its Owner approval section; SHA-256 1AC9F22C6E321DA8BBF19C755DF5406048FA66AFD5483F607D497E7374BBF010 identifies the file with the recorded answer): newly resolved additions take publication-date positions. Existing source rows keep their places and relative order; each addition goes before the first row with a later on-sale date, so a same-day tie keeps the existing row first. This is an editorial ordering choice, not a claim of story chronology and not identity approval. It does not extend the separate New Avengers (2004) decision. Unknown dates and identities stay unresolved.",
+    "orderEvidence": "The parent order is not strictly by date. It has four adjacent date descents, all kept: Captain America (2004) #601 (on sale 2009-07-15) before Captain America: Reborn (2009) #1 (2009-07-01); Reborn #6 (2010-01-27) before Captain America: Who Will Wield the Shield? (2009) #1 (2009-12-23); Captain America (2004) #619 (2011-06-22) before #615.1 (2011-03-23); and Captain America and Bucky #628 (2012-03-28) before Fear Itself (2010) #7.1 (2011-11-02). Counting every pair, 12 pairs of existing rows are out of date order. Additions are placed against the rows as ordered, so Captain America (2011) #4-9 (on sale 2011-11-16 to 2012-03-14) sit among #624-628 ahead of the earlier-dated #7.1: six release-date exceptions, each with exactly one earlier-dated row after it, recorded on each row and approved in orderExceptionDecision. For #9 the slot before #628 and the slot after #7.1 each give one such inversion; the approved placement keeps it before #628. #10-19 follow #7.1.",
+    "orderExceptionDecision": "Owner decision 2026-12-07, user-directed, answering a question raised by independent review creator-additions-review-525e026f.md (SHA-256 687046B13E4494394BF68F94202F41B1BA4D56A13989E62F2154F44E2F6161B5), finding M1 (coordinator record shown-cap-order-exception-2026-12-07.md, SHA-256 D29D56A2D611371BE9DB7126E3FD0577E0C97F5F9E22AB98131021D2723A8FFD; owner answer, verbatim: \"Keep the proposed placement (Recommended)\"). Captain America (2011) #4-9 keep the reviewed positions before Fear Itself #7.1, every existing comic keeps its relative order, and the six release-date exceptions are recorded explicitly. This approves this guide's placement only, not identity assumptions, publication, or any broader ordering policy.",
     "creditSources": [
       {
         "url": "https://en.wikipedia.org/w/index.php?title=Ed_Brubaker&action=raw",
@@ -390,6 +391,7 @@
         "retrievedAt": "2026-12-08T01:33:01.592Z",
         "sha256": "37a071653caf856cac503deefbad556173d95d495468a2fa9e807f40956c064a"
       },
+      "providerAliasBasis": "Identity assumption for independent acceptance, not approved by the order decision: the source reference \"Captain America 65th Anniversary Special (2006) #1\" is matched to the captured provider item \"Captain America 65th Anniversary (2006) #1\" (issueNumber \"1\") in series 1064 \"Captain America 65th Anniversary (2006)\", which lists 1 item(s) in lookup R3. The match rests on those captured titles, not on issue-ID adjacency.",
       "writerCreditsInShippedPayloads": [],
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/3983",
       "orderBasis": "Publication-date placement (owner decision, see orderDecision): on sale 2006-03-29, after Captain America (2004) #16 (2006-03-22) and before Captain America (2004) #17 (2006-04-19). Date and identity from lookup R3 https://marvel.emreparker.com/v1/series/1064/issues?limit=200&offset=0 (2026-12-08T01:33:01.592Z, SHA-256 37a071653caf856cac503deefbad556173d95d495468a2fa9e807f40956c064a). An editorial ordering choice, not a story-chronology claim."
@@ -1962,7 +1964,8 @@
       },
       "writerCreditsInShippedPayloads": [],
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/38385",
-      "orderBasis": "Publication-date placement (owner decision, see orderDecision): on sale 2011-11-16, after Captain America and Bucky (2011) #623 (2011-10-26) and before Captain America and Bucky (2011) #624 (2011-11-23). Date and identity from lookup R1 https://marvel.emreparker.com/v1/series/13830/issues?limit=200&offset=0 (2026-12-08T01:33:01.247Z, SHA-256 44b328d2707b4123529d48e6a6428668bdac3de3114d628d1bc47eb29048f2e8). An editorial ordering choice, not a story-chronology claim."
+      "orderBasis": "Publication-date placement (owner decision, see orderDecision): on sale 2011-11-16, after Captain America and Bucky (2011) #623 (2011-10-26) and before Captain America and Bucky (2011) #624 (2011-11-23). Date and identity from lookup R1 https://marvel.emreparker.com/v1/series/13830/issues?limit=200&offset=0 (2026-12-08T01:33:01.247Z, SHA-256 44b328d2707b4123529d48e6a6428668bdac3de3114d628d1bc47eb29048f2e8). An editorial ordering choice, not a story-chronology claim.",
+      "orderException": "Release-date exception approved in orderExceptionDecision: on sale 2011-11-16, but Fear Itself (2010) #7.1 (2011-11-02) comes after it because existing rows keep their original source order."
     },
     {
       "sourcePosition": 93,
@@ -2006,7 +2009,8 @@
       },
       "writerCreditsInShippedPayloads": [],
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/38381",
-      "orderBasis": "Publication-date placement (owner decision, see orderDecision): on sale 2011-12-21, after Captain America and Bucky (2011) #624 (2011-11-23) and before Captain America and Bucky (2011) #625 (2011-12-28). Date and identity from lookup R1 https://marvel.emreparker.com/v1/series/13830/issues?limit=200&offset=0 (2026-12-08T01:33:01.247Z, SHA-256 44b328d2707b4123529d48e6a6428668bdac3de3114d628d1bc47eb29048f2e8). An editorial ordering choice, not a story-chronology claim."
+      "orderBasis": "Publication-date placement (owner decision, see orderDecision): on sale 2011-12-21, after Captain America and Bucky (2011) #624 (2011-11-23) and before Captain America and Bucky (2011) #625 (2011-12-28). Date and identity from lookup R1 https://marvel.emreparker.com/v1/series/13830/issues?limit=200&offset=0 (2026-12-08T01:33:01.247Z, SHA-256 44b328d2707b4123529d48e6a6428668bdac3de3114d628d1bc47eb29048f2e8). An editorial ordering choice, not a story-chronology claim.",
+      "orderException": "Release-date exception approved in orderExceptionDecision: on sale 2011-12-21, but Fear Itself (2010) #7.1 (2011-11-02) comes after it because existing rows keep their original source order."
     },
     {
       "sourcePosition": 95,
@@ -2050,7 +2054,8 @@
       },
       "writerCreditsInShippedPayloads": [],
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/38380",
-      "orderBasis": "Publication-date placement (owner decision, see orderDecision): on sale 2011-12-28, after Captain America and Bucky (2011) #625 (2011-12-28) and before Captain America and Bucky (2011) #626 (2012-01-25). Date and identity from lookup R1 https://marvel.emreparker.com/v1/series/13830/issues?limit=200&offset=0 (2026-12-08T01:33:01.247Z, SHA-256 44b328d2707b4123529d48e6a6428668bdac3de3114d628d1bc47eb29048f2e8). An editorial ordering choice, not a story-chronology claim."
+      "orderBasis": "Publication-date placement (owner decision, see orderDecision): on sale 2011-12-28, after Captain America and Bucky (2011) #625 (2011-12-28) and before Captain America and Bucky (2011) #626 (2012-01-25). Date and identity from lookup R1 https://marvel.emreparker.com/v1/series/13830/issues?limit=200&offset=0 (2026-12-08T01:33:01.247Z, SHA-256 44b328d2707b4123529d48e6a6428668bdac3de3114d628d1bc47eb29048f2e8). An editorial ordering choice, not a story-chronology claim.",
+      "orderException": "Release-date exception approved in orderExceptionDecision: on sale 2011-12-28, but Fear Itself (2010) #7.1 (2011-11-02) comes after it because existing rows keep their original source order."
     },
     {
       "sourcePosition": 97,
@@ -2073,7 +2078,8 @@
       },
       "writerCreditsInShippedPayloads": [],
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/38391",
-      "orderBasis": "Publication-date placement (owner decision, see orderDecision): on sale 2012-01-11, after Captain America (2011) #6 (2011-12-28) and before Captain America and Bucky (2011) #626 (2012-01-25). Date and identity from lookup R1 https://marvel.emreparker.com/v1/series/13830/issues?limit=200&offset=0 (2026-12-08T01:33:01.247Z, SHA-256 44b328d2707b4123529d48e6a6428668bdac3de3114d628d1bc47eb29048f2e8). An editorial ordering choice, not a story-chronology claim."
+      "orderBasis": "Publication-date placement (owner decision, see orderDecision): on sale 2012-01-11, after Captain America (2011) #6 (2011-12-28) and before Captain America and Bucky (2011) #626 (2012-01-25). Date and identity from lookup R1 https://marvel.emreparker.com/v1/series/13830/issues?limit=200&offset=0 (2026-12-08T01:33:01.247Z, SHA-256 44b328d2707b4123529d48e6a6428668bdac3de3114d628d1bc47eb29048f2e8). An editorial ordering choice, not a story-chronology claim.",
+      "orderException": "Release-date exception approved in orderExceptionDecision: on sale 2012-01-11, but Fear Itself (2010) #7.1 (2011-11-02) comes after it because existing rows keep their original source order."
     },
     {
       "sourcePosition": 98,
@@ -2117,7 +2123,8 @@
       },
       "writerCreditsInShippedPayloads": [],
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/38390",
-      "orderBasis": "Publication-date placement (owner decision, see orderDecision): on sale 2012-02-08, after Captain America and Bucky (2011) #626 (2012-01-25) and before Captain America and Bucky (2011) #627 (2012-02-22). Date and identity from lookup R1 https://marvel.emreparker.com/v1/series/13830/issues?limit=200&offset=0 (2026-12-08T01:33:01.247Z, SHA-256 44b328d2707b4123529d48e6a6428668bdac3de3114d628d1bc47eb29048f2e8). An editorial ordering choice, not a story-chronology claim."
+      "orderBasis": "Publication-date placement (owner decision, see orderDecision): on sale 2012-02-08, after Captain America and Bucky (2011) #626 (2012-01-25) and before Captain America and Bucky (2011) #627 (2012-02-22). Date and identity from lookup R1 https://marvel.emreparker.com/v1/series/13830/issues?limit=200&offset=0 (2026-12-08T01:33:01.247Z, SHA-256 44b328d2707b4123529d48e6a6428668bdac3de3114d628d1bc47eb29048f2e8). An editorial ordering choice, not a story-chronology claim.",
+      "orderException": "Release-date exception approved in orderExceptionDecision: on sale 2012-02-08, but Fear Itself (2010) #7.1 (2011-11-02) comes after it because existing rows keep their original source order."
     },
     {
       "sourcePosition": 100,
@@ -2161,7 +2168,8 @@
       },
       "writerCreditsInShippedPayloads": [],
       "metadataUrl": "https://marvel.emreparker.com/v1/issues/38389",
-      "orderBasis": "Publication-date placement (owner decision, see orderDecision): on sale 2012-03-14, after Captain America and Bucky (2011) #627 (2012-02-22) and before Captain America and Bucky (2011) #628 (2012-03-28). Date and identity from lookup R1 https://marvel.emreparker.com/v1/series/13830/issues?limit=200&offset=0 (2026-12-08T01:33:01.247Z, SHA-256 44b328d2707b4123529d48e6a6428668bdac3de3114d628d1bc47eb29048f2e8). An editorial ordering choice, not a story-chronology claim."
+      "orderBasis": "Publication-date placement (owner decision, see orderDecision): on sale 2012-03-14, after Captain America and Bucky (2011) #627 (2012-02-22) and before Captain America and Bucky (2011) #628 (2012-03-28). Date and identity from lookup R1 https://marvel.emreparker.com/v1/series/13830/issues?limit=200&offset=0 (2026-12-08T01:33:01.247Z, SHA-256 44b328d2707b4123529d48e6a6428668bdac3de3114d628d1bc47eb29048f2e8). An editorial ordering choice, not a story-chronology claim.",
+      "orderException": "Release-date exception approved in orderExceptionDecision: on sale 2012-03-14, but Fear Itself (2010) #7.1 (2011-11-02) comes after it because existing rows keep their original source order."
     },
     {
       "sourcePosition": 102,
@@ -2576,5 +2584,5 @@
     40390
   ],
   "repeats": [],
-  "ledgerDigest": "31f6c0311a0bf32e321192d2e227c94bcfcd1110edec764ca36b117084afe05e"
+  "ledgerDigest": "b484d3e6b9f2a4704dd77e8c1170620457a08c8085cd489317aea60d990a8765"
 }
