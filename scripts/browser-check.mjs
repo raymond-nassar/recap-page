@@ -5915,6 +5915,25 @@ const SCENARIOS = [
       await ios.waitForFunction(() => location.hash === '#/new-to-comics'
         && document.activeElement?.id === 'new-to-comics-h');
       t.check('on iOS the adapted guide button still opens the guide by keyboard', true);
+      // The iPad audit read Library's two add links as 19pt text inside their 44pt boxes (run
+      // 48054590051). The same adaptation the Search page's identical links use makes each box the
+      // one named native target.
+      await ios.evaluate(() => { location.hash = '#/library'; });
+      await ios.waitForSelector('#library-add .search-quiet-links a', { visible: true, timeout: 15000 });
+      const addLinks = await ios.$$eval('#library-add .search-quiet-links a', (links) => links.map((link) => ({
+        adapted: link.dataset.iosAccessibleTarget === 'true',
+        name: link.getAttribute('aria-label'),
+        text: link.textContent.trim(),
+        hiddenChildren: link.children.length > 0 && [...link.childNodes].every((node) => node.nodeType === Node.ELEMENT_NODE
+          ? node.getAttribute('aria-hidden') === 'true' : !node.textContent.trim()),
+        width: link.getBoundingClientRect().width,
+        height: link.getBoundingClientRect().height,
+      })));
+      t.check('on iOS each Library add link is one 44px link named by its words',
+        addLinks.length === 2 && addLinks.every((link) => link.adapted && link.name === link.text && link.hiddenChildren
+          && link.width >= 44 && link.height >= 44)
+          && addLinks.map((link) => link.name).join('|') === 'Import a Reading List|Add a comic by hand',
+        JSON.stringify(addLinks));
       await ios.close();
     },
   },
@@ -11350,12 +11369,25 @@ const SCENARIOS = [
           hiddenChildren: [...link.childNodes].every((node) =>
             node.nodeType === Node.ELEMENT_NODE && node.getAttribute('aria-hidden') === 'true'),
           prefix: link.previousElementSibling?.textContent,
+          prefixHidden: link.previousElementSibling?.getAttribute('aria-hidden') === 'true',
         })));
         t.check(`iOS source links keep their contextual name as one 44px target and their passive prefix at ${width}px`,
           sources.length === 1 && sources.every((source) => source.name.startsWith('Source of ')
             && source.name.endsWith(source.text) && source.width >= 44 && source.height >= 44
-            && source.hiddenChildren && source.prefix === 'Source: '),
+            && source.hiddenChildren && source.prefix === 'Source: ' && source.prefixHidden),
           JSON.stringify(sources));
+        const scopeHandle = await page.$('#search-scope');
+        const scopeAX = await page.accessibility.snapshot({ root: scopeHandle });
+        await scopeHandle.dispose();
+        const scopeCaption = await page.$eval('label[for="search-scope"]', (caption) => ({
+          hiddenAX: caption.getAttribute('aria-hidden') === 'true',
+          visible: caption.checkVisibility() && caption.getBoundingClientRect().height > 0,
+          name: document.getElementById('search-scope').getAttribute('aria-label'),
+        }));
+        t.check(`on iOS the scope dropdown carries its caption's name and the caption is no second target at ${width}px`,
+          scopeCaption.hiddenAX && scopeCaption.visible && scopeCaption.name === 'Show results for'
+            && scopeAX?.role === 'combobox' && scopeAX.name === 'Show results for',
+          JSON.stringify({ scopeCaption, scopeAX }));
       }
 
       await page.evaluate(() => {
