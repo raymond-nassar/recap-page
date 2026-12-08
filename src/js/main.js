@@ -762,14 +762,20 @@ function reportBlockedLegacyCleanup({ activeCleared }) {
 
 async function runCachePurge() {
   // Its first write can come before the tab lock answers, so it waits for the startup check, and a
-  // start that may not rewrite saved data leaves the cleanup to the next one.
+  // paused start leaves the cleanup to the next one. Only the saved-state rewrite is held back when
+  // the journal could not be read: the cache and its marker are not restore keys. Holding all of it
+  // back left a browser that denies IndexedDB, which is also what makes its journal unreadable,
+  // silently skipping the cache cleanup and its failure report (cache-generations, 2026-12-08).
   await completeRestore.checkedAtStart();
-  if (!completeRestore.writable() || !completeRestore.mayRewriteAtStart()) return;
+  if (!completeRestore.writable()) return;
+  const mayRewrite = completeRestore.mayRewriteAtStart();
   const marker = cachePurgeMark(localStorage);
-  sanitizeStoredIssueDescriptions(store, localStorage.getItem(STATE_KEY), {
-    adoptCurrent: true,
-    onFailure: (error) => notify('#save-report', error, 'error'),
-  });
+  if (mayRewrite) {
+    sanitizeStoredIssueDescriptions(store, localStorage.getItem(STATE_KEY), {
+      adoptCurrent: true,
+      onFailure: (error) => notify('#save-report', error, 'error'),
+    });
+  }
   const result = await maintainCacheGeneration(cache, marker, CACHE_PURGE_VERSION, {
     onLegacyBlocked: reportBlockedLegacyCleanup,
   });
@@ -779,16 +785,20 @@ async function runCachePurge() {
   // next click; for one who opens the app, looks at it and closes it, it is never. One forced write
   // closes the gap, and a blocked store refuses it, which is what should happen while it is holding
   // a salvage copy of data it could not read.
-  const stateCleanup = sanitizeStoredIssueDescriptions(store, localStorage.getItem(STATE_KEY), {
-    adoptCurrent: true,
-    onFailure: (error) => notify('#save-report', error, 'error'),
-  });
+  const stateCleanup = mayRewrite
+    ? sanitizeStoredIssueDescriptions(store, localStorage.getItem(STATE_KEY), {
+      adoptCurrent: true,
+      onFailure: (error) => notify('#save-report', error, 'error'),
+    })
+    : { cleared: true };
   const complete = { ...result, savedStateCleared: stateCleanup.cleared };
   const cleanupFailure = cacheCleanupFailureMessage(complete);
   if (cleanupFailure) {
     notify('#cache-report', `${cleanupFailure} The app will try again next time.`, 'warn');
     return;
   }
+  // A held-back rewrite still owing cleanup keeps the marker unwritten, so a later start finishes it.
+  if (!mayRewrite && rawCarriesIssueDescriptions(localStorage.getItem(STATE_KEY))) return;
   await writeCachePurgeMark(localStorage, Math.max(marker, CACHE_PURGE_VERSION));
   if (result.legacy.blocked) {
     notify('#cache-report', iosApp
