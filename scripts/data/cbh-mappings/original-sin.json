@@ -1,20 +1,41 @@
 {
   "id": "original-sin",
   "inventoryId": "original-sin",
+  "packetDigest": "c6567c157964cb5cd5d63963bed4de1126a502ce3401df5d6d52dd05c974f6fd",
   "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-19-original-sin/",
-  "sourceRetrievedAt": "2026-08-21",
+  "sourceSection": "Original Sin Issue By Issue Reading List",
+  "sourceRetrievedAt": "2026-12-07",
   "sourceRetrievalStatus": "retrieved",
   "approvedSourceCount": 56,
-  "excludedSourceReferences": [],
+  "excludedSourceReferences": [
+    "Introductory commentary and collected editions are outside the owner-selected issue-sequence boundary.",
+    "Deadpool #34 is listed in the Original Sin Companion collection description but not the selected issue sequence.",
+    "Original Sin: Thor & Loki #5.5 is listed in the Original Sin Companion collection description but not the selected issue sequence.",
+    "Amazing Spider-Man #6 is listed in the Original Sin Companion collection description but not the selected issue sequence.",
+    "Guardians of the Galaxy #20 is listed in the Original Sin Companion collection description but not the selected issue sequence.",
+    "The Original Sin Hardcover description separately names Point One Watcher story without an issue number; a distinct issue identity is not established by this comparison.",
+    "Next guide link and subsequent support and reader interactions"
+  ],
   "reviewStatus": "pending-independent-review",
   "proposedManifest": {
+    "id": "original-sin",
+    "name": "Original Sin",
+    "description": "The Watcher's murder exposes secrets across the Marvel Universe.",
     "type": "event",
     "depth": "complete",
     "beginner": false,
+    "coverIssueId": 49491,
     "group": null,
+    "groupName": null,
     "variant": null,
+    "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-19-original-sin/",
+    "sourceSection": "Original Sin Issue By Issue Reading List",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "original_sin.json",
+    "expect": 56,
     "timeline": 2014,
-    "coverSourceReference": "Original Sin #1"
+    "sourceFile": "original-sin.md"
   },
   "candidateMetadata": [
     {
@@ -208,8 +229,8 @@
       "seriesId": 17285,
       "issueNumber": "4",
       "seriesYear": 2014,
-      "manualSeriesSelection": true,
-      "manualSeriesSelectionApproved": true,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
       "detailUrl": "https://www.marvel.com/comics/issue/45803/the_amazing_spider-man_2014_4",
       "onSaleDate": "2014-07-23T00:00:00+0000"
     },
@@ -222,8 +243,8 @@
       "seriesId": 17285,
       "issueNumber": "5",
       "seriesYear": 2014,
-      "manualSeriesSelection": true,
-      "manualSeriesSelectionApproved": true,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
       "detailUrl": "https://www.marvel.com/comics/issue/45804/the_amazing_spider-man_2014_5",
       "onSaleDate": "2014-08-13T00:00:00+0000"
     },
@@ -806,1290 +827,1301 @@
     {
       "sourcePosition": 1,
       "sourceIssueReference": "Original Sin #0: Who is The Watcher?",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "0",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 50642,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50642"
       ],
       "selectedIssueId": 50642,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50642/original_sin_2014",
-      "resolvedIssueTitle": "Original Sin (2014)",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50642
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50642/original_sin_2014",
+      "resolvedIssueTitle": "Original Sin (2014)",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 2,
       "sourceIssueReference": "Original Sin #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "1",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 49491,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "49491"
       ],
       "selectedIssueId": 49491,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49491/original_sin_2014_1",
-      "resolvedIssueTitle": "Original Sin (2014) #1",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         49491
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49491/original_sin_2014_1",
+      "resolvedIssueTitle": "Original Sin (2014) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 3,
       "sourceIssueReference": "Mighty Avengers #10",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Mighty Avengers",
       "seriesYear": 2013,
       "issueNumber": "10",
       "seriesId": 18309,
-      "candidateIssueId": null,
+      "candidateIssueId": 48325,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48325"
       ],
       "selectedIssueId": 48325,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48325/mighty_avengers_2013_10",
-      "resolvedIssueTitle": "Mighty Avengers (2013) #10",
-      "note": "Marvel series 18309 (Mighty Avengers (2013 - 2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48325
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48325/mighty_avengers_2013_10",
+      "resolvedIssueTitle": "Mighty Avengers (2013) #10",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 4,
       "sourceIssueReference": "Original Sin #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "2",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 49498,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "49498"
       ],
       "selectedIssueId": 49498,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49498/original_sin_2014_2",
-      "resolvedIssueTitle": "Original Sin (2014) #2",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         49498
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49498/original_sin_2014_2",
+      "resolvedIssueTitle": "Original Sin (2014) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 5,
       "sourceIssueReference": "Nova #18",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Nova",
       "seriesYear": 2013,
       "issueNumber": "18",
       "seriesId": 16411,
-      "candidateIssueId": null,
+      "candidateIssueId": 48798,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48798"
       ],
       "selectedIssueId": 48798,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48798/nova_2013_18",
-      "resolvedIssueTitle": "Nova (2013) #18",
-      "note": "Marvel series 16411 (Nova (2013 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48798
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48798/nova_2013_18",
+      "resolvedIssueTitle": "Nova (2013) #18",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 6,
-      "sourceIssueReference": "Original Sin: Hulk vs. Iron Man #1 (3.1)",
-      "sourceRangeReference": null,
+      "sourceIssueReference": "Original Sin: Hulk vs. Iron Man #1",
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "3.1",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 50850,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "selectionNote": "The source labels this tie-in Original Sin: Hulk vs. Iron Man #1; its alternate Original Sin number is 3.1. This numbering translation requires independent review.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50850"
       ],
       "selectedIssueId": 50850,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50850/original_sin_2014_3.1",
-      "resolvedIssueTitle": "Original Sin (2014) #3.1",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50850
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50850/original_sin_2014_3.1",
+      "resolvedIssueTitle": "Original Sin (2014) #3.1",
+      "note": "The source labels this tie-in Original Sin: Hulk vs. Iron Man #1; its alternate Original Sin number is 3.1. This numbering translation requires independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 7,
       "sourceIssueReference": "Original Sin: Hulk vs. Iron Man #2 (3.2)",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "3.2",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 50891,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "selectionNote": "The source labels this tie-in Original Sin: Hulk vs. Iron Man #2 (3.2); its alternate Original Sin number is 3.2. This numbering translation requires independent review.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50891"
       ],
       "selectedIssueId": 50891,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50891/original_sin_2014_3.2",
-      "resolvedIssueTitle": "Original Sin (2014) #3.2",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50891
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50891/original_sin_2014_3.2",
+      "resolvedIssueTitle": "Original Sin (2014) #3.2",
+      "note": "The source labels this tie-in Original Sin: Hulk vs. Iron Man #2 (3.2); its alternate Original Sin number is 3.2. This numbering translation requires independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 8,
       "sourceIssueReference": "Original Sin: Hulk vs. Iron Man #3 (3.3)",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "3.3",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 50895,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "selectionNote": "The source labels this tie-in Original Sin: Hulk vs. Iron Man #3 (3.3); its alternate Original Sin number is 3.3. This numbering translation requires independent review.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50895"
       ],
       "selectedIssueId": 50895,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50895/original_sin_2014_3.3",
-      "resolvedIssueTitle": "Original Sin (2014) #3.3",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50895
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50895/original_sin_2014_3.3",
+      "resolvedIssueTitle": "Original Sin (2014) #3.3",
+      "note": "The source labels this tie-in Original Sin: Hulk vs. Iron Man #3 (3.3); its alternate Original Sin number is 3.3. This numbering translation requires independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 9,
       "sourceIssueReference": "Original Sin: Hulk vs. Iron Man #4 (3.4)",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "3.4",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 50925,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "selectionNote": "The source labels this tie-in Original Sin: Hulk vs. Iron Man #4 (3.4); its alternate Original Sin number is 3.4. This numbering translation requires independent review.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50925"
       ],
       "selectedIssueId": 50925,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50925/original_sin_2014_3.4",
-      "resolvedIssueTitle": "Original Sin (2014) #3.4",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50925
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50925/original_sin_2014_3.4",
+      "resolvedIssueTitle": "Original Sin (2014) #3.4",
+      "note": "The source labels this tie-in Original Sin: Hulk vs. Iron Man #4 (3.4); its alternate Original Sin number is 3.4. This numbering translation requires independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 10,
-      "sourceIssueReference": "Thor & Loki: The Tenth Realm #1 (Original Sin #5.1)",
-      "sourceRangeReference": null,
+      "sourceIssueReference": "Thor & Loki: The Tenth Realm (Original Sin #5.1)",
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "5.1",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 50888,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "selectionNote": "The source labels this tie-in Thor & Loki: The Tenth Realm (Original Sin #5.1); its alternate Original Sin number is 5.1. This numbering translation requires independent review.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50888"
       ],
       "selectedIssueId": 50888,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50888/original_sin_2014_5.1",
-      "resolvedIssueTitle": "Original Sin (2014) #5.1",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50888
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50888/original_sin_2014_5.1",
+      "resolvedIssueTitle": "Original Sin (2014) #5.1",
+      "note": "The source labels this tie-in Thor & Loki: The Tenth Realm (Original Sin #5.1); its alternate Original Sin number is 5.1. This numbering translation requires independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 11,
       "sourceIssueReference": "Thor & Loki: The Tenth Realm #2 (Original Sin #5.2)",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "5.2",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 50892,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "selectionNote": "The source labels this tie-in Thor & Loki: The Tenth Realm #2 (Original Sin #5.2); its alternate Original Sin number is 5.2. This numbering translation requires independent review.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50892"
       ],
       "selectedIssueId": 50892,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50892/original_sin_2014_5.2",
-      "resolvedIssueTitle": "Original Sin (2014) #5.2",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50892
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50892/original_sin_2014_5.2",
+      "resolvedIssueTitle": "Original Sin (2014) #5.2",
+      "note": "The source labels this tie-in Thor & Loki: The Tenth Realm #2 (Original Sin #5.2); its alternate Original Sin number is 5.2. This numbering translation requires independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 12,
       "sourceIssueReference": "Thor & Loki: The Tenth Realm #3 (Original Sin #5.3)",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "5.3",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 50926,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "selectionNote": "The source labels this tie-in Thor & Loki: The Tenth Realm #3 (Original Sin #5.3); its alternate Original Sin number is 5.3. This numbering translation requires independent review.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50926"
       ],
       "selectedIssueId": 50926,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50926/original_sin_2014_5.3",
-      "resolvedIssueTitle": "Original Sin (2014) #5.3",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50926
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50926/original_sin_2014_5.3",
+      "resolvedIssueTitle": "Original Sin (2014) #5.3",
+      "note": "The source labels this tie-in Thor & Loki: The Tenth Realm #3 (Original Sin #5.3); its alternate Original Sin number is 5.3. This numbering translation requires independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 13,
       "sourceIssueReference": "Thor & Loki: The Tenth Realm #4 (Original Sin #5.4)",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "5.4",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 50927,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "selectionNote": "The source labels this tie-in Thor & Loki: The Tenth Realm #4 (Original Sin #5.4); its alternate Original Sin number is 5.4. This numbering translation requires independent review.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50927"
       ],
       "selectedIssueId": 50927,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50927/original_sin_2014_5.4",
-      "resolvedIssueTitle": "Original Sin (2014) #5.4",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50927
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50927/original_sin_2014_5.4",
+      "resolvedIssueTitle": "Original Sin (2014) #5.4",
+      "note": "The source labels this tie-in Thor & Loki: The Tenth Realm #4 (Original Sin #5.4); its alternate Original Sin number is 5.4. This numbering translation requires independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 14,
       "sourceIssueReference": "Amazing Spider-Man #4",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Amazing Spider-Man",
+      "normalizedSeriesTitle": "The Amazing Spider-Man",
       "seriesYear": 2014,
       "issueNumber": "4",
       "seriesId": 17285,
-      "candidateIssueId": null,
-      "manualSeriesSelectionApproved": true,
-      "resolutionStatus": "exact",
+      "candidateIssueId": 45803,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Amazing Spider-Man #4; the provider series is The Amazing Spider-Man (2014 - 2015). This alias match requires independent review.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "45803"
       ],
       "selectedIssueId": 45803,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/45803/the_amazing_spider-man_2014_4",
-      "resolvedIssueTitle": "The Amazing Spider-Man (2014) #4",
-      "note": "Marvel series 17285 (The Amazing Spider-Man (2014 - 2015)) is the reviewed metadata series for this source reference. The source title is Amazing Spider-Man; Marvel names the selected series The Amazing Spider-Man. Marvel adds the leading article in The Amazing Spider-Man; the reviewed issues are from this 2014 series.",
-      "status": "exact",
       "selectedIssueIds": [
         45803
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/45803/the_amazing_spider-man_2014_4",
+      "resolvedIssueTitle": "The Amazing Spider-Man (2014) #4",
+      "note": "The source names Amazing Spider-Man #4; the provider series is The Amazing Spider-Man (2014 - 2015). This alias match requires independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 15,
       "sourceIssueReference": "Amazing Spider-Man #5",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Amazing Spider-Man",
+      "normalizedSeriesTitle": "The Amazing Spider-Man",
       "seriesYear": 2014,
       "issueNumber": "5",
       "seriesId": 17285,
-      "candidateIssueId": null,
-      "manualSeriesSelectionApproved": true,
-      "resolutionStatus": "exact",
+      "candidateIssueId": 45804,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Amazing Spider-Man #5; the provider series is The Amazing Spider-Man (2014 - 2015). This alias match requires independent review.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "45804"
       ],
       "selectedIssueId": 45804,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/45804/the_amazing_spider-man_2014_5",
-      "resolvedIssueTitle": "The Amazing Spider-Man (2014) #5",
-      "note": "Marvel series 17285 (The Amazing Spider-Man (2014 - 2015)) is the reviewed metadata series for this source reference. The source title is Amazing Spider-Man; Marvel names the selected series The Amazing Spider-Man. Marvel adds the leading article in The Amazing Spider-Man; the reviewed issues are from this 2014 series.",
-      "status": "exact",
       "selectedIssueIds": [
         45804
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/45804/the_amazing_spider-man_2014_5",
+      "resolvedIssueTitle": "The Amazing Spider-Man (2014) #5",
+      "note": "The source names Amazing Spider-Man #5; the provider series is The Amazing Spider-Man (2014 - 2015). This alias match requires independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 16,
       "sourceIssueReference": "Original Sin: Secret Avengers Infinite Comic #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin: Secret Avengers Infinite Comic",
       "seriesYear": 2014,
       "issueNumber": "1",
       "seriesId": 19032,
-      "candidateIssueId": null,
+      "candidateIssueId": 50851,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50851"
       ],
       "selectedIssueId": 50851,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50851/original_sin_secret_avengers_infinite_comic_2014_1",
-      "resolvedIssueTitle": "Original Sin: Secret Avengers Infinite Comic (2014) #1",
-      "note": "Marvel series 19032 (Original Sin: Secret Avengers Infinite Comic (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50851
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50851/original_sin_secret_avengers_infinite_comic_2014_1",
+      "resolvedIssueTitle": "Original Sin: Secret Avengers Infinite Comic (2014) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 17,
       "sourceIssueReference": "Deadpool #29",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Deadpool",
       "seriesYear": 2012,
       "issueNumber": "29",
       "seriesId": 16542,
-      "candidateIssueId": null,
+      "candidateIssueId": 48617,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48617"
       ],
       "selectedIssueId": 48617,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48617/deadpool_2012_29",
-      "resolvedIssueTitle": "Deadpool (2012) #29",
-      "note": "Marvel series 16542 (Deadpool (2012 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48617
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48617/deadpool_2012_29",
+      "resolvedIssueTitle": "Deadpool (2012) #29",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 18,
       "sourceIssueReference": "Fantastic Four #6",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fantastic Four",
       "seriesYear": 2014,
       "issueNumber": "6",
       "seriesId": 18700,
-      "candidateIssueId": null,
+      "candidateIssueId": 49776,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "49776"
       ],
       "selectedIssueId": 49776,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49776/fantastic_four_2014_6",
-      "resolvedIssueTitle": "Fantastic Four (2014) #6",
-      "note": "Marvel series 18700 (Fantastic Four (2014 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         49776
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49776/fantastic_four_2014_6",
+      "resolvedIssueTitle": "Fantastic Four (2014) #6",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 19,
       "sourceIssueReference": "Fantastic Four #7",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fantastic Four",
       "seriesYear": 2014,
       "issueNumber": "7",
       "seriesId": 18700,
-      "candidateIssueId": null,
+      "candidateIssueId": 49777,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "49777"
       ],
       "selectedIssueId": 49777,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49777/fantastic_four_2014_7",
-      "resolvedIssueTitle": "Fantastic Four (2014) #7",
-      "note": "Marvel series 18700 (Fantastic Four (2014 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         49777
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49777/fantastic_four_2014_7",
+      "resolvedIssueTitle": "Fantastic Four (2014) #7",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 20,
       "sourceIssueReference": "Fantastic Four #8",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fantastic Four",
       "seriesYear": 2014,
       "issueNumber": "8",
       "seriesId": 18700,
-      "candidateIssueId": null,
+      "candidateIssueId": 49778,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "49778"
       ],
       "selectedIssueId": 49778,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49778/fantastic_four_2014_8",
-      "resolvedIssueTitle": "Fantastic Four (2014) #8",
-      "note": "Marvel series 18700 (Fantastic Four (2014 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         49778
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49778/fantastic_four_2014_8",
+      "resolvedIssueTitle": "Fantastic Four (2014) #8",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 21,
       "sourceIssueReference": "Daredevil #6",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Daredevil",
       "seriesYear": 2014,
       "issueNumber": "6",
       "seriesId": 18457,
-      "candidateIssueId": null,
+      "candidateIssueId": 49036,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "49036"
       ],
       "selectedIssueId": 49036,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49036/daredevil_2014_6",
-      "resolvedIssueTitle": "Daredevil (2014) #6",
-      "note": "Marvel series 18457 (Daredevil (2014 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         49036
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49036/daredevil_2014_6",
+      "resolvedIssueTitle": "Daredevil (2014) #6",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 22,
       "sourceIssueReference": "Daredevil #7",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Daredevil",
       "seriesYear": 2014,
       "issueNumber": "7",
       "seriesId": 18457,
-      "candidateIssueId": null,
+      "candidateIssueId": 49037,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "49037"
       ],
       "selectedIssueId": 49037,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49037/daredevil_2014_7",
-      "resolvedIssueTitle": "Daredevil (2014) #7",
-      "note": "Marvel series 18457 (Daredevil (2014 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         49037
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49037/daredevil_2014_7",
+      "resolvedIssueTitle": "Daredevil (2014) #7",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 23,
       "sourceIssueReference": "Avengers #29",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2012,
       "issueNumber": "29",
       "seriesId": 16452,
-      "candidateIssueId": null,
+      "candidateIssueId": 48383,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48383"
       ],
       "selectedIssueId": 48383,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48383/avengers_2012_29",
-      "resolvedIssueTitle": "Avengers (2012) #29",
-      "note": "Marvel series 16452 (Avengers (2012 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48383
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48383/avengers_2012_29",
+      "resolvedIssueTitle": "Avengers (2012) #29",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 24,
       "sourceIssueReference": "Avengers #30",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2012,
       "issueNumber": "30",
       "seriesId": 16452,
-      "candidateIssueId": null,
+      "candidateIssueId": 48384,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48384"
       ],
       "selectedIssueId": 48384,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48384/avengers_2012_30",
-      "resolvedIssueTitle": "Avengers (2012) #30",
-      "note": "Marvel series 16452 (Avengers (2012 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48384
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48384/avengers_2012_30",
+      "resolvedIssueTitle": "Avengers (2012) #30",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 25,
       "sourceIssueReference": "Avengers #31",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2012,
       "issueNumber": "31",
       "seriesId": 16452,
-      "candidateIssueId": null,
+      "candidateIssueId": 48385,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48385"
       ],
       "selectedIssueId": 48385,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48385/avengers_2012_31",
-      "resolvedIssueTitle": "Avengers (2012) #31",
-      "note": "Marvel series 16452 (Avengers (2012 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48385
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48385/avengers_2012_31",
+      "resolvedIssueTitle": "Avengers (2012) #31",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 26,
       "sourceIssueReference": "Avengers #32",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2012,
       "issueNumber": "32",
       "seriesId": 16452,
-      "candidateIssueId": null,
+      "candidateIssueId": 48386,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48386"
       ],
       "selectedIssueId": 48386,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48386/avengers_2012_32",
-      "resolvedIssueTitle": "Avengers (2012) #32",
-      "note": "Marvel series 16452 (Avengers (2012 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48386
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48386/avengers_2012_32",
+      "resolvedIssueTitle": "Avengers (2012) #32",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 27,
       "sourceIssueReference": "Avengers #33",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2012,
       "issueNumber": "33",
       "seriesId": 16452,
-      "candidateIssueId": null,
+      "candidateIssueId": 48387,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48387"
       ],
       "selectedIssueId": 48387,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48387/avengers_2012_33",
-      "resolvedIssueTitle": "Avengers (2012) #33",
-      "note": "Marvel series 16452 (Avengers (2012 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48387
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48387/avengers_2012_33",
+      "resolvedIssueTitle": "Avengers (2012) #33",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 28,
       "sourceIssueReference": "Original Sin: Secret Avengers Infinite Comic #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin: Secret Avengers Infinite Comic",
       "seriesYear": 2014,
       "issueNumber": "2",
       "seriesId": 19032,
-      "candidateIssueId": null,
+      "candidateIssueId": 50852,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50852"
       ],
       "selectedIssueId": 50852,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50852/original_sin_secret_avengers_infinite_comic_2014_2",
-      "resolvedIssueTitle": "Original Sin: Secret Avengers Infinite Comic (2014) #2",
-      "note": "Marvel series 19032 (Original Sin: Secret Avengers Infinite Comic (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50852
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50852/original_sin_secret_avengers_infinite_comic_2014_2",
+      "resolvedIssueTitle": "Original Sin: Secret Avengers Infinite Comic (2014) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 29,
       "sourceIssueReference": "Mighty Avengers #11",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Mighty Avengers",
       "seriesYear": 2013,
       "issueNumber": "11",
       "seriesId": 18309,
-      "candidateIssueId": null,
+      "candidateIssueId": 48326,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48326"
       ],
       "selectedIssueId": 48326,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48326/mighty_avengers_2013_11",
-      "resolvedIssueTitle": "Mighty Avengers (2013) #11",
-      "note": "Marvel series 18309 (Mighty Avengers (2013 - 2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48326
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48326/mighty_avengers_2013_11",
+      "resolvedIssueTitle": "Mighty Avengers (2013) #11",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 30,
       "sourceIssueReference": "Mighty Avengers #12",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Mighty Avengers",
       "seriesYear": 2013,
       "issueNumber": "12",
       "seriesId": 18309,
-      "candidateIssueId": null,
+      "candidateIssueId": 48327,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48327"
       ],
       "selectedIssueId": 48327,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48327/mighty_avengers_2013_12",
-      "resolvedIssueTitle": "Mighty Avengers (2013) #12",
-      "note": "Marvel series 18309 (Mighty Avengers (2013 - 2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48327
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48327/mighty_avengers_2013_12",
+      "resolvedIssueTitle": "Mighty Avengers (2013) #12",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 31,
       "sourceIssueReference": "All-New Invaders #6",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "All-New Invaders",
       "seriesYear": 2014,
       "issueNumber": "6",
       "seriesId": 18315,
-      "candidateIssueId": null,
+      "candidateIssueId": 48359,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48359"
       ],
       "selectedIssueId": 48359,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48359/all-new_invaders_2014_6",
-      "resolvedIssueTitle": "All-New Invaders (2014) #6",
-      "note": "Marvel series 18315 (All-New Invaders (2014 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48359
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48359/all-new_invaders_2014_6",
+      "resolvedIssueTitle": "All-New Invaders (2014) #6",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 32,
       "sourceIssueReference": "All-New Invaders #7",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "All-New Invaders",
       "seriesYear": 2014,
       "issueNumber": "7",
       "seriesId": 18315,
-      "candidateIssueId": null,
+      "candidateIssueId": 48360,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48360"
       ],
       "selectedIssueId": 48360,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48360/all-new_invaders_2014_7",
-      "resolvedIssueTitle": "All-New Invaders (2014) #7",
-      "note": "Marvel series 18315 (All-New Invaders (2014 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48360
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48360/all-new_invaders_2014_7",
+      "resolvedIssueTitle": "All-New Invaders (2014) #7",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 33,
       "sourceIssueReference": "Deadpool #30",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Deadpool",
       "seriesYear": 2012,
       "issueNumber": "30",
       "seriesId": 16542,
-      "candidateIssueId": null,
+      "candidateIssueId": 48618,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48618"
       ],
       "selectedIssueId": 48618,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48618/deadpool_2012_30",
-      "resolvedIssueTitle": "Deadpool (2012) #30",
-      "note": "Marvel series 16542 (Deadpool (2012 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48618
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48618/deadpool_2012_30",
+      "resolvedIssueTitle": "Deadpool (2012) #30",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 34,
       "sourceIssueReference": "Deadpool #31",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Deadpool",
       "seriesYear": 2012,
       "issueNumber": "31",
       "seriesId": 16542,
-      "candidateIssueId": null,
+      "candidateIssueId": 48619,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48619"
       ],
       "selectedIssueId": 48619,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48619/deadpool_2012_31",
-      "resolvedIssueTitle": "Deadpool (2012) #31",
-      "note": "Marvel series 16542 (Deadpool (2012 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48619
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48619/deadpool_2012_31",
+      "resolvedIssueTitle": "Deadpool (2012) #31",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 35,
       "sourceIssueReference": "Deadpool #32",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Deadpool",
       "seriesYear": 2012,
       "issueNumber": "32",
       "seriesId": 16542,
-      "candidateIssueId": null,
+      "candidateIssueId": 48620,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48620"
       ],
       "selectedIssueId": 48620,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48620/deadpool_2012_32",
-      "resolvedIssueTitle": "Deadpool (2012) #32",
-      "note": "Marvel series 16542 (Deadpool (2012 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48620
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48620/deadpool_2012_32",
+      "resolvedIssueTitle": "Deadpool (2012) #32",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 36,
       "sourceIssueReference": "Deadpool #33",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Deadpool",
       "seriesYear": 2012,
       "issueNumber": "33",
       "seriesId": 16542,
-      "candidateIssueId": null,
+      "candidateIssueId": 48621,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48621"
       ],
       "selectedIssueId": 48621,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48621/deadpool_2012_33",
-      "resolvedIssueTitle": "Deadpool (2012) #33",
-      "note": "Marvel series 16542 (Deadpool (2012 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48621
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48621/deadpool_2012_33",
+      "resolvedIssueTitle": "Deadpool (2012) #33",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 37,
       "sourceIssueReference": "Original Sin #3",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "3",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 49505,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "49505"
       ],
       "selectedIssueId": 49505,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49505/original_sin_2014_3",
-      "resolvedIssueTitle": "Original Sin (2014) #3",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         49505
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49505/original_sin_2014_3",
+      "resolvedIssueTitle": "Original Sin (2014) #3",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 38,
       "sourceIssueReference": "Original Sins #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sins",
       "seriesYear": 2014,
       "issueNumber": "1",
       "seriesId": 19030,
-      "candidateIssueId": null,
+      "candidateIssueId": 50847,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50847"
       ],
       "selectedIssueId": 50847,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50847/original_sins_2014_1",
-      "resolvedIssueTitle": "Original Sins (2014) #1",
-      "note": "Marvel series 19030 (Original Sins (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50847
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50847/original_sins_2014_1",
+      "resolvedIssueTitle": "Original Sins (2014) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 39,
       "sourceIssueReference": "Original Sins #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sins",
       "seriesYear": 2014,
       "issueNumber": "2",
       "seriesId": 19030,
-      "candidateIssueId": null,
+      "candidateIssueId": 50848,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50848"
       ],
       "selectedIssueId": 50848,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50848/original_sins_2014_2",
-      "resolvedIssueTitle": "Original Sins (2014) #2",
-      "note": "Marvel series 19030 (Original Sins (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50848
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50848/original_sins_2014_2",
+      "resolvedIssueTitle": "Original Sins (2014) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 40,
       "sourceIssueReference": "Original Sins #3",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sins",
       "seriesYear": 2014,
       "issueNumber": "3",
       "seriesId": 19030,
-      "candidateIssueId": null,
+      "candidateIssueId": 50889,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50889"
       ],
       "selectedIssueId": 50889,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50889/original_sins_2014_3",
-      "resolvedIssueTitle": "Original Sins (2014) #3",
-      "note": "Marvel series 19030 (Original Sins (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50889
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50889/original_sins_2014_3",
+      "resolvedIssueTitle": "Original Sins (2014) #3",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 41,
       "sourceIssueReference": "Original Sins #4",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sins",
       "seriesYear": 2014,
       "issueNumber": "4",
       "seriesId": 19030,
-      "candidateIssueId": null,
+      "candidateIssueId": 50893,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50893"
       ],
       "selectedIssueId": 50893,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50893/original_sins_2014_4",
-      "resolvedIssueTitle": "Original Sins (2014) #4",
-      "note": "Marvel series 19030 (Original Sins (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50893
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50893/original_sins_2014_4",
+      "resolvedIssueTitle": "Original Sins (2014) #4",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 42,
       "sourceIssueReference": "Nova #19",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Nova",
       "seriesYear": 2013,
       "issueNumber": "19",
       "seriesId": 16411,
-      "candidateIssueId": null,
+      "candidateIssueId": 48799,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48799"
       ],
       "selectedIssueId": 48799,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48799/nova_2013_19",
-      "resolvedIssueTitle": "Nova (2013) #19",
-      "note": "Marvel series 16411 (Nova (2013 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48799
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48799/nova_2013_19",
+      "resolvedIssueTitle": "Nova (2013) #19",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 43,
       "sourceIssueReference": "Nova #20",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Nova",
       "seriesYear": 2013,
       "issueNumber": "20",
       "seriesId": 16411,
-      "candidateIssueId": null,
+      "candidateIssueId": 48800,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48800"
       ],
       "selectedIssueId": 48800,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48800/nova_2013_20",
-      "resolvedIssueTitle": "Nova (2013) #20",
-      "note": "Marvel series 16411 (Nova (2013 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48800
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48800/nova_2013_20",
+      "resolvedIssueTitle": "Nova (2013) #20",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 44,
       "sourceIssueReference": "Original Sin #4",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "4",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 49512,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "49512"
       ],
       "selectedIssueId": 49512,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49512/original_sin_2014_4",
-      "resolvedIssueTitle": "Original Sin (2014) #4",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         49512
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49512/original_sin_2014_4",
+      "resolvedIssueTitle": "Original Sin (2014) #4",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 45,
       "sourceIssueReference": "Original Sin #5",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "5",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 49518,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "49518"
       ],
       "selectedIssueId": 49518,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49518/original_sin_2014_5",
-      "resolvedIssueTitle": "Original Sin (2014) #5",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         49518
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49518/original_sin_2014_5",
+      "resolvedIssueTitle": "Original Sin (2014) #5",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 46,
       "sourceIssueReference": "Original Sin #6",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "6",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 49522,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "49522"
       ],
       "selectedIssueId": 49522,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49522/original_sin_2014_6",
-      "resolvedIssueTitle": "Original Sin (2014) #6",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         49522
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49522/original_sin_2014_6",
+      "resolvedIssueTitle": "Original Sin (2014) #6",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 47,
       "sourceIssueReference": "Original Sins #5",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sins",
       "seriesYear": 2014,
       "issueNumber": "5",
       "seriesId": 19030,
-      "candidateIssueId": null,
+      "candidateIssueId": 50941,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50941"
       ],
       "selectedIssueId": 50941,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50941/original_sins_2014_5",
-      "resolvedIssueTitle": "Original Sins (2014) #5",
-      "note": "Marvel series 19030 (Original Sins (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50941
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50941/original_sins_2014_5",
+      "resolvedIssueTitle": "Original Sins (2014) #5",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 48,
       "sourceIssueReference": "Original Sin #7",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "7",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 49526,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "49526"
       ],
       "selectedIssueId": 49526,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49526/original_sin_2014_7",
-      "resolvedIssueTitle": "Original Sin (2014) #7",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         49526
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49526/original_sin_2014_7",
+      "resolvedIssueTitle": "Original Sin (2014) #7",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 49,
       "sourceIssueReference": "Original Sin #8",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin",
       "seriesYear": 2014,
       "issueNumber": "8",
       "seriesId": 18681,
-      "candidateIssueId": null,
+      "candidateIssueId": 49530,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "49530"
       ],
       "selectedIssueId": 49530,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49530/original_sin_2014_8",
-      "resolvedIssueTitle": "Original Sin (2014) #8",
-      "note": "Marvel series 18681 (Original Sin (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         49530
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49530/original_sin_2014_8",
+      "resolvedIssueTitle": "Original Sin (2014) #8",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 50,
       "sourceIssueReference": "Avengers #34",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2012,
       "issueNumber": "34",
       "seriesId": 16452,
-      "candidateIssueId": null,
+      "candidateIssueId": 48388,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48388"
       ],
       "selectedIssueId": 48388,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48388/avengers_2012_34",
-      "resolvedIssueTitle": "Avengers (2012) #34",
-      "note": "Marvel series 16452 (Avengers (2012 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48388
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48388/avengers_2012_34",
+      "resolvedIssueTitle": "Avengers (2012) #34",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 51,
       "sourceIssueReference": "Original Sin Annual #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Original Sin Annual",
       "seriesYear": 2014,
       "issueNumber": "1",
       "seriesId": 19080,
-      "candidateIssueId": null,
+      "candidateIssueId": 50967,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "50967"
       ],
       "selectedIssueId": 50967,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50967/original_sin_annual_2014_1",
-      "resolvedIssueTitle": "Original Sin Annual (2014) #1",
-      "note": "Marvel series 19080 (Original Sin Annual (2014)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         50967
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50967/original_sin_annual_2014_1",
+      "resolvedIssueTitle": "Original Sin Annual (2014) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 52,
       "sourceIssueReference": "Guardians of the Galaxy #18",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Guardians of the Galaxy",
       "seriesYear": 2013,
       "issueNumber": "18",
       "seriesId": 16410,
-      "candidateIssueId": null,
+      "candidateIssueId": 48637,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48637"
       ],
       "selectedIssueId": 48637,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48637/guardians_of_the_galaxy_2013_18",
-      "resolvedIssueTitle": "Guardians of the Galaxy (2013) #18",
-      "note": "Marvel series 16410 (Guardians of the Galaxy (2013 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48637
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48637/guardians_of_the_galaxy_2013_18",
+      "resolvedIssueTitle": "Guardians of the Galaxy (2013) #18",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 53,
       "sourceIssueReference": "Guardians of the Galaxy #19",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Guardians of the Galaxy",
       "seriesYear": 2013,
       "issueNumber": "19",
       "seriesId": 16410,
-      "candidateIssueId": null,
+      "candidateIssueId": 48638,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48638"
       ],
       "selectedIssueId": 48638,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48638/guardians_of_the_galaxy_2013_19",
-      "resolvedIssueTitle": "Guardians of the Galaxy (2013) #19",
-      "note": "Marvel series 16410 (Guardians of the Galaxy (2013 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48638
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48638/guardians_of_the_galaxy_2013_19",
+      "resolvedIssueTitle": "Guardians of the Galaxy (2013) #19",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 54,
       "sourceIssueReference": "Uncanny X-Men #23",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Uncanny X-Men",
       "seriesYear": 2013,
       "issueNumber": "23",
       "seriesId": 17602,
-      "candidateIssueId": null,
+      "candidateIssueId": 48681,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48681"
       ],
       "selectedIssueId": 48681,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48681/uncanny_x-men_2013_23",
-      "resolvedIssueTitle": "Uncanny X-Men (2013) #23",
-      "note": "Marvel series 17602 (Uncanny X-Men (2013 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48681
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48681/uncanny_x-men_2013_23",
+      "resolvedIssueTitle": "Uncanny X-Men (2013) #23",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 55,
       "sourceIssueReference": "Uncanny X-Men #24",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Uncanny X-Men",
       "seriesYear": 2013,
       "issueNumber": "24",
       "seriesId": 17602,
-      "candidateIssueId": null,
+      "candidateIssueId": 48682,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48682"
       ],
       "selectedIssueId": 48682,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48682/uncanny_x-men_2013_24",
-      "resolvedIssueTitle": "Uncanny X-Men (2013) #24",
-      "note": "Marvel series 17602 (Uncanny X-Men (2013 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48682
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48682/uncanny_x-men_2013_24",
+      "resolvedIssueTitle": "Uncanny X-Men (2013) #24",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 56,
       "sourceIssueReference": "Uncanny X-Men #25",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Uncanny X-Men",
       "seriesYear": 2013,
       "issueNumber": "25",
       "seriesId": 17602,
-      "candidateIssueId": null,
+      "candidateIssueId": 48683,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "48683"
       ],
       "selectedIssueId": 48683,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48683/uncanny_x-men_2013_25",
-      "resolvedIssueTitle": "Uncanny X-Men (2013) #25",
-      "note": "Marvel series 17602 (Uncanny X-Men (2013 - 2015)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         48683
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48683/uncanny_x-men_2013_25",
+      "resolvedIssueTitle": "Uncanny X-Men (2013) #25",
+      "note": "",
+      "status": "exact"
     }
-  ]
+  ],
+  "mappingDigest": "25210a12192bd9b85b7bfc5dfeb6d0538519513167a99e568a24a5ad5b325f23"
 }

@@ -1,0 +1,1064 @@
+{
+  "schemaVersion": 1,
+  "id": "decimation",
+  "inventoryId": "decimation",
+  "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+  "sourceSection": "Issue by Issue Decimation Reading Order",
+  "sourceRetrievedAt": "2026-12-07",
+  "sourceProvider": "comic-book-herald",
+  "sourceBoundary": "Owner-selected issue-sequence candidate: all whole-issue entries under \"Issue by Issue Decimation Reading Order\", from Decimation: House of M: The Day After #1 through the Endangered Species one-shot and its backup-issue span before Next. The candidate provisionally expands the unspecified backup span using Comic Book Reading Orders and UncannyXMen.net, retrieved 2026-12-07: https://comicbookreadingorders.com/marvel/events/x-men-endangered-species-reading-order/ and https://uncannyxmen.net/story-arc/endangered-species. The expansion, source and identities require independent review. Collected-edition-only references are documented separately and are not assigned issue-sequence positions.",
+  "excludedSourceReferences": [
+    "Introductory commentary and collected editions are outside the owner-selected issue-sequence boundary.",
+    "Uncanny X-Men #466 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "Uncanny X-Men #467 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "Uncanny X-Men #468 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "Uncanny X-Men #469 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "Uncanny X-Men #470 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "Uncanny X-Men #471 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "Uncanny X-Men #472 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "Uncanny X-Men #473 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "Uncanny X-Men #474 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "New Excalibur #1 is listed in the New Excalibur collection description but not the selected issue sequence.",
+    "New Excalibur #2 is listed in the New Excalibur collection description but not the selected issue sequence.",
+    "New Excalibur #3 is listed in the New Excalibur collection description but not the selected issue sequence.",
+    "New Excalibur #4 is listed in the New Excalibur collection description but not the selected issue sequence.",
+    "New Excalibur #5 is listed in the New Excalibur collection description but not the selected issue sequence.",
+    "The X-Men: The 198 description separately names X-Men: The 198 one-shot without an issue number; a distinct issue identity is not established by this comparison.",
+    "X-Men: Endangered Species: The collection link does not enumerate its issue contents.",
+    "Next guide link and subsequent support and reader interactions"
+  ],
+  "canonicalSourcePositions": true,
+  "sourceOccurrenceCount": 73,
+  "sourceGaps": [
+    {
+      "sourcePosition": 28,
+      "sourceIssueReference": "Generation M #1",
+      "sourceRangeReference": "Generation M #1-5",
+      "normalizedSeriesTitle": "Generation M",
+      "seriesYear": null,
+      "issueNumber": "1",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-07",
+      "auditBasis": "CBH and a Fandom search result identify the numbered issue. The broad provider search returned its first 100 matches without an exact hit, the selective search returned zero, and the candidate series endpoint returned 404.",
+      "evidenceSources": [
+        {
+          "kind": "comic-book-herald-source",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "fandom-search-result",
+          "url": "https://marvel.fandom.com/wiki/Generation_M_Vol_1",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M%202005&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-series-lookup",
+          "url": "https://marvel.emreparker.com/v1/series/973/issues?limit=100&offset=0",
+          "retrievedAt": "2026-12-07"
+        }
+      ],
+      "evidenceDigest": "f433ba355ddea213944df3f63ae0dd5f1b39e449678bfa25aef77661ccafc0e7"
+    },
+    {
+      "sourcePosition": 29,
+      "sourceIssueReference": "Generation M #2",
+      "sourceRangeReference": "Generation M #1-5",
+      "normalizedSeriesTitle": "Generation M",
+      "seriesYear": null,
+      "issueNumber": "2",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-07",
+      "auditBasis": "CBH and a Fandom search result identify the numbered issue. The broad provider search returned its first 100 matches without an exact hit, the selective search returned zero, and the candidate series endpoint returned 404.",
+      "evidenceSources": [
+        {
+          "kind": "comic-book-herald-source",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "fandom-search-result",
+          "url": "https://marvel.fandom.com/wiki/Generation_M_Vol_1",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M%202005&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-series-lookup",
+          "url": "https://marvel.emreparker.com/v1/series/973/issues?limit=100&offset=0",
+          "retrievedAt": "2026-12-07"
+        }
+      ],
+      "evidenceDigest": "27b9a0b61efdeea3c3ff93f6915b0f3f64189e97e035aa8b82034301ea05326d"
+    },
+    {
+      "sourcePosition": 30,
+      "sourceIssueReference": "Generation M #3",
+      "sourceRangeReference": "Generation M #1-5",
+      "normalizedSeriesTitle": "Generation M",
+      "seriesYear": null,
+      "issueNumber": "3",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-07",
+      "auditBasis": "CBH and a Fandom search result identify the numbered issue. The broad provider search returned its first 100 matches without an exact hit, the selective search returned zero, and the candidate series endpoint returned 404.",
+      "evidenceSources": [
+        {
+          "kind": "comic-book-herald-source",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "fandom-search-result",
+          "url": "https://marvel.fandom.com/wiki/Generation_M_Vol_1",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M%202005&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-series-lookup",
+          "url": "https://marvel.emreparker.com/v1/series/973/issues?limit=100&offset=0",
+          "retrievedAt": "2026-12-07"
+        }
+      ],
+      "evidenceDigest": "f9992e1e5cb43efd411ff7b1039a93c3f54b240f0979b313a56caaee935abf5d"
+    },
+    {
+      "sourcePosition": 31,
+      "sourceIssueReference": "Generation M #4",
+      "sourceRangeReference": "Generation M #1-5",
+      "normalizedSeriesTitle": "Generation M",
+      "seriesYear": null,
+      "issueNumber": "4",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-07",
+      "auditBasis": "CBH and a Fandom search result identify the numbered issue. The broad provider search returned its first 100 matches without an exact hit, the selective search returned zero, and the candidate series endpoint returned 404.",
+      "evidenceSources": [
+        {
+          "kind": "comic-book-herald-source",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "fandom-search-result",
+          "url": "https://marvel.fandom.com/wiki/Generation_M_Vol_1",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M%202005&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-series-lookup",
+          "url": "https://marvel.emreparker.com/v1/series/973/issues?limit=100&offset=0",
+          "retrievedAt": "2026-12-07"
+        }
+      ],
+      "evidenceDigest": "ead809c5da3907732ef959ed2e178b852db949a18f36cf1b033aae9cb7926a4e"
+    },
+    {
+      "sourcePosition": 32,
+      "sourceIssueReference": "Generation M #5",
+      "sourceRangeReference": "Generation M #1-5",
+      "normalizedSeriesTitle": "Generation M",
+      "seriesYear": null,
+      "issueNumber": "5",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-07",
+      "auditBasis": "CBH and a Fandom search result identify the numbered issue. The broad provider search returned its first 100 matches without an exact hit, the selective search returned zero, and the candidate series endpoint returned 404.",
+      "evidenceSources": [
+        {
+          "kind": "comic-book-herald-source",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "fandom-search-result",
+          "url": "https://marvel.fandom.com/wiki/Generation_M_Vol_1",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M%202005&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-series-lookup",
+          "url": "https://marvel.emreparker.com/v1/series/973/issues?limit=100&offset=0",
+          "retrievedAt": "2026-12-07"
+        }
+      ],
+      "evidenceDigest": "f674f9263181732ba7c05998046648015bfb9190d96d659047a27b70b9fff518"
+    }
+  ],
+  "expectedCount": 68,
+  "proposedManifest": {
+    "id": "decimation",
+    "name": "Decimation",
+    "description": "After House of M, mutants face a world changed by the loss of their powers.",
+    "type": "event",
+    "depth": "partial",
+    "beginner": false,
+    "coverIssueId": 3095,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+    "sourceSection": "Issue by Issue Decimation Reading Order",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "decimation.json",
+    "expect": 68,
+    "timeline": 2005,
+    "sourceFile": "decimation.md"
+  },
+  "insertionAnchor": {
+    "beforeId": "spider-man-the-other"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Decimation: House of M: The Day After #1",
+      "normalizedSeriesTitle": "DECIMATION: HOUSE OF M - THE DAY AFTER 1",
+      "seriesYear": 2005,
+      "issueNumber": "1",
+      "seriesId": 974,
+      "candidateIssueId": 3095,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Decimation: House of M: The Day After #1; the provider series is DECIMATION: HOUSE OF M - THE DAY AFTER 1 (2005). This alias match requires independent review."
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Sentinel Squad #1",
+      "sourceRangeReference": "Sentinel Squad #1-5",
+      "normalizedSeriesTitle": "Sentinel Squad O*N*E",
+      "seriesYear": 2006,
+      "issueNumber": "1",
+      "seriesId": 990,
+      "candidateIssueId": 3425,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Sentinel Squad #1; the provider series is Sentinel Squad O*N*E (2006). This alias match requires independent review."
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Sentinel Squad #2",
+      "sourceRangeReference": "Sentinel Squad #1-5",
+      "normalizedSeriesTitle": "Sentinel Squad O*N*E",
+      "seriesYear": 2006,
+      "issueNumber": "2",
+      "seriesId": 990,
+      "candidateIssueId": 3543,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Sentinel Squad #2; the provider series is Sentinel Squad O*N*E (2006). This alias match requires independent review."
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Sentinel Squad #3",
+      "sourceRangeReference": "Sentinel Squad #1-5",
+      "normalizedSeriesTitle": "Sentinel Squad O*N*E",
+      "seriesYear": 2006,
+      "issueNumber": "3",
+      "seriesId": 990,
+      "candidateIssueId": 3950,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Sentinel Squad #3; the provider series is Sentinel Squad O*N*E (2006). This alias match requires independent review."
+    },
+    {
+      "sourcePosition": 5,
+      "sourceIssueReference": "Sentinel Squad #4",
+      "sourceRangeReference": "Sentinel Squad #1-5",
+      "normalizedSeriesTitle": "Sentinel Squad O*N*E",
+      "seriesYear": 2006,
+      "issueNumber": "4",
+      "seriesId": 990,
+      "candidateIssueId": 4077,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Sentinel Squad #4; the provider series is Sentinel Squad O*N*E (2006). This alias match requires independent review."
+    },
+    {
+      "sourcePosition": 6,
+      "sourceIssueReference": "Sentinel Squad #5",
+      "sourceRangeReference": "Sentinel Squad #1-5",
+      "normalizedSeriesTitle": "Sentinel Squad O*N*E",
+      "seriesYear": 2006,
+      "issueNumber": "5",
+      "seriesId": 990,
+      "candidateIssueId": 4189,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Sentinel Squad #5; the provider series is Sentinel Squad O*N*E (2006). This alias match requires independent review."
+    },
+    {
+      "sourcePosition": 7,
+      "sourceIssueReference": "New X-Men #20",
+      "normalizedSeriesTitle": "New X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "20",
+      "seriesId": 749,
+      "candidateIssueId": 3059,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 8,
+      "sourceIssueReference": "Mutopia X #5",
+      "normalizedSeriesTitle": "Mutopia X",
+      "seriesYear": 2005,
+      "issueNumber": "5",
+      "seriesId": 915,
+      "candidateIssueId": 3064,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 9,
+      "sourceIssueReference": "X-Men #177",
+      "sourceRangeReference": "X-Men #177-179",
+      "normalizedSeriesTitle": "X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "177",
+      "seriesId": 403,
+      "candidateIssueId": 3027,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 10,
+      "sourceIssueReference": "X-Men #178",
+      "sourceRangeReference": "X-Men #177-179",
+      "normalizedSeriesTitle": "X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "178",
+      "seriesId": 403,
+      "candidateIssueId": 3028,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 11,
+      "sourceIssueReference": "X-Men #179",
+      "sourceRangeReference": "X-Men #177-179",
+      "normalizedSeriesTitle": "X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "179",
+      "seriesId": 403,
+      "candidateIssueId": 3136,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "New X-Men #21",
+      "sourceRangeReference": "New X-Men #21-23",
+      "normalizedSeriesTitle": "New X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "21",
+      "seriesId": 749,
+      "candidateIssueId": 3154,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 13,
+      "sourceIssueReference": "New X-Men #22",
+      "sourceRangeReference": "New X-Men #21-23",
+      "normalizedSeriesTitle": "New X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "22",
+      "seriesId": 749,
+      "candidateIssueId": 3376,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 14,
+      "sourceIssueReference": "New X-Men #23",
+      "sourceRangeReference": "New X-Men #21-23",
+      "normalizedSeriesTitle": "New X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "23",
+      "seriesId": 749,
+      "candidateIssueId": 3494,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 15,
+      "sourceIssueReference": "X-Men #180",
+      "sourceRangeReference": "X-Men #180-181",
+      "normalizedSeriesTitle": "X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "180",
+      "seriesId": 403,
+      "candidateIssueId": 3137,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 16,
+      "sourceIssueReference": "X-Men #181",
+      "sourceRangeReference": "X-Men #180-181",
+      "normalizedSeriesTitle": "X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "181",
+      "seriesId": 403,
+      "candidateIssueId": 3364,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 17,
+      "sourceIssueReference": "Son of M #1",
+      "sourceRangeReference": "Son of M #1-6",
+      "normalizedSeriesTitle": "Son of M",
+      "seriesYear": 2005,
+      "issueNumber": "1",
+      "seriesId": 980,
+      "candidateIssueId": 3213,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 18,
+      "sourceIssueReference": "Son of M #2",
+      "sourceRangeReference": "Son of M #1-6",
+      "normalizedSeriesTitle": "Son of M",
+      "seriesYear": 2005,
+      "issueNumber": "2",
+      "seriesId": 980,
+      "candidateIssueId": 3421,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 19,
+      "sourceIssueReference": "Son of M #3",
+      "sourceRangeReference": "Son of M #1-6",
+      "normalizedSeriesTitle": "Son of M",
+      "seriesYear": 2005,
+      "issueNumber": "3",
+      "seriesId": 980,
+      "candidateIssueId": 3536,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 20,
+      "sourceIssueReference": "Son of M #4",
+      "sourceRangeReference": "Son of M #1-6",
+      "normalizedSeriesTitle": "Son of M",
+      "seriesYear": 2005,
+      "issueNumber": "4",
+      "seriesId": 980,
+      "candidateIssueId": 3941,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 21,
+      "sourceIssueReference": "Son of M #5",
+      "sourceRangeReference": "Son of M #1-6",
+      "normalizedSeriesTitle": "Son of M",
+      "seriesYear": 2005,
+      "issueNumber": "5",
+      "seriesId": 980,
+      "candidateIssueId": 4064,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 22,
+      "sourceIssueReference": "Son of M #6",
+      "sourceRangeReference": "Son of M #1-6",
+      "normalizedSeriesTitle": "Son of M",
+      "seriesYear": 2005,
+      "issueNumber": "6",
+      "seriesId": 980,
+      "candidateIssueId": 4176,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 23,
+      "sourceIssueReference": "X-Men: The 198 #1",
+      "sourceRangeReference": "X-Men: The 198 #1-5",
+      "normalizedSeriesTitle": "X-Men: The 198",
+      "seriesYear": 2006,
+      "issueNumber": "1",
+      "seriesId": 985,
+      "candidateIssueId": 3424,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 24,
+      "sourceIssueReference": "X-Men: The 198 #2",
+      "sourceRangeReference": "X-Men: The 198 #1-5",
+      "normalizedSeriesTitle": "X-Men: The 198",
+      "seriesYear": 2006,
+      "issueNumber": "2",
+      "seriesId": 985,
+      "candidateIssueId": 3542,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 25,
+      "sourceIssueReference": "X-Men: The 198 #3",
+      "sourceRangeReference": "X-Men: The 198 #1-5",
+      "normalizedSeriesTitle": "X-Men: The 198",
+      "seriesYear": 2006,
+      "issueNumber": "3",
+      "seriesId": 985,
+      "candidateIssueId": 3948,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 26,
+      "sourceIssueReference": "X-Men: The 198 #4",
+      "sourceRangeReference": "X-Men: The 198 #1-5",
+      "normalizedSeriesTitle": "X-Men: The 198",
+      "seriesYear": 2006,
+      "issueNumber": "4",
+      "seriesId": 985,
+      "candidateIssueId": 4075,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 27,
+      "sourceIssueReference": "X-Men: The 198 #5",
+      "sourceRangeReference": "X-Men: The 198 #1-5",
+      "normalizedSeriesTitle": "X-Men: The 198",
+      "seriesYear": 2006,
+      "issueNumber": "5",
+      "seriesId": 985,
+      "candidateIssueId": 4187,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 33,
+      "sourceIssueReference": "X-Factor #1",
+      "sourceRangeReference": "X-Factor #1-6",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 2005,
+      "issueNumber": "1",
+      "seriesId": 1035,
+      "candidateIssueId": 3046,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 34,
+      "sourceIssueReference": "X-Factor #2",
+      "sourceRangeReference": "X-Factor #1-6",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 2005,
+      "issueNumber": "2",
+      "seriesId": 1035,
+      "candidateIssueId": 3150,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 35,
+      "sourceIssueReference": "X-Factor #3",
+      "sourceRangeReference": "X-Factor #1-6",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 2005,
+      "issueNumber": "3",
+      "seriesId": 1035,
+      "candidateIssueId": 3372,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 36,
+      "sourceIssueReference": "X-Factor #4",
+      "sourceRangeReference": "X-Factor #1-6",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 2005,
+      "issueNumber": "4",
+      "seriesId": 1035,
+      "candidateIssueId": 3486,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 37,
+      "sourceIssueReference": "X-Factor #5",
+      "sourceRangeReference": "X-Factor #1-6",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 2005,
+      "issueNumber": "5",
+      "seriesId": 1035,
+      "candidateIssueId": 3897,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 38,
+      "sourceIssueReference": "X-Factor #6",
+      "sourceRangeReference": "X-Factor #1-6",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 2005,
+      "issueNumber": "6",
+      "seriesId": 1035,
+      "candidateIssueId": 4029,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 39,
+      "sourceIssueReference": "X-Men: Deadly Genesis #1",
+      "sourceRangeReference": "X-Men: Deadly Genesis #1-6",
+      "normalizedSeriesTitle": "X-Men: Deadly Genesis",
+      "seriesYear": 2005,
+      "issueNumber": "1",
+      "seriesId": 345,
+      "candidateIssueId": 3591,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 40,
+      "sourceIssueReference": "X-Men: Deadly Genesis #2",
+      "sourceRangeReference": "X-Men: Deadly Genesis #1-6",
+      "normalizedSeriesTitle": "X-Men: Deadly Genesis",
+      "seriesYear": 2005,
+      "issueNumber": "2",
+      "seriesId": 345,
+      "candidateIssueId": 3593,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 41,
+      "sourceIssueReference": "X-Men: Deadly Genesis #3",
+      "sourceRangeReference": "X-Men: Deadly Genesis #1-6",
+      "normalizedSeriesTitle": "X-Men: Deadly Genesis",
+      "seriesYear": 2005,
+      "issueNumber": "3",
+      "seriesId": 345,
+      "candidateIssueId": 3595,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 42,
+      "sourceIssueReference": "X-Men: Deadly Genesis #4",
+      "sourceRangeReference": "X-Men: Deadly Genesis #1-6",
+      "normalizedSeriesTitle": "X-Men: Deadly Genesis",
+      "seriesYear": 2005,
+      "issueNumber": "4",
+      "seriesId": 345,
+      "candidateIssueId": 3629,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 43,
+      "sourceIssueReference": "X-Men: Deadly Genesis #5",
+      "sourceRangeReference": "X-Men: Deadly Genesis #1-6",
+      "normalizedSeriesTitle": "X-Men: Deadly Genesis",
+      "seriesYear": 2005,
+      "issueNumber": "5",
+      "seriesId": 345,
+      "candidateIssueId": 3999,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 44,
+      "sourceIssueReference": "X-Men: Deadly Genesis #6",
+      "sourceRangeReference": "X-Men: Deadly Genesis #1-6",
+      "normalizedSeriesTitle": "X-Men: Deadly Genesis",
+      "seriesYear": 2005,
+      "issueNumber": "6",
+      "seriesId": 345,
+      "candidateIssueId": 3628,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 45,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #475",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "475",
+      "seriesId": 2258,
+      "candidateIssueId": 4434,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 46,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #476",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "476",
+      "seriesId": 2258,
+      "candidateIssueId": 4435,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 47,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #477",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "477",
+      "seriesId": 2258,
+      "candidateIssueId": 4753,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 48,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #478",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "478",
+      "seriesId": 2258,
+      "candidateIssueId": 5049,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 49,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #479",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "479",
+      "seriesId": 2258,
+      "candidateIssueId": 5201,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 50,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #480",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "480",
+      "seriesId": 2258,
+      "candidateIssueId": 5498,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 51,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #481",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "481",
+      "seriesId": 2258,
+      "candidateIssueId": 5631,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 52,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #482",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "482",
+      "seriesId": 2258,
+      "candidateIssueId": 5777,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 53,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #483",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "483",
+      "seriesId": 2258,
+      "candidateIssueId": 5942,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 54,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #484",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "484",
+      "seriesId": 2258,
+      "candidateIssueId": 6077,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 55,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #485",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "485",
+      "seriesId": 2258,
+      "candidateIssueId": 6223,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 56,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #486",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "486",
+      "seriesId": 2258,
+      "candidateIssueId": 13423,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 57,
+      "sourceIssueReference": "X-Men: Endangered Species #1",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "X-Men: Endangered Species",
+      "seriesYear": 2007,
+      "issueNumber": "1",
+      "seriesId": 2402,
+      "candidateIssueId": 15874,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "CBH names the one-shot and an unspecified backup span together. The one-shot remains one issue; the proposed backup expansion is recorded separately and requires independent review."
+    },
+    {
+      "sourcePosition": 58,
+      "sourceIssueReference": "X-Men #200",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "200",
+      "seriesId": 403,
+      "candidateIssueId": 15800,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The CBH entry leaves the backup issues unspecified. Two independent indexes identify this issue in the sequence; UncannyXMen.net lists chapter 1. The expansion and ordering require independent review: https://uncannyxmen.net/story-arc/endangered-species"
+    },
+    {
+      "sourcePosition": 59,
+      "sourceIssueReference": "Uncanny X-Men #488",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "488",
+      "seriesId": 2258,
+      "candidateIssueId": 15921,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The CBH entry leaves the backup issues unspecified. Two independent indexes identify this issue in the sequence; UncannyXMen.net lists chapter 2. The expansion and ordering require independent review: https://uncannyxmen.net/story-arc/endangered-species"
+    },
+    {
+      "sourcePosition": 60,
+      "sourceIssueReference": "X-Factor #21",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 2005,
+      "issueNumber": "21",
+      "seriesId": 1035,
+      "candidateIssueId": 15958,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The CBH entry leaves the backup issues unspecified. Two independent indexes identify this issue in the sequence; UncannyXMen.net lists chapter 3. The expansion and ordering require independent review: https://uncannyxmen.net/story-arc/endangered-species"
+    },
+    {
+      "sourcePosition": 61,
+      "sourceIssueReference": "New X-Men #40",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "New X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "40",
+      "seriesId": 749,
+      "candidateIssueId": 15937,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The CBH entry leaves the backup issues unspecified. Two independent indexes identify this issue in the sequence; UncannyXMen.net lists chapter 4. The expansion and ordering require independent review: https://uncannyxmen.net/story-arc/endangered-species"
+    },
+    {
+      "sourcePosition": 62,
+      "sourceIssueReference": "X-Men #201",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "201",
+      "seriesId": 403,
+      "candidateIssueId": 15920,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The CBH entry leaves the backup issues unspecified. Two independent indexes identify this issue in the sequence; UncannyXMen.net lists chapter 5. The expansion and ordering require independent review: https://uncannyxmen.net/story-arc/endangered-species"
+    },
+    {
+      "sourcePosition": 63,
+      "sourceIssueReference": "Uncanny X-Men #489",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "489",
+      "seriesId": 2258,
+      "candidateIssueId": 16102,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The CBH entry leaves the backup issues unspecified. Two independent indexes identify this issue in the sequence; UncannyXMen.net lists chapter 6. The expansion and ordering require independent review: https://uncannyxmen.net/story-arc/endangered-species"
+    },
+    {
+      "sourcePosition": 64,
+      "sourceIssueReference": "X-Factor #22",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 2005,
+      "issueNumber": "22",
+      "seriesId": 1035,
+      "candidateIssueId": 16142,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The CBH entry leaves the backup issues unspecified. Two independent indexes identify this issue in the sequence; UncannyXMen.net lists chapter 7. The expansion and ordering require independent review: https://uncannyxmen.net/story-arc/endangered-species"
+    },
+    {
+      "sourcePosition": 65,
+      "sourceIssueReference": "New X-Men #41",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "New X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "41",
+      "seriesId": 749,
+      "candidateIssueId": 16120,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The CBH entry leaves the backup issues unspecified. Two independent indexes identify this issue in the sequence; UncannyXMen.net lists chapter 8. The expansion and ordering require independent review: https://uncannyxmen.net/story-arc/endangered-species"
+    },
+    {
+      "sourcePosition": 66,
+      "sourceIssueReference": "X-Men #202",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "202",
+      "seriesId": 403,
+      "candidateIssueId": 16101,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The CBH entry leaves the backup issues unspecified. Two independent indexes identify this issue in the sequence; UncannyXMen.net lists chapter 9. The expansion and ordering require independent review: https://uncannyxmen.net/story-arc/endangered-species"
+    },
+    {
+      "sourcePosition": 67,
+      "sourceIssueReference": "Uncanny X-Men #490",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "490",
+      "seriesId": 2258,
+      "candidateIssueId": 16442,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The CBH entry leaves the backup issues unspecified. Two independent indexes identify this issue in the sequence; UncannyXMen.net lists chapter 10. The expansion and ordering require independent review: https://uncannyxmen.net/story-arc/endangered-species"
+    },
+    {
+      "sourcePosition": 68,
+      "sourceIssueReference": "X-Factor #23",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 2005,
+      "issueNumber": "23",
+      "seriesId": 1035,
+      "candidateIssueId": 16504,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The CBH entry leaves the backup issues unspecified. Two independent indexes identify this issue in the sequence; UncannyXMen.net lists chapter 11. The expansion and ordering require independent review: https://uncannyxmen.net/story-arc/endangered-species"
+    },
+    {
+      "sourcePosition": 69,
+      "sourceIssueReference": "New X-Men #42",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "New X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "42",
+      "seriesId": 749,
+      "candidateIssueId": 16467,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The CBH entry leaves the backup issues unspecified. Two independent indexes identify this issue in the sequence; UncannyXMen.net lists chapter 12. The expansion and ordering require independent review: https://uncannyxmen.net/story-arc/endangered-species"
+    },
+    {
+      "sourcePosition": 70,
+      "sourceIssueReference": "X-Men #203",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "203",
+      "seriesId": 403,
+      "candidateIssueId": 16440,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The CBH entry leaves the backup issues unspecified. Two independent indexes identify this issue in the sequence; UncannyXMen.net lists chapter 13. The expansion and ordering require independent review: https://uncannyxmen.net/story-arc/endangered-species"
+    },
+    {
+      "sourcePosition": 71,
+      "sourceIssueReference": "Uncanny X-Men #491",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "491",
+      "seriesId": 2258,
+      "candidateIssueId": 16443,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The CBH entry leaves the backup issues unspecified. Two independent indexes identify this issue in the sequence; UncannyXMen.net lists chapter 14. The expansion and ordering require independent review: https://uncannyxmen.net/story-arc/endangered-species"
+    },
+    {
+      "sourcePosition": 72,
+      "sourceIssueReference": "X-Factor #24",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 2005,
+      "issueNumber": "24",
+      "seriesId": 1035,
+      "candidateIssueId": 16505,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The CBH entry leaves the backup issues unspecified. Two independent indexes identify this issue in the sequence; UncannyXMen.net lists chapter 15. The expansion and ordering require independent review: https://uncannyxmen.net/story-arc/endangered-species"
+    },
+    {
+      "sourcePosition": 73,
+      "sourceIssueReference": "X-Men #204",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "204",
+      "seriesId": 403,
+      "candidateIssueId": 16441,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The CBH entry leaves the backup issues unspecified. Two independent indexes identify this issue in the sequence; UncannyXMen.net lists chapter 16 and 17. The expansion and ordering require independent review: https://uncannyxmen.net/story-arc/endangered-species"
+    }
+  ],
+  "packetDigest": "a15dbf45b2328908a95f793ade4c3b839024f837ceb0c9492f0fdbc9e6ef16b1",
+  "sourceExpansion": {
+    "kind": "backup-story-index",
+    "note": "Endangered Species continues in the backup stories of the 16 comics after its one-shot. Their main stories are separate.",
+    "oneShotSourcePosition": 57,
+    "backupSourcePositions": [
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+    ],
+    "indexes": [
+      {
+        "name": "Comic Book Reading Orders",
+        "url": "https://comicbookreadingorders.com/marvel/events/x-men-endangered-species-reading-order/",
+        "retrievedAt": "2026-12-07"
+      },
+      {
+        "name": "UncannyXMen.net",
+        "url": "https://uncannyxmen.net/story-arc/endangered-species",
+        "retrievedAt": "2026-12-07"
+      }
+    ]
+  }
+}

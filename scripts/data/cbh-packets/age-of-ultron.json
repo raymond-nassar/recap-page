@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "age-of-ultron",
+  "inventoryId": "age-of-ultron",
+  "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/age-of-ultron-reading-list/",
+  "sourceSection": "The Complete Issue by Issue Reading Order",
+  "sourceRetrievedAt": "2026-12-07",
+  "sourceProvider": "comic-book-herald",
+  "sourceBoundary": "All whole-issue entries under \"The Complete Issue by Issue Reading Order\", from Avengers #12.1 through Hunger #1 to #4 in source order, ending before the Next link. The prologue and aftermath are included.",
+  "excludedSourceReferences": [
+    "Introductory commentary and earlier trade reading order, which are outside the issue-by-issue sequence",
+    "In-sequence commentary about reading order rather than additional issue entries",
+    "Next guide link and subsequent support and reader interactions"
+  ],
+  "canonicalSourcePositions": true,
+  "expectedCount": 25,
+  "proposedManifest": {
+    "id": "age-of-ultron",
+    "name": "Age of Ultron",
+    "description": "Ultron has taken over, and the surviving heroes must fight to change their future.",
+    "type": "event",
+    "depth": "complete",
+    "beginner": false,
+    "coverIssueId": 47001,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/age-of-ultron-reading-list/",
+    "sourceSection": "The Complete Issue by Issue Reading Order",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "age_of_ultron.json",
+    "expect": 25,
+    "timeline": 2013,
+    "sourceFile": "age-of-ultron.md"
+  },
+  "insertionAnchor": {
+    "beforeId": "avengers-enemy-within"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Avengers #12.1",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "12.1",
+      "seriesId": 9085,
+      "candidateIssueId": 39852,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Avengers Assemble #14AU",
+      "normalizedSeriesTitle": "Avengers Assemble",
+      "seriesYear": 2012,
+      "issueNumber": "14",
+      "seriesId": 15373,
+      "candidateIssueId": 45878,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source uses an event suffix while the provider presents the selected issue under its numeric title. Independent review must confirm the specific issue identity."
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Age of Ultron #1",
+      "normalizedSeriesTitle": "Age of Ultron",
+      "seriesYear": 2013,
+      "issueNumber": "1",
+      "seriesId": 17318,
+      "candidateIssueId": 47001,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Age of Ultron #2",
+      "normalizedSeriesTitle": "Age of Ultron",
+      "seriesYear": 2013,
+      "issueNumber": "2",
+      "seriesId": 17318,
+      "candidateIssueId": 47003,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 5,
+      "sourceIssueReference": "Fantastic Four #5AU",
+      "normalizedSeriesTitle": "Fantastic Four",
+      "seriesYear": 2012,
+      "issueNumber": "5",
+      "seriesId": 16557,
+      "candidateIssueId": 47073,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source uses an event suffix while the provider presents the selected issue under its numeric title. Independent review must confirm the specific issue identity."
+    },
+    {
+      "sourcePosition": 6,
+      "sourceIssueReference": "Superior Spider-Man #6AU",
+      "normalizedSeriesTitle": "Superior Spider-Man",
+      "seriesYear": 2013,
+      "issueNumber": "6.5",
+      "seriesId": 17554,
+      "candidateIssueId": 47145,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "Source Superior Spider-Man #6AU; provider issue 6.5 is the separate event tie-in candidate, not ordinary issue 6. Independent review required."
+    },
+    {
+      "sourcePosition": 7,
+      "sourceIssueReference": "Age of Ultron #3",
+      "normalizedSeriesTitle": "Age of Ultron",
+      "seriesYear": 2013,
+      "issueNumber": "3",
+      "seriesId": 17318,
+      "candidateIssueId": 37405,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 8,
+      "sourceIssueReference": "Age of Ultron #4",
+      "normalizedSeriesTitle": "Age of Ultron",
+      "seriesYear": 2013,
+      "issueNumber": "4",
+      "seriesId": 17318,
+      "candidateIssueId": 37406,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 9,
+      "sourceIssueReference": "Ultron #1AU",
+      "normalizedSeriesTitle": "Ultron",
+      "seriesYear": 2013,
+      "issueNumber": "1",
+      "seriesId": 17900,
+      "candidateIssueId": 47394,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source uses an event suffix while the provider presents the selected issue under its numeric title. Independent review must confirm the specific issue identity."
+    },
+    {
+      "sourcePosition": 10,
+      "sourceIssueReference": "Age of Ultron #5",
+      "normalizedSeriesTitle": "Age of Ultron",
+      "seriesYear": 2013,
+      "issueNumber": "5",
+      "seriesId": 17318,
+      "candidateIssueId": 37407,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 11,
+      "sourceIssueReference": "Wolverine & the X-Men #27AU",
+      "normalizedSeriesTitle": "Wolverine & The X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "27.5",
+      "seriesId": 13910,
+      "candidateIssueId": 47395,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "Source Wolverine & the X-Men #27AU; provider issue 27.5 is the separate event tie-in candidate, not ordinary issue 27. Independent review required."
+    },
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "Age of Ultron #6",
+      "normalizedSeriesTitle": "Age of Ultron",
+      "seriesYear": 2013,
+      "issueNumber": "6",
+      "seriesId": 17318,
+      "candidateIssueId": 45904,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 13,
+      "sourceIssueReference": "Age of Ultron #7",
+      "normalizedSeriesTitle": "Age of Ultron",
+      "seriesYear": 2013,
+      "issueNumber": "7",
+      "seriesId": 17318,
+      "candidateIssueId": 45905,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 14,
+      "sourceIssueReference": "Avengers Assemble #15AU",
+      "normalizedSeriesTitle": "Avengers Assemble",
+      "seriesYear": 2012,
+      "issueNumber": "15",
+      "seriesId": 15373,
+      "candidateIssueId": 45879,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source uses an event suffix while the provider presents the selected issue under its numeric title. Independent review must confirm the specific issue identity."
+    },
+    {
+      "sourcePosition": 15,
+      "sourceIssueReference": "Age of Ultron #8",
+      "normalizedSeriesTitle": "Age of Ultron",
+      "seriesYear": 2013,
+      "issueNumber": "8",
+      "seriesId": 17318,
+      "candidateIssueId": 45906,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 16,
+      "sourceIssueReference": "Uncanny Avengers #8AU",
+      "normalizedSeriesTitle": "Uncanny Avengers",
+      "seriesYear": 2012,
+      "issueNumber": "8.5",
+      "seriesId": 16414,
+      "candidateIssueId": 47343,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "Source Uncanny Avengers #8AU; provider issue 8.5 is the separate event tie-in candidate, not ordinary issue 8. Independent review required."
+    },
+    {
+      "sourcePosition": 17,
+      "sourceIssueReference": "Fearless Defenders #4AU",
+      "normalizedSeriesTitle": "Fearless Defenders",
+      "seriesYear": 2013,
+      "issueNumber": "4.5",
+      "seriesId": 17370,
+      "candidateIssueId": 47355,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "Source Fearless Defenders #4AU; provider issue 4.5 is the separate event tie-in candidate, not ordinary issue 4. Independent review required."
+    },
+    {
+      "sourcePosition": 18,
+      "sourceIssueReference": "Age of Ultron #9",
+      "normalizedSeriesTitle": "Age of Ultron",
+      "seriesYear": 2013,
+      "issueNumber": "9",
+      "seriesId": 17318,
+      "candidateIssueId": 45907,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 19,
+      "sourceIssueReference": "Age of Ultron #10",
+      "normalizedSeriesTitle": "Age of Ultron",
+      "seriesYear": 2013,
+      "issueNumber": "10",
+      "seriesId": 17318,
+      "candidateIssueId": 45908,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 20,
+      "sourceIssueReference": "Age of Ultron: Epilogue #10AI",
+      "normalizedSeriesTitle": "Age of Ultron",
+      "seriesYear": 2013,
+      "issueNumber": "10AI",
+      "seriesId": 17318,
+      "candidateIssueId": 47072,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "Comic Book Herald calls the epilogue #10AI. The provider lists it as #10. Issue 47072 is the later epilogue, distinct from issue 45908.",
+      "metadataIssueNumber": "10"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceIssueReference": "Avengers AI #1",
+      "normalizedSeriesTitle": "Avengers A.I.",
+      "seriesYear": 2013,
+      "issueNumber": "1",
+      "seriesId": 17954,
+      "candidateIssueId": 47576,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 22,
+      "sourceIssueReference": "Hunger #1",
+      "sourceRangeReference": "Hunger #1 to #4",
+      "normalizedSeriesTitle": "Hunger",
+      "seriesYear": 2013,
+      "issueNumber": "1",
+      "seriesId": 18248,
+      "candidateIssueId": 48172,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 23,
+      "sourceIssueReference": "Hunger #2",
+      "sourceRangeReference": "Hunger #1 to #4",
+      "normalizedSeriesTitle": "Hunger",
+      "seriesYear": 2013,
+      "issueNumber": "2",
+      "seriesId": 18248,
+      "candidateIssueId": 48174,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 24,
+      "sourceIssueReference": "Hunger #3",
+      "sourceRangeReference": "Hunger #1 to #4",
+      "normalizedSeriesTitle": "Hunger",
+      "seriesYear": 2013,
+      "issueNumber": "3",
+      "seriesId": 18248,
+      "candidateIssueId": 48175,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 25,
+      "sourceIssueReference": "Hunger #4",
+      "sourceRangeReference": "Hunger #1 to #4",
+      "normalizedSeriesTitle": "Hunger",
+      "seriesYear": 2013,
+      "issueNumber": "4",
+      "seriesId": 18248,
+      "candidateIssueId": 48176,
+      "manualSeriesSelectionApproved": false
+    }
+  ],
+  "packetDigest": "00a731258e34e9ff08fb0bba08bb51fe2b8cabc84f237a09dd840842b2a84ac6"
+}

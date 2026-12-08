@@ -1,20 +1,134 @@
 {
   "id": "infinity",
   "inventoryId": "infinity",
+  "packetDigest": "b256a54de616a8edc5c9a1733ea47afee6f7f24d0e2f8f609c640d1611a60996",
   "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-18-infinity/",
-  "sourceRetrievedAt": "2026-08-21",
+  "sourceSection": null,
+  "sourceRetrievedAt": "2026-12-07",
   "sourceRetrievalStatus": "retrieved",
-  "approvedSourceCount": 81,
-  "excludedSourceReferences": [],
+  "approvedSourceCount": 86,
+  "excludedSourceReferences": [
+    "Introductory commentary and collected editions are outside the owner-selected issue-sequence boundary.",
+    "New Avengers #7 is listed in the Infinity Hardcover collection description but not the selected issue sequence.",
+    "Inhumanity Full Event Trade Collection: The in-section collection link does not enumerate its issue contents.",
+    "In-sequence commentary about reading order rather than additional issue entries",
+    "Next guide link and subsequent support and reader interactions"
+  ],
+  "sourceOccurrenceCount": 86,
+  "sourceGaps": [
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "Infinity: Against the Tide #1",
+      "sourceRangeReference": "Infinity: Against the Tide #1 & #2 (Marvel Infinite Digital Comics)",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
+      "normalizedSeriesTitle": "Infinity: Against the Tide: Infinite Comic",
+      "seriesYear": 2013,
+      "issueNumber": "1",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-07",
+      "auditBasis": "CBH and a Fandom search result identify the numbered issue. Both provider searches returned zero; the candidate series and issue endpoints returned 404. Search-lead IDs are not selected provider identities.",
+      "evidenceSources": [
+        {
+          "kind": "comic-book-herald-source",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-18-infinity/",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "fandom-search-result",
+          "url": "https://marvel.fandom.com/wiki/Infinity:_Against_the_Tide:_Infinite_Comic_Vol_1",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-candidate-issue-lookup",
+          "url": "https://marvel.emreparker.com/v1/issues/47849",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Against%20the%20Tide&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Infinity%20Against%20the%20Tide&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-series-lookup",
+          "url": "https://marvel.emreparker.com/v1/series/18077/issues?limit=100&offset=0",
+          "retrievedAt": "2026-12-07"
+        }
+      ],
+      "evidenceDigest": "c2ad6d4dd98bfa94b7002718ddc959582e11bc12b2fb9398fd7baae289c0aecd"
+    },
+    {
+      "sourcePosition": 13,
+      "sourceIssueReference": "Infinity: Against the Tide #2",
+      "sourceRangeReference": "Infinity: Against the Tide #1 & #2 (Marvel Infinite Digital Comics)",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
+      "normalizedSeriesTitle": "Infinity: Against the Tide: Infinite Comic",
+      "seriesYear": 2013,
+      "issueNumber": "2",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-07",
+      "auditBasis": "CBH and a Fandom search result identify the numbered issue. Both provider searches returned zero; the candidate series and issue endpoints returned 404. Search-lead IDs are not selected provider identities.",
+      "evidenceSources": [
+        {
+          "kind": "comic-book-herald-source",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-18-infinity/",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "fandom-search-result",
+          "url": "https://marvel.fandom.com/wiki/Infinity:_Against_the_Tide:_Infinite_Comic_Vol_1",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-candidate-issue-lookup",
+          "url": "https://marvel.emreparker.com/v1/issues/47850",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Against%20the%20Tide&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Infinity%20Against%20the%20Tide&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-series-lookup",
+          "url": "https://marvel.emreparker.com/v1/series/18077/issues?limit=100&offset=0",
+          "retrievedAt": "2026-12-07"
+        }
+      ],
+      "evidenceDigest": "465f761394a9496e050c2aed130b2358e2dc7f6edf2080d6fc49aaaaffe2d9cf"
+    }
+  ],
   "reviewStatus": "pending-independent-review",
   "proposedManifest": {
+    "id": "infinity",
+    "name": "Infinity",
+    "description": "Thanos attacks Earth while the Avengers face a cosmic threat.",
     "type": "event",
-    "depth": "complete",
+    "depth": "partial",
     "beginner": false,
+    "coverIssueId": 47120,
     "group": null,
+    "groupName": null,
     "variant": null,
+    "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-18-infinity/",
+    "sourceSection": null,
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "infinity.json",
+    "expect": 84,
     "timeline": 2013,
-    "coverSourceReference": "Infinity #1"
+    "sourceFile": "infinity.md"
   },
   "candidateMetadata": [
     {
@@ -816,60 +930,18 @@
       "onSaleDate": "2013-11-27T00:00:00+0000"
     },
     {
-      "id": 50906,
+      "id": 50900,
       "title": "Thanos: A God Up There Listening Infinite Comic",
-      "issueTitle": "Thanos: A God Up There Listening Infinite Comic (2014) #6",
+      "issueTitle": "Thanos: A God Up There Listening Infinite Comic (2014) #1",
       "seriesTitle": "Thanos: A God Up There Listening Infinite Comic",
       "apiSeriesName": "Thanos: A God Up There Listening Infinite Comic (2014)",
       "seriesId": 19049,
-      "issueNumber": "6",
+      "issueNumber": "1",
       "seriesYear": 2014,
       "manualSeriesSelection": false,
       "manualSeriesSelectionApproved": false,
-      "detailUrl": "https://www.marvel.com/comics/issue/50906/thanos_a_god_up_there_listening_infinite_comic_2014_6",
-      "onSaleDate": "2014-10-28T00:00:00-0400"
-    },
-    {
-      "id": 50904,
-      "title": "Thanos: A God Up There Listening Infinite Comic",
-      "issueTitle": "Thanos: A God Up There Listening Infinite Comic (2014) #5",
-      "seriesTitle": "Thanos: A God Up There Listening Infinite Comic",
-      "apiSeriesName": "Thanos: A God Up There Listening Infinite Comic (2014)",
-      "seriesId": 19049,
-      "issueNumber": "5",
-      "seriesYear": 2014,
-      "manualSeriesSelection": false,
-      "manualSeriesSelectionApproved": false,
-      "detailUrl": "https://www.marvel.com/comics/issue/50904/thanos_a_god_up_there_listening_infinite_comic_2014_5",
-      "onSaleDate": "2014-09-28T00:00:00-0400"
-    },
-    {
-      "id": 50903,
-      "title": "Thanos: A God Up There Listening Infinite Comic",
-      "issueTitle": "Thanos: A God Up There Listening Infinite Comic (2014) #4",
-      "seriesTitle": "Thanos: A God Up There Listening Infinite Comic",
-      "apiSeriesName": "Thanos: A God Up There Listening Infinite Comic (2014)",
-      "seriesId": 19049,
-      "issueNumber": "4",
-      "seriesYear": 2014,
-      "manualSeriesSelection": false,
-      "manualSeriesSelectionApproved": false,
-      "detailUrl": "https://www.marvel.com/comics/issue/50903/thanos_a_god_up_there_listening_infinite_comic_2014_4",
-      "onSaleDate": "2014-08-28T00:00:00-0400"
-    },
-    {
-      "id": 50902,
-      "title": "Thanos: A God Up There Listening Infinite Comic",
-      "issueTitle": "Thanos: A God Up There Listening Infinite Comic (2014) #3",
-      "seriesTitle": "Thanos: A God Up There Listening Infinite Comic",
-      "apiSeriesName": "Thanos: A God Up There Listening Infinite Comic (2014)",
-      "seriesId": 19049,
-      "issueNumber": "3",
-      "seriesYear": 2014,
-      "manualSeriesSelection": false,
-      "manualSeriesSelectionApproved": false,
-      "detailUrl": "https://www.marvel.com/comics/issue/50902/thanos_a_god_up_there_listening_infinite_comic_2014_3",
-      "onSaleDate": "2014-07-22T00:00:00-0400"
+      "detailUrl": "https://www.marvel.com/comics/issue/50900/thanos_a_god_up_there_listening_infinite_comic_2014_1",
+      "onSaleDate": "2014-05-28T00:00:00-0400"
     },
     {
       "id": 50901,
@@ -886,18 +958,60 @@
       "onSaleDate": "2014-06-25T00:00:00-0400"
     },
     {
-      "id": 50900,
+      "id": 50902,
       "title": "Thanos: A God Up There Listening Infinite Comic",
-      "issueTitle": "Thanos: A God Up There Listening Infinite Comic (2014) #1",
+      "issueTitle": "Thanos: A God Up There Listening Infinite Comic (2014) #3",
       "seriesTitle": "Thanos: A God Up There Listening Infinite Comic",
       "apiSeriesName": "Thanos: A God Up There Listening Infinite Comic (2014)",
       "seriesId": 19049,
-      "issueNumber": "1",
+      "issueNumber": "3",
       "seriesYear": 2014,
       "manualSeriesSelection": false,
       "manualSeriesSelectionApproved": false,
-      "detailUrl": "https://www.marvel.com/comics/issue/50900/thanos_a_god_up_there_listening_infinite_comic_2014_1",
-      "onSaleDate": "2014-05-28T00:00:00-0400"
+      "detailUrl": "https://www.marvel.com/comics/issue/50902/thanos_a_god_up_there_listening_infinite_comic_2014_3",
+      "onSaleDate": "2014-07-22T00:00:00-0400"
+    },
+    {
+      "id": 50903,
+      "title": "Thanos: A God Up There Listening Infinite Comic",
+      "issueTitle": "Thanos: A God Up There Listening Infinite Comic (2014) #4",
+      "seriesTitle": "Thanos: A God Up There Listening Infinite Comic",
+      "apiSeriesName": "Thanos: A God Up There Listening Infinite Comic (2014)",
+      "seriesId": 19049,
+      "issueNumber": "4",
+      "seriesYear": 2014,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/50903/thanos_a_god_up_there_listening_infinite_comic_2014_4",
+      "onSaleDate": "2014-08-28T00:00:00-0400"
+    },
+    {
+      "id": 50904,
+      "title": "Thanos: A God Up There Listening Infinite Comic",
+      "issueTitle": "Thanos: A God Up There Listening Infinite Comic (2014) #5",
+      "seriesTitle": "Thanos: A God Up There Listening Infinite Comic",
+      "apiSeriesName": "Thanos: A God Up There Listening Infinite Comic (2014)",
+      "seriesId": 19049,
+      "issueNumber": "5",
+      "seriesYear": 2014,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/50904/thanos_a_god_up_there_listening_infinite_comic_2014_5",
+      "onSaleDate": "2014-09-28T00:00:00-0400"
+    },
+    {
+      "id": 50906,
+      "title": "Thanos: A God Up There Listening Infinite Comic",
+      "issueTitle": "Thanos: A God Up There Listening Infinite Comic (2014) #6",
+      "seriesTitle": "Thanos: A God Up There Listening Infinite Comic",
+      "apiSeriesName": "Thanos: A God Up There Listening Infinite Comic (2014)",
+      "seriesId": 19049,
+      "issueNumber": "6",
+      "seriesYear": 2014,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/50906/thanos_a_god_up_there_listening_infinite_comic_2014_6",
+      "onSaleDate": "2014-10-28T00:00:00-0400"
     },
     {
       "id": 49189,
@@ -1180,18 +1294,18 @@
       "onSaleDate": "2014-04-02T00:00:00+0000"
     },
     {
-      "id": 48763,
+      "id": 49317,
       "title": "Iron Man",
-      "issueTitle": "Iron Man (2012) #20",
+      "issueTitle": "Iron Man (2012) #20.1",
       "seriesTitle": "Iron Man",
       "apiSeriesName": "Iron Man (2012 - 2014)",
       "seriesId": 16593,
-      "issueNumber": "20",
+      "issueNumber": "20.1",
       "seriesYear": 2012,
       "manualSeriesSelection": false,
       "manualSeriesSelectionApproved": false,
-      "detailUrl": "https://www.marvel.com/comics/issue/48763/iron_man_2012_20",
-      "onSaleDate": "2014-01-08T00:00:00+0000"
+      "detailUrl": "https://www.marvel.com/comics/issue/49317/iron_man_2012_20.1",
+      "onSaleDate": "2014-01-22T00:00:00+0000"
     }
   ],
   "rows": [
@@ -1199,1541 +1313,2031 @@
       "sourcePosition": 1,
       "sourceIssueReference": "Thanos Rising #1",
       "sourceRangeReference": "Thanos Rising #1-#5",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Thanos Rising",
       "seriesYear": 2013,
       "issueNumber": "1",
       "seriesId": 17661,
-      "candidateIssueId": null,
+      "candidateIssueId": 46880,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "46880"
+      ],
+      "selectedIssueId": 46880,
+      "selectedIssueIds": [
         46880
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46880/thanos_rising_2013_1",
       "resolvedIssueTitle": "Thanos Rising (2013) #1",
-      "note": "Marvel series 17661 (Thanos Rising (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 2,
       "sourceIssueReference": "Thanos Rising #2",
       "sourceRangeReference": "Thanos Rising #1-#5",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Thanos Rising",
       "seriesYear": 2013,
       "issueNumber": "2",
       "seriesId": 17661,
-      "candidateIssueId": null,
+      "candidateIssueId": 46881,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "46881"
+      ],
+      "selectedIssueId": 46881,
+      "selectedIssueIds": [
         46881
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46881/thanos_rising_2013_2",
       "resolvedIssueTitle": "Thanos Rising (2013) #2",
-      "note": "Marvel series 17661 (Thanos Rising (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 3,
       "sourceIssueReference": "Thanos Rising #3",
       "sourceRangeReference": "Thanos Rising #1-#5",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Thanos Rising",
       "seriesYear": 2013,
       "issueNumber": "3",
       "seriesId": 17661,
-      "candidateIssueId": null,
+      "candidateIssueId": 46882,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "46882"
+      ],
+      "selectedIssueId": 46882,
+      "selectedIssueIds": [
         46882
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46882/thanos_rising_2013_3",
       "resolvedIssueTitle": "Thanos Rising (2013) #3",
-      "note": "Marvel series 17661 (Thanos Rising (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 4,
       "sourceIssueReference": "Thanos Rising #4",
       "sourceRangeReference": "Thanos Rising #1-#5",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Thanos Rising",
       "seriesYear": 2013,
       "issueNumber": "4",
       "seriesId": 17661,
-      "candidateIssueId": null,
+      "candidateIssueId": 46883,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "46883"
+      ],
+      "selectedIssueId": 46883,
+      "selectedIssueIds": [
         46883
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46883/thanos_rising_2013_4",
       "resolvedIssueTitle": "Thanos Rising (2013) #4",
-      "note": "Marvel series 17661 (Thanos Rising (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 5,
       "sourceIssueReference": "Thanos Rising #5",
       "sourceRangeReference": "Thanos Rising #1-#5",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Thanos Rising",
       "seriesYear": 2013,
       "issueNumber": "5",
       "seriesId": 17661,
-      "candidateIssueId": null,
+      "candidateIssueId": 46884,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "46884"
+      ],
+      "selectedIssueId": 46884,
+      "selectedIssueIds": [
         46884
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46884/thanos_rising_2013_5",
       "resolvedIssueTitle": "Thanos Rising (2013) #5",
-      "note": "Marvel series 17661 (Thanos Rising (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 6,
       "sourceIssueReference": "Avengers #14",
-      "sourceRangeReference": "Avengers #14-#17",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2012,
       "issueNumber": "14",
       "seriesId": 16452,
-      "candidateIssueId": null,
+      "candidateIssueId": 43544,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "43544"
+      ],
+      "selectedIssueId": 43544,
+      "selectedIssueIds": [
         43544
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43544/avengers_2012_14",
       "resolvedIssueTitle": "Avengers (2012) #14",
-      "note": "Marvel series 16452 (Avengers (2012 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 7,
       "sourceIssueReference": "Avengers #15",
-      "sourceRangeReference": "Avengers #14-#17",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2012,
       "issueNumber": "15",
       "seriesId": 16452,
-      "candidateIssueId": null,
+      "candidateIssueId": 43545,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "43545"
+      ],
+      "selectedIssueId": 43545,
+      "selectedIssueIds": [
         43545
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43545/avengers_2012_15",
       "resolvedIssueTitle": "Avengers (2012) #15",
-      "note": "Marvel series 16452 (Avengers (2012 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 8,
       "sourceIssueReference": "Avengers #16",
-      "sourceRangeReference": "Avengers #14-#17",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2012,
       "issueNumber": "16",
       "seriesId": 16452,
-      "candidateIssueId": null,
+      "candidateIssueId": 43546,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "43546"
+      ],
+      "selectedIssueId": 43546,
+      "selectedIssueIds": [
         43546
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43546/avengers_2012_16",
       "resolvedIssueTitle": "Avengers (2012) #16",
-      "note": "Marvel series 16452 (Avengers (2012 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 9,
       "sourceIssueReference": "Avengers #17",
-      "sourceRangeReference": "Avengers #14-#17",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2012,
       "issueNumber": "17",
       "seriesId": 16452,
-      "candidateIssueId": null,
+      "candidateIssueId": 43547,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "43547"
+      ],
+      "selectedIssueId": 43547,
+      "selectedIssueIds": [
         43547
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43547/avengers_2012_17",
       "resolvedIssueTitle": "Avengers (2012) #17",
-      "note": "Marvel series 16452 (Avengers (2012 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 10,
       "sourceIssueReference": "Infinity #1",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Infinity",
       "seriesYear": 2013,
       "issueNumber": "1",
       "seriesId": 17735,
-      "candidateIssueId": null,
+      "candidateIssueId": 47120,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "47120"
+      ],
+      "selectedIssueId": 47120,
+      "selectedIssueIds": [
         47120
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/47120/infinity_2013_1",
       "resolvedIssueTitle": "Infinity (2013) #1",
-      "note": "Marvel series 17735 (Infinity (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 11,
       "sourceIssueReference": "New Avengers #8",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "New Avengers",
       "seriesYear": 2013,
       "issueNumber": "8",
       "seriesId": 16451,
-      "candidateIssueId": null,
+      "candidateIssueId": 43522,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "43522"
+      ],
+      "selectedIssueId": 43522,
+      "selectedIssueIds": [
         43522
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43522/new_avengers_2013_8",
       "resolvedIssueTitle": "New Avengers (2013) #8",
-      "note": "Marvel series 16451 (New Avengers (2013 - 2015)) is the reviewed metadata series for this source reference."
-    },
-    {
-      "sourcePosition": 12,
-      "sourceIssueReference": "Infinity: Against the Tide #1",
-      "sourceRangeReference": "Infinity: Against the Tide #1 & #2",
-      "normalizedSeriesTitle": "Infinity: Against the Tide",
-      "seriesYear": null,
-      "issueNumber": "1",
-      "seriesId": null,
-      "candidateIssueId": null,
-      "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "unmatched",
-      "candidateIssueIds": [],
-      "selectedIssueId": null,
-      "marvelIssueUrl": null,
-      "resolvedIssueTitle": null,
-      "note": "No repository metadata series was found for Infinity: Against the Tide; the row remains unmatched."
-    },
-    {
-      "sourcePosition": 13,
-      "sourceIssueReference": "Infinity: Against the Tide #2",
-      "sourceRangeReference": "Infinity: Against the Tide #1 & #2",
-      "normalizedSeriesTitle": "Infinity: Against the Tide",
-      "seriesYear": null,
-      "issueNumber": "2",
-      "seriesId": null,
-      "candidateIssueId": null,
-      "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "unmatched",
-      "candidateIssueIds": [],
-      "selectedIssueId": null,
-      "marvelIssueUrl": null,
-      "resolvedIssueTitle": null,
-      "note": "No repository metadata series was found for Infinity: Against the Tide; the row remains unmatched."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 14,
       "sourceIssueReference": "Nova #8",
-      "sourceRangeReference": "Nova #8-#9",
+      "sourceRangeReference": "Nova #8 – #9",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Nova",
       "seriesYear": 2013,
       "issueNumber": "8",
       "seriesId": 16411,
-      "candidateIssueId": null,
+      "candidateIssueId": 43312,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "43312"
+      ],
+      "selectedIssueId": 43312,
+      "selectedIssueIds": [
         43312
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43312/nova_2013_8",
       "resolvedIssueTitle": "Nova (2013) #8",
-      "note": "Marvel series 16411 (Nova (2013 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 15,
       "sourceIssueReference": "Nova #9",
-      "sourceRangeReference": "Nova #8-#9",
+      "sourceRangeReference": "Nova #8 – #9",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Nova",
       "seriesYear": 2013,
       "issueNumber": "9",
       "seriesId": 16411,
-      "candidateIssueId": null,
+      "candidateIssueId": 43311,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "43311"
+      ],
+      "selectedIssueId": 43311,
+      "selectedIssueIds": [
         43311
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43311/nova_2013_9",
       "resolvedIssueTitle": "Nova (2013) #9",
-      "note": "Marvel series 16411 (Nova (2013 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 16,
       "sourceIssueReference": "Avengers #18",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2012,
       "issueNumber": "18",
       "seriesId": 16452,
-      "candidateIssueId": null,
+      "candidateIssueId": 43548,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "43548"
+      ],
+      "selectedIssueId": 43548,
+      "selectedIssueIds": [
         43548
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43548/avengers_2012_18",
       "resolvedIssueTitle": "Avengers (2012) #18",
-      "note": "Marvel series 16452 (Avengers (2012 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 17,
       "sourceIssueReference": "Avengers Assemble #18",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Avengers Assemble",
       "seriesYear": 2012,
       "issueNumber": "18",
       "seriesId": 15373,
-      "candidateIssueId": null,
+      "candidateIssueId": 45882,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "45882"
+      ],
+      "selectedIssueId": 45882,
+      "selectedIssueIds": [
         45882
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/45882/avengers_assemble_2012_18",
       "resolvedIssueTitle": "Avengers Assemble (2012) #18",
-      "note": "Marvel series 15373 (Avengers Assemble (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 18,
       "sourceIssueReference": "Captain Marvel #15",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Captain Marvel",
       "seriesYear": 2012,
       "issueNumber": "15",
       "seriesId": 16280,
-      "candidateIssueId": null,
+      "candidateIssueId": 46859,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "46859"
+      ],
+      "selectedIssueId": 46859,
+      "selectedIssueIds": [
         46859
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46859/captain_marvel_2012_15",
       "resolvedIssueTitle": "Captain Marvel (2012) #15",
-      "note": "Marvel series 16280 (Captain Marvel (2012 - 2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 19,
       "sourceIssueReference": "Thunderbolts #14",
       "sourceRangeReference": "Thunderbolts #14-#15",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Thunderbolts",
       "seriesYear": 2012,
       "issueNumber": "14",
       "seriesId": 17154,
-      "candidateIssueId": null,
+      "candidateIssueId": 46534,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "46534"
+      ],
+      "selectedIssueId": 46534,
+      "selectedIssueIds": [
         46534
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46534/thunderbolts_2012_14",
       "resolvedIssueTitle": "Thunderbolts (2012) #14",
-      "note": "Marvel series 17154 (Thunderbolts (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 20,
       "sourceIssueReference": "Thunderbolts #15",
       "sourceRangeReference": "Thunderbolts #14-#15",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Thunderbolts",
       "seriesYear": 2012,
       "issueNumber": "15",
       "seriesId": 17154,
-      "candidateIssueId": null,
+      "candidateIssueId": 46535,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "46535"
+      ],
+      "selectedIssueId": 46535,
+      "selectedIssueIds": [
         46535
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46535/thunderbolts_2012_15",
       "resolvedIssueTitle": "Thunderbolts (2012) #15",
-      "note": "Marvel series 17154 (Thunderbolts (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 21,
       "sourceIssueReference": "Mighty Avengers #1",
       "sourceRangeReference": "Mighty Avengers #1-#3",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Mighty Avengers",
       "seriesYear": 2013,
       "issueNumber": "1",
       "seriesId": 18309,
-      "candidateIssueId": null,
+      "candidateIssueId": 48316,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "48316"
+      ],
+      "selectedIssueId": 48316,
+      "selectedIssueIds": [
         48316
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48316/mighty_avengers_2013_1",
       "resolvedIssueTitle": "Mighty Avengers (2013) #1",
-      "note": "Marvel series 18309 (Mighty Avengers (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 22,
       "sourceIssueReference": "Mighty Avengers #2",
       "sourceRangeReference": "Mighty Avengers #1-#3",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Mighty Avengers",
       "seriesYear": 2013,
       "issueNumber": "2",
       "seriesId": 18309,
-      "candidateIssueId": null,
+      "candidateIssueId": 48317,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "48317"
+      ],
+      "selectedIssueId": 48317,
+      "selectedIssueIds": [
         48317
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48317/mighty_avengers_2013_2",
       "resolvedIssueTitle": "Mighty Avengers (2013) #2",
-      "note": "Marvel series 18309 (Mighty Avengers (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 23,
       "sourceIssueReference": "Mighty Avengers #3",
       "sourceRangeReference": "Mighty Avengers #1-#3",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Mighty Avengers",
       "seriesYear": 2013,
       "issueNumber": "3",
       "seriesId": 18309,
-      "candidateIssueId": null,
+      "candidateIssueId": 48318,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "48318"
+      ],
+      "selectedIssueId": 48318,
+      "selectedIssueIds": [
         48318
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48318/mighty_avengers_2013_3",
       "resolvedIssueTitle": "Mighty Avengers (2013) #3",
-      "note": "Marvel series 18309 (Mighty Avengers (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 24,
       "sourceIssueReference": "Infinity: The Hunt #1",
-      "sourceRangeReference": "Infinity: The Hunt #1-#4",
+      "sourceRangeReference": "Infinity: The Hunt #1 – #4",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Infinity: The Hunt",
       "seriesYear": 2013,
       "issueNumber": "1",
       "seriesId": 18140,
-      "candidateIssueId": null,
+      "candidateIssueId": 48007,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "48007"
+      ],
+      "selectedIssueId": 48007,
+      "selectedIssueIds": [
         48007
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48007/infinity_the_hunt_2013_1",
       "resolvedIssueTitle": "Infinity: The Hunt (2013) #1",
-      "note": "Marvel series 18140 (Infinity: The Hunt (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 25,
       "sourceIssueReference": "Infinity: The Hunt #2",
-      "sourceRangeReference": "Infinity: The Hunt #1-#4",
+      "sourceRangeReference": "Infinity: The Hunt #1 – #4",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Infinity: The Hunt",
       "seriesYear": 2013,
       "issueNumber": "2",
       "seriesId": 18140,
-      "candidateIssueId": null,
+      "candidateIssueId": 48008,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "48008"
+      ],
+      "selectedIssueId": 48008,
+      "selectedIssueIds": [
         48008
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48008/infinity_the_hunt_2013_2",
       "resolvedIssueTitle": "Infinity: The Hunt (2013) #2",
-      "note": "Marvel series 18140 (Infinity: The Hunt (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 26,
       "sourceIssueReference": "Infinity: The Hunt #3",
-      "sourceRangeReference": "Infinity: The Hunt #1-#4",
+      "sourceRangeReference": "Infinity: The Hunt #1 – #4",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Infinity: The Hunt",
       "seriesYear": 2013,
       "issueNumber": "3",
       "seriesId": 18140,
-      "candidateIssueId": null,
+      "candidateIssueId": 48009,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "48009"
+      ],
+      "selectedIssueId": 48009,
+      "selectedIssueIds": [
         48009
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48009/infinity_the_hunt_2013_3",
       "resolvedIssueTitle": "Infinity: The Hunt (2013) #3",
-      "note": "Marvel series 18140 (Infinity: The Hunt (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 27,
       "sourceIssueReference": "Infinity: The Hunt #4",
-      "sourceRangeReference": "Infinity: The Hunt #1-#4",
+      "sourceRangeReference": "Infinity: The Hunt #1 – #4",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Infinity: The Hunt",
       "seriesYear": 2013,
       "issueNumber": "4",
       "seriesId": 18140,
-      "candidateIssueId": null,
+      "candidateIssueId": 48010,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "48010"
+      ],
+      "selectedIssueId": 48010,
+      "selectedIssueIds": [
         48010
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48010/infinity_the_hunt_2013_4",
       "resolvedIssueTitle": "Infinity: The Hunt (2013) #4",
-      "note": "Marvel series 18140 (Infinity: The Hunt (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 28,
       "sourceIssueReference": "New Avengers #9",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "New Avengers",
       "seriesYear": 2013,
       "issueNumber": "9",
       "seriesId": 16451,
-      "candidateIssueId": null,
+      "candidateIssueId": 43523,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "43523"
+      ],
+      "selectedIssueId": 43523,
+      "selectedIssueIds": [
         43523
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43523/new_avengers_2013_9",
       "resolvedIssueTitle": "New Avengers (2013) #9",
-      "note": "Marvel series 16451 (New Avengers (2013 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 29,
       "sourceIssueReference": "Infinity #2",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Infinity",
       "seriesYear": 2013,
       "issueNumber": "2",
       "seriesId": 17735,
-      "candidateIssueId": null,
+      "candidateIssueId": 47123,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "47123"
+      ],
+      "selectedIssueId": 47123,
+      "selectedIssueIds": [
         47123
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/47123/infinity_2013_2",
       "resolvedIssueTitle": "Infinity (2013) #2",
-      "note": "Marvel series 17735 (Infinity (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 30,
       "sourceIssueReference": "New Avengers #10",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "New Avengers",
       "seriesYear": 2013,
       "issueNumber": "10",
       "seriesId": 16451,
-      "candidateIssueId": null,
+      "candidateIssueId": 43524,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "43524"
+      ],
+      "selectedIssueId": 43524,
+      "selectedIssueIds": [
         43524
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43524/new_avengers_2013_10",
       "resolvedIssueTitle": "New Avengers (2013) #10",
-      "note": "Marvel series 16451 (New Avengers (2013 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 31,
       "sourceIssueReference": "Thunderbolts #16",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Thunderbolts",
       "seriesYear": 2012,
       "issueNumber": "16",
       "seriesId": 17154,
-      "candidateIssueId": null,
+      "candidateIssueId": 46536,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "46536"
+      ],
+      "selectedIssueId": 46536,
+      "selectedIssueIds": [
         46536
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46536/thunderbolts_2012_16",
       "resolvedIssueTitle": "Thunderbolts (2012) #16",
-      "note": "Marvel series 17154 (Thunderbolts (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 32,
       "sourceIssueReference": "Avengers #19",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2012,
       "issueNumber": "19",
       "seriesId": 16452,
-      "candidateIssueId": null,
+      "candidateIssueId": 43549,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "43549"
+      ],
+      "selectedIssueId": 43549,
+      "selectedIssueIds": [
         43549
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43549/avengers_2012_19",
       "resolvedIssueTitle": "Avengers (2012) #19",
-      "note": "Marvel series 16452 (Avengers (2012 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 33,
       "sourceIssueReference": "Infinity #3",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Infinity",
       "seriesYear": 2013,
       "issueNumber": "3",
       "seriesId": 17735,
-      "candidateIssueId": null,
+      "candidateIssueId": 47124,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "47124"
+      ],
+      "selectedIssueId": 47124,
+      "selectedIssueIds": [
         47124
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/47124/infinity_2013_3",
       "resolvedIssueTitle": "Infinity (2013) #3",
-      "note": "Marvel series 17735 (Infinity (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 34,
       "sourceIssueReference": "Captain Marvel #16",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Captain Marvel",
       "seriesYear": 2012,
       "issueNumber": "16",
       "seriesId": 16280,
-      "candidateIssueId": null,
+      "candidateIssueId": 46860,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "46860"
+      ],
+      "selectedIssueId": 46860,
+      "selectedIssueIds": [
         46860
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46860/captain_marvel_2012_16",
       "resolvedIssueTitle": "Captain Marvel (2012) #16",
-      "note": "Marvel series 16280 (Captain Marvel (2012 - 2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 35,
       "sourceIssueReference": "Avengers Assemble #19",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Avengers Assemble",
       "seriesYear": 2012,
       "issueNumber": "19",
       "seriesId": 15373,
-      "candidateIssueId": null,
+      "candidateIssueId": 45883,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "45883"
+      ],
+      "selectedIssueId": 45883,
+      "selectedIssueIds": [
         45883
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/45883/avengers_assemble_2012_19",
       "resolvedIssueTitle": "Avengers Assemble (2012) #19",
-      "note": "Marvel series 15373 (Avengers Assemble (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 36,
       "sourceIssueReference": "Infinity: Heist #1",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Infinity: Heist",
       "seriesYear": 2013,
       "issueNumber": "1",
       "seriesId": 18339,
-      "candidateIssueId": null,
+      "candidateIssueId": 48510,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "48510"
+      ],
+      "selectedIssueId": 48510,
+      "selectedIssueIds": [
         48510
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48510/infinity_heist_2013_1",
       "resolvedIssueTitle": "Infinity: Heist (2013) #1",
-      "note": "Marvel series 18339 (Infinity: Heist (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 37,
       "sourceIssueReference": "Thunderbolts #17",
-      "sourceRangeReference": "Thunderbolts #17-#18",
+      "sourceRangeReference": "Thunderbolts #17 – #18",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Thunderbolts",
       "seriesYear": 2012,
       "issueNumber": "17",
       "seriesId": 17154,
-      "candidateIssueId": null,
+      "candidateIssueId": 46537,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "46537"
+      ],
+      "selectedIssueId": 46537,
+      "selectedIssueIds": [
         46537
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46537/thunderbolts_2012_17",
       "resolvedIssueTitle": "Thunderbolts (2012) #17",
-      "note": "Marvel series 17154 (Thunderbolts (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 38,
       "sourceIssueReference": "Thunderbolts #18",
-      "sourceRangeReference": "Thunderbolts #17-#18",
+      "sourceRangeReference": "Thunderbolts #17 – #18",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Thunderbolts",
       "seriesYear": 2012,
       "issueNumber": "18",
       "seriesId": 17154,
-      "candidateIssueId": null,
+      "candidateIssueId": 46538,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "46538"
+      ],
+      "selectedIssueId": 46538,
+      "selectedIssueIds": [
         46538
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46538/thunderbolts_2012_18",
       "resolvedIssueTitle": "Thunderbolts (2012) #18",
-      "note": "Marvel series 17154 (Thunderbolts (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 39,
       "sourceIssueReference": "Superior Spider-Man Team-Up #3",
-      "sourceRangeReference": "Superior Spider-Man Team-Up #3-#4",
+      "sourceRangeReference": "Superior Spider-Man Team-Up #3 – #4",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Superior Spider-Man Team-Up",
       "seriesYear": 2013,
       "issueNumber": "3",
       "seriesId": 18102,
-      "candidateIssueId": null,
+      "candidateIssueId": 47919,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "47919"
+      ],
+      "selectedIssueId": 47919,
+      "selectedIssueIds": [
         47919
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/47919/superior_spider-man_team-up_2013_3",
       "resolvedIssueTitle": "Superior Spider-Man Team-Up (2013) #3",
-      "note": "Marvel series 18102 (Superior Spider-Man Team-Up (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 40,
       "sourceIssueReference": "Superior Spider-Man Team-Up #4",
-      "sourceRangeReference": "Superior Spider-Man Team-Up #3-#4",
+      "sourceRangeReference": "Superior Spider-Man Team-Up #3 – #4",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Superior Spider-Man Team-Up",
       "seriesYear": 2013,
       "issueNumber": "4",
       "seriesId": 18102,
-      "candidateIssueId": null,
+      "candidateIssueId": 47920,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "47920"
+      ],
+      "selectedIssueId": 47920,
+      "selectedIssueIds": [
         47920
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/47920/superior_spider-man_team-up_2013_4",
       "resolvedIssueTitle": "Superior Spider-Man Team-Up (2013) #4",
-      "note": "Marvel series 18102 (Superior Spider-Man Team-Up (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 41,
       "sourceIssueReference": "Avengers #20",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2012,
       "issueNumber": "20",
       "seriesId": 16452,
-      "candidateIssueId": null,
+      "candidateIssueId": 43550,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "43550"
+      ],
+      "selectedIssueId": 43550,
+      "selectedIssueIds": [
         43550
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43550/avengers_2012_20",
       "resolvedIssueTitle": "Avengers (2012) #20",
-      "note": "Marvel series 16452 (Avengers (2012 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 42,
       "sourceIssueReference": "Infinity #4",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Infinity",
       "seriesYear": 2013,
       "issueNumber": "4",
       "seriesId": 17735,
-      "candidateIssueId": null,
+      "candidateIssueId": 47125,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "47125"
+      ],
+      "selectedIssueId": 47125,
+      "selectedIssueIds": [
         47125
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/47125/infinity_2013_4",
       "resolvedIssueTitle": "Infinity (2013) #4",
-      "note": "Marvel series 17735 (Infinity (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 43,
       "sourceIssueReference": "Avengers #21",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2012,
       "issueNumber": "21",
       "seriesId": 16452,
-      "candidateIssueId": null,
+      "candidateIssueId": 46927,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "46927"
+      ],
+      "selectedIssueId": 46927,
+      "selectedIssueIds": [
         46927
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46927/avengers_2012_21",
       "resolvedIssueTitle": "Avengers (2012) #21",
-      "note": "Marvel series 16452 (Avengers (2012 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 44,
       "sourceIssueReference": "Avengers Assemble #20",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Avengers Assemble",
       "seriesYear": 2012,
       "issueNumber": "20",
       "seriesId": 15373,
-      "candidateIssueId": null,
+      "candidateIssueId": 48560,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "48560"
+      ],
+      "selectedIssueId": 48560,
+      "selectedIssueIds": [
         48560
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48560/avengers_assemble_2012_20",
       "resolvedIssueTitle": "Avengers Assemble (2012) #20",
-      "note": "Marvel series 15373 (Avengers Assemble (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 45,
       "sourceIssueReference": "New Avengers #11",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "New Avengers",
       "seriesYear": 2013,
       "issueNumber": "11",
       "seriesId": 16451,
-      "candidateIssueId": null,
+      "candidateIssueId": 43525,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "43525"
+      ],
+      "selectedIssueId": 43525,
+      "selectedIssueIds": [
         43525
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43525/new_avengers_2013_11",
       "resolvedIssueTitle": "New Avengers (2013) #11",
-      "note": "Marvel series 16451 (New Avengers (2013 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 46,
       "sourceIssueReference": "Infinity: Heist #2",
-      "sourceRangeReference": "Infinity: Heist #2-#4",
+      "sourceRangeReference": "Infinity: Heist #2 – #4",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Infinity: Heist",
       "seriesYear": 2013,
       "issueNumber": "2",
       "seriesId": 18339,
-      "candidateIssueId": null,
+      "candidateIssueId": 48511,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "48511"
+      ],
+      "selectedIssueId": 48511,
+      "selectedIssueIds": [
         48511
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48511/infinity_heist_2013_2",
       "resolvedIssueTitle": "Infinity: Heist (2013) #2",
-      "note": "Marvel series 18339 (Infinity: Heist (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 47,
       "sourceIssueReference": "Infinity: Heist #3",
-      "sourceRangeReference": "Infinity: Heist #2-#4",
+      "sourceRangeReference": "Infinity: Heist #2 – #4",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Infinity: Heist",
       "seriesYear": 2013,
       "issueNumber": "3",
       "seriesId": 18339,
-      "candidateIssueId": null,
+      "candidateIssueId": 48512,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "48512"
+      ],
+      "selectedIssueId": 48512,
+      "selectedIssueIds": [
         48512
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48512/infinity_heist_2013_3",
       "resolvedIssueTitle": "Infinity: Heist (2013) #3",
-      "note": "Marvel series 18339 (Infinity: Heist (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 48,
       "sourceIssueReference": "Infinity: Heist #4",
-      "sourceRangeReference": "Infinity: Heist #2-#4",
+      "sourceRangeReference": "Infinity: Heist #2 – #4",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Infinity: Heist",
       "seriesYear": 2013,
       "issueNumber": "4",
       "seriesId": 18339,
-      "candidateIssueId": null,
+      "candidateIssueId": 48513,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "48513"
+      ],
+      "selectedIssueId": 48513,
+      "selectedIssueIds": [
         48513
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48513/infinity_heist_2013_4",
       "resolvedIssueTitle": "Infinity: Heist (2013) #4",
-      "note": "Marvel series 18339 (Infinity: Heist (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 49,
       "sourceIssueReference": "Fearless Defenders #10",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Fearless Defenders",
       "seriesYear": 2013,
       "issueNumber": "10",
       "seriesId": 17370,
-      "candidateIssueId": null,
+      "candidateIssueId": 46080,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "46080"
+      ],
+      "selectedIssueId": 46080,
+      "selectedIssueIds": [
         46080
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46080/fearless_defenders_2013_10",
       "resolvedIssueTitle": "Fearless Defenders (2013) #10",
-      "note": "Marvel series 17370 (Fearless Defenders (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 50,
       "sourceIssueReference": "Secret Avengers #10",
-      "sourceRangeReference": "Secret Avengers #10-#11",
+      "sourceRangeReference": "Secret Avengers #10 – #11",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Secret Avengers",
       "seriesYear": 2013,
       "issueNumber": "10",
       "seriesId": 17547,
-      "candidateIssueId": null,
+      "candidateIssueId": 46454,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "46454"
+      ],
+      "selectedIssueId": 46454,
+      "selectedIssueIds": [
         46454
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46454/secret_avengers_2013_10",
       "resolvedIssueTitle": "Secret Avengers (2013) #10",
-      "note": "Marvel series 17547 (Secret Avengers (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 51,
       "sourceIssueReference": "Secret Avengers #11",
-      "sourceRangeReference": "Secret Avengers #10-#11",
+      "sourceRangeReference": "Secret Avengers #10 – #11",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Secret Avengers",
       "seriesYear": 2013,
       "issueNumber": "11",
       "seriesId": 17547,
-      "candidateIssueId": null,
+      "candidateIssueId": 46455,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "46455"
+      ],
+      "selectedIssueId": 46455,
+      "selectedIssueIds": [
         46455
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46455/secret_avengers_2013_11",
       "resolvedIssueTitle": "Secret Avengers (2013) #11",
-      "note": "Marvel series 17547 (Secret Avengers (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 52,
       "sourceIssueReference": "Infinity #5",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Infinity",
       "seriesYear": 2013,
       "issueNumber": "5",
       "seriesId": 17735,
-      "candidateIssueId": null,
+      "candidateIssueId": 47126,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "47126"
+      ],
+      "selectedIssueId": 47126,
+      "selectedIssueIds": [
         47126
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/47126/infinity_2013_5",
       "resolvedIssueTitle": "Infinity (2013) #5",
-      "note": "Marvel series 17735 (Infinity (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 53,
       "sourceIssueReference": "Avengers #22",
       "sourceRangeReference": "Avengers #22 & #23",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2012,
       "issueNumber": "22",
       "seriesId": 16452,
-      "candidateIssueId": null,
+      "candidateIssueId": 46928,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "46928"
+      ],
+      "selectedIssueId": 46928,
+      "selectedIssueIds": [
         46928
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46928/avengers_2012_22",
       "resolvedIssueTitle": "Avengers (2012) #22",
-      "note": "Marvel series 16452 (Avengers (2012 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 54,
       "sourceIssueReference": "Avengers #23",
       "sourceRangeReference": "Avengers #22 & #23",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2012,
       "issueNumber": "23",
       "seriesId": 16452,
-      "candidateIssueId": null,
+      "candidateIssueId": 46930,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "46930"
+      ],
+      "selectedIssueId": 46930,
+      "selectedIssueIds": [
         46930
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/46930/avengers_2012_23",
       "resolvedIssueTitle": "Avengers (2012) #23",
-      "note": "Marvel series 16452 (Avengers (2012 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 55,
       "sourceIssueReference": "Guardians of the Galaxy #8",
-      "sourceRangeReference": "Guardians of the Galaxy #8-#9",
+      "sourceRangeReference": "Guardians of the Galaxy #8 – #9",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Guardians of the Galaxy",
       "seriesYear": 2013,
       "issueNumber": "8",
       "seriesId": 16410,
-      "candidateIssueId": null,
+      "candidateIssueId": 43298,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "43298"
+      ],
+      "selectedIssueId": 43298,
+      "selectedIssueIds": [
         43298
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43298/guardians_of_the_galaxy_2013_8",
       "resolvedIssueTitle": "Guardians of the Galaxy (2013) #8",
-      "note": "Marvel series 16410 (Guardians of the Galaxy (2013 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 56,
       "sourceIssueReference": "Guardians of the Galaxy #9",
-      "sourceRangeReference": "Guardians of the Galaxy #8-#9",
+      "sourceRangeReference": "Guardians of the Galaxy #8 – #9",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Guardians of the Galaxy",
       "seriesYear": 2013,
       "issueNumber": "9",
       "seriesId": 16410,
-      "candidateIssueId": null,
+      "candidateIssueId": 43297,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
       "candidateIssueIds": [
+        "43297"
+      ],
+      "selectedIssueId": 43297,
+      "selectedIssueIds": [
         43297
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43297/guardians_of_the_galaxy_2013_9",
       "resolvedIssueTitle": "Guardians of the Galaxy (2013) #9",
-      "note": "Marvel series 16410 (Guardians of the Galaxy (2013 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 57,
       "sourceIssueReference": "Infinity #6",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Infinity",
       "seriesYear": 2013,
       "issueNumber": "6",
       "seriesId": 17735,
-      "candidateIssueId": null,
+      "candidateIssueId": 47127,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "47127"
+      ],
+      "selectedIssueId": 47127,
+      "selectedIssueIds": [
         47127
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/47127/infinity_2013_6",
       "resolvedIssueTitle": "Infinity (2013) #6",
-      "note": "Marvel series 17735 (Infinity (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 58,
       "sourceIssueReference": "New avengers #12",
-      "sourceRangeReference": null,
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "New Avengers",
       "seriesYear": 2013,
       "issueNumber": "12",
       "seriesId": 16451,
-      "candidateIssueId": null,
+      "candidateIssueId": 43526,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "43526"
+      ],
+      "selectedIssueId": 43526,
+      "selectedIssueIds": [
         43526
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43526/new_avengers_2013_12",
       "resolvedIssueTitle": "New Avengers (2013) #12",
-      "note": "Marvel series 16451 (New Avengers (2013 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 59,
-      "sourceIssueReference": "Wolverine & the X-Men Annual #1",
-      "sourceRangeReference": null,
+      "sourceIssueReference": "Wolverine and X-Men Annual #1",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Wolverine & the X-Men Annual",
       "seriesYear": 2013,
       "issueNumber": "1",
       "seriesId": 17901,
-      "candidateIssueId": null,
+      "candidateIssueId": 47396,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "47396"
+      ],
+      "selectedIssueId": 47396,
+      "selectedIssueIds": [
         47396
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/47396/wolverine_the_x-men_annual_2013_1",
       "resolvedIssueTitle": "Wolverine & the X-Men Annual (2013) #1",
-      "note": "Marvel series 17901 (Wolverine & the X-Men Annual (2013)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 60,
-      "sourceIssueReference": "Thanos: A God Up There Infinite Comic",
-      "sourceRangeReference": null,
+      "sourceIssueReference": "Thanos: A God Up There Infinite Comic #1",
+      "sourceRangeReference": "Thanos: A God Up There Infinite Comic",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
       "normalizedSeriesTitle": "Thanos: A God Up There Listening Infinite Comic",
       "seriesYear": 2014,
-      "issueNumber": null,
+      "issueNumber": "1",
       "seriesId": 19049,
-      "candidateIssueId": null,
+      "candidateIssueId": 50900,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "ambiguous",
+      "selectionNote": "The source epilogue links to a review describing six issues. The owner selected all six in number order; source and identity remain subject to independent review.",
       "candidateIssueIds": [
-        50906,
-        50904,
-        50903,
-        50902,
-        50901,
+        "50900"
+      ],
+      "selectedIssueId": 50900,
+      "selectedIssueIds": [
         50900
       ],
-      "selectedIssueId": null,
-      "marvelIssueUrl": null,
-      "resolvedIssueTitle": null,
-      "note": "Marvel series 19049 (Thanos: A God Up There Listening Infinite Comic (2014)) is the reviewed metadata series for this source reference."
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50900/thanos_a_god_up_there_listening_infinite_comic_2014_1",
+      "resolvedIssueTitle": "Thanos: A God Up There Listening Infinite Comic (2014) #1",
+      "note": "The source epilogue links to a review describing six issues. The owner selected all six in number order; source and identity remain subject to independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 61,
-      "sourceIssueReference": "Inhumanity #1",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Inhumanity",
-      "seriesYear": 2013,
-      "issueNumber": "1",
-      "seriesId": 18499,
-      "candidateIssueId": null,
+      "sourceIssueReference": "Thanos: A God Up There Infinite Comic #2",
+      "sourceRangeReference": "Thanos: A God Up There Infinite Comic",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
+      "normalizedSeriesTitle": "Thanos: A God Up There Listening Infinite Comic",
+      "seriesYear": 2014,
+      "issueNumber": "2",
+      "seriesId": 19049,
+      "candidateIssueId": 50901,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "selectionNote": "The source epilogue links to a review describing six issues. The owner selected all six in number order; source and identity remain subject to independent review.",
       "candidateIssueIds": [
-        49189
+        "50901"
       ],
-      "selectedIssueId": null,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49189/inhumanity_2013_1",
-      "resolvedIssueTitle": "Inhumanity (2013) #1",
-      "note": "Marvel series 18499 (Inhumanity (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "selectedIssueId": 50901,
+      "selectedIssueIds": [
+        50901
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50901/thanos_a_god_up_there_listening_infinite_comic_2014_2",
+      "resolvedIssueTitle": "Thanos: A God Up There Listening Infinite Comic (2014) #2",
+      "note": "The source epilogue links to a review describing six issues. The owner selected all six in number order; source and identity remain subject to independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 62,
-      "sourceIssueReference": "Inhumanity: The Awakening #1",
+      "sourceIssueReference": "Thanos: A God Up There Infinite Comic #3",
+      "sourceRangeReference": "Thanos: A God Up There Infinite Comic",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
+      "normalizedSeriesTitle": "Thanos: A God Up There Listening Infinite Comic",
+      "seriesYear": 2014,
+      "issueNumber": "3",
+      "seriesId": 19049,
+      "candidateIssueId": 50902,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source epilogue links to a review describing six issues. The owner selected all six in number order; source and identity remain subject to independent review.",
+      "candidateIssueIds": [
+        "50902"
+      ],
+      "selectedIssueId": 50902,
+      "selectedIssueIds": [
+        50902
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50902/thanos_a_god_up_there_listening_infinite_comic_2014_3",
+      "resolvedIssueTitle": "Thanos: A God Up There Listening Infinite Comic (2014) #3",
+      "note": "The source epilogue links to a review describing six issues. The owner selected all six in number order; source and identity remain subject to independent review.",
+      "status": "exact"
+    },
+    {
+      "sourcePosition": 63,
+      "sourceIssueReference": "Thanos: A God Up There Infinite Comic #4",
+      "sourceRangeReference": "Thanos: A God Up There Infinite Comic",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
+      "normalizedSeriesTitle": "Thanos: A God Up There Listening Infinite Comic",
+      "seriesYear": 2014,
+      "issueNumber": "4",
+      "seriesId": 19049,
+      "candidateIssueId": 50903,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source epilogue links to a review describing six issues. The owner selected all six in number order; source and identity remain subject to independent review.",
+      "candidateIssueIds": [
+        "50903"
+      ],
+      "selectedIssueId": 50903,
+      "selectedIssueIds": [
+        50903
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50903/thanos_a_god_up_there_listening_infinite_comic_2014_4",
+      "resolvedIssueTitle": "Thanos: A God Up There Listening Infinite Comic (2014) #4",
+      "note": "The source epilogue links to a review describing six issues. The owner selected all six in number order; source and identity remain subject to independent review.",
+      "status": "exact"
+    },
+    {
+      "sourcePosition": 64,
+      "sourceIssueReference": "Thanos: A God Up There Infinite Comic #5",
+      "sourceRangeReference": "Thanos: A God Up There Infinite Comic",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
+      "normalizedSeriesTitle": "Thanos: A God Up There Listening Infinite Comic",
+      "seriesYear": 2014,
+      "issueNumber": "5",
+      "seriesId": 19049,
+      "candidateIssueId": 50904,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source epilogue links to a review describing six issues. The owner selected all six in number order; source and identity remain subject to independent review.",
+      "candidateIssueIds": [
+        "50904"
+      ],
+      "selectedIssueId": 50904,
+      "selectedIssueIds": [
+        50904
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50904/thanos_a_god_up_there_listening_infinite_comic_2014_5",
+      "resolvedIssueTitle": "Thanos: A God Up There Listening Infinite Comic (2014) #5",
+      "note": "The source epilogue links to a review describing six issues. The owner selected all six in number order; source and identity remain subject to independent review.",
+      "status": "exact"
+    },
+    {
+      "sourcePosition": 65,
+      "sourceIssueReference": "Thanos: A God Up There Infinite Comic #6",
+      "sourceRangeReference": "Thanos: A God Up There Infinite Comic",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
+      "normalizedSeriesTitle": "Thanos: A God Up There Listening Infinite Comic",
+      "seriesYear": 2014,
+      "issueNumber": "6",
+      "seriesId": 19049,
+      "candidateIssueId": 50906,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source epilogue links to a review describing six issues. The owner selected all six in number order; source and identity remain subject to independent review.",
+      "candidateIssueIds": [
+        "50906"
+      ],
+      "selectedIssueId": 50906,
+      "selectedIssueIds": [
+        50906
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50906/thanos_a_god_up_there_listening_infinite_comic_2014_6",
+      "resolvedIssueTitle": "Thanos: A God Up There Listening Infinite Comic (2014) #6",
+      "note": "The source epilogue links to a review describing six issues. The owner selected all six in number order; source and identity remain subject to independent review.",
+      "status": "exact"
+    },
+    {
+      "sourcePosition": 66,
+      "sourceIssueReference": "Inhumanity #1",
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
+      "normalizedSeriesTitle": "Inhumanity",
+      "seriesYear": 2013,
+      "issueNumber": "1",
+      "seriesId": 18499,
+      "candidateIssueId": 49189,
+      "manualSeriesSelectionApproved": false,
       "sourceRangeReference": null,
+      "candidateIssueIds": [
+        "49189"
+      ],
+      "selectedIssueId": 49189,
+      "selectedIssueIds": [
+        49189
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49189/inhumanity_2013_1",
+      "resolvedIssueTitle": "Inhumanity (2013) #1",
+      "note": "",
+      "status": "exact"
+    },
+    {
+      "sourcePosition": 67,
+      "sourceIssueReference": "Inhumanity: The Awakening #1",
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Inhumanity: The Awakening",
       "seriesYear": 2013,
       "issueNumber": "1",
       "seriesId": 18556,
-      "candidateIssueId": null,
+      "candidateIssueId": 49349,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "49349"
+      ],
+      "selectedIssueId": 49349,
+      "selectedIssueIds": [
         49349
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/49349/inhumanity_the_awakening_2013_1",
       "resolvedIssueTitle": "Inhumanity: The Awakening (2013) #1",
-      "note": "Marvel series 18556 (Inhumanity: The Awakening (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
-      "sourcePosition": 63,
+      "sourcePosition": 68,
       "sourceIssueReference": "Inhumanity #2",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Inhumanity",
       "seriesYear": 2013,
       "issueNumber": "2",
       "seriesId": 18499,
-      "candidateIssueId": null,
+      "candidateIssueId": 50620,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "50620"
+      ],
+      "selectedIssueId": 50620,
+      "selectedIssueIds": [
         50620
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/50620/inhumanity_2013_2",
       "resolvedIssueTitle": "Inhumanity (2013) #2",
-      "note": "Marvel series 18499 (Inhumanity (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
-      "sourcePosition": 64,
+      "sourcePosition": 69,
       "sourceIssueReference": "Inhumanity: The Awakening #2",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Inhumanity: The Awakening",
       "seriesYear": 2013,
       "issueNumber": "2",
       "seriesId": 18556,
-      "candidateIssueId": null,
+      "candidateIssueId": 49350,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "49350"
+      ],
+      "selectedIssueId": 49350,
+      "selectedIssueIds": [
         49350
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/49350/inhumanity_the_awakening_2013_2",
       "resolvedIssueTitle": "Inhumanity: The Awakening (2013) #2",
-      "note": "Marvel series 18556 (Inhumanity: The Awakening (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
-      "sourcePosition": 65,
+      "sourcePosition": 70,
       "sourceIssueReference": "Avengers A.I. #7",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Avengers A.I.",
       "seriesYear": 2013,
       "issueNumber": "7",
       "seriesId": 17954,
-      "candidateIssueId": null,
+      "candidateIssueId": 47584,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "47584"
+      ],
+      "selectedIssueId": 47584,
+      "selectedIssueIds": [
         47584
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/47584/avengers_ai_2013_7",
       "resolvedIssueTitle": "Avengers a.I. (2013) #7",
-      "note": "Marvel series 17954 (Avengers a.I. (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
-      "sourcePosition": 66,
+      "sourcePosition": 71,
       "sourceIssueReference": "Avengers Assemble #21",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Avengers Assemble",
       "seriesYear": 2012,
       "issueNumber": "21",
       "seriesId": 15373,
-      "candidateIssueId": null,
+      "candidateIssueId": 48561,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "48561"
+      ],
+      "selectedIssueId": 48561,
+      "selectedIssueIds": [
         48561
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48561/avengers_assemble_2012_21",
       "resolvedIssueTitle": "Avengers Assemble (2012) #21",
-      "note": "Marvel series 15373 (Avengers Assemble (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
-      "sourcePosition": 67,
+      "sourcePosition": 72,
       "sourceIssueReference": "Avengers Assemble #22",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Avengers Assemble",
       "seriesYear": 2012,
       "issueNumber": "22",
       "seriesId": 15373,
-      "candidateIssueId": null,
+      "candidateIssueId": 48562,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "48562"
+      ],
+      "selectedIssueId": 48562,
+      "selectedIssueIds": [
         48562
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48562/avengers_assemble_2012_22",
       "resolvedIssueTitle": "Avengers Assemble (2012) #22",
-      "note": "Marvel series 15373 (Avengers Assemble (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
-      "sourcePosition": 68,
+      "sourcePosition": 73,
       "sourceIssueReference": "Avengers Assemble #23.INH",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Avengers Assemble",
       "seriesYear": 2012,
       "issueNumber": "23",
       "seriesId": 15373,
-      "candidateIssueId": null,
+      "candidateIssueId": 48563,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "selectionNote": "The source uses the INH suffix while the provider presents the selected issue under its numeric title. Independent review must confirm the specific issue identity.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "48563"
+      ],
+      "selectedIssueId": 48563,
+      "selectedIssueIds": [
         48563
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48563/avengers_assemble_2012_23",
       "resolvedIssueTitle": "Avengers Assemble (2012) #23",
-      "note": "Marvel series 15373 (Avengers Assemble (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "The source uses the INH suffix while the provider presents the selected issue under its numeric title. Independent review must confirm the specific issue identity.",
+      "status": "exact"
     },
     {
-      "sourcePosition": 69,
+      "sourcePosition": 74,
       "sourceIssueReference": "Inhumanity: Superior Spider-Man #1",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Inhumanity: Superior Spider-Man",
       "seriesYear": 2014,
       "issueNumber": "1",
       "seriesId": 18618,
-      "candidateIssueId": null,
+      "candidateIssueId": 49485,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "49485"
+      ],
+      "selectedIssueId": 49485,
+      "selectedIssueIds": [
         49485
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/49485/inhumanity_superior_spider-man_2014_1",
       "resolvedIssueTitle": "Inhumanity: Superior Spider-Man  (2014) #1",
-      "note": "Marvel series 18618 (Inhumanity: Superior Spider-Man  (2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
-      "sourcePosition": 70,
+      "sourcePosition": 75,
       "sourceIssueReference": "Mighty Avengers #4",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Mighty Avengers",
       "seriesYear": 2013,
       "issueNumber": "4",
       "seriesId": 18309,
-      "candidateIssueId": null,
+      "candidateIssueId": 48319,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "48319"
+      ],
+      "selectedIssueId": 48319,
+      "selectedIssueIds": [
         48319
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48319/mighty_avengers_2013_4",
       "resolvedIssueTitle": "Mighty Avengers (2013) #4",
-      "note": "Marvel series 18309 (Mighty Avengers (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
-      "sourcePosition": 71,
+      "sourcePosition": 76,
       "sourceIssueReference": "Mighty Avengers #5.INH",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Mighty Avengers",
       "seriesYear": 2013,
       "issueNumber": "5",
       "seriesId": 18309,
-      "candidateIssueId": null,
+      "candidateIssueId": 48320,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "selectionNote": "The source uses the INH suffix while the provider presents the selected issue under its numeric title. Independent review must confirm the specific issue identity.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "48320"
+      ],
+      "selectedIssueId": 48320,
+      "selectedIssueIds": [
         48320
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48320/mighty_avengers_2013_5",
       "resolvedIssueTitle": "Mighty Avengers (2013) #5",
-      "note": "Marvel series 18309 (Mighty Avengers (2013 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "The source uses the INH suffix while the provider presents the selected issue under its numeric title. Independent review must confirm the specific issue identity.",
+      "status": "exact"
     },
     {
-      "sourcePosition": 72,
+      "sourcePosition": 77,
       "sourceIssueReference": "Avengers Assemble #24",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Avengers Assemble",
       "seriesYear": 2012,
       "issueNumber": "24",
       "seriesId": 15373,
-      "candidateIssueId": null,
+      "candidateIssueId": 48564,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "48564"
+      ],
+      "selectedIssueId": 48564,
+      "selectedIssueIds": [
         48564
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48564/avengers_assemble_2012_24",
       "resolvedIssueTitle": "Avengers Assemble (2012) #24",
-      "note": "Marvel series 15373 (Avengers Assemble (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
-      "sourcePosition": 73,
+      "sourcePosition": 78,
       "sourceIssueReference": "Avengers Assemble #25",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Avengers Assemble",
       "seriesYear": 2012,
       "issueNumber": "25",
       "seriesId": 15373,
-      "candidateIssueId": null,
+      "candidateIssueId": 48565,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "48565"
+      ],
+      "selectedIssueId": 48565,
+      "selectedIssueIds": [
         48565
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48565/avengers_assemble_2012_25",
       "resolvedIssueTitle": "Avengers Assemble (2012) #25",
-      "note": "Marvel series 15373 (Avengers Assemble (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
-      "sourcePosition": 74,
+      "sourcePosition": 79,
       "sourceIssueReference": "Indestructible Hulk #17.INH",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Indestructible Hulk",
       "seriesYear": 2012,
       "issueNumber": "17",
       "seriesId": 16583,
-      "candidateIssueId": null,
+      "candidateIssueId": 48652,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "selectionNote": "The source uses the INH suffix while the provider presents the selected issue under its numeric title. Independent review must confirm the specific issue identity.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "48652"
+      ],
+      "selectedIssueId": 48652,
+      "selectedIssueIds": [
         48652
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48652/indestructible_hulk_2012_17",
       "resolvedIssueTitle": "Indestructible Hulk (2012) #17",
-      "note": "Marvel series 16583 (Indestructible Hulk (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "The source uses the INH suffix while the provider presents the selected issue under its numeric title. Independent review must confirm the specific issue identity.",
+      "status": "exact"
     },
     {
-      "sourcePosition": 75,
+      "sourcePosition": 80,
       "sourceIssueReference": "Indestructible Hulk #18.INH",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Indestructible Hulk",
       "seriesYear": 2012,
       "issueNumber": "18",
       "seriesId": 16583,
-      "candidateIssueId": null,
+      "candidateIssueId": 48653,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "selectionNote": "The source uses the INH suffix while the provider presents the selected issue under its numeric title. Independent review must confirm the specific issue identity.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "48653"
+      ],
+      "selectedIssueId": 48653,
+      "selectedIssueIds": [
         48653
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48653/indestructible_hulk_2012_18",
       "resolvedIssueTitle": "Indestructible Hulk (2012) #18",
-      "note": "Marvel series 16583 (Indestructible Hulk (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "The source uses the INH suffix while the provider presents the selected issue under its numeric title. Independent review must confirm the specific issue identity.",
+      "status": "exact"
     },
     {
-      "sourcePosition": 76,
+      "sourcePosition": 81,
       "sourceIssueReference": "Indestructible Hulk #19.INH",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Indestructible Hulk",
       "seriesYear": 2012,
       "issueNumber": "19",
       "seriesId": 16583,
-      "candidateIssueId": null,
+      "candidateIssueId": 48654,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "selectionNote": "The source uses the INH suffix while the provider presents the selected issue under its numeric title. Independent review must confirm the specific issue identity.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "48654"
+      ],
+      "selectedIssueId": 48654,
+      "selectedIssueIds": [
         48654
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48654/indestructible_hulk_2012_19",
       "resolvedIssueTitle": "Indestructible Hulk (2012) #19",
-      "note": "Marvel series 16583 (Indestructible Hulk (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "The source uses the INH suffix while the provider presents the selected issue under its numeric title. Independent review must confirm the specific issue identity.",
+      "status": "exact"
     },
     {
-      "sourcePosition": 77,
+      "sourcePosition": 82,
       "sourceIssueReference": "Indestructible Hulk #20",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Indestructible Hulk",
       "seriesYear": 2012,
       "issueNumber": "20",
       "seriesId": 16583,
-      "candidateIssueId": null,
+      "candidateIssueId": 48655,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "48655"
+      ],
+      "selectedIssueId": 48655,
+      "selectedIssueIds": [
         48655
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48655/indestructible_hulk_2012_20",
       "resolvedIssueTitle": "Indestructible Hulk (2012) #20",
-      "note": "Marvel series 16583 (Indestructible Hulk (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
-      "sourcePosition": 78,
+      "sourcePosition": 83,
       "sourceIssueReference": "Uncanny X-Men #15.INH",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Uncanny X-Men",
       "seriesYear": 2013,
       "issueNumber": "15",
       "seriesId": 17602,
-      "candidateIssueId": null,
+      "candidateIssueId": 48673,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "selectionNote": "The source uses the INH suffix while the provider presents the selected issue under its numeric title. Independent review must confirm the specific issue identity.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "48673"
+      ],
+      "selectedIssueId": 48673,
+      "selectedIssueIds": [
         48673
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48673/uncanny_x-men_2013_15",
       "resolvedIssueTitle": "Uncanny X-Men (2013) #15",
-      "note": "Marvel series 17602 (Uncanny X-Men (2013 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "The source uses the INH suffix while the provider presents the selected issue under its numeric title. Independent review must confirm the specific issue identity.",
+      "status": "exact"
     },
     {
-      "sourcePosition": 79,
+      "sourcePosition": 84,
       "sourceIssueReference": "New Avengers #13",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "New Avengers",
       "seriesYear": 2013,
       "issueNumber": "13",
       "seriesId": 16451,
-      "candidateIssueId": null,
+      "candidateIssueId": 43527,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "43527"
+      ],
+      "selectedIssueId": 43527,
+      "selectedIssueIds": [
         43527
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/43527/new_avengers_2013_13",
       "resolvedIssueTitle": "New Avengers (2013) #13",
-      "note": "Marvel series 16451 (New Avengers (2013 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
-      "sourcePosition": 80,
+      "sourcePosition": 85,
       "sourceIssueReference": "Inhuman #1",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Inhuman",
       "seriesYear": 2014,
       "issueNumber": "1",
       "seriesId": 18065,
-      "candidateIssueId": null,
+      "candidateIssueId": 47808,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "sourceRangeReference": null,
       "candidateIssueIds": [
+        "47808"
+      ],
+      "selectedIssueId": 47808,
+      "selectedIssueIds": [
         47808
       ],
-      "selectedIssueId": null,
+      "resolutionStatus": "exact",
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/47808/inhuman_2014_1",
       "resolvedIssueTitle": "Inhuman (2014) #1",
-      "note": "Marvel series 18065 (Inhuman (2014 - 2015)) is the reviewed metadata series for this source reference."
+      "note": "",
+      "status": "exact"
     },
     {
-      "sourcePosition": 81,
+      "sourcePosition": 86,
       "sourceIssueReference": "Iron Man #20.INH",
-      "sourceRangeReference": null,
+      "sourceGroup": "Inhumanity Reading Order and Issue by Issue List",
       "normalizedSeriesTitle": "Iron Man",
       "seriesYear": 2012,
-      "issueNumber": "20",
+      "issueNumber": "20.1",
       "seriesId": 16593,
-      "candidateIssueId": null,
+      "candidateIssueId": 49317,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": null,
+      "selectionNote": "The source names Iron Man #20.INH. Provider issue #20.1 is the candidate for the Inhumanity tie-in, rather than ordinary #20. Independent review required.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
-        48763
+        "49317"
       ],
-      "selectedIssueId": null,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48763/iron_man_2012_20",
-      "resolvedIssueTitle": "Iron Man (2012) #20",
-      "note": "Marvel series 16593 (Iron Man (2012 - 2014)) is the reviewed metadata series for this source reference."
+      "selectedIssueId": 49317,
+      "selectedIssueIds": [
+        49317
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/49317/iron_man_2012_20.1",
+      "resolvedIssueTitle": "Iron Man (2012) #20.1",
+      "note": "The source names Iron Man #20.INH. Provider issue #20.1 is the candidate for the Inhumanity tie-in, rather than ordinary #20. Independent review required.",
+      "status": "exact"
     }
-  ]
+  ],
+  "mappingDigest": "d950ffef885c75503e7efa323011278e69034f7dea410205db6c1bbeb5246186"
 }

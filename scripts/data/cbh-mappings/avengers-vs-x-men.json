@@ -1,20 +1,44 @@
 {
   "id": "avengers-vs-x-men",
   "inventoryId": "avengers-vs-x-men",
+  "packetDigest": "8af53c93f3ad86ba4c45a5bb61121a45c82579cfc909d5187b808a0c7bca3a8a",
   "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-16-avengers-vs-x-men/",
-  "sourceRetrievedAt": "2026-08-21",
+  "sourceSection": "Issue by Issue Avengers vs. X-Men Reading List",
+  "sourceRetrievedAt": "2026-12-07",
   "sourceRetrievalStatus": "retrieved",
   "approvedSourceCount": 74,
-  "excludedSourceReferences": [],
+  "excludedSourceReferences": [
+    "Introductory commentary and collected editions are outside the owner-selected issue-sequence boundary.",
+    "The Children’s Crusade #7 is listed in the Avengers vs. X-Men: It’s Coming collection description but not the selected issue sequence.",
+    "X-Men: Schism #5 is listed in the Avengers vs. X-Men: It’s Coming collection description but not the selected issue sequence.",
+    "Magneto: Not a Hero #1 is listed in the Avengers vs. X-Men: It’s Coming collection description but not the selected issue sequence.",
+    "X-Men: Second Coming #1 is listed in the Avengers vs. X-Men: It’s Coming collection description but not the selected issue sequence.",
+    "House of M #8 is listed in the Avengers vs. X-Men: It’s Coming collection description but not the selected issue sequence.",
+    "The Avengers vs. X-Men description separately names AvX Point One without an issue number; a distinct issue identity is not established by this comparison.",
+    "Avengers vs. X-Men tie-in companion: The source says all tie-ins without listing individual issues.",
+    "Avengers vs. X-Men: Consequences: The collection link does not enumerate its issue contents.",
+    "Next guide link and subsequent support and reader interactions"
+  ],
   "reviewStatus": "pending-independent-review",
   "proposedManifest": {
+    "id": "avengers-vs-x-men",
+    "name": "Avengers vs. X-Men",
+    "description": "The Avengers and the X-Men clash over the return of the Phoenix Force.",
     "type": "event",
     "depth": "complete",
     "beginner": false,
+    "coverIssueId": 41188,
     "group": null,
+    "groupName": null,
     "variant": null,
+    "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-16-avengers-vs-x-men/",
+    "sourceSection": "Issue by Issue Avengers vs. X-Men Reading List",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "avengers_vs_x_men.json",
+    "expect": 74,
     "timeline": 2012,
-    "coverSourceReference": "Avengers vs. X-Men #1"
+    "sourceFile": "avengers-vs-x-men.md"
   },
   "candidateMetadata": [
     {
@@ -1058,12 +1082,12 @@
     {
       "sourcePosition": 1,
       "sourceIssueReference": "Avengers: X-Sanction #1",
-      "sourceRangeReference": "Avengers: X-Sanction #1-3",
+      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers: X-Sanction",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 14703,
-      "candidateIssueId": null,
+      "candidateIssueId": 39772,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1081,12 +1105,12 @@
     {
       "sourcePosition": 2,
       "sourceIssueReference": "Avengers: X-Sanction #2",
-      "sourceRangeReference": "Avengers: X-Sanction #1-3",
+      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers: X-Sanction",
       "seriesYear": 2011,
       "issueNumber": "2",
       "seriesId": 14703,
-      "candidateIssueId": null,
+      "candidateIssueId": 39771,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1104,12 +1128,12 @@
     {
       "sourcePosition": 3,
       "sourceIssueReference": "Avengers: X-Sanction #3",
-      "sourceRangeReference": "Avengers: X-Sanction #1-3",
+      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers: X-Sanction",
       "seriesYear": 2011,
       "issueNumber": "3",
       "seriesId": 14703,
-      "candidateIssueId": null,
+      "candidateIssueId": 39770,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1132,7 +1156,7 @@
       "seriesYear": 2010,
       "issueNumber": "26",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 40249,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1155,7 +1179,7 @@
       "seriesYear": 2010,
       "issueNumber": "24",
       "seriesId": 9085,
-      "candidateIssueId": null,
+      "candidateIssueId": 35232,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1178,7 +1202,7 @@
       "seriesYear": 2011,
       "issueNumber": "4",
       "seriesId": 14703,
-      "candidateIssueId": null,
+      "candidateIssueId": 39769,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1201,7 +1225,7 @@
       "seriesYear": 2012,
       "issueNumber": "0",
       "seriesId": 15305,
-      "candidateIssueId": null,
+      "candidateIssueId": 42332,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1214,7 +1238,8 @@
       "status": "exact",
       "selectedIssueIds": [
         42332
-      ]
+      ],
+      "selectionNote": "The provider issue number is 0, although its issue title has no number marker."
     },
     {
       "sourcePosition": 8,
@@ -1224,7 +1249,7 @@
       "seriesYear": 2012,
       "issueNumber": "1",
       "seriesId": 15305,
-      "candidateIssueId": null,
+      "candidateIssueId": 41188,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1247,7 +1272,7 @@
       "seriesYear": 2011,
       "issueNumber": "10",
       "seriesId": 14914,
-      "candidateIssueId": null,
+      "candidateIssueId": 40163,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1270,7 +1295,7 @@
       "seriesYear": 2011,
       "issueNumber": "9",
       "seriesId": 13910,
-      "candidateIssueId": null,
+      "candidateIssueId": 38585,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1293,7 +1318,7 @@
       "seriesYear": 2010,
       "issueNumber": "25",
       "seriesId": 9085,
-      "candidateIssueId": null,
+      "candidateIssueId": 40405,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1316,7 +1341,7 @@
       "seriesYear": 2010,
       "issueNumber": "24",
       "seriesId": 9922,
-      "candidateIssueId": null,
+      "candidateIssueId": 35241,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1339,7 +1364,7 @@
       "seriesYear": 2012,
       "issueNumber": "2",
       "seriesId": 15305,
-      "candidateIssueId": null,
+      "candidateIssueId": 41191,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1362,7 +1387,7 @@
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 16230,
-      "candidateIssueId": null,
+      "candidateIssueId": 42492,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1385,7 +1410,7 @@
       "seriesYear": 2011,
       "issueNumber": "11",
       "seriesId": 14914,
-      "candidateIssueId": null,
+      "candidateIssueId": 40160,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1408,7 +1433,7 @@
       "seriesYear": 2010,
       "issueNumber": "26",
       "seriesId": 9799,
-      "candidateIssueId": null,
+      "candidateIssueId": 40706,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1431,7 +1456,7 @@
       "seriesYear": 2010,
       "issueNumber": "25",
       "seriesId": 9922,
-      "candidateIssueId": null,
+      "candidateIssueId": 40738,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1454,7 +1479,7 @@
       "seriesYear": 2010,
       "issueNumber": "29",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 40251,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1471,13 +1496,13 @@
     },
     {
       "sourcePosition": 19,
-      "sourceIssueReference": "Avengers vs. X-Men #3",
+      "sourceIssueReference": "Avengers vs. X-men #3",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers vs. X-Men",
       "seriesYear": 2012,
       "issueNumber": "3",
       "seriesId": 15305,
-      "candidateIssueId": null,
+      "candidateIssueId": 41187,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1500,7 +1525,7 @@
       "seriesYear": 2011,
       "issueNumber": "10",
       "seriesId": 13910,
-      "candidateIssueId": null,
+      "candidateIssueId": 38583,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1523,7 +1548,7 @@
       "seriesYear": 2010,
       "issueNumber": "26",
       "seriesId": 9922,
-      "candidateIssueId": null,
+      "candidateIssueId": 40737,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1546,7 +1571,7 @@
       "seriesYear": 2011,
       "issueNumber": "12",
       "seriesId": 14914,
-      "candidateIssueId": null,
+      "candidateIssueId": 40155,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1569,7 +1594,7 @@
       "seriesYear": 2010,
       "issueNumber": "30",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 40250,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1592,7 +1617,7 @@
       "seriesYear": 2010,
       "issueNumber": "26",
       "seriesId": 9085,
-      "candidateIssueId": null,
+      "candidateIssueId": 40410,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1615,7 +1640,7 @@
       "seriesYear": 2010,
       "issueNumber": "27",
       "seriesId": 9085,
-      "candidateIssueId": null,
+      "candidateIssueId": 40406,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1638,7 +1663,7 @@
       "seriesYear": 2012,
       "issueNumber": "4",
       "seriesId": 15305,
-      "candidateIssueId": null,
+      "candidateIssueId": 41193,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1661,7 +1686,7 @@
       "seriesYear": 2011,
       "issueNumber": "2",
       "seriesId": 16230,
-      "candidateIssueId": null,
+      "candidateIssueId": 42491,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1684,7 +1709,7 @@
       "seriesYear": 2011,
       "issueNumber": "11",
       "seriesId": 13910,
-      "candidateIssueId": null,
+      "candidateIssueId": 38580,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1707,7 +1732,7 @@
       "seriesYear": 2010,
       "issueNumber": "27",
       "seriesId": 9799,
-      "candidateIssueId": null,
+      "candidateIssueId": 40705,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1730,7 +1755,7 @@
       "seriesYear": 2008,
       "issueNumber": "266",
       "seriesId": 3754,
-      "candidateIssueId": null,
+      "candidateIssueId": 40841,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1753,7 +1778,7 @@
       "seriesYear": 2008,
       "issueNumber": "267",
       "seriesId": 3754,
-      "candidateIssueId": null,
+      "candidateIssueId": 40843,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1776,7 +1801,7 @@
       "seriesYear": 2011,
       "issueNumber": "13",
       "seriesId": 14914,
-      "candidateIssueId": null,
+      "candidateIssueId": 40152,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1799,7 +1824,7 @@
       "seriesYear": 2010,
       "issueNumber": "31",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 40253,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1822,7 +1847,7 @@
       "seriesYear": 2012,
       "issueNumber": "5",
       "seriesId": 15305,
-      "candidateIssueId": null,
+      "candidateIssueId": 41190,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1845,7 +1870,7 @@
       "seriesYear": 2011,
       "issueNumber": "3",
       "seriesId": 16230,
-      "candidateIssueId": null,
+      "candidateIssueId": 42490,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1868,7 +1893,7 @@
       "seriesYear": 2008,
       "issueNumber": "268",
       "seriesId": 3754,
-      "candidateIssueId": null,
+      "candidateIssueId": 40847,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1891,7 +1916,7 @@
       "seriesYear": 2011,
       "issueNumber": "14",
       "seriesId": 14914,
-      "candidateIssueId": null,
+      "candidateIssueId": 40153,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1914,7 +1939,7 @@
       "seriesYear": 2010,
       "issueNumber": "32",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 40254,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1937,7 +1962,7 @@
       "seriesYear": 2010,
       "issueNumber": "28",
       "seriesId": 9799,
-      "candidateIssueId": null,
+      "candidateIssueId": 40709,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1960,7 +1985,7 @@
       "seriesYear": 2010,
       "issueNumber": "27",
       "seriesId": 9922,
-      "candidateIssueId": null,
+      "candidateIssueId": 40740,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -1983,7 +2008,7 @@
       "seriesYear": 2012,
       "issueNumber": "6",
       "seriesId": 15305,
-      "candidateIssueId": null,
+      "candidateIssueId": 41189,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2006,7 +2031,7 @@
       "seriesYear": 2011,
       "issueNumber": "4",
       "seriesId": 16230,
-      "candidateIssueId": null,
+      "candidateIssueId": 42489,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2029,7 +2054,7 @@
       "seriesYear": 2010,
       "issueNumber": "28",
       "seriesId": 9085,
-      "candidateIssueId": null,
+      "candidateIssueId": 40404,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2052,7 +2077,7 @@
       "seriesYear": 2011,
       "issueNumber": "15",
       "seriesId": 14914,
-      "candidateIssueId": null,
+      "candidateIssueId": 40151,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2075,7 +2100,7 @@
       "seriesYear": 2011,
       "issueNumber": "12",
       "seriesId": 13910,
-      "candidateIssueId": null,
+      "candidateIssueId": 38578,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2098,7 +2123,7 @@
       "seriesYear": 2010,
       "issueNumber": "29",
       "seriesId": 9085,
-      "candidateIssueId": null,
+      "candidateIssueId": 40409,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2121,7 +2146,7 @@
       "seriesYear": 2012,
       "issueNumber": "7",
       "seriesId": 15305,
-      "candidateIssueId": null,
+      "candidateIssueId": 41192,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2144,7 +2169,7 @@
       "seriesYear": 2011,
       "issueNumber": "5",
       "seriesId": 16230,
-      "candidateIssueId": null,
+      "candidateIssueId": 42488,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2167,7 +2192,7 @@
       "seriesYear": 2011,
       "issueNumber": "16",
       "seriesId": 14914,
-      "candidateIssueId": null,
+      "candidateIssueId": 40150,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2190,7 +2215,7 @@
       "seriesYear": 2011,
       "issueNumber": "17",
       "seriesId": 14914,
-      "candidateIssueId": null,
+      "candidateIssueId": 40149,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2213,7 +2238,7 @@
       "seriesYear": 2011,
       "issueNumber": "13",
       "seriesId": 13910,
-      "candidateIssueId": null,
+      "candidateIssueId": 40088,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2236,7 +2261,7 @@
       "seriesYear": 2010,
       "issueNumber": "28",
       "seriesId": 9922,
-      "candidateIssueId": null,
+      "candidateIssueId": 40739,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2259,7 +2284,7 @@
       "seriesYear": 2010,
       "issueNumber": "29",
       "seriesId": 9922,
-      "candidateIssueId": null,
+      "candidateIssueId": 40741,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2282,7 +2307,7 @@
       "seriesYear": 2011,
       "issueNumber": "14",
       "seriesId": 13910,
-      "candidateIssueId": null,
+      "candidateIssueId": 40089,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2305,7 +2330,7 @@
       "seriesYear": 2012,
       "issueNumber": "8",
       "seriesId": 15305,
-      "candidateIssueId": null,
+      "candidateIssueId": 41275,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2328,7 +2353,7 @@
       "seriesYear": 2010,
       "issueNumber": "33",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 40264,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2351,7 +2376,7 @@
       "seriesYear": 2010,
       "issueNumber": "34",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 40258,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2374,7 +2399,7 @@
       "seriesYear": 2012,
       "issueNumber": "9",
       "seriesId": 15305,
-      "candidateIssueId": null,
+      "candidateIssueId": 41277,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2397,7 +2422,7 @@
       "seriesYear": 2012,
       "issueNumber": "10",
       "seriesId": 15305,
-      "candidateIssueId": null,
+      "candidateIssueId": 41276,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2420,7 +2445,7 @@
       "seriesYear": 2011,
       "issueNumber": "15",
       "seriesId": 13910,
-      "candidateIssueId": null,
+      "candidateIssueId": 40085,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2443,7 +2468,7 @@
       "seriesYear": 2011,
       "issueNumber": "16",
       "seriesId": 13910,
-      "candidateIssueId": null,
+      "candidateIssueId": 40084,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2466,7 +2491,7 @@
       "seriesYear": 2012,
       "issueNumber": "11",
       "seriesId": 15305,
-      "candidateIssueId": null,
+      "candidateIssueId": 41279,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2489,7 +2514,7 @@
       "seriesYear": 2010,
       "issueNumber": "30",
       "seriesId": 9922,
-      "candidateIssueId": null,
+      "candidateIssueId": 40736,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2512,7 +2537,7 @@
       "seriesYear": 2012,
       "issueNumber": "12",
       "seriesId": 15305,
-      "candidateIssueId": null,
+      "candidateIssueId": 41278,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2535,7 +2560,7 @@
       "seriesYear": 2011,
       "issueNumber": "18",
       "seriesId": 13910,
-      "candidateIssueId": null,
+      "candidateIssueId": 40087,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2558,7 +2583,7 @@
       "seriesYear": 2011,
       "issueNumber": "6",
       "seriesId": 16230,
-      "candidateIssueId": null,
+      "candidateIssueId": 42487,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2581,7 +2606,7 @@
       "seriesYear": 2011,
       "issueNumber": "18",
       "seriesId": 14914,
-      "candidateIssueId": null,
+      "candidateIssueId": 40148,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2604,7 +2629,7 @@
       "seriesYear": 2011,
       "issueNumber": "19",
       "seriesId": 14914,
-      "candidateIssueId": null,
+      "candidateIssueId": 42342,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2627,7 +2652,7 @@
       "seriesYear": 2010,
       "issueNumber": "30",
       "seriesId": 9085,
-      "candidateIssueId": null,
+      "candidateIssueId": 40400,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2650,7 +2675,7 @@
       "seriesYear": 2012,
       "issueNumber": "1",
       "seriesId": 16510,
-      "candidateIssueId": null,
+      "candidateIssueId": 44526,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2673,7 +2698,7 @@
       "seriesYear": 2012,
       "issueNumber": "2",
       "seriesId": 16510,
-      "candidateIssueId": null,
+      "candidateIssueId": 45721,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2696,7 +2721,7 @@
       "seriesYear": 2012,
       "issueNumber": "3",
       "seriesId": 16510,
-      "candidateIssueId": null,
+      "candidateIssueId": 45724,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2719,7 +2744,7 @@
       "seriesYear": 2012,
       "issueNumber": "4",
       "seriesId": 16510,
-      "candidateIssueId": null,
+      "candidateIssueId": 45935,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2742,7 +2767,7 @@
       "seriesYear": 2012,
       "issueNumber": "5",
       "seriesId": 16510,
-      "candidateIssueId": null,
+      "candidateIssueId": 43696,
       "manualSeriesSelectionApproved": false,
       "resolutionStatus": "exact",
       "candidateIssueIds": [
@@ -2757,5 +2782,6 @@
         43696
       ]
     }
-  ]
+  ],
+  "mappingDigest": "4fa55fe88bac2fb87ee14189380b8fd0aef8302023c2448281a449312be92753"
 }

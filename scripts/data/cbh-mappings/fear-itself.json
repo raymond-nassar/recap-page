@@ -1,20 +1,62 @@
 {
   "id": "fear-itself",
   "inventoryId": "fear-itself",
+  "packetDigest": "4275a0b81983a5e2596d395386f57f6023589840cb73054ce108484c67a090d3",
   "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-15-fear-itself/",
-  "sourceRetrievedAt": "2026-08-21",
+  "sourceSection": null,
+  "sourceRetrievedAt": "2026-12-07",
   "sourceRetrievalStatus": "retrieved",
   "approvedSourceCount": 154,
-  "excludedSourceReferences": [],
+  "excludedSourceReferences": [
+    "Introductory commentary and collected editions are outside the owner-selected issue-sequence boundary.",
+    "Journey Into Mystery #635 is listed in the Journey Into Mystery: Fear Itself collection description but not the selected issue sequence.",
+    "Journey Into Mystery #636 is listed in the Journey Into Mystery: Fear Itself collection description but not the selected issue sequence.",
+    "New Mutants #33 is listed in the Fear Itself: Wolverine/New Mutants collection description but not the selected issue sequence.",
+    "Secret Avengers #12.1 is listed in the Fear Itself: Secret Avengers collection description but not the selected issue sequence.",
+    "Hulk #39 is listed in the Fear Itself: Hulk/Dracula collection description but not the selected issue sequence.",
+    "Hulk #40 is listed in the Fear Itself: Hulk/Dracula collection description but not the selected issue sequence.",
+    "Hulk #41 is listed in the Fear Itself: Hulk/Dracula collection description but not the selected issue sequence.",
+    "Heroes For Hire #6 is listed in the Fear Itself: Heroes For Hire collection description but not the selected issue sequence.",
+    "Heroes For Hire #7 is listed in the Fear Itself: Heroes For Hire collection description but not the selected issue sequence.",
+    "Heroes For Hire #8 is listed in the Fear Itself: Heroes For Hire collection description but not the selected issue sequence.",
+    "Heroes For Hire #12 is listed in the Fear Itself: Heroes For Hire collection description but not the selected issue sequence.",
+    "Ghost Rider #5 is listed in the Fear Itself: Ghost Rider collection description but not the selected issue sequence.",
+    "Black Panther: The Man Without Fear #519 is listed in the Fear Itself: Black Panther, Man Without Fear collection description but not the selected issue sequence.",
+    "Black Panther: The Man Without Fear #520 is listed in the Fear Itself: Black Panther, Man Without Fear collection description but not the selected issue sequence.",
+    "Uncanny X-Men #544 is listed in the Uncanny X-Men: Fear Itself collection description but not the selected issue sequence.",
+    "Fear Itself: The Fearless #6 is listed in the Fear Itself: The Fearless collection description but not the selected issue sequence.",
+    "Fear Itself: The Fearless #7 is listed in the Fear Itself: The Fearless collection description but not the selected issue sequence.",
+    "Fear Itself: The Fearless #8 is listed in the Fear Itself: The Fearless collection description but not the selected issue sequence.",
+    "Fear Itself: The Fearless #9 is listed in the Fear Itself: The Fearless collection description but not the selected issue sequence.",
+    "Fear Itself: The Fearless #10 is listed in the Fear Itself: The Fearless collection description but not the selected issue sequence.",
+    "Fear Itself: The Fearless #11 is listed in the Fear Itself: The Fearless collection description but not the selected issue sequence.",
+    "Fear Itself: The Fearless #12 is listed in the Fear Itself: The Fearless collection description but not the selected issue sequence.",
+    "Shattered Heroes Cap, Iron Man and Thor one-shots #7.1 is listed in the Fear Itself: Shattered Heroes collection description but not the selected issue sequence.",
+    "Shattered Heroes Cap, Iron Man and Thor one-shots #7.2 is listed in the Fear Itself: Shattered Heroes collection description but not the selected issue sequence.",
+    "Shattered Heroes Cap, Iron Man and Thor one-shots #7.3 is listed in the Fear Itself: Shattered Heroes collection description but not the selected issue sequence.",
+    "The Invincible Iron Man: Fear Itself description separately names Shattered Heroes: Iron Man without an issue number; a distinct issue identity is not established by this comparison.",
+    "Next guide link and subsequent support and reader interactions"
+  ],
   "reviewStatus": "pending-independent-review",
   "proposedManifest": {
+    "id": "fear-itself",
+    "name": "Fear Itself",
+    "description": "A powerful enemy turns fear into a weapon against Marvel's heroes.",
     "type": "event",
     "depth": "complete",
     "beginner": false,
+    "coverIssueId": 39849,
     "group": null,
+    "groupName": null,
     "variant": null,
+    "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-15-fear-itself/",
+    "sourceSection": null,
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "fear_itself.json",
+    "expect": 154,
     "timeline": 2011,
-    "coverSourceReference": "Fear Itself #1"
+    "sourceFile": "fear-itself.md"
   },
   "candidateMetadata": [
     {
@@ -26,8 +68,8 @@
       "seriesId": 13822,
       "issueNumber": "1",
       "seriesYear": 2011,
-      "manualSeriesSelection": true,
-      "manualSeriesSelectionApproved": true,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
       "detailUrl": "https://www.marvel.com/comics/issue/38521/fear_itself_book_of_the_skull_1_2011_1",
       "onSaleDate": "2011-03-16T00:00:00+0000"
     },
@@ -1468,8 +1510,8 @@
       "seriesId": 14697,
       "issueNumber": "1",
       "seriesYear": 2011,
-      "manualSeriesSelection": true,
-      "manualSeriesSelectionApproved": true,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
       "detailUrl": "https://www.marvel.com/comics/issue/39751/hulk_vs_dracula_2011_1",
       "onSaleDate": "2011-09-14T00:00:00+0000"
     },
@@ -1482,8 +1524,8 @@
       "seriesId": 14697,
       "issueNumber": "2",
       "seriesYear": 2011,
-      "manualSeriesSelection": true,
-      "manualSeriesSelectionApproved": true,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
       "detailUrl": "https://www.marvel.com/comics/issue/39752/hulk_vs_dracula_2011_2",
       "onSaleDate": "2011-09-28T00:00:00+0000"
     },
@@ -1496,8 +1538,8 @@
       "seriesId": 14697,
       "issueNumber": "3",
       "seriesYear": 2011,
-      "manualSeriesSelection": true,
-      "manualSeriesSelectionApproved": true,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
       "detailUrl": "https://www.marvel.com/comics/issue/39750/hulk_vs_dracula_2011_3",
       "onSaleDate": "2011-10-12T00:00:00+0000"
     },
@@ -1524,8 +1566,8 @@
       "seriesId": 14800,
       "issueNumber": "1",
       "seriesYear": 2011,
-      "manualSeriesSelection": true,
-      "manualSeriesSelectionApproved": true,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
       "detailUrl": "https://www.marvel.com/comics/issue/39902/fear_itself_monkey_king_2011_1",
       "onSaleDate": "2011-09-14T00:00:00+0000"
     },
@@ -1706,8 +1748,8 @@
       "seriesId": 13857,
       "issueNumber": "1",
       "seriesYear": 2011,
-      "manualSeriesSelection": true,
-      "manualSeriesSelectionApproved": true,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
       "detailUrl": "https://www.marvel.com/comics/issue/38452/fear_itself_fellowship_of_fear_2011_1",
       "onSaleDate": "2011-08-10T00:00:00+0000"
     },
@@ -2178,3544 +2220,3551 @@
     {
       "sourcePosition": 1,
       "sourceIssueReference": "Fear Itself: The Book of the Skull #1",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Fear Itself: The Book of the Skull",
+      "normalizedSeriesTitle": "FEAR ITSELF: BOOK OF THE SKULL 1",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 13822,
-      "candidateIssueId": null,
-      "manualSeriesSelectionApproved": true,
-      "resolutionStatus": "exact",
+      "candidateIssueId": 38521,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Fear Itself: The Book of the Skull #1; the provider series is FEAR ITSELF: BOOK OF THE SKULL 1 (2011). This alias match requires independent review.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38521"
       ],
       "selectedIssueId": 38521,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38521/fear_itself_book_of_the_skull_1_2011_1",
-      "resolvedIssueTitle": "FEAR ITSELF: BOOK OF THE SKULL 1 (2011) #1",
-      "note": "Marvel series 13822 (FEAR ITSELF: BOOK OF THE SKULL 1 (2011)) is the reviewed metadata series for this source reference. The source title is Fear Itself: The Book of the Skull; Marvel names the selected series FEAR ITSELF: BOOK OF THE SKULL 1. Marvel writes the one-shot series name in capitals with a trailing 1.",
-      "status": "exact",
       "selectedIssueIds": [
         38521
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38521/fear_itself_book_of_the_skull_1_2011_1",
+      "resolvedIssueTitle": "FEAR ITSELF: BOOK OF THE SKULL 1 (2011) #1",
+      "note": "The source names Fear Itself: The Book of the Skull #1; the provider series is FEAR ITSELF: BOOK OF THE SKULL 1 (2011). This alias match requires independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 2,
-      "sourceIssueReference": "Fear Itself: Sin's Past #1",
-      "sourceRangeReference": null,
+      "sourceIssueReference": "Fear Itself: Sin’s Past #1",
       "normalizedSeriesTitle": "Fear Itself: Sin's Past",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 13858,
-      "candidateIssueId": null,
+      "candidateIssueId": 38453,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38453"
       ],
       "selectedIssueId": 38453,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38453/fear_itself_sins_past_2011_1",
-      "resolvedIssueTitle": "Fear Itself: Sin's Past (2011) #1",
-      "note": "Marvel series 13858 (Fear Itself: Sin's Past (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38453
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38453/fear_itself_sins_past_2011_1",
+      "resolvedIssueTitle": "Fear Itself: Sin's Past (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 3,
       "sourceIssueReference": "Fear Itself #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself",
       "seriesYear": 2010,
       "issueNumber": "1",
       "seriesId": 13691,
-      "candidateIssueId": null,
+      "candidateIssueId": 39849,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39849"
       ],
       "selectedIssueId": 39849,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39849/fear_itself_2010_1",
-      "resolvedIssueTitle": "Fear Itself (2010) #1",
-      "note": "Marvel series 13691 (Fear Itself (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         39849
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39849/fear_itself_2010_1",
+      "resolvedIssueTitle": "Fear Itself (2010) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 4,
       "sourceIssueReference": "Fear Itself: The Home Front #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Home Front",
       "seriesYear": 2010,
       "issueNumber": "1",
       "seriesId": 13881,
-      "candidateIssueId": null,
+      "candidateIssueId": 38499,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38499"
       ],
       "selectedIssueId": 38499,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38499/fear_itself_the_home_front_2010_1",
-      "resolvedIssueTitle": "Fear Itself: The Home Front (2010) #1",
-      "note": "Marvel series 13881 (Fear Itself: The Home Front (2010)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38499
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38499/fear_itself_the_home_front_2010_1",
+      "resolvedIssueTitle": "Fear Itself: The Home Front (2010) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 5,
       "sourceIssueReference": "Journey Into Mystery #622",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Journey Into Mystery",
       "seriesYear": 2011,
       "issueNumber": "622",
       "seriesId": 14764,
-      "candidateIssueId": null,
+      "candidateIssueId": 39901,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39901"
       ],
       "selectedIssueId": 39901,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39901/journey_into_mystery_2011_622",
-      "resolvedIssueTitle": "Journey Into Mystery (2011) #622",
-      "note": "Marvel series 14764 (Journey Into Mystery (2011 - 2013)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         39901
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39901/journey_into_mystery_2011_622",
+      "resolvedIssueTitle": "Journey Into Mystery (2011) #622",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 6,
       "sourceIssueReference": "Invincible Iron Man #503",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Invincible Iron Man",
       "seriesYear": 2008,
       "issueNumber": "503",
       "seriesId": 4889,
-      "candidateIssueId": null,
+      "candidateIssueId": 31533,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "31533"
       ],
       "selectedIssueId": 31533,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31533/invincible_iron_man_2008_503",
-      "resolvedIssueTitle": "Invincible Iron Man (2008) #503",
-      "note": "Marvel series 4889 (Invincible Iron Man (2008 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         31533
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31533/invincible_iron_man_2008_503",
+      "resolvedIssueTitle": "Invincible Iron Man (2008) #503",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 7,
       "sourceIssueReference": "Fear Itself: Spider-Man #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Spider-Man",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 13854,
-      "candidateIssueId": null,
+      "candidateIssueId": 38442,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38442"
       ],
       "selectedIssueId": 38442,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38442/fear_itself_spider-man_2011_1",
-      "resolvedIssueTitle": "Fear Itself: Spider-Man (2011) #1",
-      "note": "Marvel series 13854 (Fear Itself: Spider-Man (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38442
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38442/fear_itself_spider-man_2011_1",
+      "resolvedIssueTitle": "Fear Itself: Spider-Man (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 8,
       "sourceIssueReference": "Fear Itself: The Worthy #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Worthy",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 13827,
-      "candidateIssueId": null,
+      "candidateIssueId": 39848,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39848"
       ],
       "selectedIssueId": 39848,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39848/fear_itself_the_worthy_2011_1",
-      "resolvedIssueTitle": "Fear Itself: The Worthy (2011) #1",
-      "note": "Marvel series 13827 (Fear Itself: The Worthy (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         39848
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39848/fear_itself_the_worthy_2011_1",
+      "resolvedIssueTitle": "Fear Itself: The Worthy (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 9,
       "sourceIssueReference": "Fear Itself #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself",
       "seriesYear": 2010,
       "issueNumber": "2",
       "seriesId": 13691,
-      "candidateIssueId": null,
+      "candidateIssueId": 38928,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38928"
       ],
       "selectedIssueId": 38928,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38928/fear_itself_2010_2",
-      "resolvedIssueTitle": "Fear Itself (2010) #2",
-      "note": "Marvel series 13691 (Fear Itself (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38928
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38928/fear_itself_2010_2",
+      "resolvedIssueTitle": "Fear Itself (2010) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 10,
       "sourceIssueReference": "Journey Into Mystery #623",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Journey Into Mystery",
       "seriesYear": 2011,
       "issueNumber": "623",
       "seriesId": 14764,
-      "candidateIssueId": null,
+      "candidateIssueId": 40887,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "40887"
       ],
       "selectedIssueId": 40887,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40887/journey_into_mystery_2011_623",
-      "resolvedIssueTitle": "Journey Into Mystery (2011) #623",
-      "note": "Marvel series 14764 (Journey Into Mystery (2011 - 2013)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         40887
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40887/journey_into_mystery_2011_623",
+      "resolvedIssueTitle": "Journey Into Mystery (2011) #623",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 11,
       "sourceIssueReference": "The Avengers #13",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2010,
       "issueNumber": "13",
       "seriesId": 9085,
-      "candidateIssueId": null,
+      "candidateIssueId": 29199,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "29199"
       ],
       "selectedIssueId": 29199,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29199/avengers_2010_13",
-      "resolvedIssueTitle": "Avengers (2010) #13",
-      "note": "Marvel series 9085 (Avengers (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         29199
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29199/avengers_2010_13",
+      "resolvedIssueTitle": "Avengers (2010) #13",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 12,
       "sourceIssueReference": "Herc #3",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Herc",
       "seriesYear": 2010,
       "issueNumber": "3",
       "seriesId": 9898,
-      "candidateIssueId": null,
+      "candidateIssueId": 29768,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "29768"
       ],
       "selectedIssueId": 29768,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29768/herc_2010_3",
-      "resolvedIssueTitle": "Herc (2010) #3",
-      "note": "Marvel series 9898 (Herc (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         29768
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29768/herc_2010_3",
+      "resolvedIssueTitle": "Herc (2010) #3",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 13,
       "sourceIssueReference": "Thunderbolts #158",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Thunderbolts",
       "seriesYear": 2006,
       "issueNumber": "158",
       "seriesId": 18527,
-      "candidateIssueId": null,
+      "candidateIssueId": 35658,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "35658"
       ],
       "selectedIssueId": 35658,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35658/thunderbolts_2006_158",
-      "resolvedIssueTitle": "Thunderbolts (2006) #158",
-      "note": "Marvel series 18527 (Thunderbolts (2006 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         35658
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35658/thunderbolts_2006_158",
+      "resolvedIssueTitle": "Thunderbolts (2006) #158",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 14,
       "sourceIssueReference": "Fear Itself: The Home Front #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Home Front",
       "seriesYear": 2010,
       "issueNumber": "2",
       "seriesId": 13881,
-      "candidateIssueId": null,
+      "candidateIssueId": 38497,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38497"
       ],
       "selectedIssueId": 38497,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38497/fear_itself_the_home_front_2010_2",
-      "resolvedIssueTitle": "Fear Itself: The Home Front (2010) #2",
-      "note": "Marvel series 13881 (Fear Itself: The Home Front (2010)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38497
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38497/fear_itself_the_home_front_2010_2",
+      "resolvedIssueTitle": "Fear Itself: The Home Front (2010) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 15,
       "sourceIssueReference": "Invincible Iron Man #504",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Invincible Iron Man",
       "seriesYear": 2008,
       "issueNumber": "504",
       "seriesId": 4889,
-      "candidateIssueId": null,
+      "candidateIssueId": 31535,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "31535"
       ],
       "selectedIssueId": 31535,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31535/invincible_iron_man_2008_504",
-      "resolvedIssueTitle": "Invincible Iron Man (2008) #504",
-      "note": "Marvel series 4889 (Invincible Iron Man (2008 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         31535
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31535/invincible_iron_man_2008_504",
+      "resolvedIssueTitle": "Invincible Iron Man (2008) #504",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 16,
       "sourceIssueReference": "Invincible Iron Man #505",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Invincible Iron Man",
       "seriesYear": 2008,
       "issueNumber": "505",
       "seriesId": 4889,
-      "candidateIssueId": null,
+      "candidateIssueId": 31536,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "31536"
       ],
       "selectedIssueId": 31536,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31536/invincible_iron_man_2008_505",
-      "resolvedIssueTitle": "Invincible Iron Man (2008) #505",
-      "note": "Marvel series 4889 (Invincible Iron Man (2008 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         31536
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31536/invincible_iron_man_2008_505",
+      "resolvedIssueTitle": "Invincible Iron Man (2008) #505",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 17,
       "sourceIssueReference": "Fear Itself: Deadpool #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Deadpool",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 14095,
-      "candidateIssueId": null,
+      "candidateIssueId": 38969,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38969"
       ],
       "selectedIssueId": 38969,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38969/fear_itself_deadpool_2011_1",
-      "resolvedIssueTitle": "Fear Itself: Deadpool (2011) #1",
-      "note": "Marvel series 14095 (Fear Itself: Deadpool (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38969
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38969/fear_itself_deadpool_2011_1",
+      "resolvedIssueTitle": "Fear Itself: Deadpool (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 18,
       "sourceIssueReference": "Fear Itself: Youth in Revolt #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Youth in Revolt",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 13855,
-      "candidateIssueId": null,
+      "candidateIssueId": 38447,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38447"
       ],
       "selectedIssueId": 38447,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38447/fear_itself_youth_in_revolt_2011_1",
-      "resolvedIssueTitle": "Fear Itself: Youth in Revolt (2011) #1",
-      "note": "Marvel series 13855 (Fear Itself: Youth in Revolt (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38447
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38447/fear_itself_youth_in_revolt_2011_1",
+      "resolvedIssueTitle": "Fear Itself: Youth in Revolt (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 19,
       "sourceIssueReference": "Fear Itself: Wolverine #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Wolverine",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 14065,
-      "candidateIssueId": null,
+      "candidateIssueId": 38947,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38947"
       ],
       "selectedIssueId": 38947,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38947/fear_itself_wolverine_2011_1",
-      "resolvedIssueTitle": "Fear Itself: Wolverine (2011) #1",
-      "note": "Marvel series 14065 (Fear Itself: Wolverine (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38947
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38947/fear_itself_wolverine_2011_1",
+      "resolvedIssueTitle": "Fear Itself: Wolverine (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 20,
       "sourceIssueReference": "Fear Itself: Wolverine #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Wolverine",
       "seriesYear": 2011,
       "issueNumber": "2",
       "seriesId": 14065,
-      "candidateIssueId": null,
+      "candidateIssueId": 38945,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38945"
       ],
       "selectedIssueId": 38945,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38945/fear_itself_wolverine_2011_2",
-      "resolvedIssueTitle": "Fear Itself: Wolverine (2011) #2",
-      "note": "Marvel series 14065 (Fear Itself: Wolverine (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38945
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38945/fear_itself_wolverine_2011_2",
+      "resolvedIssueTitle": "Fear Itself: Wolverine (2011) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 21,
       "sourceIssueReference": "Secret Avengers #13",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Secret Avengers",
       "seriesYear": 2010,
       "issueNumber": "13",
       "seriesId": 9799,
-      "candidateIssueId": null,
+      "candidateIssueId": 35154,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "35154"
       ],
       "selectedIssueId": 35154,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35154/secret_avengers_2010_13",
-      "resolvedIssueTitle": "Secret Avengers (2010) #13",
-      "note": "Marvel series 9799 (Secret Avengers (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         35154
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35154/secret_avengers_2010_13",
+      "resolvedIssueTitle": "Secret Avengers (2010) #13",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 22,
       "sourceIssueReference": "Iron Man 2.0 #5",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Iron Man 2.0",
       "seriesYear": 2011,
       "issueNumber": "5",
       "seriesId": 9924,
-      "candidateIssueId": null,
+      "candidateIssueId": 29794,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "29794"
       ],
       "selectedIssueId": 29794,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29794/iron_man_2.0_2011_5",
-      "resolvedIssueTitle": "Iron Man 2.0 (2011) #5",
-      "note": "Marvel series 9924 (Iron Man 2.0 (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         29794
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29794/iron_man_2.0_2011_5",
+      "resolvedIssueTitle": "Iron Man 2.0 (2011) #5",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 23,
       "sourceIssueReference": "Iron Man 2.0 #6",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Iron Man 2.0",
       "seriesYear": 2011,
       "issueNumber": "6",
       "seriesId": 9924,
-      "candidateIssueId": null,
+      "candidateIssueId": 29795,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "29795"
       ],
       "selectedIssueId": 29795,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29795/iron_man_2.0_2011_6",
-      "resolvedIssueTitle": "Iron Man 2.0 (2011) #6",
-      "note": "Marvel series 9924 (Iron Man 2.0 (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         29795
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29795/iron_man_2.0_2011_6",
+      "resolvedIssueTitle": "Iron Man 2.0 (2011) #6",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 24,
       "sourceIssueReference": "Fear Itself #3",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself",
       "seriesYear": 2010,
       "issueNumber": "3",
       "seriesId": 13691,
-      "candidateIssueId": null,
+      "candidateIssueId": 38043,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38043"
       ],
       "selectedIssueId": 38043,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38043/fear_itself_2010_3",
-      "resolvedIssueTitle": "Fear Itself (2010) #3",
-      "note": "Marvel series 13691 (Fear Itself (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38043
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38043/fear_itself_2010_3",
+      "resolvedIssueTitle": "Fear Itself (2010) #3",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 25,
       "sourceIssueReference": "Herc #4",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Herc",
       "seriesYear": 2010,
       "issueNumber": "4",
       "seriesId": 9898,
-      "candidateIssueId": null,
+      "candidateIssueId": 29769,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "29769"
       ],
       "selectedIssueId": 29769,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29769/herc_2010_4",
-      "resolvedIssueTitle": "Herc (2010) #4",
-      "note": "Marvel series 9898 (Herc (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         29769
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29769/herc_2010_4",
+      "resolvedIssueTitle": "Herc (2010) #4",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 26,
       "sourceIssueReference": "Fear Itself: FF #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: FF",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 14102,
-      "candidateIssueId": null,
+      "candidateIssueId": 38977,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38977"
       ],
       "selectedIssueId": 38977,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38977/fear_itself_ff_2011_1",
-      "resolvedIssueTitle": "Fear Itself: FF (2011) #1",
-      "note": "Marvel series 14102 (Fear Itself: FF (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38977
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38977/fear_itself_ff_2011_1",
+      "resolvedIssueTitle": "Fear Itself: FF (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 27,
       "sourceIssueReference": "Alpha Flight #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Alpha Flight",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 13907,
-      "candidateIssueId": null,
+      "candidateIssueId": 38570,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38570"
       ],
       "selectedIssueId": 38570,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38570/alpha_flight_2011_1",
-      "resolvedIssueTitle": "Alpha Flight (2011) #1",
-      "note": "Marvel series 13907 (Alpha Flight (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38570
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38570/alpha_flight_2011_1",
+      "resolvedIssueTitle": "Alpha Flight (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 28,
       "sourceIssueReference": "Fear Itself: Youth in Revolt #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Youth in Revolt",
       "seriesYear": 2011,
       "issueNumber": "2",
       "seriesId": 13855,
-      "candidateIssueId": null,
+      "candidateIssueId": 38445,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38445"
       ],
       "selectedIssueId": 38445,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38445/fear_itself_youth_in_revolt_2011_2",
-      "resolvedIssueTitle": "Fear Itself: Youth in Revolt (2011) #2",
-      "note": "Marvel series 13855 (Fear Itself: Youth in Revolt (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38445
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38445/fear_itself_youth_in_revolt_2011_2",
+      "resolvedIssueTitle": "Fear Itself: Youth in Revolt (2011) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 29,
       "sourceIssueReference": "Thunderbolts #159",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Thunderbolts",
       "seriesYear": 2006,
       "issueNumber": "159",
       "seriesId": 18527,
-      "candidateIssueId": null,
+      "candidateIssueId": 35654,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "35654"
       ],
       "selectedIssueId": 35654,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35654/thunderbolts_2006_159",
-      "resolvedIssueTitle": "Thunderbolts (2006) #159",
-      "note": "Marvel series 18527 (Thunderbolts (2006 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         35654
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35654/thunderbolts_2006_159",
+      "resolvedIssueTitle": "Thunderbolts (2006) #159",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 30,
       "sourceIssueReference": "Avengers Academy #15",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers Academy",
       "seriesYear": 2010,
       "issueNumber": "15",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 36482,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36482"
       ],
       "selectedIssueId": 36482,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36482/avengers_academy_2010_15",
-      "resolvedIssueTitle": "Avengers Academy (2010) #15",
-      "note": "Marvel series 9086 (Avengers Academy (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36482
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36482/avengers_academy_2010_15",
+      "resolvedIssueTitle": "Avengers Academy (2010) #15",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 31,
       "sourceIssueReference": "Avengers Academy #16",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers Academy",
       "seriesYear": 2010,
       "issueNumber": "16",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 36481,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36481"
       ],
       "selectedIssueId": 36481,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36481/avengers_academy_2010_16",
-      "resolvedIssueTitle": "Avengers Academy (2010) #16",
-      "note": "Marvel series 9086 (Avengers Academy (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36481
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36481/avengers_academy_2010_16",
+      "resolvedIssueTitle": "Avengers Academy (2010) #16",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 32,
       "sourceIssueReference": "Ghost Rider #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Ghost Rider",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 14018,
-      "candidateIssueId": null,
+      "candidateIssueId": 38849,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38849"
       ],
       "selectedIssueId": 38849,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38849/ghost_rider_2011_1",
-      "resolvedIssueTitle": "Ghost Rider (2011) #1",
-      "note": "Marvel series 14018 (Ghost Rider (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38849
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38849/ghost_rider_2011_1",
+      "resolvedIssueTitle": "Ghost Rider (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 33,
       "sourceIssueReference": "Secret Avengers #14",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Secret Avengers",
       "seriesYear": 2010,
       "issueNumber": "14",
       "seriesId": 9799,
-      "candidateIssueId": null,
+      "candidateIssueId": 37343,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "37343"
       ],
       "selectedIssueId": 37343,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37343/secret_avengers_2010_14",
-      "resolvedIssueTitle": "Secret Avengers (2010) #14",
-      "note": "Marvel series 9799 (Secret Avengers (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         37343
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37343/secret_avengers_2010_14",
+      "resolvedIssueTitle": "Secret Avengers (2010) #14",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 34,
       "sourceIssueReference": "Hulk #37",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Hulk",
       "seriesYear": 2008,
       "issueNumber": "37",
       "seriesId": 3374,
-      "candidateIssueId": null,
+      "candidateIssueId": 37046,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "37046"
       ],
       "selectedIssueId": 37046,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37046/hulk_2008_37",
-      "resolvedIssueTitle": "Hulk (2008) #37",
-      "note": "Marvel series 3374 (Hulk (2008 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         37046
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37046/hulk_2008_37",
+      "resolvedIssueTitle": "Hulk (2008) #37",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 35,
       "sourceIssueReference": "The Avengers #14",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2010,
       "issueNumber": "14",
       "seriesId": 9085,
-      "candidateIssueId": null,
+      "candidateIssueId": 29200,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "29200"
       ],
       "selectedIssueId": 29200,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29200/avengers_2010_14",
-      "resolvedIssueTitle": "Avengers (2010) #14",
-      "note": "Marvel series 9085 (Avengers (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         29200
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29200/avengers_2010_14",
+      "resolvedIssueTitle": "Avengers (2010) #14",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 36,
       "sourceIssueReference": "Fear Itself: Wolverine #3",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Wolverine",
       "seriesYear": 2011,
       "issueNumber": "3",
       "seriesId": 14065,
-      "candidateIssueId": null,
+      "candidateIssueId": 38946,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38946"
       ],
       "selectedIssueId": 38946,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38946/fear_itself_wolverine_2011_3",
-      "resolvedIssueTitle": "Fear Itself: Wolverine (2011) #3",
-      "note": "Marvel series 14065 (Fear Itself: Wolverine (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38946
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38946/fear_itself_wolverine_2011_3",
+      "resolvedIssueTitle": "Fear Itself: Wolverine (2011) #3",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 37,
       "sourceIssueReference": "Hulk #38",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Hulk",
       "seriesYear": 2008,
       "issueNumber": "38",
       "seriesId": 3374,
-      "candidateIssueId": null,
+      "candidateIssueId": 37051,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "37051"
       ],
       "selectedIssueId": 37051,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37051/hulk_2008_38",
-      "resolvedIssueTitle": "Hulk (2008) #38",
-      "note": "Marvel series 3374 (Hulk (2008 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         37051
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37051/hulk_2008_38",
+      "resolvedIssueTitle": "Hulk (2008) #38",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 38,
       "sourceIssueReference": "The Avengers #15",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2010,
       "issueNumber": "15",
       "seriesId": 9085,
-      "candidateIssueId": null,
+      "candidateIssueId": 29201,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "29201"
       ],
       "selectedIssueId": 29201,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29201/avengers_2010_15",
-      "resolvedIssueTitle": "Avengers (2010) #15",
-      "note": "Marvel series 9085 (Avengers (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         29201
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29201/avengers_2010_15",
+      "resolvedIssueTitle": "Avengers (2010) #15",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 39,
       "sourceIssueReference": "Ghost Rider #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Ghost Rider",
       "seriesYear": 2011,
       "issueNumber": "2",
       "seriesId": 14018,
-      "candidateIssueId": null,
+      "candidateIssueId": 38847,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38847"
       ],
       "selectedIssueId": 38847,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38847/ghost_rider_2011_2",
-      "resolvedIssueTitle": "Ghost Rider (2011) #2",
-      "note": "Marvel series 14018 (Ghost Rider (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38847
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38847/ghost_rider_2011_2",
+      "resolvedIssueTitle": "Ghost Rider (2011) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 40,
       "sourceIssueReference": "Ghost Rider #3",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Ghost Rider",
       "seriesYear": 2011,
       "issueNumber": "3",
       "seriesId": 14018,
-      "candidateIssueId": null,
+      "candidateIssueId": 38846,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38846"
       ],
       "selectedIssueId": 38846,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38846/ghost_rider_2011_3",
-      "resolvedIssueTitle": "Ghost Rider (2011) #3",
-      "note": "Marvel series 14018 (Ghost Rider (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38846
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38846/ghost_rider_2011_3",
+      "resolvedIssueTitle": "Ghost Rider (2011) #3",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 41,
       "sourceIssueReference": "Ghost Rider #4",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Ghost Rider",
       "seriesYear": 2011,
       "issueNumber": "4",
       "seriesId": 14018,
-      "candidateIssueId": null,
+      "candidateIssueId": 38848,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38848"
       ],
       "selectedIssueId": 38848,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38848/ghost_rider_2011_4",
-      "resolvedIssueTitle": "Ghost Rider (2011) #4",
-      "note": "Marvel series 14018 (Ghost Rider (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38848
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38848/ghost_rider_2011_4",
+      "resolvedIssueTitle": "Ghost Rider (2011) #4",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 42,
       "sourceIssueReference": "Thunderbolts #160",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Thunderbolts",
       "seriesYear": 2006,
       "issueNumber": "160",
       "seriesId": 18527,
-      "candidateIssueId": null,
+      "candidateIssueId": 35646,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "35646"
       ],
       "selectedIssueId": 35646,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35646/thunderbolts_2006_160",
-      "resolvedIssueTitle": "Thunderbolts (2006) #160",
-      "note": "Marvel series 18527 (Thunderbolts (2006 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         35646
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35646/thunderbolts_2006_160",
+      "resolvedIssueTitle": "Thunderbolts (2006) #160",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 43,
       "sourceIssueReference": "Iron Man 2.0 #7",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Iron Man 2.0",
       "seriesYear": 2011,
       "issueNumber": "7",
       "seriesId": 9924,
-      "candidateIssueId": null,
+      "candidateIssueId": 29796,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "29796"
       ],
       "selectedIssueId": 29796,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29796/iron_man_2.0_2011_7",
-      "resolvedIssueTitle": "Iron Man 2.0 (2011) #7",
-      "note": "Marvel series 9924 (Iron Man 2.0 (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         29796
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29796/iron_man_2.0_2011_7",
+      "resolvedIssueTitle": "Iron Man 2.0 (2011) #7",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 44,
       "sourceIssueReference": "Journey Into Mystery #624",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Journey Into Mystery",
       "seriesYear": 2011,
       "issueNumber": "624",
       "seriesId": 14764,
-      "candidateIssueId": null,
+      "candidateIssueId": 39878,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39878"
       ],
       "selectedIssueId": 39878,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39878/journey_into_mystery_2011_624",
-      "resolvedIssueTitle": "Journey Into Mystery (2011) #624",
-      "note": "Marvel series 14764 (Journey Into Mystery (2011 - 2013)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         39878
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39878/journey_into_mystery_2011_624",
+      "resolvedIssueTitle": "Journey Into Mystery (2011) #624",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 45,
       "sourceIssueReference": "Fear Itself: Fearsome Four #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Fearsome Four",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 14022,
-      "candidateIssueId": null,
+      "candidateIssueId": 38861,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38861"
       ],
       "selectedIssueId": 38861,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38861/fear_itself_fearsome_four_2011_1",
-      "resolvedIssueTitle": "Fear Itself: Fearsome Four (2011) #1",
-      "note": "Marvel series 14022 (Fear Itself: Fearsome Four (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38861
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38861/fear_itself_fearsome_four_2011_1",
+      "resolvedIssueTitle": "Fear Itself: Fearsome Four (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 46,
       "sourceIssueReference": "Fear Itself: Fearsome Four #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Fearsome Four",
       "seriesYear": 2011,
       "issueNumber": "2",
       "seriesId": 14022,
-      "candidateIssueId": null,
+      "candidateIssueId": 38862,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38862"
       ],
       "selectedIssueId": 38862,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38862/fear_itself_fearsome_four_2011_2",
-      "resolvedIssueTitle": "Fear Itself: Fearsome Four (2011) #2",
-      "note": "Marvel series 14022 (Fear Itself: Fearsome Four (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38862
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38862/fear_itself_fearsome_four_2011_2",
+      "resolvedIssueTitle": "Fear Itself: Fearsome Four (2011) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 47,
       "sourceIssueReference": "Fear Itself: Fearsome Four #3",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Fearsome Four",
       "seriesYear": 2011,
       "issueNumber": "3",
       "seriesId": 14022,
-      "candidateIssueId": null,
+      "candidateIssueId": 38863,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38863"
       ],
       "selectedIssueId": 38863,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38863/fear_itself_fearsome_four_2011_3",
-      "resolvedIssueTitle": "Fear Itself: Fearsome Four (2011) #3",
-      "note": "Marvel series 14022 (Fear Itself: Fearsome Four (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38863
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38863/fear_itself_fearsome_four_2011_3",
+      "resolvedIssueTitle": "Fear Itself: Fearsome Four (2011) #3",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 48,
       "sourceIssueReference": "Fear Itself: Fearsome Four #4",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Fearsome Four",
       "seriesYear": 2011,
       "issueNumber": "4",
       "seriesId": 14022,
-      "candidateIssueId": null,
+      "candidateIssueId": 38860,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38860"
       ],
       "selectedIssueId": 38860,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38860/fear_itself_fearsome_four_2011_4",
-      "resolvedIssueTitle": "Fear Itself: Fearsome Four (2011) #4",
-      "note": "Marvel series 14022 (Fear Itself: Fearsome Four (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38860
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38860/fear_itself_fearsome_four_2011_4",
+      "resolvedIssueTitle": "Fear Itself: Fearsome Four (2011) #4",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 49,
       "sourceIssueReference": "Thunderbolts #161",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Thunderbolts",
       "seriesYear": 2006,
       "issueNumber": "161",
       "seriesId": 18527,
-      "candidateIssueId": null,
+      "candidateIssueId": 35635,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "35635"
       ],
       "selectedIssueId": 35635,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35635/thunderbolts_2006_161",
-      "resolvedIssueTitle": "Thunderbolts (2006) #161",
-      "note": "Marvel series 18527 (Thunderbolts (2006 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         35635
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35635/thunderbolts_2006_161",
+      "resolvedIssueTitle": "Thunderbolts (2006) #161",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 50,
       "sourceIssueReference": "Thunderbolts #162",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Thunderbolts",
       "seriesYear": 2006,
       "issueNumber": "162",
       "seriesId": 18527,
-      "candidateIssueId": null,
+      "candidateIssueId": 35639,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "35639"
       ],
       "selectedIssueId": 35639,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35639/thunderbolts_2006_162",
-      "resolvedIssueTitle": "Thunderbolts (2006) #162",
-      "note": "Marvel series 18527 (Thunderbolts (2006 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         35639
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35639/thunderbolts_2006_162",
+      "resolvedIssueTitle": "Thunderbolts (2006) #162",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 51,
       "sourceIssueReference": "Fear Itself: The Home Front #3",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Home Front",
       "seriesYear": 2010,
       "issueNumber": "3",
       "seriesId": 13881,
-      "candidateIssueId": null,
+      "candidateIssueId": 38498,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38498"
       ],
       "selectedIssueId": 38498,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38498/fear_itself_the_home_front_2010_3",
-      "resolvedIssueTitle": "Fear Itself: The Home Front (2010) #3",
-      "note": "Marvel series 13881 (Fear Itself: The Home Front (2010)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38498
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38498/fear_itself_the_home_front_2010_3",
+      "resolvedIssueTitle": "Fear Itself: The Home Front (2010) #3",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 52,
-      "sourceIssueReference": "Heroes for Hire #9",
-      "sourceRangeReference": null,
+      "sourceIssueReference": "Heroes For Hire #9",
       "normalizedSeriesTitle": "Heroes for Hire",
       "seriesYear": 2010,
       "issueNumber": "9",
       "seriesId": 13330,
-      "candidateIssueId": null,
+      "candidateIssueId": 37192,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "37192"
       ],
       "selectedIssueId": 37192,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37192/heroes_for_hire_2010_9",
-      "resolvedIssueTitle": "Heroes for Hire (2010) #9",
-      "note": "Marvel series 13330 (Heroes for Hire (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         37192
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37192/heroes_for_hire_2010_9",
+      "resolvedIssueTitle": "Heroes for Hire (2010) #9",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 53,
-      "sourceIssueReference": "Heroes for Hire #10",
-      "sourceRangeReference": null,
+      "sourceIssueReference": "Heroes For Hire #10",
       "normalizedSeriesTitle": "Heroes for Hire",
       "seriesYear": 2010,
       "issueNumber": "10",
       "seriesId": 13330,
-      "candidateIssueId": null,
+      "candidateIssueId": 37191,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "37191"
       ],
       "selectedIssueId": 37191,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37191/heroes_for_hire_2010_10",
-      "resolvedIssueTitle": "Heroes for Hire (2010) #10",
-      "note": "Marvel series 13330 (Heroes for Hire (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         37191
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37191/heroes_for_hire_2010_10",
+      "resolvedIssueTitle": "Heroes for Hire (2010) #10",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 54,
-      "sourceIssueReference": "Heroes for Hire #11",
-      "sourceRangeReference": null,
+      "sourceIssueReference": "Heroes For Hire #11",
       "normalizedSeriesTitle": "Heroes for Hire",
       "seriesYear": 2010,
       "issueNumber": "11",
       "seriesId": 13330,
-      "candidateIssueId": null,
+      "candidateIssueId": 37193,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "37193"
       ],
       "selectedIssueId": 37193,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37193/heroes_for_hire_2010_11",
-      "resolvedIssueTitle": "Heroes for Hire (2010) #11",
-      "note": "Marvel series 13330 (Heroes for Hire (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         37193
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37193/heroes_for_hire_2010_11",
+      "resolvedIssueTitle": "Heroes for Hire (2010) #11",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 55,
       "sourceIssueReference": "Fear Itself: The Home Front #4",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Home Front",
       "seriesYear": 2010,
       "issueNumber": "4",
       "seriesId": 13881,
-      "candidateIssueId": null,
+      "candidateIssueId": 38495,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38495"
       ],
       "selectedIssueId": 38495,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38495/fear_itself_the_home_front_2010_4",
-      "resolvedIssueTitle": "Fear Itself: The Home Front (2010) #4",
-      "note": "Marvel series 13881 (Fear Itself: The Home Front (2010)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38495
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38495/fear_itself_the_home_front_2010_4",
+      "resolvedIssueTitle": "Fear Itself: The Home Front (2010) #4",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 56,
       "sourceIssueReference": "Fear Itself: Spider-Man #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Spider-Man",
       "seriesYear": 2011,
       "issueNumber": "2",
       "seriesId": 13854,
-      "candidateIssueId": null,
+      "candidateIssueId": 38443,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38443"
       ],
       "selectedIssueId": 38443,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38443/fear_itself_spider-man_2011_2",
-      "resolvedIssueTitle": "Fear Itself: Spider-Man (2011) #2",
-      "note": "Marvel series 13854 (Fear Itself: Spider-Man (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38443
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38443/fear_itself_spider-man_2011_2",
+      "resolvedIssueTitle": "Fear Itself: Spider-Man (2011) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 57,
       "sourceIssueReference": "Fear Itself: Spider-Man #3",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Spider-Man",
       "seriesYear": 2011,
       "issueNumber": "3",
       "seriesId": 13854,
-      "candidateIssueId": null,
+      "candidateIssueId": 38450,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38450"
       ],
       "selectedIssueId": 38450,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38450/fear_itself_spider-man_2011_3",
-      "resolvedIssueTitle": "Fear Itself: Spider-Man (2011) #3",
-      "note": "Marvel series 13854 (Fear Itself: Spider-Man (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38450
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38450/fear_itself_spider-man_2011_3",
+      "resolvedIssueTitle": "Fear Itself: Spider-Man (2011) #3",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 58,
       "sourceIssueReference": "Black Panther: The Man Without Fear #521",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Black Panther: The Man Without Fear",
       "seriesYear": 2010,
       "issueNumber": "521",
       "seriesId": 15691,
-      "candidateIssueId": null,
+      "candidateIssueId": 36785,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36785"
       ],
       "selectedIssueId": 36785,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36785/black_panther_the_man_without_fear_2010_521",
-      "resolvedIssueTitle": "Black Panther: The Man Without Fear (2010) #521",
-      "note": "Marvel series 15691 (Black Panther: The Man Without Fear (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36785
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36785/black_panther_the_man_without_fear_2010_521",
+      "resolvedIssueTitle": "Black Panther: The Man Without Fear (2010) #521",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 59,
       "sourceIssueReference": "Black Panther: The Man Without Fear #522",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Black Panther: The Man Without Fear",
       "seriesYear": 2010,
       "issueNumber": "522",
       "seriesId": 15691,
-      "candidateIssueId": null,
+      "candidateIssueId": 36787,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36787"
       ],
       "selectedIssueId": 36787,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36787/black_panther_the_man_without_fear_2010_522",
-      "resolvedIssueTitle": "Black Panther: The Man Without Fear (2010) #522",
-      "note": "Marvel series 15691 (Black Panther: The Man Without Fear (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36787
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36787/black_panther_the_man_without_fear_2010_522",
+      "resolvedIssueTitle": "Black Panther: The Man Without Fear (2010) #522",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 60,
       "sourceIssueReference": "Black Panther: The Man Without Fear #523",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Black Panther: The Man Without Fear",
       "seriesYear": 2010,
       "issueNumber": "523",
       "seriesId": 15691,
-      "candidateIssueId": null,
+      "candidateIssueId": 36786,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36786"
       ],
       "selectedIssueId": 36786,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36786/black_panther_the_man_without_fear_2010_523",
-      "resolvedIssueTitle": "Black Panther: The Man Without Fear (2010) #523",
-      "note": "Marvel series 15691 (Black Panther: The Man Without Fear (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36786
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36786/black_panther_the_man_without_fear_2010_523",
+      "resolvedIssueTitle": "Black Panther: The Man Without Fear (2010) #523",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 61,
       "sourceIssueReference": "Fear Itself: Deadpool #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Deadpool",
       "seriesYear": 2011,
       "issueNumber": "2",
       "seriesId": 14095,
-      "candidateIssueId": null,
+      "candidateIssueId": 38968,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38968"
       ],
       "selectedIssueId": 38968,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38968/fear_itself_deadpool_2011_2",
-      "resolvedIssueTitle": "Fear Itself: Deadpool (2011) #2",
-      "note": "Marvel series 14095 (Fear Itself: Deadpool (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38968
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38968/fear_itself_deadpool_2011_2",
+      "resolvedIssueTitle": "Fear Itself: Deadpool (2011) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 62,
       "sourceIssueReference": "Fear Itself: Deadpool #3",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Deadpool",
       "seriesYear": 2011,
       "issueNumber": "3",
       "seriesId": 14095,
-      "candidateIssueId": null,
+      "candidateIssueId": 38967,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38967"
       ],
       "selectedIssueId": 38967,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38967/fear_itself_deadpool_2011_3",
-      "resolvedIssueTitle": "Fear Itself: Deadpool (2011) #3",
-      "note": "Marvel series 14095 (Fear Itself: Deadpool (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38967
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38967/fear_itself_deadpool_2011_3",
+      "resolvedIssueTitle": "Fear Itself: Deadpool (2011) #3",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 63,
       "sourceIssueReference": "Fear Itself: Uncanny X-Force #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Uncanny X-Force",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 14151,
-      "candidateIssueId": null,
+      "candidateIssueId": 39003,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39003"
       ],
       "selectedIssueId": 39003,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39003/fear_itself_uncanny_x-force_2011_1",
-      "resolvedIssueTitle": "Fear Itself: Uncanny X-Force (2011) #1",
-      "note": "Marvel series 14151 (Fear Itself: Uncanny X-Force (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         39003
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39003/fear_itself_uncanny_x-force_2011_1",
+      "resolvedIssueTitle": "Fear Itself: Uncanny X-Force (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 64,
       "sourceIssueReference": "Fear Itself: Youth in Revolt #3",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Youth in Revolt",
       "seriesYear": 2011,
       "issueNumber": "3",
       "seriesId": 13855,
-      "candidateIssueId": null,
+      "candidateIssueId": 38449,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38449"
       ],
       "selectedIssueId": 38449,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38449/fear_itself_youth_in_revolt_2011_3",
-      "resolvedIssueTitle": "Fear Itself: Youth in Revolt (2011) #3",
-      "note": "Marvel series 13855 (Fear Itself: Youth in Revolt (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38449
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38449/fear_itself_youth_in_revolt_2011_3",
+      "resolvedIssueTitle": "Fear Itself: Youth in Revolt (2011) #3",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 65,
       "sourceIssueReference": "Fear Itself: Youth in Revolt #4",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Youth in Revolt",
       "seriesYear": 2011,
       "issueNumber": "4",
       "seriesId": 13855,
-      "candidateIssueId": null,
+      "candidateIssueId": 38448,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38448"
       ],
       "selectedIssueId": 38448,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38448/fear_itself_youth_in_revolt_2011_4",
-      "resolvedIssueTitle": "Fear Itself: Youth in Revolt (2011) #4",
-      "note": "Marvel series 13855 (Fear Itself: Youth in Revolt (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38448
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38448/fear_itself_youth_in_revolt_2011_4",
+      "resolvedIssueTitle": "Fear Itself: Youth in Revolt (2011) #4",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 66,
       "sourceIssueReference": "Fear Itself: Youth in Revolt #5",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Youth in Revolt",
       "seriesYear": 2011,
       "issueNumber": "5",
       "seriesId": 13855,
-      "candidateIssueId": null,
+      "candidateIssueId": 38444,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38444"
       ],
       "selectedIssueId": 38444,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38444/fear_itself_youth_in_revolt_2011_5",
-      "resolvedIssueTitle": "Fear Itself: Youth in Revolt (2011) #5",
-      "note": "Marvel series 13855 (Fear Itself: Youth in Revolt (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38444
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38444/fear_itself_youth_in_revolt_2011_5",
+      "resolvedIssueTitle": "Fear Itself: Youth in Revolt (2011) #5",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 67,
       "sourceIssueReference": "Fear Itself: Youth in Revolt #6",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Youth in Revolt",
       "seriesYear": 2011,
       "issueNumber": "6",
       "seriesId": 13855,
-      "candidateIssueId": null,
+      "candidateIssueId": 38446,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38446"
       ],
       "selectedIssueId": 38446,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38446/fear_itself_youth_in_revolt_2011_6",
-      "resolvedIssueTitle": "Fear Itself: Youth in Revolt (2011) #6",
-      "note": "Marvel series 13855 (Fear Itself: Youth in Revolt (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38446
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38446/fear_itself_youth_in_revolt_2011_6",
+      "resolvedIssueTitle": "Fear Itself: Youth in Revolt (2011) #6",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 68,
       "sourceIssueReference": "Journey Into Mystery #625",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Journey Into Mystery",
       "seriesYear": 2011,
       "issueNumber": "625",
       "seriesId": 14764,
-      "candidateIssueId": null,
+      "candidateIssueId": 41482,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "41482"
       ],
       "selectedIssueId": 41482,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41482/journey_into_mystery_2011_625",
-      "resolvedIssueTitle": "Journey Into Mystery (2011) #625",
-      "note": "Marvel series 14764 (Journey Into Mystery (2011 - 2013)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         41482
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41482/journey_into_mystery_2011_625",
+      "resolvedIssueTitle": "Journey Into Mystery (2011) #625",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 69,
       "sourceIssueReference": "Fear Itself #4",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself",
       "seriesYear": 2010,
       "issueNumber": "4",
       "seriesId": 13691,
-      "candidateIssueId": null,
+      "candidateIssueId": 38042,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38042"
       ],
       "selectedIssueId": 38042,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38042/fear_itself_2010_4",
-      "resolvedIssueTitle": "Fear Itself (2010) #4",
-      "note": "Marvel series 13691 (Fear Itself (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38042
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38042/fear_itself_2010_4",
+      "resolvedIssueTitle": "Fear Itself (2010) #4",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 70,
       "sourceIssueReference": "Uncanny X-Men #540",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Uncanny X-Men",
       "seriesYear": 1963,
       "issueNumber": "540",
       "seriesId": 2258,
-      "candidateIssueId": null,
+      "candidateIssueId": 36320,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36320"
       ],
       "selectedIssueId": 36320,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36320/uncanny_x-men_1963_540",
-      "resolvedIssueTitle": "Uncanny X-Men (1963) #540",
-      "note": "Marvel series 2258 (Uncanny X-Men (1963 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36320
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36320/uncanny_x-men_1963_540",
+      "resolvedIssueTitle": "Uncanny X-Men (1963) #540",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 71,
       "sourceIssueReference": "Fear Itself: Uncanny X-Force #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Uncanny X-Force",
       "seriesYear": 2011,
       "issueNumber": "2",
       "seriesId": 14151,
-      "candidateIssueId": null,
+      "candidateIssueId": 39004,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39004"
       ],
       "selectedIssueId": 39004,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39004/fear_itself_uncanny_x-force_2011_2",
-      "resolvedIssueTitle": "Fear Itself: Uncanny X-Force (2011) #2",
-      "note": "Marvel series 14151 (Fear Itself: Uncanny X-Force (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         39004
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39004/fear_itself_uncanny_x-force_2011_2",
+      "resolvedIssueTitle": "Fear Itself: Uncanny X-Force (2011) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 72,
       "sourceIssueReference": "Fear Itself: Uncanny X-Force #3",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Uncanny X-Force",
       "seriesYear": 2011,
       "issueNumber": "3",
       "seriesId": 14151,
-      "candidateIssueId": null,
+      "candidateIssueId": 39002,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39002"
       ],
       "selectedIssueId": 39002,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39002/fear_itself_uncanny_x-force_2011_3",
-      "resolvedIssueTitle": "Fear Itself: Uncanny X-Force (2011) #3",
-      "note": "Marvel series 14151 (Fear Itself: Uncanny X-Force (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         39002
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39002/fear_itself_uncanny_x-force_2011_3",
+      "resolvedIssueTitle": "Fear Itself: Uncanny X-Force (2011) #3",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 73,
       "sourceIssueReference": "The New Avengers #14",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "New Avengers",
       "seriesYear": 2010,
       "issueNumber": "14",
       "seriesId": 9922,
-      "candidateIssueId": null,
+      "candidateIssueId": 35256,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "35256"
       ],
       "selectedIssueId": 35256,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35256/new_avengers_2010_14",
-      "resolvedIssueTitle": "New Avengers (2010) #14",
-      "note": "Marvel series 9922 (New Avengers (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         35256
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35256/new_avengers_2010_14",
+      "resolvedIssueTitle": "New Avengers (2010) #14",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 74,
       "sourceIssueReference": "The New Avengers #15",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "New Avengers",
       "seriesYear": 2010,
       "issueNumber": "15",
       "seriesId": 9922,
-      "candidateIssueId": null,
+      "candidateIssueId": 35254,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "35254"
       ],
       "selectedIssueId": 35254,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35254/new_avengers_2010_15",
-      "resolvedIssueTitle": "New Avengers (2010) #15",
-      "note": "Marvel series 9922 (New Avengers (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         35254
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35254/new_avengers_2010_15",
+      "resolvedIssueTitle": "New Avengers (2010) #15",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 75,
       "sourceIssueReference": "The New Avengers #16",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "New Avengers",
       "seriesYear": 2010,
       "issueNumber": "16",
       "seriesId": 9922,
-      "candidateIssueId": null,
+      "candidateIssueId": 35257,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "35257"
       ],
       "selectedIssueId": 35257,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35257/new_avengers_2010_16",
-      "resolvedIssueTitle": "New Avengers (2010) #16",
-      "note": "Marvel series 9922 (New Avengers (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         35257
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35257/new_avengers_2010_16",
+      "resolvedIssueTitle": "New Avengers (2010) #16",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 76,
       "sourceIssueReference": "Uncanny X-Men #541",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Uncanny X-Men",
       "seriesYear": 1963,
       "issueNumber": "541",
       "seriesId": 2258,
-      "candidateIssueId": null,
+      "candidateIssueId": 36330,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36330"
       ],
       "selectedIssueId": 36330,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36330/uncanny_x-men_1963_541",
-      "resolvedIssueTitle": "Uncanny X-Men (1963) #541",
-      "note": "Marvel series 2258 (Uncanny X-Men (1963 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36330
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36330/uncanny_x-men_1963_541",
+      "resolvedIssueTitle": "Uncanny X-Men (1963) #541",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 77,
       "sourceIssueReference": "Alpha Flight #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Alpha Flight",
       "seriesYear": 2011,
       "issueNumber": "2",
       "seriesId": 13907,
-      "candidateIssueId": null,
+      "candidateIssueId": 38569,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38569"
       ],
       "selectedIssueId": 38569,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38569/alpha_flight_2011_2",
-      "resolvedIssueTitle": "Alpha Flight (2011) #2",
-      "note": "Marvel series 13907 (Alpha Flight (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38569
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38569/alpha_flight_2011_2",
+      "resolvedIssueTitle": "Alpha Flight (2011) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 78,
       "sourceIssueReference": "Alpha Flight #3",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Alpha Flight",
       "seriesYear": 2011,
       "issueNumber": "3",
       "seriesId": 13907,
-      "candidateIssueId": null,
+      "candidateIssueId": 38565,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38565"
       ],
       "selectedIssueId": 38565,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38565/alpha_flight_2011_3",
-      "resolvedIssueTitle": "Alpha Flight (2011) #3",
-      "note": "Marvel series 13907 (Alpha Flight (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38565
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38565/alpha_flight_2011_3",
+      "resolvedIssueTitle": "Alpha Flight (2011) #3",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 79,
       "sourceIssueReference": "The Avengers #16",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2010,
       "issueNumber": "16",
       "seriesId": 9085,
-      "candidateIssueId": null,
+      "candidateIssueId": 29202,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "29202"
       ],
       "selectedIssueId": 29202,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29202/avengers_2010_16",
-      "resolvedIssueTitle": "Avengers (2010) #16",
-      "note": "Marvel series 9085 (Avengers (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         29202
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29202/avengers_2010_16",
+      "resolvedIssueTitle": "Avengers (2010) #16",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 80,
       "sourceIssueReference": "Journey Into Mystery #626",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Journey Into Mystery",
       "seriesYear": 2011,
       "issueNumber": "626",
       "seriesId": 14764,
-      "candidateIssueId": null,
+      "candidateIssueId": 41056,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "41056"
       ],
       "selectedIssueId": 41056,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41056/journey_into_mystery_2011_626",
-      "resolvedIssueTitle": "Journey Into Mystery (2011) #626",
-      "note": "Marvel series 14764 (Journey Into Mystery (2011 - 2013)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         41056
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41056/journey_into_mystery_2011_626",
+      "resolvedIssueTitle": "Journey Into Mystery (2011) #626",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 81,
       "sourceIssueReference": "Avengers Academy #17",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers Academy",
       "seriesYear": 2010,
       "issueNumber": "17",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 36480,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36480"
       ],
       "selectedIssueId": 36480,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36480/avengers_academy_2010_17",
-      "resolvedIssueTitle": "Avengers Academy (2010) #17",
-      "note": "Marvel series 9086 (Avengers Academy (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36480
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36480/avengers_academy_2010_17",
+      "resolvedIssueTitle": "Avengers Academy (2010) #17",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 82,
       "sourceIssueReference": "Avengers Academy #18",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers Academy",
       "seriesYear": 2010,
       "issueNumber": "18",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 36479,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36479"
       ],
       "selectedIssueId": 36479,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36479/avengers_academy_2010_18",
-      "resolvedIssueTitle": "Avengers Academy (2010) #18",
-      "note": "Marvel series 9086 (Avengers Academy (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36479
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36479/avengers_academy_2010_18",
+      "resolvedIssueTitle": "Avengers Academy (2010) #18",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 83,
       "sourceIssueReference": "New Mutants #29",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "New Mutants",
       "seriesYear": 2009,
       "issueNumber": "29",
       "seriesId": 7455,
-      "candidateIssueId": null,
+      "candidateIssueId": 36504,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36504"
       ],
       "selectedIssueId": 36504,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36504/new_mutants_2009_29",
-      "resolvedIssueTitle": "New Mutants (2009) #29",
-      "note": "Marvel series 7455 (New Mutants (2009 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36504
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36504/new_mutants_2009_29",
+      "resolvedIssueTitle": "New Mutants (2009) #29",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 84,
       "sourceIssueReference": "New Mutants #30",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "New Mutants",
       "seriesYear": 2009,
       "issueNumber": "30",
       "seriesId": 7455,
-      "candidateIssueId": null,
+      "candidateIssueId": 36503,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36503"
       ],
       "selectedIssueId": 36503,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36503/new_mutants_2009_30",
-      "resolvedIssueTitle": "New Mutants (2009) #30",
-      "note": "Marvel series 7455 (New Mutants (2009 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36503
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36503/new_mutants_2009_30",
+      "resolvedIssueTitle": "New Mutants (2009) #30",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 85,
       "sourceIssueReference": "New Mutants #31",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "New Mutants",
       "seriesYear": 2009,
       "issueNumber": "31",
       "seriesId": 7455,
-      "candidateIssueId": null,
+      "candidateIssueId": 36498,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36498"
       ],
       "selectedIssueId": 36498,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36498/new_mutants_2009_31",
-      "resolvedIssueTitle": "New Mutants (2009) #31",
-      "note": "Marvel series 7455 (New Mutants (2009 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36498
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36498/new_mutants_2009_31",
+      "resolvedIssueTitle": "New Mutants (2009) #31",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 86,
       "sourceIssueReference": "Uncanny X-Men #542",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Uncanny X-Men",
       "seriesYear": 1963,
       "issueNumber": "542",
       "seriesId": 2258,
-      "candidateIssueId": null,
+      "candidateIssueId": 36322,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36322"
       ],
       "selectedIssueId": 36322,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36322/uncanny_x-men_1963_542",
-      "resolvedIssueTitle": "Uncanny X-Men (1963) #542",
-      "note": "Marvel series 2258 (Uncanny X-Men (1963 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36322
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36322/uncanny_x-men_1963_542",
+      "resolvedIssueTitle": "Uncanny X-Men (1963) #542",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 87,
       "sourceIssueReference": "Uncanny X-Men #543",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Uncanny X-Men",
       "seriesYear": 1963,
       "issueNumber": "543",
       "seriesId": 2258,
-      "candidateIssueId": null,
+      "candidateIssueId": 36327,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36327"
       ],
       "selectedIssueId": 36327,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36327/uncanny_x-men_1963_543",
-      "resolvedIssueTitle": "Uncanny X-Men (1963) #543",
-      "note": "Marvel series 2258 (Uncanny X-Men (1963 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36327
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36327/uncanny_x-men_1963_543",
+      "resolvedIssueTitle": "Uncanny X-Men (1963) #543",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 88,
       "sourceIssueReference": "New Mutants #32",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "New Mutants",
       "seriesYear": 2009,
       "issueNumber": "32",
       "seriesId": 7455,
-      "candidateIssueId": null,
+      "candidateIssueId": 36490,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36490"
       ],
       "selectedIssueId": 36490,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36490/new_mutants_2009_32",
-      "resolvedIssueTitle": "New Mutants (2009) #32",
-      "note": "Marvel series 7455 (New Mutants (2009 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36490
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36490/new_mutants_2009_32",
+      "resolvedIssueTitle": "New Mutants (2009) #32",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 89,
       "sourceIssueReference": "The Avengers #17",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2010,
       "issueNumber": "17",
       "seriesId": 9085,
-      "candidateIssueId": null,
+      "candidateIssueId": 29203,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "29203"
       ],
       "selectedIssueId": 29203,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29203/avengers_2010_17",
-      "resolvedIssueTitle": "Avengers (2010) #17",
-      "note": "Marvel series 9085 (Avengers (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         29203
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29203/avengers_2010_17",
+      "resolvedIssueTitle": "Avengers (2010) #17",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 90,
       "sourceIssueReference": "Alpha Flight #4",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Alpha Flight",
       "seriesYear": 2011,
       "issueNumber": "4",
       "seriesId": 13907,
-      "candidateIssueId": null,
+      "candidateIssueId": 38567,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38567"
       ],
       "selectedIssueId": 38567,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38567/alpha_flight_2011_4",
-      "resolvedIssueTitle": "Alpha Flight (2011) #4",
-      "note": "Marvel series 13907 (Alpha Flight (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38567
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38567/alpha_flight_2011_4",
+      "resolvedIssueTitle": "Alpha Flight (2011) #4",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 91,
       "sourceIssueReference": "Herc #5",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Herc",
       "seriesYear": 2010,
       "issueNumber": "5",
       "seriesId": 9898,
-      "candidateIssueId": null,
+      "candidateIssueId": 29770,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "29770"
       ],
       "selectedIssueId": 29770,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29770/herc_2010_5",
-      "resolvedIssueTitle": "Herc (2010) #5",
-      "note": "Marvel series 9898 (Herc (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         29770
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29770/herc_2010_5",
+      "resolvedIssueTitle": "Herc (2010) #5",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 92,
       "sourceIssueReference": "Fear Itself #5",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself",
       "seriesYear": 2010,
       "issueNumber": "5",
       "seriesId": 13691,
-      "candidateIssueId": null,
+      "candidateIssueId": 38029,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38029"
       ],
       "selectedIssueId": 38029,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38029/fear_itself_2010_5",
-      "resolvedIssueTitle": "Fear Itself (2010) #5",
-      "note": "Marvel series 13691 (Fear Itself (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38029
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38029/fear_itself_2010_5",
+      "resolvedIssueTitle": "Fear Itself (2010) #5",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 93,
       "sourceIssueReference": "Fear Itself: The Home Front #5",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Home Front",
       "seriesYear": 2010,
       "issueNumber": "5",
       "seriesId": 13881,
-      "candidateIssueId": null,
+      "candidateIssueId": 38494,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38494"
       ],
       "selectedIssueId": 38494,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38494/fear_itself_the_home_front_2010_5",
-      "resolvedIssueTitle": "Fear Itself: The Home Front (2010) #5",
-      "note": "Marvel series 13881 (Fear Itself: The Home Front (2010)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38494
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38494/fear_itself_the_home_front_2010_5",
+      "resolvedIssueTitle": "Fear Itself: The Home Front (2010) #5",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 94,
       "sourceIssueReference": "Fear Itself: The Home Front #6",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Home Front",
       "seriesYear": 2010,
       "issueNumber": "6",
       "seriesId": 13881,
-      "candidateIssueId": null,
+      "candidateIssueId": 38496,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38496"
       ],
       "selectedIssueId": 38496,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38496/fear_itself_the_home_front_2010_6",
-      "resolvedIssueTitle": "Fear Itself: The Home Front (2010) #6",
-      "note": "Marvel series 13881 (Fear Itself: The Home Front (2010)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38496
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38496/fear_itself_the_home_front_2010_6",
+      "resolvedIssueTitle": "Fear Itself: The Home Front (2010) #6",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 95,
       "sourceIssueReference": "Herc #6",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Herc",
       "seriesYear": 2010,
       "issueNumber": "6",
       "seriesId": 9898,
-      "candidateIssueId": null,
+      "candidateIssueId": 29771,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "29771"
       ],
       "selectedIssueId": 29771,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29771/herc_2010_6",
-      "resolvedIssueTitle": "Herc (2010) #6",
-      "note": "Marvel series 9898 (Herc (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         29771
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29771/herc_2010_6",
+      "resolvedIssueTitle": "Herc (2010) #6",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 96,
       "sourceIssueReference": "Fear Itself: Black Widow #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: Black Widow",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 14104,
-      "candidateIssueId": null,
+      "candidateIssueId": 38979,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38979"
       ],
       "selectedIssueId": 38979,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38979/fear_itself_black_widow_2011_1",
-      "resolvedIssueTitle": "Fear Itself: Black Widow (2011) #1",
-      "note": "Marvel series 14104 (Fear Itself: Black Widow (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38979
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38979/fear_itself_black_widow_2011_1",
+      "resolvedIssueTitle": "Fear Itself: Black Widow (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 97,
       "sourceIssueReference": "Invincible Iron Man #506",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Invincible Iron Man",
       "seriesYear": 2008,
       "issueNumber": "506",
       "seriesId": 4889,
-      "candidateIssueId": null,
+      "candidateIssueId": 31538,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "31538"
       ],
       "selectedIssueId": 31538,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31538/invincible_iron_man_2008_506",
-      "resolvedIssueTitle": "Invincible Iron Man (2008) #506",
-      "note": "Marvel series 4889 (Invincible Iron Man (2008 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         31538
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31538/invincible_iron_man_2008_506",
+      "resolvedIssueTitle": "Invincible Iron Man (2008) #506",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 98,
       "sourceIssueReference": "Invincible Iron Man #507",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Invincible Iron Man",
       "seriesYear": 2008,
       "issueNumber": "507",
       "seriesId": 4889,
-      "candidateIssueId": null,
+      "candidateIssueId": 31541,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "31541"
       ],
       "selectedIssueId": 31541,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31541/invincible_iron_man_2008_507",
-      "resolvedIssueTitle": "Invincible Iron Man (2008) #507",
-      "note": "Marvel series 4889 (Invincible Iron Man (2008 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         31541
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31541/invincible_iron_man_2008_507",
+      "resolvedIssueTitle": "Invincible Iron Man (2008) #507",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 99,
       "sourceIssueReference": "Fear Itself: The Deep #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Deep",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 14059,
-      "candidateIssueId": null,
+      "candidateIssueId": 38941,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38941"
       ],
       "selectedIssueId": 38941,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38941/fear_itself_the_deep_2011_1",
-      "resolvedIssueTitle": "Fear Itself: The Deep (2011) #1",
-      "note": "Marvel series 14059 (Fear Itself: The Deep (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38941
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38941/fear_itself_the_deep_2011_1",
+      "resolvedIssueTitle": "Fear Itself: The Deep (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 100,
       "sourceIssueReference": "Fear Itself: The Deep #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Deep",
       "seriesYear": 2011,
       "issueNumber": "2",
       "seriesId": 14059,
-      "candidateIssueId": null,
+      "candidateIssueId": 38942,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38942"
       ],
       "selectedIssueId": 38942,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38942/fear_itself_the_deep_2011_2",
-      "resolvedIssueTitle": "Fear Itself: The Deep (2011) #2",
-      "note": "Marvel series 14059 (Fear Itself: The Deep (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38942
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38942/fear_itself_the_deep_2011_2",
+      "resolvedIssueTitle": "Fear Itself: The Deep (2011) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 101,
       "sourceIssueReference": "Fear Itself: The Deep #3",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Deep",
       "seriesYear": 2011,
       "issueNumber": "3",
       "seriesId": 14059,
-      "candidateIssueId": null,
+      "candidateIssueId": 38949,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38949"
       ],
       "selectedIssueId": 38949,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38949/fear_itself_the_deep_2011_3",
-      "resolvedIssueTitle": "Fear Itself: The Deep (2011) #3",
-      "note": "Marvel series 14059 (Fear Itself: The Deep (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38949
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38949/fear_itself_the_deep_2011_3",
+      "resolvedIssueTitle": "Fear Itself: The Deep (2011) #3",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 102,
       "sourceIssueReference": "Fear Itself: The Deep #4",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Deep",
       "seriesYear": 2011,
       "issueNumber": "4",
       "seriesId": 14059,
-      "candidateIssueId": null,
+      "candidateIssueId": 38948,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38948"
       ],
       "selectedIssueId": 38948,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38948/fear_itself_the_deep_2011_4",
-      "resolvedIssueTitle": "Fear Itself: The Deep (2011) #4",
-      "note": "Marvel series 14059 (Fear Itself: The Deep (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38948
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38948/fear_itself_the_deep_2011_4",
+      "resolvedIssueTitle": "Fear Itself: The Deep (2011) #4",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 103,
       "sourceIssueReference": "Tomb of Dracula Presents: Throne of Blood #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Tomb of Dracula Presents: Throne of Blood",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 14153,
-      "candidateIssueId": null,
+      "candidateIssueId": 39005,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39005"
       ],
       "selectedIssueId": 39005,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39005/tomb_of_dracula_presents_throne_of_blood_2011_1",
-      "resolvedIssueTitle": "Tomb of Dracula Presents: Throne of Blood (2011) #1",
-      "note": "Marvel series 14153 (Tomb of Dracula Presents: Throne of Blood (2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         39005
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39005/tomb_of_dracula_presents_throne_of_blood_2011_1",
+      "resolvedIssueTitle": "Tomb of Dracula Presents: Throne of Blood (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 104,
       "sourceIssueReference": "Fear Itself: Hulk vs. Dracula #1",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Fear Itself: Hulk vs. Dracula",
+      "normalizedSeriesTitle": "Hulk Vs. Dracula",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 14697,
-      "candidateIssueId": null,
-      "manualSeriesSelectionApproved": true,
-      "resolutionStatus": "exact",
+      "candidateIssueId": 39751,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Fear Itself: Hulk vs. Dracula #1; the provider series is Hulk Vs. Dracula (2011). This alias match requires independent review.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39751"
       ],
       "selectedIssueId": 39751,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39751/hulk_vs_dracula_2011_1",
-      "resolvedIssueTitle": "Hulk Vs. Dracula (2011) #1",
-      "note": "Marvel series 14697 (Hulk Vs. Dracula (2011)) is the reviewed metadata series for this source reference. The source title is Fear Itself: Hulk vs. Dracula; Marvel names the selected series Hulk Vs. Dracula. Marvel omits the Fear Itself prefix from the selected Hulk Vs. Dracula series.",
-      "status": "exact",
       "selectedIssueIds": [
         39751
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39751/hulk_vs_dracula_2011_1",
+      "resolvedIssueTitle": "Hulk Vs. Dracula (2011) #1",
+      "note": "The source names Fear Itself: Hulk vs. Dracula #1; the provider series is Hulk Vs. Dracula (2011). This alias match requires independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 105,
       "sourceIssueReference": "Fear Itself: Hulk vs. Dracula #2",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Fear Itself: Hulk vs. Dracula",
+      "normalizedSeriesTitle": "Hulk Vs. Dracula",
       "seriesYear": 2011,
       "issueNumber": "2",
       "seriesId": 14697,
-      "candidateIssueId": null,
-      "manualSeriesSelectionApproved": true,
-      "resolutionStatus": "exact",
+      "candidateIssueId": 39752,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Fear Itself: Hulk vs. Dracula #2; the provider series is Hulk Vs. Dracula (2011). This alias match requires independent review.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39752"
       ],
       "selectedIssueId": 39752,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39752/hulk_vs_dracula_2011_2",
-      "resolvedIssueTitle": "Hulk Vs. Dracula (2011) #2",
-      "note": "Marvel series 14697 (Hulk Vs. Dracula (2011)) is the reviewed metadata series for this source reference. The source title is Fear Itself: Hulk vs. Dracula; Marvel names the selected series Hulk Vs. Dracula. Marvel omits the Fear Itself prefix from the selected Hulk Vs. Dracula series.",
-      "status": "exact",
       "selectedIssueIds": [
         39752
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39752/hulk_vs_dracula_2011_2",
+      "resolvedIssueTitle": "Hulk Vs. Dracula (2011) #2",
+      "note": "The source names Fear Itself: Hulk vs. Dracula #2; the provider series is Hulk Vs. Dracula (2011). This alias match requires independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 106,
       "sourceIssueReference": "Fear Itself: Hulk vs. Dracula #3",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Fear Itself: Hulk vs. Dracula",
+      "normalizedSeriesTitle": "Hulk Vs. Dracula",
       "seriesYear": 2011,
       "issueNumber": "3",
       "seriesId": 14697,
-      "candidateIssueId": null,
-      "manualSeriesSelectionApproved": true,
-      "resolutionStatus": "exact",
+      "candidateIssueId": 39750,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Fear Itself: Hulk vs. Dracula #3; the provider series is Hulk Vs. Dracula (2011). This alias match requires independent review.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39750"
       ],
       "selectedIssueId": 39750,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39750/hulk_vs_dracula_2011_3",
-      "resolvedIssueTitle": "Hulk Vs. Dracula (2011) #3",
-      "note": "Marvel series 14697 (Hulk Vs. Dracula (2011)) is the reviewed metadata series for this source reference. The source title is Fear Itself: Hulk vs. Dracula; Marvel names the selected series Hulk Vs. Dracula. Marvel omits the Fear Itself prefix from the selected Hulk Vs. Dracula series.",
-      "status": "exact",
       "selectedIssueIds": [
         39750
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39750/hulk_vs_dracula_2011_3",
+      "resolvedIssueTitle": "Hulk Vs. Dracula (2011) #3",
+      "note": "The source names Fear Itself: Hulk vs. Dracula #3; the provider series is Hulk Vs. Dracula (2011). This alias match requires independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 107,
       "sourceIssueReference": "Journey Into Mystery #627",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Journey Into Mystery",
       "seriesYear": 2011,
       "issueNumber": "627",
       "seriesId": 14764,
-      "candidateIssueId": null,
+      "candidateIssueId": 36560,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36560"
       ],
       "selectedIssueId": 36560,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36560/journey_into_mystery_2011_627",
-      "resolvedIssueTitle": "Journey Into Mystery (2011) #627",
-      "note": "Marvel series 14764 (Journey Into Mystery (2011 - 2013)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36560
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36560/journey_into_mystery_2011_627",
+      "resolvedIssueTitle": "Journey Into Mystery (2011) #627",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 108,
       "sourceIssueReference": "Fear Itself: The Monkey King #1",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Fear Itself: The Monkey King",
+      "normalizedSeriesTitle": "Fear Itself: Monkey King",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 14800,
-      "candidateIssueId": null,
-      "manualSeriesSelectionApproved": true,
-      "resolutionStatus": "exact",
+      "candidateIssueId": 39902,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Fear Itself: The Monkey King #1; the provider series is Fear Itself: Monkey King (2011). This alias match requires independent review.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39902"
       ],
       "selectedIssueId": 39902,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39902/fear_itself_monkey_king_2011_1",
-      "resolvedIssueTitle": "Fear Itself: Monkey King (2011) #1",
-      "note": "Marvel series 14800 (Fear Itself: Monkey King (2011)) is the reviewed metadata series for this source reference. The source title is Fear Itself: The Monkey King; Marvel names the selected series Fear Itself: Monkey King. Marvel drops the leading article from the selected Monkey King one-shot.",
-      "status": "exact",
       "selectedIssueIds": [
         39902
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39902/fear_itself_monkey_king_2011_1",
+      "resolvedIssueTitle": "Fear Itself: Monkey King (2011) #1",
+      "note": "The source names Fear Itself: The Monkey King #1; the provider series is Fear Itself: Monkey King (2011). This alias match requires independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 109,
       "sourceIssueReference": "Avengers Academy #19",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers Academy",
       "seriesYear": 2010,
       "issueNumber": "19",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 36484,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36484"
       ],
       "selectedIssueId": 36484,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36484/avengers_academy_2010_19",
-      "resolvedIssueTitle": "Avengers Academy (2010) #19",
-      "note": "Marvel series 9086 (Avengers Academy (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36484
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36484/avengers_academy_2010_19",
+      "resolvedIssueTitle": "Avengers Academy (2010) #19",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 110,
       "sourceIssueReference": "Invincible Iron Man #508",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Invincible Iron Man",
       "seriesYear": 2008,
       "issueNumber": "508",
       "seriesId": 4889,
-      "candidateIssueId": null,
+      "candidateIssueId": 31542,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "31542"
       ],
       "selectedIssueId": 31542,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31542/invincible_iron_man_2008_508",
-      "resolvedIssueTitle": "Invincible Iron Man (2008) #508",
-      "note": "Marvel series 4889 (Invincible Iron Man (2008 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         31542
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31542/invincible_iron_man_2008_508",
+      "resolvedIssueTitle": "Invincible Iron Man (2008) #508",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 111,
       "sourceIssueReference": "Fear Itself #6",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself",
       "seriesYear": 2010,
       "issueNumber": "6",
       "seriesId": 13691,
-      "candidateIssueId": null,
+      "candidateIssueId": 38045,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38045"
       ],
       "selectedIssueId": 38045,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38045/fear_itself_2010_6",
-      "resolvedIssueTitle": "Fear Itself (2010) #6",
-      "note": "Marvel series 13691 (Fear Itself (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38045
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38045/fear_itself_2010_6",
+      "resolvedIssueTitle": "Fear Itself (2010) #6",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 112,
       "sourceIssueReference": "Journey Into Mystery #628",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Journey Into Mystery",
       "seriesYear": 2011,
       "issueNumber": "628",
       "seriesId": 14764,
-      "candidateIssueId": null,
+      "candidateIssueId": 36557,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36557"
       ],
       "selectedIssueId": 36557,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36557/journey_into_mystery_2011_628",
-      "resolvedIssueTitle": "Journey Into Mystery (2011) #628",
-      "note": "Marvel series 14764 (Journey Into Mystery (2011 - 2013)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36557
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36557/journey_into_mystery_2011_628",
+      "resolvedIssueTitle": "Journey Into Mystery (2011) #628",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 113,
       "sourceIssueReference": "Secret Avengers #15",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Secret Avengers",
       "seriesYear": 2010,
       "issueNumber": "15",
       "seriesId": 9799,
-      "candidateIssueId": null,
+      "candidateIssueId": 37344,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "37344"
       ],
       "selectedIssueId": 37344,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37344/secret_avengers_2010_15",
-      "resolvedIssueTitle": "Secret Avengers (2010) #15",
-      "note": "Marvel series 9799 (Secret Avengers (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         37344
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37344/secret_avengers_2010_15",
+      "resolvedIssueTitle": "Secret Avengers (2010) #15",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 114,
       "sourceIssueReference": "Fear Itself: The Home Front #7",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Home Front",
       "seriesYear": 2010,
       "issueNumber": "7",
       "seriesId": 13881,
-      "candidateIssueId": null,
+      "candidateIssueId": 38493,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38493"
       ],
       "selectedIssueId": 38493,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38493/fear_itself_the_home_front_2010_7",
-      "resolvedIssueTitle": "Fear Itself: The Home Front (2010) #7",
-      "note": "Marvel series 13881 (Fear Itself: The Home Front (2010)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38493
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38493/fear_itself_the_home_front_2010_7",
+      "resolvedIssueTitle": "Fear Itself: The Home Front (2010) #7",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 115,
       "sourceIssueReference": "Invincible Iron Man #509",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Invincible Iron Man",
       "seriesYear": 2008,
       "issueNumber": "509",
       "seriesId": 4889,
-      "candidateIssueId": null,
+      "candidateIssueId": 31544,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "31544"
       ],
       "selectedIssueId": 31544,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31544/invincible_iron_man_2008_509",
-      "resolvedIssueTitle": "Invincible Iron Man (2008) #509",
-      "note": "Marvel series 4889 (Invincible Iron Man (2008 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         31544
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31544/invincible_iron_man_2008_509",
+      "resolvedIssueTitle": "Invincible Iron Man (2008) #509",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 116,
       "sourceIssueReference": "Fear Itself #7",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself",
       "seriesYear": 2010,
       "issueNumber": "7",
       "seriesId": 13691,
-      "candidateIssueId": null,
+      "candidateIssueId": 38028,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38028"
       ],
       "selectedIssueId": 38028,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38028/fear_itself_2010_7",
-      "resolvedIssueTitle": "Fear Itself (2010) #7",
-      "note": "Marvel series 13691 (Fear Itself (2010 - 2011)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38028
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38028/fear_itself_2010_7",
+      "resolvedIssueTitle": "Fear Itself (2010) #7",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 117,
       "sourceIssueReference": "Journey Into Mystery #629",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Journey Into Mystery",
       "seriesYear": 2011,
       "issueNumber": "629",
       "seriesId": 14764,
-      "candidateIssueId": null,
+      "candidateIssueId": 36555,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36555"
       ],
       "selectedIssueId": 36555,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36555/journey_into_mystery_2011_629",
-      "resolvedIssueTitle": "Journey Into Mystery (2011) #629",
-      "note": "Marvel series 14764 (Journey Into Mystery (2011 - 2013)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36555
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36555/journey_into_mystery_2011_629",
+      "resolvedIssueTitle": "Journey Into Mystery (2011) #629",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 118,
       "sourceIssueReference": "Avengers Academy #20",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers Academy",
       "seriesYear": 2010,
       "issueNumber": "20",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 36487,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36487"
       ],
       "selectedIssueId": 36487,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36487/avengers_academy_2010_20",
-      "resolvedIssueTitle": "Avengers Academy (2010) #20",
-      "note": "Marvel series 9086 (Avengers Academy (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36487
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36487/avengers_academy_2010_20",
+      "resolvedIssueTitle": "Avengers Academy (2010) #20",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 119,
       "sourceIssueReference": "Journey Into Mystery #630",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Journey Into Mystery",
       "seriesYear": 2011,
       "issueNumber": "630",
       "seriesId": 14764,
-      "candidateIssueId": null,
+      "candidateIssueId": 36553,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36553"
       ],
       "selectedIssueId": 36553,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36553/journey_into_mystery_2011_630",
-      "resolvedIssueTitle": "Journey Into Mystery (2011) #630",
-      "note": "Marvel series 14764 (Journey Into Mystery (2011 - 2013)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36553
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36553/journey_into_mystery_2011_630",
+      "resolvedIssueTitle": "Journey Into Mystery (2011) #630",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 120,
       "sourceIssueReference": "The Mighty Thor #7",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "The Mighty Thor",
       "seriesYear": 2011,
       "issueNumber": "7",
       "seriesId": 13757,
-      "candidateIssueId": null,
+      "candidateIssueId": 38210,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38210"
       ],
       "selectedIssueId": 38210,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38210/the_mighty_thor_2011_7",
-      "resolvedIssueTitle": "The Mighty Thor (2011) #7",
-      "note": "Marvel series 13757 (The Mighty Thor (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38210
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38210/the_mighty_thor_2011_7",
+      "resolvedIssueTitle": "The Mighty Thor (2011) #7",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 121,
       "sourceIssueReference": "Fear Itself: The Fellowship of Fear #1",
-      "sourceRangeReference": null,
-      "normalizedSeriesTitle": "Fear Itself: The Fellowship of Fear",
+      "normalizedSeriesTitle": "Fear Itself: Fellowship of Fear",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 13857,
-      "candidateIssueId": null,
-      "manualSeriesSelectionApproved": true,
-      "resolutionStatus": "exact",
+      "candidateIssueId": 38452,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Fear Itself: The Fellowship of Fear #1; the provider series is Fear Itself: Fellowship of Fear (2011). This alias match requires independent review.",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38452"
       ],
       "selectedIssueId": 38452,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38452/fear_itself_fellowship_of_fear_2011_1",
-      "resolvedIssueTitle": "Fear Itself: Fellowship of Fear (2011) #1",
-      "note": "Marvel series 13857 (Fear Itself: Fellowship of Fear (2011)) is the reviewed metadata series for this source reference. The source title is Fear Itself: The Fellowship of Fear; Marvel names the selected series Fear Itself: Fellowship of Fear. Marvel drops the leading article from the selected Fellowship of Fear one-shot.",
-      "status": "exact",
       "selectedIssueIds": [
         38452
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38452/fear_itself_fellowship_of_fear_2011_1",
+      "resolvedIssueTitle": "Fear Itself: Fellowship of Fear (2011) #1",
+      "note": "The source names Fear Itself: The Fellowship of Fear #1; the provider series is Fear Itself: Fellowship of Fear (2011). This alias match requires independent review.",
+      "status": "exact"
     },
     {
       "sourcePosition": 122,
       "sourceIssueReference": "Avengers #18",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2010,
       "issueNumber": "18",
       "seriesId": 9085,
-      "candidateIssueId": null,
+      "candidateIssueId": 29204,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "29204"
       ],
       "selectedIssueId": 29204,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29204/avengers_2010_18",
-      "resolvedIssueTitle": "Avengers (2010) #18",
-      "note": "Marvel series 9085 (Avengers (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         29204
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29204/avengers_2010_18",
+      "resolvedIssueTitle": "Avengers (2010) #18",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 123,
       "sourceIssueReference": "Fear Itself: The Fearless #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Fearless",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 14804,
-      "candidateIssueId": null,
+      "candidateIssueId": 39953,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39953"
       ],
       "selectedIssueId": 39953,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39953/fear_itself_the_fearless_2011_1",
-      "resolvedIssueTitle": "Fear Itself: The Fearless (2011) #1",
-      "note": "Marvel series 14804 (Fear Itself: The Fearless (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         39953
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39953/fear_itself_the_fearless_2011_1",
+      "resolvedIssueTitle": "Fear Itself: The Fearless (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 124,
       "sourceIssueReference": "Avengers Academy #21",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers Academy",
       "seriesYear": 2010,
       "issueNumber": "21",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 36489,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36489"
       ],
       "selectedIssueId": 36489,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36489/avengers_academy_2010_21",
-      "resolvedIssueTitle": "Avengers Academy (2010) #21",
-      "note": "Marvel series 9086 (Avengers Academy (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36489
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36489/avengers_academy_2010_21",
+      "resolvedIssueTitle": "Avengers Academy (2010) #21",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 125,
       "sourceIssueReference": "Fear Itself: The Fearless #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Fearless",
       "seriesYear": 2011,
       "issueNumber": "2",
       "seriesId": 14804,
-      "candidateIssueId": null,
+      "candidateIssueId": 39956,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39956"
       ],
       "selectedIssueId": 39956,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39956/fear_itself_the_fearless_2011_2",
-      "resolvedIssueTitle": "Fear Itself: The Fearless (2011) #2",
-      "note": "Marvel series 14804 (Fear Itself: The Fearless (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         39956
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39956/fear_itself_the_fearless_2011_2",
+      "resolvedIssueTitle": "Fear Itself: The Fearless (2011) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 126,
       "sourceIssueReference": "Journey Into Mystery #631",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Journey Into Mystery",
       "seriesYear": 2011,
       "issueNumber": "631",
       "seriesId": 14764,
-      "candidateIssueId": null,
+      "candidateIssueId": 37683,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "37683"
       ],
       "selectedIssueId": 37683,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37683/journey_into_mystery_2011_631",
-      "resolvedIssueTitle": "Journey Into Mystery (2011) #631",
-      "note": "Marvel series 14764 (Journey Into Mystery (2011 - 2013)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         37683
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37683/journey_into_mystery_2011_631",
+      "resolvedIssueTitle": "Journey Into Mystery (2011) #631",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 127,
       "sourceIssueReference": "Battle Scars #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Battle Scars",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 15370,
-      "candidateIssueId": null,
+      "candidateIssueId": 41351,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "41351"
       ],
       "selectedIssueId": 41351,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41351/battle_scars_2011_1",
-      "resolvedIssueTitle": "Battle Scars (2011) #1",
-      "note": "Marvel series 15370 (Battle Scars (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         41351
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41351/battle_scars_2011_1",
+      "resolvedIssueTitle": "Battle Scars (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 128,
       "sourceIssueReference": "Incredible Hulk #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Incredible Hulk",
       "seriesYear": 2011,
       "issueNumber": "2",
       "seriesId": 14876,
-      "candidateIssueId": null,
+      "candidateIssueId": 42180,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "42180"
       ],
       "selectedIssueId": 42180,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/42180/incredible_hulk_2011_2",
-      "resolvedIssueTitle": "Incredible Hulk (2011) #2",
-      "note": "Marvel series 14876 (Incredible Hulk (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         42180
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/42180/incredible_hulk_2011_2",
+      "resolvedIssueTitle": "Incredible Hulk (2011) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 129,
       "sourceIssueReference": "Avengers #19",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2010,
       "issueNumber": "19",
       "seriesId": 9085,
-      "candidateIssueId": null,
+      "candidateIssueId": 35225,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "35225"
       ],
       "selectedIssueId": 35225,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35225/avengers_2010_19",
-      "resolvedIssueTitle": "Avengers (2010) #19",
-      "note": "Marvel series 9085 (Avengers (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         35225
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35225/avengers_2010_19",
+      "resolvedIssueTitle": "Avengers (2010) #19",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 130,
       "sourceIssueReference": "Avengers Academy #22",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers Academy",
       "seriesYear": 2010,
       "issueNumber": "22",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 36485,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36485"
       ],
       "selectedIssueId": 36485,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36485/avengers_academy_2010_22",
-      "resolvedIssueTitle": "Avengers Academy (2010) #22",
-      "note": "Marvel series 9086 (Avengers Academy (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36485
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36485/avengers_academy_2010_22",
+      "resolvedIssueTitle": "Avengers Academy (2010) #22",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 131,
       "sourceIssueReference": "Fear Itself: The Fearless #3",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Fearless",
       "seriesYear": 2011,
       "issueNumber": "3",
       "seriesId": 14804,
-      "candidateIssueId": null,
+      "candidateIssueId": 39955,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39955"
       ],
       "selectedIssueId": 39955,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39955/fear_itself_the_fearless_2011_3",
-      "resolvedIssueTitle": "Fear Itself: The Fearless (2011) #3",
-      "note": "Marvel series 14804 (Fear Itself: The Fearless (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         39955
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39955/fear_itself_the_fearless_2011_3",
+      "resolvedIssueTitle": "Fear Itself: The Fearless (2011) #3",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 132,
       "sourceIssueReference": "Invincible Iron Man #510",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Invincible Iron Man",
       "seriesYear": 2008,
       "issueNumber": "510",
       "seriesId": 4889,
-      "candidateIssueId": null,
+      "candidateIssueId": 31546,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "31546"
       ],
       "selectedIssueId": 31546,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31546/invincible_iron_man_2008_510",
-      "resolvedIssueTitle": "Invincible Iron Man (2008) #510",
-      "note": "Marvel series 4889 (Invincible Iron Man (2008 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         31546
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31546/invincible_iron_man_2008_510",
+      "resolvedIssueTitle": "Invincible Iron Man (2008) #510",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 133,
       "sourceIssueReference": "The Mighty Thor #8",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "The Mighty Thor",
       "seriesYear": 2011,
       "issueNumber": "8",
       "seriesId": 13757,
-      "candidateIssueId": null,
+      "candidateIssueId": 38208,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38208"
       ],
       "selectedIssueId": 38208,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38208/the_mighty_thor_2011_8",
-      "resolvedIssueTitle": "The Mighty Thor (2011) #8",
-      "note": "Marvel series 13757 (The Mighty Thor (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38208
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38208/the_mighty_thor_2011_8",
+      "resolvedIssueTitle": "The Mighty Thor (2011) #8",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 134,
       "sourceIssueReference": "Defenders #1",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Defenders",
       "seriesYear": 2011,
       "issueNumber": "1",
       "seriesId": 14701,
-      "candidateIssueId": null,
+      "candidateIssueId": 39757,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39757"
       ],
       "selectedIssueId": 39757,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39757/defenders_2011_1",
-      "resolvedIssueTitle": "Defenders (2011) #1",
-      "note": "Marvel series 14701 (Defenders (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         39757
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39757/defenders_2011_1",
+      "resolvedIssueTitle": "Defenders (2011) #1",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 135,
       "sourceIssueReference": "Fear Itself: The Fearless #4",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Fearless",
       "seriesYear": 2011,
       "issueNumber": "4",
       "seriesId": 14804,
-      "candidateIssueId": null,
+      "candidateIssueId": 39958,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39958"
       ],
       "selectedIssueId": 39958,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39958/fear_itself_the_fearless_2011_4",
-      "resolvedIssueTitle": "Fear Itself: The Fearless (2011) #4",
-      "note": "Marvel series 14804 (Fear Itself: The Fearless (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         39958
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39958/fear_itself_the_fearless_2011_4",
+      "resolvedIssueTitle": "Fear Itself: The Fearless (2011) #4",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 136,
       "sourceIssueReference": "Avengers Academy #23",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers Academy",
       "seriesYear": 2010,
       "issueNumber": "23",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 36488,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36488"
       ],
       "selectedIssueId": 36488,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36488/avengers_academy_2010_23",
-      "resolvedIssueTitle": "Avengers Academy (2010) #23",
-      "note": "Marvel series 9086 (Avengers Academy (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36488
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36488/avengers_academy_2010_23",
+      "resolvedIssueTitle": "Avengers Academy (2010) #23",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 137,
       "sourceIssueReference": "Journey into Mystery #632",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Journey Into Mystery",
       "seriesYear": 2011,
       "issueNumber": "632",
       "seriesId": 14764,
-      "candidateIssueId": null,
+      "candidateIssueId": 37682,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "37682"
       ],
       "selectedIssueId": 37682,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37682/journey_into_mystery_2011_632",
-      "resolvedIssueTitle": "Journey Into Mystery (2011) #632",
-      "note": "Marvel series 14764 (Journey Into Mystery (2011 - 2013)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         37682
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37682/journey_into_mystery_2011_632",
+      "resolvedIssueTitle": "Journey Into Mystery (2011) #632",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 138,
       "sourceIssueReference": "Battle Scars #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Battle Scars",
       "seriesYear": 2011,
       "issueNumber": "2",
       "seriesId": 15370,
-      "candidateIssueId": null,
+      "candidateIssueId": 41350,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "41350"
       ],
       "selectedIssueId": 41350,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41350/battle_scars_2011_2",
-      "resolvedIssueTitle": "Battle Scars (2011) #2",
-      "note": "Marvel series 15370 (Battle Scars (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         41350
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41350/battle_scars_2011_2",
+      "resolvedIssueTitle": "Battle Scars (2011) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 139,
       "sourceIssueReference": "Invincible Iron Man #511",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Invincible Iron Man",
       "seriesYear": 2008,
       "issueNumber": "511",
       "seriesId": 4889,
-      "candidateIssueId": null,
+      "candidateIssueId": 31549,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "31549"
       ],
       "selectedIssueId": 31549,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31549/invincible_iron_man_2008_511",
-      "resolvedIssueTitle": "Invincible Iron Man (2008) #511",
-      "note": "Marvel series 4889 (Invincible Iron Man (2008 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         31549
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31549/invincible_iron_man_2008_511",
+      "resolvedIssueTitle": "Invincible Iron Man (2008) #511",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 140,
       "sourceIssueReference": "Avengers #20",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2010,
       "issueNumber": "20",
       "seriesId": 9085,
-      "candidateIssueId": null,
+      "candidateIssueId": 35227,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "35227"
       ],
       "selectedIssueId": 35227,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35227/avengers_2010_20",
-      "resolvedIssueTitle": "Avengers (2010) #20",
-      "note": "Marvel series 9085 (Avengers (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         35227
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35227/avengers_2010_20",
+      "resolvedIssueTitle": "Avengers (2010) #20",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 141,
       "sourceIssueReference": "Fear Itself: The Fearless #5",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Fear Itself: The Fearless",
       "seriesYear": 2011,
       "issueNumber": "5",
       "seriesId": 14804,
-      "candidateIssueId": null,
+      "candidateIssueId": 39954,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39954"
       ],
       "selectedIssueId": 39954,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39954/fear_itself_the_fearless_2011_5",
-      "resolvedIssueTitle": "Fear Itself: The Fearless (2011) #5",
-      "note": "Marvel series 14804 (Fear Itself: The Fearless (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         39954
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39954/fear_itself_the_fearless_2011_5",
+      "resolvedIssueTitle": "Fear Itself: The Fearless (2011) #5",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 142,
       "sourceIssueReference": "The Mighty Thor #9",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "The Mighty Thor",
       "seriesYear": 2011,
       "issueNumber": "9",
       "seriesId": 13757,
-      "candidateIssueId": null,
+      "candidateIssueId": 38212,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38212"
       ],
       "selectedIssueId": 38212,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38212/the_mighty_thor_2011_9",
-      "resolvedIssueTitle": "The Mighty Thor (2011) #9",
-      "note": "Marvel series 13757 (The Mighty Thor (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38212
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38212/the_mighty_thor_2011_9",
+      "resolvedIssueTitle": "The Mighty Thor (2011) #9",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 143,
       "sourceIssueReference": "Captain America #6",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Captain America",
       "seriesYear": 2011,
       "issueNumber": "6",
       "seriesId": 13830,
-      "candidateIssueId": null,
+      "candidateIssueId": 38380,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38380"
       ],
       "selectedIssueId": 38380,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38380/captain_america_2011_6",
-      "resolvedIssueTitle": "Captain America (2011) #6",
-      "note": "Marvel series 13830 (Captain America (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38380
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38380/captain_america_2011_6",
+      "resolvedIssueTitle": "Captain America (2011) #6",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 144,
       "sourceIssueReference": "Avengers Academy #24",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers Academy",
       "seriesYear": 2010,
       "issueNumber": "24",
       "seriesId": 9086,
-      "candidateIssueId": null,
+      "candidateIssueId": 36486,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "36486"
       ],
       "selectedIssueId": 36486,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36486/avengers_academy_2010_24",
-      "resolvedIssueTitle": "Avengers Academy (2010) #24",
-      "note": "Marvel series 9086 (Avengers Academy (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         36486
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/36486/avengers_academy_2010_24",
+      "resolvedIssueTitle": "Avengers Academy (2010) #24",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 145,
       "sourceIssueReference": "Defenders #2",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Defenders",
       "seriesYear": 2011,
       "issueNumber": "2",
       "seriesId": 14701,
-      "candidateIssueId": null,
+      "candidateIssueId": 39762,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "39762"
       ],
       "selectedIssueId": 39762,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39762/defenders_2011_2",
-      "resolvedIssueTitle": "Defenders (2011) #2",
-      "note": "Marvel series 14701 (Defenders (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         39762
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39762/defenders_2011_2",
+      "resolvedIssueTitle": "Defenders (2011) #2",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 146,
       "sourceIssueReference": "Journey into Mystery #633",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Journey Into Mystery",
       "seriesYear": 2011,
       "issueNumber": "633",
       "seriesId": 14764,
-      "candidateIssueId": null,
+      "candidateIssueId": 37681,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "37681"
       ],
       "selectedIssueId": 37681,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37681/journey_into_mystery_2011_633",
-      "resolvedIssueTitle": "Journey Into Mystery (2011) #633",
-      "note": "Marvel series 14764 (Journey Into Mystery (2011 - 2013)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         37681
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37681/journey_into_mystery_2011_633",
+      "resolvedIssueTitle": "Journey Into Mystery (2011) #633",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 147,
       "sourceIssueReference": "Captain America #7",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Captain America",
       "seriesYear": 2011,
       "issueNumber": "7",
       "seriesId": 13830,
-      "candidateIssueId": null,
+      "candidateIssueId": 38391,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38391"
       ],
       "selectedIssueId": 38391,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38391/captain_america_2011_7",
-      "resolvedIssueTitle": "Captain America (2011) #7",
-      "note": "Marvel series 13830 (Captain America (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38391
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38391/captain_america_2011_7",
+      "resolvedIssueTitle": "Captain America (2011) #7",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 148,
       "sourceIssueReference": "Battle Scars #3",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Battle Scars",
       "seriesYear": 2011,
       "issueNumber": "3",
       "seriesId": 15370,
-      "candidateIssueId": null,
+      "candidateIssueId": 41349,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "41349"
       ],
       "selectedIssueId": 41349,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41349/battle_scars_2011_3",
-      "resolvedIssueTitle": "Battle Scars (2011) #3",
-      "note": "Marvel series 15370 (Battle Scars (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         41349
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41349/battle_scars_2011_3",
+      "resolvedIssueTitle": "Battle Scars (2011) #3",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 149,
       "sourceIssueReference": "Avengers #21",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Avengers",
       "seriesYear": 2010,
       "issueNumber": "21",
       "seriesId": 9085,
-      "candidateIssueId": null,
+      "candidateIssueId": 35229,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "35229"
       ],
       "selectedIssueId": 35229,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35229/avengers_2010_21",
-      "resolvedIssueTitle": "Avengers (2010) #21",
-      "note": "Marvel series 9085 (Avengers (2010 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         35229
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35229/avengers_2010_21",
+      "resolvedIssueTitle": "Avengers (2010) #21",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 150,
       "sourceIssueReference": "Invincible Iron Man #512",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Invincible Iron Man",
       "seriesYear": 2008,
       "issueNumber": "512",
       "seriesId": 4889,
-      "candidateIssueId": null,
+      "candidateIssueId": 40224,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "40224"
       ],
       "selectedIssueId": 40224,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40224/invincible_iron_man_2008_512",
-      "resolvedIssueTitle": "Invincible Iron Man (2008) #512",
-      "note": "Marvel series 4889 (Invincible Iron Man (2008 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         40224
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40224/invincible_iron_man_2008_512",
+      "resolvedIssueTitle": "Invincible Iron Man (2008) #512",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 151,
       "sourceIssueReference": "The Mighty Thor #10",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "The Mighty Thor",
       "seriesYear": 2011,
       "issueNumber": "10",
       "seriesId": 13757,
-      "candidateIssueId": null,
+      "candidateIssueId": 38214,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38214"
       ],
       "selectedIssueId": 38214,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38214/the_mighty_thor_2011_10",
-      "resolvedIssueTitle": "The Mighty Thor (2011) #10",
-      "note": "Marvel series 13757 (The Mighty Thor (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38214
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38214/the_mighty_thor_2011_10",
+      "resolvedIssueTitle": "The Mighty Thor (2011) #10",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 152,
       "sourceIssueReference": "Journey into Mystery #634",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Journey Into Mystery",
       "seriesYear": 2011,
       "issueNumber": "634",
       "seriesId": 14764,
-      "candidateIssueId": null,
+      "candidateIssueId": 38055,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38055"
       ],
       "selectedIssueId": 38055,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38055/journey_into_mystery_2011_634",
-      "resolvedIssueTitle": "Journey Into Mystery (2011) #634",
-      "note": "Marvel series 14764 (Journey Into Mystery (2011 - 2013)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38055
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38055/journey_into_mystery_2011_634",
+      "resolvedIssueTitle": "Journey Into Mystery (2011) #634",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 153,
       "sourceIssueReference": "Invincible Iron Man #513",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "Invincible Iron Man",
       "seriesYear": 2008,
       "issueNumber": "513",
       "seriesId": 4889,
-      "candidateIssueId": null,
+      "candidateIssueId": 40226,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "40226"
       ],
       "selectedIssueId": 40226,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40226/invincible_iron_man_2008_513",
-      "resolvedIssueTitle": "Invincible Iron Man (2008) #513",
-      "note": "Marvel series 4889 (Invincible Iron Man (2008 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         40226
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40226/invincible_iron_man_2008_513",
+      "resolvedIssueTitle": "Invincible Iron Man (2008) #513",
+      "note": "",
+      "status": "exact"
     },
     {
       "sourcePosition": 154,
       "sourceIssueReference": "The Mighty Thor #11",
-      "sourceRangeReference": null,
       "normalizedSeriesTitle": "The Mighty Thor",
       "seriesYear": 2011,
       "issueNumber": "11",
       "seriesId": 13757,
-      "candidateIssueId": null,
+      "candidateIssueId": 38207,
       "manualSeriesSelectionApproved": false,
-      "resolutionStatus": "exact",
+      "sourceRangeReference": null,
       "candidateIssueIds": [
         "38207"
       ],
       "selectedIssueId": 38207,
-      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38207/the_mighty_thor_2011_11",
-      "resolvedIssueTitle": "The Mighty Thor (2011) #11",
-      "note": "Marvel series 13757 (The Mighty Thor (2011 - 2012)) is the reviewed metadata series for this source reference.",
-      "status": "exact",
       "selectedIssueIds": [
         38207
-      ]
+      ],
+      "resolutionStatus": "exact",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38207/the_mighty_thor_2011_11",
+      "resolvedIssueTitle": "The Mighty Thor (2011) #11",
+      "note": "",
+      "status": "exact"
     }
-  ]
+  ],
+  "mappingDigest": "3183563fb52787e1b7b7a1426048007c3c5630f0db527869f9a973e53de5d627"
 }
