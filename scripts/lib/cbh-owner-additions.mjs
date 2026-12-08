@@ -9,7 +9,17 @@ import { canonicalJson, digestCanonicalJson } from './cbh-inventory.mjs';
 // change. Each entry binds the owner's recorded decision, the exact approved note, the additions
 // file digest and the digest of the composed issue vector, so any edit to a row, an anchor, the
 // note or the overlaps it discloses fails closed until it is reviewed again.
-export const APPROVED_OWNER_ADDITIONS = Object.freeze({});
+export const APPROVED_OWNER_ADDITIONS = Object.freeze({
+  // The owner approved the seven comics and this exact note on 2026-12-07; the decision is
+  // recorded as artifact 2 on Issue 1778. Witness rows come from the reviewed X-Force and MCU
+  // prep mappings, and the composed vector equals the 45-comic projection lane 7 checked.
+  'deadpool-best-of': Object.freeze({
+    decisionReference: 'https://github.com/raymond-nassar/recap-page/issues/1778 artifact 2',
+    readingNote: "We added seven comics to Comic Book Herald's picks to finish three stories.",
+    additionsDigest: '68d68b9039fd2913ff0d85f8726514487d1858c342414b1b910cbe38367d775a',
+    composedVectorDigest: '820d8090aaa60c037c1001997acdf030e5bc873275e01cdd50e5c39b54d27058',
+  }),
+});
 
 const FILE_KEYS = [
   'additionsDigest', 'composedVectorDigest', 'groups', 'id', 'mappingDigest', 'ownerDecision',

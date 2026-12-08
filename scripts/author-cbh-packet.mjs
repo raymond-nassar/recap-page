@@ -278,8 +278,11 @@ export function manifestEntryForMapping(mapping, { sectional = false, ownerAddit
   if (ownerAdditions) {
     assert(!mapping.sourceExpansion && !(mapping.sourceGaps?.length) && !sectional,
       `${mapping.id} owner additions cannot combine with another source composition`);
-    assert(entry.expect === mapping.rows.length + ownerAdditions.addedCount,
-      `${mapping.id} expected count differs from its published mapping and owner additions`);
+    // The sealed approved manifest keeps the base count its frozen proposal reviewed; the composed
+    // count is derived here, and the registry already pins the exact composed vector.
+    assert(entry.expect === mapping.rows.length,
+      `${mapping.id} approved manifest must keep the sealed published count under owner additions`);
+    entry.expect = mapping.rows.length + ownerAdditions.addedCount;
     entry.readingNote = ownerAdditions.readingNote;
     return entry;
   }
