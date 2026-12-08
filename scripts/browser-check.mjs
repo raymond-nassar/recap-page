@@ -19651,7 +19651,7 @@ SCENARIOS.push({
         forced.active && forced.width > 0 && forced.stroke === forced.color
           && forced.stroke !== forced.background, JSON.stringify(forced));
     }
-    await page.$eval('#form-search button', (button) => { button.disabled = false; });
+    await page.$eval('#form-search button[type="submit"]', (button) => { button.disabled = false; });
     await page.focus('.ri[data-view="library"]');
     await page.keyboard.press('Enter');
     await page.waitForSelector('#view-library:not([hidden])');
