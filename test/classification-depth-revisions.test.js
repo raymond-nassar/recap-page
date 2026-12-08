@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { assertApprovedRelationshipReview } from '../scripts/author-cbh-packet.mjs';
 import { digestCanonicalJson, libraryDigestExcludingOrders, libraryDigestFor } from '../scripts/lib/cbh-inventory.mjs';
 import { createDepthRevisions, depthRevisions } from '../scripts/lib/classification-depth-revisions.mjs';
-import { spotlightDescriptionLayer } from '../scripts/lib/description-revisions.mjs';
+import { retiredServiceDescriptionLayer, spotlightDescriptionLayer } from '../scripts/lib/description-revisions.mjs';
 import { loadLibrarySnapshot } from '../scripts/report-order-overlap.mjs';
 import { beforeIdentityJson } from './helpers/owner-identity-history.mjs';
 import { descriptionManifestAtReview } from './helpers/reading-list-correction-history.mjs';
@@ -97,7 +97,7 @@ test('historical review reconstruction preserves other changes and current appro
   const later = ['x-men-red-2022', 'doom-2024', 'fantastic-four-by-ryan-north',
     'ultimate-spider-man-2024', 'the-ultimates-by-deniz-camp', 'aliens-vs-avengers'];
   const library = await loadLibrarySnapshot();
-  const current = spotlightDescriptionLayer.undoManifest(library.manifest);
+  const current = spotlightDescriptionLayer.undoManifest(retiredServiceDescriptionLayer.undoManifest(library.manifest));
   const old = depthRevisions.undoManifest(current);
   const excluded = [...ids, ...later];
   const historicalDigest = libraryDigestExcludingOrders({ ...library, manifest: old }, excluded);

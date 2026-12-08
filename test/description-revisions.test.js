@@ -2,8 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import {
-  createDescriptionLayer, createDescriptionRevisions, creatorNameLayer, describeDescriptionRevision, descriptionRevisions, planDescriptionRevisions,
-  sealChapterDescriptionRevisions, sealDescriptionRevisions, spotlightDescriptionLayer, validateChapterDescriptionRevisions,
+  createDescriptionLayer, createDescriptionRevisions, creatorNameLayer, currentDescriptionLayers, describeDescriptionRevision, descriptionRevisions, planDescriptionRevisions,
+  retiredServiceDescriptionLayer, sealChapterDescriptionRevisions, sealDescriptionRevisions, spotlightDescriptionLayer, validateChapterDescriptionRevisions,
   validateDescriptionRevisions,
 } from '../scripts/lib/description-revisions.mjs';
 import { loadLibrarySnapshot } from '../scripts/report-order-overlap.mjs';
@@ -67,13 +67,16 @@ async function fixture(overrides = {}) {
 }
 
 test('the committed description revision record is sealed and matches published copy', async () => {
-  const manifest = spotlightDescriptionLayer.undoManifest(await json('src/data/curated-lists.json'));
-  const catalog = spotlightDescriptionLayer.undoManifest(await json('src/data/catalog.json'));
+  const manifest = spotlightDescriptionLayer.undoManifest(retiredServiceDescriptionLayer.undoManifest(
+    await json('src/data/curated-lists.json')));
+  const catalog = spotlightDescriptionLayer.undoManifest(retiredServiceDescriptionLayer.undoManifest(
+    await json('src/data/catalog.json')));
   for (const edit of descriptionRevisions.entries) {
     // Histories before #1715 return its replaced copy, which is what they last saw.
     const shown = creatorNameLayer.undoEntry({ id: edit.id, description: edit.after }).description;
     const payload = JSON.parse(beforeUltimateSelectionPayloadText(edit.file,
-      spotlightDescriptionLayer.undoPayloadText(edit.file, await text(`src/data/${edit.file}`))));
+      spotlightDescriptionLayer.undoPayloadText(edit.file,
+        retiredServiceDescriptionLayer.undoPayloadText(edit.file, await text(`src/data/${edit.file}`)))));
     assert.equal(payload.description, shown, `${edit.id}: payload copy`);
     const retired = retiredXmenEntry(edit.id);
     if (retired) {
@@ -386,4 +389,83 @@ test('the chapter record rejects copy that is not bound to both attachments', as
   assert.throws(() => sealChapterDescriptionRevisions({ issue: 1075, previous: record.previous, current: null, entries: [] }),
     /supersedes no attachment/);
   assert.throws(() => validateChapterDescriptionRevisions({ ...valid, sha256: 'c'.repeat(64) }), /digest changed/);
+});
+
+const VENOM_ID = 'venom-reading-order';
+const VENOM_FILE = 'venom_reading_order.json';
+const VENOM_BEFORE = "Out of the 1984 Secret Wars comes a black costume that goes on to bond with host after host for decades. Secret Wars and Spider-Man's black costume saga lead to Eddie Brock in Lethal Protector and the years that follow. Most of the closing 2025 and 2026 entries, Queen in Black among them, have no details, covers or Unlimited links.";
+const VENOM_AFTER = VENOM_BEFORE.replace('have no details, covers or Unlimited links.', 'have no details or covers.');
+
+test('Venom removes the retired-service wording without changing its comics', async () => {
+  const [manifest, catalog, source] = await Promise.all([
+    json('src/data/curated-lists.json'), json('src/data/catalog.json'), text(`src/data/${VENOM_FILE}`),
+  ]);
+  const payload = JSON.parse(source);
+  assert.equal(manifest.lists.find(({ id }) => id === VENOM_ID).description, VENOM_AFTER);
+  assert.equal(catalog.lists.find(({ id }) => id === VENOM_ID).description, VENOM_AFTER);
+  const { description, ...rest } = payload;
+  assert.equal(description, VENOM_AFTER);
+  const historical = descriptionRevisions.entries.find(({ id }) => id === VENOM_ID);
+  assert.equal(digestCanonicalJson(rest), historical.nonDescriptionSha256);
+});
+
+test('Venom replays the new wording and both older description revisions', async () => {
+  const layer = retiredServiceDescriptionLayer;
+  assert.ok(layer, 'The retired-service wording has a separate layer.');
+  assert.equal(layer.record.issue, 1785);
+  assert.deepEqual(layer.entries, [{ id: VENOM_ID, file: VENOM_FILE, before: VENOM_BEFORE, after: VENOM_AFTER }]);
+  const tampered = structuredClone({ ...layer.record, sha256: (await json('scripts/data/retired-service-description-layer.json')).sha256 });
+  tampered.entries[0].after = VENOM_BEFORE;
+  assert.throws(() => createDescriptionLayer(tampered), /digest changed/);
+
+  const [manifest, source, superseded] = await Promise.all([
+    json('src/data/curated-lists.json'), text(`src/data/${VENOM_FILE}`),
+    json('scripts/data/creator-name-superseded-description-revisions.json'),
+  ]);
+  const latest = manifest.lists.find(({ id }) => id === VENOM_ID);
+  const historical = descriptionRevisions.entries.find(({ id }) => id === VENOM_ID);
+  const creatorCopy = superseded.entries.find(({ id }) => id === VENOM_ID).superseded;
+  const before = { ...latest, description: VENOM_BEFORE };
+  const original = { ...latest, description: historical.before };
+  assert.deepEqual(currentDescriptionLayers.undoEntry(latest), { ...latest, description: creatorCopy });
+  assert.deepEqual(currentDescriptionLayers.redoEntry(before), latest);
+  assert.deepEqual(descriptionRevisions.undoEntry(latest), original);
+  assert.deepEqual(descriptionRevisions.beforeEntry(latest), original);
+  assert.deepEqual(descriptionRevisions.afterEntry(original), latest);
+  assert.deepEqual(descriptionRevisions.afterEntry(latest), latest);
+  assert.deepEqual(descriptionRevisions.redoEntry(original), latest);
+  assert.equal(descriptionRevisions.beforeManifest({ lists: [latest] }).lists[0].description, historical.before);
+  assert.equal(JSON.parse(descriptionRevisions.beforePayloadText(VENOM_FILE, source)).description, historical.before);
+  const priorSource = layer.undoPayloadText(VENOM_FILE, source);
+  assert.deepEqual(JSON.parse(priorSource), { ...JSON.parse(source), description: VENOM_BEFORE });
+  assert.equal(descriptionRevisions.undoPayloadText(VENOM_FILE, source),
+    descriptionRevisions.undoPayloadText(VENOM_FILE, priorSource));
+  assert.throws(() => descriptionRevisions.afterEntry({ ...latest, description: 'Unrecorded copy.' }), /unrecorded/);
+  assert.throws(() => descriptionRevisions.beforeEntry({ ...latest, out: 'other.json' }), /file changed/);
+  assert.throws(() => descriptionRevisions.redoEntry({ ...before, out: 'other.json' }), /file changed/);
+  const unrelated = { id: 'another-list', description: VENOM_AFTER };
+  assert.equal(currentDescriptionLayers.undoEntry(unrelated), unrelated);
+});
+
+test('Venom uses the description planner without accepting altered comics', async () => {
+  const layer = retiredServiceDescriptionLayer;
+  assert.ok(layer, 'The retired-service wording has a separate layer.');
+  const [manifest, source] = await Promise.all([
+    json('src/data/curated-lists.json'), text(`src/data/${VENOM_FILE}`),
+  ]);
+  const previousManifest = layer.undoManifest(manifest);
+  const previousSource = layer.undoPayloadText(VENOM_FILE, source);
+  const payload = JSON.parse(previousSource);
+  const revision = describeDescriptionRevision({
+    id: VENOM_ID, file: VENOM_FILE, before: VENOM_BEFORE, after: VENOM_AFTER, support: 'Retired-service wording.',
+  }, payload);
+  const revisions = createDescriptionRevisions(sealDescriptionRevisions({ issue: 1785, entries: [revision] }));
+  const plan = (value) => planDescriptionRevisions({
+    revisions, manifest: previousManifest, payloadTexts: new Map([[VENOM_FILE, value]]),
+  });
+  const output = plan(previousSource);
+  assert.deepEqual(output.manifest, manifest);
+  assert.equal(output.payloads[0].content, source);
+  payload.items[0].title += ' changed';
+  assert.throws(() => plan(`${JSON.stringify(payload, null, 2)}\n`), /non-description payload changed/);
 });

@@ -6,7 +6,7 @@ import { libraryDigestExcludingOrders, withoutDiscoveryTags } from '../scripts/l
 import { depthRevisions } from '../scripts/lib/classification-depth-revisions.mjs';
 import { buildComparisonReport } from '../scripts/lib/cbh-overlap.mjs';
 import { mappedTrackingId } from '../scripts/lib/cbh-service-identity.mjs';
-import { spotlightDescriptionLayer } from '../scripts/lib/description-revisions.mjs';
+import { retiredServiceDescriptionLayer, spotlightDescriptionLayer } from '../scripts/lib/description-revisions.mjs';
 import { loadLibrarySnapshot } from '../scripts/report-order-overlap.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
 
@@ -59,7 +59,8 @@ test('thirteen ranked Spotlights preserve 694 exact rows, four gaps, one repeat 
 
 test('all 5746 source, visible-child and peer relationships retain the actual independent approval', async () => {
   const library = await loadLibrarySnapshot();
-  library.manifest = depthRevisions.undoManifest(spotlightDescriptionLayer.undoManifest(library.manifest));
+  library.manifest = depthRevisions.undoManifest(
+    spotlightDescriptionLayer.undoManifest(retiredServiceDescriptionLayer.undoManifest(library.manifest)));
   const digest = libraryDigestExcludingOrders(library, [...ids, ...laterCuratedAdditions]);
   assert.equal(digest, '1e901cda12e03ccc6df6d85d8de0404e1378deec37cc6f0639882ee15eea7c85');
   const allOrders = await Promise.all([

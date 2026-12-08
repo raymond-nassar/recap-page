@@ -338,19 +338,36 @@ export const creatorNameLayer = createDescriptionLayer(readRecord('creator-name-
   }));
 
 export const spotlightDescriptionLayer = createDescriptionLayer(readRecord('spotlight-description-layer.json'));
+export const retiredServiceDescriptionLayer = createDescriptionLayer(readRecord('retired-service-description-layer.json'));
 export const currentDescriptionLayers = {
-  undoEntry: (entry) => creatorNameLayer.undoEntry(spotlightDescriptionLayer.undoEntry(entry)),
-  redoEntry: (entry) => spotlightDescriptionLayer.redoEntry(creatorNameLayer.redoEntry(entry)),
-  undoManifest: (manifest) => creatorNameLayer.undoManifest(spotlightDescriptionLayer.undoManifest(manifest)),
+  undoEntry: (entry) =>
+    creatorNameLayer.undoEntry(spotlightDescriptionLayer.undoEntry(retiredServiceDescriptionLayer.undoEntry(entry))),
+  redoEntry: (entry) =>
+    retiredServiceDescriptionLayer.redoEntry(spotlightDescriptionLayer.redoEntry(creatorNameLayer.redoEntry(entry))),
+  undoManifest: (manifest) => creatorNameLayer.undoManifest(
+    spotlightDescriptionLayer.undoManifest(retiredServiceDescriptionLayer.undoManifest(manifest))),
   undoPayloadText: (file, text) =>
-    creatorNameLayer.undoPayloadText(file, spotlightDescriptionLayer.undoPayloadText(file, text)),
+    creatorNameLayer.undoPayloadText(file,
+      spotlightDescriptionLayer.undoPayloadText(file, retiredServiceDescriptionLayer.undoPayloadText(file, text))),
 };
 
 // Undo the latest editorial layers before reconstructing the older reviewed copy.
 export const descriptionRevisions = {
   ...baseDescriptionRevisions,
-  afterEntry: (entry) => spotlightDescriptionLayer.redoEntry(
-    baseDescriptionRevisions.afterEntry(spotlightDescriptionLayer.undoEntry(entry))),
+  beforeEntry: (entry) => baseDescriptionRevisions.beforeEntry(retiredServiceDescriptionLayer.undoEntry(entry)),
+  beforeManifest: (manifest) =>
+    baseDescriptionRevisions.beforeManifest(retiredServiceDescriptionLayer.undoManifest(manifest)),
+  beforePayloadText: (file, text) =>
+    baseDescriptionRevisions.beforePayloadText(file, retiredServiceDescriptionLayer.undoPayloadText(file, text)),
+  afterEntry: (entry) => retiredServiceDescriptionLayer.redoEntry(spotlightDescriptionLayer.redoEntry(
+    baseDescriptionRevisions.afterEntry(spotlightDescriptionLayer.undoEntry(retiredServiceDescriptionLayer.undoEntry(entry))))),
+  redoEntry: (entry) => {
+    const prior = baseDescriptionRevisions.redoEntry(entry);
+    const latest = retiredServiceDescriptionLayer.redoEntry(prior);
+    // The later layer keys on id; the original record also checks the payload file.
+    if (latest !== prior) baseDescriptionRevisions.afterEntry(prior);
+    return latest;
+  },
   undoEntry: (entry) => baseDescriptionRevisions.undoEntry(currentDescriptionLayers.undoEntry(entry)),
   undoManifest: (manifest) => baseDescriptionRevisions.undoManifest(currentDescriptionLayers.undoManifest(manifest)),
   undoPayloadText: (file, text) =>
