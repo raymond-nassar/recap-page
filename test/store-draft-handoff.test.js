@@ -220,7 +220,7 @@ test('handoff cleanup, pinned tools, deadlines and one-day retention bound accep
   assert.equal(deadlines.slice(1).reduce((sum, value) => sum + value, 0), 126);
   assert.equal(deadlines.length - 1, 15);
   assert.match(workflow, /group: store-draft-handoff\n {2}cancel-in-progress: false/);
-  assert.match(step('Set up build driver'), /setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1/);
+  assert.match(step('Set up build driver'), /setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce/);
   assert.match(step('Set up build driver'), /node-version: '24\.20\.0'/);
   const winapp = step('Install checksum-verified WinApp CLI');
   assert.match(winapp, /F6DC42E3B4E4709C8F617003008E2CFDD9A51735E04E7170D60EDDA258DB78A8/);

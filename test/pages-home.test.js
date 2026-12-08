@@ -747,8 +747,8 @@ test('the Pages workflow pins the current reviewed actions exactly', () => {
     },
     {
       action: 'actions/setup-node',
-      sha: '949feb2413d6458794dcd2491c4babbbce0c15c1',
-      version: 'v7.1.0',
+      sha: '8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce',
+      version: 'v7.2.0',
     },
     {
       action: 'actions/upload-pages-artifact',
