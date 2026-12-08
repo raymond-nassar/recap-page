@@ -193,5 +193,155 @@
     ],
     "catalogIds": [],
     "deliveryStatus": "ready"
+  },
+  {
+    "position": 5,
+    "id": "weapon-x-1991",
+    "title": "Weapon X (1991)",
+    "url": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1991:",
+    "guideType": "sub-guide",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "The 1991 section selects Marvel Comics Presents #72 to #84. Source and relationship approval are pending.",
+    "sourceRetrievedAt": "2026-12-07",
+    "overlapIds": [
+      "mcu-prep-deadpool-and-wolverine",
+      "nick-fury-reading-order",
+      "wolverine-best-of",
+      "wolverine-reading-order"
+    ],
+    "catalogIds": [],
+    "deliveryStatus": "pending"
+  },
+  {
+    "position": 6,
+    "id": "hulk-future-imperfect-1992",
+    "title": "Hulk: Future Imperfect (1992)",
+    "url": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1992:",
+    "guideType": "sub-guide",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "The 1992 section selects Hulk: Future Imperfect #1 to #2. Source and relationship approval are pending.",
+    "sourceRetrievedAt": "2026-12-07",
+    "overlapIds": [
+      "hulk-best-of",
+      "question-of-the-week-do-you-have-a-hulk-reading-order"
+    ],
+    "catalogIds": [],
+    "deliveryStatus": "pending"
+  },
+  {
+    "position": 7,
+    "id": "inhumans-1998",
+    "title": "Inhumans (1998)",
+    "url": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
+    "sourceSection": "Inhumans",
+    "guideType": "sub-guide",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "The Best 100 section selects Inhumans #1 to #12. The 80-year article selects only #1 and #2. Source and relationship approval are pending.",
+    "sourceRetrievedAt": "2026-12-07",
+    "overlapIds": [
+      "inhumans-reading-order"
+    ],
+    "catalogIds": [],
+    "deliveryStatus": "pending"
+  },
+  {
+    "position": 8,
+    "id": "avengers-ultron-unlimited",
+    "title": "Avengers: Ultron Unlimited",
+    "url": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1999:",
+    "guideType": "sub-guide",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "The 1999 section selects Avengers #19 to #22. Source and relationship approval are pending.",
+    "sourceRetrievedAt": "2026-12-07",
+    "overlapIds": [
+      "ant-man-reading-order",
+      "best-ultron-reading-order",
+      "the-vision-reading-order"
+    ],
+    "catalogIds": [],
+    "deliveryStatus": "pending"
+  },
+  {
+    "position": 9,
+    "id": "silver-surfer-thanos-quest",
+    "title": "Silver Surfer and The Thanos Quest",
+    "url": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1990:",
+    "guideType": "sub-guide",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "The 1990 section selects Silver Surfer #34 to #38 and The Thanos Quest #1 to #2. Source and relationship approval are pending.",
+    "sourceRetrievedAt": "2026-12-07",
+    "overlapIds": [
+      "adam-warlock-reading-order",
+      "amazing-spider-man-reading-order-modern-marvel-era",
+      "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
+      "mcu-prep-avengers-infinity-war-endgame",
+      "mephisto-reading-order",
+      "nebula-reading-order",
+      "silver-surfer-reading-order",
+      "thanos-reading-order",
+      "the-best-marvel-cosmic-stories-of-all-time"
+    ],
+    "catalogIds": [],
+    "deliveryStatus": "pending"
+  },
+  {
+    "position": 10,
+    "id": "x-factor-x-aminations",
+    "title": "X-Factor: X-Aminations",
+    "url": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1993:",
+    "guideType": "sub-guide",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "The 1993 section selects X Factor #87. Source and relationship approval are pending.",
+    "sourceRetrievedAt": "2026-12-07",
+    "overlapIds": [],
+    "catalogIds": [],
+    "deliveryStatus": "pending"
+  },
+  {
+    "position": 11,
+    "id": "wolverine-1988-100",
+    "title": "Wolverine (1988) #100",
+    "url": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1996:",
+    "guideType": "sub-guide",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "The 1996 section selects Wolverine 100. Source and relationship approval are pending.",
+    "sourceRetrievedAt": "2026-12-07",
+    "overlapIds": [
+      "wolverine-reading-order"
+    ],
+    "catalogIds": [],
+    "deliveryStatus": "pending"
+  },
+  {
+    "position": 12,
+    "id": "deadpool-1997-first-eleven-and-annual",
+    "title": "Deadpool (1997): The first eleven issues and annual",
+    "url": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1997:",
+    "guideType": "sub-guide",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "The 1997 section selects Deadpool #1 to #7, Daredevil/Deadpool Annual #1 and Deadpool #8 to #11. Provider details for the annual are missing. Source and relationship approval are pending.",
+    "sourceRetrievedAt": "2026-12-07",
+    "overlapIds": [
+      "daredevil-reading-order",
+      "deadpool-best-of",
+      "mcu-prep-deadpool-and-wolverine"
+    ],
+    "catalogIds": [],
+    "deliveryStatus": "pending"
   }
 ]

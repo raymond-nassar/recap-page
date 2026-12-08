@@ -252,6 +252,14 @@ test('the approved Blood Hunt source stays on its supplemental registration and 
     'the-25-essential-trades-to-marvel-comics-from-1961-to-2000',
     'the-55-best-marvel-comics-of-the-1980s',
     'the-best-marvel-cosmic-stories-of-all-time',
+    'weapon-x-1991',
+    'hulk-future-imperfect-1992',
+    'inhumans-1998',
+    'avengers-ultron-unlimited',
+    'silver-surfer-thanos-quest',
+    'x-factor-x-aminations',
+    'wolverine-1988-100',
+    'deadpool-1997-first-eleven-and-annual',
   ]);
   const record = supplemental[0];
   assert.equal(record.guideType, 'event');
@@ -353,6 +361,40 @@ test('the approved Blood Hunt source stays on its supplemental registration and 
       inventoryPaths: inventories.slice(1, 4).map((file) => path.join(inventoryDir, file)),
     }), /unknown inventory record/);
   });
+});
+
+test('pending shorter guides reserve their actual source sections without approving them', async () => {
+  const supplemental = await readJson(path.join(root, 'scripts', 'data', 'cbh-supplemental-inventory.json'));
+  const eightyYears = 'https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/';
+  const best100 = 'https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/';
+  const expected = [
+    { id: 'weapon-x-1991', url: eightyYears, sourceSection: '1991:' },
+    { id: 'hulk-future-imperfect-1992', url: eightyYears, sourceSection: '1992:' },
+    { id: 'inhumans-1998', url: best100, sourceSection: 'Inhumans' },
+    { id: 'avengers-ultron-unlimited', url: eightyYears, sourceSection: '1999:' },
+    { id: 'silver-surfer-thanos-quest', url: eightyYears, sourceSection: '1990:' },
+    { id: 'x-factor-x-aminations', url: eightyYears, sourceSection: '1993:' },
+    { id: 'wolverine-1988-100', url: eightyYears, sourceSection: '1996:' },
+    { id: 'deadpool-1997-first-eleven-and-annual', url: eightyYears, sourceSection: '1997:' },
+  ];
+  for (const { id, url, sourceSection } of expected) {
+    const record = supplemental.find((entry) => entry.id === id);
+    assert.ok(record, `${id} must have a maintained source registration`);
+    assert.equal(record.url, url);
+    assert.equal(record.sourceSection, sourceSection);
+    assert.equal(record.disposition, 'new-order');
+    assert.equal(record.deliveryStatus, 'pending');
+    assert.deepEqual(record.catalogIds, []);
+  }
+  assert.doesNotThrow(() => validateInventoryState(supplemental));
+
+  const existing = supplemental.find((entry) => entry.id === 'weapon-x-1991');
+  const wholePage = { ...existing };
+  delete wholePage.sourceSection;
+  const duplicate = { ...existing, id: 'duplicate-source-section', position: supplemental.length + 1 };
+  assert.throws(() => validateInventoryState([...supplemental, duplicate]), /Duplicate inventory source section/);
+  const parent = { ...wholePage, id: 'whole-eighty-years', position: supplemental.length + 1 };
+  assert.throws(() => validateInventoryState([...supplemental, parent]), /Duplicate inventory url/);
 });
 
 test('sectional authoring installs one hidden parent and its bound spec, never independent source parts', async (t) => {
