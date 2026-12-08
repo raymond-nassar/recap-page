@@ -25437,6 +25437,7 @@ SCENARIOS.push((await import('./browser-dialog-announcements.mjs')).dialogAnnoun
 SCENARIOS.push((await import('./browser-preview-scroll-452.mjs')).previewScroll452);
 SCENARIOS.push((await import('./browser-preview-rows.mjs')).previewRows);
 SCENARIOS.push((await import('./browser-source-credits.mjs')).sourceCredits);
+SCENARIOS.push((await import('./browser-related-guide.mjs')).relatedGuide);
 SCENARIOS.push((await import('./browser-series-credits.mjs')).seriesCredits);
 SCENARIOS.push((await import('./browser-critic-picks.mjs')).criticPicks);
 SCENARIOS.push((await import('./browser-critic-picks.mjs')).essentialSpotlights);

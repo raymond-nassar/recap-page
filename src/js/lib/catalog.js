@@ -10,7 +10,7 @@ import { coverAddress, normalizeCover } from './model.js';
 import { copyUniverseListFields, universeListProblems } from './universeSchema.js';
 import { universeDefinitions } from '../../data/universeCatalog.js';
 import { filterStoriesByLinks } from './libraryLinks.js';
-import { readElsewherePart, sectionalCatalogGroups } from './sectionalGuide.js';
+import { readElsewherePart, relatedGuidePart, sectionalCatalogGroups } from './sectionalGuide.js';
 import { copySourceCredits, readingNoteProblem, sourceCreditsProblem } from './sourceCredits.js';
 
 export const LIST_TYPES = ['event', 'character-run', 'creator-run', 'era', 'screen-companion'];
@@ -227,7 +227,7 @@ function knownTags(value, vocabulary, max) {
   return kept.slice(0, max);
 }
 
-function normalizeEntry(raw) {
+function normalizeEntry(raw, invalid = () => {}) {
   if (!raw || typeof raw !== 'object') return null;
   if (Object.hasOwn(raw, 'storylines') && typeof raw.storylines !== 'boolean') {
     throw new Error(`Catalog list "${raw.id ?? '(unnamed)'}" has invalid storylines metadata`);
@@ -274,6 +274,18 @@ function normalizeEntry(raw) {
   // single-source credit, which would leave out a site whose terms ask for its name and link.
   if (Object.hasOwn(raw, 'sourceCredits') && sourceCreditsProblem(raw.sourceCredits, raw.source)) return null;
   if (Object.hasOwn(raw, 'readingNote') && readingNoteProblem(raw.readingNote)) return null;
+  // A related link is optional, so a malformed one costs only the link: the list keeps every comic
+  // and the problem is reported rather than passed off as a list with nothing to link.
+  let relatedGuide = null;
+  if (raw.relatedGuides !== undefined) {
+    try {
+      relatedGuide = readElsewhere ? null : relatedGuidePart(raw.relatedGuides);
+      if (!relatedGuide || relatedGuide.issueIds.length !== count) throw new Error('mismatched comics');
+    } catch {
+      relatedGuide = null;
+      invalid(id, 'relatedGuides');
+    }
+  }
 
   return {
     id,
@@ -340,6 +352,7 @@ function normalizeEntry(raw) {
     // than sitting at a point on it. What the catalog is ordered by; see sortCatalog.
     timeline: Number.isInteger(raw.timeline) && raw.timeline >= 1939 ? raw.timeline : null,
     ...(readElsewhere ? { readElsewherePart: readElsewhere } : {}),
+    ...(relatedGuide ? { relatedGuidePart: relatedGuide } : {}),
   };
 }
 
@@ -365,21 +378,35 @@ export function sortCatalog(lists) {
 }
 
 // Returns the usable entries plus a count of entries that had to be dropped, so the view can
-// tell the reader that the catalog is incomplete instead of quietly showing fewer lists.
-export function parseCatalog(raw) {
+// tell the reader that the catalog is incomplete instead of quietly showing fewer lists. Optional
+// details that were left off a kept list are listed in `invalidMetadata` and logged.
+export function parseCatalog(raw, { warn = console.warn } = {}) {
   const entries = Array.isArray(raw?.lists) ? raw.lists : [];
   const lists = [];
   const seen = new Set();
+  const invalidMetadata = [];
+  const invalid = (id, field) => {
+    invalidMetadata.push({ id, field });
+    warn(`Catalog list "${id}" has invalid ${field}; it was left off`);
+  };
   let dropped = 0;
 
   for (const entry of entries) {
-    const list = normalizeEntry(entry);
+    const list = normalizeEntry(entry, invalid);
     if (!list || seen.has(list.id)) {
       dropped += 1;
       continue;
     }
     seen.add(list.id);
     lists.push(list);
+  }
+  const kept = new Set(lists.map((list) => list.id));
+  for (const list of lists) {
+    const steps = list.relatedGuidePart?.steps ?? [];
+    if (steps.some((step) => step.kind === 'guide-link' && (step.catalogId === list.id || !kept.has(step.catalogId)))) {
+      delete list.relatedGuidePart;
+      invalid(list.id, 'relatedGuides');
+    }
   }
   for (const story of groupCatalog(lists)) {
     if (new Set(story.lists.map((list) => list.storylines)).size > 1) {
@@ -397,6 +424,7 @@ export function parseCatalog(raw) {
   const sectionalGroups = sectionalCatalogGroups(raw?.sectionalGuides, lists);
   return {
     lists: sortCatalog(lists), paths: Array.isArray(raw?.paths) ? raw.paths : [], dropped,
+    ...(invalidMetadata.length ? { invalidMetadata } : {}),
     ...(sectionalGroups.length ? { sectionalGroups } : {}),
   };
 }

@@ -202,7 +202,7 @@ flowchart TD
 
 Targeted vendoring reuses pinned payloads for skipped orders, derives the full catalog, then writes
 the complete output batch atomically, including `catalog.json` and generated overlap artifacts,
-at `scripts/vendor-orders.mjs:1036-1151`. Runtime shares the same-origin catalog load and permits
+at `scripts/vendor-orders.mjs:1063-1185`. Runtime shares the same-origin catalog load and permits
 an explicit retry at `src/js/main.js:2454-2473`, independently of the metadata service.
 
 Series and creator names are searched in vendored indexes. Browsing a matching name pages its comics
@@ -279,7 +279,7 @@ sequenceDiagram
     end
 ```
 
-**The transform is pure; the Store writes.** The shared read action at `src/js/views/reading.js:1380-1398` passes
+**The transform is pure; the Store writes.** The shared read action at `src/js/views/reading.js:1381-1399` passes
 a function to the Store. That transform returns new state without side effects at
 `src/js/lib/model.js:830-832`. The write, result, and notification are handled together at
 `src/js/storage.js:816-843`.
@@ -295,7 +295,7 @@ The UI restores the row and shows a notice rather than making an unsaved change 
 offered only after the mark is saved. The next Done, a change of view, and ten seconds
 (`DONE_RESULT_MS`) without the pointer on the message or keyboard focus in it each retire it. The
 offer records the view it was made in, the list's membership and deferral arrays by reference, the
-comic's read timestamp and the list's queue, at `src/js/views/reading.js:1737-1751`. The first
+comic's read timestamp and the list's queue, at `src/js/views/reading.js:1738-1752`. The first
 repaint that changes any of them withdraws it, as does a switch of list, completion, blocked storage
 or another tab's save, while a rename or a note keeps it. Undo checks the same record inside its own
 transaction, so a change that arrives without a repaint is refused rather than written over. Nothing
@@ -310,7 +310,7 @@ synchronization. Catalog and generated publishing panels render when their route
 the reading view, each row is compared against a cache key built from the whole item and its node is
 reused when nothing changed, while the full order is skipped entirely when its container is closed.
 Focus is captured before a rebuild and restored by identity afterwards, at
-`src/js/views/reading.js:932`, which is what keeps the keyboard where the reader left it. The row list is
+`src/js/views/reading.js:933`, which is what keeps the keyboard where the reader left it. The row list is
 committed by moving nodes rather than replacing the container, at
 `src/js/views/reading.js:54-62`.
 
@@ -1051,12 +1051,12 @@ architecture and must rewrite the relevant section rather than merely re-aim its
 Reading Paths add no second content or persistence model. Build-time authoring emits path
 descriptions and ordered Reading List ids into `catalog.json`; the browser treats the paths in that
 parsed generated catalog as the complete authority. `resolveReadingPaths()` resolves every path
-independently against the same catalog stories at `src/js/lib/catalog.js:2041-2094`, including paths
+independently against the same catalog stories at `src/js/lib/catalog.js:2069-2122`, including paths
 emitted from a partition ledger rather than declared in the ordinary curated manifest, at
 `scripts/lib/chapter-orders.mjs:406-416`.
 
 That aggregate model is deliberately separate from shelf orientation. Shelf badges keep the first
-path that reaches a story so one row has one stable position, at `src/js/lib/catalog.js:877-895`.
+path that reaches a story so one row has one stable position, at `src/js/lib/catalog.js:905-923`.
 The aggregate resolver keeps each path's own ordinal and neighbors, so a story shared by future
 paths remains a separate stop in each sequence.
 

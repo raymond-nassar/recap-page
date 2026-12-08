@@ -30,7 +30,7 @@ import { eventReadingOrders } from '../src/data/eventReadingOrders.js';
 import { parseChecklist } from '../src/js/lib/markdown.js';
 import { taggedViewer, appViewerFromUrl } from '../src/js/lib/marvelComicsAppUrl.js';
 import { parseCatalog } from '../src/js/lib/catalog.js';
-import { readElsewherePart, sectionalReadingRows } from '../src/js/lib/sectionalGuide.js';
+import { readElsewherePart, relatedGuidePart, sectionalReadingRows } from '../src/js/lib/sectionalGuide.js';
 import { parseManifest } from '../src/js/lib/curated.js';
 import { parseIssueNumber, reconcileIssueTitleNumber } from './lib/issue-number.mjs';
 import { RateLimiter } from '../src/js/lib/limiter.js';
@@ -575,6 +575,29 @@ function readElsewhereEntry(order, payload) {
   return record;
 }
 
+// A related link is pinned to the reviewed comics on both ends: the vector of the list it sits in,
+// the comic it comes before, and the vector of the list it opens. Any change to either list stops
+// the build here, so a link is revalidated rather than carried silently onto different comics.
+export function relatedGuidesEntry(order, payload, payloadById) {
+  const issueIds = payload.items.map((item) => item.issueId);
+  if (digestCanonicalJson(issueIds) !== order.relatedGuides.sourceVectorDigest) {
+    throw new Error(`${order.id} comics changed since its related links were reviewed`);
+  }
+  const links = order.relatedGuides.links.map(({ catalogId, beforePosition, beforeIssueId, destinationVectorDigest }) => {
+    const destination = (payloadById.get(catalogId)?.items ?? []).map((item) => item.issueId);
+    if (!destination.length || digestCanonicalJson(destination) !== destinationVectorDigest) {
+      throw new Error(`${order.id} related list ${catalogId} changed since it was reviewed`);
+    }
+    if (!destination.includes(beforeIssueId)) {
+      throw new Error(`${order.id} related list ${catalogId} does not hold comic ${beforeIssueId}`);
+    }
+    return { catalogId, beforePosition, beforeIssueId };
+  });
+  const record = { issueIds, links };
+  relatedGuidePart(record);
+  return record;
+}
+
 async function parseSourceOrder(order) {
   const md = await loadOrderText(order);
   const mapping = await loadCbhMapping(order);
@@ -657,8 +680,12 @@ export function catalogContains(payloadById) {
 }
 
 export function validateVendoredCatalog(catalog, payloadById) {
-  const checked = parseCatalog(catalog);
+  const checked = parseCatalog(catalog, { warn: () => {} });
   if (checked.dropped) throw new Error(`${checked.dropped} catalog entries are not valid; catalog.json not written`);
+  if (checked.invalidMetadata?.length) {
+    const named = checked.invalidMetadata.map(({ id, field }) => `${id} ${field}`).join(', ');
+    throw new Error(`Catalog metadata is not valid (${named}); catalog.json not written`);
+  }
   const ids = new Set(checked.lists.map(({ id }) => id));
   for (const { lists } of checked.sectionalGroups ?? []) {
     for (const list of lists) {
@@ -1066,7 +1093,14 @@ async function main() {
     ? Object.fromEntries(Object.entries(entry).flatMap(([key, value]) => (key === 'count'
       ? [['contains', containsById.get(entry.id)], [key, value]]
       : [[key, value]])))
-    : entry));
+    : entry)).map((entry) => {
+    // Added once every payload is known, because a link is checked against the list it opens too.
+    // Only a list that has one gains the key, so every other entry keeps its exact bytes.
+    const order = orders.find((candidate) => candidate.id === entry.id);
+    return order?.relatedGuides
+      ? { ...entry, relatedGuides: relatedGuidesEntry(order, payloadByCatalogId.get(entry.id), payloadByCatalogId) }
+      : entry;
+  });
   const catalogData = {
     lists: catalog,
     ...(sectionalGuides === undefined ? {} : {

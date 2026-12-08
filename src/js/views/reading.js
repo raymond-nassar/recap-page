@@ -330,8 +330,9 @@ export function createReadingView({
       source.replaceChildren(...content);
       showVisit(visitButton(el, entry, createIcon));
       aboutHasSource = content.length > 0;
-      if (aboutSectionalPart !== (entry?.sectionalPart ?? entry?.readElsewherePart ?? null)) {
-        aboutSectionalPart = entry?.sectionalPart ?? entry?.readElsewherePart ?? null;
+      const part = entry?.sectionalPart ?? entry?.readElsewherePart ?? entry?.relatedGuidePart ?? null;
+      if (aboutSectionalPart !== part) {
+        aboutSectionalPart = part;
         if (isCurrent()) renderRows();
       }
       disclosure.hidden = !getState().lists[list.id]?.description && !aboutHasSource

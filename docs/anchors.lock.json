@@ -1919,9 +1919,9 @@
     "fp": "c8320ca66b9a1b3f",
     "head": "static func marvelComicsAppAddress(for url: URL) -> URL? {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:1036-1151|0": {
-    "anchor": "scripts/vendor-orders.mjs:1036-1151",
-    "fp": "a396866c132e4c25",
+  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:1063-1185|0": {
+    "anchor": "scripts/vendor-orders.mjs:1063-1185",
+    "fp": "8b91408d36d2f5b3",
     "head": "// Lists we did not rebuild still have to appear in the catalog, so their entries are derived"
   },
   "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|src/js/api.js:83-122|0": {
@@ -2029,13 +2029,13 @@
     "fp": "b2df7c6a7a91153d",
     "head": "export class ComicSearchRunner {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1380-1398|0": {
-    "anchor": "src/js/views/reading.js:1380-1398",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1381-1399|0": {
+    "anchor": "src/js/views/reading.js:1381-1399",
     "fp": "836cd067a6aef5d3",
     "head": "function toggleSavedRead(item, isCurrent = () => true) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1737-1751|0": {
-    "anchor": "src/js/views/reading.js:1737-1751",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1738-1752|0": {
+    "anchor": "src/js/views/reading.js:1738-1752",
     "fp": "c25557f274159486",
     "head": "function doneContext(listId, issueId, state = getState(), surface = 'hero') {"
   },
@@ -2044,8 +2044,8 @@
     "fp": "2ce9cb5e784ef76c",
     "head": "export function commitRows(container, desired) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:932|0": {
-    "anchor": "src/js/views/reading.js:932",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:933|0": {
+    "anchor": "src/js/views/reading.js:933",
     "fp": "931bd75b9e4067fe",
     "head": "preservingFocus(rows, () => {"
   },
@@ -2089,13 +2089,13 @@
     "fp": "ffcf7e8ddf1cdadb",
     "head": "return {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:2041-2094|0": {
-    "anchor": "src/js/lib/catalog.js:2041-2094",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:2069-2122|0": {
+    "anchor": "src/js/lib/catalog.js:2069-2122",
     "fp": "2993ccc8e75ae0bb",
     "head": "// The shelf placement map deliberately keeps only the first path that reaches a story. This model"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:877-895|0": {
-    "anchor": "src/js/lib/catalog.js:877-895",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:905-923|0": {
+    "anchor": "src/js/lib/catalog.js:905-923",
     "fp": "c223b522bd950f07",
     "head": "stops.forEach((stop, i) => {"
   },
@@ -5909,13 +5909,13 @@
     "fp": "1e32540f481bdd17",
     "head": "test('every stop is listed on the screen its own link names', () => {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:1086-1143|0": {
-    "anchor": "src/js/lib/catalog.js:1086-1143",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:1114-1171|0": {
+    "anchor": "src/js/lib/catalog.js:1114-1171",
     "fp": "8b68a90da05965d2",
     "head": "export const MODERN_TIMELINE_CHAPTER_COUNT = 78;"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:358-364|0": {
-    "anchor": "src/js/lib/catalog.js:358-364",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:371-377|0": {
+    "anchor": "src/js/lib/catalog.js:371-377",
     "fp": "3a6bffed9d7bfbb0",
     "head": "export function sortCatalog(lists) {"
   },
@@ -5929,8 +5929,8 @@
     "fp": "40c251c4ae5eb17d",
     "head": "async function assertRegisteredLaterPeer(id, later, { contracts, json, candidateIds, currentCandidat"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|integrate-serially-against-fresh-evidence|scripts/vendor-orders.mjs:789-810|0": {
-    "anchor": "scripts/vendor-orders.mjs:789-810",
+  "docs/BATCH_READING_LIST_DELIVERY.md|integrate-serially-against-fresh-evidence|scripts/vendor-orders.mjs:816-837|0": {
+    "anchor": "scripts/vendor-orders.mjs:816-837",
     "fp": "a134aada39ad4af0",
     "head": "if (metadataCacheDir && (catalogOnly || only.size === 0)) {"
   },
@@ -6004,8 +6004,8 @@
     "fp": "18d898560df689e1",
     "head": "const ownerConfirmed = entry.identityEvidenceKind === 'owner-confirmed-identity';"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:927-937|0": {
-    "anchor": "scripts/vendor-orders.mjs:927-937",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:954-964|0": {
+    "anchor": "scripts/vendor-orders.mjs:954-964",
     "fp": "a2878ae97b017539",
     "head": "const issueItems = entries.map((e) => {"
   },
@@ -6014,8 +6014,8 @@
     "fp": "5fab7c189727dc6e",
     "head": "export function transcribedDetailsFor(details, orderId, entries, refused) {"
   },
-  "docs/DATA_PROVENANCE.md|owner-selected-critic-s-picks-additions|scripts/vendor-orders.mjs:906-910|0": {
-    "anchor": "scripts/vendor-orders.mjs:906-910",
+  "docs/DATA_PROVENANCE.md|owner-selected-critic-s-picks-additions|scripts/vendor-orders.mjs:933-937|0": {
+    "anchor": "scripts/vendor-orders.mjs:933-937",
     "fp": "6158960fe8e2eda2",
     "head": "const transcribedDetails = await loadOwnerTranscribedDetails(join(SCRIPT_DATA_DIR, 'owner-transcribe"
   },
@@ -6059,8 +6059,8 @@
     "fp": "36eedf872f4e8756",
     "head": "export function synopsisFallback(issue, sessionEntry = null, noSynopsisMarker = undefined) {"
   },
-  "docs/DATA_PROVENANCE.md|the-size-of-the-question-measured-and-what-was-d|src/js/views/reading.js:786|0": {
-    "anchor": "src/js/views/reading.js:786",
+  "docs/DATA_PROVENANCE.md|the-size-of-the-question-measured-and-what-was-d|src/js/views/reading.js:787|0": {
+    "anchor": "src/js/views/reading.js:787",
     "fp": "4facbee243e08cfd",
     "head": "description: synopsisFallback(issue, getSynopsis(issue.issueId), noSynopsisMarker),"
   },
@@ -6269,8 +6269,8 @@
     "fp": "55a4cabc45fcfd0d",
     "head": "webView.reload()"
   },
-  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/lib/catalog.js:1698|0": {
-    "anchor": "src/js/lib/catalog.js:1698",
+  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/lib/catalog.js:1726|0": {
+    "anchor": "src/js/lib/catalog.js:1726",
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
@@ -6304,8 +6304,8 @@
     "fp": "55a4cabc45fcfd0d",
     "head": "webView.reload()"
   },
-  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/lib/catalog.js:1698|0": {
-    "anchor": "src/js/lib/catalog.js:1698",
+  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/lib/catalog.js:1726|0": {
+    "anchor": "src/js/lib/catalog.js:1726",
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
@@ -6389,13 +6389,13 @@
     "fp": "215f5b1a4ede1790",
     "head": "function render() {"
   },
-  "docs/UX_STUDY.md|job-stories|src/js/views/reading.js:1149-1150|0": {
-    "anchor": "src/js/views/reading.js:1149-1150",
+  "docs/UX_STUDY.md|job-stories|src/js/views/reading.js:1150-1151|0": {
+    "anchor": "src/js/views/reading.js:1150-1151",
     "fp": "24b19dfd5a6977eb",
     "head": "detailsBadge(el, item),"
   },
-  "docs/UX_STUDY.md|keyboard|src/js/views/reading.js:446-449|0": {
-    "anchor": "src/js/views/reading.js:446-449",
+  "docs/UX_STUDY.md|keyboard|src/js/views/reading.js:447-450|0": {
+    "anchor": "src/js/views/reading.js:447-450",
     "fp": "94990e1841fd1e69",
     "head": "$('#reading-filters').append(...READING_FILTERS.map((option) => el('label', { class: 'fp' }, ["
   },
@@ -6419,8 +6419,8 @@
     "fp": "facef7270dd9a47e",
     "head": "// Each issue opens in its own tab. Single-tab reuse was tested on 2026-08-03 against a live"
   },
-  "docs/UX_STUDY.md|proto-persona#tolerance-for-missing-metadata|src/js/views/reading.js:1149-1150|0": {
-    "anchor": "src/js/views/reading.js:1149-1150",
+  "docs/UX_STUDY.md|proto-persona#tolerance-for-missing-metadata|src/js/views/reading.js:1150-1151|0": {
+    "anchor": "src/js/views/reading.js:1150-1151",
     "fp": "24b19dfd5a6977eb",
     "head": "detailsBadge(el, item),"
   },
@@ -6549,8 +6549,8 @@
     "fp": "c2ca4aa4ff10907b",
     "head": "--target-min: 24px;"
   },
-  "docs/UX_STUDY.md|ux-a-005-row-actions-are-invisible-until-hover-s|src/js/views/reading.js:1251-1377|0": {
-    "anchor": "src/js/views/reading.js:1251-1377",
+  "docs/UX_STUDY.md|ux-a-005-row-actions-are-invisible-until-hover-s|src/js/views/reading.js:1252-1378|0": {
+    "anchor": "src/js/views/reading.js:1252-1378",
     "fp": "e29f95e85f040f7a",
     "head": "function issueRowActions(item, listId, expanded = false, optionsExpanded = false) {"
   },
@@ -6634,8 +6634,8 @@
     "fp": "0c13bbed47c568da",
     "head": "export function isTextEntry(el) {"
   },
-  "docs/UX_STUDY.md|ux-d-003-the-advertised-keyboard-shortcut-stops-|src/js/views/reading.js:1449-1469|0": {
-    "anchor": "src/js/views/reading.js:1449-1469",
+  "docs/UX_STUDY.md|ux-d-003-the-advertised-keyboard-shortcut-stops-|src/js/views/reading.js:1450-1470|0": {
+    "anchor": "src/js/views/reading.js:1450-1470",
     "fp": "2ce6e2593dd4bccc",
     "head": "function wireShortcuts() {"
   },
@@ -6659,13 +6659,13 @@
     "fp": "38cfb1c5d0e1620d",
     "head": "// `report` is where a failure is written. This used to be alert(), which was the only path in"
   },
-  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:533-541|0": {
-    "anchor": "src/js/views/reading.js:533-541",
+  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:534-542|0": {
+    "anchor": "src/js/views/reading.js:534-542",
     "fp": "b88dc597b86a6fbe",
     "head": "$('#btn-rename-list').addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:558-572|0": {
-    "anchor": "src/js/views/reading.js:558-572",
+  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:559-573|0": {
+    "anchor": "src/js/views/reading.js:559-573",
     "fp": "355fcaaa3ff55b6c",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
@@ -6679,8 +6679,8 @@
     "fp": "3b6c0c221341c6b6",
     "head": "nodes.undoRestore.addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/reading.js:558-572|0": {
-    "anchor": "src/js/views/reading.js:558-572",
+  "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/reading.js:559-573|0": {
+    "anchor": "src/js/views/reading.js:559-573",
     "fp": "355fcaaa3ff55b6c",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
@@ -6694,8 +6694,8 @@
     "fp": "04989906fb44dcf9",
     "head": "<button type=\"button\" class=\"btn btn-g has-tooltip\" id=\"btn-hero-done\" data-tooltip=\"Mark as read an"
   },
-  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/js/views/reading.js:1449-1469|0": {
-    "anchor": "src/js/views/reading.js:1449-1469",
+  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/js/views/reading.js:1450-1470|0": {
+    "anchor": "src/js/views/reading.js:1450-1470",
     "fp": "2ce6e2593dd4bccc",
     "head": "function wireShortcuts() {"
   },
@@ -6724,8 +6724,8 @@
     "fp": "97a2ca23d47688fe",
     "head": "<section id=\"view-library\" class=\"view\" hidden aria-labelledby=\"library-h\">"
   },
-  "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/js/views/reading.js:1150|0": {
-    "anchor": "src/js/views/reading.js:1150",
+  "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/js/views/reading.js:1151|0": {
+    "anchor": "src/js/views/reading.js:1151",
     "fp": "bd66076a7b8dce19",
     "head": "item.source === 'manual' ? el('span', { class: 'badge badge-unknown' }, 'by hand') : null,"
   },

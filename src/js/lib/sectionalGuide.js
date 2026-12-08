@@ -20,6 +20,11 @@ export const READ_ELSEWHERE_COPY = Object.freeze({
   'civil-war-ii': 'The next comics are in Civil War II.',
 });
 
+// Owner-approved reader copy, 2026-12-07, keyed by the list a related link opens. Do not paraphrase.
+export const RELATED_GUIDE_COPY = Object.freeze({
+  'x-of-swords': 'Open the full X of Swords reading list',
+});
+
 function position(value, count, label) {
   if (!Number.isInteger(value) || value < 1 || value > count) {
     throw new Error(`${label} must be a source position from 1 to ${count}`);
@@ -270,6 +275,38 @@ export function readElsewherePart(record) {
     }
     previous = elsewhere;
   }
+  return { issueIds: [...issueIds], steps };
+}
+
+// An ordinary list that links to a fuller guide keeps every comic, in order, and shows each link
+// just before the comic it was pinned to. The link names that comic as well as its position, so a
+// record whose comics have moved fails here rather than putting the link beside a different one.
+export function relatedGuidePart(record) {
+  const { issueIds, links } = record ?? {};
+  if (!Array.isArray(issueIds) || !issueIds.length || !Array.isArray(links) || !links.length
+    || new Set(issueIds).size !== issueIds.length
+    || issueIds.some((key) => !Number.isSafeInteger(key) || key === 0)) {
+    throw new Error('A related link needs the comics of its list');
+  }
+  const before = new Map();
+  for (const link of links) {
+    const { catalogId, beforePosition, beforeIssueId } = link ?? {};
+    if (!link || typeof link !== 'object'
+      || Object.keys(link).some((key) => !['catalogId', 'beforePosition', 'beforeIssueId'].includes(key))
+      || !Object.hasOwn(RELATED_GUIDE_COPY, catalogId)
+      || !Number.isInteger(beforePosition) || beforePosition < 1 || beforePosition > issueIds.length
+      || issueIds[beforePosition - 1] !== beforeIssueId || before.has(beforePosition)) {
+      throw new Error('A related link must name an approved list and the comic it comes before');
+    }
+    before.set(beforePosition, catalogId);
+  }
+  const steps = [];
+  issueIds.forEach((_, index) => {
+    const at = index + 1;
+    const catalogId = before.get(at);
+    if (catalogId) steps.push({ kind: 'guide-link', catalogId, title: RELATED_GUIDE_COPY[catalogId] });
+    steps.push({ kind: 'position', position: at, localPosition: at });
+  });
   return { issueIds: [...issueIds], steps };
 }
 

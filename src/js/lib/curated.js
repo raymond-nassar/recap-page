@@ -28,8 +28,10 @@ import {
   storyKey,
 } from './catalog.js';
 import { copyUniverseListFields, universeListProblems } from './universeSchema.js';
-import { READ_ELSEWHERE_COPY } from './sectionalGuide.js';
+import { READ_ELSEWHERE_COPY, RELATED_GUIDE_COPY } from './sectionalGuide.js';
 import { copySourceCredits, readingNoteProblem, sourceCreditsProblem } from './sourceCredits.js';
+
+const RELATED_GUIDE_KEYS = new Set(['catalogId', 'beforePosition', 'beforeIssueId', 'destinationVectorDigest']);
 
 const str = (v) => (typeof v === 'string' && v.trim() ? v.trim() : null);
 
@@ -252,6 +254,27 @@ function checkEntry(raw, index, seen, sectionalIds) {
       at('readElsewhere must name approved lists and unique source positions on an ordinary local list');
     }
   }
+  // A link to a fuller list, pinned to the reviewed comics at both ends. The vendor script checks
+  // the digests and the anchor comic against the payloads; here only the shape and the copy are.
+  if (Object.hasOwn(raw, 'relatedGuides')) {
+    const record = raw.relatedGuides;
+    const links = record?.links;
+    const digest = (value) => typeof value === 'string' && /^[0-9a-f]{64}$/.test(value);
+    const positions = Array.isArray(links) ? links.map((link) => link?.beforePosition) : [];
+    if (parent || !sourceFile || Object.hasOwn(raw, 'readElsewhere')
+      || !record || typeof record !== 'object' || Array.isArray(record)
+      || Object.keys(record).some((key) => key !== 'sourceVectorDigest' && key !== 'links')
+      || !digest(record.sourceVectorDigest) || !Array.isArray(links) || !links.length
+      || links.some((link) => !link || typeof link !== 'object'
+        || Object.keys(link).some((key) => !RELATED_GUIDE_KEYS.has(key))
+        || !Object.hasOwn(RELATED_GUIDE_COPY, link.catalogId) || link.catalogId === id
+        || !Number.isInteger(link.beforePosition) || link.beforePosition < 1
+        || !Number.isSafeInteger(link.beforeIssueId) || link.beforeIssueId === 0
+        || !digest(link.destinationVectorDigest))
+      || new Set(positions).size !== positions.length) {
+      at('relatedGuides must pin approved lists to reviewed comics on an ordinary local list');
+    }
+  }
   if (errors.length) return { entry: null, errors };
 
   return {
@@ -313,6 +336,12 @@ function checkEntry(raw, index, seen, sectionalIds) {
       expect: Number.isInteger(raw.expect) ? raw.expect : null,
       ...(Object.hasOwn(raw, 'readElsewhere') ? {
         readElsewhere: raw.readElsewhere.map(({ catalogId, positions }) => ({ catalogId, positions: [...positions] })),
+      } : {}),
+      ...(Object.hasOwn(raw, 'relatedGuides') ? {
+        relatedGuides: {
+          sourceVectorDigest: raw.relatedGuides.sourceVectorDigest,
+          links: raw.relatedGuides.links.map((link) => ({ ...link })),
+        },
       } : {}),
     },
     errors: [],
@@ -419,6 +448,11 @@ export function parseManifest(raw) {
     for (const { catalogId } of entry.readElsewhere ?? []) {
       if (!seen.has(catalogId) || sectionalIds.has(catalogId)) {
         errors.push(`"${entry.id}" reads comics in unknown list "${catalogId}"`);
+      }
+    }
+    for (const { catalogId } of entry.relatedGuides?.links ?? []) {
+      if (!seen.has(catalogId) || sectionalIds.has(catalogId)) {
+        errors.push(`"${entry.id}" links to unknown list "${catalogId}"`);
       }
     }
   }
