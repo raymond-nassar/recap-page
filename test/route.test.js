@@ -894,7 +894,7 @@ test('main.js pushes with pushState rather than by assigning the hash', () => {
 // routes carry no filter, so returning from them instead keeps the current setting.
 test('main.js reads an absent filter as All on Back but as the stored one at boot', () => {
   const main = read('src/js/main.js');
-  has(main, /applyRoute\(bootRoute, \{ focus: false, filterIfAbsent: readingView\.currentFilter\(\), aboutTraversal \}\)/, 'boot falling back to the restored filter');
+  has(main, /applyRoute\(bootRoute, \{ focus: false, filterIfAbsent: readingView\.currentFilter\(\), aboutTraversal, keepList \}\)/, 'boot falling back to the restored filter');
   has(main, /applyRoute\(route, \{ focus: true, filterIfAbsent: DEFAULT_FILTER, aboutTraversal \}\)/, 'hashchange falling back to the default');
 });
 

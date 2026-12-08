@@ -23622,6 +23622,89 @@ function completeRestoreErrorText(err) {
   return `name=${name} message=${JSON.stringify(message)} stack=${JSON.stringify(stack || 'none')}`;
 }
 
+// A finished complete restore whose saved writes were all lost, then a fresh page opened on a link to
+// another list. The link's list choice used to be saved as soon as the tab lock answered, before the
+// restore record was read, and that save turned the finishable restore into one changed afterwards
+// (lane 4 probe, 2026-12-07). The page now waits for the startup check and shows the link without
+// saving the choice. The lost writes are reproduced by putting the earlier bytes back on each load.
+SCENARIOS.push({
+  id: 'restore-direct-link',
+  title: 'a link to another list opened over a lost complete restore saves nothing and keeps Finish',
+  async run(page, t) {
+    await page.evaluateOnNewDocument(() => {
+      if (sessionStorage.getItem('check-journal-fail') === '1') {
+        const transaction = IDBDatabase.prototype.transaction;
+        IDBDatabase.prototype.transaction = function (names, ...rest) {
+          if (this.name === 'mrt-complete-restore-v1') throw new DOMException('injected journal read failure', 'UnknownError');
+          return transaction.call(this, names, ...rest);
+        };
+      }
+      const snapshot = sessionStorage.getItem('check-snapshot');
+      if (!snapshot) return;
+      localStorage.clear();
+      for (const [key, value] of Object.entries(JSON.parse(snapshot))) localStorage.setItem(key, value);
+    });
+    await open(page, '/#/data');
+    await page.evaluate(async () => {
+      const { createEmptyState, createList, addIssuesToList, exportBackup } = await import('./js/lib/model.js');
+      let state = createList(createEmptyState(), { id: 'local', name: 'local list' });
+      state = addIssuesToList(state, 'local', [{ issueId: 1, title: 'One' }]).state;
+      state = createList(state, { id: 'other', name: 'other list' });
+      state = addIssuesToList(state, 'other', [{ issueId: 2, title: 'Two' }]).state;
+      state.active = 'local';
+      localStorage.setItem('mrt.state.v2', JSON.stringify({ writeToken: 'seed', ...exportBackup(state) }));
+    });
+    await page.reload({ waitUntil: 'load' });
+    await page.waitForFunction(() => !document.querySelector('#restore-complete').disabled);
+    const file = await completeFileOf(page, 'restored');
+    const before = await page.evaluate(() => {
+      const snapshot = {};
+      for (let i = 0; i < localStorage.length; i += 1) snapshot[localStorage.key(i)] = localStorage.getItem(localStorage.key(i));
+      sessionStorage.setItem('check-snapshot', JSON.stringify(snapshot));
+      return snapshot['mrt.state.v2'];
+    });
+    await pickFile(page, '#restore-complete', file);
+    await page.waitForSelector('#ask[open]');
+    await Promise.all([page.waitForNavigation({ waitUntil: 'load' }), click(page, '#ask-ok')]);
+    await page.waitForSelector('#complete-restore-recovery:not([hidden])', { timeout: 15000 });
+    await page.goto('about:blank');
+    await page.goto(`${page.__origin}/#/read/other`, { waitUntil: 'load' });
+    await page.waitForSelector('#view-read:not([hidden])', { timeout: 15000 });
+    // The startup check settles after the page shows, so the saved bytes are read once it has.
+    await page.waitForSelector('#complete-restore-recovery:not([hidden])', { timeout: 15000 });
+    const after = await page.evaluate(() => ({
+      finish: !document.querySelector('#btn-complete-finish').hidden,
+      status: document.querySelector('#complete-restore-recovery-status').textContent,
+      saved: localStorage.getItem('mrt.state.v2'),
+    }));
+    t.check('the link to another list leaves the saved data exactly as it was', after.saved === before,
+      `active=${JSON.parse(after.saved).active}`);
+    t.check('the restore is still offered to finish, not reported as changed afterwards',
+      after.finish && after.status.includes('closed before it saved') && !after.status.includes('changed afterwards'), after.status);
+
+    // A start whose restore record cannot be read leaves ordinary saving on, so only the startup check
+    // stops the link from saving its list choice. A later start that can read the record still finds
+    // the restore to finish.
+    await page.evaluate(() => sessionStorage.setItem('check-journal-fail', '1'));
+    await page.goto('about:blank');
+    await page.goto(`${page.__origin}/#/read/other`, { waitUntil: 'load' });
+    await page.waitForSelector('#view-read:not([hidden])', { timeout: 15000 });
+    const unreadable = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
+    t.check('with the restore record unreadable the link still leaves the saved data as it was', unreadable === before,
+      `active=${JSON.parse(unreadable).active}`);
+    await page.evaluate(() => sessionStorage.removeItem('check-journal-fail'));
+    await page.goto('about:blank');
+    await page.goto(`${page.__origin}/#/data`, { waitUntil: 'load' });
+    await page.waitForSelector('#complete-restore-recovery:not([hidden])', { timeout: 15000 });
+    const later = await page.evaluate(() => ({
+      finish: !document.querySelector('#btn-complete-finish').hidden,
+      status: document.querySelector('#complete-restore-recovery-status').textContent,
+    }));
+    t.check('a later start that can read the record still offers to finish the restore',
+      later.finish && later.status.includes('closed before it saved'), later.status);
+  },
+});
+
 SCENARIOS.push({
   id: 'complete-restore',
   title: 'an interrupted complete restore survives a browser kill, another tab and a back-forward return without losing or overwriting data',

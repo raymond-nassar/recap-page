@@ -179,3 +179,63 @@ test('with no restore journal at all the move still runs at startup', async () =
     assert.equal(store.state.notes[correction.to], 'Disposable note');
   } finally { await restore.releaseShared(); }
 });
+
+test('every automatic startup writer shares one check, and a lost restore refuses all of them', async () => {
+  const { priorRaw, storage, next, store } = await afterLostRestore();
+  try {
+    const check = next.checkedAtStart();
+    assert.equal(next.checkedAtStart(), check);
+    await check;
+    assert.equal(next.mayRewriteAtStart(), false);
+    assert.equal(next.state.recovery?.kind, 'lost');
+    assert.equal(await reconcileAtStart(next, store), null);
+    assert.equal(storage.getItem(KEY), priorRaw);
+  } finally { await next.releaseShared(); }
+});
+
+test('a startup check that fails blocks automatic writes, says so, and rejects the move', async () => {
+  const { priorRaw, storage, next, store } = await afterLostRestore();
+  try {
+    const failure = new Error('injected startup check failure');
+    next.inspect = async () => { throw failure; };
+    const state = await next.checkedAtStart();
+    assert.equal(next.startCheckError, failure);
+    assert.equal(next.mayRewriteAtStart(), false);
+    assert.match(state.unavailableReason ?? '', /could not check for an unfinished complete restore/);
+    await assert.rejects(reconcileAtStart(next, store), failure);
+    assert.equal(storage.getItem(KEY), priorRaw);
+  } finally { await next.releaseShared(); }
+});
+
+test('an ordinary start lets the automatic writers through once the check has run', async () => {
+  const priorRaw = JSON.stringify({ writeToken: 'disposable-prior', ...exportBackup(priorState()) });
+  const storage = memoryStorage([[KEY, priorRaw]]);
+  const restore = new CompleteRestore({
+    storage, locks: fakeLocks(), journal: fakeJournal(), events: null, clock: () => 864000000,
+    cryptoProvider: webcrypto, reload: () => {}, lockAnswerMs: 200,
+  });
+  restore.start();
+  try {
+    assert.equal(restore.state.phase, 'pending');
+    await restore.checkedAtStart();
+    assert.equal(restore.mayRewriteAtStart(), true);
+    assert.equal(restore.startCheckError, null);
+  } finally { await restore.releaseShared(); }
+});
+test('a failed startup check keeps automatic writes blocked even after a later read succeeds', async () => {
+  const storage = memoryStorage([[KEY, JSON.stringify({ writeToken: 'disposable-prior', ...exportBackup(priorState()) })]]);
+  const restore = new CompleteRestore({
+    storage, locks: fakeLocks(), journal: fakeJournal(), events: null, clock: () => 864000000,
+    cryptoProvider: webcrypto, reload: () => {}, lockAnswerMs: 200,
+  });
+  restore.start();
+  try {
+    const inspect = restore.inspect.bind(restore);
+    restore.inspect = async () => { throw new Error('injected startup check failure'); };
+    await restore.checkedAtStart();
+    restore.inspect = inspect;
+    await restore.inspect();
+    assert.equal(restore.journalUnchecked, false);
+    assert.equal(restore.mayRewriteAtStart(), false);
+  } finally { await restore.releaseShared(); }
+});

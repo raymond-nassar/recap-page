@@ -536,9 +536,9 @@ let settingsSaveDeferred = null;
 
 function saveSettings() {
   if (completeRestore.state.phase === 'pending') {
-    settingsSaveDeferred ??= completeRestore.settled.then(() => {
+    settingsSaveDeferred ??= completeRestore.checkedAtStart().then(() => {
       settingsSaveDeferred = null;
-      if (completeRestore.writable()) saveSettings();
+      if (completeRestore.writable() && completeRestore.mayRewriteAtStart()) saveSettings();
     });
     return true;
   }
@@ -768,10 +768,10 @@ function reportBlockedLegacyCleanup({ activeCleared }) {
 }
 
 async function runCachePurge() {
-  // Its first write can come before the tab lock answers, so it waits for the answer, and a start
-  // that is paused for a restore leaves the cleanup to the next one.
-  await completeRestore.settled;
-  if (!completeRestore.writable()) return;
+  // Its first write can come before the tab lock answers, so it waits for the startup check, and a
+  // start that may not rewrite saved data leaves the cleanup to the next one.
+  await completeRestore.checkedAtStart();
+  if (!completeRestore.writable() || !completeRestore.mayRewriteAtStart()) return;
   const marker = cachePurgeMark(localStorage);
   sanitizeStoredIssueDescriptions(store, localStorage.getItem(STATE_KEY), {
     adoptCurrent: true,
@@ -1758,7 +1758,7 @@ function rememberAbout() {
 // during module evaluation, which left the hashchange listener unregistered. `Object.hasOwn` asks
 // the question the guard means. BL-068 has since given the map a null prototype, so this now holds
 // twice over, and it stays because it states the question rather than relying on the map's type.
-function applyRoute(route, { focus, filterIfAbsent, aboutTraversal = false, preparedOrder }) {
+function applyRoute(route, { focus, filterIfAbsent, aboutTraversal = false, preparedOrder, keepList = false }) {
   const departedPreviewId = routedPreviewId;
   const departedPreviewHref = departedPreviewId
     ? formatRoute({ view: 'new-to-comics', previewId: departedPreviewId, previewPosition: routedPreviewPosition }) : null;
@@ -1826,8 +1826,8 @@ function applyRoute(route, { focus, filterIfAbsent, aboutTraversal = false, prep
       return;
     }
     if (route.listId && route.listId !== activeListId() && Object.hasOwn(store.state.lists, route.listId)) {
-      store.update((s) => setActive(s, route.listId));
-      if (!store.lastUpdateOk) {
+      if (!keepList) store.update((s) => setActive(s, route.listId));
+      if (keepList || !store.lastUpdateOk) {
         applyingRoute = false;
         showView(view, { focus });
         return;
@@ -3797,22 +3797,25 @@ export function boot() {
   // a return from the reader or another app keeps the page as it was. focus:false either way, so
   // arriving at the page never takes focus off the document the reader has not started using yet.
   const bootRoute = parseRoute(location.hash);
-  const startRoute = () => {
+  const startRoute = ({ keepList = false } = {}) => {
     // The address bar is now allowed to be written, but not before: renderAll has just run once, and
     // an ungated sync inside it would have overwritten the incoming hash before it was read.
     routeReady = true;
     acknowledgedHash = location.hash;
     const aboutTraversal = typeof history.state?.aboutOpen === 'boolean';
-    if (bootRoute) applyRoute(bootRoute, { focus: false, filterIfAbsent: readingView.currentFilter(), aboutTraversal });
+    if (bootRoute) applyRoute(bootRoute, { focus: false, filterIfAbsent: readingView.currentFilter(), aboutTraversal, keepList });
     else showView('home', { focus: false, aboutTraversal });
   };
-  // An address naming a list other than the active one saves that choice, so it waits for the tab
-  // lock's answer like every other write, with the address left exactly as it arrived until then.
+  // An address naming a list other than the active one saves that choice, so it waits for the startup
+  // check like every other automatic write, with the address left exactly as it arrived until then. A
+  // start that may not rewrite saved data shows the page without saving the choice.
   const choosesList = Boolean(bootRoute?.listId) && bootRoute.listId !== activeListId()
     && Object.hasOwn(store.state.lists, bootRoute.listId);
   if (choosesList && completeRestore.state.phase === 'pending') {
     // A page that has to reload because another tab changed saved data writes nothing first.
-    void completeRestore.settled.then(() => { if (!completeRestore.state.reloading) startRoute(); });
+    void completeRestore.checkedAtStart().then(() => {
+      if (!completeRestore.state.reloading) startRoute({ keepList: !completeRestore.mayRewriteAtStart() });
+    });
   } else startRoute();
   // #1601: saved comics move to this release's identities once saving is open, before cloud backup
   // compares anything. The deferred journal read, after the first render, comes first, so a retained
