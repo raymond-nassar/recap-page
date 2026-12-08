@@ -2199,7 +2199,8 @@ test('native Search test measures the box label and the scope dropdown at 44 poi
   assert.match(searchProbe, /screens\.push\(snapshot\('view-add'\)\)/);
   assert.ok(searchProbe.includes('\\(Self.searchAuditPreparation)'), 'the Search probe installs its focus-release target');
   assert.match(body, /for category in \[UIContentSizeCategory\.large, \.accessibilityExtraExtraExtraLarge\]/);
-  assert.match(body, /let scopeName = "Show results for"[\s\S]*?elementType IN %@", scopeName,\s*\[XCUIElement\.ElementType\.popUpButton, \.button\]/);
+  // The value separates the select from its same-named caption wrapper in the measured iPad tree.
+  assert.match(body, /let scopeName = "Show results for"\s*let scopePicker = app\.webViews\.firstMatch\.descendants\(matching: \.other\)\.matching\(NSPredicate\(\s*format: "label == %@ AND value == %@", scopeName, "Top"\)\)/);
   assert.doesNotMatch(body, /for scope in \[/, 'the six scope buttons are gone');
   assert.match(body, /scopes\["chosen"\] as\? String == "top"/);
   assert.match(presentationTests, /chosen: document\.getElementById\('search-scope'\)\?\.value/);
