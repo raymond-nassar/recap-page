@@ -9049,25 +9049,43 @@ const SCENARIOS = [
       const rgb = (value) => parseColour((value?.match(/rgba?\((\d+), (\d+), (\d+)/) ?? []).slice(1, 4).join(' ')) ?? null;
       const measured = { light: {}, dark: {}, forced: {} };
       const painted = [];
+      // Waits out every finite running animation, the view's arrival fade included, then two frames.
+      // Keeping only transitions measured spotlights-sort at 1.862 on a 13,024px Spotlights page in
+      // lane 7's merge 0d02c05f: its text was painted part way through the view-enter fade.
+      const settle = () => page.evaluate(async () => {
+        for (let round = 0; round < 5; round += 1) {
+          const pending = document.getAnimations().filter((animation) => animation.playState === 'running'
+            && animation.effect?.getComputedTiming().endTime !== Infinity);
+          if (!pending.length) break;
+          await Promise.all(pending.map((animation) => animation.finished.catch(() => {})));
+        }
+        await new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
+      });
       for (const [route, selector] of pages) {
         await page.evaluate((hash) => { location.hash = hash; }, `#/${route}`);
         await page.waitForSelector(`#view-${route}:not([hidden])`, { timeout: 15000 });
         if (route !== 'add') await page.waitForSelector(selector, { visible: true, timeout: 15000 });
         else await page.waitForSelector(selector, { timeout: 15000 });
+        await settle();
         for (const theme of ['light', 'dark']) {
           await page.evaluate((value) => { document.documentElement.dataset.theme = value; }, theme);
           await page.mouse.move(0, 0);
-          // A theme switch fades colors, so read only once every transition has finished.
-          await page.evaluate(() =>           Promise.all(document.getAnimations().filter((animation) => animation instanceof CSSTransition).map((animation) => animation.finished.catch(() => {}))));
+          // A theme switch fades colors, so read only once every animation has finished.
+          await settle();
           measured[theme][route] = await read(selector);
           if (route === 'add') continue;
           // The dropdown's own text against its own painted fill, read from the screen.
-          for (const spot of await page.$$eval(selector, (nodes) => nodes.map((node) => {
-            node.scrollIntoView({ block: 'center' });
-            const box = node.getBoundingClientRect();
-            return { id: node.id, x: Math.round(box.left), y: Math.round(box.top), width: Math.round(box.width),
-              height: Math.round(box.height), scrollX, scrollY };
-          }))) {
+          const count = await page.$$eval(selector, (nodes) => nodes.length);
+          for (let index = 0; index < count; index += 1) {
+            await page.$$eval(selector, (nodes, at) => nodes[at].scrollIntoView({ block: 'center' }), index);
+            await settle();
+            const spot = await page.$$eval(selector, (nodes, at) => {
+              const box = nodes[at].getBoundingClientRect();
+              const { width, height } = visualViewport;
+              return { id: nodes[at].id, x: Math.round(box.left), y: Math.round(box.top), width: Math.round(box.width),
+                height: Math.round(box.height), scrollX, scrollY,
+                onScreen: box.left >= 0 && box.top >= 0 && box.right <= width && box.bottom <= height };
+            }, index);
             const row = Math.round(spot.height / 2);
             const shot = decodePng(await page.screenshot({
               clip: { x: spot.x + spot.scrollX, y: spot.y + spot.scrollY, width: spot.width, height: spot.height },
@@ -9075,7 +9093,8 @@ const SCENARIOS = [
             }));
             const fill = shot.pixel(4, row);
             const text = Array.from({ length: Math.max(0, Math.min(spot.width - 48, 200) - 12) }, (_, i) => shot.pixel(12 + i, row));
-            painted.push({ route, theme, id: spot.id, text: Math.max(0, ...text.map((pixel) => ratio(pixel, fill))) });
+            painted.push({ route, theme, id: spot.id, onScreen: spot.onScreen,
+              text: Math.max(0, ...text.map((pixel) => ratio(pixel, fill))) });
           }
         }
         await page.emulateMediaFeatures([{ name: 'forced-colors', value: 'active' }]);
@@ -9095,7 +9114,7 @@ const SCENARIOS = [
           JSON.stringify({ reference, counted, differing }));
       }
       t.check('every dropdown\'s painted text clears 4.5:1 against its own fill, in both themes',
-        painted.length >= 12 && painted.every(({ text }) => text >= 4.5), JSON.stringify(painted));
+        painted.length >= 12 && painted.every(({ text, onScreen }) => onScreen && text >= 4.5), JSON.stringify(painted));
       const [forcedReference] = measured.forced.add;
       const forcedDiffering = Object.entries(measured.forced).flatMap(([route, selects]) => selects.map((select) => ({ route, select })))
         .filter(({ select }) => ['appearance', 'borderTopStyle', 'borderTopWidth', 'borderTopColor', 'color', 'backgroundColor']
