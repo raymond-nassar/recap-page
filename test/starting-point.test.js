@@ -228,7 +228,8 @@ test('the guide asks both questions with the approved words above its one result
   assert.deepEqual(radios, [['new', 'I\u2019m new'], ['experienced', 'I\u2019ve read Marvel comics before']]);
   assert.doesNotMatch(section, /checked/, 'no answer is chosen for the reader');
   assert.match(section, /<label for="guide-start-favorite" class="story-type-label">Who would you like to read about\?<\/label>/);
-  assert.match(section, /<select id="guide-start-favorite"><option value="">No preference<\/option><\/select>/);
+  assert.match(section, /<select id="guide-start-favorite" aria-describedby="guide-start-favorite-order"><option value="">No preference<\/option><\/select>\s*<p id="guide-start-favorite-order" class="rail-hint">Most popular first<\/p>/,
+    'the popularity cue sits under the selector and describes it');
   const result = section.slice(section.indexOf('id="guide-start-result"'));
   assert.ok(section.indexOf('id="guide-start-favorite"') < section.indexOf('id="guide-start-result"'));
   assert.match(result, /<p id="guide-start-hint" class="rail-hint">Answer a question above to see where to start\.<\/p>/);

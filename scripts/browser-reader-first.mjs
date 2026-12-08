@@ -277,7 +277,7 @@ try {
 
     if (selectedCases.includes('settings')) {
       await load('data');
-      await capture('data', ['#btn-export-json', '#backup-export-options > summary', '#metadata-settings > summary']);
+      await capture('data', ['#btn-export-json', '#backup-export-options > summary', '#advanced-settings > summary', '#danger-zone > summary']);
       if (profile.width <= 700) {
         // The install and Cloud backup cards start hidden, so their three summaries measured 0 pixels on
         // a 390px phone while every visible one was 48. No other check measures them once shown, so
@@ -318,13 +318,15 @@ try {
         const optional = document.querySelector('#backup-export-options');
         return !!restore.getClientRects().length && !!backup.getClientRects().length && !optional.open
           && restore.getBoundingClientRect().top < optional.getBoundingClientRect().top
-          && !document.querySelector('#metadata-settings').open;
-      }), prefix('backup and restore lead; exports and metadata configuration start closed'));
+          && !document.querySelector('#metadata-settings').open
+          && !document.querySelector('#advanced-settings').open && !document.querySelector('#danger-zone').open;
+      }), prefix('backup and restore lead; exports, Advanced and the danger zone start closed'));
       check(await page.evaluate(() => ['restore-report', 'btn-undo-restore', 'salvage-list', 'salvage-report', 'api-report', 'cache-report', 'btn-wipe']
         .every((id) => !document.getElementById(id).closest('#backup-export-options, #metadata-settings'))),
       prefix('recovery, undo and error regions stay outside optional disclosures'));
       await click(page, '#backup-export-options > summary');
       check(await page.$eval('#btn-export-order-2', (node) => !!node.getClientRects().length), prefix('order-only export remains reachable'));
+      await click(page, '#advanced-settings > summary');
       await click(page, '#metadata-settings > summary');
       await page.focus('#api-base');
       check(await page.$eval('#api-base', (node) => document.activeElement === node && !!node.getClientRects().length),

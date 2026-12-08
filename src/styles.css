@@ -1384,11 +1384,20 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
 #view-data .backup-restore-label { display: block; font-size: var(--t-body); margin: var(--space-7) 0 var(--space-3); font-weight: 600; }
 #view-data .backup-restore-label + .rail-hint { margin: 0 0 var(--space-4); max-width: 62ch; }
 .setgroup { margin-bottom: var(--space-8); }
-#view-data .setgroup > h2 {
+#view-data .setgroup > h2, #view-data .setgroup-disclosure > summary > h2 {
   font-size: var(--t-subtitle); font-weight: 600; margin: var(--space-8) var(--space-1) var(--space-5); padding-bottom: var(--space-3); overflow-wrap: anywhere; hyphens: auto;
 }
 #view-data .setgroup > .setgroup-note { margin: 0 var(--space-1) var(--space-5); max-width: 64ch; }
 .card-danger { border-color: rgb(var(--red-line) / 20%); }
+/* Advanced and the danger zone start closed. Their headings stay the summaries, so the page outline
+   and the names a screen reader lists are unchanged; only the content waits to be asked for. */
+.setgroup-disclosure > summary {
+  display: flex; align-items: center; gap: var(--space-4); min-height: var(--target-touch); cursor: pointer;
+}
+.setgroup-disclosure > summary::after { content: "›"; content: "›" / ""; margin-left: auto; font-size: var(--t-body-lg); color: var(--dim); }
+.setgroup-disclosure[open] > summary::after { transform: rotate(90deg); }
+#danger-zone > summary > h2 { margin: 0; }
+#danger-zone[open] > summary { margin-bottom: var(--space-4); }
 
 /* Cloud backup (#810). Its rows and its switch set their own display, which would otherwise defeat the
    hidden attribute that keeps each out of the states it does not belong to. Each backup found in the
@@ -1510,20 +1519,15 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
    Forced colors still replace both with the system pair, and iOS draws its own picker. */
 select option, select optgroup { background-color: var(--card-2); color: var(--text); }
 select option:disabled { color: var(--muted); }
+/* The platform's "Choose File" control, drawn as the app's outlined button (.btn-g) wherever a file
+   is chosen, so the salvage banner's check matches the Backup page's restores. */
 input[type="file"]::file-selector-button {
-  background: none; color: var(--muted); border: var(--stroke-1) solid var(--line-2);
-  border-radius: var(--radius-md); padding: var(--space-3) var(--space-5); font: inherit; font-size: var(--t-body);
-  margin-right: var(--space-4); cursor: pointer;
-}
-input[type="file"]::file-selector-button:hover { color: var(--text); background: rgb(var(--tint-base) / 5.098%); }
-#view-data input[type="file"] { max-width: 100%; min-width: 0; }
-#view-data input[type="file"]::file-selector-button {
   min-height: var(--target); padding: var(--space-5) var(--space-7); border-radius: var(--radius-lg);
-  background: rgb(var(--tint-base) / 5.882%); color: var(--text); font-weight: 600;
+  border: var(--stroke-1) solid var(--line-2); background: rgb(var(--tint-base) / 5.882%); color: var(--text);
+  font: inherit; font-size: var(--t-body); font-weight: 600; margin-right: var(--space-4); cursor: pointer;
 }
-#view-data input[type="file"]::file-selector-button:hover {
-  background: rgb(var(--tint-base) / 9.804%);
-}
+input[type="file"]::file-selector-button:hover { background: rgb(var(--tint-base) / 9.804%); }
+#view-data input[type="file"] { max-width: 100%; min-width: 0; }
 
 .addpri { border-color: rgb(var(--tint-base) / 20%); background: rgb(var(--tint-base) / 3.922%); }
 .addpri h2, #view-data .addpri h3 { font-size: var(--t-subtitle); }
@@ -1656,6 +1660,11 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
 }
 .search-hub-card .gi { color: var(--dim); font-size: 1.35rem; }
 .search-hub-card:hover { border-color: var(--accent-text); background: var(--card-2); }
+.search-hub-card[hidden], .search-hub[hidden] { display: none; }
+/* Series and Creators open a filter in place, so they are buttons, but they read as the same kind of
+   destination as the link tiles around them: measured in Edge, the only differences were the link
+   underline and the native button appearance. */
+button.search-hub-card { appearance: none; text-decoration: underline; }
 .library-tools { margin-top: var(--space-9); }
 .search-suggestions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); margin-bottom: var(--space-5); }
 .search-suggestions[hidden] { display: none; }
@@ -2634,7 +2643,7 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
   .pbar i, .ri .bar i { background: Highlight; }
   .rail-tip { border: var(--stroke-1) solid CanvasText; background: Canvas; }
   .addpri, .pill-held, .res-head, .comic-builder { border-color: CanvasText; }
-  #view-data .setgroup > h2 { border-bottom: var(--stroke-1) solid CanvasText; }
+  #view-data .setgroup > h2, #view-data .setgroup-disclosure > summary > h2 { border-bottom: var(--stroke-1) solid CanvasText; }
   .notice { border: var(--stroke-1) solid CanvasText; }
   .timeline-era-head { border-color: CanvasText; border-left-color: Highlight; }
   .timeline-era-head .shelf-section-blurb { color: CanvasText; }
@@ -3294,7 +3303,7 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 /* The Data page's groups and the About page's topics are signposts, so they take a blue edge. The
    danger zone's heading sits inside its own card rather than directly under a group, so it keeps
    its red and never meets the blue. */
-#view-data .setgroup > h2, #view-about .card-static h3 {
+#view-data .setgroup > h2, #view-data .setgroup-disclosure > summary > h2, #view-about .card-static h3 {
   border-inline-start: var(--stroke-3) solid var(--brand-blue); padding-inline-start: var(--space-4) !important;
 }
 
@@ -3351,7 +3360,7 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 @media (forced-colors: active) {
   #view-home .sec-h > :is(h2, h3), #view-read .sec-h > h2, #issue-focus-h,
   #view-library .sec-h > h2, #view-library .library-tools > h2 { --heading-bar: CanvasText; }
-  #view-data .setgroup > h2, #view-about .card-static h3 { border-inline-start-color: CanvasText; }
+  #view-data .setgroup > h2, #view-data .setgroup-disclosure > summary > h2, #view-about .card-static h3 { border-inline-start-color: CanvasText; }
   .empty-state { border-color: CanvasText; }
   .empty-state .empty-glyph { color: CanvasText; }
   :is(#view-catalog, #view-genres, #view-spotlights, #view-marvel-on-screen, #view-marvel-ages, #view-young-readers, #view-universes, #view-creators) > .head { background: none; }

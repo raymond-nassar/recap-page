@@ -259,6 +259,14 @@ function check(value, message) {
   assertions++;
 }
 async function click(page, selector) {
+  // Advanced and the danger zone start closed; a reader opens one before reaching inside it.
+  await page.waitForSelector(selector);
+  await page.$eval(selector, (node) => {
+    const section = node.closest('details.setgroup-disclosure');
+    if (section && !section.open && !section.querySelector(':scope > summary').contains(node)) {
+      section.querySelector(':scope > summary').click();
+    }
+  });
   await page.waitForSelector(selector, { visible: true });
   await page.$eval(selector, (node) => node.click());
 }

@@ -17723,6 +17723,7 @@ SCENARIOS.push({
       richNames.length >= 6 && richNames.every((card) => card.name.includes(card.title)),
       JSON.stringify(richNames));
     await open(page, '/#/data');
+    await revealReadingControl(page, '#btn-wipe');
     await page.focus('#btn-wipe');
     await page.keyboard.press('Enter');
     await page.waitForSelector('#ask[open]');
@@ -19565,7 +19566,7 @@ SCENARIOS.push({
         'Collapse sidebar', 'Library', 'Search', 'Backup & settings', 'About this app', 'Find a starting point',
         'Enjoyed', 'Did not enjoy',
         'Everything read', 'Your ratings', 'Progress by series', 'Added by hand', 'Modern Timeline', 'Marvel Ages', 'Look up comics',
-        'Reading guides', 'Characters', 'Series', 'Creators', 'Genres', 'Marvel Ages', 'Universes',
+        'Modern Timeline', 'Characters', 'Series', 'Creators', 'Genres', 'Marvel Ages', 'Universes',
         'Find a series', 'Find a creator',
       ]), JSON.stringify(inventory));
     t.check('all 40 static and generated SVGs are decorative and cannot become keyboard stops',
@@ -19584,6 +19585,19 @@ SCENARIOS.push({
     const seen = new Set();
     const routes = ['home', 'browse', 'marvel-ages', 'age-modern', 'library', 'add', 'add-search', 'add-series', 'add-creator'];
     for (const route of routes) {
+      if (route === 'library') {
+        // Library shortcut tiles stay hidden until they have something to open, so give each of the
+        // four drawn ones content: a read and rated comic, a comic added by hand, and a saved list.
+        const saved = fixtureReadingState();
+        const first = ORDER.items[0].issueId;
+        saved.schemaVersion = 4;
+        saved.read = { [first]: 1234 };
+        saved.ratings = { [first]: 4 };
+        saved.issues[-9451] = { issueId: -9451, title: 'Hand-added comic', source: 'manual' };
+        saved.lists.fixture.itemIds.push(-9451);
+        await page.evaluate((state) => localStorage.setItem('mrt.state.v2', JSON.stringify(state)), saved);
+        await page.reload({ waitUntil: 'load' });
+      }
       await page.evaluate((view) => { location.hash = `#/${view}`; }, route);
       await page.waitForSelector(`#view-${route === 'browse' ? 'home' : route}:not([hidden])`);
       await page.evaluate(() => document.querySelectorAll('.gi').forEach((icon) => {
@@ -19985,6 +19999,11 @@ async function revealReadingControl(page, selector) {
     }
     const row = target.closest('.ract')?.closest('.row-actions');
     if (row && !row.classList.contains('is-open')) row.querySelector('.row-actions-toggle').click();
+    // Advanced and the danger zone start closed; a reader opens one before reaching inside it.
+    const section = target.closest('details.setgroup-disclosure');
+    if (section && !section.open && !section.querySelector(':scope > summary').contains(target)) {
+      section.querySelector(':scope > summary').click();
+    }
   }, selector);
 }
 

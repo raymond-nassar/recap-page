@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 import {
   completeRestoreQuestion, createDataView, eraseDialogBody, eraseOutcome, keepCurrentQuestion,
+  revealReportedDisclosures,
 } from '../src/js/views/data.js';
 import {
   cloudBackupStatus, cloudCardStatus, cloudEraseNote, cloudSyncQuestion, createCloudBackupView,
@@ -14,6 +15,30 @@ import {
 import { createEmptyState, createList, exportBackup } from '../src/js/lib/model.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+
+// A cache warning written at startup into closed Advanced would be announced and never seen.
+test('a closed settings section opens when one of its reports is written, and stays as left otherwise', () => {
+  const observers = [];
+  class Observer {
+    constructor(callback) { this.callback = callback; observers.push(this); }
+    observe() {}
+  }
+  const quiet = { childNodes: [] };
+  const report = { childNodes: [] };
+  const withReport = { open: false, querySelectorAll: () => [quiet, report] };
+  const withoutReports = { open: false, querySelectorAll: () => [] };
+  const doc = {
+    defaultView: { MutationObserver: Observer },
+    querySelectorAll: () => [withReport, withoutReports],
+  };
+
+  revealReportedDisclosures(doc);
+  assert.equal(withReport.open, false, 'an empty report should leave the section closed');
+  report.childNodes.push({});
+  for (const observer of observers) observer.callback();
+  assert.equal(withReport.open, true);
+  assert.equal(withoutReports.open, false);
+});
 
 // -- pure exports importable from data.js --
 

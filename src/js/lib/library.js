@@ -22,6 +22,7 @@
 
 import { isRead, readIssues, manualIssues } from './model.js';
 import { readSummary, manualSummary, readGroups, titleGroups } from './librarySummary.js';
+import { ratedComics } from './ratedComics.js';
 
 export const DEFAULT_LIST_NAME = 'My Reading List';
 
@@ -157,6 +158,21 @@ export function missingDetailFields(issue) {
     fields.push('creators');
   }
   return fields;
+}
+
+// Which Library shortcut tiles have anything behind them. The owner chose to hide a tile until it
+// does, because six tiles that each open an empty page were the first thing a new reader saw.
+// `completedCount` is null when completion history could not be read. That tile stays shown then,
+// since its page is where the reader is told so, and hiding it would hide the problem as well.
+export function libraryShortcutsWithContent(state, completedCount) {
+  const shown = new Set();
+  if (Object.keys(state.read).length) shown.add('library-read');
+  if (ratedComics(state).length) shown.add('library-rated');
+  if (completedCount == null || completedCount > 0) shown.add('completed');
+  if (state.listOrder.some((id) => state.lists[id]?.itemIds.length)) shown.add('progress');
+  if (manualIssues(state).length) shown.add('library-manual');
+  if (missingDetailIssues(state).length) shown.add('library-missing');
+  return shown;
 }
 
 export function missingDetailIssues(state) {

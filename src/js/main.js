@@ -12,7 +12,7 @@ import {
 import { chooseMarkdownExport } from './views/markdown-export.js';
 import { serializeReadingOrder, markdownFilename } from './lib/markdown.js';
 import { legacyReadingOrder } from './lib/legacyReadingOrders.js';
-import { DEFAULT_LIST_NAME, LIBRARY_VIEWS } from './lib/library.js';
+import { DEFAULT_LIST_NAME, LIBRARY_VIEWS, libraryShortcutsWithContent } from './lib/library.js';
 import {
   parseCatalog, catalogEntries,
   availableHomeCategories, HOME_CATEGORIES,
@@ -3422,6 +3422,20 @@ function renderLibraryHub() {
   const yours = $('#library-yours');
   savedLists.render(yours, $('#library-yours-list'), { ids: listHistory.activeIds(store.state) });
   $('#library-empty').hidden = store.state.listOrder.length !== 0;
+  const empty = store.state.listOrder.length === 0;
+  // The empty state's Browse is the one filled button, so New empty list steps back to outlined
+  // until there is a list.
+  $('#btn-new-list').classList.toggle('primary', !empty);
+  $('#btn-new-list').classList.toggle('btn-g', empty);
+  const shown = libraryShortcutsWithContent(store.state, listHistory.counts(store.state)?.completed ?? null);
+  for (const section of document.querySelectorAll('#library-reading, #library-tools')) {
+    let any = false;
+    for (const tile of section.querySelectorAll('.search-hub-card')) {
+      tile.hidden = !shown.has(tile.dataset.view);
+      any ||= !tile.hidden;
+    }
+    section.hidden = !any;
+  }
   ratedView.renderShelf();
 }
 

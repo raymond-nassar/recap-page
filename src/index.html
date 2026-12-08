@@ -289,7 +289,8 @@
               <div class="story-type-choices">
                 <div class="story-type-group">
                   <label for="guide-start-favorite" class="story-type-label">Who would you like to read about?</label>
-                  <select id="guide-start-favorite"><option value="">No preference</option></select>
+                  <select id="guide-start-favorite" aria-describedby="guide-start-favorite-order"><option value="">No preference</option></select>
+                  <p id="guide-start-favorite-order" class="rail-hint">Most popular first</p>
                 </div>
               </div>
               <div id="guide-start-result">
@@ -672,7 +673,7 @@
               <h2>No Reading Lists yet</h2>
               <div class="actions">
                 <a href="#/browse" class="btn primary" data-view="home" data-at="categories">Browse</a>
-                <a href="#/add" class="btn" data-view="add">Search</a>
+                <a href="#/add" class="btn btn-g" data-view="add">Search</a>
               </div>
               <p><a href="#/new-to-comics" class="home-guide-link" data-view="new-to-comics">New to comics? Start here</a></p>
             </section>
@@ -1042,7 +1043,7 @@
                 <h2 id="search-browse-h">Browse by</h2>
                 <div class="search-hub-grid">
                   <a href="#/catalog" class="search-hub-card" data-view="catalog">
-                    <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#timeline"/></svg><span>Reading guides</span>
+                    <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#timeline"/></svg><span>Modern Timeline</span>
                   </a>
                   <a href="#/spotlights" class="search-hub-card" data-view="spotlights">
                     <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#characters"/></svg><span>Characters</span>
@@ -1251,7 +1252,7 @@
               <div class="card card-static addpri">
                 <h3>Reading data</h3>
                 <div class="field-row">
-                  <button type="button" id="btn-export-json" class="btn">Download reading-data backup</button>
+                  <button type="button" id="btn-export-json" class="btn btn-g">Download reading-data backup</button>
                 </div>
                 <label class="backup-restore-label" for="restore-file">Restore a reading-data backup</label>
                 <p class="rail-hint" id="restore-file-hint">Restoring replaces all reading data after confirmation and keeps a saved copy of what it replaces.</p>
@@ -1398,7 +1399,8 @@
             </section>
 
             <section class="setgroup">
-              <h2>Advanced</h2>
+              <details class="setgroup-disclosure" id="advanced-settings">
+              <summary><h2>Advanced</h2></summary>
               <div class="card card-static">
                 <details class="field-disclosure action-disclosure" id="metadata-settings">
                   <summary><h3>Metadata source</h3></summary>
@@ -1428,12 +1430,17 @@
                 </details>
                 <div id="cache-report" class="results"></div>
               </div>
+              </details>
             </section>
 
-            <div class="card card-static card-danger setting">
-              <h2>Danger zone</h2>
-              <p class="rail-hint setting-desc" id="erase-contents"></p>
-              <button type="button" id="btn-wipe" class="btn btn-danger setting-ctl setting-action">Erase all local data</button>
+            <div class="card card-static card-danger">
+              <details class="setgroup-disclosure" id="danger-zone">
+                <summary><h2>Danger zone</h2></summary>
+                <div class="setting">
+                  <p class="rail-hint setting-desc" id="erase-contents"></p>
+                  <button type="button" id="btn-wipe" class="btn btn-danger setting-ctl setting-action">Erase all local data</button>
+                </div>
+              </details>
             </div>
           </section>
 

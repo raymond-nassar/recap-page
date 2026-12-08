@@ -32,6 +32,20 @@ function seeded() {
   return s;
 }
 
+// An empty library showed six shortcut tiles that each opened onto nothing.
+test('library shortcuts are offered only once they have something to open', () => {
+  assert.deepEqual([...library.libraryShortcutsWithContent(createEmptyState(), 0)], []);
+  // An unknown finished count is not evidence of none, so that shortcut stays.
+  assert.deepEqual([...library.libraryShortcutsWithContent(createEmptyState(), null)], ['completed']);
+
+  const shown = library.libraryShortcutsWithContent(markRead(seeded(), 10), 0);
+  assert.equal(shown.has('library-read'), true);
+  assert.equal(shown.has('progress'), true);
+  assert.equal(shown.has('library-manual'), true);
+  assert.equal(shown.has('completed'), false);
+  assert.equal(shown.has('library-rated'), false);
+});
+
 test('the list the rail buttons and sections are built from has to be self-consistent', () => {
   assert.deepEqual(libraryViewProblems(LIBRARY_VIEWS), []);
   assert.equal(LIBRARY_VIEWS.length, 3);
@@ -335,24 +349,23 @@ test('the full order is skipped while closed and filled when it is opened', () =
   );
 });
 
-// The count sits in the <summary>, which stays on screen when the order below it is closed, so it
-// has to be written on the side of the guard that still runs. Moving it back below the return
-// would freeze it at whatever it read when the reader last had the order open.
-test('the unread count is written before the closed-order return, not after it', () => {
+// The action text sits in the <summary>, which stays on screen when the order below it is closed, so
+// it has to be written on the side of the guard that still runs. Moving it back below the return
+// would freeze "View all N comics" at whatever it read when the reader last had the order open.
+test('the full Reading List summary is written before the closed-order return, not after it', () => {
   const body = reading.slice(reading.indexOf('function renderRows()'));
-  const count = body.indexOf('writeFullSummary(all, unread)');
+  const count = body.indexOf('writeFullSummary(all)');
   const guard = body.indexOf("if (!$('#full').open)");
-  assert.ok(count !== -1 && guard !== -1, 'renderRows no longer holds both the count and the guard');
-  assert.ok(count < guard, 'the unread count is now written after the return that skips a closed order');
+  assert.ok(count !== -1 && guard !== -1, 'renderRows no longer holds both the summary write and the guard');
+  assert.ok(count < guard, 'the summary is now written after the return that skips a closed order');
 });
 
-test('the full Reading List summary keeps action and state copy separate', () => {
+// The read count lives once, in the main comic panel; the summary only names what opening it does.
+test('the full Reading List summary carries action copy only', () => {
   const body = reading.slice(reading.indexOf('function writeFullSummary'), reading.indexOf('function writeOrderStrip'));
   assert.match(body, /Hide full Reading List/);
   assert.match(body, /View all \$\{total\} comic/);
-  assert.match(body, /No comics yet/);
-  assert.match(body, /\$\{unread\} unread/);
-  assert.match(body, /All read/);
+  assert.doesNotMatch(body, /No comics yet|unread|All read/);
 });
 
 // The cache key is the whole item on purpose. An enumerated list of the fields a row happens to
