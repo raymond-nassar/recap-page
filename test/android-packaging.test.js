@@ -134,7 +134,7 @@ test('Android package identity comes from the shared reserved-build contract', a
     readFile(new URL('../packaging/android/build.gradle', import.meta.url), 'utf8'),
     readFile(new URL('../packaging/android/gradle.properties', import.meta.url), 'utf8'),
   ]);
-  assert.match(rootBuild, /id 'com\.android\.application' version '9\.5\.2'/);
+  assert.match(rootBuild, /id 'com\.android\.application' version '9\.5\.3'/);
   assert.match(build, /android \{\s+enableKotlin = false/);
   assert.doesNotMatch(properties, /^\s*android\.builtInKotlin\s*=/m);
   assert.match(build, /commandLine 'node', 'scripts\/android-release.mjs', 'version'/);
@@ -169,6 +169,32 @@ test('Android wrapper bootstrap matches the distribution and runs before the Win
   assert.match(windows, /powershell\.exe[^\r\n]*bootstrap-wrapper\.ps1"\r?\nif errorlevel 1 goto exitWithErrorLevel/);
   assert.ok(windows.indexOf('bootstrap-wrapper.ps1') < windows.indexOf('-jar "%APP_HOME%'),
     'Verify or restore the wrapper before executing it');
+});
+
+test('the configured Android plugin and every AAPT2 host have verified artifacts', async () => {
+  const [rootBuild, verification] = await Promise.all([
+    readFile(new URL('../packaging/android/build.gradle', import.meta.url), 'utf8'),
+    readFile(new URL('../packaging/android/gradle/verification-metadata.xml', import.meta.url), 'utf8'),
+  ]);
+  const version = rootBuild.match(/version '([\d.]+)'/)[1];
+  const components = [...verification.matchAll(/<component group="([^"]+)" name="([^"]+)" version="([^"]+)">([\s\S]*?)<\/component>/g)];
+  const aapt = components.find(([, group, name, pin]) => group === 'com.android.tools.build'
+    && name === 'aapt2' && pin.startsWith(`${version}-`));
+  assert.ok(aapt, `AAPT2 checksums must follow Android plugin ${version}`);
+  const required = [
+    ['com.android.application', 'com.android.application.gradle.plugin', version, [`com.android.application.gradle.plugin-${version}.pom`]],
+    ['com.android.tools.build', 'gradle', version, [`gradle-${version}.jar`, `gradle-${version}.module`]],
+    ['com.android.tools.build', 'aapt2', aapt[3], ['linux', 'osx', 'windows'].map((host) => `aapt2-${aapt[3]}-${host}.jar`)],
+  ];
+  for (const [group, name, pin, files] of required) {
+    const component = components.find(([, g, n, v]) => g === group && n === name && v === pin);
+    assert.ok(component, `Missing verification for ${group}:${name}:${pin}`);
+    const artifacts = new Map([...component[4].matchAll(/<artifact name="([^"]+)">([\s\S]*?)<\/artifact>/g)]
+      .map(([, file, body]) => [file, body]));
+    for (const file of files) {
+      assert.match(artifacts.get(file) ?? '', /<sha256 value="[0-9a-f]{64}"/, `Missing checksum for ${file}`);
+    }
+  }
 });
 
 // #934. The candidate accepts only a reviewed toolchain record, and the producer reads that record from

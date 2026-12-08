@@ -6831,7 +6831,7 @@
   },
   "SECURITY.md|about-the-app|package.json:65-71|0": {
     "anchor": "package.json:65-71",
-    "fp": "f2a3962d260bc0e5",
+    "fp": "bdc4f1ca212890b6",
     "head": "\"devDependencies\": {"
   },
   "SECURITY.md|in-scope|.github/workflows/ci.yml:38-39|0": {
