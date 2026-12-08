@@ -4772,6 +4772,7 @@ const previewView = createPreviewView({
   issueFocusAnchor,
   loadOrder: loadBundledOrder,
   offlineContent,
+  paintCover,
   onAbandonCopy: (list) => {
     const key = `import-copy:${list.id}`;
     if (notices.has(key)) clearNotice(key);

@@ -264,8 +264,8 @@ export const progressGlance = {
           t.check(`${label} hero: the figure clears 4.5:1, and the fill and outline 3:1, against the painted hero`,
             heroContrast.figure >= 4.5 && heroContrast.fill >= 3 && heroContrast.outline >= 3, JSON.stringify(heroContrast));
           const readTree = await tree(page, '#view-read');
-          t.check(`${label} reading screen: progress is read once, from the header, and the hero's row is kept from assistive technology`,
-            hero.hidden && times(readTree.said, words('hero', 3)) === 1 && !readTree.roles.includes('progressbar'),
+          t.check(`${label} reading screen: progress is read once, from the comic panel, with no progress bar of its own`,
+            !hero.hidden && times(readTree.said, words('hero', 3)) === 1 && !readTree.roles.includes('progressbar'),
             JSON.stringify({ said: readTree.said, roles: [...new Set(readTree.roles)] }));
           checkHeroOrder(t, `${label} reading screen`, width, await heroOrder(page), false);
           await done();
@@ -291,23 +291,23 @@ export const progressGlance = {
           const hero = document.querySelector('#hero');
           const ring = document.querySelector('#ring-sub');
           const progress = document.querySelector('#hero-progress');
-          const box = ring.getBoundingClientRect();
-          const ringHiddenVisually = getComputedStyle(ring).position === 'absolute' && box.width <= 1 && box.height <= 1;
           return {
             afterHero: !!(hero.compareDocumentPosition(ring) & Node.DOCUMENT_POSITION_FOLLOWING),
-            ring: ring.textContent, ringHiddenVisually,
+            ring: ring.textContent,
+            ringVisible: document.querySelector('#ring-wrap').checkVisibility(),
             barVisible: progress.checkVisibility(),
             barCount: document.querySelector('#hero-progress-count').textContent,
-            ariaHidden: progress.getAttribute('aria-hidden'),
           };
         });
         const spoken = await tree(page, '#reading-overview');
-        t.check(`${pass.mode} ${pass.read}: the phone shows the same progress it speaks once below the comic`,
+        // One progress display (owner, 2026-12-07): the comic panel's row while a comic is up next,
+        // the ring once nothing is, and whichever shows is the one spoken.
+        t.check(`${pass.mode} ${pass.read}: the phone shows one progress display and speaks it once`,
           state.afterHero && state.ring === pass.expected && times(spoken.said, pass.expected) === 1
-            && state.barVisible === pass.bar && state.ringHiddenVisually === pass.bar
+            && state.barVisible === pass.bar && state.ringVisible === !pass.bar
             && (!pass.bar || state.barCount === pass.expected), JSON.stringify({ state, spoken: spoken.said }));
-        t.check(`${pass.mode} ${pass.read}: the visual bar remains hidden from assistive technology`,
-          state.ariaHidden === 'true' && !spoken.roles.includes('progressbar'), JSON.stringify({ state, roles: spoken.roles }));
+        t.check(`${pass.mode} ${pass.read}: the visual bar adds no progress bar to what is spoken`,
+          !spoken.roles.includes('progressbar'), JSON.stringify({ state, roles: spoken.roles }));
         await done();
       }
 
@@ -516,7 +516,7 @@ export const progressGlanceMutations = [
   },
   {
     id: 'glance-read-twice', breaks: 'progress-glance',
-    why: 'Home\'s bar is a named progress bar again and the hero\'s row is exposed, so each screen reads its progress twice',
+    why: 'Home\'s bar is a named progress bar again, so Home reads its progress twice',
     // Handed to the page as source text, so it carries everything it needs inside it.
     script: () => {
       document.addEventListener('DOMContentLoaded', () => {
@@ -524,7 +524,6 @@ export const progressGlanceMutations = [
         bar?.removeAttribute('aria-hidden');
         bar?.setAttribute('role', 'progressbar');
         bar?.setAttribute('aria-label', 'Reading progress');
-        document.querySelector('#hero-progress')?.removeAttribute('aria-hidden');
       });
     },
   },

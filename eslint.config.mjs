@@ -162,6 +162,7 @@ export default [
       'scripts/browser-issue-ratings.mjs',
       'scripts/browser-library-ratings.mjs',
       'scripts/browser-preview-scroll-452.mjs',
+      'scripts/browser-preview-rows.mjs',
       'scripts/browser-reading-list-choices.mjs',
       'scripts/browser-source-credits.mjs',
       'scripts/browser-series-credits.mjs',

@@ -2324,7 +2324,7 @@ async function readingEvidence(page, profile, id = profile.id) {
   const heroOptions = (appLinkFor(readingIssue.issueId) ? 1 : 0) + libraryLinks >= 2
     ? ['#btn-hero-reading-options'] : [];
   check(JSON.stringify(result.controls.map(({ selector }) => selector)) === JSON.stringify([
-    '#btn-hero-read', '#btn-hero-done', ...heroOptions, '#btn-hero-inspect', '#hero-more-actions > summary',
+    '#btn-hero-read', '#btn-hero-done', ...heroOptions, '#hero-more-actions > summary',
     '#btn-hero-defer', '#btn-hero-info',
   ])
     && result.controls.every(({ box }) => box.width >= 48 && box.height >= (profile.desktop ? 44 : 48)),
@@ -2440,7 +2440,7 @@ async function readingAccessibility(page, result, id) {
   }
   if (disclose) await click(page, '#hero-more-actions > summary');
   await page.focus('#order-name');
-  const controls = result.controls.map((control) => control.selector);
+  const controls = ['#hero-title-link', ...result.controls.map((control) => control.selector)];
   const phone = await page.evaluate(() => matchMedia('(max-width: 700px)').matches);
   // The visit button follows the list's introduction, ahead of About, on every Reading List.
   const visit = await page.$eval('#order-visit', (node) => !node.hidden && node.querySelector('a') ? ['#order-visit a'] : []);
@@ -2463,8 +2463,15 @@ async function readingAccessibility(page, result, id) {
           hit: hit ? { tag: hit.tagName, id: hit.id, text: hit.textContent.trim().slice(0, 100) } : null,
         };
       });
+      const shown = (rect) => rect.top >= 0 && rect.bottom <= innerHeight && rect.unobscured;
+      // At M06's largest text the comic title link wraps to eleven lines, 789px, which cannot fit above
+      // the 704px bottom bar. Focus scrolls it to its start, so accept a control that begins at the top
+      // with an unbroken visible run and only its trailing lines past the bar; anything else stays strict.
+      const firstHidden = fragments.findIndex((rect) => !shown(rect));
+      const tooTall = firstHidden > 0 && fragments[0].top >= 0 && fragments[0].top <= 1
+        && fragments.slice(firstHidden).every((rect) => rect.top >= fragments[firstHidden - 1].top);
       return {
-        ok: fragments.length > 0 && fragments.every((rect) => rect.top >= 0 && rect.bottom <= innerHeight && rect.unobscured)
+        ok: fragments.length > 0 && (fragments.every(shown) || tooTall)
           && node.matches(':focus-visible') && style.outlineStyle !== 'none',
         control: node.id || node.textContent.trim(), fragments, viewport: innerHeight,
         focusVisible: node.matches(':focus-visible'), outline: style.outlineStyle,
@@ -2502,13 +2509,13 @@ async function readingSemantics(page) {
   await backDialog(page);
   check(await page.$eval('#android-list-options', (node) => document.activeElement === node),
     'M01: list-sheet Back restores focus');
-  await page.focus('#btn-hero-inspect');
-  await click(page, '#btn-hero-inspect');
+  await page.focus('#hero-title-link');
+  await click(page, '#hero-title-link');
   await page.waitForFunction((title) => document.querySelector('#view-issue')?.hidden === false
     && document.querySelector('#issue-focus-h')?.textContent === title, {}, readingIssue.title);
   await page.goBack();
   await page.waitForFunction(() => document.querySelector('#view-read')?.hidden === false
-    && document.activeElement?.id === 'btn-hero-inspect');
+    && document.activeElement?.id === 'hero-title-link');
   await click(page, '#btn-hero-read');
   check(await page.evaluate((key, before) => localStorage.getItem(key) === before
     && window.__readingTest.opens.length === 1 && window.__readingTest.requests.length === 0, KEY, saved),
@@ -2548,8 +2555,11 @@ async function readingSemantics(page) {
       `M01 ${kind}: intended hero visibility`);
     if (kind === 'manual') {
       // Defer is reached through More comic actions, so it is opened before reachability is measured.
+      // The title link replaced About this comic as the way into the comic's details.
       await click(page, '#hero-more-actions > summary');
-      for (const control of ['inspect', 'done', 'defer']) check(await page.$eval(`#btn-hero-${control}`,
+      check(await page.$eval('#hero-title-link', (node) => node.checkVisibility() && !!node.getAttribute('href')),
+        'M01 manual: the title still opens the comic details');
+      for (const control of ['done', 'defer']) check(await page.$eval(`#btn-hero-${control}`,
         (node) => node.checkVisibility()), `M01 manual: ${control} remains reachable`);
     }
     const before = await page.evaluate((key) => localStorage.getItem(key), KEY);
@@ -2629,8 +2639,8 @@ async function readingCompositionCheck(page, profile) {
     return;
   }
   if (profile.id === 'M05') {
-    await page.focus('#btn-hero-inspect');
-    await click(page, '#btn-hero-inspect');
+    await page.focus('#hero-title-link');
+    await click(page, '#hero-title-link');
     await page.waitForFunction((title) => document.querySelector('#view-issue')?.hidden === false
       && document.querySelector('#issue-focus-h')?.textContent === title, {}, readingIssue.title);
     await click(page, '#btn-issue-synopsis');
@@ -2642,7 +2652,7 @@ async function readingCompositionCheck(page, profile) {
       'M05: exactly one on-demand issue request, no bulk synopsis run');
     await page.goBack();
     await page.waitForFunction(() => document.querySelector('#view-read')?.hidden === false
-      && document.activeElement?.id === 'btn-hero-inspect');
+      && document.activeElement?.id === 'hero-title-link');
     assert.ok(await page.$eval('#hero-desc', (node, text) => !node.hidden && node.textContent === text, READING_SYNOPSIS),
       'M05: #1061 the loaded description shows in full on the reading card');
   }
@@ -4271,13 +4281,17 @@ async function saveNoticeCheck(page, label, viewport) {
       const { top, bottom } = node.getBoundingClientRect();
       return { top: Math.round(top), bottom: Math.round(bottom), page: Math.round(top + scrollY) };
     };
-    // The bar slides while focus moves, so content is measured against where it rests when shown.
+    // The bar slides while focus moves, so content is measured against where it rests when shown. A modal
+    // sheet hides it.
     const rail = document.querySelector('.rail-header');
     const bar = rail.getBoundingClientRect();
-    const barred = getComputedStyle(rail).position === 'fixed' && bar.top > innerHeight / 2;
+    const railStyle = getComputedStyle(rail);
+    const barred = railStyle.position === 'fixed' && railStyle.visibility !== 'hidden' && bar.top > innerHeight / 2;
     return {
-      shown: !notice.hidden && notice.getClientRects().length > 0,
-      follows: Boolean(hero.compareDocumentPosition(notice) & Node.DOCUMENT_POSITION_FOLLOWING),
+      unhidden: !notice.hidden,
+      // A closed disclosure hides its body with content-visibility, which leaves client rects in place.
+      shown: !notice.hidden && notice.checkVisibility(),
+      inOptions: Boolean(notice.closest('#list-actions .list-actions-body')),
       hero: box(hero), notice: notice.hidden ? null : box(notice), read: box(document.querySelector('#btn-hero-read')),
       fold: barred ? Math.round(innerHeight - bar.height) : innerHeight, scrollY: Math.round(scrollY),
       education: localStorage.getItem(educationKey),
@@ -4285,27 +4299,30 @@ async function saveNoticeCheck(page, label, viewport) {
     };
   }, SAVE_EDUCATION_KEY);
   const first = await measure();
-  check(first.shown && first.follows && first.notice.top >= first.hero.bottom && first.cover === (viewport.covers === true),
-    `${label}: a first visit shows the save note after the reading card ${JSON.stringify(first)}`);
+  check(first.unhidden && first.inOptions && !first.shown && first.cover === (viewport.covers === true),
+    `${label}: a first visit keeps the save note in the closed Reading List options ${JSON.stringify(first)}`);
   if (viewport.readAbove) {
     check(first.scrollY === 0 && first.read.top >= 0 && first.read.bottom <= first.fold,
       `${label}: Read is fully visible above the bottom bar on a first visit ${JSON.stringify({ read: first.read, fold: first.fold })}`);
   }
-  // Tab from the card's last control onto the note's link, parked first inside the band the bottom bar
-  // covers. Focus scrolls a control that is off screen to the middle anyway, so that band is the one
-  // place focus could leave the link hidden (WCAG 2.4.11, focus not obscured).
-  await page.evaluate(() => {
-    const link = document.querySelector('#save-education-settings');
-    const rail = document.querySelector('.rail-header');
-    const bar = rail.getBoundingClientRect();
-    const barred = getComputedStyle(rail).position === 'fixed' && bar.top > innerHeight / 2;
-    const { top, height } = link.getBoundingClientRect();
-    window.scrollBy(0, top - (barred ? innerHeight - bar.height / 2 - height / 2 : innerHeight - height - 8));
-  });
+  // A phone opens Reading List options as a sheet from its own button; a desktop window opens the
+  // disclosure in the page. Either way, Tab goes on through the list's commands onto the note's link,
+  // which must be in view and clear of the bottom bar (WCAG 2.4.11, focus not obscured).
+  const sheet = await page.evaluate(() => document.querySelector('#android-list-options')?.checkVisibility() === true);
+  if (sheet) {
+    await page.$eval('#android-list-options', (node) => node.focus());
+    await page.keyboard.press('Enter');
+    await page.waitForFunction(() => document.querySelector('#android-list-sheet').open, { timeout: 5000 });
+  } else {
+    await page.$eval('#list-actions > summary', (node) => node.focus());
+    await page.keyboard.press('Enter');
+    await page.waitForFunction(() => document.querySelector('#list-actions').open, { timeout: 5000 });
+  }
   await settle();
-  await page.$eval('#hero-more-actions > summary', (node) => node.focus({ preventScroll: true }));
+  const opened = await measure();
+  check(opened.shown, `${label}: opening Reading List options shows the save note ${JSON.stringify({ sheet, notice: opened.notice })}`);
   const path = [];
-  for (let step = 0; step < 8 && await page.evaluate(() => document.activeElement?.id) !== 'save-education-settings'; step += 1) {
+  for (let step = 0; step < 16 && await page.evaluate(() => document.activeElement?.id) !== 'save-education-settings'; step += 1) {
     await page.keyboard.press('Tab');
     path.push(await page.evaluate(() => document.activeElement?.id || document.activeElement?.tagName));
   }
@@ -4315,11 +4332,18 @@ async function saveNoticeCheck(page, label, viewport) {
     const { top, bottom } = node.getBoundingClientRect();
     const rail = document.querySelector('.rail-header');
     const bar = rail.getBoundingClientRect();
-    const fold = getComputedStyle(rail).position === 'fixed' && bar.top > innerHeight / 2 ? innerHeight - bar.height : innerHeight;
+    const railStyle = getComputedStyle(rail);
+    const fold = railStyle.position === 'fixed' && railStyle.visibility !== 'hidden' && bar.top > innerHeight / 2
+      ? innerHeight - bar.height : innerHeight;
     return { focused: document.activeElement === node, top: Math.round(top), bottom: Math.round(bottom), fold: Math.round(fold) };
   });
   check(link.focused && link.top >= 0 && link.bottom <= link.fold,
     `${label}: Tab reaches the note's Backup & settings link in view, clear of the bottom bar ${JSON.stringify({ link, path })}`);
+  // Escape closes the sheet, as Back does, so the card is reachable again.
+  if (sheet) {
+    await page.keyboard.press('Escape');
+    await page.waitForFunction(() => !document.querySelector('#android-list-sheet').open, { timeout: 5000 });
+  }
   // Done is brought to the middle first, as a reader would scroll to it, so the bar cannot take the tap.
   await page.$eval('#btn-hero-done', (node) => node.scrollIntoView({ block: 'center' }));
   await settle();
@@ -4337,7 +4361,7 @@ async function saveNoticeCheck(page, label, viewport) {
   const after = await measure();
   check(after.education === SAVE_EDUCATION_STATE.COMPLETE && !after.shown && Math.abs(after.hero.page - first.hero.page) <= 1,
     `${label}: the first Done retires the note without moving the reading card ${JSON.stringify({ before: first.hero, after: after.hero, education: after.education })}`);
-  console.log(`CHECKED ${label}: first-visit save note ${JSON.stringify({ notice: first.notice, read: first.read, fold: first.fold, link })}`);
+  console.log(`CHECKED ${label}: first-visit save note ${JSON.stringify({ notice: opened.notice, read: first.read, fold: first.fold, link })}`);
 }
 
 // #857: Home's Continue reading on a phone, opened from the bar as a reader leaving a list does. The
@@ -5977,6 +6001,7 @@ try {
       }, viewport.theme || 'light');
     }
     await page.setRequestInterception(true);
+    let harnessReload = false;
     page.on('request', (request) => {
       if (launcherOnly && request.isNavigationRequest() && new URL(request.url()).origin !== origin) {
         browserIntents.push(request.url());
@@ -6001,8 +6026,11 @@ try {
         imageRequests.push(request.url());
         return request.respond({ status: 200, contentType: 'image/svg+xml', body: POSTER_COVER_SVG });
       }
+      // harnessReload: reloading a page that shows a cover makes Edge re-request it as type other
+      // with max-age=0 rather than image, measured on the reload below. That request is the
+      // harness's own doing, so it is answered like any cover; the app's requests keep the rule.
       if (((readingComposition || placeholderAx || saveNotice || homeContinue || progressGlance)
-        && (request.resourceType() === 'image' || viewport.nearEnd)
+        && (request.resourceType() === 'image' || viewport.nearEnd || harnessReload)
         || storyTypesOnly) && new URL(request.url()).host === 'i.annihil.us') {
         return request.respond({
           status: 200, contentType: 'image/svg+xml',
@@ -6088,7 +6116,9 @@ try {
     // leaves one history entry, as the old resume did, so the Back checks count the same entries.
     if (fresh.active) {
       await page.evaluate((id) => history.replaceState(null, '', `#/read/${encodeURIComponent(id)}`), fresh.active);
+      harnessReload = true;
       await page.reload({ waitUntil: 'networkidle0' });
+      harnessReload = false;
     }
     if (touchFeedback) {
       await touchFeedbackCheck(page, check, `${viewport.width}x${viewport.height} Android assets`);

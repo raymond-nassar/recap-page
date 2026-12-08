@@ -181,7 +181,7 @@ try {
 
     if (selectedCases.includes('reading')) {
       await load('read', `#/read/${listId}`);
-      const geometry = await capture('read', ['#btn-hero-read', '#btn-hero-done', '#btn-hero-inspect', '#hero-more-actions > summary']);
+      const geometry = await capture('read', ['#btn-hero-read', '#btn-hero-done', '#hero-cover-link', '#hero-more-actions > summary']);
       if (profile.height === 844) {
         check(geometry.controls.slice(0, 2).every((node) => node.y >= 0 && node.bottom <= profile.height),
           prefix('Read and Done are fully in the first viewport'), geometry);

@@ -402,19 +402,23 @@
                 <div class="hero-fade" aria-hidden="true"></div>
                 <div class="hero-in">
                   <div class="art">
-                    <img id="hero-img" alt="" />
-                    <div class="fallback cover-fallback" id="hero-fb" aria-hidden="true">
-                      <span class="fs" id="hero-fs"></span>
-                      <span class="fn" id="hero-fn"></span>
-                    </div>
+                    <!-- The cover is a second way into the comic's details for a pointer. The
+                         title link below is the one keyboard and screen reader stop. -->
+                    <a class="hero-cover-link" id="hero-cover-link" tabindex="-1" aria-hidden="true">
+                      <img id="hero-img" alt="" />
+                      <div class="fallback cover-fallback" id="hero-fb" aria-hidden="true">
+                        <span class="fs" id="hero-fs"></span>
+                        <span class="fn" id="hero-fn"></span>
+                      </div>
+                    </a>
                   </div>
                   <div class="hero-body">
                     <!-- Carries real text before the first render. An empty heading is a
                          WCAG 1.3.1 failure whether or not its section is on screen, and this
                          one labels the hero, so it cannot simply be dropped. renderHero
                          replaces it with the issue title and puts it back when a list runs
-                         out. -->
-                    <h2 id="hero-title">Nothing up next</h2>
+                         out. The link has no address until there is a comic to open. -->
+                    <h2 id="hero-title"><a class="hero-title-link" id="hero-title-link">Nothing up next</a></h2>
                     <p class="byline" id="hero-by"></p>
                     <div class="cta" id="hero-primary-actions">
                       <div id="hero-tooltip-group" data-tooltip-group>
@@ -430,14 +434,14 @@
                         <ul class="reading-options-list" id="hero-reading-options-list" hidden></ul>
                       </div>
                     </div>
-                    <!-- The ring reads progress once. This visual row moves with it on a phone. -->
-                    <div class="glance" id="hero-progress" aria-hidden="true">
+                    <!-- The only progress display while a comic is up next. The ring replaces it
+                         once every comic is read or deferred. -->
+                    <div class="glance" id="hero-progress">
                       <p class="glance-count" id="hero-progress-count"></p>
                       <div class="glance-bar"><i id="hero-progress-fill"></i></div>
                     </div>
                     <dl class="facts" id="hero-facts"></dl>
                     <div class="reading-comic-actions">
-                      <button type="button" class="btn btn-link" id="btn-hero-inspect">About this comic</button>
                       <details class="field-disclosure action-disclosure comic-options" id="hero-more-actions">
                         <summary>More comic actions</summary>
                         <div class="cta">
@@ -454,28 +458,6 @@
               </section>
 
               <div id="reading-overview"></div>
-
-              <!-- The one-time note that saving is automatic follows the hero rather than leading it.
-                   Above the hero it was 238px tall on a phone's first visit and put Read under the
-                   bottom bar, and when the first Done retired it the hero moved up 174px under the
-                   pointer on a desktop (UX-10, #836). It still shows from the first saved list until
-                   the first saved progress. -->
-              <aside id="save-education" class="card card-static save-education" hidden>
-                <!-- The privacy sentences come in two variants (#810, P02-T06): data-cloud-copy="off" is what a
-                     build without cloud backup says, and "on", hidden until the page learns this build has
-                     cloud backup, replaces it there. js/views/cloud.js switches them; the words are pinned in
-                     test/privacy-copy.test.js. -->
-                <p class="rail-hint">
-                  Your lists and progress save automatically in this browser.
-                  <span data-cloud-copy="off">This is browser storage, not cookies, an account, or a cloud
-                  copy, and nothing is uploaded.</span><span data-cloud-copy="on" hidden>This is browser
-                  storage, not cookies or an account. Your lists and progress are uploaded only if you turn
-                  on cloud backup, and then only to your own OneDrive.</span>
-                  Use the JSON backup in Backup &amp; settings to protect your progress or move it to another
-                  browser profile or computer.
-                </p>
-                <a href="#/data" class="quiet" id="save-education-settings">Backup &amp; settings</a>
-              </aside>
 
               <section id="reading-empty" class="empty-state" hidden aria-labelledby="reading-empty-h">
                 <h2 id="reading-empty-h">No comics yet</h2>
@@ -536,6 +518,26 @@
                       <span class="grow"></span>
                       <button type="button" class="quiet" id="btn-hydrate" hidden>Fetch missing details</button>
                       <button type="button" class="quiet" id="btn-synopsis">Fetch synopses</button>
+                      <!-- The one-time note that saving is automatic shows from the first saved list until the
+                           first saved progress. Above the hero it put Read under a phone's bottom bar (UX-10,
+                           #836); below it, the first Done retired it and moved Coming up under the pointer. In
+                           here it waits with the list's own commands and moves nothing when it goes. -->
+                      <aside id="save-education" class="card card-static save-education" hidden>
+                        <!-- The privacy sentences come in two variants (#810, P02-T06): data-cloud-copy="off" is what a
+                             build without cloud backup says, and "on", hidden until the page learns this build has
+                             cloud backup, replaces it there. js/views/cloud.js switches them; the words are pinned in
+                             test/privacy-copy.test.js. -->
+                        <p class="rail-hint">
+                          Your lists and progress save automatically in this browser.
+                          <span data-cloud-copy="off">This is browser storage, not cookies, an account, or a cloud
+                          copy, and nothing is uploaded.</span><span data-cloud-copy="on" hidden>This is browser
+                          storage, not cookies or an account. Your lists and progress are uploaded only if you turn
+                          on cloud backup, and then only to your own OneDrive.</span>
+                          Use the JSON backup in Backup &amp; settings to protect your progress or move it to another
+                          browser profile or computer.
+                        </p>
+                        <a href="#/data" class="quiet" id="save-education-settings">Backup &amp; settings</a>
+                      </aside>
                       <!-- Removal keeps comic progress but removes the reader's own order and note. -->
                       <span class="tool-sep tool-sep-row" aria-hidden="true"></span>
                       <button type="button" class="quiet quiet-danger" id="btn-delete-list">Remove from library</button>
@@ -547,7 +549,7 @@
               <section class="sec" id="shelf-sec" aria-labelledby="shelf-h">
                 <div class="sec-h">
                   <h2 id="shelf-h">Coming up</h2>
-                  <span id="shelf-note">8 comics</span>
+                  <span id="shelf-note">4 comics</span>
                 </div>
                 <ol class="shelf" id="shelf"></ol>
               </section>
@@ -557,7 +559,6 @@
                 <summary>
                   <span id="full-heading">Full Reading List</span>
                   <span id="full-action">View all comics</span>
-                  <span id="full-count"></span>
                   <span class="chev" aria-hidden="true">›</span>
                 </summary>
 

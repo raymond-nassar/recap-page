@@ -411,7 +411,6 @@ function harness(overrides = {}) {
     saveEducationSettings: node({ id: 'save-education-settings', tag: 'a', href: '#/data' }),
     fullSummary: node({ tag: 'summary' }),
     fullAction: node({ id: 'full-action' }),
-    fullCount: node({ id: 'full-count' }),
     orderName: node({ id: 'order-name' }),
     orderSub: node({ id: 'order-sub' }),
     orderDesc: node({ id: 'order-desc', open: true }),
@@ -432,6 +431,8 @@ function harness(overrides = {}) {
     shelfSec: node({ id: 'shelf-sec' }),
     shelfNote: node({ id: 'shelf-note' }),
     heroTitle: node({ id: 'hero-title' }),
+    heroTitleLink: node({ id: 'hero-title-link', tag: 'a', text: 'Nothing up next' }),
+    heroCoverLink: node({ id: 'hero-cover-link', tag: 'a', 'aria-hidden': 'true' }),
     heroImg: node({ id: 'hero-img', tag: 'img' }),
     heroFb: node({ id: 'hero-fb' }),
     heroFs: node({ id: 'hero-fs' }),
@@ -446,10 +447,9 @@ function harness(overrides = {}) {
     btnHeroReadingOptions: node({ id: 'btn-hero-reading-options', tag: 'button', text: 'Reading options' }),
     heroReadingOptionsList: node({ id: 'hero-reading-options-list', tag: 'ul', hidden: true }),
     // #876: the hero's progress row, kept from assistive technology because the ring reads it out.
-    heroProgress: node({ id: 'hero-progress', 'aria-hidden': 'true' }),
+    heroProgress: node({ id: 'hero-progress' }),
     heroProgressCount: node({ id: 'hero-progress-count', tag: 'p' }),
     heroProgressFill: node({ id: 'hero-progress-fill', tag: 'i' }),
-    btnHeroInspect: node({ id: 'btn-hero-inspect', tag: 'button' }),
     btnHeroDone: node({ id: 'btn-hero-done', tag: 'button' }),
     btnRenameList: node({ id: 'btn-rename-list', tag: 'button' }),
     btnListNote: node({ id: 'btn-list-note', tag: 'button' }),
@@ -478,7 +478,7 @@ function harness(overrides = {}) {
     // The wrap-up's opening line, which the completion view makes and the reading view plays.
     cheer: node({ id: 'list-wrap-up-cheer', tag: 'p' }),
   };
-  nodes.full = node({ id: 'full', tag: 'details', open: overrides.fullOpen ?? true }, [nodes.fullSummary, nodes.fullAction, nodes.fullCount, nodes.readingFilters]);
+  nodes.full = node({ id: 'full', tag: 'details', open: overrides.fullOpen ?? true }, [nodes.fullSummary, nodes.fullAction, nodes.readingFilters]);
   nodes.listActionsSummary = node({ tag: 'summary', text: 'Reading List options' });
   nodes.listExport = node({ id: 'list-export', tag: 'details' }, [
     node({ tag: 'summary', text: 'Export' }), nodes.btnExportMd, nodes.btnExportOrder,
@@ -504,7 +504,6 @@ function harness(overrides = {}) {
     ['#full', nodes.full],
     ['#full > summary', nodes.fullSummary],
     ['#full-action', nodes.fullAction],
-    ['#full-count', nodes.fullCount],
     ['#btn-rename-list', nodes.btnRenameList],
     ['#btn-list-note', nodes.btnListNote],
     ['#btn-delete-list', nodes.btnDeleteList],
@@ -519,7 +518,6 @@ function harness(overrides = {}) {
     ['#hero-reading-options', nodes.heroReadingOptions],
     ['#btn-hero-reading-options', nodes.btnHeroReadingOptions],
     ['#hero-reading-options-list', nodes.heroReadingOptionsList],
-    ['#btn-hero-inspect', nodes.btnHeroInspect],
     ['#btn-hero-done', nodes.btnHeroDone],
     ['#reading-body', nodes.readingBody],
     ['#view-read', nodes.viewRead],
@@ -544,6 +542,8 @@ function harness(overrides = {}) {
     ['#shelf-sec', nodes.shelfSec],
     ['#shelf-note', nodes.shelfNote],
     ['#hero-title', nodes.heroTitle],
+    ['#hero-title-link', nodes.heroTitleLink],
+    ['#hero-cover-link', nodes.heroCoverLink],
     ['#hero-img', nodes.heroImg],
     ['#hero-fb', nodes.heroFb],
     ['#hero-fs', nodes.heroFs],
@@ -573,8 +573,17 @@ function harness(overrides = {}) {
   nodes.heroTooltipGroup = node({ id: 'hero-tooltip-group' }, [nodes.btnHeroRead, nodes.btnHeroDone]);
   nodes.heroPrimaryActions = node({ id: 'hero-primary-actions' }, [nodes.heroTooltipGroup, nodes.heroReadingOptions]);
   nodes.heroProgress.append(nodes.heroProgressCount, node({ class: 'glance-bar' }, [nodes.heroProgressFill]));
-  nodes.heroBody = node({ class: 'hero-body' }, [nodes.heroPrimaryActions, nodes.heroProgress, nodes.heroFacts]);
-  nodes.hero.append(nodes.heroBody);
+  nodes.heroBody = node({ class: 'hero-body' }, [nodes.heroTitle, nodes.heroPrimaryActions, nodes.heroProgress, nodes.heroFacts]);
+  nodes.heroCoverLink.append(nodes.heroImg, nodes.heroFb);
+  nodes.hero.append(node({ class: 'art' }, [nodes.heroCoverLink]), nodes.heroBody);
+  // The heading's text is its link's, as in a document. Writing text straight into the heading
+  // replaces the link, which is what the pre-5.3.0 renderer did.
+  nodes.heroTitle.append(nodes.heroTitleLink);
+  let heroTitleText = '';
+  Object.defineProperty(nodes.heroTitle, 'textContent', {
+    get() { return this.childNodes.includes(nodes.heroTitleLink) ? nodes.heroTitleLink.textContent : heroTitleText; },
+    set(value) { this.childNodes = []; heroTitleText = value; },
+  });
   nodes.orderDescSummary = node({ tag: 'summary', text: 'About this order' });
   nodes.orderDesc.append(nodes.orderDescSummary, nodes.orderDescText, nodes.orderBookNote);
   nodes.ringWrap.append(nodes.ringLabel, nodes.ringSub);
@@ -1063,20 +1072,22 @@ test('phone reading context follows the comic and returns to the heading without
   } finally { h.restore(); }
 });
 
-test('phone queued progress keeps one visible count with deferred issues and one spoken count', () => {
+test('one progress display: the comic panel carries the count while a comic is up next, the ring otherwise', () => {
+  // The owner asked for the read count and bar to stay together in the comic panel and the repeat to
+  // go (2026-12-07), so the panel is the spoken count and the ring is hidden at both widths.
   const state = setDeferred(seededState(), 'list-a', 3, true);
   const h = harness({ state, phone: true });
   try {
     h.view.wire();
     h.view.render();
-    assert.equal(h.nodes.ringSub.textContent, '1 of 3 read. 1 deferred');
-    assert.equal(h.nodes.ringSub.classList.contains('visually-hidden'), true);
-    assert.equal(heldText(h.nodes.heroProgressCount), h.nodes.ringSub.textContent);
-    assert.equal(h.nodes.heroProgress.hidden, false);
-    assert.equal(h.nodes.heroProgress.getAttribute('aria-hidden'), 'true');
-    h.setPhone(false);
-    assert.equal(h.nodes.ringSub.classList.contains('visually-hidden'), false);
-    assert.equal(heldText(h.nodes.heroProgressCount), '1 of 3 read');
+    for (const phone of [true, false]) {
+      h.setPhone(phone);
+      assert.equal(h.nodes.ringWrap.hidden, true, `ring hidden, phone ${phone}`);
+      assert.equal(h.nodes.heroProgress.hidden, false, `panel shown, phone ${phone}`);
+      assert.equal(h.nodes.heroProgress.getAttribute('aria-hidden'), undefined, `panel spoken, phone ${phone}`);
+      assert.equal(heldText(h.nodes.heroProgressCount), '1 of 3 read. 1 deferred', `deferred kept, phone ${phone}`);
+      assert.equal(h.nodes.ringSub.classList.contains('visually-hidden'), false, `phone ${phone}`);
+    }
   } finally { h.restore(); }
 });
 
@@ -1106,7 +1117,7 @@ test('phone context keeps the only visible progress and reachable options when n
       h.view.render();
       assert.equal(h.nodes.hero.hidden, true, label);
       assert.equal(h.nodes.heroProgress.hidden, true, label);
-      assert.equal(h.nodes.ringSub.classList.contains('visually-hidden'), false, label);
+      assert.equal(h.nodes.ringWrap.hidden, false, `${label}: the ring returns once nothing is up next`);
       assert.equal(h.nodes.ringSub.textContent, expected, label);
       assert.equal(h.nodes.ringWrap.parentNode, h.nodes.readingOverview, label);
       assert.equal(h.nodes.readingListOptions.parentNode, h.nodes.readingBody, label);
@@ -1516,8 +1527,8 @@ test('completed direct hero actions are guarded while manual rows and honest lib
     h.view.wire();
     h.view.render();
     const before = JSON.stringify(h.state());
-    for (const button of [h.nodes.btnHeroRead, h.nodes.btnHeroDone, h.nodes.btnHeroInspect, h.nodes['btn-hero-defer']]) {
-      button.fire('click', { preventDefault() {} });
+    for (const button of [h.nodes.btnHeroRead, h.nodes.btnHeroDone, h.nodes.heroTitleLink, h.nodes.heroCoverLink, h.nodes['btn-hero-defer']]) {
+      button.fire('click', { button: 0, preventDefault() {} });
     }
     assert.equal(h.calls.launch.length, 0);
     assert.equal(h.calls.issueFocus.length, 0);
@@ -1789,7 +1800,7 @@ test('441 Reading distinguishes empty, partial and completed lists without chang
         empty: 'Nothing in this list', partial: '1 of 2 read', completed: 'All read',
       }[phase]);
       if (phase === 'partial') {
-        // The hero's row repeats the ring's numbers with the figure set apart, and its bar to match (#876).
+        // The hero's row carries the count with the figure set apart, and its bar to match (#876).
         const [figure, lead, end] = h.nodes.heroProgressCount.childNodes;
         assert.equal(figure.tag, 'b');
         assert.equal(figure.className, 'glance-n');
@@ -1797,11 +1808,9 @@ test('441 Reading distinguishes empty, partial and completed lists without chang
         assert.equal(lead, ' of 2 ');
         assert.deepEqual([end.tag, end.className, end.textContent], ['span', 'glance-end', 'read']);
         assert.equal(h.nodes.heroProgressFill.style['--glance-share'], '50.0%');
-        assert.equal(h.nodes.heroProgress.attributes['aria-hidden'], 'true');
+        assert.equal(h.nodes.heroProgress.attributes['aria-hidden'], undefined);
       }
-      assert.equal(h.nodes.fullCount.textContent, {
-        empty: 'No comics yet', partial: '1 unread', completed: 'All read',
-      }[phase]);
+      assert.equal(h.nodes.ringWrap.hidden, phase === 'partial', 'one progress display per state');
       assert.deepEqual(structuredClone(h.state()), before, 'render must not add or mark issues');
       assert.deepEqual(h.calls.launch, []);
     } finally {
@@ -1830,7 +1839,7 @@ test('441 removing the last issue restores the empty state without deleting the 
     assert.equal(h.nodes.readingEmpty.hidden, false);
     assert.equal(h.nodes.allRead.hidden, true);
     assert.equal(h.nodes.hero.hidden, true);
-    assert.equal(h.nodes.fullCount.textContent, 'No comics yet');
+    assert.equal(h.nodes.ringWrap.hidden, false);
     assert.deepEqual(h.state().lists['last-441'].itemIds, []);
     assert.deepEqual(h.state().read, state.read, 'removal does not discard global reading progress');
     assert.deepEqual(structuredClone(h.state()), afterRemoval, 'render is read-only after removal too');
@@ -2240,6 +2249,51 @@ test('#1243 rendering the hero alone keeps an empty Coming up hidden under the l
     h.view.renderHero();
     assert.equal(h.nodes.shelfSec.hidden, true, 'a route arrival does not bring back an empty Coming up');
     assert.equal(h.nodes.shelfSec.previousElementSibling, h.nodes.readingListOptions);
+  } finally { h.restore(); }
+});
+
+test('Coming up shows the next four comics while the full Reading List keeps every one', () => {
+  const extra = Array.from({ length: 8 }, (_, index) => issue(10 + index, `Extra ${index + 1}`));
+  const h = removalHarness({ state: addIssuesToList(seededState(), 'list-a', extra).state });
+  try {
+    assert.equal(h.nodes.heroTitle.textContent, 'Issue Two');
+    assert.equal(h.nodes.shelf.childNodes.length, 4);
+    assert.equal(h.nodes.shelfNote.textContent, '4 comics');
+    assert.equal(h.nodes.shelfSec.hidden, false);
+    h.nodes.full.open = true;
+    h.view.renderRows();
+    assert.equal(h.nodes.rows.childNodes.filter((entry) => entry.className.split(/\s+/).includes('row')).length, 11,
+      'every comic, the read one included, stays in the full list');
+  } finally { h.restore(); }
+});
+
+test('the up-next title and cover open the comic details, and the title is what Back returns to', () => {
+  const h = removalHarness();
+  try {
+    const { heroTitleLink: title, heroCoverLink: cover } = h.nodes;
+    assert.equal(h.nodes.heroTitle.textContent, 'Issue Two');
+    const href = title.getAttribute('href');
+    assert.deepEqual(parseRoute(href), { view: 'issue', issueId: 2, context: { kind: 'list', id: 'list-a' } });
+    assert.equal(cover.getAttribute('href'), href, 'the cover goes to the same details');
+    assert.deepEqual({ ...title.dataset }, { focusSource: 'hero', issueId: '2', contextId: 'list-a' });
+    assert.equal(cover.dataset.focusSource, undefined, 'Back would land on a link hidden from assistive technology');
+    const opener = { view: 'read', surface: 'hero', issueId: 2, contextId: 'list-a' };
+    for (const link of [title, cover]) {
+      h.calls.issueFocus.length = 0;
+      let prevented = false;
+      link.fire('click', { button: 0, ctrlKey: true, preventDefault() { prevented = true; } });
+      assert.equal(prevented, false, 'a modified click is left to the browser');
+      assert.equal(h.calls.issueFocus.length, 0);
+      link.fire('click', { button: 0, preventDefault() { prevented = true; } });
+      assert.equal(prevented, true);
+      assert.deepEqual(h.calls.issueFocus, [[2, { kind: 'list', id: 'list-a' }, opener]]);
+    }
+    h.nodes.btnHeroDone.fire('click');
+    h.nodes.btnHeroDone.fire('click');
+    assert.equal(h.nodes.heroTitle.textContent, 'Nothing up next');
+    assert.equal(title.getAttribute('href'), undefined, 'the placeholder heading is not a link');
+    assert.equal(cover.getAttribute('href'), undefined);
+    assert.equal(title.dataset.focusSource, undefined);
   } finally { h.restore(); }
 });
 

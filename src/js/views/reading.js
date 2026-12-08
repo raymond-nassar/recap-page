@@ -24,7 +24,7 @@ import { readerAction, readerName } from '../lib/readerDestination.js';
 import { appLinkFor } from '../lib/marvelComicsApp.js';
 import { savedReaderIssue } from '../lib/temporaryReaderLink.js';
 import { labelledName, shownName } from '../lib/accname.js';
-import { isPlainNavigation } from '../lib/route.js';
+import { formatRoute, isPlainNavigation } from '../lib/route.js';
 import { issuePresentation } from '../lib/issueFocus.js';
 import { DEFAULT_FILTER, READING_FILTERS, matchesReadingFilter } from '../lib/readingFilters.js';
 import { shortcutAllowed } from '../lib/shortcuts.js';
@@ -190,7 +190,7 @@ export function createReadingView({
   // The hero is hidden when there is no next issue, but its heading stays non-empty so the
   // document never holds an invalid heading state. This must match the initial text in index.html.
   const HERO_NO_ISSUE = 'Nothing up next';
-  const SHELF_SIZE = 8;
+  const SHELF_SIZE = 4;
 
   let filter = DEFAULT_FILTER;
   let filterRunOpen = false;
@@ -357,13 +357,16 @@ export function createReadingView({
 
   function syncReadingProgress() {
     const listId = activeListId();
-    const shown = Object.hasOwn(getState().lists, listId ?? '') && !$('#hero').hidden;
-    const phone = !!phoneOverview?.matches;
-    $('#ring-sub').classList.toggle('visually-hidden', phone && shown);
+    const listed = Object.hasOwn(getState().lists, listId ?? '');
+    const shown = listed && !$('#hero').hidden;
+    // The owner asked for one progress display per screen (2026-12-07). While a comic is up next its
+    // panel carries the count and bar, so the ring would only repeat them; it returns once the panel
+    // goes, when every comic is read or deferred.
+    $('#ring-wrap').hidden = !listed || shown;
     $('#hero-progress').hidden = !shown;
     if (!shown) return;
     const { read, total, deferred } = listReadingProgress(getState(), listId);
-    const suffix = phone && deferred ? `. ${deferred} deferred` : '';
+    const suffix = deferred ? `. ${deferred} deferred` : '';
     paintGlance(el, { count: $('#hero-progress-count'), fill: $('#hero-progress-fill') },
       { read, total }, ` of ${total} read${suffix}`);
   }
@@ -598,19 +601,25 @@ export function createReadingView({
       if (issue) launch(issue, e);
     });
     getHeroOptions().wire();
-    $('#btn-hero-inspect').addEventListener('click', () => {
-      if (isCompleted(getState(), activeListId())) return;
-      const issue = upNext(getState(), activeListId());
-      const listId = activeListId();
-      if (issue && listId) {
-        openIssueFocus(issue.issueId, { kind: 'list', id: listId }, {
-          view: 'read',
-          surface: 'hero',
-          issueId: issue.issueId,
-          contextId: listId,
-        });
-      }
-    });
+    // The title and the cover open the comic's details, which the separate About this comic link
+    // used to do. A modified click is left to the browser so a new tab still works.
+    for (const link of [$('#hero-title-link'), $('#hero-cover-link')]) {
+      link.addEventListener('click', (event) => {
+        if (!link.getAttribute('href') || !isPlainNavigation(event)) return;
+        event.preventDefault();
+        if (isCompleted(getState(), activeListId())) return;
+        const issue = upNext(getState(), activeListId());
+        const listId = activeListId();
+        if (issue && listId) {
+          openIssueFocus(issue.issueId, { kind: 'list', id: listId }, {
+            view: 'read',
+            surface: 'hero',
+            issueId: issue.issueId,
+            contextId: listId,
+          });
+        }
+      });
+    }
     wireDone();
     $('#btn-hero-defer').addEventListener('click', () => {
       const id = activeListId();
@@ -767,7 +776,7 @@ export function createReadingView({
     // renderShelf's call, or an empty "0 comics" heading returns under the last comic (#1243).
     if (!issue) $('#shelf-sec').hidden = true;
     if (!issue) {
-      $('#hero-title').textContent = HERO_NO_ISSUE;
+      paintHeroLinks(null, id);
       refreshHeroReader(null);
       resetSynopsis();
       return;
@@ -786,12 +795,8 @@ export function createReadingView({
 
     paintHeroBackground($('#hero-bg'), issue);
 
-    $('#hero-title').textContent = issue.title;
+    paintHeroLinks(issue, id);
     refreshHeroReader(issue);
-    const inspect = $('#btn-hero-inspect');
-    inspect.dataset.focusSource = 'hero';
-    inspect.dataset.issueId = String(issue.issueId);
-    inspect.dataset.contextId = id;
 
     $('#hero-by').textContent = presentation.byline;
     // #1061: a loaded summary shows in full, with nothing to reveal first.
@@ -809,6 +814,27 @@ export function createReadingView({
       info.setAttribute('aria-label', labelledName(info.textContent, `${issue.title} on marvel.com`));
     } else {
       info.removeAttribute('href');
+    }
+  }
+  // Only the title carries the focus-source data, so Back from the details returns focus to the
+  // title rather than to the cover, which is hidden from assistive technology.
+  function paintHeroLinks(issue, listId) {
+    const title = $('#hero-title-link');
+    const cover = $('#hero-cover-link');
+    title.textContent = issue?.title ?? HERO_NO_ISSUE;
+    const href = issue && listId ? formatRoute({ view: 'issue', issueId: issue.issueId, context: { kind: 'list', id: listId } }) : '';
+    for (const link of [title, cover]) {
+      if (href) link.setAttribute('href', href);
+      else link.removeAttribute('href');
+    }
+    if (href) {
+      title.dataset.focusSource = 'hero';
+      title.dataset.issueId = String(issue.issueId);
+      title.dataset.contextId = listId;
+    } else {
+      delete title.dataset.focusSource;
+      delete title.dataset.issueId;
+      delete title.dataset.contextId;
     }
   }
   function resetSynopsis() {
@@ -918,10 +944,9 @@ export function createReadingView({
       const bookMode = eventMode === 'book';
       $('#full').hidden = empty;
       $('#reading-filters').hidden = empty || bookMode;
-      const unread = all.length - all.filter((item) => item.read).length;
-      // The summary stays visible while the order is closed, so its count must be current even when
+      // The summary stays visible while the order is closed, so its total must be current even when
       // the expensive row build below is deferred.
-      writeFullSummary(all, unread);
+      writeFullSummary(all);
       if (empty) {
         rowsPending = false;
         commitRows(rows, desired);
@@ -1166,13 +1191,11 @@ export function createReadingView({
     });
   }
 
-  function writeFullSummary(all, unread) {
+  function writeFullSummary(all) {
     const total = all.length;
     $('#full-action').textContent = $('#full').open
       ? 'Hide full Reading List'
       : `View all ${total} comic${total === 1 ? '' : 's'}`;
-    const deferred = all.filter((item) => item.deferred && !item.read).length;
-    $('#full-count').textContent = !total ? 'No comics yet' : unread ? `${unread} unread${deferred ? `. ${deferred} deferred` : ''}` : 'All read';
   }
 
   function linkedIssueIds(list, all) {

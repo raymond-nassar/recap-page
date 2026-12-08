@@ -237,6 +237,19 @@ test('list selection preserves order and never splits a grouped story', () => {
   );
 });
 
+test('a comic opened from the featured Setup preview names Modern Timeline as where it came from', async () => {
+  const { breadcrumbHierarchy } = await import('../src/js/lib/route.js');
+  assert.equal(catalogListBrowseRoute(catalog.lists, MODERN_TIMELINE_FEATURED_ID), 'catalog');
+  const trail = breadcrumbHierarchy({
+    view: 'issue',
+    issueTitle: 'Marvels Annotated (2019) #1',
+    context: { kind: 'order', id: MODERN_TIMELINE_FEATURED_ID, shelf: 'catalog' },
+  });
+  assert.deepEqual(trail.map(({ label }) => label), ['Home', 'Modern Timeline', 'Marvels Annotated (2019) #1']);
+  assert.equal(catalogListBrowseRoute(catalog.lists.filter((entry) => entry.id !== MODERN_TIMELINE_FEATURED_ID),
+    MODERN_TIMELINE_FEATURED_ID), null, 'a catalog without the featured list has no route for it');
+});
+
 test('the four shorter readings leave the timeline but keep their stories and catalog homes (#1627)', () => {
   const ids = modernTimelineLists(catalog.lists).map(({ id }) => id);
   const keys = modernTimelineStories(stories).map(({ key }) => key);

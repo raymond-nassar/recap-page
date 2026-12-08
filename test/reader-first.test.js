@@ -251,7 +251,8 @@ test('reading groups Read and Done together, with comic details and infrequent a
   assert.doesNotMatch(reading, /hero-reader-temporary|Temporary reader link/i);
   assert.doesNotMatch(primary, /id="btn-hero-(inspect|defer|info)"/);
   assert.equal((primary.match(/\bbtn-lg\b/g) ?? []).length, 1);
-  assert.match(reading, /id="btn-hero-inspect"[^>]*>\s*About this comic\s*</);
+  assert.match(reading, /<h2 id="hero-title"><a class="hero-title-link" id="hero-title-link">/, 'the title opens the comic details');
+  assert.doesNotMatch(reading, /id="btn-hero-inspect"/);
   assert.match(read('../src/js/views/reading.js'), /ariaLabel: `About this comic: \$\{item\.title\}`/);
   const more = disclosure(reading, 'hero-more-actions');
   assert.match(more, /<summary>More comic actions<\/summary>/);

@@ -5,6 +5,7 @@ import {
   readingTimeLabel,
 } from '../lib/catalog.js';
 import { labelledName } from '../lib/accname.js';
+import { isRead } from '../lib/model.js';
 import { formatRoute, isPlainNavigation } from '../lib/route.js';
 import { isIosApp } from '../lib/platform.js';
 import { visitButton } from './shared/catalog-presentation.js';
@@ -42,6 +43,7 @@ export function createPreviewView({
   onFollowSectional,
   onIssueLoadFailure,
   onOpen,
+  paintCover,
   presentation,
   restoreFocus,
 }) {
@@ -378,14 +380,33 @@ export function createPreviewView({
           + 'ratings and availability choices, '
           + "but not the saved list's order, list note, deferred comics, customized editions, completion date or enjoyment choice.",
       })] : [];
+      // Read state is the shared one, so a comic read in another list, or at another of its
+      // positions here, shows as read at every occurrence. The summary counts rows, repeats included,
+      // so its total matches the numbered list beneath it.
+      const readState = getState();
+      const readHere = (item) => Boolean(readState?.read) && isRead(readState, item.issueId);
+      const readCount = order.items.filter(readHere).length;
+      const readSummary = readCount
+        ? [el('p', { class: 'preview-read-summary', text: `${readCount} of ${order.items.length} read` })] : [];
+      const cover = (item) => {
+        if (!paintCover) return [];
+        const img = el('img', { class: 'preview-cov-i', alt: '', loading: 'lazy', decoding: 'async' });
+        const fallback = el('span', { class: 'preview-cov-f cover-fallback' });
+        paintCover(img, fallback, item, 'portrait_incredible');
+        return [el('span', { class: 'preview-cov', 'aria-hidden': true }, [img, fallback])];
+      };
+      const readMark = (item) => (readHere(item)
+        ? [el('span', { class: 'preview-read' }, [el('span', { 'aria-hidden': true, text: '\u2713' }), ' Read'])]
+        : []);
       const issueRow = (item, index) => el('li', sectional || eventLayout ? { dataset: { sectionalPosition: index } } : {}, [
         el('span', { class: 'pn', text: String(index) }),
+        ...cover(item),
         el('div', { class: 'preview-issue-info' }, [issueFocusAnchor(item, {
           context: { kind: 'order', id: list.id },
           surface: 'preview',
           className: 'preview-issue-link',
           children: item.title || 'Untitled comic',
-        }), tieInRatingLabels(el, list.id, item), collectedEditionLabels(el, list.id, item)]),
+        }), ...readMark(item), tieInRatingLabels(el, list.id, item), collectedEditionLabels(el, list.id, item)]),
       ]);
       const credit = order.items.some((item) => editionRelations(list.id, item).length)
         ? [collectedEditionCredit(el)] : [];
@@ -422,7 +443,7 @@ export function createPreviewView({
           if (sectional) addSteps(sectional.after);
         }
         const controls = eventLayout ? [eventOrderControls(el, mode, (chosen) => show(chosen, undefined, true), 'event-order-preview')] : [];
-        nodes.body.replaceChildren(...notice, ...credit, ...related, ...controls, el('ol', { class: 'preview-list' }, rows));
+        nodes.body.replaceChildren(...notice, ...credit, ...related, ...controls, ...readSummary, el('ol', { class: 'preview-list' }, rows));
         if (at !== undefined) nodes.body.querySelector(`[data-sectional-position="${at}"] a`)?.focus();
         else if (holdMode) nodes.body.querySelector('[data-act="event-order"]')?.focus();
         return true;

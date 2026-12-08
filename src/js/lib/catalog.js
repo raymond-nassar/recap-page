@@ -1061,6 +1061,9 @@ export function catalogListShelf(lists, id) {
 // The internal shelf is not always an active browse screen: fallback readings and older events
 // are reached through Genres, and MCU Prep companions through their own screen.
 export function catalogListBrowseRoute(lists, id) {
+  // The Setup reading is featured at the top of Modern Timeline and previewed from there, so a comic
+  // opened from that preview names Modern Timeline rather than the Genres shelf its type implies.
+  if (id === MODERN_TIMELINE_FEATURED_ID && modernTimelineFeaturedList(lists)) return 'catalog';
   const shelf = catalogListShelf(lists, id);
   if (!shelf) return null;
   const list = lists.find((candidate) => candidate?.id === id);

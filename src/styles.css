@@ -903,7 +903,9 @@ main { min-width: 0; }
 .reading-order { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-5); margin-top: var(--space-4); }
 .reading-order[hidden], .reading-order-status[hidden] { display: none; }
 .reading-order-hint, .reading-order-status { margin: 0; flex-basis: 100%; }
-.save-education { max-width: 72ch; margin-top: var(--space-6); }
+/* Inside Reading List options the note takes a line of its own, as the Remove rule below it does, and a
+   width rather than a flex basis for the same reason: Android's sheet stacks the commands in a column. */
+.save-education { flex: none; width: 100%; max-width: 72ch; margin: var(--space-2) 0; }
 .save-education .rail-hint { margin: 0 0 var(--space-5); }
 
 .quiet {
@@ -1118,7 +1120,6 @@ details.full > summary::-webkit-details-marker { display: none; }
 details.full > summary:hover { background: var(--card-2); }
 #full-heading { flex: 1 0 100%; font-size: var(--t-subtitle); font-weight: 600; }
 #full-action { flex: 1 1 auto; font-weight: 600; }
-#full-count { color: var(--muted); }
 .chev { display: inline-block; flex: 0 0 auto; transition: transform var(--motion-fast); }
 details.full[open] > summary .chev { transform: rotate(90deg); }
 details.full[open] > summary { border-bottom: var(--stroke-1) solid var(--line); border-radius: var(--radius-card) var(--radius-card) 0 0; }
@@ -3464,5 +3465,33 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 }
 @media (forced-colors: active) {
   .return-to-top { border-color: ButtonText; color: ButtonText; }
+}
+/* The hero's title and cover open the comic's details. The title keeps the heading's look and
+   shows it is a link only on hover, so the card does not read as a page of underlined text. */
+.hero-title-link { color: inherit; text-decoration: none; }
+.hero-title-link[href]:hover { text-decoration: underline; text-underline-offset: .12em; }
+.hero-cover-link { display: block; color: inherit; }
+.hero-cover-link[href] { cursor: pointer; }
+/* `.ring` sets a display, which beats the hidden attribute, and the ring stays hidden while the
+   comic panel carries the count: in Edge the progress-glance check spoke "3 of 12 read" twice. */
+.ring[hidden] { display: none; }
+/* Preview rows carry a small decorative cover and, for a comic already read, a check mark and
+   "Read". The cover is the reading row's 2:3 tile at a smaller size and leaves with the Covers
+   setting, as the cover column of a saved list does. Long titles stop at two lines; the hidden
+   remainder stays in the link's name. */
+.preview-list li:has(> .preview-cov) { align-items: center; }
+.preview-cov { flex: 0 0 auto; width: 32px; }
+.preview-cov-i { width: 32px; aspect-ratio: 2/3; object-fit: cover; border-radius: var(--radius-compact); border: var(--stroke-1) solid var(--line); display: block; }
+.preview-cov-f { display: none; width: 32px; aspect-ratio: 2/3; border-radius: var(--radius-compact); border: var(--stroke-1) solid var(--line-2); }
+.preview-cov-f.show { display: block; }
+body.nocovers .preview-cov { display: none; }
+.preview-issue-link { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.preview-read { display: block; font-size: var(--t-caption); color: var(--teal); font-weight: 600; }
+.preview-read-summary { margin: 0 0 var(--space-3); font-size: var(--t-caption); color: var(--muted); }
+@media (max-width: 880px) {
+  .preview-cov, .preview-cov-i, .preview-cov-f { width: 28px; }
+}
+@media (forced-colors: active) {
+  .preview-read { color: CanvasText; }
 }
 /* ---------------------------------------------------------- end filter dropdowns and clear buttons */

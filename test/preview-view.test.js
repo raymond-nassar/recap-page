@@ -525,3 +525,57 @@ test('Preview puts its offline status above the held actions, not among them', a
     delete globalThis.document;
   }
 });
+
+test('Preview rows show a decorative cover, a Read mark only on read comics and a read summary only once one is read', async (t) => {
+  const previous = globalThis.document;
+  globalThis.document = { activeElement: null, body: {} };
+  t.after(() => { if (previous) globalThis.document = previous; else delete globalThis.document; });
+  const items = [
+    { issueId: 1, title: 'Comic 1' }, { issueId: 2, title: 'Comic 2' },
+    { issueId: 3, title: 'Comic 3' }, { issueId: 2, title: 'Comic 2' },
+  ];
+  const painted = [];
+  let state = { lists: {}, listOrder: [], read: {} };
+  const nodes = Object.fromEntries([
+    'add', 'secondary', 'body', 'close', 'description', 'dialog', 'heading', 'meta', 'paths', 'source',
+  ].map((key) => [key, node()]));
+  nodes.body.querySelector = () => null;
+  const view = createPreviewView({
+    captureFocus: () => null, createIcon: () => null, el: element, elements: () => nodes,
+    getState: () => state, isInLibrary: () => null,
+    issueFocusAnchor: (item, { children }) => element('a', { class: 'preview-issue-link' }, [children]),
+    loadOrder: async () => ({ id: 'house-of-m', items }),
+    onAdd: () => assert.fail('Preview must not save'),
+    onIssueLoadFailure: ({ error }) => { throw error; },
+    paintCover: (img, fallback, item, variant) => painted.push([img, fallback, item.issueId, variant]),
+    presentation: { attributionLine: () => null }, restoreFocus: () => {},
+  });
+  const all = ({ children = [] }) => children
+    .filter((child) => child && typeof child === 'object').flatMap((child) => [child, ...all(child)]);
+  const text = (n) => (typeof n === 'string' ? n : (n.text ?? '') + (n.children ?? []).map(text).join(''));
+  const rows = () => nodes.body.children.find((child) => child.tag === 'ol').children;
+  const summary = () => nodes.body.children.find((child) => child.class === 'preview-read-summary');
+
+  await view.open({ ...list('house-of-m'), count: items.length });
+  assert.equal(summary(), undefined, 'no summary before anything is read');
+  assert.equal(rows().length, 4);
+  for (const row of rows()) {
+    assert.equal(all(row).filter((child) => child.tag === 'a').length, 1, 'one keyboard stop per row');
+    const cover = all(row).find((child) => child.class === 'preview-cov');
+    assert.equal(cover['aria-hidden'], true, 'the cover is decorative');
+    assert.equal(all(cover).find((child) => child.tag === 'img').alt, '');
+    assert.equal(all(row).some((child) => child.class === 'preview-read'), false, 'an unread comic has no mark');
+  }
+  assert.deepEqual(painted.map(([, , id, variant]) => [id, variant]),
+    items.map(({ issueId }) => [issueId, 'portrait_incredible']));
+
+  state = { ...state, read: { 2: '2026-12-01T00:00:00.000Z' } };
+  await view.open({ ...list('house-of-m'), count: items.length });
+  assert.equal(text(summary()), '2 of 4 read');
+  const marked = rows().map((row) => all(row).find((child) => child.class === 'preview-read'));
+  assert.deepEqual(marked.map(Boolean), [false, true, false, true], 'a repeat shows the same read state');
+  const [check, label] = marked[1].children;
+  assert.equal(check['aria-hidden'], true);
+  assert.equal(text(check), '\u2713');
+  assert.equal(label, ' Read');
+});

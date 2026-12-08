@@ -177,7 +177,7 @@ export const readingCardFocus = {
       }
       const moved = steps.filter((step) => step.scrollTop !== 0 || step.first !== rest.first);
       t.check(`${pass.name}: Tab through the card's controls leaves its content where it was`,
-        steps.length >= 3 && steps.some((step) => step.focusParent === 'hero-more-actions') && opened === !!pass.open && !moved.length,
+        steps.length >= (pass.open ? 3 : 2) && steps.some((step) => step.focusParent === 'hero-more-actions') && opened === !!pass.open && !moved.length,
         JSON.stringify({ rest, moved, path: steps.map((step) => step.focus) }));
       t.check(`${pass.name}: each control the card holds comes into view clear of the bottom bar as it takes focus`,
         steps.every((step) => step.control[0] >= 0 && step.control[1] <= step.fold),
@@ -251,7 +251,7 @@ export const readingCardPhoneOverview = {
       });
       const layout = await page.evaluate(() => {
         const selectors = [
-          '#order-name', '#hero', '#order-sub', '#order-visit', '#ring-wrap', '#hero-progress', '#order-desc', '#list-note',
+          '#order-name', '#hero', '#order-sub', '#order-visit', '#hero-progress', '#order-desc', '#list-note',
         ];
         const nodes = selectors.map((selector) => document.querySelector(selector));
         const boxes = nodes.map((node) => {
@@ -277,6 +277,8 @@ export const readingCardPhoneOverview = {
           visual: boxes.every((box, at) => at === 0 || boxes[at - 1][0] <= box[0]),
           boxes,
           afterCard: boxes[2][0] >= boxes[1][1],
+          // One progress display (owner, 2026-12-07): the comic panel's row stands in for the ring.
+          ringHidden: !document.querySelector('#ring-wrap').checkVisibility(),
           optionGroup: {
             outsideHero: !hero.contains(options),
             comingUp,
@@ -292,7 +294,7 @@ export const readingCardPhoneOverview = {
         };
       });
       t.check(`${theme}: the phone's title, comic and moved list context share DOM and visual order`,
-        layout.dom && layout.visual && layout.afterCard, JSON.stringify(layout));
+        layout.dom && layout.visual && layout.afterCard && layout.ringHidden, JSON.stringify(layout));
       const group = layout.optionGroup;
       // The owner approved, 19 Nov 2026, an outline at rest that matches the card's secondary
       // button, so the summary reads as a control that opens a menu. Its separation from Read and
@@ -466,7 +468,7 @@ export const readingCardPoster = {
       }
     }
     await setup(page, { width: 390, height: 844, theme: 'dark' });
-    await page.$eval('#btn-hero-inspect', (node) => node.click());
+    await page.$eval('#hero-title-link', (node) => node.click());
     await page.waitForSelector('#view-issue:not([hidden]) #issue-focus-card:not([hidden])');
     const details = await page.$eval('#issue-focus-facts', (node) => node.textContent);
     const context = await page.$eval('#issue-focus-context', (node) => node.textContent);
@@ -505,7 +507,7 @@ export const readingCardNoFacts = {
             facts: facts.checkVisibility(), items: facts.children.length,
             gap: Math.round(actions.getBoundingClientRect().top - (facts.children.length
               ? facts.getBoundingClientRect().bottom : above.at(-1).getBoundingClientRect().bottom)),
-            controls: shown('#btn-hero-read') && shown('#btn-hero-done') && shown('#btn-hero-inspect')
+            controls: shown('#btn-hero-read') && shown('#btn-hero-done') && shown('#hero-title-link')
               && shown('#list-actions > summary'),
           };
         });
