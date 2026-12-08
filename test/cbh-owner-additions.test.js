@@ -4,6 +4,7 @@ import test from 'node:test';
 import { buildMarkdown, manifestEntryForMapping } from '../scripts/author-cbh-packet.mjs';
 import { digestCanonicalJson } from '../scripts/lib/cbh-inventory.mjs';
 import { composeOwnerAdditions, ownerAdditionsDigestFor } from '../scripts/lib/cbh-owner-additions.mjs';
+import { validateVendoredCatalog } from '../scripts/vendor-orders.mjs';
 
 const mapping = JSON.parse(readFileSync(new URL('../scripts/data/cbh-mappings/deadpool-best-of.json', import.meta.url), 'utf8'));
 const NOTE = "We added seven comics to Comic Book Herald's picks to finish three stories.";
@@ -102,6 +103,25 @@ test('owner additions may not reuse a published, repeated or excluded source ide
     const { additions, approvals } = fixture((draft) => change(draft.groups[0].rows[0]));
     assert.throws(() => composeOwnerAdditions(mapping, additions, { approvals }),
       /overlaps an identity the source already published, repeated or excluded/, label);
+  }
+});
+
+test('the vendored catalog carries only the approved note on a list with owner additions', () => {
+  const raw = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
+  const { approvals } = fixture();
+  const withNote = (edit) => ({
+    lists: raw.lists.map((entry) => (entry.id === mapping.id ? edit({ ...entry }) : entry)),
+  });
+  const options = { ownerAdditionApprovals: approvals };
+  assert.doesNotThrow(() => validateVendoredCatalog(withNote((entry) => ({ ...entry, readingNote: NOTE })), new Map(), options));
+  // A hand edit to the manifest after authoring is the untrusted route: it passes the runtime's
+  // plain-text check, so only the reviewed registry can refuse it.
+  for (const edit of [
+    (entry) => ({ ...entry, readingNote: 'We added seven comics.' }),
+    (entry) => { delete entry.readingNote; return entry; },
+  ]) {
+    assert.throws(() => validateVendoredCatalog(withNote(edit), new Map(), options),
+      /deadpool-best-of reading note differs from the approved owner additions note/);
   }
 });
 

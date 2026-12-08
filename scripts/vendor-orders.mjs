@@ -38,6 +38,7 @@ import { placeholderId } from './lib/placeholder-id.mjs';
 import { legacyIdentityChecked, legacyIdentityKeyFor, repairWolverineTitles } from './lib/wolverine-title-repairs.mjs';
 import { countOrderGaps } from '../src/js/lib/model.js';
 import { borrowedSupplement, supplementItemFields } from './lib/owner-external-supplement.mjs';
+import { APPROVED_OWNER_ADDITIONS, ownerAdditionNoteProblems } from './lib/cbh-owner-additions.mjs';
 import { OWNER_GCD_SUPPLEMENT } from '../src/js/lib/model.js';
 import { GCD_LICENSED_FILES } from './lib/gcd-issue-records.mjs';
 import {
@@ -679,7 +680,9 @@ export function catalogContains(payloadById) {
   return contains;
 }
 
-export function validateVendoredCatalog(catalog, payloadById) {
+export function validateVendoredCatalog(catalog, payloadById, { ownerAdditionApprovals = APPROVED_OWNER_ADDITIONS } = {}) {
+  const [noteProblem] = ownerAdditionNoteProblems(catalog.lists ?? [], ownerAdditionApprovals);
+  if (noteProblem) throw new Error(`${noteProblem}; catalog.json not written`);
   const checked = parseCatalog(catalog, { warn: () => {} });
   if (checked.dropped) throw new Error(`${checked.dropped} catalog entries are not valid; catalog.json not written`);
   if (checked.invalidMetadata?.length) {

@@ -34,7 +34,7 @@ import { mappedTrackingId, serviceIdentityFor } from './lib/cbh-service-identity
 import { checklistTitleForRow, findOnlyChecklistLine } from './lib/cbh-checklist-title.mjs';
 import { deriveSectionalPartMappings } from './lib/cbh-sectional-parts.mjs';
 import { buildSectionalFamily } from './lib/sectional-orders.mjs';
-import { APPROVED_OWNER_ADDITIONS, composeOwnerAdditions } from './lib/cbh-owner-additions.mjs';
+import { APPROVED_OWNER_ADDITIONS, composeOwnerAdditions, ownerAdditionNoteProblems } from './lib/cbh-owner-additions.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const MAPPINGS_DIR = path.join(ROOT, 'scripts', 'data', 'cbh-mappings');
@@ -988,6 +988,9 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
       && normalized?.readingNote === mapping.sourceExpansion.note,
     `${entry.id} requires approved reader-visible source credits and the backup note before publication`);
   }
+  const [authoredNoteProblem] = ownerAdditionNoteProblems(parsed.entries.filter(({ id }) => ownerAdditionsById.has(id)),
+    ownerAdditionApprovals);
+  assert(!authoredNoteProblem, authoredNoteProblem);
 
   let outputs;
   if (gapDeltaPaths) {

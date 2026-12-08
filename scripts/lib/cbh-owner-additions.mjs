@@ -23,6 +23,15 @@ const ROW_KEYS = [
 ];
 const SHA256 = /^[0-9a-f]{64}$/;
 
+// The catalog is the last place the note can be changed after authoring, by a hand edit to the
+// manifest, and the runtime only checks that it is plain text. So the build refuses any list in
+// the registry whose note is not the exact approved one, including a list that dropped it.
+export function ownerAdditionNoteProblems(lists, approvals = APPROVED_OWNER_ADDITIONS) {
+  return lists
+    .filter((entry) => Object.hasOwn(approvals, entry.id) && entry.readingNote !== approvals[entry.id].readingNote)
+    .map((entry) => `${entry.id} reading note differs from the approved owner additions note`);
+}
+
 function assert(condition, message) {
   if (!condition) throw new Error(message);
 }
