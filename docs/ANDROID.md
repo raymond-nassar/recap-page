@@ -837,6 +837,6 @@ Then repeat the relevant build tasks without that option so normal strict verifi
 The packaging contract test checks that the configured plugin and all three AAPT2 hosts are
 represented; it does not establish that a newly added checksum is trustworthy.
 
-Run the Java checks with `policyTest` and `cloudTest`, as in the development command above.
+Run the Java checks together with `policyTest cloudTest`, as in the development command above.
 Those checks have Java entry points rather than JUnit tests; `testDebugUnitTest` is not their
 runner. A dependency-maintenance check does not authorize a release build or distribution.
