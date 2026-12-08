@@ -385,6 +385,11 @@ test('completion destinations are links that leave modifier clicks to the browse
 // Declared last and hoisted, so the evidence cited above keeps its lines.
 function productJson(key, value) {
   if (key === 'sourceSection') return undefined;
+  // Under Q62 (2026-12-03) criticCredit shows this title as the quoted, linked name of the page
+  // that picked the list. It is the cited page's own wording, like a guide title, not our label.
+  if (key === 'recommendedBy' && Array.isArray(value)) {
+    return value.map(({ title: _title, ...credit }) => credit);
+  }
   if (key !== 'sourceOrigin') return value;
   const revisions = JSON.parse(read('scripts/data/mcu-prep-tie-in-revisions.json'));
   const approved = revisions.guides.some(({ id }) => id === this.id);
