@@ -133,7 +133,7 @@ Marvel's service.
 
 ## Build and install
 
-The Java-only Android module uses `enableKotlin = false` to disable AGP 9.5.2's built-in Kotlin
+The Java-only Android module uses `enableKotlin = false` to disable AGP 9.5.3's built-in Kotlin
 integration at module level. Without it, AGP can add the Kotlin standard library even when
 compilation reports `NO-SOURCE`. Explicit instrumentation-test dependencies are unchanged;
 application DEX checks admit the exact approved Play services runtime class inventory and reject
@@ -170,7 +170,7 @@ From the repository root on Windows:
 On first use, the Windows wrapper restores its checksum-verified Gradle launcher locally.
 After a Gradle update it replaces the previous version's launcher the same way, keeping only a
 download whose checksum matches; a download that does not match is deleted and nothing is run.
-It downloads build tooling, not app data. On other hosts, use installed Gradle 9.9.2 or restore the
+It downloads build tooling, not app data. On other hosts, use installed Gradle 9.9.3 or restore the
 official wrapper JAR with the checksum recorded in `bootstrap-wrapper.ps1` before using `gradlew`.
 Builds prepare assets automatically. To prepare them without an Android SDK:
 
@@ -826,3 +826,17 @@ signed and sealed candidate before a manual, owner-approved testing operation. I
 authentication, never rebuilds the bundle, and does not grant production access or establish
 physical-device acceptance. Publishing from this workflow is distinct from candidate preparation
 and from distributing a compatible Play-signed APK through GitHub.
+
+## Updating the Android build tools
+
+An Android Gradle plugin update also needs reviewed checksums in
+`packaging/android/gradle/verification-metadata.xml`. Generate candidate checksums with
+Gradle's `--write-verification-metadata sha256` option, verify new artifacts against the
+configured official repositories, and keep AAPT2 checksums for Linux, macOS and Windows.
+Then repeat the relevant build tasks without that option so normal strict verification runs.
+The packaging contract test checks that the configured plugin and all three AAPT2 hosts are
+represented; it does not establish that a newly added checksum is trustworthy.
+
+Run the Java checks together with `policyTest cloudTest`, as in the development command above.
+Those checks have Java entry points rather than JUnit tests; `testDebugUnitTest` is not their
+runner. A dependency-maintenance check does not authorize a release build or distribution.
