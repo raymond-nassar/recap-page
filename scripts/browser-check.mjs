@@ -9024,6 +9024,90 @@ const SCENARIOS = [
     },
   },
   {
+    id: 'filter-select-style',
+    title: 'every page dropdown is drawn like Search\'s Show results for, in both themes and in forced colors',
+    async run(page, t) {
+      // Measured at 4d428dbe in Edge, light theme: Spotlights, Modern Timeline, Critic's Picks and
+      // Creators drew the platform's plain select beside Search's styled one, because the styled rule
+      // listed containers rather than the shared dropdown.
+      const { decodePng } = await import('./lib/painted-contrast.mjs');
+      await page.setViewport({ width: 1280, height: 900 });
+      await open(page, '/?catalog=actual#/home');
+      const pages = [
+        ['add', '#search-scope'],
+        ['spotlights', '#view-spotlights .filter-select select'],
+        ['catalog', '#view-catalog .filter-select select'],
+        ['critics-picks', '#critics-picks-name'],
+        ['creators', '#creator-filter'],
+      ];
+      const keys = ['appearance', 'backgroundImage', 'backgroundColor', 'borderTopStyle', 'borderTopWidth',
+        'borderTopColor', 'borderTopLeftRadius', 'paddingRight', 'color', 'minHeight'];
+      const read = (selector) => page.$$eval(selector, (nodes, names) => nodes.map((node) => {
+        const style = getComputedStyle(node);
+        return { id: node.id, ...Object.fromEntries(names.map((name) => [name, style[name]])) };
+      }), keys);
+      const rgb = (value) => parseColour((value?.match(/rgba?\((\d+), (\d+), (\d+)/) ?? []).slice(1, 4).join(' ')) ?? null;
+      const measured = { light: {}, dark: {}, forced: {} };
+      const painted = [];
+      for (const [route, selector] of pages) {
+        await page.evaluate((hash) => { location.hash = hash; }, `#/${route}`);
+        await page.waitForSelector(`#view-${route}:not([hidden])`, { timeout: 15000 });
+        if (route !== 'add') await page.waitForSelector(selector, { visible: true, timeout: 15000 });
+        else await page.waitForSelector(selector, { timeout: 15000 });
+        for (const theme of ['light', 'dark']) {
+          await page.evaluate((value) => { document.documentElement.dataset.theme = value; }, theme);
+          await page.mouse.move(0, 0);
+          // A theme switch fades colors, so read only once every transition has finished.
+          await page.evaluate(() =>           Promise.all(document.getAnimations().filter((animation) => animation instanceof CSSTransition).map((animation) => animation.finished.catch(() => {}))));
+          measured[theme][route] = await read(selector);
+          if (route === 'add') continue;
+          // The dropdown's own text against its own painted fill, read from the screen.
+          for (const spot of await page.$$eval(selector, (nodes) => nodes.map((node) => {
+            node.scrollIntoView({ block: 'center' });
+            const box = node.getBoundingClientRect();
+            return { id: node.id, x: Math.round(box.left), y: Math.round(box.top), width: Math.round(box.width),
+              height: Math.round(box.height), scrollX, scrollY };
+          }))) {
+            const row = Math.round(spot.height / 2);
+            const shot = decodePng(await page.screenshot({
+              clip: { x: spot.x + spot.scrollX, y: spot.y + spot.scrollY, width: spot.width, height: spot.height },
+              captureBeyondViewport: false,
+            }));
+            const fill = shot.pixel(4, row);
+            const text = Array.from({ length: Math.max(0, Math.min(spot.width - 48, 200) - 12) }, (_, i) => shot.pixel(12 + i, row));
+            painted.push({ route, theme, id: spot.id, text: Math.max(0, ...text.map((pixel) => ratio(pixel, fill))) });
+          }
+        }
+        await page.emulateMediaFeatures([{ name: 'forced-colors', value: 'active' }]);
+        measured.forced[route] = await read(selector);
+        await page.emulateMediaFeatures([{ name: 'forced-colors', value: 'none' }]);
+      }
+      for (const theme of ['light', 'dark']) {
+        const [reference] = measured[theme].add;
+        const differing = Object.entries(measured[theme]).filter(([route]) => route !== 'add')
+          .flatMap(([route, selects]) => selects.map((select) => ({ route, select,
+            differs: keys.filter((key) => select[key] !== reference?.[key]) })))
+          .filter(({ select, differs }) => !select || differs.length);
+        const counted = Object.entries(measured[theme]).map(([route, selects]) => [route, selects.length]);
+        t.check(`${theme}: every dropdown on Spotlights, Modern Timeline, Critic's Picks and Creators is drawn like Search's`,
+          reference?.appearance === 'none' && reference.backgroundImage !== 'none'
+          && counted.every(([, count]) => count > 0) && measured[theme].spotlights.length >= 3 && differing.length === 0,
+          JSON.stringify({ reference, counted, differing }));
+      }
+      t.check('every dropdown\'s painted text clears 4.5:1 against its own fill, in both themes',
+        painted.length >= 12 && painted.every(({ text }) => text >= 4.5), JSON.stringify(painted));
+      const [forcedReference] = measured.forced.add;
+      const forcedDiffering = Object.entries(measured.forced).flatMap(([route, selects]) => selects.map((select) => ({ route, select })))
+        .filter(({ select }) => ['appearance', 'borderTopStyle', 'borderTopWidth', 'borderTopColor', 'color', 'backgroundColor']
+          .some((key) => select[key] !== forcedReference?.[key]));
+      const forcedBorder = rgb(forcedReference?.borderTopColor);
+      const forcedFill = rgb(forcedReference?.backgroundColor);
+      t.check('in forced colors every dropdown keeps the same system border and colors as Search\'s',
+        forcedReference?.borderTopStyle === 'solid' && forcedBorder && forcedFill && ratio(forcedBorder, forcedFill) >= 3
+        && forcedDiffering.length === 0, JSON.stringify({ forcedReference, forcedDiffering }));
+    },
+  },
+  {
     id: 'heading-edge',
     title: 'narrow and wide views start at one left edge, and narrow ones keep their measure (UX-21)',
     async run(page, t) {
