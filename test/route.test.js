@@ -860,14 +860,15 @@ test('a list id naming a prototype member cannot be adopted from an address', ()
   // Progress and Reading now receive the stored id and state from the controller, so their
   // equivalent lookups are counted in the extracted views rather than in main.js alone. A fresh
   // launch now opens Home without asking whether the stored list exists, which removed the boot
-  // fallback's lookup and reduced this count from six.
+  // fallback's lookup and reduced this count from six. Removing story summary loading (#1789) took
+  // the synopsis lookups out of main.js and the Reading view, reducing it from five.
   const bare = [...main.matchAll(/store\.state\.lists\[activeListId\(\)\]/g)];
   const addBare = [...add.matchAll(/getState\(\)\.lists\[getActiveListId\(\)\]/g)];
   const progressBare = [...progress.matchAll(/state\.lists\[activeId\]/g)];
   const readingBare = [...reading.matchAll(/getState\(\)\.lists\[activeListId\(\)\]/g)];
   assert.equal(
     bare.length + addBare.length + progressBare.length + readingBare.length,
-    5,
+    3,
     'a bare list lookup was added or removed without deciding about BL-068',
   );
 });
