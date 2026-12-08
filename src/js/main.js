@@ -101,7 +101,7 @@ import { saveDownload, downloadMessage } from './lib/download.js';
 import { setIssueRating } from './lib/model.js';
 import { createIssueRatingView } from './views/issue-rating.js';
 import { holdDialogEdges } from './lib/dialogShell.js';
-import { CompleteRestore, PRIOR_COPY_FILENAME, RESTORE_MESSAGES } from './lib/completeRestore.js';
+import { CompleteRestore, PRIOR_COPY_FILENAME, RESTORE_MESSAGES, reconcileAtStart } from './lib/completeRestore.js';
 import {
   CAPTURE_KEYS, captureCompleteBackup, parseCompleteBackup, completeBackupFileRefusal, completeBackupSummary, COMPLETE_BACKUP_FILENAME,
 } from './lib/completeBackup.js';
@@ -3815,16 +3815,12 @@ export function boot() {
     void completeRestore.settled.then(() => { if (!completeRestore.state.reloading) startRoute(); });
   } else startRoute();
   // #1601: saved comics move to this release's identities once saving is open, before cloud backup
-  // compares anything. A restore that is about to reload the page writes nothing first.
-  void completeRestore.settled.then(() => {
-    const { phase, reloading } = completeRestore.state;
-    if ((phase === 'open' || phase === 'unavailable') && !reloading) store.reconcileIdentities();
-  });
-  // The deferred journal read, after the first render, so a start with nothing pending never waits.
-  void completeRestore.settled.then(() => completeRestore.inspect());
+  // compares anything. The deferred journal read, after the first render, comes first, so a retained
+  // restore is judged on the bytes it left; a restore that is about to reload writes nothing.
+  const startupMove = reconcileAtStart(completeRestore, store);
   // Cloud backup goes on only where this browser already agreed, once saving is open and the page is
   // idle, so its first comparison is never part of the first render (#810).
-  void completeRestore.settled.then(() => whenIdle(() => cloudBackup.resume()));
+  void startupMove.finally(() => whenIdle(() => cloudBackup.resume()));
   const restoreNotice = takeRestoreNotice();
   if (restoreNotice) notify('#complete-backup-report', restoreNotice, 'ok');
 

@@ -446,7 +446,7 @@ Every `localStorage` name the tracker writes, and why it exists:
 | `mrt.appWindowInvitation.dismissed.v1` | Not now on the app-window invitation, canceling the browser's install dialog on an installable Windows browser, or dismissing the unsupported-browser notice, through `src/js/lib/install.js:62-70` | actual browser app-storage or owned-key deletion; no in-app removal route | Remembers the answer in this browser without moving reading data. Ignoring the invitation does not write it. Reading erase and complete restore leave it unchanged; reading, complete and cloud backups exclude it. A failed write hides the invitation or notice only for this page and logs the failure. |
 | `mrt.startupConsent.declined.v1` | Not now on the automatic-startup question, through `src/js/lib/startupConsent.js:114-126` | Reconnect asks for consent again through `src/js/lib/startupConsent.js:132-141`, or actual browser app-storage or owned-key deletion | Remembers that this Windows account was not given automatic-startup consent, so the question waits for Reconnect. Reading erase and complete restore leave it unchanged; reading, complete and cloud backups exclude it. A failed write keeps the answer for this page only; failed writes and removals are logged. |
 | `mrt.reconnect.storeEngine.v1` | a ready health answer identifying a packaged engine, through `src/js/lib/reconnect.js:27-41` | a ready health answer with a development or missing generation, through the same observer, or actual browser app-storage or owned-key deletion | Remembers whether the last ready engine was the Store package, so an offline app window offers its Reconnect protocol only for that route. Failed or foreign health answers leave it unchanged. Reading erase and complete restore leave it unchanged; reading, complete and cloud backups exclude it. Failed preference access never changes the health answer. |
-| `mrt.complete-restore.v1` | a complete restore, once its journal is saved and read back, at `src/js/lib/completeRestore.js:997` | the cleanup a later start runs a day after the restore finished, the next complete restore, keeping the current data during recovery, and erase | Tells the next start whether a complete restore was running, finished or being cleaned up, and names the journal it relies on in IndexedDB database `mrt-complete-restore-v1`. Read synchronously at startup, so a start with nothing pending never waits for the journal. See Complete backups below. |
+| `mrt.complete-restore.v1` | a complete restore, once its journal is saved and read back, at `src/js/lib/completeRestore.js:1009` | the cleanup a later start runs a day after the restore finished, the next complete restore, keeping the current data during recovery, and erase | Tells the next start whether a complete restore was running, finished or being cleaned up, and names the journal it relies on in IndexedDB database `mrt-complete-restore-v1`. Read synchronously at startup, so a start with nothing pending never waits for the journal. See Complete backups below. |
 | `mrt.cloud-backup.sync-pending.v1` | the elected OneDrive check before arming its database hold | a confirmed check or choice, a later successful check, or a successful erase | A device-local election token that blocks other tabs' uploads while a cloud check is unresolved. It contains no reading data and is not included in portable backups or restores. Older builds ignore it. |
 
 Eighteen rows in all: seventeen fixed names, and one family whose suffix is the moment it was written.
@@ -562,7 +562,7 @@ can save, prepares every owner's exact bytes first, generated tokens included, a
 order:
 
 1. Save a journal holding the backup, every prior value and every prepared value in IndexedDB, and
-   read it back whole, at `src/js/lib/completeRestore.js:986-993`.
+   read it back whole, at `src/js/lib/completeRestore.js:998-1005`.
 2. Set the marker to `active:` and the restore's id.
 3. Write each component, recording progress in the journal after every write.
 4. Check that every component holds its prepared bytes, record the journal as finished, set the
@@ -573,7 +573,7 @@ The restore reports that nothing was replaced and asks for a restart to check th
 
 Cleanup runs the other way round, and every path that ends a restore's record takes it: the marker
 says `cleaning:`, the journal is removed and checked gone, then the marker is cleared, at
-`src/js/lib/completeRestore.js:724-728`. Over a journal that cannot be read, keeping the current data
+`src/js/lib/completeRestore.js:736-740`. Over a journal that cannot be read, keeping the current data
 and erase leave the journal for a later start to offer again, and clear only an `active:` or
 unrecognized marker, directly rather than through `cleaning:`, which would tell a later start to remove
 that journal. A `done:` or `cleaning:` marker stays, so a later start that can read the journal
@@ -1065,8 +1065,8 @@ page. Since #1603 the whole Timeline offers no path chooser: a path is followed 
 a return from one of its stops, and following one narrows the Timeline to that path's stops in the
 path's own order, each led by the reading the path names, at
 `src/js/views/catalog.js:109-121`. The controller gives the catalog view the control's elements and
-its history effects rather than those concrete owners, at `src/js/main.js:4716-4724` and
-`src/js/main.js:4745-4746`. The followed id lives only in the validated `path` query of the
+its history effects rather than those concrete owners, at `src/js/main.js:4712-4720` and
+`src/js/main.js:4741-4742`. The followed id lives only in the validated `path` query of the
 Timeline's hash route, not in saved reader state, at `src/js/lib/route.js:339-341`. The retired
 page's addresses parse to the Timeline following the path they name, with the first path as the
 page's own fallback, at `src/js/lib/route.js:395-401`.
@@ -1091,7 +1091,7 @@ Each stop is the Timeline's own card, with its Preview and its Add or Open. A fo
 retired page's jump, to any stop by name or to **Next unfinished stop**, which is the stop marked
 **You are here**, at `src/js/views/catalog.js:430-454`; a jump opens, saves and marks nothing.
 Opening or previewing a stop records the path and that control in the current history entry, after
-any selection has settled, while its source address is retained, at `src/js/main.js:4456-4475`. After Back renders that path,
+any selection has settled, while its source address is retained, at `src/js/main.js:4452-4471`. After Back renders that path,
 focus returns to the control and brings it into view at `src/js/views/catalog.js:456-467`; there is
 no scroll position in saved reading data. Shared history-entry positions yield to this explicit
 opener so the focused control remains in view.
@@ -1100,7 +1100,7 @@ Catalog shelves, Preview and generated publishing pages share one constructed pr
 contract for individually titled cards, exact-list inspection and source attribution.
 That internal module imports neither the controller nor another concrete view; the controller injects
 navigation, imports, Store effects and publishing-page orchestration at
-`src/js/main.js:4477-4843`.
+`src/js/main.js:4473-4839`.
 
 Closing an unchanged Preview leaves its source cards and focus intact. A changed library refreshes
 the source, including an Add that finishes after dismissal. Each refresh belongs to its specific
@@ -1127,7 +1127,7 @@ The shared presentation contract removes the previous positional state and paint
 current label, hidden message, completion state or unavailable message at
 `src/js/views/shared/catalog-presentation.js:378-443`. Only the visible current list receives
 `aria-current="step"`. The controller injects live state and current-view knowledge at
-`src/js/main.js:4702-4747`, while the existing Store-driven render path calls the position-only
+`src/js/main.js:4698-4743`, while the existing Store-driven render path calls the position-only
 refresh at `src/js/main.js:3651-3680`. That refresh leaves cards, controls, focus and scroll
 intact across same-tab and cross-tab state changes.
 

@@ -1899,13 +1899,13 @@
     "fp": "f3d6cfa7a0ac9997",
     "head": "export const KEEP_FINISHED_JOURNAL_MS = 24 * 60 * 60 * 1000;"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|complete-backups|src/js/lib/completeRestore.js:724-728|0": {
-    "anchor": "src/js/lib/completeRestore.js:724-728",
+  "docs/ARCHITECTURE_REFERENCE.md|complete-backups|src/js/lib/completeRestore.js:736-740|0": {
+    "anchor": "src/js/lib/completeRestore.js:736-740",
     "fp": "90958e2738c34ee4",
     "head": "async cleanUp(id, { journal = true, offered = false, fingerprint = null } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|complete-backups|src/js/lib/completeRestore.js:986-993|0": {
-    "anchor": "src/js/lib/completeRestore.js:986-993",
+  "docs/ARCHITECTURE_REFERENCE.md|complete-backups|src/js/lib/completeRestore.js:998-1005|0": {
+    "anchor": "src/js/lib/completeRestore.js:998-1005",
     "fp": "ef88d015edeffa21",
     "head": "await this.journal.begin(record);"
   },
@@ -2054,8 +2054,8 @@
     "fp": "4ad2f2fc1913954d",
     "head": "function renderAll() {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:4702-4747|0": {
-    "anchor": "src/js/main.js:4702-4747",
+  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:4698-4743|0": {
+    "anchor": "src/js/main.js:4698-4743",
     "fp": "f0b1fc1595343f43",
     "head": "const catalogView = createCatalogView({"
   },
@@ -2114,23 +2114,23 @@
     "fp": "ae55a874d470b605",
     "head": "catalogView.refreshProgress();"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4456-4475|0": {
-    "anchor": "src/js/main.js:4456-4475",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4452-4471|0": {
+    "anchor": "src/js/main.js:4452-4471",
     "fp": "361fd1a361de6372",
     "head": "function openSavedCatalogList(list, saved, report, { fromCard = false } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4477-4843|0": {
-    "anchor": "src/js/main.js:4477-4843",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4473-4839|0": {
+    "anchor": "src/js/main.js:4473-4839",
     "fp": "52448243fc3ce83a",
     "head": "const catalogPresentation = createCatalogPresentation({"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4716-4724|0": {
-    "anchor": "src/js/main.js:4716-4724",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4712-4720|0": {
+    "anchor": "src/js/main.js:4712-4720",
     "fp": "c5f1b8ddd5524aab",
     "head": "follow: () => ({"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4745-4746|0": {
-    "anchor": "src/js/main.js:4745-4746",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4741-4742|0": {
+    "anchor": "src/js/main.js:4741-4742",
     "fp": "2e75d57bd558e1f6",
     "head": "onFollowChange: () => syncHash({ push: true }),"
   },
@@ -2249,8 +2249,8 @@
     "fp": "cee382686897cf30",
     "head": "storage = globalThis.localStorage,"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-complete-restore-v1|src/js/lib/completeRestore.js:997|0": {
-    "anchor": "src/js/lib/completeRestore.js:997",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-complete-restore-v1|src/js/lib/completeRestore.js:1009|0": {
+    "anchor": "src/js/lib/completeRestore.js:1009",
     "fp": "ac32d3d991d78be7",
     "head": "try { this.markOwn(`active:${record.id}`); }"
   },

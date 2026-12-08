@@ -645,6 +645,18 @@ export class CompleteRestore {
     catch { return { kind: 'invalid', raw: record, fingerprint: await invalidFingerprint(record, this.cryptoProvider) }; }
   }
 
+  // Whether a start may rewrite saved data on its own, read after inspect(). A retained restore the
+  // journal still describes is judged by comparing saved bytes with its images, so rewriting them
+  // first turned a finishable lost restore into a foreign one (lane 7 probe, 2026-12-07). A journal
+  // that could not be read is left for the next start rather than guessed at. Without the lock or the
+  // journal no restore could have run here and inspect() reads nothing, so the move goes ahead.
+  mayRewriteAtStart() {
+    const { phase, recovery, reloading } = this.state;
+    if (reloading || recovery) return false;
+    if (!this.capable) return phase === 'unavailable';
+    return phase === 'open' && !this.journalUnchecked;
+  }
+
   // The deferred read. Runs after the first render and never blocks it.
   async inspect() {
     if (!this.started || !this.capable && !this.checking) { this.checking = false; this.refresh(); return this.state; }
@@ -1218,6 +1230,14 @@ export class CompleteRestore {
     if (found.kind === 'unreadable') return this.journal?.available ? null : false;
     return found.kind === 'valid' || found.kind === 'invalid';
   }
+}
+
+// #1601's identity move, sequenced at startup: the journal is read first, and the move runs only when
+// the restore says saved data may be rewritten. Resolves to the move's result, or null when skipped.
+export async function reconcileAtStart(restore, store) {
+  await restore.settled;
+  await restore.inspect();
+  return restore.mayRewriteAtStart() ? store.reconcileIdentities() : null;
 }
 
 export { NO_ID as NO_RESTORE_ID };
