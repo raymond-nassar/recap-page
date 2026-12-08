@@ -1,0 +1,664 @@
+{
+  "schemaVersion": 1,
+  "id": "thor-1966-337-382-draft",
+  "status": "draft-not-reviewed",
+  "ownerDecision": "Owner approved 2026-12-07: one shared 46-issue list, 337 to 382, with the guest-written 356 and 370 accurately credited. Source and relationship approval pending.",
+  "source": {
+    "provider": "Comic Book Herald",
+    "page": "https://www.comicbookherald.com/the-25-essential-trades-to-marvel-comics-from-1961-to-2000/",
+    "section": "Thor #337 to #382",
+    "retrievedAt": "2026-12-07",
+    "boundary": "Thor #337 to #382, inclusive"
+  },
+  "creditEvidence": {
+    "basis": "Individual writer credits are copied from the shipped parent payload; absent credits are left empty.",
+    "shippedPayload": "src/data/the_25_essential_trades_to_marvel_comics_from_1961_to_2000.json",
+    "independentSource": {
+      "url": "https://www.studioremarkable.com/reviews/the-best-of-thor-walter-simonson/8912/",
+      "retrievedAt": "2026-12-07",
+      "basis": "This issue-by-issue review identifies #356 and #370 as non-Simonson fill-ins. It does not change the CBH selection."
+    },
+    "guestIssues": [
+      356,
+      370
+    ],
+    "note": "Other individual writer credits have not been independently verified. Balder #1 to #4 is a separate title and not in this source selection."
+  },
+  "counts": {
+    "sourcePositions": 46,
+    "exact": 46,
+    "gaps": 0
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Thor #337",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "337",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11665,
+      "resolvedIssueTitle": "Thor (1966) #337",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11665/thor_1966_337",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Thor #338",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "338",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11666,
+      "resolvedIssueTitle": "Thor (1966) #338",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11666/thor_1966_338",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Thor #339",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "339",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11667,
+      "resolvedIssueTitle": "Thor (1966) #339",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11667/thor_1966_339",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Thor #340",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "340",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11668,
+      "resolvedIssueTitle": "Thor (1966) #340",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11668/thor_1966_340",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 5,
+      "sourceIssueReference": "Thor #341",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "341",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11669,
+      "resolvedIssueTitle": "Thor (1966) #341",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11669/thor_1966_341",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 6,
+      "sourceIssueReference": "Thor #342",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "342",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11670,
+      "resolvedIssueTitle": "Thor (1966) #342",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11670/thor_1966_342",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 7,
+      "sourceIssueReference": "Thor #343",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "343",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11671,
+      "resolvedIssueTitle": "Thor (1966) #343",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11671/thor_1966_343",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 8,
+      "sourceIssueReference": "Thor #344",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "344",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11672,
+      "resolvedIssueTitle": "Thor (1966) #344",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11672/thor_1966_344",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 9,
+      "sourceIssueReference": "Thor #345",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "345",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11673,
+      "resolvedIssueTitle": "Thor (1966) #345",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11673/thor_1966_345",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 10,
+      "sourceIssueReference": "Thor #346",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "346",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11674,
+      "resolvedIssueTitle": "Thor (1966) #346",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11674/thor_1966_346",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 11,
+      "sourceIssueReference": "Thor #347",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "347",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11675,
+      "resolvedIssueTitle": "Thor (1966) #347",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11675/thor_1966_347",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "Thor #348",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "348",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11676,
+      "resolvedIssueTitle": "Thor (1966) #348",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11676/thor_1966_348",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 13,
+      "sourceIssueReference": "Thor #349",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "349",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11677,
+      "resolvedIssueTitle": "Thor (1966) #349",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11677/thor_1966_349",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 14,
+      "sourceIssueReference": "Thor #350",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "350",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11678,
+      "resolvedIssueTitle": "Thor (1966) #350",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11678/thor_1966_350",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 15,
+      "sourceIssueReference": "Thor #351",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "351",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11679,
+      "resolvedIssueTitle": "Thor (1966) #351",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11679/thor_1966_351",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 16,
+      "sourceIssueReference": "Thor #352",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "352",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11680,
+      "resolvedIssueTitle": "Thor (1966) #352",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11680/thor_1966_352",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 17,
+      "sourceIssueReference": "Thor #353",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "353",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11681,
+      "resolvedIssueTitle": "Thor (1966) #353",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11681/thor_1966_353",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 18,
+      "sourceIssueReference": "Thor #354",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "354",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11682,
+      "resolvedIssueTitle": "Thor (1966) #354",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11682/thor_1966_354",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 19,
+      "sourceIssueReference": "Thor #355",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "355",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11683,
+      "resolvedIssueTitle": "Thor (1966) #355",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11683/thor_1966_355",
+      "writerCreditsInShippedPayload": [
+        "Walt Simonson"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 20,
+      "sourceIssueReference": "Thor #356",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "356",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11684,
+      "resolvedIssueTitle": "Thor (1966) #356",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11684/thor_1966_356",
+      "writerCreditsInShippedPayload": [
+        "Bob Harras"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceIssueReference": "Thor #357",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "357",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11685,
+      "resolvedIssueTitle": "Thor (1966) #357",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11685/thor_1966_357",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 22,
+      "sourceIssueReference": "Thor #358",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "358",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11686,
+      "resolvedIssueTitle": "Thor (1966) #358",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11686/thor_1966_358",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 23,
+      "sourceIssueReference": "Thor #359",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "359",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11687,
+      "resolvedIssueTitle": "Thor (1966) #359",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11687/thor_1966_359",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 24,
+      "sourceIssueReference": "Thor #360",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "360",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11688,
+      "resolvedIssueTitle": "Thor (1966) #360",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11688/thor_1966_360",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 25,
+      "sourceIssueReference": "Thor #361",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "361",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11689,
+      "resolvedIssueTitle": "Thor (1966) #361",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11689/thor_1966_361",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 26,
+      "sourceIssueReference": "Thor #362",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "362",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11690,
+      "resolvedIssueTitle": "Thor (1966) #362",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11690/thor_1966_362",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 27,
+      "sourceIssueReference": "Thor #363",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "363",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11691,
+      "resolvedIssueTitle": "Thor (1966) #363",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11691/thor_1966_363",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 28,
+      "sourceIssueReference": "Thor #364",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "364",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11692,
+      "resolvedIssueTitle": "Thor (1966) #364",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11692/thor_1966_364",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 29,
+      "sourceIssueReference": "Thor #365",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "365",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11693,
+      "resolvedIssueTitle": "Thor (1966) #365",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11693/thor_1966_365",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 30,
+      "sourceIssueReference": "Thor #366",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "366",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11694,
+      "resolvedIssueTitle": "Thor (1966) #366",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11694/thor_1966_366",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 31,
+      "sourceIssueReference": "Thor #367",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "367",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11695,
+      "resolvedIssueTitle": "Thor (1966) #367",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11695/thor_1966_367",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 32,
+      "sourceIssueReference": "Thor #368",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "368",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11696,
+      "resolvedIssueTitle": "Thor (1966) #368",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11696/thor_1966_368",
+      "writerCreditsInShippedPayload": [
+        "Walt Simonson"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 33,
+      "sourceIssueReference": "Thor #369",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "369",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11697,
+      "resolvedIssueTitle": "Thor (1966) #369",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11697/thor_1966_369",
+      "writerCreditsInShippedPayload": [
+        "Walt Simonson"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 34,
+      "sourceIssueReference": "Thor #370",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "370",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11698,
+      "resolvedIssueTitle": "Thor (1966) #370",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11698/thor_1966_370",
+      "writerCreditsInShippedPayload": [
+        "Christopher Priest"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 35,
+      "sourceIssueReference": "Thor #371",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "371",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11699,
+      "resolvedIssueTitle": "Thor (1966) #371",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11699/thor_1966_371",
+      "writerCreditsInShippedPayload": [
+        "Walt Simonson"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 36,
+      "sourceIssueReference": "Thor #372",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "372",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11700,
+      "resolvedIssueTitle": "Thor (1966) #372",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11700/thor_1966_372",
+      "writerCreditsInShippedPayload": [
+        "Walt Simonson"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 37,
+      "sourceIssueReference": "Thor #373",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "373",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11701,
+      "resolvedIssueTitle": "Thor (1966) #373",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11701/thor_1966_373",
+      "writerCreditsInShippedPayload": [
+        "Walt Simonson"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 38,
+      "sourceIssueReference": "Thor #374",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "374",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11702,
+      "resolvedIssueTitle": "Thor (1966) #374",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11702/thor_1966_374",
+      "writerCreditsInShippedPayload": [
+        "Walt Simonson"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 39,
+      "sourceIssueReference": "Thor #375",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "375",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11703,
+      "resolvedIssueTitle": "Thor (1966) #375",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11703/thor_1966_375",
+      "writerCreditsInShippedPayload": [
+        "Walt Simonson"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 40,
+      "sourceIssueReference": "Thor #376",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "376",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11704,
+      "resolvedIssueTitle": "Thor (1966) #376",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11704/thor_1966_376",
+      "writerCreditsInShippedPayload": [
+        "Walt Simonson"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 41,
+      "sourceIssueReference": "Thor #377",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "377",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11705,
+      "resolvedIssueTitle": "Thor (1966) #377",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11705/thor_1966_377",
+      "writerCreditsInShippedPayload": [
+        "Walt Simonson"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 42,
+      "sourceIssueReference": "Thor #378",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "378",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11706,
+      "resolvedIssueTitle": "Thor (1966) #378",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11706/thor_1966_378",
+      "writerCreditsInShippedPayload": [
+        "Walt Simonson"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 43,
+      "sourceIssueReference": "Thor #379",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "379",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11707,
+      "resolvedIssueTitle": "Thor (1966) #379",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11707/thor_1966_379",
+      "writerCreditsInShippedPayload": [
+        "Walt Simonson"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 44,
+      "sourceIssueReference": "Thor #380",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "380",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11708,
+      "resolvedIssueTitle": "Thor (1966) #380",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11708/thor_1966_380",
+      "writerCreditsInShippedPayload": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 45,
+      "sourceIssueReference": "Thor #381",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "381",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11709,
+      "resolvedIssueTitle": "Thor (1966) #381",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11709/thor_1966_381",
+      "writerCreditsInShippedPayload": [
+        "Walt Simonson"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 46,
+      "sourceIssueReference": "Thor #382",
+      "sourceRangeReference": "Thor #337 to #382",
+      "issueNumber": "382",
+      "seriesYear": 1966,
+      "seriesId": 2083,
+      "selectedIssueId": 11710,
+      "resolvedIssueTitle": "Thor (1966) #382",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11710/thor_1966_382",
+      "writerCreditsInShippedPayload": [
+        "Walt Simonson"
+      ],
+      "resolutionStatus": "exact"
+    }
+  ]
+}

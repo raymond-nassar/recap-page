@@ -1,0 +1,1555 @@
+{
+  "schemaVersion": 1,
+  "id": "new-avengers-2004-by-brian-michael-bendis-draft",
+  "status": "draft-not-reviewed",
+  "guideIssue": null,
+  "source": {
+    "provider": "project-curated",
+    "orderSource": "No shipped reading order covers this run. Order is by on-sale date from shipped payloads or provider listings; ties keep issue order. Source review pending.",
+    "orderDecision": "Owner-approved 2026-12-07: release-date order including Illuminati #1-5 at their release positions (after #26, after #27, between #30 and #31, between #32 and #33, between #35 and #36). The collection-listing alternative was shown and not chosen. Owner-approved 2026-12-07 (coordinator snapshot shown-creator-order-copy-2026-12-07.md, SHA-256 27FEF43A35846B00960632258796A0856A285675FD00C356AC85FCF8CE95A9A2).",
+    "orderEvidence": "Checked against the collected editions in https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis_bibliography&action=raw (read 2026-12-07). Consistent: Annual #1 with #11-20, Annual #2 with #32-37, Annual #3 and the Finale with #55-64. Conflict: the date order interleaves Illuminati #1-5 between #26 and #36, while Volume 4 groups the miniseries with #32-37 and Annual #2.     Neither is a stated reading order; the owner chose release-date order (see orderDecision). The Illuminati one-shot (on sale 2006-04-19, the same day as #18) takes its release position after #18 and before Annual #1 (2006-04-26); Volume 3 collects it with #21-31.",
+    "creditSources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/New_Avengers_(comics)",
+        "retrievedAt": "2026-12-07",
+        "finding": "Volume 1 ran #1-64 (2005-2010) followed by New Avengers: Finale."
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis&action=raw",
+        "retrievedAt": "2026-12-07",
+        "finding": "Bibliography: New Avengers #1-64, Annuals, Finale; New Avengers: Illuminati one-shot and #1-5 co-written with Brian Reed."
+      }
+    ],
+    "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
+  },
+  "ownerDecision": "Owner-approved boundary 2026-12-07 14:40 PT (coordinator snapshot shown-creator-boundaries-2026-12-07.md, SHA-256 696C08086A5147D045AFEB40978D70D2ACBF43C2BEFDE9E1CDCEB1F2089BF434). Source, relationship and inventory registration remain review-gated. First volume #1-64, Annuals #1-3, Finale, plus the Illuminati one-shot and Illuminati #1-5 with Brian Reed credited.",
+  "reviewCorrection": "Independent review creator-source-review-f5c5a87c.md (2026-12-07), finding M1: the Illuminati one-shot is exact shipped issue 3984 (shipped title NEW AVENGERS: ILLUMINATI ONE-SHOT 1 (2006) #1, writer Brian Michael Bendis), so the f5c5a87c unresolved gap (search-illuminati) is superseded. The earlier gap record stays in the f5c5a87c freeze.",
+  "approvedCopy": {
+    "title": "New Avengers (2004)",
+    "description": "After the Avengers fall apart, Captain America and Iron Man gather a new team whose secrets lead into Civil War and the Skrull invasion.",
+    "receipt": "Owner-approved 2026-12-07 (coordinator snapshot shown-creator-order-copy-2026-12-07.md, SHA-256 27FEF43A35846B00960632258796A0856A285675FD00C356AC85FCF8CE95A9A2)."
+  },
+  "publicationDepth": "pending-registration",
+  "ledgerCompletion": "not-claimed",
+  "counts": {
+    "orderedPositions": 74,
+    "exactShipped": 57,
+    "exactProviderListing": 17,
+    "unresolvedGaps": 0,
+    "repeats": 0
+  },
+  "sourceRows": [
+    {
+      "sourcePosition": 1,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-1",
+      "sourceIssueReference": "New Avengers (2004) #1",
+      "issueNumber": "1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 40,
+      "resolvedIssueTitle": "New Avengers (2004) #1",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40/new_avengers_2004_1",
+      "onSale": "2004-12-01T00:00:00+0000",
+      "shippedIn": [
+        "black_widow_reading_order.json",
+        "wolverine_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40"
+    },
+    {
+      "sourcePosition": 2,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-2",
+      "sourceIssueReference": "New Avengers (2004) #2",
+      "issueNumber": "2",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 1438,
+      "resolvedIssueTitle": "New Avengers (2004) #2",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1438/new_avengers_2004_2",
+      "onSale": "2004-12-29T00:00:00+0000",
+      "shippedIn": [
+        "black_widow_reading_order.json",
+        "wolverine_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1438"
+    },
+    {
+      "sourcePosition": 3,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-3",
+      "sourceIssueReference": "New Avengers (2004) #3",
+      "issueNumber": "3",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 1532,
+      "resolvedIssueTitle": "New Avengers (2004) #3",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1532/new_avengers_2004_3",
+      "onSale": "2005-02-02T00:00:00+0000",
+      "shippedIn": [
+        "amazing_spider_man_reading_order_modern_marvel_era.json",
+        "black_widow_reading_order.json",
+        "wolverine_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1532"
+    },
+    {
+      "sourcePosition": 4,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-4",
+      "sourceIssueReference": "New Avengers (2004) #4",
+      "issueNumber": "4",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 1628,
+      "resolvedIssueTitle": "New Avengers (2004) #4",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1628/new_avengers_2004_4",
+      "onSale": "2005-03-23T00:00:00+0000",
+      "shippedIn": [
+        "black_widow_reading_order.json",
+        "wolverine_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1628"
+    },
+    {
+      "sourcePosition": 5,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-5",
+      "sourceIssueReference": "New Avengers (2004) #5",
+      "issueNumber": "5",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 1720,
+      "resolvedIssueTitle": "New Avengers (2004) #5",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1720/new_avengers_2004_5",
+      "onSale": "2005-04-27T00:00:00+0000",
+      "shippedIn": [
+        "black_widow_reading_order.json",
+        "wolverine_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1720"
+    },
+    {
+      "sourcePosition": 6,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-6",
+      "sourceIssueReference": "New Avengers (2004) #6",
+      "issueNumber": "6",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 1829,
+      "resolvedIssueTitle": "New Avengers (2004) #6",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1829/new_avengers_2004_6",
+      "onSale": "2005-06-22T00:00:00+0000",
+      "shippedIn": [
+        "black_widow_reading_order.json",
+        "wolverine_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1829"
+    },
+    {
+      "sourcePosition": 7,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-7",
+      "sourceIssueReference": "New Avengers (2004) #7",
+      "issueNumber": "7",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 1975,
+      "resolvedIssueTitle": "New Avengers (2004) #7",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1975/new_avengers_2004_7",
+      "onSale": "2005-07-13T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/753/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/1975"
+    },
+    {
+      "sourcePosition": 8,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-8",
+      "sourceIssueReference": "New Avengers (2004) #8",
+      "issueNumber": "8",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 2149,
+      "resolvedIssueTitle": "New Avengers (2004) #8",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/2149/new_avengers_2004_8",
+      "onSale": "2005-08-03T00:00:00+0000",
+      "shippedIn": [
+        "emma_frost_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/2149"
+    },
+    {
+      "sourcePosition": 9,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-9",
+      "sourceIssueReference": "New Avengers (2004) #9",
+      "issueNumber": "9",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 2187,
+      "resolvedIssueTitle": "New Avengers (2004) #9",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/2187/new_avengers_2004_9",
+      "onSale": "2005-08-24T00:00:00+0000",
+      "shippedIn": [
+        "emma_frost_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/2187"
+    },
+    {
+      "sourcePosition": 10,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-10",
+      "sourceIssueReference": "New Avengers (2004) #10",
+      "issueNumber": "10",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 2626,
+      "resolvedIssueTitle": "New Avengers (2004) #10",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/2626/new_avengers_2004_10",
+      "onSale": "2005-09-21T00:00:00+0000",
+      "shippedIn": [
+        "emma_frost_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/2626"
+    },
+    {
+      "sourcePosition": 11,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-11",
+      "sourceIssueReference": "New Avengers (2004) #11",
+      "issueNumber": "11",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 2417,
+      "resolvedIssueTitle": "New Avengers (2004) #11",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/2417/new_avengers_2004_11",
+      "onSale": "2005-09-28T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/753/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/2417"
+    },
+    {
+      "sourcePosition": 12,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-12",
+      "sourceIssueReference": "New Avengers (2004) #12",
+      "issueNumber": "12",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 2419,
+      "resolvedIssueTitle": "New Avengers (2004) #12",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/2419/new_avengers_2004_12",
+      "onSale": "2005-10-26T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/753/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/2419"
+    },
+    {
+      "sourcePosition": 13,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-13",
+      "sourceIssueReference": "New Avengers (2004) #13",
+      "issueNumber": "13",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 3004,
+      "resolvedIssueTitle": "New Avengers (2004) #13",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/3004/new_avengers_2004_13",
+      "onSale": "2005-11-30T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/753/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/3004"
+    },
+    {
+      "sourcePosition": 14,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-14",
+      "sourceIssueReference": "New Avengers (2004) #14",
+      "issueNumber": "14",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 3123,
+      "resolvedIssueTitle": "New Avengers (2004) #14",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/3123/new_avengers_2004_14",
+      "onSale": "2005-12-28T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/753/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/3123"
+    },
+    {
+      "sourcePosition": 15,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-15",
+      "sourceIssueReference": "New Avengers (2004) #15",
+      "issueNumber": "15",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 3348,
+      "resolvedIssueTitle": "New Avengers (2004) #15",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/3348/new_avengers_2004_15",
+      "onSale": "2006-01-25T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/753/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/3348"
+    },
+    {
+      "sourcePosition": 16,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-16",
+      "sourceIssueReference": "New Avengers (2004) #16",
+      "issueNumber": "16",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 3464,
+      "resolvedIssueTitle": "New Avengers (2004) #16",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/3464/new_avengers_2004_16",
+      "onSale": "2006-02-15T00:00:00+0000",
+      "shippedIn": [
+        "magneto_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/3464"
+    },
+    {
+      "sourcePosition": 17,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-17",
+      "sourceIssueReference": "New Avengers (2004) #17",
+      "issueNumber": "17",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 3882,
+      "resolvedIssueTitle": "New Avengers (2004) #17",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/3882/new_avengers_2004_17",
+      "onSale": "2006-03-22T00:00:00+0000",
+      "shippedIn": [
+        "magneto_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/3882"
+    },
+    {
+      "sourcePosition": 18,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-18",
+      "sourceIssueReference": "New Avengers (2004) #18",
+      "issueNumber": "18",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 4069,
+      "resolvedIssueTitle": "New Avengers (2004) #18",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4069/new_avengers_2004_18",
+      "onSale": "2006-04-19T00:00:00+0000",
+      "shippedIn": [
+        "magneto_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4069"
+    },
+    {
+      "sourcePosition": 19,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-19",
+      "sourceIssueReference": "New Avengers: Illuminati (2006) one-shot #1",
+      "issueNumber": "1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 3984,
+      "resolvedIssueTitle": "NEW AVENGERS: ILLUMINATI ONE-SHOT 1 (2006) #1",
+      "seriesId": 43504,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/3984/new_avengers_illuminati_one-shot_1_2006_1",
+      "onSale": "2006-04-19T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_to_secret_invasion_avengers_before_secret_invasion.json",
+        "planet_hulk_reading_order_and_greg_pak_hulk_comics_guide.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/3984"
+    },
+    {
+      "sourcePosition": 20,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-20",
+      "sourceIssueReference": "New Avengers Annual (2006) #1",
+      "issueNumber": "1",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 4107,
+      "resolvedIssueTitle": "New Avengers Annual (2006) #1",
+      "seriesId": 1066,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4107/new_avengers_annual_2006_1",
+      "onSale": "2006-04-26T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/1066/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4107"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-21",
+      "sourceIssueReference": "New Avengers (2004) #19",
+      "issueNumber": "19",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 4182,
+      "resolvedIssueTitle": "New Avengers (2004) #19",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4182/new_avengers_2004_19",
+      "onSale": "2006-05-24T00:00:00+0000",
+      "shippedIn": [
+        "magneto_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4182"
+    },
+    {
+      "sourcePosition": 22,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-22",
+      "sourceIssueReference": "New Avengers (2004) #20",
+      "issueNumber": "20",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 4282,
+      "resolvedIssueTitle": "New Avengers (2004) #20",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4282/new_avengers_2004_20",
+      "onSale": "2006-06-21T00:00:00+0000",
+      "shippedIn": [
+        "magneto_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4282"
+    },
+    {
+      "sourcePosition": 23,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-23",
+      "sourceIssueReference": "New Avengers (2004) #21",
+      "issueNumber": "21",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 4283,
+      "resolvedIssueTitle": "New Avengers (2004) #21",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4283/new_avengers_2004_21",
+      "onSale": "2006-06-28T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4283"
+    },
+    {
+      "sourcePosition": 24,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-24",
+      "sourceIssueReference": "New Avengers (2004) #22",
+      "issueNumber": "22",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 4438,
+      "resolvedIssueTitle": "New Avengers (2004) #22",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4438/new_avengers_2004_22",
+      "onSale": "2006-07-26T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4438"
+    },
+    {
+      "sourcePosition": 25,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-25",
+      "sourceIssueReference": "New Avengers (2004) #23",
+      "issueNumber": "23",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 4807,
+      "resolvedIssueTitle": "New Avengers (2004) #23",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/4807/new_avengers_2004_23",
+      "onSale": "2006-08-23T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/4807"
+    },
+    {
+      "sourcePosition": 26,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-26",
+      "sourceIssueReference": "New Avengers (2004) #24",
+      "issueNumber": "24",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 5096,
+      "resolvedIssueTitle": "New Avengers (2004) #24",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/5096/new_avengers_2004_24",
+      "onSale": "2006-10-25T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_avengers.json",
+        "wolverine_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/5096"
+    },
+    {
+      "sourcePosition": 27,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-27",
+      "sourceIssueReference": "New Avengers (2004) #25",
+      "issueNumber": "25",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 5248,
+      "resolvedIssueTitle": "New Avengers (2004) #25",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/5248/new_avengers_2004_25",
+      "onSale": "2006-11-15T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_avengers.json",
+        "wolverine_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/5248"
+    },
+    {
+      "sourcePosition": 28,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-28",
+      "sourceIssueReference": "New Avengers (2004) #26",
+      "issueNumber": "26",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 5413,
+      "resolvedIssueTitle": "New Avengers (2004) #26",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/5413/new_avengers_2004_26",
+      "onSale": "2006-12-20T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_after_civil_war.json",
+        "civil_war_to_secret_invasion_part_2.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/5413"
+    },
+    {
+      "sourcePosition": 29,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-29",
+      "sourceIssueReference": "New Avengers: Illuminati (2006) #1",
+      "issueNumber": "1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 5723,
+      "resolvedIssueTitle": "New Avengers: Illuminati (2006) #1",
+      "seriesId": 1137,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/5723/new_avengers_illuminati_2006_1",
+      "onSale": "2006-12-20T00:00:00+0000",
+      "shippedIn": [
+        "amazing_spider_man_reading_order_modern_marvel_era.json",
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_before_secret_invasion.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/5723",
+      "creditNote": "Co-written by Brian Michael Bendis and Brian Reed."
+    },
+    {
+      "sourcePosition": 30,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-30",
+      "sourceIssueReference": "New Avengers (2004) #27",
+      "issueNumber": "27",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 5963,
+      "resolvedIssueTitle": "New Avengers (2004) #27",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/5963/new_avengers_2004_27",
+      "onSale": "2007-02-07T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_after_civil_war.json",
+        "civil_war_to_secret_invasion_part_2.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/5963"
+    },
+    {
+      "sourcePosition": 31,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-31",
+      "sourceIssueReference": "New Avengers: Illuminati (2006) #2",
+      "issueNumber": "2",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 5864,
+      "resolvedIssueTitle": "New Avengers: Illuminati (2006) #2",
+      "seriesId": 1137,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/5864/new_avengers_illuminati_2006_2",
+      "onSale": null,
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_before_secret_invasion.json",
+        "civil_war_to_secret_invasion_part_14.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis",
+        "Brian Reed"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/5864",
+      "orderDateBasis": "On-sale date 2007-02-21 from the cached provider series listing; the shipped payload has none.",
+      "creditNote": "Co-written by Brian Michael Bendis and Brian Reed."
+    },
+    {
+      "sourcePosition": 32,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-32",
+      "sourceIssueReference": "New Avengers (2004) #28",
+      "issueNumber": "28",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 6122,
+      "resolvedIssueTitle": "New Avengers (2004) #28",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6122/new_avengers_2004_28",
+      "onSale": "2007-03-14T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_after_civil_war.json",
+        "civil_war_to_secret_invasion_part_2.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/6122"
+    },
+    {
+      "sourcePosition": 33,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-33",
+      "sourceIssueReference": "New Avengers (2004) #29",
+      "issueNumber": "29",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 6265,
+      "resolvedIssueTitle": "New Avengers (2004) #29",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6265/new_avengers_2004_29",
+      "onSale": "2007-04-11T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_after_civil_war.json",
+        "civil_war_to_secret_invasion_part_2.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/6265"
+    },
+    {
+      "sourcePosition": 34,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-34",
+      "sourceIssueReference": "New Avengers (2004) #30",
+      "issueNumber": "30",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 13437,
+      "resolvedIssueTitle": "New Avengers (2004) #30",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13437/new_avengers_2004_30",
+      "onSale": "2007-05-09T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_after_civil_war.json",
+        "civil_war_to_secret_invasion_part_2.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/13437"
+    },
+    {
+      "sourcePosition": 35,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-35",
+      "sourceIssueReference": "New Avengers: Illuminati (2006) #3",
+      "issueNumber": "3",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 13481,
+      "resolvedIssueTitle": "New Avengers: Illuminati (2006) #3",
+      "seriesId": 1137,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13481/new_avengers_illuminati_2006_3",
+      "onSale": null,
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_before_secret_invasion.json",
+        "civil_war_to_secret_invasion_part_14.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis",
+        "Brian Reed"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/13481",
+      "orderDateBasis": "On-sale date 2007-05-30 from the cached provider series listing; the shipped payload has none.",
+      "creditNote": "Co-written by Brian Michael Bendis and Brian Reed."
+    },
+    {
+      "sourcePosition": 36,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-36",
+      "sourceIssueReference": "New Avengers (2004) #31",
+      "issueNumber": "31",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 15819,
+      "resolvedIssueTitle": "New Avengers (2004) #31",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15819/new_avengers_2004_31",
+      "onSale": "2007-06-13T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_after_civil_war.json",
+        "civil_war_to_secret_invasion_part_2.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/15819"
+    },
+    {
+      "sourcePosition": 37,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-37",
+      "sourceIssueReference": "New Avengers (2004) #32",
+      "issueNumber": "32",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 15938,
+      "resolvedIssueTitle": "New Avengers (2004) #32",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15938/new_avengers_2004_32",
+      "onSale": "2007-07-11T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_after_civil_war.json",
+        "civil_war_to_secret_invasion_part_2.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/15938"
+    },
+    {
+      "sourcePosition": 38,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-38",
+      "sourceIssueReference": "New Avengers: Illuminati (2006) #4",
+      "issueNumber": "4",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 15968,
+      "resolvedIssueTitle": "New Avengers: Illuminati (2006) #4",
+      "seriesId": 1137,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15968/new_avengers_illuminati_2006_4",
+      "onSale": null,
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_before_secret_invasion.json",
+        "civil_war_to_secret_invasion_part_14.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis",
+        "Brian Reed"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/15968",
+      "orderDateBasis": "On-sale date 2007-08-01 from the cached provider series listing; the shipped payload has none.",
+      "creditNote": "Co-written by Brian Michael Bendis and Brian Reed."
+    },
+    {
+      "sourcePosition": 39,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-39",
+      "sourceIssueReference": "New Avengers (2004) #33",
+      "issueNumber": "33",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 16121,
+      "resolvedIssueTitle": "New Avengers (2004) #33",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16121/new_avengers_2004_33",
+      "onSale": "2007-08-08T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_after_civil_war.json",
+        "civil_war_to_secret_invasion_part_2.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/16121"
+    },
+    {
+      "sourcePosition": 40,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-40",
+      "sourceIssueReference": "New Avengers (2004) #34",
+      "issueNumber": "34",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 16469,
+      "resolvedIssueTitle": "New Avengers (2004) #34",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16469/new_avengers_2004_34",
+      "onSale": "2007-09-12T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_after_civil_war.json",
+        "civil_war_to_secret_invasion_part_2.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/16469"
+    },
+    {
+      "sourcePosition": 41,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-41",
+      "sourceIssueReference": "New Avengers (2004) #35",
+      "issueNumber": "35",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 16470,
+      "resolvedIssueTitle": "New Avengers (2004) #35",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16470/new_avengers_2004_35",
+      "onSale": "2007-10-10T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_after_civil_war.json",
+        "civil_war_to_secret_invasion_part_2.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/16470"
+    },
+    {
+      "sourcePosition": 42,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-42",
+      "sourceIssueReference": "New Avengers: Illuminati (2006) #5",
+      "issueNumber": "5",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 17254,
+      "resolvedIssueTitle": "New Avengers: Illuminati (2006) #5",
+      "seriesId": 1137,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17254/new_avengers_illuminati_2006_5",
+      "onSale": null,
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_before_secret_invasion.json",
+        "civil_war_to_secret_invasion_part_14.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis",
+        "Brian Reed"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17254",
+      "orderDateBasis": "On-sale date 2007-11-07 from the cached provider series listing; the shipped payload has none.",
+      "creditNote": "Co-written by Brian Michael Bendis and Brian Reed."
+    },
+    {
+      "sourcePosition": 43,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-43",
+      "sourceIssueReference": "New Avengers (2004) #36",
+      "issueNumber": "36",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 17225,
+      "resolvedIssueTitle": "New Avengers (2004) #36",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17225/new_avengers_2004_36",
+      "onSale": "2007-11-14T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_after_civil_war.json",
+        "civil_war_to_secret_invasion_part_2.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17225"
+    },
+    {
+      "sourcePosition": 44,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-44",
+      "sourceIssueReference": "New Avengers (2004) #37",
+      "issueNumber": "37",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 17357,
+      "resolvedIssueTitle": "New Avengers (2004) #37",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17357/new_avengers_2004_37",
+      "onSale": "2007-12-12T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_after_civil_war.json",
+        "civil_war_to_secret_invasion_part_2.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17357"
+    },
+    {
+      "sourcePosition": 45,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-45",
+      "sourceIssueReference": "New Avengers Annual (2006) #2",
+      "issueNumber": "2",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 17633,
+      "resolvedIssueTitle": "New Avengers Annual (2006) #2",
+      "seriesId": 1066,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17633/new_avengers_annual_2006_2",
+      "onSale": "2008-01-30T00:00:00+0000",
+      "shippedIn": [
+        "civil_war_to_secret_invasion.json",
+        "civil_war_to_secret_invasion_avengers_after_civil_war.json",
+        "civil_war_to_secret_invasion_part_2.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17633"
+    },
+    {
+      "sourcePosition": 46,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-46",
+      "sourceIssueReference": "New Avengers (2004) #38",
+      "issueNumber": "38",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 20646,
+      "resolvedIssueTitle": "New Avengers (2004) #38",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20646/new_avengers_2004_38",
+      "onSale": "2008-02-13T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/753/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20646"
+    },
+    {
+      "sourcePosition": 47,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-47",
+      "sourceIssueReference": "New Avengers (2004) #39",
+      "issueNumber": "39",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 20837,
+      "resolvedIssueTitle": "New Avengers (2004) #39",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20837/new_avengers_2004_39",
+      "onSale": "2008-03-26T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/753/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20837"
+    },
+    {
+      "sourcePosition": 48,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-48",
+      "sourceIssueReference": "New Avengers (2004) #40",
+      "issueNumber": "40",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 20975,
+      "resolvedIssueTitle": "New Avengers (2004) #40",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20975/new_avengers_2004_40",
+      "onSale": "2008-04-30T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/753/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20975"
+    },
+    {
+      "sourcePosition": 49,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-49",
+      "sourceIssueReference": "New Avengers (2004) #41",
+      "issueNumber": "41",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 21183,
+      "resolvedIssueTitle": "New Avengers (2004) #41",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/21183/new_avengers_2004_41",
+      "onSale": "2008-05-28T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/753/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/21183"
+    },
+    {
+      "sourcePosition": 50,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-50",
+      "sourceIssueReference": "New Avengers (2004) #42",
+      "issueNumber": "42",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 21333,
+      "resolvedIssueTitle": "New Avengers (2004) #42",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/21333/new_avengers_2004_42",
+      "onSale": "2008-06-25T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/753/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/21333"
+    },
+    {
+      "sourcePosition": 51,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-51",
+      "sourceIssueReference": "New Avengers (2004) #43",
+      "issueNumber": "43",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 21512,
+      "resolvedIssueTitle": "New Avengers (2004) #43",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/21512/new_avengers_2004_43",
+      "onSale": "2008-07-23T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/753/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/21512"
+    },
+    {
+      "sourcePosition": 52,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-52",
+      "sourceIssueReference": "New Avengers (2004) #44",
+      "issueNumber": "44",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 21715,
+      "resolvedIssueTitle": "New Avengers (2004) #44",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/21715/new_avengers_2004_44",
+      "onSale": "2008-08-27T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/753/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/21715"
+    },
+    {
+      "sourcePosition": 53,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-53",
+      "sourceIssueReference": "New Avengers (2004) #45",
+      "issueNumber": "45",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 21942,
+      "resolvedIssueTitle": "New Avengers (2004) #45",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/21942/new_avengers_2004_45",
+      "onSale": "2008-09-24T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/753/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/21942"
+    },
+    {
+      "sourcePosition": 54,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-54",
+      "sourceIssueReference": "New Avengers (2004) #46",
+      "issueNumber": "46",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 22271,
+      "resolvedIssueTitle": "New Avengers (2004) #46",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/22271/new_avengers_2004_46",
+      "onSale": "2008-10-22T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/753/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/22271"
+    },
+    {
+      "sourcePosition": 55,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-55",
+      "sourceIssueReference": "New Avengers (2004) #47",
+      "issueNumber": "47",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 22479,
+      "resolvedIssueTitle": "New Avengers (2004) #47",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/22479/new_avengers_2004_47",
+      "onSale": "2008-12-03T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/753/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/22479"
+    },
+    {
+      "sourcePosition": 56,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-56",
+      "sourceIssueReference": "New Avengers (2004) #48",
+      "issueNumber": "48",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 22880,
+      "resolvedIssueTitle": "New Avengers (2004) #48",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/22880/new_avengers_2004_48",
+      "onSale": "2008-12-24T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "dark_reign_before_siege.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/22880"
+    },
+    {
+      "sourcePosition": 57,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-57",
+      "sourceIssueReference": "New Avengers (2004) #49",
+      "issueNumber": "49",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 23088,
+      "resolvedIssueTitle": "New Avengers (2004) #49",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23088/new_avengers_2004_49",
+      "onSale": "2009-01-28T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "dark_reign_before_siege.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/23088"
+    },
+    {
+      "sourcePosition": 58,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-58",
+      "sourceIssueReference": "New Avengers (2004) #50",
+      "issueNumber": "50",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 23583,
+      "resolvedIssueTitle": "New Avengers (2004) #50",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23583/new_avengers_2004_50",
+      "onSale": "2009-02-25T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "dark_reign_before_siege.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/23583"
+    },
+    {
+      "sourcePosition": 59,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-59",
+      "sourceIssueReference": "New Avengers (2004) #51",
+      "issueNumber": "51",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 23747,
+      "resolvedIssueTitle": "New Avengers (2004) #51",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23747/new_avengers_2004_51",
+      "onSale": "2009-03-25T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "dark_reign_before_siege.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/23747"
+    },
+    {
+      "sourcePosition": 60,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-60",
+      "sourceIssueReference": "New Avengers (2004) #52",
+      "issueNumber": "52",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 23938,
+      "resolvedIssueTitle": "New Avengers (2004) #52",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23938/new_avengers_2004_52",
+      "onSale": "2009-04-22T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "dark_reign_before_siege.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/23938"
+    },
+    {
+      "sourcePosition": 61,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-61",
+      "sourceIssueReference": "New Avengers (2004) #53",
+      "issueNumber": "53",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 24145,
+      "resolvedIssueTitle": "New Avengers (2004) #53",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/24145/new_avengers_2004_53",
+      "onSale": "2009-05-28T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "dark_reign_before_siege.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/24145"
+    },
+    {
+      "sourcePosition": 62,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-62",
+      "sourceIssueReference": "New Avengers (2004) #54",
+      "issueNumber": "54",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 26031,
+      "resolvedIssueTitle": "New Avengers (2004) #54",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26031/new_avengers_2004_54",
+      "onSale": "2009-06-24T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "dark_reign_before_siege.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/26031"
+    },
+    {
+      "sourcePosition": 63,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-63",
+      "sourceIssueReference": "New Avengers (2004) #55",
+      "issueNumber": "55",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 26033,
+      "resolvedIssueTitle": "New Avengers (2004) #55",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26033/new_avengers_2004_55",
+      "onSale": "2009-07-29T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "dark_reign_before_siege.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/26033"
+    },
+    {
+      "sourcePosition": 64,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-64",
+      "sourceIssueReference": "New Avengers (2004) #56",
+      "issueNumber": "56",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 26035,
+      "resolvedIssueTitle": "New Avengers (2004) #56",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26035/new_avengers_2004_56",
+      "onSale": "2009-08-26T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "dark_reign_before_siege.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/26035"
+    },
+    {
+      "sourcePosition": 65,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-65",
+      "sourceIssueReference": "New Avengers (2004) #57",
+      "issueNumber": "57",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 26036,
+      "resolvedIssueTitle": "New Avengers (2004) #57",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26036/new_avengers_2004_57",
+      "onSale": "2009-09-23T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "dark_reign_before_siege.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/26036"
+    },
+    {
+      "sourcePosition": 66,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-66",
+      "sourceIssueReference": "New Avengers (2004) #58",
+      "issueNumber": "58",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 26037,
+      "resolvedIssueTitle": "New Avengers (2004) #58",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26037/new_avengers_2004_58",
+      "onSale": "2009-10-28T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "dark_reign_before_siege.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/26037"
+    },
+    {
+      "sourcePosition": 67,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-67",
+      "sourceIssueReference": "New Avengers (2004) #59",
+      "issueNumber": "59",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 26038,
+      "resolvedIssueTitle": "New Avengers (2004) #59",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26038/new_avengers_2004_59",
+      "onSale": "2009-11-25T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "dark_reign_before_siege.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/26038"
+    },
+    {
+      "sourcePosition": 68,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-68",
+      "sourceIssueReference": "New Avengers Annual (2009) #3",
+      "issueNumber": "3",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 26024,
+      "resolvedIssueTitle": "New Avengers Annual (2009) #3",
+      "seriesId": 8140,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26024/new_avengers_annual_2009_3",
+      "onSale": "2009-12-09T00:00:00-0500",
+      "shippedIn": [
+        "dark_reign_before_siege.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "hawkeye_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/26024"
+    },
+    {
+      "sourcePosition": 69,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-69",
+      "sourceIssueReference": "New Avengers (2004) #60",
+      "issueNumber": "60",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 26039,
+      "resolvedIssueTitle": "New Avengers (2004) #60",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/26039/new_avengers_2004_60",
+      "onSale": "2009-12-23T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "dark_reign_before_siege.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/26039"
+    },
+    {
+      "sourcePosition": 70,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-70",
+      "sourceIssueReference": "New Avengers (2004) #61",
+      "issueNumber": "61",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 29016,
+      "resolvedIssueTitle": "New Avengers (2004) #61",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29016/new_avengers_2004_61",
+      "onSale": "2010-01-27T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "falcon_sam_wilson_captain_america_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29016"
+    },
+    {
+      "sourcePosition": 71,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-71",
+      "sourceIssueReference": "New Avengers (2004) #62",
+      "issueNumber": "62",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 29017,
+      "resolvedIssueTitle": "New Avengers (2004) #62",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29017/new_avengers_2004_62",
+      "onSale": "2010-02-24T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "falcon_sam_wilson_captain_america_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29017"
+    },
+    {
+      "sourcePosition": 72,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-72",
+      "sourceIssueReference": "New Avengers (2004) #63",
+      "issueNumber": "63",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 29018,
+      "resolvedIssueTitle": "New Avengers (2004) #63",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29018/new_avengers_2004_63",
+      "onSale": "2010-03-24T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "falcon_sam_wilson_captain_america_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29018"
+    },
+    {
+      "sourcePosition": 73,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-73",
+      "sourceIssueReference": "New Avengers (2004) #64",
+      "issueNumber": "64",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 29944,
+      "resolvedIssueTitle": "New Avengers (2004) #64",
+      "seriesId": 753,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29944/new_avengers_2004_64",
+      "onSale": "2010-04-28T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "dark_reign_avengers.json",
+        "falcon_sam_wilson_captain_america_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/29944"
+    },
+    {
+      "sourcePosition": 74,
+      "sourceKey": "new-avengers-2004-by-brian-michael-bendis-draft-74",
+      "sourceIssueReference": "New Avengers Finale (2010) #1",
+      "issueNumber": "1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 31473,
+      "resolvedIssueTitle": "New Avengers Finale (2010) #1",
+      "seriesId": 9720,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/31473/new_avengers_finale_2010_1",
+      "onSale": "2010-05-12T00:00:00+0000",
+      "shippedIn": [
+        "captain_marvel_ms_marvel_reading_order.json",
+        "falcon_sam_wilson_captain_america_reading_order.json",
+        "hawkeye_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/31473"
+    }
+  ],
+  "unresolvedGaps": [],
+  "resolvedVector": [
+    40,
+    1438,
+    1532,
+    1628,
+    1720,
+    1829,
+    1975,
+    2149,
+    2187,
+    2626,
+    2417,
+    2419,
+    3004,
+    3123,
+    3348,
+    3464,
+    3882,
+    4069,
+    3984,
+    4107,
+    4182,
+    4282,
+    4283,
+    4438,
+    4807,
+    5096,
+    5248,
+    5413,
+    5723,
+    5963,
+    5864,
+    6122,
+    6265,
+    13437,
+    13481,
+    15819,
+    15938,
+    15968,
+    16121,
+    16469,
+    16470,
+    17254,
+    17225,
+    17357,
+    17633,
+    20646,
+    20837,
+    20975,
+    21183,
+    21333,
+    21512,
+    21715,
+    21942,
+    22271,
+    22479,
+    22880,
+    23088,
+    23583,
+    23747,
+    23938,
+    24145,
+    26031,
+    26033,
+    26035,
+    26036,
+    26037,
+    26038,
+    26024,
+    26039,
+    29016,
+    29017,
+    29018,
+    29944,
+    31473
+  ],
+  "repeats": [],
+  "ledgerDigest": "78c37a18b90c9de0c33cac53ce7878d75a05439ac063aaf76f88b8ca996bc91a"
+}

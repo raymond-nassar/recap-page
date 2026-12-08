@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "id": "hawkeye-2012-fraction-draft",
+  "status": "draft-not-reviewed",
+  "ownerDecision": "Owner approved 2026-12-07: Hawkeye #1 to #13, Annual #1, then #14 to #22, correcting the Best 100 article's \"#1 to #23\". Lane 7 handed authorship of the single shared guide to lane 8. Source and relationship approval pending.",
+  "sources": [
+    {
+      "provider": "Comic Book Herald",
+      "page": "https://www.comicbookherald.com/hawkeye-reading-order/",
+      "role": "Sets the order, including Annual #1 after #13. The shipped payload compiled from this page holds the identities.",
+      "shippedPayload": "src/data/hawkeye_reading_order.json"
+    },
+    {
+      "provider": "Comic Book Herald",
+      "page": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
+      "role": "Selects Fraction and Aja Hawkeye. Its literal \"Issues: #1 to #23\" is corrected by the owner decision; #23 is not read as the annual.",
+      "retrievedAt": "2026-12-07",
+      "reportedBy": "lane 7"
+    }
+  ],
+  "creditEvidence": {
+    "basis": "Writer credits are copied from the shipped parent payload.",
+    "collection": {
+      "url": "https://books.google.com/books/about/Hawkeye_by_Matt_Fraction_David_Aja_Omnib.html?id=G6S2oQEACAAJ",
+      "retrievedAt": "2026-12-07",
+      "reportedBy": "lane 7",
+      "basis": "The 2015 omnibus collects #1 to #22, Annual #1 and Young Avengers Presents #6. Young Avengers Presents #6 is outside the owner-approved boundary."
+    }
+  },
+  "counts": {
+    "sourcePositions": 23,
+    "exact": 23,
+    "gaps": 0
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "parentItemIndex": 470,
+      "sourceIssueReference": "Hawkeye (2012) #1",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "1",
+      "seriesId": 16309,
+      "selectedIssueId": 42768,
+      "resolvedIssueTitle": "Hawkeye (2012) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/42768/hawkeye_2012_1",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 2,
+      "parentItemIndex": 471,
+      "sourceIssueReference": "Hawkeye (2012) #2",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "2",
+      "seriesId": 16309,
+      "selectedIssueId": 42785,
+      "resolvedIssueTitle": "Hawkeye (2012) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/42785/hawkeye_2012_2",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 3,
+      "parentItemIndex": 472,
+      "sourceIssueReference": "Hawkeye (2012) #3",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "3",
+      "seriesId": 16309,
+      "selectedIssueId": 42786,
+      "resolvedIssueTitle": "Hawkeye (2012) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/42786/hawkeye_2012_3",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 4,
+      "parentItemIndex": 473,
+      "sourceIssueReference": "Hawkeye (2012) #4",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "4",
+      "seriesId": 16309,
+      "selectedIssueId": 42764,
+      "resolvedIssueTitle": "Hawkeye (2012) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/42764/hawkeye_2012_4",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 5,
+      "parentItemIndex": 474,
+      "sourceIssueReference": "Hawkeye (2012) #5",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "5",
+      "seriesId": 16309,
+      "selectedIssueId": 42770,
+      "resolvedIssueTitle": "Hawkeye (2012) #5",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/42770/hawkeye_2012_5",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 6,
+      "parentItemIndex": 475,
+      "sourceIssueReference": "Hawkeye (2012) #6",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "6",
+      "seriesId": 16309,
+      "selectedIssueId": 42782,
+      "resolvedIssueTitle": "Hawkeye (2012) #6",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/42782/hawkeye_2012_6",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 7,
+      "parentItemIndex": 476,
+      "sourceIssueReference": "Hawkeye (2012) #7",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "7",
+      "seriesId": 16309,
+      "selectedIssueId": 42755,
+      "resolvedIssueTitle": "Hawkeye (2012) #7",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/42755/hawkeye_2012_7",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 8,
+      "parentItemIndex": 477,
+      "sourceIssueReference": "Hawkeye (2012) #8",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "8",
+      "seriesId": 16309,
+      "selectedIssueId": 42771,
+      "resolvedIssueTitle": "Hawkeye (2012) #8",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/42771/hawkeye_2012_8",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 9,
+      "parentItemIndex": 478,
+      "sourceIssueReference": "Hawkeye (2012) #9",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "9",
+      "seriesId": 16309,
+      "selectedIssueId": 42784,
+      "resolvedIssueTitle": "Hawkeye (2012) #9",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/42784/hawkeye_2012_9",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 10,
+      "parentItemIndex": 479,
+      "sourceIssueReference": "Hawkeye (2012) #10",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "10",
+      "seriesId": 16309,
+      "selectedIssueId": 42765,
+      "resolvedIssueTitle": "Hawkeye (2012) #10",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/42765/hawkeye_2012_10",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 11,
+      "parentItemIndex": 480,
+      "sourceIssueReference": "Hawkeye (2012) #11",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "11",
+      "seriesId": 16309,
+      "selectedIssueId": 42772,
+      "resolvedIssueTitle": "Hawkeye (2012) #11",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/42772/hawkeye_2012_11",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 12,
+      "parentItemIndex": 481,
+      "sourceIssueReference": "Hawkeye (2012) #12",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "12",
+      "seriesId": 16309,
+      "selectedIssueId": 42769,
+      "resolvedIssueTitle": "Hawkeye (2012) #12",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/42769/hawkeye_2012_12",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 13,
+      "parentItemIndex": 482,
+      "sourceIssueReference": "Hawkeye (2012) #13",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "13",
+      "seriesId": 16309,
+      "selectedIssueId": 46867,
+      "resolvedIssueTitle": "Hawkeye (2012) #13",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/46867/hawkeye_2012_13",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 14,
+      "parentItemIndex": 483,
+      "sourceIssueReference": "Hawkeye Annual (2013) #1",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "1",
+      "seriesId": 17902,
+      "selectedIssueId": 47398,
+      "resolvedIssueTitle": "Hawkeye Annual (2013) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/47398/hawkeye_annual_2013_1",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 15,
+      "parentItemIndex": 484,
+      "sourceIssueReference": "Hawkeye (2012) #14",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "14",
+      "seriesId": 16309,
+      "selectedIssueId": 46868,
+      "resolvedIssueTitle": "Hawkeye (2012) #14",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/46868/hawkeye_2012_14",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 16,
+      "parentItemIndex": 485,
+      "sourceIssueReference": "Hawkeye (2012) #15",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "15",
+      "seriesId": 16309,
+      "selectedIssueId": 46869,
+      "resolvedIssueTitle": "Hawkeye (2012) #15",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/46869/hawkeye_2012_15",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 17,
+      "parentItemIndex": 486,
+      "sourceIssueReference": "Hawkeye (2012) #16",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "16",
+      "seriesId": 16309,
+      "selectedIssueId": 46870,
+      "resolvedIssueTitle": "Hawkeye (2012) #16",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/46870/hawkeye_2012_16",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 18,
+      "parentItemIndex": 487,
+      "sourceIssueReference": "Hawkeye (2012) #17",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "17",
+      "seriesId": 16309,
+      "selectedIssueId": 46871,
+      "resolvedIssueTitle": "Hawkeye (2012) #17",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/46871/hawkeye_2012_17",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 19,
+      "parentItemIndex": 488,
+      "sourceIssueReference": "Hawkeye (2012) #18",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "18",
+      "seriesId": 16309,
+      "selectedIssueId": 46872,
+      "resolvedIssueTitle": "Hawkeye (2012) #18",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/46872/hawkeye_2012_18",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 20,
+      "parentItemIndex": 489,
+      "sourceIssueReference": "Hawkeye (2012) #19",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "19",
+      "seriesId": 16309,
+      "selectedIssueId": 48639,
+      "resolvedIssueTitle": "Hawkeye (2012) #19",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48639/hawkeye_2012_19",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 21,
+      "parentItemIndex": 490,
+      "sourceIssueReference": "Hawkeye (2012) #20",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "20",
+      "seriesId": 16309,
+      "selectedIssueId": 48640,
+      "resolvedIssueTitle": "Hawkeye (2012) #20",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48640/hawkeye_2012_20",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 22,
+      "parentItemIndex": 491,
+      "sourceIssueReference": "Hawkeye (2012) #21",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "21",
+      "seriesId": 16309,
+      "selectedIssueId": 48641,
+      "resolvedIssueTitle": "Hawkeye (2012) #21",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48641/hawkeye_2012_21",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 23,
+      "parentItemIndex": 492,
+      "sourceIssueReference": "Hawkeye (2012) #22",
+      "sourceRangeReference": "Hawkeye #1 to #13, Annual #1, #14 to #22",
+      "issueNumber": "22",
+      "seriesId": 16309,
+      "selectedIssueId": 48642,
+      "resolvedIssueTitle": "Hawkeye (2012) #22",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48642/hawkeye_2012_22",
+      "writerCreditsInShippedPayload": [
+        "Matt Fraction"
+      ],
+      "resolutionStatus": "exact"
+    }
+  ]
+}

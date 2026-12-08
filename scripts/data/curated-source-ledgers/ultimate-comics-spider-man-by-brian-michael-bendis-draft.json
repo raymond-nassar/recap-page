@@ -1,0 +1,662 @@
+{
+  "schemaVersion": 1,
+  "id": "ultimate-comics-spider-man-by-brian-michael-bendis-draft",
+  "status": "draft-not-reviewed",
+  "guideIssue": null,
+  "source": {
+    "provider": "project-curated",
+    "orderSource": "src/data/miles_morales_spider_man_reading_order.json (shipped Comic Book Herald Miles Morales reading order).",
+    "creditSources": [
+      {
+        "url": "https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis&action=raw",
+        "retrievedAt": "2026-12-07",
+        "finding": "Bibliography: Ultimate Comics Spider-Man vol. 2 #1-28 and #16.1."
+      }
+    ],
+    "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
+  },
+  "ownerDecision": "Owner-approved boundary 2026-12-07 14:40 PT (coordinator snapshot shown-creator-boundaries-2026-12-07.md, SHA-256 696C08086A5147D045AFEB40978D70D2ACBF43C2BEFDE9E1CDCEB1F2089BF434). Source, relationship and inventory registration remain review-gated. Separate Miles Morales list: Ultimate Comics Spider-Man (2011) #1-28 and #16.1.",
+  "approvedCopy": {
+    "title": "Miles Morales: Ultimate Comics Spider-Man",
+    "description": "Teenager Miles Morales gains spider powers and takes up the name Spider-Man.",
+    "receipt": "Owner correction 2026-12-07 removing a spoiler (coordinator receipt creator-copy-miles-correction-2026-12-07.md, SHA-256 5C4163EBF854E39460A1548A2E99A4E2EA8F2B32D646A1BA1569A584FD21662B), superseding only this description in the snapshot."
+  },
+  "publicationDepth": "pending-registration",
+  "ledgerCompletion": "not-claimed",
+  "counts": {
+    "orderedPositions": 29,
+    "exactShipped": 29,
+    "exactProviderListing": 0,
+    "unresolvedGaps": 0,
+    "repeats": 0
+  },
+  "sourceRows": [
+    {
+      "sourcePosition": 1,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-1",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #1",
+      "issueNumber": "1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 38394,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #1",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38394/ultimate_comics_spider-man_2011_1",
+      "onSale": "2011-09-14T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_best_of.json",
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38394"
+    },
+    {
+      "sourcePosition": 2,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-2",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #2",
+      "issueNumber": "2",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 38395,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #2",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38395/ultimate_comics_spider-man_2011_2",
+      "onSale": "2011-09-28T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_best_of.json",
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38395"
+    },
+    {
+      "sourcePosition": 3,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-3",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #3",
+      "issueNumber": "3",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 38396,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #3",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38396/ultimate_comics_spider-man_2011_3",
+      "onSale": "2011-10-12T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_best_of.json",
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38396"
+    },
+    {
+      "sourcePosition": 4,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-4",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #4",
+      "issueNumber": "4",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 38400,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #4",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38400/ultimate_comics_spider-man_2011_4",
+      "onSale": "2011-11-09T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_best_of.json",
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38400"
+    },
+    {
+      "sourcePosition": 5,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-5",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #5",
+      "issueNumber": "5",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 38397,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #5",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38397/ultimate_comics_spider-man_2011_5",
+      "onSale": "2011-12-21T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_best_of.json",
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38397"
+    },
+    {
+      "sourcePosition": 6,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-6",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #6",
+      "issueNumber": "6",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 38401,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #6",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38401/ultimate_comics_spider-man_2011_6",
+      "onSale": "2012-01-18T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_best_of.json",
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38401"
+    },
+    {
+      "sourcePosition": 7,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-7",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #7",
+      "issueNumber": "7",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 38403,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #7",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38403/ultimate_comics_spider-man_2011_7",
+      "onSale": "2012-02-22T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_best_of.json",
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38403"
+    },
+    {
+      "sourcePosition": 8,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-8",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #8",
+      "issueNumber": "8",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 38402,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #8",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38402/ultimate_comics_spider-man_2011_8",
+      "onSale": "2012-03-07T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_best_of.json",
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38402"
+    },
+    {
+      "sourcePosition": 9,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-9",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #9",
+      "issueNumber": "9",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 38398,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #9",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38398/ultimate_comics_spider-man_2011_9",
+      "onSale": "2012-04-04T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_best_of.json",
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38398"
+    },
+    {
+      "sourcePosition": 10,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-10",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #10",
+      "issueNumber": "10",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 38399,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #10",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38399/ultimate_comics_spider-man_2011_10",
+      "onSale": "2012-05-02T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_best_of.json",
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38399"
+    },
+    {
+      "sourcePosition": 11,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-11",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #11",
+      "issueNumber": "11",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 38383,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #11",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38383/ultimate_comics_spider-man_2011_11",
+      "onSale": "2012-06-06T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38383"
+    },
+    {
+      "sourcePosition": 12,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-12",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #12",
+      "issueNumber": "12",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 38384,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #12",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/38384/ultimate_comics_spider-man_2011_12",
+      "onSale": "2012-07-04T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/38384"
+    },
+    {
+      "sourcePosition": 13,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-13",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #13",
+      "issueNumber": "13",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 40758,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #13",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40758/ultimate_comics_spider-man_2011_13",
+      "onSale": "2012-08-01T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40758"
+    },
+    {
+      "sourcePosition": 14,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-14",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #14",
+      "issueNumber": "14",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 40760,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #14",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40760/ultimate_comics_spider-man_2011_14",
+      "onSale": "2012-09-05T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40760"
+    },
+    {
+      "sourcePosition": 15,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-15",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #15",
+      "issueNumber": "15",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 40759,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #15",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40759/ultimate_comics_spider-man_2011_15",
+      "onSale": "2012-09-19T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40759"
+    },
+    {
+      "sourcePosition": 16,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-16",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #16",
+      "issueNumber": "16",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 40763,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #16",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40763/ultimate_comics_spider-man_2011_16",
+      "onSale": "2012-10-17T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40763"
+    },
+    {
+      "sourcePosition": 17,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-17",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #17",
+      "issueNumber": "17",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 40762,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #17",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40762/ultimate_comics_spider-man_2011_17",
+      "onSale": "2012-11-21T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40762"
+    },
+    {
+      "sourcePosition": 18,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-18",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #18",
+      "issueNumber": "18",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 40761,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #18",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40761/ultimate_comics_spider-man_2011_18",
+      "onSale": "2012-12-19T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40761"
+    },
+    {
+      "sourcePosition": 19,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-19",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #16.1",
+      "issueNumber": "16.1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 46915,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #16.1",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/46915/ultimate_comics_spider-man_2011_16.1",
+      "onSale": "2012-10-31T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_best_of.json",
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/46915"
+    },
+    {
+      "sourcePosition": 20,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-20",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #19",
+      "issueNumber": "19",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 41138,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #19",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41138/ultimate_comics_spider-man_2011_19",
+      "onSale": "2013-01-02T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_best_of.json",
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/41138"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-21",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #20",
+      "issueNumber": "20",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 41137,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #20",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/41137/ultimate_comics_spider-man_2011_20",
+      "onSale": "2013-02-06T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_best_of.json",
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/41137"
+    },
+    {
+      "sourcePosition": 22,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-22",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #21",
+      "issueNumber": "21",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 46546,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #21",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/46546/ultimate_comics_spider-man_2011_21",
+      "onSale": "2013-03-20T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_best_of.json",
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/46546"
+    },
+    {
+      "sourcePosition": 23,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-23",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #22",
+      "issueNumber": "22",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 46547,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #22",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/46547/ultimate_comics_spider-man_2011_22",
+      "onSale": "2013-04-24T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_best_of.json",
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/46547"
+    },
+    {
+      "sourcePosition": 24,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-24",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #23",
+      "issueNumber": "23",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 46548,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #23",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/46548/ultimate_comics_spider-man_2011_23",
+      "onSale": "2013-05-15T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/46548"
+    },
+    {
+      "sourcePosition": 25,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-25",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #24",
+      "issueNumber": "24",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 46549,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #24",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/46549/ultimate_comics_spider-man_2011_24",
+      "onSale": "2013-06-19T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/46549"
+    },
+    {
+      "sourcePosition": 26,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-26",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #25",
+      "issueNumber": "25",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 46550,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #25",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/46550/ultimate_comics_spider-man_2011_25",
+      "onSale": "2013-07-17T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/46550"
+    },
+    {
+      "sourcePosition": 27,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-27",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #26",
+      "issueNumber": "26",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 46551,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #26",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/46551/ultimate_comics_spider-man_2011_26",
+      "onSale": "2013-08-28T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/46551"
+    },
+    {
+      "sourcePosition": 28,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-28",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #27",
+      "issueNumber": "27",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 46552,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #27",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/46552/ultimate_comics_spider-man_2011_27",
+      "onSale": "2013-09-25T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/46552"
+    },
+    {
+      "sourcePosition": 29,
+      "sourceKey": "ultimate-comics-spider-man-by-brian-michael-bendis-draft-29",
+      "sourceIssueReference": "Ultimate Comics Spider-Man (2011) #28",
+      "issueNumber": "28",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 46553,
+      "resolvedIssueTitle": "Ultimate Comics Spider-Man (2011) #28",
+      "seriesId": 13831,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/46553/ultimate_comics_spider-man_2011_28",
+      "onSale": "2013-10-23T00:00:00+0000",
+      "shippedIn": [
+        "miles_morales_spider_man_reading_order.json",
+        "ultimate_spider_man_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/46553"
+    }
+  ],
+  "unresolvedGaps": [],
+  "resolvedVector": [
+    38394,
+    38395,
+    38396,
+    38400,
+    38397,
+    38401,
+    38403,
+    38402,
+    38398,
+    38399,
+    38383,
+    38384,
+    40758,
+    40760,
+    40759,
+    40763,
+    40762,
+    40761,
+    46915,
+    41138,
+    41137,
+    46546,
+    46547,
+    46548,
+    46549,
+    46550,
+    46551,
+    46552,
+    46553
+  ],
+  "repeats": [],
+  "ledgerDigest": "d9de6f89238e23b8af593d994898937a4e788e4ef7d3b45068a87f9c7a2f8551"
+}

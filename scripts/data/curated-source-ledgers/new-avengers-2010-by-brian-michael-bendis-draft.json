@@ -1,0 +1,751 @@
+{
+  "schemaVersion": 1,
+  "id": "new-avengers-2010-by-brian-michael-bendis-draft",
+  "status": "draft-not-reviewed",
+  "guideIssue": null,
+  "source": {
+    "provider": "project-curated",
+    "orderSource": "No shipped reading order covers this run. Proposed order is by on-sale date; ties keep issue order. Pending source review.",
+    "orderEvidence": "Checked against the collected editions in https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis_bibliography&action=raw (read 2026-12-07). Consistent: #16.1 is collected with #17-23. Annual #1 is collected with Avengers (2010) #31-34 and Annual #1, a crossover the collection does not place relative to New Avengers #16; date order is the only evidence for its slot.",
+    "creditSources": [
+      {
+        "url": "https://en.wikipedia.org/w/index.php?title=Brian_Michael_Bendis&action=raw",
+        "retrievedAt": "2026-12-07",
+        "finding": "Bibliography: New Avengers vol. 2 #1-34, #16.1 and Annual #1."
+      }
+    ],
+    "permission": "Factual issue identities and order only; no source prose, branding, layout or image bytes are copied. No separate source license is asserted."
+  },
+  "ownerDecision": "Owner-approved boundary 2026-12-07 14:40 PT (coordinator snapshot shown-creator-boundaries-2026-12-07.md, SHA-256 696C08086A5147D045AFEB40978D70D2ACBF43C2BEFDE9E1CDCEB1F2089BF434). Source, relationship and inventory registration remain review-gated. Second volume #1-34, #16.1 and Annual #1.",
+  "approvedCopy": {
+    "title": "New Avengers (2010)",
+    "description": "Luke Cage leads his own team of Avengers, protecting New York while raising a family with Jessica Jones.",
+    "receipt": "Owner-approved 2026-12-07 (coordinator snapshot shown-creator-order-copy-2026-12-07.md, SHA-256 27FEF43A35846B00960632258796A0856A285675FD00C356AC85FCF8CE95A9A2)."
+  },
+  "publicationDepth": "pending-registration",
+  "ledgerCompletion": "not-claimed",
+  "counts": {
+    "orderedPositions": 36,
+    "exactShipped": 31,
+    "exactProviderListing": 5,
+    "unresolvedGaps": 0,
+    "repeats": 0
+  },
+  "sourceRows": [
+    {
+      "sourcePosition": 1,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-1",
+      "sourceIssueReference": "New Avengers (2010) #1",
+      "issueNumber": "1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 32702,
+      "resolvedIssueTitle": "New Avengers (2010) #1",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/32702/new_avengers_2010_1",
+      "onSale": "2010-06-16T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json",
+        "iron_fist_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/32702"
+    },
+    {
+      "sourcePosition": 2,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-2",
+      "sourceIssueReference": "New Avengers (2010) #2",
+      "issueNumber": "2",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 32711,
+      "resolvedIssueTitle": "New Avengers (2010) #2",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/32711/new_avengers_2010_2",
+      "onSale": "2010-07-21T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json",
+        "iron_fist_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/32711"
+    },
+    {
+      "sourcePosition": 3,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-3",
+      "sourceIssueReference": "New Avengers (2010) #3",
+      "issueNumber": "3",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 32712,
+      "resolvedIssueTitle": "New Avengers (2010) #3",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/32712/new_avengers_2010_3",
+      "onSale": "2010-08-18T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json",
+        "iron_fist_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/32712"
+    },
+    {
+      "sourcePosition": 4,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-4",
+      "sourceIssueReference": "New Avengers (2010) #4",
+      "issueNumber": "4",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 32714,
+      "resolvedIssueTitle": "New Avengers (2010) #4",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/32714/new_avengers_2010_4",
+      "onSale": "2010-09-09T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json",
+        "iron_fist_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/32714"
+    },
+    {
+      "sourcePosition": 5,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-5",
+      "sourceIssueReference": "New Avengers (2010) #5",
+      "issueNumber": "5",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 32717,
+      "resolvedIssueTitle": "New Avengers (2010) #5",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/32717/new_avengers_2010_5",
+      "onSale": "2010-10-13T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json",
+        "iron_fist_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/32717"
+    },
+    {
+      "sourcePosition": 6,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-6",
+      "sourceIssueReference": "New Avengers (2010) #6",
+      "issueNumber": "6",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 32719,
+      "resolvedIssueTitle": "New Avengers (2010) #6",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/32719/new_avengers_2010_6",
+      "onSale": "2010-11-10T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json",
+        "iron_fist_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/32719"
+    },
+    {
+      "sourcePosition": 7,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-7",
+      "sourceIssueReference": "New Avengers (2010) #7",
+      "issueNumber": "7",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 32720,
+      "resolvedIssueTitle": "New Avengers (2010) #7",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/32720/new_avengers_2010_7",
+      "onSale": "2010-12-08T00:00:00+0000",
+      "shippedIn": [
+        "iron_fist_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/32720"
+    },
+    {
+      "sourcePosition": 8,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-8",
+      "sourceIssueReference": "New Avengers (2010) #8",
+      "issueNumber": "8",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 32722,
+      "resolvedIssueTitle": "New Avengers (2010) #8",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/32722/new_avengers_2010_8",
+      "onSale": "2011-01-26T00:00:00+0000",
+      "shippedIn": [
+        "iron_fist_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/32722"
+    },
+    {
+      "sourcePosition": 9,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-9",
+      "sourceIssueReference": "New Avengers (2010) #9",
+      "issueNumber": "9",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 32725,
+      "resolvedIssueTitle": "New Avengers (2010) #9",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/32725/new_avengers_2010_9",
+      "onSale": "2011-02-09T00:00:00+0000",
+      "shippedIn": [
+        "iron_fist_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/32725"
+    },
+    {
+      "sourcePosition": 10,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-10",
+      "sourceIssueReference": "New Avengers (2010) #10",
+      "issueNumber": "10",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 32704,
+      "resolvedIssueTitle": "New Avengers (2010) #10",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/32704/new_avengers_2010_10",
+      "onSale": "2011-03-09T00:00:00+0000",
+      "shippedIn": [
+        "iron_fist_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/32704"
+    },
+    {
+      "sourcePosition": 11,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-11",
+      "sourceIssueReference": "New Avengers (2010) #11",
+      "issueNumber": "11",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 32706,
+      "resolvedIssueTitle": "New Avengers (2010) #11",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/32706/new_avengers_2010_11",
+      "onSale": "2011-04-13T00:00:00+0000",
+      "shippedIn": [
+        "iron_fist_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/32706"
+    },
+    {
+      "sourcePosition": 12,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-12",
+      "sourceIssueReference": "New Avengers (2010) #12",
+      "issueNumber": "12",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 32709,
+      "resolvedIssueTitle": "New Avengers (2010) #12",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/32709/new_avengers_2010_12",
+      "onSale": "2011-05-11T00:00:00+0000",
+      "shippedIn": [
+        "iron_fist_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/32709"
+    },
+    {
+      "sourcePosition": 13,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-13",
+      "sourceIssueReference": "New Avengers (2010) #13",
+      "issueNumber": "13",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35261,
+      "resolvedIssueTitle": "New Avengers (2010) #13",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35261/new_avengers_2010_13",
+      "onSale": "2011-06-08T00:00:00+0000",
+      "shippedIn": [
+        "iron_fist_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35261"
+    },
+    {
+      "sourcePosition": 14,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-14",
+      "sourceIssueReference": "New Avengers (2010) #14",
+      "issueNumber": "14",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35256,
+      "resolvedIssueTitle": "New Avengers (2010) #14",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35256/new_avengers_2010_14",
+      "onSale": "2011-07-13T00:00:00+0000",
+      "shippedIn": [
+        "hawkeye_reading_order.json",
+        "heroic_age_avengers.json",
+        "iron_fist_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35256"
+    },
+    {
+      "sourcePosition": 15,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-15",
+      "sourceIssueReference": "New Avengers (2010) #15",
+      "issueNumber": "15",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35254,
+      "resolvedIssueTitle": "New Avengers (2010) #15",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35254/new_avengers_2010_15",
+      "onSale": "2011-08-10T00:00:00+0000",
+      "shippedIn": [
+        "hawkeye_reading_order.json",
+        "heroic_age_avengers.json",
+        "iron_fist_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35254"
+    },
+    {
+      "sourcePosition": 16,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-16",
+      "sourceIssueReference": "New Avengers Annual (2011) #1",
+      "issueNumber": "1",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 37168,
+      "resolvedIssueTitle": "New Avengers Annual (2011) #1",
+      "seriesId": 13315,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37168/new_avengers_annual_2011_1",
+      "onSale": "2011-09-07T00:00:00+0000",
+      "shippedIn": [
+        "doctor_strange_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/37168"
+    },
+    {
+      "sourcePosition": 17,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-17",
+      "sourceIssueReference": "New Avengers (2010) #16",
+      "issueNumber": "16",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35257,
+      "resolvedIssueTitle": "New Avengers (2010) #16",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35257/new_avengers_2010_16",
+      "onSale": "2011-09-14T00:00:00+0000",
+      "shippedIn": [
+        "hawkeye_reading_order.json",
+        "heroic_age_avengers.json",
+        "iron_fist_reading_order.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35257"
+    },
+    {
+      "sourcePosition": 18,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-18",
+      "sourceIssueReference": "New Avengers (2010) #16.1",
+      "issueNumber": "16.1",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 39700,
+      "resolvedIssueTitle": "New Avengers (2010) #16.1",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/39700/new_avengers_2010_16.1",
+      "onSale": "2011-09-28T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/9922/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/39700"
+    },
+    {
+      "sourcePosition": 19,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-19",
+      "sourceIssueReference": "New Avengers (2010) #17",
+      "issueNumber": "17",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35247,
+      "resolvedIssueTitle": "New Avengers (2010) #17",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35247/new_avengers_2010_17",
+      "onSale": "2011-10-12T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35247"
+    },
+    {
+      "sourcePosition": 20,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-20",
+      "sourceIssueReference": "New Avengers (2010) #18",
+      "issueNumber": "18",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35246,
+      "resolvedIssueTitle": "New Avengers (2010) #18",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35246/new_avengers_2010_18",
+      "onSale": "2011-11-09T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35246"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-21",
+      "sourceIssueReference": "New Avengers (2010) #19",
+      "issueNumber": "19",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35250,
+      "resolvedIssueTitle": "New Avengers (2010) #19",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35250/new_avengers_2010_19",
+      "onSale": "2011-12-14T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35250"
+    },
+    {
+      "sourcePosition": 22,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-22",
+      "sourceIssueReference": "New Avengers (2010) #20",
+      "issueNumber": "20",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35239,
+      "resolvedIssueTitle": "New Avengers (2010) #20",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35239/new_avengers_2010_20",
+      "onSale": "2012-01-11T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35239"
+    },
+    {
+      "sourcePosition": 23,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-23",
+      "sourceIssueReference": "New Avengers (2010) #21",
+      "issueNumber": "21",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35251,
+      "resolvedIssueTitle": "New Avengers (2010) #21",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35251/new_avengers_2010_21",
+      "onSale": "2012-02-15T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35251"
+    },
+    {
+      "sourcePosition": 24,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-24",
+      "sourceIssueReference": "New Avengers (2010) #22",
+      "issueNumber": "22",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35242,
+      "resolvedIssueTitle": "New Avengers (2010) #22",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35242/new_avengers_2010_22",
+      "onSale": "2012-02-29T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35242"
+    },
+    {
+      "sourcePosition": 25,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-25",
+      "sourceIssueReference": "New Avengers (2010) #23",
+      "issueNumber": "23",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35243,
+      "resolvedIssueTitle": "New Avengers (2010) #23",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35243/new_avengers_2010_23",
+      "onSale": "2012-03-28T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35243"
+    },
+    {
+      "sourcePosition": 26,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-26",
+      "sourceIssueReference": "New Avengers (2010) #24",
+      "issueNumber": "24",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 35241,
+      "resolvedIssueTitle": "New Avengers (2010) #24",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/35241/new_avengers_2010_24",
+      "onSale": "2012-04-11T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/35241"
+    },
+    {
+      "sourcePosition": 27,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-27",
+      "sourceIssueReference": "New Avengers (2010) #25",
+      "issueNumber": "25",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 40738,
+      "resolvedIssueTitle": "New Avengers (2010) #25",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40738/new_avengers_2010_25",
+      "onSale": "2012-04-25T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40738"
+    },
+    {
+      "sourcePosition": 28,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-28",
+      "sourceIssueReference": "New Avengers (2010) #26",
+      "issueNumber": "26",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 40737,
+      "resolvedIssueTitle": "New Avengers (2010) #26",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40737/new_avengers_2010_26",
+      "onSale": "2012-05-09T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40737"
+    },
+    {
+      "sourcePosition": 29,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-29",
+      "sourceIssueReference": "New Avengers (2010) #27",
+      "issueNumber": "27",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 40740,
+      "resolvedIssueTitle": "New Avengers (2010) #27",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40740/new_avengers_2010_27",
+      "onSale": "2012-06-20T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40740"
+    },
+    {
+      "sourcePosition": 30,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-30",
+      "sourceIssueReference": "New Avengers (2010) #28",
+      "issueNumber": "28",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 40739,
+      "resolvedIssueTitle": "New Avengers (2010) #28",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40739/new_avengers_2010_28",
+      "onSale": "2012-07-11T00:00:00+0000",
+      "shippedIn": [
+        "emma_frost_reading_order.json",
+        "heroic_age_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40739"
+    },
+    {
+      "sourcePosition": 31,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-31",
+      "sourceIssueReference": "New Avengers (2010) #29",
+      "issueNumber": "29",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 40741,
+      "resolvedIssueTitle": "New Avengers (2010) #29",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40741/new_avengers_2010_29",
+      "onSale": "2012-08-08T00:00:00+0000",
+      "shippedIn": [
+        "heroic_age_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40741"
+    },
+    {
+      "sourcePosition": 32,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-32",
+      "sourceIssueReference": "New Avengers (2010) #30",
+      "issueNumber": "30",
+      "resolutionStatus": "exact-shipped",
+      "selectedIssueId": 40736,
+      "resolvedIssueTitle": "New Avengers (2010) #30",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40736/new_avengers_2010_30",
+      "onSale": "2012-09-12T00:00:00+0000",
+      "shippedIn": [
+        "emma_frost_reading_order.json",
+        "heroic_age_avengers.json"
+      ],
+      "writerCreditsInShippedPayloads": [
+        "Brian Michael Bendis"
+      ],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40736"
+    },
+    {
+      "sourcePosition": 33,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-33",
+      "sourceIssueReference": "New Avengers (2010) #31",
+      "issueNumber": "31",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 40735,
+      "resolvedIssueTitle": "New Avengers (2010) #31",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40735/new_avengers_2010_31",
+      "onSale": "2012-10-17T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/9922/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40735"
+    },
+    {
+      "sourcePosition": 34,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-34",
+      "sourceIssueReference": "New Avengers (2010) #32",
+      "issueNumber": "32",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 40734,
+      "resolvedIssueTitle": "New Avengers (2010) #32",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40734/new_avengers_2010_32",
+      "onSale": "2012-11-07T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/9922/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40734"
+    },
+    {
+      "sourcePosition": 35,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-35",
+      "sourceIssueReference": "New Avengers (2010) #33",
+      "issueNumber": "33",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 40733,
+      "resolvedIssueTitle": "New Avengers (2010) #33",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40733/new_avengers_2010_33",
+      "onSale": "2012-11-14T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/9922/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40733"
+    },
+    {
+      "sourcePosition": 36,
+      "sourceKey": "new-avengers-2010-by-brian-michael-bendis-draft-36",
+      "sourceIssueReference": "New Avengers (2010) #34",
+      "issueNumber": "34",
+      "resolutionStatus": "exact-provider-listing",
+      "selectedIssueId": 40746,
+      "resolvedIssueTitle": "New Avengers (2010) #34",
+      "seriesId": 9922,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/40746/new_avengers_2010_34",
+      "onSale": "2012-11-28T00:00:00+0000",
+      "providerListing": "https://marvel.emreparker.com/v1/series/9922/issues?limit=200",
+      "writerCreditsInShippedPayloads": [],
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/40746"
+    }
+  ],
+  "unresolvedGaps": [],
+  "resolvedVector": [
+    32702,
+    32711,
+    32712,
+    32714,
+    32717,
+    32719,
+    32720,
+    32722,
+    32725,
+    32704,
+    32706,
+    32709,
+    35261,
+    35256,
+    35254,
+    37168,
+    35257,
+    39700,
+    35247,
+    35246,
+    35250,
+    35239,
+    35251,
+    35242,
+    35243,
+    35241,
+    40738,
+    40737,
+    40740,
+    40739,
+    40741,
+    40736,
+    40735,
+    40734,
+    40733,
+    40746
+  ],
+  "repeats": [],
+  "ledgerDigest": "f6530e2c4f8413b3d4fb968957586903556677cafbc85e8fde915a8837ffbb22"
+}
