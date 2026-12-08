@@ -2152,9 +2152,14 @@ test('iOS Search reuses the named label target and retains its visible field des
   assert.match(css, /:root #form-search label\[for="search-q"\]\s*\{[^}]*min-height:\s*var\(--target\)[^}]*line-height:\s*max\(var\(--target\), 1\.5em\)/s);
   assert.match(html, /id="search-q"[^>]*aria-describedby="search-hint search-help"/);
   assert.match(html, /<p id="search-hint" class="rail-hint">Lists, universes, series and creators match as you type\. Press Enter to look up comics online\./);
-  for (const selector of ['.search-quiet-links a']) {
+  for (const selector of ['#search-browse .search-quiet-links a', '#library-add .search-quiet-links a']) {
     assert.ok(controller.includes(selector), `${selector} is a named iOS target`);
   }
+  // The iPad audit flagged each dropdown caption as a separate small target (run 48054590051), so
+  // the caption names the dropdown directly and leaves the accessibility tree.
+  assert.match(controller, /querySelectorAll\('\.filter-select > label\[for\]'\)[\s\S]*?dropdown\.setAttribute\('aria-label', name\)[\s\S]*?caption\.setAttribute\('aria-hidden', 'true'\)/);
+  // The newest iPhone audit flagged the "Source:" prefix as a small target; the link already says it.
+  assert.match(controller, /\.result-source a\[aria-label\^="Source of "\][\s\S]*?\/\^Sources\?:\$\/[\s\S]*?prefix\.setAttribute\('aria-hidden', 'true'\)/);
   // The scope dropdown is already a native, labeled control. The target script names each match
   // from its text, which for a select would replace "Show results for" with every option.
   assert.doesNotMatch(controller, /#search-scopes?\b/, 'the scope dropdown keeps its own label');
@@ -2199,7 +2204,8 @@ test('native Search test measures the box label and the scope dropdown at 44 poi
   assert.match(searchProbe, /screens\.push\(snapshot\('view-add'\)\)/);
   assert.ok(searchProbe.includes('\\(Self.searchAuditPreparation)'), 'the Search probe installs its focus-release target');
   assert.match(body, /for category in \[UIContentSizeCategory\.large, \.accessibilityExtraExtraExtraLarge\]/);
-  assert.match(body, /let scopeName = "Show results for"[\s\S]*?elementType IN %@", scopeName,\s*\[XCUIElement\.ElementType\.popUpButton, \.button\]/);
+  // The value separates the select from its same-named caption wrapper in the measured iPad tree.
+  assert.match(body, /let scopeName = "Show results for"\s*let scopePicker = app\.webViews\.firstMatch\.descendants\(matching: \.other\)\.matching\(NSPredicate\(\s*format: "label == %@ AND value == %@", scopeName, "Top"\)\)/);
   assert.doesNotMatch(body, /for scope in \[/, 'the six scope buttons are gone');
   assert.match(body, /scopes\["chosen"\] as\? String == "top"/);
   assert.match(presentationTests, /chosen: document\.getElementById\('search-scope'\)\?\.value/);

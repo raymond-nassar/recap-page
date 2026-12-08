@@ -8,8 +8,8 @@ import {
   importNewCatalog, verifiedExportRows,
 } from '../scripts/marvel-comics-app-links.mjs';
 import { matchExportCsv, parseExportCsv } from '../scripts/lib/marvel-comics-app-export.mjs';
-import { appLinkFor, appViewerFor } from '../src/js/lib/marvelComicsApp.js';
-import { appLaunchUrl, appViewerUrl, viewerKey, viewerNumber } from '../src/js/lib/marvelComicsAppUrl.js';
+import { appLinkFor, appSummaryLinkFor, appViewerFor, paintSummaryLink } from '../src/js/lib/marvelComicsApp.js';
+import { appIssuesUrl, appLaunchUrl, appViewerUrl, viewerKey, viewerNumber } from '../src/js/lib/marvelComicsAppUrl.js';
 import { marvelComicsAppMuIssueIds } from '../src/data/marvelComicsAppMuIssues.js';
 import { reviewed2025Pairs } from './helpers/reviewed-2025-viewer-links.mjs';
 
@@ -436,6 +436,62 @@ test('950 viewer numbers only ever rebuild the published link shape', () => {
     assert.equal(appViewerUrl(value), null, String(value));
     assert.equal(viewerNumber(value), null, String(value));
   }
+});
+
+test('1789 the story summary address takes the viewer number and refuses whatever the viewer refuses', () => {
+  assert.equal(appIssuesUrl(22129), 'https://www.marvelcomicsapp.com/issues/22129');
+  assert.equal(appIssuesUrl('22129'), 'https://www.marvelcomicsapp.com/issues/22129');
+  for (const value of ['0', '012', '1/2', '1234567890', 'https://evil.example', null, '', ' 5', undefined, {}]) {
+    assert.equal(appIssuesUrl(value), null, String(value));
+  }
+});
+
+// The summary page must be the same comic Read opens, so both addresses come from one viewer number.
+test('1789 a comic links its story summary from the number Read uses, and a comic without one gets none', () => {
+  const list = JSON.parse(readFileSync(new URL('../src/data/new_ultimate_universe.json', import.meta.url), 'utf8'));
+  const item = list.items.find(({ issueId }) => issueId === 113918);
+  assert.equal(appLinkFor(item), viewer(23890));
+  assert.equal(appSummaryLinkFor(item), 'https://www.marvelcomicsapp.com/issues/23890');
+  const tagged = { issueId: viewerKey(18255), appViewer: '18255', title: 'Tagged (2020) #1' };
+  assert.equal(appSummaryLinkFor(tagged), appLinkFor(tagged).replace('/viewer/', '/issues/'));
+  assert.equal(appSummaryLinkFor({ issueId: 11185, title: 'Unlinked' }), null);
+  assert.equal(appSummaryLinkFor({ issueId: -1001, title: 'Hand added' }), null);
+  assert.equal(appSummaryLinkFor(null), null);
+});
+
+function fakeLink(text = '\n  Story Summary\n  ') {
+  const attributes = new Map([['href', 'https://stale.example/'], ['aria-label', 'Stale']]);
+  return {
+    hidden: false,
+    textContent: text,
+    get href() { return attributes.get('href'); },
+    set href(value) { attributes.set('href', value); },
+    getAttribute: (name) => attributes.get(name) ?? null,
+    setAttribute: (name, value) => attributes.set(name, String(value)),
+    removeAttribute: (name) => attributes.delete(name),
+    hasAttribute: (name) => attributes.has(name),
+  };
+}
+
+// A stale address left on a hidden link would still be followed by anything that reads the href, so
+// a comic without a viewer strips it rather than only hiding the link.
+test('1789 the Story Summary link is painted for a linked comic and hidden and stripped otherwise', () => {
+  const list = JSON.parse(readFileSync(new URL('../src/data/new_ultimate_universe.json', import.meta.url), 'utf8'));
+  const item = { ...list.items.find(({ issueId }) => issueId === 113918), title: 'Ultimate X-Men (2024) #21' };
+  for (const issue of [null, { issueId: 11185, title: 'Unlinked' }]) {
+    const link = fakeLink();
+    paintSummaryLink(link, issue);
+    assert.equal(link.hidden, true);
+    assert.equal(link.hasAttribute('href'), false);
+    assert.equal(link.hasAttribute('aria-label'), false);
+  }
+  const link = fakeLink();
+  link.hidden = true;
+  paintSummaryLink(link, item);
+  assert.equal(link.hidden, false);
+  assert.equal(link.href, 'https://www.marvelcomicsapp.com/issues/23890');
+  assert.equal(link.getAttribute('aria-label'), 'Story Summary: Ultimate X-Men (2024) #21 on Marvel Comics');
+  assert.doesNotThrow(() => paintSummaryLink(null, item));
 });
 
 test('1601 the launch builds no Marvel Unlimited address, whatever the query carries', () => {

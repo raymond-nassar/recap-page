@@ -242,7 +242,7 @@
   --cyan-line: 91 208 233;
   --jade-line: 78 208 182;
   /* The placeholder shown where a cover has not loaded. The hue comes from the series name at
-     `src/js/main.js:861`; these pairs supply saturation and lightness where that local hue is
+     `src/js/main.js:864`; these pairs supply saturation and lightness where that local hue is
      consumed. Keeping the hue reference on the cover avoids resolving it before the cover exists. */
   --fallback-a: 42% 26%;
   --fallback-b: 38% 14%;
@@ -2998,6 +2998,7 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
   font-size: var(--t-caption); line-height: 1.3;
 }
 .visual-tooltip[hidden] { display: none; }
+.visual-tooltip[data-pass-through] { pointer-events: none; }
 .tooltip-content { display: block; padding: var(--space-2) var(--space-4); overflow: auto; }
 .action-tip {
   border: var(--stroke-1) solid var(--line-2); border-radius: var(--radius-compact);

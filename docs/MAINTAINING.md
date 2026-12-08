@@ -2044,7 +2044,7 @@ match supersedes any matching legacy number approval or exclusion: the source ap
 intact, but its generated number list omits that comic. Earlier viewer links are not revised, and
 the runtime reads only the verified viewer table, not the legacy number list
 (`scripts/marvel-comics-app-links.mjs:225-254`, `scripts/marvel-comics-app-links.mjs:421-488`,
-`src/js/lib/marvelComicsApp.js:8-24`). Repeated runs make no further changes unless the catalog
+`src/js/lib/marvelComicsApp.js:8-25`). Repeated runs make no further changes unless the catalog
 or unresolved match changes.
 
 An explicitly marked Find-only comic still participates in matching and collision checks.

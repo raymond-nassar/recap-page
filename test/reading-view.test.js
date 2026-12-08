@@ -26,9 +26,9 @@ import {
   commitRows,
   rowCacheKey,
   detailsState,
+  detailsHint,
   DETAILS_BADGE,
   DONE_RESULT_MS,
-  synopsisFallback,
 } from '../src/js/views/reading.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -401,7 +401,6 @@ function harness(overrides = {}) {
     retireReaderHelp: 0,
     saveSettings: 0,
     showView: [],
-    synopsis: [],
   };
   let writeFailures = 0;
   const notices = new Map();
@@ -442,6 +441,7 @@ function harness(overrides = {}) {
     heroDesc: node({ id: 'hero-desc' }),
     heroFacts: node({ id: 'hero-facts' }),
     btnHeroInfo: node({ id: 'btn-hero-info', text: 'Info', tag: 'a' }),
+    btnHeroSummary: node({ id: 'btn-hero-summary', text: 'Story Summary', tag: 'a', hidden: true }),
     btnHeroRead: node({ id: 'btn-hero-read', tag: 'button' }),
     heroReadingOptions: node({ id: 'hero-reading-options', hidden: true }),
     btnHeroReadingOptions: node({ id: 'btn-hero-reading-options', tag: 'button', text: 'Reading options' }),
@@ -459,15 +459,12 @@ function harness(overrides = {}) {
     btnExportOrder: node({ id: 'btn-export-order', tag: 'button' }),
     btnHydrate: node({ id: 'btn-hydrate', tag: 'button' }),
     btnCancelHydrate: node({ id: 'btn-cancel-hydrate', tag: 'button' }),
-    btnSynopsis: node({ id: 'btn-synopsis', tag: 'button' }),
-    btnCancelSynopsis: node({ id: 'btn-cancel-synopsis', tag: 'button' }),
     readingBody: node({ id: 'reading-body' }),
     viewRead: node({ id: 'view-read' }),
     ringWrap: node({ id: 'ring-wrap' }),
     shelf: node({ id: 'shelf', tag: 'ul' }),
     rows: node({ id: 'rows', tag: 'ul' }),
     hydrationStatus: node({ id: 'hydration-status' }),
-    synopsisStatus: node({ id: 'synopsis-status' }),
     allReadHeading: node({ id: 'list-wrap-up-h', tag: 'h2' }),
     wrapup: node({ id: 'list-wrap-up' }),
     viewHome: node({ id: 'view-home', hidden: true }),
@@ -487,13 +484,13 @@ function harness(overrides = {}) {
     nodes.listActionsSummary,
     node({ class: 'list-actions-body' }, [
       nodes.btnRenameList, nodes.btnListNote, nodes.btnDuplicateList, nodes.listExport,
-      nodes.btnHydrate, nodes.btnSynopsis, nodes.btnDeleteList,
+      nodes.btnHydrate, nodes.btnDeleteList,
     ]),
   ]);
   nodes.listTools = node({ class: 'list-tools' }, [nodes.listActions]);
   nodes.readingListOptions = node({ id: 'reading-list-options' }, [nodes.listTools]);
   nodes.listWork = node({ class: 'list-work' }, [
-    nodes.hydrationStatus, nodes.btnCancelHydrate, nodes.synopsisStatus, nodes.btnCancelSynopsis,
+    nodes.hydrationStatus, nodes.btnCancelHydrate,
   ]);
 
   const selectorMap = new Map([
@@ -512,8 +509,6 @@ function harness(overrides = {}) {
     ['#btn-export-order', nodes.btnExportOrder],
     ['#btn-hydrate', nodes.btnHydrate],
     ['#btn-cancel-hydrate', nodes.btnCancelHydrate],
-    ['#btn-synopsis', nodes.btnSynopsis],
-    ['#btn-cancel-synopsis', nodes.btnCancelSynopsis],
     ['#btn-hero-read', nodes.btnHeroRead],
     ['#hero-reading-options', nodes.heroReadingOptions],
     ['#btn-hero-reading-options', nodes.btnHeroReadingOptions],
@@ -553,10 +548,10 @@ function harness(overrides = {}) {
     ['#hero-desc', nodes.heroDesc],
     ['#hero-facts', nodes.heroFacts],
     ['#btn-hero-info', nodes.btnHeroInfo],
+    ['#btn-hero-summary', nodes.btnHeroSummary],
     ['#shelf', nodes.shelf],
     ['#rows', nodes.rows],
     ['#hydration-status', nodes.hydrationStatus],
-    ['#synopsis-status', nodes.synopsisStatus],
     ['#list-wrap-up-h', nodes.allReadHeading],
     ['#list-wrap-up', nodes.wrapup],
     ['#list-wrap-up-cheer', nodes.cheer],
@@ -647,13 +642,11 @@ function harness(overrides = {}) {
     focusCurrentView: () => { calls.focusCurrentView += 1; nodes.orderName.focus(); },
     getSettings: () => settings,
     getState: () => state,
-    getSynopsis: overrides.getSynopsis ?? (() => null),
     hydrationAnnouncement: (status) => ({ state: status?.phase ?? 'idle', msg: status?.phase ?? null }),
     isCurrent: overrides.isCurrent ?? (() => true),
     isHydrationActive: overrides.isHydrationActive ?? (() => false),
     isStateBlocked: () => readerStore?.blocked ?? false,
     isCompleted: overrides.isCompleted,
-    isSynopsisActive: overrides.isSynopsisActive ?? (() => false),
     issueFocusAnchor: (item, options) => element('a', {
       class: options.className,
       dataset: {
@@ -664,17 +657,14 @@ function harness(overrides = {}) {
       },
     }, options.children),
     launch: (...args) => calls.launch.push(args),
-    noSynopsisMarker: Symbol('no-synopsis'),
     notify: (selector, msg, kind, key, action, dismiss) => {
       const notice = { selector, msg, kind, key, action, dismiss };
       calls.notify.push(notice);
       notices.set(key, notice);
     },
     onCancelHydrate: () => calls.hydrate.push('cancel'),
-    onCancelSynopsis: () => calls.synopsis.push('cancel'),
     onExportMarkdown: () => calls.showView.push({ export: true }),
     onHydrate: (listId) => calls.hydrate.push(listId),
-    onStartSynopsis: () => calls.synopsis.push('start'),
     openIssueFocus: (...args) => calls.issueFocus.push(args),
     paintCover: () => { calls.paintCover += 1; },
     paintHeroBackground: () => { calls.paintBackground += 1; },
@@ -688,8 +678,6 @@ function harness(overrides = {}) {
     shortTitle: (title) => title,
     showView: (name, opts) => calls.showView.push({ name, opts }),
     syncHash: (opts) => calls.showView.push({ sync: opts ?? {} }),
-    synopsisAnnouncement: (status) => ({ state: status?.phase ?? 'idle', msg: status?.phase ?? null }),
-    synopsisStatusLine: (status) => status ? `${status.phase}:${status.done ?? 0}/${status.total ?? 0}` : '',
     updateState: (updater) => {
       if (readerStore) {
         const next = readerStore.update(updater);
@@ -1458,14 +1446,6 @@ test('UX-13 row commands come in named groups and keep Remove apart and last', (
   } finally { h.restore(); }
 });
 
-test('UX05 synopsis copy distinguishes not loaded from a completed empty result and held text', () => {
-  const empty = Symbol('empty');
-  assert.equal(synopsisFallback({ hydrated: true }, null, empty), 'Story summary has not been loaded.');
-  assert.equal(synopsisFallback({ hydrated: false }, undefined, empty), 'Story summary has not been loaded.');
-  assert.equal(synopsisFallback({ hydrated: true }, empty, empty), 'No synopsis is recorded for this comic.');
-  assert.equal(synopsisFallback({ hydrated: true }, 'Held plot', empty), 'Held plot');
-});
-
 test('UX05 empty lists retain Search without review filters or no-match results', () => {
   const state = createList(createEmptyState(), { id: 'empty', name: 'Empty' });
   const h = harness({ state });
@@ -1551,7 +1531,7 @@ test('reading view exports helpers and keeps forbidden dependencies out of the m
   assert.equal(typeof commitRows, 'function');
   assert.equal(typeof rowCacheKey, 'function');
   assert.equal(typeof detailsState, 'function');
-  assert.equal(typeof synopsisFallback, 'function');
+  assert.equal(typeof detailsHint, 'function');
   assert.equal(typeof DETAILS_BADGE.pending.hint, 'string');
 
   const main = readFileSync(join(ROOT, 'src/js/main.js'), 'utf8');
@@ -1562,22 +1542,28 @@ test('reading view exports helpers and keeps forbidden dependencies out of the m
   assert.doesNotMatch(source, /new Store|new MarvelApi|new ResponseCache|new RateLimiter|new Hydrator|new SynopsisRunner/);
 });
 
-test('#1061 hero shows each loaded summary in full and follows the next comic through Done', () => {
-  const h = harness({ getSynopsis: (id) => `Synthetic hero description ${id}.` });
+// #1789: nothing loads a summary any more, so a comic with no refusal to explain leaves no empty
+// description box, and a comic with no verified viewer number offers no Story Summary link rather
+// than a guessed one.
+test('#1789 the hero hides an empty description, still shows a refusal, and links no unlinked summary through Done', () => {
+  const state = seededState();
+  state.issues[2] = { ...state.issues[2], hydrated: true, detailsRefused: false };
+  const h = harness({ state });
   try {
     h.view.wire();
     h.view.render();
     const before = structuredClone(h.state());
-    assert.equal(h.nodes.heroDesc.hidden, false);
-    assert.equal(h.nodes.heroDesc.textContent, 'Synthetic hero description 2.');
-    assert.deepEqual(structuredClone(h.state()), before, 'showing a summary changes no saved state');
-    assert.deepEqual(h.calls.launch, []);
-    assert.deepEqual(h.calls.synopsis, [], 'showing never loads');
+    assert.equal(h.nodes.heroDesc.textContent, '');
+    assert.equal(h.nodes.heroDesc.hidden, true);
+    assert.equal(h.nodes.btnHeroSummary.hidden, true);
+    assert.equal(h.nodes.btnHeroSummary.attributes.href, undefined);
+    assert.deepEqual(structuredClone(h.state()), before, 'painting the hero changes no saved state');
     h.nodes.btnHeroDone.fire('click');
     h.view.renderHero();
-    assert.equal(h.nodes.heroDesc.textContent, 'Synthetic hero description 3.', 'the next comic shows its own summary');
-    h.view.resetSynopsis();
-    assert.equal(h.nodes.heroDesc.textContent, '');
+    assert.equal(h.nodes.heroTitle.textContent, 'Issue Three');
+    assert.equal(h.nodes.heroDesc.textContent, DETAILS_BADGE.norecord.hint);
+    assert.equal(h.nodes.heroDesc.hidden, false);
+    assert.equal(h.nodes.btnHeroSummary.hidden, true);
   } finally {
     h.restore();
   }
@@ -1725,11 +1711,8 @@ test('wire and render build reading controls and call launch inside the same ges
     assert.equal(navigationPrevented, true);
     assert.deepEqual(h.calls.showView.at(-1), { name: 'data', opts: { push: true } });
     h.nodes.btnHydrate.fire('click');
-    h.nodes.btnSynopsis.fire('click');
     h.nodes.btnCancelHydrate.fire('click');
-    h.nodes.btnCancelSynopsis.fire('click');
     assert.deepEqual(h.calls.hydrate, ['list-a', 'cancel']);
-    assert.deepEqual(h.calls.synopsis, ['start', 'cancel']);
     let toggle;
     walk(h.nodes.rows, (control) => { if (!toggle && control.dataset?.act === 'more') toggle = control; });
     assert.ok(toggle);
@@ -2020,12 +2003,10 @@ test('renderRows reuses cached nodes until the list, day, or cover setting chang
   }
 });
 
-test('hydration and synopsis status painting stay behind injected announcers and button state', () => {
+test('hydration status painting stays behind injected announcers and button state', () => {
   let hydrateActive = false;
-  let synopsisActive = false;
   const h = harness({
     isHydrationActive: () => hydrateActive,
-    isSynopsisActive: () => synopsisActive,
   });
   try {
     h.view.wire();
@@ -2037,13 +2018,7 @@ test('hydration and synopsis status painting stay behind injected announcers and
     assert.equal(h.nodes.hydrationStatus.textContent, 'Fetching details 1 of 3…');
     assert.deepEqual(h.calls.announceState.at(-1), { name: 'hydration', value: 'running', msg: 'running' });
     assert.equal(h.nodes.btnCancelHydrate.hidden, false);
-
-    synopsisActive = true;
-    h.view.renderSynopsis({ phase: 'running', done: 1, total: 2, failed: 0 });
-    assert.equal(h.nodes.synopsisStatus.hidden, false);
-    assert.equal(h.nodes.synopsisStatus.textContent, 'running:1/2');
-    assert.deepEqual(h.calls.announceState.at(-1), { name: 'synopsis', value: 'running', msg: 'running' });
-    assert.equal(h.nodes.btnCancelSynopsis.hidden, false);
+    assert.equal(typeof h.view.renderSynopsis, 'undefined', 'there is no synopsis run left to paint');
   } finally {
     h.restore();
   }
@@ -2153,7 +2128,6 @@ test('main constructs Reading once and delegates reading-owned work through the 
     /const filterFallback = view === 'universes' \|\| view === 'universe' \|\| view === 'creators'\s*\? readingView\.currentFilter\(\) : filterIfAbsent;\s*readingView\.setFilter\(route\.filter \?\? filterFallback\)/,
     /readingView\.setFullOrderFromRoute\(openFromRoute\)/,
     /readingView\.renderHydration\(status\)/,
-    /readingView\.renderSynopsis\(status\)/,
     /readingView\.forgetDeleted\(\)/,
     /readingView\.forgetDeletedFor\(catalogId, order\.name\)/,
     /function showView\([^)]*\) \{[\s\S]*?retireReaderHelp\(\); readingView\.retireDoneResult\(\);/,

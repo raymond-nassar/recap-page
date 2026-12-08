@@ -899,7 +899,7 @@ test('composition constructs one Add boundary and delegates its lifecycle', () =
     /from ['"](?:\.\.\/(?:api|cache|hydrate|main|storage|synopsis)\.js|\.\.\/lib\/limiter\.js|\.\/(?!shared\/))/,
     'Add must receive controller services and sibling views through composition',
   );
-  for (const owner of ['Store', 'MarvelApi', 'ResponseCache', 'RateLimiter', 'Hydrator', 'SynopsisRunner']) {
+  for (const owner of ['Store', 'MarvelApi', 'ResponseCache', 'RateLimiter', 'Hydrator']) {
     assert.match(main, new RegExp(`new ${owner}\\(`), `${owner} construction left main`);
     assert.doesNotMatch(add, new RegExp(`new ${owner}\\(`), `${owner} construction moved into Add`);
   }

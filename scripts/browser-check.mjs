@@ -1375,7 +1375,7 @@ const MUTATIONS = [
   {
     id: 'reader-provider-queues-on',
     breaks: 'reader-round-trip',
-    why: 'generic pending staging sends the imported reader record to provider hydration and synopsis work',
+    why: 'generic pending staging sends the imported reader record to provider hydration',
     rewriteMain: (source) => source
       .replace("    source: readerOnly ? 'manual' : 'import',", "    source: 'import',")
       .replace('    hydrated: readerOnly,', '    hydrated: false,'),
@@ -1433,77 +1433,6 @@ const MUTATIONS = [
         new MutationObserver(collide).observe(report, { childList: true, characterData: true, subtree: true });
       });
     },
-  },
-  {
-    id: 'synopsis-attempts',
-    breaks: 'synopsis',
-    why: 'the running line is rewritten to report attempts rather than answers, which is the miscount this scenario exists to catch',
-    script: () => {
-      // The counter itself lives in a module the page cannot reach, so the rendered line is
-      // rewritten instead. Against a service refusing everything, requests settled is exactly the
-      // number refused, so this restores the line the app printed before it learned to subtract.
-      // The first mutation aimed here made the service answer instead, which starved the wait and
-      // reddened only the catch-all row: it proved the scenario could break, not that any named
-      // claim in it could fail.
-      document.addEventListener('DOMContentLoaded', () => {
-        const status = document.querySelector('#synopsis-status');
-        if (!status) return;
-        const restate = () => {
-          const text = status.textContent ?? '';
-          const next = text.replace(/^Fetching synopses 0 of /, `Fetching synopses ${window.__mrtRefused ?? 0} of `);
-          // Converges rather than loops: once rewritten the line no longer starts with a zero, so
-          // the write this observer makes cannot match its own pattern a second time.
-          if (next !== text) status.textContent = next;
-        };
-        new MutationObserver(restate).observe(status, { childList: true, characterData: true, subtree: true });
-        restate();
-      });
-    },
-  },
-  {
-    id: 'synopsis-hero-held-back-1061',
-    breaks: 'synopsis-disclosure-447',
-    why: 'the reading card holds a loaded summary back again, which #1061 removed',
-    rewriteReading: (source) => source.replace("$('#hero-desc').hidden = false;", "$('#hero-desc').hidden = true;"),
-  },
-  {
-    id: 'synopsis-consent-decline-off',
-    breaks: 'synopsis-consent',
-    why: 'declining the synopsis disclaimer starts the run the reader refused',
-    rewriteMain: (source) => source.replace(
-      / {2}const yes = await askConfirm\(synopsisDisclaimer\(\)\);\r?\n {2}if \(!yes\) return;\r?\n {2}synopsisRunner\.start\(list\.id\);/,
-      `  const yes = await askConfirm(synopsisDisclaimer());
-  if (false && !yes) return;
-  synopsisRunner.start(list.id);`,
-    ),
-  },
-  {
-    id: 'synopsis-no-store-off',
-    breaks: 'synopsis-durability',
-    why: 'synopsis responses are admitted to the browser cache outside the app storage boundary',
-    rewriteApi: (source) => source.replace(
-      /( {8}headers: \{ accept: 'application\/json' \},\r?\n(?:.*\r?\n)*? {8})cache: 'no-store',(\r?\n {8}signal,)/,
-      "$1cache: 'default',$2",
-    ),
-  },
-  {
-    id: 'synopsis-service-rebind-off',
-    breaks: 'synopsis-service-change',
-    why: 'the synopsis runner keeps asking the old service after the reader saves a new address',
-    rewriteMain: (source) => source.replace(
-      / {4}if \(synopsisRunner\.active\) synopsisRunner\.cancel\(\);\r?\n {4}synopsisRunner\.api = api;\r?\n {4}sessionSynopsis\.clear\(\);/,
-      `    if (synopsisRunner.active) synopsisRunner.cancel();
-    sessionSynopsis.clear();`,
-    ),
-  },
-  {
-    id: 'synopsis-hero-repaint-off',
-    breaks: 'synopsis-journey',
-    why: 'arriving synopsis prose never repaints the current issue on screen',
-    rewriteMain: (source) => source.replace(
-      / {2}renderHero\(\);\r?\n {2}if \(view === 'issue' && issueFocusResult\) \{/,
-      "  if (view === 'issue' && issueFocusResult) {",
-    ),
   },
   {
     id: 'undo-no-dismiss',
@@ -2906,7 +2835,7 @@ const SCENARIOS = [
   },
   {
     id: 'loaded-summaries-1061',
-    title: '#1061 loaded summaries show in full and preserve identity and saved data',
+    title: '#1061 and #1789 comic details load no summary and an old hiding choice stays harmless',
     async run(page, t) {
       const errors = [];
       page.on('pageerror', (error) => errors.push(error.message));
@@ -2945,38 +2874,23 @@ const SCENARIOS = [
       const settings = () => go('#/data', '#view-data:not([hidden])');
       const details = (id) => go(`#/issue/${id}?list=${encodeURIComponent(listId)}`,
         '#view-issue:not([hidden]) #issue-focus-card:not([hidden])');
-      const fetchOne = async () => {
-        await click(page, '#btn-issue-synopsis');
-        await page.waitForSelector('#ask[open]');
-        await click(page, '#ask-ok');
-        await page.waitForFunction(() => !document.querySelector('#issue-focus-desc').hidden
-          && document.querySelector('#issue-focus-desc').textContent.startsWith('Synthetic narrative 445'));
-      };
       await details(ids[1]);
       t.check('Details of an earlier comic opens without fetching', await page.evaluate(() => window.__summaries1061.requests.length === 0));
-      await fetchOne();
-      await reading();
-      await details(ids[1]);
-      t.check('#1061 the same issue shows its loaded summary in full, with no reveal control, without another request',
+      t.check('#1789 Details shows no story summary text and no reveal control',
         await page.evaluate(() => {
           const desc = document.querySelector('#issue-focus-desc');
-          return !desc.hidden && desc.textContent.startsWith('Synthetic narrative 445')
-            && !document.querySelector('#btn-issue-description') && window.__summaries1061.requests.length === 1;
+          return desc.hidden && desc.textContent === '' && !document.querySelector('#btn-issue-description');
         }));
       await details(ids[2]);
-      await fetchOne();
       await reading();
-      t.check('#1061 Reading shows the loaded summary of the current next issue in full, with no reveal control',
-        await page.evaluate((id) => {
+      t.check('#1789 Reading shows no story summary text for the current next issue and no reveal control',
+        await page.evaluate(() => {
           const desc = document.querySelector('#hero-desc');
-          return !desc.hidden && desc.textContent === `Synthetic narrative 445 for ${id}.`
-            && !document.querySelector('#btn-hero-description');
-        }, ids[2]));
-      t.check('only deliberately requested exact IDs used no-store', await page.evaluate((expected) => (
-        window.__summaries1061.requests.length === 2
-        && window.__summaries1061.requests.every((r, i) => r.id === expected[i] && r.cache === 'no-store')
-      ), [ids[1], ids[2]]));
-      t.check('Details, fetching and settings preserve saved progress and notes bytes',
+          return desc.hidden && desc.textContent === '' && !document.querySelector('#btn-hero-description');
+        }));
+      t.check('opening Details and Reading requested no story text from the service',
+        await page.evaluate(() => window.__summaries1061.requests.length === 0));
+      t.check('Details and settings preserve saved progress and notes bytes',
         await page.evaluate((before) => localStorage.getItem('mrt.state.v2') === before, saved));
       await settings();
       t.check('#1061 Settings no longer offers to hide story summaries, nor lists that choice among those a backup holds',
@@ -6001,6 +5915,25 @@ const SCENARIOS = [
       await ios.waitForFunction(() => location.hash === '#/new-to-comics'
         && document.activeElement?.id === 'new-to-comics-h');
       t.check('on iOS the adapted guide button still opens the guide by keyboard', true);
+      // The iPad audit read Library's two add links as 19pt text inside their 44pt boxes (run
+      // 48054590051). The same adaptation the Search page's identical links use makes each box the
+      // one named native target.
+      await ios.evaluate(() => { location.hash = '#/library'; });
+      await ios.waitForSelector('#library-add .search-quiet-links a', { visible: true, timeout: 15000 });
+      const addLinks = await ios.$$eval('#library-add .search-quiet-links a', (links) => links.map((link) => ({
+        adapted: link.dataset.iosAccessibleTarget === 'true',
+        name: link.getAttribute('aria-label'),
+        text: link.textContent.trim(),
+        hiddenChildren: link.children.length > 0 && [...link.childNodes].every((node) => node.nodeType === Node.ELEMENT_NODE
+          ? node.getAttribute('aria-hidden') === 'true' : !node.textContent.trim()),
+        width: link.getBoundingClientRect().width,
+        height: link.getBoundingClientRect().height,
+      })));
+      t.check('on iOS each Library add link is one 44px link named by its words',
+        addLinks.length === 2 && addLinks.every((link) => link.adapted && link.name === link.text && link.hiddenChildren
+          && link.width >= 44 && link.height >= 44)
+          && addLinks.map((link) => link.name).join('|') === 'Import a Reading List|Add a comic by hand',
+        JSON.stringify(addLinks));
       await ios.close();
     },
   },
@@ -7343,6 +7276,11 @@ const SCENARIOS = [
       const peer = await page.browserContext().newPage();
       await preparePage(peer, page.__origin, null);
       await open(peer, '/');
+      // A fresh launch starts on Home (#1788), so the sibling opens the active list by its address.
+      await peer.waitForSelector('#view-home:not([hidden])', { timeout: 15000 });
+      await peer.evaluate(() => {
+        location.hash = `#/read/${JSON.parse(localStorage.getItem('mrt.state.v2')).active}`;
+      });
       await peer.waitForSelector('#view-read:not([hidden])', { timeout: 15000 });
       await openFullOrder(peer);
       await click(peer, '#rows [data-act="read"][data-key="900001"]');
@@ -9028,6 +8966,7 @@ const SCENARIOS = [
       await page.setViewport({ width: 1280, height: 900 });
       await open(page, '/?catalog=actual#/home');
       const seen = [];
+      const hiddenStates = [];
       for (const [route, form, query] of [
         ['catalog', '#form-catalog-search', 'Avengers'],
         ['spotlights', '#form-spotlights-search', 'Spider'],
@@ -9037,12 +8976,15 @@ const SCENARIOS = [
         await page.evaluate((hash) => { location.hash = hash; }, `#/${route}`);
         const field = `${form} input[type="search"]`;
         await page.waitForSelector(field, { visible: true, timeout: 15000 });
+        const clear = `#${route}-q ~ .field-clear`;
+        const ariaHiddenOf = () => page.$eval(clear, (button) => button.getAttribute('aria-hidden'));
+        const ariaEmpty = await ariaHiddenOf();
         await page.$eval(field, (input, value) => {
           input.value = value;
           input.dispatchEvent(new Event('input', { bubbles: true }));
         }, query);
-        const clear = `#${route}-q ~ .field-clear`;
         await page.waitForSelector(`${clear}:not([hidden])`, { visible: true, timeout: 15000 });
+        const ariaShown = await ariaHiddenOf();
         await page.mouse.move(0, 0);
         seen.push(await page.$eval(clear, (button) => {
           // A primary button drawn here for comparison, so the check needs no copy of the palette.
@@ -9066,6 +9008,7 @@ const SCENARIOS = [
         await click(page, clear);
         await page.waitForFunction((selector) => document.querySelector(selector)?.value === ''
           && document.activeElement === document.querySelector(selector), {}, field);
+        hiddenStates.push({ route, ariaEmpty, ariaShown, ariaCleared: await ariaHiddenOf() });
       }
       t.check('every search X is named Clear search, sits inside its field, and is unfilled and borderless at rest',
         seen.length === 4 && seen.every((entry) => entry.name === 'Clear search' && entry.inside && entry.width >= 24
@@ -9073,6 +9016,11 @@ const SCENARIOS = [
           && entry.primaryFill !== entry.background && entry.height >= 24),
         JSON.stringify(seen));
       t.check('and each X empties its field and returns focus there', true);
+      // iOS 18 WebKit exposed the display:none X to VoiceOver as a 10-point button on an empty field.
+      t.check('an empty field keeps its X out of the accessibility tree, and text brings it back',
+        hiddenStates.length === 4 && hiddenStates.every((entry) => entry.ariaEmpty === 'true'
+          && entry.ariaShown === null && entry.ariaCleared === 'true'),
+        JSON.stringify(hiddenStates));
     },
   },
   {
@@ -10192,6 +10140,43 @@ const SCENARIOS = [
         JSON.stringify({ unavailableRecorded, unavailableReport }));
       await unavailable.close();
 
+      // The same denied browser with a saved description: the rewrite is held back while the journal is
+      // unreadable, so the marker must stay unwritten for a later start to finish the cleanup. Its own
+      // context, because a tab without the restore lock, as beside this scenario's page, never reads the
+      // journal and goes ahead by design.
+      const owed = fixtureReadingState();
+      owed.issues[ORDER.items[0].issueId].description = 'Saved before descriptions were retired';
+      const heldBackContext = await page.browser().createBrowserContext();
+      const heldBack = await heldBackContext.newPage();
+      await preparePage(heldBack, page.__origin, page.__mutation);
+      await heldBack.evaluateOnNewDocument((state) => {
+        localStorage.removeItem('mrt.cache-purge.v1');
+        localStorage.setItem('mrt.settings', JSON.stringify({ cachePurge: 1 }));
+        localStorage.setItem('mrt.state.v2', state);
+        const denied = () => {
+          throw new DOMException('Storage access denied by the browser.', 'SecurityError');
+        };
+        Object.defineProperty(globalThis, 'indexedDB', {
+          configurable: true,
+          value: { open: denied, deleteDatabase: denied },
+        });
+      }, JSON.stringify(owed));
+      await open(heldBack, '/#/settings');
+      const markedAnyway = await heldBack.waitForFunction(
+        () => localStorage.getItem('mrt.cache-purge.v1') !== null,
+        { polling: 100, timeout: 5000 },
+      ).then(() => true, () => false);
+      const heldState = await heldBack.evaluate(() => ({
+        marker: localStorage.getItem('mrt.cache-purge.v1'),
+        description: Object.values(JSON.parse(localStorage.getItem('mrt.state.v2')).issues)
+          .some((issue) => Object.hasOwn(issue, 'description')),
+        report: document.querySelector('#cache-report').textContent,
+      }));
+      t.check('an unreadable journal with saved descriptions leaves the marker unwritten and the state untouched',
+        !markedAnyway && heldState.marker === null && heldState.description
+        && !/could not|unavailable/i.test(heldState.report), JSON.stringify(heldState));
+      await heldBackContext.close();
+
       const partlyDenied = await page.browserContext().newPage();
       await preparePage(partlyDenied, page.__origin, page.__mutation);
       await partlyDenied.evaluateOnNewDocument(() => {
@@ -10567,14 +10552,14 @@ const SCENARIOS = [
     },
   },
   {
-    id: 'synopsis-disclosure-447',
-    title: '447 and #1061 loaded summaries show in full and keep consent, focus and tab-only privacy',
+    id: 'summary-disclosure-447',
+    title: '447, #1061 and #1789 the reader shows no loaded summary and keeps consent and tab-only privacy',
     async run(page, t) {
       const errors = [];
       page.on('pageerror', (error) => errors.push(error.message));
       await page.evaluateOnNewDocument((items) => {
         const original = window.fetch;
-        window.__disclosure447 = { mode: 'answer', requests: [], held: [], opens: [] };
+        window.__disclosure447 = { requests: [], opens: [] };
         window.open = (...args) => { window.__disclosure447.opens.push(args); return {}; };
         window.fetch = (input, init) => {
           const url = new URL(typeof input === 'string' ? input : input.url, location.href);
@@ -10584,33 +10569,19 @@ const SCENARIOS = [
             return Promise.resolve(new Response(JSON.stringify({ issue_count: 3 }), { status: 200 }));
           }
           if (!match) return original(input, init);
-          const state = window.__disclosure447;
           const id = Number(match[1]);
-          state.requests.push({ id, cache: init?.cache, url: url.href });
+          window.__disclosure447.requests.push({ id, cache: init?.cache, url: url.href });
           const item = items.find((candidate) => candidate.issueId === id);
-          const answer = () => new Response(JSON.stringify({
+          return Promise.resolve(new Response(JSON.stringify({
             id, title: item?.title ?? `Synthetic issue ${id}`, issue_number: '1',
-            description: state.mode === 'missing' ? null : `Synthetic plot 447 for ${id}.`,
-          }), { status: 200, headers: { 'content-type': 'application/json' } });
-          if (state.mode === 'failure') return Promise.reject(new TypeError('Synthetic offline response'));
-          if (state.mode === 'hold') {
-            return new Promise((resolve) => {
-              const held = { finish: () => resolve(answer()), aborted: false };
-              init?.signal?.addEventListener('abort', () => { held.aborted = true; }, { once: true });
-              state.held.push(held);
-            });
-          }
-          return Promise.resolve(answer());
+            description: `Synthetic plot 447 for ${id}.`,
+          }), { status: 200, headers: { 'content-type': 'application/json' } }));
         };
       }, ORDER.items);
       await importOrder(page);
-      const first = ORDER.items[0].issueId;
       const second = ORDER.items[1].issueId;
       const listId = (await readState(page)).active;
       const readHash = `#/read/${encodeURIComponent(listId)}`;
-      const frames = () => page.evaluate(() => new Promise((resolve) => requestAnimationFrame(
-        () => requestAnimationFrame(resolve),
-      )));
       const navigate = async (hash) => {
         await page.evaluate((next) => { location.hash = next; }, hash);
         await page.waitForFunction((next) => location.hash === next, {}, hash);
@@ -10623,140 +10594,26 @@ const SCENARIOS = [
         } else await page.waitForSelector('#view-read:not([hidden])');
       };
       const inspect = (id) => navigate(`#/issue/${id}?list=${encodeURIComponent(listId)}`);
-      const fetchBulk = async () => {
-        await click(page, '#btn-synopsis');
-        await page.waitForSelector('#ask[open]');
-        await click(page, '#ask-ok');
-        await page.waitForFunction(() => document.querySelector('#synopsis-status').textContent
-          === 'All synopses fetched, for this tab only.');
-      };
+      const noSummary = (selector) => page.$eval(selector, (node) => node.hidden && node.textContent === '');
       const saved = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
       await click(page, '#btn-hero-read');
       t.check('official reader opens without fetching, revealing or changing saved data',
         await page.evaluate((before) => window.__disclosure447.opens.length === 1
           && window.__disclosure447.requests.length === 0
           && localStorage.getItem('mrt.state.v2') === before, saved));
-      const shown = (selector, id) => page.$eval(selector, (node, want) => (
-        !node.hidden && node.textContent === `Synthetic plot 447 for ${want}.`
-      ), id);
-      const unloaded = (selector) => page.$eval(selector, (node) => !node.textContent.includes('Synthetic plot 447'));
-      t.check('#1061 the hero has no summary before one is loaded', await unloaded('#hero-desc'));
-      await fetchBulk();
-      t.check('#1061 a fetched summary shows in full in the hero at once, with no reveal control',
-        await shown('#hero-desc', first)
+      t.check('#1789 the hero shows no story summary and no reveal control',
+        await noSummary('#hero-desc')
         && await page.evaluate(() => !document.querySelector('#btn-hero-description')
-          && !/Show story summary|Hide story summary|spoiler/i.test(document.querySelector('#hero').textContent)
-          && window.__disclosure447.opens.length === 1));
-      await inspect(first);
-      t.check('#1061 Issue Details shows the same loaded summary in full, with no reveal control',
-        await shown('#issue-focus-desc', first) && await page.evaluate(() => !document.querySelector('#btn-issue-description')));
-      await navigate(readHash);
-      t.check('fetching and showing summaries leave all saved bytes and notes unchanged',
-        await page.evaluate((before) => localStorage.getItem('mrt.state.v2') === before, saved));
+          && !/Show story summary|Hide story summary|spoiler/i.test(document.querySelector('#hero').textContent)));
       await click(page, '#btn-hero-done');
       await page.waitForFunction((title) => document.querySelector('#hero-title').textContent === title, {}, ORDER.items[1].title);
-      t.check('#1061 Done moves the hero to the next comic and shows its loaded summary', await shown('#hero-desc', second));
-      await inspect(first);
-      t.check('the read flag does not erase a loaded summary', await shown('#issue-focus-desc', first));
+      t.check('#1789 Done moves the hero to the next comic, which also shows no story summary', await noSummary('#hero-desc'));
       await inspect(second);
-      t.check('#1061 every loaded summary shows in details', await shown('#issue-focus-desc', second));
+      t.check('#1789 Issue Details shows no story summary and no reveal control',
+        await noSummary('#issue-focus-desc') && await page.evaluate(() => !document.querySelector('#btn-issue-description')));
       const afterDone = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
-
-      // Known factual metadata comes from the same synthetic source, but only explicit synopsis
-      // consent may put its plot in the separate tab store.
-      const untracked = 947001;
-      await navigate(`#/issue/${untracked}`);
-      t.check('untracked metadata does not expose its returned plot automatically',
-        await page.$eval('#issue-focus-desc', (node) => !node.textContent.includes('Synthetic plot 447')));
-      const requests = await page.evaluate(() => window.__disclosure447.requests.length);
-      await page.focus('#btn-issue-synopsis');
-      await page.keyboard.press('Enter');
-      await page.waitForSelector('#ask[open]');
-      t.check('#1061 individual consent keeps the storage and allowance promises without a spoiler warning',
-        await page.$eval('#ask-body', (node) => !/spoiler/i.test(node.textContent)
-          && node.textContent.includes('stay in this tab until reload')
-          && node.textContent.includes('uses your request allowance')
-          && node.textContent.trim().split(/(?<=[.!?])\s+/).length === 2)
-        && await page.$eval('#ask-ok', (node) => node.textContent.trim() === 'Load summary'));
-      await click(page, '#ask-cancel');
-      await frames();
-      t.check('declining individual consent makes no synopsis request',
-        await page.evaluate((count) => window.__disclosure447.requests.length === count, requests));
-      await click(page, '#btn-issue-synopsis');
-      await page.waitForSelector('#ask[open]');
-      await inspect(second);
-      await navigate(`#/issue/${untracked}`);
-      const beforeOldConsent = await page.evaluate(() => window.__disclosure447.requests.length);
-      await click(page, '#ask-ok');
-      await frames();
-      t.check('leaving and returning while consent is open cannot revive its old request',
-        await page.evaluate((count) => window.__disclosure447.requests.length === count, beforeOldConsent));
-      await page.focus('#btn-issue-synopsis');
-      await click(page, '#btn-issue-synopsis');
-      await page.waitForSelector('#ask[open]');
-      await click(page, '#ask-ok');
-      await page.waitForFunction(() => document.querySelector('#issue-focus-desc').textContent.startsWith('Synthetic plot 447'));
-      t.check('#1061 a confirmed individual load shows in full and moves focus to the summary',
-        await page.$eval('#issue-focus-desc', (node) => !node.hidden && document.activeElement === node
-          && node.textContent === 'Synthetic plot 447 for 947001.'));
-
-      await navigate('#/issue/947002');
-      await page.evaluate(() => { window.__disclosure447.mode = 'missing'; });
-      await click(page, '#btn-issue-synopsis');
-      await page.waitForSelector('#ask[open]');
-      await click(page, '#ask-ok');
-      await page.waitForFunction(() => document.querySelector('#btn-issue-synopsis').hidden
-        && document.querySelector('#btn-cancel-issue-synopsis').hidden);
-      t.check('missing synopsis remains readable, without a no-op fetch or disclosure',
-        await page.$eval('#issue-focus-desc', (node) => !node.hidden && node.textContent.includes('No synopsis')));
-      await page.evaluate(() => { window.__disclosure447.mode = 'answer'; });
-      await navigate('#/issue/947003');
-      await page.evaluate(() => { window.__disclosure447.mode = 'failure'; });
-      await click(page, '#btn-issue-synopsis');
-      await page.waitForSelector('#ask[open]');
-      await click(page, '#ask-ok');
-      await page.waitForFunction(() => document.querySelector('#issue-synopsis-status').textContent.includes('could not be reached'));
-      t.check('failed synopsis stays retryable and its failure message is visible',
-        await page.$eval('#btn-issue-synopsis', (node) => !node.hidden)
-        && await page.$eval('#issue-synopsis-status', (node) => !node.hidden));
-      await page.evaluate(() => { window.__disclosure447.mode = 'hold'; });
-      await click(page, '#btn-issue-synopsis');
-      await page.waitForSelector('#ask[open]');
-      await click(page, '#ask-ok');
-      await page.waitForFunction(() => window.__disclosure447.held.length === 1);
-      t.check('in-flight individual request exposes status and Stop, not plot',
-        await page.$eval('#btn-cancel-issue-synopsis', (node) => !node.hidden)
-        && await page.$eval('#issue-focus-desc', (node) => !node.textContent.includes('Synthetic plot 447')));
-      await click(page, '#btn-cancel-issue-synopsis');
-      await page.evaluate(() => {
-        window.__disclosure447.mode = 'answer';
-        window.__disclosure447.held[0].finish();
-      });
-      await frames();
-      t.check('Stop aborts and a late successful response cannot reveal or hide Retry',
-        await page.evaluate(() => window.__disclosure447.held[0].aborted
-          && !document.querySelector('#btn-issue-synopsis').hidden
-          && !document.querySelector('#issue-focus-desc').textContent.includes('Synthetic plot 447')));
-
       await navigate(readHash);
-      await inspect(second);
-      await click(page, '.ri[data-view="data"]');
-      await page.waitForSelector('#view-data:not([hidden])');
-      await page.evaluate(() => document.querySelector('#form-settings').requestSubmit());
-      await page.waitForFunction(() => document.querySelector('#api-report').textContent.includes('API URL saved'));
-      t.check('saving even the same source clears both dormant plot paragraphs',
-        await page.evaluate(() => ['#hero-desc', '#issue-focus-desc'].every((selector) => (
-          !document.querySelector(selector).textContent.includes('Synthetic plot 447')
-        ))));
-      await navigate(readHash);
-      await fetchBulk();
-      t.check('#1061 refetching after a same-source save shows the summary in full again', await shown('#hero-desc', second));
-      await page.reload({ waitUntil: 'load' });
-      await page.waitForSelector('#view-read:not([hidden])');
-      t.check('a loaded summary does not survive reload', await unloaded('#hero-desc'));
-      await fetchBulk();
-      t.check('#1061 refetching after reload shows the summary in full', await shown('#hero-desc', second));
-      t.check('all synopsis journeys preserve read progress and notes after the deliberate Done action',
+      t.check('moving between screens preserves read progress and notes after the deliberate Done action',
         await page.evaluate((before) => localStorage.getItem('mrt.state.v2') === before, afterDone));
       t.check('no disclosure or prose enters localStorage, sessionStorage or exported backups',
         await page.evaluate(async () => {
@@ -10767,9 +10624,6 @@ const SCENARIOS = [
           ]);
           return !/Synthetic plot 447/.test(durable);
         }));
-      t.check('synthetic issue requests retain no-store',
-        await page.evaluate(() => window.__disclosure447.requests.length > 0
-          && window.__disclosure447.requests.every((request) => request.cache === 'no-store')));
 
       const oldFile = await page.evaluate(async () => {
         const { captureCompleteBackup, createCompleteBackup } = await import('/js/lib/completeBackup.js');
@@ -10789,409 +10643,88 @@ const SCENARIOS = [
       const restoredChoice = await page.evaluate(() => JSON.parse(localStorage.getItem('mrt.settings')).hideDescriptions);
       await navigate(readHash);
       await page.waitForFunction((title) => document.querySelector('#hero-title').textContent === title, {}, ORDER.items[1].title);
-      await fetchBulk();
-      const heroAfterRestore = await shown('#hero-desc', second) && await page.evaluate(() => (
+      const heroAfterRestore = await noSummary('#hero-desc') && await page.evaluate(() => (
         !document.querySelector('#btn-hero-description')
         && ![...document.querySelectorAll('#hero button')].some((button) => /^(Show|Hide) story summary/i.test(button.textContent.trim()))
       ));
       await inspect(second);
-      const issueAfterRestore = await shown('#issue-focus-desc', second) && await page.evaluate(() => (
+      const issueAfterRestore = await noSummary('#issue-focus-desc') && await page.evaluate(() => (
         !document.querySelector('#btn-issue-description')
         && ![...document.querySelectorAll('#view-issue button')].some((button) => /^(Show|Hide) story summary/i.test(button.textContent.trim()))
       ));
-      t.check('#1061 an older backup restores its hiding choice but loaded summaries still show in full without reveal controls',
+      t.check('#1061 an older backup restores its hiding choice and neither screen grows a reveal control',
         restoredChoice === true && heroAfterRestore && issueAfterRestore,
         JSON.stringify({ restoredChoice, heroAfterRestore, issueAfterRestore }));
       t.check('summary journeys produce no unhandled page errors', errors.length === 0, JSON.stringify(errors));
     },
   },
   {
-    id: 'synopsis-consent',
-    title: 'synopsis fetching waits for consent that names what will happen',
+    id: 'story-summary-link-1789',
+    title: '#1789 a comic with a verified viewer links its Story Summary to the Marvel Comics app',
     async run(page, t) {
-      await page.evaluateOnNewDocument(() => { window.__mrtSynopsis = 'answer'; });
-      await importOrder(page);
-
-      await click(page, '#btn-synopsis');
-      await page.waitForFunction(() => document.querySelector('#ask')?.open === true, { timeout: 15000 });
-      const before = await page.evaluate(() => ({
-        body: document.querySelector('#ask-body')?.textContent.replace(/\s+/g, ' ').trim() ?? '',
-        description: document.querySelector('#hero-desc')?.textContent ?? '',
-        open: document.querySelector('#ask')?.open === true,
-        requests: window.__mrtIssueRequestLog ?? [],
-      }));
-      t.check('the synopsis disclaimer opens before any issue request starts',
-        before.open && before.requests.length === 0, JSON.stringify(before));
-      t.check('the synopsis disclaimer uses the approved two-sentence message',
-        before.body === "Marvel's synopses come from an unaffiliated community service, "
-          + 'and stay in this tab until reload. '
-          + 'Fetching a whole Reading List takes a few minutes and uses your request allowance.',
-        before.body);
-      t.check('nothing is fetched while synopsis consent remains unanswered',
-        before.requests.length === 0 && !before.description.includes('Fixture synopsis from'),
-        JSON.stringify(before));
-
-      await click(page, '#ask-cancel');
-      await page.waitForFunction(() => document.querySelector('#ask')?.open !== true, { timeout: 15000 });
-      await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(
-        () => requestAnimationFrame(resolve),
-      )));
-      const declined = await page.evaluate(() => ({
-        fetchHidden: document.querySelector('#btn-synopsis')?.hidden ?? null,
-        requests: window.__mrtIssueRequestLog ?? [],
-        stopHidden: document.querySelector('#btn-cancel-synopsis')?.hidden ?? null,
-      }));
-      t.check('declining synopsis consent starts no run',
-        declined.requests.length === 0 && declined.fetchHidden === false && declined.stopHidden === true,
-        JSON.stringify(declined));
-    },
-  },
-  {
-    id: 'synopsis-durability',
-    title: 'fetched synopsis prose never enters durable browser storage',
-    async run(page, t) {
-      await page.evaluateOnNewDocument(() => { window.__mrtSynopsis = 'answer'; });
-      await importOrder(page);
-      await page.evaluate(async () => {
-        const { ResponseCache } = await import('/js/cache.js');
-        const cache = new ResponseCache({
-          baseUrl: 'https://synopsis-sentinel.example.test/v1',
-          schemaVersion: 2,
-        });
-        await cache.set('/sentinel', { id: 'synopsis-storage-sentinel' });
+      const errors = [];
+      page.on('pageerror', (error) => errors.push(error.message));
+      await page.evaluateOnNewDocument(() => {
+        window.__summaryLink1789 = { opens: [] };
+        window.open = (...args) => { window.__summaryLink1789.opens.push(args); return {}; };
       });
-
-      await click(page, '#btn-synopsis');
-      await page.waitForFunction(() => document.querySelector('#ask')?.open === true, { timeout: 15000 });
-      await click(page, '#ask-ok');
-      await page.waitForFunction(
-        () => document.querySelector('#synopsis-status')?.textContent === 'All synopses fetched, for this tab only.',
-        { timeout: 20000 },
-      );
-
-      const expectedIds = ORDER.items.map((issue) => issue.issueId);
-      t.check('#1061 bulk-fetched plot shows in full without a reveal',
-        await page.$eval('#hero-desc', (node) => !node.hidden && node.textContent.includes('Fixture synopsis from')));
-      const observed = await page.evaluate(() => ({
-        description: document.querySelector('#hero-desc')?.textContent ?? '',
-        requests: window.__mrtIssueRequestLog ?? [],
-      }));
-      if (observed.requests.length !== expectedIds.length
-        || observed.requests.some((entry, index) => entry.issueId !== expectedIds[index])
-        || !observed.description.includes('Fixture synopsis from')) {
-        throw new Error(`durability precondition failed: ${JSON.stringify(observed)}`);
-      }
-      t.check('every synopsis issue request disables the browser cache',
-        observed.requests.every((entry) => entry.cache === 'no-store'),
-        JSON.stringify(observed.requests));
-
-      const durable = await page.evaluate(async () => {
-        const state = JSON.parse(localStorage.getItem('mrt.state.v2') || '{}');
-        const local = Object.keys(localStorage).map((key) => ({
-          key,
-          value: localStorage.getItem(key) ?? '',
-        }));
-        const databases = [];
-        for (const info of await indexedDB.databases()) {
-          if (!info.name) continue;
-          const db = await new Promise((resolve, reject) => {
-            const request = indexedDB.open(info.name);
-            request.onsuccess = () => resolve(request.result);
-            request.onerror = () => reject(request.error);
-          });
-          const storeNames = [...db.objectStoreNames];
-          const stores = [];
-          if (storeNames.length) {
-            const tx = db.transaction(storeNames, 'readonly');
-            const records = await Promise.all(storeNames.map((name) => new Promise((resolve, reject) => {
-              const request = tx.objectStore(name).getAll();
-              request.onsuccess = () => resolve(request.result);
-              request.onerror = () => reject(request.error);
-            })));
-            storeNames.forEach((name, index) => stores.push({ name, records: records[index] }));
-          }
-          databases.push({ name: info.name, stores });
-          db.close();
-        }
-        return { databases, local, state };
-      });
-      const savedIssues = Object.values(durable.state.issues ?? {});
-      t.check('no saved issue holds fetched synopsis prose',
-        savedIssues.length === expectedIds.length
-          && savedIssues.every((issue) => !Object.prototype.hasOwnProperty.call(issue, 'description')),
-        JSON.stringify(savedIssues));
-      t.check('no localStorage key holds fetched synopsis prose',
-        durable.local.length > 0
-          && durable.local.every((entry) => !entry.value.includes('Fixture synopsis from')),
-        JSON.stringify(durable.local));
-
-      const stores = durable.databases.flatMap((database) => database.stores.map((store) => ({
-        database: database.name,
-        ...store,
-      })));
-      const records = stores.flatMap((store) => store.records);
-      const storageDetail = {
-        databases: durable.databases.length,
-        stores: stores.length,
-        records: records.length,
-        sentinel: records.some((record) => JSON.stringify(record).includes('synopsis-storage-sentinel')),
-      };
-      t.check('no IndexedDB store holds fetched synopsis prose',
-        storageDetail.databases > 0
-          && storageDetail.stores > 0
-          && storageDetail.records > 0
-          && storageDetail.sentinel
-          && records.every((record) => !JSON.stringify(record).includes('Fixture synopsis from')),
-        JSON.stringify(storageDetail));
-
-      const activeList = durable.state.active;
+      // 113918 is joined to viewer 23890 in the bundled table; the fixture comics have no viewer.
+      const linked = 113918;
+      const state = fixtureReadingState();
+      const first = ORDER.items[0];
+      delete state.issues[first.issueId];
+      state.issues[linked] = { ...first, issueId: linked, source: 'curated' };
+      state.lists.fixture.itemIds = [linked, ...state.lists.fixture.itemIds.slice(1)];
+      state.lists.fixture.catalogId = null;
+      await open(page, '/?catalog=browser-check');
+      await page.evaluate((saved, key) => {
+        localStorage.setItem('mrt.state.v2', JSON.stringify(saved));
+        localStorage.setItem('mrt.settings', JSON.stringify({ filter: 'all', covers: true, theme: 'system', apiBase: '' }));
+        localStorage.removeItem(key);
+      }, state, HOME_UPDATES_SEEN_KEY);
       await page.reload({ waitUntil: 'load' });
-      await page.waitForSelector('#view-read:not([hidden])', { timeout: 15000 });
-      const afterReload = [];
-      for (const issue of ORDER.items) {
-        await page.evaluate((issueId, listId) => {
-          location.hash = `#/issue/${issueId}?list=${encodeURIComponent(listId)}`;
-        }, issue.issueId, activeList);
-        await page.waitForFunction(
-          (title) => document.querySelector('#issue-focus-h')?.textContent.trim() === title,
-          { timeout: 15000 },
-          issue.title,
-        );
-        afterReload.push(await page.$eval('#issue-focus-desc', (node) => node.textContent.trim()));
-      }
-      t.check('reloading loses every fetched synopsis',
-        afterReload.length === expectedIds.length
-          && afterReload.every((description) => !description.includes('Fixture synopsis from')),
-        JSON.stringify(afterReload));
-    },
-  },
-  {
-    id: 'synopsis-service-change',
-    title: 'a service change drops old prose before the next consent',
-    async run(page, t) {
-      await page.evaluateOnNewDocument(() => { window.__mrtSynopsis = 'answer'; });
-      await importOrder(page);
-      await click(page, '#btn-synopsis');
-      await page.waitForFunction(() => document.querySelector('#ask')?.open === true, { timeout: 15000 });
-      await click(page, '#ask-ok');
-      await page.waitForFunction(
-        () => document.querySelector('#synopsis-status')?.textContent === 'All synopses fetched, for this tab only.',
-        { timeout: 20000 },
-      );
-      const before = await page.evaluate(() => ({
-        description: document.querySelector('#hero-desc')?.textContent ?? '',
-        hash: location.hash,
-        requests: window.__mrtIssueRequestLog ?? [],
+      await settleSeededState(page);
+      const readLink = (selector) => page.$eval(selector, (node) => ({
+        hidden: node.hidden,
+        visible: node.checkVisibility(),
+        href: node.getAttribute('href'),
+        target: node.getAttribute('target'),
+        rel: node.getAttribute('rel'),
+        text: node.textContent.trim(),
+        label: node.getAttribute('aria-label'),
+        inMore: Boolean(node.closest('#hero-more-actions')),
       }));
-      if (!before.description.includes(`Fixture synopsis from ${new URL(DEFAULT_BASE).host}`)) {
-        throw new Error(`service-change precondition failed: ${JSON.stringify(before)}`);
-      }
-
-      const nextBase = 'https://synopsis-next.example.test/v1';
-      await click(page, '.ri[data-view="data"]');
-      await page.waitForSelector('#view-data:not([hidden])', { timeout: 15000 });
-      await page.evaluate((value) => {
-        document.querySelector('#api-base').value = value;
-        document.querySelector('#form-settings').requestSubmit();
-      }, nextBase);
-      await page.waitForFunction(
-        () => document.querySelector('#api-report')?.textContent.includes('API URL saved'),
-        { timeout: 15000 },
-      );
-      const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('mrt.settings') || '{}'));
-      t.check('the newly typed synopsis service address is saved',
-        saved.apiBase === nextBase, JSON.stringify(saved));
-
-      await page.evaluate((hash) => { location.hash = hash; }, before.hash);
-      await page.waitForSelector('#view-read:not([hidden])', { timeout: 15000 });
-      const cleared = await page.$eval('#hero-desc', (node) => node.textContent.trim());
-      t.check('changing synopsis service drops prose from the previous service',
-        !cleared.includes('Fixture synopsis from'), cleared);
-
-      const requestsBefore = before.requests.length;
-      await click(page, '#btn-synopsis');
-      await page.waitForFunction(() => document.querySelector('#ask')?.open === true, { timeout: 15000 });
-      const disclaimer = await page.$eval('#ask-body', (node) => node.textContent.replace(/\s+/g, ' ').trim());
-      t.check('the next synopsis consent keeps the community-source and temporary-retention notice',
-        disclaimer.includes('unaffiliated community service')
-          && disclaimer.includes('stay in this tab until reload'), disclaimer);
-      await click(page, '#ask-ok');
-      await page.waitForFunction(
-        (count) => (window.__mrtIssueRequestLog ?? []).length > count,
-        { timeout: 15000 },
-        requestsBefore,
-      );
-      const nextRequest = await page.evaluate((count) => (window.__mrtIssueRequestLog ?? [])[count] ?? null,
-        requestsBefore);
-      t.check('the next synopsis run asks the new service rather than the previous one',
-        nextRequest?.url.startsWith(`${nextBase}/issues/`), JSON.stringify(nextRequest));
-      await page.waitForFunction(
-        () => document.querySelector('#synopsis-status')?.textContent === 'All synopses fetched, for this tab only.',
-        { timeout: 20000 },
-      );
-      // #1061: with nothing hidden, the new source's summary shows at once, from the new service.
-      t.check('the new source shows its own summary, never the previous source\'s',
-        await page.$eval('#hero-desc', (node) => !node.hidden && node.textContent.includes('Fixture synopsis from')
-          && node.textContent.includes(new URL('https://synopsis-next.example.test/v1').host)));
-    },
-  },
-  {
-    id: 'synopsis-journey',
-    title: 'the ordinary synopsis journey reports, displays and stops its work',
-    async run(page, t) {
-      await page.evaluateOnNewDocument(() => { window.__mrtSynopsis = 'journey'; });
-      await importLongOrder(page);
-
-      const imported = await page.evaluate(() => {
-        const state = JSON.parse(localStorage.getItem('mrt.state.v2') || '{}');
-        return {
-          active: state.active,
-          count: state.lists?.[state.active]?.itemIds?.length ?? 0,
-          title: document.querySelector('#hero-title')?.textContent.trim() ?? '',
-        };
-      });
-      t.check('the long synopsis reading order imports before the run',
-        imported.count === LONG_ORDER.items.length && imported.title === LONG_ORDER.items[0].title,
-        JSON.stringify(imported));
-
-      const affordances = await page.evaluate(() => ({
-        fetch: {
-          hidden: document.querySelector('#btn-synopsis')?.hidden ?? null,
-          text: document.querySelector('#btn-synopsis')?.textContent.trim() ?? '',
-        },
-        stop: {
-          hidden: document.querySelector('#btn-cancel-synopsis')?.hidden ?? null,
-          text: document.querySelector('#btn-cancel-synopsis')?.textContent.trim() ?? '',
-        },
-      }));
-      t.check('the reading view offers Fetch synopses',
-        affordances.fetch.hidden === false && affordances.fetch.text === 'Fetch synopses',
-        JSON.stringify(affordances.fetch));
-      t.check('the reading view provides the Stop synopses affordance',
-        affordances.stop.hidden === true && affordances.stop.text === 'Stop synopses',
-        JSON.stringify(affordances.stop));
-
-      await click(page, '#btn-synopsis');
-      await page.waitForFunction(() => document.querySelector('#ask')?.open === true, { timeout: 15000 });
-      await click(page, '#ask-ok');
-      await page.waitForFunction(
-        () => (window.__mrtIssueRequestLog ?? []).length === 9,
-        { timeout: 20000 },
-      );
-      t.check('#1061 an arrived current plot shows in full during bulk fetching',
-        await page.$eval('#hero-desc', (node) => !node.hidden && node.textContent.trim() !== ''));
-      const running = await page.evaluate(() => ({
-        description: document.querySelector('#hero-desc')?.textContent.trim() ?? '',
-        fetchHidden: document.querySelector('#btn-synopsis')?.hidden ?? null,
-        requests: window.__mrtIssueRequestLog ?? [],
-        status: document.querySelector('#synopsis-status')?.textContent.trim() ?? '',
-        stopHidden: document.querySelector('#btn-cancel-synopsis')?.hidden ?? null,
-      }));
-      t.check('an active synopsis run reports its progress',
-        running.status.startsWith(`Fetching synopses 8 of ${LONG_ORDER.items.length}`), running.status);
-      t.check('Stop synopses replaces Fetch synopses while the run is active',
-        running.fetchHidden === true && running.stopHidden === false, JSON.stringify(running));
-
-      const expectedIds = LONG_ORDER.items.slice(0, 9).map((issue) => issue.issueId);
-      const requestedIds = running.requests.map((request) => request.issueId);
-      t.check('the current issue is inside the first nine synopsis requests',
-        requestedIds.length === 9
-          && requestedIds.join(',') === expectedIds.join(',')
-          && requestedIds.includes(LONG_ORDER.items[0].issueId),
-        JSON.stringify(requestedIds));
-      t.check('an answered synopsis is displayed on the current issue',
-        running.description === `Fixture synopsis from ${new URL(DEFAULT_BASE).host} for ${LONG_ORDER.items[0].issueId}.`,
-        running.description);
-      t.check('an issue already asked about no longer says its story summary is unloaded',
-        running.description !== 'Story summary has not been loaded.',
-        running.description);
-
-      await click(page, '#btn-cancel-synopsis');
-      await page.waitForFunction(
-        () => window.__mrtSynopsisHeldAborted === true
-          && /^Stopped after /.test(document.querySelector('#synopsis-status')?.textContent ?? ''),
-        { timeout: 15000 },
-      );
-      await page.waitForFunction(
-        () => document.querySelector('#announcer')?.textContent
-          .includes('What arrived is held for this tab only.'),
-        { timeout: 15000 },
-      );
-      const stopped = await page.evaluate(() => ({
-        announcement: document.querySelector('#announcer')?.textContent.replace(/\s+/g, ' ').trim() ?? '',
-        requests: window.__mrtIssueRequestLog ?? [],
-      }));
-      t.check('stopping the synopsis run prevents any further issue request',
-        stopped.requests.length === 9, JSON.stringify(stopped.requests));
-      t.check('the cancellation announcement says arrived prose remains for this tab',
-        stopped.announcement.includes('What arrived is held for this tab only.'),
-        stopped.announcement);
-    },
-  },
-  {
-    id: 'synopsis',
-    title: 'a synopsis run counts what it was told, not what it asked',
-    async run(page, t) {
-      // Registered before the first navigation, because the stub in preparePage is installed the
-      // same way and a flag set after load is one the app has already gone past. Read at fetch
-      // time rather than at install time so the two orderings cannot matter.
-      await page.evaluateOnNewDocument(() => { window.__mrtSynopsis = 'refuse'; });
-      await importOrder(page);
-
-      await click(page, '#btn-synopsis');
-      await page.waitForFunction(() => document.querySelector('#ask')?.open === true, { timeout: 15000 });
-      await click(page, '#ask-ok');
-
-      // Waiting on the harness's own count of refusals rather than on the status line, and rather
-      // than on a clock. The line is what is under test, so waiting for it to name a refusal makes
-      // a broken build starve the wait and report a timeout instead of the claim that failed; and
-      // the run is three issues at 400ms each, so a fixed sleep is either too early to have lost
-      // anything or late enough that the queue has emptied.
-      await page.waitForFunction(() => (window.__mrtRefused ?? 0) >= 1, { timeout: 20000 });
-
-      // Read and stopped inside one evaluation on purpose. Reading the line, returning it, and
-      // then sending a second call to click stop leaves a gap in which the run can finish, and a
-      // finished run makes the claim untestable rather than false.
-      const at = await page.evaluate(() => {
-        const line = document.querySelector('#synopsis-status')?.textContent ?? '';
-        const stop = document.querySelector('#btn-cancel-synopsis');
-        const going = stop?.hidden === false;
-        stop?.click();
-        return { line, going };
-      });
-      t.check('the run against a refusing service was still going when it was stopped', at.going, JSON.stringify(at));
-
-      const running = /^Fetching synopses (\d+) of (\d+)/.exec(at.line);
-      t.check('a running line counts none of the refusals as fetched',
-        !!running && Number(running[1]) === 0 && Number(running[2]) === ORDER_COUNT, JSON.stringify(at.line));
-      t.check('a running line names what it could not reach',
-        / \d+ could not be reached\.$/.test(at.line), JSON.stringify(at.line));
-
-      await page.waitForFunction(
-        () => /^Stopped after /.test(document.querySelector('#synopsis-status')?.textContent ?? ''),
-        { timeout: 15000 },
-      );
-      const after = await page.evaluate(() => ({
-        line: document.querySelector('#synopsis-status')?.textContent ?? '',
-        fetchHidden: document.querySelector('#btn-synopsis')?.hidden ?? null,
-      }));
-
-      const stopped = /^Stopped after (\d+) of (\d+)\./.exec(after.line);
-      t.check('a stopped run counts none of the refused requests as fetched',
-        !!stopped && Number(stopped[1]) === 0 && Number(stopped[2]) === ORDER_COUNT, JSON.stringify(after.line));
-      // Asserted apart from the count, because the two are separate promises made by separate
-      // fixes. Deleting the failure clause from the stopped line leaves every other assertion here
-      // green, so without this the first fix of this series would be the one part of it that
-      // nothing watched.
-      t.check('a stopped run names what it could not reach',
-        /^Stopped after \d+ of \d+\. \d+ could not be reached\.$/.test(after.line), JSON.stringify(after.line));
-      // The one that matters most. Both lines read the same counter, and while only some of the
-      // readers subtracted the failures the number moved backwards in front of the reader at the
-      // moment they pressed stop: a run showing three fetched became a run that had stopped after
-      // none.
-      t.check('and the count a stop leaves behind is the one that was already on screen',
-        !!running && !!stopped && running[1] === stopped[1], `${JSON.stringify(at.line)} then ${JSON.stringify(after.line)}`);
-      t.check('the fetch button comes back once the run is stopped', after.fetchHidden === false, JSON.stringify(after));
+      const expected = 'https://www.marvelcomicsapp.com/issues/23890';
+      const linkShown = (link) => !link.hidden && link.href === expected && link.target === '_blank'
+        && link.rel === 'noopener noreferrer' && link.text === 'Story Summary'
+        && link.label === `Story Summary: ${first.title} on Marvel Comics`;
+      await page.evaluate(() => { location.hash = '#/read/fixture'; });
+      await page.waitForFunction((title) => !document.querySelector('#view-read').hidden
+        && document.querySelector('#hero-title').textContent === title, { timeout: 15000 }, first.title);
+      await page.evaluate(() => { document.querySelector('#hero-more-actions').open = true; });
+      const hero = await readLink('#btn-hero-summary');
+      t.check('the reading hero offers a Story Summary link to the Marvel Comics app details page',
+        linkShown(hero) && hero.visible && hero.inMore, JSON.stringify(hero));
+      await page.evaluate((id) => { location.hash = `#/issue/${id}?list=fixture`; }, linked);
+      await page.waitForFunction((title) => !document.querySelector('#view-issue').hidden
+        && !document.querySelector('#issue-focus-card').hidden
+        && document.querySelector('#issue-focus-h').textContent === title, { timeout: 15000 }, first.title);
+      const issue = await readLink('#btn-issue-summary');
+      t.check('the comic screen offers the same Story Summary link',
+        linkShown(issue) && issue.visible, JSON.stringify(issue));
+      const unlinked = ORDER.items[1].issueId;
+      await page.evaluate((id) => { location.hash = `#/issue/${id}?list=fixture`; }, unlinked);
+      await page.waitForFunction((title) => !document.querySelector('#view-issue').hidden
+        && !document.querySelector('#issue-focus-card').hidden
+        && document.querySelector('#issue-focus-h').textContent === title, { timeout: 15000 }, ORDER.items[1].title);
+      const none = await readLink('#btn-issue-summary');
+      t.check('a comic without a verified viewer offers no Story Summary link and no guessed address',
+        none.hidden && !none.visible && none.href === null && none.label === null, JSON.stringify(none));
+      t.check('no story summary loading control or status remains in the page',
+        await page.evaluate(() => ['btn-synopsis', 'btn-issue-synopsis', 'synopsis-status', 'btn-cancel-synopsis',
+          'issue-synopsis-status', 'btn-cancel-issue-synopsis'].every((id) => !document.getElementById(id))));
+      t.check('showing the links opened nothing', await page.evaluate(() => window.__summaryLink1789.opens.length === 0));
+      t.check('no page errors', errors.length === 0, JSON.stringify(errors));
     },
   },
   {
@@ -11846,12 +11379,25 @@ const SCENARIOS = [
           hiddenChildren: [...link.childNodes].every((node) =>
             node.nodeType === Node.ELEMENT_NODE && node.getAttribute('aria-hidden') === 'true'),
           prefix: link.previousElementSibling?.textContent,
+          prefixHidden: link.previousElementSibling?.getAttribute('aria-hidden') === 'true',
         })));
         t.check(`iOS source links keep their contextual name as one 44px target and their passive prefix at ${width}px`,
           sources.length === 1 && sources.every((source) => source.name.startsWith('Source of ')
             && source.name.endsWith(source.text) && source.width >= 44 && source.height >= 44
-            && source.hiddenChildren && source.prefix === 'Source: '),
+            && source.hiddenChildren && source.prefix === 'Source: ' && source.prefixHidden),
           JSON.stringify(sources));
+        const scopeHandle = await page.$('#search-scope');
+        const scopeAX = await page.accessibility.snapshot({ root: scopeHandle });
+        await scopeHandle.dispose();
+        const scopeCaption = await page.$eval('label[for="search-scope"]', (caption) => ({
+          hiddenAX: caption.getAttribute('aria-hidden') === 'true',
+          visible: caption.checkVisibility() && caption.getBoundingClientRect().height > 0,
+          name: document.getElementById('search-scope').getAttribute('aria-label'),
+        }));
+        t.check(`on iOS the scope dropdown carries its caption's name and the caption is no second target at ${width}px`,
+          scopeCaption.hiddenAX && scopeCaption.visible && scopeCaption.name === 'Show results for'
+            && scopeAX?.role === 'combobox' && scopeAX.name === 'Show results for',
+          JSON.stringify({ scopeCaption, scopeAX }));
       }
 
       await page.evaluate(() => {
@@ -12963,7 +12509,7 @@ const SCENARIOS = [
       const after = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
       t.check('all recovery journeys leave saved lists, active choice, progress and notes byte-identical',
         after === before, JSON.stringify(savedStateDifference(before, after)));
-      t.check('metadata Retry never starts synopsis disclosure or changes reader launch controls',
+      t.check('metadata Retry never opens a dialog or changes reader launch controls',
         await page.evaluate(() => (
           (window.__mrtIssueRequests ?? 0) === 0 && !document.querySelector('dialog[open]')
         )));
@@ -13068,7 +12614,8 @@ const SCENARIOS = [
         hash: location.hash,
         requests: window.__mrtIssueRequests ?? 0,
         context: document.querySelector('#issue-focus-context')?.textContent.trim(),
-        synopsisHidden: document.querySelector('#btn-issue-synopsis')?.hidden,
+        summaryHidden: document.querySelector('#btn-issue-summary')?.hidden === true,
+        summaryHref: document.querySelector('#btn-issue-summary')?.getAttribute('href') ?? null,
         stateSame: localStorage.getItem('mrt.state.v2') === savedState,
       }), coming.state);
       t.check('a direct negative bundled issue resolves only through validated order membership',
@@ -13076,8 +12623,8 @@ const SCENARIOS = [
           && negative.context.includes(CATALOG.lists[0].name)
           && negative.requests === 0,
         JSON.stringify(negative));
-      t.check('a negative bundled issue offers no upstream synopsis and writes no state',
-        negative.synopsisHidden && negative.stateSame, JSON.stringify(negative));
+      t.check('a negative bundled issue offers no Story Summary link and writes no state',
+        negative.summaryHidden && negative.summaryHref === null && negative.stateSame, JSON.stringify(negative));
 
       await open(page, '/');
       await openBrowseCategory(page, 'timeline');
@@ -17316,6 +16863,17 @@ const SCENARIOS = [
                 const tip = document.querySelector('#action-tip');
                 return tip && !tip.hidden && tip.textContent === text;
               }, {}, await button.evaluate((element) => element.dataset.tooltip));
+              const covered = await button.evaluate((element) => [...element.closest('.ract').querySelectorAll('button, a[href]')]
+                .filter((other) => other !== element && other.getClientRects().length).flatMap((other) => {
+                const box = other.getBoundingClientRect();
+                const x = box.left + box.width / 2;
+                const y = box.top + box.height / 2;
+                if (y < 0 || y > innerHeight) return [];
+                const hit = document.elementFromPoint(x, y);
+                return other.contains(hit) ? [] : [`${other.dataset.act ?? other.textContent.trim()} under ${hit?.className}`];
+              }));
+              t.check(`${scope}: ${phrase}'s hint leaves the row's other commands clickable`,
+                covered.length === 0, JSON.stringify(covered));
               const computed = await page.accessibility.snapshot({ root: button, interestingOnly: false });
               const rendered = await button.evaluate((element) => {
                 const label = element.querySelector('.mini-label');
@@ -17437,8 +16995,8 @@ SCENARIOS.push({
     t.check('Comic details show no Marvel Unlimited record and no troubleshooting disclosure',
       await page.$eval('#issue-focus-facts', (node) => !node.textContent.includes('Unlimited'))
       && !await page.$eval('#reader-link-help', (node) => node.open));
-    t.check('metadata hydration does not claim the story summary has already been fetched',
-      await page.$eval('#issue-focus-desc', (node) => node.textContent === 'Story summary has not been loaded.'));
+    t.check('metadata hydration shows no story summary text',
+      await page.$eval('#issue-focus-desc', (node) => node.hidden && node.textContent === ''));
     t.check('reader help has no temporary lifetime or retired editor',
       !await page.$eval('#reader-link-summary', (node) => node.textContent.includes('until the page reloads or closes')));
     await click(page, '#reader-link-heading');
@@ -20550,11 +20108,6 @@ async function preparePage(page, origin, mutation, scenarioId = null) {
         if (url === `${defaultApiBase}/health`) {
           return Promise.resolve(json({ issue_count: 1 }));
         }
-        if (window.__mrtSynopsis
-          && requestUrl.hostname === 'synopsis-next.example.test'
-          && requestUrl.pathname === '/v1/health') {
-          return Promise.resolve(json({ issue_count: 1 }));
-        }
         if (url === retiredUpdateApiUrl) {
           window.__mrtUpdateRequests = (window.__mrtUpdateRequests ?? 0) + 1;
           return Promise.resolve(json({ tag_name: 'v9.9.9' }));
@@ -20695,7 +20248,7 @@ async function preparePage(page, origin, mutation, scenarioId = null) {
             }
           });
         }
-        // Guarded by a flag for the same reason as the synopsis stub below: only the wiki
+        // Guarded by a flag: only the wiki
         // scenario sets it, so every other scenario sees the stub it saw before this existed. The
         // wikitext is written here rather than copied from a page, because Fandom prose is
         // share-alike licensed and a fixture is the one place a copy would become permanent.
@@ -20732,9 +20285,6 @@ async function preparePage(page, origin, mutation, scenarioId = null) {
           }));
         }
 
-        // Only synopsis scenarios set the flag, and they set it before the first navigation. Left
-        // unset this line is reached by no request any other scenario makes, so what they see is
-        // the stub they saw before this was added.
         const issuePath = /\/issues\/(-?\d+)(?:\?|$)/.exec(url);
         if (issuePath) {
           window.__mrtIssueRequests = (window.__mrtIssueRequests ?? 0) + 1;
@@ -20760,46 +20310,6 @@ async function preparePage(page, origin, mutation, scenarioId = null) {
               onSaleDate: `2026-01-${String(id < 97200 ? id - 97100 : id < 97300 ? 5 : id < 97400 ? 6 : 7).padStart(2, '0')}`,
             }));
           }
-        }
-        const issue = window.__mrtSynopsis ? issuePath : null;
-        if (issue) {
-          const issueId = Number(issue[1]);
-          const answer = () => json({
-            id: issueId,
-            description: `Fixture synopsis from ${requestUrl.host} for ${issueId}.`,
-          });
-          if (window.__mrtSynopsis === 'journey') {
-            if (window.__mrtIssueRequests < 9) return Promise.resolve(answer());
-            return new Promise((_resolve, reject) => {
-              const abort = () => {
-                window.__mrtSynopsisHeldAborted = true;
-                reject(new DOMException('Aborted', 'AbortError'));
-              };
-              if (init?.signal?.aborted) abort();
-              else init?.signal?.addEventListener('abort', abort, { once: true });
-            });
-          }
-          const answers = window.__mrtSynopsis === 'answer';
-          // Delayed on purpose, and this is the whole reason the scenario can make its claim. An
-          // immediate refusal empties a three issue queue before a click on stop can land, and
-          // what is under test is the line a run shows while it is still running.
-          return new Promise((resolve, reject) => {
-            setTimeout(() => {
-              if (answers) resolve(answer());
-              // A network refusal rather than a 404: a 404 is the service answering, and the app
-              // counts that as an answer on purpose. Only a request that got nothing at all is
-              // what the running line is meant to hold back from its count.
-              else {
-                // Counted here rather than read off the status line, because the status line is
-                // the thing under test. A scenario that waited for the line to mention a refusal
-                // could only ever be satisfied by the behaviour it is meant to be able to find
-                // missing, so on a broken build it would starve and report a timeout instead of
-                // reporting the claim that failed.
-                window.__mrtRefused = (window.__mrtRefused ?? 0) + 1;
-                reject(new TypeError('Failed to fetch'));
-              }
-            }, 400);
-          });
         }
         if (window.__mrtBlockExternal) {
           const requestUrl = new URL(url, location.href);
@@ -21227,7 +20737,7 @@ async function responsiveReading(page, { checked = false } = {}) {
         });
       }
       return Promise.resolve(new Response(JSON.stringify({
-        id: Number(issue[1]), description: `Synthetic plot 447 for ${issue[1]}.`,
+        id: Number(issue[1]),
       }), { status: 200, headers: { 'content-type': 'application/json' } }));
     };
   });
@@ -21260,21 +20770,12 @@ async function responsiveReading(page, { checked = false } = {}) {
   console.log(`UX09-FIXTURE ${JSON.stringify({ naturalListActions: natural,
     qualified: natural.open === false })}`);
   if (natural.open !== false) throw new Error('Natural Reading List options closed state did not qualify');
-  if (!natural.open) await click(page, '#list-actions > summary');
-  await click(page, '#btn-synopsis');
-  await page.waitForSelector('#ask[open]');
-  await click(page, '#ask-ok');
-  await page.waitForFunction(() => document.querySelector('#synopsis-status').textContent
-    === 'All synopses fetched, for this tab only.');
-  if (!natural.open) await click(page, '#list-actions > summary');
   if (checked) {
     await click(page, '#rows .cb[data-key="900002"]');
   }
   const qualified = await page.evaluate((wantChecked) => {
-    const prose = document.querySelector('#hero-desc');
     const state = JSON.parse(localStorage.getItem('mrt.state.v2'));
-    return prose.textContent === 'Synthetic plot 447 for 900001.' && !prose.hidden
-      && prose.getBoundingClientRect().height > 0
+    return document.querySelector('#hero-desc').hidden
       && !state.read[900001] && !state.read[900003]
       && Boolean(state.read[900002]) === wantChecked;
   }, checked);
@@ -21372,7 +20873,6 @@ async function responsiveCard(page) {
 
 async function responsiveHero(page) {
   const title = await responsiveText(page, '#hero-title');
-  const prose = await responsiveText(page, '#hero-desc');
   const geometry = await page.evaluate(() => {
     const inner = document.querySelector('#hero .hero-in');
     const rect = inner.getBoundingClientRect();
@@ -21388,13 +20888,13 @@ async function responsiveHero(page) {
         id: node.id, label: node.textContent.trim(), href: node.getAttribute('href'),
       })),
       facts: document.querySelector('#hero').textContent.trim(),
-      revealed: !document.querySelector('#hero-desc').hidden,
+      summaryHidden: document.querySelector('#hero-desc').hidden,
     };
   });
-  if (prose.text !== 'Synthetic plot 447 for 900001.' || !geometry.revealed) {
-    throw new Error('Exact revealed hero fixture did not qualify');
+  if (!geometry.summaryHidden) {
+    throw new Error('Exact hero fixture without story summary did not qualify');
   }
-  return { ...geometry, title, prose, expected: { prose: 'Synthetic plot 447 for 900001.', minimumAction: 48 } };
+  return { ...geometry, title, expected: { summaryHidden: true, minimumAction: 48 } };
 }
 
 async function responsiveCommands(page) {
@@ -21417,7 +20917,7 @@ async function responsiveCommands(page) {
     document.querySelector('#list-export').open = true;
     result.opened = box(complete);
     result.commands = ['btn-complete-list', 'btn-rename-list', 'btn-list-note', 'btn-duplicate-list', 'btn-mark-all-read', 'btn-export-md',
-      'btn-export-order', 'btn-hydrate', 'btn-synopsis', 'btn-delete-list']
+      'btn-export-order', 'btn-hydrate', 'btn-delete-list']
       .map((id) => ({ id, ...box(document.getElementById(id)), hidden: document.getElementById(id).hidden }));
     if (details) details.open = false;
     return result;
@@ -21428,7 +20928,7 @@ async function responsiveCommands(page) {
     * Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top)) : null;
   return { ...actual, overlap, expected: { minimumTarget: 44, ordinaryHeightCap: 112,
     expandedIds: ['btn-complete-list', 'btn-rename-list', 'btn-list-note', 'btn-duplicate-list', 'btn-mark-all-read', 'btn-export-md',
-      'btn-export-order', 'btn-hydrate', 'btn-synopsis', 'btn-delete-list'] } };
+      'btn-export-order', 'btn-hydrate', 'btn-delete-list'] } };
 }
 
 function responsiveReflowPredicates(build, card, hero, commands, expanded = false) {
@@ -21441,9 +20941,9 @@ function responsiveReflowPredicates(build, card, hero, commands, expanded = fals
       && card.prose.rects[0]?.top >= card.artBottom && card.prose.bounded && card.title.bounded
       && Math.abs(card.prose.left - card.contentLeft) <= 1
       && Math.abs(card.prose.right - card.contentRight) <= 1,
-    hero: hero.title.top >= hero.artBottom && hero.prose.rects[0]?.top >= hero.artBottom
-      && hero.title.width >= hero.contentWidth - 2 && hero.prose.width >= hero.contentWidth - 2
-      && hero.title.bounded && hero.prose.bounded && hero.actionWidth >= hero.contentWidth - 2
+    hero: hero.title.top >= hero.artBottom
+      && hero.title.width >= hero.contentWidth - 2
+      && hero.title.bounded && hero.actionWidth >= hero.contentWidth - 2
       && hero.actionHeight >= 48,
     gutter: card.left <= 16 && card.viewport - card.right <= 16
       && card.left + card.viewport - card.right <= 32 && card.chronologyInset <= 16,
@@ -21633,15 +21133,15 @@ SCENARIOS.push(responsiveOwner({
     await responsiveFrames(page);
     const hero = await responsiveHero(page);
     const heroPredicates = {
-      clearArt: hero.title.top >= hero.artBottom && hero.prose.rects[0]?.top >= hero.artBottom,
-      fullWidth: hero.title.width >= hero.contentWidth - 2 && hero.prose.width >= hero.contentWidth - 2,
-      ranges: hero.title.bounded && hero.prose.bounded,
+      clearArt: hero.title.top >= hero.artBottom,
+      fullWidth: hero.title.width >= hero.contentWidth - 2,
+      ranges: hero.title.bounded,
       action: hero.actionWidth >= hero.contentWidth - 2 && hero.actionHeight >= 48,
       actionIdentity: hero.actionHref === null && hero.actionLabel === 'Find on Marvel Comics',
       secondaryAndFacts: hero.actions.some((node) => node.id === 'btn-hero-info' && node.href === ORDER.items[0].url)
         && hero.facts.includes(ORDER.items[0].title),
     };
-    await responsiveReceipt(page, t, 'RF04', 'qualified hero title and prose clear the cover',
+    await responsiveReceipt(page, t, 'RF04', 'qualified hero title clears the cover',
       { ...hero, subpredicates: heroPredicates },
       Object.values(heroPredicates).every(Boolean));
     const commands = await responsiveCommands(page);
@@ -21661,12 +21161,7 @@ SCENARIOS.push(responsiveOwner({
     responsiveStep(page, 'RF07-text-modes');
     const modes = [];
     await open(page, '/?catalog=actual#/read/' + (await readState(page)).active);
-    await page.evaluate(() => { const node = document.querySelector('#list-actions'); if (node) node.open = true; });
-    await click(page, '#btn-synopsis');
-    await page.waitForSelector('#ask[open]');
-    await click(page, '#ask-ok');
-    await page.waitForFunction(() => document.querySelector('#synopsis-status').textContent === 'All synopses fetched, for this tab only.');
-    await click(page, '#list-actions > summary');
+    await page.waitForSelector('#view-read:not([hidden])');
     const doubledRule = await page.evaluate(() => {
       const style = getComputedStyle(document.documentElement);
       return ':root { ' + ['--t-caption', '--t-body', '--t-body-lg', '--t-subtitle', '--t-title', '--t-title-lg']
@@ -21711,11 +21206,11 @@ SCENARIOS.push(responsiveOwner({
     await page.setViewport({ width: 640, height: 450 });
     const landscape = await responsiveHero(page);
     modes.push({ mode: '640-reflow', hero: landscape, subpredicates: {
-      prose: landscape.prose.text === 'Synthetic plot 447 for 900001.',
-      bounded: landscape.title.bounded && landscape.prose.bounded
-        && landscape.prose.documentWidth === landscape.prose.clientWidth,
+      summaryHidden: landscape.summaryHidden,
+      bounded: landscape.title.bounded
+        && landscape.title.documentWidth === landscape.title.clientWidth,
     } });
-    await responsiveReceipt(page, t, 'RF07', 'retained text modes preserve qualified prose and reflow',
+    await responsiveReceipt(page, t, 'RF07', 'retained text modes preserve the qualified hero and reflow',
       { modes, expected: { predicates: ['about', 'title', 'card', 'hero', 'gutter', 'commands'],
         expandedStripCap: 'summary height + 24', landscapeViewport: [640, 450] },
       subpredicates: Object.fromEntries(modes.flatMap((entry) => Object.entries(entry.subpredicates)
@@ -22011,7 +21506,7 @@ SCENARIOS.push(responsiveOwner({
         beforeClose: window.__ux09BeforeClose ?? [],
         completeVisible: document.querySelector('#btn-complete-list').checkVisibility(),
         completeInside: Boolean(details?.querySelector('.list-actions-body')?.contains(document.querySelector('#btn-complete-list'))),
-        pendingOutside: ['btn-cancel-hydrate', 'hydration-status', 'btn-cancel-synopsis', 'synopsis-status']
+        pendingOutside: ['btn-cancel-hydrate', 'hydration-status']
           .every((id) => !details?.contains(document.getElementById(id))) };
     });
     await page.setViewport({ width: 701, height: 480 });
@@ -22043,30 +21538,6 @@ SCENARIOS.push(responsiveOwner({
     await click(page, '#btn-cancel-hydrate');
     responsiveStep(page, 'RC06-pending-hydrate-cancel-cleanup');
     await page.waitForFunction(() => document.querySelector('#btn-cancel-hydrate').hidden);
-    responsiveStep(page, 'RC06-pending-synopsis-fresh-document');
-    await page.reload({ waitUntil: 'load' });
-    await page.evaluate(() => {
-      window.__ux09HoldDetails = true;
-      const node = document.querySelector('#list-actions');
-      if (node) node.open = true;
-    });
-    await click(page, '#btn-synopsis');
-    responsiveStep(page, 'RC06-pending-synopsis-confirm');
-    await page.waitForSelector('#ask[open]');
-    await click(page, '#ask-ok');
-    responsiveStep(page, 'RC06-pending-synopsis-cancel-visible');
-    await page.waitForFunction(() => !document.querySelector('#btn-cancel-synopsis').hidden);
-    await page.evaluate(() => { const node = document.querySelector('#list-actions'); if (node) node.open = false; });
-    const synopsisPending = await page.evaluate(() => ({
-      status: document.querySelector('#synopsis-status').textContent,
-      statusVisible: document.querySelector('#synopsis-status').checkVisibility(),
-      stopVisible: document.querySelector('#btn-cancel-synopsis').checkVisibility(),
-      outside: Boolean(document.querySelector('#list-actions')
-        && !document.querySelector('#list-actions').contains(document.querySelector('#btn-cancel-synopsis'))),
-    }));
-    await click(page, '#btn-cancel-synopsis');
-    responsiveStep(page, 'RC06-pending-synopsis-cancel-cleanup');
-    await page.waitForFunction(() => document.querySelector('#btn-cancel-synopsis').hidden);
     await page.evaluate(() => { window.__ux09HoldDetails = false; });
     responsiveStep(page, 'RC06-completed-fresh-document');
     await page.evaluate(() => {
@@ -22102,15 +21573,14 @@ SCENARIOS.push(responsiveOwner({
       escapeClosed: focused.closed && focused.focused, nestedState: focused.nestedOpen,
       completeWithActions: focused.completeInside && !focused.completeVisible,
       pendingIndependent: focused.pendingOutside && pending.outside && pending.statusVisible
-        && pending.stopVisible && pending.status.includes('Fetching')
-        && synopsisPending.outside && synopsisPending.statusVisible && synopsisPending.stopVisible,
+        && pending.stopVisible && pending.status.includes('Fetching'),
       wideNoSteal: !wide.open && wide.focused,
       completed: completedState.completeHidden && completedState.reopenVisible,
       unavailable: !unavailable.completeHidden && unavailable.completeDisabled
         && unavailable.guidance === 'Completion history is not valid JSON. Its saved value has been kept.',
     };
     await responsiveReceipt(page, t, 'RC06', 'resizing preserves command choice and Escape returns focus before closing',
-      { disclosure, resized, focused, wide, pending, synopsisPending, completedState, unavailable,
+      { disclosure, resized, focused, wide, pending, completedState, unavailable,
         expected: { breakpoint: [701, 700, 701], closeOrder: 'Escape focuses visible summary before open=false',
           pending: 'painted outside editing disclosure', complete: 'inside Reading List options while queued; completed hidden; unavailable disabled' },
         subpredicates: disclosurePredicates }, Object.values(disclosurePredicates).every(Boolean));
@@ -25583,15 +25053,6 @@ SCENARIOS.push(readingCard.readingCardNoFacts);
 SCENARIOS.push(readingCard.readingCardUndo);
 SCENARIOS.push(readingCard.readingCardUndoStill);
 MUTATIONS.push(...readingCard.readingCardMutations);
-MUTATIONS.push({
-  id: 'synopsis-restored-hiding-1061',
-  breaks: 'synopsis-disclosure-447',
-  why: 'an older restored hiding choice hides a loaded summary again',
-  rewriteReading: (source) => source.replace(
-    "$('#hero-desc').hidden = false;",
-    "$('#hero-desc').hidden = JSON.parse(localStorage.getItem('mrt.settings') ?? '{}').hideDescriptions === true;",
-  ),
-});
 const selectionBar = await import('./browser-selection-bar.mjs');
 SCENARIOS.push(selectionBar.selectionBar);
 MUTATIONS.push(...selectionBar.selectionBarMutations);

@@ -21,7 +21,7 @@ import {
 } from '../lib/model.js';
 import { localDayString } from '../lib/availability.js';
 import { readerAction, readerName } from '../lib/readerDestination.js';
-import { appLinkFor } from '../lib/marvelComicsApp.js';
+import { appLinkFor, paintSummaryLink } from '../lib/marvelComicsApp.js';
 import { savedReaderIssue } from '../lib/temporaryReaderLink.js';
 import { labelledName, shownName } from '../lib/accname.js';
 import { formatRoute, isPlainNavigation } from '../lib/route.js';
@@ -110,18 +110,15 @@ function detailsBadge(el, item) {
   ]);
 }
 
-export function synopsisFallback(issue, sessionEntry = null, noSynopsisMarker = undefined) {
-  if (typeof sessionEntry === 'string' && sessionEntry.trim()) return sessionEntry;
-  if ((noSynopsisMarker !== undefined && sessionEntry === noSynopsisMarker)
-    || (sessionEntry != null && (typeof sessionEntry === 'string' || noSynopsisMarker === undefined))) {
-    return 'No synopsis is recorded for this comic.';
-  }
+// #1789: story summaries are no longer loaded, so the description slot holds only the reason a comic
+// has no details, and is hidden whenever that is empty.
+export function detailsHint(issue) {
   if (!issue?.hydrated && issue?.detailsRefused) {
     const state = detailsState(issue);
     if (state?.startsWith('owner-')) return DETAILS_BADGE[state].hint;
     return DETAILS_BADGE.norecord.hint;
   }
-  return 'Story summary has not been loaded.';
+  return '';
 }
 
 export function createReadingView({
@@ -141,13 +138,11 @@ export function createReadingView({
   focusCurrentView,
   getSettings,
   getState,
-  getSynopsis,
   hydrationAnnouncement,
   isCurrent,
   isHydrationActive,
   isStateBlocked,
   isCompleted = () => false,
-  isSynopsisActive,
   issueFocusAnchor,
   launch: launchSaved,
   loadCatalog = null,
@@ -155,16 +150,13 @@ export function createReadingView({
   listCriticCredit = () => null,
   listReadingNote = () => null,
   listUniverseLines,
-  noSynopsisMarker,
   notify,
   onCancelHydrate,
-  onCancelSynopsis,
   onExportMarkdown,
   onExportOrder,
   onFollowSectional,
   onHydrate,
   onMarkAllRead = () => {},
-  onStartSynopsis,
   openIssueFocus,
   paintCover,
   paintHeroBackground,
@@ -180,8 +172,6 @@ export function createReadingView({
   shortTitle,
   showView,
   syncHash,
-  synopsisAnnouncement,
-  synopsisStatusLine,
   updateState,
   withSaveEducation,
   ymd,
@@ -593,8 +583,6 @@ export function createReadingView({
     $('#btn-export-order').addEventListener('click', onExportOrder);
     $('#btn-hydrate').addEventListener('click', () => onHydrate(activeListId()));
     $('#btn-cancel-hydrate').addEventListener('click', onCancelHydrate);
-    $('#btn-synopsis').addEventListener('click', onStartSynopsis);
-    $('#btn-cancel-synopsis').addEventListener('click', onCancelSynopsis);
 
     $('#btn-hero-read').addEventListener('click', (e) => {
       if (isCompleted(getState(), activeListId())) return;
@@ -756,7 +744,6 @@ export function createReadingView({
     renderShelf();
     renderRows();
     renderHydrateButton();
-    renderSynopsisButtons();
   }
 
   function renderHero() {
@@ -779,12 +766,12 @@ export function createReadingView({
     if (!issue) {
       paintHeroLinks(null, id);
       refreshHeroReader(null);
-      resetSynopsis();
+      resetHeroDetails();
       return;
     }
 
     const presentation = issuePresentation(issue, {
-      description: synopsisFallback(issue, getSynopsis(issue.issueId), noSynopsisMarker),
+      description: detailsHint(issue),
     });
 
     // #1061: the cover now shows up to 320px wide, past the 300px portrait_uncanny image, so it asks for
@@ -800,8 +787,7 @@ export function createReadingView({
     refreshHeroReader(issue);
 
     $('#hero-by').textContent = presentation.byline;
-    // #1061: a loaded summary shows in full, with nothing to reveal first.
-    $('#hero-desc').hidden = false;
+    $('#hero-desc').hidden = !presentation.description;
     $('#hero-desc').textContent = presentation.description;
     const cardFacts = presentation.facts.filter((item) => !item.detailsOnly);
     $('#hero-facts').replaceChildren(...cardFacts.map((item) => fact(item.key, item.value, item.className, item.hint)));
@@ -816,6 +802,7 @@ export function createReadingView({
     } else {
       info.removeAttribute('href');
     }
+    paintSummaryLink($('#btn-hero-summary'), issue);
   }
   // Only the title carries the focus-source data, so Back from the details returns focus to the
   // title rather than to the cover, which is hidden from assistive technology.
@@ -838,9 +825,10 @@ export function createReadingView({
       delete title.dataset.contextId;
     }
   }
-  function resetSynopsis() {
+  function resetHeroDetails() {
     $('#hero-desc').textContent = '';
     $('#hero-desc').hidden = true;
+    paintSummaryLink($('#btn-hero-summary'), null);
   }
 
   function refreshHeroReader(issue = upNext(getState(), activeListId())) {
@@ -1295,7 +1283,7 @@ export function createReadingView({
     const group = (name, children, props = {}) => el('div', {
       class: 'ract-group', role: name ? 'group' : null, 'aria-label': name, ...props,
     }, children);
-    const panel = el('div', { class: 'ract', id: panelId }, [
+    const panel = el('div', { class: 'ract', id: panelId, dataset: { tooltipGroup: 'pass-through' } }, [
       group('Open', [
         el('button', {
           type: 'button', class: 'mini',
@@ -1491,23 +1479,6 @@ export function createReadingView({
     renderHydrateButton();
   }
 
-  function renderSynopsisButtons() {
-    const list = getState().lists[activeListId()];
-    const has = (list?.itemIds ?? []).length > 0;
-    $('#btn-synopsis').hidden = !has || isSynopsisActive();
-    $('#btn-cancel-synopsis').hidden = !isSynopsisActive();
-  }
-
-  function renderSynopsis(status) {
-    const box = $('#synopsis-status');
-    const said = synopsisAnnouncement(status);
-    announceState('synopsis', said.state, said.msg);
-    if (!status || status.phase === 'idle') { box.hidden = true; renderSynopsisButtons(); return; }
-    box.hidden = false;
-    box.textContent = synopsisStatusLine(status);
-    renderSynopsisButtons();
-    renderHero();
-  }
 
   function setFullOrderFromRoute(open) {
     const full = $('#full');
@@ -1967,9 +1938,7 @@ export function createReadingView({
     refreshReader,
     renderHydration,
     renderRows,
-    renderSynopsis,
     resetLinksOnly,
-    resetSynopsis,
     setFilter,
     setFilterAddressed: (value) => { filterAddressed = value; },
     setFullOrderFromRoute,

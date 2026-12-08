@@ -65,7 +65,7 @@ test('the catalog keeps a list whose related link is not valid and reports the l
   assert.equal(missing.lists.find((entry) => entry.id === 'hickman-x-men').relatedGuidePart, undefined);
   assert.equal(warnings.length, 3);
   assert.throws(() => validateVendoredCatalog(withRelated({ issueIds: hickmanIds, links: [{ ...anchor, beforePosition: 39 }] }),
-    new Map()), /hickman-x-men relatedGuides/);
+    new Map(), { ownerAdditionApprovals: {} }), /hickman-x-men relatedGuides/);
 });
 
 test('a related link is built only from the reviewed comics at both ends', () => {

@@ -54,7 +54,9 @@ function node(props = {}, children = []) {
     before() {},
     append(...next) { this.children.push(...next); },
     querySelectorAll() { return []; },
+    removeAttribute(attribute) { delete this[attribute]; },
     replaceChildren(...next) { this.children = next; },
+    setAttribute(attribute, value) { this[attribute] = value; },
     showModal() { this.open = true; },
     ...props,
   };

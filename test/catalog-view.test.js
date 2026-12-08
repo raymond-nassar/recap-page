@@ -25,6 +25,8 @@ async function navigationFixture({ entries = [], getNext } = {}) {
       textContent: props.text ?? '',
       append(...next) { this.children.push(...next); },
       addEventListener(name, listener) { this[`on${name}`] = listener; },
+      removeAttribute(attribute) { delete this[attribute]; },
+      setAttribute(attribute, value) { this[attribute] = value; },
     };
     let value = props.value ?? '';
     Object.defineProperty(result, 'value', {
@@ -134,7 +136,9 @@ function node(props = {}) {
     append(...children) { this.children.push(...children); },
     before(sibling) { this.wrappedBy = sibling; },
     querySelectorAll() { return []; },
+    removeAttribute(attribute) { delete this[attribute]; },
     replaceChildren(...children) { this.children = children; },
+    setAttribute(attribute, value) { this[attribute] = value; },
     ...props,
   };
 }
@@ -492,7 +496,9 @@ function keptNode(tag, props = {}, children = []) {
     before(sibling) { this.wrappedBy = sibling; },
     querySelector() { return null; },
     querySelectorAll() { return []; },
+    removeAttribute(attribute) { delete this[attribute]; },
     replaceChildren(...next) { this.children = next; },
+    setAttribute(attribute, value) { this[attribute] = value; },
   };
 }
 

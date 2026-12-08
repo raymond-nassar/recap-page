@@ -1219,7 +1219,7 @@ final class PresentationUITests: XCTestCase {
           evidence('library-lists-summary', '#library-yours > .sec-h > .sec-note',
             '#library-yours', 'Your Reading Lists', '1 Reading List · 1 not started'),
           evidence('library-ratings-caption', '#library-rated-shelf-status',
-            '#library-rated-shelf', 'Top-rated comics',
+            '#library-rated-shelf', 'Your top-rated comics',
             'Comics you rate from their Comic details will appear here.'),
           ...(breadcrumbLabel ? [
             evidence('current-breadcrumb', '.view:not([hidden]) > .breadcrumb [aria-current="page"]',
@@ -2291,7 +2291,7 @@ final class PresentationUITests: XCTestCase {
     // 26.5 exposes none. On the iPhone 16e and SE the loosely named card existed but held no such
     // link for 30 s, while iOS 26.5 passed; which candidate that query chose was never recorded.
     func testHomeStartingPointLinkIsOneNativeTargetAtDefaultAndLargestTextSizes() throws {
-        let name = "Find a starting point."
+        let name = "Find a starting point"
         let named = NSPredicate(format: "label == %@", name)
         let cardName = NSPredicate(format: "label == %@ OR label == %@", "New to comics?", "New to comics?, region")
         for category in [UIContentSizeCategory.large, .accessibilityExtraExtraExtraLarge] {
@@ -2539,6 +2539,10 @@ final class PresentationUITests: XCTestCase {
                 ])
                 XCTAssertGreaterThanOrEqual(skipLinkWidth, 44, "the skip link meets the 44-point width")
                 XCTAssertGreaterThanOrEqual(skipLinkHeight, 44, "the skip link meets the 44-point height")
+                if name == "search" {
+                    // iOS 18 WebKit exposed the display:none clear button as a 10-point native button.
+                    XCTAssertFalse(app.buttons["Clear search"].exists, "the empty search field exposes no clear button")
+                }
                 let acceptedTexts = try verifyPassiveAuditTexts(in: app, homeVisible: name == "home")
                 if name == "data" {
                     try prepareDataAuditHeading(in: app)
@@ -2929,18 +2933,23 @@ final class PresentationUITests: XCTestCase {
             revealNativeTarget(labelTarget, in: app)
             XCTAssertGreaterThanOrEqual(labelTarget.frame.height, 44, "the box label is at least 44 points high")
             // The six scope buttons became one "Show results for" dropdown when every secondary
-            // picker moved to a dropdown. WebKit exposes a select as a pop-up button named by its
-            // label; the button type is accepted too because that mapping is not verified on macOS here.
+            // picker moved to a dropdown. Measured in the iPad tree of run 48042696535, iOS WebKit
+            // exposes the select as Other, labelled by its caption and valued with the chosen scope,
+            // 320x48; its caption's wrapper was a second Other with the same label, no value and 18
+            // high, which run 48054590051's audit flagged as too small. The target script now names
+            // the select itself and hides the caption from accessibility. The value pins the select
+            // itself, which a pop-up button lookup never found.
             var frames: [String: String] = [:]
             let scopeName = "Show results for"
-            let scopePicker = app.webViews.firstMatch.descendants(matching: .any).matching(NSPredicate(
-                format: "label == %@ AND elementType IN %@", scopeName,
-                [XCUIElement.ElementType.popUpButton, .button].map(\.rawValue))).firstMatch
+            let scopePicker = app.webViews.firstMatch.descendants(matching: .other).matching(NSPredicate(
+                format: "label == %@ AND value == %@", scopeName, "Top")).firstMatch
             XCTAssertTrue(scopePicker.waitForExistence(timeout: 30), "the scope dropdown is a native target")
             revealNativeTarget(scopePicker, in: app)
             XCTAssertGreaterThanOrEqual(scopePicker.frame.width, 44, "the scope dropdown is at least 44 points wide")
             XCTAssertGreaterThanOrEqual(scopePicker.frame.height, 44, "the scope dropdown is at least 44 points high")
             frames[scopeName] = NSCoder.string(for: scopePicker.frame)
+            XCTAssertEqual(app.webViews.firstMatch.staticTexts.matching(NSPredicate(format: "label == %@", scopeName)).count, 0,
+                           "the scope caption is not a separate text target")
             let metrics = try XCTUnwrap(layoutMetrics(from: monitor.label))
             let viewport = try XCTUnwrap((metrics["viewportWidth"] as? NSNumber)?.doubleValue)
             let document = try XCTUnwrap((metrics["documentWidth"] as? NSNumber)?.doubleValue)
@@ -2955,6 +2964,9 @@ final class PresentationUITests: XCTestCase {
                 XCTAssertGreaterThanOrEqual(source.frame.width, 44, "the source link is at least 44 points wide")
                 XCTAssertGreaterThanOrEqual(source.frame.height, 44, "the source link is at least 44 points high")
             }
+            XCTAssertEqual(app.webViews.firstMatch.staticTexts.matching(
+                NSPredicate(format: "label == %@ OR label == %@", "Source:", "Sources:")).count, 0,
+                           "the source prefix is not a separate text target beside its named link")
             let prepareAudit = app.webViews.firstMatch.buttons["Prepare Search audit"].firstMatch
             XCTAssertTrue(prepareAudit.waitForExistence(timeout: 15), "the test-only focus release is available")
             prepareAudit.tap()

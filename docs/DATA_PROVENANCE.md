@@ -1031,7 +1031,7 @@ The first is that displaying a description and shipping a copy of one are differ
 those terms rather than two degrees of one act. Using Content inside an App is what the licence is
 for, on a condition the attribution page states plainly: "You must attribute Marvel as the source
 of data whenever you display any results from the Marvel Comics API". The app now names both the
-Marvel origin and its actual route in About at `src/index.html:1478-1482`. Redistributing Content outside an App, and sublicensing it onward, are the
+Marvel origin and its actual route in About at `src/index.html:1474-1478`. Redistributing Content outside an App, and sublicensing it onward, are the
 two things sections 4 and 5 name. An MIT grant is a sublicence to everyone who receives a copy, and
 offers them "sublicense, and/or sell".
 
@@ -1073,12 +1073,11 @@ link or a creator credit.
 Dropping that one field was smaller than it sounds, and the numbers are here so the decision can be
 read back rather than guessed at. 675 of those 1,473 records already carried no description, so the
 app encounters that state rather than hypothetically. At removal, 606 carried a series or digital
-id and 69 held neither. Neither metadata shape proves that a synopsis request has completed.
-The interface now distinguishes a summary that has not been loaded from a completed request with
-no synopsis and from prose held only in memory after explicit consent. The shared presentation
-reaches the interface in the reading hero at `src/js/views/reading.js:787` and the issue-details view at
-`src/js/views/issue.js:106`. The function behind both already answers for the absence at
-`src/js/views/reading.js:113-124`, with a test asserting the sentence it returns. It is also reversible:
+id and 69 held neither. Since #1789 the app loads no summary at all, so the description slot shows
+only why a comic has no details, and is hidden otherwise. The shared presentation reaches the
+interface in the reading hero at `src/js/views/reading.js:774` and the issue-details view at
+`src/js/views/issue.js:92`. The function behind both is at `src/js/views/reading.js:113-122`,
+with a test asserting what it returns. It is also reversible:
 the project this repository fetched from still serves the field,
 the contract check having run on 2026-08-15 with 33 of 33 assumptions holding, so the vendoring
 script can fetch it again if a review comes back permissive.
@@ -1120,8 +1119,10 @@ repository wrote, and the committed metadata is Marvel's, held here under no sta
 ### What is fetched at read time instead
 
 The removal left every curated issue rendering an absence, which was the honest cost and not a happy
-one. Since BL-134 the app can fetch a synopsis on request and display it without keeping it, which is
-a different act from the one this section is about and is separated here so the two are not confused.
+one. From BL-134 until #1789 the app could fetch a synopsis on request and display it without keeping
+it, which is a different act from the one this section is about and is separated here so the two are
+not confused. #1789 removed that loading: a Story Summary link now opens the comic's page in the
+Marvel Comics app instead, and the guards below stay in place.
 
 The distinction that matters is between distribution and display. A description committed to this
 repository is redistributed by every clone, is served by the app to anyone the app is served to, and
@@ -3161,12 +3162,12 @@ shape (`test/helpers/owner-delivery-contract.mjs:136-164`).
 
 The app carries only the optional `identityEvidenceKind` marker in the existing normalized issue
 record so the reading view can distinguish an owner-confirmed identity from an ordinary missing
-provider record after import and reload (`src/js/lib/model.js:267-269`,
+provider record after import and reload (`src/js/lib/model.js:266-268`,
 `src/js/views/reading.js:70-73`, `src/js/views/reading.js:84-95`). It keeps `metadataSourceKind` the
 same way, only as one of the closed values and only beside an owner-confirmed identity, so a
 supplemented comic's badge hint, gap sentence and catalog label credit marvel.com and whichever
 outside source supplied its details instead of claiming it has no cover. The actor, date, URL and confirmation
-comment stay in the repository evidence (`src/js/lib/model.js:271-278`). These additive markers do
+comment stay in the repository evidence (`src/js/lib/model.js:270-277`). These additive markers do
 not change saved-data version 4;
 existing saves need no migration, and older builds may discard the markers without changing reading
 progress or issue identity.

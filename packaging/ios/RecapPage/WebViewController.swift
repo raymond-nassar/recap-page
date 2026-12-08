@@ -178,7 +178,8 @@ final class WebViewController: UIViewController, WKUIDelegate {
         + '.app-footer > a[data-view="about"], '
         + '.breadcrumb a, #library-rated-shelf .btn, #view-library .search-hub-card, '
         + '#view-add .search-hub-card, #view-add summary, #view-data summary, #view-data .backup-restore-label, '
-        + '#form-search label[for="search-q"], #search-browse .search-quiet-links a, #search-lists-results .result-source a, '
+        + '#form-search label[for="search-q"], #search-browse .search-quiet-links a, #library-add .search-quiet-links a, '
+        + '#search-lists-results .result-source a, '
         + '.mobile-link[data-view="add"], .home-guide-link, #home-new-reader a[href="#/new-to-comics"], .home-picks-link';
       const applyAccessibleTargets = () => {
         for (const control of document.querySelectorAll(
@@ -236,6 +237,23 @@ final class WebViewController: UIViewController, WKUIDelegate {
           }
           target.setAttribute('aria-label', label);
           target.dataset.iosAccessibleTarget = 'true';
+        }
+        // A dropdown's visible caption is a label, so WebKit exposed it as a second, 15pt high native
+        // target beside the 44pt select (iPad audit, run 48054590051). Name the select directly and
+        // keep the caption visual, so the dropdown stays one named target.
+        for (const caption of document.querySelectorAll('.filter-select > label[for]')) {
+          const dropdown = document.getElementById(caption.htmlFor);
+          const name = caption.textContent.trim().replace(/\s+/g, ' ');
+          if (!dropdown || !name) continue;
+          if (dropdown.getAttribute('aria-label') !== name) dropdown.setAttribute('aria-label', name);
+          if (caption.getAttribute('aria-hidden') !== 'true') caption.setAttribute('aria-hidden', 'true');
+        }
+        // The newest iPhone audit flagged a 15pt "Source:" prefix as a small target (run 48054590051).
+        // The link after it is already named "Source of ...", so the prefix repeats it for VoiceOver.
+        for (const link of document.querySelectorAll('#search-lists-results .result-source a[aria-label^="Source of "]')) {
+          const prefix = link.previousElementSibling;
+          if (prefix?.tagName === 'SPAN' && /^Sources?:$/.test(prefix.textContent.trim())
+            && prefix.getAttribute('aria-hidden') !== 'true') prefix.setAttribute('aria-hidden', 'true');
         }
       };
       applyAccessibleTargets();

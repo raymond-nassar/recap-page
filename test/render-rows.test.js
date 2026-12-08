@@ -7,8 +7,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-import { commitRows, rowCacheKey, detailsState, synopsisFallback, DETAILS_BADGE } from '../src/js/views/reading.js';
-import { NO_SYNOPSIS } from '../src/js/synopsis.js';
+import { commitRows, rowCacheKey, detailsState, detailsHint, DETAILS_BADGE } from '../src/js/views/reading.js';
 import { gcdDetailsCredit, gcdDetailsCreditMarkdown, hasGcdDetails } from '../src/js/views/shared/details-credit.js';
 
 // The smallest node that commitRows actually uses: childNodes, remove() and insertBefore().
@@ -190,20 +189,20 @@ test('an owner-confirmed identity remains distinct from an ordinary provider ref
   assert.equal(DETAILS_BADGE['owner-confirmed'].text, 'checked by hand');
   assert.equal(DETAILS_BADGE['owner-confirmed'].hint,
     "This comic was checked by hand. The app's usual comic listings don't include it yet, so it has no cover or details.");
-  assert.equal(synopsisFallback(confirmed), DETAILS_BADGE['owner-confirmed'].hint);
+  assert.equal(detailsHint(confirmed), DETAILS_BADGE['owner-confirmed'].hint);
   const supplemented = { ...confirmed, metadataSourceKind: 'owner-external-supplement' };
   assert.equal(detailsState(supplemented), 'owner-supplemented');
   assert.equal(DETAILS_BADGE['owner-supplemented'].text, 'checked by hand');
   assert.equal(DETAILS_BADGE['owner-supplemented'].hint,
     "This comic was checked by hand. The app's usual comic listings don't include it yet, so its cover comes from marvel.com and its release date and credits from the Marvel Fandom wiki.");
-  assert.equal(synopsisFallback(supplemented), DETAILS_BADGE['owner-supplemented'].hint);
+  assert.equal(detailsHint(supplemented), DETAILS_BADGE['owner-supplemented'].hint);
   assert.equal(detailsState({ ...supplemented, identityEvidenceKind: undefined }), 'norecord');
   const gcd = { ...confirmed, metadataSourceKind: 'owner-gcd-supplement' };
   assert.equal(detailsState(gcd), 'owner-gcd-supplemented');
   assert.equal(DETAILS_BADGE['owner-gcd-supplemented'].text, 'checked by hand');
   assert.equal(DETAILS_BADGE['owner-gcd-supplemented'].hint,
     "This comic was checked by hand. The app's usual comic listings don't include it yet, so its cover comes from marvel.com and its release date and credits from the Grand Comics Database, shared under a Creative Commons license.");
-  assert.equal(synopsisFallback(gcd), DETAILS_BADGE['owner-gcd-supplemented'].hint);
+  assert.equal(detailsHint(gcd), DETAILS_BADGE['owner-gcd-supplemented'].hint);
   assert.equal(detailsState({ ...gcd, identityEvidenceKind: undefined }), 'norecord');
 });
 
@@ -242,32 +241,19 @@ test('each details badge carries its reason in the half a screen reader gets', (
   }
 });
 
-// The issue page says the same three things in a sentence that stands alone, and it had the same
-// two-way fallback. What has changed since BL-134 is where a synopsis can come from: nothing stored
-// carries prose any more, so there is no issue.description branch left. A synopsis fetched during
-// this session is passed in beside the issue, and it wins, because it is the only one there is.
-test('the issue page tells the same three states apart', () => {
-  assert.equal(synopsisFallback({ detailsRefused: true }, 'A real synopsis.'), 'A real synopsis.');
-  assert.equal(synopsisFallback({ detailsRefused: true }), DETAILS_BADGE.norecord.hint);
-  assert.equal(synopsisFallback({ hydrated: true }), 'Story summary has not been loaded.');
-  assert.equal(synopsisFallback({ hydrated: false }), 'Story summary has not been loaded.');
-});
-
-// A run that asked and was answered with nothing is the same answer as a snapshot holding nothing,
-// so an empty or blank session value falls through rather than blanking the sentence.
-test('a session synopsis that came back empty says what the snapshot would have said', () => {
-  assert.equal(synopsisFallback({ hydrated: true }, ''), 'No synopsis is recorded for this comic.');
-  assert.equal(synopsisFallback({ hydrated: true }, '   '), 'No synopsis is recorded for this comic.');
-  assert.equal(synopsisFallback({ hydrated: true }, null), 'Story summary has not been loaded.');
+// #1789: summaries are no longer loaded, so the issue page's description slot carries only the reason
+// a comic has no details. Anything else would be a placeholder for prose the app will never fetch.
+test('the details hint names a refusal and is empty for every ordinary comic', () => {
+  assert.equal(detailsHint({ detailsRefused: true }), DETAILS_BADGE.norecord.hint);
+  assert.equal(detailsHint({ hydrated: true }), '');
+  assert.equal(detailsHint({ hydrated: false }), '');
+  assert.equal(detailsHint(null), '');
 });
 
 // A stored description cannot exist after BL-134, and if a hand-edited state file put one back this
-// must not render it: the promise is that prose is fetched and shown, never stored and shown.
+// must not render it.
 test('a description smuggled onto a stored issue is not rendered', () => {
-  assert.equal(
-    synopsisFallback({ hydrated: true, description: 'Smuggled.' }),
-    'Story summary has not been loaded.',
-  );
+  assert.equal(detailsHint({ hydrated: true, description: 'Smuggled.' }), '');
 });
 
 // normalizeIssue keeps hydrated and detailsRefused mutually exclusive, but the merge does not:
@@ -277,22 +263,11 @@ test('a description smuggled onto a stored issue is not rendered', () => {
 test('a record the tracker holds outranks a refusal, however the two came to be set together', () => {
   const both = { hydrated: true, detailsRefused: true, source: 'curated', digitalId: 42 };
   assert.equal(detailsState(both), null, 'a hydrated issue has nothing pending and nothing missing');
-  assert.equal(synopsisFallback(both), 'Story summary has not been loaded.');
-  assert.equal(synopsisFallback(both, 'Held.'), 'Held.');
+  assert.equal(detailsHint(both), '');
 });
 
 test('and a genuine refusal, which is never hydrated, still says so on both surfaces', () => {
   const refused = { hydrated: false, detailsRefused: true, source: 'curated' };
   assert.equal(detailsState(refused), 'norecord');
-  assert.equal(synopsisFallback(refused), DETAILS_BADGE.norecord.hint);
-});
-
-// An issue nobody has hydrated says "Details have not been fetched yet", which is true right up
-// until a synopsis run asks about it and is told there is nothing. After that the sentence sends the
-// reader to wait for a fetch that has already happened, which is the whole of what this sentence was
-// rewritten to stop doing. The session holds a known negative distinct from "not asked", and it has
-// to reach here for that distinction to be worth keeping.
-test('an issue the run asked about and found nothing for stops promising a fetch', () => {
-  assert.equal(synopsisFallback({ hydrated: false }, NO_SYNOPSIS), 'No synopsis is recorded for this comic.');
-  assert.equal(synopsisFallback({ hydrated: false }), 'Story summary has not been loaded.');
+  assert.equal(detailsHint(refused), DETAILS_BADGE.norecord.hint);
 });

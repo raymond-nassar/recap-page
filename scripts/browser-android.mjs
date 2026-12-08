@@ -2128,7 +2128,6 @@ async function issueNoteReadability(page, label, desktop) {
 
 const READING_LIST = 'reading-composition';
 const READING_ISSUE_POSITION = 4;
-const READING_SYNOPSIS = 'Original synthetic description for the reading composition check. Once the reader loads it, the full text appears and wraps without covering any action.';
 const readingProfiles = [
   { id: 'M01', width: 360, height: 800 },
   { id: 'M03', width: 412, height: 915 },
@@ -2180,7 +2179,7 @@ function readingState(profile = {}) {
 }
 
 async function readingFixtures(page, profile) {
-  await page.evaluateOnNewDocument((state, key, educationKey, educationValue, synopsis, allowSynopsis, fixtureIssueId) => {
+  await page.evaluateOnNewDocument((state, key, educationKey, educationValue) => {
     if (!localStorage.getItem(key)) localStorage.setItem(key, JSON.stringify(state));
     localStorage.setItem(educationKey, educationValue);
     const original = window.fetch.bind(window);
@@ -2194,14 +2193,10 @@ async function readingFixtures(page, profile) {
       if (url.origin === location.origin) return original(input, options);
       if (url.pathname === '/v1/health') return json({ status: 'ok' });
       const match = /^\/v1\/issues\/(\d+)$/.exec(url.pathname);
-      if (allowSynopsis && match && Number(match[1]) === fixtureIssueId) {
-        window.__readingTest.requests.push(Number(match[1]));
-        return json({ ...state.issues[fixtureIssueId], description: synopsis });
-      }
+      if (match) window.__readingTest.requests.push(Number(match[1]));
       throw new Error(`Unexpected reading fixture request: ${url.href}`);
     };
-  }, readingState(profile), KEY, SAVE_EDUCATION_KEY, SAVE_EDUCATION_STATE.COMPLETE,
-  READING_SYNOPSIS, profile.id === 'M05', readingIssue.issueId);
+  }, readingState(profile), KEY, SAVE_EDUCATION_KEY, SAVE_EDUCATION_STATE.COMPLETE);
 }
 
 async function readingGeometry(page) {
@@ -2651,18 +2646,17 @@ async function readingCompositionCheck(page, profile) {
     await click(page, '#hero-title-link');
     await page.waitForFunction((title) => document.querySelector('#view-issue')?.hidden === false
       && document.querySelector('#issue-focus-h')?.textContent === title, {}, readingIssue.title);
-    await click(page, '#btn-issue-synopsis');
-    await page.waitForSelector('#ask[open]');
-    await click(page, '#ask-ok');
-    await page.waitForFunction((text) => document.querySelector('#issue-focus-desc')?.textContent === text
-      && !document.querySelector('#issue-focus-desc').hidden, {}, READING_SYNOPSIS);
-    assert.deepEqual(await page.evaluate(() => window.__readingTest.requests), [readingIssue.issueId],
-      'M05: exactly one on-demand issue request, no bulk synopsis run');
+    // #1789 removed story summary loading, so neither screen offers a control to fetch one.
+    const loaderAbsent = await page.evaluate(() => !document.getElementById('btn-issue-synopsis')
+      && !document.getElementById('btn-synopsis') && document.querySelector('#issue-focus-desc').hidden);
+    assert.ok(loaderAbsent, 'M05: the comic screen offers no story summary loader and shows no summary text');
+    assert.deepEqual(await page.evaluate(() => window.__readingTest.requests), [],
+      'M05: opening the comic screen makes no issue request');
     await page.goBack();
     await page.waitForFunction(() => document.querySelector('#view-read')?.hidden === false
       && document.activeElement?.id === 'hero-title-link');
-    assert.ok(await page.$eval('#hero-desc', (node, text) => !node.hidden && node.textContent === text, READING_SYNOPSIS),
-      'M05: #1061 the loaded description shows in full on the reading card');
+    assert.ok(await page.$eval('#hero-desc', (node) => node.hidden && !node.textContent),
+      'M05: the reading card shows no story summary text');
   }
   if (readingFactsAx) {
     const state = readingState(profile);
@@ -3727,7 +3721,7 @@ async function mobileLayout(page, label, narrow) {
       names: buttons.map((button) => button.textContent.trim()),
       expected: ['#btn-complete-list', '#btn-rename-list', '#btn-list-note', '#btn-duplicate-list', '#list-revision-check',
         '#list-offline-action', '#btn-mark-all-read', '#btn-export-md',
-        '#btn-export-order', '#btn-hydrate', '#btn-synopsis', '#btn-delete-list']
+        '#btn-export-order', '#btn-hydrate', '#btn-delete-list']
         // #1400's Compare always shows, so its absence must fail rather than drop out of the list.
         .map((selector) => {
           const button = node.querySelector(selector);
