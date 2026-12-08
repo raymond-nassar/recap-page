@@ -142,16 +142,30 @@ export function createCatalogPresentation({
     const label = compact && href ? sourceSiteName(href) : sourceLabel(list);
     const ownerAdditions = compact && href && typeof list.sourceOrigin === 'string'
       && list.sourceOrigin.includes('with owner-selected additions');
-    const picksHref = label ? picksLink(list) : null;
+    const picksHref = label || Array.isArray(list.sourceCredits) ? picksLink(list) : null;
     const picksLabel = picksHref ? sourceSiteName(picksHref) : null;
     const section = !compact && typeof list.sourceSection === 'string' && list.sourceSection.trim()
       ? list.sourceSection.trim()
       : null;
     const updated = compact ? null : updatedLabel(list);
-    if (!label && !section && !updated) return null;
+    const credits = Array.isArray(list.sourceCredits) ? list.sourceCredits : null;
+    if (!label && !section && !updated && !credits) return null;
 
     const parts = [];
-    if (label) {
+    if (credits) {
+      // Every credited site shows its own name and link, on cards too (owner decision,
+      // 2026-12-07): one of the sites asks for exactly that wherever its order is used.
+      parts.push(el('span', {}, 'Sources: '));
+      credits.forEach(({ name, url }, i) => {
+        if (i) parts.push(el('span', { text: ', ' }));
+        parts.push(el('a', {
+          href: url,
+          target: '_blank',
+          rel: 'noopener noreferrer',
+          'aria-label': `Source of ${list.name}: ${name}`,
+        }, name));
+      });
+    } else if (label) {
       parts.push(el('span', {}, 'Source: '));
       parts.push(href
         ? el('a', {
@@ -162,19 +176,27 @@ export function createCatalogPresentation({
         }, label)
         : el('span', { text: label }));
       if (ownerAdditions) parts.push(el('span', { text: ', with owner-selected additions' }));
-      if (picksHref) {
-        parts.push(el('span', { text: ', with picks from ' }));
-        parts.push(el('a', {
-          href: picksHref,
-          target: '_blank',
-          rel: 'noopener noreferrer',
-          'aria-label': `Picks for ${list.name}: ${picksLabel}`,
-        }, picksLabel));
-      }
     }
-    if (section) parts.push(el('span', { text: `${label ? ' · ' : ''}Section: ${section}` }));
-    if (updated) parts.push(el('span', { text: `${label || section ? ' · ' : ''}Snapshot taken ${updated}` }));
+    if (picksHref && (label || credits)) {
+      parts.push(el('span', { text: ', with picks from ' }));
+      parts.push(el('a', {
+        href: picksHref,
+        target: '_blank',
+        rel: 'noopener noreferrer',
+        'aria-label': `Picks for ${list.name}: ${picksLabel}`,
+      }, picksLabel));
+    }
+    if (section) parts.push(el('span', { text: `${label || credits ? ' · ' : ''}Section: ${section}` }));
+    if (updated) parts.push(el('span', { text: `${label || credits || section ? ' · ' : ''}Snapshot taken ${updated}` }));
     return el('p', { class: 'result-meta result-source' }, parts);
+  }
+
+  // How to read a list whose story runs somewhere unusual, kept apart from its plot description and
+  // off compact cards (owner decision, 2026-12-07). It reads as the description does.
+  function readingNote(list) {
+    return typeof list?.readingNote === 'string' && list.readingNote
+      ? el('p', { class: 'rail-hint list-reading-note', text: list.readingNote })
+      : null;
   }
 
   // One prominent action per card (UX-11, #830). The title opens Preview, named by the title it
@@ -626,6 +648,7 @@ export function createCatalogPresentation({
 
   return {
     attributionLine,
+    readingNote,
     criticCredit,
     catalogCard,
     catalogRow,

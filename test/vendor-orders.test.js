@@ -876,6 +876,33 @@ test('selected metadata-cache vendoring applies a reviewed credit without fetchi
   }
 });
 
+test('vendoring preserves separately linked sources and the reading note in the catalog', (t) => {
+  const fixture = mkdtempSync(path.join(os.tmpdir(), 'mrt-vendor-source-credits-'));
+  t.after(() => rmSync(fixture, { recursive: true, force: true }));
+  writeFixture(fixture);
+  setFixtureCoverIssue(fixture, 1);
+  const data = path.join(fixture, 'src', 'data');
+  const manifestPath = path.join(data, 'curated-lists.json');
+  const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
+  const { sourcePage } = manifest.lists[0];
+  const sourceCredits = [
+    { name: 'Primary source', url: sourcePage },
+    { name: 'Supporting index', url: 'https://example.test/supporting-index' },
+  ];
+  const readingNote = 'These comics include separate backup stories.';
+  Object.assign(manifest.lists[0], { sourceCredits, readingNote });
+  writeFileSync(manifestPath, JSON.stringify(manifest));
+  const cache = writeMetadataCache(fixture, { 1: cachedAtomicIssue() });
+  const result = spawnSync(process.execPath,
+    ['scripts/vendor-orders.mjs', '--only=atomic-order', `--metadata-cache=${cache}`],
+    { cwd: fixture, encoding: 'utf8' });
+  assert.equal(result.status, 0, `${result.stdout}\n${result.stderr}`);
+  const entry = JSON.parse(readFileSync(path.join(data, 'catalog.json'), 'utf8')).lists[0];
+  assert.equal(entry.source, sourcePage);
+  assert.deepEqual(entry.sourceCredits, sourceCredits);
+  assert.equal(entry.readingNote, readingNote);
+});
+
 test('a skipped order receives its reviewed credit during a different selected build', (t) => {
   const fixture = mkdtempSync(path.join(os.tmpdir(), 'mrt-vendor-credit-skipped-'));
   t.after(() => rmSync(fixture, { recursive: true, force: true }));

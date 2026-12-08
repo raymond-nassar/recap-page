@@ -8,6 +8,7 @@ import {
   CATALOG_SHELVES,
   HOME_CATEGORIES,
   MODERN_TIMELINE_EXCLUDED_IDS,
+  MODERN_TIMELINE_FEATURED_ID,
   PUBLISHING_AGES,
   PUBLISHING_CATEGORIES,
   catalogEntries,
@@ -97,9 +98,10 @@ test('each issue breadcrumb resolves to an active browse screen', () => {
   const timeline = new Set(modernTimelineLists(catalog.lists).map(({ id }) => id));
   for (const list of catalog.lists) {
     const shelf = catalogListShelf(catalog.lists, list.id);
-    const expected = list.type === 'screen-companion' ? 'marvel-on-screen'
-      : list.timelineSection ? 'catalog'
-        : shelf === 'lines' || (shelf === 'catalog' && !timeline.has(list.id)) ? 'genres' : shelf;
+    const expected = list.id === MODERN_TIMELINE_FEATURED_ID ? 'catalog'
+      : list.type === 'screen-companion' ? 'marvel-on-screen'
+        : list.timelineSection ? 'catalog'
+          : shelf === 'lines' || (shelf === 'catalog' && !timeline.has(list.id)) ? 'genres' : shelf;
     if (list.timelineSection) assert.ok(timeline.has(list.id), `${list.id} leads back to a timeline it is not on`);
     const route = catalogListBrowseRoute(catalog.lists, list.id);
     assert.equal(route, expected, list.id);

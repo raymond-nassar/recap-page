@@ -25,15 +25,13 @@ function node(textContent = '') {
 }
 
 function harness({
-  apiIssue, state, synopsis = null, loadCatalog, loadOrder,
-  onStartSynopsis, issueUniverseLines = () => [],
+  apiIssue, state, loadCatalog, loadOrder, issueUniverseLines = () => [],
   readerPresentation, onReaderContext, onToggleRead, onEditNote,
 } = {}) {
   const nodes = {
     availability: node(),
     background: node(),
     byline: node(),
-    cancelSynopsis: node(),
     card: node(),
     context: node(),
     description: node(),
@@ -48,8 +46,7 @@ function harness({
     retry: node(),
     series: node(),
     status: node(),
-    synopsis: node(),
-    synopsisStatus: node(),
+    summary: node('Story Summary'),
     universes: node(),
     savedActions: node(),
     markRead: node(),
@@ -72,14 +69,11 @@ function harness({
   nodes.description.id = 'issue-focus-desc';
   const calls = {
     breadcrumbs: 0,
-    cancelSynopsis: 0,
     covers: 0,
     coverVariants: [],
     read: [],
     stale: [],
-    startSynopsis: 0,
   };
-  let synopsisActive = false;
   const view = createIssueView({
     coverUrl: (issue) => issue.cover || null,
     decorateResult: (result) => ({ ...result, breadcrumbShelf: 'validated-shelf' }),
@@ -94,30 +88,24 @@ function harness({
       notes: {},
       overrides: {},
     },
-    getSynopsis: (id) => typeof synopsis === 'function' ? synopsis(id) : synopsis,
-    isSynopsisActive: () => synopsisActive,
+    detailsHint: (issue) => issue?.detailsRefused ? 'No record.' : '',
     loadCatalog: loadCatalog ?? (async () => ({ lists: [] })),
     loadOrder: loadOrder ?? (async () => ({ items: [] })),
-    onCancelSynopsis: () => { calls.cancelSynopsis += 1; },
     onRead: (...args) => calls.read.push(args),
     onToggleRead,
     onEditNote,
     onReaderContext,
     readerPresentation,
     onStaleContext: (route) => calls.stale.push(route),
-    onStartSynopsis: onStartSynopsis ?? (() => { calls.startSynopsis += 1; }),
     paintBackground: () => {},
     paintCover: (_image, _fallback, _issue, variant) => { calls.covers += 1; calls.coverVariants.push(variant); },
     renderBreadcrumbs: () => { calls.breadcrumbs += 1; },
     seriesOnly: (name) => name.replace(/\s+\(.*/, ''),
-    synopsisFallback: (_issue, entry) => entry ?? 'No synopsis.',
-    synopsisStatusLine: (status) => status?.text ?? '',
     issueUniverseLines,
   });
   return {
     calls,
     nodes,
-    setSynopsisActive(value) { synopsisActive = value; },
     view,
   };
 }
@@ -148,7 +136,7 @@ function issue(issueId = 42) {
   };
 }
 
-test('comic availability stays intact in normal metadata instead of troubleshooting', async () => {
+test('the comic page shows no Marvel Unlimited record for any saved date or override', async () => {
   const variants = [
     { unlimitedDate: null, override: null },
     { unlimitedDate: '2999-01-01', override: null },
@@ -156,7 +144,6 @@ test('comic availability stays intact in normal metadata instead of troubleshoot
     { unlimitedDate: null, override: 'available' },
     { unlimitedDate: null, override: 'unavailable' },
   ];
-  const labels = [];
   for (const { unlimitedDate, override } of variants) {
     const saved = { ...issue(), unlimitedDate };
     const state = { issues: { 42: saved }, lists: {}, read: {}, notes: {}, overrides: override ? { 42: override } : {} };
@@ -165,10 +152,10 @@ test('comic availability stays intact in normal metadata instead of troubleshoot
     // #1601: issue 42 has no Marvel Comics app link, so Read offers the website on every date.
     assert.equal(h.nodes.read.textContent, 'Find on Marvel Comics');
     assert.equal(h.nodes.read.attributes['aria-label'], 'Find on Marvel Comics: Marvel Comics website to find Issue title (not a single-comic link)');
-    assert.equal(h.nodes.facts.children.filter((item) => item.key === 'Marvel Unlimited record').length, 1);
-    labels.push(h.nodes.facts.children.find((item) => item.key === 'Marvel Unlimited record').value);
+    const shown = h.nodes.facts.children.map((item) => `${item.key} ${item.value} ${item.hint ?? ''}`).join(' ');
+    assert.doesNotMatch(shown, /Unlimited|historical record/);
+    assert.deepEqual(state.overrides, override ? { 42: override } : {}, 'the saved override is kept');
   }
-  assert.equal(new Set(labels).size, 5, 'The five availability meanings must remain distinct');
 });
 
 test('UX05 saved Issue actions bind to the actual saved comic and refresh shared read and note state', async () => {
@@ -269,35 +256,10 @@ test('510 comic details report only saved-list deferral and refresh retained int
   assert.equal(h.nodes.context.textContent, '');
 });
 
-test('445 explicit fetching paints returned text at once and never fetches again', async () => {
-  let text = null;
-  let finish;
-  const h = harness({
-    apiIssue: async () => issue(),
-    synopsis: () => text,
-    onStartSynopsis: () => new Promise((resolve) => { finish = resolve; }),
-  });
-  h.view.wire();
-  await h.view.render({ issueId: 42 });
-  assert.equal(h.nodes.description.textContent, 'No synopsis.');
-  const pending = h.nodes.synopsis.listeners.click();
-  text = 'Newly fetched synthetic plot';
-  finish(true);
-  await pending;
-  assert.equal(h.nodes.description.hidden, false);
-  assert.equal(h.nodes.description.textContent, text, '#1061: a loaded summary shows in full, with no reveal');
-  h.view.repaintSynopsis({ text: '' });
-  assert.equal(h.nodes.synopsis.hidden, true, 'held prose needs no second load');
-  assert.equal(h.calls.startSynopsis, 0);
-  assert.equal(h.calls.cancelSynopsis, 0);
-  assert.equal(h.view.result().issue.issueId, 42);
-});
-
 test('Issue view owns loading, resolved paint, current result, and local controls', async () => {
   const saved = issue();
   const route = { view: 'issue', issueId: 42, context: { kind: 'list', id: 'a' } };
   const h = harness({
-    synopsis: 'Held for this tab.',
     state: {
       issues: { 42: saved },
       lists: { a: { id: 'a', name: 'A list', itemIds: [42] } },
@@ -315,8 +277,8 @@ test('Issue view owns loading, resolved paint, current result, and local control
   assert.equal(h.view.result().issue.title, 'Issue title');
   assert.equal(h.nodes.heading.textContent, 'Issue title');
   assert.equal(h.nodes.context.textContent, 'A list', 'the list context does not repeat the position');
-  assert.equal(h.nodes.description.textContent, 'Held for this tab.');
-  assert.equal(h.nodes.description.hidden, false);
+  assert.equal(h.nodes.description.textContent, '');
+  assert.equal(h.nodes.description.hidden, true);
   assert.equal(h.nodes.note.textContent, 'Remember this');
   assert.equal(h.nodes.card.hidden, false);
   assert.equal(h.nodes.read.hidden, false);
@@ -327,11 +289,7 @@ test('Issue view owns loading, resolved paint, current result, and local control
 
   const event = {};
   h.nodes.read.listeners.click(event);
-  h.nodes.synopsis.listeners.click();
-  h.nodes.cancelSynopsis.listeners.click();
   assert.deepEqual(h.calls.read, [[h.view.result().issue, event, 'saved']]);
-  assert.equal(h.calls.startSynopsis, 1);
-  assert.equal(h.calls.cancelSynopsis, 1);
 });
 
 test('453 reader refresh preserves facts and disclosure and reports explicit result lifecycle', async () => {
@@ -340,7 +298,7 @@ test('453 reader refresh preserves facts and disclosure and reports explicit res
   let temporary = false;
   const contexts = [];
   const h = harness({
-    state, synopsis: 'Synthetic held description',
+    state,
     onReaderContext: (result) => contexts.push(result),
     readerPresentation: (base, source) => {
       assert.equal(base.issueId, saved.issueId);
@@ -363,7 +321,7 @@ test('453 reader refresh preserves facts and disclosure and reports explicit res
   assert.equal(h.nodes.read.attributes['aria-label'], 'Find on Marvel Comics: Marvel Comics website to find Issue title (not a single-comic link)');
   assert.equal(h.nodes.facts.children, facts);
   assert.equal(h.nodes.info.href, info);
-  assert.equal(h.nodes.description.textContent, 'Synthetic held description');
+  assert.equal(h.nodes.description.hidden, true);
   h.nodes.read.listeners.click({});
   assert.equal(h.calls.read[0][2], 'saved');
   assert.equal(saved.digitalId, null);
@@ -388,97 +346,42 @@ test('453 reader refresh preserves facts and disclosure and reports explicit res
   assert.equal(contexts.at(-1), null, 'leaving clears editor without inventing unavailable provenance');
 });
 
-test('#1061 Issue Details shows each loaded summary in full, exactly per issue, without touching saved state', async () => {
+// #1789: nothing on the comic page loads a summary any more. The description slot holds only the
+// reason a comic has no details, and the summary is a link to the Marvel Comics app page for the
+// same viewer number Read opens, so a comic without one gets no link rather than a guessed one.
+test('#1789 the comic page has no loading controls, hides an empty description, and links the story summary', async () => {
+  const linked = { ...issue(113918), title: 'Ultimate X-Men (2024) #21' };
+  const refused = { ...issue(43), hydrated: false, detailsRefused: true };
   const state = {
-    issues: { 42: issue(), 43: issue(43) }, lists: {},
+    issues: { 113918: linked, 42: issue(), 43: refused }, lists: {},
     read: { 42: 123 }, notes: { 42: 'Keep this note' }, overrides: {},
   };
   const before = structuredClone(state);
-  const h = harness({ state, synopsis: (id) => id === 42 ? 'Synthetic description 42.' : null });
+  const h = harness({ state });
+  const source = readFileSync(join(ROOT, 'src/js/views/issue.js'), 'utf8');
+  assert.doesNotMatch(source, /synopsis|onStart|onCancel/i, 'no node, dependency or handler loads a summary');
   h.view.wire();
+  await h.view.render({ issueId: 113918, context: null });
+  assert.equal(h.nodes.description.textContent, '');
+  assert.equal(h.nodes.description.hidden, true);
+  assert.equal(h.nodes.summary.hidden, false);
+  assert.equal(h.nodes.summary.href, 'https://www.marvelcomicsapp.com/issues/23890');
+  assert.equal(h.nodes.summary.attributes['aria-label'], 'Story Summary: Ultimate X-Men (2024) #21 on Marvel Comics');
   await h.view.render({ issueId: 42, context: null });
-  assert.equal(h.nodes.description.hidden, false);
-  assert.equal(h.nodes.description.textContent, 'Synthetic description 42.', 'an already read comic shows it too');
-  assert.equal(h.nodes.synopsis.hidden, true, 'held prose needs no duplicate fetch consent');
+  assert.equal(h.nodes.summary.hidden, true, 'a comic without a viewer number has no summary link');
+  assert.equal(h.nodes.summary.href, undefined);
+  assert.equal(h.nodes.summary.attributes['aria-label'], undefined);
   await h.view.render({ issueId: 43, context: null });
-  assert.equal(h.nodes.description.textContent, 'No synopsis.', 'another issue never borrows the text');
-  assert.equal(h.nodes.synopsis.hidden, false, 'an unloaded issue keeps its load step');
-  await h.view.render({ issueId: 42, context: null });
-  assert.equal(h.nodes.description.textContent, 'Synthetic description 42.');
-  assert.deepEqual(state, before, 'showing a summary changes neither read flags nor notes');
-  assert.deepEqual(h.calls.read, []);
-  assert.equal(h.calls.startSynopsis, 0);
-  h.view.cancel();
-  assert.equal(h.nodes.description.textContent, '', 'leaving clears dormant DOM');
-  h.view.resetSynopsis();
-  assert.equal(h.nodes.description.textContent, '', 'reset clears dormant prose with no current result');
-});
-
-test('447 untracked fetched descriptions show in full and missing messages stay visible', async () => {
-  const h = harness({ apiIssue: async () => issue(), synopsis: 'An authored untracked fixture.' });
-  h.view.wire();
-  await h.view.render({ issueId: 42, context: null });
+  assert.equal(h.nodes.description.textContent, 'No record.', 'a refusal still says why there are no details');
   assert.equal(h.nodes.description.hidden, false);
-  assert.equal(h.nodes.description.textContent, 'An authored untracked fixture.');
-  assert.equal(h.nodes.read.hidden, false);
-  const missing = harness({ apiIssue: async () => issue() });
-  await missing.view.render({ issueId: 42, context: null });
-  assert.equal(missing.nodes.description.hidden, false);
-  assert.equal(missing.nodes.description.textContent, 'No synopsis.');
-});
-
-test('447 individual fetch reveals once while cancelled, reset and obsolete continuations cannot reveal', async () => {
-  for (const departure of ['success', 'decline', 'stop', 'reset', 'navigate-back', 'restart']) {
-    const pending = [];
-    let text = null;
-    const h = harness({
-      apiIssue: async () => issue(),
-      synopsis: () => text,
-      onStartSynopsis: (isCurrent) => new Promise((resolve) => pending.push({ isCurrent, resolve })),
-    });
-    h.view.wire();
-    await h.view.render({ issueId: 42, context: null });
-    const first = h.nodes.synopsis.listeners.click();
-    assert.equal(pending[0].isCurrent(), true);
-    if (departure === 'stop' || departure === 'restart') h.nodes.cancelSynopsis.listeners.click();
-    if (departure === 'reset') h.view.resetSynopsis();
-    if (departure === 'navigate-back') {
-      h.view.cancel();
-      await h.view.render({ issueId: 42, context: null });
-    }
-    let second;
-    if (departure === 'restart') second = h.nodes.synopsis.listeners.click();
-    text = 'Synthetic individual result.';
-    pending[0].resolve(departure !== 'decline');
-    await first;
-    assert.equal(h.nodes.description.textContent === text, departure === 'success', departure);
-    if (second) {
-      assert.equal(pending[0].isCurrent(), false);
-      assert.equal(pending[1].isCurrent(), true, 'old completion cannot invalidate its replacement');
-      pending[1].resolve(true);
-      await second;
-      assert.equal(h.nodes.description.textContent, text);
-    }
-  }
-});
-
-test('447 synopsis completion moves only disappearing fetch controls to the loaded summary', async () => {
-  let text = null;
-  const h = harness({ apiIssue: async () => issue(), synopsis: () => text });
-  h.view.wire();
-  await h.view.render({ issueId: 42, context: null });
-  h.nodes.synopsis.focus();
-  h.setSynopsisActive(true);
-  h.view.repaintSynopsis({ text: 'Fetching.' });
-  assert.equal(h.nodes.synopsis.ownerDocument.activeElement, h.nodes.cancelSynopsis);
-  text = 'Synthetic focus fixture.';
-  h.setSynopsisActive(false);
-  h.view.repaintSynopsis({ text: 'Finished.' });
-  assert.equal(h.nodes.synopsis.ownerDocument.activeElement, h.nodes.description);
-  assert.equal(h.nodes.description.attributes.tabindex, '-1');
-  h.nodes.read.focus();
-  h.view.repaintSynopsis({ text: 'Finished.' });
-  assert.equal(h.nodes.synopsis.ownerDocument.activeElement, h.nodes.read, 'unrelated focus stays put');
+  await h.view.render({ issueId: 113918, context: null });
+  h.view.cancel();
+  assert.equal(h.nodes.description.textContent, '');
+  assert.equal(h.nodes.description.hidden, true);
+  assert.equal(h.nodes.summary.hidden, true, 'leaving clears the link from dormant DOM');
+  assert.equal(h.nodes.summary.href, undefined);
+  assert.deepEqual(state, before, 'painting changes neither read flags nor notes');
+  assert.deepEqual(h.calls.read, []);
 });
 
 test('Issue view validates stale context before decoration and delegates route correction', async () => {
@@ -637,7 +540,7 @@ test('Retry completion does not steal focus after the reader moves elsewhere', a
   assert.equal(h.nodes.info.ownerDocument.activeElement, h.nodes.info);
 });
 
-test('Issue view cancellation suppresses a pending result and synopsis repaint stays local', async () => {
+test('Issue view cancellation suppresses a pending result', async () => {
   let requested = false;
   let aborted = false;
   const h = harness({
@@ -659,22 +562,6 @@ test('Issue view cancellation suppresses a pending result and synopsis repaint s
   assert.equal(aborted, true);
   assert.equal(h.view.result(), null);
   assert.equal(h.nodes.heading.textContent, 'Loading comic details');
-
-  const painted = harness({
-    state: {
-      issues: { 42: issue() },
-      lists: {},
-      read: {},
-      notes: {},
-      overrides: {},
-    },
-  });
-  await painted.view.render({ view: 'issue', issueId: 42, context: null });
-  painted.setSynopsisActive(true);
-  painted.view.repaintSynopsis({ text: 'Fetching synopsis 0 of 1.' });
-  assert.equal(painted.nodes.synopsisStatus.textContent, 'Fetching synopsis 0 of 1.');
-  assert.equal(painted.nodes.synopsis.hidden, true);
-  assert.equal(painted.nodes.cancelSynopsis.hidden, false);
 });
 
 test('main constructs Issue Details once and delegates without moving shared policy', () => {
@@ -683,9 +570,8 @@ test('main constructs Issue Details once and delegates without moving shared pol
   assert.match(main, /if \(next === 'issue'\) issueDetailReady = issueView\.render\(issueRoute\);/);
   assert.match(main, /if \(next !== 'issue' && view === 'issue'\) \{[\s\S]*?issueView\.cancel\(\);/);
   assert.match(main, /const issueResult = issueView\.result\(\);/);
-  assert.match(main, /if \(view === 'issue'\) issueView\.repaintSynopsis\(status\);/);
   assert.match(main, /issueView\.wire\(\);/);
-  assert.doesNotMatch(main, /issueView\?\.(?:render|cancel|result|repaintSynopsis|wire)|if \(issueView\)/);
+  assert.doesNotMatch(main, /issueView\?\.(?:render|cancel|result|wire)|if \(issueView\)/);
 
   const route = main.slice(main.indexOf('function applyRoute'), main.indexOf('function showView'));
   assert.match(route, /issueRoute = route;/);
@@ -694,7 +580,7 @@ test('main constructs Issue Details once and delegates without moving shared pol
   assert.match(navigation, /history\.replaceState/);
   assert.match(navigation, /navigationPosition\.push/);
   assert.match(main, /const store = new Store\(\{/);
-  assert.match(main, /const synopsisRunner = new SynopsisRunner\(\{/);
+  assert.doesNotMatch(main, /repaintSynopsis|SynopsisRunner/);
 });
 
 // #980: the phone layer names the cover image it sizes; desktop never loads that layer.

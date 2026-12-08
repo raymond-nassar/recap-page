@@ -876,8 +876,8 @@ const MUTATIONS = [
     breaks: 'library-view-extraction',
     why: 'Everything read invents saved-list context for an issue-wide result',
     rewriteLibrary: (source) => source.replace(
-      "surface: view.value === 'library-read' ? 'everything-read' : 'added-by-hand',",
-      "surface: view.value === 'library-read' ? 'everything-read' : 'added-by-hand', context: { kind: 'list', id: 'first' },",
+      "surface: view.value === 'library-read' ? 'everything-read'",
+      "context: { kind: 'list', id: 'first' }, surface: view.value === 'library-read' ? 'everything-read'",
     ),
   },
   {
@@ -1375,7 +1375,7 @@ const MUTATIONS = [
   {
     id: 'reader-provider-queues-on',
     breaks: 'reader-round-trip',
-    why: 'generic pending staging sends the imported reader record to provider hydration and synopsis work',
+    why: 'generic pending staging sends the imported reader record to provider hydration',
     rewriteMain: (source) => source
       .replace("    source: readerOnly ? 'manual' : 'import',", "    source: 'import',")
       .replace('    hydrated: readerOnly,', '    hydrated: false,'),
@@ -1433,77 +1433,6 @@ const MUTATIONS = [
         new MutationObserver(collide).observe(report, { childList: true, characterData: true, subtree: true });
       });
     },
-  },
-  {
-    id: 'synopsis-attempts',
-    breaks: 'synopsis',
-    why: 'the running line is rewritten to report attempts rather than answers, which is the miscount this scenario exists to catch',
-    script: () => {
-      // The counter itself lives in a module the page cannot reach, so the rendered line is
-      // rewritten instead. Against a service refusing everything, requests settled is exactly the
-      // number refused, so this restores the line the app printed before it learned to subtract.
-      // The first mutation aimed here made the service answer instead, which starved the wait and
-      // reddened only the catch-all row: it proved the scenario could break, not that any named
-      // claim in it could fail.
-      document.addEventListener('DOMContentLoaded', () => {
-        const status = document.querySelector('#synopsis-status');
-        if (!status) return;
-        const restate = () => {
-          const text = status.textContent ?? '';
-          const next = text.replace(/^Fetching synopses 0 of /, `Fetching synopses ${window.__mrtRefused ?? 0} of `);
-          // Converges rather than loops: once rewritten the line no longer starts with a zero, so
-          // the write this observer makes cannot match its own pattern a second time.
-          if (next !== text) status.textContent = next;
-        };
-        new MutationObserver(restate).observe(status, { childList: true, characterData: true, subtree: true });
-        restate();
-      });
-    },
-  },
-  {
-    id: 'synopsis-hero-held-back-1061',
-    breaks: 'synopsis-disclosure-447',
-    why: 'the reading card holds a loaded summary back again, which #1061 removed',
-    rewriteReading: (source) => source.replace("$('#hero-desc').hidden = false;", "$('#hero-desc').hidden = true;"),
-  },
-  {
-    id: 'synopsis-consent-decline-off',
-    breaks: 'synopsis-consent',
-    why: 'declining the synopsis disclaimer starts the run the reader refused',
-    rewriteMain: (source) => source.replace(
-      / {2}const yes = await askConfirm\(synopsisDisclaimer\(\)\);\r?\n {2}if \(!yes\) return;\r?\n {2}synopsisRunner\.start\(list\.id\);/,
-      `  const yes = await askConfirm(synopsisDisclaimer());
-  if (false && !yes) return;
-  synopsisRunner.start(list.id);`,
-    ),
-  },
-  {
-    id: 'synopsis-no-store-off',
-    breaks: 'synopsis-durability',
-    why: 'synopsis responses are admitted to the browser cache outside the app storage boundary',
-    rewriteApi: (source) => source.replace(
-      /( {8}headers: \{ accept: 'application\/json' \},\r?\n(?:.*\r?\n)*? {8})cache: 'no-store',(\r?\n {8}signal,)/,
-      "$1cache: 'default',$2",
-    ),
-  },
-  {
-    id: 'synopsis-service-rebind-off',
-    breaks: 'synopsis-service-change',
-    why: 'the synopsis runner keeps asking the old service after the reader saves a new address',
-    rewriteMain: (source) => source.replace(
-      / {4}if \(synopsisRunner\.active\) synopsisRunner\.cancel\(\);\r?\n {4}synopsisRunner\.api = api;\r?\n {4}sessionSynopsis\.clear\(\);/,
-      `    if (synopsisRunner.active) synopsisRunner.cancel();
-    sessionSynopsis.clear();`,
-    ),
-  },
-  {
-    id: 'synopsis-hero-repaint-off',
-    breaks: 'synopsis-journey',
-    why: 'arriving synopsis prose never repaints the current issue on screen',
-    rewriteMain: (source) => source.replace(
-      / {2}renderHero\(\);\r?\n {2}if \(view === 'issue' && issueFocusResult\) \{/,
-      "  if (view === 'issue' && issueFocusResult) {",
-    ),
   },
   {
     id: 'undo-no-dismiss',
@@ -1847,7 +1776,7 @@ async function checkOfflineHomeUpdates(browser, origin, t) {
         catalogCards: document.querySelectorAll('#home-primary-paths .home-path').length };
     });
     const available = responses.get('/') === true && offlineGuide.visible
-      && offlineGuide.text === 'Find a starting point.';
+      && offlineGuide.text === 'Find a starting point';
     t.check('a worker-served shell exposes the guide with its catalog unavailable',
       available, JSON.stringify({ offlineGuide, responses: [...responses] }));
     if (available) {
@@ -2906,7 +2835,7 @@ const SCENARIOS = [
   },
   {
     id: 'loaded-summaries-1061',
-    title: '#1061 loaded summaries show in full and preserve identity and saved data',
+    title: '#1061 and #1789 comic details load no summary and an old hiding choice stays harmless',
     async run(page, t) {
       const errors = [];
       page.on('pageerror', (error) => errors.push(error.message));
@@ -2945,38 +2874,23 @@ const SCENARIOS = [
       const settings = () => go('#/data', '#view-data:not([hidden])');
       const details = (id) => go(`#/issue/${id}?list=${encodeURIComponent(listId)}`,
         '#view-issue:not([hidden]) #issue-focus-card:not([hidden])');
-      const fetchOne = async () => {
-        await click(page, '#btn-issue-synopsis');
-        await page.waitForSelector('#ask[open]');
-        await click(page, '#ask-ok');
-        await page.waitForFunction(() => !document.querySelector('#issue-focus-desc').hidden
-          && document.querySelector('#issue-focus-desc').textContent.startsWith('Synthetic narrative 445'));
-      };
       await details(ids[1]);
       t.check('Details of an earlier comic opens without fetching', await page.evaluate(() => window.__summaries1061.requests.length === 0));
-      await fetchOne();
-      await reading();
-      await details(ids[1]);
-      t.check('#1061 the same issue shows its loaded summary in full, with no reveal control, without another request',
+      t.check('#1789 Details shows no story summary text and no reveal control',
         await page.evaluate(() => {
           const desc = document.querySelector('#issue-focus-desc');
-          return !desc.hidden && desc.textContent.startsWith('Synthetic narrative 445')
-            && !document.querySelector('#btn-issue-description') && window.__summaries1061.requests.length === 1;
+          return desc.hidden && desc.textContent === '' && !document.querySelector('#btn-issue-description');
         }));
       await details(ids[2]);
-      await fetchOne();
       await reading();
-      t.check('#1061 Reading shows the loaded summary of the current next issue in full, with no reveal control',
-        await page.evaluate((id) => {
+      t.check('#1789 Reading shows no story summary text for the current next issue and no reveal control',
+        await page.evaluate(() => {
           const desc = document.querySelector('#hero-desc');
-          return !desc.hidden && desc.textContent === `Synthetic narrative 445 for ${id}.`
-            && !document.querySelector('#btn-hero-description');
-        }, ids[2]));
-      t.check('only deliberately requested exact IDs used no-store', await page.evaluate((expected) => (
-        window.__summaries1061.requests.length === 2
-        && window.__summaries1061.requests.every((r, i) => r.id === expected[i] && r.cache === 'no-store')
-      ), [ids[1], ids[2]]));
-      t.check('Details, fetching and settings preserve saved progress and notes bytes',
+          return desc.hidden && desc.textContent === '' && !document.querySelector('#btn-hero-description');
+        }));
+      t.check('opening Details and Reading requested no story text from the service',
+        await page.evaluate(() => window.__summaries1061.requests.length === 0));
+      t.check('Details and settings preserve saved progress and notes bytes',
         await page.evaluate((before) => localStorage.getItem('mrt.state.v2') === before, saved));
       await settings();
       t.check('#1061 Settings no longer offers to hide story summaries, nor lists that choice among those a backup holds',
@@ -3225,10 +3139,10 @@ const SCENARIOS = [
         (nodes) => nodes.map((node) => node.textContent.trim()),
       );
       const chooseKind = async (value) => {
-        await click(page, `input[name="spotlights-kind"][value="${value}"]`);
+        await page.select('select[name="spotlights-kind"]', value);
         await page.waitForFunction(
           (expected) => (
-            document.querySelector('input[name="spotlights-kind"]:checked')?.value === expected
+            document.querySelector('select[name="spotlights-kind"]')?.value === expected
             && !document.querySelector('#spotlights-results')?.textContent.includes('Loading the catalog')
           ),
           {},
@@ -3236,10 +3150,10 @@ const SCENARIOS = [
         );
       };
       const chooseSort = async (value) => {
-        await click(page, `input[name="spotlights-sort"][value="${value}"]`);
+        await page.select('select[name="spotlights-sort"]', value);
         await page.waitForFunction(
           (expected) => (
-            document.querySelector('input[name="spotlights-sort"]:checked')?.value === expected
+            document.querySelector('select[name="spotlights-sort"]')?.value === expected
            && !document.querySelector('#spotlights-results')?.textContent.includes('Loading the catalog')
           ),
           {},
@@ -3281,14 +3195,14 @@ const SCENARIOS = [
       ];
 
       const initial = await page.evaluate(() => ({
-        kindLabels: [...document.querySelectorAll('input[name="spotlights-kind"]')]
-          .map((input) => input.nextElementSibling.textContent.trim()),
-        kindChecked: document.querySelector('input[name="spotlights-kind"]:checked')?.value ?? null,
-        kindLegend: document.querySelector('.spotlight-filters legend')?.textContent.trim() ?? null,
-        sortLabels: [...document.querySelectorAll('input[name="spotlights-sort"]')]
-          .map((input) => input.nextElementSibling.textContent.trim()),
-        sortChecked: document.querySelector('input[name="spotlights-sort"]:checked')?.value ?? null,
-        sortLegend: document.querySelector('.spotlight-sort legend')?.textContent.trim() ?? null,
+        kindLabels: [...document.querySelectorAll('select[name="spotlights-kind"] option')]
+          .map((option) => option.textContent.trim()),
+        kindChecked: document.querySelector('select[name="spotlights-kind"]')?.value ?? null,
+        kindLegend: document.querySelector('.spotlight-filters label')?.textContent.trim() ?? null,
+        sortLabels: [...document.querySelectorAll('select[name="spotlights-sort"] option')]
+          .map((option) => option.textContent.trim()),
+        sortChecked: document.querySelector('select[name="spotlights-sort"]')?.value ?? null,
+        sortLegend: document.querySelector('.spotlight-sort label')?.textContent.trim() ?? null,
       }));
       t.check('the header exposes the popularity sort and the three requested choices with Current order selected',
         initial.kindLabels.join('/') === 'All/Best of/Complete guides'
@@ -3318,12 +3232,12 @@ const SCENARIOS = [
 
       await page.reload({ waitUntil: 'load' });
       await page.waitForFunction(() => (
-        document.querySelector('input[name="spotlights-sort"]:checked')?.value === 'popularity'
+        document.querySelector('select[name="spotlights-sort"]')?.value === 'popularity'
        && !document.querySelector('#spotlights-results')?.textContent.includes('Loading the catalog')
       ));
       t.check('Reload keeps the popularity sort and its URL',
         await page.evaluate(() => location.hash) === hashAfterPopularity
-       && await page.$eval('input[name="spotlights-sort"]:checked', (input) => input.value) === 'popularity'
+       && await page.$eval('select[name="spotlights-sort"]', (input) => input.value) === 'popularity'
        && JSON.stringify(await cardTitles()) === JSON.stringify(popularityTitles),
         JSON.stringify({ hash: await page.evaluate(() => location.hash), titles: await cardTitles() }));
 
@@ -3335,13 +3249,13 @@ const SCENARIOS = [
 
       await page.goBack({ waitUntil: 'load' }).catch(() => {});
       await page.waitForFunction(() => (
-        document.querySelector('input[name="spotlights-sort"]:checked')?.value === 'popularity'
+        document.querySelector('select[name="spotlights-sort"]')?.value === 'popularity'
        && !document.querySelector('#spotlights-results')?.textContent.includes('Loading the catalog')
       )).catch(() => {});
       t.check('Back returns to the popularity sort',
         await page.evaluate(() => location.hash) === hashAfterPopularity
-       && await page.$eval('input[name="spotlights-sort"]:checked', (input) => input.value) === 'popularity',
-        JSON.stringify({ hash: await page.evaluate(() => location.hash), checked: await page.$eval('input[name="spotlights-sort"]:checked', (input) => input.value) }));
+       && await page.$eval('select[name="spotlights-sort"]', (input) => input.value) === 'popularity',
+        JSON.stringify({ hash: await page.evaluate(() => location.hash), checked: await page.$eval('select[name="spotlights-sort"]', (input) => input.value) }));
 
       await chooseKind('best-of');
       await page.$eval('#spotlights-q', (input) => {
@@ -3351,10 +3265,10 @@ const SCENARIOS = [
       await page.waitForFunction(() => document.querySelectorAll('#spotlights-results .catalog-card').length === 1);
       t.check('search composes with the selected subset',
         (await cardTitles()).join('/') === 'Phoenix'
-       && await page.$eval('input[name="spotlights-kind"]:checked', (input) => input.value) === 'best-of'
-       && await page.$eval('input[name="spotlights-sort"]:checked', (input) => input.value) === 'popularity',
+       && await page.$eval('select[name="spotlights-kind"]', (input) => input.value) === 'best-of'
+       && await page.$eval('select[name="spotlights-sort"]', (input) => input.value) === 'popularity',
         JSON.stringify(await cardTitles()));
-      await click(page, '#spotlights-clear');
+      await click(page, '#spotlights-q ~ .field-clear');
       await page.waitForFunction(() => (
         !document.querySelector('#spotlights-results')?.textContent.includes('Loading the catalog')
       ));
@@ -3362,18 +3276,18 @@ const SCENARIOS = [
         (await cardTitles()).length === 5, JSON.stringify(await cardTitles()));
 
       await chooseKind('all');
-      await page.focus('input[name="spotlights-kind"][value="all"]');
-      await page.keyboard.press('ArrowRight');
+      await page.focus('select[name="spotlights-kind"]');
+      await page.keyboard.press('ArrowDown');
       await page.waitForFunction(() => (
-        document.querySelector('input[name="spotlights-kind"]:checked')?.value === 'best-of'
+        document.querySelector('select[name="spotlights-kind"]')?.value === 'best-of'
        && !document.querySelector('#spotlights-results')?.textContent.includes('Loading the catalog')
       ));
       const keyboard = await page.evaluate(() => ({
-        checked: document.querySelector('input[name="spotlights-kind"]:checked')?.value ?? null,
+        checked: document.querySelector('select[name="spotlights-kind"]')?.value ?? null,
         focused: document.activeElement?.value ?? null,
         cards: document.querySelectorAll('#spotlights-results .catalog-card').length,
       }));
-      t.check('native arrow-key selection renders Best of and keeps focus on the selected radio',
+      t.check('native arrow-key selection renders Best of and keeps focus on the dropdown',
         keyboard.checked === 'best-of' && keyboard.focused === 'best-of' && keyboard.cards === 5,
         JSON.stringify(keyboard));
 
@@ -3382,43 +3296,39 @@ const SCENARIOS = [
       await client.send('Emulation.setEmulatedMedia', {
         features: [{ name: 'forced-colors', value: 'active' }],
       });
-      const forced = await page.$eval('input[name="spotlights-kind"]:checked + span', (span) => {
-        const sample = document.createElement('span');
-        sample.style.color = 'Highlight';
-        document.body.append(sample);
-        const style = getComputedStyle(span);
-        const highlight = getComputedStyle(sample).color;
-        sample.remove();
+      const forced = await page.$eval('select[name="spotlights-kind"]', (select) => {
+        const style = getComputedStyle(select);
         return {
           active: matchMedia('(forced-colors: active)').matches,
           borderWidth: style.borderLeftWidth,
           borderColor: style.borderLeftColor,
-          highlight,
+          shown: select.selectedOptions[0]?.textContent.trim() ?? null,
         };
       });
-      t.check('forced colors keeps the checked radio marked by a Highlight border',
-        forced.active && forced.borderWidth === '2px' && forced.borderColor === forced.highlight,
+      t.check('forced colors keeps the dropdown outlined and showing Complete guides',
+        forced.active && parseFloat(forced.borderWidth) >= 1 && forced.borderColor !== 'rgba(0, 0, 0, 0)'
+        && forced.shown === 'Complete guides',
         JSON.stringify(forced));
       await client.send('Emulation.setEmulatedMedia', { features: [] });
-      const restored = await page.$eval('input[name="spotlights-kind"]:checked + span', (span) => ({
+      const restored = await page.$eval('select[name="spotlights-kind"]', (select) => ({
         active: matchMedia('(forced-colors: active)').matches,
-        borderWidth: getComputedStyle(span).borderLeftWidth,
+        borderWidth: getComputedStyle(select).borderLeftWidth,
       }));
       t.check('normal media styling returns after forced colors is restored',
-        !restored.active && restored.borderWidth === '1px',
+        !restored.active && parseFloat(restored.borderWidth) >= 1,
         JSON.stringify(restored));
 
       await openBrowseCategory(page, 'genres');
       await page.waitForSelector('#genres-results .catalog-card', { timeout: 15000 });
       await click(page, '[data-view="spotlights"]');
       await page.waitForFunction(() => (
-        document.querySelector('input[name="spotlights-kind"]:checked')?.value === 'complete-guide'
-        && document.querySelector('input[name="spotlights-sort"]:checked')?.value === 'popularity'
+        document.querySelector('select[name="spotlights-kind"]')?.value === 'complete-guide'
+        && document.querySelector('select[name="spotlights-sort"]')?.value === 'popularity'
         && !document.querySelector('#spotlights-results')?.textContent.includes('Loading the catalog')
       ));
       t.check('ordinary shelf navigation preserves Complete guides and popularity sort',
-        await page.$eval('input[name="spotlights-kind"]:checked', (input) => input.value) === 'complete-guide'
-        && await page.$eval('input[name="spotlights-sort"]:checked', (input) => input.value) === 'popularity'
+        await page.$eval('select[name="spotlights-kind"]', (input) => input.value) === 'complete-guide'
+        && await page.$eval('select[name="spotlights-sort"]', (input) => input.value) === 'popularity'
         && (await page.evaluate(() => location.hash)).includes('sort=popularity'));
 
       await page.setViewport({ width: 360, height: 800 });
@@ -3440,7 +3350,7 @@ const SCENARIOS = [
       t.check('the spotlight controls and their group labels wrap below the heading at 360 by 800 without horizontal overflow',
         narrow.scrollWidth <= narrow.viewport
         && narrow.controlsTop >= narrow.headingBottom
-        && narrow.labels === 7 && narrow.labelsVisible,
+        && narrow.labels === 2 && narrow.labelsVisible,
         JSON.stringify(narrow));
 
       // Each group names itself beside its own pills, so sorting reads apart from filtering and
@@ -3448,13 +3358,15 @@ const SCENARIOS = [
       // that group, so the bundled catalog shows all three.
       await page.setViewport({ width: 1280, height: 900 });
       await open(page, '/?catalog=actual#/spotlights');
-      await page.waitForSelector('#spotlights-filters:not([hidden]) .fp > span', { timeout: 15000 });
+      await page.waitForSelector('#spotlights-filters:not([hidden]) :is(.fp > span, select)', { timeout: 15000 });
       const groups = await page.evaluate(() => [
         ['sort', '.spotlight-sort'], ['kind', '.spotlight-filters'], ['category', '#spotlights-filters'],
       ].map(([name, selector]) => {
-        const legend = document.querySelector(`${selector} > legend`);
+        // A dropdown group shows its own label and keeps the legend for screen readers only.
+        const legend = document.querySelector(`${selector} > legend:not(.visually-hidden)`)
+          || document.querySelector(`${selector} .filter-select label`);
         const box = legend?.getBoundingClientRect();
-        const first = document.querySelector(`${selector} .fp > span`)?.getBoundingClientRect();
+        const first = document.querySelector(`${selector} :is(.fp > span, select)`)?.getBoundingClientRect();
         return {
           name,
           text: legend?.textContent.trim() ?? null,
@@ -4045,7 +3957,7 @@ const SCENARIOS = [
           return { ...rendered, name: accessible?.name ?? null };
         };
         const valid = (card) => card.count === 1 && card.visible && card.tag === 'A'
-          && card.text === 'Find a starting point.' && card.name === card.text
+          && card.text === 'Find a starting point' && card.name === card.text
           && card.heading === 'New to comics?'
           && card.paragraphs === 1
           && card.headingVisible && card.beforeExplore && card.otherEntries === 0 && card.linkHeight >= 44
@@ -4631,10 +4543,10 @@ const SCENARIOS = [
 
       const cardSelector = '#spotlights-results [data-story="list:adam-warlock-reading-order"]';
       const readSubset = async (kind) => {
-        await click(page, `input[name="spotlights-kind"][value="${kind}"]`);
+        await page.select('select[name="spotlights-kind"]', kind);
         await page.waitForFunction(
           (expected) => (
-            document.querySelector('input[name="spotlights-kind"]:checked')?.value === expected
+            document.querySelector('select[name="spotlights-kind"]')?.value === expected
             && !document.querySelector('#spotlights-results')?.textContent.includes('Loading the catalog')
           ),
           {},
@@ -4646,7 +4558,7 @@ const SCENARIOS = [
           const all = mod.shelfLists(mod.parseCatalog(catalog).lists, 'spotlights');
           const shown = mod.filterBySpotlightKind(all, selectedKind);
           return {
-            kind: document.querySelector('input[name="spotlights-kind"]:checked')?.value,
+            kind: document.querySelector('select[name="spotlights-kind"]')?.value,
             readings: shown.length,
             stories: mod.groupCatalog(shown).length,
             cards: document.querySelectorAll('#spotlights-results .catalog-card').length,
@@ -5843,6 +5755,7 @@ const SCENARIOS = [
           familiarity: document.querySelector('input[name="guide-start-familiarity"]:checked')?.value ?? null,
           favorite: select.value,
           subject: select.selectedOptions[0]?.textContent.trim(),
+          hint: visible('guide-start-hint'),
           starters: visible('guide-start-starters'),
           timeline: visible('guide-start-timeline'),
           match: visible('guide-start-match'),
@@ -5858,9 +5771,9 @@ const SCENARIOS = [
       await page.waitForFunction(() => location.hash === '#/new-to-comics'
         && document.activeElement?.id === 'new-to-comics-h');
       await page.waitForFunction(() => document.querySelectorAll('#guide-start-favorite option').length > 1);
-      t.check('the Home card opens the guide by keyboard with nothing preselected and the starter picks shown',
+      t.check('the Home card opens the guide by keyboard with nothing preselected and the answer hint shown',
         JSON.stringify(await answers()) === JSON.stringify({ familiarity: null, favorite: '', subject: 'No preference',
-          starters: true, timeline: false, match: false, optional: [], card: '', cards: 0 }), JSON.stringify(await answers()));
+          hint: true, starters: false, timeline: false, match: false, optional: [], card: '', cards: 0 }), JSON.stringify(await answers()));
 
       const familiarityRows = await page.$$eval('input[name="guide-start-familiarity"]', (inputs) =>
         inputs.map((input) => input.closest('label').getBoundingClientRect().toJSON()));
@@ -5930,7 +5843,7 @@ const SCENARIOS = [
       await page.waitForFunction(() => document.querySelectorAll('#guide-start-favorite option').length > 1);
       const reloaded = await answers();
       t.check('a reload starts the questions again',
-        reloaded.familiarity === null && reloaded.favorite === '' && reloaded.starters && !reloaded.match
+        reloaded.familiarity === null && reloaded.favorite === '' && reloaded.hint && !reloaded.starters && !reloaded.match
           && reloaded.optional.length === 0,
         JSON.stringify(reloaded));
 
@@ -5944,12 +5857,13 @@ const SCENARIOS = [
         heading: document.querySelector('#new-to-comics-h').textContent.trim(),
         familiarity: document.querySelector('input[name="guide-start-familiarity"]:checked')?.value ?? null,
         favorite: document.querySelector('#guide-start-favorite').value,
+        hint: !document.getElementById('guide-start-hint').hidden,
         starters: !document.getElementById('guide-start-starters').hidden,
         optional: !document.getElementById('guide-start-optional').hidden,
       }));
       await tab.close();
       t.check('a new tab opened at the guide shows it with no earlier answers',
-        fresh.heading === 'New to comics?' && fresh.familiarity === null && fresh.favorite === '' && fresh.starters
+        fresh.heading === 'New to comics?' && fresh.familiarity === null && fresh.favorite === '' && fresh.hint && !fresh.starters
           && !fresh.optional,
         JSON.stringify(fresh));
 
@@ -5991,7 +5905,7 @@ const SCENARIOS = [
         const ax = await ios.accessibility.snapshot({ root: handle });
         await handle.dispose();
         t.check(`on iOS the guide button is one 44px link named by its words at ${scale === '1' ? 'default' : 'largest'} text`,
-          target.adapted && target.name === 'Find a starting point.' && target.text === 'Find a starting point.'
+          target.adapted && target.name === 'Find a starting point' && target.text === 'Find a starting point'
             && target.hiddenChildren && target.width >= 44 && target.height >= 44
             && ax?.role === 'link' && ax.name === target.name && !ax.children?.length,
           JSON.stringify({ target, ax }));
@@ -6001,6 +5915,25 @@ const SCENARIOS = [
       await ios.waitForFunction(() => location.hash === '#/new-to-comics'
         && document.activeElement?.id === 'new-to-comics-h');
       t.check('on iOS the adapted guide button still opens the guide by keyboard', true);
+      // The iPad audit read Library's two add links as 19pt text inside their 44pt boxes (run
+      // 48054590051). The same adaptation the Search page's identical links use makes each box the
+      // one named native target.
+      await ios.evaluate(() => { location.hash = '#/library'; });
+      await ios.waitForSelector('#library-add .search-quiet-links a', { visible: true, timeout: 15000 });
+      const addLinks = await ios.$$eval('#library-add .search-quiet-links a', (links) => links.map((link) => ({
+        adapted: link.dataset.iosAccessibleTarget === 'true',
+        name: link.getAttribute('aria-label'),
+        text: link.textContent.trim(),
+        hiddenChildren: link.children.length > 0 && [...link.childNodes].every((node) => node.nodeType === Node.ELEMENT_NODE
+          ? node.getAttribute('aria-hidden') === 'true' : !node.textContent.trim()),
+        width: link.getBoundingClientRect().width,
+        height: link.getBoundingClientRect().height,
+      })));
+      t.check('on iOS each Library add link is one 44px link named by its words',
+        addLinks.length === 2 && addLinks.every((link) => link.adapted && link.name === link.text && link.hiddenChildren
+          && link.width >= 44 && link.height >= 44)
+          && addLinks.map((link) => link.name).join('|') === 'Import a Reading List|Add a comic by hand',
+        JSON.stringify(addLinks));
       await ios.close();
     },
   },
@@ -6603,12 +6536,15 @@ const SCENARIOS = [
         )),
         emptyMarkers: document.querySelectorAll('#catalog-results .timeline-year-marker.is-empty').length,
       }));
-      await click(page, '#catalog-clear');
+      await click(page, '#catalog-q ~ .field-clear');
       await page.waitForFunction((count) => document.querySelectorAll('#catalog-results .catalog-card').length === count, {}, cardCount);
-      await page.$eval('#catalog-filters input:not([value="all"])', (input) => input.click());
+      await page.$eval('#catalog-category', (select) => {
+        select.value = [...select.options].find((option) => option.value !== 'all').value;
+        select.dispatchEvent(new Event('change', { bubbles: true }));
+      });
       const filtered = await page.evaluate(() => ({
         featureVisible: Boolean(document.querySelector('#modern-timeline-feature')),
-        checked: document.querySelector('#catalog-filters input:checked')?.value ?? '',
+        checked: document.querySelector('#catalog-category')?.value ?? '',
         setupCard: Boolean(document.querySelector(
           '#catalog-results [data-story="list:setup-to-modern-timeline"]',
         )),
@@ -6620,7 +6556,7 @@ const SCENARIOS = [
         && filtered.featureVisible && filtered.checked !== 'all' && !filtered.setupCard
         && filtered.emptyMarkers === 0,
         JSON.stringify({ searched, filtered }));
-      await page.$eval('#catalog-filters input[value="all"]', (input) => input.click());
+      await page.select('#catalog-category', 'all');
       await page.waitForFunction((count) => document.querySelectorAll('#catalog-results .catalog-card').length === count, {}, cardCount);
 
       await page.setViewport({ width: 320, height: 900 });
@@ -6765,7 +6701,7 @@ const SCENARIOS = [
             && result.savedCount === representatives[index].count
         )),
         JSON.stringify(representativeResults));
-      await click(page, '#catalog-clear');
+      await click(page, '#catalog-q ~ .field-clear');
       await page.waitForFunction((count) => document.querySelectorAll('#catalog-results .catalog-card').length === count, {}, cardCount);
 
       const excluded = [
@@ -7340,6 +7276,11 @@ const SCENARIOS = [
       const peer = await page.browserContext().newPage();
       await preparePage(peer, page.__origin, null);
       await open(peer, '/');
+      // A fresh launch starts on Home (#1788), so the sibling opens the active list by its address.
+      await peer.waitForSelector('#view-home:not([hidden])', { timeout: 15000 });
+      await peer.evaluate(() => {
+        location.hash = `#/read/${JSON.parse(localStorage.getItem('mrt.state.v2')).active}`;
+      });
       await peer.waitForSelector('#view-read:not([hidden])', { timeout: 15000 });
       await openFullOrder(peer);
       await click(peer, '#rows [data-act="read"][data-key="900001"]');
@@ -7416,7 +7357,7 @@ const SCENARIOS = [
           && hidden.status.includes('Browser Check Order')
           && hidden.visibleTitle === 'Second Stop',
         JSON.stringify(hidden));
-      await click(page, '#catalog-clear');
+      await click(page, '#catalog-q ~ .field-clear');
       await page.waitForFunction(() => document.querySelector(
         '#catalog-results .catalog-card[aria-current="step"]',
       )?.dataset.story === 'list:browser-check');
@@ -8693,11 +8634,13 @@ const SCENARIOS = [
 
       await click(page, '.ri[data-view="library"]');
       await page.waitForFunction(() => document.querySelector('#view-library')?.hidden === false);
-      const libraryChoices = await page.$$eval('#view-library .library-tools [data-view]', (buttons) => (
+      const libraryChoices = await page.$$eval('#library-reading [data-view], #library-tools [data-view]', (buttons) => (
         buttons.map((button) => button.dataset.view)
       ));
-      t.check('Library groups its four library-wide destinations',
-        JSON.stringify(libraryChoices) === JSON.stringify(['library-read', 'progress', 'library-manual', 'library-rated']),
+      t.check('Library groups personal reading separately from the other library views',
+        JSON.stringify(libraryChoices) === JSON.stringify([
+          'library-read', 'library-rated', 'completed', 'progress', 'library-manual', 'library-missing',
+        ]),
         JSON.stringify(libraryChoices));
       await click(page, '#view-library [data-view="progress"]');
       const libraryChild = await page.evaluate(() => ({
@@ -8891,9 +8834,9 @@ const SCENARIOS = [
         searched.sentence === null && searched.title === 'Second Stop' && searched.focus === 'catalog-q',
         JSON.stringify(searched));
 
-      await click(page, '#catalog-clear');
+      await click(page, '#catalog-q ~ .field-clear');
       await page.waitForSelector('#catalog-results .shelf-orientation', { timeout: 15000 });
-      await click(page, 'input[name="catalog-category"][value="trade"]');
+      await page.select('#catalog-category', 'trade');
       await page.waitForFunction(() => document.querySelectorAll('#catalog-results .catalog-card').length === 1);
       const faceted = await page.evaluate(() => ({
         sentence: document.querySelector('#catalog-results .shelf-orientation')?.textContent ?? null,
@@ -8903,7 +8846,7 @@ const SCENARIOS = [
         faceted.sentence === null && faceted.title === 'Fixture Event 1',
         JSON.stringify(faceted));
 
-      await click(page, 'input[name="catalog-category"][value="all"]');
+      await page.select('#catalog-category', 'all');
       await page.waitForSelector('#catalog-results .shelf-orientation', { timeout: 15000 });
       await page.$eval('#catalog-q', (input) => {
         input.value = 'nothing-here';
@@ -9018,11 +8961,12 @@ const SCENARIOS = [
   },
   {
     id: 'search-clear',
-    title: 'each search keeps its Clear quiet beside the field (UX-24)',
+    title: 'each search keeps its clear X quiet inside the field (UX-24)',
     async run(page, t) {
       await page.setViewport({ width: 1280, height: 900 });
       await open(page, '/?catalog=actual#/home');
       const seen = [];
+      const hiddenStates = [];
       for (const [route, form, query] of [
         ['catalog', '#form-catalog-search', 'Avengers'],
         ['spotlights', '#form-spotlights-search', 'Spider'],
@@ -9032,12 +8976,15 @@ const SCENARIOS = [
         await page.evaluate((hash) => { location.hash = hash; }, `#/${route}`);
         const field = `${form} input[type="search"]`;
         await page.waitForSelector(field, { visible: true, timeout: 15000 });
+        const clear = `#${route}-q ~ .field-clear`;
+        const ariaHiddenOf = () => page.$eval(clear, (button) => button.getAttribute('aria-hidden'));
+        const ariaEmpty = await ariaHiddenOf();
         await page.$eval(field, (input, value) => {
           input.value = value;
           input.dispatchEvent(new Event('input', { bubbles: true }));
         }, query);
-        const clear = `#${route}-clear`;
         await page.waitForSelector(`${clear}:not([hidden])`, { visible: true, timeout: 15000 });
+        const ariaShown = await ariaHiddenOf();
         await page.mouse.move(0, 0);
         seen.push(await page.$eval(clear, (button) => {
           // A primary button drawn here for comparison, so the check needs no copy of the palette.
@@ -9046,11 +8993,14 @@ const SCENARIOS = [
           const fill = getComputedStyle(primary).backgroundColor;
           primary.remove();
           const style = getComputedStyle(button);
+          const field = button.parentElement.querySelector('input').getBoundingClientRect();
+          const box = button.getBoundingClientRect();
           return {
-            id: button.id,
-            text: button.textContent.trim(),
+            name: button.getAttribute('aria-label'),
+            inside: box.left >= field.left && box.right <= field.right + 1,
+            width: Math.round(box.width),
             background: style.backgroundColor,
-            border: style.borderTopColor,
+            border: style.borderTopWidth,
             primaryFill: fill,
             height: Math.round(button.getBoundingClientRect().height),
           };
@@ -9058,13 +9008,19 @@ const SCENARIOS = [
         await click(page, clear);
         await page.waitForFunction((selector) => document.querySelector(selector)?.value === ''
           && document.activeElement === document.querySelector(selector), {}, field);
+        hiddenStates.push({ route, ariaEmpty, ariaShown, ariaCleared: await ariaHiddenOf() });
       }
-      t.check('every search Clear is unfilled and borderless at rest, never the primary fill',
-        seen.length === 4 && seen.every((entry) => entry.text === 'Clear'
-          && entry.background === 'rgba(0, 0, 0, 0)' && entry.border === 'rgba(0, 0, 0, 0)'
+      t.check('every search X is named Clear search, sits inside its field, and is unfilled and borderless at rest',
+        seen.length === 4 && seen.every((entry) => entry.name === 'Clear search' && entry.inside && entry.width >= 24
+          && entry.background === 'rgba(0, 0, 0, 0)' && entry.border === '0px'
           && entry.primaryFill !== entry.background && entry.height >= 24),
         JSON.stringify(seen));
-      t.check('and each still empties its field and returns focus there', true);
+      t.check('and each X empties its field and returns focus there', true);
+      // iOS 18 WebKit exposed the display:none X to VoiceOver as a 10-point button on an empty field.
+      t.check('an empty field keeps its X out of the accessibility tree, and text brings it back',
+        hiddenStates.length === 4 && hiddenStates.every((entry) => entry.ariaEmpty === 'true'
+          && entry.ariaShown === null && entry.ariaCleared === 'true'),
+        JSON.stringify(hiddenStates));
     },
   },
   {
@@ -10184,6 +10140,43 @@ const SCENARIOS = [
         JSON.stringify({ unavailableRecorded, unavailableReport }));
       await unavailable.close();
 
+      // The same denied browser with a saved description: the rewrite is held back while the journal is
+      // unreadable, so the marker must stay unwritten for a later start to finish the cleanup. Its own
+      // context, because a tab without the restore lock, as beside this scenario's page, never reads the
+      // journal and goes ahead by design.
+      const owed = fixtureReadingState();
+      owed.issues[ORDER.items[0].issueId].description = 'Saved before descriptions were retired';
+      const heldBackContext = await page.browser().createBrowserContext();
+      const heldBack = await heldBackContext.newPage();
+      await preparePage(heldBack, page.__origin, page.__mutation);
+      await heldBack.evaluateOnNewDocument((state) => {
+        localStorage.removeItem('mrt.cache-purge.v1');
+        localStorage.setItem('mrt.settings', JSON.stringify({ cachePurge: 1 }));
+        localStorage.setItem('mrt.state.v2', state);
+        const denied = () => {
+          throw new DOMException('Storage access denied by the browser.', 'SecurityError');
+        };
+        Object.defineProperty(globalThis, 'indexedDB', {
+          configurable: true,
+          value: { open: denied, deleteDatabase: denied },
+        });
+      }, JSON.stringify(owed));
+      await open(heldBack, '/#/settings');
+      const markedAnyway = await heldBack.waitForFunction(
+        () => localStorage.getItem('mrt.cache-purge.v1') !== null,
+        { polling: 100, timeout: 5000 },
+      ).then(() => true, () => false);
+      const heldState = await heldBack.evaluate(() => ({
+        marker: localStorage.getItem('mrt.cache-purge.v1'),
+        description: Object.values(JSON.parse(localStorage.getItem('mrt.state.v2')).issues)
+          .some((issue) => Object.hasOwn(issue, 'description')),
+        report: document.querySelector('#cache-report').textContent,
+      }));
+      t.check('an unreadable journal with saved descriptions leaves the marker unwritten and the state untouched',
+        !markedAnyway && heldState.marker === null && heldState.description
+        && !/could not|unavailable/i.test(heldState.report), JSON.stringify(heldState));
+      await heldBackContext.close();
+
       const partlyDenied = await page.browserContext().newPage();
       await preparePage(partlyDenied, page.__origin, page.__mutation);
       await partlyDenied.evaluateOnNewDocument(() => {
@@ -10346,7 +10339,7 @@ const SCENARIOS = [
         const wrong = join(directory, 'wrong.json');
         await writeFile(wrong, corrupt.replace('newer', 'other'));
         await verify.uploadFile(wrong);
-        await page.waitForFunction(() => document.querySelector('#save-report').textContent.includes('does not match'));
+        await page.waitForFunction(() => document.querySelector('#save-report').textContent.includes('doesn\'t match'));
         await click(page, '#btn-start-fresh');
         await page.waitForSelector('#ask[open]');
         await click(page, '#ask-ok');
@@ -10356,7 +10349,7 @@ const SCENARIOS = [
         await verify.uploadFile(savedPath);
         await page.waitForFunction(() => document.querySelector('#save-report').textContent.includes('Verified the saved file')
           || document.querySelector('#save-report').textContent.includes('We couldn\'t check that file')
-          || document.querySelector('#save-report').textContent.includes('does not match'));
+          || document.querySelector('#save-report').textContent.includes('doesn\'t match'));
         const verificationReport = await page.$eval('#save-report', (el) => el.textContent);
         t.check('the saved file is explicitly verified before replacement',
           verificationReport.includes('Verified the saved file'), verificationReport);
@@ -10559,14 +10552,14 @@ const SCENARIOS = [
     },
   },
   {
-    id: 'synopsis-disclosure-447',
-    title: '447 and #1061 loaded summaries show in full and keep consent, focus and tab-only privacy',
+    id: 'summary-disclosure-447',
+    title: '447, #1061 and #1789 the reader shows no loaded summary and keeps consent and tab-only privacy',
     async run(page, t) {
       const errors = [];
       page.on('pageerror', (error) => errors.push(error.message));
       await page.evaluateOnNewDocument((items) => {
         const original = window.fetch;
-        window.__disclosure447 = { mode: 'answer', requests: [], held: [], opens: [] };
+        window.__disclosure447 = { requests: [], opens: [] };
         window.open = (...args) => { window.__disclosure447.opens.push(args); return {}; };
         window.fetch = (input, init) => {
           const url = new URL(typeof input === 'string' ? input : input.url, location.href);
@@ -10576,33 +10569,19 @@ const SCENARIOS = [
             return Promise.resolve(new Response(JSON.stringify({ issue_count: 3 }), { status: 200 }));
           }
           if (!match) return original(input, init);
-          const state = window.__disclosure447;
           const id = Number(match[1]);
-          state.requests.push({ id, cache: init?.cache, url: url.href });
+          window.__disclosure447.requests.push({ id, cache: init?.cache, url: url.href });
           const item = items.find((candidate) => candidate.issueId === id);
-          const answer = () => new Response(JSON.stringify({
+          return Promise.resolve(new Response(JSON.stringify({
             id, title: item?.title ?? `Synthetic issue ${id}`, issue_number: '1',
-            description: state.mode === 'missing' ? null : `Synthetic plot 447 for ${id}.`,
-          }), { status: 200, headers: { 'content-type': 'application/json' } });
-          if (state.mode === 'failure') return Promise.reject(new TypeError('Synthetic offline response'));
-          if (state.mode === 'hold') {
-            return new Promise((resolve) => {
-              const held = { finish: () => resolve(answer()), aborted: false };
-              init?.signal?.addEventListener('abort', () => { held.aborted = true; }, { once: true });
-              state.held.push(held);
-            });
-          }
-          return Promise.resolve(answer());
+            description: `Synthetic plot 447 for ${id}.`,
+          }), { status: 200, headers: { 'content-type': 'application/json' } }));
         };
       }, ORDER.items);
       await importOrder(page);
-      const first = ORDER.items[0].issueId;
       const second = ORDER.items[1].issueId;
       const listId = (await readState(page)).active;
       const readHash = `#/read/${encodeURIComponent(listId)}`;
-      const frames = () => page.evaluate(() => new Promise((resolve) => requestAnimationFrame(
-        () => requestAnimationFrame(resolve),
-      )));
       const navigate = async (hash) => {
         await page.evaluate((next) => { location.hash = next; }, hash);
         await page.waitForFunction((next) => location.hash === next, {}, hash);
@@ -10615,140 +10594,26 @@ const SCENARIOS = [
         } else await page.waitForSelector('#view-read:not([hidden])');
       };
       const inspect = (id) => navigate(`#/issue/${id}?list=${encodeURIComponent(listId)}`);
-      const fetchBulk = async () => {
-        await click(page, '#btn-synopsis');
-        await page.waitForSelector('#ask[open]');
-        await click(page, '#ask-ok');
-        await page.waitForFunction(() => document.querySelector('#synopsis-status').textContent
-          === 'All synopses fetched, for this tab only.');
-      };
+      const noSummary = (selector) => page.$eval(selector, (node) => node.hidden && node.textContent === '');
       const saved = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
       await click(page, '#btn-hero-read');
       t.check('official reader opens without fetching, revealing or changing saved data',
         await page.evaluate((before) => window.__disclosure447.opens.length === 1
           && window.__disclosure447.requests.length === 0
           && localStorage.getItem('mrt.state.v2') === before, saved));
-      const shown = (selector, id) => page.$eval(selector, (node, want) => (
-        !node.hidden && node.textContent === `Synthetic plot 447 for ${want}.`
-      ), id);
-      const unloaded = (selector) => page.$eval(selector, (node) => !node.textContent.includes('Synthetic plot 447'));
-      t.check('#1061 the hero has no summary before one is loaded', await unloaded('#hero-desc'));
-      await fetchBulk();
-      t.check('#1061 a fetched summary shows in full in the hero at once, with no reveal control',
-        await shown('#hero-desc', first)
+      t.check('#1789 the hero shows no story summary and no reveal control',
+        await noSummary('#hero-desc')
         && await page.evaluate(() => !document.querySelector('#btn-hero-description')
-          && !/Show story summary|Hide story summary|spoiler/i.test(document.querySelector('#hero').textContent)
-          && window.__disclosure447.opens.length === 1));
-      await inspect(first);
-      t.check('#1061 Issue Details shows the same loaded summary in full, with no reveal control',
-        await shown('#issue-focus-desc', first) && await page.evaluate(() => !document.querySelector('#btn-issue-description')));
-      await navigate(readHash);
-      t.check('fetching and showing summaries leave all saved bytes and notes unchanged',
-        await page.evaluate((before) => localStorage.getItem('mrt.state.v2') === before, saved));
+          && !/Show story summary|Hide story summary|spoiler/i.test(document.querySelector('#hero').textContent)));
       await click(page, '#btn-hero-done');
       await page.waitForFunction((title) => document.querySelector('#hero-title').textContent === title, {}, ORDER.items[1].title);
-      t.check('#1061 Done moves the hero to the next comic and shows its loaded summary', await shown('#hero-desc', second));
-      await inspect(first);
-      t.check('the read flag does not erase a loaded summary', await shown('#issue-focus-desc', first));
+      t.check('#1789 Done moves the hero to the next comic, which also shows no story summary', await noSummary('#hero-desc'));
       await inspect(second);
-      t.check('#1061 every loaded summary shows in details', await shown('#issue-focus-desc', second));
+      t.check('#1789 Issue Details shows no story summary and no reveal control',
+        await noSummary('#issue-focus-desc') && await page.evaluate(() => !document.querySelector('#btn-issue-description')));
       const afterDone = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
-
-      // Known factual metadata comes from the same synthetic source, but only explicit synopsis
-      // consent may put its plot in the separate tab store.
-      const untracked = 947001;
-      await navigate(`#/issue/${untracked}`);
-      t.check('untracked metadata does not expose its returned plot automatically',
-        await page.$eval('#issue-focus-desc', (node) => !node.textContent.includes('Synthetic plot 447')));
-      const requests = await page.evaluate(() => window.__disclosure447.requests.length);
-      await page.focus('#btn-issue-synopsis');
-      await page.keyboard.press('Enter');
-      await page.waitForSelector('#ask[open]');
-      t.check('#1061 individual consent keeps the storage and allowance promises without a spoiler warning',
-        await page.$eval('#ask-body', (node) => !/spoiler/i.test(node.textContent)
-          && node.textContent.includes('stay in this tab until reload')
-          && node.textContent.includes('uses your request allowance')
-          && node.textContent.trim().split(/(?<=[.!?])\s+/).length === 2)
-        && await page.$eval('#ask-ok', (node) => node.textContent.trim() === 'Load summary'));
-      await click(page, '#ask-cancel');
-      await frames();
-      t.check('declining individual consent makes no synopsis request',
-        await page.evaluate((count) => window.__disclosure447.requests.length === count, requests));
-      await click(page, '#btn-issue-synopsis');
-      await page.waitForSelector('#ask[open]');
-      await inspect(second);
-      await navigate(`#/issue/${untracked}`);
-      const beforeOldConsent = await page.evaluate(() => window.__disclosure447.requests.length);
-      await click(page, '#ask-ok');
-      await frames();
-      t.check('leaving and returning while consent is open cannot revive its old request',
-        await page.evaluate((count) => window.__disclosure447.requests.length === count, beforeOldConsent));
-      await page.focus('#btn-issue-synopsis');
-      await click(page, '#btn-issue-synopsis');
-      await page.waitForSelector('#ask[open]');
-      await click(page, '#ask-ok');
-      await page.waitForFunction(() => document.querySelector('#issue-focus-desc').textContent.startsWith('Synthetic plot 447'));
-      t.check('#1061 a confirmed individual load shows in full and moves focus to the summary',
-        await page.$eval('#issue-focus-desc', (node) => !node.hidden && document.activeElement === node
-          && node.textContent === 'Synthetic plot 447 for 947001.'));
-
-      await navigate('#/issue/947002');
-      await page.evaluate(() => { window.__disclosure447.mode = 'missing'; });
-      await click(page, '#btn-issue-synopsis');
-      await page.waitForSelector('#ask[open]');
-      await click(page, '#ask-ok');
-      await page.waitForFunction(() => document.querySelector('#btn-issue-synopsis').hidden
-        && document.querySelector('#btn-cancel-issue-synopsis').hidden);
-      t.check('missing synopsis remains readable, without a no-op fetch or disclosure',
-        await page.$eval('#issue-focus-desc', (node) => !node.hidden && node.textContent.includes('No synopsis')));
-      await page.evaluate(() => { window.__disclosure447.mode = 'answer'; });
-      await navigate('#/issue/947003');
-      await page.evaluate(() => { window.__disclosure447.mode = 'failure'; });
-      await click(page, '#btn-issue-synopsis');
-      await page.waitForSelector('#ask[open]');
-      await click(page, '#ask-ok');
-      await page.waitForFunction(() => document.querySelector('#issue-synopsis-status').textContent.includes('could not be reached'));
-      t.check('failed synopsis stays retryable and its failure message is visible',
-        await page.$eval('#btn-issue-synopsis', (node) => !node.hidden)
-        && await page.$eval('#issue-synopsis-status', (node) => !node.hidden));
-      await page.evaluate(() => { window.__disclosure447.mode = 'hold'; });
-      await click(page, '#btn-issue-synopsis');
-      await page.waitForSelector('#ask[open]');
-      await click(page, '#ask-ok');
-      await page.waitForFunction(() => window.__disclosure447.held.length === 1);
-      t.check('in-flight individual request exposes status and Stop, not plot',
-        await page.$eval('#btn-cancel-issue-synopsis', (node) => !node.hidden)
-        && await page.$eval('#issue-focus-desc', (node) => !node.textContent.includes('Synthetic plot 447')));
-      await click(page, '#btn-cancel-issue-synopsis');
-      await page.evaluate(() => {
-        window.__disclosure447.mode = 'answer';
-        window.__disclosure447.held[0].finish();
-      });
-      await frames();
-      t.check('Stop aborts and a late successful response cannot reveal or hide Retry',
-        await page.evaluate(() => window.__disclosure447.held[0].aborted
-          && !document.querySelector('#btn-issue-synopsis').hidden
-          && !document.querySelector('#issue-focus-desc').textContent.includes('Synthetic plot 447')));
-
       await navigate(readHash);
-      await inspect(second);
-      await click(page, '.ri[data-view="data"]');
-      await page.waitForSelector('#view-data:not([hidden])');
-      await page.evaluate(() => document.querySelector('#form-settings').requestSubmit());
-      await page.waitForFunction(() => document.querySelector('#api-report').textContent.includes('API URL saved'));
-      t.check('saving even the same source clears both dormant plot paragraphs',
-        await page.evaluate(() => ['#hero-desc', '#issue-focus-desc'].every((selector) => (
-          !document.querySelector(selector).textContent.includes('Synthetic plot 447')
-        ))));
-      await navigate(readHash);
-      await fetchBulk();
-      t.check('#1061 refetching after a same-source save shows the summary in full again', await shown('#hero-desc', second));
-      await page.reload({ waitUntil: 'load' });
-      await page.waitForSelector('#view-read:not([hidden])');
-      t.check('a loaded summary does not survive reload', await unloaded('#hero-desc'));
-      await fetchBulk();
-      t.check('#1061 refetching after reload shows the summary in full', await shown('#hero-desc', second));
-      t.check('all synopsis journeys preserve read progress and notes after the deliberate Done action',
+      t.check('moving between screens preserves read progress and notes after the deliberate Done action',
         await page.evaluate((before) => localStorage.getItem('mrt.state.v2') === before, afterDone));
       t.check('no disclosure or prose enters localStorage, sessionStorage or exported backups',
         await page.evaluate(async () => {
@@ -10759,9 +10624,6 @@ const SCENARIOS = [
           ]);
           return !/Synthetic plot 447/.test(durable);
         }));
-      t.check('synthetic issue requests retain no-store',
-        await page.evaluate(() => window.__disclosure447.requests.length > 0
-          && window.__disclosure447.requests.every((request) => request.cache === 'no-store')));
 
       const oldFile = await page.evaluate(async () => {
         const { captureCompleteBackup, createCompleteBackup } = await import('/js/lib/completeBackup.js');
@@ -10781,409 +10643,88 @@ const SCENARIOS = [
       const restoredChoice = await page.evaluate(() => JSON.parse(localStorage.getItem('mrt.settings')).hideDescriptions);
       await navigate(readHash);
       await page.waitForFunction((title) => document.querySelector('#hero-title').textContent === title, {}, ORDER.items[1].title);
-      await fetchBulk();
-      const heroAfterRestore = await shown('#hero-desc', second) && await page.evaluate(() => (
+      const heroAfterRestore = await noSummary('#hero-desc') && await page.evaluate(() => (
         !document.querySelector('#btn-hero-description')
         && ![...document.querySelectorAll('#hero button')].some((button) => /^(Show|Hide) story summary/i.test(button.textContent.trim()))
       ));
       await inspect(second);
-      const issueAfterRestore = await shown('#issue-focus-desc', second) && await page.evaluate(() => (
+      const issueAfterRestore = await noSummary('#issue-focus-desc') && await page.evaluate(() => (
         !document.querySelector('#btn-issue-description')
         && ![...document.querySelectorAll('#view-issue button')].some((button) => /^(Show|Hide) story summary/i.test(button.textContent.trim()))
       ));
-      t.check('#1061 an older backup restores its hiding choice but loaded summaries still show in full without reveal controls',
+      t.check('#1061 an older backup restores its hiding choice and neither screen grows a reveal control',
         restoredChoice === true && heroAfterRestore && issueAfterRestore,
         JSON.stringify({ restoredChoice, heroAfterRestore, issueAfterRestore }));
       t.check('summary journeys produce no unhandled page errors', errors.length === 0, JSON.stringify(errors));
     },
   },
   {
-    id: 'synopsis-consent',
-    title: 'synopsis fetching waits for consent that names what will happen',
+    id: 'story-summary-link-1789',
+    title: '#1789 a comic with a verified viewer links its Story Summary to the Marvel Comics app',
     async run(page, t) {
-      await page.evaluateOnNewDocument(() => { window.__mrtSynopsis = 'answer'; });
-      await importOrder(page);
-
-      await click(page, '#btn-synopsis');
-      await page.waitForFunction(() => document.querySelector('#ask')?.open === true, { timeout: 15000 });
-      const before = await page.evaluate(() => ({
-        body: document.querySelector('#ask-body')?.textContent.replace(/\s+/g, ' ').trim() ?? '',
-        description: document.querySelector('#hero-desc')?.textContent ?? '',
-        open: document.querySelector('#ask')?.open === true,
-        requests: window.__mrtIssueRequestLog ?? [],
-      }));
-      t.check('the synopsis disclaimer opens before any issue request starts',
-        before.open && before.requests.length === 0, JSON.stringify(before));
-      t.check('the synopsis disclaimer uses the approved two-sentence message',
-        before.body === "Marvel's synopses come from an unaffiliated community service, "
-          + 'and stay in this tab until reload. '
-          + 'Fetching a whole Reading List takes a few minutes and uses your request allowance.',
-        before.body);
-      t.check('nothing is fetched while synopsis consent remains unanswered',
-        before.requests.length === 0 && !before.description.includes('Fixture synopsis from'),
-        JSON.stringify(before));
-
-      await click(page, '#ask-cancel');
-      await page.waitForFunction(() => document.querySelector('#ask')?.open !== true, { timeout: 15000 });
-      await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(
-        () => requestAnimationFrame(resolve),
-      )));
-      const declined = await page.evaluate(() => ({
-        fetchHidden: document.querySelector('#btn-synopsis')?.hidden ?? null,
-        requests: window.__mrtIssueRequestLog ?? [],
-        stopHidden: document.querySelector('#btn-cancel-synopsis')?.hidden ?? null,
-      }));
-      t.check('declining synopsis consent starts no run',
-        declined.requests.length === 0 && declined.fetchHidden === false && declined.stopHidden === true,
-        JSON.stringify(declined));
-    },
-  },
-  {
-    id: 'synopsis-durability',
-    title: 'fetched synopsis prose never enters durable browser storage',
-    async run(page, t) {
-      await page.evaluateOnNewDocument(() => { window.__mrtSynopsis = 'answer'; });
-      await importOrder(page);
-      await page.evaluate(async () => {
-        const { ResponseCache } = await import('/js/cache.js');
-        const cache = new ResponseCache({
-          baseUrl: 'https://synopsis-sentinel.example.test/v1',
-          schemaVersion: 2,
-        });
-        await cache.set('/sentinel', { id: 'synopsis-storage-sentinel' });
+      const errors = [];
+      page.on('pageerror', (error) => errors.push(error.message));
+      await page.evaluateOnNewDocument(() => {
+        window.__summaryLink1789 = { opens: [] };
+        window.open = (...args) => { window.__summaryLink1789.opens.push(args); return {}; };
       });
-
-      await click(page, '#btn-synopsis');
-      await page.waitForFunction(() => document.querySelector('#ask')?.open === true, { timeout: 15000 });
-      await click(page, '#ask-ok');
-      await page.waitForFunction(
-        () => document.querySelector('#synopsis-status')?.textContent === 'All synopses fetched, for this tab only.',
-        { timeout: 20000 },
-      );
-
-      const expectedIds = ORDER.items.map((issue) => issue.issueId);
-      t.check('#1061 bulk-fetched plot shows in full without a reveal',
-        await page.$eval('#hero-desc', (node) => !node.hidden && node.textContent.includes('Fixture synopsis from')));
-      const observed = await page.evaluate(() => ({
-        description: document.querySelector('#hero-desc')?.textContent ?? '',
-        requests: window.__mrtIssueRequestLog ?? [],
-      }));
-      if (observed.requests.length !== expectedIds.length
-        || observed.requests.some((entry, index) => entry.issueId !== expectedIds[index])
-        || !observed.description.includes('Fixture synopsis from')) {
-        throw new Error(`durability precondition failed: ${JSON.stringify(observed)}`);
-      }
-      t.check('every synopsis issue request disables the browser cache',
-        observed.requests.every((entry) => entry.cache === 'no-store'),
-        JSON.stringify(observed.requests));
-
-      const durable = await page.evaluate(async () => {
-        const state = JSON.parse(localStorage.getItem('mrt.state.v2') || '{}');
-        const local = Object.keys(localStorage).map((key) => ({
-          key,
-          value: localStorage.getItem(key) ?? '',
-        }));
-        const databases = [];
-        for (const info of await indexedDB.databases()) {
-          if (!info.name) continue;
-          const db = await new Promise((resolve, reject) => {
-            const request = indexedDB.open(info.name);
-            request.onsuccess = () => resolve(request.result);
-            request.onerror = () => reject(request.error);
-          });
-          const storeNames = [...db.objectStoreNames];
-          const stores = [];
-          if (storeNames.length) {
-            const tx = db.transaction(storeNames, 'readonly');
-            const records = await Promise.all(storeNames.map((name) => new Promise((resolve, reject) => {
-              const request = tx.objectStore(name).getAll();
-              request.onsuccess = () => resolve(request.result);
-              request.onerror = () => reject(request.error);
-            })));
-            storeNames.forEach((name, index) => stores.push({ name, records: records[index] }));
-          }
-          databases.push({ name: info.name, stores });
-          db.close();
-        }
-        return { databases, local, state };
-      });
-      const savedIssues = Object.values(durable.state.issues ?? {});
-      t.check('no saved issue holds fetched synopsis prose',
-        savedIssues.length === expectedIds.length
-          && savedIssues.every((issue) => !Object.prototype.hasOwnProperty.call(issue, 'description')),
-        JSON.stringify(savedIssues));
-      t.check('no localStorage key holds fetched synopsis prose',
-        durable.local.length > 0
-          && durable.local.every((entry) => !entry.value.includes('Fixture synopsis from')),
-        JSON.stringify(durable.local));
-
-      const stores = durable.databases.flatMap((database) => database.stores.map((store) => ({
-        database: database.name,
-        ...store,
-      })));
-      const records = stores.flatMap((store) => store.records);
-      const storageDetail = {
-        databases: durable.databases.length,
-        stores: stores.length,
-        records: records.length,
-        sentinel: records.some((record) => JSON.stringify(record).includes('synopsis-storage-sentinel')),
-      };
-      t.check('no IndexedDB store holds fetched synopsis prose',
-        storageDetail.databases > 0
-          && storageDetail.stores > 0
-          && storageDetail.records > 0
-          && storageDetail.sentinel
-          && records.every((record) => !JSON.stringify(record).includes('Fixture synopsis from')),
-        JSON.stringify(storageDetail));
-
-      const activeList = durable.state.active;
+      // 113918 is joined to viewer 23890 in the bundled table; the fixture comics have no viewer.
+      const linked = 113918;
+      const state = fixtureReadingState();
+      const first = ORDER.items[0];
+      delete state.issues[first.issueId];
+      state.issues[linked] = { ...first, issueId: linked, source: 'curated' };
+      state.lists.fixture.itemIds = [linked, ...state.lists.fixture.itemIds.slice(1)];
+      state.lists.fixture.catalogId = null;
+      await open(page, '/?catalog=browser-check');
+      await page.evaluate((saved, key) => {
+        localStorage.setItem('mrt.state.v2', JSON.stringify(saved));
+        localStorage.setItem('mrt.settings', JSON.stringify({ filter: 'all', covers: true, theme: 'system', apiBase: '' }));
+        localStorage.removeItem(key);
+      }, state, HOME_UPDATES_SEEN_KEY);
       await page.reload({ waitUntil: 'load' });
-      await page.waitForSelector('#view-read:not([hidden])', { timeout: 15000 });
-      const afterReload = [];
-      for (const issue of ORDER.items) {
-        await page.evaluate((issueId, listId) => {
-          location.hash = `#/issue/${issueId}?list=${encodeURIComponent(listId)}`;
-        }, issue.issueId, activeList);
-        await page.waitForFunction(
-          (title) => document.querySelector('#issue-focus-h')?.textContent.trim() === title,
-          { timeout: 15000 },
-          issue.title,
-        );
-        afterReload.push(await page.$eval('#issue-focus-desc', (node) => node.textContent.trim()));
-      }
-      t.check('reloading loses every fetched synopsis',
-        afterReload.length === expectedIds.length
-          && afterReload.every((description) => !description.includes('Fixture synopsis from')),
-        JSON.stringify(afterReload));
-    },
-  },
-  {
-    id: 'synopsis-service-change',
-    title: 'a service change drops old prose before the next consent',
-    async run(page, t) {
-      await page.evaluateOnNewDocument(() => { window.__mrtSynopsis = 'answer'; });
-      await importOrder(page);
-      await click(page, '#btn-synopsis');
-      await page.waitForFunction(() => document.querySelector('#ask')?.open === true, { timeout: 15000 });
-      await click(page, '#ask-ok');
-      await page.waitForFunction(
-        () => document.querySelector('#synopsis-status')?.textContent === 'All synopses fetched, for this tab only.',
-        { timeout: 20000 },
-      );
-      const before = await page.evaluate(() => ({
-        description: document.querySelector('#hero-desc')?.textContent ?? '',
-        hash: location.hash,
-        requests: window.__mrtIssueRequestLog ?? [],
+      await settleSeededState(page);
+      const readLink = (selector) => page.$eval(selector, (node) => ({
+        hidden: node.hidden,
+        visible: node.checkVisibility(),
+        href: node.getAttribute('href'),
+        target: node.getAttribute('target'),
+        rel: node.getAttribute('rel'),
+        text: node.textContent.trim(),
+        label: node.getAttribute('aria-label'),
+        inMore: Boolean(node.closest('#hero-more-actions')),
       }));
-      if (!before.description.includes(`Fixture synopsis from ${new URL(DEFAULT_BASE).host}`)) {
-        throw new Error(`service-change precondition failed: ${JSON.stringify(before)}`);
-      }
-
-      const nextBase = 'https://synopsis-next.example.test/v1';
-      await click(page, '.ri[data-view="data"]');
-      await page.waitForSelector('#view-data:not([hidden])', { timeout: 15000 });
-      await page.evaluate((value) => {
-        document.querySelector('#api-base').value = value;
-        document.querySelector('#form-settings').requestSubmit();
-      }, nextBase);
-      await page.waitForFunction(
-        () => document.querySelector('#api-report')?.textContent.includes('API URL saved'),
-        { timeout: 15000 },
-      );
-      const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('mrt.settings') || '{}'));
-      t.check('the newly typed synopsis service address is saved',
-        saved.apiBase === nextBase, JSON.stringify(saved));
-
-      await page.evaluate((hash) => { location.hash = hash; }, before.hash);
-      await page.waitForSelector('#view-read:not([hidden])', { timeout: 15000 });
-      const cleared = await page.$eval('#hero-desc', (node) => node.textContent.trim());
-      t.check('changing synopsis service drops prose from the previous service',
-        !cleared.includes('Fixture synopsis from'), cleared);
-
-      const requestsBefore = before.requests.length;
-      await click(page, '#btn-synopsis');
-      await page.waitForFunction(() => document.querySelector('#ask')?.open === true, { timeout: 15000 });
-      const disclaimer = await page.$eval('#ask-body', (node) => node.textContent.replace(/\s+/g, ' ').trim());
-      t.check('the next synopsis consent keeps the community-source and temporary-retention notice',
-        disclaimer.includes('unaffiliated community service')
-          && disclaimer.includes('stay in this tab until reload'), disclaimer);
-      await click(page, '#ask-ok');
-      await page.waitForFunction(
-        (count) => (window.__mrtIssueRequestLog ?? []).length > count,
-        { timeout: 15000 },
-        requestsBefore,
-      );
-      const nextRequest = await page.evaluate((count) => (window.__mrtIssueRequestLog ?? [])[count] ?? null,
-        requestsBefore);
-      t.check('the next synopsis run asks the new service rather than the previous one',
-        nextRequest?.url.startsWith(`${nextBase}/issues/`), JSON.stringify(nextRequest));
-      await page.waitForFunction(
-        () => document.querySelector('#synopsis-status')?.textContent === 'All synopses fetched, for this tab only.',
-        { timeout: 20000 },
-      );
-      // #1061: with nothing hidden, the new source's summary shows at once, from the new service.
-      t.check('the new source shows its own summary, never the previous source\'s',
-        await page.$eval('#hero-desc', (node) => !node.hidden && node.textContent.includes('Fixture synopsis from')
-          && node.textContent.includes(new URL('https://synopsis-next.example.test/v1').host)));
-    },
-  },
-  {
-    id: 'synopsis-journey',
-    title: 'the ordinary synopsis journey reports, displays and stops its work',
-    async run(page, t) {
-      await page.evaluateOnNewDocument(() => { window.__mrtSynopsis = 'journey'; });
-      await importLongOrder(page);
-
-      const imported = await page.evaluate(() => {
-        const state = JSON.parse(localStorage.getItem('mrt.state.v2') || '{}');
-        return {
-          active: state.active,
-          count: state.lists?.[state.active]?.itemIds?.length ?? 0,
-          title: document.querySelector('#hero-title')?.textContent.trim() ?? '',
-        };
-      });
-      t.check('the long synopsis reading order imports before the run',
-        imported.count === LONG_ORDER.items.length && imported.title === LONG_ORDER.items[0].title,
-        JSON.stringify(imported));
-
-      const affordances = await page.evaluate(() => ({
-        fetch: {
-          hidden: document.querySelector('#btn-synopsis')?.hidden ?? null,
-          text: document.querySelector('#btn-synopsis')?.textContent.trim() ?? '',
-        },
-        stop: {
-          hidden: document.querySelector('#btn-cancel-synopsis')?.hidden ?? null,
-          text: document.querySelector('#btn-cancel-synopsis')?.textContent.trim() ?? '',
-        },
-      }));
-      t.check('the reading view offers Fetch synopses',
-        affordances.fetch.hidden === false && affordances.fetch.text === 'Fetch synopses',
-        JSON.stringify(affordances.fetch));
-      t.check('the reading view provides the Stop synopses affordance',
-        affordances.stop.hidden === true && affordances.stop.text === 'Stop synopses',
-        JSON.stringify(affordances.stop));
-
-      await click(page, '#btn-synopsis');
-      await page.waitForFunction(() => document.querySelector('#ask')?.open === true, { timeout: 15000 });
-      await click(page, '#ask-ok');
-      await page.waitForFunction(
-        () => (window.__mrtIssueRequestLog ?? []).length === 9,
-        { timeout: 20000 },
-      );
-      t.check('#1061 an arrived current plot shows in full during bulk fetching',
-        await page.$eval('#hero-desc', (node) => !node.hidden && node.textContent.trim() !== ''));
-      const running = await page.evaluate(() => ({
-        description: document.querySelector('#hero-desc')?.textContent.trim() ?? '',
-        fetchHidden: document.querySelector('#btn-synopsis')?.hidden ?? null,
-        requests: window.__mrtIssueRequestLog ?? [],
-        status: document.querySelector('#synopsis-status')?.textContent.trim() ?? '',
-        stopHidden: document.querySelector('#btn-cancel-synopsis')?.hidden ?? null,
-      }));
-      t.check('an active synopsis run reports its progress',
-        running.status.startsWith(`Fetching synopses 8 of ${LONG_ORDER.items.length}`), running.status);
-      t.check('Stop synopses replaces Fetch synopses while the run is active',
-        running.fetchHidden === true && running.stopHidden === false, JSON.stringify(running));
-
-      const expectedIds = LONG_ORDER.items.slice(0, 9).map((issue) => issue.issueId);
-      const requestedIds = running.requests.map((request) => request.issueId);
-      t.check('the current issue is inside the first nine synopsis requests',
-        requestedIds.length === 9
-          && requestedIds.join(',') === expectedIds.join(',')
-          && requestedIds.includes(LONG_ORDER.items[0].issueId),
-        JSON.stringify(requestedIds));
-      t.check('an answered synopsis is displayed on the current issue',
-        running.description === `Fixture synopsis from ${new URL(DEFAULT_BASE).host} for ${LONG_ORDER.items[0].issueId}.`,
-        running.description);
-      t.check('an issue already asked about no longer says its story summary is unloaded',
-        running.description !== 'Story summary has not been loaded.',
-        running.description);
-
-      await click(page, '#btn-cancel-synopsis');
-      await page.waitForFunction(
-        () => window.__mrtSynopsisHeldAborted === true
-          && /^Stopped after /.test(document.querySelector('#synopsis-status')?.textContent ?? ''),
-        { timeout: 15000 },
-      );
-      await page.waitForFunction(
-        () => document.querySelector('#announcer')?.textContent
-          .includes('What arrived is held for this tab only.'),
-        { timeout: 15000 },
-      );
-      const stopped = await page.evaluate(() => ({
-        announcement: document.querySelector('#announcer')?.textContent.replace(/\s+/g, ' ').trim() ?? '',
-        requests: window.__mrtIssueRequestLog ?? [],
-      }));
-      t.check('stopping the synopsis run prevents any further issue request',
-        stopped.requests.length === 9, JSON.stringify(stopped.requests));
-      t.check('the cancellation announcement says arrived prose remains for this tab',
-        stopped.announcement.includes('What arrived is held for this tab only.'),
-        stopped.announcement);
-    },
-  },
-  {
-    id: 'synopsis',
-    title: 'a synopsis run counts what it was told, not what it asked',
-    async run(page, t) {
-      // Registered before the first navigation, because the stub in preparePage is installed the
-      // same way and a flag set after load is one the app has already gone past. Read at fetch
-      // time rather than at install time so the two orderings cannot matter.
-      await page.evaluateOnNewDocument(() => { window.__mrtSynopsis = 'refuse'; });
-      await importOrder(page);
-
-      await click(page, '#btn-synopsis');
-      await page.waitForFunction(() => document.querySelector('#ask')?.open === true, { timeout: 15000 });
-      await click(page, '#ask-ok');
-
-      // Waiting on the harness's own count of refusals rather than on the status line, and rather
-      // than on a clock. The line is what is under test, so waiting for it to name a refusal makes
-      // a broken build starve the wait and report a timeout instead of the claim that failed; and
-      // the run is three issues at 400ms each, so a fixed sleep is either too early to have lost
-      // anything or late enough that the queue has emptied.
-      await page.waitForFunction(() => (window.__mrtRefused ?? 0) >= 1, { timeout: 20000 });
-
-      // Read and stopped inside one evaluation on purpose. Reading the line, returning it, and
-      // then sending a second call to click stop leaves a gap in which the run can finish, and a
-      // finished run makes the claim untestable rather than false.
-      const at = await page.evaluate(() => {
-        const line = document.querySelector('#synopsis-status')?.textContent ?? '';
-        const stop = document.querySelector('#btn-cancel-synopsis');
-        const going = stop?.hidden === false;
-        stop?.click();
-        return { line, going };
-      });
-      t.check('the run against a refusing service was still going when it was stopped', at.going, JSON.stringify(at));
-
-      const running = /^Fetching synopses (\d+) of (\d+)/.exec(at.line);
-      t.check('a running line counts none of the refusals as fetched',
-        !!running && Number(running[1]) === 0 && Number(running[2]) === ORDER_COUNT, JSON.stringify(at.line));
-      t.check('a running line names what it could not reach',
-        / \d+ could not be reached\.$/.test(at.line), JSON.stringify(at.line));
-
-      await page.waitForFunction(
-        () => /^Stopped after /.test(document.querySelector('#synopsis-status')?.textContent ?? ''),
-        { timeout: 15000 },
-      );
-      const after = await page.evaluate(() => ({
-        line: document.querySelector('#synopsis-status')?.textContent ?? '',
-        fetchHidden: document.querySelector('#btn-synopsis')?.hidden ?? null,
-      }));
-
-      const stopped = /^Stopped after (\d+) of (\d+)\./.exec(after.line);
-      t.check('a stopped run counts none of the refused requests as fetched',
-        !!stopped && Number(stopped[1]) === 0 && Number(stopped[2]) === ORDER_COUNT, JSON.stringify(after.line));
-      // Asserted apart from the count, because the two are separate promises made by separate
-      // fixes. Deleting the failure clause from the stopped line leaves every other assertion here
-      // green, so without this the first fix of this series would be the one part of it that
-      // nothing watched.
-      t.check('a stopped run names what it could not reach',
-        /^Stopped after \d+ of \d+\. \d+ could not be reached\.$/.test(after.line), JSON.stringify(after.line));
-      // The one that matters most. Both lines read the same counter, and while only some of the
-      // readers subtracted the failures the number moved backwards in front of the reader at the
-      // moment they pressed stop: a run showing three fetched became a run that had stopped after
-      // none.
-      t.check('and the count a stop leaves behind is the one that was already on screen',
-        !!running && !!stopped && running[1] === stopped[1], `${JSON.stringify(at.line)} then ${JSON.stringify(after.line)}`);
-      t.check('the fetch button comes back once the run is stopped', after.fetchHidden === false, JSON.stringify(after));
+      const expected = 'https://www.marvelcomicsapp.com/issues/23890';
+      const linkShown = (link) => !link.hidden && link.href === expected && link.target === '_blank'
+        && link.rel === 'noopener noreferrer' && link.text === 'Story Summary'
+        && link.label === `Story Summary: ${first.title} on Marvel Comics`;
+      await page.evaluate(() => { location.hash = '#/read/fixture'; });
+      await page.waitForFunction((title) => !document.querySelector('#view-read').hidden
+        && document.querySelector('#hero-title').textContent === title, { timeout: 15000 }, first.title);
+      await page.evaluate(() => { document.querySelector('#hero-more-actions').open = true; });
+      const hero = await readLink('#btn-hero-summary');
+      t.check('the reading hero offers a Story Summary link to the Marvel Comics app details page',
+        linkShown(hero) && hero.visible && hero.inMore, JSON.stringify(hero));
+      await page.evaluate((id) => { location.hash = `#/issue/${id}?list=fixture`; }, linked);
+      await page.waitForFunction((title) => !document.querySelector('#view-issue').hidden
+        && !document.querySelector('#issue-focus-card').hidden
+        && document.querySelector('#issue-focus-h').textContent === title, { timeout: 15000 }, first.title);
+      const issue = await readLink('#btn-issue-summary');
+      t.check('the comic screen offers the same Story Summary link',
+        linkShown(issue) && issue.visible, JSON.stringify(issue));
+      const unlinked = ORDER.items[1].issueId;
+      await page.evaluate((id) => { location.hash = `#/issue/${id}?list=fixture`; }, unlinked);
+      await page.waitForFunction((title) => !document.querySelector('#view-issue').hidden
+        && !document.querySelector('#issue-focus-card').hidden
+        && document.querySelector('#issue-focus-h').textContent === title, { timeout: 15000 }, ORDER.items[1].title);
+      const none = await readLink('#btn-issue-summary');
+      t.check('a comic without a verified viewer offers no Story Summary link and no guessed address',
+        none.hidden && !none.visible && none.href === null && none.label === null, JSON.stringify(none));
+      t.check('no story summary loading control or status remains in the page',
+        await page.evaluate(() => ['btn-synopsis', 'btn-issue-synopsis', 'synopsis-status', 'btn-cancel-synopsis',
+          'issue-synopsis-status', 'btn-cancel-issue-synopsis'].every((id) => !document.getElementById(id))));
+      t.check('showing the links opened nothing', await page.evaluate(() => window.__summaryLink1789.opens.length === 0));
+      t.check('no page errors', errors.length === 0, JSON.stringify(errors));
     },
   },
   {
@@ -11228,7 +10769,7 @@ const SCENARIOS = [
           await page.waitForSelector(`#view-add-${prefix}:not([hidden])`);
           await query(prefix, value);
           // Top stacks comics under the local groups, so the comic layout is measured in its own scope.
-          if (prefix === 'search') await click(page, '#search-scopes [data-scope="comics"]');
+          if (prefix === 'search') await chooseScope(page, 'comics');
           const compact = await page.evaluate((mode) => {
             const form = document.querySelector(`#${mode}-selection-form`);
             const first = document.querySelector(`#${mode}-results .comic-choice`).getBoundingClientRect();
@@ -11360,7 +10901,7 @@ const SCENARIOS = [
 
       await page.setViewport({ width: 390, height: 844 });
       await query('search', 'AX Fixture');
-      await click(page, '#search-scopes [data-scope="comics"]');
+      await chooseScope(page, 'comics');
       await page.waitForFunction(() => document.querySelectorAll('#search-results .comic-choice').length === 50);
       await page.evaluate(() => new Promise((resolve) => {
         window.scrollTo(0, 0);
@@ -11437,7 +10978,7 @@ const SCENARIOS = [
       };
       const comicRequests = () => page.evaluate(() => window.__mrtListSearchFetches.filter((url) => url.includes('/search/issues')).length);
       const state = () => page.evaluate(() => ({
-        pressed: [...document.querySelectorAll('#search-scopes [aria-pressed="true"]')].map((node) => node.dataset.scope),
+        pressed: [document.querySelector('#search-scope')?.value].filter(Boolean),
         scopes: document.querySelector('#search-scopes').checkVisibility(),
         panes: document.querySelector('#search-panes').checkVisibility(),
         count: document.querySelector('#search-count').textContent,
@@ -11449,7 +10990,8 @@ const SCENARIOS = [
         comics: document.querySelector('#search-comics').checkVisibility(),
         listRows: document.querySelectorAll('#search-lists-results .catalog-row').length,
         shownComics: [...document.querySelectorAll('#search-results .comic-choice')].filter((row) => row.checkVisibility()).length,
-        focus: document.activeElement?.id || document.activeElement?.dataset?.scope || document.activeElement?.tagName,
+        focus: document.activeElement?.id === 'search-scope' ? document.activeElement.value
+          : document.activeElement?.id || document.activeElement?.tagName,
       }));
       const snapshot = () => page.evaluate(() => ({
         local: JSON.stringify(Object.entries(localStorage).sort()),
@@ -11494,12 +11036,12 @@ const SCENARIOS = [
 
       await page.evaluate(() => { window.__mrtAnnounced = []; });
       await click(page, '#search-lists-more');
-      await page.waitForFunction(() => document.querySelector('#search-scopes [data-scope="lists"]').getAttribute('aria-pressed') === 'true');
+      await page.waitForFunction(() => document.querySelector('#search-scope')?.value === 'lists');
       await page.waitForFunction(() => window.__mrtAnnounced.length > 0);
       await new Promise((resolve) => setTimeout(resolve, 700));
       const lists = await state();
       const listsAnnounced = await page.evaluate(() => window.__mrtAnnounced);
-      t.check('See all presses the Reading Lists scope, shows all 14 with its count, and keeps focus on that scope',
+      t.check('See all chooses the Reading Lists scope, shows all 14 with its count, and keeps focus on the scope dropdown',
         lists.pressed.join() === 'lists' && lists.listRows === 14 && lists.count === '14 Reading Lists'
           && !lists.series && !lists.creators && !lists.comics && lists.focus === 'lists'
           && listsAnnounced.join('|') === '14 Reading Lists', JSON.stringify({ lists, listsAnnounced }));
@@ -11510,9 +11052,9 @@ const SCENARIOS = [
       await page.waitForFunction(() => document.querySelector('#search-count').textContent === '14 Reading Lists');
       await page.focus('#search-q');
       await page.keyboard.press('Enter');
-      await click(page, '#search-scopes [data-scope="comics"]');
+      await chooseScope(page, 'comics');
       const offline = await state();
-      await click(page, '#search-scopes [data-scope="lists"]');
+      await chooseScope(page, 'lists');
       const offlineLists = await state();
       const offlineRequests = await comicRequests();
       await page.setOfflineMode(false);
@@ -11522,7 +11064,7 @@ const SCENARIOS = [
         JSON.stringify({ offline, offlineLists, offlineRequests, requestsBeforeOffline }));
 
       await type('Fixture Event');
-      await click(page, '#search-scopes [data-scope="top"]');
+      await chooseScope(page, 'top');
       await page.evaluate(() => window.scrollTo(0, 0));
       const requestsBefore = await comicRequests();
       await page.focus('#search-q');
@@ -11543,7 +11085,7 @@ const SCENARIOS = [
       const requestsAfterLookup = await comicRequests();
       const switches = [];
       for (const scope of ['lists', 'universes', 'series', 'creators', 'comics', 'top']) {
-        await click(page, `#search-scopes [data-scope="${scope}"]`);
+        await chooseScope(page, scope);
         switches.push({ scope, ...await page.evaluate(() => ({
           same: document.querySelector('#search-results input[type="checkbox"]') === window.__mrtPicked,
           checked: window.__mrtPicked.checked,
@@ -11560,7 +11102,7 @@ const SCENARIOS = [
       await page.evaluate(() => document.querySelector('#search-results input[type="checkbox"]').click());
       await type('Fixture Events');
       const requestsNewQuery = await comicRequests();
-      await click(page, '#search-scopes [data-scope="comics"]');
+      await chooseScope(page, 'comics');
       await page.waitForFunction(() => /comics? shown|No comics match/.test(document.querySelector('#search-count').textContent));
       await page.focus('#search-q');
       await page.keyboard.press('Enter');
@@ -11572,7 +11114,7 @@ const SCENARIOS = [
       // last on the page, and left the focused box off screen. Comics alone still brings them up.
       await page.setViewport({ width: 390, height: 450 });
       const phoneEnter = async (scope, text) => {
-        await click(page, `#search-scopes [data-scope="${scope}"]`);
+        await chooseScope(page, scope);
         await type(text);
         await page.evaluate(() => window.scrollTo(0, 0));
         await page.focus('#search-q');
@@ -11593,12 +11135,12 @@ const SCENARIOS = [
         JSON.stringify({ phoneTop, phoneComics }));
       await page.setViewport({ width: 1280, height: 900 });
 
-      await click(page, '#search-scopes [data-scope="top"]');
+      await chooseScope(page, 'top');
       await type('');
       await page.waitForFunction(() => document.querySelector('#search-browse').checkVisibility());
       await click(page, '#search-browse [data-scope-tile="series"]');
       const seriesTile = await state();
-      t.check('the Series tile presses the Series scope, focuses the box and shows a short hint',
+      t.check('the Series tile chooses the Series scope, focuses the box and shows a short hint',
         seriesTile.pressed.join() === 'series' && seriesTile.focus === 'search-q' && seriesTile.scopes
           && seriesTile.count === 'Type a series name to find it.' && !seriesTile.browse, JSON.stringify(seriesTile));
       await type('House');
@@ -11613,17 +11155,17 @@ const SCENARIOS = [
 
       await click(page, '[data-view="add"]');
       await page.waitForSelector('#view-add:not([hidden])');
-      await click(page, '#search-scopes [data-scope="top"]');
+      await chooseScope(page, 'top');
       await type('');
       await click(page, '#search-browse [data-scope-tile="creators"]');
       const creatorsTile = await state();
-      t.check('the Creators tile presses the Creators scope, focuses the box and shows a short hint',
+      t.check('the Creators tile chooses the Creators scope, focuses the box and shows a short hint',
         creatorsTile.pressed.join() === 'creators' && creatorsTile.focus === 'search-q'
           && creatorsTile.count === 'Type a creator’s name to find them.', JSON.stringify(creatorsTile));
-      await click(page, '#search-scopes [data-scope="top"]');
+      await chooseScope(page, 'top');
 
       for (const scope of ['lists', 'series', 'creators']) {
-        await click(page, `#search-scopes [data-scope="${scope}"]`);
+        await chooseScope(page, scope);
         await type(`Fixture Event local ${scope}`);
         await new Promise((resolve) => setTimeout(resolve, 700));
         const beforeEnter = await comicRequests();
@@ -11639,7 +11181,7 @@ const SCENARIOS = [
       }
 
       for (const [index, action] of ['typing', 'row focus', 'Preview', 'local scope'].entries()) {
-        await click(page, '#search-scopes [data-scope="top"]');
+        await chooseScope(page, 'top');
         await type(`Fixture Event${'!'.repeat(index + 1)}`);
         await page.waitForFunction(() => document.querySelectorAll('#search-lists-results .catalog-row').length === 3);
         await page.evaluate(() => {
@@ -11658,7 +11200,7 @@ const SCENARIOS = [
         } else if (action === 'row focus') {
           await page.focus('#search-lists-results .catalog-row [data-act="import"]');
         } else if (action === 'local scope') {
-          await click(page, '#search-scopes [data-scope="lists"]');
+          await chooseScope(page, 'lists');
         } else {
           await page.focus('#search-lists-results .catalog-row .catalog-card-preview');
           await page.keyboard.press('Enter');
@@ -11684,7 +11226,7 @@ const SCENARIOS = [
         const focus = await page.evaluate(() => {
           const rect = document.activeElement.getBoundingClientRect();
           return { top: rect.top, bottom: rect.bottom, id: document.activeElement.id,
-            scope: document.activeElement.dataset.scope,
+            scope: document.activeElement.id === 'search-scope' ? document.activeElement.value : undefined,
             preview: document.activeElement.classList.contains('catalog-card-preview'),
             import: document.activeElement.dataset.act === 'import' };
         });
@@ -11695,7 +11237,7 @@ const SCENARIOS = [
           JSON.stringify({ scrollBefore, scrollAfter, focus }));
       }
 
-      await click(page, '#search-scopes [data-scope="top"]');
+      await chooseScope(page, 'top');
       await type('Fixture Event');
       await page.waitForFunction(() => document.querySelectorAll('#search-lists-results .catalog-row').length === 3);
       await page.evaluate(() => { window.scrollTo(0, 0); window.__mrtListImportOffline = true; });
@@ -11760,19 +11302,19 @@ const SCENARIOS = [
           const box = document.querySelector('#search-lists').getBoundingClientRect();
           const row = document.querySelector('#search-lists-results .catalog-row');
           const action = row.querySelector('.btn').getBoundingClientRect();
-          const scopes = [...document.querySelectorAll('#search-scopes .search-scope')].map((node) => node.getBoundingClientRect());
+          const scopes = [...document.querySelectorAll('#search-scopes #search-scope')].map((node) => node.getBoundingClientRect());
           return {
             overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth,
             full: Math.abs(more.width - box.width) < 1,
             action: action.right <= row.getBoundingClientRect().right + 0.5 && action.height >= 24,
-            scopes: scopes.every((rect) => rect.height >= 44 && rect.width >= 44),
+            scopes: scopes.length === 1 && scopes.every((rect) => rect.height >= 44 && rect.width >= 44),
           };
         });
       };
       const phone = await layout(390, 844);
       const narrow = await layout(700, 900);
       const wide = await layout(701, 900);
-      t.check('at 390 and 700px the rows fit and See all spans the group; at 701px it sizes to its words; every scope is 44px',
+      t.check('at 390 and 700px the rows fit and See all spans the group; at 701px it sizes to its words; the scope dropdown is 44px',
         !phone.overflow && phone.full && phone.action && phone.scopes && !narrow.overflow && narrow.full && narrow.action
           && !wide.overflow && !wide.full && wide.action && wide.scopes, JSON.stringify({ phone, narrow, wide }));
 
@@ -11837,19 +11379,32 @@ const SCENARIOS = [
           hiddenChildren: [...link.childNodes].every((node) =>
             node.nodeType === Node.ELEMENT_NODE && node.getAttribute('aria-hidden') === 'true'),
           prefix: link.previousElementSibling?.textContent,
+          prefixHidden: link.previousElementSibling?.getAttribute('aria-hidden') === 'true',
         })));
         t.check(`iOS source links keep their contextual name as one 44px target and their passive prefix at ${width}px`,
           sources.length === 1 && sources.every((source) => source.name.startsWith('Source of ')
             && source.name.endsWith(source.text) && source.width >= 44 && source.height >= 44
-            && source.hiddenChildren && source.prefix === 'Source: '),
+            && source.hiddenChildren && source.prefix === 'Source: ' && source.prefixHidden),
           JSON.stringify(sources));
+        const scopeHandle = await page.$('#search-scope');
+        const scopeAX = await page.accessibility.snapshot({ root: scopeHandle });
+        await scopeHandle.dispose();
+        const scopeCaption = await page.$eval('label[for="search-scope"]', (caption) => ({
+          hiddenAX: caption.getAttribute('aria-hidden') === 'true',
+          visible: caption.checkVisibility() && caption.getBoundingClientRect().height > 0,
+          name: document.getElementById('search-scope').getAttribute('aria-label'),
+        }));
+        t.check(`on iOS the scope dropdown carries its caption's name and the caption is no second target at ${width}px`,
+          scopeCaption.hiddenAX && scopeCaption.visible && scopeCaption.name === 'Show results for'
+            && scopeAX?.role === 'combobox' && scopeAX.name === 'Show results for',
+          JSON.stringify({ scopeCaption, scopeAX }));
       }
 
       await page.evaluate(() => {
         document.documentElement.style.setProperty('--ios-text-scale', '1');
         window.__mrtAnnounced = [];
       });
-      await click(page, '#search-scopes [data-scope="top"]');
+      await chooseScope(page, 'top');
       const beforeSpelling = await comicRequests();
       const selectedBefore = await page.$eval('#search-selection-form .comic-selection-count', (node) => node.textContent);
       await type('Fixture Evnet');
@@ -11895,12 +11450,12 @@ const SCENARIOS = [
       t.check('keyboard choice keeps Top, focuses the filled box, preserves comic picks and makes no lookup',
         await page.evaluate((name) => document.activeElement?.id === 'search-q'
           && document.querySelector('#search-q').value === name
-          && document.querySelector('#search-scopes [data-scope="top"]').getAttribute('aria-pressed') === 'true',
+          && document.querySelector('#search-scope').value === 'top',
         spelling.names[0]) && await comicRequests() === beforeSpelling
           && await page.$eval('#search-selection-form .comic-selection-count', (node) => node.textContent) === selectedBefore);
 
       await page.evaluate(() => Object.defineProperty(navigator, 'onLine', { configurable: true, value: false }));
-      await click(page, '#search-scopes [data-scope="creators"]');
+      await chooseScope(page, 'creators');
       await type('hickamn');
       await page.waitForFunction(() => !document.querySelector('#search-suggestions').hidden);
       await page.emulateMediaFeatures([
@@ -11916,7 +11471,7 @@ const SCENARIOS = [
       await page.keyboard.press('Enter');
       await page.waitForFunction(() => document.querySelectorAll('#search-creators-results article').length > 0);
       t.check('offline choice shows the creator in its retained scope without a comic request',
-        await page.$eval('#search-scopes [data-scope="creators"]', (button) => button.getAttribute('aria-pressed') === 'true')
+        await page.$eval('#search-scope', (select) => select.value === 'creators')
           && await comicRequests() === beforeSpelling);
       await type('');
       t.check('clearing the query withdraws suggestions', await page.$eval('#search-suggestions', (node) => node.hidden));
@@ -12954,7 +12509,7 @@ const SCENARIOS = [
       const after = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
       t.check('all recovery journeys leave saved lists, active choice, progress and notes byte-identical',
         after === before, JSON.stringify(savedStateDifference(before, after)));
-      t.check('metadata Retry never starts synopsis disclosure or changes reader launch controls',
+      t.check('metadata Retry never opens a dialog or changes reader launch controls',
         await page.evaluate(() => (
           (window.__mrtIssueRequests ?? 0) === 0 && !document.querySelector('dialog[open]')
         )));
@@ -13059,7 +12614,8 @@ const SCENARIOS = [
         hash: location.hash,
         requests: window.__mrtIssueRequests ?? 0,
         context: document.querySelector('#issue-focus-context')?.textContent.trim(),
-        synopsisHidden: document.querySelector('#btn-issue-synopsis')?.hidden,
+        summaryHidden: document.querySelector('#btn-issue-summary')?.hidden === true,
+        summaryHref: document.querySelector('#btn-issue-summary')?.getAttribute('href') ?? null,
         stateSame: localStorage.getItem('mrt.state.v2') === savedState,
       }), coming.state);
       t.check('a direct negative bundled issue resolves only through validated order membership',
@@ -13067,8 +12623,8 @@ const SCENARIOS = [
           && negative.context.includes(CATALOG.lists[0].name)
           && negative.requests === 0,
         JSON.stringify(negative));
-      t.check('a negative bundled issue offers no upstream synopsis and writes no state',
-        negative.synopsisHidden && negative.stateSame, JSON.stringify(negative));
+      t.check('a negative bundled issue offers no Story Summary link and writes no state',
+        negative.summaryHidden && negative.summaryHref === null && negative.stateSame, JSON.stringify(negative));
 
       await open(page, '/');
       await openBrowseCategory(page, 'timeline');
@@ -13386,7 +12942,7 @@ const SCENARIOS = [
         { waitUntil: 'load' },
       );
       await page.waitForSelector(
-        `#view-read:not([hidden]) #btn-hero-inspect[data-context-id="fixture"][data-issue-id="${fixture.lists.fixture.itemIds[0]}"]`,
+        `#view-read:not([hidden]) #hero-title-link[data-context-id="fixture"][data-issue-id="${fixture.lists.fixture.itemIds[0]}"]`,
         { visible: true, timeout: 15000 },
       );
       const seeded = await readState(page);
@@ -13551,7 +13107,8 @@ const SCENARIOS = [
         completed: document.querySelector('#list-wrap-up').hidden === false,
         hero: document.querySelector('#hero').hidden === false,
         ring: document.querySelector('#ring-sub').textContent,
-        count: document.querySelector('#full-count').textContent,
+        ringShown: !document.querySelector('#ring-wrap').hidden,
+        heroCount: document.querySelector('#hero-progress-count').textContent,
         focused: document.activeElement?.id,
         fullHidden: document.querySelector('#full').hidden,
         filtersHidden: document.querySelector('#reading-filters').hidden,
@@ -13561,7 +13118,7 @@ const SCENARIOS = [
       t.check('a fresh empty list has honest copy, no completion, and a focused Reading heading',
         initial.empty && initial.emptyHeading === 'No comics yet'
         && !initial.completed && !initial.hero
-        && initial.ring === 'Nothing in this list' && initial.count === 'No comics yet'
+        && initial.ring === 'Nothing in this list' && initial.ringShown
         && initial.focused === 'order-name', JSON.stringify(initial));
       t.check('an empty list offers Search without filters or no-match controls',
         initial.fullHidden && initial.filtersHidden && !initial.noMatch
@@ -13621,7 +13178,7 @@ const SCENARIOS = [
       const partial = await readingStatus();
       t.check('partial progress keeps a next issue and accurate counts',
         partial.hero && !partial.empty && !partial.completed
-        && partial.ring === '1 of 2 read' && partial.count === '1 unread'
+        && !partial.ringShown && partial.heroCount === '1 of 2 read'
         && await page.$eval('#hero-title', (node) => node.textContent === 'Second manual issue 441'),
         JSON.stringify(partial));
       await click(page, '.brand[data-view="home"]');
@@ -13634,7 +13191,7 @@ const SCENARIOS = [
       const completed = await readingStatus();
       t.check('a nonempty completed list retains completion copy, counts and heading focus',
         completed.completed && !completed.empty && !completed.hero
-        && completed.ring === 'All read' && completed.count === 'All read'
+        && completed.ring === 'All read' && completed.ringShown
         && completed.focused === 'list-wrap-up-h'
         && await page.$eval('#list-wrap-up-h', (node) => node.textContent === 'Wrap up this Reading List')
         && await page.$eval('#list-wrap-up a[href="#/browse"]', (node) => node.checkVisibility()),
@@ -13655,7 +13212,7 @@ const SCENARIOS = [
       const removed = await readingStatus();
       t.check('removing the final issue restores the same empty state',
         removed.empty && !removed.completed && !removed.hero
-        && removed.count === 'No comics yet' && removed.ring === 'Nothing in this list',
+        && removed.ringShown && removed.ring === 'Nothing in this list',
         JSON.stringify(removed));
       await click(page, '.brand[data-view="home"]');
       t.check('Home also returns to empty wording after last removal',
@@ -13888,7 +13445,6 @@ const SCENARIOS = [
           rows: document.querySelectorAll('#rows .row').length,
           order: full && shelf ? full.compareDocumentPosition(shelf) : 0,
           action: document.querySelector('#full-action')?.textContent.trim(),
-          state: document.querySelector('#full-count')?.textContent.trim(),
           summaryHeight: summary?.getBoundingClientRect().height ?? 0,
           active: document.activeElement?.id ?? '',
           focusInRows: document.querySelector('#rows')?.contains(document.activeElement) ?? false,
@@ -13896,10 +13452,9 @@ const SCENARIOS = [
       });
       t.check('an ordinary 219-issue route stays closed with zero row DOM',
         starting.open === false && starting.rows === 0, JSON.stringify(starting));
-      t.check('Coming up precedes the full Reading List and states total and unread counts',
+      t.check('Coming up precedes the full Reading List and states its total',
         !!(starting.order & 2)
-          && starting.action === 'View all 219 comics'
-          && starting.state === '219 unread',
+          && starting.action === 'View all 219 comics',
         JSON.stringify(starting));
       t.check('the native summary has a 44 pixel target without taking focus into the unopened rows',
         starting.summaryHeight >= 44 && !starting.focusInRows, JSON.stringify(starting));
@@ -14158,7 +13713,7 @@ const SCENARIOS = [
       t.check('the native summary exposes its complete name and expanded state',
         /Full Reading List/.test(snapshot?.name ?? '')
           && /Hide full Reading List/.test(snapshot?.name ?? '')
-          && /217 unread/.test(snapshot?.name ?? '')
+          && !/unread/.test(snapshot?.name ?? '')
           && snapshot?.expanded === true,
         JSON.stringify(snapshot));
       const forcedColors = await page.evaluate(() => {
@@ -14330,8 +13885,8 @@ const SCENARIOS = [
         visible: !document.querySelector('#view-read').hidden,
         name: document.querySelector('#order-name').textContent,
         next: document.querySelector('#hero-title').textContent,
-        context: document.querySelector('#btn-hero-inspect').dataset.contextId,
-        issue: document.querySelector('#btn-hero-inspect').dataset.issueId,
+        context: document.querySelector('#hero-title-link').dataset.contextId,
+        issue: document.querySelector('#hero-title-link').dataset.issueId,
       }));
       const beforeSelection = JSON.parse(beforeRefusedSelection);
       t.check('an owned stop opens the exact saved list the path counts it by',
@@ -15357,7 +14912,7 @@ const SCENARIOS = [
 
       await click(page, '#btn-rail-toggle');
       await click(page, '#sidebar-panel #list-nav .ri');
-      await click(page, '#btn-hero-inspect');
+      await click(page, '#hero-title-link');
       await page.waitForSelector('#view-issue:not([hidden])', { timeout: 15000 });
       const issue = await measureHeading();
       t.check('Issue detail keeps the compact header and an early heading',
@@ -15843,7 +15398,7 @@ const SCENARIOS = [
         JSON.stringify(hierarchy));
 
       await activateByKeyboard('#sidebar-panel #list-nav .ri', 'view-read');
-      await click(page, '#btn-hero-inspect');
+      await click(page, '#hero-title-link');
       await page.waitForSelector('#view-issue:not([hidden])');
       const issueHash = await page.evaluate(() => location.hash);
       await page.goBack({ waitUntil: 'load' });
@@ -17250,14 +16805,11 @@ const SCENARIOS = [
   },
   {
     id: 'issue-action-names',
-    title: 'issue action names contain their labels and track every availability override',
+    title: 'issue action names contain their labels and rows show no retired Marvel Unlimited record',
     async run(page, t) {
       const actions = [
         ['up', 'Move up'],
         ['down', 'Move down'],
-        ['override-available', 'Record as available in Unlimited'],
-        ['override-unavailable', 'Record as unavailable in Unlimited'],
-        ['override-clear', 'Clear your Unlimited record'],
         ['remove', 'Remove from list'],
       ];
       const metadata = [
@@ -17265,7 +16817,6 @@ const SCENARIOS = [
         { mu: '2999-01-01', badge: 'scheduled' },
         { mu: '2000-01-01', badge: 'expected' },
       ];
-      const choices = ['override-available', 'override-unavailable', 'override-clear'];
       const normalize = (text) => text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
       // The observed round trip changed only these write stamps, not any saved user content.
       const userState = ({ writeToken: _token, exportedAt: _stamp, ...content }) => content;
@@ -17291,22 +16842,38 @@ const SCENARIOS = [
             && [...document.querySelectorAll('#rows .row .cb')].map((button) => Number(button.dataset.key)).join(',') === ids.join(','),
           { timeout: 15000 }, saved.lists.fixture.itemIds);
           const before = userState(await readState(page));
-          for (let step = 0; step <= choices.length; step += 1) {
-            const scope = `${width}px ${badge} step ${step}`;
+          {
+            const scope = `${width}px ${badge}`;
             const row = '#rows .row:first-of-type';
-            const expectedBadge = step === 1 ? 'override-available' : step === 2 ? 'override-unavailable' : badge;
-            await page.waitForSelector(`${row} .badge-${expectedBadge}`, { timeout: 15000 });
             await revealReadingControl(page, `${row} [data-act="up"]`);
+            const retired = await page.$eval('#rows', (node) => ({
+              records: node.querySelectorAll('.availability-record, .availability-choice, [data-act^="override"]').length,
+              text: /Unlimited/.test(`${node.textContent} ${[...node.querySelectorAll('[aria-label], [data-tooltip]')]
+                .map((entry) => `${entry.getAttribute('aria-label') ?? ''} ${entry.dataset.tooltip ?? ''}`).join(' ')}`),
+            }));
+            t.check(`${scope}: rows show no Marvel Unlimited record, choice or wording`,
+              retired.records === 0 && !retired.text, JSON.stringify(retired));
             t.check(`${scope}: the first-row disclosure is open`,
               await page.$eval(`${row} [data-act="more"]`, (button) => button.getAttribute('aria-expanded') === 'true'));
             await page.$eval(row, (element) => element.scrollIntoView({ block: 'start' }));
-            for (const [act, phrase] of step === 0 ? actions : actions.filter(([act]) => act.startsWith('override-'))) {
+            for (const [act, phrase] of actions) {
               const button = await page.$(`${row} [data-act="${act}"]`);
               await button.focus();
               await page.waitForFunction((text) => {
                 const tip = document.querySelector('#action-tip');
                 return tip && !tip.hidden && tip.textContent === text;
               }, {}, await button.evaluate((element) => element.dataset.tooltip));
+              const covered = await button.evaluate((element) => [...element.closest('.ract').querySelectorAll('button, a[href]')]
+                .filter((other) => other !== element && other.getClientRects().length).flatMap((other) => {
+                const box = other.getBoundingClientRect();
+                const x = box.left + box.width / 2;
+                const y = box.top + box.height / 2;
+                if (y < 0 || y > innerHeight) return [];
+                const hit = document.elementFromPoint(x, y);
+                return other.contains(hit) ? [] : [`${other.dataset.act ?? other.textContent.trim()} under ${hit?.className}`];
+              }));
+              t.check(`${scope}: ${phrase}'s hint leaves the row's other commands clickable`,
+                covered.length === 0, JSON.stringify(covered));
               const computed = await page.accessibility.snapshot({ root: button, interestingOnly: false });
               const rendered = await button.evaluate((element) => {
                 const label = element.querySelector('.mini-label');
@@ -17334,10 +16901,9 @@ const SCENARIOS = [
                 && rendered.hasTooltip && rendered.tooltip.includes(phrase) && rendered.tooltipContent.includes(phrase),
                 JSON.stringify(rendered));
             }
-            if (step < choices.length) await click(page, `${row} [data-act="${choices[step]}"]`);
           }
           const after = userState(await readState(page));
-          t.check(`${width}px ${badge}: clearing explicit overrides restores metadata without changing list or progress`,
+          t.check(`${width}px ${badge}: reading the commands keeps the saved override, list and progress`,
             JSON.stringify(after) === JSON.stringify(before), JSON.stringify({ before, after }));
           await revealReadingControl(page, `#rows [data-key="${second.issueId}"][data-act="up"]`);
           const other = await page.$(`#rows [data-key="${second.issueId}"][data-act="up"]`);
@@ -17415,26 +16981,22 @@ SCENARIOS.push({
     const filters = await page.$$eval('input[name="filter"]', (inputs) => inputs.map((input) => input.parentElement.textContent.trim()));
     t.check('the reading filters are All, Unread, Deferred and Read only (owner, 19 Nov 2026)',
       filters.join('|') === 'All|Unread|Deferred|Read', filters.join('|'));
-    for (const [act, badge, text] of [
-      ['override-unavailable', 'override-unavailable', 'You marked it unavailable in Unlimited'],
-      ['override-available', 'override-available', 'You marked it available in Unlimited'],
-      ['override-clear', 'expected', `Unlimited date: ${first.mu.slice(0, 10)} (passed)`],
-    ]) {
-      await click(page, row(first.issueId, act));
-      const visible = await page.$eval(`#rows .row .badge-${badge}`, (node) => node.textContent);
-      const hero = await page.$eval('#hero-facts', (node) => node.textContent);
-      // #1061: the record moved off the reading card into Comic details, which the next check reads.
-      t.check(`${act} is explicit in the row and the reading card leaves the record to Comic details`,
-        visible === text && !hero.includes('Unlimited'), `${visible} / ${hero}`);
-    }
+    // The owner retired every Marvel Unlimited reference on 2026-12-07, so a saved date shows nowhere.
+    const retired = await page.evaluate(() => ({
+      records: document.querySelectorAll('#rows .availability-record, #rows [data-act^="override"]').length,
+      rows: document.querySelector('#rows').textContent.includes('Unlimited'),
+      hero: document.querySelector('#hero-facts').textContent.includes('Unlimited'),
+    }));
+    t.check('rows and the reading card show no Marvel Unlimited record for a saved date',
+      retired.records === 0 && !retired.rows && !retired.hero, JSON.stringify(retired));
 
-    await click(page, '#btn-hero-inspect');
+    await click(page, '#hero-title-link');
     await page.waitForSelector('#view-issue:not([hidden]) #issue-focus-card:not([hidden])');
-    t.check('availability is visible normal metadata with no troubleshooting disclosure',
-      await page.$eval('#issue-focus-facts', (node, date) => node.textContent.includes(`Unlimited date: ${date} (passed)`), first.mu.slice(0, 10))
+    t.check('Comic details show no Marvel Unlimited record and no troubleshooting disclosure',
+      await page.$eval('#issue-focus-facts', (node) => !node.textContent.includes('Unlimited'))
       && !await page.$eval('#reader-link-help', (node) => node.open));
-    t.check('metadata hydration does not claim the story summary has already been fetched',
-      await page.$eval('#issue-focus-desc', (node) => node.textContent === 'Story summary has not been loaded.'));
+    t.check('metadata hydration shows no story summary text',
+      await page.$eval('#issue-focus-desc', (node) => node.hidden && node.textContent === ''));
     t.check('reader help has no temporary lifetime or retired editor',
       !await page.$eval('#reader-link-summary', (node) => node.textContent.includes('until the page reloads or closes')));
     await click(page, '#reader-link-heading');
@@ -17519,9 +17081,9 @@ SCENARIOS.push({
     await page.waitForFunction(() => !document.querySelector('#btn-complete-list').hidden);
     await openFullOrder(page);
     await click(page, row(second.issueId, 'more'));
-    t.check('explicit availability choices remain visible and fit at phone width',
-      await page.$$eval(`#rows .row [data-key="${second.issueId}"].availability-choice`, (buttons) => (
-        buttons.length === 3 && buttons.every((button) => {
+    t.check('the row commands remain visible and fit at phone width',
+      await page.$$eval(`#rows .row-actions [data-key="${second.issueId}"][data-act]`, (buttons) => (
+        buttons.length > 0 && buttons.every((button) => {
           const bounds = button.getBoundingClientRect();
           return button.checkVisibility() && bounds.left >= 0 && bounds.right <= innerWidth;
         })
@@ -17719,6 +17281,7 @@ SCENARIOS.push({
       richNames.length >= 6 && richNames.every((card) => card.name.includes(card.title)),
       JSON.stringify(richNames));
     await open(page, '/#/data');
+    await revealReadingControl(page, '#btn-wipe');
     await page.focus('#btn-wipe');
     await page.keyboard.press('Enter');
     await page.waitForSelector('#ask[open]');
@@ -18077,8 +17640,7 @@ SCENARIOS.push({
         const panel = `${row} .ract`;
         const hasOptions = await page.$(`${panel} [data-act="reading-options"]`) !== null;
         const actions = [
-          'open', ...(hasOptions ? ['reading-options'] : []), 'info', 'up', 'down',
-          'override-available', 'override-unavailable', 'override-clear', 'defer', 'remove',
+          'open', ...(hasOptions ? ['reading-options'] : []), 'info', 'up', 'down', 'defer', 'remove',
         ];
         await page.$eval(panel, (el) => el.scrollIntoView({ block: 'center' }));
         const panelBounds = await page.$eval(panel, (el) => {
@@ -18165,7 +17727,7 @@ SCENARIOS.push({
       row.querySelector('.rt').textContent = 'AnUnbrokenIssueTitle'.repeat(8);
       row.querySelector('.rnote').textContent = 'AnUnbrokenIssueNote'.repeat(12);
       row.querySelector('.rm > span').textContent = 'AnUnbrokenSeriesName'.repeat(8);
-      const extra = row.querySelector('.badge').cloneNode(true);
+      const extra = row.querySelector('.badge')?.cloneNode(true) ?? Object.assign(document.createElement('span'), { className: 'badge' });
       extra.textContent = 'details pending';
       row.querySelector('.rm').append(extra);
     });
@@ -18178,12 +17740,12 @@ SCENARIOS.push({
   },
 });
 
-// UX-13 (#830): a row's commands come in named groups set apart by a rule: Open, Order, Availability,
-// then Defer, then Remove from list last and alone in the danger colour. The availability choice in
-// force reports itself pressed, and pressing it again clears it.
+// UX-13 (#830): a row's commands come in named groups set apart by a rule: Open, Order, then Defer,
+// then Remove from list last and alone in the danger colour. The Marvel Unlimited record group was
+// retired on 2026-12-07 at the owner's direction.
 SCENARIOS.push({
   id: 'row-action-groups',
-  title: 'a row\'s commands come in named groups, the override in force reads as pressed, and Remove stands apart and last',
+  title: 'a row\'s commands come in named groups and Remove stands apart and last',
   async run(page, t) {
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
@@ -18210,9 +17772,9 @@ SCENARIOS.push({
       };
     }));
     const groups = (await layout()).filter((group) => group.shown);
-    t.check('the panel holds Open, Order, Availability, Defer and Remove in that order, each group after the first ruled apart',
+    t.check('the panel holds Open, Order, Defer and Remove in that order, each group after the first ruled apart',
       JSON.stringify(groups.map((group) => group.acts.filter((act) => act !== 'open' && act !== 'info')))
-        === JSON.stringify([[], ['up', 'down'], ['override-available', 'override-unavailable', 'override-clear'], ['defer'], ['remove']])
+        === JSON.stringify([[], ['up', 'down'], ['defer'], ['remove']])
       && groups[0].acts.length > 0 && groups[0].acts.every((act) => act === 'open' || act === 'info')
       && groups[0].rule === 0 && groups.slice(1).every((group) => group.rule >= 1),
       JSON.stringify(groups));
@@ -18223,69 +17785,8 @@ SCENARIOS.push({
       for (const child of node?.children ?? []) visit(child);
     };
     visit(ax);
-    t.check('assistive technology meets the groups by name', JSON.stringify(named) === JSON.stringify(['Open', 'Order', 'Marvel Unlimited record']),
+    t.check('assistive technology meets the groups by name', JSON.stringify(named) === JSON.stringify(['Open', 'Order']),
       JSON.stringify(named));
-
-    const pressed = async () => {
-      const states = [];
-      for (const act of ['override-available', 'override-unavailable', 'override-clear']) {
-        const node = await page.accessibility.snapshot({ root: await page.$(command(act)), interestingOnly: false });
-        states.push(node?.pressed ?? null);
-      }
-      return states;
-    };
-    const saved = async () => (await readState(page)).overrides[first.issueId] ?? null;
-    const focusedAct = () => page.evaluate(() => document.activeElement?.dataset?.act ?? null);
-    const rowBadge = (state) => page.waitForFunction((issueId, name) => {
-      const row = document.querySelector(`#rows [data-key="${issueId}"][data-act="more"]`)?.closest('.row');
-      return name ? !!row?.querySelector(`.badge-${name}`) : !row?.querySelector('[class*="badge-override-"]');
-    }, { timeout: 15000 }, first.issueId, state);
-    t.check('with no override in force, neither choice is pressed and Clear reports no state',
-      JSON.stringify(await pressed()) === JSON.stringify([false, false, null]), JSON.stringify(await pressed()));
-
-    await page.focus(command('override-unavailable'));
-    await page.keyboard.press('Enter');
-    await rowBadge('override-unavailable');
-    const marked = await page.$eval(command('override-unavailable'), (node) => {
-      const icon = node.querySelector('.mini-icon');
-      const probe = document.createElement('span');
-      probe.style.setProperty('color', 'var(--accent-text)');
-      node.closest('.ract').append(probe);
-      const accent = getComputedStyle(probe).color;
-      probe.remove();
-      return { icon: icon.textContent, iconShown: icon.checkVisibility(), weight: Number(getComputedStyle(node).fontWeight),
-        edge: getComputedStyle(node).borderTopColor === accent };
-    });
-    t.check('Enter on Mark as unavailable saves it, reports it pressed, and keeps focus on it through the row\'s rebuild',
-      await saved() === 'unavailable' && JSON.stringify(await pressed()) === JSON.stringify([false, true, null])
-      && await focusedAct() === 'override-unavailable', JSON.stringify({ saved: await saved(), pressed: await pressed() }));
-    t.check('the choice in force shows a check mark, a heavier label and the brand edge, so it is not colour alone',
-      marked.icon === '✓' && marked.iconShown && marked.weight >= 600 && marked.edge, JSON.stringify(marked));
-
-    await page.keyboard.press('Enter');
-    await rowBadge(null);
-    const said = await page.waitForFunction(() => document.querySelector('#announcer')?.textContent
-      .includes(': availability override cleared.'), { timeout: 5000 }).then(() => true, () => false);
-    t.check('pressing the choice in force again clears the override, says so, and leaves focus where it was',
-      await saved() === null && JSON.stringify(await pressed()) === JSON.stringify([false, false, null])
-      && await focusedAct() === 'override-unavailable' && said,
-      JSON.stringify({ saved: await saved(), pressed: await pressed(), said }));
-
-    const tap = async (act) => {
-      const box = await page.$eval(command(act), (node) => {
-        const rect = node.getBoundingClientRect();
-        return { x: rect.left + rect.width / 2, y: rect.top + rect.height / 2 };
-      });
-      await page.mouse.click(box.x, box.y);
-    };
-    await tap('override-available');
-    await rowBadge('override-available');
-    const available = await pressed();
-    await tap('override-clear');
-    await rowBadge(null);
-    t.check('a pointer press on Mark as available shows it pressed, and Clear removes the override without a state of its own',
-      JSON.stringify(available) === JSON.stringify([true, false, null]) && await saved() === null
-      && JSON.stringify(await pressed()) === JSON.stringify([false, false, null]), JSON.stringify({ available }));
 
     await page.mouse.move(0, 0);
     const danger = [];
@@ -18305,7 +17806,7 @@ SCENARIOS.push({
     t.check('Remove from list is the last command and reads as danger at rest in both themes',
       danger.every((entry) => entry.color === entry.expected && entry.last), JSON.stringify(danger));
 
-    await page.focus(command('override-available'));
+    await page.focus(command('defer'));
     // The first Escape takes down a showing hint and keeps focus in the menu (#449); the next closes it.
     if (await page.evaluate(() => !document.querySelector('#action-tip')?.hidden)) await page.keyboard.press('Escape');
     await page.keyboard.press('Escape');
@@ -18316,15 +17817,13 @@ SCENARIOS.push({
     await page.$eval(toggle, (node) => { node.scrollIntoView({ block: 'center' }); node.click(); });
     await page.waitForFunction((selector) => document.querySelector(selector)?.checkVisibility(), {}, panel);
     const narrow = await page.$eval(panel, (node) => {
-      const choices = [...node.querySelectorAll('.availability-choice')].map((choice) => choice.getBoundingClientRect());
       const controls = [...node.querySelectorAll('[data-act]')].filter((control) => control.checkVisibility())
         .map((control) => control.getBoundingClientRect());
-      return { lefts: [...new Set(choices.map((rect) => Math.round(rect.left)))].length,
-        inside: controls.every((rect) => rect.left >= 0 && rect.right <= document.documentElement.clientWidth + 0.5),
+      return { inside: controls.every((rect) => rect.left >= 0 && rect.right <= document.documentElement.clientWidth + 0.5),
         targets: controls.every((rect) => rect.height >= 43.5) };
     });
-    t.check('at 390 pixels each group stacks in one column, inside the screen, with 44px targets',
-      narrow.lefts === 1 && narrow.inside && narrow.targets, JSON.stringify(narrow));
+    t.check('at 390 pixels every command stays inside the screen with 44px targets',
+      narrow.inside && narrow.targets, JSON.stringify(narrow));
     t.check('the groups raise no page errors', errors.length === 0, errors.join('; '));
   },
 });
@@ -18627,11 +18126,11 @@ SCENARIOS.push({
   },
 });
 
-// UX-22 (#830): Coming up's tiles sit in equal grid columns, so the eighth tile, alone on its row, keeps
-// its siblings' width rather than growing to the tile cap.
+// UX-22 (#830): Coming up's tiles sit in equal grid columns, so a tile alone on its row keeps its
+// siblings' width rather than growing to the tile cap. Coming up holds four since 5.3.0.
 SCENARIOS.push({
   id: 'coming-up-columns',
-  title: 'Coming up tiles keep one width on every row, the eighth tile included',
+  title: 'Coming up tiles keep one width on every row, the fourth tile included',
   async run(page, t) {
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
@@ -18653,7 +18152,7 @@ SCENARIOS.push({
     // replaced Home entry while the page itself showed #/read/shelf (#987, measured locally).
     await page.goto('about:blank');
     await open(page, '/?catalog=browser-check#/read/shelf');
-    await page.waitForFunction(() => document.querySelectorAll('#shelf .tile').length === 8, { timeout: 15000 });
+    await page.waitForFunction(() => document.querySelectorAll('#shelf .tile').length === 4, { timeout: 15000 });
     await page.waitForSelector('#shelf .tile', { visible: true, timeout: 15000 });
     const results = {};
     for (const [width, height] of [[1280, 900], [390, 844], [2560, 1080]]) {
@@ -18667,10 +18166,11 @@ SCENARIOS.push({
       results[width] = { tiles: tiles.length, rows: new Set(tiles.map((tile) => tile.top)).size,
         spread: Math.round((Math.max(...widths) - Math.min(...widths)) * 10) / 10, widths };
     }
-    t.check('at 1280 the shelf wraps and the tile alone on the last row keeps its siblings\' width',
-      results[1280].tiles === 8 && results[1280].rows >= 2 && results[1280].spread <= 0.5, JSON.stringify(results[1280]));
-    t.check('at 390 every tile shares one width', results[390].tiles === 8 && results[390].spread <= 0.5, JSON.stringify(results[390]));
-    t.check('at 2560 the shelf is one row of tiles of one width', results[2560].tiles === 8 && results[2560].rows === 1
+    t.check('at 1280 the four tiles share one row and one width',
+      results[1280].tiles === 4 && results[1280].rows === 1 && results[1280].spread <= 0.5, JSON.stringify(results[1280]));
+    t.check('at 390 the shelf wraps and the tile alone on the last row keeps its siblings\' width',
+      results[390].tiles === 4 && results[390].rows >= 2 && results[390].spread <= 0.5, JSON.stringify(results[390]));
+    t.check('at 2560 the shelf is one row of tiles of one width', results[2560].tiles === 4 && results[2560].rows === 1
       && results[2560].spread <= 0.5, JSON.stringify(results[2560]));
     console.log(`UX22-SHELF ${JSON.stringify(results)}`);
     t.check('the shelf raises no page errors', errors.length === 0, errors.join('; '));
@@ -19407,6 +18907,24 @@ SCENARIOS.push({
       JSON.stringify(manualRow));
     t.check('manual collection title identifies its view and app',
       manualRow.title === 'Added by hand | Recap Page', manualRow.title);
+    await open(page, '/#/library-missing');
+    const missingRow = await page.evaluate(() => {
+      const root = document.querySelector('#view-library-missing .results');
+      return {
+        href: root.querySelector('a.result-focus')?.getAttribute('href'),
+        text: root.querySelector('a.result-focus')?.textContent,
+        title: document.title,
+      };
+    });
+    t.check('missing details show the saved comic and the absent fields',
+      missingRow.href === '#/issue/-9001'
+      && missingRow.text.includes('Missing: series, release date, credits')
+      && missingRow.title === 'Missing details | Recap Page', JSON.stringify(missingRow));
+    await click(page, '#view-library-missing a.result-focus');
+    await page.waitForSelector('#issue-focus-card:not([hidden])');
+    await page.evaluate(() => history.back());
+    await page.waitForFunction(() => document.activeElement?.dataset.focusSource === 'missing-details');
+    t.check('Back restores focus to the missing-details comic', true);
     await click(page, '.brand[data-view="home"]');
     await page.waitForSelector('#home-primary-paths .home-path');
     const links = await page.evaluate(() => {
@@ -19510,6 +19028,8 @@ SCENARIOS.push({
     await click(page, '#btn-chero-open');
     t.check('reopening the current saved destination does not add a duplicate Back stop',
       await page.evaluate(() => history.length) === routeLength);
+    // The save note waits inside Reading List options since 5.3.0.
+    await page.evaluate(() => { document.querySelector('#list-actions').open = true; });
     const settings = await page.$eval('#save-education-settings', (node) => ({
       tag: node.tagName, href: node.getAttribute('href'),
     }));
@@ -19601,10 +19121,10 @@ SCENARIOS.push({
     }));
     t.check('all 24 static controls retain their meaningful names', JSON.stringify(inventory.filter((i) => !i.gateway).map((i) => i.name))
       === JSON.stringify([
-        'Collapse sidebar', 'Library', 'Search', 'Backup & settings', 'About this app', 'Find a starting point.',
+        'Collapse sidebar', 'Library', 'Search', 'Backup & settings', 'About this app', 'Find a starting point',
         'Enjoyed', 'Did not enjoy',
-        'Everything read', 'Progress by series', 'Added by hand', 'Your ratings', 'Modern Timeline', 'Marvel Ages', 'Look up comics',
-        'Reading guides', 'Characters', 'Series', 'Creators', 'Genres', 'Marvel Ages', 'Universes',
+        'Everything read', 'Your ratings', 'Progress by series', 'Added by hand', 'Modern Timeline', 'Marvel Ages', 'Look up comics',
+        'Modern Timeline', 'Characters', 'Series', 'Creators', 'Genres', 'Marvel Ages', 'Universes',
         'Find a series', 'Find a creator',
       ]), JSON.stringify(inventory));
     t.check('all 40 static and generated SVGs are decorative and cannot become keyboard stops',
@@ -19623,6 +19143,19 @@ SCENARIOS.push({
     const seen = new Set();
     const routes = ['home', 'browse', 'marvel-ages', 'age-modern', 'library', 'add', 'add-search', 'add-series', 'add-creator'];
     for (const route of routes) {
+      if (route === 'library') {
+        // Library shortcut tiles stay hidden until they have something to open, so give each of the
+        // four drawn ones content: a read and rated comic, a comic added by hand, and a saved list.
+        const saved = fixtureReadingState();
+        const first = ORDER.items[0].issueId;
+        saved.schemaVersion = 4;
+        saved.read = { [first]: 1234 };
+        saved.ratings = { [first]: 4 };
+        saved.issues[-9451] = { issueId: -9451, title: 'Hand-added comic', source: 'manual' };
+        saved.lists.fixture.itemIds.push(-9451);
+        await page.evaluate((state) => localStorage.setItem('mrt.state.v2', JSON.stringify(state)), saved);
+        await page.reload({ waitUntil: 'load' });
+      }
       await page.evaluate((view) => { location.hash = `#/${view}`; }, route);
       await page.waitForSelector(`#view-${route === 'browse' ? 'home' : route}:not([hidden])`);
       await page.evaluate(() => document.querySelectorAll('.gi').forEach((icon) => {
@@ -19694,7 +19227,7 @@ SCENARIOS.push({
         forced.active && forced.width > 0 && forced.stroke === forced.color
           && forced.stroke !== forced.background, JSON.stringify(forced));
     }
-    await page.$eval('#form-search button', (button) => { button.disabled = false; });
+    await page.$eval('#form-search button[type="submit"]', (button) => { button.disabled = false; });
     await page.focus('.ri[data-view="library"]');
     await page.keyboard.press('Enter');
     await page.waitForSelector('#view-library:not([hidden])');
@@ -20024,12 +19557,22 @@ async function revealReadingControl(page, selector) {
     }
     const row = target.closest('.ract')?.closest('.row-actions');
     if (row && !row.classList.contains('is-open')) row.querySelector('.row-actions-toggle').click();
+    // Advanced and the danger zone start closed; a reader opens one before reaching inside it.
+    const section = target.closest('details.setgroup-disclosure');
+    if (section && !section.open && !section.querySelector(':scope > summary').contains(target)) {
+      section.querySelector(':scope > summary').click();
+    }
   }, selector);
 }
 
 async function click(page, selector) {
   await revealReadingControl(page, selector);
   await page.evaluate((s) => document.querySelector(s).click(), selector);
+}
+
+// The Search scopes are one dropdown now, and page.select sends the change event a reader's choice does.
+async function chooseScope(page, scope) {
+  await page.select('#search-scope', scope);
 }
 
 // Browse's cards were Home's, and #831 removed the copy, so a category is reached through Home.
@@ -20565,11 +20108,6 @@ async function preparePage(page, origin, mutation, scenarioId = null) {
         if (url === `${defaultApiBase}/health`) {
           return Promise.resolve(json({ issue_count: 1 }));
         }
-        if (window.__mrtSynopsis
-          && requestUrl.hostname === 'synopsis-next.example.test'
-          && requestUrl.pathname === '/v1/health') {
-          return Promise.resolve(json({ issue_count: 1 }));
-        }
         if (url === retiredUpdateApiUrl) {
           window.__mrtUpdateRequests = (window.__mrtUpdateRequests ?? 0) + 1;
           return Promise.resolve(json({ tag_name: 'v9.9.9' }));
@@ -20710,7 +20248,7 @@ async function preparePage(page, origin, mutation, scenarioId = null) {
             }
           });
         }
-        // Guarded by a flag for the same reason as the synopsis stub below: only the wiki
+        // Guarded by a flag: only the wiki
         // scenario sets it, so every other scenario sees the stub it saw before this existed. The
         // wikitext is written here rather than copied from a page, because Fandom prose is
         // share-alike licensed and a fixture is the one place a copy would become permanent.
@@ -20747,9 +20285,6 @@ async function preparePage(page, origin, mutation, scenarioId = null) {
           }));
         }
 
-        // Only synopsis scenarios set the flag, and they set it before the first navigation. Left
-        // unset this line is reached by no request any other scenario makes, so what they see is
-        // the stub they saw before this was added.
         const issuePath = /\/issues\/(-?\d+)(?:\?|$)/.exec(url);
         if (issuePath) {
           window.__mrtIssueRequests = (window.__mrtIssueRequests ?? 0) + 1;
@@ -20775,46 +20310,6 @@ async function preparePage(page, origin, mutation, scenarioId = null) {
               onSaleDate: `2026-01-${String(id < 97200 ? id - 97100 : id < 97300 ? 5 : id < 97400 ? 6 : 7).padStart(2, '0')}`,
             }));
           }
-        }
-        const issue = window.__mrtSynopsis ? issuePath : null;
-        if (issue) {
-          const issueId = Number(issue[1]);
-          const answer = () => json({
-            id: issueId,
-            description: `Fixture synopsis from ${requestUrl.host} for ${issueId}.`,
-          });
-          if (window.__mrtSynopsis === 'journey') {
-            if (window.__mrtIssueRequests < 9) return Promise.resolve(answer());
-            return new Promise((_resolve, reject) => {
-              const abort = () => {
-                window.__mrtSynopsisHeldAborted = true;
-                reject(new DOMException('Aborted', 'AbortError'));
-              };
-              if (init?.signal?.aborted) abort();
-              else init?.signal?.addEventListener('abort', abort, { once: true });
-            });
-          }
-          const answers = window.__mrtSynopsis === 'answer';
-          // Delayed on purpose, and this is the whole reason the scenario can make its claim. An
-          // immediate refusal empties a three issue queue before a click on stop can land, and
-          // what is under test is the line a run shows while it is still running.
-          return new Promise((resolve, reject) => {
-            setTimeout(() => {
-              if (answers) resolve(answer());
-              // A network refusal rather than a 404: a 404 is the service answering, and the app
-              // counts that as an answer on purpose. Only a request that got nothing at all is
-              // what the running line is meant to hold back from its count.
-              else {
-                // Counted here rather than read off the status line, because the status line is
-                // the thing under test. A scenario that waited for the line to mention a refusal
-                // could only ever be satisfied by the behaviour it is meant to be able to find
-                // missing, so on a broken build it would starve and report a timeout instead of
-                // reporting the claim that failed.
-                window.__mrtRefused = (window.__mrtRefused ?? 0) + 1;
-                reject(new TypeError('Failed to fetch'));
-              }
-            }, 400);
-          });
         }
         if (window.__mrtBlockExternal) {
           const requestUrl = new URL(url, location.href);
@@ -21242,7 +20737,7 @@ async function responsiveReading(page, { checked = false } = {}) {
         });
       }
       return Promise.resolve(new Response(JSON.stringify({
-        id: Number(issue[1]), description: `Synthetic plot 447 for ${issue[1]}.`,
+        id: Number(issue[1]),
       }), { status: 200, headers: { 'content-type': 'application/json' } }));
     };
   });
@@ -21275,21 +20770,12 @@ async function responsiveReading(page, { checked = false } = {}) {
   console.log(`UX09-FIXTURE ${JSON.stringify({ naturalListActions: natural,
     qualified: natural.open === false })}`);
   if (natural.open !== false) throw new Error('Natural Reading List options closed state did not qualify');
-  if (!natural.open) await click(page, '#list-actions > summary');
-  await click(page, '#btn-synopsis');
-  await page.waitForSelector('#ask[open]');
-  await click(page, '#ask-ok');
-  await page.waitForFunction(() => document.querySelector('#synopsis-status').textContent
-    === 'All synopses fetched, for this tab only.');
-  if (!natural.open) await click(page, '#list-actions > summary');
   if (checked) {
     await click(page, '#rows .cb[data-key="900002"]');
   }
   const qualified = await page.evaluate((wantChecked) => {
-    const prose = document.querySelector('#hero-desc');
     const state = JSON.parse(localStorage.getItem('mrt.state.v2'));
-    return prose.textContent === 'Synthetic plot 447 for 900001.' && !prose.hidden
-      && prose.getBoundingClientRect().height > 0
+    return document.querySelector('#hero-desc').hidden
       && !state.read[900001] && !state.read[900003]
       && Boolean(state.read[900002]) === wantChecked;
   }, checked);
@@ -21387,7 +20873,6 @@ async function responsiveCard(page) {
 
 async function responsiveHero(page) {
   const title = await responsiveText(page, '#hero-title');
-  const prose = await responsiveText(page, '#hero-desc');
   const geometry = await page.evaluate(() => {
     const inner = document.querySelector('#hero .hero-in');
     const rect = inner.getBoundingClientRect();
@@ -21403,13 +20888,13 @@ async function responsiveHero(page) {
         id: node.id, label: node.textContent.trim(), href: node.getAttribute('href'),
       })),
       facts: document.querySelector('#hero').textContent.trim(),
-      revealed: !document.querySelector('#hero-desc').hidden,
+      summaryHidden: document.querySelector('#hero-desc').hidden,
     };
   });
-  if (prose.text !== 'Synthetic plot 447 for 900001.' || !geometry.revealed) {
-    throw new Error('Exact revealed hero fixture did not qualify');
+  if (!geometry.summaryHidden) {
+    throw new Error('Exact hero fixture without story summary did not qualify');
   }
-  return { ...geometry, title, prose, expected: { prose: 'Synthetic plot 447 for 900001.', minimumAction: 48 } };
+  return { ...geometry, title, expected: { summaryHidden: true, minimumAction: 48 } };
 }
 
 async function responsiveCommands(page) {
@@ -21432,7 +20917,7 @@ async function responsiveCommands(page) {
     document.querySelector('#list-export').open = true;
     result.opened = box(complete);
     result.commands = ['btn-complete-list', 'btn-rename-list', 'btn-list-note', 'btn-duplicate-list', 'btn-mark-all-read', 'btn-export-md',
-      'btn-export-order', 'btn-hydrate', 'btn-synopsis', 'btn-delete-list']
+      'btn-export-order', 'btn-hydrate', 'btn-delete-list']
       .map((id) => ({ id, ...box(document.getElementById(id)), hidden: document.getElementById(id).hidden }));
     if (details) details.open = false;
     return result;
@@ -21443,7 +20928,7 @@ async function responsiveCommands(page) {
     * Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top)) : null;
   return { ...actual, overlap, expected: { minimumTarget: 44, ordinaryHeightCap: 112,
     expandedIds: ['btn-complete-list', 'btn-rename-list', 'btn-list-note', 'btn-duplicate-list', 'btn-mark-all-read', 'btn-export-md',
-      'btn-export-order', 'btn-hydrate', 'btn-synopsis', 'btn-delete-list'] } };
+      'btn-export-order', 'btn-hydrate', 'btn-delete-list'] } };
 }
 
 function responsiveReflowPredicates(build, card, hero, commands, expanded = false) {
@@ -21456,9 +20941,9 @@ function responsiveReflowPredicates(build, card, hero, commands, expanded = fals
       && card.prose.rects[0]?.top >= card.artBottom && card.prose.bounded && card.title.bounded
       && Math.abs(card.prose.left - card.contentLeft) <= 1
       && Math.abs(card.prose.right - card.contentRight) <= 1,
-    hero: hero.title.top >= hero.artBottom && hero.prose.rects[0]?.top >= hero.artBottom
-      && hero.title.width >= hero.contentWidth - 2 && hero.prose.width >= hero.contentWidth - 2
-      && hero.title.bounded && hero.prose.bounded && hero.actionWidth >= hero.contentWidth - 2
+    hero: hero.title.top >= hero.artBottom
+      && hero.title.width >= hero.contentWidth - 2
+      && hero.title.bounded && hero.actionWidth >= hero.contentWidth - 2
       && hero.actionHeight >= 48,
     gutter: card.left <= 16 && card.viewport - card.right <= 16
       && card.left + card.viewport - card.right <= 32 && card.chronologyInset <= 16,
@@ -21648,15 +21133,15 @@ SCENARIOS.push(responsiveOwner({
     await responsiveFrames(page);
     const hero = await responsiveHero(page);
     const heroPredicates = {
-      clearArt: hero.title.top >= hero.artBottom && hero.prose.rects[0]?.top >= hero.artBottom,
-      fullWidth: hero.title.width >= hero.contentWidth - 2 && hero.prose.width >= hero.contentWidth - 2,
-      ranges: hero.title.bounded && hero.prose.bounded,
+      clearArt: hero.title.top >= hero.artBottom,
+      fullWidth: hero.title.width >= hero.contentWidth - 2,
+      ranges: hero.title.bounded,
       action: hero.actionWidth >= hero.contentWidth - 2 && hero.actionHeight >= 48,
       actionIdentity: hero.actionHref === null && hero.actionLabel === 'Find on Marvel Comics',
       secondaryAndFacts: hero.actions.some((node) => node.id === 'btn-hero-info' && node.href === ORDER.items[0].url)
         && hero.facts.includes(ORDER.items[0].title),
     };
-    await responsiveReceipt(page, t, 'RF04', 'qualified hero title and prose clear the cover',
+    await responsiveReceipt(page, t, 'RF04', 'qualified hero title clears the cover',
       { ...hero, subpredicates: heroPredicates },
       Object.values(heroPredicates).every(Boolean));
     const commands = await responsiveCommands(page);
@@ -21676,12 +21161,7 @@ SCENARIOS.push(responsiveOwner({
     responsiveStep(page, 'RF07-text-modes');
     const modes = [];
     await open(page, '/?catalog=actual#/read/' + (await readState(page)).active);
-    await page.evaluate(() => { const node = document.querySelector('#list-actions'); if (node) node.open = true; });
-    await click(page, '#btn-synopsis');
-    await page.waitForSelector('#ask[open]');
-    await click(page, '#ask-ok');
-    await page.waitForFunction(() => document.querySelector('#synopsis-status').textContent === 'All synopses fetched, for this tab only.');
-    await click(page, '#list-actions > summary');
+    await page.waitForSelector('#view-read:not([hidden])');
     const doubledRule = await page.evaluate(() => {
       const style = getComputedStyle(document.documentElement);
       return ':root { ' + ['--t-caption', '--t-body', '--t-body-lg', '--t-subtitle', '--t-title', '--t-title-lg']
@@ -21726,11 +21206,11 @@ SCENARIOS.push(responsiveOwner({
     await page.setViewport({ width: 640, height: 450 });
     const landscape = await responsiveHero(page);
     modes.push({ mode: '640-reflow', hero: landscape, subpredicates: {
-      prose: landscape.prose.text === 'Synthetic plot 447 for 900001.',
-      bounded: landscape.title.bounded && landscape.prose.bounded
-        && landscape.prose.documentWidth === landscape.prose.clientWidth,
+      summaryHidden: landscape.summaryHidden,
+      bounded: landscape.title.bounded
+        && landscape.title.documentWidth === landscape.title.clientWidth,
     } });
-    await responsiveReceipt(page, t, 'RF07', 'retained text modes preserve qualified prose and reflow',
+    await responsiveReceipt(page, t, 'RF07', 'retained text modes preserve the qualified hero and reflow',
       { modes, expected: { predicates: ['about', 'title', 'card', 'hero', 'gutter', 'commands'],
         expandedStripCap: 'summary height + 24', landscapeViewport: [640, 450] },
       subpredicates: Object.fromEntries(modes.flatMap((entry) => Object.entries(entry.subpredicates)
@@ -21761,7 +21241,7 @@ SCENARIOS.push(responsiveOwner({
       setupVisible: Boolean(document.querySelector('#modern-timeline-feature')?.checkVisibility()),
       cards: document.querySelectorAll('#catalog-results .catalog-card').length,
     }));
-    await click(page, '#catalog-clear');
+    await click(page, '#catalog-q ~ .field-clear');
     await page.waitForSelector('#catalog-results .catalog-card');
     const cleared = await page.evaluate(() => Boolean(document.querySelector('#modern-timeline-feature')?.checkVisibility()));
     await page.evaluate(() => localStorage.setItem('mrt.list-history.v1', 'synthetic corrupt history'));
@@ -22026,7 +21506,7 @@ SCENARIOS.push(responsiveOwner({
         beforeClose: window.__ux09BeforeClose ?? [],
         completeVisible: document.querySelector('#btn-complete-list').checkVisibility(),
         completeInside: Boolean(details?.querySelector('.list-actions-body')?.contains(document.querySelector('#btn-complete-list'))),
-        pendingOutside: ['btn-cancel-hydrate', 'hydration-status', 'btn-cancel-synopsis', 'synopsis-status']
+        pendingOutside: ['btn-cancel-hydrate', 'hydration-status']
           .every((id) => !details?.contains(document.getElementById(id))) };
     });
     await page.setViewport({ width: 701, height: 480 });
@@ -22058,30 +21538,6 @@ SCENARIOS.push(responsiveOwner({
     await click(page, '#btn-cancel-hydrate');
     responsiveStep(page, 'RC06-pending-hydrate-cancel-cleanup');
     await page.waitForFunction(() => document.querySelector('#btn-cancel-hydrate').hidden);
-    responsiveStep(page, 'RC06-pending-synopsis-fresh-document');
-    await page.reload({ waitUntil: 'load' });
-    await page.evaluate(() => {
-      window.__ux09HoldDetails = true;
-      const node = document.querySelector('#list-actions');
-      if (node) node.open = true;
-    });
-    await click(page, '#btn-synopsis');
-    responsiveStep(page, 'RC06-pending-synopsis-confirm');
-    await page.waitForSelector('#ask[open]');
-    await click(page, '#ask-ok');
-    responsiveStep(page, 'RC06-pending-synopsis-cancel-visible');
-    await page.waitForFunction(() => !document.querySelector('#btn-cancel-synopsis').hidden);
-    await page.evaluate(() => { const node = document.querySelector('#list-actions'); if (node) node.open = false; });
-    const synopsisPending = await page.evaluate(() => ({
-      status: document.querySelector('#synopsis-status').textContent,
-      statusVisible: document.querySelector('#synopsis-status').checkVisibility(),
-      stopVisible: document.querySelector('#btn-cancel-synopsis').checkVisibility(),
-      outside: Boolean(document.querySelector('#list-actions')
-        && !document.querySelector('#list-actions').contains(document.querySelector('#btn-cancel-synopsis'))),
-    }));
-    await click(page, '#btn-cancel-synopsis');
-    responsiveStep(page, 'RC06-pending-synopsis-cancel-cleanup');
-    await page.waitForFunction(() => document.querySelector('#btn-cancel-synopsis').hidden);
     await page.evaluate(() => { window.__ux09HoldDetails = false; });
     responsiveStep(page, 'RC06-completed-fresh-document');
     await page.evaluate(() => {
@@ -22117,15 +21573,14 @@ SCENARIOS.push(responsiveOwner({
       escapeClosed: focused.closed && focused.focused, nestedState: focused.nestedOpen,
       completeWithActions: focused.completeInside && !focused.completeVisible,
       pendingIndependent: focused.pendingOutside && pending.outside && pending.statusVisible
-        && pending.stopVisible && pending.status.includes('Fetching')
-        && synopsisPending.outside && synopsisPending.statusVisible && synopsisPending.stopVisible,
+        && pending.stopVisible && pending.status.includes('Fetching'),
       wideNoSteal: !wide.open && wide.focused,
       completed: completedState.completeHidden && completedState.reopenVisible,
       unavailable: !unavailable.completeHidden && unavailable.completeDisabled
         && unavailable.guidance === 'Completion history is not valid JSON. Its saved value has been kept.',
     };
     await responsiveReceipt(page, t, 'RC06', 'resizing preserves command choice and Escape returns focus before closing',
-      { disclosure, resized, focused, wide, pending, synopsisPending, completedState, unavailable,
+      { disclosure, resized, focused, wide, pending, completedState, unavailable,
         expected: { breakpoint: [701, 700, 701], closeOrder: 'Escape focuses visible summary before open=false',
           pending: 'painted outside editing disclosure', complete: 'inside Reading List options while queued; completed hidden; unavailable disabled' },
         subpredicates: disclosurePredicates }, Object.values(disclosurePredicates).every(Boolean));
@@ -23656,6 +23111,89 @@ function completeRestoreErrorText(err) {
   return `name=${name} message=${JSON.stringify(message)} stack=${JSON.stringify(stack || 'none')}`;
 }
 
+// A finished complete restore whose saved writes were all lost, then a fresh page opened on a link to
+// another list. The link's list choice used to be saved as soon as the tab lock answered, before the
+// restore record was read, and that save turned the finishable restore into one changed afterwards
+// (lane 4 probe, 2026-12-07). The page now waits for the startup check and shows the link without
+// saving the choice. The lost writes are reproduced by putting the earlier bytes back on each load.
+SCENARIOS.push({
+  id: 'restore-direct-link',
+  title: 'a link to another list opened over a lost complete restore saves nothing and keeps Finish',
+  async run(page, t) {
+    await page.evaluateOnNewDocument(() => {
+      if (sessionStorage.getItem('check-journal-fail') === '1') {
+        const transaction = IDBDatabase.prototype.transaction;
+        IDBDatabase.prototype.transaction = function (names, ...rest) {
+          if (this.name === 'mrt-complete-restore-v1') throw new DOMException('injected journal read failure', 'UnknownError');
+          return transaction.call(this, names, ...rest);
+        };
+      }
+      const snapshot = sessionStorage.getItem('check-snapshot');
+      if (!snapshot) return;
+      localStorage.clear();
+      for (const [key, value] of Object.entries(JSON.parse(snapshot))) localStorage.setItem(key, value);
+    });
+    await open(page, '/#/data');
+    await page.evaluate(async () => {
+      const { createEmptyState, createList, addIssuesToList, exportBackup } = await import('./js/lib/model.js');
+      let state = createList(createEmptyState(), { id: 'local', name: 'local list' });
+      state = addIssuesToList(state, 'local', [{ issueId: 1, title: 'One' }]).state;
+      state = createList(state, { id: 'other', name: 'other list' });
+      state = addIssuesToList(state, 'other', [{ issueId: 2, title: 'Two' }]).state;
+      state.active = 'local';
+      localStorage.setItem('mrt.state.v2', JSON.stringify({ writeToken: 'seed', ...exportBackup(state) }));
+    });
+    await page.reload({ waitUntil: 'load' });
+    await page.waitForFunction(() => !document.querySelector('#restore-complete').disabled);
+    const file = await completeFileOf(page, 'restored');
+    const before = await page.evaluate(() => {
+      const snapshot = {};
+      for (let i = 0; i < localStorage.length; i += 1) snapshot[localStorage.key(i)] = localStorage.getItem(localStorage.key(i));
+      sessionStorage.setItem('check-snapshot', JSON.stringify(snapshot));
+      return snapshot['mrt.state.v2'];
+    });
+    await pickFile(page, '#restore-complete', file);
+    await page.waitForSelector('#ask[open]');
+    await Promise.all([page.waitForNavigation({ waitUntil: 'load' }), click(page, '#ask-ok')]);
+    await page.waitForSelector('#complete-restore-recovery:not([hidden])', { timeout: 15000 });
+    await page.goto('about:blank');
+    await page.goto(`${page.__origin}/#/read/other`, { waitUntil: 'load' });
+    await page.waitForSelector('#view-read:not([hidden])', { timeout: 15000 });
+    // The startup check settles after the page shows, so the saved bytes are read once it has.
+    await page.waitForSelector('#complete-restore-recovery:not([hidden])', { timeout: 15000 });
+    const after = await page.evaluate(() => ({
+      finish: !document.querySelector('#btn-complete-finish').hidden,
+      status: document.querySelector('#complete-restore-recovery-status').textContent,
+      saved: localStorage.getItem('mrt.state.v2'),
+    }));
+    t.check('the link to another list leaves the saved data exactly as it was', after.saved === before,
+      `active=${JSON.parse(after.saved).active}`);
+    t.check('the restore is still offered to finish, not reported as changed afterwards',
+      after.finish && after.status.includes('closed before it saved') && !after.status.includes('changed afterwards'), after.status);
+
+    // A start whose restore record cannot be read leaves ordinary saving on, so only the startup check
+    // stops the link from saving its list choice. A later start that can read the record still finds
+    // the restore to finish.
+    await page.evaluate(() => sessionStorage.setItem('check-journal-fail', '1'));
+    await page.goto('about:blank');
+    await page.goto(`${page.__origin}/#/read/other`, { waitUntil: 'load' });
+    await page.waitForSelector('#view-read:not([hidden])', { timeout: 15000 });
+    const unreadable = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
+    t.check('with the restore record unreadable the link still leaves the saved data as it was', unreadable === before,
+      `active=${JSON.parse(unreadable).active}`);
+    await page.evaluate(() => sessionStorage.removeItem('check-journal-fail'));
+    await page.goto('about:blank');
+    await page.goto(`${page.__origin}/#/data`, { waitUntil: 'load' });
+    await page.waitForSelector('#complete-restore-recovery:not([hidden])', { timeout: 15000 });
+    const later = await page.evaluate(() => ({
+      finish: !document.querySelector('#btn-complete-finish').hidden,
+      status: document.querySelector('#complete-restore-recovery-status').textContent,
+    }));
+    t.check('a later start that can read the record still offers to finish the restore',
+      later.finish && later.status.includes('closed before it saved'), later.status);
+  },
+});
+
 SCENARIOS.push({
   id: 'complete-restore',
   title: 'an interrupted complete restore survives a browser kill, another tab and a back-forward return without losing or overwriting data',
@@ -24810,7 +24348,6 @@ SCENARIOS.push(
 
       await switchRemovalList(page, 'other');
       await click(page, `#rows [data-key="${removedId}"][data-act="read"]`);
-      await click(page, `#rows [data-key="${removedId}"][data-act="override-unavailable"]`);
       await editRemovalText(page, `#rows [data-key="${removedId}"][data-act="note"]`, '#ask-area', 'Later shared issue note');
       await switchRemovalList(page, 'fixture');
       await editRemovalText(page, '#btn-rename-list', '#ask-input', 'Renamed after removal');
@@ -24819,7 +24356,7 @@ SCENARIOS.push(
       const edited = await readState(page);
       t.check('navigation, local shared changes, rename, list note and filter retain the offer',
         (await removalNotice(page)).buttons[0] === 'Undo remove'
-        && edited.notes[removedId] === 'Later shared issue note' && edited.overrides[removedId] === 'unavailable'
+        && edited.notes[removedId] === 'Later shared issue note'
         && !!edited.read[removedId] && edited.lists.fixture.note === 'Later list note');
       await clickNoticeButton(page, 'Undo remove');
       const restored = await readState(page);
@@ -25027,7 +24564,7 @@ SCENARIOS.push(
         writes: window.__removalFault444.writes,
       }));
       t.check('the unknown-restore fault reaches one main write while keeping the old in-memory list',
-        unknown.writes === 1 && unknown.report.includes('Restore did not finish')
+        unknown.writes === 1 && unknown.report.includes('Restore didn\'t finish')
         && unknown.ring.includes('of 2 read')
         && JSON.parse(unknown.raw).lists.fixture.itemIds.length === 3, JSON.stringify(unknown));
       t.check('unknown durable state withdraws Undo immediately despite retained source references',
@@ -25261,7 +24798,7 @@ SCENARIOS.push({
     // The first Escape must not invoke the row menu's focus rescue; the second still must.
     await page.setViewport({ width: 320, height: 900 });
     await click(page, '#rows .row:first-child [data-act="more"]');
-    const rowAction = '#rows .row:first-child [data-act="override-available"]';
+    const rowAction = '#rows .row:first-child [data-act="down"]';
     await page.focus(rowAction);
     await page.keyboard.press('Escape');
     t.check('first Escape keeps focus in the open narrow row menu',
@@ -25472,7 +25009,10 @@ MUTATIONS.push({
 
 SCENARIOS.push((await import('./browser-dialog-announcements.mjs')).dialogAnnouncements);
 SCENARIOS.push((await import('./browser-preview-scroll-452.mjs')).previewScroll452);
+SCENARIOS.push((await import('./browser-preview-rows.mjs')).previewRows);
 SCENARIOS.push((await import('./browser-source-credits.mjs')).sourceCredits);
+SCENARIOS.push((await import('./browser-related-guide.mjs')).relatedGuide);
+SCENARIOS.push((await import('./browser-series-credits.mjs')).seriesCredits);
 SCENARIOS.push((await import('./browser-critic-picks.mjs')).criticPicks);
 SCENARIOS.push((await import('./browser-critic-picks.mjs')).essentialSpotlights);
 SCENARIOS.push((await import('./browser-collected-editions.mjs')).collectedEditions);
@@ -25513,15 +25053,6 @@ SCENARIOS.push(readingCard.readingCardNoFacts);
 SCENARIOS.push(readingCard.readingCardUndo);
 SCENARIOS.push(readingCard.readingCardUndoStill);
 MUTATIONS.push(...readingCard.readingCardMutations);
-MUTATIONS.push({
-  id: 'synopsis-restored-hiding-1061',
-  breaks: 'synopsis-disclosure-447',
-  why: 'an older restored hiding choice hides a loaded summary again',
-  rewriteReading: (source) => source.replace(
-    "$('#hero-desc').hidden = false;",
-    "$('#hero-desc').hidden = JSON.parse(localStorage.getItem('mrt.settings') ?? '{}').hideDescriptions === true;",
-  ),
-});
 const selectionBar = await import('./browser-selection-bar.mjs');
 SCENARIOS.push(selectionBar.selectionBar);
 MUTATIONS.push(...selectionBar.selectionBarMutations);
@@ -25737,6 +25268,7 @@ const { mcuPrepOrganization, mcuPrepOrganizationMutation } = await import('./bro
 SCENARIOS.push(mcuPrepOrganization);
 MUTATIONS.push(mcuPrepOrganizationMutation);
 SCENARIOS.push((await import('./browser-young-readers.mjs')).youngReadersActualData);
+SCENARIOS.push(...Object.values(await import('./browser-fresh-launch.mjs')));
 SCENARIOS.push({
   id: 'road-book-links',
   title: 'Road to Secret Empire pointers and book links reach the comic they name',
@@ -25780,7 +25312,7 @@ SCENARIOS.push({
     t.check('Preview lists the 36 kept comics with every pointer in source order',
       preview.comics === 36 && pointers.length > 0 && JSON.stringify(preview.pointers) === JSON.stringify(pointers),
       JSON.stringify({ preview, pointers }));
-    await click(page, '#preview-body [data-act="event-order"][data-key="book"]');
+    await page.select('#preview-body select[data-act="event-order"]', 'book');
     const previewLinks = await links('#preview-body');
     t.check('every Preview book link names the current comic at its position',
       previewLinks.length === 24 && previewLinks.every(({ key, href }) => {
@@ -25789,7 +25321,7 @@ SCENARIOS.push({
       }), JSON.stringify(previewLinks.slice(0, 3)));
 
     await seed(old);
-    await click(page, '#rows [data-act="event-order"][data-key="book"]');
+    await page.select('#rows select[data-act="event-order"]', 'book');
     const oldLinks = await links('#rows');
     const misses = oldLinks.filter(({ key, href }) => {
       const route = parseRoute(href);
@@ -25807,7 +25339,7 @@ SCENARIOS.push({
     }));
     t.check('a plain click still opens the position in the saved list',
       plain.hash.startsWith('#/read/road') && plain.focused === String(old[1]), JSON.stringify(plain));
-    await click(page, '#rows [data-act="event-order"][data-key="book"]');
+    await page.select('#rows select[data-act="event-order"]', 'book');
     const context = page.browserContext();
     for (const link of [second, last]) {
       const label = `Road comic ${old[link.key - 1]}`;
@@ -29082,7 +28614,7 @@ SCENARIOS.push({
       await page.$eval('#search-browse a[href="#/universes"]', (node) => node.checkVisibility()));
     await input('#search-q', 'Earth1610');
     await page.waitForSelector('#search-universes-results [data-universe-id="ultimate-marvel"]');
-    await click(page, '#search-scopes [data-scope="universes"]');
+    await chooseScope(page, 'universes');
     const examples = [
       ['Earth-1610', 'ultimate-marvel'], ['Ultimate Marvel', 'ultimate-marvel'],
       ['MC2', 'mc2'], ['Marvel Comics 2', 'mc2'], ['Earth-982', 'mc2'],
@@ -29131,7 +28663,7 @@ SCENARIOS.push({
     t.check('Back from a Search result restores the selected Universe link',
       await page.evaluate(() => document.activeElement?.dataset.universeId === 'ultimate-marvel'));
     await input('#search-q', 'Marvel');
-    await click(page, '#search-scopes [data-scope="top"]');
+    await chooseScope(page, 'top');
     const top = await page.evaluate(() => ({
       rows: document.querySelectorAll('#search-universes-results [data-universe-id]').length,
       more: document.querySelector('#search-universes-more').textContent,
@@ -29141,14 +28673,14 @@ SCENARIOS.push({
     const all = await page.evaluate(() => ({
       count: document.querySelector('#search-count').textContent,
       rows: document.querySelectorAll('#search-universes-results [data-universe-id]').length,
-      focus: document.activeElement?.dataset.scope,
+      focus: document.activeElement?.id === 'search-scope' ? document.activeElement.value : undefined,
     }));
     t.check('Top caps Universe results and See all shows and counts the complete scope',
       top.rows === 3 && top.shown && all.rows > 3 && all.count === `${all.rows} universes`
       && all.focus === 'universes', JSON.stringify({ top, all }));
     await input('#search-q', 'no matching reality xyz');
     t.check('an empty Universe search offers a useful next step',
-      await page.$eval('#search-count', (node) => node.textContent.includes('Try another name or Earth designation')));
+      await page.$eval('#search-count', (node) => node.textContent.includes('Try another name or universe number')));
     const after = await page.evaluate(() => ({
       saved: localStorage.getItem('mrt.state.v2'),
       settings: localStorage.getItem('mrt.settings'),
@@ -29707,22 +29239,22 @@ SCENARIOS.push({
         id: list.id, href: `#/preview/${list.id}`, name: list.name,
         meta: `${list.writers.join(', ')} · ${list.count} comic${list.count === 1 ? '' : 's'}`,
       }))));
-    t.check('every credited creator has a filter, including the coauthor',
-      JSON.stringify(await page.$$eval('#creator-filters button', (buttons) => buttons.map((button) => button.textContent)))
-        === JSON.stringify(['All creators', ...writers]));
+    t.check('one labelled dropdown offers every credited creator, including the coauthor',
+      JSON.stringify(await page.$eval('#creator-filters select', (select) => [...select.options].map((option) => option.textContent)))
+        === JSON.stringify(['All creators', ...writers])
+      && await page.$eval('#creator-filters select', (select) => select.labels.length === 1
+        && select.labels[0].textContent === 'Creator'
+        && document.querySelectorAll('#creator-filters button').length === 0));
+    const picker = '#creator-filter';
     for (const writer of writers) {
-      const index = writers.indexOf(writer) + 2;
-      const selector = `#creator-filters button:nth-child(${index})`;
-      await page.focus(selector);
-      await page.keyboard.press(index % 2 ? 'Enter' : 'Space');
+      await page.focus(picker);
+      await page.select(picker, writer);
       t.check(`${writer} filters only the credited runs and keeps keyboard focus`,
         JSON.stringify((await cards()).map((card) => card.id))
           === JSON.stringify(lists.filter((list) => list.writers.includes(writer)).map((list) => list.id))
-        && await page.$eval(selector, (button) => document.activeElement === button
-          && button.getAttribute('aria-pressed') === 'true'
-          && document.querySelectorAll('#creator-filters [aria-pressed="true"]').length === 1));
+        && await page.$eval(picker, (select) => document.activeElement === select));
     }
-    await click(page, '#creator-filters button');
+    await page.select(picker, '');
     t.check('All creators restores every separate run and filtering never writes reading progress',
       (await cards()).length === lists.length
       && await page.evaluate((saved) => localStorage.getItem('mrt.state.v2') === saved, before));
@@ -29733,7 +29265,7 @@ SCENARIOS.push({
         await page.setViewport({ width, height });
         await page.evaluate((value) => document.documentElement.setAttribute('data-theme', value), theme);
         const layout = await page.$eval('#view-creators', (root) => {
-          const controls = [...root.querySelectorAll('#creator-filters button, [data-creator-run]')];
+          const controls = [...root.querySelectorAll('#creator-filters select, [data-creator-run]')];
           return {
             overflow: document.documentElement.scrollWidth > innerWidth,
             clipped: controls.some((node) => {
@@ -29741,8 +29273,6 @@ SCENARIOS.push({
               return rect.left < 0 || rect.right > innerWidth + 1 || rect.width < 24 || rect.height < 24;
             }),
             cards: root.querySelectorAll('[data-creator-run]').length,
-            weight: getComputedStyle(root.querySelector('[aria-pressed="true"]')).fontWeight,
-            otherWeight: getComputedStyle(root.querySelector('[aria-pressed="false"]')).fontWeight,
           };
         });
         layouts.push({ theme, width, ...layout });
@@ -29772,37 +29302,37 @@ SCENARIOS.push({
       }
     }
     t.check('both themes wrap every card and filter at desktop and phone widths with no page overflow',
-      layouts.every((row) => !row.overflow && !row.clipped && row.cards === lists.length
-        && Number(row.weight) > Number(row.otherWeight)), JSON.stringify(layouts));
+      layouts.every((row) => !row.overflow && !row.clipped && row.cards === lists.length), JSON.stringify(layouts));
     await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
     t.check('200 percent text preserves wrapping and pointer targets on the narrow phone',
       await page.$eval('#view-creators', (root) => document.documentElement.scrollWidth <= innerWidth
-        && [...root.querySelectorAll('#creator-filters button, [data-creator-run]')].every((node) => {
+        && [...root.querySelectorAll('#creator-filters select, [data-creator-run]')].every((node) => {
           const box = node.getBoundingClientRect();
           return box.left >= 0 && box.right <= innerWidth + 1 && box.width >= 24 && box.height >= 24;
         })));
     await page.evaluate(() => { document.documentElement.style.fontSize = ''; });
     await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
-    await page.focus('#creator-filters button');
+    await page.focus('[data-creator-run]');
+    await page.keyboard.down('Shift');
     await page.keyboard.press('Tab');
+    await page.keyboard.up('Shift');
     t.check('keyboard focus stays visibly outlined with reduced motion',
       await page.evaluate(() => {
         const target = document.activeElement;
-        return target.closest('#creator-filters')
+        return target.id === 'creator-filter'
           && getComputedStyle(target).outlineStyle !== 'none';
       }));
     const cdp = await page.createCDPSession();
     await cdp.send('Emulation.setEmulatedMedia', { features: [{ name: 'forced-colors', value: 'active' }] });
-    t.check('forced colors retains a distinct selected filter and focus outline',
-      await page.$eval('#creator-filters [aria-pressed="true"]', (button) =>
-        getComputedStyle(button).borderTopWidth === '2px'
+    t.check('forced colors retains the dropdown border and focus outline',
+      await page.$eval(picker, (select) => getComputedStyle(select).borderTopStyle !== 'none'
         && getComputedStyle(document.activeElement).outlineStyle !== 'none'));
     await cdp.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: 'light' }] });
     await cdp.detach();
     await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
     await page.evaluate(() => document.documentElement.removeAttribute('data-theme'));
     t.check('system light theme uses the same readable filter and card styles',
-      await page.$eval('#creator-filters button', (button) => {
+      await page.$eval(picker, (button) => {
         const color = getComputedStyle(button).color;
         return matchMedia('(prefers-color-scheme: light)').matches
           && color !== getComputedStyle(button).backgroundColor;
@@ -29866,7 +29396,7 @@ SCENARIOS.push({
       await page.evaluate(() => !document.querySelector('#creators-status').hidden
         && !document.querySelector('#creators-empty-home').hidden
         && document.querySelector('#creators-empty-home').getAttribute('href') === '#/browse'
-        && document.querySelectorAll('#creator-filters button, [data-creator-run]').length === 0));
+        && document.querySelectorAll('#creator-filters select, [data-creator-run]').length === 0));
     t.check('the journey has no browser errors', errors.length === 0, JSON.stringify(errors));
   },
 });
@@ -29874,7 +29404,7 @@ SCENARIOS.push({
 MUTATIONS.push({
   id: 'creator-filter-ignored',
   breaks: 'creator-runs',
-  why: 'a creator selection must narrow the runs rather than only painting its button',
+  why: 'a creator selection must narrow the runs rather than only changing the dropdown',
   rewriteCreators: (source) => source.replace(
     '.filter((list) => !creator || list.writers.includes(creator)).map(creatorCard)',
     '.filter(() => true).map(creatorCard)',

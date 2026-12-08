@@ -197,7 +197,6 @@ test('presentation derives shared facts without up-next or progress actions', ()
   assert.equal(shown.byline, 'Test Series', '#1061: credited creators move out of the byline');
   assert.equal(shown.description, 'Held for this tab.');
   assert.deepEqual(shown.facts.map(({ key, value }) => [key, value]), [
-    ['Marvel Unlimited record', `Unlimited date: ${futureMuDate} (future)`],
     ['Writer', 'Writer One'],
     ['Penciler', 'Artist One'],
     ['Pages', '24'],
@@ -207,8 +206,8 @@ test('presentation derives shared facts without up-next or progress actions', ()
   assert.equal(shown.detailUrl, 'https://www.marvel.com/comics/issue/42/test');
   assert.equal('done' in shown, false);
   assert.equal('upNext' in shown, false);
-  assert.deepEqual(shown.facts.filter((fact) => fact.detailsOnly).map(({ key }) => key),
-    ['Marvel Unlimited record'], '#1061: the reading card leaves the record to Comic details');
+  assert.ok(shown.facts.every(({ key, value, hint }) => !/Unlimited/.test(`${key} ${value} ${hint ?? ''}`)),
+    'the retired Marvel Unlimited record is gone even when a saved date exists');
   assert.equal(issuePresentation(issue(45), { position: 2, total: 5 }).facts.some(({ key }) => key === 'Position'), false,
     'an older caller passing a position still gets no Position fact');
 });
@@ -249,14 +248,15 @@ test('#1061 only story creators are credited, by role, in a fixed order, with un
   assert.equal(issuePresentation({ ...issue(44, 'Nobody'), creators: [] }).byline, 'Test Series');
 });
 
-test('the dedicated view has one heading and distinct Read, synopsis, and Info actions', () => {
+test('the dedicated view has one heading and distinct Read, Comic page, and Story Summary actions', () => {
   const html = read('src/index.html');
   const view = html.slice(html.indexOf('<section id="view-issue"'), html.indexOf('<!-- ---------------------------------------- library hub'));
   assert.match(view, /aria-labelledby="issue-focus-h"/);
   assert.match(view, /<h1 id="issue-focus-h">Comic details<\/h1>/);
   assert.match(view, /id="btn-issue-read"/);
-  assert.match(view, /id="btn-issue-synopsis"/);
   assert.match(view, /id="btn-issue-info"[^>]*target="_blank"/);
+  assert.match(view, /id="btn-issue-summary"[^>]*target="_blank"/);
+  assert.doesNotMatch(view, /id="btn-issue-synopsis"/);
   assert.equal((view.match(/<h1/g) ?? []).length, 1);
   assert.match(view, /<div class="hero issue-focus" id="issue-focus-card" hidden>/);
 });
@@ -275,7 +275,7 @@ test('UX-20 the issue card leads its text column with one action row: Read, Mark
     assert.doesNotMatch(body, new RegExp(`id="${id}"`), `${id} moved out of the text body into the row`);
   }
   assert.ok(view.indexOf('class="cta issue-actions"') < view.indexOf('id="issue-focus-img"'), 'the row stays ahead of the cover');
-  assert.ok(view.indexOf('id="issue-focus-facts"') < view.indexOf('id="btn-issue-synopsis"'), 'the summary and links follow');
+  assert.ok(view.indexOf('id="issue-focus-facts"') < view.indexOf('id="btn-issue-info"'), 'the details and links follow');
 
   const css = read('src/styles.css');
   assert.match(css, /\.issue-reading-controls \{ grid-column: 2; grid-row: 1; \}/, 'the row tops the text column');
@@ -333,7 +333,7 @@ test('every issue-bearing surface uses the shared focus route while retaining re
 
   const library = read('src/js/views/library.js');
   assert.match(library, /view\.value === 'library-read'/);
-  assert.match(library, /surface: view\.value === 'library-read' \? 'everything-read' : 'added-by-hand'/);
+  assert.match(library, /surface: view\.value === 'library-read' \? 'everything-read'\s*: view\.value === 'library-missing' \? 'missing-details' : 'added-by-hand'/);
   assert.doesNotMatch(library, /kind: 'list'/);
 });
 
@@ -361,12 +361,11 @@ test('same-tab focus navigation stores an ephemeral opener and pushes exactly on
   assert.match(sync, /history\.replaceState\(Object\.keys\(current\)\.length \? current : null/);
 });
 
-test('leaving issue focus cancels pending detail and synopsis work', () => {
+test('leaving issue focus cancels pending detail work', () => {
   const main = read('src/js/main.js');
   const show = main.slice(main.indexOf('function showView'), main.indexOf('function railParentView'));
   assert.match(show, /next !== 'issue' && view === 'issue'/);
   assert.match(show, /issueView\.cancel\(\)/);
-  assert.match(show, /synopsisRunner\.cancel\(\)/);
 });
 
 test('issue focus repaints dynamic breadcrumbs only after context validation', () => {

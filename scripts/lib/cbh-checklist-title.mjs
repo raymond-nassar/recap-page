@@ -1,7 +1,13 @@
 import { escapeLinkText, parseChecklist } from '../../src/js/lib/markdown.js';
+import { parseIssueNumber } from './issue-number.mjs';
 
 export function checklistTitleForRow(row) {
   const title = row.resolvedIssueTitle.trim().replace(/[\u2013\u2014]/g, '-').replace(/\s+/g, ' ');
+  const displayedNumber = parseIssueNumber(title);
+  if (displayedNumber !== null
+    && displayedNumber.toLowerCase() === String(row.issueNumber ?? '').trim().toLowerCase()) {
+    return title;
+  }
   const selectedNumber = Object.hasOwn(row, 'metadataIssueNumber')
     ? row.metadataIssueNumber
     : row.issueNumber;

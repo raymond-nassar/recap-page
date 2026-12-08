@@ -576,6 +576,7 @@ export function importScenarios({ preparePage }) {
         }
         await page.goto(`${page.__origin}/#/data`, { waitUntil: 'load' });
         await page.waitForSelector('#btn-wipe');
+        await click(page, '#danger-zone > summary');
         await click(page, '#btn-wipe');
         await page.waitForSelector('#ask[open]');
         await click(page, '#ask-cancel');

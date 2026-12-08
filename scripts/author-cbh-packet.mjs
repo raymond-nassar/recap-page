@@ -10,12 +10,15 @@ import { escapeLinkText } from '../src/js/lib/markdown.js';
 import {
   assertFindOnlySourcePositions,
   assertMappingMatchesPacketOccurrences,
+  assertParentSourceMapping,
   canonicalJson,
   containedChildSourceIds,
   libraryDigestExcludingOrders,
   validateApprovalDigest,
   validateFrozenPacket,
   validateMappingDigest,
+  validateParentSourceBinding,
+  validateParentSourceInventoryPeers,
   validateReportDigest,
   sourceCountsForPacket,
   validateSourceExpansion,
@@ -31,11 +34,13 @@ import { mappedTrackingId, serviceIdentityFor } from './lib/cbh-service-identity
 import { checklistTitleForRow, findOnlyChecklistLine } from './lib/cbh-checklist-title.mjs';
 import { deriveSectionalPartMappings } from './lib/cbh-sectional-parts.mjs';
 import { buildSectionalFamily } from './lib/sectional-orders.mjs';
+import { APPROVED_OWNER_ADDITIONS, composeOwnerAdditions, ownerAdditionNoteProblems } from './lib/cbh-owner-additions.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const MAPPINGS_DIR = path.join(ROOT, 'scripts', 'data', 'cbh-mappings');
 const OVERLAPS_DIR = path.join(ROOT, 'scripts', 'data', 'cbh-overlaps');
 const PACKETS_DIR = path.join(ROOT, 'scripts', 'data', 'cbh-packets');
+const OWNER_ADDITIONS_DIR = path.join(ROOT, 'scripts', 'data', 'cbh-owner-additions');
 const ORDERS_DIR = path.join(ROOT, 'src', 'data', 'orders');
 const MANIFEST_PATH = path.join(ROOT, 'src', 'data', 'curated-lists.json');
 const WOLVERINE_18_PEER_IDS = Object.freeze([
@@ -241,7 +246,19 @@ function assert(condition, message) {
   if (!condition) throw new Error(message);
 }
 
-export function manifestEntryForMapping(mapping, { sectional = false } = {}) {
+function backupStoryCredits(mapping) {
+  validateSourceExpansion(mapping.sourceExpansion, `${mapping.id} sourceExpansion`, mapping, true);
+  const indexes = mapping.sourceExpansion.indexes;
+  return [
+    { name: 'Comic Book Herald', url: mapping.sourceUrl },
+    ...['UncannyXMen.net', 'Comic Book Reading Orders'].map((name) => {
+      const index = indexes.find((item) => item.name === name);
+      return { name: index.name, url: index.url };
+    }),
+  ];
+}
+
+export function manifestEntryForMapping(mapping, { sectional = false, ownerAdditions = null } = {}) {
   assert(mapping?.reviewStatus === 'approved', `${mapping?.id ?? 'mapping'} is not approved`);
   assert(mapping?.packetReview, `${mapping.id} has no packet review`);
   const approved = mapping.approvedManifest;
@@ -258,9 +275,24 @@ export function manifestEntryForMapping(mapping, { sectional = false } = {}) {
   assert(entry.sourcePage === mapping.sourceUrl, `${mapping.id} source page differs from its mapping`);
   assert((entry.sourceSection ?? null) === (mapping.sourceSection ?? null),
     `${mapping.id} source section differs from its mapping`);
+  if (ownerAdditions) {
+    assert(!mapping.sourceExpansion && !(mapping.sourceGaps?.length) && !sectional,
+      `${mapping.id} owner additions cannot combine with another source composition`);
+    // The sealed approved manifest keeps the base count its frozen proposal reviewed; the composed
+    // count is derived here, and the registry already pins the exact composed vector.
+    assert(entry.expect === mapping.rows.length,
+      `${mapping.id} approved manifest must keep the sealed published count under owner additions`);
+    entry.expect = mapping.rows.length + ownerAdditions.addedCount;
+    entry.readingNote = ownerAdditions.readingNote;
+    return entry;
+  }
   assert(entry.expect === mapping.rows.length
     || entry.expect === mapping.rows.length + (mapping.sourceGaps?.length ?? 0),
   `${mapping.id} expected count differs from its published mapping or published mapping and gaps`);
+  if (mapping.sourceExpansion?.kind === 'backup-story-index') {
+    entry.sourceCredits = backupStoryCredits(mapping);
+    entry.readingNote = mapping.sourceExpansion.note;
+  }
   return entry;
 }
 
@@ -351,9 +383,17 @@ function earlyOfflineOrderSource({ id, sourceUrl, sourceRetrievedAt }) {
   return null;
 }
 
-export function buildMarkdown(mapping, options) {
+export function buildMarkdown(mapping, options = {}) {
   const manifest = manifestEntryForMapping(mapping, options);
   selectedIssueIds(mapping);
+  const ownerRowsAfter = new Map();
+  for (const [index, entry] of (options.ownerAdditions?.rows ?? []).entries()) {
+    if (entry.kind !== 'owner') continue;
+    const anchor = options.ownerAdditions.rows.slice(0, index).findLast(({ kind }) => kind === 'source');
+    const list = ownerRowsAfter.get(anchor.row.sourcePosition) ?? [];
+    list.push(entry.row);
+    ownerRowsAfter.set(anchor.row.sourcePosition, list);
+  }
   const findOnly = new Set(assertFindOnlySourcePositions(mapping));
   const placeholderIdentityMode = mapping.placeholderIdentityMode ?? 'source-occurrence';
   assert(
@@ -367,7 +407,7 @@ export function buildMarkdown(mapping, options) {
   }]));
   const sourceGaps = mapping.sourceGaps ?? [];
   if (Object.hasOwn(mapping, 'sourceExpansion')) {
-    validateSourceExpansion(mapping.sourceExpansion, `${mapping.id} sourceExpansion`);
+    validateSourceExpansion(mapping.sourceExpansion, `${mapping.id} sourceExpansion`, mapping, true);
   }
   // Older reviewed guides count placeholders; a count of exact rows omits them.
   const omitGaps = sourceGaps.length > 0 && manifest.expect === mapping.rows.length;
@@ -385,7 +425,7 @@ export function buildMarkdown(mapping, options) {
     `Generated for this project by scripts/author-cbh-packet.mjs from the reviewed and frozen ${mapping.id} issue mapping.`,
     ...(Object.hasOwn(mapping, 'sourceExpansion')
       ? [
-        `Comic Book Herald presents collected editions rather than a complete issue sequence. The anthology expansion follows the numbered [${escapeLinkText(mapping.sourceExpansion.name, true)}](${mapping.sourceExpansion.url}) index, retrieved ${mapping.sourceExpansion.retrievedAt}; its order is not verified as the physical order in the book.`,
+        expansionProvenance(mapping.sourceExpansion),
       ]
       : [
         offlineOrderSource ?? `The mapping transcribes only issue-bearing references from Comic Book Herald's exact guide, expands its ranges, and preserves its source order.`,
@@ -397,6 +437,9 @@ export function buildMarkdown(mapping, options) {
       ? 'No source commentary or images are copied. Provider identities and available issue details use retained provider and published data. Service-only identities and viewer addresses use the offline export credited to werhsdnas of the Continuity Guide Discord.'
       : 'No source commentary or images are copied. Issue identities, titles, and exact links come from Marvel metadata or reviewed official Marvel issue pages after the packet resolution and overlap gates passed.',
     'See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permission boundary and review method.',
+    ...(ownerRowsAfter.size === 0 ? [] : [
+      `Owner additions: the repository owner, not Comic Book Herald, chose ${options.ownerAdditions.addedCount} more comics to finish stories the guide begins. Each follows the source occurrence it completes, and the frozen source mapping is unchanged.`,
+    ]),
     ...(mapping.id === ultimateSelection.id ? [
       `Owner selection (#${ultimateSelection.issue}): ${ultimateSelection.provenance}`,
       `Enabled exclusions: ${ultimateSelection.exclusions.filter((block) => block.enabled).map((block) => block.name).join('; ')}.`,
@@ -414,9 +457,11 @@ export function buildMarkdown(mapping, options) {
         : [];
       currentGroup = sourceGroup;
       if (entry.kind === 'exact') {
+        const owned = (ownerRowsAfter.get(entry.value.sourcePosition) ?? [])
+          .map((row) => `- [ ] [${escapeLinkText(row.resolvedIssueTitle)}](${row.marvelIssueUrl})`);
         return [...heading, mappedIssueCheckbox(entry.value, {
           findOnly: findOnly.has(entry.value.sourcePosition),
-        })];
+        }), ...owned];
       }
       const sourceKey = placeholderIdentityMode === 'source-occurrence'
         ? String(entry.value.sourcePosition)
@@ -505,6 +550,9 @@ export function assertApprovedRelationshipReview({
     `${candidateId} mapping manifest proposal differs from its frozen packet`);
   validateMappingDigest(mapping);
   assertMappingMatchesPacketOccurrences(packet, mapping);
+  if (packet.parentSource != null) {
+    assertParentSourceMapping(packet, mapping, packetValidation.parentSourceProof);
+  }
   validateReportDigest(report);
   assert(report.candidateId === candidateId, `${candidateId} report names a different candidate`);
   assert(report.packetDigest === packet.packetDigest, `${candidateId} report packet digest is stale`);
@@ -622,6 +670,8 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
   mappingsDir = MAPPINGS_DIR,
   overlapsDir = OVERLAPS_DIR,
   packetsDir = PACKETS_DIR,
+  ownerAdditionsDir = OWNER_ADDITIONS_DIR,
+  ownerAdditionApprovals = APPROVED_OWNER_ADDITIONS,
   ordersDir = ORDERS_DIR,
   manifestFile = MANIFEST_PATH,
   payloadDir = path.dirname(MANIFEST_PATH),
@@ -692,6 +742,18 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
   const hasFrozenPacket = packetIds.some((id) => (
     initialInputs.json(mappingPath(id)).packetDigest
   ));
+  const initialParentSources = new Map();
+  for (const id of packetIds) {
+    const mapping = initialInputs.json(mappingPath(id));
+    if (mapping.parentSource == null) continue;
+    validateParentSourceBinding(mapping.parentSource, id);
+    validateMappingDigest(mapping);
+    assert(mapping.packetDigest, `${id} parent source requires a frozen packet`);
+    assert(!packetIdSet.has(mapping.parentSource.id),
+      `${id} parent source must already be published and cannot be authored in this batch`);
+    initialParentSources.set(id, mapping.parentSource);
+  }
+  const parentIds = [...new Set([...initialParentSources.values()].map((binding) => binding.id))];
   const sectionalSourcePages = new Set(packetIds.flatMap((id) => {
     const entry = initialInputs.json(mappingPath(id)).proposedManifest;
     return entry?.catalog === false && typeof entry.sourcePage === 'string' ? [entry.sourcePage] : [];
@@ -709,12 +771,18 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
       ...initialPaths,
       ...Object.values(gapDeltaPaths ?? {}),
       ...possibleContainedMappings,
+      ...parentIds.flatMap((id) => [
+        mappingPath(id),
+        path.join(packetsDir, `${id}.json`),
+        path.join(overlapsDir, `${id}.json`),
+      ]),
       ...(hasFrozenPacket ? inventoryPaths : []),
       ...initialManifest.lists.map((entry) => path.join(payloadDir, entry.out || `${entry.id}.json`)),
       ...packetIds.flatMap((id) => [
         path.join(overlapsDir, `${id}.json`),
         ...(initialInputs.json(path.join(mappingsDir, `${id}.json`)).packetDigest
           ? [path.join(packetsDir, `${id}.json`)] : []),
+        ...(Object.hasOwn(ownerAdditionApprovals, id) ? [path.join(ownerAdditionsDir, `${id}.json`)] : []),
       ]),
     ])],
   });
@@ -758,15 +826,27 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
       : null;
     return { id, mapping, report, packet };
   }));
+  const ownerAdditionsById = new Map(mappings
+    .filter(({ id }) => Object.hasOwn(ownerAdditionApprovals, id))
+    .map(({ id, mapping }) => [id, composeOwnerAdditions(
+      mapping, inputs.json(path.join(ownerAdditionsDir, `${id}.json`)), {
+        approvals: ownerAdditionApprovals,
+        otherOrders: library.orderIssueIds,
+      },
+    )]));
   const mappingById = new Map(mappings.map(({ id, mapping }) => [id, mapping]));
   const entries = [];
   const issueIds = [];
   const insertionAnchors = {};
   const sectionalGuides = new Map();
   const containedByParent = new Map();
+  const parentByChild = new Map();
 
   for (const { id, mapping, report, packet } of mappings) {
     assert(mapping.id === id, `${id} mapping id changed`);
+    assert(canonicalJson(mapping.parentSource ?? null)
+      === canonicalJson(initialParentSources.get(id) ?? null),
+    `${id} parent source changed while preparing authoring inputs`);
     const ids = selectedIssueIds(mapping);
     assert(new Set(ids).size === ids.length, `${id} contains a duplicate selected issue id`);
     const expectedOrderIds = [
@@ -800,7 +880,30 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
         .map((peerId) => mappingById.get(peerId))
         .concat(externalPeerMappings);
       let packetValidation = inventoryRecord ? { inventoryRecord } : {};
+      if (mapping.parentSource != null) {
+        const parentId = mapping.parentSource.id;
+        const parentRecords = inventoryRecords.filter((record) => record.id === parentId);
+        const parentEntries = currentLists.filter((entry) => entry.id === parentId);
+        const parentOrders = library.orderIssueIds.filter((entry) => entry.id === parentId);
+        assert(parentRecords.length === 1 && parentEntries.length === 1 && parentOrders.length === 1,
+          `${id} parent source requires one published parent and inventory record`);
+        packetValidation = {
+          inventoryRecord,
+          catalogEntries: existing,
+          parentSourceProof: {
+            parentPacket: inputs.json(path.join(packetsDir, `${parentId}.json`)),
+            parentMapping: inputs.json(mappingPath(parentId)),
+            parentReport: inputs.json(path.join(overlapsDir, `${parentId}.json`)),
+            parentInventoryRecord: parentRecords[0],
+            parentCatalogEntry: parentEntries[0],
+            parentIssueIds: parentOrders[0].issueIds,
+          },
+        };
+        parentByChild.set(id, parentId);
+      }
       if (packet.sectionalGuide) {
+        assert(mapping.parentSource == null,
+          `${id} sectional authoring cannot use a parent source exception`);
         const containedChildMappings = existing
           .filter((entry) => entry.sourcePage === packet.sourceUrl)
           .map((entry) => inputs.json(mappingPath(entry.id)));
@@ -827,6 +930,11 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
         expectedOrderIds,
         packetValidation,
       });
+      if (packet.parentSource != null) {
+        validateParentSourceInventoryPeers(
+          packet, inventoryRecords, inventoryRecord, packetValidation.parentSourceProof.parentInventoryRecord,
+        );
+      }
       insertionAnchors[id] = packet.insertionAnchor;
     } else {
       assertCompleteOverlapReport(report, {
@@ -835,8 +943,10 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
         expectedOrderIds,
       });
     }
-    entries.push(manifestEntryForMapping(mapping, { sectional: sectionalGuides.has(id) }));
-    issueIds.push(...ids);
+    entries.push(manifestEntryForMapping(mapping, {
+      sectional: sectionalGuides.has(id), ownerAdditions: ownerAdditionsById.get(id) ?? null,
+    }));
+    issueIds.push(...(ownerAdditionsById.get(id)?.vector ?? ids));
   }
 
   assertNoDuplicates(issueIds, 'packet issue id');
@@ -844,7 +954,10 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
   validateSourceIdentities(entries);
   for (const entry of entries) {
     const contained = containedByParent.get(entry.id);
-    validateSourceIdentities([entry], contained ? existing.filter(({ id }) => !contained.has(id)) : existing);
+    const parentId = parentByChild.get(entry.id);
+    validateSourceIdentities([entry], existing.filter(({ id }) => (
+      id !== parentId && !contained?.has(id)
+    )));
   }
   assertNoDuplicates(entries.map((entry) => entry.out), 'packet output');
   assertNoDuplicates(entries.map((entry) => entry.sourceFile), 'packet source file');
@@ -870,6 +983,17 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
   const parsed = parseManifest(nextManifest);
   assert(parsed.errors.length === 0, `Authored manifest is invalid:\n${parsed.errors.join('\n')}`);
   assert(parsed.entries.length === existing.length + packetIds.length, 'Authored manifest lost an order');
+  for (const entry of entries) {
+    const mapping = mappingById.get(entry.id);
+    if (mapping.sourceExpansion?.kind !== 'backup-story-index') continue;
+    const normalized = parsed.entries.find((candidate) => candidate.id === entry.id);
+    assert(isDeepStrictEqual(normalized?.sourceCredits, backupStoryCredits(mapping))
+      && normalized?.readingNote === mapping.sourceExpansion.note,
+    `${entry.id} requires approved reader-visible source credits and the backup note before publication`);
+  }
+  const [authoredNoteProblem] = ownerAdditionNoteProblems(parsed.entries.filter(({ id }) => ownerAdditionsById.has(id)),
+    ownerAdditionApprovals);
+  assert(!authoredNoteProblem, authoredNoteProblem);
 
   let outputs;
   if (gapDeltaPaths) {
@@ -907,7 +1031,10 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
       const entry = entries.find((candidate) => candidate.id === mapping.id);
       return {
         file: path.join(ordersDir, entry.sourceFile),
-        content: buildMarkdown(mapping, { sectional: sectionalGuides.has(mapping.id) }),
+        content: buildMarkdown(mapping, {
+          sectional: sectionalGuides.has(mapping.id),
+          ownerAdditions: ownerAdditionsById.get(mapping.id) ?? null,
+        }),
       };
     });
     outputs.push({ file: manifestFile, content: `${JSON.stringify(nextManifest, null, 2)}\n` });
@@ -1024,4 +1151,14 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(thisFile))
     console.error(error.message);
     process.exitCode = error.exitCode ?? 1;
   });
+}
+
+function expansionProvenance(expansion) {
+  if (expansion.kind === 'trade-anthology-index') {
+    return `Comic Book Herald presents collected editions rather than a complete issue sequence. The anthology expansion follows the numbered [${escapeLinkText(expansion.name, true)}](${expansion.url}) index, retrieved ${expansion.retrievedAt}; its order is not verified as the physical order in the book.`;
+  }
+  const indexes = expansion.indexes.map((entry) => (
+    `[${escapeLinkText(entry.name, true)}](${entry.url}), retrieved ${entry.retrievedAt}`
+  )).join(' and ');
+  return `Comic Book Herald identifies a one-shot and an unspecified span of backup stories, not an issue-by-issue list. The ${indexes} indexes identify the 16 whole comics and their order. ${expansion.note}`;
 }

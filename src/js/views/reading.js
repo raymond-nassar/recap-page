@@ -13,19 +13,18 @@ import {
   setActive,
   setIssueNote,
   setListNote,
-  setOverride,
   toggleRead,
   upNext,
   coverUrl,
   isDeferred, setDeferred, queuedIssueIds, listReadingProgress, issueRating,
   OWNER_EXTERNAL_SUPPLEMENT, OWNER_GCD_SUPPLEMENT,
 } from '../lib/model.js';
-import { availability, describe, localDayString, RECORD_HEADING, RECORD_NOTE, STATE } from '../lib/availability.js';
+import { localDayString } from '../lib/availability.js';
 import { readerAction, readerName } from '../lib/readerDestination.js';
-import { appLinkFor } from '../lib/marvelComicsApp.js';
+import { appLinkFor, paintSummaryLink } from '../lib/marvelComicsApp.js';
 import { savedReaderIssue } from '../lib/temporaryReaderLink.js';
 import { labelledName, shownName } from '../lib/accname.js';
-import { isPlainNavigation } from '../lib/route.js';
+import { formatRoute, isPlainNavigation } from '../lib/route.js';
 import { issuePresentation } from '../lib/issueFocus.js';
 import { DEFAULT_FILTER, READING_FILTERS, matchesReadingFilter } from '../lib/readingFilters.js';
 import { shortcutAllowed } from '../lib/shortcuts.js';
@@ -111,18 +110,15 @@ function detailsBadge(el, item) {
   ]);
 }
 
-export function synopsisFallback(issue, sessionEntry = null, noSynopsisMarker = undefined) {
-  if (typeof sessionEntry === 'string' && sessionEntry.trim()) return sessionEntry;
-  if ((noSynopsisMarker !== undefined && sessionEntry === noSynopsisMarker)
-    || (sessionEntry != null && (typeof sessionEntry === 'string' || noSynopsisMarker === undefined))) {
-    return 'No synopsis is recorded for this comic.';
-  }
+// #1789: story summaries are no longer loaded, so the description slot holds only the reason a comic
+// has no details, and is hidden whenever that is empty.
+export function detailsHint(issue) {
   if (!issue?.hydrated && issue?.detailsRefused) {
     const state = detailsState(issue);
     if (state?.startsWith('owner-')) return DETAILS_BADGE[state].hint;
     return DETAILS_BADGE.norecord.hint;
   }
-  return 'Story summary has not been loaded.';
+  return '';
 }
 
 export function createReadingView({
@@ -142,29 +138,25 @@ export function createReadingView({
   focusCurrentView,
   getSettings,
   getState,
-  getSynopsis,
   hydrationAnnouncement,
   isCurrent,
   isHydrationActive,
   isStateBlocked,
   isCompleted = () => false,
-  isSynopsisActive,
   issueFocusAnchor,
   launch: launchSaved,
   loadCatalog = null,
   listAttribution = () => null,
   listCriticCredit = () => null,
+  listReadingNote = () => null,
   listUniverseLines,
-  noSynopsisMarker,
   notify,
   onCancelHydrate,
-  onCancelSynopsis,
   onExportMarkdown,
   onExportOrder,
   onFollowSectional,
   onHydrate,
   onMarkAllRead = () => {},
-  onStartSynopsis,
   openIssueFocus,
   paintCover,
   paintHeroBackground,
@@ -180,8 +172,6 @@ export function createReadingView({
   shortTitle,
   showView,
   syncHash,
-  synopsisAnnouncement,
-  synopsisStatusLine,
   updateState,
   withSaveEducation,
   ymd,
@@ -190,7 +180,7 @@ export function createReadingView({
   // The hero is hidden when there is no next issue, but its heading stays non-empty so the
   // document never holds an invalid heading state. This must match the initial text in index.html.
   const HERO_NO_ISSUE = 'Nothing up next';
-  const SHELF_SIZE = 8;
+  const SHELF_SIZE = 4;
 
   let filter = DEFAULT_FILTER;
   let filterRunOpen = false;
@@ -322,6 +312,7 @@ export function createReadingView({
       const held = document.activeElement === retry;
       const entry = catalog.lists.find((candidate) => candidate.id === list.catalogId);
       const content = entry ? [
+        listReadingNote(entry),
         listAttribution(entry),
         listCriticCredit(entry),
         ...(entry.universeIds?.length ? listUniverseLines(entry) : []),
@@ -329,8 +320,9 @@ export function createReadingView({
       source.replaceChildren(...content);
       showVisit(visitButton(el, entry, createIcon));
       aboutHasSource = content.length > 0;
-      if (aboutSectionalPart !== (entry?.sectionalPart ?? entry?.readElsewherePart ?? null)) {
-        aboutSectionalPart = entry?.sectionalPart ?? entry?.readElsewherePart ?? null;
+      const part = entry?.sectionalPart ?? entry?.readElsewherePart ?? entry?.relatedGuidePart ?? null;
+      if (aboutSectionalPart !== part) {
+        aboutSectionalPart = part;
         if (isCurrent()) renderRows();
       }
       disclosure.hidden = !getState().lists[list.id]?.description && !aboutHasSource
@@ -356,13 +348,16 @@ export function createReadingView({
 
   function syncReadingProgress() {
     const listId = activeListId();
-    const shown = Object.hasOwn(getState().lists, listId ?? '') && !$('#hero').hidden;
-    const phone = !!phoneOverview?.matches;
-    $('#ring-sub').classList.toggle('visually-hidden', phone && shown);
+    const listed = Object.hasOwn(getState().lists, listId ?? '');
+    const shown = listed && !$('#hero').hidden;
+    // The owner asked for one progress display per screen (2026-12-07). While a comic is up next its
+    // panel carries the count and bar, so the ring would only repeat them; it returns once the panel
+    // goes, when every comic is read or deferred.
+    $('#ring-wrap').hidden = !listed || shown;
     $('#hero-progress').hidden = !shown;
     if (!shown) return;
     const { read, total, deferred } = listReadingProgress(getState(), listId);
-    const suffix = phone && deferred ? `. ${deferred} deferred` : '';
+    const suffix = deferred ? `. ${deferred} deferred` : '';
     paintGlance(el, { count: $('#hero-progress-count'), fill: $('#hero-progress-fill') },
       { read, total }, ` of ${total} read${suffix}`);
   }
@@ -588,8 +583,6 @@ export function createReadingView({
     $('#btn-export-order').addEventListener('click', onExportOrder);
     $('#btn-hydrate').addEventListener('click', () => onHydrate(activeListId()));
     $('#btn-cancel-hydrate').addEventListener('click', onCancelHydrate);
-    $('#btn-synopsis').addEventListener('click', onStartSynopsis);
-    $('#btn-cancel-synopsis').addEventListener('click', onCancelSynopsis);
 
     $('#btn-hero-read').addEventListener('click', (e) => {
       if (isCompleted(getState(), activeListId())) return;
@@ -597,19 +590,25 @@ export function createReadingView({
       if (issue) launch(issue, e);
     });
     getHeroOptions().wire();
-    $('#btn-hero-inspect').addEventListener('click', () => {
-      if (isCompleted(getState(), activeListId())) return;
-      const issue = upNext(getState(), activeListId());
-      const listId = activeListId();
-      if (issue && listId) {
-        openIssueFocus(issue.issueId, { kind: 'list', id: listId }, {
-          view: 'read',
-          surface: 'hero',
-          issueId: issue.issueId,
-          contextId: listId,
-        });
-      }
-    });
+    // The title and the cover open the comic's details, which the separate About this comic link
+    // used to do. A modified click is left to the browser so a new tab still works.
+    for (const link of [$('#hero-title-link'), $('#hero-cover-link')]) {
+      link.addEventListener('click', (event) => {
+        if (!link.getAttribute('href') || !isPlainNavigation(event)) return;
+        event.preventDefault();
+        if (isCompleted(getState(), activeListId())) return;
+        const issue = upNext(getState(), activeListId());
+        const listId = activeListId();
+        if (issue && listId) {
+          openIssueFocus(issue.issueId, { kind: 'list', id: listId }, {
+            view: 'read',
+            surface: 'hero',
+            issueId: issue.issueId,
+            contextId: listId,
+          });
+        }
+      });
+    }
     wireDone();
     $('#btn-hero-defer').addEventListener('click', () => {
       const id = activeListId();
@@ -711,7 +710,7 @@ export function createReadingView({
     if (!list) {
       renderAbout();
       $('#order-name').textContent = 'Recap Page';
-      $('#order-sub').textContent = 'Curated Reading Lists, tracked locally, linked into the Unlimited reader.';
+      $('#order-sub').textContent = 'Curated Reading Lists, tracked locally.';
       // Boot passes through here before it has shown any view whenever there is no list to resume,
       // and isCurrent() already answers yes because the reading view is where the app starts out.
       // The default focus move then put a ring around the Home logotype on every first launch.
@@ -745,7 +744,6 @@ export function createReadingView({
     renderShelf();
     renderRows();
     renderHydrateButton();
-    renderSynopsisButtons();
   }
 
   function renderHero() {
@@ -766,16 +764,14 @@ export function createReadingView({
     // renderShelf's call, or an empty "0 comics" heading returns under the last comic (#1243).
     if (!issue) $('#shelf-sec').hidden = true;
     if (!issue) {
-      $('#hero-title').textContent = HERO_NO_ISSUE;
+      paintHeroLinks(null, id);
       refreshHeroReader(null);
-      resetSynopsis();
+      resetHeroDetails();
       return;
     }
 
-    const override = getState().overrides[issue.issueId];
     const presentation = issuePresentation(issue, {
-      override,
-      description: synopsisFallback(issue, getSynopsis(issue.issueId), noSynopsisMarker),
+      description: detailsHint(issue),
     });
 
     // #1061: the cover now shows up to 320px wide, past the 300px portrait_uncanny image, so it asks for
@@ -787,16 +783,11 @@ export function createReadingView({
 
     paintHeroBackground($('#hero-bg'), issue);
 
-    $('#hero-title').textContent = issue.title;
+    paintHeroLinks(issue, id);
     refreshHeroReader(issue);
-    const inspect = $('#btn-hero-inspect');
-    inspect.dataset.focusSource = 'hero';
-    inspect.dataset.issueId = String(issue.issueId);
-    inspect.dataset.contextId = id;
 
     $('#hero-by').textContent = presentation.byline;
-    // #1061: a loaded summary shows in full, with nothing to reveal first.
-    $('#hero-desc').hidden = false;
+    $('#hero-desc').hidden = !presentation.description;
     $('#hero-desc').textContent = presentation.description;
     const cardFacts = presentation.facts.filter((item) => !item.detailsOnly);
     $('#hero-facts').replaceChildren(...cardFacts.map((item) => fact(item.key, item.value, item.className, item.hint)));
@@ -811,10 +802,33 @@ export function createReadingView({
     } else {
       info.removeAttribute('href');
     }
+    paintSummaryLink($('#btn-hero-summary'), issue);
   }
-  function resetSynopsis() {
+  // Only the title carries the focus-source data, so Back from the details returns focus to the
+  // title rather than to the cover, which is hidden from assistive technology.
+  function paintHeroLinks(issue, listId) {
+    const title = $('#hero-title-link');
+    const cover = $('#hero-cover-link');
+    title.textContent = issue?.title ?? HERO_NO_ISSUE;
+    const href = issue && listId ? formatRoute({ view: 'issue', issueId: issue.issueId, context: { kind: 'list', id: listId } }) : '';
+    for (const link of [title, cover]) {
+      if (href) link.setAttribute('href', href);
+      else link.removeAttribute('href');
+    }
+    if (href) {
+      title.dataset.focusSource = 'hero';
+      title.dataset.issueId = String(issue.issueId);
+      title.dataset.contextId = listId;
+    } else {
+      delete title.dataset.focusSource;
+      delete title.dataset.issueId;
+      delete title.dataset.contextId;
+    }
+  }
+  function resetHeroDetails() {
     $('#hero-desc').textContent = '';
     $('#hero-desc').hidden = true;
+    paintSummaryLink($('#btn-hero-summary'), null);
   }
 
   function refreshHeroReader(issue = upNext(getState(), activeListId())) {
@@ -919,10 +933,9 @@ export function createReadingView({
       const bookMode = eventMode === 'book';
       $('#full').hidden = empty;
       $('#reading-filters').hidden = empty || bookMode;
-      const unread = all.length - all.filter((item) => item.read).length;
-      // The summary stays visible while the order is closed, so its count must be current even when
+      // The summary stays visible while the order is closed, so its total must be current even when
       // the expensive row build below is deferred.
-      writeFullSummary(all, unread);
+      writeFullSummary(all);
       if (empty) {
         rowsPending = false;
         commitRows(rows, desired);
@@ -946,14 +959,14 @@ export function createReadingView({
         if (eventFocusIssue !== null) {
           rowCache.get(eventFocusIssue)?.node.querySelector('.row-focus-title')?.focus();
         } else {
-          rows.querySelector(`[data-act="event-order"][data-key="${mode}"]`)?.focus();
+          rows.querySelector('[data-act="event-order"]')?.focus();
         }
         return true;
       };
       if (eventLayout) {
         const key = `event-order:${eventMode}`;
         if (!rowCache.has(key)) {
-          const controls = eventOrderControls(el, eventMode, (mode) => chooseEventMode(mode));
+          const controls = eventOrderControls(el, eventMode, (mode) => chooseEventMode(mode), 'event-order-reading');
           rowCache.set(key, { node: el('li', { class: 'row-group' }, [controls]) });
         }
         desired.push(rowCache.get(key).node);
@@ -1078,16 +1091,6 @@ export function createReadingView({
         const cached = entry?.readerKey === readerKey && entry.catalogId === list.catalogId ? entry : null;
         if (cached && cached.key === rowKey) { addIssueRow(item, cached.node); continue; }
 
-        const override = item.override;
-        const av = availability(item, { override, today });
-        const badgeClass = {
-          [STATE.EXPECTED]: 'badge-expected',
-          [STATE.SCHEDULED]: 'badge-scheduled',
-          [STATE.UNKNOWN]: 'badge-unknown',
-          [STATE.OVERRIDE_AVAILABLE]: 'badge-override-available',
-          [STATE.OVERRIDE_UNAVAILABLE]: 'badge-override-unavailable',
-        }[av.state];
-
         const img = el('img', { alt: '', loading: 'lazy' });
         const fb = el('div', { class: 'rf cover-fallback', 'aria-hidden': true });
         paintCover(img, fb, item, 'portrait_incredible');
@@ -1132,9 +1135,6 @@ export function createReadingView({
                 ? 'Read; deferral kept if marked unread' : 'Deferred in this list') : null,
               item.seriesName ? el('span', { text: seriesOnly(item.seriesName) }) : null,
               tieInRatingLabels(el, list.catalogId, item),
-              el('span', { class: `badge availability-record ${badgeClass}` }, [
-                describe(item, { override, today }),
-              ]),
               detailsBadge(el, item),
               item.source === 'manual' ? el('span', { class: 'badge badge-unknown' }, 'by hand') : null,
               ymd(item.onSale) ? el('span', { text: ymd(item.onSale) }) : null,
@@ -1180,13 +1180,11 @@ export function createReadingView({
     });
   }
 
-  function writeFullSummary(all, unread) {
+  function writeFullSummary(all) {
     const total = all.length;
     $('#full-action').textContent = $('#full').open
       ? 'Hide full Reading List'
       : `View all ${total} comic${total === 1 ? '' : 's'}`;
-    const deferred = all.filter((item) => item.deferred && !item.read).length;
-    $('#full-count').textContent = !total ? 'No comics yet' : unread ? `${unread} unread${deferred ? `. ${deferred} deferred` : ''}` : 'All read';
   }
 
   function linkedIssueIds(list, all) {
@@ -1285,7 +1283,7 @@ export function createReadingView({
     const group = (name, children, props = {}) => el('div', {
       class: 'ract-group', role: name ? 'group' : null, 'aria-label': name, ...props,
     }, children);
-    const panel = el('div', { class: 'ract', id: panelId }, [
+    const panel = el('div', { class: 'ract', id: panelId, dataset: { tooltipGroup: 'pass-through' } }, [
       group('Open', [
         el('button', {
           type: 'button', class: 'mini',
@@ -1328,40 +1326,6 @@ export function createReadingView({
           el('span', { class: 'mini-label', text: 'Move down' }),
         ]),
       ]),
-      group(RECORD_HEADING, [
-        el('p', { class: 'rail-hint' }, [
-          el('strong', { text: RECORD_HEADING }), el('br'), RECORD_NOTE,
-        ]),
-        ...[
-          ['available', 'Record as available in Unlimited'],
-          ['unavailable', 'Record as unavailable in Unlimited'],
-          [null, 'Clear your Unlimited record'],
-        ].map(([value, label]) => el('button', {
-          type: 'button',
-          class: 'mini has-tooltip availability-choice',
-          'aria-label': labelledName(label, item.title),
-          // The choice in force reports itself pressed, and pressing it again clears it, as the enjoyment
-          // thumbs do. Clear is an action rather than a state, so it reports none.
-          'aria-pressed': value ? String((item.override ?? null) === value) : null,
-          dataset: {
-            key: item.issueId,
-            act: `override-${value ?? 'clear'}`,
-            tooltip: label,
-          },
-          onclick: () => {
-            if (!getState().lists[listId]?.itemIds.includes(item.issueId)) {
-              announce('That comic is no longer in this Reading List.');
-              return;
-            }
-            const next = value !== null && (getState().overrides[item.issueId] ?? null) === value ? null : value;
-            const { ok } = updateState((state) => setOverride(state, item.issueId, next));
-            if (ok) announce(`${item.title}: ${next ? `you marked ${next}` : 'availability override cleared'}.`);
-          },
-        }, [
-          el('span', { class: 'mini-icon', 'aria-hidden': 'true', text: value ? '✓' : '⚑' }),
-          el('span', { class: 'mini-label', text: label }),
-        ])),
-      ], { class: 'ract-group ract-availability' }),
       !item.read || item.deferred ? group(null, [el('button', {
         type: 'button',
         class: 'mini',
@@ -1515,23 +1479,6 @@ export function createReadingView({
     renderHydrateButton();
   }
 
-  function renderSynopsisButtons() {
-    const list = getState().lists[activeListId()];
-    const has = (list?.itemIds ?? []).length > 0;
-    $('#btn-synopsis').hidden = !has || isSynopsisActive();
-    $('#btn-cancel-synopsis').hidden = !isSynopsisActive();
-  }
-
-  function renderSynopsis(status) {
-    const box = $('#synopsis-status');
-    const said = synopsisAnnouncement(status);
-    announceState('synopsis', said.state, said.msg);
-    if (!status || status.phase === 'idle') { box.hidden = true; renderSynopsisButtons(); return; }
-    box.hidden = false;
-    box.textContent = synopsisStatusLine(status);
-    renderSynopsisButtons();
-    renderHero();
-  }
 
   function setFullOrderFromRoute(open) {
     const full = $('#full');
@@ -1991,9 +1938,7 @@ export function createReadingView({
     refreshReader,
     renderHydration,
     renderRows,
-    renderSynopsis,
     resetLinksOnly,
-    resetSynopsis,
     setFilter,
     setFilterAddressed: (value) => { filterAddressed = value; },
     setFullOrderFromRoute,

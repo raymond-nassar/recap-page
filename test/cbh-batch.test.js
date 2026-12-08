@@ -48,6 +48,7 @@ import {
   withoutDiscoveryTags,
 } from '../scripts/lib/cbh-inventory.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
+import { parseManifest } from '../src/js/lib/curated.js';
 import { CBH_LATER_ORDER_IDS } from '../scripts/lib/cbro-evidence.mjs';
 import {
   historicalReadingChoiceManifest,
@@ -2124,4 +2125,359 @@ test('authoring rejects disposition or approved-manifest drift after approval', 
   const manifestDrift = genericEvidence();
   manifestDrift.mapping.approvedManifest.name = 'Changed later';
   assert.throws(() => assertApprovedRelationshipReview(manifestDrift), /approved manifest differs/i);
+});
+
+test('checklist and vendoring preserve the distinct Age of Ultron #10AI epilogue', async () => {
+  const { vendorIssueItem } = await import('../scripts/vendor-orders.mjs');
+  const mapping = genericEvidence().mapping;
+  for (const [index, issueId, issueNumber] of [[0, 45908, '10'], [1, 47072, '10AI']]) {
+    Object.assign(mapping.rows[index], {
+      issueNumber,
+      metadataIssueNumber: '10',
+      candidateIssueId: issueId,
+      candidateIssueIds: [String(issueId)],
+      selectedIssueId: issueId,
+      marvelIssueUrl: `https://www.marvel.com/comics/issue/${issueId}/age_of_ultron_2013_10`,
+      resolvedIssueTitle: `Age of Ultron (2013) #${issueNumber}`,
+    });
+  }
+  const parsed = parseChecklist(buildMarkdown(mapping));
+  assert.deepEqual(parsed.entries.map(({ issueId, title }) => [Number(issueId), title]), [
+    [45908, 'Age of Ultron (2013) #10'],
+    [47072, 'Age of Ultron (2013) #10AI'],
+  ]);
+  const provider = {
+    title: 'Age of Ultron (2013) #10',
+    issueNumber: '10',
+    seriesId: 900,
+  };
+  const items = parsed.entries.map((entry) => vendorIssueItem(entry, provider));
+  assert.deepEqual(items.map(({ issueId, title, number }) => [issueId, title, number]), [
+    [45908, 'Age of Ultron (2013) #10', '10'],
+    [47072, 'Age of Ultron (2013) #10AI', '10AI'],
+  ]);
+  assert.equal(provider.title, 'Age of Ultron (2013) #10');
+  assert.equal(provider.issueNumber, '10');
+});
+
+test('checklist title translations retain reviewed source and provider-number forms', async () => {
+  const { checklistTitleForRow } = await import('../scripts/lib/cbh-checklist-title.mjs');
+  for (const [file, issueId, expected] of [
+    ['monsters-unleashed', 62507, 'Avengers (2016) #1.MU'],
+    ['star-lord-reading-order', 62818, 'Free Comic Book Day (All-New Guardians of the Galaxy) (2017) #0'],
+    ['falcon-sam-wilson-captain-america-reading-order', 45879, 'Avengers Assemble (2012) #15'],
+    ['question-of-the-week-do-you-have-a-hulk-reading-order', 48652, 'Indestructible Hulk (2012) #17'],
+  ]) {
+    const mapping = await readJson(path.join(mappingsDir, `${file}.json`));
+    const row = mapping.rows.find((entry) => entry.selectedIssueId === issueId);
+    assert.ok(row, `${file} issue ${issueId} is missing`);
+    assert.equal(checklistTitleForRow(row), expected);
+  }
+});
+
+function decimationBackupEvidence() {
+  const { packet, mapping } = genericEvidence();
+  const ids = [
+    15874, 15800, 15921, 15958, 15937, 15920, 16102, 16142, 16120,
+    16101, 16442, 16504, 16467, 16440, 16443, 16505, 16441,
+  ];
+  const range = 'X-Men: Endangered Species (One-shot, back-up issues)';
+  const gap = structuredClone(genericGapPacket().sourceGaps[0]);
+  gap.sourcePosition = 28;
+  gap.evidenceDigest = gapEvidenceDigestFor(gap);
+  const base = packet.rows[0];
+  const rows = Array.from({ length: 73 }, (_, index) => index + 1)
+    .filter((position) => position !== 28 && position !== 29)
+    .map((position) => ({
+      ...base,
+      sourcePosition: position,
+      sourceIssueReference: `Fixture #${position}`,
+      sourceRangeReference: position >= 57 ? range : null,
+      normalizedSeriesTitle: 'Fixture',
+      issueNumber: String(position),
+      candidateIssueId: position >= 57 ? ids[position - 57] : 9000 + position,
+    }));
+  const sourceUrl = 'https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/';
+  const sourceExpansion = {
+    kind: 'backup-story-index',
+    note: 'Endangered Species continues in the backup stories of the 16 comics after its one-shot. Their main stories are separate.',
+    oneShotSourcePosition: 57,
+    backupSourcePositions: Array.from({ length: 16 }, (_, index) => index + 58),
+    indexes: [
+      {
+        name: 'Comic Book Reading Orders',
+        url: 'https://comicbookreadingorders.com/marvel/events/x-men-endangered-species-reading-order/',
+        retrievedAt: '2026-12-07',
+      },
+      {
+        name: 'UncannyXMen.net',
+        url: 'https://uncannyxmen.net/story-arc/endangered-species',
+        retrievedAt: '2026-12-07',
+      },
+    ],
+  };
+  Object.assign(packet, {
+    id: 'decimation',
+    inventoryId: 'decimation',
+    sourceUrl,
+    sourceOccurrenceCount: 73,
+    canonicalSourcePositions: true,
+    sourceGaps: [gap],
+    repeatedSourceReferences: [{
+      sourcePosition: 29,
+      canonicalRow: 1,
+      sourceIssueReference: rows[0].sourceIssueReference,
+      sourceRangeReference: 'Fixture #1 repeated',
+      normalizedSeriesTitle: rows[0].normalizedSeriesTitle,
+      seriesYear: rows[0].seriesYear,
+      issueNumber: rows[0].issueNumber,
+    }],
+    expectedCount: rows.length,
+    rows,
+    sourceExpansion,
+  });
+  Object.assign(packet.proposedManifest, {
+    id: packet.id,
+    sourceFile: 'decimation.md',
+    sourcePage: sourceUrl,
+    out: 'decimation.json',
+    expect: rows.length,
+  });
+  packet.packetDigest = packetDigestFor(packet);
+  const mappedRows = rows.map((row) => ({
+    ...row,
+    resolutionStatus: 'exact',
+    candidateIssueIds: [String(row.candidateIssueId)],
+    selectedIssueId: row.candidateIssueId,
+    selectedIssueIds: [row.candidateIssueId],
+    marvelIssueUrl: `https://www.marvel.com/comics/issue/${row.candidateIssueId}/fixture`,
+    resolvedIssueTitle: `Fixture (2026) #${row.issueNumber}`,
+    note: 'Exact fixture identity.',
+  }));
+  Object.assign(mapping, {
+    id: packet.id,
+    inventoryId: packet.inventoryId,
+    sourceUrl,
+    packetDigest: packet.packetDigest,
+    sourceExpansion: structuredClone(sourceExpansion),
+    sourceOccurrenceCount: packet.sourceOccurrenceCount,
+    approvedSourceCount: packet.sourceOccurrenceCount,
+    sourceGaps: structuredClone(packet.sourceGaps),
+    repeatedSourceReferences: structuredClone(packet.repeatedSourceReferences),
+    proposedManifest: structuredClone(packet.proposedManifest),
+    approvedManifest: structuredClone(packet.proposedManifest),
+    candidateMetadata: mappedRows.map((row) => ({
+      id: row.selectedIssueId,
+      issueTitle: row.resolvedIssueTitle,
+      detailUrl: row.marvelIssueUrl,
+    })),
+    rows: mappedRows,
+  });
+  mapping.mappingDigest = mappingDigestFor(mapping);
+  return { packet, mapping, ids };
+}
+
+test('Decimation backup indexes bind their exact canonical rows, evidence and existing occurrences', () => {
+  const { packet, mapping, ids } = decimationBackupEvidence();
+  assert.doesNotThrow(() => validateFrozenPacket(packet));
+  assert.doesNotThrow(() => assertMappingMatchesPacketOccurrences(packet, mapping));
+  assert.deepEqual(sourcePositionsForPacket(packet).filter((position) => position >= 57),
+    Array.from({ length: 17 }, (_, index) => index + 57));
+  assert.deepEqual(mapping.rows.filter((row) => row.sourcePosition >= 57)
+    .map((row) => row.selectedIssueId), ids);
+  assert.deepEqual(packet.sourceGaps.map((gap) => gap.sourcePosition), [28]);
+  assert.deepEqual(packet.repeatedSourceReferences.map((row) => row.sourcePosition), [29]);
+
+  const changed = structuredClone(mapping);
+  changed.sourceExpansion.indexes[0].url = 'https://example.com/other-index';
+  assert.notEqual(mappingDigestFor(changed), mapping.mappingDigest);
+  assert.throws(() => assertMappingMatchesPacketOccurrences(packet, changed),
+    /mapping source expansion differs from its frozen packet/i);
+  for (const mutate of [
+    (value) => { value.rows.find((row) => row.sourcePosition === 58).selectedIssueId = 99999; },
+    (value) => { value.rows.find((row) => row.sourcePosition === 58).resolutionStatus = 'ambiguous'; },
+    (value) => { value.rows.find((row) => row.sourcePosition === 58).sourceRangeReference = 'Another source'; },
+    (value) => { value.rows.find((row) => row.sourcePosition === 58).sourceIssueReference = 'Another issue'; },
+  ]) {
+    const invalid = structuredClone(mapping);
+    mutate(invalid);
+    invalid.mappingDigest = mappingDigestFor(invalid);
+    assert.throws(() => assertMappingMatchesPacketOccurrences(packet, invalid), /sourceExpansion/i);
+  }
+});
+
+test('Decimation backup indexes reject unreviewed shapes and unrelated source positions', () => {
+  const { packet } = decimationBackupEvidence();
+  for (const mutate of [
+    (value) => { value.id = 'another-guide'; },
+    (value) => { value.sourceExpansion.note = 'Different note.'; },
+    (value) => { value.sourceExpansion.oneShotSourcePosition = 56; },
+    (value) => { value.sourceExpansion.backupSourcePositions[4] = 63; },
+    (value) => { value.sourceExpansion.backupSourcePositions.pop(); },
+    (value) => { value.sourceExpansion.indexes.pop(); },
+    (value) => { value.sourceExpansion.indexes[1].url = value.sourceExpansion.indexes[0].url; },
+    (value) => { value.sourceExpansion.indexes[0].url = 'http://example.com/index'; },
+    (value) => { value.sourceExpansion.indexes[0].retrievedAt = '2026-02-31'; },
+    (value) => { value.sourceExpansion.indexes[0].extra = 'unsupported'; },
+    (value) => { value.sourceExpansion.extra = 'unsupported'; },
+    (value) => { value.rows.find((row) => row.sourcePosition === 57).candidateIssueId = 99999; },
+    (value) => { value.rows.find((row) => row.sourcePosition === 73).candidateIssueId = 99999; },
+    (value) => { value.rows.find((row) => row.sourcePosition === 58).sourceRangeReference = null; },
+  ]) {
+    const invalid = structuredClone(packet);
+    mutate(invalid);
+    invalid.packetDigest = packetDigestFor(invalid);
+    assert.throws(() => validateFrozenPacket(invalid), /sourceExpansion/i);
+  }
+});
+
+test('Decimation indexed backup rows cannot lose their source-expansion evidence', () => {
+  const { packet, mapping } = decimationBackupEvidence();
+  delete packet.sourceExpansion;
+  delete mapping.sourceExpansion;
+  packet.packetDigest = packetDigestFor(packet);
+  mapping.packetDigest = packet.packetDigest;
+  mapping.mappingDigest = mappingDigestFor(mapping);
+  assert.throws(() => validateFrozenPacket(packet), /sourceExpansion.*required/i);
+  assert.throws(() => assertMappingMatchesPacketOccurrences(packet, mapping), /sourceExpansion.*required/i);
+
+  const oneShotOnly = decimationBackupEvidence().packet;
+  delete oneShotOnly.sourceExpansion;
+  oneShotOnly.rows = oneShotOnly.rows.filter((row) => row.sourcePosition <= 57);
+  oneShotOnly.sourceOccurrenceCount = 57;
+  oneShotOnly.expectedCount = oneShotOnly.rows.length;
+  oneShotOnly.proposedManifest.expect = oneShotOnly.rows.length;
+  oneShotOnly.packetDigest = packetDigestFor(oneShotOnly);
+  assert.doesNotThrow(() => validateFrozenPacket(oneShotOnly));
+
+  const misplacedBackup = structuredClone(oneShotOnly);
+  misplacedBackup.rows.find((row) => row.sourcePosition === 10).candidateIssueId = 15800;
+  misplacedBackup.packetDigest = packetDigestFor(misplacedBackup);
+  assert.throws(() => validateFrozenPacket(misplacedBackup), /sourceExpansion.*required/i);
+});
+
+test('Decimation backup checklist credits both indexes without attributing their sequence to CBH', () => {
+  const { mapping, ids } = decimationBackupEvidence();
+  const markdown = buildMarkdown(mapping);
+  for (const index of mapping.sourceExpansion.indexes) {
+    assert.ok(markdown.includes(`[${index.name}](${index.url})`));
+    assert.ok(markdown.includes(index.retrievedAt));
+  }
+  assert.ok(markdown.includes(mapping.sourceExpansion.note));
+  assert.match(markdown, /Comic Book Herald.*one-shot.*unspecified.*backup/i);
+  assert.match(markdown, /indexes.*identify.*16.*comics/i);
+  assert.doesNotMatch(markdown, /transcribes only issue-bearing references|preserves its source order/);
+  const parsed = parseChecklist(markdown);
+  assert.deepEqual(parsed.unresolved, []);
+  assert.equal(parsed.entries.length, 71);
+  assert.deepEqual(parsed.entries.slice(-17).map((entry) => Number(entry.issueId)), ids);
+  assert.equal(parsed.entries.some((entry) => entry.sourceKey === '28' || entry.sourceKey === '29'), false);
+});
+
+test('Decimation reader credits and note come from its reviewed expansion', () => {
+  const { mapping } = decimationBackupEvidence();
+  const entry = manifestEntryForMapping(mapping);
+  assert.deepEqual(entry.sourceCredits, [
+    { name: 'Comic Book Herald', url: mapping.sourceUrl },
+    {
+      name: 'UncannyXMen.net',
+      url: 'https://uncannyxmen.net/story-arc/endangered-species',
+    },
+    {
+      name: 'Comic Book Reading Orders',
+      url: 'https://comicbookreadingorders.com/marvel/events/x-men-endangered-species-reading-order/',
+    },
+  ]);
+  assert.equal(entry.readingNote, mapping.sourceExpansion.note);
+  assert.equal(Object.hasOwn(mapping.approvedManifest, 'sourceCredits'), false);
+  assert.equal(Object.hasOwn(mapping.approvedManifest, 'readingNote'), false);
+
+  const invalid = structuredClone(mapping);
+  invalid.sourceExpansion.indexes[0].url = 'https://example.test/unreviewed';
+  assert.throws(() => manifestEntryForMapping(invalid), /sourceExpansion/i);
+  const ordinary = manifestEntryForMapping(genericEvidence().mapping);
+  assert.equal(Object.hasOwn(ordinary, 'sourceCredits'), false);
+  assert.equal(Object.hasOwn(ordinary, 'readingNote'), false);
+});
+
+test('Decimation backup authoring carries the reviewed credits and note through the manifest', async (t) => {
+  const tmp = await mkdtemp(path.join(tmpdir(), 'decimation-credit-'));
+  t.after(() => rm(tmp, { recursive: true, force: true }));
+  const options = {
+    publicationRoot: tmp,
+    mappingsDir: path.join(tmp, 'mappings'),
+    packetsDir: path.join(tmp, 'packets'),
+    overlapsDir: path.join(tmp, 'overlaps'),
+    ordersDir: path.join(tmp, 'orders'),
+    payloadDir: path.join(tmp, 'payloads'),
+    manifestFile: path.join(tmp, 'manifest.json'),
+    inventoryPaths: [path.join(tmp, 'inventory.json')],
+    includeLater: true,
+  };
+  await Promise.all(['mappingsDir', 'packetsDir', 'overlapsDir', 'ordersDir', 'payloadDir']
+    .map((key) => mkdir(options[key])));
+  const { packet, mapping } = decimationBackupEvidence();
+  const anchor = {
+    ...packet.proposedManifest,
+    id: 'chronology-anchor',
+    name: 'Chronology Anchor',
+    sourceFile: 'chronology-anchor.md',
+    sourcePage: 'https://www.comicbookherald.com/chronology-anchor/',
+    out: 'chronology_anchor.json',
+    expect: 1,
+    coverIssueId: 7001,
+  };
+  const manifest = { version: 1, lists: [anchor], paths: [] };
+  const put = (file, value) => writeFile(file, JSON.stringify(value), 'utf8');
+  const mappingFile = path.join(options.mappingsDir, 'decimation.json');
+  await Promise.all([
+    put(options.manifestFile, manifest),
+    put(options.inventoryPaths[0], [{
+      id: packet.id, url: packet.sourceUrl, disposition: 'new-order', deliveryStatus: 'ready',
+    }]),
+    put(path.join(options.payloadDir, anchor.out), { items: [{ issueId: 7001 }] }),
+    put(path.join(options.packetsDir, 'decimation.json'), packet),
+    put(mappingFile, mapping),
+  ]);
+  const report = await buildReportForMapping(mappingFile, [], {
+    manifestFile: options.manifestFile, payloadDir: options.payloadDir, excludedOrderIds: [],
+  });
+  const reviewer = {
+    authorityType: 'human',
+    authorityIdentity: 'fixture-reviewer',
+    rationale: 'Fixture review of every comparison.',
+    reviewedAt: '2026-12-07T12:00:00Z',
+  };
+  const relationshipReview = {
+    ...reviewer,
+    reportDigest: report.reportDigest,
+    packetDigest: report.packetDigest,
+    mappingDigest: report.mappingDigest,
+    libraryDigest: report.libraryDigest,
+    peerDigests: report.peerDigests,
+    sourceCounts: report.sourceCounts,
+    dispositions: report.comparisons.map(({ orderId, relationship }) => ({
+      ...reviewer, orderId, relationship, decision: 'approved',
+    })),
+  };
+  relationshipReview.approvalDigest = approvalDigestFor(relationshipReview);
+  mapping.relationshipReview = relationshipReview;
+  await Promise.all([
+    put(mappingFile, mapping),
+    put(path.join(options.overlapsDir, 'decimation.json'), report),
+  ]);
+
+  await authorPacket(['decimation'], options);
+  const authored = await readJson(options.manifestFile);
+  const entry = authored.lists.find((list) => list.id === 'decimation');
+  const expected = manifestEntryForMapping(mapping);
+  assert.deepEqual(entry.sourceCredits, expected.sourceCredits);
+  assert.equal(entry.readingNote, mapping.sourceExpansion.note);
+  const parsed = parseManifest(authored);
+  assert.deepEqual(parsed.errors, []);
+  const normalized = parsed.entries.find((list) => list.id === 'decimation');
+  assert.deepEqual(normalized.sourceCredits, expected.sourceCredits);
+  assert.equal(normalized.readingNote, mapping.sourceExpansion.note);
+  const checklist = await readFile(path.join(options.ordersDir, 'decimation.md'), 'utf8');
+  for (const index of mapping.sourceExpansion.indexes) assert.ok(checklist.includes(index.url));
 });

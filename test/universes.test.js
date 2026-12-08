@@ -180,6 +180,7 @@ function universeViewHarness({
   loadCatalog = async () => ({ lists: [] }),
   loadSeriesIndex = async () => ({ entries: [{ id: 2258, name: 'Uncanny X-Men (1963 - 2011)' }] }),
   savedIssue = () => null,
+  attachClear = null,
 } = {}) {
   const calls = { navigation: [], series: [], changes: 0, rows: [], announced: [], timers: [] };
   let current = 'universes';
@@ -240,6 +241,7 @@ function universeViewHarness({
       },
     },
     listCover: () => el('span'),
+    attachClear,
   });
   view.wire();
   return { view, nodes, calls, setCurrent: (next) => { current = next; } };
@@ -267,6 +269,25 @@ test('Universe counts announce only the settled input after 500 ms and never aft
   const count = html.match(/<p\b[^>]*id="universes-count"[^>]*>/)?.[0];
   assert.ok(count);
   assert.doesNotMatch(count, /role="(?:status|alert)"|aria-live="(?:polite|assertive)"/);
+});
+
+test('the Universes search gets a clear button that follows a search restored from the address', () => {
+  const attached = [];
+  const h = universeViewHarness({
+    attachClear: ({ input }) => {
+      const record = { input, shown: null, sync() { record.shown = Boolean(input.value); } };
+      attached.push(record);
+      return record;
+    },
+  });
+  assert.equal(attached.length, 1);
+  assert.equal(attached[0].input, h.nodes.index.query);
+  h.view.setIndex({ universeQuery: 'Earth1610', universeSort: 'alphabetical' });
+  h.view.renderIndex();
+  assert.equal(attached[0].shown, true, 'a search set from the address shows the X');
+  h.view.setIndex({ universeQuery: '', universeSort: 'alphabetical' });
+  h.view.renderIndex();
+  assert.equal(attached[0].shown, false);
 });
 
 test('the index searches and sorts locally, keeping native detail links', () => {

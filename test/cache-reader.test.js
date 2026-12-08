@@ -10,7 +10,7 @@ import {
 import { manualDetailUrl, stageChecklistEntry } from '../src/js/views/add.js';
 import {
   createEmptyState, addIssuesToList, createList, listItems, markRead,
-  pendingIssueIds, synopsisOrder, migrate, exportBackup, validateBackup, upsertIssue,
+  pendingIssueIds, migrate, exportBackup, validateBackup, upsertIssue,
 } from '../src/js/lib/model.js';
 
 // ------------------------------------------------------------------ cache policy
@@ -429,7 +429,6 @@ test('a saved legacy reader entry keeps its reserved identity and enters no prov
   assert.equal(stored.url, null);
   assert.equal(detailUrl(stored), null);
   assert.deepEqual(pendingIssueIds(repeated.state), []);
-  assert.deepEqual(synopsisOrder(repeated.state, listId, () => true), []);
 
   const launch = new URL(launchUrl(stored, 'http://127.0.0.1:8787'));
   assert.equal(stored.digitalId, 129648, 'the legacy book id stays saved');

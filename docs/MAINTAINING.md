@@ -692,8 +692,8 @@ source occurrences. The manifest expectation and generated checklist count disti
 For a trade-level guide whose anthology expansion follows an independently numbered index, record
 `sourceExpansion` in the frozen packet with `kind: trade-anthology-index`, the index `name`, exact
 HTTPS `url` and `retrievedAt` date. The mapping retains the same digest-bound evidence and its
-checklist credits the index without claiming the numbering is verified physical book order. This
-field records the selected basis; it does not approve the anthology boundary, order or repeats.
+checklist credits the index without claiming physical book order. This field does not approve the
+anthology boundary, order or repeats. [Decimation backup indexes](#index-decimation-backup-stories) follow a separate route.
 
 For a `complete-guide`, list every source-defined whole issue. Exclude prose-only recommendations
 or collected editions only when the source does not place them in the issue sequence.
@@ -767,7 +767,7 @@ or any overlap.
 
 When a page has several guides, keep its exact URL and set `sourceSection` to each guide's stable
 visible heading. Page and section together identify the source. Without `sourceSection`, the URL
-alone must be unique. Never invent a URL fragment or DOM id.
+alone must be unique. See [verified parent sections](#share-a-reviewed-page-with-a-focused-section); never invent a URL fragment or DOM id.
 
 ### Resolve issue IDs deterministically
 
@@ -2043,8 +2043,8 @@ The import only adds links for identities without an existing viewer. A verified
 match supersedes any matching legacy number approval or exclusion: the source approval stays
 intact, but its generated number list omits that comic. Earlier viewer links are not revised, and
 the runtime reads only the verified viewer table, not the legacy number list
-(`scripts/marvel-comics-app-links.mjs:225-254`, `scripts/marvel-comics-app-links.mjs:397-464`,
-`src/js/lib/marvelComicsApp.js:8-24`). Repeated runs make no further changes unless the catalog
+(`scripts/marvel-comics-app-links.mjs:225-254`, `scripts/marvel-comics-app-links.mjs:421-488`,
+`src/js/lib/marvelComicsApp.js:8-25`). Repeated runs make no further changes unless the catalog
 or unresolved match changes.
 
 An explicitly marked Find-only comic still participates in matching and collision checks.
@@ -2089,3 +2089,59 @@ Run `node --test test/import-draft.test.js test/api.test.js` and the `cbl-import
 `cbl-import-file` and `cbl-import-late-catalog` browser owners when changing these paths.
 Matched comics already use the shared verified app-link table through their saved comic ID.
 Do not derive an app viewer number from a lookup-service ID or add an unverified link.
+
+## Share a reviewed page with a focused section
+
+This route applies only to a complete, uniquely visible section of an already published whole-page
+guide. Independently review the heading and its full boundary on the source page. Keep the parent
+guide and its saved copies unchanged.
+
+Put the same `parentSource` object in the child inventory record and frozen child packet:
+
+```json
+{
+  "id": "<parent-guide-id>",
+  "packetDigest": "<parent-packet-digest>",
+  "mappingDigest": "<parent-mapping-digest>",
+  "reportDigest": "<parent-overlap-report-digest>",
+  "approvalDigest": "<parent-relationship-approval-digest>",
+  "sourceGroup": "<exact-visible-heading>",
+  "positions": [1, 2, 3]
+}
+```
+
+Use the parent's actual ordered positions, not the example numbers. The child `sourceSection` is
+the same heading, and each child occurrence in order corresponds to one listed parent position.
+Copy exact rows, gaps, gap evidence and repeats; renumber child positions and recompute each gap's
+evidence digest. A repeat must still point to the corresponding earlier child occurrence. An
+ambiguous section boundary, a selection spanning groups, an exclusion, a non-counting reference
+or a previously resolved gap requires a separate reviewed route.
+
+Preparation and authoring verify the pinned parent packet, mapping, report and approval against
+the current parent identity and issue sequence. These checks permit only that parent and child to
+share the page. Other duplicate pages, sections, IDs, outputs and exact issue sequences still fail.
+The child needs its own independent source and current-library relationship reviews; the parent's
+historical approval does not grant them. Any changed binding or evidence requires fresh child review.
+
+## Index Decimation backup stories
+
+The Decimation source names the Endangered Species one-shot and an unspecified span of backup
+stories. The owner selected the 16 complete comics in the order identified by
+[Comic Book Reading Orders](https://comicbookreadingorders.com/marvel/events/x-men-endangered-species-reading-order/)
+and [UncannyXMen.net](https://uncannyxmen.net/story-arc/endangered-species). Do not attribute those
+16 individual positions to Comic Book Herald.
+
+Record `sourceExpansion` with `kind: "backup-story-index"`, the approved `note`,
+`oneShotSourcePosition: 57`, `backupSourcePositions` from 58 through 73, and an `indexes` array
+containing the two names, exact HTTPS URLs and `retrievedAt` dates. The approved note is:
+"Endangered Species continues in the backup stories of the 16 comics after its one-shot. Their main
+stories are separate." The one-shot and all 16 following rows must retain the selected issue IDs and
+the source's exact backup-span reference. The packet and mapping retain the same digest-bound
+expansion, and gaps and repeats elsewhere remain explicit. Indexed backup comics cannot be
+published as ordinary Comic Book Herald rows by omitting the expansion evidence.
+
+The authoring step derives `sourceCredits` and `readingNote` from the reviewed expansion and refuses
+publication if the manifest cannot retain them. Cards and guide details link Comic Book Herald and
+both indexes, and Preview and the open list show the approved note. Comic Book Reading Orders requires
+its name and exact source link on the list card. The normal independent source, mapping and
+current-library relationship reviews remain mandatory; an index record is not an approval.

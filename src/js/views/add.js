@@ -23,6 +23,7 @@ import { uiIcon } from '../lib/uiIcon.js';
 import { labelledName } from '../lib/accname.js';
 import { appLinkFor } from '../lib/marvelComicsApp.js';
 import { wireFieldValidation } from './shared/field-validation.js';
+import { attachClearButton } from './shared/clear-field.js';
 import { isIosApp } from '../lib/platform.js';
 import { cblIssueQuery, cblReviewPositions, decodeCblSource, isCblSource, loadCblCatalog, matchCblCatalog, parseCbl, readCblFile } from '../lib/cblImport.js';
 import { runCblLookup } from '../lib/cblLookup.js';
@@ -549,7 +550,9 @@ export function createAddView({
         : `Could not load all the comics. ${partial} loaded. ${friendly(status.error)}`;
       box.append(el('p', {
         class: `notice notice-${status.phase === 'failed' ? 'error' : 'warn'}`,
-        text: `${message} Search again to load the rest, or choose from the comics below.`,
+        text: items.length
+          ? `${message} Search again to load the rest, or choose from the comics below.`
+          : `${message} Search again to try once more.`,
       }));
       if (reportable(config, status)) announce(message);
     }
@@ -589,6 +592,7 @@ export function createAddView({
       el('label', { for: `${config.prefix}-comic-filter`, text: 'Filter these comics' }),
       filter,
     ]));
+    attachClearButton({ el, input: filter });
     const selectAllHelp = 'Select every loaded comic matching this filter, including those not shown.';
     const selectAll = el('button', {
       type: 'button', class: 'btn btn-g has-tooltip',
@@ -1473,7 +1477,7 @@ export function createAddView({
     }
     if (url && (!isSafeMarvelUrl(url) || isReaderUrl(url))) {
       manualUrlValidation.fail(isReaderUrl(url)
-        ? 'Marvel Unlimited reader links are no longer accepted. Use a comic details address or leave it blank.'
+        ? 'This link can\'t be used. Use a comic details address or leave it blank.'
         : 'That URL is not a marvel.com address. Leave it blank if you do not have one.');
       return;
     }
@@ -1564,6 +1568,7 @@ export function createAddView({
     for (const config of searches) {
       createBuilder(config);
       if (config.kind !== 'issue') wireNameSearch(config);
+      attachClearButton({ el, input: $(config.input) });
     }
     refreshBuilders();
     // Published for the bar, which is fixed to the window and so cannot take the width of the card

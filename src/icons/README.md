@@ -32,7 +32,7 @@ this table, so reusing a glyph for something else fails it.
 | paste | Archived symbol | Retained for older artifacts; Search now links Paste a Reading List as text |
 | issue-add | Archived symbol | Retained for older artifacts; Search now links Add a comic by hand as text |
 | characters | Characters | Characters and the Character spotlights card, both `#/spotlights` |
-| timeline | Modern Timeline | Reading guides and the Modern Timeline card, both `#/catalog` |
+| timeline | Modern Timeline | The Search tile and the Modern Timeline card, both `#/catalog` |
 | storylines | Archived symbol | Retained for older artifacts; the Storylines screen has been replaced by Genres |
 | screen | MCU Prep | The MCU Prep card, `#/marvel-on-screen` |
 | ages | Marvel Ages | The Marvel Ages card, `#/marvel-ages`, and the card of every age and period inside it |

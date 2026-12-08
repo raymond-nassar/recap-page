@@ -1,5 +1,5 @@
 import { labelledName } from '../lib/accname.js';
-import { appLinkFor } from '../lib/marvelComicsApp.js';
+import { appLinkFor, paintSummaryLink } from '../lib/marvelComicsApp.js';
 import { readerAction, readerName } from '../lib/readerDestination.js';
 import { issuePresentation, resolveIssueFocus } from '../lib/issueFocus.js';
 import { isDeferred, isRead } from '../lib/model.js';
@@ -19,39 +19,25 @@ export function createIssueView({
   fact,
   getApi,
   getState,
-  getSynopsis,
-  isSynopsisActive,
   loadCatalog,
   loadOrder,
-  onCancelSynopsis,
   onRead,
   onToggleRead,
   onEditNote,
   onReaderContext = () => {},
   onStaleContext,
-  onStartSynopsis,
   paintBackground,
   paintCover,
   renderBreadcrumbs,
   readerPresentation = (issue) => ({ launchable: !!issuePresentation(issue)?.launchable, temporary: false }),
   seriesOnly,
-  synopsisFallback,
-  synopsisStatusLine,
+  detailsHint,
   issueUniverseLines,
 }) {
   let activeLoad = null;
   let activeRoute = null;
   let currentResult = null;
   let savedReference = null;
-  let synopsisEpoch = 0;
-
-  // #1061: a loaded summary is shown in full. Readers asked for the context before committing to a
-  // run of comics, so the Show and Hide step and its setting are gone; loading stays a choice.
-  function paintDescription(issue) {
-    const nodes = elements();
-    nodes.description.hidden = false;
-    nodes.description.textContent = synopsisFallback(issue, getSynopsis(issue.issueId));
-  }
 
   function issueContextText(context, issueId) {
     if (!context) return '';
@@ -102,10 +88,8 @@ export function createIssueView({
     }
 
     const context = result.context;
-    const override = context?.override ?? getState().overrides[issue.issueId] ?? null;
     const presentation = issuePresentation(issue, {
-      override,
-      description: synopsisFallback(issue, getSynopsis(issue.issueId)),
+      description: detailsHint(issue),
     });
     nodes.heading.textContent = presentation.title;
     nodes.context.textContent = issueContextText(context, issue.issueId);
@@ -120,7 +104,8 @@ export function createIssueView({
     nodes.number.textContent = presentation.number;
     paintBackground(nodes.background, issue);
     nodes.byline.textContent = presentation.byline;
-    paintDescription(issue);
+    nodes.description.textContent = presentation.description;
+    nodes.description.hidden = !presentation.description;
     nodes.facts.replaceChildren(...presentation.facts.map((item) => (
       fact(item.key, item.value, item.className, item.hint)
     )));
@@ -141,22 +126,13 @@ export function createIssueView({
       nodes.info.removeAttribute('href');
       nodes.info.removeAttribute('aria-label');
     }
-    const active = nodes.synopsis.ownerDocument?.activeElement;
-    nodes.synopsis.hidden = issue.issueId < 0 || isSynopsisActive() || getSynopsis(issue.issueId) != null;
-    nodes.cancelSynopsis.hidden = !isSynopsisActive();
-    if ([nodes.synopsis, nodes.cancelSynopsis].includes(active) && active.hidden) {
-      const target = [nodes.cancelSynopsis, nodes.synopsis]
-        .find((control) => !control.hidden) ?? nodes.description;
-      if (target === nodes.description) target.setAttribute('tabindex', '-1');
-      target.focus({ preventScroll: true });
-    }
+    paintSummaryLink(nodes.summary, issue);
     renderBreadcrumbs();
     restoreRetryFocus();
   }
 
   async function render(route, { retry = false } = {}) {
     if (!route) return;
-    synopsisEpoch += 1;
     activeLoad?.abort();
     const controller = new AbortController();
     activeLoad = controller;
@@ -221,22 +197,10 @@ export function createIssueView({
     savedReference = null;
     onReaderContext(null);
     elements().retry.hidden = true;
-    resetSynopsis();
-  }
-
-  function resetSynopsis() {
-    synopsisEpoch += 1;
     const nodes = elements();
     nodes.description.textContent = '';
     nodes.description.hidden = true;
-  }
-
-  function repaintSynopsis(status) {
-    if (!currentResult?.issue) return;
-    const nodes = elements();
-    nodes.synopsisStatus.textContent = synopsisStatusLine(status);
-    nodes.synopsisStatus.hidden = !nodes.synopsisStatus.textContent;
-    paint(currentResult);
+    paintSummaryLink(nodes.summary, null);
   }
 
   function refreshReader() {
@@ -331,20 +295,6 @@ export function createIssueView({
       if (currentResult?.issue) onRead(currentResult.issue, event, currentResult.source);
     });
     readingOptions().wire();
-    nodes.synopsis.addEventListener('click', async () => {
-      if (!currentResult?.issue) return;
-      const issue = currentResult.issue;
-      // Invalidated even while consent is open, so leaving and returning cannot revive that request.
-      const epoch = ++synopsisEpoch;
-      const isCurrent = () => epoch === synopsisEpoch && currentResult?.issue?.issueId === issue.issueId;
-      const fetched = await onStartSynopsis(isCurrent);
-      if (!fetched || !isCurrent()) return;
-      paintDescription(issue);
-    });
-    nodes.cancelSynopsis.addEventListener('click', () => {
-      synopsisEpoch += 1;
-      onCancelSynopsis();
-    });
     nodes.retry.addEventListener('click', () => {
       if (activeLoad || !activeRoute || currentResult?.failure !== 'transient') return;
       return render(activeRoute, { retry: true });
@@ -354,9 +304,7 @@ export function createIssueView({
   return {
     cancel,
     render,
-    repaintSynopsis,
     refreshReader,
-    resetSynopsis,
     result: () => currentResult,
     wire,
   };

@@ -26,9 +26,9 @@ import {
   commitRows,
   rowCacheKey,
   detailsState,
+  detailsHint,
   DETAILS_BADGE,
   DONE_RESULT_MS,
-  synopsisFallback,
 } from '../src/js/views/reading.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -274,10 +274,13 @@ test('saved event book view opens the exact linked comic without saving or chang
       walk(h.nodes.rows, (entry) => { if (!found && predicate(entry)) found = entry; });
       return found;
     };
-    const book = find((entry) => entry.dataset?.act === 'event-order' && entry.dataset.key === 'book');
+    const book = find((entry) => entry.dataset?.act === 'event-order');
     assert.ok(book, 'exact saved issue order has a book presentation');
+    assert.deepEqual(book.childNodes.map((option) => [option.value, option.textContent]),
+      [['issue', 'Issue by issue'], ['book', 'Book by book']]);
     assert.equal(find((entry) => entry.dataset?.issueId === String(targetId)), undefined);
-    book.fire('click');
+    book.value = 'book';
+    book.onchange();
     const positions = [];
     walk(h.nodes.rows, (entry) => { if (entry.dataset?.act === 'event-position') positions.push(entry); });
     const [reference, ...links] = positions;
@@ -286,7 +289,9 @@ test('saved event book view opens the exact linked comic without saving or chang
     assert.deepEqual(links.map((entry) => entry.dataset.key), linked);
     links[0].fire('click', { button: 0, preventDefault() {} });
     assert.equal(globalThis.document.activeElement.dataset.issueId, String(targetId));
-    find((entry) => entry.dataset?.act === 'event-order' && entry.dataset.key === 'book').fire('click');
+    const again = find((entry) => entry.dataset?.act === 'event-order');
+    again.value = 'book';
+    again.onchange();
     find((entry) => entry.dataset?.act === 'event-position' && entry.dataset.key === 138)
       .fire('click', { button: 0, preventDefault() {} });
     assert.equal(globalThis.document.activeElement.dataset.issueId, '52489');
@@ -313,10 +318,11 @@ test('a Road to Secret Empire copy saved before or after #1594 keeps its book vi
       h.view.render();
       let book;
       walk(h.nodes.rows, (entry) => {
-        if (!book && entry.dataset?.act === 'event-order' && entry.dataset.key === 'book') book = entry;
+        if (!book && entry.dataset?.act === 'event-order') book = entry;
       });
       assert.ok(book, `a ${issueOrder.length}-comic copy has a book presentation`);
-      book.fire('click');
+      book.value = 'book';
+      book.onchange();
       const links = [];
       walk(h.nodes.rows, (entry) => { if (entry.dataset?.act === 'event-position') links.push(entry); });
       assert.equal(links.length, linkCount);
@@ -395,7 +401,6 @@ function harness(overrides = {}) {
     retireReaderHelp: 0,
     saveSettings: 0,
     showView: [],
-    synopsis: [],
   };
   let writeFailures = 0;
   const notices = new Map();
@@ -405,7 +410,6 @@ function harness(overrides = {}) {
     saveEducationSettings: node({ id: 'save-education-settings', tag: 'a', href: '#/data' }),
     fullSummary: node({ tag: 'summary' }),
     fullAction: node({ id: 'full-action' }),
-    fullCount: node({ id: 'full-count' }),
     orderName: node({ id: 'order-name' }),
     orderSub: node({ id: 'order-sub' }),
     orderDesc: node({ id: 'order-desc', open: true }),
@@ -426,6 +430,8 @@ function harness(overrides = {}) {
     shelfSec: node({ id: 'shelf-sec' }),
     shelfNote: node({ id: 'shelf-note' }),
     heroTitle: node({ id: 'hero-title' }),
+    heroTitleLink: node({ id: 'hero-title-link', tag: 'a', text: 'Nothing up next' }),
+    heroCoverLink: node({ id: 'hero-cover-link', tag: 'a', 'aria-hidden': 'true' }),
     heroImg: node({ id: 'hero-img', tag: 'img' }),
     heroFb: node({ id: 'hero-fb' }),
     heroFs: node({ id: 'hero-fs' }),
@@ -435,15 +441,15 @@ function harness(overrides = {}) {
     heroDesc: node({ id: 'hero-desc' }),
     heroFacts: node({ id: 'hero-facts' }),
     btnHeroInfo: node({ id: 'btn-hero-info', text: 'Info', tag: 'a' }),
+    btnHeroSummary: node({ id: 'btn-hero-summary', text: 'Story Summary', tag: 'a', hidden: true }),
     btnHeroRead: node({ id: 'btn-hero-read', tag: 'button' }),
     heroReadingOptions: node({ id: 'hero-reading-options', hidden: true }),
     btnHeroReadingOptions: node({ id: 'btn-hero-reading-options', tag: 'button', text: 'Reading options' }),
     heroReadingOptionsList: node({ id: 'hero-reading-options-list', tag: 'ul', hidden: true }),
     // #876: the hero's progress row, kept from assistive technology because the ring reads it out.
-    heroProgress: node({ id: 'hero-progress', 'aria-hidden': 'true' }),
+    heroProgress: node({ id: 'hero-progress' }),
     heroProgressCount: node({ id: 'hero-progress-count', tag: 'p' }),
     heroProgressFill: node({ id: 'hero-progress-fill', tag: 'i' }),
-    btnHeroInspect: node({ id: 'btn-hero-inspect', tag: 'button' }),
     btnHeroDone: node({ id: 'btn-hero-done', tag: 'button' }),
     btnRenameList: node({ id: 'btn-rename-list', tag: 'button' }),
     btnListNote: node({ id: 'btn-list-note', tag: 'button' }),
@@ -453,15 +459,12 @@ function harness(overrides = {}) {
     btnExportOrder: node({ id: 'btn-export-order', tag: 'button' }),
     btnHydrate: node({ id: 'btn-hydrate', tag: 'button' }),
     btnCancelHydrate: node({ id: 'btn-cancel-hydrate', tag: 'button' }),
-    btnSynopsis: node({ id: 'btn-synopsis', tag: 'button' }),
-    btnCancelSynopsis: node({ id: 'btn-cancel-synopsis', tag: 'button' }),
     readingBody: node({ id: 'reading-body' }),
     viewRead: node({ id: 'view-read' }),
     ringWrap: node({ id: 'ring-wrap' }),
     shelf: node({ id: 'shelf', tag: 'ul' }),
     rows: node({ id: 'rows', tag: 'ul' }),
     hydrationStatus: node({ id: 'hydration-status' }),
-    synopsisStatus: node({ id: 'synopsis-status' }),
     allReadHeading: node({ id: 'list-wrap-up-h', tag: 'h2' }),
     wrapup: node({ id: 'list-wrap-up' }),
     viewHome: node({ id: 'view-home', hidden: true }),
@@ -472,7 +475,7 @@ function harness(overrides = {}) {
     // The wrap-up's opening line, which the completion view makes and the reading view plays.
     cheer: node({ id: 'list-wrap-up-cheer', tag: 'p' }),
   };
-  nodes.full = node({ id: 'full', tag: 'details', open: overrides.fullOpen ?? true }, [nodes.fullSummary, nodes.fullAction, nodes.fullCount, nodes.readingFilters]);
+  nodes.full = node({ id: 'full', tag: 'details', open: overrides.fullOpen ?? true }, [nodes.fullSummary, nodes.fullAction, nodes.readingFilters]);
   nodes.listActionsSummary = node({ tag: 'summary', text: 'Reading List options' });
   nodes.listExport = node({ id: 'list-export', tag: 'details' }, [
     node({ tag: 'summary', text: 'Export' }), nodes.btnExportMd, nodes.btnExportOrder,
@@ -481,13 +484,13 @@ function harness(overrides = {}) {
     nodes.listActionsSummary,
     node({ class: 'list-actions-body' }, [
       nodes.btnRenameList, nodes.btnListNote, nodes.btnDuplicateList, nodes.listExport,
-      nodes.btnHydrate, nodes.btnSynopsis, nodes.btnDeleteList,
+      nodes.btnHydrate, nodes.btnDeleteList,
     ]),
   ]);
   nodes.listTools = node({ class: 'list-tools' }, [nodes.listActions]);
   nodes.readingListOptions = node({ id: 'reading-list-options' }, [nodes.listTools]);
   nodes.listWork = node({ class: 'list-work' }, [
-    nodes.hydrationStatus, nodes.btnCancelHydrate, nodes.synopsisStatus, nodes.btnCancelSynopsis,
+    nodes.hydrationStatus, nodes.btnCancelHydrate,
   ]);
 
   const selectorMap = new Map([
@@ -498,7 +501,6 @@ function harness(overrides = {}) {
     ['#full', nodes.full],
     ['#full > summary', nodes.fullSummary],
     ['#full-action', nodes.fullAction],
-    ['#full-count', nodes.fullCount],
     ['#btn-rename-list', nodes.btnRenameList],
     ['#btn-list-note', nodes.btnListNote],
     ['#btn-delete-list', nodes.btnDeleteList],
@@ -507,13 +509,10 @@ function harness(overrides = {}) {
     ['#btn-export-order', nodes.btnExportOrder],
     ['#btn-hydrate', nodes.btnHydrate],
     ['#btn-cancel-hydrate', nodes.btnCancelHydrate],
-    ['#btn-synopsis', nodes.btnSynopsis],
-    ['#btn-cancel-synopsis', nodes.btnCancelSynopsis],
     ['#btn-hero-read', nodes.btnHeroRead],
     ['#hero-reading-options', nodes.heroReadingOptions],
     ['#btn-hero-reading-options', nodes.btnHeroReadingOptions],
     ['#hero-reading-options-list', nodes.heroReadingOptionsList],
-    ['#btn-hero-inspect', nodes.btnHeroInspect],
     ['#btn-hero-done', nodes.btnHeroDone],
     ['#reading-body', nodes.readingBody],
     ['#view-read', nodes.viewRead],
@@ -538,6 +537,8 @@ function harness(overrides = {}) {
     ['#shelf-sec', nodes.shelfSec],
     ['#shelf-note', nodes.shelfNote],
     ['#hero-title', nodes.heroTitle],
+    ['#hero-title-link', nodes.heroTitleLink],
+    ['#hero-cover-link', nodes.heroCoverLink],
     ['#hero-img', nodes.heroImg],
     ['#hero-fb', nodes.heroFb],
     ['#hero-fs', nodes.heroFs],
@@ -547,10 +548,10 @@ function harness(overrides = {}) {
     ['#hero-desc', nodes.heroDesc],
     ['#hero-facts', nodes.heroFacts],
     ['#btn-hero-info', nodes.btnHeroInfo],
+    ['#btn-hero-summary', nodes.btnHeroSummary],
     ['#shelf', nodes.shelf],
     ['#rows', nodes.rows],
     ['#hydration-status', nodes.hydrationStatus],
-    ['#synopsis-status', nodes.synopsisStatus],
     ['#list-wrap-up-h', nodes.allReadHeading],
     ['#list-wrap-up', nodes.wrapup],
     ['#list-wrap-up-cheer', nodes.cheer],
@@ -567,8 +568,17 @@ function harness(overrides = {}) {
   nodes.heroTooltipGroup = node({ id: 'hero-tooltip-group' }, [nodes.btnHeroRead, nodes.btnHeroDone]);
   nodes.heroPrimaryActions = node({ id: 'hero-primary-actions' }, [nodes.heroTooltipGroup, nodes.heroReadingOptions]);
   nodes.heroProgress.append(nodes.heroProgressCount, node({ class: 'glance-bar' }, [nodes.heroProgressFill]));
-  nodes.heroBody = node({ class: 'hero-body' }, [nodes.heroPrimaryActions, nodes.heroProgress, nodes.heroFacts]);
-  nodes.hero.append(nodes.heroBody);
+  nodes.heroBody = node({ class: 'hero-body' }, [nodes.heroTitle, nodes.heroPrimaryActions, nodes.heroProgress, nodes.heroFacts]);
+  nodes.heroCoverLink.append(nodes.heroImg, nodes.heroFb);
+  nodes.hero.append(node({ class: 'art' }, [nodes.heroCoverLink]), nodes.heroBody);
+  // The heading's text is its link's, as in a document. Writing text straight into the heading
+  // replaces the link, which is what the pre-5.3.0 renderer did.
+  nodes.heroTitle.append(nodes.heroTitleLink);
+  let heroTitleText = '';
+  Object.defineProperty(nodes.heroTitle, 'textContent', {
+    get() { return this.childNodes.includes(nodes.heroTitleLink) ? nodes.heroTitleLink.textContent : heroTitleText; },
+    set(value) { this.childNodes = []; heroTitleText = value; },
+  });
   nodes.orderDescSummary = node({ tag: 'summary', text: 'About this order' });
   nodes.orderDesc.append(nodes.orderDescSummary, nodes.orderDescText, nodes.orderBookNote);
   nodes.ringWrap.append(nodes.ringLabel, nodes.ringSub);
@@ -632,13 +642,11 @@ function harness(overrides = {}) {
     focusCurrentView: () => { calls.focusCurrentView += 1; nodes.orderName.focus(); },
     getSettings: () => settings,
     getState: () => state,
-    getSynopsis: overrides.getSynopsis ?? (() => null),
     hydrationAnnouncement: (status) => ({ state: status?.phase ?? 'idle', msg: status?.phase ?? null }),
     isCurrent: overrides.isCurrent ?? (() => true),
     isHydrationActive: overrides.isHydrationActive ?? (() => false),
     isStateBlocked: () => readerStore?.blocked ?? false,
     isCompleted: overrides.isCompleted,
-    isSynopsisActive: overrides.isSynopsisActive ?? (() => false),
     issueFocusAnchor: (item, options) => element('a', {
       class: options.className,
       dataset: {
@@ -649,17 +657,14 @@ function harness(overrides = {}) {
       },
     }, options.children),
     launch: (...args) => calls.launch.push(args),
-    noSynopsisMarker: Symbol('no-synopsis'),
     notify: (selector, msg, kind, key, action, dismiss) => {
       const notice = { selector, msg, kind, key, action, dismiss };
       calls.notify.push(notice);
       notices.set(key, notice);
     },
     onCancelHydrate: () => calls.hydrate.push('cancel'),
-    onCancelSynopsis: () => calls.synopsis.push('cancel'),
     onExportMarkdown: () => calls.showView.push({ export: true }),
     onHydrate: (listId) => calls.hydrate.push(listId),
-    onStartSynopsis: () => calls.synopsis.push('start'),
     openIssueFocus: (...args) => calls.issueFocus.push(args),
     paintCover: () => { calls.paintCover += 1; },
     paintHeroBackground: () => { calls.paintBackground += 1; },
@@ -673,8 +678,6 @@ function harness(overrides = {}) {
     shortTitle: (title) => title,
     showView: (name, opts) => calls.showView.push({ name, opts }),
     syncHash: (opts) => calls.showView.push({ sync: opts ?? {} }),
-    synopsisAnnouncement: (status) => ({ state: status?.phase ?? 'idle', msg: status?.phase ?? null }),
-    synopsisStatusLine: (status) => status ? `${status.phase}:${status.done ?? 0}/${status.total ?? 0}` : '',
     updateState: (updater) => {
       if (readerStore) {
         const next = readerStore.update(updater);
@@ -1057,20 +1060,22 @@ test('phone reading context follows the comic and returns to the heading without
   } finally { h.restore(); }
 });
 
-test('phone queued progress keeps one visible count with deferred issues and one spoken count', () => {
+test('one progress display: the comic panel carries the count while a comic is up next, the ring otherwise', () => {
+  // The owner asked for the read count and bar to stay together in the comic panel and the repeat to
+  // go (2026-12-07), so the panel is the spoken count and the ring is hidden at both widths.
   const state = setDeferred(seededState(), 'list-a', 3, true);
   const h = harness({ state, phone: true });
   try {
     h.view.wire();
     h.view.render();
-    assert.equal(h.nodes.ringSub.textContent, '1 of 3 read. 1 deferred');
-    assert.equal(h.nodes.ringSub.classList.contains('visually-hidden'), true);
-    assert.equal(heldText(h.nodes.heroProgressCount), h.nodes.ringSub.textContent);
-    assert.equal(h.nodes.heroProgress.hidden, false);
-    assert.equal(h.nodes.heroProgress.getAttribute('aria-hidden'), 'true');
-    h.setPhone(false);
-    assert.equal(h.nodes.ringSub.classList.contains('visually-hidden'), false);
-    assert.equal(heldText(h.nodes.heroProgressCount), '1 of 3 read');
+    for (const phone of [true, false]) {
+      h.setPhone(phone);
+      assert.equal(h.nodes.ringWrap.hidden, true, `ring hidden, phone ${phone}`);
+      assert.equal(h.nodes.heroProgress.hidden, false, `panel shown, phone ${phone}`);
+      assert.equal(h.nodes.heroProgress.getAttribute('aria-hidden'), undefined, `panel spoken, phone ${phone}`);
+      assert.equal(heldText(h.nodes.heroProgressCount), '1 of 3 read. 1 deferred', `deferred kept, phone ${phone}`);
+      assert.equal(h.nodes.ringSub.classList.contains('visually-hidden'), false, `phone ${phone}`);
+    }
   } finally { h.restore(); }
 });
 
@@ -1100,7 +1105,7 @@ test('phone context keeps the only visible progress and reachable options when n
       h.view.render();
       assert.equal(h.nodes.hero.hidden, true, label);
       assert.equal(h.nodes.heroProgress.hidden, true, label);
-      assert.equal(h.nodes.ringSub.classList.contains('visually-hidden'), false, label);
+      assert.equal(h.nodes.ringWrap.hidden, false, `${label}: the ring returns once nothing is up next`);
       assert.equal(h.nodes.ringSub.textContent, expected, label);
       assert.equal(h.nodes.ringWrap.parentNode, h.nodes.readingOverview, label);
       assert.equal(h.nodes.readingListOptions.parentNode, h.nodes.readingBody, label);
@@ -1177,10 +1182,11 @@ test('an open row command disclosure survives its own saved-state rerender', () 
     h.view.renderRows();
     findAction('more').fire('click');
     assert.equal(findAction('more').getAttribute('aria-expanded'), 'true');
-    findAction('override-available').fire('click');
+    const before = JSON.stringify(h.state());
+    findAction('defer').fire('click');
     h.view.renderRows();
     assert.equal(findAction('more').getAttribute('aria-expanded'), 'true');
-    assert.equal(h.state().overrides[2], 'available');
+    assert.notEqual(JSON.stringify(h.state()), before, 'Defer saved a change');
   } finally {
     h.restore();
   }
@@ -1384,36 +1390,36 @@ test('UX05 reorder announces the persisted comic position and never claims a fai
   } finally { h.restore(); }
 });
 
-test('UX05 rows keep expected access hedged and offer explicit yes no and clear choices', () => {
+test('rows show no Marvel Unlimited date or choices, and keep a saved override untouched', () => {
   const h = harness();
   try {
     h.state().issues[2].mu = '2000-01-01';
+    h.state().overrides[2] = 'unavailable';
     h.view.renderRows();
-    let badge;
-    const actions = [];
+    const texts = [];
+    const acts = [];
     walk(h.nodes.rows, (entry) => {
-      if (entry.className?.includes('badge-expected')) badge = entry;
-      if (entry.dataset?.key === 2 && entry.dataset?.act?.startsWith('override')) actions.push(entry);
+      for (const child of entry.childNodes ?? []) if (typeof child === 'string') texts.push(child);
+      if (entry?.textContent) texts.push(entry.textContent);
+      if (entry?.className?.includes?.('availability-record')) acts.push('badge');
+      if (entry?.dataset?.act?.startsWith('override')) acts.push(entry.dataset.act);
+      for (const name of ['aria-label', 'data-tooltip']) {
+        const value = entry?.getAttribute?.(name);
+        if (value) texts.push(value);
+      }
     });
-    assert.equal(badge.childNodes[0], 'Unlimited date: 2000-01-01 (passed)');
-    assert.deepEqual(actions.map((entry) => entry.dataset.act), ['override-available', 'override-unavailable', 'override-clear']);
-    const before = structuredClone(h.state().read);
-    actions[1].fire('click');
+    assert.deepEqual(acts, []);
+    assert.doesNotMatch(texts.join(' '), /Unlimited/);
     assert.equal(h.state().overrides[2], 'unavailable');
-    actions[0].fire('click');
-    assert.equal(h.state().overrides[2], 'available');
-    actions[2].fire('click');
-    assert.equal(Object.hasOwn(h.state().overrides, 2), false);
-    assert.deepEqual(h.state().read, before);
   } finally { h.restore(); }
 });
 
-test('UX-13 row commands come in named groups, show the override in force as pressed, and keep Remove apart and last', () => {
+test('UX-13 row commands come in named groups and keep Remove apart and last', () => {
   const h = harness();
   try {
-    const panel = () => {
+    const panel = (id) => {
       let found;
-      walk(h.nodes.rows, (entry) => { if (entry.id === 'row-actions-2') found = entry; });
+      walk(h.nodes.rows, (entry) => { if (entry.id === `row-actions-${id}`) found = entry; });
       return found;
     };
     const acts = (entry) => {
@@ -1421,63 +1427,23 @@ test('UX-13 row commands come in named groups, show the override in force as pre
       walk(entry, (child) => { if (child.dataset?.act) out.push(child.dataset.act); });
       return out;
     };
-    const command = (act) => {
-      let found;
-      walk(panel(), (child) => { if (child.dataset?.act === act) found = child; });
-      return found;
-    };
-    const pressed = () => ['override-available', 'override-unavailable', 'override-clear']
-      .map((act) => command(act).getAttribute('aria-pressed') ?? null);
     h.view.renderRows();
-    const groups = panel().childNodes;
+    const groups = panel(2).childNodes;
     assert.deepEqual(groups.map((group) => [group.role ?? null, group.getAttribute('aria-label') ?? null, acts(group)]), [
       ['group', 'Open', ['open', 'info']],
       ['group', 'Order', ['up', 'down']],
-      ['group', 'Marvel Unlimited record', ['override-available', 'override-unavailable', 'override-clear']],
       [null, null, ['defer']],
       [null, null, ['remove']],
-    ]);
+    ], 'the retired Marvel Unlimited group is gone');
     assert.ok(groups.every((group) => group.className.split(' ')[0] === 'ract-group'));
-    assert.equal(groups[2].className, 'ract-group ract-availability', 'the three choices are marked to share one row');
-    assert.ok(command('remove').className.split(' ').includes('mini-danger'), 'Remove keeps its danger treatment');
-    assert.deepEqual(pressed(), ['false', 'false', null], 'no override is in force, and Clear reports no state');
-
-    command('override-unavailable').fire('click');
-    assert.equal(h.state().overrides[2], 'unavailable');
-    h.view.renderRows();
-    assert.deepEqual(pressed(), ['false', 'true', null]);
-    assert.equal(command('override-unavailable').childNodes[0].textContent, '✓', 'the choice in force shows a check mark');
-
-    // Pressing the choice in force again clears it, and says so.
-    command('override-unavailable').fire('click');
-    assert.equal(Object.hasOwn(h.state().overrides, 2), false);
-    assert.equal(h.calls.announce.at(-1), 'Issue Two: availability override cleared.');
-    h.view.renderRows();
-    assert.deepEqual(pressed(), ['false', 'false', null]);
-
-    command('override-available').fire('click');
-    h.view.renderRows();
-    assert.deepEqual(pressed(), ['true', 'false', null]);
-    command('override-clear').fire('click');
-    h.view.renderRows();
-    assert.deepEqual(pressed(), ['false', 'false', null]);
-    assert.equal(Object.hasOwn(h.state().overrides, 2), false);
+    let remove;
+    walk(panel(2), (child) => { if (child.dataset?.act === 'remove') remove = child; });
+    assert.ok(remove.className.split(' ').includes('mini-danger'), 'Remove keeps its danger treatment');
 
     // A read row offers no Defer, so its groups close up rather than leaving an empty one. The stub
     // keeps the null child the app's el() skips, so it is filtered here.
-    let readPanel;
-    walk(h.nodes.rows, (entry) => { if (entry.id === 'row-actions-1') readPanel = entry; });
-    assert.deepEqual(readPanel.childNodes.filter(Boolean).map(acts), [['open', 'info'], ['up', 'down'],
-      ['override-available', 'override-unavailable', 'override-clear'], ['remove']]);
+    assert.deepEqual(panel(1).childNodes.filter(Boolean).map(acts), [['open', 'info'], ['up', 'down'], ['remove']]);
   } finally { h.restore(); }
-});
-
-test('UX05 synopsis copy distinguishes not loaded from a completed empty result and held text', () => {
-  const empty = Symbol('empty');
-  assert.equal(synopsisFallback({ hydrated: true }, null, empty), 'Story summary has not been loaded.');
-  assert.equal(synopsisFallback({ hydrated: false }, undefined, empty), 'Story summary has not been loaded.');
-  assert.equal(synopsisFallback({ hydrated: true }, empty, empty), 'No synopsis is recorded for this comic.');
-  assert.equal(synopsisFallback({ hydrated: true }, 'Held plot', empty), 'Held plot');
 });
 
 test('UX05 empty lists retain Search without review filters or no-match results', () => {
@@ -1541,8 +1507,8 @@ test('completed direct hero actions are guarded while manual rows and honest lib
     h.view.wire();
     h.view.render();
     const before = JSON.stringify(h.state());
-    for (const button of [h.nodes.btnHeroRead, h.nodes.btnHeroDone, h.nodes.btnHeroInspect, h.nodes['btn-hero-defer']]) {
-      button.fire('click', { preventDefault() {} });
+    for (const button of [h.nodes.btnHeroRead, h.nodes.btnHeroDone, h.nodes.heroTitleLink, h.nodes.heroCoverLink, h.nodes['btn-hero-defer']]) {
+      button.fire('click', { button: 0, preventDefault() {} });
     }
     assert.equal(h.calls.launch.length, 0);
     assert.equal(h.calls.issueFocus.length, 0);
@@ -1565,7 +1531,7 @@ test('reading view exports helpers and keeps forbidden dependencies out of the m
   assert.equal(typeof commitRows, 'function');
   assert.equal(typeof rowCacheKey, 'function');
   assert.equal(typeof detailsState, 'function');
-  assert.equal(typeof synopsisFallback, 'function');
+  assert.equal(typeof detailsHint, 'function');
   assert.equal(typeof DETAILS_BADGE.pending.hint, 'string');
 
   const main = readFileSync(join(ROOT, 'src/js/main.js'), 'utf8');
@@ -1576,22 +1542,28 @@ test('reading view exports helpers and keeps forbidden dependencies out of the m
   assert.doesNotMatch(source, /new Store|new MarvelApi|new ResponseCache|new RateLimiter|new Hydrator|new SynopsisRunner/);
 });
 
-test('#1061 hero shows each loaded summary in full and follows the next comic through Done', () => {
-  const h = harness({ getSynopsis: (id) => `Synthetic hero description ${id}.` });
+// #1789: nothing loads a summary any more, so a comic with no refusal to explain leaves no empty
+// description box, and a comic with no verified viewer number offers no Story Summary link rather
+// than a guessed one.
+test('#1789 the hero hides an empty description, still shows a refusal, and links no unlinked summary through Done', () => {
+  const state = seededState();
+  state.issues[2] = { ...state.issues[2], hydrated: true, detailsRefused: false };
+  const h = harness({ state });
   try {
     h.view.wire();
     h.view.render();
     const before = structuredClone(h.state());
-    assert.equal(h.nodes.heroDesc.hidden, false);
-    assert.equal(h.nodes.heroDesc.textContent, 'Synthetic hero description 2.');
-    assert.deepEqual(structuredClone(h.state()), before, 'showing a summary changes no saved state');
-    assert.deepEqual(h.calls.launch, []);
-    assert.deepEqual(h.calls.synopsis, [], 'showing never loads');
+    assert.equal(h.nodes.heroDesc.textContent, '');
+    assert.equal(h.nodes.heroDesc.hidden, true);
+    assert.equal(h.nodes.btnHeroSummary.hidden, true);
+    assert.equal(h.nodes.btnHeroSummary.attributes.href, undefined);
+    assert.deepEqual(structuredClone(h.state()), before, 'painting the hero changes no saved state');
     h.nodes.btnHeroDone.fire('click');
     h.view.renderHero();
-    assert.equal(h.nodes.heroDesc.textContent, 'Synthetic hero description 3.', 'the next comic shows its own summary');
-    h.view.resetSynopsis();
-    assert.equal(h.nodes.heroDesc.textContent, '');
+    assert.equal(h.nodes.heroTitle.textContent, 'Issue Three');
+    assert.equal(h.nodes.heroDesc.textContent, DETAILS_BADGE.norecord.hint);
+    assert.equal(h.nodes.heroDesc.hidden, false);
+    assert.equal(h.nodes.btnHeroSummary.hidden, true);
   } finally {
     h.restore();
   }
@@ -1739,11 +1711,8 @@ test('wire and render build reading controls and call launch inside the same ges
     assert.equal(navigationPrevented, true);
     assert.deepEqual(h.calls.showView.at(-1), { name: 'data', opts: { push: true } });
     h.nodes.btnHydrate.fire('click');
-    h.nodes.btnSynopsis.fire('click');
     h.nodes.btnCancelHydrate.fire('click');
-    h.nodes.btnCancelSynopsis.fire('click');
     assert.deepEqual(h.calls.hydrate, ['list-a', 'cancel']);
-    assert.deepEqual(h.calls.synopsis, ['start', 'cancel']);
     let toggle;
     walk(h.nodes.rows, (control) => { if (!toggle && control.dataset?.act === 'more') toggle = control; });
     assert.ok(toggle);
@@ -1814,7 +1783,7 @@ test('441 Reading distinguishes empty, partial and completed lists without chang
         empty: 'Nothing in this list', partial: '1 of 2 read', completed: 'All read',
       }[phase]);
       if (phase === 'partial') {
-        // The hero's row repeats the ring's numbers with the figure set apart, and its bar to match (#876).
+        // The hero's row carries the count with the figure set apart, and its bar to match (#876).
         const [figure, lead, end] = h.nodes.heroProgressCount.childNodes;
         assert.equal(figure.tag, 'b');
         assert.equal(figure.className, 'glance-n');
@@ -1822,11 +1791,9 @@ test('441 Reading distinguishes empty, partial and completed lists without chang
         assert.equal(lead, ' of 2 ');
         assert.deepEqual([end.tag, end.className, end.textContent], ['span', 'glance-end', 'read']);
         assert.equal(h.nodes.heroProgressFill.style['--glance-share'], '50.0%');
-        assert.equal(h.nodes.heroProgress.attributes['aria-hidden'], 'true');
+        assert.equal(h.nodes.heroProgress.attributes['aria-hidden'], undefined);
       }
-      assert.equal(h.nodes.fullCount.textContent, {
-        empty: 'No comics yet', partial: '1 unread', completed: 'All read',
-      }[phase]);
+      assert.equal(h.nodes.ringWrap.hidden, phase === 'partial', 'one progress display per state');
       assert.deepEqual(structuredClone(h.state()), before, 'render must not add or mark issues');
       assert.deepEqual(h.calls.launch, []);
     } finally {
@@ -1855,7 +1822,7 @@ test('441 removing the last issue restores the empty state without deleting the 
     assert.equal(h.nodes.readingEmpty.hidden, false);
     assert.equal(h.nodes.allRead.hidden, true);
     assert.equal(h.nodes.hero.hidden, true);
-    assert.equal(h.nodes.fullCount.textContent, 'No comics yet');
+    assert.equal(h.nodes.ringWrap.hidden, false);
     assert.deepEqual(h.state().lists['last-441'].itemIds, []);
     assert.deepEqual(h.state().read, state.read, 'removal does not discard global reading progress');
     assert.deepEqual(structuredClone(h.state()), afterRemoval, 'render is read-only after removal too');
@@ -2036,12 +2003,10 @@ test('renderRows reuses cached nodes until the list, day, or cover setting chang
   }
 });
 
-test('hydration and synopsis status painting stay behind injected announcers and button state', () => {
+test('hydration status painting stays behind injected announcers and button state', () => {
   let hydrateActive = false;
-  let synopsisActive = false;
   const h = harness({
     isHydrationActive: () => hydrateActive,
-    isSynopsisActive: () => synopsisActive,
   });
   try {
     h.view.wire();
@@ -2053,13 +2018,7 @@ test('hydration and synopsis status painting stay behind injected announcers and
     assert.equal(h.nodes.hydrationStatus.textContent, 'Fetching details 1 of 3…');
     assert.deepEqual(h.calls.announceState.at(-1), { name: 'hydration', value: 'running', msg: 'running' });
     assert.equal(h.nodes.btnCancelHydrate.hidden, false);
-
-    synopsisActive = true;
-    h.view.renderSynopsis({ phase: 'running', done: 1, total: 2, failed: 0 });
-    assert.equal(h.nodes.synopsisStatus.hidden, false);
-    assert.equal(h.nodes.synopsisStatus.textContent, 'running:1/2');
-    assert.deepEqual(h.calls.announceState.at(-1), { name: 'synopsis', value: 'running', msg: 'running' });
-    assert.equal(h.nodes.btnCancelSynopsis.hidden, false);
+    assert.equal(typeof h.view.renderSynopsis, 'undefined', 'there is no synopsis run left to paint');
   } finally {
     h.restore();
   }
@@ -2132,6 +2091,8 @@ test('arriving with no list leaves focus alone, while removing the active list s
   try {
     arrival.nodes.viewRead.hidden = true;
     arrival.view.render();
+    assert.equal(arrival.nodes.orderSub.textContent, 'Curated Reading Lists, tracked locally.',
+      'Marvel Unlimited is gone, so the subtitle no longer promises its reader');
     assert.deepEqual(arrival.calls.showView.filter((call) => call.name), [{ name: 'home', opts: { focus: false } }],
       'boot renders before any view is shown, so there is no reading view to leave');
   } finally {
@@ -2167,7 +2128,6 @@ test('main constructs Reading once and delegates reading-owned work through the 
     /const filterFallback = view === 'universes' \|\| view === 'universe' \|\| view === 'creators'\s*\? readingView\.currentFilter\(\) : filterIfAbsent;\s*readingView\.setFilter\(route\.filter \?\? filterFallback\)/,
     /readingView\.setFullOrderFromRoute\(openFromRoute\)/,
     /readingView\.renderHydration\(status\)/,
-    /readingView\.renderSynopsis\(status\)/,
     /readingView\.forgetDeleted\(\)/,
     /readingView\.forgetDeletedFor\(catalogId, order\.name\)/,
     /function showView\([^)]*\) \{[\s\S]*?retireReaderHelp\(\); readingView\.retireDoneResult\(\);/,
@@ -2263,6 +2223,51 @@ test('#1243 rendering the hero alone keeps an empty Coming up hidden under the l
     h.view.renderHero();
     assert.equal(h.nodes.shelfSec.hidden, true, 'a route arrival does not bring back an empty Coming up');
     assert.equal(h.nodes.shelfSec.previousElementSibling, h.nodes.readingListOptions);
+  } finally { h.restore(); }
+});
+
+test('Coming up shows the next four comics while the full Reading List keeps every one', () => {
+  const extra = Array.from({ length: 8 }, (_, index) => issue(10 + index, `Extra ${index + 1}`));
+  const h = removalHarness({ state: addIssuesToList(seededState(), 'list-a', extra).state });
+  try {
+    assert.equal(h.nodes.heroTitle.textContent, 'Issue Two');
+    assert.equal(h.nodes.shelf.childNodes.length, 4);
+    assert.equal(h.nodes.shelfNote.textContent, '4 comics');
+    assert.equal(h.nodes.shelfSec.hidden, false);
+    h.nodes.full.open = true;
+    h.view.renderRows();
+    assert.equal(h.nodes.rows.childNodes.filter((entry) => entry.className.split(/\s+/).includes('row')).length, 11,
+      'every comic, the read one included, stays in the full list');
+  } finally { h.restore(); }
+});
+
+test('the up-next title and cover open the comic details, and the title is what Back returns to', () => {
+  const h = removalHarness();
+  try {
+    const { heroTitleLink: title, heroCoverLink: cover } = h.nodes;
+    assert.equal(h.nodes.heroTitle.textContent, 'Issue Two');
+    const href = title.getAttribute('href');
+    assert.deepEqual(parseRoute(href), { view: 'issue', issueId: 2, context: { kind: 'list', id: 'list-a' } });
+    assert.equal(cover.getAttribute('href'), href, 'the cover goes to the same details');
+    assert.deepEqual({ ...title.dataset }, { focusSource: 'hero', issueId: '2', contextId: 'list-a' });
+    assert.equal(cover.dataset.focusSource, undefined, 'Back would land on a link hidden from assistive technology');
+    const opener = { view: 'read', surface: 'hero', issueId: 2, contextId: 'list-a' };
+    for (const link of [title, cover]) {
+      h.calls.issueFocus.length = 0;
+      let prevented = false;
+      link.fire('click', { button: 0, ctrlKey: true, preventDefault() { prevented = true; } });
+      assert.equal(prevented, false, 'a modified click is left to the browser');
+      assert.equal(h.calls.issueFocus.length, 0);
+      link.fire('click', { button: 0, preventDefault() { prevented = true; } });
+      assert.equal(prevented, true);
+      assert.deepEqual(h.calls.issueFocus, [[2, { kind: 'list', id: 'list-a' }, opener]]);
+    }
+    h.nodes.btnHeroDone.fire('click');
+    h.nodes.btnHeroDone.fire('click');
+    assert.equal(h.nodes.heroTitle.textContent, 'Nothing up next');
+    assert.equal(title.getAttribute('href'), undefined, 'the placeholder heading is not a link');
+    assert.equal(cover.getAttribute('href'), undefined);
+    assert.equal(title.dataset.focusSource, undefined);
   } finally { h.restore(); }
 });
 

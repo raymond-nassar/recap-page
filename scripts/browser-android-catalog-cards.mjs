@@ -8,7 +8,7 @@ import { labelledName, labelWords, shownName } from '../src/js/lib/accname.js';
 import {
   catalogCoverUrl, catalogEntryKey, defaultPath, eraSections, filterBySpotlightKind, firstSentence, groupCatalog,
   modernTimelineEntries, modernTimelineFeaturedCard, modernTimelineLists, parseCatalog, searchCatalog,
-  shelfLists, sortSpotlightStories, sourceLabel, sourceLink, storyYear,
+  shelfLists, sortSpotlightStories, sourceLabel, titleMatchesFirst, sourceLink, storyYear,
 } from '../src/js/lib/catalog.js';
 import { createEmptyState } from '../src/js/lib/model.js';
 import { KEY } from '../src/js/storage.js';
@@ -104,6 +104,80 @@ async function syntheticEmptyYear(page, rawCatalog, primary, check, route) {
     await page.removeScriptToEvaluateOnNewDocument(script.identifier);
     await page.reload({ waitUntil: 'networkidle0' });
     await route(page, 'catalog');
+    await page.waitForSelector(primary);
+  }
+}
+
+// No shipped list credits several sites yet, so a synthetic one shows that three credited sites, a
+// separate picks site and a reading note stay readable on a phone at large text.
+async function syntheticMultiSource(page, rawCatalog, primary, check, route, click) {
+  const maker = rawCatalog.lists.find((list) => list.id === 'the-maker-reading-order');
+  assert.ok(maker, 'Synthetic multi-source card needs The Maker as its base');
+  const multi = {
+    ...maker,
+    id: 'synthetic-multi-source',
+    name: 'Synthetic Multi Source',
+    sourceCredits: [
+      { name: 'Comic Book Herald', url: maker.source },
+      { name: 'UncannyXMen.net', url: 'https://uncannyxmen.net/story-arc/endangered-species' },
+      { name: 'Comic Book Reading Orders', url: 'https://comicbookreadingorders.com/marvel/events/x-men-endangered-species-reading-order/' },
+    ],
+    readingNote: 'Endangered Species continues in the backup stories of the 16 comics after its one-shot. Their main stories are separate.',
+    picksSource: 'https://www.cbr.com/synthetic-picks/',
+  };
+  const hrefs = [...multi.sourceCredits.map((credit) => credit.url), multi.picksSource];
+  const progress = await page.evaluate((key) => localStorage.getItem(key), KEY);
+  const script = await page.evaluateOnNewDocument((catalog) => {
+    const fetch = window.fetch;
+    window.fetch = async (...args) => {
+      const response = await fetch(...args);
+      return new URL(response.url).pathname.endsWith('/catalog.json')
+        ? new Response(JSON.stringify(catalog), { status: 200, headers: { 'Content-Type': 'application/json' } })
+        : response;
+    };
+  }, { ...rawCatalog, lists: [...rawCatalog.lists, multi] });
+  const credits = (holder) => page.$eval(holder, (node) => {
+    const line = node.querySelector('.result-source');
+    const box = line?.getBoundingClientRect();
+    return {
+      text: line?.textContent,
+      note: node.querySelector('.list-reading-note')?.textContent ?? null,
+      first: node.firstElementChild?.className,
+      overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth,
+      links: [...(line?.querySelectorAll('a') ?? [])].map((link) => {
+        const rects = [...link.getClientRects()];
+        return {
+          href: link.href, target: link.target, rel: link.rel,
+          inside: rects.length > 0 && rects.every((rect) => rect.left >= box.left - 1 && rect.right <= box.right + 1),
+        };
+      }),
+    };
+  });
+  const linked = (item) => JSON.stringify(item.links.map((link) => link.href)) === JSON.stringify(hrefs)
+    && item.links.every((link) => link.inside && link.target === '_blank' && link.rel === 'noopener noreferrer')
+    && item.text.startsWith('Sources: Comic Book Herald, UncannyXMen.net, Comic Book Reading Orders, with picks from ')
+    && !item.overflow;
+  try {
+    await page.reload({ waitUntil: 'networkidle0' });
+    await route(page, 'spotlights');
+    const card = `#view-spotlights .catalog-card[data-story="${catalogEntryKey(multi)}"]`;
+    await page.waitForSelector(card);
+    await page.evaluate(() => document.fonts.ready);
+    const onCard = await credits(card);
+    check(linked(onCard) && onCard.note === null,
+      `M12: synthetic multi-source card links all four sites inside its box, without the reading note ${JSON.stringify(onCard)}`);
+    await click(page, `${card} [data-act="preview"]`);
+    await page.waitForSelector('#preview[open]');
+    const inPreview = await credits('#preview-source');
+    check(linked(inPreview) && inPreview.note === multi.readingNote && inPreview.first === 'rail-hint list-reading-note',
+      `M12: synthetic multi-source Preview leads with the reading note and links all four sites ${JSON.stringify(inPreview)}`);
+    await click(page, '#preview-close');
+    check(await page.evaluate((key) => localStorage.getItem(key), KEY) === progress,
+      'M12: synthetic multi-source card does not write reading progress');
+  } finally {
+    await page.removeScriptToEvaluateOnNewDocument(script.identifier);
+    await page.reload({ waitUntil: 'networkidle0' });
+    await route(page, 'spotlights');
     await page.waitForSelector(primary);
   }
 }
@@ -682,17 +756,19 @@ async function spotlightInteractions(page, catalog, check, click) {
   // so the in-page radios this step clicked were never visible at M05's 360px and it timed out.
   await click(page, '#android-spotlight-options');
   await page.waitForSelector('#android-spotlight-sheet[open]', { timeout: 5000 });
-  await click(page, 'input[name="spotlights-sort"][value="popularity"]');
-  await click(page, 'input[name="spotlights-kind"][value="complete-guide"]');
+  // Sort and Show are dropdowns now, so the sheet holds one select each rather than radios.
+  await page.select('select[name="spotlights-sort"]', 'popularity');
+  await page.select('select[name="spotlights-kind"]', 'complete-guide');
   await click(page, '#android-spotlight-sheet .android-sheet-header button');
   await page.waitForFunction(() => document.querySelector('#android-spotlight-sheet')?.open === false, { timeout: 5000 });
   await page.type('#spotlights-q', 'Spider');
-  const expected = sortSpotlightStories(groupCatalog(searchCatalog(filterBySpotlightKind(mine, 'complete-guide'), 'Spider')), 'popularity').map((story) => story.key);
+  // Lists named for the search come before lists that only carry it as a tag, popularity within each.
+  const expected = titleMatchesFirst(sortSpotlightStories(groupCatalog(searchCatalog(filterBySpotlightKind(mine, 'complete-guide'), 'Spider')), 'popularity'), 'Spider').map((story) => story.key);
   assert.ok(expected.length > 0);
   const actual = await page.evaluate(() => ({
     query: document.querySelector('#spotlights-q').value,
-    kind: document.querySelector('input[name="spotlights-kind"]:checked').value,
-    sort: document.querySelector('input[name="spotlights-sort"]:checked').value,
+    kind: document.querySelector('select[name="spotlights-kind"]').value,
+    sort: document.querySelector('select[name="spotlights-sort"]').value,
     keys: [...document.querySelectorAll('#spotlights-results .catalog-card')].map((node) => node.dataset.story),
   }));
   console.log(`CATALOG M05 interaction before wait: ${JSON.stringify({ expected, actual })}`);
@@ -1018,5 +1094,8 @@ export async function catalogCardReadability({
   }
   if (profile.id === 'M13' && !mutation) {
     await readingOptionInteractions(page, primary, catalog, check, click, route);
+  }
+  if (profile.id === 'M12' && !mutation) {
+    await syntheticMultiSource(page, rawCatalog, primary, check, route, click);
   }
 }

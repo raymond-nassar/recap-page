@@ -47,7 +47,7 @@ export const androidPhoneProfiles = [
   { width: 412, height: 915, platform: 'android' },
 ];
 const directEntryCases = [
-  ...['read/phone-layout', 'progress', 'completed', 'library-read', 'library-manual', 'library-rated']
+  ...['read/phone-layout', 'progress', 'completed', 'library-read', 'library-manual', 'library-missing', 'library-rated']
     .map((route) => [route, 'library']),
   ...['add-search', 'add-series', 'add-creator', 'add-import', 'add-manual']
     .map((route) => [route, 'add']),
@@ -1075,7 +1075,7 @@ export const phoneSearchRowsFit = {
           await settle(page);
           for (const shownScope of ['top', scope]) {
             if (shownScope !== 'top') {
-              await click(page, `#search-scopes [data-scope="${shownScope}"]`);
+              await page.select('#search-scope', shownScope);
               await settle(page);
             }
             const viewport = await phoneViewport(page);
@@ -1094,7 +1094,7 @@ export const phoneSearchRowsFit = {
             checked(t, `${name}: Open stays whole on one line and no action${size === 'ordinary' ? ' or title' : ''} splits a word`,
               broken.length === 0, broken);
           }
-          await click(page, '#search-scopes [data-scope="top"]');
+          await page.select('#search-scope', 'top');
           await settle(page);
         }
         checked(t, `${label} ${size}: Top showed Reading List rows for at least one query`, lists > 0, { lists });

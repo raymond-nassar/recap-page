@@ -1,8 +1,9 @@
-// #836 item 1 (UX-10): the one-time note that saving is automatic follows the reading card. Above the
-// card it pushed Read under a phone's bottom bar on a first visit, and when the first Done retired it,
-// the card moved up under the pointer: 174px at 1280 by 900. Each pass is a fresh first visit. The
-// Android build has its own owner, --only=save-notice. Runs on the ephemeral port like every scenario
-// not listed for the app origin.
+// #836 item 1 (UX-10): the one-time note that saving is automatic must never push Read down. Above the
+// card it put Read under a phone's bottom bar on a first visit, and below the card the first Done
+// retired it and moved Coming up under the pointer. Since 5.3.0 it waits inside Reading List options,
+// so it shows only when the reader opens them. Each pass is a fresh first visit. The Android build has
+// its own owner, --only=save-notice. Runs on the ephemeral port like every scenario not listed for the
+// app origin.
 import { readFileSync } from 'node:fs';
 import { createEmptyState, createList, addIssuesToList, markRead, exportBackup } from '../src/js/lib/model.js';
 import { SAVE_EDUCATION_KEY, SAVE_EDUCATION_STATE } from '../src/js/lib/saveEducation.js';
@@ -68,8 +69,11 @@ function measure(page) {
     const bar = rail.getBoundingClientRect();
     const barred = getComputedStyle(rail).position === 'fixed' && bar.top > innerHeight / 2;
     return {
-      shown: !notice.hidden && notice.getClientRects().length > 0,
-      follows: Boolean(hero.compareDocumentPosition(notice) & Node.DOCUMENT_POSITION_FOLLOWING),
+      unhidden: !notice.hidden,
+      // A closed disclosure hides its body with content-visibility, which leaves client rects in place.
+      shown: !notice.hidden && notice.checkVisibility(),
+      inOptions: Boolean(notice.closest('#list-actions .list-actions-body')),
+      optionsOpen: document.querySelector('#list-actions').open,
       hero: box(hero), notice: notice.hidden ? null : box(notice), read: box(document.querySelector('#btn-hero-read')),
       fold: barred ? Math.round(innerHeight - bar.height) : innerHeight, scrollY: Math.round(scrollY),
       education: localStorage.getItem(educationKey), focus: document.activeElement?.id ?? null,
@@ -79,7 +83,7 @@ function measure(page) {
 
 export const saveNoticePlacement = {
   id: 'save-notice-placement',
-  title: 'the one-time save note follows the reading card, so Read stays in place and the first Done moves nothing above it',
+  title: 'the one-time save note waits in Reading List options, so Read stays in place and the first Done moves nothing above it',
   async run(page, t) {
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
@@ -90,8 +94,8 @@ export const saveNoticePlacement = {
     ]) {
       const undo = await setup(page, pass);
       const first = await measure(page);
-      t.check(`${pass.name}: a first visit shows the note after the reading card`,
-        first.shown && first.follows && first.notice.top >= first.hero.bottom, JSON.stringify(first));
+      t.check(`${pass.name}: a first visit keeps the note in the closed Reading List options`,
+        first.unhidden && first.inOptions && !first.optionsOpen && !first.shown, JSON.stringify(first));
       // With 200% text the card alone is taller than the window, so Read cannot be above the fold; the
       // card staying put when the note retires is what shows the note no longer pushes it down.
       if (pass.readAbove) {
@@ -99,21 +103,17 @@ export const saveNoticePlacement = {
           first.scrollY === 0 && first.read.top >= 0 && first.read.bottom <= first.fold,
           JSON.stringify({ read: first.read, fold: first.fold }));
       }
-      // Tab from the card's last control onto the note's link, parked first inside the band the bottom
-      // bar covers. Focus scrolls a control that is off screen to the middle anyway, so that band is the
-      // one place focus could leave the link hidden (WCAG 2.4.11, focus not obscured).
-      await page.evaluate(() => {
-        const link = document.querySelector('#save-education-settings');
-        const rail = document.querySelector('.rail-header');
-        const bar = rail.getBoundingClientRect();
-        const barred = getComputedStyle(rail).position === 'fixed' && bar.top > innerHeight / 2;
-        const { top, height } = link.getBoundingClientRect();
-        window.scrollBy(0, top - (barred ? innerHeight - bar.height / 2 - height / 2 : innerHeight - height - 8));
-      });
+      // Open the options from the keyboard, then Tab through the list's commands onto the note's link.
+      // Focus scrolls a control into view, and the bottom bar is the one place it could still hide the
+      // link (WCAG 2.4.11, focus not obscured).
+      await page.$eval('#list-actions > summary', (node) => node.focus());
+      await page.keyboard.press('Enter');
+      await page.waitForFunction(() => document.querySelector('#list-actions').open, { timeout: 5000 });
       await settle(page);
-      await page.$eval('#hero-more-actions > summary', (node) => node.focus({ preventScroll: true }));
+      const opened = await measure(page);
+      t.check(`${pass.name}: opening Reading List options shows the note`, opened.shown, JSON.stringify(opened));
       const path = [];
-      for (let step = 0; step < 8 && await page.evaluate(() => document.activeElement?.id) !== 'save-education-settings'; step += 1) {
+      for (let step = 0; step < 16 && await page.evaluate(() => document.activeElement?.id) !== 'save-education-settings'; step += 1) {
         await page.keyboard.press('Tab');
         path.push(await page.evaluate(() => document.activeElement?.id || document.activeElement?.tagName));
       }
@@ -129,7 +129,7 @@ export const saveNoticePlacement = {
       t.check(`${pass.name}: Tab reaches the note's Backup & settings link in view, clear of the bottom bar`,
         link.focused && link.top >= 0 && link.bottom <= link.fold, JSON.stringify({ link, path }));
       // D, Done's shortcut, from the note's own link: the note retires, focus goes to the view's
-      // heading as it did above the card, and nothing above the card moves.
+      // heading, and the card does not move.
       await page.keyboard.press('d');
       await page.waitForFunction(() => document.querySelector('#save-education').hidden, { timeout: 5000 });
       await settle(page);
@@ -146,13 +146,13 @@ export const saveNoticePlacement = {
 
 export const saveNoticeMutations = [
   {
-    id: 'save-notice-above-hero', breaks: 'save-notice-placement',
-    why: 'the one-time save note leads the reading card again, pushing Read down until the first Done moves the card back up',
+    id: 'save-notice-after-hero', breaks: 'save-notice-placement',
+    why: 'the one-time save note sits under the reading card again, where it shows on a first visit and its retirement moves Coming up',
     script: () => document.addEventListener('DOMContentLoaded', () => {
       // Each pass starts from about:blank, which has neither.
-      const body = document.querySelector('#reading-body');
+      const overview = document.querySelector('#reading-overview');
       const note = document.querySelector('#save-education');
-      if (body && note) body.before(note);
+      if (overview && note) overview.after(note);
     }),
   },
 ];

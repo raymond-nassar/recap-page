@@ -101,7 +101,7 @@ function handoffPage() {
 test('shared reader handoff visibly distinguishes conditional intent and exact refusals without writes or focus', () => {
   const source = read('../src/js/main.js');
   const start = source.indexOf('function retireReaderHelp(');
-  const end = source.indexOf('\n// ------------------------------------------------------------------ synopsis', start);
+  const end = source.indexOf('\n// ------------------------------------------------------------------ curated orders', start);
   assert.ok(start >= 0 && end > start && source.indexOf('function openInReader(', start) < end,
     'Actual shared functions must be extractable');
   const dom = handoffPage();
@@ -251,12 +251,14 @@ test('reading groups Read and Done together, with comic details and infrequent a
   assert.doesNotMatch(reading, /hero-reader-temporary|Temporary reader link/i);
   assert.doesNotMatch(primary, /id="btn-hero-(inspect|defer|info)"/);
   assert.equal((primary.match(/\bbtn-lg\b/g) ?? []).length, 1);
-  assert.match(reading, /id="btn-hero-inspect"[^>]*>\s*About this comic\s*</);
+  assert.match(reading, /<h2 id="hero-title"><a class="hero-title-link" id="hero-title-link">/, 'the title opens the comic details');
+  assert.doesNotMatch(reading, /id="btn-hero-inspect"/);
   assert.match(read('../src/js/views/reading.js'), /ariaLabel: `About this comic: \$\{item\.title\}`/);
   const more = disclosure(reading, 'hero-more-actions');
   assert.match(more, /<summary>More comic actions<\/summary>/);
   assert.match(more, /id="btn-hero-defer"/);
   assert.match(more, /<a[^>]*id="btn-hero-info"[^>]*target="_blank"[^>]*rel="noopener noreferrer"/);
+  assert.match(more, /<a[^>]*id="btn-hero-summary"[^>]*target="_blank"[^>]*rel="noopener noreferrer"/);
   assert.doesNotMatch(reading, /Read this next|btn-hero-description/, '#1061 retired the label and the reveal');
 });
 
@@ -280,7 +282,7 @@ test('comic details put Read before artwork and destination help without retired
   assert.doesNotMatch(help, /id="reader-link-temporary"/);
   assert.doesNotMatch(help, /id="issue-focus-facts"/);
   assert.ok(issue.indexOf('id="issue-focus-facts"') < helpAt, 'Normal availability belongs with the other metadata');
-  assert.match(issue, /id="btn-issue-synopsis"[^>]*>\s*Load story summary\s*</);
+  assert.match(issue, /id="btn-issue-summary"[^>]*>\s*Story Summary\s*</);
 });
 
 test('a completed list has a Browse action without replacing deferred continuation', () => {
@@ -293,8 +295,18 @@ test('a completed list has a Browse action without replacing deferred continuati
 
 test('Search leads with one box while Browse by and two quiet links keep every other route reachable', () => {
   const adding = view('add');
-  assert.doesNotMatch(adding, /<details\b/, 'design B (#1204) folds nothing behind a disclosure');
+  // Design B (#1204) folds nothing behind a disclosure, except the owner-approved Advanced search,
+  // which holds only the series credits table and opens after the ordinary box.
+  const folds = adding.match(/<details\b[^>]*>/g) ?? [];
+  assert.deepEqual(folds, ['<details id="search-advanced" class="field-disclosure search-advanced">'],
+    'Advanced search is the only disclosure, and it starts closed');
+  const advanced = disclosure(adding, 'search-advanced');
+  assert.equal(advanced.replace(/\s+/g, ''),
+    '<detailsid="search-advanced"class="field-disclosuresearch-advanced"><summary>Advancedsearch</summary>'
+      + '<divid="series-credits"class="series-credits"></div></details>',
+    'Advanced search hides nothing but the series credits panel');
   const box = adding.indexOf('id="search-q"');
+  assert.ok(box >= 0 && box < adding.indexOf(advanced), 'the ordinary box comes before Advanced search');
   const browse = adding.indexOf('id="search-browse"');
   assert.ok(box >= 0 && box < adding.indexOf('id="search-results"') && adding.indexOf('id="search-results"') < browse);
   const tiles = adding.slice(browse);
@@ -391,8 +403,25 @@ test('#1061 story summaries have no reveal controls, setting or spoiler label', 
   const html = read('../src/index.html');
   assert.doesNotMatch(html, /btn-(hero|issue)-description|opt-description-hiding|description-hiding/);
   assert.doesNotMatch(html, /may contain spoilers/i);
-  assert.match(html, /id="btn-issue-synopsis"[^>]*>\s*Load story summary\s*</);
   assert.equal(existsSync(new URL('../src/js/lib/synopsisDisclosure.js', import.meta.url)), false);
+});
+
+test('#1789 story summaries are linked, never loaded: no loading controls, and both Story Summary links ship hidden', () => {
+  const html = read('../src/index.html');
+  for (const id of ['synopsis-status', 'btn-cancel-synopsis', 'btn-synopsis', 'issue-synopsis-status',
+    'btn-issue-synopsis', 'btn-cancel-issue-synopsis']) {
+    assert.doesNotMatch(html, new RegExp(`id="${id}"`), `${id} would load summaries`);
+  }
+  assert.doesNotMatch(html, /Load story summary|Fetch synopses/);
+  for (const id of ['btn-hero-summary', 'btn-issue-summary']) {
+    const link = html.match(new RegExp(`<a\\b([^>]*\\bid="${id}"[^>]*)>([\\s\\S]*?)<\\/a>`));
+    assert.ok(link, `${id} exists as a link`);
+    assert.match(link[1], /\btarget="_blank"/);
+    assert.match(link[1], /\brel="noopener noreferrer"/);
+    // Hidden until the view paints a verified address, so a comic with none never shows a dead link.
+    assert.match(link[1], /\shidden(?=[\s>]|$)/);
+    assert.equal(link[2].trim(), 'Story Summary');
+  }
 });
 
 test('Coming up Read buttons carry their name once, with no title repeating it', () => {

@@ -9,7 +9,7 @@ import { drawIcon, encodePng } from './build-icons.mjs';
 import { ORIGIN, FIXTURE_API, demonstrationState, previewResponse, shellPath, completedHealthProbe, sha256 } from './play-assets.mjs';
 import {
   framedText, installCloudFixture, prepareCloudView, dismissListingNotice, CLOUD_FIXTURE,
-  FICTIONAL_SYNOPSIS, openListingScreen,
+  openListingScreen,
 } from './listing-fixtures.mjs';
 import { CSP } from '../server.mjs';
 import { KEY } from '../src/js/storage.js';
@@ -59,8 +59,7 @@ export const SCREENSHOTS = [
     route: '#/read/play-lantern',
     view: 'view-read',
     wait: '#view-read:not([hidden]) #reading-body:not([hidden])',
-    synopsis: { issueId: -4, text: FICTIONAL_SYNOPSIS },
-    text: ['Fictional: Lantern Harbor', '3 of 8 read', FICTIONAL_SYNOPSIS],
+    text: ['Fictional: Lantern Harbor', '3 of 8 read'],
     state: 'demo',
   },
   {

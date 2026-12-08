@@ -15,7 +15,6 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { deflateSync, inflateSync } from 'node:zlib';
 import { crc32 } from './build-icons.mjs';
-import { FICTIONAL_SYNOPSIS, installSynopsisFixture } from './listing-fixtures.mjs';
 import { demonstrationState, FIXTURE_API, previewResponse, sha256 } from './play-assets.mjs';
 import { DEFAULT_BASE } from '../src/js/api.js';
 import { createEmptyState } from '../src/js/lib/model.js';
@@ -38,8 +37,6 @@ export const SETS = Object.freeze([
   },
 ]);
 
-export { FICTIONAL_SYNOPSIS };
-
 export const SCREENS = Object.freeze([
   {
     name: '01-home', route: '#/home', view: 'view-home', theme: 'dark', state: 'empty',
@@ -53,8 +50,8 @@ export const SCREENS = Object.freeze([
   },
   {
     name: '03-reading-list', route: '#/read/play-lantern', view: 'view-read', theme: 'dark',
-    scroll: '#hero', ipadPageTop: true, synopsis: { issueId: -4, text: FICTIONAL_SYNOPSIS },
-    text: ['Fictional: Lantern Harbor', '3 of 8 read', FICTIONAL_SYNOPSIS],
+    scroll: '#hero', ipadPageTop: true, heroFrame: true,
+    text: ['Fictional: Lantern Harbor', '3 of 8 read'],
     caption: 'See where you are in a reading list and what to read next.',
   },
   {
@@ -128,7 +125,7 @@ export function probeScript(screen) {
     route: screen.route, view: screen.view, text: screen.text,
     scroll: screen.ipadPageTop && screen.sidebar ? null : screen.scroll ?? null,
     ipadPageTop: !!screen.ipadPageTop && !!screen.sidebar,
-    synopsis: screen.synopsis ?? null, preview: screen.preview ?? null, dismissNotice: !!screen.dismissNotice,
+    heroFrame: !!screen.heroFrame, preview: screen.preview ?? null, dismissNotice: !!screen.dismissNotice,
     sidebar: screen.sidebar ?? null, control: screen.control ?? null, framed: screen.framed ?? [],
   });
   return `
@@ -146,13 +143,6 @@ const waitFor = async (condition, name) => {
 const nextFrame = () => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
 const shown = (element) => !!element && !element.closest('[hidden]') && element.getClientRects().length > 0;
 await waitFor(() => document.readyState === 'complete', 'the page');
-if (screen.synopsis) {
-  await (${installSynopsisFixture.toString()})(screen.synopsis);
-  if (location.hash === screen.route) {
-    location.hash = '#/home';
-    await waitFor(() => document.getElementById(screen.view)?.hidden === true, 'the previous view to close');
-  }
-}
 if (location.hash !== screen.route) location.hash = screen.route;
 const view = await waitFor(() => {
   const element = document.getElementById(screen.view);
@@ -199,7 +189,7 @@ if (screen.scroll) target = await waitFor(() => document.querySelector(screen.sc
 if (target) {
   target.scrollIntoView({ block: 'start' });
   await nextFrame();
-  if (screen.synopsis) {
+  if (screen.heroFrame) {
     const previous = await waitFor(() => view.querySelector(':scope > .head'), 'the list heading');
     const room = Math.max(0, -previous.getBoundingClientRect().bottom - 1);
     window.scrollBy(0, -Math.min(8, room));
@@ -221,9 +211,7 @@ for (const footer of document.querySelectorAll('.app-footer')) {
 }
 await nextFrame();
 await new Promise((resolve) => setTimeout(resolve, 750));
-if (screen.synopsis) {
-  const summary = document.getElementById('hero-desc').getBoundingClientRect();
-  if (summary.top < 0 || summary.bottom > innerHeight) throw new Error('The fictional synopsis is outside the frame');
+if (screen.heroFrame) {
   if (screen.ipadPageTop) {
     const breadcrumb = view.querySelector('.breadcrumb')?.getBoundingClientRect();
     if (window.scrollY !== 0 || !breadcrumb || breadcrumb.top < 0) throw new Error('The iPad page top is clipped');
@@ -535,7 +523,7 @@ export function finish({ input, output, source, run, xcode, sets = SETS }) {
     },
     data: {
       method: 'Fictional negative-ID issue records from the Google Play listing fixtures, covers off, no notes, no account. '
-        + 'A fictional synopsis is supplied in memory for the next issue. Metadata health uses the local Play preview response; '
+        + 'Metadata health uses the local Play preview response; '
         + 'other web requests outside the app bundle were blocked.',
       sha256: sha256(JSON.stringify(demonstrationState())),
     },

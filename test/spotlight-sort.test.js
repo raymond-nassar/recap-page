@@ -5,12 +5,17 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import {
+  catalogEntries,
+  foldSearchText,
   groupCatalog,
   parseCatalog,
+  searchCatalog,
   shelfLists,
   sortSpotlightStories,
   spotlightRankForStory,
   spotlightSortLabel,
+  squeezeSearchText,
+  titleMatchesFirst,
 } from '../src/js/lib/catalog.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -160,4 +165,29 @@ test('popularity sorting keeps the ranked stories first and the rest in their cu
     'Nick Fury and S.H.I.E.L.D.',
     'Spider-Man: Miles Morales',
   ]);
+});
+
+test('a Character spotlights search puts stories titled with the character or team first', () => {
+  const lists = shelfLists(catalog.lists, 'spotlights');
+  const shown = (query, sort) => titleMatchesFirst(
+    sortSpotlightStories(catalogEntries(searchCatalog(lists, query)), sort), query,
+  ).map(title);
+  for (const query of ['x-men', 'xmen', 'hulk']) {
+    for (const sort of [null, 'popularity']) {
+      const names = shown(query, sort);
+      const plain = (name) => foldSearchText(name);
+      const titled = names.filter((name) => squeezeSearchText(plain(name)).includes(squeezeSearchText(foldSearchText(query))));
+      assert.ok(titled.length && names.length > titled.length, `${query} has title and tag matches`);
+      assert.deepEqual(names.slice(0, titled.length), titled, `${query} (${sort}) lists title matches first`);
+    }
+  }
+  // A tag-only match stays in the results, below every title match.
+  const xmen = shown('x-men', null);
+  assert.ok(xmen.indexOf('Emma Frost') > xmen.indexOf('X-Men: Claremont Reading Order'));
+  assert.ok(shown('hulk', null).indexOf('Thunderbolts') > shown('hulk', null).indexOf('The Best of the Hulk'));
+  // Order inside each group is the order the sort gave, and an empty query changes nothing.
+  const sorted = sortSpotlightStories(catalogEntries(searchCatalog(lists, 'x-men')), null).map(title);
+  assert.deepEqual(xmen.filter((name) => !name.includes('X-Men')), sorted.filter((name) => !name.includes('X-Men')));
+  const all = sortSpotlightStories(catalogEntries(lists), 'popularity');
+  assert.deepEqual(titleMatchesFirst(all, '  '), all);
 });

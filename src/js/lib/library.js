@@ -20,8 +20,9 @@
 // Both selectors read state the app already holds, so no constraint is engaged. Neither view
 // writes anything.
 
-import { readIssues, manualIssues } from './model.js';
+import { isRead, readIssues, manualIssues } from './model.js';
 import { readSummary, manualSummary, readGroups, titleGroups } from './librarySummary.js';
+import { ratedComics } from './ratedComics.js';
 
 export const DEFAULT_LIST_NAME = 'My Reading List';
 
@@ -85,6 +86,16 @@ export const LIBRARY_VIEWS = [
     group: (rows) => titleGroups(rows),
     select: manualIssues,
   },
+  {
+    value: 'library-missing',
+    label: 'Missing details',
+    sort: 'Title order',
+    empty: 'Your comics have the details shown here.',
+    markHandAdded: false,
+    summarise: () => [],
+    group: (rows) => titleGroups(rows),
+    select: missingDetailIssues,
+  },
 ];
 
 export function libraryView(value) {
@@ -137,3 +148,59 @@ export function libraryViewProblems(views) {
 // rather than at whichever later moment a reader happens to press that rail button.
 const problems = libraryViewProblems(LIBRARY_VIEWS);
 if (problems.length) throw new Error(`Library views are inconsistent: ${problems.join(' ')}`);
+
+export function missingDetailFields(issue) {
+  const fields = [];
+  if (typeof issue?.seriesName !== 'string' || !issue.seriesName.trim()) fields.push('series');
+  if (typeof issue?.onSale !== 'string' || !issue.onSale.trim()) fields.push('onSale');
+  if (!Array.isArray(issue?.creators)
+    || !issue.creators.some((credit) => typeof credit?.name === 'string' && credit.name.trim())) {
+    fields.push('creators');
+  }
+  return fields;
+}
+
+// Which Library shortcut tiles have anything behind them. The owner chose to hide a tile until it
+// does, because six tiles that each open an empty page were the first thing a new reader saw.
+// `completedCount` is null when completion history could not be read. That tile stays shown then,
+// since its page is where the reader is told so, and hiding it would hide the problem as well.
+export function libraryShortcutsWithContent(state, completedCount) {
+  const shown = new Set();
+  if (Object.keys(state.read).length) shown.add('library-read');
+  if (ratedComics(state).length) shown.add('library-rated');
+  if (completedCount == null || completedCount > 0) shown.add('completed');
+  if (state.listOrder.some((id) => state.lists[id]?.itemIds.length)) shown.add('progress');
+  if (manualIssues(state).length) shown.add('library-manual');
+  if (missingDetailIssues(state).length) shown.add('library-missing');
+  return shown;
+}
+
+export function missingDetailIssues(state) {
+  const memberships = new Map();
+  for (const listId of state.listOrder) {
+    const list = state.lists[listId];
+    if (!list) continue;
+    for (const id of new Set(list.itemIds)) {
+      const issueId = Number(id);
+      if (!memberships.has(issueId)) memberships.set(issueId, []);
+      memberships.get(issueId).push(list.name);
+    }
+  }
+  for (const id of Object.keys(state.read)) {
+    const issueId = Number(id);
+    if (!memberships.has(issueId)) memberships.set(issueId, []);
+  }
+  for (const issue of Object.values(state.issues)) {
+    if (issue.source === 'manual' && !memberships.has(issue.issueId)) memberships.set(issue.issueId, []);
+  }
+
+  const rows = [];
+  for (const [issueId, lists] of memberships) {
+    const issue = state.issues[issueId] ?? { issueId, title: `Issue ${issueId}`, hydrated: false, source: 'unknown' };
+    const missing = missingDetailFields(issue);
+    if (missing.length) {
+      rows.push({ ...issue, read: isRead(state, issueId), readAt: state.read[issueId] ?? null, lists, missing });
+    }
+  }
+  return rows.sort((a, b) => String(a.title).localeCompare(String(b.title)) || a.issueId - b.issueId);
+}

@@ -178,6 +178,38 @@ test('a second picks source is carried only as an https page other than the main
   }
 });
 
+// Decimation (owner decision, 2026-12-07) credits three sites and carries a reading note. A site
+// that asks for its name and link on the card loses it if a malformed value is shown as the single
+// "Source:" credit, so a malformed value fails the manifest instead.
+test('source credits and a reading note are carried exactly, and a malformed one fails the manifest', () => {
+  const sourceCredits = [
+    { name: 'Comic Book Herald', url: valid.sourcePage },
+    { name: 'UncannyXMen.net', url: 'https://uncannyxmen.net/story-arc/endangered-species' },
+  ];
+  const readingNote = 'Read the backup stories.';
+  const { entries, errors } = parseManifest({ lists: [{ ...valid, sourceCredits, readingNote }] });
+  assert.deepEqual(errors, []);
+  assert.deepEqual(entries[0].sourceCredits, sourceCredits);
+  assert.equal(entries[0].readingNote, readingNote);
+  const plain = parseManifest({ lists: [valid] }).entries[0];
+  assert.equal(Object.hasOwn(plain, 'sourceCredits') || Object.hasOwn(plain, 'readingNote'), false);
+
+  const [first, second] = sourceCredits;
+  for (const bad of [
+    [], [first], [second, first], [first, first], [first, { ...second, url: 'http://uncannyxmen.net/' }],
+    [first, { ...second, name: ' UncannyXMen.net' }], [first, { ...second, extra: 1 }], 'Comic Book Herald', null,
+  ]) {
+    const result = parseManifest({ lists: [{ ...valid, sourceCredits: bad }] });
+    assert.equal(result.entries.length, 0, JSON.stringify(bad));
+    assert.match(result.errors.join('\n'), /sourceCredits/);
+  }
+  for (const bad of ['', ' padded', null, ['note']]) {
+    const result = parseManifest({ lists: [{ ...valid, readingNote: bad }] });
+    assert.equal(result.entries.length, 0, JSON.stringify(bad));
+    assert.match(result.errors.join('\n'), /readingNote/);
+  }
+});
+
 test('a source section is preserved for distinct guides on one page', () => {
   const { entries, errors } = parseManifest({
     lists: [{ ...valid, sourceSection: '  X-Men: Divided We Stand  ' }],

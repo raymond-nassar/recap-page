@@ -1,5 +1,6 @@
 import { catalogCoverUrl } from '../lib/catalog.js';
 import { formatRoute, isPlainNavigation } from '../lib/route.js';
+import { createFilterSelect } from './shared/filter-select.js';
 
 export function createCreatorsView({
   clearCatalogNotice, el, elements, hueOf, isCurrent, loadCatalog, onLoadFailure, onPreview,
@@ -9,6 +10,7 @@ export function createCreatorsView({
   let creator = '';
   let generation = 0;
   let covers = [];
+  let filter = null;
 
   function creatorCard(list) {
     const img = el('img', { alt: '', loading: 'lazy', decoding: 'async' });
@@ -46,25 +48,23 @@ export function createCreatorsView({
     nodes.status.textContent = lists.length ? '' : 'No creator runs are bundled with this build.';
     nodes.status.hidden = lists.length > 0;
     nodes.emptyHome.hidden = lists.length > 0;
-    const filters = ['', ...creators].map((name) => el('button', {
-      type: 'button',
-      class: 'search-scope',
-      text: name || 'All creators',
-      'aria-pressed': String(creator === name),
-      onclick: () => {
-        creator = name;
+    filter ??= createFilterSelect({
+      el, id: 'creator-filter', label: 'Creator',
+      onChange: (value) => {
+        creator = value;
         paintCards();
       },
-    }));
+    });
+    creator = filter.setOptions([
+      { value: '', text: 'All creators' },
+      ...creators.map((name) => ({ value: name, text: name })),
+    ], creator);
     function paintCards() {
       covers = [];
-      filters.forEach((button, index) => {
-        button.setAttribute('aria-pressed', String(creator === (index === 0 ? '' : creators[index - 1])));
-      });
       nodes.results.replaceChildren(...lists
         .filter((list) => !creator || list.writers.includes(creator)).map(creatorCard));
     }
-    nodes.filters.replaceChildren(...(lists.length ? filters : []));
+    nodes.filters.replaceChildren(...(lists.length ? [filter.root] : []));
     paintCards();
   }
 

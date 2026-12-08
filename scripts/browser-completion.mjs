@@ -491,7 +491,7 @@ export const completionKeyboard = {
     await page.keyboard.press('d');
     await page.keyboard.press('Enter');
     await page.evaluate(() => {
-      for (const id of ['btn-hero-read', 'btn-hero-done', 'btn-hero-defer', 'btn-hero-inspect']) document.getElementById(id).click();
+      for (const id of ['btn-hero-read', 'btn-hero-done', 'btn-hero-defer', 'hero-title-link']) document.getElementById(id).click();
     });
     t.check('hidden D, Enter and direct hero controls cannot read, defer or open a completed list',
       await raw(page) === before && await page.evaluate(() => window.__completionOpens === 0)

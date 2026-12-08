@@ -35,11 +35,27 @@ function harness(loadMetadata = async () => metadata) {
       tag, children: [], value: '', hidden: false,
       append(...next) {
         for (const child of next) {
+          if (typeof child === 'object' && child.parent) {
+            child.parent.children.splice(child.parent.children.indexOf(child), 1);
+          }
           this.children.push(child);
           if (typeof child === 'object') child.parent = this;
         }
       },
+      before(next) {
+        this.parent.children.splice(this.parent.children.indexOf(this), 0, next);
+        next.parent = this.parent;
+      },
+      addEventListener(type, listener) {
+        this.listeners = { ...this.listeners, [type]: [...(this.listeners?.[type] ?? []), listener] };
+      },
+      dispatchEvent(event) {
+        this[`on${event.type}`]?.(event);
+        for (const listener of this.listeners?.[event.type] ?? []) listener(event);
+      },
       replaceChildren(...next) { this.children = []; this.append(...next); },
+      removeAttribute(attribute) { delete this[attribute]; },
+      setAttribute(attribute, value) { this[attribute] = value; },
       querySelector(selector) {
         return descendants(this).find((child) => child.class === selector.slice(1));
       },
@@ -82,7 +98,8 @@ function harness(loadMetadata = async () => metadata) {
   };
 }
 
-const control = (h, name) => h.byId.get(`marvel-on-screen-${name}`);
+const control = (h, name) => h.byId.get(`marvel-on-screen-${name}`)
+  ?? descendants(h.view.controls()).find((node) => node.id === `marvel-on-screen-${name}`);
 const tick = () => new Promise((resolve) => setImmediate(resolve));
 
 test('MCU view constructs no DOM until mounted and keeps labeled native controls mounted', async () => {
@@ -107,7 +124,10 @@ test('MCU query, clear and direction repaint results without reloads or persiste
   await h.view.render(catalog);
   const controls = h.view.controls();
   control(h, 'q').value = 'Future Film';
-  control(h, 'q').oninput();
+  control(h, 'q').dispatchEvent({ type: 'input' });
+  assert.equal(control(h, 'clear').hidden, false);
+  assert.equal(control(h, 'clear')['aria-label'], 'Clear search');
+  assert.equal(control(h, 'clear').parent, control(h, 'q').parent, 'the X sits inside the field');
   assert.deepEqual(h.ids(), ['list:both']);
   assert.equal(h.nodes.count.textContent, '1 of 2 Reading Lists');
   control(h, 'sort').value = 'newest';
@@ -120,7 +140,7 @@ test('MCU query, clear and direction repaint results without reloads or persiste
   control(h, 'q').oninput();
   assert.equal(h.nodes.count.textContent, '0 of 2 Reading Lists');
   assert.match(h.nodes.results.children[0].text, /No Reading Lists match/);
-  control(h, 'clear').onclick();
+  control(h, 'clear').dispatchEvent({ type: 'click' });
   assert.equal(control(h, 'q').focused, true);
   assert.equal(control(h, 'q').value, '');
   assert.equal(control(h, 'clear').hidden, true);
@@ -145,7 +165,7 @@ test('MCU metadata failure retains searchable guides and retries only on an expl
   assert.deepEqual(h.ids(), ['list:both']);
   assert.equal(h.loads(), 1);
   assert.equal(h.failures.length, 1);
-  control(h, 'clear').onclick();
+  control(h, 'clear').dispatchEvent({ type: 'click' });
   control(h, 'q').focused = false;
   fail = false;
   control(h, 'retry').onclick();

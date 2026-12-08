@@ -6,7 +6,8 @@
 // #1601: only a viewer address is a direct link. The old Marvel Unlimited issue route is no longer
 // offered, so a comic that only had one now shows Find on Marvel Comics.
 import { marvelComicsAppLinkPairs } from '../../data/marvelComicsAppLinks.js';
-import { appViewerUrl, taggedViewer, viewerNumber } from './marvelComicsAppUrl.js';
+import { labelledName } from './accname.js';
+import { appIssuesUrl, appViewerUrl, taggedViewer, viewerNumber } from './marvelComicsAppUrl.js';
 
 let table = null;
 let reverse = null;
@@ -30,6 +31,27 @@ export function appViewerFor(issue) {
 export function appLinkFor(issue) {
   const viewer = appViewerFor(issue);
   return viewer ? appViewerUrl(viewer) : null;
+}
+
+export function appSummaryLinkFor(issue) {
+  const viewer = appViewerFor(issue);
+  return viewer ? appIssuesUrl(viewer) : null;
+}
+
+// #1789: story summaries are no longer loaded into the app. The comic's details page on the Marvel
+// Comics app carries its summary, so the comic links there instead, from the same verified viewer
+// number Read uses. A comic with no viewer number gets no link rather than a guessed one.
+export function paintSummaryLink(link, issue) {
+  if (!link) return;
+  const href = issue ? appSummaryLinkFor(issue) : null;
+  link.hidden = !href;
+  if (href) {
+    link.href = href;
+    link.setAttribute('aria-label', labelledName(link.textContent, `${issue.title} on Marvel Comics`));
+  } else {
+    link.removeAttribute('href');
+    link.removeAttribute('aria-label');
+  }
 }
 
 // Every old catalog number the bundled table joins to this viewer. More than one means the join

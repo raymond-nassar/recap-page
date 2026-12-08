@@ -26,6 +26,13 @@ function navigation() {
   const listeners = new Map();
   const viewportListeners = new Map();
   const frames = [];
+  const documentListeners = new Map();
+  const microtasks = [];
+  const document = {
+    activeElement: null, querySelector: () => header,
+    addEventListener: (name, callback) => documentListeners.set(name, callback),
+    documentElement: { style: { setProperty() {} } },
+  };
   const window = {
     scrollY: 200, innerHeight: 667,
     addEventListener: (name, callback) => listeners.set(name, callback),
@@ -35,11 +42,8 @@ function navigation() {
     },
   };
   runInNewContext(`let revealMobileNavigation; ${source.slice(start, end)}; wireMobileNavigation();`, {
-    window, shouldRevealMobileNavigation, isNarrow: true, narrowOpen: false,
-    document: {
-      activeElement: null, querySelector: () => header, addEventListener() {},
-      documentElement: { style: { setProperty() {} } },
-    },
+    window, shouldRevealMobileNavigation, isNarrow: true, narrowOpen: false, document,
+    queueMicrotask: (callback) => microtasks.push(callback),
     $: () => ({ contains: () => false }),
     getComputedStyle: () => ({ columnGap: '0', paddingLeft: '0', paddingRight: '0' }),
     ResizeObserver: class { observe() {} },
@@ -53,8 +57,29 @@ function navigation() {
       while (frames.length) frames.shift()();
     },
     viewportScroll: () => viewportListeners.get('scroll')(),
+    // Moves focus the way a browser does: focusout from the old element, focusin on the new one,
+    // then the microtask the focusout handler queued.
+    focus(tag) {
+      documentListeners.get('focusout')();
+      document.activeElement = {
+        matches: (selector) => selector.split(',').some((part) => part.trim() === tag),
+      };
+      documentListeners.get('focusin')();
+      while (microtasks.length) microtasks.shift()();
+    },
   };
 }
+
+test('a focused select keeps the bar, while a text field still hides it for the keyboard', () => {
+  const nav = navigation();
+  nav.focus('select');
+  assert.equal(nav.hidden(), false, 'select');
+  nav.focus('input');
+  assert.equal(nav.hidden(), true, 'select to input');
+  nav.focus('select');
+  nav.focus('textarea');
+  assert.equal(nav.hidden(), true, 'select to textarea');
+});
 
 for (const order of ['window first', 'visualViewport first']) {
   test(`document scrolling reveals navigation with ${order}`, () => {

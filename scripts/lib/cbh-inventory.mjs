@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { normalizeTitle } from '../../src/js/lib/markdown.js';
 import { validateOwnerExternalSupplement } from './owner-external-supplement.mjs';
-import { serviceIdentityFor } from './cbh-service-identity.mjs';
+import { mappedTrackingId, serviceIdentityFor } from './cbh-service-identity.mjs';
 
 export const GUIDE_TYPES = Object.freeze([
   'event',
@@ -81,6 +81,7 @@ const PACKET_FIELDS = new Set([
   'inventoryId',
   'sourceUrl',
   'sourceSection',
+  'parentSource',
   'sourceRetrievedAt',
   'sourceProvider',
   'sourceContentSha256',
@@ -110,6 +111,7 @@ const MAPPING_DIGEST_FIELDS = Object.freeze([
   'packetDigest',
   'sourceUrl',
   'sourceSection',
+  'parentSource',
   'sourceRetrievedAt',
   'sourceProvider',
   'sourceContentSha256',
@@ -261,8 +263,8 @@ function assertNonEmptyString(value, label) {
   }
 }
 
-export function validateSourceExpansion(expansion, label = 'sourceExpansion') {
-  if (!isPlainObject(expansion)) throw new Error(`${label} must be an object`);
+export function validateSourceExpansion(expansion, label = 'sourceExpansion', source = null, isMapping = false) {
+  if (!isPlainObject(expansion) || expansion.kind === 'backup-story-index') return validateBackupStoryExpansion(expansion, label, source, isMapping);
   const fields = ['kind', 'name', 'url', 'retrievedAt'];
   const unexpected = Object.keys(expansion).filter((field) => !fields.includes(field));
   if (unexpected.length > 0) throw new Error(`${label} has unsupported fields: ${unexpected.join(', ')}`);
@@ -1160,11 +1162,14 @@ export function assertFindOnlySourcePositions(mapping) {
 
 export function assertMappingMatchesPacketOccurrences(packet, mapping) {
   const packetId = String(packet?.id ?? mapping?.id ?? 'Candidate');
+  if (canonicalJson(packet.parentSource ?? null) !== canonicalJson(mapping?.parentSource ?? null)) {
+    throw new Error(`${packetId} mapping parent source differs from its frozen packet`);
+  }
   if (canonicalJson(packet.sourceExpansion ?? null)
     !== canonicalJson(mapping?.sourceExpansion ?? null)) {
     throw new Error(`${packetId} mapping source expansion differs from its frozen packet`);
   }
-  const expectedPositions = sourcePositionsForPacket(packet);
+  const expectedPositions = expansionAwarePositions(packet, mapping);
   const expectedCount = sourceOccurrenceCountFor(packet);
   const packetReferences = packet.repeatedSourceReferences ?? null;
   const mappingReferences = mapping?.repeatedSourceReferences ?? null;
@@ -1687,6 +1692,279 @@ export function validateApprovalDigest(relationshipReview, candidateId = 'Candid
   return true;
 }
 
+export function validateParentSourceBinding(parentSource, childId = 'Candidate') {
+  const label = `${childId} parentSource`;
+  if (!isPlainObject(parentSource)
+    || canonicalJson(Object.keys(parentSource).sort())
+      !== canonicalJson([
+        'approvalDigest', 'id', 'mappingDigest', 'packetDigest', 'positions', 'reportDigest', 'sourceGroup',
+      ])) {
+    throw new Error(`${label} must bind the parent packet, mapping, report, approval and source positions`);
+  }
+  if (typeof parentSource.id !== 'string'
+    || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(parentSource.id)
+    || parentSource.id === childId) {
+    throw new Error(`${label} id must name a different lower-kebab-case guide`);
+  }
+  for (const field of ['packetDigest', 'mappingDigest', 'reportDigest', 'approvalDigest']) {
+    assertSha256(parentSource[field], `${label} ${field}`);
+  }
+  assertNonEmptyString(parentSource.sourceGroup, `${label} sourceGroup`);
+  if (parentSource.sourceGroup !== parentSource.sourceGroup.trim()
+    || !Array.isArray(parentSource.positions) || parentSource.positions.length === 0
+    || parentSource.positions.some((position, index) => !Number.isInteger(position) || position < 1
+      || (index > 0 && position <= parentSource.positions[index - 1]))) {
+    throw new Error(`${label} requires a trimmed sourceGroup and ascending unique positions`);
+  }
+  return true;
+}
+
+function parentOccurrences(packet) {
+  const positions = sourcePositionsForPacket(packet);
+  const occurrences = new Map(positions.map((position, index) => [
+    position, { kind: 'row', value: packet.rows[index] },
+  ]));
+  for (const [field, kind] of [
+    ['sourceGaps', 'gap'],
+    ['repeatedSourceReferences', 'repeat'],
+    ['excludedSourceRows', 'excluded'],
+    ['nonCountingSourceReferences', 'non-counting'],
+  ]) {
+    for (const value of packet[field] ?? []) occurrences.set(value.sourcePosition, { kind, value });
+  }
+  return occurrences;
+}
+
+function repeatTargetPosition(packet, reference) {
+  if (Object.hasOwn(reference, 'canonicalRow')) {
+    return sourcePositionsForPacket(packet)[reference.canonicalRow - 1];
+  }
+  return reference.canonicalGapPosition ?? reference.canonicalGapSourcePosition;
+}
+
+function withoutFields(value, fields) {
+  const copy = { ...value };
+  for (const field of fields) delete copy[field];
+  return copy;
+}
+
+function sameMappedSourceRow(row, mapped) {
+  return [
+    'sourceIssueReference', 'sourceRangeReference', 'sourceGroup', 'normalizedSeriesTitle',
+    'seriesYear', 'issueNumber', 'metadataIssueNumber', 'seriesId', 'candidateIssueId',
+    'manualSeriesSelectionApproved', 'serviceIdentity',
+  ].every((field) => canonicalJson(row?.[field] ?? null) === canonicalJson(mapped?.[field] ?? null));
+}
+
+function assertReviewedParent(parentPacket, mapping, report) {
+  const id = parentPacket.id;
+  validateMappingDigest(mapping);
+  if (mapping.id !== id || mapping.inventoryId !== parentPacket.inventoryId
+    || mapping.packetDigest !== parentPacket.packetDigest
+    || mapping.sourceUrl !== parentPacket.sourceUrl
+    || (mapping.sourceSection ?? null) !== (parentPacket.sourceSection ?? null)
+    || canonicalJson(mapping.proposedManifest) !== canonicalJson(parentPacket.proposedManifest)
+    || canonicalJson(mapping.approvedManifest) !== canonicalJson(parentPacket.proposedManifest)
+    || mapping.reviewStatus !== 'approved') {
+    throw new Error(`${id} parent mapping does not match its approved packet`);
+  }
+  assertNonEmptyString(mapping.packetReview, `${id} parent packetReview`);
+  assertMappingMatchesPacketOccurrences(parentPacket, mapping);
+  validateReportDigest(report);
+  if (report.candidateId !== id || report.packetDigest !== parentPacket.packetDigest
+    || report.mappingDigest !== mapping.mappingDigest
+    || report.candidateCount !== mapping.rows.length
+    || !Array.isArray(report.comparisons)
+    || report.comparisonCount !== report.comparisons.length
+    || (report.sourceCounts != null
+      && canonicalJson(report.sourceCounts) !== canonicalJson(sourceCountsForPacket(parentPacket)))) {
+    throw new Error(`${id} parent report does not match its approved packet and mapping`);
+  }
+  const review = mapping.relationshipReview;
+  if (!isPlainObject(review) || !['human', 'stronger-model'].includes(review.authorityType)) {
+    throw new Error(`${id} parent relationship review requires independent authority`);
+  }
+  for (const field of ['authorityIdentity', 'rationale', 'reviewedAt']) {
+    assertNonEmptyString(review[field], `${id} parent relationship review ${field}`);
+  }
+  validateApprovalDigest(review, id);
+  if (review.reportDigest !== report.reportDigest
+    || review.packetDigest !== parentPacket.packetDigest
+    || review.mappingDigest !== mapping.mappingDigest
+    || review.libraryDigest !== report.libraryDigest
+    || canonicalJson(review.peerDigests) !== canonicalJson(report.peerDigests)
+    || !Array.isArray(review.dispositions)
+    || review.dispositions.length !== report.comparisons.length) {
+    throw new Error(`${id} parent approval does not match its reviewed report`);
+  }
+  const dispositions = new Map();
+  for (const disposition of review.dispositions) {
+    if (!disposition?.orderId || dispositions.has(disposition.orderId)) {
+      throw new Error(`${id} parent relationship dispositions are incomplete`);
+    }
+    dispositions.set(disposition.orderId, disposition);
+  }
+  const seen = new Set();
+  for (const comparison of report.comparisons) {
+    const disposition = dispositions.get(comparison.orderId);
+    const authorities = comparison.relationship === 'none'
+      ? ['policy', 'human', 'stronger-model'] : ['human', 'stronger-model'];
+    if (!comparison.orderId || seen.has(comparison.orderId)
+      || comparison.relationship === 'exact'
+      || !disposition || disposition.relationship !== comparison.relationship
+      || disposition.decision !== 'approved'
+      || !authorities.includes(disposition.authorityType)
+      || disposition.reviewedAt !== review.reviewedAt) {
+      throw new Error(`${id} parent relationship dispositions do not match its report`);
+    }
+    for (const field of ['authorityIdentity', 'rationale', 'reviewedAt']) {
+      assertNonEmptyString(disposition[field], `${id} parent disposition ${field}`);
+    }
+    seen.add(comparison.orderId);
+  }
+}
+
+export function validateParentSourceProof(packet, inventoryRecord, proof) {
+  const binding = packet.parentSource;
+  validateParentSourceBinding(binding, packet.id);
+  if (!isPlainObject(proof)) throw new Error(`${packet.id} parent source proof is missing`);
+  if (!inventoryRecord || inventoryRecord.id !== packet.id || packet.inventoryId !== packet.id
+    || canonicalJson(inventoryRecord.parentSource) !== canonicalJson(binding)
+    || inventoryRecord.sourceSection !== binding.sourceGroup
+    || packet.sourceSection !== binding.sourceGroup) {
+    throw new Error(`${packet.id} parent source binding differs from its inventory or source section`);
+  }
+  const {
+    parentPacket, parentMapping, parentReport, parentInventoryRecord,
+    parentCatalogEntry, parentIssueIds,
+  } = proof;
+  if (parentPacket?.id !== binding.id || parentPacket.inventoryId !== binding.id
+    || parentPacket.packetDigest !== binding.packetDigest
+    || parentPacket.sourceUrl !== packet.sourceUrl || parentPacket.sourceSection != null
+    || parentPacket.parentSource != null || parentInventoryRecord?.id !== binding.id
+    || parentInventoryRecord.sourceSection != null || parentInventoryRecord.parentSource != null
+    || parentMapping?.mappingDigest !== binding.mappingDigest
+    || parentReport?.reportDigest !== binding.reportDigest
+    || parentMapping?.relationshipReview?.approvalDigest !== binding.approvalDigest) {
+    throw new Error(`${packet.id} parent source proof names a different whole-page parent`);
+  }
+  validateFrozenPacket(parentPacket, {
+    expectedId: binding.id,
+    inventoryRecord: parentInventoryRecord,
+  });
+  assertReviewedParent(parentPacket, parentMapping, parentReport);
+  const parentIds = parentMapping.rows.map((row) => String(mappedTrackingId(row)));
+  if (parentCatalogEntry?.id !== binding.id
+    || parentCatalogEntry.sourcePage !== packet.sourceUrl
+    || parentCatalogEntry.sourceSection != null
+    || parentCatalogEntry.out !== parentPacket.proposedManifest.out
+    || parentCatalogEntry.sourceFile !== parentPacket.proposedManifest.sourceFile
+    || parentCatalogEntry.sourceOrigin !== parentPacket.proposedManifest.sourceOrigin
+    || !Array.isArray(parentIssueIds)
+    || canonicalJson(parentIssueIds.map(String)) !== canonicalJson(parentIds)) {
+    throw new Error(`${packet.id} current parent identity or issue sequence differs from its review`);
+  }
+
+  const parent = parentOccurrences(parentPacket);
+  const child = parentOccurrences(packet);
+  const childPositions = sourcePositionsForPacket(packet);
+  if (packet.rows.some((row, index) => (
+    row.sourcePosition != null && row.sourcePosition !== childPositions[index]
+  ))) {
+    throw new Error(`${packet.id} child source positions do not match its occurrence mapping`);
+  }
+  const labelledPositions = [...parent.entries()]
+    .filter(([, occurrence]) => occurrence.value.sourceGroup === binding.sourceGroup)
+    .map(([position]) => position)
+    .sort((left, right) => left - right);
+  if (labelledPositions.length === 0) {
+    throw new Error(`${packet.id} parent source group is absent from the reviewed packet`);
+  }
+  const first = labelledPositions[0];
+  const last = labelledPositions[labelledPositions.length - 1];
+  const expected = Array.from({ length: last - first + 1 }, (_, index) => first + index);
+  if (canonicalJson(binding.positions) !== canonicalJson(expected)
+    || child.size !== expected.length) {
+    throw new Error(`${packet.id} parent source positions must cover the complete group in order`);
+  }
+  for (const adjacent of [parent.get(first - 1), parent.get(last + 1)]) {
+    if (adjacent && !adjacent.value.sourceGroup) {
+      throw new Error(`${packet.id} parent source group has an ambiguous supplemental boundary`);
+    }
+  }
+  const parentRows = sourcePositionsForPacket(parentPacket);
+  for (const [index, position] of binding.positions.entries()) {
+    const source = parent.get(position);
+    const selected = child.get(index + 1);
+    if (!source || !selected || source.kind !== selected.kind) {
+      throw new Error(`${packet.id} parent source occurrence ${position} changed kind or position`);
+    }
+    if (['row', 'gap'].includes(source.kind)
+      && source.value.sourceGroup !== binding.sourceGroup) {
+      throw new Error(`${packet.id} parent source positions cross another group`);
+    }
+    if ((parentPacket.sourceGapResolutions ?? []).some((entry) => entry.sourcePosition === position)
+      || ['excluded', 'non-counting'].includes(source.kind)) {
+      throw new Error(`${packet.id} parent source occurrence ${position} needs a separate reviewed route`);
+    }
+    if (source.kind === 'row') {
+      const sourceIndex = parentRows.indexOf(position);
+      const resolved = mappedTrackingId(parentMapping.rows[sourceIndex]);
+      const expectedId = mappedTrackingId(source.value) ?? source.value.candidateIssueId;
+      if (expectedId == null || String(expectedId) !== String(resolved)
+        || !sameMappedSourceRow(source.value, parentMapping.rows[sourceIndex])
+        || canonicalJson(withoutFields(source.value, ['sourcePosition']))
+          !== canonicalJson(withoutFields(selected.value, ['sourcePosition']))) {
+        throw new Error(`${packet.id} parent source row ${position} differs from its reviewed identity`);
+      }
+    } else if (source.kind === 'gap') {
+      if (canonicalJson(withoutFields(source.value, ['sourcePosition', 'evidenceDigest']))
+        !== canonicalJson(withoutFields(selected.value, ['sourcePosition', 'evidenceDigest']))) {
+        throw new Error(`${packet.id} parent source gap ${position} differs from its evidence`);
+      }
+    } else if (source.kind === 'repeat') {
+      const ignored = ['sourcePosition', 'canonicalRow', 'canonicalGapPosition', 'canonicalGapSourcePosition'];
+      const target = repeatTargetPosition(packet, selected.value);
+      if (canonicalJson(withoutFields(source.value, ignored))
+        !== canonicalJson(withoutFields(selected.value, ignored))
+        || binding.positions[target - 1] !== repeatTargetPosition(parentPacket, source.value)) {
+        throw new Error(`${packet.id} parent source repeat ${position} differs from its evidence or target`);
+      }
+    }
+  }
+  return true;
+}
+
+export function validateParentSourceInventoryPeers(packet, records, childRecord, parentRecord) {
+  if (!Array.isArray(records)) throw new Error(`${packet.id} inventory peers are missing`);
+  const others = records.flatMap((record) => [
+    ...(record === childRecord || record === parentRecord ? [] : [record]),
+    ...(record.childSources ?? []),
+  ]);
+  return validateSourceIdentities([{
+    id: packet.id,
+    url: packet.sourceUrl,
+    sourceSection: packet.sourceSection,
+  }], others);
+}
+
+export function assertParentSourceMapping(packet, mapping, proof) {
+  assertMappingMatchesPacketOccurrences(packet, mapping);
+  const childPositions = sourcePositionsForPacket(packet);
+  const parentPositions = sourcePositionsForPacket(proof.parentPacket);
+  for (const [index, position] of childPositions.entries()) {
+    const parentPosition = packet.parentSource.positions[position - 1];
+    const parentIndex = parentPositions.indexOf(parentPosition);
+    if (parentIndex < 0
+      || !sameMappedSourceRow(packet.rows[index], mapping.rows[index])
+      || String(mappedTrackingId(mapping.rows[index]))
+        !== String(mappedTrackingId(proof.parentMapping.rows[parentIndex]))) {
+      throw new Error(`${packet.id} mapping differs from its reviewed parent issue at position ${parentPosition}`);
+    }
+  }
+  return true;
+}
+
 export function validatePacketProposal(packet, {
   expectedId = null,
   inventoryRecord = null,
@@ -1695,6 +1973,7 @@ export function validatePacketProposal(packet, {
   enforceApprovedResolutionDigest = true,
   allowLegacySourceGapResolutions = false,
   containedChildMappings = [],
+  parentSourceProof = null,
 } = {}) {
   if (!isPlainObject(packet)) throw new Error('Frozen packet must be an object');
   const unexpected = Object.keys(packet).filter((field) => !PACKET_FIELDS.has(field));
@@ -1741,6 +2020,9 @@ export function validatePacketProposal(packet, {
   if (packet.sourceSection != null) {
     assertNonEmptyString(packet.sourceSection, `${packet.id} sourceSection`);
   }
+  if (Object.hasOwn(packet, 'parentSource')) {
+    validateParentSourceBinding(packet.parentSource, packet.id);
+  }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(String(packet.sourceRetrievedAt ?? ''))) {
     throw new Error(`${packet.id} sourceRetrievedAt must be a YYYY-MM-DD date`);
   }
@@ -1752,7 +2034,7 @@ export function validatePacketProposal(packet, {
   }
   assertNonEmptyString(packet.sourceBoundary, `${packet.id} sourceBoundary`);
   if (Object.hasOwn(packet, 'sourceExpansion')) {
-    validateSourceExpansion(packet.sourceExpansion, `${packet.id} sourceExpansion`);
+    validateSourceExpansion(packet.sourceExpansion, `${packet.id} sourceExpansion`, packet);
   }
   if (!Array.isArray(packet.excludedSourceReferences)
     || packet.excludedSourceReferences.some((entry) => typeof entry !== 'string' || !entry.trim())) {
@@ -1765,7 +2047,7 @@ export function validatePacketProposal(packet, {
     throw new Error(`${packet.id} rows must be a non-empty array`);
   }
   packet.rows.forEach((row, index) => assertPacketRow(row, index));
-  sourcePositionsForPacket(packet, { allowLegacySourceGapResolutions });
+  sourcePositionsWithExpansion(packet, { allowLegacySourceGapResolutions });
   const approvedResolutionDigest = APPROVED_SOURCE_GAP_RESOLUTION_DIGESTS[packet.id];
   if (enforceApprovedResolutionDigest
     && approvedResolutionDigest
@@ -1812,6 +2094,16 @@ export function validatePacketProposal(packet, {
       throw new Error(`${packet.id} inventory record is not eligible for preparation`);
     }
   }
+  if (packet.parentSource != null) {
+    validateParentSourceProof(packet, inventoryRecord, parentSourceProof);
+    const parents = catalogEntries.filter((entry) => entry.id === packet.parentSource.id);
+    if (parents.length > 1 || (parents.length === 1
+      && canonicalJson(parents[0]) !== canonicalJson(parentSourceProof.parentCatalogEntry))) {
+      throw new Error(`${packet.id} catalog parent differs from its verified parent source`);
+    }
+  } else if (inventoryRecord?.parentSource != null) {
+    throw new Error(`${packet.id} packet is missing its inventory parent source binding`);
+  }
 
   const catalogEntriesForPacket = catalogEntries.filter((entry) => entry.id === packet.id);
   if (catalogEntriesForPacket.length > 1) {
@@ -1827,7 +2119,8 @@ export function validatePacketProposal(packet, {
     .filter((entry) => entry.id !== packet.id)
     .map((entry) => ({
       id: entry.id,
-      url: containedChildren.has(entry.id) ? null : entry.sourcePage,
+      url: containedChildren.has(entry.id) || entry.id === packet.parentSource?.id
+        ? null : entry.sourcePage,
       sourceSection: entry.sourceSection,
       catalogIds: [entry.id],
     }));
@@ -2136,6 +2429,9 @@ export function validateInventory(records) {
     counts[record.guideType] += 1;
 
     validateInventoryRecord(record);
+    if (record.parentSource != null) {
+      throw new Error(`Baseline inventory does not accept a parent source for ${record.id}`);
+    }
     for (const child of childSourcesForRecord(record)) {
       if (seenIds.has(child.id)) throw new Error(`Duplicate inventory id: ${child.id}`);
       if (seenUrls.has(child.url)) throw new Error(`Duplicate inventory url: ${child.url}`);
@@ -2204,6 +2500,12 @@ function validateInventoryRecord(record, { baseline = false } = {}) {
   assertField(`Record ${position} catalogIds`, record.catalogIds, (value) => Array.isArray(value) && value.every((entry) => typeof entry === 'string'), 'must be an array of strings');
   assertField(`Record ${position} deliveryStatus`, record.deliveryStatus, (value) => DELIVERY_STATUSES.includes(value), 'must be a known delivery status');
   childSourcesForRecord(record);
+  if (record.parentSource != null) {
+    validateParentSourceBinding(record.parentSource, record.id);
+    if (record.sourceSection !== record.parentSource.sourceGroup) {
+      throw new Error(`Record ${record.id} sourceSection differs from its parent source group`);
+    }
+  }
 
   if (baseline) {
     if (record.disposition === 'new-order' && record.deliveryStatus !== 'pending') {
@@ -2276,17 +2578,52 @@ function validateCharacterInventoryRecord(record) {
   }
 }
 
-export function validateInventoryState(records) {
+export function validateInventoryState(records, {
+  parentSourceProofs = new Map(),
+  allInventoryRecords = records,
+} = {}) {
   if (!Array.isArray(records)) {
     throw new Error('The inventory must be an array');
   }
   if (records.length === 0) throw new Error('The inventory must not be empty');
+  if (!(parentSourceProofs instanceof Map) || !Array.isArray(allInventoryRecords)) {
+    throw new Error('Inventory parent source proof inputs are invalid');
+  }
+  const verifiedParents = new Map();
+  for (const record of records) {
+    if (record?.parentSource == null) continue;
+    validateParentSourceBinding(record.parentSource, record.id);
+    const proof = parentSourceProofs.get(record.id);
+    const parents = allInventoryRecords.filter((entry) => entry.id === record.parentSource.id);
+    if (!proof || parents.length !== 1 || proof.childPacket?.id !== record.id
+      || canonicalJson(withoutFields(parents[0], ['position']))
+        !== canonicalJson(withoutFields(proof.parentInventoryRecord ?? {}, ['position']))) {
+      throw new Error(`Record ${record.id} parent source proof is missing or does not name one inventory parent`);
+    }
+    validateFrozenPacket(proof.childPacket, {
+      inventoryRecord: record,
+      parentSourceProof: proof,
+    });
+    verifiedParents.set(record.id, record.parentSource.id);
+  }
   const counts = {};
   const ids = new Set();
-  const seenSources = {
-    urls: new Set(),
-    wholePages: new Set(),
-    sections: new Set(),
+  const seenSources = [];
+  const rememberInventorySource = (record) => {
+    const unrelated = seenSources.filter((other) => (
+      verifiedParents.get(record.id) !== other.id
+      && verifiedParents.get(other.id) !== record.id
+    ));
+    try {
+      validateSourceIdentities([record], unrelated);
+    } catch (error) {
+      const identity = sourceIdentityForRecord(record);
+      if (error.message.startsWith('Duplicate source page and section:')) {
+        throw new Error(`Duplicate inventory source section: ${identity.sourceUrl} :: ${identity.sourceSection}`, { cause: error });
+      }
+      throw new Error(`Duplicate inventory url: ${identity.sourceUrl}`, { cause: error });
+    }
+    seenSources.push(record);
   };
   for (const [index, record] of records.entries()) {
     validateInventoryRecord(record, { baseline: false });
@@ -2299,28 +2636,12 @@ export function validateInventoryState(records) {
     } catch (error) {
       throw new Error(`Record ${record.id} has an invalid source identity: ${error.message}`, { cause: error });
     }
-    const sourceIdentity = sourceIdentityForRecord(record);
-    if (sourceIdentity?.sourceSection) {
-      if (seenSources.wholePages.has(sourceIdentity.sourceUrl)) {
-        throw new Error(`Duplicate inventory url: ${sourceIdentity.sourceUrl}`);
-      }
-      if (seenSources.sections.has(sourceIdentity.key)) {
-        throw new Error(`Duplicate inventory source section: ${sourceIdentity.sourceUrl} :: ${sourceIdentity.sourceSection}`);
-      }
-      seenSources.sections.add(sourceIdentity.key);
-      seenSources.urls.add(sourceIdentity.sourceUrl);
-    } else {
-      if (seenSources.urls.has(record.url)) throw new Error(`Duplicate inventory url: ${record.url}`);
-      seenSources.wholePages.add(record.url);
-      seenSources.urls.add(record.url);
-    }
+    rememberInventorySource(record);
     ids.add(record.id);
     for (const child of childSourcesForRecord(record)) {
       if (ids.has(child.id)) throw new Error(`Duplicate inventory id: ${child.id}`);
-      if (seenSources.urls.has(child.url)) throw new Error(`Duplicate inventory url: ${child.url}`);
+      rememberInventorySource(child);
       ids.add(child.id);
-      seenSources.urls.add(child.url);
-      seenSources.wholePages.add(child.url);
     }
     if (new Set(record.overlapIds).size !== record.overlapIds.length) {
       throw new Error(`Record ${record.id} contains duplicate overlap ids`);
@@ -2348,3 +2669,88 @@ export function validateInventoryState(records) {
 
 export const validateLiveInventory = validateInventoryState;
 export const validateInventorySchema = validateInventoryState;
+
+const DECIMATION_BACKUP_IDS = Object.freeze([
+  15874, 15800, 15921, 15958, 15937, 15920, 16102, 16142, 16120,
+  16101, 16442, 16504, 16467, 16440, 16443, 16505, 16441,
+]);
+const DECIMATION_BACKUP_RANGE = 'X-Men: Endangered Species (One-shot, back-up issues)';
+
+function validateBackupStoryExpansion(expansion, label, source, isMapping) {
+  if (!isPlainObject(expansion)) throw new Error(`${label} must be an object`);
+  const fields = ['kind', 'note', 'oneShotSourcePosition', 'backupSourcePositions', 'indexes'];
+  const unexpected = Object.keys(expansion).filter((field) => !fields.includes(field));
+  if (unexpected.length > 0) throw new Error(`${label} has unsupported fields: ${unexpected.join(', ')}`);
+  const sourceUrl = 'https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/';
+  if (source?.id !== 'decimation' || source.sourceUrl !== sourceUrl) {
+    throw new Error(`${label} is restricted to the specified Decimation source`);
+  }
+  const note = 'Endangered Species continues in the backup stories of the 16 comics after its one-shot. Their main stories are separate.';
+  if (expansion.note !== note || expansion.oneShotSourcePosition !== 57
+    || canonicalJson(expansion.backupSourcePositions)
+      !== canonicalJson(Array.from({ length: 16 }, (_, index) => index + 58))) {
+    throw new Error(`${label} must retain the approved note and exact source positions`);
+  }
+  const indexes = new Map([
+    ['Comic Book Reading Orders', 'https://comicbookreadingorders.com/marvel/events/x-men-endangered-species-reading-order/'],
+    ['UncannyXMen.net', 'https://uncannyxmen.net/story-arc/endangered-species'],
+  ]);
+  if (!Array.isArray(expansion.indexes) || expansion.indexes.length !== 2) {
+    throw new Error(`${label} requires both reviewed indexes`);
+  }
+  for (const [index, entry] of expansion.indexes.entries()) {
+    if (!isPlainObject(entry) || Object.keys(entry).some((field) => !['name', 'url', 'retrievedAt'].includes(field))) {
+      throw new Error(`${label} index ${index + 1} has unsupported fields`);
+    }
+    validateSourceExpansion({
+      kind: 'trade-anthology-index', name: entry.name, url: entry.url, retrievedAt: entry.retrievedAt,
+    }, `${label} index ${index + 1}`);
+    if (indexes.get(entry.name) !== entry.url) throw new Error(`${label} index ${index + 1} is not selected`);
+    indexes.delete(entry.name);
+  }
+  if (indexes.size !== 0) throw new Error(`${label} indexes must be distinct`);
+  for (const [index, id] of DECIMATION_BACKUP_IDS.entries()) {
+    const position = index + 57;
+    const rows = Array.isArray(source.rows)
+      ? source.rows.filter((row) => row?.sourcePosition === position) : [];
+    if (rows.length !== 1 || rows[0].candidateIssueId !== id
+      || rows[0].sourceRangeReference !== DECIMATION_BACKUP_RANGE
+      || (isMapping && (rows[0].resolutionStatus !== 'exact' || rows[0].selectedIssueId !== id
+        || (Object.hasOwn(rows[0], 'selectedIssueIds')
+          && canonicalJson(rows[0].selectedIssueIds) !== canonicalJson([id]))))) {
+      throw new Error(`${label} source position ${position} must be the selected canonical comic`);
+    }
+  }
+}
+
+function sourcePositionsWithExpansion(packet, options = {}) {
+  const positions = sourcePositionsForPacket(packet, options);
+  if (packet.id === 'decimation' && packet.rows.some((row, index) => (
+    (positions[index] !== 57 && row.sourceRangeReference === DECIMATION_BACKUP_RANGE)
+    || DECIMATION_BACKUP_IDS.indexOf(row.candidateIssueId) > 0
+  )) && packet.sourceExpansion?.kind !== 'backup-story-index') {
+    throw new Error(`${packet.id} sourceExpansion is required for indexed backup comics`);
+  }
+  return positions;
+}
+
+function expansionAwarePositions(packet, mapping) {
+  const positions = sourcePositionsWithExpansion(packet);
+  if (packet.sourceExpansion?.kind === 'backup-story-index') {
+    validateSourceExpansion(packet.sourceExpansion, `${packet.id} sourceExpansion`, packet);
+    validateSourceExpansion(mapping?.sourceExpansion, `${packet.id} sourceExpansion`, mapping, true);
+    const fields = [
+      'sourceIssueReference', 'sourceRangeReference', 'sourceGroup', 'normalizedSeriesTitle',
+      'seriesYear', 'issueNumber', 'metadataIssueNumber', 'seriesId', 'candidateIssueId',
+      'manualSeriesSelectionApproved',
+    ];
+    for (let position = 57; position <= 73; position += 1) {
+      const source = packet.rows.find((row) => row.sourcePosition === position);
+      const mapped = mapping.rows.find((row) => row.sourcePosition === position);
+      if (fields.some((field) => canonicalJson(source[field] ?? null) !== canonicalJson(mapped[field] ?? null))) {
+        throw new Error(`${packet.id} sourceExpansion mapping differs at source position ${position}`);
+      }
+    }
+  }
+  return positions;
+}

@@ -466,6 +466,8 @@ export class CompleteRestore {
     // makes itself. Any other difference means another tab changed saved data under this page.
     this.markerSeen = null;
     this.journalUnchecked = false;
+    this.startCheck = null;
+    this.startCheckError = null;
     this.copyStuck = false;
     this.stale = false;
     this.unavailableReason = !this.locks ? RESTORE_MESSAGES.noLocks
@@ -643,6 +645,36 @@ export class CompleteRestore {
     if (record === null || record === undefined) return { kind: 'absent' };
     try { return await checkRecord(record, this.cryptoProvider); }
     catch { return { kind: 'invalid', raw: record, fingerprint: await invalidFingerprint(record, this.cryptoProvider) }; }
+  }
+
+  // Whether a start may rewrite saved data on its own, read after inspect(). A retained restore the
+  // journal still describes is judged by comparing saved bytes with its images, so rewriting them
+  // first turned a finishable lost restore into a foreign one (lane 7 probe, 2026-12-07). A journal
+  // that could not be read is left for the next start rather than guessed at. Without the lock or the
+  // journal no restore could have run here and inspect() reads nothing, so the move goes ahead.
+  mayRewriteAtStart() {
+    const { phase, recovery, reloading } = this.state;
+    if (reloading || recovery || this.startCheckError) return false;
+    if (!this.capable) return phase === 'unavailable';
+    return phase === 'open' && !this.journalUnchecked;
+  }
+
+  // The one startup check every automatic writer waits on before asking mayRewriteAtStart(). Started by
+  // the first caller and shared, and it waits only on the lock answer and the journal, never on a
+  // writer. A fresh document opened on a link to another list saved that choice once the lock answered,
+  // before the journal was read, which turned a finishable lost restore into a foreign one (lane 4
+  // probe of 60034b76, 2026-12-07). A failed check is kept as the reason nothing may be rewritten, and
+  // is shown the way a journal read that failed is, so the waiters resolve without being told yes.
+  checkedAtStart() {
+    this.startCheck ??= this.settled.then(() => this.inspect()).then(
+      () => this.state,
+      (error) => {
+        this.startCheckError = error;
+        if (this.journal?.available) this.journalUnchecked = true;
+        return this.refresh();
+      },
+    );
+    return this.startCheck;
   }
 
   // The deferred read. Runs after the first render and never blocks it.
@@ -1218,6 +1250,14 @@ export class CompleteRestore {
     if (found.kind === 'unreadable') return this.journal?.available ? null : false;
     return found.kind === 'valid' || found.kind === 'invalid';
   }
+}
+
+// #1601's identity move, sequenced at startup: the journal is read first, and the move runs only when
+// the restore says saved data may be rewritten. Resolves to the move's result, or null when skipped.
+export async function reconcileAtStart(restore, store) {
+  await restore.checkedAtStart();
+  if (restore.startCheckError) throw restore.startCheckError;
+  return restore.mayRewriteAtStart() ? store.reconcileIdentities() : null;
 }
 
 export { NO_ID as NO_RESTORE_ID };

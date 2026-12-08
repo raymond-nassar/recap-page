@@ -633,9 +633,8 @@ and [external testers](https://developer.apple.com/help/app-store-connect/test-a
 The [App Store screenshot assets](ios-app-store-assets/) show the Simulator app with the same
 fictional lists as the Google Play listing. They contain no personal reading data, notes, accounts
 or comic cover art. The Home notice is dismissed. Images 1 through 4 use the dark theme and dark
-Simulator appearance; images 5 through 7 use the light theme and light Simulator appearance. For
-the next fictional issue, the capture supplies a fictional synopsis in memory and shows it using
-the app's normal description setting. It does not save the synopsis in reading data. The metadata
+Simulator appearance; images 5 through 7 use the light theme and light Simulator appearance. The
+capture supplies no story summary, because the app no longer loads one (#1789). The metadata
 health check uses the Play preview's fictional response; other requests outside the app bundle are
 blocked.
 

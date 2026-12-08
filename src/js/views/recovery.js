@@ -202,14 +202,14 @@ export function createRecoveryView({
       downloadedSalvage = null;
       try {
         if (!isBlocked() || typeof raw !== 'string' || file.size !== new Blob([raw]).size) {
-          return notify('#save-report', 'That file does not match the unreadable data. Nothing was cleared. Download this incident\'s copy and try again.', 'warn', 'recovery-copy');
+          return notify('#save-report', 'That file doesn\'t match your saved data. Download a new copy and try again; nothing was cleared.', 'warn', 'recovery-copy');
         }
         const text = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(await file.arrayBuffer());
         if (generation !== verificationGeneration) return;
         if (!isBlocked() || salvagedRaw() !== raw) {
-          return notify('#save-report', 'The recovery data changed while the file was being checked. Nothing was cleared. Download the current copy and try again.', 'warn', 'recovery-copy');
+          return notify('#save-report', 'Your saved data changed while we checked the file. Download a new copy and try again; nothing was cleared.', 'warn', 'recovery-copy');
         }
-        if (text !== raw) return notify('#save-report', 'That file does not match the unreadable data. Nothing was cleared. Download this incident\'s copy and try again.', 'warn', 'recovery-copy');
+        if (text !== raw) return notify('#save-report', 'That file doesn\'t match your saved data. Download a new copy and try again; nothing was cleared.', 'warn', 'recovery-copy');
         downloadedSalvage = raw;
         notify('#save-report', 'Verified the saved file matches this unreadable data. You can now start fresh.', 'ok', 'recovery-copy');
       } catch {

@@ -27,7 +27,8 @@ function harness({ load = async () => catalog } = {}) {
   const nodes = {
     familiarity: [control({ value: 'new' }), control({ value: 'experienced' })],
     favorite: control(),
-    starters: control({ textContent: 'Explore the ten starter picks' }),
+    hint: control({ textContent: 'Answer a question above to see where to start.' }),
+    starters: control({ textContent: 'Explore the ten starter picks', hidden: true }),
     timeline: control({ textContent: 'Start the Modern Timeline', hidden: true }),
     match: control({ hidden: true }),
     optional: control({ hidden: true }),
@@ -60,7 +61,7 @@ function harness({ load = async () => catalog } = {}) {
       nodes.favorite.listeners.change();
     },
   };
-  const shown = () => ['starters', 'timeline', 'match'].filter((key) => !nodes[key].hidden);
+  const shown = () => ['hint', 'starters', 'timeline', 'match'].filter((key) => !nodes[key].hidden);
   return {
     nodes, calls, view, answer, shown, setLoader: (next) => { loader = next; },
   };
@@ -119,7 +120,7 @@ test('a chosen subject recommends its guide under the guide\'s own title', async
 test('each pair of answers shows exactly one result', async () => {
   const h = harness();
   await h.view.render();
-  assert.deepEqual(h.shown(), ['starters'], 'before any answer the existing starter link stays in place');
+  assert.deepEqual(h.shown(), ['hint'], 'before any answer a quiet hint replaces the filled result button');
 
   h.answer.familiarity('new');
   assert.deepEqual(h.shown(), ['starters']);
@@ -143,7 +144,17 @@ test('each pair of answers shows exactly one result', async () => {
   assert.deepEqual(h.nodes.match.children, []);
 });
 
-test('only an explicit new reader without a favorite gets both optional catalog cards', async () => {
+test('a chosen character alone is an answer, and clearing it brings the hint back', async () => {
+  const h = harness();
+  await h.view.render();
+  h.answer.favorite('wolverine-reading-order');
+  assert.deepEqual(h.shown(), ['match']);
+  h.answer.favorite('');
+  assert.deepEqual(h.shown(), ['hint']);
+  assert.equal(h.calls.announce.at(-1), 'Answer a question above to see where to start.');
+});
+
+test('only an explicit new reader gets both optional catalog cards, with or without a favorite', async () => {
   const h = harness();
   await h.view.render();
   const cards = () => h.nodes.optional.hidden ? [] : h.nodes.optionalCards.children;
@@ -155,10 +166,10 @@ test('only an explicit new reader without a favorite gets both optional catalog 
     expected.map(({ card }) => `#/preview/${card}`), 'the standard cards keep the two exact bookmarkable URLs');
   assert.deepEqual(h.shown(), ['starters'], 'the optional books supplement the starter picks');
   h.answer.favorite('wolverine-reading-order');
-  assert.deepEqual(cards(), []);
+  assert.deepEqual(cards(), expected, 'a new reader keeps the history picks beside a chosen character');
   assert.deepEqual(h.shown(), ['match']);
   h.answer.favorite('');
-  assert.deepEqual(cards(), expected, 'clearing a favorite brings both cards back');
+  assert.deepEqual(cards(), expected);
   h.answer.familiarity('experienced');
   assert.deepEqual(cards(), []);
   assert.deepEqual(h.shown(), ['timeline']);
@@ -196,7 +207,7 @@ test('a catalog that cannot load keeps both no-preference results and recovers o
   assert.equal(h.calls.failures.length, 1);
   assert.equal(h.calls.failures[0].error.message, 'offline');
   assert.deepEqual(h.nodes.favorite.children.map(({ text }) => text), ['No preference']);
-  assert.deepEqual(h.shown(), ['starters']);
+  assert.deepEqual(h.shown(), ['hint']);
   h.answer.familiarity('experienced');
   assert.deepEqual(h.shown(), ['timeline']);
 
@@ -217,13 +228,24 @@ test('the guide asks both questions with the approved words above its one result
   assert.deepEqual(radios, [['new', 'I\u2019m new'], ['experienced', 'I\u2019ve read Marvel comics before']]);
   assert.doesNotMatch(section, /checked/, 'no answer is chosen for the reader');
   assert.match(section, /<label for="guide-start-favorite" class="story-type-label">Who would you like to read about\?<\/label>/);
-  assert.match(section, /<select id="guide-start-favorite"><option value="">No preference<\/option><\/select>/);
+  assert.match(section, /<select id="guide-start-favorite" aria-describedby="guide-start-favorite-order"><option value="">No preference<\/option><\/select>\s*<p id="guide-start-favorite-order" class="rail-hint">Most popular first<\/p>/,
+    'the popularity cue sits under the selector and describes it');
   const result = section.slice(section.indexOf('id="guide-start-result"'));
   assert.ok(section.indexOf('id="guide-start-favorite"') < section.indexOf('id="guide-start-result"'));
-  assert.match(result, /<p id="guide-start-starters"><a href="#\/genres" class="btn primary" data-view="genres" data-guide-starters>Explore the ten starter picks<\/a><\/p>/);
+  assert.match(result, /<p id="guide-start-hint" class="rail-hint">Answer a question above to see where to start\.<\/p>/);
+  assert.match(result, /<p id="guide-start-starters" hidden><a href="#\/genres" class="btn primary" data-view="genres" data-guide-starters>Explore the ten starter picks<\/a><\/p>/);
   assert.match(result, /<p id="guide-start-timeline" hidden><a href="#\/catalog" class="btn primary" data-view="catalog">Start the Modern Timeline<\/a><\/p>/);
   assert.match(result, /<div id="guide-start-match" class="catalog-grid publishing-grid" hidden><\/div>/);
-  assert.match(result, /<div id="guide-start-optional" hidden>/);
+  assert.match(result, /<div id="guide-start-optional" hidden>\s*<p>Want the big picture first\?<\/p>/);
+  assert.ok(markup.indexOf('id="guide-start-h"') < markup.indexOf('id="guide-basics-h"'), 'Find a starting point comes before The basics');
+});
+
+test('Learn more groups its links under three headings', () => {
+  const start = markup.indexOf('aria-labelledby="guide-more-h"');
+  const section = markup.slice(start, markup.indexOf('</section>', start));
+  const groups = [...section.matchAll(/<h3>([^<]+)<\/h3>\s*<ul>([\s\S]*?)<\/ul>/g)]
+    .map(([, heading, list]) => [heading, (list.match(/<li>/g) ?? []).length]);
+  assert.deepEqual(groups, [['Where to read', 3], ['Guides', 3], ['Videos', 2]]);
 });
 
 test('the app paints the starting point whenever the guide page shows', () => {

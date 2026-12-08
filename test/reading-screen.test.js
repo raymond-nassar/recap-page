@@ -134,19 +134,20 @@ test('narrow More is a modal sheet holding the rail panel, without what the bar 
   assert.doesNotMatch(main, /panel\.scrollIntoView/);
 });
 
-test('the one-time save note follows the reading card, so it never pushes Read down', () => {
+test('the one-time save note sits inside Reading List options, above Remove, so it never pushes Read down', () => {
   // UX-10 (#836): leading the card, the note was 238px tall on a phone's first visit and put Read
-  // under the bottom bar, and retiring it on the first Done moved the card up under the pointer.
-  const body = html.indexOf('<div id="reading-body"');
+  // under the bottom bar. Since 5.3.0 it moves with the list's own commands, unchanged, so the card
+  // and Coming up stay together and the first Done retires it without moving anything on screen.
+  const body = html.match(/<div class="list-actions-body">[\s\S]*?\r?\n {20}<\/div>\r?\n {18}<\/details>/)?.[0] ?? '';
+  const note = body.indexOf('<aside id="save-education"');
+  const synopsis = body.indexOf('id="btn-synopsis"');
+  const separator = body.indexOf('<span class="tool-sep tool-sep-row"');
+  assert.ok(body && note >= 0, 'the save note must sit inside the Reading List options body');
+  assert.ok(note > synopsis && note < separator, 'the note follows the list commands and stays above Remove');
+  assert.match(body, /id="save-education-settings">Backup &amp; settings<\/a>/);
   const hero = html.indexOf('<section class="hero" id="hero"');
   const heroEnd = html.indexOf('</section>', hero);
-  const note = html.indexOf('<aside id="save-education"');
-  const next = html.indexOf('<section id="reading-empty"');
-  assert.ok(body >= 0 && hero > body && heroEnd > hero, 'the reading body and its card are missing');
-  assert.ok(note > heroEnd && note < next, 'the save note must sit right after the reading card, inside the reading body');
-  const between = html.slice(heroEnd, note);
-  assert.match(between, /<div id="reading-overview"><\/div>/);
-  assert.doesNotMatch(between.replace('<div id="reading-overview"></div>', ''), /<(?:section|div|button|details|aside)\b/);
+  assert.match(html.slice(heroEnd, html.indexOf('<section id="reading-empty"')), /^<\/section>\s*<div id="reading-overview"><\/div>\s*$/);
 });
 test('the reading card clips its decorative layer without becoming a scroll container', () => {
   // #846: hidden made the card a scroll container, and its decorative layer, scaled 1.3, reached
@@ -193,7 +194,9 @@ test('the hero offers one dominant action, and the way out of the app is a link'
   assert.match(cta, /class="btn btn-lg[^"]*" id="btn-hero-read"/);
   assert.match(cta, /class="btn btn-g[^"]*" id="btn-hero-done"/);
   assert.doesNotMatch(cta, /id="btn-hero-(inspect|defer|info)"/);
-  assert.match(hero, /class="btn btn-link" id="btn-hero-inspect">About this comic/);
+  assert.doesNotMatch(hero, /id="btn-hero-inspect"|About this comic/, 'the title and cover open the details now');
+  assert.match(hero, /<h2 id="hero-title"><a class="hero-title-link" id="hero-title-link">/);
+  assert.match(hero, /<a class="hero-cover-link" id="hero-cover-link" tabindex="-1" aria-hidden="true">/);
   const secondary = hero.match(/<details[^>]*id="hero-more-actions"[\s\S]*?<\/details>/)[0];
   assert.match(secondary, /class="btn btn-link" id="btn-hero-info"/);
   assert.match(secondary, /id="btn-hero-defer"/);
@@ -274,7 +277,6 @@ test('icon-only controls expose their meaning on hover and keyboard focus', () =
   ]) {
     assert.ok(reading.includes(`tooltip: '${tooltip}'`), `the row controls are missing the ${tooltip} tooltip`);
   }
-  assert.match(reading, /tooltip: label/);
 });
 
 test('reading rows use a labeled disclosure at every width instead of hover-only commands', () => {
@@ -291,7 +293,7 @@ test('reading rows use a labeled disclosure at every width instead of hover-only
     assert.ok(reading.includes(`class: 'mini-label', text: '${label}'`), `the mobile actions are missing ${label}`);
   }
   for (const label of ['Record as available in Unlimited', 'Record as unavailable in Unlimited', 'Clear your Unlimited record']) {
-    assert.ok(reading.includes(`'${label}'`), `the explicit availability actions are missing ${label}`);
+    assert.ok(!reading.includes(`'${label}'`), `the retired Marvel Unlimited action ${label} is still offered`);
   }
 
   assert.match(css, /\.row-actions-toggle \{\s*display: inline-flex/);
@@ -300,26 +302,18 @@ test('reading rows use a labeled disclosure at every width instead of hover-only
   assert.doesNotMatch(css, /\.row:hover \.ract/);
 });
 
-test('UX-13 row command groups are ruled apart, the override in force is marked beyond colour, and Remove reads as danger', () => {
+test('UX-13 row command groups are ruled apart, the retired availability styling is gone, and Remove reads as danger', () => {
   assert.match(css, /\.row-actions\.is-open > \.ract \{[^}]*grid-template-columns: minmax\(0, 1fr\)/);
   assert.match(css, /\.ract-group \{ display: grid; grid-template-columns: repeat\(2, minmax\(0, 1fr\)\);/);
   // A class that sets display outranks the hidden attribute, so the empty Open group needs this.
   assert.match(css, /\.ract-group\[hidden\] \{ display: none; \}/);
   assert.match(css, /\.ract-group:not\(\[hidden\]\) ~ \.ract-group \{ border-top: var\(--stroke-1\) solid var\(--line\);/);
   assert.match(css, /\.row-actions \.ract-group > \.rail-hint \{ grid-column: 1 \/ -1;/);
-  const pressed = css.match(/\.availability-choice\[aria-pressed="true"\] \{[^}]*\}/)?.[0] ?? '';
-  assert.match(pressed, /font-weight: 600/);
-  assert.match(pressed, /border-color: var\(--accent-text\)/);
-  assert.match(css, /\.availability-choice\[aria-pressed="true"\] \.mini-icon \{ display: inline; \}/);
   assert.match(css, /\.ract \.mini-danger \{ color: var\(--red-fg-2\); \}/);
-  // The three availability choices share a row while the menu has two columns, so grouping costs no
-  // extra row: with Clear alone, a 640x450 window's sticky filters covered the first group.
-  const trio = css.indexOf('.ract-availability { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: var(--space-3); }');
-  const narrow = css.search(/@media \(max-width: 620px\) \{\s*\.ract-group, \.ract-availability \{ grid-template-columns: minmax\(0, 1fr\); \}/);
-  assert.ok(trio > css.indexOf('.ract-group { display: grid;') && narrow > trio,
-    'the trio follows the two-column groups, and one column still wins at 620px and below');
-  const forced = css.match(/@media \(forced-colors: active\) \{[^@]*\.row\.now[^@]*\}/)?.[0] ?? '';
-  assert.match(forced, /\.availability-choice\[aria-pressed="true"\] \{ border-color: Highlight; \}/);
+  // The owner retired every Marvel Unlimited record on 2026-12-07, so nothing renders these any more.
+  assert.doesNotMatch(css, /availability-choice|ract-availability|badge-override|availability-record|badge-expected|badge-scheduled/);
+  // One column still wins at 620px and below.
+  assert.match(css, /@media \(max-width: 620px\) \{\s*\.ract-group \{ grid-template-columns: minmax\(0, 1fr\); \}/);
 });
 
 test('UX-19 Reading List options opens with a hairline for Mark as Completed, and Nothing queued has a row to hold it', () => {
@@ -334,6 +328,16 @@ test('UX-19 Reading List options opens with a hairline for Mark as Completed, an
     'the sheet draws the same hairline rather than a border from where Complete used to stand');
 });
 
+test('Remove from library sits on its own line under a full-width rule, after Mark all read', () => {
+  const body = html.match(/<div class="list-actions-body">\s*([\s\S]*?)<\/div>\s*<\/details>\s*<\/div>/)?.[1] ?? '';
+  assert.match(body, /<button type="button" class="quiet" id="btn-mark-all-read">Mark all read<\/button>/);
+  assert.match(body, /<span class="tool-sep tool-sep-row" aria-hidden="true"><\/span>\s*<button type="button" class="quiet quiet-danger" id="btn-delete-list">Remove from library<\/button>\s*$/);
+  const rule = css.match(/\.list-actions-body > \.tool-sep-row \{([^}]*)\}/)?.[1] ?? '';
+  assert.match(rule, /flex: none; width: 100%/, 'the rule fills the row, so Remove wraps onto a line of its own');
+  assert.doesNotMatch(rule, /flex: \d+ \d+ 100%/, 'a 100% basis collapses the rule to zero height in the Android column sheet');
+  assert.match(rule, /height: var\(--stroke-1\)/, 'a horizontal hairline rather than the inline vertical one');
+});
+
 test('Coming up precedes the one native full Reading List disclosure', () => {
   const fullAt = html.indexOf('id="full"');
   const shelfAt = html.indexOf('id="shelf-sec"');
@@ -341,9 +345,11 @@ test('Coming up precedes the one native full Reading List disclosure', () => {
   const disclosures = html.match(/<details class="full" id="full"[\s\S]*?<\/details>/g) ?? [];
   assert.equal(disclosures.length, 1, 'the reading screen no longer has exactly one full-order disclosure');
   assert.equal((disclosures[0].match(/<summary>/g) ?? []).length, 1, 'the disclosure no longer has one native summary');
-  for (const id of ['full-heading', 'full-action', 'full-count']) {
+  for (const id of ['full-heading', 'full-action']) {
     assert.match(disclosures[0], new RegExp(`id="${id}"`), `the summary is missing ${id}`);
   }
+  // The read count lives in the comic panel or the ring; the summary no longer repeats it (owner, 2026-12-07).
+  assert.doesNotMatch(disclosures[0], /id="full-count"/);
   assert.match(disclosures[0], /class="chev" aria-hidden="true"/);
 });
 
@@ -362,11 +368,12 @@ test('the full Reading List summary is a wrapping full-width action', () => {
   assert.doesNotMatch(summary, /position: sticky/);
 });
 
-test('the full Reading List action and state hooks receive the accepted copy', () => {
+test('the full Reading List action hook receives the accepted copy', () => {
   assert.match(reading, /\$\('#full-action'\)\.textContent = \$\('#full'\)\.open/);
-  for (const copy of ['Hide full Reading List', 'View all ${total} comic', 'No comics yet', '${unread} unread', 'All read']) {
+  for (const copy of ['Hide full Reading List', 'View all ${total} comic']) {
     assert.ok(reading.includes(copy), `the summary renderer is missing ${copy}`);
   }
+  assert.doesNotMatch(reading, /#full-count/);
 });
 
 test('all editing commands remain reachable through native Reading List options', () => {

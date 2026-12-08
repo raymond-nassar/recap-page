@@ -1,5 +1,4 @@
 import { normalizeIssue } from './model.js';
-import { availability, describe, RECORD_HEADING, RECORD_NOTE, STATE } from './availability.js';
 import { detailUrl, isLaunchable } from '../reader.js';
 import { ApiError } from '../api.js';
 
@@ -46,21 +45,12 @@ function credits(issue) {
 
 // #1061: no fact gives the comic's place in its list, here or on the card. The owner chose on
 // 2026-11-02 to drop it, as the list's progress already says how far the reader has come.
-export function issuePresentation(issue, { override = null, description = '' } = {}) {
+export function issuePresentation(issue, { description = '' } = {}) {
   if (!issue) return null;
-  const state = availability(issue, { override });
   const { byRole, unroled } = credits(issue);
-  // detailsOnly facts appear in Issue details and not on the reading card (#1061): the record is
-  // reference, not a next step.
-  const facts = [{
-    key: RECORD_HEADING,
-    hint: RECORD_NOTE,
-    value: describe(issue, { override }),
-    className: state.state === STATE.EXPECTED || state.state === STATE.OVERRIDE_AVAILABLE
-      ? 'ok'
-      : state.state === STATE.SCHEDULED ? 'warn' : '',
-    detailsOnly: true,
-  }, ...byRole];
+  // The owner reported on 2026-12-07 that Marvel Unlimited had shut down and asked for its record to
+  // leave the comic page. The saved date and override stay in saved data; only the display is gone.
+  const facts = [...byRole];
   if (issue.pageCount) facts.push({ key: 'Pages', value: String(issue.pageCount), className: '' });
   if (issueDate(issue.onSale)) facts.push({ key: 'Released', value: issueDate(issue.onSale), className: '' });
   return {
