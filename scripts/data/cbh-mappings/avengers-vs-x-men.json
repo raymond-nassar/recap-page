@@ -1,7 +1,7 @@
 {
   "id": "avengers-vs-x-men",
   "inventoryId": "avengers-vs-x-men",
-  "packetDigest": "8af53c93f3ad86ba4c45a5bb61121a45c82579cfc909d5187b808a0c7bca3a8a",
+  "packetDigest": "9c6e9afa3004178855baa879fe26f09b50c7358b6598815eb05968ff8819d6e4",
   "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-16-avengers-vs-x-men/",
   "sourceSection": "Issue by Issue Avengers vs. X-Men Reading List",
   "sourceRetrievedAt": "2026-12-07",
@@ -2783,5 +2783,5 @@
       ]
     }
   ],
-  "mappingDigest": "4fa55fe88bac2fb87ee14189380b8fd0aef8302023c2448281a449312be92753"
+  "mappingDigest": "8a986139a227088bc9e18b62f6fa627051a197baff2155c8fcf46630cd1f685e"
 }

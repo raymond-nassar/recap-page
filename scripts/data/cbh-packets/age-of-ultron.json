@@ -37,6 +37,12 @@
   "insertionAnchor": {
     "beforeId": "avengers-enemy-within"
   },
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Reconciliation sourceRows equal exact lines of the retained source.txt in order across the whole section up to \"Next:\", with no unused issue lines inside the span (25 source rows; row 20 \"10AI\" maps to metadata issue 10 with the matching ID). Snapshot hash recomputed. Every mapping identity equals the provider index record by seriesId and issue number (0 mismatches, 0 missing). Packet and mapping IDs equal, positions ascending and contiguous, no duplicate IDs. Packet age-of-ultron.packet.json packetDigest 00a731258e34e9ff08fb0bba08bb51fe2b8cabc84f237a09dd840842b2a84ac6 before sourceReview.",
+    "reviewedAt": "2026-12-08T11:32:02.9242049-08:00"
+  },
   "rows": [
     {
       "sourcePosition": 1,
@@ -303,5 +309,5 @@
       "manualSeriesSelectionApproved": false
     }
   ],
-  "packetDigest": "00a731258e34e9ff08fb0bba08bb51fe2b8cabc84f237a09dd840842b2a84ac6"
+  "packetDigest": "e5b6ada673b0168af0b909eb035af02b1c76e374d4d007e8ce4a4b211659c3b5"
 }

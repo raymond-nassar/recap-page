@@ -1,7 +1,7 @@
 {
   "id": "infinity",
   "inventoryId": "infinity",
-  "packetDigest": "b256a54de616a8edc5c9a1733ea47afee6f7f24d0e2f8f609c640d1611a60996",
+  "packetDigest": "51d38a52bc1f282ebd88fb9f9271cfde532a2dd9baca493d254e0a096301584c",
   "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-18-infinity/",
   "sourceSection": null,
   "sourceRetrievedAt": "2026-12-07",
@@ -3339,5 +3339,5 @@
       "status": "exact"
     }
   ],
-  "mappingDigest": "d950ffef885c75503e7efa323011278e69034f7dea410205db6c1bbeb5246186"
+  "mappingDigest": "760f46f7c8e4d6bfa9b74e84480ca3ba795db6e0a0cb3b17e75951624902e4dd"
 }

@@ -1,7 +1,7 @@
 {
   "id": "age-of-ultron",
   "inventoryId": "age-of-ultron",
-  "packetDigest": "00a731258e34e9ff08fb0bba08bb51fe2b8cabc84f237a09dd840842b2a84ac6",
+  "packetDigest": "e5b6ada673b0168af0b909eb035af02b1c76e374d4d007e8ce4a4b211659c3b5",
   "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/age-of-ultron-reading-list/",
   "sourceSection": "The Complete Issue by Issue Reading Order",
   "sourceRetrievedAt": "2026-12-07",
@@ -972,5 +972,5 @@
       ]
     }
   ],
-  "mappingDigest": "e8af8c2deebe88802a7333221634dc2493092ab3e1a4ad5ed4bb338744b38b02"
+  "mappingDigest": "350fe3ddac800e5e03a97ee8a50d0f3c556dce934522eef9112c83f71250e44f"
 }

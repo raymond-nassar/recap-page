@@ -1,7 +1,7 @@
 {
   "id": "fear-itself",
   "inventoryId": "fear-itself",
-  "packetDigest": "4275a0b81983a5e2596d395386f57f6023589840cb73054ce108484c67a090d3",
+  "packetDigest": "686196cc3acc4d2fc495925d6aed392af813c7f4103d3b343b800f202ff05514",
   "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-15-fear-itself/",
   "sourceSection": null,
   "sourceRetrievedAt": "2026-12-07",
@@ -5766,5 +5766,5 @@
       "status": "exact"
     }
   ],
-  "mappingDigest": "3183563fb52787e1b7b7a1426048007c3c5630f0db527869f9a973e53de5d627"
+  "mappingDigest": "a5dda42cb93e0fb434641aacbfebf803c88ff68949995075fc4610e29a996ccf"
 }

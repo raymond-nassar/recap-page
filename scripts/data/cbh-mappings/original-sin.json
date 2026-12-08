@@ -1,7 +1,7 @@
 {
   "id": "original-sin",
   "inventoryId": "original-sin",
-  "packetDigest": "c6567c157964cb5cd5d63963bed4de1126a502ce3401df5d6d52dd05c974f6fd",
+  "packetDigest": "04d3431bd26ea5a72aa97e7ba8f3858bf4204d7156116c8d96fb79985190df1b",
   "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-19-original-sin/",
   "sourceSection": "Original Sin Issue By Issue Reading List",
   "sourceRetrievedAt": "2026-12-07",
@@ -2123,5 +2123,5 @@
       "status": "exact"
     }
   ],
-  "mappingDigest": "25210a12192bd9b85b7bfc5dfeb6d0538519513167a99e568a24a5ad5b325f23"
+  "mappingDigest": "880bd0adfed2f85b71616f3911eb2255b24692669368ccef65da322292178d0b"
 }
