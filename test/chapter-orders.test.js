@@ -284,7 +284,7 @@ test('the child overlap matrix is current, disjoint and aggregates to the parent
       pinned.internalChildOverlapCount,
       pinned.matrixSha256,
     ],
-    [97, 56, 29, 511, 0, '9b55a965ff7dd69f1c8a1f76aec2acbd0b4fbd925c2aa9776c0f823592dfe42d'],
+    [117, 56, 32, 621, 0, '8a486a732e19cf5587b89ec92801516392a29e14e42bd8208caca35b19cf88ce'],
   );
 });
 

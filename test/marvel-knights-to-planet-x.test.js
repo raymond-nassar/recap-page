@@ -36,6 +36,7 @@ const currentOverlaps = [
     id !== 'captain-america-reading-order-modern-marvel-era'
   )),
   ['daredevil-best-of', 19],
+  ['daredevil-by-brian-michael-bendis', 29],
   ['daredevil-reading-order', 73],
   ['doctor-octopus-otto-octavius-reading-order', 15],
   ['emma-frost-reading-order', 33],
@@ -49,6 +50,7 @@ const currentOverlaps = [
   ['mcu-prep-spider-man-brand-new-day', 6],
   ['mcu-prep-the-incredible-hulk-2008', 6],
   ['modern-x-men-fast-track', 42],
+  ['new-x-men-by-grant-morrison', 43],
   ['nightcrawler-best-of', 16],
   ['professor-x-reading-order', 4],
   ['punisher-by-garth-ennis', 38],

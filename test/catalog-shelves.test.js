@@ -321,6 +321,10 @@ test('every bundled Reading List remains reachable without the retired Storyline
   }
   const companions = mcuPrepSections(catalog.lists, null).flatMap((section) => section.entries.map(({ list }) => list.id));
   if (enabled('marvel-on-screen')) for (const id of companions) reachable.add(id);
+  // The Creators screen lists every creator run, so a run with no genre or year is still browsable there.
+  if (enabled('creators')) {
+    for (const list of catalog.lists.filter(({ type }) => type === 'creator-run')) reachable.add(list.id);
+  }
 
   const newcomerGuides = registeredCuratedGuides.filter(({ surface }) => surface === 'new-to-comics');
   if (newcomerGuides.length) {
