@@ -75,6 +75,7 @@ test('published corrections refuse an unreviewed slot, target, operation or omis
   await assert.rejects(preparePublishedCorrection(await tampered('xmen-claremont-era', (p) => {
     p.operations[1].issueId = 81744;
     p.operations[1].url = 'https://www.marvel.com/comics/issue/81744/power_pack_1984_28';
+    p.operations[1].providerLookup.url = 'https://marvel.emreparker.com/v1/issues/81744';
   })), /approved vector/);
   await assert.rejects(preparePublishedCorrection(await tampered('xmen-claremont-era', (p) => {
     p.operations[0].index = 0;
@@ -90,7 +91,14 @@ test('published corrections refuse an unreviewed slot, target, operation or omis
   })), /tracking Issue/);
   await assert.rejects(preparePublishedCorrection(await tampered('wolverine-reading-order', (p) => {
     p.operations[0].metadataBodySha256 = '0'.repeat(64);
+    p.operations[0].providerLookup.bodySha256 = '0'.repeat(64);
   })), /successful detail receipt/);
+  await assert.rejects(preparePublishedCorrection(await tampered('wolverine-best-of', (p) => {
+    delete p.operations[0].rows[2].providerLookup;
+  })), /lacks its provider lookup/);
+  await assert.rejects(preparePublishedCorrection(await tampered('xmen-claremont-era', (p) => {
+    p.operations[0].providerLookup.status = 200;
+  })), /provider lookup succeeded/);
 });
 
 test('each shipped corrected guide is exactly the route output from the reviewed pre-image', async () => {

@@ -22,7 +22,7 @@ const planPath = (id) => path.join(
 export const PUBLISHED_CORRECTION_ROUTES = Object.freeze({
   'the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order': Object.freeze({
     plan: planPath('the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order'),
-    planDigest: '4ed8123374c391387cd4b38e1fabd9cd743fdb1decf400e0df10f9cfec5f6de6',
+    planDigest: '348c3fa3d14e12eb70787aaa51fb1b65416240908fd20a7283a0ec7aea9a6fce',
     count: 258,
     vectorDigest: '46310d4901cb14d64e05803c7c2123ea365810760de76bed61387e253e5aba03',
   }),
@@ -34,7 +34,7 @@ export const PUBLISHED_CORRECTION_ROUTES = Object.freeze({
   }),
   'wolverine-best-of': Object.freeze({
     plan: planPath('wolverine-best-of'),
-    planDigest: 'bda3a92d68b08389a3ba3f93ffa667dd328507fdd03a6f4a410f1d783b127d1e',
+    planDigest: '185ad096936ec90bbdfa346000b776a551304ad079f4428828f12a57bb96edd2',
     count: 71,
     vectorDigest: 'c55b8c4e03d317028d802f95779610e560c09cd77763b6f42171e6c39c641792',
   }),
@@ -90,10 +90,20 @@ function assertTarget(row, label) {
   assert.ok(Number.isSafeInteger(row.issueId) && row.issueId > 0, `${label} needs a positive issue id`);
   assert.equal(new URL(row.url).pathname.split('/')[3], String(row.issueId), `${label} address names another issue`);
   assert.ok([OWNER_CONFIRMED, PROVIDER_DETAIL].includes(row.identityEvidence), `${label} has no identity evidence kind`);
+  // Every target records the provider lookup made for it, so an owner confirmation stands
+  // beside a recorded refusal rather than in place of a lookup nobody made.
+  const lookup = row.providerLookup;
+  assert.ok(lookup && lookup.url === `https://marvel.emreparker.com/v1/issues/${row.issueId}`
+    && Number.isInteger(lookup.status) && new Date(lookup.retrievedAt).getTime() > 0,
+  `${label} lacks its provider lookup`);
   if (row.identityEvidence === PROVIDER_DETAIL) {
     assert.match(row.metadataBodySha256 ?? '', /^[a-f0-9]{64}$/u, `${label} lacks its provider receipt digest`);
+    assert.ok(lookup.status === 200 && lookup.bodySha256 === row.metadataBodySha256,
+      `${label} provider lookup is not its detail receipt`);
   } else {
     assert.ok(!Object.hasOwn(row, 'metadataBodySha256'), `${label} is owner-confirmed and cannot claim a provider receipt`);
+    assert.ok(lookup.status !== 200 && /^[a-f0-9]{64}$/u.test(lookup.rawBodySha256 ?? ''),
+      `${label} is owner-confirmed but its provider lookup succeeded or has no receipt`);
     assert.ok(/^Q\d+$/u.test(row.ownerDecision ?? '')
       || /^https:\/\/github\.com\/raymond-nassar\/recap-page\/issues\/\d+#issuecomment-\d+$/u.test(row.confirmationSource ?? ''),
     `${label} lacks the owner decision that confirmed it`);
