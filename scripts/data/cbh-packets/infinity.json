@@ -16,101 +16,7 @@
   ],
   "canonicalSourcePositions": true,
   "sourceOccurrenceCount": 86,
-  "sourceGaps": [
-    {
-      "sourcePosition": 12,
-      "sourceIssueReference": "Infinity: Against the Tide #1",
-      "sourceRangeReference": "Infinity: Against the Tide #1 & #2 (Marvel Infinite Digital Comics)",
-      "sourceGroup": "The Complete Issue by Issue Reading Order List",
-      "normalizedSeriesTitle": "Infinity: Against the Tide: Infinite Comic",
-      "seriesYear": 2013,
-      "issueNumber": "1",
-      "kind": "published-metadata-gap",
-      "status": "open",
-      "checkedAt": "2026-12-07",
-      "auditBasis": "CBH and a Fandom search result identify the numbered issue. Both provider searches returned zero; the candidate series and issue endpoints returned 404. Search-lead IDs are not selected provider identities.",
-      "evidenceSources": [
-        {
-          "kind": "comic-book-herald-source",
-          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-18-infinity/",
-          "retrievedAt": "2026-12-07"
-        },
-        {
-          "kind": "fandom-search-result",
-          "url": "https://marvel.fandom.com/wiki/Infinity:_Against_the_Tide:_Infinite_Comic_Vol_1",
-          "retrievedAt": "2026-12-07"
-        },
-        {
-          "kind": "provider-candidate-issue-lookup",
-          "url": "https://marvel.emreparker.com/v1/issues/47849",
-          "retrievedAt": "2026-12-07"
-        },
-        {
-          "kind": "provider-search",
-          "url": "https://marvel.emreparker.com/v1/search/issues?q=Against%20the%20Tide&limit=100",
-          "retrievedAt": "2026-12-07"
-        },
-        {
-          "kind": "provider-search",
-          "url": "https://marvel.emreparker.com/v1/search/issues?q=Infinity%20Against%20the%20Tide&limit=100",
-          "retrievedAt": "2026-12-07"
-        },
-        {
-          "kind": "provider-series-lookup",
-          "url": "https://marvel.emreparker.com/v1/series/18077/issues?limit=100&offset=0",
-          "retrievedAt": "2026-12-07"
-        }
-      ],
-      "evidenceDigest": "c2ad6d4dd98bfa94b7002718ddc959582e11bc12b2fb9398fd7baae289c0aecd"
-    },
-    {
-      "sourcePosition": 13,
-      "sourceIssueReference": "Infinity: Against the Tide #2",
-      "sourceRangeReference": "Infinity: Against the Tide #1 & #2 (Marvel Infinite Digital Comics)",
-      "sourceGroup": "The Complete Issue by Issue Reading Order List",
-      "normalizedSeriesTitle": "Infinity: Against the Tide: Infinite Comic",
-      "seriesYear": 2013,
-      "issueNumber": "2",
-      "kind": "published-metadata-gap",
-      "status": "open",
-      "checkedAt": "2026-12-07",
-      "auditBasis": "CBH and a Fandom search result identify the numbered issue. Both provider searches returned zero; the candidate series and issue endpoints returned 404. Search-lead IDs are not selected provider identities.",
-      "evidenceSources": [
-        {
-          "kind": "comic-book-herald-source",
-          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-18-infinity/",
-          "retrievedAt": "2026-12-07"
-        },
-        {
-          "kind": "fandom-search-result",
-          "url": "https://marvel.fandom.com/wiki/Infinity:_Against_the_Tide:_Infinite_Comic_Vol_1",
-          "retrievedAt": "2026-12-07"
-        },
-        {
-          "kind": "provider-candidate-issue-lookup",
-          "url": "https://marvel.emreparker.com/v1/issues/47850",
-          "retrievedAt": "2026-12-07"
-        },
-        {
-          "kind": "provider-search",
-          "url": "https://marvel.emreparker.com/v1/search/issues?q=Against%20the%20Tide&limit=100",
-          "retrievedAt": "2026-12-07"
-        },
-        {
-          "kind": "provider-search",
-          "url": "https://marvel.emreparker.com/v1/search/issues?q=Infinity%20Against%20the%20Tide&limit=100",
-          "retrievedAt": "2026-12-07"
-        },
-        {
-          "kind": "provider-series-lookup",
-          "url": "https://marvel.emreparker.com/v1/series/18077/issues?limit=100&offset=0",
-          "retrievedAt": "2026-12-07"
-        }
-      ],
-      "evidenceDigest": "465f761394a9496e050c2aed130b2358e2dc7f6edf2080d6fc49aaaaffe2d9cf"
-    }
-  ],
-  "expectedCount": 84,
+  "expectedCount": 86,
   "proposedManifest": {
     "id": "infinity",
     "name": "Infinity",
@@ -127,7 +33,7 @@
     "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
     "sourceLicense": null,
     "out": "infinity.json",
-    "expect": 84,
+    "expect": 86,
     "timeline": 2013,
     "sourceFile": "infinity.md"
   },
@@ -265,6 +171,30 @@
       "issueNumber": "8",
       "seriesId": 16451,
       "candidateIssueId": 43522,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "Infinity: Against the Tide #1",
+      "sourceRangeReference": "Infinity: Against the Tide #1 & #2 (Marvel Infinite Digital Comics)",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
+      "normalizedSeriesTitle": "infinity against the tide infinite comic",
+      "seriesYear": 2013,
+      "issueNumber": "1",
+      "seriesId": null,
+      "candidateIssueId": null,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 13,
+      "sourceIssueReference": "Infinity: Against the Tide #2",
+      "sourceRangeReference": "Infinity: Against the Tide #1 & #2 (Marvel Infinite Digital Comics)",
+      "sourceGroup": "The Complete Issue by Issue Reading Order List",
+      "normalizedSeriesTitle": "infinity against the tide infinite comic",
+      "seriesYear": 2013,
+      "issueNumber": "2",
+      "seriesId": null,
+      "candidateIssueId": null,
       "manualSeriesSelectionApproved": false
     },
     {
@@ -1114,5 +1044,131 @@
       "selectionNote": "The source names Iron Man #20.INH. Provider issue #20.1 is the candidate for the Inhumanity tie-in, rather than ordinary #20. Independent review required."
     }
   ],
-  "packetDigest": "51d38a52bc1f282ebd88fb9f9271cfde532a2dd9baca493d254e0a096301584c"
+  "packetDigest": "f0003f7881554fe18a223c8ae544f7528bb270ef0e0e1e93a8f1d675e5059fc0",
+  "sourceGapResolutions": [
+    {
+      "sourcePosition": 12,
+      "previousSourceIssueReference": "Infinity: Against the Tide #1",
+      "previousSourceRangeReference": "Infinity: Against the Tide #1 & #2 (Marvel Infinite Digital Comics)",
+      "previousNormalizedSeriesTitle": "Infinity: Against the Tide: Infinite Comic",
+      "previousSeriesYear": 2013,
+      "previousIssueNumber": "1",
+      "resolutionKind": "owner-confirmed-identity",
+      "selectedIssueId": 47849,
+      "resolvedNormalizedSeriesTitle": "infinity against the tide infinite comic",
+      "resolvedSeriesYear": 2013,
+      "resolvedIssueNumber": "1",
+      "checkedAt": "2026-12-08",
+      "auditBasis": "Owner-confirmed identity for Infinity: Against The Tide Infinite Comic (2013) #1, recorded by raymond-nassar on 2026-12-08. The configured metadata provider had no exact record when checked on 2026-12-07; no provider metadata or reading availability is inferred.",
+      "evidenceSources": [
+        {
+          "kind": "comic-book-herald-source",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-18-infinity/",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "fandom-search-result",
+          "url": "https://marvel.fandom.com/wiki/Infinity:_Against_the_Tide:_Infinite_Comic_Vol_1",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "owner-confirmation",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1778#issuecomment-7542450783",
+          "retrievedAt": "2026-12-08"
+        },
+        {
+          "kind": "provider-candidate-issue-lookup",
+          "url": "https://marvel.emreparker.com/v1/issues/47849",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Against%20the%20Tide&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Infinity%20Against%20the%20Tide&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-series-lookup",
+          "url": "https://marvel.emreparker.com/v1/series/18077/issues?limit=100&offset=0",
+          "retrievedAt": "2026-12-07"
+        }
+      ],
+      "identityEvidence": {
+        "kind": "owner-confirmed-identity",
+        "confirmingActor": "raymond-nassar",
+        "confirmedAt": "2026-12-08",
+        "issueId": 47849,
+        "label": "Infinity: Against The Tide Infinite Comic (2013) #1",
+        "url": "https://www.marvel.com/comics/issue/47849/",
+        "confirmationSource": "https://github.com/raymond-nassar/recap-page/issues/1778#issuecomment-7542450783"
+      },
+      "evidenceDigest": "0031c41b4fb4ada26cdf38fc91c70005a6702131f9e43573f07b23bf88b27fac"
+    },
+    {
+      "sourcePosition": 13,
+      "previousSourceIssueReference": "Infinity: Against the Tide #2",
+      "previousSourceRangeReference": "Infinity: Against the Tide #1 & #2 (Marvel Infinite Digital Comics)",
+      "previousNormalizedSeriesTitle": "Infinity: Against the Tide: Infinite Comic",
+      "previousSeriesYear": 2013,
+      "previousIssueNumber": "2",
+      "resolutionKind": "owner-confirmed-identity",
+      "selectedIssueId": 47850,
+      "resolvedNormalizedSeriesTitle": "infinity against the tide infinite comic",
+      "resolvedSeriesYear": 2013,
+      "resolvedIssueNumber": "2",
+      "checkedAt": "2026-12-08",
+      "auditBasis": "Owner-confirmed identity for Infinity: Against The Tide Infinite Comic (2013) #2, recorded by raymond-nassar on 2026-12-08. The configured metadata provider had no exact record when checked on 2026-12-07; no provider metadata or reading availability is inferred.",
+      "evidenceSources": [
+        {
+          "kind": "comic-book-herald-source",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-18-infinity/",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "fandom-search-result",
+          "url": "https://marvel.fandom.com/wiki/Infinity:_Against_the_Tide:_Infinite_Comic_Vol_1",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "owner-confirmation",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1778#issuecomment-7542450783",
+          "retrievedAt": "2026-12-08"
+        },
+        {
+          "kind": "provider-candidate-issue-lookup",
+          "url": "https://marvel.emreparker.com/v1/issues/47850",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Against%20the%20Tide&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Infinity%20Against%20the%20Tide&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-series-lookup",
+          "url": "https://marvel.emreparker.com/v1/series/18077/issues?limit=100&offset=0",
+          "retrievedAt": "2026-12-07"
+        }
+      ],
+      "identityEvidence": {
+        "kind": "owner-confirmed-identity",
+        "confirmingActor": "raymond-nassar",
+        "confirmedAt": "2026-12-08",
+        "issueId": 47850,
+        "label": "Infinity: Against The Tide Infinite Comic (2013) #2",
+        "url": "https://www.marvel.com/comics/issue/47850/",
+        "confirmationSource": "https://github.com/raymond-nassar/recap-page/issues/1778#issuecomment-7542450783"
+      },
+      "evidenceDigest": "3f911874a7b0b74b99a34897bab37b3f1e1f556f089b0614326e559f0baee405"
+    }
+  ]
 }

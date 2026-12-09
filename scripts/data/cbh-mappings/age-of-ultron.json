@@ -997,18 +997,18 @@
   "relationshipReview": {
     "authorityType": "stronger-model",
     "authorityIdentity": "claude-opus-5.5",
-    "reportDigest": "acbcb154bc85d4c0c5a99132a9990439aa5720ee426ce39ca49f97619c91beb0",
+    "reportDigest": "8d2a612229aefa6e75f1e042f2f9ad6c2a8b8884aba05eba7de64c3efa7e88ee",
     "packetDigest": "e5b6ada673b0168af0b909eb035af02b1c76e374d4d007e8ce4a4b211659c3b5",
     "mappingDigest": "350fe3ddac800e5e03a97ee8a50d0f3c556dce934522eef9112c83f71250e44f",
-    "libraryDigest": "caacf1a5035aa68eb5ff92ec412b4ee022346fe56021a5448da03ae343e8d3e7",
+    "libraryDigest": "f91840a3b4d0e9f185599f46375011bdfdcad2c6cba773305dfb9706c8c48811",
     "peerDigests": {
       "avengers-vs-x-men": "8a986139a227088bc9e18b62f6fa627051a197baff2155c8fcf46630cd1f685e",
-      "decimation": "0a7b56b1932a21f3e584c8e93732c72ae8d0e206aa48b008f2da3cee282a127c",
+      "decimation": "b1f093c2ff4dd59cabae99ec8db50825d9937a2daaf2dba03f64f03a98fa4dba",
       "fear-itself": "a5dda42cb93e0fb434641aacbfebf803c88ff68949995075fc4610e29a996ccf",
-      "infinity": "760f46f7c8e4d6bfa9b74e84480ca3ba795db6e0a0cb3b17e75951624902e4dd",
+      "infinity": "d3f0d586065d14c44e07ecdbefa66e0a3e8d08f3476801039929a5240beb5f2f",
       "original-sin": "880bd0adfed2f85b71616f3911eb2255b24692669368ccef65da322292178d0b"
     },
-    "rationale": "All 454 comparisons recomputed at bf513594 from the current mapping, the five peer mappings and the library payloads, with 0 differences in shared IDs; 11 non-none comparisons, 0 exact, each dispositioned Publish both. Packet sourceReview equals the round 1 stronger-model approval verbatim. Decimation is bound only as a peer and stays held.",
+    "rationale": "All 352 comparisons of the --include-later author-route report (complete current library at 21475e14, libraryDigest f91840a3, peers: the other five events) recomputed from the library payloads and peer mappings; 11 non-none, 0 exact, each dispositioned Publish both. Every comparison is byte identical to the consolidated a8ac8af0 approval; the 9 v2 comparisons absent here were staged packets no longer in the library, all none.",
     "dispositions": [
       {
         "orderId": "abomination-reading-order",
@@ -1017,7 +1017,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1028,7 +1028,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1039,7 +1039,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1050,7 +1050,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1061,7 +1061,18 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
+        "sharedCount": 0,
+        "sharedIds": []
+      },
+      {
+        "orderId": "age-of-apocalypse-selected-stories",
+        "relationship": "none",
+        "decision": "approved",
+        "rationale": "The exact current issue vectors have no identity in common.",
+        "authorityType": "policy",
+        "authorityIdentity": "CBH no-overlap policy",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1072,7 +1083,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1083,7 +1094,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1094,7 +1105,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1105,7 +1116,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1116,7 +1127,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1127,7 +1138,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1138,7 +1149,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1149,7 +1160,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1158,10 +1169,10 @@
         "relationship": "partial",
         "decision": "approved",
         "disposition": "Publish both",
-        "rationale": "Recomputed at bf513594 from the library payload: 10 shared IDs equal the report. Partial overlap within a 25-issue event, not a duplicate.",
+        "rationale": "Recomputed at 21475e14 from the library payload: 10 shared IDs equal the report. Partial overlap within a 25-issue event against a 389-issue order; neither duplicates the other. Same relationship and shared set as approved in the consolidated review.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 10,
         "sharedIds": [
           "47001",
@@ -1183,7 +1194,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1194,7 +1205,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1205,7 +1216,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1216,7 +1227,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1227,7 +1238,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1238,7 +1249,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1249,7 +1260,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1260,7 +1271,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1271,7 +1282,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1282,7 +1293,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1293,7 +1304,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1302,10 +1313,10 @@
         "relationship": "partial",
         "decision": "approved",
         "disposition": "Publish both",
-        "rationale": "Recomputed at bf513594 from the library payload: 1 shared IDs equal the report. Partial overlap within a 25-issue event, not a duplicate.",
+        "rationale": "Recomputed at 21475e14 from the library payload: 1 shared IDs equal the report. Partial overlap within a 25-issue event against a 91-issue order; neither duplicates the other. Same relationship and shared set as approved in the consolidated review.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 1,
         "sharedIds": [
           "39852"
@@ -1318,7 +1329,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1329,7 +1340,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1340,7 +1351,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1351,7 +1362,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1362,7 +1373,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1373,7 +1384,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1384,7 +1395,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1395,7 +1406,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1406,7 +1417,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1417,7 +1428,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1428,7 +1439,18 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
+        "sharedCount": 0,
+        "sharedIds": []
+      },
+      {
+        "orderId": "captain-america-by-ed-brubaker",
+        "relationship": "none",
+        "decision": "approved",
+        "rationale": "The exact current issue vectors have no identity in common.",
+        "authorityType": "policy",
+        "authorityIdentity": "CBH no-overlap policy",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1439,7 +1461,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1450,7 +1472,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1461,7 +1483,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1472,7 +1494,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1483,7 +1505,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1494,7 +1516,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1505,7 +1527,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1516,7 +1538,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1527,7 +1549,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1538,7 +1560,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1549,7 +1571,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1560,7 +1582,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1571,7 +1593,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1582,370 +1604,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-after-world-war-hulk",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-avengers-after-civil-war",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-avengers-before-secret-invasion",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-cosmic-heroes",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-daredevil-iron-fist-and-penance",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-fantastic-four-black-panther-and-silver-surfer",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-after-civil-war",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-before-secret-invasion",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-new-heroes-and-teams",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-odd-ones-out",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-other-worlds",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-other-worlds-and-futures",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-part-1",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-part-10",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-part-11",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-part-12",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-part-13",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-part-14",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-part-2",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-part-3",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-part-4",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-part-5",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-part-6",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-part-7",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-part-8",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-part-9",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-road-to-messiah-complex",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-spider-man-after-civil-war",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-spider-man-brand-new-day",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-street-level-heroes",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-teams-and-legends",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-x-men-after-civil-war",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-to-secret-invasion-x-men-after-messiah-complex",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1956,7 +1615,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1967,7 +1626,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1978,7 +1637,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -1989,7 +1648,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2000,7 +1659,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2011,7 +1670,18 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
+        "sharedCount": 0,
+        "sharedIds": []
+      },
+      {
+        "orderId": "daredevil-by-frank-miller",
+        "relationship": "none",
+        "decision": "approved",
+        "rationale": "The exact current issue vectors have no identity in common.",
+        "authorityType": "policy",
+        "authorityIdentity": "CBH no-overlap policy",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2022,7 +1692,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2033,7 +1703,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2044,7 +1714,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2055,7 +1725,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2066,7 +1736,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2077,7 +1747,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2088,7 +1758,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2099,7 +1769,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2110,7 +1780,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2121,7 +1791,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2132,7 +1802,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2143,7 +1813,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2154,7 +1824,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2165,7 +1835,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2176,7 +1846,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2187,7 +1857,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2198,7 +1868,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2209,7 +1879,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2220,7 +1890,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2231,7 +1901,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2242,7 +1912,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2253,7 +1923,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2264,7 +1934,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2275,7 +1945,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2286,7 +1956,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2297,7 +1967,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2308,7 +1978,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2317,10 +1987,10 @@
         "relationship": "partial",
         "decision": "approved",
         "disposition": "Publish both",
-        "rationale": "Recomputed at bf513594 from the library payload: 1 shared IDs equal the report. Partial overlap within a 25-issue event, not a duplicate.",
+        "rationale": "Recomputed at 21475e14 from the library payload: 1 shared IDs equal the report. Partial overlap within a 25-issue event against a 494-issue order; neither duplicates the other. Same relationship and shared set as approved in the consolidated review.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 1,
         "sharedIds": [
           "45879"
@@ -2333,7 +2003,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2344,7 +2014,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2355,7 +2025,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2366,7 +2036,18 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
+        "sharedCount": 0,
+        "sharedIds": []
+      },
+      {
+        "orderId": "fantastic-four-by-john-byrne",
+        "relationship": "none",
+        "decision": "approved",
+        "rationale": "The exact current issue vectors have no identity in common.",
+        "authorityType": "policy",
+        "authorityIdentity": "CBH no-overlap policy",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2377,7 +2058,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2388,7 +2069,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2399,7 +2080,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2410,7 +2091,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2421,7 +2102,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2432,7 +2113,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2443,7 +2124,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2454,7 +2135,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2465,7 +2146,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2476,7 +2157,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2487,7 +2168,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2498,7 +2179,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2509,7 +2190,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2520,7 +2201,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2531,7 +2212,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2540,10 +2221,10 @@
         "relationship": "partial",
         "decision": "approved",
         "disposition": "Publish both",
-        "rationale": "Recomputed at bf513594 from the library payload: 1 shared IDs equal the report. Partial overlap within a 25-issue event, not a duplicate.",
+        "rationale": "Recomputed at 21475e14 from the library payload: 1 shared IDs equal the report. Partial overlap within a 25-issue event against a 92-issue order; neither duplicates the other. Same relationship and shared set as approved in the consolidated review.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 1,
         "sharedIds": [
           "39852"
@@ -2556,7 +2237,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2567,7 +2248,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2578,7 +2259,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2589,7 +2270,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2600,7 +2281,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2611,7 +2292,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2622,7 +2303,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2633,7 +2314,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2644,7 +2325,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2655,7 +2336,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2666,7 +2347,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2677,7 +2358,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2688,7 +2369,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2699,7 +2380,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2710,7 +2391,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2721,7 +2402,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2732,7 +2413,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2743,7 +2424,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2754,7 +2435,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2765,7 +2446,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2776,7 +2457,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2787,7 +2468,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2798,7 +2479,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2809,7 +2490,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2820,7 +2501,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2831,7 +2512,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2842,7 +2523,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2853,7 +2534,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2864,7 +2545,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2875,7 +2556,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2886,7 +2567,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2897,7 +2578,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2908,7 +2589,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2919,7 +2600,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2930,7 +2611,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2941,7 +2622,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2952,7 +2633,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2963,7 +2644,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2974,7 +2655,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2985,7 +2666,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -2996,7 +2677,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3007,7 +2688,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3018,7 +2699,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3029,7 +2710,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3040,7 +2721,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3051,7 +2732,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3062,7 +2743,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3073,7 +2754,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3084,7 +2765,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3095,865 +2776,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-01",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-02",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-03",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-04",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-05",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-06",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-07",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-08",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-09",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-10",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-11",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-12",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-13",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-14",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-15",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-16",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-17",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-18",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-19",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-20",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-21",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-22",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-23",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-24",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-25",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-26",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-27",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-28",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-29",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-30",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-31",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-32",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-33",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-34",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-35",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-36",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-37",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-38",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-39",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-40",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-41",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-42",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-43",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-44",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-45",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-46",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-47",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-48",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-49",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-50",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-51",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-52",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-53",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-54",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-55",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-56",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-57",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-58",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-59",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-60",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-61",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-62",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-63",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-64",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-65",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-66",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-67",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-68",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-69",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-70",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-71",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-72",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-73",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-74",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-75",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-76",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-77",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-knights-to-planet-x-78",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The exact current issue vectors have no identity in common.",
-        "authorityType": "policy",
-        "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3964,7 +2787,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3975,7 +2798,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3986,7 +2809,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -3997,7 +2820,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4008,7 +2831,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4017,10 +2840,10 @@
         "relationship": "partial",
         "decision": "approved",
         "disposition": "Publish both",
-        "rationale": "Recomputed at bf513594 from the library payload: 1 shared IDs equal the report. Partial overlap within a 25-issue event, not a duplicate.",
+        "rationale": "Recomputed at 21475e14 from the library payload: 1 shared IDs equal the report. Partial overlap within a 25-issue event against a 94-issue order; neither duplicates the other. Same relationship and shared set as approved in the consolidated review.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 1,
         "sharedIds": [
           "47001"
@@ -4033,7 +2856,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4044,7 +2867,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4055,7 +2878,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4066,7 +2889,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4077,7 +2900,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4088,7 +2911,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4099,7 +2922,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4108,10 +2931,10 @@
         "relationship": "partial",
         "decision": "approved",
         "disposition": "Publish both",
-        "rationale": "Recomputed at bf513594 from the library payload: 11 shared IDs equal the report. Partial overlap within a 25-issue event, not a duplicate.",
+        "rationale": "Recomputed at 21475e14 from the library payload: 11 shared IDs equal the report. Partial overlap within a 25-issue event against a 25-issue order; neither duplicates the other. Same relationship and shared set as approved in the consolidated review.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 11,
         "sharedIds": [
           "47001",
@@ -4134,7 +2957,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4145,7 +2968,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4156,7 +2979,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4167,7 +2990,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4178,7 +3001,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4189,7 +3012,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4200,7 +3023,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4211,7 +3034,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4222,7 +3045,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4233,7 +3056,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4244,7 +3067,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4255,7 +3078,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4266,7 +3089,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4277,7 +3100,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4288,7 +3111,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4299,7 +3122,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4310,7 +3133,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4321,7 +3144,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4332,7 +3155,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4343,7 +3166,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4354,7 +3177,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4365,7 +3188,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4376,7 +3199,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4387,7 +3210,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4398,7 +3221,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4409,7 +3232,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4420,7 +3243,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4431,7 +3254,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4442,7 +3265,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4453,7 +3276,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4464,7 +3287,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4475,7 +3298,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4486,7 +3309,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4495,10 +3318,10 @@
         "relationship": "partial",
         "decision": "approved",
         "disposition": "Publish both",
-        "rationale": "Recomputed at bf513594 from the library payload: 4 shared IDs equal the report. Partial overlap within a 25-issue event, not a duplicate.",
+        "rationale": "Recomputed at 21475e14 from the library payload: 4 shared IDs equal the report. Partial overlap within a 25-issue event against a 385-issue order; neither duplicates the other. Same relationship and shared set as approved in the consolidated review.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 4,
         "sharedIds": [
           "48172",
@@ -4514,7 +3337,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4525,7 +3348,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4536,7 +3359,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4547,7 +3370,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4558,7 +3381,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4569,7 +3392,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4580,7 +3403,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4591,7 +3414,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4602,7 +3425,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4613,7 +3436,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4624,7 +3447,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4635,7 +3458,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4646,7 +3469,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4657,7 +3480,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4668,7 +3491,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4679,7 +3502,29 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
+        "sharedCount": 0,
+        "sharedIds": []
+      },
+      {
+        "orderId": "new-avengers-2004-by-brian-michael-bendis",
+        "relationship": "none",
+        "decision": "approved",
+        "rationale": "The exact current issue vectors have no identity in common.",
+        "authorityType": "policy",
+        "authorityIdentity": "CBH no-overlap policy",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
+        "sharedCount": 0,
+        "sharedIds": []
+      },
+      {
+        "orderId": "new-avengers-2010-by-brian-michael-bendis",
+        "relationship": "none",
+        "decision": "approved",
+        "rationale": "The exact current issue vectors have no identity in common.",
+        "authorityType": "policy",
+        "authorityIdentity": "CBH no-overlap policy",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4690,7 +3535,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4701,7 +3546,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4712,7 +3557,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4723,7 +3568,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4734,7 +3579,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4745,7 +3590,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4756,7 +3601,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4767,7 +3612,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4778,7 +3623,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4789,7 +3634,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4800,7 +3645,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4811,7 +3656,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4822,7 +3667,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4833,7 +3678,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4844,7 +3689,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4855,7 +3700,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4866,7 +3711,18 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
+        "sharedCount": 0,
+        "sharedIds": []
+      },
+      {
+        "orderId": "punisher-by-garth-ennis",
+        "relationship": "none",
+        "decision": "approved",
+        "rationale": "The exact current issue vectors have no identity in common.",
+        "authorityType": "policy",
+        "authorityIdentity": "CBH no-overlap policy",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4877,7 +3733,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4888,7 +3744,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4899,7 +3755,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4910,7 +3766,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4921,7 +3777,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4932,7 +3788,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4943,7 +3799,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4954,7 +3810,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4965,7 +3821,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4976,7 +3832,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4987,7 +3843,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -4998,7 +3854,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5009,7 +3865,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5020,7 +3876,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5031,7 +3887,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5042,7 +3898,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5053,7 +3909,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5064,7 +3920,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5075,7 +3931,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5086,7 +3942,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5097,7 +3953,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5108,7 +3964,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5119,7 +3975,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5130,7 +3986,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5141,7 +3997,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5152,7 +4008,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5163,7 +4019,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5174,7 +4030,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5185,7 +4041,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5194,10 +4050,10 @@
         "relationship": "partial",
         "decision": "approved",
         "disposition": "Publish both",
-        "rationale": "Recomputed at bf513594 from the library payload: 4 shared IDs equal the report. Partial overlap within a 25-issue event, not a duplicate.",
+        "rationale": "Recomputed at 21475e14 from the library payload: 4 shared IDs equal the report. Partial overlap within a 25-issue event against a 295-issue order; neither duplicates the other. Same relationship and shared set as approved in the consolidated review.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 4,
         "sharedIds": [
           "48172",
@@ -5213,7 +4069,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5224,7 +4080,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5235,7 +4091,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5246,7 +4102,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5257,7 +4113,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5268,7 +4124,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5279,7 +4135,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5290,7 +4146,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5301,7 +4157,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5312,7 +4168,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5323,7 +4179,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5334,7 +4190,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5345,7 +4201,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5356,7 +4212,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5367,7 +4223,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5378,7 +4234,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5389,7 +4245,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5400,7 +4256,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5411,7 +4267,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5422,7 +4278,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5433,7 +4289,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5444,7 +4300,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5455,7 +4311,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5466,7 +4322,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5477,7 +4333,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5488,7 +4344,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5499,7 +4355,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5508,10 +4364,10 @@
         "relationship": "partial",
         "decision": "approved",
         "disposition": "Publish both",
-        "rationale": "Recomputed at bf513594 from the library payload: 4 shared IDs equal the report. Partial overlap within a 25-issue event, not a duplicate.",
+        "rationale": "Recomputed at 21475e14 from the library payload: 4 shared IDs equal the report. Partial overlap within a 25-issue event against a 112-issue order; neither duplicates the other. Same relationship and shared set as approved in the consolidated review.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 4,
         "sharedIds": [
           "48172",
@@ -5527,7 +4383,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5538,7 +4394,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5549,7 +4405,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5558,10 +4414,10 @@
         "relationship": "partial",
         "decision": "approved",
         "disposition": "Publish both",
-        "rationale": "Recomputed at bf513594 from the library payload: 12 shared IDs equal the report. Partial overlap within a 25-issue event, not a duplicate.",
+        "rationale": "Recomputed at 21475e14 from the library payload: 12 shared IDs equal the report. Partial overlap within a 25-issue event against a 497-issue order; neither duplicates the other. Same relationship and shared set as approved in the consolidated review.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 12,
         "sharedIds": [
           "39852",
@@ -5585,7 +4441,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5596,7 +4452,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5607,7 +4463,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5618,7 +4474,18 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
+        "sharedCount": 0,
+        "sharedIds": []
+      },
+      {
+        "orderId": "ultimate-comics-spider-man-by-brian-michael-bendis",
+        "relationship": "none",
+        "decision": "approved",
+        "rationale": "The exact current issue vectors have no identity in common.",
+        "authorityType": "policy",
+        "authorityIdentity": "CBH no-overlap policy",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5629,7 +4496,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5640,7 +4507,18 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
+        "sharedCount": 0,
+        "sharedIds": []
+      },
+      {
+        "orderId": "ultimate-spider-man-by-brian-michael-bendis",
+        "relationship": "none",
+        "decision": "approved",
+        "rationale": "The exact current issue vectors have no identity in common.",
+        "authorityType": "policy",
+        "authorityIdentity": "CBH no-overlap policy",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5651,7 +4529,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5662,7 +4540,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5673,7 +4551,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5684,7 +4562,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5695,7 +4573,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5706,7 +4584,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5717,7 +4595,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5728,7 +4606,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5739,7 +4617,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5750,7 +4628,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5761,7 +4639,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5770,10 +4648,10 @@
         "relationship": "partial",
         "decision": "approved",
         "disposition": "Publish both",
-        "rationale": "Recomputed at bf513594 from the library payload: 11 shared IDs equal the report. Partial overlap within a 25-issue event, not a duplicate.",
+        "rationale": "Recomputed at 21475e14 from the library payload: 11 shared IDs equal the report. Partial overlap within a 25-issue event against a 1272-issue order; neither duplicates the other. Same relationship and shared set as approved in the consolidated review.",
         "authorityType": "stronger-model",
         "authorityIdentity": "claude-opus-5.5",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 11,
         "sharedIds": [
           "39852",
@@ -5796,7 +4674,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5807,7 +4685,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5818,7 +4696,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5829,7 +4707,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5840,7 +4718,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5851,7 +4729,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5862,7 +4740,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5873,7 +4751,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5884,7 +4762,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5895,7 +4773,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5906,7 +4784,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5917,7 +4795,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5928,7 +4806,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5939,7 +4817,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5950,7 +4828,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5961,7 +4839,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5972,7 +4850,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5983,7 +4861,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -5994,7 +4872,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -6005,7 +4883,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -6016,7 +4894,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -6027,7 +4905,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -6038,7 +4916,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -6049,7 +4927,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -6060,7 +4938,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -6071,7 +4949,7 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       },
@@ -6082,19 +4960,12 @@
         "rationale": "The exact current issue vectors have no identity in common.",
         "authorityType": "policy",
         "authorityIdentity": "CBH no-overlap policy",
-        "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
+        "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
         "sharedCount": 0,
         "sharedIds": []
       }
     ],
-    "sourceCounts": {
-      "sourceOccurrenceCount": 25,
-      "sourceIdentityCount": 25,
-      "includedIssueCount": 25,
-      "sourceGapCount": 0,
-      "repeatedSourceReferenceCount": 0
-    },
-    "reviewedAt": "2026-12-08T11:51:59.8054081-08:00",
-    "approvalDigest": "4523540c98104664e7f98dfb3d92516ca7a05e9f71bfe2795bb659f571dd8498"
+    "reviewedAt": "2026-12-08T22:47:13.7814460-08:00",
+    "approvalDigest": "1892f0fe7167f334fc2396f2dafae721bbf7e0f6eb3e4a62586fc40a3c882787"
   }
 }
