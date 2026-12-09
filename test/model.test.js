@@ -54,6 +54,7 @@ import { currentReadingCensus, registeredCuratedEmptyRecords } from './helpers/c
 import { installmentStorylineEmpty } from './helpers/modern-timeline-installment-history.mjs';
 import { wolverineIssue1257Resolutions, xgoldCorrections } from './helpers/wolverine-correction-history.mjs';
 import { winterSoldierServiceRecords } from './helpers/winter-soldier-correction-history.mjs';
+import { publishedCorrectionDelta } from './helpers/published-correction-history.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -1329,8 +1330,10 @@ test('the bundled orders carry a gap the payload field never reported', () => {
   // Empyre and Blood Hunt add exact sparse or service-only records, not new placeholders or
   // provider refusals. Winter Soldier's Runaways (2015) #1 becomes viewer-only in a list that had no
   // empty record before. Issue 1257 resolves ten more Wolverine placeholders to provider issues.
+  // The four reviewed published corrections replace or omit the placeholders their plans name.
   const expectedPlaceholders = 1112 + xmenEraPlaceholderDelta - xgoldCorrections.length
-    - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length;
+    - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length
+    - publishedCorrectionDelta.placeholders;
   assert.equal(claimed, expectedPlaceholders, 'the payload placeholder total moved; re-derive the figures in the record');
   assert.equal(placeholders, expectedPlaceholders, 'the bundled unopenable-placeholder total moved; re-derive the figures in the record');
   assert.equal(empty, currentReadingCensus.emptyRecords);
@@ -1598,8 +1601,12 @@ test('the bundled orders really do contain issues no lookup can answer for', () 
   // placeholder disappears and its viewer key is already counted through Secret Wars. Issue 1257
   // retires ten more refused Wolverine placeholders in favor of provider records with details.
   // Carnage adds one confirmed viewer-only comic with no provider identity to look up.
+  // Decimation adds five, Infinity (2013) two and Ed Brubaker's Captain America one distinct
+  // exact identity without provider details, measured against the catalog before they were vendored.
+  // The four reviewed published corrections replace each refused placeholder they retire with an
+  // exact identity that also has no provider details, so they leave this total unchanged.
   assert.equal(refused.length, 1414 + xmenEraPlaceholderDelta + 36 + 41 - xgoldCorrections.length
-    - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length + 1);
+    - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length + 1 + 8);
   assert.equal(s.issues[-8000000000013474].detailsRefused, true);
   const infinity = JSON.parse(readFileSync(join(dataDir,
     'marvels_infinity_saga_gauntlet_wars_crusade_reading_order.json'), 'utf8'));

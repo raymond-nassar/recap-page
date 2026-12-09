@@ -17,7 +17,7 @@ import { legacyReadingOrder } from '../src/js/lib/legacyReadingOrders.js';
 import { placeholderId } from '../scripts/lib/placeholder-id.mjs';
 import {
   beforeWolverineCorrectionIssueIds, firstReleasedWolverineIssueOrders, publishedBeforeXgoldIssueIds,
-  wolverineIssue1257Resolutions,
+  wolverineIssue1257Resolutions, wolverineItemFResolutions, xgoldCorrections,
 } from './helpers/wolverine-correction-history.mjs';
 
 test('a list update comparison preserves the identity and order of each side', () => {
@@ -122,10 +122,11 @@ test('the Wolverine revision comparison uses identities, including reordered sha
   const saved = beforeWolverineCorrectionIssueIds(revised).map(Number);
   const moves = wolverineMoves();
   // The eighteen reviewed provider corrections, X-Men Gold #7 and #8 joining viewer keys, then the
-  // ten issue 1257 gaps resolved to provider issues.
-  assert.equal(moves.length, 30);
+  // ten issue 1257 gaps resolved to provider issues, then item F's one signed provider resolution.
+  assert.equal(moves.length, 30 + wolverineItemFResolutions.length);
   assert.deepEqual(moves.filter(({ to }) => to < -7e15).map(({ from, to }) => [from, to]), xgoldMoves);
-  assert.deepEqual(moves.slice(20).map(({ from, to }) => [from, to]), issue1257Moves);
+  assert.deepEqual(moves.slice(20, 30).map(({ from, to }) => [from, to]), issue1257Moves);
+  assert.deepEqual(moves.slice(30).map(({ from, to }) => [from, to]), itemFMoves);
   assert.ok(moves.every(({ from, to }) => saved.includes(from) && !saved.includes(to) && revised.includes(to)));
   const loaded = reconcileIdentities(earlierWolverineList(createEmptyState(), 'wolverine', saved, payload)).lists.wolverine;
   assert.deepEqual(loaded.itemIds, saved.map((id) => moves.find(({ from }) => from === id)?.to ?? id));
@@ -214,6 +215,7 @@ test('an earlier Wolverine list that load could not move is not offered the upda
 
 const xgoldMoves = [[-1293566736, -8000000000028965], [-1377454831, -8000000000028960]];
 const issue1257Moves = wolverineIssue1257Resolutions.map(({ previousIssueId, issueId }) => [previousIssueId, issueId]);
+const itemFMoves = wolverineItemFResolutions.map(({ previousIssueId, issueId }) => [previousIssueId, issueId]);
 
 test('an earlier Wolverine list updates onto X-Men Gold #7 and #8 as viewer-only comics with their progress', () => {
   const payload = wolverinePayload();
@@ -246,8 +248,11 @@ test('the Wolverine order published before X-Men Gold #7 and #8 loads as current
   const payload = wolverinePayload();
   const revised = payload.items.map(({ issueId }) => issueId);
   const saved = publishedBeforeXgoldIssueIds();
-  assert.deepEqual(saved.filter((id, index) => id !== revised[index]),
-    [...issue1257Moves, ...xgoldMoves].map(([from]) => from));
+  const slots = [
+    ...[...wolverineIssue1257Resolutions, ...wolverineItemFResolutions].map(({ index, previousIssueId }) => [index, previousIssueId]),
+    ...xgoldCorrections.map(({ from, evidence }) => [evidence.payloadIndex, from]),
+  ].sort(([a], [b]) => a - b);
+  assert.deepEqual(saved.filter((id, index) => id !== revised[index]), slots.map(([, from]) => from));
   // Load alone brings it current. Registering it as an earlier order would make the current order
   // match itself after the two corrections and offer every up-to-date list a needless update.
   assert.equal(matchesEarlierPublishedOrder({ catalogId: payload.id, itemIds: saved }), false);

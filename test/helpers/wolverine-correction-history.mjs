@@ -39,13 +39,18 @@ const v3Dir = 'scripts/data/cbh-source-ledgers/wolverine-reading-order-identity-
 const { planDigest: v3PlanDigest, ...v3Plan } = read(`${v3Dir}/gap-delta-plan.json`);
 assert.equal(digestCanonicalJson(v3Plan), v3PlanDigest);
 export const wolverineIssue1257Resolutions = v3Plan.replacements;
+// Item F: the one Wolverine slot its signed plan replaces. The plan digest is the literal routed one.
+const itemF = read('scripts/data/cbh-source-ledgers/wolverine-reading-order-published-correction-v1/correction-plan.json');
+assert.equal(digestCanonicalJson(itemF), '961ef5ecd58537bd63e51ccbfcc2349f7db46888c980dad3e963075e726b456c');
+export const wolverineItemFResolutions = itemF.operations;
 // The last main commit that still held the published two-slot (v2) Wolverine files.
 export const wolverineV2PublicationCommit = '6760ffc90026b05d3667e25615910e84e6bdcdec';
 export function readPublishedWolverineV2(file) {
   return show(file, wolverineV2PublicationCommit);
 }
 export const xgoldCorrections = identityCorrections.filter((row) => row.catalogId === 'wolverine-reading-order'
-  && row.evidence?.payloadIndex !== undefined && row.evidence.gapDeltaPlanDigest === undefined);
+  && row.evidence?.payloadIndex !== undefined && row.evidence.gapDeltaPlanDigest === undefined
+  && row.evidence.publishedCorrectionPlanDigest === undefined);
 export const wolverineSeriesCorrectionReviewCommit = '81103a52e66eed50ce5b7d52ca8f1b2121d1489f';
 const show = (file, commit = prior.commit) => execFileSync('git', ['show', `${commit}:${file}`], {
   cwd: root, encoding: 'utf8', maxBuffer: 64 << 20,
@@ -117,7 +122,6 @@ function correctionHistory() {
     issue1257Ids[index] = String(issueId);
   }
   history.issue1257Ids = issue1257Ids;
-  const itemF = read('scripts/data/cbh-source-ledgers/wolverine-reading-order-published-correction-v1/correction-plan.json');
   const itemFIds = issue1257Ids.slice();
   for (const { index, previousIssueId, issueId } of itemF.operations) {
     assert.equal(itemFIds[index], String(previousIssueId));
