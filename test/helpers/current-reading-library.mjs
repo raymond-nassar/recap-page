@@ -12,6 +12,7 @@ import { ultimateSelectionDelta, ultimateSelectionEmptyDelta } from '../../scrip
 import { xmenFirstClassDelta } from './xmen-first-class-history.mjs';
 import { ultimateIntroCorrectionDelta } from './ultimate-marvel-intro-history.mjs';
 import { tieInRevisions } from './mcu-tie-in-history.mjs';
+import { publishedCorrectionDelta } from './published-correction-history.mjs';
 import { deadpoolAdditionDelta } from './deadpool-additions-history.mjs';
 import { xmenEraItemDelta, xmenEraPlaceholderDelta, xmenEraReplacements } from './xmen-era-history.mjs';
 import {
@@ -144,14 +145,14 @@ export const currentReadingCensus = Object.freeze({
     + xmenEraItemDelta - xmenEraPlaceholderDelta + wolverineGapResolutions.length + wolverineIssue1257Resolutions.length
     + identityRevisions.guides.filter((entry) => entry.placeholderReplacement)
       .reduce((total, entry) => total + entry.issueIds.length, 0) + installmentCompleteDelta - avengersSideTrim
-      - (roadReadElsewhere.rows - roadReadElsewhere.emptyRecords),
+      - (roadReadElsewhere.rows - roadReadElsewhere.emptyRecords) + publishedCorrectionDelta.complete,
   emptyRecords: 229 + registeredCuratedEmptyRecords.rows + xgoldCorrections.length + installmentStorylineEmpty.rows
     + winterSoldierServiceRecords.length - roadReadElsewhere.emptyRecords,
   totalItems: baseline.payloadCounts.total + addedRows + spiderManSelectionItemDelta
     + amazingSpiderManSupplementDelta + wolverineCorrectionItemDelta + thorCorrectionItemDelta
     + ultimateSelectionDelta + xmenFirstClassDelta + ultimateIntroCorrectionDelta + tieInRows + deadpoolAdditionDelta
     - 2 + xmenEraItemDelta
-    + installmentItemDelta - avengersSideTrim - roadReadElsewhere.rows,
+    + installmentItemDelta - avengersSideTrim - roadReadElsewhere.rows + publishedCorrectionDelta.items,
   // The X-Men era guides replace the retired pair in discovery, but both retired payloads stay on
   // disk for saved lists, so each replacement adds an item file.
   itemFiles: 297 + rosterAdditionCount + xmenEraReplacements.size + installmentIds.size,
