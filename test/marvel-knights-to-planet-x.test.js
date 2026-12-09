@@ -120,7 +120,12 @@ test('Marvel Knights to Planet X remains a hidden 487-issue partition parent', a
   const children = catalog.lists.filter((entry) => /^marvel-knights-to-planet-x-\d{2}$/.test(entry.id));
 
   assert.ok(manifestIndex >= 0);
-  assert.equal(manifest.lists[manifestIndex + 1].id, 'spider-man-identity-crisis');
+  // Inhumans (1998) shares the 1998 timeline and its signed packet anchors it before
+  // spider-man-identity-crisis, so it now sits between the two; it shares none of this guide's ids.
+  assert.deepEqual(
+    manifest.lists.slice(manifestIndex + 1, manifestIndex + 3).map((entry) => entry.id),
+    ['inhumans-1998', 'spider-man-identity-crisis'],
+  );
   assert.equal(manifest.lists[manifestIndex].sourceFile, 'marvel-knights-to-planet-x.md');
   assert.equal(manifest.lists[manifestIndex].out, guideFile);
   assert.equal(manifest.lists[manifestIndex].partitionFile, 'marvel-knights-to-planet-x-lists.json');

@@ -132,8 +132,8 @@ test('each bundled Reading List resolves through its grouped story to one canoni
 test('Character Spotlight taxonomy accounts for every reading and preserves grouped stories', () => {
   const spotlights = shelfLists(catalog.lists, 'spotlights');
   // #897: the fifteen young readers' lists moved to their own screen, so they are counted there.
-  assert.equal(spotlights.length, 88);
-  assert.equal(groupCatalog(spotlights).length, 88);
+  assert.equal(spotlights.length, 93);
+  assert.equal(groupCatalog(spotlights).length, 93);
   assert.equal(spotlights.some((list) => list.audience === 'young-readers'), false);
 
 
@@ -143,7 +143,7 @@ test('Character Spotlight taxonomy accounts for every reading and preserves grou
   const expected = [
     ['best-of', 23, 23],
     ['complete-guide', 38, 38],
-    ['other', 26, 26],
+    ['other', 32, 32],
 
   ];
   for (const [kind, readingCount, storyCount] of expected) {
