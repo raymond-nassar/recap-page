@@ -152,7 +152,11 @@ export function beforePublishedCorrectionCatalogEntry(current) {
   const entry = resolvedPlaceholderDescriptionLayer.undoEntry(current);
   const plan = signedPlan(entry.id);
   beforeCatalog ??= JSON.parse(show('src/data/catalog.json', BEFORE_F_COMMIT));
-  const previous = beforeCatalog.lists.find(({ id }) => id === entry.id);
+  const card = beforeCatalog.lists.find(({ id }) => id === entry.id);
+  // Readers that replay a manifest add the payload file as out, so it may stand beside the card only
+  // when it names that card's own file, as the other catalog histories accept.
+  if (Object.hasOwn(entry, 'out')) assert.equal(entry.out, card.file, `${entry.id}: out is not the card's file`);
+  const previous = Object.hasOwn(entry, 'out') ? { ...card, out: entry.out } : card;
   if (JSON.stringify(entry) === JSON.stringify(previous)) return entry;
   assert.equal(entry.count, plan.approved.count, `${entry.id}: card count is not the signed item F result`);
   const inverse = { ...entry };
