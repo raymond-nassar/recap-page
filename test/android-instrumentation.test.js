@@ -191,6 +191,18 @@ test('native Back journey reveals auto-hidden navigation before the trusted More
   assert.match(back, /device\.pressBack\(\);[\s\S]*Navigation dismissal does not consume history/);
 });
 
+test('native Back journey opens the closed Danger zone with a real tap before tapping Erase', () => {
+  const source = readFileSync(INSTRUMENTATION_SOURCE, 'utf8');
+  const back = source.slice(source.indexOf('public void backAndRecreation()'), source.indexOf('public void fontRotationAndKeyboard()'));
+  const html = readFileSync(new URL('../src/index.html', import.meta.url), 'utf8');
+  const zone = html.slice(html.indexOf('id="danger-zone"'), html.indexOf('</details>', html.indexOf('id="danger-zone"')));
+  assert.match(html, /<details class="setgroup-disclosure" id="danger-zone">/, 'Danger zone starts closed');
+  assert.ok(zone.includes('id="btn-wipe"'), 'Erase lives inside the Danger zone');
+  assert.match(back, /tap\(web, "#danger-zone > summary"\);[\s\S]*#danger-zone'\)\.open[\s\S]*tap\(web, "#btn-wipe"\);/);
+  assert.match(back, /tap\(web, "#btn-wipe"\);[\s\S]*device\.pressBack\(\);[\s\S]*Dialog cancellation preserves progress/);
+  assert.doesNotMatch(back, /#ask-ok|\.open ?= ?true|click\(\)/, 'no confirmed erase and no scripted disclosure');
+});
+
 const INSTRUMENTATION_SOURCE = new URL('../packaging/android/app/src/androidTest/java/io/github/raymondnassar/recappage/prototype/NativeIntegrationTest.java', import.meta.url);
 const ACTIVITY_SOURCE = new URL('../packaging/android/app/src/main/java/io/github/raymondnassar/recappage/prototype/MainActivity.java', import.meta.url);
 

@@ -1037,6 +1037,11 @@ public final class NativeIntegrationTest {
         String before = stateSummary();
         route("data");
         String dataRoute = text(web, "location.hash");
+        // Erase sits inside the Danger zone, which starts closed (#1799), so a reader opens it first.
+        assertFalse("Danger zone starts closed", truth(web, "document.querySelector('#danger-zone').open"));
+        tap(web, "#danger-zone > summary");
+        waitFor("Danger zone opens from a real tap", WAIT_MS,
+                () -> truth(web, "document.querySelector('#danger-zone').open"));
         tap(web, "#btn-wipe");
         waitFor("Destructive HTML dialog is actually open", WAIT_MS,
                 () -> truth(web, "!!document.querySelector('dialog[open]')"));
