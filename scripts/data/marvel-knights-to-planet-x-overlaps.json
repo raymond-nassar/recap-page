@@ -1,12 +1,12 @@
 {
   "parentId": "marvel-knights-to-planet-x",
-  "generatedAt": "2026-12-05T03:51:05.739Z",
-  "pairCount": 97,
+  "generatedAt": "2026-12-09T05:29:00.372Z",
+  "pairCount": 104,
   "chapterCountWithOverlap": 56,
-  "existingListCount": 29,
-  "sharedOccurrenceCount": 511,
+  "existingListCount": 30,
+  "sharedOccurrenceCount": 549,
   "internalChildOverlapCount": 0,
-  "matrixSha256": "9b55a965ff7dd69f1c8a1f76aec2acbd0b4fbd925c2aa9776c0f823592dfe42d",
+  "matrixSha256": "9ca1d403d81ff463709af16738256531b2bb6dba5a17c2c9d04c895e62c05e51",
   "existingLists": [
     {
       "id": "amazing-spider-man-reading-order-modern-marvel-era",
@@ -85,6 +85,10 @@
       "sharedCount": 4
     },
     {
+      "id": "punisher-by-garth-ennis",
+      "sharedCount": 38
+    },
+    {
       "id": "punisher-reading-order",
       "sharedCount": 38
     },
@@ -161,6 +165,25 @@
         15613,
         15614,
         15615
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-02",
+      "existingListId": "punisher-by-garth-ennis",
+      "sharedCount": 12,
+      "sharedIssueIds": [
+        18977,
+        18978,
+        18979,
+        18980,
+        18981,
+        18982,
+        18983,
+        18984,
+        18985,
+        18986,
+        22447,
+        22448
       ]
     },
     {
@@ -398,6 +421,18 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-13",
+      "existingListId": "punisher-by-garth-ennis",
+      "sharedCount": 5,
+      "sharedIssueIds": [
+        18958,
+        18959,
+        18960,
+        18961,
+        18962
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-13",
       "existingListId": "punisher-reading-order",
       "sharedCount": 5,
       "sharedIssueIds": [
@@ -479,6 +514,15 @@
     {
       "chapterId": "marvel-knights-to-planet-x-19",
       "existingListId": "daredevil-reading-order",
+      "sharedCount": 2,
+      "sharedIssueIds": [
+        18963,
+        18964
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-19",
+      "existingListId": "punisher-by-garth-ennis",
       "sharedCount": 2,
       "sharedIssueIds": [
         18963,
@@ -749,6 +793,18 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-35",
+      "existingListId": "punisher-by-garth-ennis",
+      "sharedCount": 5,
+      "sharedIssueIds": [
+        18970,
+        18971,
+        18972,
+        18973,
+        18974
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-35",
       "existingListId": "punisher-reading-order",
       "sharedCount": 5,
       "sharedIssueIds": [
@@ -828,6 +884,18 @@
         14452,
         14453,
         14454
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-44",
+      "existingListId": "punisher-by-garth-ennis",
+      "sharedCount": 5,
+      "sharedIssueIds": [
+        18975,
+        18976,
+        17174,
+        17175,
+        17176
       ]
     },
     {
@@ -923,6 +991,17 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-52",
+      "existingListId": "punisher-by-garth-ennis",
+      "sharedCount": 4,
+      "sharedIssueIds": [
+        17177,
+        17178,
+        17179,
+        17180
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-52",
       "existingListId": "punisher-reading-order",
       "sharedCount": 4,
       "sharedIssueIds": [
@@ -966,6 +1045,18 @@
         14457,
         14458,
         14459
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-55",
+      "existingListId": "punisher-by-garth-ennis",
+      "sharedCount": 5,
+      "sharedIssueIds": [
+        17155,
+        17156,
+        34318,
+        34319,
+        34320
       ]
     },
     {

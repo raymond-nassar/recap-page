@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:21:12.222Z",
+  "generatedAt": "2026-12-09T05:29:49.353Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -7663,7 +7663,8 @@
         "marvel-knights-to-planet-x-35",
         "marvel-knights-to-planet-x-44",
         "marvel-knights-to-planet-x-52",
-        "marvel-knights-to-planet-x-55"
+        "marvel-knights-to-planet-x-55",
+        "punisher-by-garth-ennis"
       ],
       "count": 638,
       "placeholderCount": 94,
@@ -8927,7 +8928,8 @@
         "marvel-knights-to-planet-x-56",
         "marvel-knights-to-planet-x-58",
         "marvel-knights-to-planet-x-69",
-        "mcu-prep-daredevil-born-again"
+        "mcu-prep-daredevil-born-again",
+        "daredevil-by-frank-miller"
       ],
       "count": 869,
       "placeholderCount": 0,
@@ -9093,6 +9095,9 @@
       ],
       "writers": [
         "Brian Michael Bendis"
+      ],
+      "contains": [
+        "ultimate-comics-spider-man-by-brian-michael-bendis"
       ],
       "count": 316,
       "placeholderCount": 1,
@@ -9549,7 +9554,8 @@
       "contains": [
         "mutant-massacre",
         "x-cutioners-song",
-        "messiah-war"
+        "messiah-war",
+        "age-of-apocalypse-selected-stories"
       ],
       "count": 262,
       "placeholderCount": 12,
@@ -16696,7 +16702,8 @@
         "marvel-knights-to-planet-x-49",
         "marvel-knights-to-planet-x-62",
         "doomwar",
-        "fantastic-four-and-power-pack"
+        "fantastic-four-and-power-pack",
+        "fantastic-four-by-john-byrne"
       ],
       "count": 973,
       "placeholderCount": 0,
@@ -18223,7 +18230,8 @@
       ],
       "contains": [
         "miles-morales-straight-out-of-brooklyn",
-        "miles-morales-best-of"
+        "miles-morales-best-of",
+        "ultimate-comics-spider-man-by-brian-michael-bendis"
       ],
       "count": 385,
       "placeholderCount": 0,
@@ -21527,6 +21535,322 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-21T12:53:39.465Z"
+    },
+    {
+      "id": "daredevil-by-frank-miller",
+      "file": "daredevil_by_frank_miller.json",
+      "name": "Frank Miller's Daredevil",
+      "description": "Frank Miller writes and draws Daredevil, adding Elektra, the Hand and Bullseye's rivalry, then returns for Born Again.",
+      "type": "creator-run",
+      "depth": "selected",
+      "writers": [
+        "Frank Miller"
+      ],
+      "count": 33,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 8149,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/5b4cded1df562",
+        "ext": "jpg"
+      },
+      "source": null,
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T05:28:50.982Z"
+    },
+    {
+      "id": "fantastic-four-by-john-byrne",
+      "file": "fantastic_four_by_john_byrne.json",
+      "name": "John Byrne's Fantastic Four",
+      "description": "John Byrne's run takes the Fantastic Four from Galactus's hunger to She-Hulk joining the team.",
+      "type": "creator-run",
+      "depth": "selected",
+      "count": 68,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 13029,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/518d5566b7ee5",
+        "ext": "jpg"
+      },
+      "source": null,
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T05:28:58.563Z"
+    },
+    {
+      "id": "new-avengers-2004-by-brian-michael-bendis",
+      "file": "new_avengers_2004_by_brian_michael_bendis.json",
+      "name": "New Avengers (2004)",
+      "description": "After the Avengers fall apart, Captain America and Iron Man gather a new team whose secrets lead into Civil War and the Skrull invasion.",
+      "type": "creator-run",
+      "depth": "selected",
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "count": 74,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 40,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/5149eb485fbf8",
+        "ext": "jpg"
+      },
+      "source": null,
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T05:28:59.157Z"
+    },
+    {
+      "id": "new-avengers-2010-by-brian-michael-bendis",
+      "file": "new_avengers_2010_by_brian_michael_bendis.json",
+      "name": "New Avengers (2010)",
+      "description": "Luke Cage leads his own team of Avengers, protecting New York while raising a family with Jessica Jones.",
+      "type": "creator-run",
+      "depth": "selected",
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "count": 36,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 32702,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/5773edbd9f4da",
+        "ext": "jpg"
+      },
+      "source": null,
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T05:28:59.757Z"
+    },
+    {
+      "id": "punisher-by-garth-ennis",
+      "file": "punisher_by_garth_ennis.json",
+      "name": "Garth Ennis's Punisher",
+      "description": "Frank Castle returns to New York for a dark, often funny war on organized crime.",
+      "type": "creator-run",
+      "depth": "selected",
+      "contains": [
+        "marvel-knights-to-planet-x-02",
+        "marvel-knights-to-planet-x-13",
+        "marvel-knights-to-planet-x-19",
+        "marvel-knights-to-planet-x-35",
+        "marvel-knights-to-planet-x-44",
+        "marvel-knights-to-planet-x-52",
+        "marvel-knights-to-planet-x-55"
+      ],
+      "count": 49,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 18977,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/51894cb5d1245",
+        "ext": "jpg"
+      },
+      "source": null,
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T05:29:00.372Z"
+    },
+    {
+      "id": "ultimate-comics-spider-man-by-brian-michael-bendis",
+      "file": "ultimate_comics_spider_man_by_brian_michael_bendis.json",
+      "name": "Miles Morales: Ultimate Comics Spider-Man",
+      "description": "Teenager Miles Morales gains spider powers and takes up the name Spider-Man.",
+      "type": "creator-run",
+      "depth": "selected",
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "count": 29,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 38394,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/4e67d6122b965",
+        "ext": "jpg"
+      },
+      "source": null,
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T05:29:01.032Z"
+    },
+    {
+      "id": "ultimate-spider-man-by-brian-michael-bendis",
+      "file": "ultimate_spider_man_by_brian_michael_bendis.json",
+      "name": "Ultimate Spider-Man by Brian Michael Bendis",
+      "description": "Teenage Peter Parker becomes Spider-Man in a fresh universe, balancing school, Mary Jane and his first villains.",
+      "type": "creator-run",
+      "depth": "selected",
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "count": 163,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 4372,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/519b7e7eb534a",
+        "ext": "jpg"
+      },
+      "source": null,
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T05:29:01.657Z"
+    },
+    {
+      "id": "age-of-apocalypse-selected-stories",
+      "file": "age_of_apocalypse_selected_stories.json",
+      "name": "Age of Apocalypse: Selected stories",
+      "description": "Legion changes the past, leaving Apocalypse in control. Magneto's X-Men fight to save their world.",
+      "type": "character-run",
+      "depth": "selected",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "war"
+      ],
+      "writers": [
+        "Scott Lobdell",
+        "Fabian Nicieza"
+      ],
+      "count": 44,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Apocalypse",
+        "X-Men",
+        "Legion",
+        "X-Man",
+        "Magneto",
+        "Cyclops",
+        "Phoenix"
+      ],
+      "keywords": [
+        "Age of Apocalypse",
+        "Apocalypse",
+        "Legion Quest",
+        "Comic Book Herald"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 12386,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/599b1cf83439a",
+        "ext": "jpg"
+      },
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1779",
+      "sourceCredits": [
+        {
+          "name": "Recap Page",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1779"
+        },
+        {
+          "name": "Comic Book Herald",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/age-of-apocalypse-reading-order/"
+        }
+      ],
+      "readingNote": "We chose these comics from Comic Book Herald's longer guide.",
+      "sourceOrigin": "Recap Page",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T05:29:30.907Z"
+    },
+    {
+      "id": "captain-america-by-ed-brubaker",
+      "file": "captain_america_by_ed_brubaker.json",
+      "name": "Ed Brubaker's Captain America",
+      "description": "Ed Brubaker and artist Steve Epting bring Bucky Barnes back into Steve Rogers' life as the Winter Soldier. This list follows Bucky from Steve's wartime partner to the man who carries his shield.",
+      "type": "creator-run",
+      "depth": "partial",
+      "writers": [
+        "Ed Brubaker"
+      ],
+      "contains": [
+        "captain-america-reading-order-modern-marvel-era"
+      ],
+      "count": 115,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "ownerConfirmedIdentityCount": 1,
+      "collections": 0,
+      "characters": [],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 91,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/5728d2ec8b6dc",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/captain-america-reading-order-modern-marvel-era/",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T05:29:49.353Z"
     }
   ],
   "sectionalGuides": [
