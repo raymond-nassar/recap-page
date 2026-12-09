@@ -203,7 +203,7 @@
     "guideType": "sub-guide",
     "window": null,
     "disposition": "new-order",
-    "reason": "The 1991 section selects Marvel Comics Presents #72 to #84. Source and relationship approval are pending.",
+    "reason": "The 13-row order and its relationships, including the mcu-prep-deadpool-and-wolverine, nick-fury-reading-order, wolverine-best-of, wolverine-reading-order overlaps, were approved in the 2026-12-09 round R review, so the order is prepared for authoring.",
     "sourceRetrievedAt": "2026-12-07",
     "overlapIds": [
       "mcu-prep-deadpool-and-wolverine",
@@ -212,7 +212,7 @@
       "wolverine-reading-order"
     ],
     "catalogIds": [],
-    "deliveryStatus": "pending"
+    "deliveryStatus": "ready"
   },
   {
     "position": 6,
@@ -223,14 +223,14 @@
     "guideType": "sub-guide",
     "window": null,
     "disposition": "new-order",
-    "reason": "The 1992 section selects Hulk: Future Imperfect #1 to #2. Source and relationship approval are pending.",
+    "reason": "The 2-row order and its relationships, including the hulk-best-of, question-of-the-week-do-you-have-a-hulk-reading-order overlaps, were approved in the 2026-12-09 round R review, so the order is prepared for authoring.",
     "sourceRetrievedAt": "2026-12-07",
     "overlapIds": [
       "hulk-best-of",
       "question-of-the-week-do-you-have-a-hulk-reading-order"
     ],
     "catalogIds": [],
-    "deliveryStatus": "pending"
+    "deliveryStatus": "ready"
   },
   {
     "position": 7,
@@ -241,13 +241,13 @@
     "guideType": "sub-guide",
     "window": null,
     "disposition": "new-order",
-    "reason": "The Best 100 section selects Inhumans #1 to #12. The 80-year article selects only #1 and #2. Source and relationship approval are pending.",
+    "reason": "The 12-row order and its relationships, including the inhumans-reading-order overlap, were approved in the 2026-12-09 round R review, so the order is prepared for authoring.",
     "sourceRetrievedAt": "2026-12-07",
     "overlapIds": [
       "inhumans-reading-order"
     ],
     "catalogIds": [],
-    "deliveryStatus": "pending"
+    "deliveryStatus": "ready"
   },
   {
     "position": 8,
@@ -258,7 +258,7 @@
     "guideType": "sub-guide",
     "window": null,
     "disposition": "new-order",
-    "reason": "The 1999 section selects Avengers #19 to #22. Source and relationship approval are pending.",
+    "reason": "The 4-row order and its relationships, including the ant-man-reading-order, best-ultron-reading-order, the-vision-reading-order overlaps, were approved in the 2026-12-09 round R review, so the order is prepared for authoring.",
     "sourceRetrievedAt": "2026-12-07",
     "overlapIds": [
       "ant-man-reading-order",
@@ -266,7 +266,7 @@
       "the-vision-reading-order"
     ],
     "catalogIds": [],
-    "deliveryStatus": "pending"
+    "deliveryStatus": "ready"
   },
   {
     "position": 9,
@@ -277,7 +277,7 @@
     "guideType": "sub-guide",
     "window": null,
     "disposition": "new-order",
-    "reason": "The 1990 section selects Silver Surfer #34 to #38 and The Thanos Quest #1 to #2. Source and relationship approval are pending.",
+    "reason": "The 7-row order and its relationships, including the adam-warlock-reading-order, amazing-spider-man-reading-order-modern-marvel-era, marvels-infinity-saga-gauntlet-wars-crusade-reading-order, mcu-prep-avengers-infinity-war-endgame, mephisto-reading-order, nebula-reading-order, silver-surfer-reading-order, thanos-reading-order, the-best-marvel-cosmic-stories-of-all-time overlaps, were approved in the 2026-12-09 round R review, so the order is prepared for authoring.",
     "sourceRetrievedAt": "2026-12-07",
     "overlapIds": [
       "adam-warlock-reading-order",
@@ -291,7 +291,7 @@
       "the-best-marvel-cosmic-stories-of-all-time"
     ],
     "catalogIds": [],
-    "deliveryStatus": "pending"
+    "deliveryStatus": "ready"
   },
   {
     "position": 10,
@@ -317,13 +317,13 @@
     "guideType": "sub-guide",
     "window": null,
     "disposition": "new-order",
-    "reason": "The 1996 section selects Wolverine 100. Source and relationship approval are pending.",
+    "reason": "The 1-row order and its relationships, including the wolverine-reading-order overlap, were approved in the 2026-12-09 round R review, so the order is prepared for authoring.",
     "sourceRetrievedAt": "2026-12-07",
     "overlapIds": [
       "wolverine-reading-order"
     ],
     "catalogIds": [],
-    "deliveryStatus": "pending"
+    "deliveryStatus": "ready"
   },
   {
     "position": 12,
@@ -367,7 +367,7 @@
     "guideType": "sub-guide",
     "window": null,
     "disposition": "new-order",
-    "reason": "The complete 21) Wolverine section of The 55 Best Marvel Comics of the 1980s selects Wolverine (1982) #1 to #4. Source and relationship approval are pending.",
+    "reason": "The 4-row order and its relationships, including the magneto-reading-order, the-25-essential-trades-to-marvel-comics-from-1961-to-2000, the-55-best-marvel-comics-of-the-1980s, wolverine-reading-order, xmen-claremont-era overlaps, were approved in the 2026-12-09 round R review, so the order is prepared for authoring.",
     "sourceRetrievedAt": "2026-12-07",
     "overlapIds": [
       "magneto-reading-order",
@@ -377,6 +377,6 @@
       "xmen-claremont-era"
     ],
     "catalogIds": [],
-    "deliveryStatus": "pending"
+    "deliveryStatus": "ready"
   }
 ]

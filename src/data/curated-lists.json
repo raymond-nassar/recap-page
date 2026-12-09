@@ -8969,6 +8969,34 @@
       "coverIssueId": 39673
     },
     {
+      "id": "wolverine-1982",
+      "name": "Wolverine (1982)",
+      "description": "Wolverine travels to Japan to find Mariko Yashida and confronts her powerful father.",
+      "type": "character-run",
+      "spotlightKind": "other",
+      "depth": "complete",
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "wolverine-1982.md",
+      "sourcePage": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
+      "sourceSection": "21) Wolverine",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "wolverine_1982.json",
+      "characters": [
+        "Wolverine"
+      ],
+      "keywords": [
+        "Wolverine",
+        "Japan"
+      ],
+      "expect": 4,
+      "timeline": 1982,
+      "coverIssueId": 12168
+    },
+    {
       "id": "marvel-super-heroes-secret-wars",
       "storylines": true,
       "name": "Marvel Super Heroes Secret Wars",
@@ -9386,6 +9414,39 @@
       "coverIssueId": 8702
     },
     {
+      "id": "silver-surfer-thanos-quest",
+      "name": "Silver Surfer and The Thanos Quest",
+      "description": "The Silver Surfer confronts a returned Thanos, who is searching for the Infinity Gems.",
+      "type": "character-run",
+      "spotlightKind": "other",
+      "depth": "selected",
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "silver-surfer-thanos-quest.md",
+      "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "sourceSection": "1990:",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "silver_surfer_thanos_quest.json",
+      "characters": [
+        "Silver Surfer",
+        "Thanos"
+      ],
+      "keywords": [
+        "Silver Surfer",
+        "Thanos",
+        "Infinity Gems"
+      ],
+      "expect": 7,
+      "timeline": 1990,
+      "coverIssueId": 15169,
+      "storyTypes": [
+        "space-opera"
+      ]
+    },
+    {
       "id": "x-tinction-agenda",
       "name": "X-Tinction Agenda",
       "description": "A raid on Xavier's school sends the X-Men and their allies to Genosha in search of captured friends. The crossover rotates through Uncanny X-Men, New Mutants and X-Factor.",
@@ -9467,6 +9528,36 @@
       "coverIssueId": 9286
     },
     {
+      "id": "weapon-x-1991",
+      "name": "Weapon X (1991)",
+      "description": "A secret program experiments on Wolverine, bonding metal to his bones and turning him into a weapon.",
+      "type": "event",
+      "depth": "complete",
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "weapon-x-1991.md",
+      "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "sourceSection": "1991:",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "weapon_x_1991.json",
+      "characters": [
+        "Wolverine"
+      ],
+      "keywords": [
+        "Weapon X",
+        "Wolverine"
+      ],
+      "expect": 13,
+      "timeline": 1991,
+      "coverIssueId": 10155,
+      "storyTypes": [
+        "science-fiction"
+      ]
+    },
+    {
       "id": "operation-galactic-storm",
       "name": "Operation: Galactic Storm",
       "description": "A war between the Kree and Shi'ar threatens Earth and draws the Avengers into an interstellar conflict. It cycles through Captain America, West Coast Avengers, Quasar, Wonder Man, Avengers, Iron Man and Thor, before returning to Quasar.",
@@ -9505,6 +9596,39 @@
       "expect": 22,
       "timeline": 1992,
       "coverIssueId": 7779
+    },
+    {
+      "id": "hulk-future-imperfect-1992",
+      "name": "Hulk: Future Imperfect (1992)",
+      "description": "The Hulk is pulled into a ruined future where the tyrant Maestro rules.",
+      "type": "character-run",
+      "depth": "complete",
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "hulk-future-imperfect-1992.md",
+      "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "sourceSection": "1992:",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "hulk_future_imperfect_1992.json",
+      "characters": [
+        "Hulk",
+        "Maestro"
+      ],
+      "keywords": [
+        "Hulk",
+        "Future Imperfect",
+        "Maestro"
+      ],
+      "expect": 2,
+      "timeline": 1992,
+      "coverIssueId": 16088,
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "spotlightKind": "other"
     },
     {
       "id": "dead-mans-hand",
@@ -9763,6 +9887,37 @@
       "expect": 9,
       "timeline": 1994,
       "coverIssueId": 13857
+    },
+    {
+      "id": "wolverine-1988-100",
+      "name": "Wolverine (1988) #100",
+      "description": "Genesis captures Wolverine and tries to put metal back on his bones.",
+      "type": "character-run",
+      "spotlightKind": "other",
+      "depth": "selected",
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "wolverine-1988-100.md",
+      "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "sourceSection": "1996:",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "wolverine_1988_100.json",
+      "characters": [
+        "Wolverine"
+      ],
+      "keywords": [
+        "Wolverine",
+        "Genesis"
+      ],
+      "expect": 1,
+      "timeline": 1996,
+      "coverIssueId": 14038,
+      "storyTypes": [
+        "science-fiction"
+      ]
     },
     {
       "id": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
@@ -10641,6 +10796,36 @@
       "timeline": 1998
     },
     {
+      "id": "inhumans-1998",
+      "name": "Inhumans (1998)",
+      "description": "Black Bolt and the Inhumans defend their city of Attilan against threats from outside and within. Comic Book Herald's 80-year list recommends only the first two issues; this list includes the full 12-issue series.",
+      "type": "character-run",
+      "spotlightKind": "other",
+      "depth": "complete",
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "inhumans-1998.md",
+      "sourcePage": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
+      "sourceSection": "Inhumans",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "inhumans_1998.json",
+      "characters": [
+        "Inhumans",
+        "Black Bolt"
+      ],
+      "keywords": [
+        "Inhumans",
+        "Black Bolt",
+        "Attilan"
+      ],
+      "expect": 12,
+      "timeline": 1998,
+      "coverIssueId": 9298
+    },
+    {
       "id": "spider-man-identity-crisis",
       "name": "Spider-Man: Identity Crisis",
       "description": "During the 1998 Identity Crisis, Spider-Man takes on other identities, including Ricochet, Dusk, Hornet and Prodigy. The Amazing Spider-Man, Sensational Spider-Man, Spider-Man and Spectacular Spider-Man are read title by title rather than by month.",
@@ -10746,6 +10931,38 @@
       "expect": 8,
       "timeline": 1999,
       "coverIssueId": 12393
+    },
+    {
+      "id": "avengers-ultron-unlimited",
+      "name": "Avengers: Ultron Unlimited",
+      "description": "The Avengers face Ultron and his robot army after he takes over a small nation.",
+      "type": "event",
+      "depth": "complete",
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "avengers-ultron-unlimited.md",
+      "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "sourceSection": "1999:",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "avengers_ultron_unlimited.json",
+      "characters": [
+        "Avengers",
+        "Ultron"
+      ],
+      "keywords": [
+        "Avengers",
+        "Ultron Unlimited",
+        "Ultron"
+      ],
+      "expect": 4,
+      "timeline": 1999,
+      "coverIssueId": 17500,
+      "storyTypes": [
+        "science-fiction"
+      ]
     },
     {
       "id": "ultimate-marvel-intro",
