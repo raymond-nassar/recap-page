@@ -1,113 +1,16 @@
 {
   "id": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
   "name": "Apocalypse / X-Men: Age of Apocalypse",
-  "description": "In 1995 the X-books give way to replacement titles set in the Age of Apocalypse, and later series keep returning to that world. Legion Quest leads to X-Men: Alpha and titles such as Generation Next, Gambit and the X-Ternals, Weapon X, X-Man and Amazing X-Men. Blink and Uncanny Avengers follow, then X-Men: Heir of Apocalypse. Later entries are placeholders.",
+  "description": "In 1995 the X-books give way to replacement titles set in the Age of Apocalypse, and later series keep returning to that world. Legion Quest leads to X-Men: Alpha and titles such as Generation Next, Gambit and the X-Ternals, Weapon X, X-Man and Amazing X-Men. Blink and Uncanny Avengers follow, then X-Men: Heir of Apocalypse.",
   "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/age-of-apocalypse-reading-order/",
   "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
   "sourceLicense": null,
-  "generatedAt": "2026-10-22T22:50:39.538Z",
+  "generatedAt": "2026-12-09T09:32:42.506Z",
   "apiBase": "https://marvel.emreparker.com/v1",
-  "count": 262,
+  "count": 258,
   "collections": 12,
-  "placeholders": 12,
-  "unresolved": [
-    {
-      "title": "X-Men: Age of Apocalypse Ashcan Edition #1",
-      "url": null,
-      "read": false,
-      "index": 14,
-      "section": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
-      "sourceKey": "15"
-    },
-    {
-      "title": "X-Man (1995) #-1",
-      "url": null,
-      "read": false,
-      "index": 20,
-      "section": "Preferred modern Age of Apocalypse order: Dawn",
-      "sourceKey": "21"
-    },
-    {
-      "title": "Power Pack (1984) #27",
-      "url": null,
-      "read": false,
-      "index": 97,
-      "section": "Apocalypse history and later Age of Apocalypse stories: Origins",
-      "sourceKey": "100"
-    },
-    {
-      "title": "Adventures of Cyclops & Phoenix #2",
-      "url": null,
-      "read": false,
-      "index": 128,
-      "section": "Apocalypse history and later Age of Apocalypse stories: Origins",
-      "sourceKey": "131"
-    },
-    {
-      "title": "Adventures of Cyclops & Phoenix #3",
-      "url": null,
-      "read": false,
-      "index": 129,
-      "section": "Apocalypse history and later Age of Apocalypse stories: Origins",
-      "sourceKey": "132"
-    },
-    {
-      "title": "Adventures of Cyclops & Phoenix #4",
-      "url": null,
-      "read": false,
-      "index": 130,
-      "section": "Apocalypse history and later Age of Apocalypse stories: Origins",
-      "sourceKey": "133"
-    },
-    {
-      "title": "X-Men of Apocalypse (2025) #1",
-      "url": null,
-      "read": false,
-      "index": 255,
-      "section": "Apocalypse history and later Age of Apocalypse stories: 2024 and 2025",
-      "sourceKey": "269"
-    },
-    {
-      "title": "X-Men of Apocalypse (2025) #2",
-      "url": null,
-      "read": false,
-      "index": 256,
-      "section": "Apocalypse history and later Age of Apocalypse stories: 2024 and 2025",
-      "sourceKey": "270"
-    },
-    {
-      "title": "X-Men of Apocalypse (2025) #3",
-      "url": null,
-      "read": false,
-      "index": 257,
-      "section": "Apocalypse history and later Age of Apocalypse stories: 2024 and 2025",
-      "sourceKey": "271"
-    },
-    {
-      "title": "X-Men of Apocalypse (2025) #4",
-      "url": null,
-      "read": false,
-      "index": 258,
-      "section": "Apocalypse history and later Age of Apocalypse stories: 2024 and 2025",
-      "sourceKey": "272"
-    },
-    {
-      "title": "X-Men of Apocalypse (2025) #5",
-      "url": null,
-      "read": false,
-      "index": 259,
-      "section": "Apocalypse history and later Age of Apocalypse stories: 2024 and 2025",
-      "sourceKey": "273"
-    },
-    {
-      "title": "X-Men of Apocalypse (2025) #6",
-      "url": null,
-      "read": false,
-      "index": 260,
-      "section": "Apocalypse history and later Age of Apocalypse stories: 2024 and 2025",
-      "sourceKey": "274"
-    }
-  ],
+  "placeholders": 0,
+  "unresolved": [],
   "items": [
     {
       "issueId": 13861,
@@ -630,23 +533,6 @@
       "collectedIn": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest"
     },
     {
-      "issueId": -2013186194,
-      "title": "X-Men: Age of Apocalypse Ashcan Edition #1",
-      "number": "1",
-      "url": null,
-      "seriesId": null,
-      "seriesName": null,
-      "onSale": null,
-      "mu": null,
-      "digitalId": null,
-      "cover": null,
-      "description": null,
-      "pageCount": null,
-      "creators": [],
-      "placeholder": true,
-      "collectedIn": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest"
-    },
-    {
       "issueId": 18172,
       "title": "X-Men Chronicles (1995) #1",
       "number": "1",
@@ -856,23 +742,6 @@
           "role": "writer"
         }
       ],
-      "collectedIn": "Preferred modern Age of Apocalypse order: Dawn"
-    },
-    {
-      "issueId": -67526843,
-      "title": "X-Man (1995) #-1",
-      "number": null,
-      "url": null,
-      "seriesId": null,
-      "seriesName": null,
-      "onSale": null,
-      "mu": null,
-      "digitalId": null,
-      "cover": null,
-      "description": null,
-      "pageCount": null,
-      "creators": [],
-      "placeholder": true,
       "collectedIn": "Preferred modern Age of Apocalypse order: Dawn"
     },
     {
@@ -3607,10 +3476,10 @@
       "collectedIn": "Apocalypse history and later Age of Apocalypse stories: Origins"
     },
     {
-      "issueId": -118032769,
+      "issueId": 40978,
       "title": "Power Pack (1984) #27",
       "number": "27",
-      "url": null,
+      "url": "https://www.marvel.com/comics/issue/40978/power_pack_1984_27",
       "seriesId": null,
       "seriesName": null,
       "onSale": null,
@@ -3620,7 +3489,8 @@
       "description": null,
       "pageCount": null,
       "creators": [],
-      "placeholder": true,
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity",
       "collectedIn": "Apocalypse history and later Age of Apocalypse stories: Origins"
     },
     {
@@ -4576,10 +4446,10 @@
       "collectedIn": "Apocalypse history and later Age of Apocalypse stories: Origins"
     },
     {
-      "issueId": -403745163,
-      "title": "Adventures of Cyclops & Phoenix #2",
+      "issueId": 50993,
+      "title": "Adventures of Cyclops & Phoenix (1994) #2",
       "number": "2",
-      "url": null,
+      "url": "https://www.marvel.com/comics/issue/50993/adventures_of_cyclops_phoenix_1994_2",
       "seriesId": null,
       "seriesName": null,
       "onSale": null,
@@ -4589,14 +4459,15 @@
       "description": null,
       "pageCount": null,
       "creators": [],
-      "placeholder": true,
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity",
       "collectedIn": "Apocalypse history and later Age of Apocalypse stories: Origins"
     },
     {
-      "issueId": -454078020,
-      "title": "Adventures of Cyclops & Phoenix #3",
+      "issueId": 50994,
+      "title": "Adventures of Cyclops & Phoenix (1994) #3",
       "number": "3",
-      "url": null,
+      "url": "https://www.marvel.com/comics/issue/50994/adventures_of_cyclops_phoenix_1994_3",
       "seriesId": null,
       "seriesName": null,
       "onSale": null,
@@ -4606,14 +4477,15 @@
       "description": null,
       "pageCount": null,
       "creators": [],
-      "placeholder": true,
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity",
       "collectedIn": "Apocalypse history and later Age of Apocalypse stories: Origins"
     },
     {
-      "issueId": -437300401,
-      "title": "Adventures of Cyclops & Phoenix #4",
+      "issueId": 50995,
+      "title": "Adventures of Cyclops & Phoenix (1994) #4",
       "number": "4",
-      "url": null,
+      "url": "https://www.marvel.com/comics/issue/50995/adventures_of_cyclops_phoenix_1994_4",
       "seriesId": null,
       "seriesName": null,
       "onSale": null,
@@ -4623,7 +4495,8 @@
       "description": null,
       "pageCount": null,
       "creators": [],
-      "placeholder": true,
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity",
       "collectedIn": "Apocalypse history and later Age of Apocalypse stories: Origins"
     },
     {
@@ -8347,10 +8220,10 @@
       "collectedIn": "Apocalypse history and later Age of Apocalypse stories: 2024 and 2025"
     },
     {
-      "issueId": -1595621581,
+      "issueId": 126993,
       "title": "X-Men of Apocalypse (2025) #1",
       "number": "1",
-      "url": null,
+      "url": "https://www.marvel.com/comics/issue/126993/x-men_of_apocalypse_2025_1",
       "seriesId": null,
       "seriesName": null,
       "onSale": null,
@@ -8360,14 +8233,15 @@
       "description": null,
       "pageCount": null,
       "creators": [],
-      "placeholder": true,
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity",
       "collectedIn": "Apocalypse history and later Age of Apocalypse stories: 2024 and 2025"
     },
     {
-      "issueId": -1645807343,
+      "issueId": 126994,
       "title": "X-Men of Apocalypse (2025) #2",
       "number": "2",
-      "url": null,
+      "url": "https://www.marvel.com/comics/issue/126994/x-men_of_apocalypse_2025_2",
       "seriesId": null,
       "seriesName": null,
       "onSale": null,
@@ -8377,14 +8251,15 @@
       "description": null,
       "pageCount": null,
       "creators": [],
-      "placeholder": true,
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity",
       "collectedIn": "Apocalypse history and later Age of Apocalypse stories: 2024 and 2025"
     },
     {
-      "issueId": -1662584962,
+      "issueId": 126995,
       "title": "X-Men of Apocalypse (2025) #3",
       "number": "3",
-      "url": null,
+      "url": "https://www.marvel.com/comics/issue/126995/x-men_of_apocalypse_2025_3",
       "seriesId": null,
       "seriesName": null,
       "onSale": null,
@@ -8394,14 +8269,15 @@
       "description": null,
       "pageCount": null,
       "creators": [],
-      "placeholder": true,
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity",
       "collectedIn": "Apocalypse history and later Age of Apocalypse stories: 2024 and 2025"
     },
     {
-      "issueId": -1612252105,
+      "issueId": 126996,
       "title": "X-Men of Apocalypse (2025) #4",
       "number": "4",
-      "url": null,
+      "url": "https://www.marvel.com/comics/issue/126996/x-men_of_apocalypse_2025_4",
       "seriesId": null,
       "seriesName": null,
       "onSale": null,
@@ -8411,41 +8287,8 @@
       "description": null,
       "pageCount": null,
       "creators": [],
-      "placeholder": true,
-      "collectedIn": "Apocalypse history and later Age of Apocalypse stories: 2024 and 2025"
-    },
-    {
-      "issueId": -1629029724,
-      "title": "X-Men of Apocalypse (2025) #5",
-      "number": "5",
-      "url": null,
-      "seriesId": null,
-      "seriesName": null,
-      "onSale": null,
-      "mu": null,
-      "digitalId": null,
-      "cover": null,
-      "description": null,
-      "pageCount": null,
-      "creators": [],
-      "placeholder": true,
-      "collectedIn": "Apocalypse history and later Age of Apocalypse stories: 2024 and 2025"
-    },
-    {
-      "issueId": -1712917819,
-      "title": "X-Men of Apocalypse (2025) #6",
-      "number": "6",
-      "url": null,
-      "seriesId": null,
-      "seriesName": null,
-      "onSale": null,
-      "mu": null,
-      "digitalId": null,
-      "cover": null,
-      "description": null,
-      "pageCount": null,
-      "creators": [],
-      "placeholder": true,
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity",
       "collectedIn": "Apocalypse history and later Age of Apocalypse stories: 2024 and 2025"
     },
     {

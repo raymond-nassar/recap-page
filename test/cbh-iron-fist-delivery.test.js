@@ -14,6 +14,7 @@ import {
 } from '../scripts/lib/cbh-inventory.mjs';
 import { placeholderId } from '../scripts/lib/placeholder-id.mjs';
 import { beforeIdentityCatalog, beforeIdentityChecklist, beforeIdentityPayload } from './helpers/owner-identity-history.mjs';
+import { beforePublishedCorrectionCatalog } from './helpers/published-correction-history.mjs';
 import { beforeWolverineCorrectionChapterOverlaps } from './helpers/wolverine-correction-history.mjs';
 
 import { parseCatalog } from '../src/js/lib/catalog.js';
@@ -27,7 +28,7 @@ import { descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
 const id = 'iron-fist-reading-order';
 const readJson = async (path) => {
   const value = JSON.parse(await readFile(path, 'utf8'));
-  return path === 'src/data/catalog.json' ? beforeIdentityCatalog(value)
+  return path === 'src/data/catalog.json' ? beforeIdentityCatalog(beforePublishedCorrectionCatalog(value))
     : path === 'src/data/iron_fist_reading_order.json' ? beforeIdentityPayload('iron_fist_reading_order.json', value) : value;
 };
 const packetPath = `scripts/data/cbh-packets/${id}.json`;
@@ -203,9 +204,9 @@ test('Iron Fist pinned payload and catalog retain all 414 original slots, cover 
     ['character-run', 'partial', 'other', null]);
   assert.equal(manifest.lists.length, currentReadingCensus.sources);
   assert.equal(catalog.lists.length, currentReadingCensus.visible);
-  assert.equal(catalog.lists.filter((entry) => entry.type === 'character-run').length, 102);
+  assert.equal(catalog.lists.filter((entry) => entry.type === 'character-run').length, 108);
   assert.equal(catalog.lists.filter((entry) => entry.type === 'character-run'
-    && entry.id !== id).length, 101);
+    && entry.id !== id).length, 107);
   assert.equal(catalog.lists.filter((entry) => entry.sourceLicense != null).length, 0);
   assert.equal(manifest.lists.find((entry) => entry.id === id).sourceLicense, null);
   const inventoryEntry = inventory.find((entry) => entry.id === id);

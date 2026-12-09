@@ -10,13 +10,15 @@ import { issueIdsFromValue } from '../../scripts/lib/cbh-overlap.mjs';
 import { buildReportForMapping, loadLibrarySnapshot } from '../../scripts/report-order-overlap.mjs';
 import { registeredOwnerAdditionIds } from '../../scripts/lib/owner-guide-registry.mjs';
 import { libraryDigestFor, withoutDiscoveryTags } from '../../scripts/lib/cbh-inventory.mjs';
+import { depthRevisions } from '../../scripts/lib/classification-depth-revisions.mjs';
 import { sourceCreditRevisions } from '../../scripts/lib/source-credit-revisions.mjs';
 import { currentDescriptionLayers } from '../../scripts/lib/description-revisions.mjs';
 import {
   beforeMcuEditorialEntry, beforeMcuEditorialManifest, beforeMcuEditorialPayloadText,
 } from '../../scripts/lib/mcu-editorial.mjs';
 import {
-  beforeIdentityCatalogEntry, beforeIdentityEntry, beforeIdentityOrders, beforeIdentityPayload, identityRevisions,
+  beforeIdentityCatalogEntry, beforeIdentityEntry, beforeIdentityJson, beforeIdentityOrders, beforeIdentityPayload,
+  identityRevisions,
 } from './owner-identity-history.mjs';
 import {
   amazingSpiderManGuideId, beforeAmazingSpiderManSupplementCatalogEntry,
@@ -39,8 +41,17 @@ import {
   beforeUltimateIntroPayloadText,
 } from './ultimate-marvel-intro-history.mjs';
 import { beforeXmenEraManifest } from './xmen-era-history.mjs';
+import {
+  beforePublishedCorrectionCatalogEntry, beforePublishedCorrectionIssueIds, beforePublishedCorrectionManifest,
+  beforePublishedCorrectionText,
+} from './published-correction-history.mjs';
 import { beforeFirstInstallmentManifest, beforeFirstInstallmentOrders } from './first-installment-history.mjs';
 import { avengersSideTrimId, beforeAvengersSideTrimIssueIds } from './avengers-side-history.mjs';
+import {
+  beforeDeadpoolAdditionsCatalogEntry, beforeDeadpoolAdditionsIssueIds,
+  beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders, beforeDeadpoolAdditionsPayloadFileText,
+  deadpoolGuideId,
+} from './deadpool-additions-history.mjs';
 
 const root = fileURLToPath(new URL('../..', import.meta.url));
 const curatedGuideRegistry = JSON.parse(readFileSync(
@@ -88,6 +99,7 @@ export const spiderManSelectionItemDelta = spiderRevision.currentIssueIds.length
 const tempDirs = new Set();
 let snapshotPromise;
 const capturedReviewLibraries = new Map();
+let identityBaselineDepthEntries;
 
 after(async () => {
   await Promise.all([...tempDirs].map((dir) => rm(dir, { recursive: true, force: true })));
@@ -156,6 +168,7 @@ export function pathsWithinLists(paths, lists, presentIds = []) {
 
 // Source approvals bind the original names and vectors, not the later catalog's renamed choices.
 export function historicalReadingChoiceManifest(manifest) {
+  manifest = beforeDeadpoolAdditionsManifest(depthRevisions.undoManifest(beforePublishedCorrectionManifest(manifest)));
   manifest = beforeXmenEraManifest(beforeFirstInstallmentManifest(manifest));
   const beforeSupplement = {
     ...manifest, lists: manifest.lists.map((entry) =>
@@ -184,6 +197,7 @@ export function historicalReadingChoiceManifest(manifest) {
 }
 
 export function historicalReadingChoiceIssueIds(id, currentIds) {
+  currentIds = beforePublishedCorrectionIssueIds(id, currentIds);
   if (id === 'ultimate-marvel-intro') return beforeUltimateIntroIssueIds(currentIds);
   if (id === 'xmen-claremont') return beforeXmenFirstClassIssueIds(currentIds);
   if (id === 'thor-best-of') return beforeThorCorrectionIssueIds(currentIds);
@@ -193,6 +207,7 @@ export function historicalReadingChoiceIssueIds(id, currentIds) {
   if (id === 'wolverine-reading-order') return beforeWolverineCorrectionIssueIds(currentIds);
   if (id === winterSoldierListId) return beforeWinterSoldierCorrectionIssueIds(currentIds);
   if (id === amazingSpiderManGuideId) return beforeAmazingSpiderManSupplementIssueIds(currentIds);
+  if (id === deadpoolGuideId) return beforeDeadpoolAdditionsIssueIds(currentIds);
   if (id === spiderRevision.manifestEntry.id) {
     const ids = currentIds.map(String);
     if (JSON.stringify(ids) !== JSON.stringify(spiderRevision.currentIssueIds)
@@ -207,8 +222,23 @@ export function historicalReadingChoiceIssueIds(id, currentIds) {
 }
 
 export function historicalSpiderManSelectionLibraryDigest(manifest, orders, { presentIds = [] } = {}) {
-  manifest = beforeWolverineCorrectionManifest(beforeFirstInstallmentManifest(manifest));
-  orders = beforeWolverineCorrectionOrders(beforeFirstInstallmentOrders(orders));
+  const revisions = new Map(depthRevisions.entries.map((entry) => [entry.id, entry]));
+  manifest = {
+    ...manifest,
+    lists: manifest.lists.map((entry) => {
+      const revision = revisions.get(entry.id);
+      if (!revision || entry.depth !== revision.before) return depthRevisions.undoEntry(entry);
+      identityBaselineDepthEntries ??= new Map(beforeIdentityJson(
+        'src/data/curated-lists.json', 'f3a614417b22733cc68e15946e894fba8263454c',
+      ).lists.map((item) => [item.id, item]));
+      if (JSON.stringify(entry) !== JSON.stringify(identityBaselineDepthEntries.get(entry.id))) {
+        throw new Error(`${entry.id}: historical depth entry differs from the captured identity baseline.`);
+      }
+      return entry;
+    }),
+  };
+  manifest = beforeWolverineCorrectionManifest(beforeFirstInstallmentManifest(beforeDeadpoolAdditionsManifest(manifest)));
+  orders = beforeWolverineCorrectionOrders(beforeFirstInstallmentOrders(beforeDeadpoolAdditionsOrders(orders)));
   manifest = {
     ...manifest,
     lists: manifest.lists.map((entry) => beforeIdentityEntry(beforeAmazingSpiderManSupplementEntry(entry))),
@@ -306,6 +336,7 @@ export function capturedReviewLibraryDigest(orders, expectedDigest) {
 }
 
 export function historicalReadingChoiceCatalogEntry(entry) {
+  entry = beforeDeadpoolAdditionsCatalogEntry(depthRevisions.undoEntry(beforePublishedCorrectionCatalogEntry(entry)));
   entry = beforeUltimateIntroCatalogEntry(entry);
   entry = beforeIronManCoverCatalogEntry(beforeWolverineCorrectionCatalogEntry(entry));
   entry = beforeIdentityCatalogEntry(beforeAmazingSpiderManSupplementCatalogEntry(entry));
@@ -340,7 +371,8 @@ export async function historicalReadingChoicePayloadText(file) {
   if (payloadFile === 'hickman_minimal.json') {
     throw new Error('The rewritten fast-track payload requires its original metadata, not only its historical vector.');
   }
-  let text = await readFile(sourcePath, 'utf8');
+  let text = beforeDeadpoolAdditionsPayloadFileText(payloadFile,
+    beforePublishedCorrectionText(path.relative(root, sourcePath), await readFile(sourcePath, 'utf8')));
   text = beforeIronManCoverPayloadText(payloadFile, beforeWolverineCorrectionPayloadText(payloadFile, text));
   if (payloadFile === 'amazing_spider_man_reading_order_modern_marvel_era.json') {
     text = beforeAmazingSpiderManSupplementPayloadText(text);
@@ -382,6 +414,8 @@ export async function loadHistoricalReadingChoiceLibrary(options = {}) {
 }
 
 export async function loadBeforeAmazingSpiderManSupplementLibrary(currentManifest) {
+  currentManifest = beforeDeadpoolAdditionsManifest(depthRevisions.undoManifest(
+    beforePublishedCorrectionManifest(currentManifest)));
   const manifest = beforeWolverineCorrectionManifest(beforeAmazingSpiderManSupplementManifest(
     beforeXmenEraManifest(beforeTieInManifest(beforeFirstInstallmentManifest(currentManifest)))));
   const dir = await mkdtemp(path.join(os.tmpdir(), 'amazing-spider-man-history-'));
@@ -392,7 +426,9 @@ export async function loadBeforeAmazingSpiderManSupplementLibrary(currentManifes
     const file = entry.out || `${entry.id}.json`;
     if (path.basename(file) !== file) throw new Error(`Unsafe historical payload filename: ${file}`);
     const payload = JSON.parse(await readFile(path.join(root, 'src', 'data', file), 'utf8'));
-    const ids = beforeTieInIssueIds(entry.id, issueIdsFromValue(payload));
+    const current = beforePublishedCorrectionIssueIds(entry.id, issueIdsFromValue(payload));
+    const ids = beforeTieInIssueIds(entry.id, entry.id === deadpoolGuideId
+      ? beforeDeadpoolAdditionsIssueIds(current) : current);
     const issueIds = entry.id === 'xmen-claremont' ? beforeXmenFirstClassIssueIds(ids)
       : entry.id === 'ultimate-spider-man-reading-order' ? beforeUltimateSelectionIssueIds(ids)
         : entry.id === amazingSpiderManGuideId ? beforeAmazingSpiderManSupplementIssueIds(ids)
@@ -409,9 +445,10 @@ export async function loadBeforeAmazingSpiderManSupplementLibrary(currentManifes
 
 export async function loadBeforeWolverineCorrectionLibrary() {
   // This library predates the #1715 creator-name removal as well.
-  const live = currentDescriptionLayers.undoManifest(
-    JSON.parse(await readFile(path.join(root, 'src', 'data', 'curated-lists.json'), 'utf8')));
-  const manifest = beforeWolverineCorrectionManifest(beforeXmenEraManifest(beforeTieInManifest(beforeFirstInstallmentManifest(live))));
+  const live = currentDescriptionLayers.undoManifest(beforePublishedCorrectionManifest(
+    JSON.parse(await readFile(path.join(root, 'src', 'data', 'curated-lists.json'), 'utf8'))));
+  const manifest = beforeWolverineCorrectionManifest(beforeXmenEraManifest(beforeTieInManifest(
+    beforeFirstInstallmentManifest(beforeDeadpoolAdditionsManifest(depthRevisions.undoManifest(live))))));
   const dir = await mkdtemp(path.join(os.tmpdir(), 'wolverine-history-'));
   tempDirs.add(dir);
   const payloadDir = path.join(dir, 'payloads');
@@ -420,7 +457,9 @@ export async function loadBeforeWolverineCorrectionLibrary() {
     const file = entry.out || `${entry.id}.json`;
     if (path.basename(file) !== file) throw new Error(`Unsafe historical payload filename: ${file}`);
     const payload = JSON.parse(await readFile(path.join(root, 'src', 'data', file), 'utf8'));
-    const ids = beforeTieInIssueIds(entry.id, issueIdsFromValue(payload));
+    const current = beforePublishedCorrectionIssueIds(entry.id, issueIdsFromValue(payload));
+    const ids = beforeTieInIssueIds(entry.id, entry.id === deadpoolGuideId
+      ? beforeDeadpoolAdditionsIssueIds(current) : current);
     const issueIds = entry.id === 'xmen-claremont' ? beforeXmenFirstClassIssueIds(ids)
       : entry.id === 'ultimate-spider-man-reading-order' ? beforeUltimateSelectionIssueIds(ids)
         : entry.id === 'wolverine-reading-order' ? beforeWolverineCorrectionIssueIds(ids)

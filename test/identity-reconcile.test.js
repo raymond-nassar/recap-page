@@ -170,6 +170,55 @@ test('the bundled aliases move solitary FCBD or Runaways progress and hold both 
   assert.equal(tagged.notes[RUNAWAYS_KEY], runaways.notes[RUNAWAYS_FROM]);
 });
 
+// Item F of 5.3.0: eleven placeholders resolved by the four signed correction plans. Each is checked
+// against the shipped table alone, because one faulty entry makes the whole table apply nothing.
+const itemF = identityCorrections.filter(({ evidence }) => evidence?.publishedCorrectionPlanDigest);
+const POWER_PACK_27 = 'power-pack-1984-27';
+
+function itemFLibrary(holdings) {
+  const lists = Object.create(null);
+  const issues = {};
+  const read = {};
+  for (const [catalogId, ids] of holdings) {
+    lists[catalogId] = list(`Disposable ${catalogId}`, catalogId, ids);
+    for (const id of ids) {
+      issues[id] = issue(id, itemF.find(({ from }) => from === id)?.legacyTitle ?? 'Disposable comic');
+      read[id] = 1700000000000 + Math.abs(id % 1000);
+    }
+  }
+  return {
+    schemaVersion: 4, app: 'recap-page', active: null,
+    listOrder: Object.keys(lists), lists, issues, read, notes: {}, ratings: {}, overrides: {},
+  };
+}
+
+test('item F moves each guide\'s own placeholder alone and holds both saved Power Pack #27 copies', () => {
+  const registered = validateIdentityCorrections(identityCorrections);
+  assert.equal(registered.ok, true, registered.errors.join('\n'));
+  assert.equal(itemF.length, 11);
+  for (const { catalogId, from, to } of itemF) {
+    const saved = itemFLibrary([[catalogId, [-55, from]]]);
+    const moved = reconcileIdentities(saved);
+    assert.deepEqual(moved.lists[catalogId].itemIds, [-55, to], `${catalogId} ${from}`);
+    assert.equal(moved.read[to], saved.read[from]);
+    assert.equal(moved.read[from], undefined);
+    // The same key saved under any other guide is not that guide's placeholder, so it stays put.
+    const elsewhere = itemFLibrary([['disposable-other-guide', [from]]]);
+    assert.equal(reconcileIdentities(elsewhere), elsewhere, `${catalogId} ${from} outside its guide`);
+  }
+  const group = itemF.filter(({ sameEditionGroup }) => sameEditionGroup === POWER_PACK_27);
+  assert.deepEqual(group.map(({ to }) => to), [40978, 40978]);
+  const [claremont, apocalypse] = group;
+  const sibling = itemF.find(({ catalogId, sameEditionGroup }) => catalogId === apocalypse.catalogId && !sameEditionGroup);
+  const both = itemFLibrary([[claremont.catalogId, [claremont.from]], [apocalypse.catalogId, [apocalypse.from, sibling.from]]]);
+  const held = reconcileIdentities(both);
+  assert.deepEqual(held.lists[claremont.catalogId].itemIds, [claremont.from]);
+  assert.deepEqual(held.lists[apocalypse.catalogId].itemIds, [apocalypse.from, sibling.to]);
+  assert.equal(held.read[claremont.from], both.read[claremont.from]);
+  assert.equal(held.read[apocalypse.from], both.read[apocalypse.from]);
+  assert.equal(held.issues[40978], undefined);
+});
+
 test('an untagged legacy integer in the viewer range never acquires a viewer', () => {
   const record = normalizeIssue({ issueId: -8000000000012618, title: 'Unrelated legacy comic' });
   assert.equal(record.appViewer, undefined);

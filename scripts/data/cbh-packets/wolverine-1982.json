@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "wolverine-1982",
+  "inventoryId": "wolverine-1982",
+  "sourceUrl": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
+  "sourceSection": "21) Wolverine",
+  "parentSource": {
+    "id": "the-55-best-marvel-comics-of-the-1980s",
+    "packetDigest": "19af5015013e2af5660234d3d2423e0e83808b1dd3342441b2e7af3d4ab7c4b2",
+    "mappingDigest": "bb19d93db20fe1207d10cf856504bfacf05a481b3d58f40b24629be9ab00326d",
+    "reportDigest": "9705a757ed351f8843ee1005502d4ea699321eafe01a029a39d926f3c8efa009",
+    "approvalDigest": "b9502042af30c2f969724e7843dd6e6a51d535693abc580fc55cc8ce715afcd2",
+    "sourceGroup": "21) Wolverine",
+    "positions": [
+      98,
+      99,
+      100,
+      101
+    ]
+  },
+  "sourceRetrievedAt": "2026-12-07",
+  "sourceBoundary": "The complete 21) Wolverine section, Wolverine (1982) #1 to #4, in source order.",
+  "excludedSourceReferences": [],
+  "expectedCount": 4,
+  "proposedManifest": {
+    "id": "wolverine-1982",
+    "name": "Wolverine (1982)",
+    "description": "Wolverine travels to Japan to find Mariko Yashida and confronts her powerful father.",
+    "type": "character-run",
+    "spotlightKind": "other",
+    "depth": "complete",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "wolverine-1982.md",
+    "sourcePage": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
+    "sourceSection": "21) Wolverine",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "wolverine_1982.json",
+    "characters": [
+      "Wolverine"
+    ],
+    "keywords": [
+      "Wolverine",
+      "Japan"
+    ],
+    "expect": 4,
+    "timeline": 1982,
+    "coverIssueId": 12168
+  },
+  "insertionAnchor": {
+    "beforeId": "marvel-super-heroes-secret-wars"
+  },
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Wolverine (1982) #1-4 ids 12168 to 12171 at parent packet positions 98 to 101, proof b9502042; no gaps or repeats.",
+    "reviewedAt": "2026-12-08T22:38:03.7519488-08:00"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Wolverine #1",
+      "sourceRangeReference": "Year: 1982; Issues: #1 to #4",
+      "sourceGroup": "21) Wolverine",
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1982,
+      "issueNumber": "1",
+      "seriesId": 2096,
+      "candidateIssueId": 12168,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The page prints story year 1982, not a volume year. The volume is accepted only where the provider cover dates confirm that year."
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Wolverine #2",
+      "sourceRangeReference": "Year: 1982; Issues: #1 to #4",
+      "sourceGroup": "21) Wolverine",
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1982,
+      "issueNumber": "2",
+      "seriesId": 2096,
+      "candidateIssueId": 12169,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The page prints story year 1982, not a volume year. The volume is accepted only where the provider cover dates confirm that year."
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Wolverine #3",
+      "sourceRangeReference": "Year: 1982; Issues: #1 to #4",
+      "sourceGroup": "21) Wolverine",
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1982,
+      "issueNumber": "3",
+      "seriesId": 2096,
+      "candidateIssueId": 12170,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The page prints story year 1982, not a volume year. The volume is accepted only where the provider cover dates confirm that year."
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Wolverine #4",
+      "sourceRangeReference": "Year: 1982; Issues: #1 to #4",
+      "sourceGroup": "21) Wolverine",
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1982,
+      "issueNumber": "4",
+      "seriesId": 2096,
+      "candidateIssueId": 12171,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The page prints story year 1982, not a volume year. The volume is accepted only where the provider cover dates confirm that year."
+    }
+  ],
+  "packetDigest": "7cb028592a9b88e7f620ccb02949fd234a58829c96049556a133f077ede42982"
+}

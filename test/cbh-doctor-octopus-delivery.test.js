@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
@@ -305,7 +306,11 @@ test('Doctor Octopus hydration preserves required identities and optional metada
     if (!value || typeof value !== 'object') continue;
     if (value.file && value.fileSha256) {
       if (!sources.has(value.file)) {
-        const text = await readFile(value.file, 'utf8');
+        // The v3 Fear Itself mapping superseded the bytes this delivery recorded, so read them from
+        // a main commit that still holds them rather than re-blessing the delivery record.
+        const text = value.file === 'scripts/data/cbh-mappings/fear-itself.json'
+          ? execFileSync('git', ['show', `6c218f01a45ddb62ff81c7a90d59a50327cdfb0d:${value.file}`], { encoding: 'utf8' })
+          : await readFile(value.file, 'utf8');
         const hash = hashText(text);
         assert.equal(hash, hashText(text.replace(/\r\n/g, '\n').replace(/\n/g, '\r\n')));
         sources.set(value.file, { hash });

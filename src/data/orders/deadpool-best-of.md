@@ -5,6 +5,7 @@ The mapping transcribes only issue-bearing references from Comic Book Herald's e
 The frozen source records 56 issue occurrences, including 16 intentional repeats; this checklist lists each distinct comic once at its first source occurrence.
 No source commentary or images are copied. Issue identities, titles, and exact links come from Marvel metadata or reviewed official Marvel issue pages after the packet resolution and overlap gates passed.
 See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permission boundary and review method.
+Owner additions: the repository owner, not Comic Book Herald, chose 7 more comics to finish stories the guide begins. Each follows the source occurrence it completes, and the frozen source mapping is unchanged.
 
 ## 1. Deadpool - The Joe Kelly Run
 - [ ] [Deadpool (1997) #1 <!-- mrt:source-occurrence=1 -->](https://www.marvel.com/comics/issue/8462/deadpool_1997_1)
@@ -17,6 +18,7 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [Deadpool: The Circle Chase (1993) #1 <!-- mrt:source-occurrence=7 -->](https://www.marvel.com/comics/issue/8453/deadpool_the_circle_chase_1993_1)
 - [ ] [Deadpool: The Circle Chase (1993) #2 <!-- mrt:source-occurrence=8 -->](https://www.marvel.com/comics/issue/8454/deadpool_the_circle_chase_1993_2)
 - [ ] [Deadpool: The Circle Chase (1993) #3 <!-- mrt:source-occurrence=9 -->](https://www.marvel.com/comics/issue/8455/deadpool_the_circle_chase_1993_3)
+- [ ] [Deadpool: The Circle Chase (1993) #4](https://www.marvel.com/comics/issue/8456/deadpool_the_circle_chase_1993_4)
 ## 3. Cable & Deadpool
 - [ ] [Cable & Deadpool (2004) #1 <!-- mrt:source-occurrence=10 -->](https://www.marvel.com/comics/issue/430/cable_deadpool_2004_1)
 - [ ] [Cable & Deadpool (2004) #2 <!-- mrt:source-occurrence=11 -->](https://www.marvel.com/comics/issue/479/cable_deadpool_2004_2)
@@ -32,9 +34,15 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 ## 6. Uncanny X-Force - The Rick Remender Run
 - [ ] [Uncanny X-Force (2010) #1 <!-- mrt:source-occurrence=19 -->](https://www.marvel.com/comics/issue/32573/uncanny_x-force_2010_1)
 - [ ] [Uncanny X-Force (2010) #2 <!-- mrt:source-occurrence=20 -->](https://www.marvel.com/comics/issue/32581/uncanny_x-force_2010_2)
+- [ ] [Uncanny X-Force (2010) #3](https://www.marvel.com/comics/issue/32585/uncanny_x-force_2010_3)
+- [ ] [Uncanny X-Force (2010) #4](https://www.marvel.com/comics/issue/32586/uncanny_x-force_2010_4)
 ## 8. Deadpool (Marvel NOW!) - The Gerry Duggan and Brian Posehn run
 - [ ] [Deadpool (2012) #1 <!-- mrt:source-occurrence=23 -->](https://www.marvel.com/comics/issue/43797/deadpool_2012_1)
 - [ ] [Deadpool (2012) #2 <!-- mrt:source-occurrence=24 -->](https://www.marvel.com/comics/issue/43801/deadpool_2012_2)
+- [ ] [Deadpool (2012) #3](https://www.marvel.com/comics/issue/44870/deadpool_2012_3)
+- [ ] [Deadpool (2012) #4](https://www.marvel.com/comics/issue/46038/deadpool_2012_4)
+- [ ] [Deadpool (2012) #5](https://www.marvel.com/comics/issue/46040/deadpool_2012_5)
+- [ ] [Deadpool (2012) #6](https://www.marvel.com/comics/issue/46042/deadpool_2012_6)
 ## 9. Deadpool Minibus
 - [ ] [Deadpool Killustrated (2013) #1 <!-- mrt:source-occurrence=25 -->](https://www.marvel.com/comics/issue/46862/deadpool_killustrated_2013_1)
 - [ ] [Deadpool Killustrated (2013) #2 <!-- mrt:source-occurrence=26 -->](https://www.marvel.com/comics/issue/46863/deadpool_killustrated_2013_2)

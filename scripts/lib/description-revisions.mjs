@@ -338,19 +338,41 @@ export const creatorNameLayer = createDescriptionLayer(readRecord('creator-name-
   }));
 
 export const spotlightDescriptionLayer = createDescriptionLayer(readRecord('spotlight-description-layer.json'));
+export const retiredServiceDescriptionLayer = createDescriptionLayer(readRecord('retired-service-description-layer.json'));
+export const resolvedPlaceholderDescriptionLayer =
+  createDescriptionLayer(readRecord('resolved-placeholder-description-layer.json'));
+// Newest first. These layers own disjoint lists written over the base record's latest copy.
+const latestLayers = [resolvedPlaceholderDescriptionLayer, retiredServiceDescriptionLayer];
+const undoLatestEntry = (entry) => latestLayers.reduce((value, layer) => layer.undoEntry(value), entry);
+const redoLatestEntry = (entry) => latestLayers.reduceRight((value, layer) => layer.redoEntry(value), entry);
+const undoLatestManifest = (manifest) => latestLayers.reduce((value, layer) => layer.undoManifest(value), manifest);
+const undoLatestPayloadText = (file, text) =>
+  latestLayers.reduce((value, layer) => layer.undoPayloadText(file, value), text);
 export const currentDescriptionLayers = {
-  undoEntry: (entry) => creatorNameLayer.undoEntry(spotlightDescriptionLayer.undoEntry(entry)),
-  redoEntry: (entry) => spotlightDescriptionLayer.redoEntry(creatorNameLayer.redoEntry(entry)),
-  undoManifest: (manifest) => creatorNameLayer.undoManifest(spotlightDescriptionLayer.undoManifest(manifest)),
+  undoEntry: (entry) => creatorNameLayer.undoEntry(spotlightDescriptionLayer.undoEntry(undoLatestEntry(entry))),
+  redoEntry: (entry) => redoLatestEntry(spotlightDescriptionLayer.redoEntry(creatorNameLayer.redoEntry(entry))),
+  undoManifest: (manifest) => creatorNameLayer.undoManifest(
+    spotlightDescriptionLayer.undoManifest(undoLatestManifest(manifest))),
   undoPayloadText: (file, text) =>
-    creatorNameLayer.undoPayloadText(file, spotlightDescriptionLayer.undoPayloadText(file, text)),
+    creatorNameLayer.undoPayloadText(file,
+      spotlightDescriptionLayer.undoPayloadText(file, undoLatestPayloadText(file, text))),
 };
 
 // Undo the latest editorial layers before reconstructing the older reviewed copy.
 export const descriptionRevisions = {
   ...baseDescriptionRevisions,
-  afterEntry: (entry) => spotlightDescriptionLayer.redoEntry(
-    baseDescriptionRevisions.afterEntry(spotlightDescriptionLayer.undoEntry(entry))),
+  beforeEntry: (entry) => baseDescriptionRevisions.beforeEntry(undoLatestEntry(entry)),
+  beforeManifest: (manifest) => baseDescriptionRevisions.beforeManifest(undoLatestManifest(manifest)),
+  beforePayloadText: (file, text) => baseDescriptionRevisions.beforePayloadText(file, undoLatestPayloadText(file, text)),
+  afterEntry: (entry) => redoLatestEntry(spotlightDescriptionLayer.redoEntry(
+    baseDescriptionRevisions.afterEntry(spotlightDescriptionLayer.undoEntry(undoLatestEntry(entry))))),
+  redoEntry: (entry) => {
+    const prior = baseDescriptionRevisions.redoEntry(entry);
+    const latest = redoLatestEntry(prior);
+    // The later layers key on id; the original record also checks the payload file.
+    if (latest !== prior) baseDescriptionRevisions.afterEntry(prior);
+    return latest;
+  },
   undoEntry: (entry) => baseDescriptionRevisions.undoEntry(currentDescriptionLayers.undoEntry(entry)),
   undoManifest: (manifest) => baseDescriptionRevisions.undoManifest(currentDescriptionLayers.undoManifest(manifest)),
   undoPayloadText: (file, text) =>

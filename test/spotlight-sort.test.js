@@ -111,6 +111,12 @@ test('popularity sorting keeps the ranked stories first and the rest in their cu
     'Runaways',
     'Amazing Spider-Man',
     'Best Nightcrawler Comics Reading List',
+    // Unranked 5.3.0 guides keep their catalog position.
+    'Wolverine (1982)',
+    'Silver Surfer and The Thanos Quest',
+    'Hulk: Future Imperfect (1992)',
+    'Wolverine (1988) #100',
+    'Inhumans (1998)',
     'Best Miles Morales Comics Reading List',
     'Vision',
     'Emma Frost',
@@ -164,6 +170,7 @@ test('popularity sorting keeps the ranked stories first and the rest in their cu
     'Falcon / Sam Wilson / Captain America',
     'Nick Fury and S.H.I.E.L.D.',
     'Spider-Man: Miles Morales',
+    'Age of Apocalypse: Selected stories',
   ]);
 });
 

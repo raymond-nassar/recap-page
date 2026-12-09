@@ -82,8 +82,17 @@ test('the Messiah to AvX source sections are reconciled to catalog orders', asyn
     },
   );
 
-  assert.equal(byId.has('avengers-vs-x-men'), false);
-  assert.ok(inventory.find((entry) => entry.id === 'x-men-events-fast-track').catalogIds.includes('x-men-utopia'));
+  // Avengers vs. X-Men arrives in 5.3.0 from its own event guide, never as a section of this page,
+  // so the fast track still does not claim it.
+  const fastTrack = inventory.find((entry) => entry.id === 'x-men-events-fast-track');
+  const avxSource = inventory.find((entry) => entry.id === 'avengers-vs-x-men');
+  const avx = byId.get('avengers-vs-x-men');
+  assert.ok(avx);
+  assert.notEqual(avxSource.url, sourcePage);
+  assert.equal(avx.source, avxSource.url);
+  assert.equal(avx.sourceSection, 'Issue by Issue Avengers vs. X-Men Reading List');
+  assert.equal(fastTrack.catalogIds.includes('avengers-vs-x-men'), false);
+  assert.ok(fastTrack.catalogIds.includes('x-men-utopia'));
 });
 
 test('Utopia is a standalone gap order with centrally approved overlaps', async () => {

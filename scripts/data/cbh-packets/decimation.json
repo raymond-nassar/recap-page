@@ -1,0 +1,1004 @@
+{
+  "schemaVersion": 1,
+  "id": "decimation",
+  "inventoryId": "decimation",
+  "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+  "sourceSection": "Issue by Issue Decimation Reading Order",
+  "sourceRetrievedAt": "2026-12-07",
+  "sourceProvider": "comic-book-herald",
+  "sourceBoundary": "Owner-selected issue-sequence candidate: all whole-issue entries under \"Issue by Issue Decimation Reading Order\", from Decimation: House of M: The Day After #1 through the Endangered Species one-shot and its backup-issue span before Next. The candidate provisionally expands the unspecified backup span using Comic Book Reading Orders and UncannyXMen.net, retrieved 2026-12-07: https://comicbookreadingorders.com/marvel/events/x-men-endangered-species-reading-order/ and https://uncannyxmen.net/story-arc/endangered-species. The expansion, source and identities require independent review. Collected-edition-only references are documented separately and are not assigned issue-sequence positions. Owner decision Q112 on 2026-12-08 ends the order at the Endangered Species one-shot (source position 57); the 16 indexed backup chapters at positions 58 to 73 are recorded in excludedSourceReferences and are not issue-sequence rows.",
+  "excludedSourceReferences": [
+    "Introductory commentary and collected editions are outside the owner-selected issue-sequence boundary.",
+    "Uncanny X-Men #466 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "Uncanny X-Men #467 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "Uncanny X-Men #468 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "Uncanny X-Men #469 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "Uncanny X-Men #470 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "Uncanny X-Men #471 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "Uncanny X-Men #472 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "Uncanny X-Men #473 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "Uncanny X-Men #474 is listed in the Uncanny X-Men #466 to #474 collection description but not the selected issue sequence.",
+    "New Excalibur #1 is listed in the New Excalibur collection description but not the selected issue sequence.",
+    "New Excalibur #2 is listed in the New Excalibur collection description but not the selected issue sequence.",
+    "New Excalibur #3 is listed in the New Excalibur collection description but not the selected issue sequence.",
+    "New Excalibur #4 is listed in the New Excalibur collection description but not the selected issue sequence.",
+    "New Excalibur #5 is listed in the New Excalibur collection description but not the selected issue sequence.",
+    "The X-Men: The 198 description separately names X-Men: The 198 one-shot without an issue number; a distinct issue identity is not established by this comparison.",
+    "X-Men: Endangered Species: The collection link does not enumerate its issue contents.",
+    "Next guide link and subsequent support and reader interactions",
+    "Owner decision Q112 (2026-12-08): the guide ends at the X-Men: Endangered Species one-shot, source position 57, and shows no reader note. The earlier 73-row candidate's note is kept here only as source history: \"Endangered Species continues in the backup stories of the 16 comics after its one-shot. Their main stories are separate.\"",
+    "Source position 58, X-Men #200 (provider issue 15800), was an indexed Endangered Species backup chapter in the 73-row candidate and is outside the approved 57-row order.",
+    "Source position 59, Uncanny X-Men #488 (provider issue 15921), was an indexed Endangered Species backup chapter in the 73-row candidate and is outside the approved 57-row order.",
+    "Source position 60, X-Factor #21 (provider issue 15958), was an indexed Endangered Species backup chapter in the 73-row candidate and is outside the approved 57-row order.",
+    "Source position 61, New X-Men #40 (provider issue 15937), was an indexed Endangered Species backup chapter in the 73-row candidate and is outside the approved 57-row order.",
+    "Source position 62, X-Men #201 (provider issue 15920), was an indexed Endangered Species backup chapter in the 73-row candidate and is outside the approved 57-row order.",
+    "Source position 63, Uncanny X-Men #489 (provider issue 16102), was an indexed Endangered Species backup chapter in the 73-row candidate and is outside the approved 57-row order.",
+    "Source position 64, X-Factor #22 (provider issue 16142), was an indexed Endangered Species backup chapter in the 73-row candidate and is outside the approved 57-row order.",
+    "Source position 65, New X-Men #41 (provider issue 16120), was an indexed Endangered Species backup chapter in the 73-row candidate and is outside the approved 57-row order.",
+    "Source position 66, X-Men #202 (provider issue 16101), was an indexed Endangered Species backup chapter in the 73-row candidate and is outside the approved 57-row order.",
+    "Source position 67, Uncanny X-Men #490 (provider issue 16442), was an indexed Endangered Species backup chapter in the 73-row candidate and is outside the approved 57-row order.",
+    "Source position 68, X-Factor #23 (provider issue 16504), was an indexed Endangered Species backup chapter in the 73-row candidate and is outside the approved 57-row order.",
+    "Source position 69, New X-Men #42 (provider issue 16467), was an indexed Endangered Species backup chapter in the 73-row candidate and is outside the approved 57-row order.",
+    "Source position 70, X-Men #203 (provider issue 16440), was an indexed Endangered Species backup chapter in the 73-row candidate and is outside the approved 57-row order.",
+    "Source position 71, Uncanny X-Men #491 (provider issue 16443), was an indexed Endangered Species backup chapter in the 73-row candidate and is outside the approved 57-row order.",
+    "Source position 72, X-Factor #24 (provider issue 16505), was an indexed Endangered Species backup chapter in the 73-row candidate and is outside the approved 57-row order.",
+    "Source position 73, X-Men #204 (provider issue 16441), was an indexed Endangered Species backup chapter in the 73-row candidate and is outside the approved 57-row order."
+  ],
+  "canonicalSourcePositions": true,
+  "sourceOccurrenceCount": 57,
+  "expectedCount": 57,
+  "proposedManifest": {
+    "id": "decimation",
+    "name": "Decimation",
+    "description": "After House of M, mutants face a world changed by the loss of their powers.",
+    "type": "event",
+    "depth": "partial",
+    "beginner": false,
+    "coverIssueId": 3095,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+    "sourceSection": "Issue by Issue Decimation Reading Order",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "decimation.json",
+    "characters": [
+      "X-Men",
+      "Scarlet Witch"
+    ],
+    "expect": 57,
+    "timeline": 2005,
+    "sourceFile": "decimation.md"
+  },
+  "insertionAnchor": {
+    "beforeId": "spider-man-the-other"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Decimation: House of M: The Day After #1",
+      "normalizedSeriesTitle": "DECIMATION: HOUSE OF M - THE DAY AFTER 1",
+      "seriesYear": 2005,
+      "issueNumber": "1",
+      "seriesId": 974,
+      "candidateIssueId": 3095,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Decimation: House of M: The Day After #1; the provider series is DECIMATION: HOUSE OF M - THE DAY AFTER 1 (2005). This alias match requires independent review."
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Sentinel Squad #1",
+      "sourceRangeReference": "Sentinel Squad #1-5",
+      "normalizedSeriesTitle": "Sentinel Squad O*N*E",
+      "seriesYear": 2006,
+      "issueNumber": "1",
+      "seriesId": 990,
+      "candidateIssueId": 3425,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Sentinel Squad #1; the provider series is Sentinel Squad O*N*E (2006). This alias match requires independent review."
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Sentinel Squad #2",
+      "sourceRangeReference": "Sentinel Squad #1-5",
+      "normalizedSeriesTitle": "Sentinel Squad O*N*E",
+      "seriesYear": 2006,
+      "issueNumber": "2",
+      "seriesId": 990,
+      "candidateIssueId": 3543,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Sentinel Squad #2; the provider series is Sentinel Squad O*N*E (2006). This alias match requires independent review."
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Sentinel Squad #3",
+      "sourceRangeReference": "Sentinel Squad #1-5",
+      "normalizedSeriesTitle": "Sentinel Squad O*N*E",
+      "seriesYear": 2006,
+      "issueNumber": "3",
+      "seriesId": 990,
+      "candidateIssueId": 3950,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Sentinel Squad #3; the provider series is Sentinel Squad O*N*E (2006). This alias match requires independent review."
+    },
+    {
+      "sourcePosition": 5,
+      "sourceIssueReference": "Sentinel Squad #4",
+      "sourceRangeReference": "Sentinel Squad #1-5",
+      "normalizedSeriesTitle": "Sentinel Squad O*N*E",
+      "seriesYear": 2006,
+      "issueNumber": "4",
+      "seriesId": 990,
+      "candidateIssueId": 4077,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Sentinel Squad #4; the provider series is Sentinel Squad O*N*E (2006). This alias match requires independent review."
+    },
+    {
+      "sourcePosition": 6,
+      "sourceIssueReference": "Sentinel Squad #5",
+      "sourceRangeReference": "Sentinel Squad #1-5",
+      "normalizedSeriesTitle": "Sentinel Squad O*N*E",
+      "seriesYear": 2006,
+      "issueNumber": "5",
+      "seriesId": 990,
+      "candidateIssueId": 4189,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Sentinel Squad #5; the provider series is Sentinel Squad O*N*E (2006). This alias match requires independent review."
+    },
+    {
+      "sourcePosition": 7,
+      "sourceIssueReference": "New X-Men #20",
+      "normalizedSeriesTitle": "New X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "20",
+      "seriesId": 749,
+      "candidateIssueId": 3059,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 8,
+      "sourceIssueReference": "Mutopia X #5",
+      "normalizedSeriesTitle": "Mutopia X",
+      "seriesYear": 2005,
+      "issueNumber": "5",
+      "seriesId": 915,
+      "candidateIssueId": 3064,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 9,
+      "sourceIssueReference": "X-Men #177",
+      "sourceRangeReference": "X-Men #177-179",
+      "normalizedSeriesTitle": "X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "177",
+      "seriesId": 403,
+      "candidateIssueId": 3027,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 10,
+      "sourceIssueReference": "X-Men #178",
+      "sourceRangeReference": "X-Men #177-179",
+      "normalizedSeriesTitle": "X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "178",
+      "seriesId": 403,
+      "candidateIssueId": 3028,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 11,
+      "sourceIssueReference": "X-Men #179",
+      "sourceRangeReference": "X-Men #177-179",
+      "normalizedSeriesTitle": "X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "179",
+      "seriesId": 403,
+      "candidateIssueId": 3136,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "New X-Men #21",
+      "sourceRangeReference": "New X-Men #21-23",
+      "normalizedSeriesTitle": "New X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "21",
+      "seriesId": 749,
+      "candidateIssueId": 3154,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 13,
+      "sourceIssueReference": "New X-Men #22",
+      "sourceRangeReference": "New X-Men #21-23",
+      "normalizedSeriesTitle": "New X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "22",
+      "seriesId": 749,
+      "candidateIssueId": 3376,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 14,
+      "sourceIssueReference": "New X-Men #23",
+      "sourceRangeReference": "New X-Men #21-23",
+      "normalizedSeriesTitle": "New X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "23",
+      "seriesId": 749,
+      "candidateIssueId": 3494,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 15,
+      "sourceIssueReference": "X-Men #180",
+      "sourceRangeReference": "X-Men #180-181",
+      "normalizedSeriesTitle": "X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "180",
+      "seriesId": 403,
+      "candidateIssueId": 3137,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 16,
+      "sourceIssueReference": "X-Men #181",
+      "sourceRangeReference": "X-Men #180-181",
+      "normalizedSeriesTitle": "X-Men",
+      "seriesYear": 2004,
+      "issueNumber": "181",
+      "seriesId": 403,
+      "candidateIssueId": 3364,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 17,
+      "sourceIssueReference": "Son of M #1",
+      "sourceRangeReference": "Son of M #1-6",
+      "normalizedSeriesTitle": "Son of M",
+      "seriesYear": 2005,
+      "issueNumber": "1",
+      "seriesId": 980,
+      "candidateIssueId": 3213,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 18,
+      "sourceIssueReference": "Son of M #2",
+      "sourceRangeReference": "Son of M #1-6",
+      "normalizedSeriesTitle": "Son of M",
+      "seriesYear": 2005,
+      "issueNumber": "2",
+      "seriesId": 980,
+      "candidateIssueId": 3421,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 19,
+      "sourceIssueReference": "Son of M #3",
+      "sourceRangeReference": "Son of M #1-6",
+      "normalizedSeriesTitle": "Son of M",
+      "seriesYear": 2005,
+      "issueNumber": "3",
+      "seriesId": 980,
+      "candidateIssueId": 3536,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 20,
+      "sourceIssueReference": "Son of M #4",
+      "sourceRangeReference": "Son of M #1-6",
+      "normalizedSeriesTitle": "Son of M",
+      "seriesYear": 2005,
+      "issueNumber": "4",
+      "seriesId": 980,
+      "candidateIssueId": 3941,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 21,
+      "sourceIssueReference": "Son of M #5",
+      "sourceRangeReference": "Son of M #1-6",
+      "normalizedSeriesTitle": "Son of M",
+      "seriesYear": 2005,
+      "issueNumber": "5",
+      "seriesId": 980,
+      "candidateIssueId": 4064,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 22,
+      "sourceIssueReference": "Son of M #6",
+      "sourceRangeReference": "Son of M #1-6",
+      "normalizedSeriesTitle": "Son of M",
+      "seriesYear": 2005,
+      "issueNumber": "6",
+      "seriesId": 980,
+      "candidateIssueId": 4176,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 23,
+      "sourceIssueReference": "X-Men: The 198 #1",
+      "sourceRangeReference": "X-Men: The 198 #1-5",
+      "normalizedSeriesTitle": "X-Men: The 198",
+      "seriesYear": 2006,
+      "issueNumber": "1",
+      "seriesId": 985,
+      "candidateIssueId": 3424,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 24,
+      "sourceIssueReference": "X-Men: The 198 #2",
+      "sourceRangeReference": "X-Men: The 198 #1-5",
+      "normalizedSeriesTitle": "X-Men: The 198",
+      "seriesYear": 2006,
+      "issueNumber": "2",
+      "seriesId": 985,
+      "candidateIssueId": 3542,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 25,
+      "sourceIssueReference": "X-Men: The 198 #3",
+      "sourceRangeReference": "X-Men: The 198 #1-5",
+      "normalizedSeriesTitle": "X-Men: The 198",
+      "seriesYear": 2006,
+      "issueNumber": "3",
+      "seriesId": 985,
+      "candidateIssueId": 3948,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 26,
+      "sourceIssueReference": "X-Men: The 198 #4",
+      "sourceRangeReference": "X-Men: The 198 #1-5",
+      "normalizedSeriesTitle": "X-Men: The 198",
+      "seriesYear": 2006,
+      "issueNumber": "4",
+      "seriesId": 985,
+      "candidateIssueId": 4075,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 27,
+      "sourceIssueReference": "X-Men: The 198 #5",
+      "sourceRangeReference": "X-Men: The 198 #1-5",
+      "normalizedSeriesTitle": "X-Men: The 198",
+      "seriesYear": 2006,
+      "issueNumber": "5",
+      "seriesId": 985,
+      "candidateIssueId": 4187,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 28,
+      "sourceIssueReference": "Generation M #1",
+      "sourceRangeReference": "Generation M #1-5",
+      "normalizedSeriesTitle": "generation m",
+      "seriesYear": 2005,
+      "issueNumber": "1",
+      "seriesId": null,
+      "candidateIssueId": null,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 29,
+      "sourceIssueReference": "Generation M #2",
+      "sourceRangeReference": "Generation M #1-5",
+      "normalizedSeriesTitle": "generation m",
+      "seriesYear": 2005,
+      "issueNumber": "2",
+      "seriesId": null,
+      "candidateIssueId": null,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 30,
+      "sourceIssueReference": "Generation M #3",
+      "sourceRangeReference": "Generation M #1-5",
+      "normalizedSeriesTitle": "generation m",
+      "seriesYear": 2005,
+      "issueNumber": "3",
+      "seriesId": null,
+      "candidateIssueId": null,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 31,
+      "sourceIssueReference": "Generation M #4",
+      "sourceRangeReference": "Generation M #1-5",
+      "normalizedSeriesTitle": "generation m",
+      "seriesYear": 2005,
+      "issueNumber": "4",
+      "seriesId": null,
+      "candidateIssueId": null,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 32,
+      "sourceIssueReference": "Generation M #5",
+      "sourceRangeReference": "Generation M #1-5",
+      "normalizedSeriesTitle": "generation m",
+      "seriesYear": 2005,
+      "issueNumber": "5",
+      "seriesId": null,
+      "candidateIssueId": null,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 33,
+      "sourceIssueReference": "X-Factor #1",
+      "sourceRangeReference": "X-Factor #1-6",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 2005,
+      "issueNumber": "1",
+      "seriesId": 1035,
+      "candidateIssueId": 3046,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 34,
+      "sourceIssueReference": "X-Factor #2",
+      "sourceRangeReference": "X-Factor #1-6",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 2005,
+      "issueNumber": "2",
+      "seriesId": 1035,
+      "candidateIssueId": 3150,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 35,
+      "sourceIssueReference": "X-Factor #3",
+      "sourceRangeReference": "X-Factor #1-6",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 2005,
+      "issueNumber": "3",
+      "seriesId": 1035,
+      "candidateIssueId": 3372,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 36,
+      "sourceIssueReference": "X-Factor #4",
+      "sourceRangeReference": "X-Factor #1-6",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 2005,
+      "issueNumber": "4",
+      "seriesId": 1035,
+      "candidateIssueId": 3486,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 37,
+      "sourceIssueReference": "X-Factor #5",
+      "sourceRangeReference": "X-Factor #1-6",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 2005,
+      "issueNumber": "5",
+      "seriesId": 1035,
+      "candidateIssueId": 3897,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 38,
+      "sourceIssueReference": "X-Factor #6",
+      "sourceRangeReference": "X-Factor #1-6",
+      "normalizedSeriesTitle": "X-Factor",
+      "seriesYear": 2005,
+      "issueNumber": "6",
+      "seriesId": 1035,
+      "candidateIssueId": 4029,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 39,
+      "sourceIssueReference": "X-Men: Deadly Genesis #1",
+      "sourceRangeReference": "X-Men: Deadly Genesis #1-6",
+      "normalizedSeriesTitle": "X-Men: Deadly Genesis",
+      "seriesYear": 2005,
+      "issueNumber": "1",
+      "seriesId": 345,
+      "candidateIssueId": 3591,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 40,
+      "sourceIssueReference": "X-Men: Deadly Genesis #2",
+      "sourceRangeReference": "X-Men: Deadly Genesis #1-6",
+      "normalizedSeriesTitle": "X-Men: Deadly Genesis",
+      "seriesYear": 2005,
+      "issueNumber": "2",
+      "seriesId": 345,
+      "candidateIssueId": 3593,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 41,
+      "sourceIssueReference": "X-Men: Deadly Genesis #3",
+      "sourceRangeReference": "X-Men: Deadly Genesis #1-6",
+      "normalizedSeriesTitle": "X-Men: Deadly Genesis",
+      "seriesYear": 2005,
+      "issueNumber": "3",
+      "seriesId": 345,
+      "candidateIssueId": 3595,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 42,
+      "sourceIssueReference": "X-Men: Deadly Genesis #4",
+      "sourceRangeReference": "X-Men: Deadly Genesis #1-6",
+      "normalizedSeriesTitle": "X-Men: Deadly Genesis",
+      "seriesYear": 2005,
+      "issueNumber": "4",
+      "seriesId": 345,
+      "candidateIssueId": 3629,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 43,
+      "sourceIssueReference": "X-Men: Deadly Genesis #5",
+      "sourceRangeReference": "X-Men: Deadly Genesis #1-6",
+      "normalizedSeriesTitle": "X-Men: Deadly Genesis",
+      "seriesYear": 2005,
+      "issueNumber": "5",
+      "seriesId": 345,
+      "candidateIssueId": 3999,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 44,
+      "sourceIssueReference": "X-Men: Deadly Genesis #6",
+      "sourceRangeReference": "X-Men: Deadly Genesis #1-6",
+      "normalizedSeriesTitle": "X-Men: Deadly Genesis",
+      "seriesYear": 2005,
+      "issueNumber": "6",
+      "seriesId": 345,
+      "candidateIssueId": 3628,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 45,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #475",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "475",
+      "seriesId": 2258,
+      "candidateIssueId": 4434,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 46,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #476",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "476",
+      "seriesId": 2258,
+      "candidateIssueId": 4435,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 47,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #477",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "477",
+      "seriesId": 2258,
+      "candidateIssueId": 4753,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 48,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #478",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "478",
+      "seriesId": 2258,
+      "candidateIssueId": 5049,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 49,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #479",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "479",
+      "seriesId": 2258,
+      "candidateIssueId": 5201,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 50,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #480",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "480",
+      "seriesId": 2258,
+      "candidateIssueId": 5498,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 51,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #481",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "481",
+      "seriesId": 2258,
+      "candidateIssueId": 5631,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 52,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #482",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "482",
+      "seriesId": 2258,
+      "candidateIssueId": 5777,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 53,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #483",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "483",
+      "seriesId": 2258,
+      "candidateIssueId": 5942,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 54,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #484",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "484",
+      "seriesId": 2258,
+      "candidateIssueId": 6077,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 55,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #485",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "485",
+      "seriesId": 2258,
+      "candidateIssueId": 6223,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 56,
+      "sourceIssueReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire #486",
+      "sourceRangeReference": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 – #486)",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 1963,
+      "issueNumber": "486",
+      "seriesId": 2258,
+      "candidateIssueId": 13423,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 57,
+      "sourceIssueReference": "X-Men: Endangered Species #1",
+      "sourceRangeReference": "X-Men: Endangered Species (One-shot, back-up issues)",
+      "normalizedSeriesTitle": "X-Men: Endangered Species",
+      "seriesYear": 2007,
+      "issueNumber": "1",
+      "seriesId": 2402,
+      "candidateIssueId": 15874,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "CBH names the one-shot and an unspecified backup span together. The one-shot remains one issue; the proposed backup expansion is recorded separately and requires independent review."
+    }
+  ],
+  "packetDigest": "3c4f5233a33848ab3aee5abd7e8372e79eb650ec0ac22a13b57e571c4b428252",
+  "sourceGapResolutions": [
+    {
+      "sourcePosition": 28,
+      "previousSourceIssueReference": "Generation M #1",
+      "previousSourceRangeReference": "Generation M #1-5",
+      "previousNormalizedSeriesTitle": "Generation M",
+      "previousSeriesYear": null,
+      "previousIssueNumber": "1",
+      "resolutionKind": "owner-confirmed-identity",
+      "selectedIssueId": 17203,
+      "resolvedNormalizedSeriesTitle": "generation m",
+      "resolvedSeriesYear": 2005,
+      "resolvedIssueNumber": "1",
+      "checkedAt": "2026-12-08",
+      "auditBasis": "Owner-confirmed identity for Generation M (2005) #1, recorded by raymond-nassar on 2026-12-08. The configured metadata provider had no exact record when checked on 2026-12-07; no provider metadata or reading availability is inferred.",
+      "evidenceSources": [
+        {
+          "kind": "comic-book-herald-source",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "fandom-search-result",
+          "url": "https://marvel.fandom.com/wiki/Generation_M_Vol_1",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "owner-confirmation",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1778#issuecomment-7542450783",
+          "retrievedAt": "2026-12-08"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M%202005&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-series-lookup",
+          "url": "https://marvel.emreparker.com/v1/series/973/issues?limit=100&offset=0",
+          "retrievedAt": "2026-12-07"
+        }
+      ],
+      "identityEvidence": {
+        "kind": "owner-confirmed-identity",
+        "confirmingActor": "raymond-nassar",
+        "confirmedAt": "2026-12-08",
+        "issueId": 17203,
+        "label": "Generation M (2005) #1",
+        "url": "https://www.marvel.com/comics/issue/17203/",
+        "confirmationSource": "https://github.com/raymond-nassar/recap-page/issues/1778#issuecomment-7542450783"
+      },
+      "evidenceDigest": "587033b98c797936db4d106707a77ab805a6d8decf18b66d6292ea69d8c6b5ce"
+    },
+    {
+      "sourcePosition": 29,
+      "previousSourceIssueReference": "Generation M #2",
+      "previousSourceRangeReference": "Generation M #1-5",
+      "previousNormalizedSeriesTitle": "Generation M",
+      "previousSeriesYear": null,
+      "previousIssueNumber": "2",
+      "resolutionKind": "owner-confirmed-identity",
+      "selectedIssueId": 3209,
+      "resolvedNormalizedSeriesTitle": "generation m",
+      "resolvedSeriesYear": 2005,
+      "resolvedIssueNumber": "2",
+      "checkedAt": "2026-12-08",
+      "auditBasis": "Owner-confirmed identity for Generation M (2005) #2, recorded by raymond-nassar on 2026-12-08. The configured metadata provider had no exact record when checked on 2026-12-07; no provider metadata or reading availability is inferred.",
+      "evidenceSources": [
+        {
+          "kind": "comic-book-herald-source",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "fandom-search-result",
+          "url": "https://marvel.fandom.com/wiki/Generation_M_Vol_1",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "owner-confirmation",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1778#issuecomment-7542450783",
+          "retrievedAt": "2026-12-08"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M%202005&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-series-lookup",
+          "url": "https://marvel.emreparker.com/v1/series/973/issues?limit=100&offset=0",
+          "retrievedAt": "2026-12-07"
+        }
+      ],
+      "identityEvidence": {
+        "kind": "owner-confirmed-identity",
+        "confirmingActor": "raymond-nassar",
+        "confirmedAt": "2026-12-08",
+        "issueId": 3209,
+        "label": "Generation M (2005) #2",
+        "url": "https://www.marvel.com/comics/issue/3209/",
+        "confirmationSource": "https://github.com/raymond-nassar/recap-page/issues/1778#issuecomment-7542450783"
+      },
+      "evidenceDigest": "79300ba97aeac064ffd176454425a57232f6a5e53e0fec2c7412491f43a52572"
+    },
+    {
+      "sourcePosition": 30,
+      "previousSourceIssueReference": "Generation M #3",
+      "previousSourceRangeReference": "Generation M #1-5",
+      "previousNormalizedSeriesTitle": "Generation M",
+      "previousSeriesYear": null,
+      "previousIssueNumber": "3",
+      "resolutionKind": "owner-confirmed-identity",
+      "selectedIssueId": 3417,
+      "resolvedNormalizedSeriesTitle": "generation m",
+      "resolvedSeriesYear": 2005,
+      "resolvedIssueNumber": "3",
+      "checkedAt": "2026-12-08",
+      "auditBasis": "Owner-confirmed identity for Generation M (2005) #3, recorded by raymond-nassar on 2026-12-08. The configured metadata provider had no exact record when checked on 2026-12-07; no provider metadata or reading availability is inferred.",
+      "evidenceSources": [
+        {
+          "kind": "comic-book-herald-source",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "fandom-search-result",
+          "url": "https://marvel.fandom.com/wiki/Generation_M_Vol_1",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "owner-confirmation",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1778#issuecomment-7542450783",
+          "retrievedAt": "2026-12-08"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M%202005&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-series-lookup",
+          "url": "https://marvel.emreparker.com/v1/series/973/issues?limit=100&offset=0",
+          "retrievedAt": "2026-12-07"
+        }
+      ],
+      "identityEvidence": {
+        "kind": "owner-confirmed-identity",
+        "confirmingActor": "raymond-nassar",
+        "confirmedAt": "2026-12-08",
+        "issueId": 3417,
+        "label": "Generation M (2005) #3",
+        "url": "https://www.marvel.com/comics/issue/3417/",
+        "confirmationSource": "https://github.com/raymond-nassar/recap-page/issues/1778#issuecomment-7542450783"
+      },
+      "evidenceDigest": "7653d32073a722116f18fc664258d351254cff87d8651d563f93d154352e1b70"
+    },
+    {
+      "sourcePosition": 31,
+      "previousSourceIssueReference": "Generation M #4",
+      "previousSourceRangeReference": "Generation M #1-5",
+      "previousNormalizedSeriesTitle": "Generation M",
+      "previousSeriesYear": null,
+      "previousIssueNumber": "4",
+      "resolutionKind": "owner-confirmed-identity",
+      "selectedIssueId": 3532,
+      "resolvedNormalizedSeriesTitle": "generation m",
+      "resolvedSeriesYear": 2005,
+      "resolvedIssueNumber": "4",
+      "checkedAt": "2026-12-08",
+      "auditBasis": "Owner-confirmed identity for Generation M (2005) #4, recorded by raymond-nassar on 2026-12-08. The configured metadata provider had no exact record when checked on 2026-12-07; no provider metadata or reading availability is inferred.",
+      "evidenceSources": [
+        {
+          "kind": "comic-book-herald-source",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "fandom-search-result",
+          "url": "https://marvel.fandom.com/wiki/Generation_M_Vol_1",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "owner-confirmation",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1778#issuecomment-7542450783",
+          "retrievedAt": "2026-12-08"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M%202005&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-series-lookup",
+          "url": "https://marvel.emreparker.com/v1/series/973/issues?limit=100&offset=0",
+          "retrievedAt": "2026-12-07"
+        }
+      ],
+      "identityEvidence": {
+        "kind": "owner-confirmed-identity",
+        "confirmingActor": "raymond-nassar",
+        "confirmedAt": "2026-12-08",
+        "issueId": 3532,
+        "label": "Generation M (2005) #4",
+        "url": "https://www.marvel.com/comics/issue/3532/",
+        "confirmationSource": "https://github.com/raymond-nassar/recap-page/issues/1778#issuecomment-7542450783"
+      },
+      "evidenceDigest": "777584c1eff1b6eb5e06bb4ad712a753b2429220b16917e4485e8628f40b953a"
+    },
+    {
+      "sourcePosition": 32,
+      "previousSourceIssueReference": "Generation M #5",
+      "previousSourceRangeReference": "Generation M #1-5",
+      "previousNormalizedSeriesTitle": "Generation M",
+      "previousSeriesYear": null,
+      "previousIssueNumber": "5",
+      "resolutionKind": "owner-confirmed-identity",
+      "selectedIssueId": 3980,
+      "resolvedNormalizedSeriesTitle": "generation m",
+      "resolvedSeriesYear": 2005,
+      "resolvedIssueNumber": "5",
+      "checkedAt": "2026-12-08",
+      "auditBasis": "Owner-confirmed identity for Generation M (2005) #5, recorded by raymond-nassar on 2026-12-08. The configured metadata provider had no exact record when checked on 2026-12-07; no provider metadata or reading availability is inferred.",
+      "evidenceSources": [
+        {
+          "kind": "comic-book-herald-source",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "fandom-search-result",
+          "url": "https://marvel.fandom.com/wiki/Generation_M_Vol_1",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "owner-confirmation",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1778#issuecomment-7542450783",
+          "retrievedAt": "2026-12-08"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-search",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Generation%20M%202005&limit=100",
+          "retrievedAt": "2026-12-07"
+        },
+        {
+          "kind": "provider-series-lookup",
+          "url": "https://marvel.emreparker.com/v1/series/973/issues?limit=100&offset=0",
+          "retrievedAt": "2026-12-07"
+        }
+      ],
+      "identityEvidence": {
+        "kind": "owner-confirmed-identity",
+        "confirmingActor": "raymond-nassar",
+        "confirmedAt": "2026-12-08",
+        "issueId": 3980,
+        "label": "Generation M (2005) #5",
+        "url": "https://www.marvel.com/comics/issue/3980/",
+        "confirmationSource": "https://github.com/raymond-nassar/recap-page/issues/1778#issuecomment-7542450783"
+      },
+      "evidenceDigest": "6fed20d29d7cf6bc40d51f0ca57d51338e87378912727fd3a9bfb435ce2b5046"
+    }
+  ],
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Decimation successor packet: 57 source positions at 1 to 57. 52 positions keep the predecessor packet's provider identities unchanged. Positions 28 to 32, the predecessor gaps, are Generation M (2005) #1-5 as ids 17203, 3209, 3417, 3532 and 3980, each confirmed by the owner at https://github.com/raymond-nassar/recap-page/issues/1778#issuecomment-7542450783 (confirmingActor raymond-nassar, confirmedAt 2026-12-08; evidence digests 587033b9, 79300ba9, 7653d320, 777584c1, 6fed20d2). Positions 58 to 73 are not published and are retained as 16 excludedSourceReferences that exactly equal predecessor rows 58:15800 through 73:16441. Per owner Q112 no reader note is shown; the old note survives only as a source history reference. sourceCounts: 57 occurrences, 57 approved, gap 0.",
+    "reviewedAt": "2026-12-08T22:38:03.7519488-08:00"
+  }
+}

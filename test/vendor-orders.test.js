@@ -12,7 +12,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { digestJson } from '../scripts/lib/chapter-orders.mjs';
 import { buildMarkdown } from '../scripts/author-cbh-packet.mjs';
 import { digestCanonicalJson, packetDigestFor, validateFrozenPacket } from '../scripts/lib/cbh-inventory.mjs';
-import { writeOutputsAtomically } from '../scripts/vendor-orders.mjs';
+import { catalogEntryWriters, writeOutputsAtomically } from '../scripts/vendor-orders.mjs';
 import { encodeLegacyIdentityKey, parseChecklist } from '../src/js/lib/markdown.js';
 import { placeholderId } from '../scripts/lib/placeholder-id.mjs';
 
@@ -1520,4 +1520,26 @@ test('Ant-Man includes researched issues and preserves MAX policy exclusions', (
     },
     { count: 389, placeholders: 0, empty: 3 },
   );
+});
+
+test('a manifest writers field names a creator run the provider credits too rarely, and only that run', () => {
+  const credit = (name, role = 'writer') => ({ creators: [{ name, role }] });
+  const payload = { items: [credit('John Byrne'), ...Array.from({ length: 7 }, () => credit('John Byrne', 'penciler'))] };
+  assert.deepEqual(catalogEntryWriters({ id: 'derived' }, payload), []);
+  assert.deepEqual(catalogEntryWriters({ id: 'recorded', writers: ['John Byrne'] }, payload), ['John Byrne']);
+  for (const writers of [[], ['  John Byrne'], [7], 'John Byrne']) {
+    assert.throws(() => catalogEntryWriters({ id: 'bad', writers }, payload), /bad records writers/);
+  }
+
+  const manifest = JSON.parse(readFileSync(path.join(root, 'src/data/curated-lists.json'), 'utf8'));
+  const catalog = JSON.parse(readFileSync(path.join(root, 'src/data/catalog.json'), 'utf8'));
+  const recorded = (manifest.lists ?? manifest).filter((order) => Object.hasOwn(order, 'writers'));
+  assert.ok(recorded.length > 0);
+  for (const order of recorded) {
+    assert.equal(order.type, 'creator-run', `${order.id} records writers but is not a creator run`);
+    assert.deepEqual(catalog.lists.find(({ id }) => id === order.id).writers, order.writers);
+  }
+  for (const list of catalog.lists.filter(({ type }) => type === 'creator-run')) {
+    assert.ok(list.writers?.length, `${list.id} has no writer for the Creators page`);
+  }
 });

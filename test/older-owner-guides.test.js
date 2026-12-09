@@ -10,6 +10,8 @@ import { prepareOwnerGuideIdentityUpdate } from '../scripts/lib/owner-guide.mjs'
 import { readOwnerGuideRegistry } from '../scripts/lib/owner-guide-registry.mjs';
 import { assertCbhBaselinePayload } from '../scripts/lib/owner-cbh-baseline.mjs';
 import { hasDedicatedCbhOwnerScenario } from '../scripts/browser-owner-guide.mjs';
+import { beforePublishedCorrectionText } from './helpers/published-correction-history.mjs';
+import { PUBLISHED_CORRECTION_ROUTES } from '../scripts/lib/published-corrections.mjs';
 
 const read = (file) => readFile(new URL(`../${file}`, import.meta.url), 'utf8');
 const json = async (file) => JSON.parse(await read(file));
@@ -40,7 +42,7 @@ for (const [index, id] of CBH_OWNER_BASELINE_IDS.entries()) {
     ];
     const before = await Promise.all(protectedFiles.map(textHash));
     const generatedAt = '2026-10-22T20:00:00.000Z';
-    const proposal = await prepareOwnerGuideIdentityUpdate({
+    const request = {
       schemaVersion: 1, id, generatedAt,
       identities: [{
         sourcePosition: gap.sourcePosition, issueId, label, url,
@@ -48,7 +50,17 @@ for (const [index, id] of CBH_OWNER_BASELINE_IDS.entries()) {
         confirmationSource: 'https://github.com/raymond-nassar/recap-page/issues/1000#issuecomment-1000',
         confirmationRetrievedAt: '2026-10-22', providerStatus: 404, provider404At: '2026-10-22',
       }],
-    });
+    };
+    if (Object.hasOwn(PUBLISHED_CORRECTION_ROUTES, id)) {
+      // Item F corrected this guide after its packet was approved, so the packet route must refuse
+      // rather than rebuild the guide from rows the signed correction removed.
+      await assert.rejects(prepareOwnerGuideIdentityUpdate(request),
+        /differs from its approved packet because a signed published correction was applied; change its identities through the published correction route\./);
+      assert.deepEqual(await Promise.all(protectedFiles.map(textHash)), before,
+        'A refused identity update must not write any captured input or shipped output.');
+      return;
+    }
+    const proposal = await prepareOwnerGuideIdentityUpdate(request);
     assert.equal(proposal.status, 'awaiting-owner-approval');
     assert.equal(proposal.outputs.length, 8);
     assert.deepEqual(proposal.review.exactDuplicates, []);
@@ -97,7 +109,10 @@ test('the five CBH owner registrations preserve exact historical captures and ev
     const payloadFile = Object.keys(contract.cbhBaseline.files).find((file) =>
       file.startsWith('src/data/') && file.endsWith('.json'));
     const markdownFile = `src/data/orders/${id}.md`;
-    const payload = await json(payloadFile);
+    // Item F's pinned plans changed the Age of Apocalypse payload and checklist after this capture,
+    // so both are read as published before item F; the other four pass through unchanged.
+    const payload = JSON.parse(beforePublishedCorrectionText(payloadFile, await read(payloadFile)));
+    const markdownText = beforePublishedCorrectionText(markdownFile, await read(markdownFile));
     const original = JSON.parse(historicalText(contract.cbhBaseline.sourceCommit, payloadFile));
     const mapping = await json(`scripts/data/owner-mappings/${id}.json`);
     const additions = new Map(mapping.rows.filter((row) =>
@@ -119,12 +134,12 @@ test('the five CBH owner registrations preserve exact historical captures and ev
       const position = /<!-- mrt:source-occurrence=(\d+) -->/.exec(line);
       return position ? [[Number(position[1]), line]] : [];
     }));
-    const inverseMarkdown = (await read(markdownFile)).replace(/\r\n/g, '\n').split('\n').map((line) => {
+    const inverseMarkdown = markdownText.replace(/\r\n/g, '\n').split('\n').map((line) => {
       const position = /<!-- mrt:source-occurrence=(\d+) -->/.exec(line);
       return position && additions.has(Number(position[1])) ? originalLines.get(Number(position[1])) : line;
     }).join('\n');
     assert.equal(inverseMarkdown, originalMarkdown, 'Every unmodified checklist line must survive.');
-    assertCbhBaselinePayload(contract, mapping, payload, await read(markdownFile));
+    assertCbhBaselinePayload(contract, mapping, payload, markdownText);
     for (const [file, expected] of Object.entries(contract.cbhBaseline.files)) {
       assert.equal(hash(historicalText(contract.cbhBaseline.sourceCommit, file)), expected, file);
       if (file !== payloadFile && file !== markdownFile) assert.equal(await textHash(file), expected, file);

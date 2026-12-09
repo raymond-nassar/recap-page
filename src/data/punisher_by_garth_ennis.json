@@ -1,0 +1,1022 @@
+{
+  "id": "punisher-by-garth-ennis",
+  "name": "Garth Ennis's Punisher",
+  "description": "Frank Castle returns to New York for a dark, often funny war on organized crime.",
+  "source": null,
+  "sourceOrigin": "Selected by the Recap Page team",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T05:29:00.372Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 49,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 18977,
+      "title": "Punisher (2000) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18977/punisher_2000_1",
+      "seriesId": 3698,
+      "seriesName": "Punisher (2000 - 2001)",
+      "onSale": "2000-04-01T00:00:00+0000",
+      "mu": "2000-04-01T00:00:00+0000",
+      "digitalId": 6713,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/51894cb5d1245",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18978,
+      "title": "Punisher (2000) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18978/punisher_2000_2",
+      "seriesId": 3698,
+      "seriesName": "Punisher (2000 - 2001)",
+      "onSale": "2000-05-01T00:00:00+0000",
+      "mu": "2000-05-01T00:00:00+0000",
+      "digitalId": 6728,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/4bb69280c9a35",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18979,
+      "title": "Punisher (2000) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/18979/punisher_2000_3",
+      "seriesId": 3698,
+      "seriesName": "Punisher (2000 - 2001)",
+      "onSale": "2000-06-01T00:00:00+0000",
+      "mu": "2000-06-01T00:00:00+0000",
+      "digitalId": 6731,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/4bb6930e5d044",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18980,
+      "title": "Punisher (2000) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/18980/punisher_2000_4",
+      "seriesId": 3698,
+      "seriesName": "Punisher (2000 - 2001)",
+      "onSale": "2000-07-01T00:00:00+0000",
+      "mu": "2000-07-01T00:00:00+0000",
+      "digitalId": 6740,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/4bb69304ac6f2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18981,
+      "title": "Punisher (2000) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/18981/punisher_2000_5",
+      "seriesId": 3698,
+      "seriesName": "Punisher (2000 - 2001)",
+      "onSale": "2000-08-01T00:00:00+0000",
+      "mu": "2000-08-01T00:00:00+0000",
+      "digitalId": 6742,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/4bb692fd864a5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18982,
+      "title": "Punisher (2000) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/18982/punisher_2000_6",
+      "seriesId": 3698,
+      "seriesName": "Punisher (2000 - 2001)",
+      "onSale": "2000-09-01T00:00:00+0000",
+      "mu": "2000-09-01T00:00:00+0000",
+      "digitalId": 6744,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/4bb692f655e47",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18983,
+      "title": "Punisher (2000) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/18983/punisher_2000_7",
+      "seriesId": 3698,
+      "seriesName": "Punisher (2000 - 2001)",
+      "onSale": "2000-10-01T00:00:00+0000",
+      "mu": "2000-10-01T00:00:00+0000",
+      "digitalId": 10198,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/4bb692ecf05b4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Dillon",
+          "role": "penciler"
+        },
+        {
+          "name": "Garth Ennis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18984,
+      "title": "Punisher (2000) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/18984/punisher_2000_8",
+      "seriesId": 3698,
+      "seriesName": "Punisher (2000 - 2001)",
+      "onSale": "2000-11-01T00:00:00+0000",
+      "mu": "2000-11-01T00:00:00+0000",
+      "digitalId": 6747,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/4bb692e31c5cc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18985,
+      "title": "Punisher (2000) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/18985/punisher_2000_9",
+      "seriesId": 3698,
+      "seriesName": "Punisher (2000 - 2001)",
+      "onSale": "2000-12-01T00:00:00+0000",
+      "mu": "2000-12-01T00:00:00+0000",
+      "digitalId": 6749,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/4bb692d90554d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18986,
+      "title": "Punisher (2000) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/18986/punisher_2000_10",
+      "seriesId": 3698,
+      "seriesName": "Punisher (2000 - 2001)",
+      "onSale": "2001-01-01T00:00:00+0000",
+      "mu": "2001-01-01T00:00:00+0000",
+      "digitalId": 6715,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/58c991935f3b7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 22447,
+      "title": "Punisher (2000) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/22447/punisher_2000_11",
+      "seriesId": 3698,
+      "seriesName": "Punisher (2000 - 2001)",
+      "onSale": "2001-02-01T00:00:00+0000",
+      "mu": "2001-02-01T00:00:00+0000",
+      "digitalId": 10205,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/4bb6913113b7d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Dillon",
+          "role": "penciler"
+        },
+        {
+          "name": "Garth Ennis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22448,
+      "title": "Punisher (2000) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/22448/punisher_2000_12",
+      "seriesId": 3698,
+      "seriesName": "Punisher (2000 - 2001)",
+      "onSale": "2001-03-01T00:00:00+0000",
+      "mu": "2001-03-01T00:00:00+0000",
+      "digitalId": 10206,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/80/4bb6912b34a12",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Dillon",
+          "role": "penciler"
+        },
+        {
+          "name": "Garth Ennis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18958,
+      "title": "Punisher (2001) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18958/punisher_2001_1",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2001-06-13T00:00:00+0000",
+      "mu": "2001-06-13T00:00:00+0000",
+      "digitalId": 6714,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/51894d16b4f37",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18959,
+      "title": "Punisher (2001) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18959/punisher_2001_2",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2001-07-11T00:00:00+0000",
+      "mu": "2001-07-11T00:00:00+0000",
+      "digitalId": 6729,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/90/4bb71fcb2be1c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18960,
+      "title": "Punisher (2001) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/18960/punisher_2001_3",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2001-08-08T00:00:00+0000",
+      "mu": "2001-08-08T00:00:00+0000",
+      "digitalId": 6732,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/4bb71fc61c75d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18961,
+      "title": "Punisher (2001) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/18961/punisher_2001_4",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2001-09-12T00:00:00+0000",
+      "mu": "2001-09-12T00:00:00+0000",
+      "digitalId": 6741,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/4bb71f6ce9312",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18962,
+      "title": "Punisher (2001) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/18962/punisher_2001_5",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2001-10-10T00:00:00+0000",
+      "mu": "2001-10-10T00:00:00+0000",
+      "digitalId": 6743,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/649b294ad3600",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18963,
+      "title": "Punisher (2001) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/18963/punisher_2001_6",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2001-11-21T00:00:00+0000",
+      "mu": "2001-11-21T00:00:00+0000",
+      "digitalId": 6745,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/4bb71f57432b3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18964,
+      "title": "Punisher (2001) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/18964/punisher_2001_7",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2001-12-12T00:00:00+0000",
+      "mu": "2001-12-12T00:00:00+0000",
+      "digitalId": 6746,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/4bb71f526c024",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18965,
+      "title": "Punisher (2001) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/18965/punisher_2001_8",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-01-30T00:00:00+0000",
+      "mu": "2002-01-30T00:00:00+0000",
+      "digitalId": 6748,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/4bb71f4a51a9b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rodney Ramos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Lilly",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Zimmerman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18966,
+      "title": "Punisher (2001) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/18966/punisher_2001_9",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-02-13T00:00:00+0000",
+      "mu": "2002-02-13T00:00:00+0000",
+      "digitalId": 6750,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/4bb71ee32fa16",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Manuel Gutierrez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Peyer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18967,
+      "title": "Punisher (2001) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/18967/punisher_2001_10",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-03-13T00:00:00+0000",
+      "mu": "2002-03-13T00:00:00+0000",
+      "digitalId": 6716,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/4bb71dc864885",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Manuel Gutierrez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Peyer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18968,
+      "title": "Punisher (2001) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/18968/punisher_2001_11",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-04-17T00:00:00+0000",
+      "mu": "2002-04-17T00:00:00+0000",
+      "digitalId": 6718,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/4bb71dc39b6d1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Manuel Gutierrez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Peyer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18969,
+      "title": "Punisher (2001) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/18969/punisher_2001_12",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-05-15T00:00:00+0000",
+      "mu": "2002-05-15T00:00:00+0000",
+      "digitalId": 6720,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/70/4bb71da066bab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Manuel Gutierrez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Peyer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18970,
+      "title": "Punisher (2001) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/18970/punisher_2001_13",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-06-12T00:00:00+0000",
+      "mu": "2002-06-12T00:00:00+0000",
+      "digitalId": 6721,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/4bb71d87cdf86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18971,
+      "title": "Punisher (2001) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/18971/punisher_2001_14",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-08-28T00:00:00+0000",
+      "mu": "2002-08-28T00:00:00+0000",
+      "digitalId": 6722,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/4bb71d75db029",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18972,
+      "title": "Punisher (2001) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/18972/punisher_2001_15",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-09-04T00:00:00+0000",
+      "mu": "2002-09-04T00:00:00+0000",
+      "digitalId": 6723,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/4bb71d71147c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18973,
+      "title": "Punisher (2001) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/18973/punisher_2001_16",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-10-02T00:00:00+0000",
+      "mu": "2002-10-02T00:00:00+0000",
+      "digitalId": 6724,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/4bb71d57c19f2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18974,
+      "title": "Punisher (2001) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/18974/punisher_2001_17",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-10-30T00:00:00+0000",
+      "mu": "2002-10-30T00:00:00+0000",
+      "digitalId": 6725,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/90/59bbecdfd15a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18975,
+      "title": "Punisher (2001) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/18975/punisher_2001_18",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-11-13T00:00:00+0000",
+      "mu": "2002-11-13T00:00:00+0000",
+      "digitalId": 6726,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/4bb71d2b7c2cf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18976,
+      "title": "Punisher (2001) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/18976/punisher_2001_19",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-12-11T00:00:00+0000",
+      "mu": "2002-12-11T00:00:00+0000",
+      "digitalId": 6727,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/4bb71c14823bc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17174,
+      "title": "Punisher (2001) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/17174/punisher_2001_20",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-01-01T00:00:00+0000",
+      "mu": "2003-01-01T00:00:00+0000",
+      "digitalId": 4334,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/4bb682d2784e9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17175,
+      "title": "Punisher (2001) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/17175/punisher_2001_21",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-02-05T00:00:00+0000",
+      "mu": "2003-02-05T00:00:00+0000",
+      "digitalId": 4333,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/55bfd42d22b56",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17176,
+      "title": "Punisher (2001) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/17176/punisher_2001_22",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-02-19T00:00:00+0000",
+      "mu": "2003-02-19T00:00:00+0000",
+      "digitalId": 4332,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/4bb682c53dd99",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17177,
+      "title": "Punisher (2001) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/17177/punisher_2001_23",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-03-19T00:00:00+0000",
+      "mu": "2003-03-19T00:00:00+0000",
+      "digitalId": 4337,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/a0/4bb682c04a045",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17178,
+      "title": "Punisher (2001) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/17178/punisher_2001_24",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-04-09T00:00:00+0000",
+      "mu": "2003-04-09T00:00:00+0000",
+      "digitalId": 4336,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/f0/4bb682bb4cac7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17179,
+      "title": "Punisher (2001) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/17179/punisher_2001_25",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-04-23T00:00:00+0000",
+      "mu": "2003-04-23T00:00:00+0000",
+      "digitalId": 4335,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/4bb682b69754c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17180,
+      "title": "Punisher (2001) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/17180/punisher_2001_26",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-05-14T00:00:00+0000",
+      "mu": "2003-05-14T00:00:00+0000",
+      "digitalId": 4701,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/4bc37b328867d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17155,
+      "title": "Punisher (2001) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/17155/punisher_2001_27",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-05-28T00:00:00+0000",
+      "mu": "2003-05-28T00:00:00+0000",
+      "digitalId": 4779,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/4bc350ea2b473",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17156,
+      "title": "Punisher (2001) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/17156/punisher_2001_28",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-06-11T00:00:00+0000",
+      "mu": "2003-06-11T00:00:00+0000",
+      "digitalId": 4780,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/50/4bc350d23bad3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 34318,
+      "title": "Punisher (2001) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/34318/punisher_2001_29",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-07-09T00:00:00+0000",
+      "mu": "2003-07-09T00:00:00+0000",
+      "digitalId": 14405,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/70/50b4472a24b2c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Kennedy",
+          "role": "penciler"
+        },
+        {
+          "name": "Garth Ennis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 34319,
+      "title": "Punisher (2001) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/34319/punisher_2001_30",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-08-13T00:00:00+0000",
+      "mu": "2003-08-13T00:00:00+0000",
+      "digitalId": 14406,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/50b4491780d53",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Kennedy",
+          "role": "penciler"
+        },
+        {
+          "name": "Garth Ennis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 34320,
+      "title": "Punisher (2001) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/34320/punisher_2001_31",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-09-10T00:00:00+0000",
+      "mu": "2003-09-10T00:00:00+0000",
+      "digitalId": 14407,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/50b4483d085e3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Kennedy",
+          "role": "penciler"
+        },
+        {
+          "name": "Garth Ennis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 34321,
+      "title": "Punisher (2001) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/34321/punisher_2001_32",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-09-24T00:00:00+0000",
+      "mu": "2003-09-24T00:00:00+0000",
+      "digitalId": 14410,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/50b44995ed219",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Dillon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Garth Ennis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 114,
+      "title": "Punisher (2001) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/114/punisher_2001_33",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-10-08T00:00:00+0000",
+      "mu": "2003-10-08T00:00:00+0000",
+      "digitalId": 6735,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/55bfd704d200c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 113,
+      "title": "Punisher (2001) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/113/punisher_2001_34",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-10-22T00:00:00+0000",
+      "mu": "2003-10-22T00:00:00+0000",
+      "digitalId": 6736,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/55bfdb914e179",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 112,
+      "title": "Punisher (2001) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/112/punisher_2001_35",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-11-12T00:00:00+0000",
+      "mu": "2003-11-12T00:00:00+0000",
+      "digitalId": 6737,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/55bfdc5ce82a0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 111,
+      "title": "Punisher (2001) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/111/punisher_2001_36",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-11-26T00:00:00+0000",
+      "mu": "2003-11-26T00:00:00+0000",
+      "digitalId": 6738,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/55c0fc1d289ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 97,
+      "title": "Punisher (2001) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/97/punisher_2001_37",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-12-24T00:00:00+0000",
+      "mu": "2003-12-24T00:00:00+0000",
+      "digitalId": 6739,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/55c1020dcb77c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    }
+  ]
+}

@@ -1,0 +1,1126 @@
+{
+  "id": "daredevil-by-brian-michael-bendis",
+  "name": "Daredevil by Brian Michael Bendis",
+  "description": "Matt Murdock protects Hell's Kitchen while a new threat closes in on his double life as Daredevil. Issues by other writers in between are left out.",
+  "source": null,
+  "sourceOrigin": "Selected by the Recap Page team",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T10:16:18.419Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 55,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 15616,
+      "title": "Daredevil (1998) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/15616/daredevil_1998_16",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2001-05-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1670,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5b435d1a3e757",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Mack",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15617,
+      "title": "Daredevil (1998) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/15617/daredevil_1998_17",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2001-06-01T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 5560,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/563273fd9d5e8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "David Mack",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Quesada",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15618,
+      "title": "Daredevil (1998) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/15618/daredevil_1998_18",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2001-07-01T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 5571,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/57276c8918cb2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "David Mack",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15619,
+      "title": "Daredevil (1998) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/15619/daredevil_1998_19",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2001-08-01T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 5581,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/57276d77f274b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "David Mack",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15627,
+      "title": "Daredevil (1998) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/15627/daredevil_1998_26",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2001-12-15T00:00:00+0000",
+      "mu": "2008-02-11T00:00:00+0000",
+      "digitalId": 5599,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/70/5727637552032",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15628,
+      "title": "Daredevil (1998) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/15628/daredevil_1998_27",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-01-01T00:00:00+0000",
+      "mu": "2010-06-30T00:00:00+0000",
+      "digitalId": 5600,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/f0/5727693524246",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15629,
+      "title": "Daredevil (1998) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/15629/daredevil_1998_28",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-02-01T00:00:00+0000",
+      "mu": "2002-02-01T00:00:00+0000",
+      "digitalId": 5601,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/57277032da8a8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15630,
+      "title": "Daredevil (1998) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/15630/daredevil_1998_29",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-03-01T00:00:00+0000",
+      "mu": "2008-03-31T00:00:00+0000",
+      "digitalId": 5602,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/572778b3e0a2a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 44,
+      "creators": []
+    },
+    {
+      "issueId": 15632,
+      "title": "Daredevil (1998) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/15632/daredevil_1998_30",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-04-01T00:00:00+0000",
+      "mu": "2008-04-07T00:00:00+0000",
+      "digitalId": 5604,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/03/514c9954b0547",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15633,
+      "title": "Daredevil (1998) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/15633/daredevil_1998_31",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-05-01T00:00:00+0000",
+      "mu": "2008-04-14T00:00:00+0000",
+      "digitalId": 5605,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/514c99cc90d8e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15634,
+      "title": "Daredevil (1998) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/15634/daredevil_1998_32",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-06-01T00:00:00+0000",
+      "mu": "2008-04-21T00:00:00+0000",
+      "digitalId": 5606,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/4bb7b822b926b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15635,
+      "title": "Daredevil (1998) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/15635/daredevil_1998_33",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-07-01T00:00:00+0000",
+      "mu": "2008-05-05T00:00:00+0000",
+      "digitalId": 5607,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5727a1af23991",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 44,
+      "creators": []
+    },
+    {
+      "issueId": 15636,
+      "title": "Daredevil (1998) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/15636/daredevil_1998_34",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-08-01T00:00:00+0000",
+      "mu": "2008-06-02T00:00:00+0000",
+      "digitalId": 5608,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/a0/514ca5a023952",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15637,
+      "title": "Daredevil (1998) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/15637/daredevil_1998_35",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-09-01T00:00:00+0000",
+      "mu": "2008-06-09T00:00:00+0000",
+      "digitalId": 5609,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/5727abc79900f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15638,
+      "title": "Daredevil (1998) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/15638/daredevil_1998_36",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-10-01T00:00:00+0000",
+      "mu": "2008-06-16T00:00:00+0000",
+      "digitalId": 5610,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/5727b39e2f546",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15639,
+      "title": "Daredevil (1998) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/15639/daredevil_1998_37",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-11-01T00:00:00+0000",
+      "mu": "2008-06-30T00:00:00+0000",
+      "digitalId": 5611,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5728aedf11726",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15640,
+      "title": "Daredevil (1998) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/15640/daredevil_1998_38",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-12-01T00:00:00+0000",
+      "mu": "2002-12-01T00:00:00+0000",
+      "digitalId": 5612,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/03/57277078333dd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Manuel Gutierrez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15641,
+      "title": "Daredevil (1998) #39",
+      "number": "39",
+      "url": "https://www.marvel.com/comics/issue/15641/daredevil_1998_39",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-01-01T00:00:00+0000",
+      "mu": "2003-01-01T00:00:00+0000",
+      "digitalId": 5613,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/572772023def9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Manuel Gutierrez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15643,
+      "title": "Daredevil (1998) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/15643/daredevil_1998_40",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-02-01T00:00:00+0000",
+      "mu": "2003-02-01T00:00:00+0000",
+      "digitalId": 5615,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/90/572772f074360",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15644,
+      "title": "Daredevil (1998) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/15644/daredevil_1998_41",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-03-15T00:00:00+0000",
+      "mu": "2008-07-28T00:00:00+0000",
+      "digitalId": 5616,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/70/5727bb6adedcf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15645,
+      "title": "Daredevil (1998) #42",
+      "number": "42",
+      "url": "https://www.marvel.com/comics/issue/15645/daredevil_1998_42",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-03-25T00:00:00+0000",
+      "mu": "2008-08-11T00:00:00+0000",
+      "digitalId": 5617,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5727bdbd2a655",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15646,
+      "title": "Daredevil (1998) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/15646/daredevil_1998_43",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-04-01T00:00:00+0000",
+      "mu": "2008-08-18T00:00:00+0000",
+      "digitalId": 5618,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/5727bf6b30686",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15647,
+      "title": "Daredevil (1998) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/15647/daredevil_1998_44",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-04-15T00:00:00+0000",
+      "mu": "2008-08-25T00:00:00+0000",
+      "digitalId": 5619,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5727a5a405c68",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15648,
+      "title": "Daredevil (1998) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/15648/daredevil_1998_45",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-05-01T00:00:00+0000",
+      "mu": "2008-09-08T00:00:00+0000",
+      "digitalId": 5620,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/70/57279e4d48357",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15649,
+      "title": "Daredevil (1998) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/15649/daredevil_1998_46",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-06-01T00:00:00+0000",
+      "mu": "2008-09-15T00:00:00+0000",
+      "digitalId": 5621,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/70/5727987d1991a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 15650,
+      "title": "Daredevil (1998) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/15650/daredevil_1998_47",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-07-01T00:00:00+0000",
+      "mu": "2008-10-06T00:00:00+0000",
+      "digitalId": 5623,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/e0/572781f025585",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 15651,
+      "title": "Daredevil (1998) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/15651/daredevil_1998_48",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-08-01T00:00:00+0000",
+      "mu": "2008-10-13T00:00:00+0000",
+      "digitalId": 5624,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/57277bedd6034",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 15652,
+      "title": "Daredevil (1998) #49",
+      "number": "49",
+      "url": "https://www.marvel.com/comics/issue/15652/daredevil_1998_49",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-09-01T00:00:00+0000",
+      "mu": "2008-10-20T00:00:00+0000",
+      "digitalId": 5625,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/20/572778d21d468",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 15654,
+      "title": "Daredevil (1998) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/15654/daredevil_1998_50",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-10-01T00:00:00+0000",
+      "mu": "2008-10-27T00:00:00+0000",
+      "digitalId": 5627,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/57277b6a37ce7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 389,
+      "title": "Daredevil (1998) #56",
+      "number": "56",
+      "url": "https://www.marvel.com/comics/issue/389/daredevil_1998_56",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2004-01-21T00:00:00+0000",
+      "mu": "2004-01-21T00:00:00+0000",
+      "digitalId": 5633,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/57277fa704a8c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 294,
+      "title": "Daredevil (1998) #57",
+      "number": "57",
+      "url": "https://www.marvel.com/comics/issue/294/daredevil_1998_57",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2004-02-18T00:00:00+0000",
+      "mu": "2008-12-15T00:00:00+0000",
+      "digitalId": 5634,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/5727805f3e036",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 415,
+      "title": "Daredevil (1998) #58",
+      "number": "58",
+      "url": "https://www.marvel.com/comics/issue/415/daredevil_1998_58",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2004-03-17T00:00:00+0000",
+      "mu": "2008-12-22T00:00:00+0000",
+      "digitalId": 5635,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/5727810c8e66d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 481,
+      "title": "Daredevil (1998) #59",
+      "number": "59",
+      "url": "https://www.marvel.com/comics/issue/481/daredevil_1998_59",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2004-04-21T00:00:00+0000",
+      "mu": "2008-12-29T00:00:00+0000",
+      "digitalId": 5636,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/572781d374f5c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 647,
+      "title": "Daredevil (1998) #60",
+      "number": "60",
+      "url": "https://www.marvel.com/comics/issue/647/daredevil_1998_60",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2004-05-19T00:00:00+0000",
+      "mu": "2009-01-05T00:00:00+0000",
+      "digitalId": 5638,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/57278298b2bb6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 708,
+      "title": "Daredevil (1998) #61",
+      "number": "61",
+      "url": "https://www.marvel.com/comics/issue/708/daredevil_1998_61",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2004-06-16T00:00:00+0000",
+      "mu": "2009-01-12T00:00:00+0000",
+      "digitalId": 5639,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/00/57278372e5660",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 542,
+      "title": "Daredevil (1998) #62",
+      "number": "62",
+      "url": "https://www.marvel.com/comics/issue/542/daredevil_1998_62",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2004-07-21T00:00:00+0000",
+      "mu": "2009-01-19T00:00:00+0000",
+      "digitalId": 5640,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/50/5727844f5186e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 513,
+      "title": "Daredevil (1998) #63",
+      "number": "63",
+      "url": "https://www.marvel.com/comics/issue/513/daredevil_1998_63",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2004-08-18T00:00:00+0000",
+      "mu": "2009-01-26T00:00:00+0000",
+      "digitalId": 5641,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/90/5727851a88f86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 831,
+      "title": "Daredevil (1998) #64",
+      "number": "64",
+      "url": "https://www.marvel.com/comics/issue/831/daredevil_1998_64",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2004-09-15T00:00:00+0000",
+      "mu": "2009-02-02T00:00:00+0000",
+      "digitalId": 5642,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/572785e2790da",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 853,
+      "title": "Daredevil (1998) #65",
+      "number": "65",
+      "url": "https://www.marvel.com/comics/issue/853/daredevil_1998_65",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2004-09-29T00:00:00+0000",
+      "mu": "2009-02-09T00:00:00+0000",
+      "digitalId": 5643,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/572786ad0f550",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 909,
+      "title": "Daredevil (1998) #66",
+      "number": "66",
+      "url": "https://www.marvel.com/comics/issue/909/daredevil_1998_66",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2004-10-27T00:00:00+0000",
+      "mu": "2009-02-16T00:00:00+0000",
+      "digitalId": 5644,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/90/572787643041b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18,
+      "title": "Daredevil (1998) #67",
+      "number": "67",
+      "url": "https://www.marvel.com/comics/issue/18/daredevil_1998_67",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2004-11-24T00:00:00+0000",
+      "mu": "2009-02-23T00:00:00+0000",
+      "digitalId": 5645,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/d0/5727882d64025",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1420,
+      "title": "Daredevil (1998) #68",
+      "number": "68",
+      "url": "https://www.marvel.com/comics/issue/1420/daredevil_1998_68",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2004-12-15T00:00:00+0000",
+      "mu": "2009-03-02T00:00:00+0000",
+      "digitalId": 5646,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/03/572795c90e027",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1518,
+      "title": "Daredevil (1998) #69",
+      "number": "69",
+      "url": "https://www.marvel.com/comics/issue/1518/daredevil_1998_69",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-01-19T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1701,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/5727968375c39",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1618,
+      "title": "Daredevil (1998) #70",
+      "number": "70",
+      "url": "https://www.marvel.com/comics/issue/1618/daredevil_1998_70",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-02-16T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1702,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/d0/5727972d12545",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1757,
+      "title": "Daredevil (1998) #71",
+      "number": "71",
+      "url": "https://www.marvel.com/comics/issue/1757/daredevil_1998_71",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-03-23T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1703,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/572797fbcf1b4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1862,
+      "title": "Daredevil (1998) #72",
+      "number": "72",
+      "url": "https://www.marvel.com/comics/issue/1862/daredevil_1998_72",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-04-27T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1704,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/572798b44110b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1965,
+      "title": "Daredevil (1998) #73",
+      "number": "73",
+      "url": "https://www.marvel.com/comics/issue/1965/daredevil_1998_73",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-05-18T00:00:00+0000",
+      "mu": "2005-05-18T00:00:00+0000",
+      "digitalId": 1705,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/30/57279974d65a0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 2067,
+      "title": "Daredevil (1998) #74",
+      "number": "74",
+      "url": "https://www.marvel.com/comics/issue/2067/daredevil_1998_74",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-06-15T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1706,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/30/57279a2961467",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 2174,
+      "title": "Daredevil (1998) #75",
+      "number": "75",
+      "url": "https://www.marvel.com/comics/issue/2174/daredevil_1998_75",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-07-20T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1707,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/57279ac594c00",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 2298,
+      "title": "Daredevil (1998) #76",
+      "number": "76",
+      "url": "https://www.marvel.com/comics/issue/2298/daredevil_1998_76",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-08-24T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1708,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/57470b733fd27",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 2483,
+      "title": "Daredevil (1998) #77",
+      "number": "77",
+      "url": "https://www.marvel.com/comics/issue/2483/daredevil_1998_77",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-09-28T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1709,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/572d0c49d36ad",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 2484,
+      "title": "Daredevil (1998) #78",
+      "number": "78",
+      "url": "https://www.marvel.com/comics/issue/2484/daredevil_1998_78",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-10-26T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1710,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/572d0d466f69f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 3042,
+      "title": "Daredevil (1998) #79",
+      "number": "79",
+      "url": "https://www.marvel.com/comics/issue/3042/daredevil_1998_79",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-11-23T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1711,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/572d0d43e66be",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 3146,
+      "title": "Daredevil (1998) #80",
+      "number": "80",
+      "url": "https://www.marvel.com/comics/issue/3146/daredevil_1998_80",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-12-28T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1712,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/572d0d47330c9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 3369,
+      "title": "Daredevil (1998) #81",
+      "number": "81",
+      "url": "https://www.marvel.com/comics/issue/3369/daredevil_1998_81",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2006-01-25T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1713,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/e0/56d7581d7996f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    }
+  ]
+}

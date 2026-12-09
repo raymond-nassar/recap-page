@@ -514,37 +514,49 @@
     },
     {
       "id": "x-men-red-2022",
-      "insertionAnchor": { "beforeId": "judgment-day" },
+      "insertionAnchor": {
+        "beforeId": "judgment-day"
+      },
       "rowCount": 18,
       "surface": "modern-timeline"
     },
     {
       "id": "fantastic-four-by-ryan-north",
-      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "insertionAnchor": {
+        "beforeId": "blood-hunt"
+      },
       "rowCount": 33,
       "surface": "creators"
     },
     {
       "id": "ultimate-spider-man-2024",
-      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "insertionAnchor": {
+        "beforeId": "blood-hunt"
+      },
       "rowCount": 24,
       "surface": "creators"
     },
     {
       "id": "the-ultimates-by-deniz-camp",
-      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "insertionAnchor": {
+        "beforeId": "blood-hunt"
+      },
       "rowCount": 24,
       "surface": "creators"
     },
     {
       "id": "doom-2024",
-      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "insertionAnchor": {
+        "beforeId": "blood-hunt"
+      },
       "rowCount": 1,
       "surface": "creators"
     },
     {
       "id": "aliens-vs-avengers",
-      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "insertionAnchor": {
+        "beforeId": "blood-hunt"
+      },
       "rowCount": 4,
       "surface": "creators"
     },
@@ -639,6 +651,222 @@
         "beforeId": "scarlet-witch-best-of"
       },
       "rowCount": 67
+    },
+    {
+      "id": "daredevil-by-frank-miller",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 33,
+      "surface": "creators"
+    },
+    {
+      "id": "fantastic-four-by-john-byrne",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 68,
+      "surface": "creators"
+    },
+    {
+      "id": "new-avengers-2004-by-brian-michael-bendis",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 74,
+      "surface": "creators"
+    },
+    {
+      "id": "new-avengers-2010-by-brian-michael-bendis",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 36,
+      "surface": "creators"
+    },
+    {
+      "id": "punisher-by-garth-ennis",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 49,
+      "surface": "creators"
+    },
+    {
+      "id": "ultimate-comics-spider-man-by-brian-michael-bendis",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 29,
+      "surface": "creators"
+    },
+    {
+      "id": "ultimate-spider-man-by-brian-michael-bendis",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 163,
+      "surface": "creators"
+    },
+    {
+      "id": "age-of-apocalypse-selected-stories",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 44
+    },
+    {
+      "id": "captain-america-by-ed-brubaker",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 115,
+      "surface": "creators"
+    },
+    {
+      "id": "infinity",
+      "insertionAnchor": {
+        "beforeId": "x-men-battle-of-the-atom"
+      },
+      "rowCount": 86,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "decimation",
+      "insertionAnchor": {
+        "beforeId": "spider-man-the-other"
+      },
+      "rowCount": 57,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "age-of-ultron",
+      "insertionAnchor": {
+        "beforeId": "avengers-enemy-within"
+      },
+      "rowCount": 25,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "avengers-vs-x-men",
+      "insertionAnchor": {
+        "beforeId": "minimum-carnage"
+      },
+      "rowCount": 74,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "fear-itself",
+      "insertionAnchor": {
+        "beforeId": "x-men-schism"
+      },
+      "rowCount": 154,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "original-sin",
+      "insertionAnchor": {
+        "beforeId": "axis"
+      },
+      "rowCount": 56,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "wolverine-1982",
+      "insertionAnchor": {
+        "beforeId": "marvel-super-heroes-secret-wars"
+      },
+      "rowCount": 4
+    },
+    {
+      "id": "silver-surfer-thanos-quest",
+      "insertionAnchor": {
+        "beforeId": "x-tinction-agenda"
+      },
+      "rowCount": 7
+    },
+    {
+      "id": "weapon-x-1991",
+      "insertionAnchor": {
+        "beforeId": "operation-galactic-storm"
+      },
+      "rowCount": 13
+    },
+    {
+      "id": "hulk-future-imperfect-1992",
+      "insertionAnchor": {
+        "beforeId": "dead-mans-hand"
+      },
+      "rowCount": 2
+    },
+    {
+      "id": "wolverine-1988-100",
+      "insertionAnchor": {
+        "beforeId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order"
+      },
+      "rowCount": 1
+    },
+    {
+      "id": "inhumans-1998",
+      "insertionAnchor": {
+        "beforeId": "spider-man-identity-crisis"
+      },
+      "rowCount": 12
+    },
+    {
+      "id": "avengers-ultron-unlimited",
+      "insertionAnchor": {
+        "beforeId": "ultimate-marvel-intro"
+      },
+      "rowCount": 4
+    },
+    {
+      "id": "thor-by-walt-simonson",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 46,
+      "surface": "creators"
+    },
+    {
+      "id": "new-avengers-2013-by-jonathan-hickman",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 33,
+      "surface": "creators"
+    },
+    {
+      "id": "silver-surfer-by-dan-slott",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 29,
+      "surface": "creators"
+    },
+    {
+      "id": "hawkeye-by-matt-fraction",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 22,
+      "surface": "creators"
+    },
+    {
+      "id": "new-x-men-by-grant-morrison",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 43,
+      "surface": "creators"
+    },
+    {
+      "id": "daredevil-by-brian-michael-bendis",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 55,
+      "surface": "creators"
     }
   ]
 }

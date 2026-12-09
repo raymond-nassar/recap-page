@@ -4577,8 +4577,8 @@ const SCENARIOS = [
       };
       // Young readers stays separate; the thirteen essential Spotlights add only Best of guides.
       t.check('desktop All, Complete, and Best of counts classify Adam exactly once',
-        desktop.all.readings === 87 && desktop.all.stories === 87
-        && desktop.all.cards === 87 && desktop.all.adamCards === 1
+        desktop.all.readings === 93 && desktop.all.stories === 93
+        && desktop.all.cards === 93 && desktop.all.adamCards === 1
         && desktop.complete.readings === 38 && desktop.complete.stories === 38
         && desktop.complete.cards === 38 && desktop.complete.adamCards === 1
         && desktop.bestOf.readings === 23 && desktop.bestOf.stories === 23
@@ -4593,8 +4593,8 @@ const SCENARIOS = [
         overflow: await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),
       };
       t.check('narrow All, Complete, and Best of counts preserve Adam without horizontal overflow',
-        narrow.all.readings === 87 && narrow.all.stories === 87
-        && narrow.all.cards === 87 && narrow.all.adamCards === 1
+        narrow.all.readings === 93 && narrow.all.stories === 93
+        && narrow.all.cards === 93 && narrow.all.adamCards === 1
         && narrow.complete.readings === 38 && narrow.complete.stories === 38
         && narrow.complete.cards === 38 && narrow.complete.adamCards === 1
         && narrow.bestOf.readings === 23 && narrow.bestOf.stories === 23
@@ -5702,8 +5702,8 @@ const SCENARIOS = [
       });
       await page.waitForSelector(cardSelector, { timeout: 15000 });
       const cardText = await page.$eval(cardSelector, (node) => node.textContent);
-      t.check('the actual Deadpool card reports 38 issues without a gap disclosure',
-        cardText.includes('38 comics') && !cardText.includes('gap'), cardText);
+      t.check('the actual Deadpool card reports 45 issues without a gap disclosure',
+        cardText.includes('45 comics') && !cardText.includes('gap'), cardText);
 
       await click(page, `${cardSelector} [data-act="preview"]`);
       await page.waitForSelector('#preview[open]', { timeout: 15000 });
@@ -5721,8 +5721,8 @@ const SCENARIOS = [
           maxTitles: titles.filter((title) => title?.startsWith('Deadpool MAX')),
         };
       });
-      t.check('import keeps 38 issues in eight collections with no MAX row',
-        imported.count === 38 && imported.collections === 8 && imported.maxTitles.length === 0,
+      t.check('import keeps 45 issues in eight collections with no MAX row',
+        imported.count === 45 && imported.collections === 8 && imported.maxTitles.length === 0,
         JSON.stringify(imported));
 
       await click(page, '#preview-add [data-act="main"]');
@@ -5734,7 +5734,7 @@ const SCENARIOS = [
       await openFullOrder(page);
       const rendered = await page.$$eval('#rows .row .rt', (rows) => rows.map((row) => row.textContent.trim()));
       t.check('the Reading List renders every imported issue and no MAX title',
-        rendered.length === 38 && rendered.every((title) => !title.startsWith('Deadpool MAX')),
+        rendered.length === 45 && rendered.every((title) => !title.startsWith('Deadpool MAX')),
         JSON.stringify(rendered));
       t.check('the Deadpool actual-data journey makes no external request and raises no browser error',
         externalRequests.length === 0 && browserErrors.length === 0,
@@ -9049,25 +9049,43 @@ const SCENARIOS = [
       const rgb = (value) => parseColour((value?.match(/rgba?\((\d+), (\d+), (\d+)/) ?? []).slice(1, 4).join(' ')) ?? null;
       const measured = { light: {}, dark: {}, forced: {} };
       const painted = [];
+      // Waits out every finite running animation, the view's arrival fade included, then two frames.
+      // Keeping only transitions measured spotlights-sort at 1.862 on a 13,024px Spotlights page in
+      // lane 7's merge 0d02c05f: its text was painted part way through the view-enter fade.
+      const settle = () => page.evaluate(async () => {
+        for (let round = 0; round < 5; round += 1) {
+          const pending = document.getAnimations().filter((animation) => animation.playState === 'running'
+            && animation.effect?.getComputedTiming().endTime !== Infinity);
+          if (!pending.length) break;
+          await Promise.all(pending.map((animation) => animation.finished.catch(() => {})));
+        }
+        await new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
+      });
       for (const [route, selector] of pages) {
         await page.evaluate((hash) => { location.hash = hash; }, `#/${route}`);
         await page.waitForSelector(`#view-${route}:not([hidden])`, { timeout: 15000 });
         if (route !== 'add') await page.waitForSelector(selector, { visible: true, timeout: 15000 });
         else await page.waitForSelector(selector, { timeout: 15000 });
+        await settle();
         for (const theme of ['light', 'dark']) {
           await page.evaluate((value) => { document.documentElement.dataset.theme = value; }, theme);
           await page.mouse.move(0, 0);
-          // A theme switch fades colors, so read only once every transition has finished.
-          await page.evaluate(() =>           Promise.all(document.getAnimations().filter((animation) => animation instanceof CSSTransition).map((animation) => animation.finished.catch(() => {}))));
+          // A theme switch fades colors, so read only once every animation has finished.
+          await settle();
           measured[theme][route] = await read(selector);
           if (route === 'add') continue;
           // The dropdown's own text against its own painted fill, read from the screen.
-          for (const spot of await page.$$eval(selector, (nodes) => nodes.map((node) => {
-            node.scrollIntoView({ block: 'center' });
-            const box = node.getBoundingClientRect();
-            return { id: node.id, x: Math.round(box.left), y: Math.round(box.top), width: Math.round(box.width),
-              height: Math.round(box.height), scrollX, scrollY };
-          }))) {
+          const count = await page.$$eval(selector, (nodes) => nodes.length);
+          for (let index = 0; index < count; index += 1) {
+            await page.$$eval(selector, (nodes, at) => nodes[at].scrollIntoView({ block: 'center' }), index);
+            await settle();
+            const spot = await page.$$eval(selector, (nodes, at) => {
+              const box = nodes[at].getBoundingClientRect();
+              const { width, height } = visualViewport;
+              return { id: nodes[at].id, x: Math.round(box.left), y: Math.round(box.top), width: Math.round(box.width),
+                height: Math.round(box.height), scrollX, scrollY,
+                onScreen: box.left >= 0 && box.top >= 0 && box.right <= width && box.bottom <= height };
+            }, index);
             const row = Math.round(spot.height / 2);
             const shot = decodePng(await page.screenshot({
               clip: { x: spot.x + spot.scrollX, y: spot.y + spot.scrollY, width: spot.width, height: spot.height },
@@ -9075,7 +9093,8 @@ const SCENARIOS = [
             }));
             const fill = shot.pixel(4, row);
             const text = Array.from({ length: Math.max(0, Math.min(spot.width - 48, 200) - 12) }, (_, i) => shot.pixel(12 + i, row));
-            painted.push({ route, theme, id: spot.id, text: Math.max(0, ...text.map((pixel) => ratio(pixel, fill))) });
+            painted.push({ route, theme, id: spot.id, onScreen: spot.onScreen,
+              text: Math.max(0, ...text.map((pixel) => ratio(pixel, fill))) });
           }
         }
         await page.emulateMediaFeatures([{ name: 'forced-colors', value: 'active' }]);
@@ -9095,7 +9114,7 @@ const SCENARIOS = [
           JSON.stringify({ reference, counted, differing }));
       }
       t.check('every dropdown\'s painted text clears 4.5:1 against its own fill, in both themes',
-        painted.length >= 12 && painted.every(({ text }) => text >= 4.5), JSON.stringify(painted));
+        painted.length >= 12 && painted.every(({ text, onScreen }) => onScreen && text >= 4.5), JSON.stringify(painted));
       const [forcedReference] = measured.forced.add;
       const forcedDiffering = Object.entries(measured.forced).flatMap(([route, selects]) => selects.map((select) => ({ route, select })))
         .filter(({ select }) => ['appearance', 'borderTopStyle', 'borderTopWidth', 'borderTopColor', 'color', 'backgroundColor']
@@ -25757,9 +25776,10 @@ async function runLongCollectionNavigation(page, t) {
     const ageExpected = ux10AgeCards('marvel-knights-heroes-return');
     const ageIds = await ageVector('marvel-knights-heroes-return');
     const ageOptions = await page.$$eval('#age-marvel-knights-heroes-return-navigation option', (nodes) => nodes.filter((node) => node.value).map((node) => node.value.slice(6)));
-    receipt('LC02', '82 cards rather than 78 stops', ageExpected.map(({ id }) => id), ageIds, {
-      cards82: ageIds.length === 82, chapters75: ageIds.filter((id) => id.includes('marvel-knights-to-planet-x-')).length === 75,
-      guides7: ageIds.filter((id) => !id.includes('marvel-knights-to-planet-x-')).length === 7,
+    // Inhumans (1998) and Avengers: Ultron Unlimited (5.3.0) make it 84 cards with nine guides.
+    receipt('LC02', '84 cards rather than 78 stops', ageExpected.map(({ id }) => id), ageIds, {
+      cards84: ageIds.length === 84, chapters75: ageIds.filter((id) => id.includes('marvel-knights-to-planet-x-')).length === 75,
+      guides9: ageIds.filter((id) => !id.includes('marvel-knights-to-planet-x-')).length === 9,
       cardOrder: isDeepStrictEqual(ageIds, ageExpected.map(({ id }) => id)), optionOrder: isDeepStrictEqual(ageIds, ageOptions),
     });
     const lastAgeId = ageExpected.at(-1).id;
@@ -25783,10 +25803,11 @@ async function runLongCollectionNavigation(page, t) {
     // 66 since this release: the nineteen Civil War to Secret Invasion storylines (#1594), the
     // Avengers Disassembled tie-ins and the two Dark Reign and Siege lists (#1626) join the era, and
     // the one before Civil War moves each variant one place later. Fantastic Four by Jonathan Hickman
-    // (#1685) makes it 67, after every variant.
+    // (#1685) makes it 67, after every variant. Decimation (5.3.0) joins before Civil War and moves
+    // each variant one place later again, and Fear Itself makes it 69, after every variant.
     receipt('LC03', 'independent cards and exact chronology', expectedEvent, eventIds, {
-      cards67: eventIds.length === 67, fullOrder: isDeepStrictEqual(eventIds, expectedEvent),
-      variantsExact: eventIds[10] === 'list:civil-war' && eventIds[11] === 'list:civil-war-essential' && eventIds[13] === 'list:civil-war-avengers',
+      cards69: eventIds.length === 69, fullOrder: isDeepStrictEqual(eventIds, expectedEvent),
+      variantsExact: eventIds[11] === 'list:civil-war' && eventIds[12] === 'list:civil-war-essential' && eventIds[14] === 'list:civil-war-avengers',
       crossEra3: UX10_LONG.stops.filter((stop) => stop.year === 2004).every((stop) => eventIds.includes(`list:${stop.stepId}`)),
       linksAndActionKeysRetained: isDeepStrictEqual(linksBefore, linksAfter),
     });
@@ -25794,10 +25815,11 @@ async function runLongCollectionNavigation(page, t) {
     enter('LC04 reusable long leaves and small exclusion');
     // The Krakoa phase lists (#1619) add two to Fresh Start and three to the current era; the Modern
     // Timeline additions add three more to Fresh Start and nineteen to the current era, and the six
-    // owner-selected Critic's Picks lists add six more to the current era.
+    // owner-selected Critic's Picks lists add six more to the current era. Weapon X, Hulk: Future
+    // Imperfect and Wolverine #88 to 100 (5.3.0) add three to the early modern era.
     for (const [key, count, last] of [
       ['fresh-start', 19, 'king-in-black'], ['current', 50, 'avengers-armageddon'],
-      ['early-modern', 18, 'operation-zero-tolerance'],
+      ['early-modern', 21, 'operation-zero-tolerance'],
     ]) {
       await ageReady(key);
       const ids = await ageVector(key);
@@ -25812,11 +25834,21 @@ async function runLongCollectionNavigation(page, t) {
       });
       await measureJump('LC04', `${key} late keyboard`, `#age-${key}-navigation`, `entry:list:${last}`, `list:${last}`, true);
     }
+    // Avengers vs. X-Men, Age of Ultron, Infinity and Original Sin (5.3.0) take Marvel NOW from 11 to
+    // 15 cards, past the twelve at which an era gains the jump form, so the Silver Age carries the
+    // small exclusion now and Marvel NOW keeps its variants check.
     await ageReady('marvel-now');
-    const small = await ageVector('marvel-now');
-    receipt('LC04', 'small Marvel NOW retains variants', 11, small, {
-      count11: small.length === 11, bothHickmanVariants: small.includes('list:hickman-minimal') && small.includes('list:hickman-full'),
-      noForm: !(await page.$('#age-marvel-now-navigation form')),
+    const marvelNow = await ageVector('marvel-now');
+    receipt('LC04', 'Marvel NOW retains variants', 15, marvelNow, {
+      count15: marvelNow.length === 15, bothHickmanVariants: marvelNow.includes('list:hickman-minimal') && marvelNow.includes('list:hickman-full'),
+      order: isDeepStrictEqual(marvelNow, ux10AgeCards('marvel-now').map(({ id }) => id)),
+      form: Boolean(await page.$('#age-marvel-now-navigation form')),
+    });
+    await ageReady('silver');
+    const small = await ageVector('silver');
+    receipt('LC04', 'small Silver Age has no form', 5, small, {
+      count5: small.length === 5, order: isDeepStrictEqual(small, ux10AgeCards('silver').map(({ id }) => id)),
+      noForm: !(await page.$('#age-silver-navigation form')),
     });
 
     // One screen, one answer (#897, 2026-10-26): Next unfinished stop is the stop You are here marks,

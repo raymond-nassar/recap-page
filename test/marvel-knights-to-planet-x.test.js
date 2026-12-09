@@ -36,6 +36,7 @@ const currentOverlaps = [
     id !== 'captain-america-reading-order-modern-marvel-era'
   )),
   ['daredevil-best-of', 19],
+  ['daredevil-by-brian-michael-bendis', 29],
   ['daredevil-reading-order', 73],
   ['doctor-octopus-otto-octavius-reading-order', 15],
   ['emma-frost-reading-order', 33],
@@ -49,8 +50,10 @@ const currentOverlaps = [
   ['mcu-prep-spider-man-brand-new-day', 6],
   ['mcu-prep-the-incredible-hulk-2008', 6],
   ['modern-x-men-fast-track', 42],
+  ['new-x-men-by-grant-morrison', 43],
   ['nightcrawler-best-of', 16],
   ['professor-x-reading-order', 4],
+  ['punisher-by-garth-ennis', 38],
   ['punisher-reading-order', 38],
   ['question-of-the-week-do-you-have-a-hulk-reading-order', 32],
   ['runaways-reading-order', 12],
@@ -119,7 +122,12 @@ test('Marvel Knights to Planet X remains a hidden 487-issue partition parent', a
   const children = catalog.lists.filter((entry) => /^marvel-knights-to-planet-x-\d{2}$/.test(entry.id));
 
   assert.ok(manifestIndex >= 0);
-  assert.equal(manifest.lists[manifestIndex + 1].id, 'spider-man-identity-crisis');
+  // Inhumans (1998) shares the 1998 timeline and its signed packet anchors it before
+  // spider-man-identity-crisis, so it now sits between the two; it shares none of this guide's ids.
+  assert.deepEqual(
+    manifest.lists.slice(manifestIndex + 1, manifestIndex + 3).map((entry) => entry.id),
+    ['inhumans-1998', 'spider-man-identity-crisis'],
+  );
   assert.equal(manifest.lists[manifestIndex].sourceFile, 'marvel-knights-to-planet-x.md');
   assert.equal(manifest.lists[manifestIndex].out, guideFile);
   assert.equal(manifest.lists[manifestIndex].partitionFile, 'marvel-knights-to-planet-x-lists.json');

@@ -21,17 +21,17 @@ const pick = (id, characters) => ({
 // The reviewed list of names the Critic's Picks dropdown offers today. A pick added or relabelled
 // later changes this list, which fails here so the new label is classified before it ships.
 const REVIEWED_NAMES = [
-  'Annihilus', 'Apocalypse', 'Avengers', 'Blade', 'Caiera', 'Captain America',
-  'Captain Marvel', 'Carnage', 'Carol Danvers', 'Cyclops', 'Daredevil', 'Destiny', 'Doctor Doom',
+  'Adam Warlock', 'Annihilus', 'Apocalypse', 'Avengers', 'Blade', 'Cable', 'Caiera', 'Captain America',
+  'Captain Marvel', 'Carnage', 'Carol Danvers', 'Cyclops', 'Daredevil', 'Deadpool', 'Destiny', 'Doctor Doom',
   'Doctor Strange', 'Drax the Destroyer', 'Emma Frost', 'Fantastic Four', 'Future Foundation',
   'Galactus', 'Gamma Flight', 'Gamora', 'Ghost Rider', 'Hawkeye', 'Heroes for Hire', 'Hulk', 'Human Torch',
   'Invisible Woman', 'Iron Man', 'Jean Grey', 'Kang the Conqueror', 'Kitty Pryde', 'Korg',
-  'Kraven the Hunter', 'Layla Miller', 'Legion', 'Loki', 'Magneto', 'Mary Jane Watson', 'Miek',
+  'Kraven the Hunter', 'Lady Deadpool', 'Layla Miller', 'Legion', 'Loki', 'Magneto', 'Mary Jane Watson', 'Miek',
   'Mister Fantastic', 'Moira X', 'Moon Knight', 'Mystique', 'New Mutants', 'Nick Fury', 'Nova',
   'Phil Sheldon', 'Phoenix', 'Punisher', 'Quicksilver', 'Ronan the Accuser', 'Runaways',
   'Scarlet Witch', 'She-Hulk', 'Silver Surfer', 'Sinister Six', 'Spider-Man', 'Star-Lord', 'Storm',
   'Sunfire', 'Super-Skrull', 'Thanos', 'The Maker', 'The Thing', 'The Ultimates', 'Thor', 'Venom',
-  'Winter Soldier', 'Wolverine', 'X-Factor', 'X-Man', 'X-Men', 'Young Avengers',
+  'Winter Soldier', 'Wolverine', 'X-Factor', 'X-Force', 'X-Man', 'X-Men', 'Young Avengers',
 ];
 
 test('Critic\'s Picks names merge only verified aliases and set aside places, peoples and titles', () => {

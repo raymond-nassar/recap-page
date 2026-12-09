@@ -1,0 +1,911 @@
+{
+  "id": "daredevil-by-frank-miller",
+  "name": "Frank Miller's Daredevil",
+  "description": "Frank Miller writes and draws Daredevil, adding Elektra, the Hand and Bullseye's rivalry, then returns for Born Again.",
+  "source": null,
+  "sourceOrigin": "Selected by the Recap Page team",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T05:28:50.982Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 33,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 8149,
+      "title": "Daredevil (1964) #168",
+      "number": "168",
+      "url": "https://www.marvel.com/comics/issue/8149/daredevil_1964_168",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-01-01T00:00:00+0000",
+      "mu": "1981-01-01T00:00:00+0000",
+      "digitalId": 5559,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/5b4cded1df562",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8150,
+      "title": "Daredevil (1964) #169",
+      "number": "169",
+      "url": "https://www.marvel.com/comics/issue/8150/daredevil_1964_169",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-03-01T00:00:00+0000",
+      "mu": "1981-03-01T00:00:00+0000",
+      "digitalId": 1671,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/5b4cea056a55d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8152,
+      "title": "Daredevil (1964) #170",
+      "number": "170",
+      "url": "https://www.marvel.com/comics/issue/8152/daredevil_1964_170",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-05-01T00:00:00+0000",
+      "mu": "1981-05-01T00:00:00+0000",
+      "digitalId": 5561,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/5b4cf8a36f895",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8153,
+      "title": "Daredevil (1964) #171",
+      "number": "171",
+      "url": "https://www.marvel.com/comics/issue/8153/daredevil_1964_171",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-06-01T00:00:00+0000",
+      "mu": "1981-06-01T00:00:00+0000",
+      "digitalId": 5562,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/5b4de8203a067",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8154,
+      "title": "Daredevil (1964) #172",
+      "number": "172",
+      "url": "https://www.marvel.com/comics/issue/8154/daredevil_1964_172",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-07-01T00:00:00+0000",
+      "mu": "1981-07-01T00:00:00+0000",
+      "digitalId": 5563,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5b4df571bc7e9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8155,
+      "title": "Daredevil (1964) #173",
+      "number": "173",
+      "url": "https://www.marvel.com/comics/issue/8155/daredevil_1964_173",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-08-01T00:00:00+0000",
+      "mu": "1981-08-01T00:00:00+0000",
+      "digitalId": 5564,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/70/5b4e005a212e6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8156,
+      "title": "Daredevil (1964) #174",
+      "number": "174",
+      "url": "https://www.marvel.com/comics/issue/8156/daredevil_1964_174",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-09-01T00:00:00+0000",
+      "mu": "1981-09-01T00:00:00+0000",
+      "digitalId": 5565,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5b4e0993c6fbd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8157,
+      "title": "Daredevil (1964) #175",
+      "number": "175",
+      "url": "https://www.marvel.com/comics/issue/8157/daredevil_1964_175",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-10-01T00:00:00+0000",
+      "mu": "1981-10-01T00:00:00+0000",
+      "digitalId": 5566,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5b4e156c7eee7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8158,
+      "title": "Daredevil (1964) #176",
+      "number": "176",
+      "url": "https://www.marvel.com/comics/issue/8158/daredevil_1964_176",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-11-01T00:00:00+0000",
+      "mu": "1981-11-01T00:00:00+0000",
+      "digitalId": 5567,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/f0/5b4e1e5b73adb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8159,
+      "title": "Daredevil (1964) #177",
+      "number": "177",
+      "url": "https://www.marvel.com/comics/issue/8159/daredevil_1964_177",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-12-01T00:00:00+0000",
+      "mu": "1981-12-01T00:00:00+0000",
+      "digitalId": 5568,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/5b4e377d16480",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8160,
+      "title": "Daredevil (1964) #178",
+      "number": "178",
+      "url": "https://www.marvel.com/comics/issue/8160/daredevil_1964_178",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-01-01T00:00:00+0000",
+      "mu": "1982-01-01T00:00:00+0000",
+      "digitalId": 5569,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5b4e42f44f2d1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8161,
+      "title": "Daredevil (1964) #179",
+      "number": "179",
+      "url": "https://www.marvel.com/comics/issue/8161/daredevil_1964_179",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-02-01T00:00:00+0000",
+      "mu": "1982-02-01T00:00:00+0000",
+      "digitalId": 5570,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5b4e4aa8143fa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8163,
+      "title": "Daredevil (1964) #180",
+      "number": "180",
+      "url": "https://www.marvel.com/comics/issue/8163/daredevil_1964_180",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-03-01T00:00:00+0000",
+      "mu": "1982-03-01T00:00:00+0000",
+      "digitalId": 5572,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/5b4f3840bfe5c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8164,
+      "title": "Daredevil (1964) #181",
+      "number": "181",
+      "url": "https://www.marvel.com/comics/issue/8164/daredevil_1964_181",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-04-01T00:00:00+0000",
+      "mu": "1982-04-01T00:00:00+0000",
+      "digitalId": 1672,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/4bc47aaa7154d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8165,
+      "title": "Daredevil (1964) #182",
+      "number": "182",
+      "url": "https://www.marvel.com/comics/issue/8165/daredevil_1964_182",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-05-01T00:00:00+0000",
+      "mu": "1982-05-01T00:00:00+0000",
+      "digitalId": 5573,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/b0/4bb6eb3513be2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8166,
+      "title": "Daredevil (1964) #183",
+      "number": "183",
+      "url": "https://www.marvel.com/comics/issue/8166/daredevil_1964_183",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-06-01T00:00:00+0000",
+      "mu": "1982-06-01T00:00:00+0000",
+      "digitalId": 5574,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/70/4bb6eb3026420",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8167,
+      "title": "Daredevil (1964) #184",
+      "number": "184",
+      "url": "https://www.marvel.com/comics/issue/8167/daredevil_1964_184",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-07-01T00:00:00+0000",
+      "mu": "1982-07-01T00:00:00+0000",
+      "digitalId": 5575,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/5b4f8dbf20fdd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8168,
+      "title": "Daredevil (1964) #185",
+      "number": "185",
+      "url": "https://www.marvel.com/comics/issue/8168/daredevil_1964_185",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-08-01T00:00:00+0000",
+      "mu": "1982-08-01T00:00:00+0000",
+      "digitalId": 5576,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/4bb6eb2626aa6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8169,
+      "title": "Daredevil (1964) #186",
+      "number": "186",
+      "url": "https://www.marvel.com/comics/issue/8169/daredevil_1964_186",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-09-01T00:00:00+0000",
+      "mu": "1982-09-01T00:00:00+0000",
+      "digitalId": 5577,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/4bb6e9746f961",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8170,
+      "title": "Daredevil (1964) #187",
+      "number": "187",
+      "url": "https://www.marvel.com/comics/issue/8170/daredevil_1964_187",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-10-01T00:00:00+0000",
+      "mu": "1982-10-01T00:00:00+0000",
+      "digitalId": 5578,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/4bb6e96fac954",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8171,
+      "title": "Daredevil (1964) #188",
+      "number": "188",
+      "url": "https://www.marvel.com/comics/issue/8171/daredevil_1964_188",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-11-10T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 5579,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/f0/58658fed6676f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8172,
+      "title": "Daredevil (1964) #189",
+      "number": "189",
+      "url": "https://www.marvel.com/comics/issue/8172/daredevil_1964_189",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-12-01T00:00:00+0000",
+      "mu": "1982-12-01T00:00:00+0000",
+      "digitalId": 5580,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/4bb6e96a780db",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8174,
+      "title": "Daredevil (1964) #190",
+      "number": "190",
+      "url": "https://www.marvel.com/comics/issue/8174/daredevil_1964_190",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1983-01-01T00:00:00+0000",
+      "mu": "1983-01-01T00:00:00+0000",
+      "digitalId": 5582,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/4bb6e9655a77e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8175,
+      "title": "Daredevil (1964) #191",
+      "number": "191",
+      "url": "https://www.marvel.com/comics/issue/8175/daredevil_1964_191",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1983-02-01T00:00:00+0000",
+      "mu": "1983-02-01T00:00:00+0000",
+      "digitalId": 1673,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5b50ef4dd147c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Terry Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8206,
+      "title": "Daredevil (1964) #219",
+      "number": "219",
+      "url": "https://www.marvel.com/comics/issue/8206/daredevil_1964_219",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1985-06-01T00:00:00+0000",
+      "mu": "1985-06-01T00:00:00+0000",
+      "digitalId": 1677,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/4bc47a93ecdf1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Gerry Talaoc",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8214,
+      "title": "Daredevil (1964) #226",
+      "number": "226",
+      "url": "https://www.marvel.com/comics/issue/8214/daredevil_1964_226",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-01-01T00:00:00+0000",
+      "mu": "1986-01-01T00:00:00+0000",
+      "digitalId": 1683,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/4bc479a96b76e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dennis Janke",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Mazzucchelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Dennis O'neil",
+          "role": "writer"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8215,
+      "title": "Daredevil (1964) #227",
+      "number": "227",
+      "url": "https://www.marvel.com/comics/issue/8215/daredevil_1964_227",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-02-01T00:00:00+0000",
+      "mu": "1986-02-01T00:00:00+0000",
+      "digitalId": 610,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/a0/5b4f5ddbaa5b0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8216,
+      "title": "Daredevil (1964) #228",
+      "number": "228",
+      "url": "https://www.marvel.com/comics/issue/8216/daredevil_1964_228",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-03-01T00:00:00+0000",
+      "mu": "1986-03-01T00:00:00+0000",
+      "digitalId": 611,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/5b4f6a9f94309",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8217,
+      "title": "Daredevil (1964) #229",
+      "number": "229",
+      "url": "https://www.marvel.com/comics/issue/8217/daredevil_1964_229",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-04-01T00:00:00+0000",
+      "mu": "1986-04-01T00:00:00+0000",
+      "digitalId": 612,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/5b4f88f9d8a3c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8219,
+      "title": "Daredevil (1964) #230",
+      "number": "230",
+      "url": "https://www.marvel.com/comics/issue/8219/daredevil_1964_230",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-05-01T00:00:00+0000",
+      "mu": "1986-05-01T00:00:00+0000",
+      "digitalId": 613,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5b4f918732cb5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8220,
+      "title": "Daredevil (1964) #231",
+      "number": "231",
+      "url": "https://www.marvel.com/comics/issue/8220/daredevil_1964_231",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-06-01T00:00:00+0000",
+      "mu": "1986-06-01T00:00:00+0000",
+      "digitalId": 615,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5b4f9af44717f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8221,
+      "title": "Daredevil (1964) #232",
+      "number": "232",
+      "url": "https://www.marvel.com/comics/issue/8221/daredevil_1964_232",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-07-01T00:00:00+0000",
+      "mu": "1986-07-01T00:00:00+0000",
+      "digitalId": 619,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5b508b52cff26",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8222,
+      "title": "Daredevil (1964) #233",
+      "number": "233",
+      "url": "https://www.marvel.com/comics/issue/8222/daredevil_1964_233",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-08-01T00:00:00+0000",
+      "mu": "1986-08-01T00:00:00+0000",
+      "digitalId": 620,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5b50997a18a3e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

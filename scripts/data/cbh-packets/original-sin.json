@@ -1,0 +1,629 @@
+{
+  "schemaVersion": 1,
+  "id": "original-sin",
+  "inventoryId": "original-sin",
+  "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-19-original-sin/",
+  "sourceSection": "Original Sin Issue By Issue Reading List",
+  "sourceRetrievedAt": "2026-12-07",
+  "sourceProvider": "comic-book-herald",
+  "sourceBoundary": "Owner-selected issue-sequence candidate: all whole-issue entries in the Original Sin issue-by-issue section, from Original Sin #0 through Uncanny X-Men #25 before Next. Collected-edition-only references are documented separately and are not assigned issue-sequence positions. Independent source and mapping review remain pending.",
+  "excludedSourceReferences": [
+    "Introductory commentary and collected editions are outside the owner-selected issue-sequence boundary.",
+    "Deadpool #34 is listed in the Original Sin Companion collection description but not the selected issue sequence.",
+    "Original Sin: Thor & Loki #5.5 is listed in the Original Sin Companion collection description but not the selected issue sequence.",
+    "Amazing Spider-Man #6 is listed in the Original Sin Companion collection description but not the selected issue sequence.",
+    "Guardians of the Galaxy #20 is listed in the Original Sin Companion collection description but not the selected issue sequence.",
+    "The Original Sin Hardcover description separately names Point One Watcher story without an issue number; a distinct issue identity is not established by this comparison.",
+    "Next guide link and subsequent support and reader interactions"
+  ],
+  "canonicalSourcePositions": true,
+  "expectedCount": 56,
+  "proposedManifest": {
+    "id": "original-sin",
+    "name": "Original Sin",
+    "description": "The Watcher's murder exposes secrets across the Marvel Universe.",
+    "type": "event",
+    "depth": "complete",
+    "beginner": false,
+    "coverIssueId": 49491,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-19-original-sin/",
+    "sourceSection": "Original Sin Issue By Issue Reading List",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "original_sin.json",
+    "characters": [
+      "Watcher",
+      "Nick Fury",
+      "Captain America",
+      "Iron Man"
+    ],
+    "expect": 56,
+    "timeline": 2014,
+    "sourceFile": "original-sin.md"
+  },
+  "insertionAnchor": {
+    "beforeId": "axis"
+  },
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Reconciliation sourceRows equal exact lines of the retained source.txt in order across the whole section up to \"Next:\", with no unused issue lines inside the span (56 source rows; the only discrepancies are fresh versus older reference text, and the fresh text equals the source line). Snapshot hash recomputed. Every mapping identity equals the provider index record by seriesId and issue number (0 mismatches, 0 missing). Packet and mapping IDs equal, positions ascending and contiguous, no duplicate IDs. Packet original-sin.packet.json packetDigest c6567c157964cb5cd5d63963bed4de1126a502ce3401df5d6d52dd05c974f6fd before sourceReview.",
+    "reviewedAt": "2026-12-08T11:32:02.9242049-08:00"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Original Sin #0: Who is The Watcher?",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "0",
+      "seriesId": 18681,
+      "candidateIssueId": 50642,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Original Sin #1",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "1",
+      "seriesId": 18681,
+      "candidateIssueId": 49491,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Mighty Avengers #10",
+      "normalizedSeriesTitle": "Mighty Avengers",
+      "seriesYear": 2013,
+      "issueNumber": "10",
+      "seriesId": 18309,
+      "candidateIssueId": 48325,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Original Sin #2",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "2",
+      "seriesId": 18681,
+      "candidateIssueId": 49498,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 5,
+      "sourceIssueReference": "Nova #18",
+      "normalizedSeriesTitle": "Nova",
+      "seriesYear": 2013,
+      "issueNumber": "18",
+      "seriesId": 16411,
+      "candidateIssueId": 48798,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 6,
+      "sourceIssueReference": "Original Sin: Hulk vs. Iron Man #1",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "3.1",
+      "seriesId": 18681,
+      "candidateIssueId": 50850,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source labels this tie-in Original Sin: Hulk vs. Iron Man #1; its alternate Original Sin number is 3.1. This numbering translation requires independent review."
+    },
+    {
+      "sourcePosition": 7,
+      "sourceIssueReference": "Original Sin: Hulk vs. Iron Man #2 (3.2)",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "3.2",
+      "seriesId": 18681,
+      "candidateIssueId": 50891,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source labels this tie-in Original Sin: Hulk vs. Iron Man #2 (3.2); its alternate Original Sin number is 3.2. This numbering translation requires independent review."
+    },
+    {
+      "sourcePosition": 8,
+      "sourceIssueReference": "Original Sin: Hulk vs. Iron Man #3 (3.3)",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "3.3",
+      "seriesId": 18681,
+      "candidateIssueId": 50895,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source labels this tie-in Original Sin: Hulk vs. Iron Man #3 (3.3); its alternate Original Sin number is 3.3. This numbering translation requires independent review."
+    },
+    {
+      "sourcePosition": 9,
+      "sourceIssueReference": "Original Sin: Hulk vs. Iron Man #4 (3.4)",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "3.4",
+      "seriesId": 18681,
+      "candidateIssueId": 50925,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source labels this tie-in Original Sin: Hulk vs. Iron Man #4 (3.4); its alternate Original Sin number is 3.4. This numbering translation requires independent review."
+    },
+    {
+      "sourcePosition": 10,
+      "sourceIssueReference": "Thor & Loki: The Tenth Realm (Original Sin #5.1)",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "5.1",
+      "seriesId": 18681,
+      "candidateIssueId": 50888,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source labels this tie-in Thor & Loki: The Tenth Realm (Original Sin #5.1); its alternate Original Sin number is 5.1. This numbering translation requires independent review."
+    },
+    {
+      "sourcePosition": 11,
+      "sourceIssueReference": "Thor & Loki: The Tenth Realm #2 (Original Sin #5.2)",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "5.2",
+      "seriesId": 18681,
+      "candidateIssueId": 50892,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source labels this tie-in Thor & Loki: The Tenth Realm #2 (Original Sin #5.2); its alternate Original Sin number is 5.2. This numbering translation requires independent review."
+    },
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "Thor & Loki: The Tenth Realm #3 (Original Sin #5.3)",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "5.3",
+      "seriesId": 18681,
+      "candidateIssueId": 50926,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source labels this tie-in Thor & Loki: The Tenth Realm #3 (Original Sin #5.3); its alternate Original Sin number is 5.3. This numbering translation requires independent review."
+    },
+    {
+      "sourcePosition": 13,
+      "sourceIssueReference": "Thor & Loki: The Tenth Realm #4 (Original Sin #5.4)",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "5.4",
+      "seriesId": 18681,
+      "candidateIssueId": 50927,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source labels this tie-in Thor & Loki: The Tenth Realm #4 (Original Sin #5.4); its alternate Original Sin number is 5.4. This numbering translation requires independent review."
+    },
+    {
+      "sourcePosition": 14,
+      "sourceIssueReference": "Amazing Spider-Man #4",
+      "normalizedSeriesTitle": "The Amazing Spider-Man",
+      "seriesYear": 2014,
+      "issueNumber": "4",
+      "seriesId": 17285,
+      "candidateIssueId": 45803,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Amazing Spider-Man #4; the provider series is The Amazing Spider-Man (2014 - 2015). This alias match requires independent review."
+    },
+    {
+      "sourcePosition": 15,
+      "sourceIssueReference": "Amazing Spider-Man #5",
+      "normalizedSeriesTitle": "The Amazing Spider-Man",
+      "seriesYear": 2014,
+      "issueNumber": "5",
+      "seriesId": 17285,
+      "candidateIssueId": 45804,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source names Amazing Spider-Man #5; the provider series is The Amazing Spider-Man (2014 - 2015). This alias match requires independent review."
+    },
+    {
+      "sourcePosition": 16,
+      "sourceIssueReference": "Original Sin: Secret Avengers Infinite Comic #1",
+      "normalizedSeriesTitle": "Original Sin: Secret Avengers Infinite Comic",
+      "seriesYear": 2014,
+      "issueNumber": "1",
+      "seriesId": 19032,
+      "candidateIssueId": 50851,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 17,
+      "sourceIssueReference": "Deadpool #29",
+      "normalizedSeriesTitle": "Deadpool",
+      "seriesYear": 2012,
+      "issueNumber": "29",
+      "seriesId": 16542,
+      "candidateIssueId": 48617,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 18,
+      "sourceIssueReference": "Fantastic Four #6",
+      "normalizedSeriesTitle": "Fantastic Four",
+      "seriesYear": 2014,
+      "issueNumber": "6",
+      "seriesId": 18700,
+      "candidateIssueId": 49776,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 19,
+      "sourceIssueReference": "Fantastic Four #7",
+      "normalizedSeriesTitle": "Fantastic Four",
+      "seriesYear": 2014,
+      "issueNumber": "7",
+      "seriesId": 18700,
+      "candidateIssueId": 49777,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 20,
+      "sourceIssueReference": "Fantastic Four #8",
+      "normalizedSeriesTitle": "Fantastic Four",
+      "seriesYear": 2014,
+      "issueNumber": "8",
+      "seriesId": 18700,
+      "candidateIssueId": 49778,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 21,
+      "sourceIssueReference": "Daredevil #6",
+      "normalizedSeriesTitle": "Daredevil",
+      "seriesYear": 2014,
+      "issueNumber": "6",
+      "seriesId": 18457,
+      "candidateIssueId": 49036,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 22,
+      "sourceIssueReference": "Daredevil #7",
+      "normalizedSeriesTitle": "Daredevil",
+      "seriesYear": 2014,
+      "issueNumber": "7",
+      "seriesId": 18457,
+      "candidateIssueId": 49037,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 23,
+      "sourceIssueReference": "Avengers #29",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 2012,
+      "issueNumber": "29",
+      "seriesId": 16452,
+      "candidateIssueId": 48383,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 24,
+      "sourceIssueReference": "Avengers #30",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 2012,
+      "issueNumber": "30",
+      "seriesId": 16452,
+      "candidateIssueId": 48384,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 25,
+      "sourceIssueReference": "Avengers #31",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 2012,
+      "issueNumber": "31",
+      "seriesId": 16452,
+      "candidateIssueId": 48385,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 26,
+      "sourceIssueReference": "Avengers #32",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 2012,
+      "issueNumber": "32",
+      "seriesId": 16452,
+      "candidateIssueId": 48386,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 27,
+      "sourceIssueReference": "Avengers #33",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 2012,
+      "issueNumber": "33",
+      "seriesId": 16452,
+      "candidateIssueId": 48387,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 28,
+      "sourceIssueReference": "Original Sin: Secret Avengers Infinite Comic #2",
+      "normalizedSeriesTitle": "Original Sin: Secret Avengers Infinite Comic",
+      "seriesYear": 2014,
+      "issueNumber": "2",
+      "seriesId": 19032,
+      "candidateIssueId": 50852,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 29,
+      "sourceIssueReference": "Mighty Avengers #11",
+      "normalizedSeriesTitle": "Mighty Avengers",
+      "seriesYear": 2013,
+      "issueNumber": "11",
+      "seriesId": 18309,
+      "candidateIssueId": 48326,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 30,
+      "sourceIssueReference": "Mighty Avengers #12",
+      "normalizedSeriesTitle": "Mighty Avengers",
+      "seriesYear": 2013,
+      "issueNumber": "12",
+      "seriesId": 18309,
+      "candidateIssueId": 48327,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 31,
+      "sourceIssueReference": "All-New Invaders #6",
+      "normalizedSeriesTitle": "All-New Invaders",
+      "seriesYear": 2014,
+      "issueNumber": "6",
+      "seriesId": 18315,
+      "candidateIssueId": 48359,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 32,
+      "sourceIssueReference": "All-New Invaders #7",
+      "normalizedSeriesTitle": "All-New Invaders",
+      "seriesYear": 2014,
+      "issueNumber": "7",
+      "seriesId": 18315,
+      "candidateIssueId": 48360,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 33,
+      "sourceIssueReference": "Deadpool #30",
+      "normalizedSeriesTitle": "Deadpool",
+      "seriesYear": 2012,
+      "issueNumber": "30",
+      "seriesId": 16542,
+      "candidateIssueId": 48618,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 34,
+      "sourceIssueReference": "Deadpool #31",
+      "normalizedSeriesTitle": "Deadpool",
+      "seriesYear": 2012,
+      "issueNumber": "31",
+      "seriesId": 16542,
+      "candidateIssueId": 48619,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 35,
+      "sourceIssueReference": "Deadpool #32",
+      "normalizedSeriesTitle": "Deadpool",
+      "seriesYear": 2012,
+      "issueNumber": "32",
+      "seriesId": 16542,
+      "candidateIssueId": 48620,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 36,
+      "sourceIssueReference": "Deadpool #33",
+      "normalizedSeriesTitle": "Deadpool",
+      "seriesYear": 2012,
+      "issueNumber": "33",
+      "seriesId": 16542,
+      "candidateIssueId": 48621,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 37,
+      "sourceIssueReference": "Original Sin #3",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "3",
+      "seriesId": 18681,
+      "candidateIssueId": 49505,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 38,
+      "sourceIssueReference": "Original Sins #1",
+      "normalizedSeriesTitle": "Original Sins",
+      "seriesYear": 2014,
+      "issueNumber": "1",
+      "seriesId": 19030,
+      "candidateIssueId": 50847,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 39,
+      "sourceIssueReference": "Original Sins #2",
+      "normalizedSeriesTitle": "Original Sins",
+      "seriesYear": 2014,
+      "issueNumber": "2",
+      "seriesId": 19030,
+      "candidateIssueId": 50848,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 40,
+      "sourceIssueReference": "Original Sins #3",
+      "normalizedSeriesTitle": "Original Sins",
+      "seriesYear": 2014,
+      "issueNumber": "3",
+      "seriesId": 19030,
+      "candidateIssueId": 50889,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 41,
+      "sourceIssueReference": "Original Sins #4",
+      "normalizedSeriesTitle": "Original Sins",
+      "seriesYear": 2014,
+      "issueNumber": "4",
+      "seriesId": 19030,
+      "candidateIssueId": 50893,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 42,
+      "sourceIssueReference": "Nova #19",
+      "normalizedSeriesTitle": "Nova",
+      "seriesYear": 2013,
+      "issueNumber": "19",
+      "seriesId": 16411,
+      "candidateIssueId": 48799,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 43,
+      "sourceIssueReference": "Nova #20",
+      "normalizedSeriesTitle": "Nova",
+      "seriesYear": 2013,
+      "issueNumber": "20",
+      "seriesId": 16411,
+      "candidateIssueId": 48800,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 44,
+      "sourceIssueReference": "Original Sin #4",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "4",
+      "seriesId": 18681,
+      "candidateIssueId": 49512,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 45,
+      "sourceIssueReference": "Original Sin #5",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "5",
+      "seriesId": 18681,
+      "candidateIssueId": 49518,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 46,
+      "sourceIssueReference": "Original Sin #6",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "6",
+      "seriesId": 18681,
+      "candidateIssueId": 49522,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 47,
+      "sourceIssueReference": "Original Sins #5",
+      "normalizedSeriesTitle": "Original Sins",
+      "seriesYear": 2014,
+      "issueNumber": "5",
+      "seriesId": 19030,
+      "candidateIssueId": 50941,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 48,
+      "sourceIssueReference": "Original Sin #7",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "7",
+      "seriesId": 18681,
+      "candidateIssueId": 49526,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 49,
+      "sourceIssueReference": "Original Sin #8",
+      "normalizedSeriesTitle": "Original Sin",
+      "seriesYear": 2014,
+      "issueNumber": "8",
+      "seriesId": 18681,
+      "candidateIssueId": 49530,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 50,
+      "sourceIssueReference": "Avengers #34",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 2012,
+      "issueNumber": "34",
+      "seriesId": 16452,
+      "candidateIssueId": 48388,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 51,
+      "sourceIssueReference": "Original Sin Annual #1",
+      "normalizedSeriesTitle": "Original Sin Annual",
+      "seriesYear": 2014,
+      "issueNumber": "1",
+      "seriesId": 19080,
+      "candidateIssueId": 50967,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 52,
+      "sourceIssueReference": "Guardians of the Galaxy #18",
+      "normalizedSeriesTitle": "Guardians of the Galaxy",
+      "seriesYear": 2013,
+      "issueNumber": "18",
+      "seriesId": 16410,
+      "candidateIssueId": 48637,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 53,
+      "sourceIssueReference": "Guardians of the Galaxy #19",
+      "normalizedSeriesTitle": "Guardians of the Galaxy",
+      "seriesYear": 2013,
+      "issueNumber": "19",
+      "seriesId": 16410,
+      "candidateIssueId": 48638,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 54,
+      "sourceIssueReference": "Uncanny X-Men #23",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 2013,
+      "issueNumber": "23",
+      "seriesId": 17602,
+      "candidateIssueId": 48681,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 55,
+      "sourceIssueReference": "Uncanny X-Men #24",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 2013,
+      "issueNumber": "24",
+      "seriesId": 17602,
+      "candidateIssueId": 48682,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 56,
+      "sourceIssueReference": "Uncanny X-Men #25",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 2013,
+      "issueNumber": "25",
+      "seriesId": 17602,
+      "candidateIssueId": 48683,
+      "manualSeriesSelectionApproved": false
+    }
+  ],
+  "packetDigest": "d5850894b63fef9bba94390aaeb4efdbed4665085888c66c99e3a94cdedddc35"
+}

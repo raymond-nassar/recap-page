@@ -10,6 +10,7 @@ import {
   validateMappingDigest,
 } from '../scripts/lib/cbh-inventory.mjs';
 import { loadCurrentOwnerLibrary } from '../scripts/lib/owner-current-library.mjs';
+import { depthRevisions } from '../scripts/lib/classification-depth-revisions.mjs';
 import { currentDescriptionLayers, descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
 import { buildReportForMapping } from '../scripts/report-order-overlap.mjs';
 import { selectPreparationGuides } from '../scripts/prepare-cbh-batch.mjs';
@@ -21,6 +22,8 @@ import {
 import { beforeXmenEraManifest, beforeXmenEraOrders } from './helpers/xmen-era-history.mjs';
 import { loadBeforeWolverineCorrectionLibrary } from './helpers/reading-choice-history.mjs';
 import { beforeTieInManifest, beforeTieInOrders } from './helpers/mcu-tie-in-history.mjs';
+import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from './helpers/deadpool-additions-history.mjs';
+import { beforePublishedCorrectionManifest, beforePublishedCorrectionOrders } from './helpers/published-correction-history.mjs';
 
 const readJson = async (file) => JSON.parse(await readFile(new URL(`../${file}`, import.meta.url), 'utf8'));
 const contract = await readJson('test/fixtures/cbh-modern-event-review.json');
@@ -155,22 +158,26 @@ test('the owner-approved event packets preserve both ordered vectors and the ope
 test('the signed comparisons cover the complete reviewed library and both mapped peers', async () => {
   const current = await loadCurrentOwnerLibrary(ids[0]);
   // The review also predates the #1715 creator-name removal.
-  const library = { ...current, manifest: currentDescriptionLayers.undoManifest(current.manifest) };
+  const library = {
+    ...current,
+    manifest: depthRevisions.undoManifest(currentDescriptionLayers.undoManifest(
+      beforePublishedCorrectionManifest(current.manifest))),
+  };
   const reviewedIds = new Set(contract.orderIds);
   assert.equal(reviewedIds.size, 341);
   // The review predates the X-Men era replacement, so the retired pair takes its slot back. The
   // other inverses are exact: each refuses anything but its own recorded change, so the signed
   // library comes back only when the suffixes are precisely the reviewed additions.
-  const orders = beforeWolverineCorrectionOrders(beforeTieInOrders(
-    beforeXmenEraOrders(library.orders)
+  const orders = beforeDeadpoolAdditionsOrders(beforeWolverineCorrectionOrders(beforeTieInOrders(
+    beforeXmenEraOrders(beforePublishedCorrectionOrders(library.orders))
       .sort((left, right) => left.orderId.localeCompare(right.orderId)).filter((order) => reviewedIds.has(order.orderId)),
-  ));
+  )));
   assert.deepEqual(orders.map((order) => order.orderId), contract.orderIds);
-  const manifest = beforeWolverineCorrectionManifest(beforeTieInManifest({
+  const manifest = beforeDeadpoolAdditionsManifest(beforeWolverineCorrectionManifest(beforeTieInManifest({
     ...beforeFirstInstallmentManifest(library.manifest),
     lists: beforeXmenEraManifest(library.manifest).lists.filter((entry) => reviewedIds.has(entry.id)),
     paths: library.manifest.paths.filter((entry) => reviewedPathIds.has(entry.id)),
-  }));
+  })));
   assert.equal(libraryDigestFor(manifest, orders.map((order) => ({
     id: order.orderId, issueIds: order.issueIds.map(String),
   }))), contract.libraryDigest);
@@ -269,5 +276,21 @@ test('both event checklists, payloads and timeline cards preserve the approved s
       assert.match(firstSentence(card.description), /MODOK one-shot is not included/);
       assert.ok(!payload.items.some((row) => /Fall of the Hulks: MODOK/i.test(row.title)));
     }
+  }
+});
+
+test('owner-confirmed event rows keep the marker that stops vendoring from looking them up', async () => {
+  const marked = (rows) => rows.filter((row) => row.identityEvidenceKind === 'owner-confirmed-identity')
+    .map((row) => Number(row.issueId));
+  for (const [id, expected] of [
+    ['infinity', [47849, 47850]],
+    ['decimation', [17203, 3209, 3417, 3532, 3980]],
+  ]) {
+    const { mapping } = await guideEvidence(id);
+    const confirmed = mapping.rows.filter((row) => row.identityEvidenceKind === 'owner-confirmed-identity');
+    assert.deepEqual(confirmed.map((row) => row.selectedIssueId).sort(), [...expected].sort(), id);
+    const entries = parseChecklist(buildMarkdown(mapping)).entries;
+    assert.deepEqual(marked(entries).sort(), [...expected].sort(), id);
+    assert.equal(entries.length - marked(entries).length, mapping.rows.length - confirmed.length, id);
   }
 });

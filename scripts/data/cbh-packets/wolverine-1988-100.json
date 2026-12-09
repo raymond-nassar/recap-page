@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "wolverine-1988-100",
+  "inventoryId": "wolverine-1988-100",
+  "sourceUrl": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+  "sourceSection": "1996:",
+  "sourceRetrievedAt": "2026-12-09",
+  "sourceBoundary": "The selection at 1996: is Wolverine 100 and ends before 1997:.",
+  "excludedSourceReferences": [],
+  "expectedCount": 1,
+  "proposedManifest": {
+    "id": "wolverine-1988-100",
+    "name": "Wolverine (1988) #100",
+    "description": "Genesis captures Wolverine and tries to put metal back on his bones.",
+    "type": "character-run",
+    "spotlightKind": "other",
+    "depth": "selected",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "wolverine-1988-100.md",
+    "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1996:",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "wolverine_1988_100.json",
+    "characters": [
+      "Wolverine"
+    ],
+    "keywords": [
+      "Wolverine",
+      "Genesis"
+    ],
+    "expect": 1,
+    "timeline": 1996,
+    "coverIssueId": 14038,
+    "storyTypes": [
+      "science-fiction"
+    ]
+  },
+  "insertionAnchor": {
+    "beforeId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Wolverine 100",
+      "sourceRangeReference": "Wolverine 100",
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1988,
+      "issueNumber": "100",
+      "seriesId": 2262,
+      "candidateIssueId": 14038,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed source does not name a series year; the captured exact issue details support this identity."
+    }
+  ],
+  "sourceContentSha256": "7ca4d6d403aa48b0c488d96f918f4099b58468617a9edb47a58c9d2317e05d4d",
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Exact source extent matches the retained single-chunk full-page capture of https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/ retrieved 2026-12-09 (13967 bytes, SHA-256 7ca4d6d403aa48b0c488d96f918f4099b58468617a9edb47a58c9d2317e05d4d, equal to sourceContentSha256; untruncated, ending at the page comment form under the 20000 character fetch limit). Recounted here: the page has exactly 81 year lines, 1939 to 2019, each once and in order, so \"1996: Wolverine 100\" occurs once on the whole page, \"Wolverine 100\" occurs once, and the section ends at 1997:. 1 row in source order with no repeats and empty excludedSourceReferences, byte identical to frozen packet dbf1422f34ce6f83e23f4cbdf90273f7d588517225cdb4afb0a2438460a4b426 whose issue identities were approved on 2026-12-08; only sourceRetrievedAt and sourceContentSha256 changed. Attribution \"Compiled for this project from Comic Book Herald's guide\".",
+    "reviewedAt": "2026-12-09T00:08:44.0968064-08:00"
+  },
+  "packetDigest": "5afeb841da44ca81d67e3590adc9af6bd12c29d0dc79857091b36165d3b18fa5"
+}

@@ -1,0 +1,3561 @@
+{
+  "id": "captain-america-by-ed-brubaker",
+  "name": "Ed Brubaker's Captain America",
+  "description": "Ed Brubaker and artist Steve Epting bring Bucky Barnes back into Steve Rogers' life as the Winter Soldier. This list follows Bucky from Steve's wartime partner to the man who carries his shield.",
+  "source": "https://www.comicbookherald.com/captain-america-reading-order-modern-marvel-era/",
+  "sourceOrigin": "Comic Book Herald",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T05:29:49.353Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 115,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 91,
+      "title": "Captain America (2004) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/91/captain_america_2004_1",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2004-11-17T00:00:00+0000",
+      "mu": "2004-11-17T00:00:00+0000",
+      "digitalId": 74,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/5728d2ec8b6dc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1492,
+      "title": "Captain America (2004) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/1492/captain_america_2004_2",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2005-01-05T00:00:00+0000",
+      "mu": "2005-01-05T00:00:00+0000",
+      "digitalId": 4136,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/5140ad1091316",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Michael Lark",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1579,
+      "title": "Captain America (2004) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/1579/captain_america_2004_3",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2005-02-09T00:00:00+0000",
+      "mu": "2005-02-09T00:00:00+0000",
+      "digitalId": 5425,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5140b0df384eb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Michael Lark",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1668,
+      "title": "Captain America (2004) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/1668/captain_america_2004_4",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2005-03-16T00:00:00+0000",
+      "mu": "2005-03-16T00:00:00+0000",
+      "digitalId": 5430,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/5140b2a6ee8bf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Michael Lark",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1764,
+      "title": "Captain America (2004) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/1764/captain_america_2004_5",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2005-04-27T00:00:00+0000",
+      "mu": "2005-04-27T00:00:00+0000",
+      "digitalId": 5433,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/50/5728fbf9df067",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Michael Lark",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1870,
+      "title": "Captain America (2004) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/1870/captain_america_2004_6",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2005-05-25T00:00:00+0000",
+      "mu": "2005-05-25T00:00:00+0000",
+      "digitalId": 1637,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/572903ce72454",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1978,
+      "title": "Captain America (2004) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/1978/captain_america_2004_7",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2005-06-22T00:00:00+0000",
+      "mu": "2005-06-22T00:00:00+0000",
+      "digitalId": 1037,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/5140b840a1d88",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Paul Leon",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2190,
+      "title": "Captain America (2004) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/2190/captain_america_2004_8",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2005-08-10T00:00:00+0000",
+      "mu": "2005-08-10T00:00:00+0000",
+      "digitalId": 536,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/e0/5140b932ac375",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2308,
+      "title": "Captain America (2004) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/2308/captain_america_2004_9",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2005-08-31T00:00:00+0000",
+      "mu": "2005-08-31T00:00:00+0000",
+      "digitalId": 1641,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/c0/5140ba3f5e524",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Michael Lark",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2420,
+      "title": "Captain America (2004) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/2420/captain_america_2004_10",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2005-09-21T00:00:00+0000",
+      "mu": "2005-09-21T00:00:00+0000",
+      "digitalId": 1598,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/4d24fef511cb5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Jesse Delperdang",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lee Weeks",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2421,
+      "title": "Captain America (2004) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/2421/captain_america_2004_11",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2005-10-26T00:00:00+0000",
+      "mu": "2005-10-26T00:00:00+0000",
+      "digitalId": 1601,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/4d24f03587b72",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2422,
+      "title": "Captain America (2004) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/2422/captain_america_2004_12",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2005-11-23T00:00:00+0000",
+      "mu": "2005-11-23T00:00:00+0000",
+      "digitalId": 1606,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/4d24f4f9b16b1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Lark",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3084,
+      "title": "Captain America (2004) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/3084/captain_america_2004_13",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2005-12-21T00:00:00+0000",
+      "mu": "2005-12-21T00:00:00+0000",
+      "digitalId": 1608,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/4f75adcd27329",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3188,
+      "title": "Captain America (2004) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/3188/captain_america_2004_14",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2006-02-01T00:00:00+0000",
+      "mu": "2006-02-01T00:00:00+0000",
+      "digitalId": 5360,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/60/4bc60f02bc3bd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3503,
+      "title": "Captain America (2004) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/3503/captain_america_2004_15",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2006-02-22T00:00:00+0000",
+      "mu": "2006-02-22T00:00:00+0000",
+      "digitalId": 5361,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/570bc887abd51",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 3910,
+      "title": "Captain America (2004) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/3910/captain_america_2004_16",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2006-03-22T00:00:00+0000",
+      "mu": "2006-03-22T00:00:00+0000",
+      "digitalId": 5362,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/570bc8fd6586d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 3983,
+      "title": "Captain America 65th Anniversary (2006) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/3983/captain_america_65th_anniversary_2006_1",
+      "seriesId": 1064,
+      "seriesName": "Captain America 65th Anniversary (2006)",
+      "onSale": "2006-03-29T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 4835,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/57d86b80d25f6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 4040,
+      "title": "Captain America (2004) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/4040/captain_america_2004_17",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2006-04-19T00:00:00+0000",
+      "mu": "2006-04-19T00:00:00+0000",
+      "digitalId": 5364,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/570bc99cd1d9d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 4152,
+      "title": "Captain America (2004) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/4152/captain_america_2004_18",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2006-05-17T00:00:00+0000",
+      "mu": "2006-05-17T00:00:00+0000",
+      "digitalId": 1151,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/00/570bca4eee4db",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 4326,
+      "title": "Captain America (2004) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/4326/captain_america_2004_19",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2006-06-21T00:00:00+0000",
+      "mu": "2006-06-21T00:00:00+0000",
+      "digitalId": 5384,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/a0/570bcae74ab0d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 4482,
+      "title": "Captain America (2004) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/4482/captain_america_2004_20",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2006-07-26T00:00:00+0000",
+      "mu": "2006-07-26T00:00:00+0000",
+      "digitalId": 5393,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/570bcbf76d9b1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 4798,
+      "title": "Captain America (2004) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/4798/captain_america_2004_21",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2006-09-13T00:00:00+0000",
+      "mu": "2006-09-13T00:00:00+0000",
+      "digitalId": 5402,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/70/570bcc868f796",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 5086,
+      "title": "Captain America (2004) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/5086/captain_america_2004_22",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2006-09-27T00:00:00+0000",
+      "mu": "2006-09-27T00:00:00+0000",
+      "digitalId": 5409,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/80/56f98fae9d219",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 5239,
+      "title": "Captain America (2004) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/5239/captain_america_2004_23",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2006-10-25T00:00:00+0000",
+      "mu": "2006-10-25T00:00:00+0000",
+      "digitalId": 5411,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/56f99059cc0aa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 5402,
+      "title": "Captain America (2004) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/5402/captain_america_2004_24",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2006-11-29T00:00:00+0000",
+      "mu": "2006-11-29T00:00:00+0000",
+      "digitalId": 5413,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/e0/56f990d564e99",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 5731,
+      "title": "WINTER SOLDIER: WINTER KILLS 1 (2006) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/5731/winter_soldier_winter_kills_1_2006_1",
+      "seriesId": 1145,
+      "seriesName": "WINTER SOLDIER: WINTER KILLS 1 (2006)",
+      "onSale": "2006-12-27T00:00:00+0000",
+      "mu": "2006-12-27T00:00:00+0000",
+      "digitalId": 7589,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/5721077c60c05",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Lee Weeks",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Gaudiano",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6010,
+      "title": "Captain America (2004) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/6010/captain_america_2004_25",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2007-03-21T00:00:00+0000",
+      "mu": "2007-03-21T00:00:00+0000",
+      "digitalId": 8054,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/55b9488ef2727",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 6152,
+      "title": "Captain America (2004) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/6152/captain_america_2004_26",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2007-05-23T00:00:00+0000",
+      "mu": "2007-05-23T00:00:00+0000",
+      "digitalId": 8057,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/4f75ae9b534a4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 15824,
+      "title": "Captain America (2004) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/15824/captain_america_2004_27",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2007-06-20T00:00:00+0000",
+      "mu": "2007-06-20T00:00:00+0000",
+      "digitalId": 8058,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/4f75af16a39fa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Epting",
+          "role": "penciler (cover)"
+        }
+      ]
+    },
+    {
+      "issueId": 15941,
+      "title": "Captain America (2004) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/15941/captain_america_2004_28",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2007-07-18T00:00:00+0000",
+      "mu": "2007-07-18T00:00:00+0000",
+      "digitalId": 8059,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/570bcd3b5599f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Epting",
+          "role": "penciler (cover)"
+        }
+      ]
+    },
+    {
+      "issueId": 16125,
+      "title": "Captain America (2004) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/16125/captain_america_2004_29",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2007-08-15T00:00:00+0000",
+      "mu": "2007-08-15T00:00:00+0000",
+      "digitalId": 8060,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/4f75afb4eb768",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Epting",
+          "role": "penciler (cover)"
+        }
+      ]
+    },
+    {
+      "issueId": 16475,
+      "title": "Captain America (2004) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/16475/captain_america_2004_30",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2007-09-19T00:00:00+0000",
+      "mu": "2007-09-19T00:00:00+0000",
+      "digitalId": 8061,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/570bcdd78571c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 16476,
+      "title": "Captain America (2004) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/16476/captain_america_2004_31",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2007-10-17T00:00:00+0000",
+      "mu": "2007-10-17T00:00:00+0000",
+      "digitalId": 8062,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/62fe981c67b16",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Epting",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17227,
+      "title": "Captain America (2004) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/17227/captain_america_2004_32",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2007-11-21T00:00:00+0000",
+      "mu": "2007-11-21T00:00:00+0000",
+      "digitalId": 8063,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/4f75b06eb2224",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17359,
+      "title": "Captain America (2004) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/17359/captain_america_2004_33",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2007-12-26T00:00:00+0000",
+      "mu": "2007-12-26T00:00:00+0000",
+      "digitalId": 8064,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/4f75b12e313c8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17600,
+      "title": "Captain America (2004) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/17600/captain_america_2004_34",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2008-01-30T00:00:00+0000",
+      "mu": "2008-01-30T00:00:00+0000",
+      "digitalId": 10830,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/c0/570bcf1ab118f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20647,
+      "title": "Captain America (2004) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/20647/captain_america_2004_35",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2008-02-27T00:00:00+0000",
+      "mu": "2008-02-27T00:00:00+0000",
+      "digitalId": 10476,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/570bd0a62ef82",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20842,
+      "title": "Captain America (2004) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/20842/captain_america_2004_36",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2008-03-19T00:00:00+0000",
+      "mu": "2008-03-19T00:00:00+0000",
+      "digitalId": 10785,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/570bd30b4b8dc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20977,
+      "title": "Captain America (2004) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/20977/captain_america_2004_37",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2008-04-16T00:00:00+0000",
+      "mu": "2008-04-16T00:00:00+0000",
+      "digitalId": 10622,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/570bd4f634981",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21185,
+      "title": "Captain America (2004) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/21185/captain_america_2004_38",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2008-05-21T00:00:00+0000",
+      "mu": "2008-05-21T00:00:00+0000",
+      "digitalId": 10834,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/570bd5f039e8e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21337,
+      "title": "Captain America (2004) #39",
+      "number": "39",
+      "url": "https://www.marvel.com/comics/issue/21337/captain_america_2004_39",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2008-06-25T00:00:00+0000",
+      "mu": "2008-06-25T00:00:00+0000",
+      "digitalId": 10847,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/570bd6bf45027",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roberto De La Torre",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21516,
+      "title": "Captain America (2004) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/21516/captain_america_2004_40",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2008-07-16T00:00:00+0000",
+      "mu": "2008-07-16T00:00:00+0000",
+      "digitalId": 10873,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/570bd78caf39c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Epting",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21718,
+      "title": "Captain America (2004) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/21718/captain_america_2004_41",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2008-08-20T00:00:00+0000",
+      "mu": "2008-08-20T00:00:00+0000",
+      "digitalId": 10875,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/570be5ac2084e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21945,
+      "title": "Captain America (2004) #42",
+      "number": "42",
+      "url": "https://www.marvel.com/comics/issue/21945/captain_america_2004_42",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2008-09-24T00:00:00+0000",
+      "mu": "2008-09-24T00:00:00+0000",
+      "digitalId": 10986,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/20/570be66fe68ed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Fabio Laguna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Luke Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22273,
+      "title": "Captain America (2004) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/22273/captain_america_2004_43",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2008-10-22T00:00:00+0000",
+      "mu": "2008-10-22T00:00:00+0000",
+      "digitalId": 10987,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/570be752c35a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Fabio Laguna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Luke Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22482,
+      "title": "Captain America (2004) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/22482/captain_america_2004_44",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2008-11-26T00:00:00+0000",
+      "mu": "2008-11-26T00:00:00+0000",
+      "digitalId": 10988,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/570be8024ec24",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Fabio Laguna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Luke Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22883,
+      "title": "Captain America (2004) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/22883/captain_america_2004_45",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2008-12-31T00:00:00+0000",
+      "mu": "2008-12-31T00:00:00+0000",
+      "digitalId": 10989,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/570be8993d82b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Luke Ross",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Pennington",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23090,
+      "title": "Captain America (2004) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/23090/captain_america_2004_46",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2009-01-28T00:00:00+0000",
+      "mu": "2009-01-28T00:00:00+0000",
+      "digitalId": 12856,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/570be9282dac0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23586,
+      "title": "Captain America (2004) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/23586/captain_america_2004_47",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2009-02-25T00:00:00+0000",
+      "mu": "2009-02-25T00:00:00+0000",
+      "digitalId": 12858,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/570be9b813a94",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23750,
+      "title": "Captain America (2004) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/23750/captain_america_2004_48",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2009-03-25T00:00:00+0000",
+      "mu": "2009-03-25T00:00:00+0000",
+      "digitalId": 12859,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/570bea528e2c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Luke Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23941,
+      "title": "Captain America (2004) #49",
+      "number": "49",
+      "url": "https://www.marvel.com/comics/issue/23941/captain_america_2004_49",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2009-04-15T00:00:00+0000",
+      "mu": "2009-04-15T00:00:00+0000",
+      "digitalId": 13516,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/60/5696b45796ba7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Luke Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24148,
+      "title": "Captain America (2004) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/24148/captain_america_2004_50",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2009-05-20T00:00:00+0000",
+      "mu": "2009-05-20T00:00:00+0000",
+      "digitalId": 12661,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/90/570beb8102260",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Fred Hembeck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Luke Ross",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24660,
+      "title": "Captain America (2004) #600",
+      "number": "600",
+      "url": "https://www.marvel.com/comics/issue/24660/captain_america_2004_600",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2009-06-17T00:00:00+0000",
+      "mu": "2010-03-30T00:00:00+0000",
+      "digitalId": 13443,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/513f6daa62546",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 104,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Aja",
+          "role": "cover artist"
+        },
+        {
+          "name": "Howard Chaykin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kalman Andrasofszky",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mitch Breitweiser",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rafael Albuquerque",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Eaglesham",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24661,
+      "title": "Captain America (2004) #601",
+      "number": "601",
+      "url": "https://www.marvel.com/comics/issue/24661/captain_america_2004_601",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2009-07-15T00:00:00+0000",
+      "mu": "2009-07-15T00:00:00+0000",
+      "digitalId": 12815,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/513f6e02af03c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Dave Gutierrez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gene Colan",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 28550,
+      "title": "Captain America: Reborn Digital Prologue (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/28550/captain_america_reborn_digital_prologue_2009_1",
+      "seriesId": null,
+      "seriesName": null,
+      "onSale": null,
+      "mu": null,
+      "digitalId": null,
+      "cover": null,
+      "description": null,
+      "pageCount": null,
+      "creators": [],
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity"
+    },
+    {
+      "issueId": 26195,
+      "title": "Captain America: Reborn (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/26195/captain_america_reborn_2009_1",
+      "seriesId": 8213,
+      "seriesName": "Captain America: Reborn (2009 - 2010)",
+      "onSale": "2009-07-01T00:00:00+0000",
+      "mu": "2009-07-01T00:00:00+0000",
+      "digitalId": 13990,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/5a2a9fd7b72d7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26196,
+      "title": "Captain America: Reborn (2009) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/26196/captain_america_reborn_2009_2",
+      "seriesId": 8213,
+      "seriesName": "Captain America: Reborn (2009 - 2010)",
+      "onSale": "2009-08-05T00:00:00+0000",
+      "mu": "2009-08-05T00:00:00+0000",
+      "digitalId": 13623,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/5a2aa6f9da76d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26197,
+      "title": "Captain America: Reborn (2009) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/26197/captain_america_reborn_2009_3",
+      "seriesId": 8213,
+      "seriesName": "Captain America: Reborn (2009 - 2010)",
+      "onSale": "2009-09-16T00:00:00+0000",
+      "mu": "2011-02-23T16:56:48+0000",
+      "digitalId": 13624,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/5a2aaa667723e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26198,
+      "title": "Captain America: Reborn (2009) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/26198/captain_america_reborn_2009_4",
+      "seriesId": 8213,
+      "seriesName": "Captain America: Reborn (2009 - 2010)",
+      "onSale": "2009-11-04T00:00:00+0000",
+      "mu": "2011-02-23T16:56:48+0000",
+      "digitalId": 13625,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/20/5a2aacee09ce9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26199,
+      "title": "Captain America: Reborn (2009) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/26199/captain_america_reborn_2009_5",
+      "seriesId": 8213,
+      "seriesName": "Captain America: Reborn (2009 - 2010)",
+      "onSale": "2009-12-16T00:00:00+0000",
+      "mu": "2011-02-23T16:56:48+0000",
+      "digitalId": 17643,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/5a2aae9962032",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30718,
+      "title": "Captain America: Reborn (2009) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/30718/captain_america_reborn_2009_6",
+      "seriesId": 8213,
+      "seriesName": "Captain America: Reborn (2009 - 2010)",
+      "onSale": "2010-01-27T00:00:00+0000",
+      "mu": "2011-02-23T16:56:48+0000",
+      "digitalId": 13722,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/5a2ab0666c81f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29717,
+      "title": "Captain America: Who Will Wield the Shield? (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/29717/captain_america_who_will_wield_the_shield_2009_1",
+      "seriesId": 9121,
+      "seriesName": "Captain America: Who Will Wield the Shield? (2009)",
+      "onSale": "2009-12-23T00:00:00+0000",
+      "mu": "2011-01-04T00:00:00+0000",
+      "digitalId": 17394,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/03/5717822c6248d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24662,
+      "title": "Captain America (2004) #602",
+      "number": "602",
+      "url": "https://www.marvel.com/comics/issue/24662/captain_america_2004_602",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2010-01-20T00:00:00+0000",
+      "mu": "2010-09-07T00:00:00+0000",
+      "digitalId": 14206,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/59bfd837089c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Luke Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24663,
+      "title": "Captain America (2004) #603",
+      "number": "603",
+      "url": "https://www.marvel.com/comics/issue/24663/captain_america_2004_603",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2010-02-17T00:00:00+0000",
+      "mu": "2010-09-14T00:00:00+0000",
+      "digitalId": 13888,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/59bfe1064a71f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Luke Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30348,
+      "title": "Captain America (2004) #604",
+      "number": "604",
+      "url": "https://www.marvel.com/comics/issue/30348/captain_america_2004_604",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2010-03-24T00:00:00+0000",
+      "mu": "2010-12-14T00:00:00+0000",
+      "digitalId": 14175,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/59bff12ff3962",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Baldeon",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerald Parel",
+          "role": "penciler"
+        },
+        {
+          "name": "Luke Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "Sean Mckeever",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30349,
+      "title": "Captain America (2004) #605",
+      "number": "605",
+      "url": "https://www.marvel.com/comics/issue/30349/captain_america_2004_605",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2010-04-28T00:00:00+0000",
+      "mu": "2010-09-28T00:00:00+0000",
+      "digitalId": 14416,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/513f6f0cc6d96",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Baldeon",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerald Parel",
+          "role": "penciler"
+        },
+        {
+          "name": "Luke Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "Sean Mckeever",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30350,
+      "title": "Captain America (2004) #606",
+      "number": "606",
+      "url": "https://www.marvel.com/comics/issue/30350/captain_america_2004_606",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2010-06-09T00:00:00+0000",
+      "mu": "2011-01-27T00:00:00+0000",
+      "digitalId": 14890,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/513f6f536a99d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "David Baldeon",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "Sean Mckeever",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30351,
+      "title": "Captain America (2004) #607",
+      "number": "607",
+      "url": "https://www.marvel.com/comics/issue/30351/captain_america_2004_607",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2010-06-30T00:00:00+0000",
+      "mu": "2011-05-12T00:00:00+0000",
+      "digitalId": 15073,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/513f6efdb527d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Baldeon",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Mitch Breitweiser",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "Sean Mckeever",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32789,
+      "title": "Steve Rogers: Super-Soldier (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/32789/steve_rogers_super-soldier_2010_1",
+      "seriesId": 9941,
+      "seriesName": "Steve Rogers: Super-Soldier (2010)",
+      "onSale": "2010-07-08T00:00:00+0000",
+      "mu": "2011-07-14T00:00:00+0000",
+      "digitalId": 15166,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/40/5696b239823f6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": []
+    },
+    {
+      "issueId": 29225,
+      "title": "Captain America (2004) #608",
+      "number": "608",
+      "url": "https://www.marvel.com/comics/issue/29225/captain_america_2004_608",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2010-08-04T00:00:00+0000",
+      "mu": "2011-07-19T00:00:00+0000",
+      "digitalId": 15484,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/513f708030e6e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Filipe Daniel Moreno De Andrade",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "Sean Mckeever",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32788,
+      "title": "Steve Rogers: Super-Soldier (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/32788/steve_rogers_super-soldier_2010_2",
+      "seriesId": 9941,
+      "seriesName": "Steve Rogers: Super-Soldier (2010)",
+      "onSale": "2010-08-11T00:00:00+0000",
+      "mu": "2011-08-16T00:00:00+0000",
+      "digitalId": 15636,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/67239c52aeeb3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Dale Eaglesham",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29226,
+      "title": "Captain America (2004) #609",
+      "number": "609",
+      "url": "https://www.marvel.com/comics/issue/29226/captain_america_2004_609",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2010-08-25T00:00:00+0000",
+      "mu": "2011-08-16T00:00:00+0000",
+      "digitalId": 15792,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/513f70641b63c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Filipe Daniel Moreno De Andrade",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "Sean Mckeever",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32792,
+      "title": "Steve Rogers: Super-Soldier (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/32792/steve_rogers_super-soldier_2010_3",
+      "seriesId": 9941,
+      "seriesName": "Steve Rogers: Super-Soldier (2010)",
+      "onSale": "2010-09-15T00:00:00+0000",
+      "mu": "2011-09-22T00:00:00+0000",
+      "digitalId": 16098,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/67239c52b2239",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Dale Eaglesham",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29227,
+      "title": "Captain America (2004) #610",
+      "number": "610",
+      "url": "https://www.marvel.com/comics/issue/29227/captain_america_2004_610",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2010-09-29T00:00:00+0000",
+      "mu": "2011-10-04T00:00:00+0000",
+      "digitalId": 16332,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/59c03290c0902",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32793,
+      "title": "Steve Rogers: Super-Soldier (2010) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/32793/steve_rogers_super-soldier_2010_4",
+      "seriesId": 9941,
+      "seriesName": "Steve Rogers: Super-Soldier (2010)",
+      "onSale": "2010-10-20T00:00:00+0000",
+      "mu": "2011-10-20T00:00:00+0000",
+      "digitalId": 16842,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/67239c52b230e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Dale Eaglesham",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29228,
+      "title": "Captain America (2004) #611",
+      "number": "611",
+      "url": "https://www.marvel.com/comics/issue/29228/captain_america_2004_611",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2010-10-27T00:00:00+0000",
+      "mu": "2011-10-24T00:00:00+0000",
+      "digitalId": 17030,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/59c2b0d495c1b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Filipe Daniel Moreno De Andrade",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "Sean Mckeever",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29229,
+      "title": "Captain America (2004) #612",
+      "number": "612",
+      "url": "https://www.marvel.com/comics/issue/29229/captain_america_2004_612",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2010-11-24T00:00:00+0000",
+      "mu": "2011-11-07T00:00:00+0000",
+      "digitalId": 17908,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/59c2b2c2d2796",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "Sean Mckeever",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29230,
+      "title": "Captain America (2004) #613",
+      "number": "613",
+      "url": "https://www.marvel.com/comics/issue/29230/captain_america_2004_613",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2010-12-29T00:00:00+0000",
+      "mu": "2011-11-01T11:26:46+0000",
+      "digitalId": 18665,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/59c3b4df79665",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Gaudiano",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Filipe Daniel Moreno De Andrade",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "Sean Mckeever",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35795,
+      "title": "Captain America (2004) #614",
+      "number": "614",
+      "url": "https://www.marvel.com/comics/issue/35795/captain_america_2004_614",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2011-01-26T00:00:00+0000",
+      "mu": "2011-11-01T11:27:26+0000",
+      "digitalId": 18987,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/59c3ba3e4910f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Gaudiano",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35779,
+      "title": "Captain America (2004) #615",
+      "number": "615",
+      "url": "https://www.marvel.com/comics/issue/35779/captain_america_2004_615",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2011-02-23T00:00:00+0000",
+      "mu": "2011-11-01T11:27:59+0000",
+      "digitalId": 19685,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/59c3bcb3e112f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Gaudiano",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35762,
+      "title": "Captain America (2004) #616",
+      "number": "616",
+      "url": "https://www.marvel.com/comics/issue/35762/captain_america_2004_616",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2011-03-30T00:00:00+0000",
+      "mu": "2012-01-17T00:00:00+0000",
+      "digitalId": 20253,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/59c3bfcd1759b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 104,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Grist",
+          "role": "penciler"
+        },
+        {
+          "name": "Travis Charest",
+          "role": "penciler"
+        },
+        {
+          "name": "Alec Siegel",
+          "role": "writer"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "Frank Tieri",
+          "role": "writer"
+        },
+        {
+          "name": "Howard Chaykin",
+          "role": "writer"
+        },
+        {
+          "name": "Kyle Higgins",
+          "role": "writer"
+        },
+        {
+          "name": "Mike Benson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39017,
+      "title": "Captain America (2004) #617",
+      "number": "617",
+      "url": "https://www.marvel.com/comics/issue/39017/captain_america_2004_617",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2011-04-27T00:00:00+0000",
+      "mu": "2013-08-19T13:37:16+0000",
+      "digitalId": 20692,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/59c3c1c58a7a1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Stefano Gaudiano",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35774,
+      "title": "Captain America (2004) #618",
+      "number": "618",
+      "url": "https://www.marvel.com/comics/issue/35774/captain_america_2004_618",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2011-05-25T00:00:00+0000",
+      "mu": "2013-08-19T13:54:28+0000",
+      "digitalId": 21319,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/59c3c3915bafa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Stefano Gaudiano",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35769,
+      "title": "Captain America (2004) #619",
+      "number": "619",
+      "url": "https://www.marvel.com/comics/issue/35769/captain_america_2004_619",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2011-06-22T00:00:00+0000",
+      "mu": "2013-08-19T14:17:52+0000",
+      "digitalId": 21778,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/59c3c55197cc9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Stefano Gaudiano",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39706,
+      "title": "Captain America (2004) #615.1",
+      "number": "615.1",
+      "url": "https://www.marvel.com/comics/issue/39706/captain_america_2004_615.1",
+      "seriesId": 832,
+      "seriesName": "Captain America (2004 - 2011)",
+      "onSale": "2011-03-23T00:00:00+0000",
+      "mu": "2011-07-12T09:14:55+0000",
+      "digitalId": 20187,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/51439c6fb9eed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Mitch Breitweiser",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38382,
+      "title": "Captain America (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38382/captain_america_2011_1",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2011-07-13T00:00:00+0000",
+      "mu": "2011-07-13T00:00:00+0000",
+      "digitalId": 22526,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/59b6a9f3c4a91",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35789,
+      "title": "Captain America and Bucky (2011) #620",
+      "number": "620",
+      "url": "https://www.marvel.com/comics/issue/35789/captain_america_and_bucky_2011_620",
+      "seriesId": 16325,
+      "seriesName": "Captain America and Bucky (2011 - 2012)",
+      "onSale": "2011-07-27T00:00:00+0000",
+      "mu": "2012-07-02T00:00:00+0000",
+      "digitalId": 23008,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/80/5c5defc8aeac6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "Marc Andreyko",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38386,
+      "title": "Captain America (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/38386/captain_america_2011_2",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2011-08-17T00:00:00+0000",
+      "mu": "2012-05-21T00:00:00+0000",
+      "digitalId": 23461,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/5176901e16b54",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35788,
+      "title": "Captain America and Bucky (2011) #621",
+      "number": "621",
+      "url": "https://www.marvel.com/comics/issue/35788/captain_america_and_bucky_2011_621",
+      "seriesId": 16325,
+      "seriesName": "Captain America and Bucky (2011 - 2012)",
+      "onSale": "2011-08-24T00:00:00+0000",
+      "mu": "2012-07-02T00:00:00+0000",
+      "digitalId": 23542,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5c5df6833c703",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 38388,
+      "title": "Captain America (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/38388/captain_america_2011_3",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2011-09-21T00:00:00+0000",
+      "mu": "2012-05-21T00:00:00+0000",
+      "digitalId": 23721,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/4e78bda232d0e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36117,
+      "title": "Captain America and Bucky (2011) #622",
+      "number": "622",
+      "url": "https://www.marvel.com/comics/issue/36117/captain_america_and_bucky_2011_622",
+      "seriesId": 16325,
+      "seriesName": "Captain America and Bucky (2011 - 2012)",
+      "onSale": "2011-09-28T00:00:00+0000",
+      "mu": "2012-07-02T00:00:00+0000",
+      "digitalId": 24029,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/4e81e3e4c434c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Sotomayor",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "Marc Andreyko",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35793,
+      "title": "Captain America and Bucky (2011) #623",
+      "number": "623",
+      "url": "https://www.marvel.com/comics/issue/35793/captain_america_and_bucky_2011_623",
+      "seriesId": 16325,
+      "seriesName": "Captain America and Bucky (2011 - 2012)",
+      "onSale": "2011-10-26T00:00:00+0000",
+      "mu": "2012-07-02T00:00:00+0000",
+      "digitalId": 24514,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/03/56b37801c3682",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "Marc Andreyko",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38385,
+      "title": "Captain America (2011) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/38385/captain_america_2011_4",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2011-11-16T00:00:00+0000",
+      "mu": "2012-05-21T00:00:00+0000",
+      "digitalId": 24716,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/5168546f302db",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35791,
+      "title": "Captain America and Bucky (2011) #624",
+      "number": "624",
+      "url": "https://www.marvel.com/comics/issue/35791/captain_america_and_bucky_2011_624",
+      "seriesId": 16325,
+      "seriesName": "Captain America and Bucky (2011 - 2012)",
+      "onSale": "2011-11-23T00:00:00+0000",
+      "mu": "2012-07-02T00:00:00+0000",
+      "digitalId": 24831,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/56b8c0df47452",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38381,
+      "title": "Captain America (2011) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/38381/captain_america_2011_5",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2011-12-21T00:00:00+0000",
+      "mu": "2013-02-07T00:00:00+0000",
+      "digitalId": 25146,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/00/51685463e294e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35786,
+      "title": "Captain America and Bucky (2011) #625",
+      "number": "625",
+      "url": "https://www.marvel.com/comics/issue/35786/captain_america_and_bucky_2011_625",
+      "seriesId": 16325,
+      "seriesName": "Captain America and Bucky (2011 - 2012)",
+      "onSale": "2011-12-28T00:00:00+0000",
+      "mu": "2012-07-03T00:00:00+0000",
+      "digitalId": 25148,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/56b904eaa65c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38380,
+      "title": "Captain America (2011) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/38380/captain_america_2011_6",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2011-12-28T00:00:00+0000",
+      "mu": "2013-02-08T00:00:00+0000",
+      "digitalId": 25147,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/5168545f3df6f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38391,
+      "title": "Captain America (2011) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/38391/captain_america_2011_7",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2012-01-11T00:00:00+0000",
+      "mu": "2013-02-11T00:00:00+0000",
+      "digitalId": 25202,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/b0/59b6d9459756c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40379,
+      "title": "Captain America and Bucky (2011) #626",
+      "number": "626",
+      "url": "https://www.marvel.com/comics/issue/40379/captain_america_and_bucky_2011_626",
+      "seriesId": 16325,
+      "seriesName": "Captain America and Bucky (2011 - 2012)",
+      "onSale": "2012-01-25T00:00:00+0000",
+      "mu": "2012-07-03T00:00:00+0000",
+      "digitalId": 25334,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/56bb6c3189a1d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Francavilla",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38390,
+      "title": "Captain America (2011) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/38390/captain_america_2011_8",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2012-02-08T00:00:00+0000",
+      "mu": "2013-02-12T00:00:00+0000",
+      "digitalId": 25436,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/80/516855c100768",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40539,
+      "title": "Captain America and Bucky (2011) #627",
+      "number": "627",
+      "url": "https://www.marvel.com/comics/issue/40539/captain_america_and_bucky_2011_627",
+      "seriesId": 16325,
+      "seriesName": "Captain America and Bucky (2011 - 2012)",
+      "onSale": "2012-02-22T00:00:00+0000",
+      "mu": "2012-10-29T00:00:00+0000",
+      "digitalId": 25590,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/a0/56bba0903cae4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38389,
+      "title": "Captain America (2011) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/38389/captain_america_2011_9",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2012-03-14T00:00:00+0000",
+      "mu": "2013-02-13T00:00:00+0000",
+      "digitalId": 25790,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/516855b59d4de",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40533,
+      "title": "Captain America and Bucky (2011) #628",
+      "number": "628",
+      "url": "https://www.marvel.com/comics/issue/40533/captain_america_and_bucky_2011_628",
+      "seriesId": 16325,
+      "seriesName": "Captain America and Bucky (2011 - 2012)",
+      "onSale": "2012-03-28T00:00:00+0000",
+      "mu": "2012-10-30T00:00:00+0000",
+      "digitalId": 25876,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/5c62f898b8b90",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Francavilla",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38521,
+      "title": "FEAR ITSELF: BOOK OF THE SKULL 1 (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38521/fear_itself_book_of_the_skull_1_2011_1",
+      "seriesId": 13822,
+      "seriesName": "FEAR ITSELF: BOOK OF THE SKULL 1 (2011)",
+      "onSale": "2011-03-16T00:00:00+0000",
+      "mu": "2011-03-16T00:00:00+0000",
+      "digitalId": 20007,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/03/5bb6706074527",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Scot Eaton",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38938,
+      "title": "Fear Itself (2010) #7.1",
+      "number": "7.1",
+      "url": "https://www.marvel.com/comics/issue/38938/fear_itself_2010_7.1",
+      "seriesId": 13691,
+      "seriesName": "Fear Itself (2010 - 2011)",
+      "onSale": "2011-11-02T00:00:00+0000",
+      "mu": "2012-11-09T00:00:00+0000",
+      "digitalId": 24559,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/00/5644e0519b778",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38387,
+      "title": "Captain America (2011) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/38387/captain_america_2011_10",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2012-04-11T00:00:00+0000",
+      "mu": "2013-02-14T00:00:00+0000",
+      "digitalId": 26217,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/516855ac052df",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38393,
+      "title": "Captain America (2011) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/38393/captain_america_2011_11",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2012-05-09T00:00:00+0000",
+      "mu": "2013-03-21T14:38:06+0000",
+      "digitalId": 26380,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/10/4fabd29d6dcab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Patch Zircher",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38392,
+      "title": "Captain America (2011) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/38392/captain_america_2011_12",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2012-05-23T00:00:00+0000",
+      "mu": "2012-05-23T00:00:00+0000",
+      "digitalId": 26520,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/50/516855a235056",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Patch Zircher",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40394,
+      "title": "Captain America (2011) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/40394/captain_america_2011_13",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2012-06-30T00:00:00+0000",
+      "mu": "2013-03-21T14:39:41+0000",
+      "digitalId": 26739,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/20/51685647f338c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Patch Zircher",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40397,
+      "title": "Captain America (2011) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/40397/captain_america_2011_14",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2012-07-11T00:00:00+0000",
+      "mu": "2013-03-21T14:40:29+0000",
+      "digitalId": 27173,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/00/51685650aa979",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Patch Zircher",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40395,
+      "title": "Captain America (2011) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/40395/captain_america_2011_15",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2012-07-25T00:00:00+0000",
+      "mu": "2013-03-21T14:41:08+0000",
+      "digitalId": 27282,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/5168565e9afb5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scot George Eaton",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40396,
+      "title": "Captain America (2011) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/40396/captain_america_2011_16",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2012-08-08T00:00:00+0000",
+      "mu": "2013-03-21T14:41:45+0000",
+      "digitalId": 27412,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/51685663dfd5b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Pennington",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40392,
+      "title": "Captain America (2011) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/40392/captain_america_2011_17",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2012-09-12T00:00:00+0000",
+      "mu": "2013-03-08T13:11:12+0000",
+      "digitalId": 27665,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/516857593e569",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scot George Eaton",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40391,
+      "title": "Captain America (2011) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/40391/captain_america_2011_18",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2012-10-10T00:00:00+0000",
+      "mu": "2012-10-10T00:00:00+0000",
+      "digitalId": 27788,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/59b803eb059c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scot Eaton",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40390,
+      "title": "Captain America (2011) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/40390/captain_america_2011_19",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2012-10-24T00:00:00+0000",
+      "mu": "2013-04-22T00:00:00+0000",
+      "digitalId": 27880,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/d0/59b808f929972",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

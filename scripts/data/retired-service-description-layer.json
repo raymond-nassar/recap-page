@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "issue": 1785,
+  "entries": [
+    {
+      "id": "venom-reading-order",
+      "file": "venom_reading_order.json",
+      "before": "Out of the 1984 Secret Wars comes a black costume that goes on to bond with host after host for decades. Secret Wars and Spider-Man's black costume saga lead to Eddie Brock in Lethal Protector and the years that follow. Most of the closing 2025 and 2026 entries, Queen in Black among them, have no details, covers or Unlimited links.",
+      "after": "Out of the 1984 Secret Wars comes a black costume that goes on to bond with host after host for decades. Secret Wars and Spider-Man's black costume saga lead to Eddie Brock in Lethal Protector and the years that follow. Most of the closing 2025 and 2026 entries, Queen in Black among them, have no details or covers."
+    }
+  ],
+  "sha256": "869d5a8b552c2c83c203ba53c548be79e5e93c0fcd3f8a412f5a81760183d614"
+}

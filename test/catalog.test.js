@@ -3,6 +3,7 @@ import { wolverineGapResolutions, wolverineIssue1257Resolutions, xgoldCorrection
 import { xmenEraPlaceholderDelta } from './helpers/xmen-era-history.mjs';
 import { installmentStorylineEmpty } from './helpers/modern-timeline-installment-history.mjs';
 import { winterSoldierServiceRecords } from './helpers/winter-soldier-correction-history.mjs';
+import { publishedCorrectionDelta } from './helpers/published-correction-history.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
@@ -15,7 +16,7 @@ import {
   readingTimeLabel, MINUTES_PER_ISSUE, SHORT_ORDER_MAX, collectionsLabel, isTradeOrder, sortCatalog,
   countStories, shelfKey, shelfSections, CATALOG_SHELVES, pathPlacements,
   filterBySpotlightKind, spotlightKindLabel, resetCatalogNarrowing, SPOTLIGHT_KINDS,
-  visibleFirstStopGuides, catalogGapLabels, STORY_TYPES, STORY_TONES,
+  visibleFirstStopGuides, catalogGapLabels, STORY_TYPES, STORY_TONES, ROUTED_CATEGORIES,
 } from '../src/js/lib/catalog.js';
 import { countOrderGaps } from '../src/js/lib/model.js';
 
@@ -34,6 +35,28 @@ test('every catalog description matches the payload saved when adding its list',
     assert.equal(payload.description, entry.description, `${entry.id}: browsing and saved descriptions differ`);
   }
 });
+
+const correctedBestOfDepths = [
+  ...['captain-america', 'spider-man', 'blade', 'carnage', 'daredevil', 'ghost-rider', 'hawkeye', 'hulk',
+    'kang', 'loki', 'magneto', 'moon-knight', 'sinister-six', 'venom']
+    .map((name) => [`${name}-best-of`, 'selected']),
+  ...['thor', 'deadpool', 'wolverine', 'scarlet-witch'].map((name) => [`${name}-best-of`, 'partial']),
+  ['doctor-doom-primer', 'partial'],
+];
+
+for (const [surface, file] of [['authored', 'curated-lists.json'], ['published', 'catalog.json']]) {
+  test(`best-of guides show their corrected reading depth in the ${surface} catalog`, async () => {
+    const raw = JSON.parse(await readFile(new URL(`../src/data/${file}`, import.meta.url), 'utf8'));
+    const actual = correctedBestOfDepths.map(([id]) => [id, raw.lists.find((entry) => entry.id === id)?.depth]);
+    assert.deepEqual(actual, correctedBestOfDepths);
+    for (const [, depth] of actual) {
+      assert.equal(depthLabel(depth), depth === 'selected' ? 'Selected comics' : 'Partial reading');
+    }
+    for (const id of ['house-of-m-essential', 'civil-war-essential']) {
+      assert.equal(raw.lists.find((entry) => entry.id === id)?.depth, 'essential');
+    }
+  });
+}
 
 // Most fixtures predate catalog gap disclosure and are about an unrelated field. Keep their setup
 // small while the raw parser tests below remain responsible for requiring the generated counts.
@@ -317,10 +340,10 @@ test('the bundled catalog is valid and its counts match the vendored orders', as
     {
       complete: currentReadingCensus.complete,
       placeholders: 1130 + xmenEraPlaceholderDelta - wolverineGapResolutions.length - xgoldCorrections.length
-        - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length,
+        - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length - publishedCorrectionDelta.placeholders,
       emptyRecords: currentReadingCensus.emptyRecords,
       total: currentReadingCensus.totalItems,
-      placeholderEntries: 29,
+      placeholderEntries: 29 - publishedCorrectionDelta.clearedEntries,
       // The Wolverine X-Gold correction adds one entry with both kinds of gap, and the Winter
       // Soldier viewer-only correction for Issue 504 adds another.
       emptyEntries: 26 + registeredCuratedEmptyRecords.entries + installmentStorylineEmpty.entries,
@@ -483,7 +506,41 @@ test('critic picks keep only linked page credits, and the filter appears only fo
   assert.equal(catalogFacets(lists.slice(0, 1)).some((f) => f.key === 'critics'), false);
 });
 
-test('the shipped catalog labels exactly the forty-three lists the owner approved', async () => {
+for (const [surface, select] of [
+  ['route', (lists) => ROUTED_CATEGORIES.find(({ route }) => route === 'critics-picks')
+    .select(groupCatalog(lists)).flatMap((story) => story.lists)],
+  ['filter', (lists) => filterByFacet(lists, 'critics')],
+]) {
+  test(`the verified best-of lists appear in the critic picks ${surface}`, async () => {
+    const raw = JSON.parse(await readFile(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
+    const { lists } = parseCatalogRaw(raw);
+    const selected = new Set(select(lists).map((list) => list.id));
+    const expected = [
+      'the-25-essential-trades-to-marvel-comics-from-1961-to-2000',
+      'the-55-best-marvel-comics-of-the-1980s',
+      'the-best-marvel-cosmic-stories-of-all-time',
+      'deadpool-best-of',
+    ];
+    assert.deepEqual(expected.filter((id) => selected.has(id)), expected);
+  });
+}
+
+test('the Marvels catalog card preserves its first credit and links the 80-year selection', async () => {
+  const raw = JSON.parse(await readFile(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
+  const card = parseCatalogRaw(raw).lists.find(({ id }) => id === 'marvels-1994');
+  assert.deepEqual(card.recommendedBy.map(({ title, url }) => ({ title, url })), [
+    {
+      title: 'The 25 Essential Trades to Marvel Comics From 1961 to 2000',
+      url: 'https://www.comicbookherald.com/the-25-essential-trades-to-marvel-comics-from-1961-to-2000/',
+    },
+    {
+      title: 'The 80 Best Marvel Comics In 80 Years!',
+      url: 'https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/',
+    },
+  ]);
+});
+
+test('the shipped catalog labels exactly the forty-seven lists the owner approved', async () => {
   const raw = JSON.parse(await readFile(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
   const { lists } = parseCatalogRaw(raw);
   const picked = lists.filter((list) => list.recommendedBy).map((list) => list.id).sort();
@@ -493,9 +550,11 @@ test('the shipped catalog labels exactly the forty-three lists the owner approve
     'inferno', 'krakoa-house-of-x-powers-of-x', 'kravens-last-hunt', 'kree-skrull-war',
     'marvel-knights-to-planet-x-02', 'marvel-super-heroes-secret-wars', 'marvels-1994',
     'mcu-prep-captain-america-the-winter-soldier-2014', 'phoenix-saga', 'planet-hulk', 'secret-war',
-    'thanos-war', 'the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order', 'world-war-hulk',
+    'thanos-war', 'the-25-essential-trades-to-marvel-comics-from-1961-to-2000',
+    'the-55-best-marvel-comics-of-the-1980s', 'the-best-marvel-cosmic-stories-of-all-time',
+    'the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order', 'world-war-hulk',
     'one-world-under-doom', 'the-ultimates-by-deniz-camp', 'ultimate-spider-man-2024', 'x-men-red-2022',
-    'blade-best-of', 'carnage-best-of', 'daredevil-best-of', 'ghost-rider-best-of', 'hawkeye-best-of',
+    'blade-best-of', 'carnage-best-of', 'daredevil-best-of', 'deadpool-best-of', 'ghost-rider-best-of', 'hawkeye-best-of',
     'hulk-best-of', 'kang-best-of', 'loki-best-of', 'magneto-best-of', 'moon-knight-best-of',
     'sinister-six-best-of', 'venom-best-of', 'wolverine-best-of',
   ].sort());

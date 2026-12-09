@@ -1,0 +1,809 @@
+{
+  "schemaVersion": 1,
+  "id": "avengers-vs-x-men",
+  "inventoryId": "avengers-vs-x-men",
+  "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-16-avengers-vs-x-men/",
+  "sourceSection": "Issue by Issue Avengers vs. X-Men Reading List",
+  "sourceRetrievedAt": "2026-12-07",
+  "sourceProvider": "comic-book-herald",
+  "sourceBoundary": "Owner-selected issue-sequence candidate: all whole-issue entries under \"Issue by Issue Avengers vs. X-Men Reading List\", from Avengers: X-Sanction #1 through all five issues of AvX: Consequences in source order, ending before Next. Collected-edition-only references are documented separately and are not assigned issue-sequence positions. Independent source and relationship authority remain pending.",
+  "excludedSourceReferences": [
+    "Introductory commentary and collected editions are outside the owner-selected issue-sequence boundary.",
+    "The Children’s Crusade #7 is listed in the Avengers vs. X-Men: It’s Coming collection description but not the selected issue sequence.",
+    "X-Men: Schism #5 is listed in the Avengers vs. X-Men: It’s Coming collection description but not the selected issue sequence.",
+    "Magneto: Not a Hero #1 is listed in the Avengers vs. X-Men: It’s Coming collection description but not the selected issue sequence.",
+    "X-Men: Second Coming #1 is listed in the Avengers vs. X-Men: It’s Coming collection description but not the selected issue sequence.",
+    "House of M #8 is listed in the Avengers vs. X-Men: It’s Coming collection description but not the selected issue sequence.",
+    "The Avengers vs. X-Men description separately names AvX Point One without an issue number; a distinct issue identity is not established by this comparison.",
+    "Avengers vs. X-Men tie-in companion: The source says all tie-ins without listing individual issues.",
+    "Avengers vs. X-Men: Consequences: The collection link does not enumerate its issue contents.",
+    "Next guide link and subsequent support and reader interactions"
+  ],
+  "canonicalSourcePositions": true,
+  "expectedCount": 74,
+  "proposedManifest": {
+    "id": "avengers-vs-x-men",
+    "name": "Avengers vs. X-Men",
+    "description": "The Avengers and the X-Men clash over the return of the Phoenix Force.",
+    "type": "event",
+    "depth": "complete",
+    "beginner": false,
+    "coverIssueId": 41188,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-16-avengers-vs-x-men/",
+    "sourceSection": "Issue by Issue Avengers vs. X-Men Reading List",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "avengers_vs_x_men.json",
+    "characters": [
+      "Avengers",
+      "X-Men",
+      "Phoenix",
+      "Cyclops",
+      "Iron Man"
+    ],
+    "expect": 74,
+    "timeline": 2012,
+    "sourceFile": "avengers-vs-x-men.md"
+  },
+  "insertionAnchor": {
+    "beforeId": "minimum-carnage"
+  },
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Reconciliation sourceRows equal exact lines of the retained source.txt in order across the whole section up to \"Next:\", with no unused issue lines inside the span (74 source rows). Snapshot hash recomputed. Every mapping identity equals the provider index record by seriesId and issue number (0 mismatches, 0 missing). Packet and mapping IDs equal, positions ascending and contiguous, no duplicate IDs. Packet avengers-vs-x-men.packet.json packetDigest 8af53c93f3ad86ba4c45a5bb61121a45c82579cfc909d5187b808a0c7bca3a8a before sourceReview.",
+    "reviewedAt": "2026-12-08T11:32:02.9242049-08:00"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Avengers: X-Sanction #1",
+      "normalizedSeriesTitle": "Avengers: X-Sanction",
+      "seriesYear": 2011,
+      "issueNumber": "1",
+      "seriesId": 14703,
+      "candidateIssueId": 39772,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Avengers: X-Sanction #2",
+      "normalizedSeriesTitle": "Avengers: X-Sanction",
+      "seriesYear": 2011,
+      "issueNumber": "2",
+      "seriesId": 14703,
+      "candidateIssueId": 39771,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Avengers: X-Sanction #3",
+      "normalizedSeriesTitle": "Avengers: X-Sanction",
+      "seriesYear": 2011,
+      "issueNumber": "3",
+      "seriesId": 14703,
+      "candidateIssueId": 39770,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Avengers Academy #26",
+      "normalizedSeriesTitle": "Avengers Academy",
+      "seriesYear": 2010,
+      "issueNumber": "26",
+      "seriesId": 9086,
+      "candidateIssueId": 40249,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 5,
+      "sourceIssueReference": "Avengers #24",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "24",
+      "seriesId": 9085,
+      "candidateIssueId": 35232,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 6,
+      "sourceIssueReference": "Avengers: X-Sanction #4",
+      "normalizedSeriesTitle": "Avengers: X-Sanction",
+      "seriesYear": 2011,
+      "issueNumber": "4",
+      "seriesId": 14703,
+      "candidateIssueId": 39769,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 7,
+      "sourceIssueReference": "Avengers vs. X-Men #0",
+      "normalizedSeriesTitle": "Avengers vs. X-Men",
+      "seriesYear": 2012,
+      "issueNumber": "0",
+      "seriesId": 15305,
+      "candidateIssueId": 42332,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The provider issue number is 0, although its issue title has no number marker."
+    },
+    {
+      "sourcePosition": 8,
+      "sourceIssueReference": "Avengers vs. X-Men #1",
+      "normalizedSeriesTitle": "Avengers vs. X-Men",
+      "seriesYear": 2012,
+      "issueNumber": "1",
+      "seriesId": 15305,
+      "candidateIssueId": 41188,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 9,
+      "sourceIssueReference": "Uncanny X-Men #10",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "10",
+      "seriesId": 14914,
+      "candidateIssueId": 40163,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 10,
+      "sourceIssueReference": "Wolverine & The X-Men #9",
+      "normalizedSeriesTitle": "Wolverine & The X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "9",
+      "seriesId": 13910,
+      "candidateIssueId": 38585,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 11,
+      "sourceIssueReference": "Avengers #25",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "25",
+      "seriesId": 9085,
+      "candidateIssueId": 40405,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "New Avengers #24",
+      "normalizedSeriesTitle": "New Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "24",
+      "seriesId": 9922,
+      "candidateIssueId": 35241,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 13,
+      "sourceIssueReference": "Avengers vs. X-Men #2",
+      "normalizedSeriesTitle": "Avengers vs. X-Men",
+      "seriesYear": 2012,
+      "issueNumber": "2",
+      "seriesId": 15305,
+      "candidateIssueId": 41191,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 14,
+      "sourceIssueReference": "Avengers vs. X-Men: Versus #1",
+      "normalizedSeriesTitle": "Avengers vs. X-Men: Versus",
+      "seriesYear": 2011,
+      "issueNumber": "1",
+      "seriesId": 16230,
+      "candidateIssueId": 42492,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 15,
+      "sourceIssueReference": "Uncanny X-Men #11",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "11",
+      "seriesId": 14914,
+      "candidateIssueId": 40160,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 16,
+      "sourceIssueReference": "Secret Avengers #26",
+      "normalizedSeriesTitle": "Secret Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "26",
+      "seriesId": 9799,
+      "candidateIssueId": 40706,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 17,
+      "sourceIssueReference": "New Avengers #25",
+      "normalizedSeriesTitle": "New Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "25",
+      "seriesId": 9922,
+      "candidateIssueId": 40738,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 18,
+      "sourceIssueReference": "Avengers Academy #29",
+      "normalizedSeriesTitle": "Avengers Academy",
+      "seriesYear": 2010,
+      "issueNumber": "29",
+      "seriesId": 9086,
+      "candidateIssueId": 40251,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 19,
+      "sourceIssueReference": "Avengers vs. X-men #3",
+      "normalizedSeriesTitle": "Avengers vs. X-Men",
+      "seriesYear": 2012,
+      "issueNumber": "3",
+      "seriesId": 15305,
+      "candidateIssueId": 41187,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 20,
+      "sourceIssueReference": "Wolverine & The X-Men #10",
+      "normalizedSeriesTitle": "Wolverine & The X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "10",
+      "seriesId": 13910,
+      "candidateIssueId": 38583,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 21,
+      "sourceIssueReference": "New Avengers #26",
+      "normalizedSeriesTitle": "New Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "26",
+      "seriesId": 9922,
+      "candidateIssueId": 40737,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 22,
+      "sourceIssueReference": "Uncanny X-Men #12",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "12",
+      "seriesId": 14914,
+      "candidateIssueId": 40155,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 23,
+      "sourceIssueReference": "Avengers Academy #30",
+      "normalizedSeriesTitle": "Avengers Academy",
+      "seriesYear": 2010,
+      "issueNumber": "30",
+      "seriesId": 9086,
+      "candidateIssueId": 40250,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 24,
+      "sourceIssueReference": "Avengers #26",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "26",
+      "seriesId": 9085,
+      "candidateIssueId": 40410,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 25,
+      "sourceIssueReference": "Avengers #27",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "27",
+      "seriesId": 9085,
+      "candidateIssueId": 40406,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 26,
+      "sourceIssueReference": "Avengers vs. X-Men #4",
+      "normalizedSeriesTitle": "Avengers vs. X-Men",
+      "seriesYear": 2012,
+      "issueNumber": "4",
+      "seriesId": 15305,
+      "candidateIssueId": 41193,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 27,
+      "sourceIssueReference": "Avengers vs. X-Men: Versus #2",
+      "normalizedSeriesTitle": "Avengers vs. X-Men: Versus",
+      "seriesYear": 2011,
+      "issueNumber": "2",
+      "seriesId": 16230,
+      "candidateIssueId": 42491,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 28,
+      "sourceIssueReference": "Wolverine & The X-Men #11",
+      "normalizedSeriesTitle": "Wolverine & The X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "11",
+      "seriesId": 13910,
+      "candidateIssueId": 38580,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 29,
+      "sourceIssueReference": "Secret Avengers #27",
+      "normalizedSeriesTitle": "Secret Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "27",
+      "seriesId": 9799,
+      "candidateIssueId": 40705,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 30,
+      "sourceIssueReference": "X-Men Legacy #266",
+      "normalizedSeriesTitle": "X-Men Legacy",
+      "seriesYear": 2008,
+      "issueNumber": "266",
+      "seriesId": 3754,
+      "candidateIssueId": 40841,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 31,
+      "sourceIssueReference": "X-Men Legacy #267",
+      "normalizedSeriesTitle": "X-Men Legacy",
+      "seriesYear": 2008,
+      "issueNumber": "267",
+      "seriesId": 3754,
+      "candidateIssueId": 40843,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 32,
+      "sourceIssueReference": "Uncanny X-Men #13",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "13",
+      "seriesId": 14914,
+      "candidateIssueId": 40152,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 33,
+      "sourceIssueReference": "Avengers Academy #31",
+      "normalizedSeriesTitle": "Avengers Academy",
+      "seriesYear": 2010,
+      "issueNumber": "31",
+      "seriesId": 9086,
+      "candidateIssueId": 40253,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 34,
+      "sourceIssueReference": "Avengers vs. X-Men #5",
+      "normalizedSeriesTitle": "Avengers vs. X-Men",
+      "seriesYear": 2012,
+      "issueNumber": "5",
+      "seriesId": 15305,
+      "candidateIssueId": 41190,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 35,
+      "sourceIssueReference": "Avengers vs. X-Men: Versus #3",
+      "normalizedSeriesTitle": "Avengers vs. X-Men: Versus",
+      "seriesYear": 2011,
+      "issueNumber": "3",
+      "seriesId": 16230,
+      "candidateIssueId": 42490,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 36,
+      "sourceIssueReference": "X-Men Legacy #268",
+      "normalizedSeriesTitle": "X-Men Legacy",
+      "seriesYear": 2008,
+      "issueNumber": "268",
+      "seriesId": 3754,
+      "candidateIssueId": 40847,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 37,
+      "sourceIssueReference": "Uncanny X-Men #14",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "14",
+      "seriesId": 14914,
+      "candidateIssueId": 40153,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 38,
+      "sourceIssueReference": "Avengers Academy #32",
+      "normalizedSeriesTitle": "Avengers Academy",
+      "seriesYear": 2010,
+      "issueNumber": "32",
+      "seriesId": 9086,
+      "candidateIssueId": 40254,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 39,
+      "sourceIssueReference": "Secret Avengers #28",
+      "normalizedSeriesTitle": "Secret Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "28",
+      "seriesId": 9799,
+      "candidateIssueId": 40709,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 40,
+      "sourceIssueReference": "New Avengers #27",
+      "normalizedSeriesTitle": "New Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "27",
+      "seriesId": 9922,
+      "candidateIssueId": 40740,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 41,
+      "sourceIssueReference": "Avengers vs. X-Men #6",
+      "normalizedSeriesTitle": "Avengers vs. X-Men",
+      "seriesYear": 2012,
+      "issueNumber": "6",
+      "seriesId": 15305,
+      "candidateIssueId": 41189,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 42,
+      "sourceIssueReference": "Avengers vs. X-Men: Versus #4",
+      "normalizedSeriesTitle": "Avengers vs. X-Men: Versus",
+      "seriesYear": 2011,
+      "issueNumber": "4",
+      "seriesId": 16230,
+      "candidateIssueId": 42489,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 43,
+      "sourceIssueReference": "Avengers #28",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "28",
+      "seriesId": 9085,
+      "candidateIssueId": 40404,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 44,
+      "sourceIssueReference": "Uncanny X-Men #15",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "15",
+      "seriesId": 14914,
+      "candidateIssueId": 40151,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 45,
+      "sourceIssueReference": "Wolverine & The X-Men #12",
+      "normalizedSeriesTitle": "Wolverine & The X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "12",
+      "seriesId": 13910,
+      "candidateIssueId": 38578,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 46,
+      "sourceIssueReference": "Avengers #29",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "29",
+      "seriesId": 9085,
+      "candidateIssueId": 40409,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 47,
+      "sourceIssueReference": "Avengers vs. X-Men #7",
+      "normalizedSeriesTitle": "Avengers vs. X-Men",
+      "seriesYear": 2012,
+      "issueNumber": "7",
+      "seriesId": 15305,
+      "candidateIssueId": 41192,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 48,
+      "sourceIssueReference": "Avengers vs. X-Men: Versus #5",
+      "normalizedSeriesTitle": "Avengers vs. X-Men: Versus",
+      "seriesYear": 2011,
+      "issueNumber": "5",
+      "seriesId": 16230,
+      "candidateIssueId": 42488,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 49,
+      "sourceIssueReference": "Uncanny X-Men #16",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "16",
+      "seriesId": 14914,
+      "candidateIssueId": 40150,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 50,
+      "sourceIssueReference": "Uncanny X-Men #17",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "17",
+      "seriesId": 14914,
+      "candidateIssueId": 40149,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 51,
+      "sourceIssueReference": "Wolverine & The X-Men #13",
+      "normalizedSeriesTitle": "Wolverine & The X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "13",
+      "seriesId": 13910,
+      "candidateIssueId": 40088,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 52,
+      "sourceIssueReference": "New Avengers #28",
+      "normalizedSeriesTitle": "New Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "28",
+      "seriesId": 9922,
+      "candidateIssueId": 40739,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 53,
+      "sourceIssueReference": "New Avengers #29",
+      "normalizedSeriesTitle": "New Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "29",
+      "seriesId": 9922,
+      "candidateIssueId": 40741,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 54,
+      "sourceIssueReference": "Wolverine & The X-Men #14",
+      "normalizedSeriesTitle": "Wolverine & The X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "14",
+      "seriesId": 13910,
+      "candidateIssueId": 40089,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 55,
+      "sourceIssueReference": "Avengers vs. X-Men #8",
+      "normalizedSeriesTitle": "Avengers vs. X-Men",
+      "seriesYear": 2012,
+      "issueNumber": "8",
+      "seriesId": 15305,
+      "candidateIssueId": 41275,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 56,
+      "sourceIssueReference": "Avengers Academy #33",
+      "normalizedSeriesTitle": "Avengers Academy",
+      "seriesYear": 2010,
+      "issueNumber": "33",
+      "seriesId": 9086,
+      "candidateIssueId": 40264,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 57,
+      "sourceIssueReference": "Avengers Academy #34",
+      "normalizedSeriesTitle": "Avengers Academy",
+      "seriesYear": 2010,
+      "issueNumber": "34",
+      "seriesId": 9086,
+      "candidateIssueId": 40258,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 58,
+      "sourceIssueReference": "Avengers vs. X-Men #9",
+      "normalizedSeriesTitle": "Avengers vs. X-Men",
+      "seriesYear": 2012,
+      "issueNumber": "9",
+      "seriesId": 15305,
+      "candidateIssueId": 41277,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 59,
+      "sourceIssueReference": "Avengers vs. X-Men #10",
+      "normalizedSeriesTitle": "Avengers vs. X-Men",
+      "seriesYear": 2012,
+      "issueNumber": "10",
+      "seriesId": 15305,
+      "candidateIssueId": 41276,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 60,
+      "sourceIssueReference": "Wolverine & The X-Men #15",
+      "normalizedSeriesTitle": "Wolverine & The X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "15",
+      "seriesId": 13910,
+      "candidateIssueId": 40085,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 61,
+      "sourceIssueReference": "Wolverine & The X-Men #16",
+      "normalizedSeriesTitle": "Wolverine & The X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "16",
+      "seriesId": 13910,
+      "candidateIssueId": 40084,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 62,
+      "sourceIssueReference": "Avengers vs. X-Men #11",
+      "normalizedSeriesTitle": "Avengers vs. X-Men",
+      "seriesYear": 2012,
+      "issueNumber": "11",
+      "seriesId": 15305,
+      "candidateIssueId": 41279,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 63,
+      "sourceIssueReference": "New Avengers #30",
+      "normalizedSeriesTitle": "New Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "30",
+      "seriesId": 9922,
+      "candidateIssueId": 40736,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 64,
+      "sourceIssueReference": "Avengers vs. X-Men #12",
+      "normalizedSeriesTitle": "Avengers vs. X-Men",
+      "seriesYear": 2012,
+      "issueNumber": "12",
+      "seriesId": 15305,
+      "candidateIssueId": 41278,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 65,
+      "sourceIssueReference": "Wolverine & The X-Men #18",
+      "normalizedSeriesTitle": "Wolverine & The X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "18",
+      "seriesId": 13910,
+      "candidateIssueId": 40087,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 66,
+      "sourceIssueReference": "Avengers vs. X-Men: Versus #6",
+      "normalizedSeriesTitle": "Avengers vs. X-Men: Versus",
+      "seriesYear": 2011,
+      "issueNumber": "6",
+      "seriesId": 16230,
+      "candidateIssueId": 42487,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 67,
+      "sourceIssueReference": "Uncanny X-Men #18",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "18",
+      "seriesId": 14914,
+      "candidateIssueId": 40148,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 68,
+      "sourceIssueReference": "Uncanny X-Men #19",
+      "normalizedSeriesTitle": "Uncanny X-Men",
+      "seriesYear": 2011,
+      "issueNumber": "19",
+      "seriesId": 14914,
+      "candidateIssueId": 42342,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 69,
+      "sourceIssueReference": "Avengers #30",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 2010,
+      "issueNumber": "30",
+      "seriesId": 9085,
+      "candidateIssueId": 40400,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 70,
+      "sourceIssueReference": "AvX: Consequences #1",
+      "sourceRangeReference": "AvX: Consequences #1-#5",
+      "normalizedSeriesTitle": "AvX: Consequences",
+      "seriesYear": 2012,
+      "issueNumber": "1",
+      "seriesId": 16510,
+      "candidateIssueId": 44526,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 71,
+      "sourceIssueReference": "AvX: Consequences #2",
+      "sourceRangeReference": "AvX: Consequences #1-#5",
+      "normalizedSeriesTitle": "AvX: Consequences",
+      "seriesYear": 2012,
+      "issueNumber": "2",
+      "seriesId": 16510,
+      "candidateIssueId": 45721,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 72,
+      "sourceIssueReference": "AvX: Consequences #3",
+      "sourceRangeReference": "AvX: Consequences #1-#5",
+      "normalizedSeriesTitle": "AvX: Consequences",
+      "seriesYear": 2012,
+      "issueNumber": "3",
+      "seriesId": 16510,
+      "candidateIssueId": 45724,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 73,
+      "sourceIssueReference": "AvX: Consequences #4",
+      "sourceRangeReference": "AvX: Consequences #1-#5",
+      "normalizedSeriesTitle": "AvX: Consequences",
+      "seriesYear": 2012,
+      "issueNumber": "4",
+      "seriesId": 16510,
+      "candidateIssueId": 45935,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 74,
+      "sourceIssueReference": "AvX: Consequences #5",
+      "sourceRangeReference": "AvX: Consequences #1-#5",
+      "normalizedSeriesTitle": "AvX: Consequences",
+      "seriesYear": 2012,
+      "issueNumber": "5",
+      "seriesId": 16510,
+      "candidateIssueId": 43696,
+      "manualSeriesSelectionApproved": false
+    }
+  ],
+  "packetDigest": "42e776c9b513ff589d983875a8d2bec78af7e82ff3cd89a30d0060c4af1bada2"
+}

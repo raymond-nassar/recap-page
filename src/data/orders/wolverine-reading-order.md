@@ -491,7 +491,7 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [Astonishing X-Men (2004) #22 <!-- mrt:source-occurrence=506 -->](https://www.marvel.com/comics/issue/6309/astonishing_x-men_2004_22)
 - [ ] [Astonishing X-Men (2004) #23 <!-- mrt:source-occurrence=507 -->](https://www.marvel.com/comics/issue/16119/astonishing_x-men_2004_23)
 - [ ] [Astonishing X-Men (2004) #24 <!-- mrt:source-occurrence=508 -->](https://www.marvel.com/comics/issue/17353/astonishing_x-men_2004_24)
-- [ ] Astonishing X-Men Annual #1
+- [ ] [Giant-Size Astonishing X-Men (2008) #1](https://www.marvel.com/comics/issue/20674/giant-size_astonishing_x-men_2008_1)
 - [ ] [New Avengers (2004) #1 <!-- mrt:source-occurrence=510 -->](https://www.marvel.com/comics/issue/40/new_avengers_2004_1)
 - [ ] [New Avengers (2004) #2 <!-- mrt:source-occurrence=511 -->](https://www.marvel.com/comics/issue/1438/new_avengers_2004_2)
 - [ ] [New Avengers (2004) #3 <!-- mrt:source-occurrence=512 -->](https://www.marvel.com/comics/issue/1532/new_avengers_2004_3)

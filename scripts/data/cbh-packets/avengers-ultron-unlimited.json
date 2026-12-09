@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "avengers-ultron-unlimited",
+  "inventoryId": "avengers-ultron-unlimited",
+  "sourceUrl": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+  "sourceSection": "1999:",
+  "sourceRetrievedAt": "2026-12-09",
+  "sourceBoundary": "The selection at 1999: begins with Avengers #19 to #22 and ends before 2000:.",
+  "excludedSourceReferences": [],
+  "expectedCount": 4,
+  "proposedManifest": {
+    "id": "avengers-ultron-unlimited",
+    "name": "Avengers: Ultron Unlimited",
+    "description": "The Avengers face Ultron and his robot army after he takes over a small nation.",
+    "type": "event",
+    "depth": "complete",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "avengers-ultron-unlimited.md",
+    "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1999:",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "avengers_ultron_unlimited.json",
+    "characters": [
+      "Avengers",
+      "Ultron"
+    ],
+    "keywords": [
+      "Avengers",
+      "Ultron Unlimited",
+      "Ultron"
+    ],
+    "expect": 4,
+    "timeline": 1999,
+    "coverIssueId": 17500,
+    "storyTypes": [
+      "science-fiction"
+    ]
+  },
+  "insertionAnchor": {
+    "beforeId": "ultimate-marvel-intro"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Avengers #19",
+      "sourceRangeReference": "Avengers #19 to #22",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 1998,
+      "issueNumber": "19",
+      "seriesId": 354,
+      "candidateIssueId": 17500,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Avengers #20",
+      "sourceRangeReference": "Avengers #19 to #22",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 1998,
+      "issueNumber": "20",
+      "seriesId": 354,
+      "candidateIssueId": 17502,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Avengers #21",
+      "sourceRangeReference": "Avengers #19 to #22",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 1998,
+      "issueNumber": "21",
+      "seriesId": 354,
+      "candidateIssueId": 17503,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Avengers #22",
+      "sourceRangeReference": "Avengers #19 to #22",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 1998,
+      "issueNumber": "22",
+      "seriesId": 354,
+      "candidateIssueId": 17504,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
+    }
+  ],
+  "sourceContentSha256": "7ca4d6d403aa48b0c488d96f918f4099b58468617a9edb47a58c9d2317e05d4d",
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Exact source extent matches the retained single-chunk full-page capture of https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/ retrieved 2026-12-09 (13967 bytes, SHA-256 7ca4d6d403aa48b0c488d96f918f4099b58468617a9edb47a58c9d2317e05d4d, equal to sourceContentSha256; untruncated, ending at the page comment form under the 20000 character fetch limit). Recounted here: the page has exactly 81 year lines, 1939 to 2019, each once and in order, so \"1999: Avengers #19 to #22\" occurs once on the whole page, \"Ultron Unlimited\" occurs once, and the section ends at 2000:. 4 rows in source order with no repeats and empty excludedSourceReferences, byte identical to frozen packet fe0b6b3aa7dbd239667a5b08341ee0b55597c4ed4b0037f2f94d17b25c656981 whose issue identities were approved on 2026-12-08; only sourceRetrievedAt and sourceContentSha256 changed. Attribution \"Compiled for this project from Comic Book Herald's guide\".",
+    "reviewedAt": "2026-12-09T00:08:44.0968064-08:00"
+  },
+  "packetDigest": "c1032f5ef36befc3382d8ce86f7fcaebae95dd4ed0f7000f63d67f852495d3d2"
+}

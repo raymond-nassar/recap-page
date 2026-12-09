@@ -23,6 +23,8 @@ import {
 } from './winter-soldier-correction-history.mjs';
 
 const root = fileURLToPath(new URL('../..', import.meta.url));
+// Item F's Wolverine vector as signed in content-authority review a8ac8af0 (decision 1).
+const ITEM_F_APPROVED_VECTOR_DIGEST = '374388a57a60586b711ae6829a194c20137ef24e3a73b55001aa8ac23900f74d';
 const read = (file) => JSON.parse(readFileSync(path.join(root, file), 'utf8'));
 const ledger = read('scripts/data/cbh-source-ledgers/wolverine-reading-order-series-correction.json');
 const prior = ledger.priorPublication;
@@ -37,13 +39,19 @@ const v3Dir = 'scripts/data/cbh-source-ledgers/wolverine-reading-order-identity-
 const { planDigest: v3PlanDigest, ...v3Plan } = read(`${v3Dir}/gap-delta-plan.json`);
 assert.equal(digestCanonicalJson(v3Plan), v3PlanDigest);
 export const wolverineIssue1257Resolutions = v3Plan.replacements;
+// Item F: the one Wolverine slot its plan replaces. The plan is pinned by digest; review a8ac8af0
+// signed the vector it produces.
+const itemF = read('scripts/data/cbh-source-ledgers/wolverine-reading-order-published-correction-v1/correction-plan.json');
+assert.equal(digestCanonicalJson(itemF), '8daf151778bfdc71f2d7d21b8b0efa20e42813fbe07da702c28a31855ef9a21b');
+export const wolverineItemFResolutions = itemF.operations;
 // The last main commit that still held the published two-slot (v2) Wolverine files.
 export const wolverineV2PublicationCommit = '6760ffc90026b05d3667e25615910e84e6bdcdec';
 export function readPublishedWolverineV2(file) {
   return show(file, wolverineV2PublicationCommit);
 }
 export const xgoldCorrections = identityCorrections.filter((row) => row.catalogId === 'wolverine-reading-order'
-  && row.evidence?.payloadIndex !== undefined && row.evidence.gapDeltaPlanDigest === undefined);
+  && row.evidence?.payloadIndex !== undefined && row.evidence.gapDeltaPlanDigest === undefined
+  && row.evidence.publishedCorrectionPlanDigest === undefined);
 export const wolverineSeriesCorrectionReviewCommit = '81103a52e66eed50ce5b7d52ca8f1b2121d1489f';
 const show = (file, commit = prior.commit) => execFileSync('git', ['show', `${commit}:${file}`], {
   cwd: root, encoding: 'utf8', maxBuffer: 64 << 20,
@@ -115,6 +123,15 @@ function correctionHistory() {
     issue1257Ids[index] = String(issueId);
   }
   history.issue1257Ids = issue1257Ids;
+  const itemFIds = issue1257Ids.slice();
+  for (const { index, previousIssueId, issueId } of itemF.operations) {
+    assert.equal(itemFIds[index], String(previousIssueId));
+    itemFIds[index] = String(issueId);
+  }
+  // The plan's own digest is not trusted: it must equal the vector signed in review a8ac8af0.
+  assert.equal(itemF.approved.vectorDigest, ITEM_F_APPROVED_VECTOR_DIGEST);
+  assert.equal(digestCanonicalJson(itemFIds.map(Number)), ITEM_F_APPROVED_VECTOR_DIGEST);
+  history.itemFIds = itemFIds;
   return history;
 }
 
@@ -137,9 +154,9 @@ export function beforeWolverineCorrectionManifest(manifest) {
 }
 
 export function beforeWolverineCorrectionIssueIds(ids) {
-  const { originalIds, currentIds, successorIds, xgoldIds, issue1257Ids } = correctionHistory();
+  const { originalIds, currentIds, successorIds, xgoldIds, issue1257Ids, itemFIds } = correctionHistory();
   const actual = JSON.stringify(ids.map(String));
-  const accepted = [originalIds, currentIds, successorIds, xgoldIds, issue1257Ids]
+  const accepted = [originalIds, currentIds, successorIds, xgoldIds, issue1257Ids, itemFIds]
     .some((order) => JSON.stringify(order) === actual);
   assert.ok(accepted,
     'Wolverine history accepts only the captured prior vector or the exact reviewed correction.');

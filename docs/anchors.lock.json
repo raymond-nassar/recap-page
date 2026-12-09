@@ -1919,8 +1919,8 @@
     "fp": "c8320ca66b9a1b3f",
     "head": "static func marvelComicsAppAddress(for url: URL) -> URL? {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:1066-1188|0": {
-    "anchor": "scripts/vendor-orders.mjs:1066-1188",
+  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:1088-1210|0": {
+    "anchor": "scripts/vendor-orders.mjs:1088-1210",
     "fp": "8b91408d36d2f5b3",
     "head": "// Lists we did not rebuild still have to appear in the catalog, so their entries are derived"
   },
@@ -5924,18 +5924,18 @@
     "fp": "3a6bffed9d7bfbb0",
     "head": "export function sortCatalog(lists) {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:21-155|0": {
-    "anchor": "test/helpers/current-reading-library.mjs:21-155",
-    "fp": "4ba77d0d26624b70",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:23-159|0": {
+    "anchor": "test/helpers/current-reading-library.mjs:23-159",
+    "fp": "ffefe9a441c97519",
     "head": "const { captureSha256, ...baseline } = JSON.parse(readFileSync("
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:291-320|0": {
-    "anchor": "test/helpers/owner-delivery-contract.mjs:291-320",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:337-366|0": {
+    "anchor": "test/helpers/owner-delivery-contract.mjs:337-366",
     "fp": "40c251c4ae5eb17d",
     "head": "async function assertRegisteredLaterPeer(id, later, { contracts, json, candidateIds, currentCandidat"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|integrate-serially-against-fresh-evidence|scripts/vendor-orders.mjs:819-840|0": {
-    "anchor": "scripts/vendor-orders.mjs:819-840",
+  "docs/BATCH_READING_LIST_DELIVERY.md|integrate-serially-against-fresh-evidence|scripts/vendor-orders.mjs:841-862|0": {
+    "anchor": "scripts/vendor-orders.mjs:841-862",
     "fp": "a134aada39ad4af0",
     "head": "if (metadataCacheDir && (catalogOnly || only.size === 0)) {"
   },
@@ -5989,28 +5989,28 @@
     "fp": "1894fdf77af94db4",
     "head": "'owner-confirmed': {"
   },
-  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|test/helpers/owner-delivery-contract.mjs:128-156|0": {
-    "anchor": "test/helpers/owner-delivery-contract.mjs:128-156",
+  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|test/helpers/owner-delivery-contract.mjs:141-169|0": {
+    "anchor": "test/helpers/owner-delivery-contract.mjs:141-169",
     "fp": "dbe332822758972a",
     "head": "if (row.identityEvidenceKind === 'owner-confirmed-identity') {"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/lib/owner-guide.mjs:898-920|0": {
-    "anchor": "scripts/lib/owner-guide.mjs:898-920",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/lib/owner-guide.mjs:899-921|0": {
+    "anchor": "scripts/lib/owner-guide.mjs:899-921",
     "fp": "ceccab946c09b48f",
     "head": "function ownerIdentityParts(identity) {"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:456-465|0": {
-    "anchor": "scripts/vendor-orders.mjs:456-465",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:464-473|0": {
+    "anchor": "scripts/vendor-orders.mjs:464-473",
     "fp": "77fdbd63627b9e30",
     "head": "export function providerIssueIdsFor(entries) {"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:484-529|0": {
-    "anchor": "scripts/vendor-orders.mjs:484-529",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:492-537|0": {
+    "anchor": "scripts/vendor-orders.mjs:492-537",
     "fp": "18d898560df689e1",
     "head": "const ownerConfirmed = entry.identityEvidenceKind === 'owner-confirmed-identity';"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:957-967|0": {
-    "anchor": "scripts/vendor-orders.mjs:957-967",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:979-989|0": {
+    "anchor": "scripts/vendor-orders.mjs:979-989",
     "fp": "a2878ae97b017539",
     "head": "const issueItems = entries.map((e) => {"
   },
@@ -6019,8 +6019,8 @@
     "fp": "5fab7c189727dc6e",
     "head": "export function transcribedDetailsFor(details, orderId, entries, refused) {"
   },
-  "docs/DATA_PROVENANCE.md|owner-selected-critic-s-picks-additions|scripts/vendor-orders.mjs:936-940|0": {
-    "anchor": "scripts/vendor-orders.mjs:936-940",
+  "docs/DATA_PROVENANCE.md|owner-selected-critic-s-picks-additions|scripts/vendor-orders.mjs:958-962|0": {
+    "anchor": "scripts/vendor-orders.mjs:958-962",
     "fp": "6158960fe8e2eda2",
     "head": "const transcribedDetails = await loadOwnerTranscribedDetails(join(SCRIPT_DATA_DIR, 'owner-transcribe"
   },
@@ -6044,13 +6044,13 @@
     "fp": "ff9ba71742d8b8c0",
     "head": "\"chapterCount\": 78,"
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:22597-22734|0": {
-    "anchor": "src/data/catalog.json:22597-22734",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:23835-23972|0": {
+    "anchor": "src/data/catalog.json:23835-23972",
     "fp": "83cf4c463ae12fcd",
     "head": "\"paths\": ["
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:13620-13671|0": {
-    "anchor": "src/data/curated-lists.json:13620-13671",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:14404-14455|0": {
+    "anchor": "src/data/curated-lists.json:14404-14455",
     "fp": "e9d6db0efa235099",
     "head": "\"paths\": ["
   },
@@ -6234,23 +6234,23 @@
     "fp": "ff29af84034caf13",
     "head": "test('blank issues stay enabled, because the security policy sends reporters through one', () => {"
   },
-  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:118-126|0": {
-    "anchor": "scripts/lib/owner-guide.mjs:118-126",
+  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:119-127|0": {
+    "anchor": "scripts/lib/owner-guide.mjs:119-127",
     "fp": "d3a8cc117f1eb2b1",
     "head": "const parsed = parseChecklist(`- ${item[2]}`);"
   },
-  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:134-146|0": {
-    "anchor": "scripts/lib/owner-guide.mjs:134-146",
+  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:135-147|0": {
+    "anchor": "scripts/lib/owner-guide.mjs:135-147",
     "fp": "bcd89ece0069ab9a",
     "head": "function directIssues(selection) {"
   },
-  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:349-352|0": {
-    "anchor": "scripts/lib/owner-guide.mjs:349-352",
+  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:350-353|0": {
+    "anchor": "scripts/lib/owner-guide.mjs:350-353",
     "fp": "e96ba7857949d9a5",
     "head": "if (identity.resolutionStatus === 'ambiguous' && row.candidateIssueId != null"
   },
-  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:386-391|0": {
-    "anchor": "scripts/lib/owner-guide.mjs:386-391",
+  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:387-392|0": {
+    "anchor": "scripts/lib/owner-guide.mjs:387-392",
     "fp": "464aa76365f5cc19",
     "head": "const identityConflict = [row.candidateIssueId, row.originalIssueId]"
   },
@@ -6769,8 +6769,8 @@
     "fp": "2a5f696a4a2adc8e",
     "head": "be a heuristic about significance, and a heuristic about which anchors are worth counting is exactly"
   },
-  "scripts/check-counts.mjs|preamble|scripts/check-publication.mjs:239-243|0": {
-    "anchor": "scripts/check-publication.mjs:239-243",
+  "scripts/check-counts.mjs|preamble|scripts/check-publication.mjs:267-271|0": {
+    "anchor": "scripts/check-publication.mjs:267-271",
     "fp": "36abce5861d613b7",
     "head": "// A file git could not read is not a file that read clean. Read from the index enumerated by"
   },

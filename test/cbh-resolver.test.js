@@ -354,7 +354,7 @@ test('preparation selects one frozen packet by inventory id without changing leg
     /exists in multiple maintained inventories/i,
   );
 
-  const legacy = await selectPreparationGuides(['minimum-carnage'], { packetsDir });
+  const legacy = await selectPreparationGuides(['minimum-carnage']);
   assert.deepEqual(legacy.map((guide) => guide.id), ['minimum-carnage']);
   assert.equal(legacy[0].isFrozenPacket, undefined);
   const legacyBatch = await selectPreparationGuides(null, { packetsDir, inventoryPath, manifestPath });

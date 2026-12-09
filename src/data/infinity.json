@@ -1,0 +1,2424 @@
+{
+  "id": "infinity",
+  "name": "Infinity",
+  "description": "Thanos attacks Earth while the Avengers face a cosmic threat.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-18-infinity/",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T07:07:33.787Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 86,
+  "collections": 15,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 46880,
+      "title": "Thanos Rising (2013) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/46880/thanos_rising_2013_1",
+      "seriesId": 17661,
+      "seriesName": "Thanos Rising (2013)",
+      "onSale": "2013-04-03T00:00:00+0000",
+      "mu": "2013-10-07T00:00:00+0000",
+      "digitalId": 29147,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/5760124f3a335",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thanos Rising #1-#5"
+    },
+    {
+      "issueId": 46881,
+      "title": "Thanos Rising (2013) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/46881/thanos_rising_2013_2",
+      "seriesId": 17661,
+      "seriesName": "Thanos Rising (2013)",
+      "onSale": "2013-05-01T00:00:00+0000",
+      "mu": "2013-11-04T00:00:00+0000",
+      "digitalId": 29664,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/57601ee9de2d8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thanos Rising #1-#5"
+    },
+    {
+      "issueId": 46882,
+      "title": "Thanos Rising (2013) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/46882/thanos_rising_2013_3",
+      "seriesId": 17661,
+      "seriesName": "Thanos Rising (2013)",
+      "onSale": "2013-06-05T00:00:00+0000",
+      "mu": "2013-12-02T00:00:00+0000",
+      "digitalId": 29862,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/576020afa6c1e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thanos Rising #1-#5"
+    },
+    {
+      "issueId": 46883,
+      "title": "Thanos Rising (2013) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/46883/thanos_rising_2013_4",
+      "seriesId": 17661,
+      "seriesName": "Thanos Rising (2013)",
+      "onSale": "2013-07-17T00:00:00+0000",
+      "mu": "2014-01-20T00:00:00+0000",
+      "digitalId": 30655,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/51d726b94ac98",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thanos Rising #1-#5"
+    },
+    {
+      "issueId": 46884,
+      "title": "Thanos Rising (2013) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/46884/thanos_rising_2013_5",
+      "seriesId": 17661,
+      "seriesName": "Thanos Rising (2013)",
+      "onSale": "2013-08-28T00:00:00+0000",
+      "mu": "2014-02-24T00:00:00+0000",
+      "digitalId": 31339,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/52138acc613d2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thanos Rising #1-#5"
+    },
+    {
+      "issueId": 43544,
+      "title": "Avengers (2012) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/43544/avengers_2012_14",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2013-06-19T00:00:00+0000",
+      "mu": "2013-12-16T00:00:00+0000",
+      "digitalId": 29492,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/51ae4b71a5505",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        },
+        {
+          "name": "Nicholas Spencer",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 43545,
+      "title": "Avengers (2012) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/43545/avengers_2012_15",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2013-07-03T00:00:00+0000",
+      "mu": "2014-01-06T00:00:00+0000",
+      "digitalId": 30376,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/51c9eb8ac17b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        },
+        {
+          "name": "Nicholas Spencer",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 43546,
+      "title": "Avengers (2012) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/43546/avengers_2012_16",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2013-07-17T00:00:00+0000",
+      "mu": "2014-01-13T00:00:00+0000",
+      "digitalId": 30502,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/51d32d095b2b9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 43547,
+      "title": "Avengers (2012) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/43547/avengers_2012_17",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2013-08-07T00:00:00+0000",
+      "mu": "2014-02-03T00:00:00+0000",
+      "digitalId": 30991,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/51ed8ee693059",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 47120,
+      "title": "Infinity (2013) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/47120/infinity_2013_1",
+      "seriesId": 17735,
+      "seriesName": "Infinity (2013)",
+      "onSale": "2013-08-14T00:00:00+0000",
+      "mu": "2014-02-10T00:00:00+0000",
+      "digitalId": 30683,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/a0/5abc01506bfee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 64,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 43522,
+      "title": "New Avengers (2013) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/43522/new_avengers_2013_8",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2013-07-24T00:00:00+0000",
+      "mu": "2014-01-20T00:00:00+0000",
+      "digitalId": 30649,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/51debf44a4418",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 47849,
+      "title": "Infinity: Against The Tide Infinite Comic (2013) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/47849/",
+      "seriesId": null,
+      "seriesName": null,
+      "onSale": null,
+      "mu": null,
+      "digitalId": null,
+      "cover": null,
+      "description": null,
+      "pageCount": null,
+      "creators": [],
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity",
+      "collectedIn": "Infinity: Against the Tide #1 & #2 (Marvel Infinite Digital Comics)"
+    },
+    {
+      "issueId": 47850,
+      "title": "Infinity: Against The Tide Infinite Comic (2013) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/47850/",
+      "seriesId": null,
+      "seriesName": null,
+      "onSale": null,
+      "mu": null,
+      "digitalId": null,
+      "cover": null,
+      "description": null,
+      "pageCount": null,
+      "creators": [],
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity",
+      "collectedIn": "Infinity: Against the Tide #1 & #2 (Marvel Infinite Digital Comics)"
+    },
+    {
+      "issueId": 43312,
+      "title": "Nova (2013) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/43312/nova_2013_8",
+      "seriesId": 16411,
+      "seriesName": "Nova (2013 - 2015)",
+      "onSale": "2013-09-25T00:00:00+0000",
+      "mu": "2014-03-31T00:00:00+0000",
+      "digitalId": 31590,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/80/6034035a32c36",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Vlasco",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Nova #8 - #9"
+    },
+    {
+      "issueId": 43311,
+      "title": "Nova (2013) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/43311/nova_2013_9",
+      "seriesId": 16411,
+      "seriesName": "Nova (2013 - 2015)",
+      "onSale": "2013-10-23T00:00:00+0000",
+      "mu": "2014-04-21T00:00:00+0000",
+      "digitalId": 31730,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/60340343e842a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Vlasco",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Nova #8 - #9"
+    },
+    {
+      "issueId": 43548,
+      "title": "Avengers (2012) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/43548/avengers_2012_18",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2013-08-21T00:00:00+0000",
+      "mu": "2014-02-17T00:00:00+0000",
+      "digitalId": 31056,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/51ffc0f097620",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 45882,
+      "title": "Avengers Assemble (2012) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/45882/avengers_assemble_2012_18",
+      "seriesId": 15373,
+      "seriesName": "Avengers Assemble (2012 - 2014)",
+      "onSale": "2013-08-21T00:00:00+0000",
+      "mu": "2014-02-17T00:00:00+0000",
+      "digitalId": 31057,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/51ffc54950204",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Barry Kitson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Sue Deconnick",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 46859,
+      "title": "Captain Marvel (2012) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/46859/captain_marvel_2012_15",
+      "seriesId": 16280,
+      "seriesName": "Captain Marvel (2012 - 2013)",
+      "onSale": "2013-08-28T00:00:00+0000",
+      "mu": "2014-02-24T00:00:00+0000",
+      "digitalId": 31330,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/5212647d1bf19",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Drew Geraci",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Quinones",
+          "role": "penciler"
+        },
+        {
+          "name": "Patrick Olliffe",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Sue Deconnick",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 46534,
+      "title": "Thunderbolts (2012) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/46534/thunderbolts_2012_14",
+      "seriesId": 17154,
+      "seriesName": "Thunderbolts (2012 - 2014)",
+      "onSale": "2013-08-21T00:00:00+0000",
+      "mu": "2014-02-17T00:00:00+0000",
+      "digitalId": 31070,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/51ff0b3830dfc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "Thunderbolts #14-#15"
+    },
+    {
+      "issueId": 46535,
+      "title": "Thunderbolts (2012) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/46535/thunderbolts_2012_15",
+      "seriesId": 17154,
+      "seriesName": "Thunderbolts (2012 - 2014)",
+      "onSale": "2013-09-18T00:00:00+0000",
+      "mu": "2014-03-24T00:00:00+0000",
+      "digitalId": 31518,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/522f4bc851907",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "Thunderbolts #14-#15"
+    },
+    {
+      "issueId": 48316,
+      "title": "Mighty Avengers (2013) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/48316/mighty_avengers_2013_1",
+      "seriesId": 18309,
+      "seriesName": "Mighty Avengers (2013 - 2014)",
+      "onSale": "2013-09-11T00:00:00+0000",
+      "mu": "2014-03-09T00:00:00+0000",
+      "digitalId": 31630,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/5214b3482d88f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Mighty Avengers #1-#3"
+    },
+    {
+      "issueId": 48317,
+      "title": "Mighty Avengers (2013) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/48317/mighty_avengers_2013_2",
+      "seriesId": 18309,
+      "seriesName": "Mighty Avengers (2013 - 2014)",
+      "onSale": "2013-10-02T00:00:00+0000",
+      "mu": "2014-04-07T00:00:00+0000",
+      "digitalId": 31668,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/20/523b616953689",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Mighty Avengers #1-#3"
+    },
+    {
+      "issueId": 48318,
+      "title": "Mighty Avengers (2013) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/48318/mighty_avengers_2013_3",
+      "seriesId": 18309,
+      "seriesName": "Mighty Avengers (2013 - 2014)",
+      "onSale": "2013-11-06T00:00:00+0000",
+      "mu": "2014-05-05T00:00:00+0000",
+      "digitalId": 31982,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/527005c5a6d6b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Mighty Avengers #1-#3"
+    },
+    {
+      "issueId": 48007,
+      "title": "Infinity: The Hunt (2013) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/48007/infinity_the_hunt_2013_1",
+      "seriesId": 18140,
+      "seriesName": "Infinity: The Hunt (2013)",
+      "onSale": "2013-09-11T00:00:00+0000",
+      "mu": "2014-03-09T00:00:00+0000",
+      "digitalId": 31628,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/70/5228bb2de302a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Kindt",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Infinity: The Hunt #1 - #4"
+    },
+    {
+      "issueId": 48008,
+      "title": "Infinity: The Hunt (2013) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/48008/infinity_the_hunt_2013_2",
+      "seriesId": 18140,
+      "seriesName": "Infinity: The Hunt (2013)",
+      "onSale": "2013-10-02T00:00:00+0000",
+      "mu": "2014-04-07T00:00:00+0000",
+      "digitalId": 31667,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/523b51579c21d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Kindt",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Infinity: The Hunt #1 - #4"
+    },
+    {
+      "issueId": 48009,
+      "title": "Infinity: The Hunt (2013) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/48009/infinity_the_hunt_2013_3",
+      "seriesId": 18140,
+      "seriesName": "Infinity: The Hunt (2013)",
+      "onSale": "2013-10-23T00:00:00+0000",
+      "mu": "2014-04-21T00:00:00+0000",
+      "digitalId": 31742,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/03/525c32c561456",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Kindt",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Infinity: The Hunt #1 - #4"
+    },
+    {
+      "issueId": 48010,
+      "title": "Infinity: The Hunt (2013) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/48010/infinity_the_hunt_2013_4",
+      "seriesId": 18140,
+      "seriesName": "Infinity: The Hunt (2013)",
+      "onSale": "2013-11-27T00:00:00+0000",
+      "mu": "2014-05-28T00:00:00+0000",
+      "digitalId": 31976,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/a0/59480b004d1b2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Kindt",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Infinity: The Hunt #1 - #4"
+    },
+    {
+      "issueId": 43523,
+      "title": "New Avengers (2013) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/43523/new_avengers_2013_9",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2013-08-28T00:00:00+0000",
+      "mu": "2014-02-17T00:00:00+0000",
+      "digitalId": 31066,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/a0/521278dc0080a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 47123,
+      "title": "Infinity (2013) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/47123/infinity_2013_2",
+      "seriesId": 17735,
+      "seriesName": "Infinity (2013)",
+      "onSale": "2013-09-04T00:00:00+0000",
+      "mu": "2014-03-03T00:00:00+0000",
+      "digitalId": 31380,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5abc01d6c9793",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 43524,
+      "title": "New Avengers (2013) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/43524/new_avengers_2013_10",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2013-09-18T00:00:00+0000",
+      "mu": "2014-03-17T00:00:00+0000",
+      "digitalId": 31514,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/522e2d0f381b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 46536,
+      "title": "Thunderbolts (2012) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/46536/thunderbolts_2012_16",
+      "seriesId": 17154,
+      "seriesName": "Thunderbolts (2012 - 2014)",
+      "onSale": "2013-10-02T00:00:00+0000",
+      "mu": "2014-04-07T00:00:00+0000",
+      "digitalId": 31602,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/52445a8d10df5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 43549,
+      "title": "Avengers (2012) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/43549/avengers_2012_19",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2013-09-11T00:00:00+0000",
+      "mu": "2014-03-09T00:00:00+0000",
+      "digitalId": 31493,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/10/522631288109a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 47124,
+      "title": "Infinity (2013) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/47124/infinity_2013_3",
+      "seriesId": 17735,
+      "seriesName": "Infinity (2013)",
+      "onSale": "2013-09-18T00:00:00+0000",
+      "mu": "2014-03-17T00:00:00+0000",
+      "digitalId": 31501,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/80/5abc023d12556",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 46860,
+      "title": "Captain Marvel (2012) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/46860/captain_marvel_2012_16",
+      "seriesId": 16280,
+      "seriesName": "Captain Marvel (2012 - 2013)",
+      "onSale": "2013-09-18T00:00:00+0000",
+      "mu": "2014-03-17T00:00:00+0000",
+      "digitalId": 31510,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/522e17ec8631c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Drew Geraci",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Quinones",
+          "role": "penciler"
+        },
+        {
+          "name": "Patrick Olliffe",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Sue Deconnick",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 45883,
+      "title": "Avengers Assemble (2012) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/45883/avengers_assemble_2012_19",
+      "seriesId": 15373,
+      "seriesName": "Avengers Assemble (2012 - 2014)",
+      "onSale": "2013-09-25T00:00:00+0000",
+      "mu": "2014-03-31T00:00:00+0000",
+      "digitalId": 31583,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/5232144fc5754",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Kitson",
+          "role": "penciler"
+        },
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Sue Deconnick",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 48510,
+      "title": "Infinity: Heist (2013) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/48510/infinity_heist_2013_1",
+      "seriesId": 18339,
+      "seriesName": "Infinity: Heist (2013 - 2014)",
+      "onSale": "2013-09-25T00:00:00+0000",
+      "mu": "2014-03-24T00:00:00+0000",
+      "digitalId": 31762,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/50/523747f229588",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alejandro Garza",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Tieri",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 46537,
+      "title": "Thunderbolts (2012) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/46537/thunderbolts_2012_17",
+      "seriesId": 17154,
+      "seriesName": "Thunderbolts (2012 - 2014)",
+      "onSale": "2013-10-23T00:00:00+0000",
+      "mu": "2014-04-21T00:00:00+0000",
+      "digitalId": 31748,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/60/525da1c806a10",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thunderbolts #17 - #18"
+    },
+    {
+      "issueId": 46538,
+      "title": "Thunderbolts (2012) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/46538/thunderbolts_2012_18",
+      "seriesId": 17154,
+      "seriesName": "Thunderbolts (2012 - 2014)",
+      "onSale": "2013-11-20T00:00:00+0000",
+      "mu": "2014-05-18T00:00:00+0000",
+      "digitalId": 32304,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/52812d8ebdb9d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thunderbolts #17 - #18"
+    },
+    {
+      "issueId": 47919,
+      "title": "Superior Spider-Man Team-Up (2013) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/47919/superior_spider-man_team-up_2013_3",
+      "seriesId": 18102,
+      "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+      "onSale": "2013-09-25T00:00:00+0000",
+      "mu": "2014-03-31T00:00:00+0000",
+      "digitalId": 31593,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/52375dc90076e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paolo Rivera",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Superior Spider-Man Team-Up #3 - #4"
+    },
+    {
+      "issueId": 47920,
+      "title": "Superior Spider-Man Team-Up (2013) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/47920/superior_spider-man_team-up_2013_4",
+      "seriesId": 18102,
+      "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+      "onSale": "2013-10-09T00:00:00+0000",
+      "mu": "2014-04-14T00:00:00+0000",
+      "digitalId": 31675,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/524ae49fb0e20",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paolo Rivera",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Superior Spider-Man Team-Up #3 - #4"
+    },
+    {
+      "issueId": 43550,
+      "title": "Avengers (2012) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/43550/avengers_2012_20",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2013-09-25T00:00:00+0000",
+      "mu": "2014-03-24T00:00:00+0000",
+      "digitalId": 31582,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/523211c544696",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 47125,
+      "title": "Infinity (2013) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/47125/infinity_2013_4",
+      "seriesId": 17735,
+      "seriesName": "Infinity (2013)",
+      "onSale": "2013-10-09T00:00:00+0000",
+      "mu": "2014-04-14T00:00:00+0000",
+      "digitalId": 31528,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5abc031296f2d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 46927,
+      "title": "Avengers (2012) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/46927/avengers_2012_21",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2013-10-16T00:00:00+0000",
+      "mu": "2014-04-14T00:00:00+0000",
+      "digitalId": 31721,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/70/524eeaa9bfd6d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 48560,
+      "title": "Avengers Assemble (2012) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/48560/avengers_assemble_2012_20",
+      "seriesId": 15373,
+      "seriesName": "Avengers Assemble (2012 - 2014)",
+      "onSale": "2013-10-16T00:00:00+0000",
+      "mu": "2014-04-14T00:00:00+0000",
+      "digitalId": 31722,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/524ef1b653ef8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 43525,
+      "title": "New Avengers (2013) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/43525/new_avengers_2013_11",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2013-10-16T00:00:00+0000",
+      "mu": "2014-05-14T10:10:15+0000",
+      "digitalId": 31729,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/57757dcd74891",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 48511,
+      "title": "Infinity: Heist (2013) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/48511/infinity_heist_2013_2",
+      "seriesId": 18339,
+      "seriesName": "Infinity: Heist (2013 - 2014)",
+      "onSale": "2013-10-23T00:00:00+0000",
+      "mu": "2014-04-21T00:00:00+0000",
+      "digitalId": 31902,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/525c225f4178d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alejandro Barrionuevo Iribarne",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Tieri",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Infinity: Heist #2 - #4"
+    },
+    {
+      "issueId": 48512,
+      "title": "Infinity: Heist (2013) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/48512/infinity_heist_2013_3",
+      "seriesId": 18339,
+      "seriesName": "Infinity: Heist (2013 - 2014)",
+      "onSale": "2013-11-27T00:00:00+0000",
+      "mu": "2014-04-26T00:00:00+0000",
+      "digitalId": 31795,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/528535f7e37a4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alejandro Barrionuevo Iribarne",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Tieri",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Infinity: Heist #2 - #4"
+    },
+    {
+      "issueId": 48513,
+      "title": "Infinity: Heist (2013) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/48513/infinity_heist_2013_4",
+      "seriesId": 18339,
+      "seriesName": "Infinity: Heist (2013 - 2014)",
+      "onSale": "2014-01-08T00:00:00+0000",
+      "mu": "2014-06-30T00:00:00+0000",
+      "digitalId": 32347,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/52cad12a0d589",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alejandro Barrionuevo Iribarne",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Tieri",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Infinity: Heist #2 - #4"
+    },
+    {
+      "issueId": 46080,
+      "title": "Fearless Defenders (2013) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/46080/fearless_defenders_2013_10",
+      "seriesId": 17370,
+      "seriesName": "Fearless Defenders (2013)",
+      "onSale": "2013-10-09T00:00:00+0000",
+      "mu": "2014-04-14T00:00:00+0000",
+      "digitalId": 31674,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/5d28f076ab9ba",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 46454,
+      "title": "Secret Avengers (2013) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/46454/secret_avengers_2013_10",
+      "seriesId": 17547,
+      "seriesName": "Secret Avengers (2013 - 2014)",
+      "onSale": "2013-10-23T00:00:00+0000",
+      "mu": "2014-04-21T00:00:00+0000",
+      "digitalId": 31744,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/525d8cd8544e2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nic Klein",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "Secret Avengers #10 - #11"
+    },
+    {
+      "issueId": 46455,
+      "title": "Secret Avengers (2013) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/46455/secret_avengers_2013_11",
+      "seriesId": 17547,
+      "seriesName": "Secret Avengers (2013 - 2014)",
+      "onSale": "2013-11-20T00:00:00+0000",
+      "mu": "2014-05-19T00:00:00+0000",
+      "digitalId": 32306,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/528105e0a4731",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nic Klein",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "Secret Avengers #10 - #11"
+    },
+    {
+      "issueId": 47126,
+      "title": "Infinity (2013) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/47126/infinity_2013_5",
+      "seriesId": 17735,
+      "seriesName": "Infinity (2013)",
+      "onSale": "2013-10-30T00:00:00+0000",
+      "mu": "2014-04-28T00:00:00+0000",
+      "digitalId": 31741,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/60/5abc036c50a6b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 46928,
+      "title": "Avengers (2012) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/46928/avengers_2012_22",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2013-10-30T00:00:00+0000",
+      "mu": "2014-04-28T00:00:00+0000",
+      "digitalId": 31798,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/60/526578847a65e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers #22 & #23"
+    },
+    {
+      "issueId": 46930,
+      "title": "Avengers (2012) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/46930/avengers_2012_23",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2013-11-20T00:00:00+0000",
+      "mu": "2014-05-12T00:00:00+0000",
+      "digitalId": 31967,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/527bf83f6dfcd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers #22 & #23"
+    },
+    {
+      "issueId": 43298,
+      "title": "Guardians of the Galaxy (2013) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/43298/guardians_of_the_galaxy_2013_8",
+      "seriesId": 16410,
+      "seriesName": "Guardians of the Galaxy (2013 - 2015)",
+      "onSale": "2013-10-30T00:00:00+0000",
+      "mu": "2014-04-28T00:00:00+0000",
+      "digitalId": 31803,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/51dda5d71e11e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Francavilla",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Guardians of the Galaxy #8 - #9"
+    },
+    {
+      "issueId": 43297,
+      "title": "Guardians of the Galaxy (2013) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/43297/guardians_of_the_galaxy_2013_9",
+      "seriesId": 16410,
+      "seriesName": "Guardians of the Galaxy (2013 - 2015)",
+      "onSale": "2013-12-04T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 31974,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/573e240b52268",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Francavilla",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Guardians of the Galaxy #8 - #9"
+    },
+    {
+      "issueId": 47127,
+      "title": "Infinity (2013) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/47127/infinity_2013_6",
+      "seriesId": 17735,
+      "seriesName": "Infinity (2013)",
+      "onSale": "2013-11-27T00:00:00+0000",
+      "mu": "2014-05-26T00:00:00+0000",
+      "digitalId": 32315,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/80/5abc03d24ae81",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 64,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 43526,
+      "title": "New Avengers (2013) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/43526/new_avengers_2013_12",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2013-11-27T00:00:00+0000",
+      "mu": "2014-05-26T00:00:00+0000",
+      "digitalId": 32345,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/528a7e752ff49",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 47396,
+      "title": "Wolverine & the X-Men Annual (2013) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/47396/wolverine_the_x-men_annual_2013_1",
+      "seriesId": 17901,
+      "seriesName": "Wolverine & the X-Men Annual (2013)",
+      "onSale": "2013-11-27T00:00:00+0000",
+      "mu": "2014-05-26T00:00:00+0000",
+      "digitalId": 32332,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/528f9c1c136df",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Ramon Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Complete Issue by Issue Reading List List"
+    },
+    {
+      "issueId": 50900,
+      "title": "Thanos: A God Up There Listening Infinite Comic (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/50900/thanos_a_god_up_there_listening_infinite_comic_2014_1",
+      "seriesId": 19049,
+      "seriesName": "Thanos: A God Up There Listening Infinite Comic (2014)",
+      "onSale": "2014-05-28T00:00:00-0400",
+      "mu": "2016-02-01T00:00:00-0500",
+      "digitalId": 34287,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/70/55ca4479eb988",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thanos: A God Up There Infinite Comic"
+    },
+    {
+      "issueId": 50901,
+      "title": "Thanos: A God Up There Listening Infinite Comic (2014) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/50901/thanos_a_god_up_there_listening_infinite_comic_2014_2",
+      "seriesId": 19049,
+      "seriesName": "Thanos: A God Up There Listening Infinite Comic (2014)",
+      "onSale": "2014-06-25T00:00:00-0400",
+      "mu": "2016-02-01T00:00:00-0500",
+      "digitalId": 34288,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/55c3b7246283a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thanos: A God Up There Infinite Comic"
+    },
+    {
+      "issueId": 50902,
+      "title": "Thanos: A God Up There Listening Infinite Comic (2014) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/50902/thanos_a_god_up_there_listening_infinite_comic_2014_3",
+      "seriesId": 19049,
+      "seriesName": "Thanos: A God Up There Listening Infinite Comic (2014)",
+      "onSale": "2014-07-22T00:00:00-0400",
+      "mu": "2016-02-01T00:00:00-0500",
+      "digitalId": 34289,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/55c3bb97afed4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thanos: A God Up There Infinite Comic"
+    },
+    {
+      "issueId": 50903,
+      "title": "Thanos: A God Up There Listening Infinite Comic (2014) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/50903/thanos_a_god_up_there_listening_infinite_comic_2014_4",
+      "seriesId": 19049,
+      "seriesName": "Thanos: A God Up There Listening Infinite Comic (2014)",
+      "onSale": "2014-08-28T00:00:00-0400",
+      "mu": "2016-02-01T00:00:00-0500",
+      "digitalId": 34290,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/55ca478c52919",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thanos: A God Up There Infinite Comic"
+    },
+    {
+      "issueId": 50904,
+      "title": "Thanos: A God Up There Listening Infinite Comic (2014) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/50904/thanos_a_god_up_there_listening_infinite_comic_2014_5",
+      "seriesId": 19049,
+      "seriesName": "Thanos: A God Up There Listening Infinite Comic (2014)",
+      "onSale": "2014-09-28T00:00:00-0400",
+      "mu": "2016-02-01T00:00:00-0500",
+      "digitalId": 34291,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/55ca4846460d0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thanos: A God Up There Infinite Comic"
+    },
+    {
+      "issueId": 50906,
+      "title": "Thanos: A God Up There Listening Infinite Comic (2014) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/50906/thanos_a_god_up_there_listening_infinite_comic_2014_6",
+      "seriesId": 19049,
+      "seriesName": "Thanos: A God Up There Listening Infinite Comic (2014)",
+      "onSale": "2014-10-28T00:00:00-0400",
+      "mu": "2016-02-01T00:00:00-0500",
+      "digitalId": 34292,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/20/55ca48e5cff68",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Thanos: A God Up There Infinite Comic"
+    },
+    {
+      "issueId": 49189,
+      "title": "Inhumanity (2013) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/49189/inhumanity_2013_1",
+      "seriesId": 18499,
+      "seriesName": "Inhumanity (2013 - 2014)",
+      "onSale": "2013-12-04T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32440,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/529e0a9aa033d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 49349,
+      "title": "Inhumanity: The Awakening (2013) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/49349/inhumanity_the_awakening_2013_1",
+      "seriesId": 18556,
+      "seriesName": "Inhumanity: The Awakening (2013 - 2014)",
+      "onSale": "2013-12-11T00:00:00+0000",
+      "mu": "2014-06-09T00:00:00+0000",
+      "digitalId": 32465,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/52a5ce60b6634",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Sam Humphries",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 50620,
+      "title": "Inhumanity (2013) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/50620/inhumanity_2013_2",
+      "seriesId": 18499,
+      "seriesName": "Inhumanity (2013 - 2014)",
+      "onSale": "2014-01-29T00:00:00+0000",
+      "mu": "2014-07-28T00:00:00+0000",
+      "digitalId": 32932,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/a0/52deb52a27cab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nick Bradshaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 49350,
+      "title": "Inhumanity: The Awakening (2013) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/49350/inhumanity_the_awakening_2013_2",
+      "seriesId": 18556,
+      "seriesName": "Inhumanity: The Awakening (2013 - 2014)",
+      "onSale": "2014-01-08T00:00:00+0000",
+      "mu": "2014-06-30T00:00:00+0000",
+      "digitalId": 32840,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/52cad3397be9f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Kindt",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 47584,
+      "title": "Avengers a.I. (2013) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/47584/avengers_ai_2013_7",
+      "seriesId": 17954,
+      "seriesName": "Avengers a.I. (2013 - 2014)",
+      "onSale": "2013-12-11T00:00:00+0000",
+      "mu": "2014-06-09T00:00:06+0000",
+      "digitalId": 32295,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/30/52a0ba01aee47",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Sam Humphries",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 48561,
+      "title": "Avengers Assemble (2012) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/48561/avengers_assemble_2012_21",
+      "seriesId": 15373,
+      "seriesName": "Avengers Assemble (2012 - 2014)",
+      "onSale": "2013-11-27T00:00:00+0000",
+      "mu": "2014-05-19T00:00:00+0000",
+      "digitalId": 32353,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/58d583eaf165e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Sue Deconnick",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 48562,
+      "title": "Avengers Assemble (2012) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/48562/avengers_assemble_2012_22",
+      "seriesId": 15373,
+      "seriesName": "Avengers Assemble (2012 - 2014)",
+      "onSale": "2013-12-18T00:00:00+0000",
+      "mu": "2014-06-16T00:00:00+0000",
+      "digitalId": 32354,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/52a75fd69972c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matteo Buffagni",
+          "role": "penciler"
+        },
+        {
+          "name": "Paco Diaz",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Sue Deconnick",
+          "role": "writer"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 48563,
+      "title": "Avengers Assemble (2012) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/48563/avengers_assemble_2012_23",
+      "seriesId": 15373,
+      "seriesName": "Avengers Assemble (2012 - 2014)",
+      "onSale": "2014-01-29T00:00:00+0000",
+      "mu": "2014-07-28T00:00:00+0000",
+      "digitalId": 32798,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/52d9890665bd0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matteo Buffagni",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Sue Deconnick",
+          "role": "writer"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 49485,
+      "title": "Inhumanity: Superior Spider-Man (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/49485/inhumanity_superior_spider-man_2014_1",
+      "seriesId": 18618,
+      "seriesName": "Inhumanity: Superior Spider-Man (2014)",
+      "onSale": "2014-01-15T00:00:00+0000",
+      "mu": "2014-12-15T00:00:00+0000",
+      "digitalId": 32902,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/52cc52f3b9dbb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeffrey Becker",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 48319,
+      "title": "Mighty Avengers (2013) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/48319/mighty_avengers_2013_4",
+      "seriesId": 18309,
+      "seriesName": "Mighty Avengers (2013 - 2014)",
+      "onSale": "2013-12-11T00:00:00+0000",
+      "mu": "2013-06-16T00:00:00+0000",
+      "digitalId": 32467,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/80/52a60ec2900cc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 48320,
+      "title": "Mighty Avengers (2013) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/48320/mighty_avengers_2013_5",
+      "seriesId": 18309,
+      "seriesName": "Mighty Avengers (2013 - 2014)",
+      "onSale": "2014-01-22T00:00:00+0000",
+      "mu": "2014-07-21T00:00:00+0000",
+      "digitalId": 32823,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/52d7f39b27a34",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 48564,
+      "title": "Avengers Assemble (2012) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/48564/avengers_assemble_2012_24",
+      "seriesId": 15373,
+      "seriesName": "Avengers Assemble (2012 - 2014)",
+      "onSale": "2014-02-26T00:00:00+0000",
+      "mu": "2014-08-18T00:00:00+0000",
+      "digitalId": 33048,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/530b69a801d2c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matteo Buffagni",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Sue Deconnick",
+          "role": "writer"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 48565,
+      "title": "Avengers Assemble (2012) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/48565/avengers_assemble_2012_25",
+      "seriesId": 15373,
+      "seriesName": "Avengers Assemble (2012 - 2014)",
+      "onSale": "2014-03-26T00:00:00+0000",
+      "mu": "2014-09-22T00:00:00+0000",
+      "digitalId": 33470,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/58d94c2f5ce15",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kelly Sue Deconnick",
+          "role": "writer"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 48652,
+      "title": "Indestructible Hulk (2012) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/48652/indestructible_hulk_2012_17",
+      "seriesId": 16583,
+      "seriesName": "Indestructible Hulk (2012 - 2014)",
+      "onSale": "2013-12-18T00:00:00+0000",
+      "mu": "2014-06-23T00:00:00+0000",
+      "digitalId": 32131,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5b9a626ec315a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 48653,
+      "title": "Indestructible Hulk (2012) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/48653/indestructible_hulk_2012_18",
+      "seriesId": 16583,
+      "seriesName": "Indestructible Hulk (2012 - 2014)",
+      "onSale": "2014-01-22T00:00:00+0000",
+      "mu": "2014-07-21T00:00:00+0000",
+      "digitalId": 32817,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/5b9a6d900deb9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 48654,
+      "title": "Indestructible Hulk (2012) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/48654/indestructible_hulk_2012_19",
+      "seriesId": 16583,
+      "seriesName": "Indestructible Hulk (2012 - 2014)",
+      "onSale": "2014-02-26T00:00:00+0000",
+      "mu": "2014-08-25T01:00:00+0000",
+      "digitalId": 33044,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/5b9a7471f3faa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 48655,
+      "title": "Indestructible Hulk (2012) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/48655/indestructible_hulk_2012_20",
+      "seriesId": 16583,
+      "seriesName": "Indestructible Hulk (2012 - 2014)",
+      "onSale": "2014-03-26T00:00:00+0000",
+      "mu": "2014-09-29T00:00:00+0000",
+      "digitalId": 33464,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/5b9a7cd18c6d2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ruy Jose",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 48673,
+      "title": "Uncanny X-Men (2013) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/48673/uncanny_x-men_2013_15",
+      "seriesId": 17602,
+      "seriesName": "Uncanny X-Men (2013 - 2015)",
+      "onSale": "2013-12-11T00:00:00+0000",
+      "mu": "2014-06-16T00:00:00+0000",
+      "digitalId": 32303,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/59318405ac6a2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 43527,
+      "title": "New Avengers (2013) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/43527/new_avengers_2013_13",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2013-12-31T00:00:00+0000",
+      "mu": "2014-06-23T00:00:00+0000",
+      "digitalId": 32471,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/70/52b0ac601933c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 47808,
+      "title": "Inhuman (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/47808/inhuman_2014_1",
+      "seriesId": 18065,
+      "seriesName": "Inhuman (2014 - 2015)",
+      "onSale": "2014-04-02T00:00:00+0000",
+      "mu": "2014-10-06T00:00:00+0000",
+      "digitalId": 32818,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/5330807977a0a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    },
+    {
+      "issueId": 49317,
+      "title": "Iron Man (2012) #20.1",
+      "number": "20.1",
+      "url": "https://www.marvel.com/comics/issue/49317/iron_man_2012_20.1",
+      "seriesId": 16593,
+      "seriesName": "Iron Man (2012 - 2014)",
+      "onSale": "2014-01-22T00:00:00+0000",
+      "mu": "2014-07-21T00:00:00+0000",
+      "digitalId": 32819,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/52d70181503c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paul Rivoche",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Inhumanity Reading List and Issue by Issue List"
+    }
+  ]
+}

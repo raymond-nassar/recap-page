@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "wolverine-best-of",
+  "payloadFile": "src/data/wolverine_best_of.json",
+  "checklistFile": "src/data/orders/wolverine-best-of.md",
+  "scope": "Published payload and checklist projection only. Authoring records, signed fields and relationship reports are not changed by this plan.",
+  "before": {
+    "count": 67,
+    "placeholders": 0,
+    "payloadSha256": "5a178684610e60cf5ae441bd5f4512c017fb1ae97abc5b60292c6393d0f8c79f",
+    "checklistSha256": "2ae7cbefc89f8ef63b37e8aabe051eb7c6288b232cff10aa980f360fea95f615",
+    "vectorDigest": "e191576ed7132a9c82782c8839fa5ddfe5021ea5ad7de09e7adaf28fd8d1924b"
+  },
+  "approved": {
+    "count": 71,
+    "vectorDigest": "c55b8c4e03d317028d802f95779610e560c09cd77763b6f42171e6c39c641792",
+    "approvalDigest": "ce4afdc193d1c7fd84d8905a6d0c2a6b7494e99842df353d2594e7eec378250c",
+    "fullReportDigest": "10e13ee56e5fd9f3b0ee519af3e0741b846938edf6578d8669bd698bcc20c069",
+    "decision": "approved",
+    "scope": "published payload correction",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "bundleSha256": "5947ec2f729a94ee5d07329d6dd78729dbf60f27ad52de2cafce7be9dae1f3a9",
+    "reviewHead": "a8ac8af0a5c09a28f2b4aab76987bf71eafb81fe",
+    "reviewedAt": "2026-12-08T21:21:01.5288531-08:00",
+    "reapproval": "F-published-corrections"
+  },
+  "operations": [
+    {
+      "kind": "insert",
+      "afterIndex": 24,
+      "section": "Havok & Wolverine: Meltdown #1-4",
+      "rows": [
+        {
+          "sourcePosition": 26,
+          "issueId": 20016,
+          "title": "Havok & Wolverine: Meltdown #1",
+          "url": "https://www.marvel.com/comics/issue/20016/havok_and_wolverine_meltdown_1988_1",
+          "identityEvidence": "owner-confirmed-identity",
+          "ownerDecision": "Q110",
+          "ownerListingViewer": null,
+          "sourceGapEvidenceDigest": "db2384097eb5f0c555a7724947844f835aa227eee6ada9ccee1005d9b5ce58bc",
+          "providerLookup": {
+            "url": "https://marvel.emreparker.com/v1/issues/20016",
+            "status": 404,
+            "retrievedAt": "2026-12-09T10:14:05.920Z",
+            "rawBodySha256": "9171d9d3ba58afae28a1528600c1667c11f40a03384af97a31c0c4a146cc23f5"
+          }
+        },
+        {
+          "sourcePosition": 27,
+          "issueId": 20017,
+          "title": "Havok & Wolverine: Meltdown #2",
+          "url": "https://www.marvel.com/comics/issue/20017/havok_and_wolverine_meltdown_1988_2",
+          "identityEvidence": "owner-confirmed-identity",
+          "ownerDecision": "Q110",
+          "ownerListingViewer": null,
+          "sourceGapEvidenceDigest": "1fee7bf6843133dcd4b07273c62775ee32d5c7e031c05d8208c85f8875f7fbae",
+          "providerLookup": {
+            "url": "https://marvel.emreparker.com/v1/issues/20017",
+            "status": 404,
+            "retrievedAt": "2026-12-09T10:14:07.716Z",
+            "rawBodySha256": "53a7b03cef30f2eff5996cd1ea065084353fba810c594d777c7d3fceeacbff19"
+          }
+        },
+        {
+          "sourcePosition": 28,
+          "issueId": 20018,
+          "title": "Havok & Wolverine: Meltdown #3",
+          "url": "https://www.marvel.com/comics/issue/20018/havok_and_wolverine_meltdown_1988_3",
+          "identityEvidence": "owner-confirmed-identity",
+          "ownerDecision": "Q110",
+          "ownerListingViewer": null,
+          "sourceGapEvidenceDigest": "e1cc9d5c6b22fef842f6c760b92e388cccc5d54435ffcf1c19be7d575b441e83",
+          "providerLookup": {
+            "url": "https://marvel.emreparker.com/v1/issues/20018",
+            "status": 404,
+            "retrievedAt": "2026-12-09T10:14:09.396Z",
+            "rawBodySha256": "f05747bd6cef55ce42a70a906d7b89818908da5048c14b91c76ca0f53e26af04"
+          }
+        },
+        {
+          "sourcePosition": 29,
+          "issueId": 20019,
+          "title": "Havok & Wolverine: Meltdown #4",
+          "url": "https://www.marvel.com/comics/issue/20019/havok_and_wolverine_meltdown_1988_4",
+          "identityEvidence": "owner-confirmed-identity",
+          "ownerDecision": "Q110",
+          "ownerListingViewer": null,
+          "sourceGapEvidenceDigest": "c05ff6bf49f58b4d24acffebc77667abaaad8a305970df3dd5dbffab9b5177e9",
+          "providerLookup": {
+            "url": "https://marvel.emreparker.com/v1/issues/20019",
+            "status": 404,
+            "retrievedAt": "2026-12-09T10:14:11.092Z",
+            "rawBodySha256": "5b33473ce1f959037e510968181390918d58d735f13190273cdf976ca5549ac0"
+          }
+        }
+      ]
+    }
+  ]
+}

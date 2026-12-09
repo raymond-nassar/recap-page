@@ -1,0 +1,1186 @@
+{
+  "id": "thor-by-walt-simonson",
+  "name": "Thor by Walt Simonson",
+  "description": "A mysterious alien warrior proves worthy of Thor's hammer, while an ancient fire demon prepares a war that will reach both Asgard and Earth.",
+  "source": "https://www.comicbookherald.com/the-25-essential-trades-to-marvel-comics-from-1961-to-2000/",
+  "sourceOrigin": "Comic Book Herald",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T10:16:15.566Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 46,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 11665,
+      "title": "Thor (1966) #337",
+      "number": "337",
+      "url": "https://www.marvel.com/comics/issue/11665/thor_1966_337",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1983-11-10T00:00:00+0000",
+      "mu": "2009-05-15T00:00:00+0000",
+      "digitalId": 11595,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/4bb5cd6927cf0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Walter M. Simonson",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 11666,
+      "title": "Thor (1966) #338",
+      "number": "338",
+      "url": "https://www.marvel.com/comics/issue/11666/thor_1966_338",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1983-12-01T00:00:00+0000",
+      "mu": "1983-12-01T00:00:00+0000",
+      "digitalId": 11596,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/90/4bb4ff0221713",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11667,
+      "title": "Thor (1966) #339",
+      "number": "339",
+      "url": "https://www.marvel.com/comics/issue/11667/thor_1966_339",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1984-01-01T00:00:00+0000",
+      "mu": "1984-01-01T00:00:00+0000",
+      "digitalId": 11597,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/4bb4fefc8119b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11668,
+      "title": "Thor (1966) #340",
+      "number": "340",
+      "url": "https://www.marvel.com/comics/issue/11668/thor_1966_340",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1984-02-01T00:00:00+0000",
+      "mu": "1984-02-01T00:00:00+0000",
+      "digitalId": 11598,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/4bb4fef65de50",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11669,
+      "title": "Thor (1966) #341",
+      "number": "341",
+      "url": "https://www.marvel.com/comics/issue/11669/thor_1966_341",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1984-03-01T00:00:00+0000",
+      "mu": "1984-03-01T00:00:00+0000",
+      "digitalId": 11599,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/00/4bb4fef0b526c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11670,
+      "title": "Thor (1966) #342",
+      "number": "342",
+      "url": "https://www.marvel.com/comics/issue/11670/thor_1966_342",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1984-04-01T00:00:00+0000",
+      "mu": "1984-04-01T00:00:00+0000",
+      "digitalId": 11600,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/20/4bb4feeb419ad",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Terry Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 11671,
+      "title": "Thor (1966) #343",
+      "number": "343",
+      "url": "https://www.marvel.com/comics/issue/11671/thor_1966_343",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1984-05-01T00:00:00+0000",
+      "mu": "1984-05-01T00:00:00+0000",
+      "digitalId": 11601,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/4bb4fee522276",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11672,
+      "title": "Thor (1966) #344",
+      "number": "344",
+      "url": "https://www.marvel.com/comics/issue/11672/thor_1966_344",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1984-06-01T00:00:00+0000",
+      "mu": "1984-06-01T00:00:00+0000",
+      "digitalId": 11602,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/4bb4fedf5d068",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11673,
+      "title": "Thor (1966) #345",
+      "number": "345",
+      "url": "https://www.marvel.com/comics/issue/11673/thor_1966_345",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1984-07-01T00:00:00+0000",
+      "mu": "1984-07-01T00:00:00+0000",
+      "digitalId": 11603,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/4bb4fd6105b90",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11674,
+      "title": "Thor (1966) #346",
+      "number": "346",
+      "url": "https://www.marvel.com/comics/issue/11674/thor_1966_346",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1984-08-01T00:00:00+0000",
+      "mu": "1984-08-01T00:00:00+0000",
+      "digitalId": 11604,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/00/4bb4fd5bca8db",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Terry Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 11675,
+      "title": "Thor (1966) #347",
+      "number": "347",
+      "url": "https://www.marvel.com/comics/issue/11675/thor_1966_347",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1984-09-01T00:00:00+0000",
+      "mu": "1984-09-01T00:00:00+0000",
+      "digitalId": 11605,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/4bb4fd55eec9d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11676,
+      "title": "Thor (1966) #348",
+      "number": "348",
+      "url": "https://www.marvel.com/comics/issue/11676/thor_1966_348",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1984-10-01T00:00:00+0000",
+      "mu": "1984-10-01T00:00:00+0000",
+      "digitalId": 11606,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/90/4bb4fd503e3aa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Wiacek",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 11677,
+      "title": "Thor (1966) #349",
+      "number": "349",
+      "url": "https://www.marvel.com/comics/issue/11677/thor_1966_349",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1984-11-01T00:00:00+0000",
+      "mu": "1984-11-01T00:00:00+0000",
+      "digitalId": 2611,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/65d4d5db9ce42",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11678,
+      "title": "Thor (1966) #350",
+      "number": "350",
+      "url": "https://www.marvel.com/comics/issue/11678/thor_1966_350",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1984-12-01T00:00:00+0000",
+      "mu": "1984-12-01T00:00:00+0000",
+      "digitalId": 2612,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/59e0cb8950cf5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11679,
+      "title": "Thor (1966) #351",
+      "number": "351",
+      "url": "https://www.marvel.com/comics/issue/11679/thor_1966_351",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1985-01-01T00:00:00+0000",
+      "mu": "1985-01-01T00:00:00+0000",
+      "digitalId": 2613,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/4bc46fdc123c6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11680,
+      "title": "Thor (1966) #352",
+      "number": "352",
+      "url": "https://www.marvel.com/comics/issue/11680/thor_1966_352",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1985-02-01T00:00:00+0000",
+      "mu": "1985-02-01T00:00:00+0000",
+      "digitalId": 2614,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/4bc46fd6c53c6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11681,
+      "title": "Thor (1966) #353",
+      "number": "353",
+      "url": "https://www.marvel.com/comics/issue/11681/thor_1966_353",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1985-03-01T00:00:00+0000",
+      "mu": "1985-03-01T00:00:00+0000",
+      "digitalId": 2615,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/4bc46fd181f79",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11682,
+      "title": "Thor (1966) #354",
+      "number": "354",
+      "url": "https://www.marvel.com/comics/issue/11682/thor_1966_354",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1985-04-01T00:00:00+0000",
+      "mu": "1985-04-01T00:00:00+0000",
+      "digitalId": 2616,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/4bc46fcc56b65",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11683,
+      "title": "Thor (1966) #355",
+      "number": "355",
+      "url": "https://www.marvel.com/comics/issue/11683/thor_1966_355",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1985-05-01T00:00:00+0000",
+      "mu": "1985-05-01T00:00:00+0000",
+      "digitalId": 2617,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/40/4bc46fc6e9658",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11684,
+      "title": "Thor (1966) #356",
+      "number": "356",
+      "url": "https://www.marvel.com/comics/issue/11684/thor_1966_356",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1985-06-01T00:00:00+0000",
+      "mu": "1985-06-01T00:00:00+0000",
+      "digitalId": 19091,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/4f6349ae3fae0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Layton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Bob Harras",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11685,
+      "title": "Thor (1966) #357",
+      "number": "357",
+      "url": "https://www.marvel.com/comics/issue/11685/thor_1966_357",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1985-07-01T00:00:00+0000",
+      "mu": "1985-07-01T00:00:00+0000",
+      "digitalId": 2618,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/59e4e97281a69",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11686,
+      "title": "Thor (1966) #358",
+      "number": "358",
+      "url": "https://www.marvel.com/comics/issue/11686/thor_1966_358",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1985-08-01T00:00:00+0000",
+      "mu": "1985-08-01T00:00:00+0000",
+      "digitalId": 2619,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/30/4bc46ef6dc3ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11687,
+      "title": "Thor (1966) #359",
+      "number": "359",
+      "url": "https://www.marvel.com/comics/issue/11687/thor_1966_359",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1985-09-01T00:00:00+0000",
+      "mu": "1985-09-01T00:00:00+0000",
+      "digitalId": 2620,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/b0/4bc46ef1a504a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11688,
+      "title": "Thor (1966) #360",
+      "number": "360",
+      "url": "https://www.marvel.com/comics/issue/11688/thor_1966_360",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1985-10-01T00:00:00+0000",
+      "mu": "1985-10-01T00:00:00+0000",
+      "digitalId": 2621,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/4bc46eec29ed6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11689,
+      "title": "Thor (1966) #361",
+      "number": "361",
+      "url": "https://www.marvel.com/comics/issue/11689/thor_1966_361",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1985-11-01T00:00:00+0000",
+      "mu": "1985-11-01T00:00:00+0000",
+      "digitalId": 2622,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/4bc46ee6e65c6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11690,
+      "title": "Thor (1966) #362",
+      "number": "362",
+      "url": "https://www.marvel.com/comics/issue/11690/thor_1966_362",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1985-12-01T00:00:00+0000",
+      "mu": "1985-12-01T00:00:00+0000",
+      "digitalId": 2623,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/c0/4bc46ee1aafe0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11691,
+      "title": "Thor (1966) #363",
+      "number": "363",
+      "url": "https://www.marvel.com/comics/issue/11691/thor_1966_363",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1986-01-01T00:00:00+0000",
+      "mu": "1986-01-01T00:00:00+0000",
+      "digitalId": 2624,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/50/4bc46edc7fbcc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11692,
+      "title": "Thor (1966) #364",
+      "number": "364",
+      "url": "https://www.marvel.com/comics/issue/11692/thor_1966_364",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1986-02-01T00:00:00+0000",
+      "mu": "1986-02-01T00:00:00+0000",
+      "digitalId": 2625,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/4bc46ed72f5f7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11693,
+      "title": "Thor (1966) #365",
+      "number": "365",
+      "url": "https://www.marvel.com/comics/issue/11693/thor_1966_365",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1986-03-01T00:00:00+0000",
+      "mu": "1986-03-01T00:00:00+0000",
+      "digitalId": 2626,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/59f0eb43d34a3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11694,
+      "title": "Thor (1966) #366",
+      "number": "366",
+      "url": "https://www.marvel.com/comics/issue/11694/thor_1966_366",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1986-04-01T00:00:00+0000",
+      "mu": "1986-04-01T00:00:00+0000",
+      "digitalId": 2627,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/59f38dd14cb56",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11695,
+      "title": "Thor (1966) #367",
+      "number": "367",
+      "url": "https://www.marvel.com/comics/issue/11695/thor_1966_367",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1986-05-01T00:00:00+0000",
+      "mu": "1986-05-01T00:00:00+0000",
+      "digitalId": 2628,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/59f73bda0f263",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Wiacek",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11696,
+      "title": "Thor (1966) #368",
+      "number": "368",
+      "url": "https://www.marvel.com/comics/issue/11696/thor_1966_368",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1986-06-01T00:00:00+0000",
+      "mu": "1986-06-01T00:00:00+0000",
+      "digitalId": 2629,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/4bc46ec222819",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11697,
+      "title": "Thor (1966) #369",
+      "number": "369",
+      "url": "https://www.marvel.com/comics/issue/11697/thor_1966_369",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1986-07-01T00:00:00+0000",
+      "mu": "1986-07-01T00:00:00+0000",
+      "digitalId": 2630,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/4bc3350e93ee4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Geof Isherwood",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11698,
+      "title": "Thor (1966) #370",
+      "number": "370",
+      "url": "https://www.marvel.com/comics/issue/11698/thor_1966_370",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1986-08-01T00:00:00+0000",
+      "mu": "1986-08-01T00:00:00+0000",
+      "digitalId": 20078,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/4f6349f7b1e7e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "P. Craig Russell",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Priest",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11699,
+      "title": "Thor (1966) #371",
+      "number": "371",
+      "url": "https://www.marvel.com/comics/issue/11699/thor_1966_371",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1986-09-01T00:00:00+0000",
+      "mu": "1986-09-01T00:00:00+0000",
+      "digitalId": 4824,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/4f68b75ecca3e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bret Blevins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11700,
+      "title": "Thor (1966) #372",
+      "number": "372",
+      "url": "https://www.marvel.com/comics/issue/11700/thor_1966_372",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1986-10-01T00:00:00+0000",
+      "mu": "1986-10-01T00:00:00+0000",
+      "digitalId": 7195,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/4c35f82a29041",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bret Blevins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11701,
+      "title": "Thor (1966) #373",
+      "number": "373",
+      "url": "https://www.marvel.com/comics/issue/11701/thor_1966_373",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1986-11-01T00:00:00+0000",
+      "mu": "1986-11-01T00:00:00+0000",
+      "digitalId": 7196,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/4c35f7e3713e5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11702,
+      "title": "Thor (1966) #374",
+      "number": "374",
+      "url": "https://www.marvel.com/comics/issue/11702/thor_1966_374",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1986-12-01T00:00:00+0000",
+      "mu": "1986-12-01T00:00:00+0000",
+      "digitalId": 7197,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/4c35f7d0b0cfb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11703,
+      "title": "Thor (1966) #375",
+      "number": "375",
+      "url": "https://www.marvel.com/comics/issue/11703/thor_1966_375",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1987-01-01T00:00:00+0000",
+      "mu": "1987-01-01T00:00:00+0000",
+      "digitalId": 9885,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/90/4f68b6f92587c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11704,
+      "title": "Thor (1966) #376",
+      "number": "376",
+      "url": "https://www.marvel.com/comics/issue/11704/thor_1966_376",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1987-02-01T00:00:00+0000",
+      "mu": "1987-02-01T00:00:00+0000",
+      "digitalId": 11607,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/4bb59b5d3df8b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11705,
+      "title": "Thor (1966) #377",
+      "number": "377",
+      "url": "https://www.marvel.com/comics/issue/11705/thor_1966_377",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1987-03-01T00:00:00+0000",
+      "mu": "1987-03-01T00:00:00+0000",
+      "digitalId": 11608,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/4bb59b5809ed7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11706,
+      "title": "Thor (1966) #378",
+      "number": "378",
+      "url": "https://www.marvel.com/comics/issue/11706/thor_1966_378",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1987-04-01T00:00:00+0000",
+      "mu": "1987-04-01T00:00:00+0000",
+      "digitalId": 11609,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/4bb59b52c17ab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11707,
+      "title": "Thor (1966) #379",
+      "number": "379",
+      "url": "https://www.marvel.com/comics/issue/11707/thor_1966_379",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1987-05-01T00:00:00+0000",
+      "mu": "1987-05-01T00:00:00+0000",
+      "digitalId": 11610,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/4bb5880d2670a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11708,
+      "title": "Thor (1966) #380",
+      "number": "380",
+      "url": "https://www.marvel.com/comics/issue/11708/thor_1966_380",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1987-06-01T00:00:00+0000",
+      "mu": "1987-06-01T00:00:00+0000",
+      "digitalId": 11611,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/4bb5823c43457",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 11709,
+      "title": "Thor (1966) #381",
+      "number": "381",
+      "url": "https://www.marvel.com/comics/issue/11709/thor_1966_381",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1987-07-01T00:00:00+0000",
+      "mu": "1987-07-01T00:00:00+0000",
+      "digitalId": 11612,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/4bb582370336a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Sinnott",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11710,
+      "title": "Thor (1966) #382",
+      "number": "382",
+      "url": "https://www.marvel.com/comics/issue/11710/thor_1966_382",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1987-08-01T00:00:00+0000",
+      "mu": "1987-08-01T00:00:00+0000",
+      "digitalId": 11613,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/4bb58231bc794",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

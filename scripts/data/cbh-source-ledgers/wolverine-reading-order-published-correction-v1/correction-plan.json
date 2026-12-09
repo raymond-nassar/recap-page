@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "wolverine-reading-order",
+  "payloadFile": "src/data/wolverine_reading_order.json",
+  "checklistFile": "src/data/orders/wolverine-reading-order.md",
+  "scope": "Published payload and checklist projection only. Authoring records, signed fields and relationship reports are not changed by this plan.",
+  "before": {
+    "count": 1272,
+    "placeholders": 726,
+    "payloadSha256": "5ebf55464093a008ba6fdb27f88e58f4b93eae50a47a7b309477998a90a72ca3",
+    "checklistSha256": "66bf7dea6397320f8c933d2dff73ee6805a1f623c246cb1f21ef07aeaedcd98d",
+    "vectorDigest": "1b9287f9fb778fedffd926c30926d555d4ca0f6974724541bf2b35ba20a3772c"
+  },
+  "approved": {
+    "count": 1272,
+    "vectorDigest": "374388a57a60586b711ae6829a194c20137ef24e3a73b55001aa8ac23900f74d",
+    "approvalDigest": "f0e1d48d7d24db8d68b3a9f015719169bbe5907265d8d0b1c873994b2a6e9855",
+    "fullReportDigest": "2e5866e111ab14ee14f1e859f0b2f0efa3c3fea86926bc5b3b599b45d4a81eb0",
+    "decision": "approved",
+    "scope": "published payload correction",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "bundleSha256": "5947ec2f729a94ee5d07329d6dd78729dbf60f27ad52de2cafce7be9dae1f3a9",
+    "reviewHead": "a8ac8af0a5c09a28f2b4aab76987bf71eafb81fe",
+    "reviewedAt": "2026-12-08T21:21:01.5288531-08:00",
+    "reapproval": "F-published-corrections"
+  },
+  "operations": [
+    {
+      "kind": "replace",
+      "index": 485,
+      "sourcePosition": 509,
+      "previousIssueId": -61910344,
+      "previousTitle": "Astonishing X-Men Annual #1",
+      "priorGapEvidenceDigest": "d48d4c3e33148515dd56f174955e7dfef3cc08b5373a616acf7758a21cf55949",
+      "issueId": 20674,
+      "title": "Giant-Size Astonishing X-Men (2008) #1",
+      "url": "https://www.marvel.com/comics/issue/20674/giant-size_astonishing_x-men_2008_1",
+      "identityEvidence": "provider-detail",
+      "metadataBodySha256": "2d4c73ad2c5256b70bd963121c0c8312f8bd42cdf13cad72a81e4d7613079c9c",
+      "providerLookup": {
+        "url": "https://marvel.emreparker.com/v1/issues/20674",
+        "status": 200,
+        "retrievedAt": "2026-12-09T09:22:37.962Z",
+        "bodySha256": "2d4c73ad2c5256b70bd963121c0c8312f8bd42cdf13cad72a81e4d7613079c9c"
+      },
+      "ownerSelection": {
+        "decision": "Q111",
+        "ownerText": "Yes, use Giant-Size Astonishing X-Men #1 in both",
+        "sourceListing": "Astonishing X-Men Annual #1",
+        "selectedComic": "Giant-Size Astonishing X-Men (2008) #1",
+        "recordedIn": "5.3.0 consolidated content-authority review a8ac8af0, wolverine-reading-order decision rationale",
+        "approvalDigest": "f0e1d48d7d24db8d68b3a9f015719169bbe5907265d8d0b1c873994b2a6e9855"
+      }
+    }
+  ]
+}

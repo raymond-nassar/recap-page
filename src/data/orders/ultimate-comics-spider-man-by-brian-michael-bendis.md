@@ -1,0 +1,35 @@
+# Miles Morales: Ultimate Comics Spider-Man
+
+The Recap Page team selected these comics. They are listed in reading order.
+
+The [source ledger](../../../scripts/data/curated-source-ledgers/ultimate-comics-spider-man-by-brian-michael-bendis.json) records the source positions, exact matches and any missing comics.
+
+- [ ] [Ultimate Comics Spider-Man (2011) #1 <!-- mrt:source-occurrence=1 -->](https://www.marvel.com/comics/issue/38394/ultimate_comics_spider-man_2011_1)
+- [ ] [Ultimate Comics Spider-Man (2011) #2 <!-- mrt:source-occurrence=2 -->](https://www.marvel.com/comics/issue/38395/ultimate_comics_spider-man_2011_2)
+- [ ] [Ultimate Comics Spider-Man (2011) #3 <!-- mrt:source-occurrence=3 -->](https://www.marvel.com/comics/issue/38396/ultimate_comics_spider-man_2011_3)
+- [ ] [Ultimate Comics Spider-Man (2011) #4 <!-- mrt:source-occurrence=4 -->](https://www.marvel.com/comics/issue/38400/ultimate_comics_spider-man_2011_4)
+- [ ] [Ultimate Comics Spider-Man (2011) #5 <!-- mrt:source-occurrence=5 -->](https://www.marvel.com/comics/issue/38397/ultimate_comics_spider-man_2011_5)
+- [ ] [Ultimate Comics Spider-Man (2011) #6 <!-- mrt:source-occurrence=6 -->](https://www.marvel.com/comics/issue/38401/ultimate_comics_spider-man_2011_6)
+- [ ] [Ultimate Comics Spider-Man (2011) #7 <!-- mrt:source-occurrence=7 -->](https://www.marvel.com/comics/issue/38403/ultimate_comics_spider-man_2011_7)
+- [ ] [Ultimate Comics Spider-Man (2011) #8 <!-- mrt:source-occurrence=8 -->](https://www.marvel.com/comics/issue/38402/ultimate_comics_spider-man_2011_8)
+- [ ] [Ultimate Comics Spider-Man (2011) #9 <!-- mrt:source-occurrence=9 -->](https://www.marvel.com/comics/issue/38398/ultimate_comics_spider-man_2011_9)
+- [ ] [Ultimate Comics Spider-Man (2011) #10 <!-- mrt:source-occurrence=10 -->](https://www.marvel.com/comics/issue/38399/ultimate_comics_spider-man_2011_10)
+- [ ] [Ultimate Comics Spider-Man (2011) #11 <!-- mrt:source-occurrence=11 -->](https://www.marvel.com/comics/issue/38383/ultimate_comics_spider-man_2011_11)
+- [ ] [Ultimate Comics Spider-Man (2011) #12 <!-- mrt:source-occurrence=12 -->](https://www.marvel.com/comics/issue/38384/ultimate_comics_spider-man_2011_12)
+- [ ] [Ultimate Comics Spider-Man (2011) #13 <!-- mrt:source-occurrence=13 -->](https://www.marvel.com/comics/issue/40758/ultimate_comics_spider-man_2011_13)
+- [ ] [Ultimate Comics Spider-Man (2011) #14 <!-- mrt:source-occurrence=14 -->](https://www.marvel.com/comics/issue/40760/ultimate_comics_spider-man_2011_14)
+- [ ] [Ultimate Comics Spider-Man (2011) #15 <!-- mrt:source-occurrence=15 -->](https://www.marvel.com/comics/issue/40759/ultimate_comics_spider-man_2011_15)
+- [ ] [Ultimate Comics Spider-Man (2011) #16 <!-- mrt:source-occurrence=16 -->](https://www.marvel.com/comics/issue/40763/ultimate_comics_spider-man_2011_16)
+- [ ] [Ultimate Comics Spider-Man (2011) #17 <!-- mrt:source-occurrence=17 -->](https://www.marvel.com/comics/issue/40762/ultimate_comics_spider-man_2011_17)
+- [ ] [Ultimate Comics Spider-Man (2011) #18 <!-- mrt:source-occurrence=18 -->](https://www.marvel.com/comics/issue/40761/ultimate_comics_spider-man_2011_18)
+- [ ] [Ultimate Comics Spider-Man (2011) #16.1 <!-- mrt:source-occurrence=19 -->](https://www.marvel.com/comics/issue/46915/ultimate_comics_spider-man_2011_16.1)
+- [ ] [Ultimate Comics Spider-Man (2011) #19 <!-- mrt:source-occurrence=20 -->](https://www.marvel.com/comics/issue/41138/ultimate_comics_spider-man_2011_19)
+- [ ] [Ultimate Comics Spider-Man (2011) #20 <!-- mrt:source-occurrence=21 -->](https://www.marvel.com/comics/issue/41137/ultimate_comics_spider-man_2011_20)
+- [ ] [Ultimate Comics Spider-Man (2011) #21 <!-- mrt:source-occurrence=22 -->](https://www.marvel.com/comics/issue/46546/ultimate_comics_spider-man_2011_21)
+- [ ] [Ultimate Comics Spider-Man (2011) #22 <!-- mrt:source-occurrence=23 -->](https://www.marvel.com/comics/issue/46547/ultimate_comics_spider-man_2011_22)
+- [ ] [Ultimate Comics Spider-Man (2011) #23 <!-- mrt:source-occurrence=24 -->](https://www.marvel.com/comics/issue/46548/ultimate_comics_spider-man_2011_23)
+- [ ] [Ultimate Comics Spider-Man (2011) #24 <!-- mrt:source-occurrence=25 -->](https://www.marvel.com/comics/issue/46549/ultimate_comics_spider-man_2011_24)
+- [ ] [Ultimate Comics Spider-Man (2011) #25 <!-- mrt:source-occurrence=26 -->](https://www.marvel.com/comics/issue/46550/ultimate_comics_spider-man_2011_25)
+- [ ] [Ultimate Comics Spider-Man (2011) #26 <!-- mrt:source-occurrence=27 -->](https://www.marvel.com/comics/issue/46551/ultimate_comics_spider-man_2011_26)
+- [ ] [Ultimate Comics Spider-Man (2011) #27 <!-- mrt:source-occurrence=28 -->](https://www.marvel.com/comics/issue/46552/ultimate_comics_spider-man_2011_27)
+- [ ] [Ultimate Comics Spider-Man (2011) #28 <!-- mrt:source-occurrence=29 -->](https://www.marvel.com/comics/issue/46553/ultimate_comics_spider-man_2011_28)

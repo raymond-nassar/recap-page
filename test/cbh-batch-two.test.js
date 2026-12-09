@@ -120,6 +120,7 @@ test('batch two preserves the approved queue, exact substitutions, and catalog c
       'secret-war',
       'house-of-m',
       'house-of-m-essential',
+      'decimation',
       'spider-man-the-other',
       'planet-hulk',
       'civil-war',
@@ -402,7 +403,14 @@ test('batch two has no aggregate identity, source, sequence, or pre-publication 
 });
 
 test('batch two retains its historical blocker evidence', async () => {
-  const decimation = await readJson(path.join(mappingsDir, 'decimation.json'));
+  // The v3 Decimation mapping superseded this 57-row blocker record, so read it from the batch-two
+  // delivery commit, whose blob is the one main carried until then.
+  const priorDecimationMapping = execFileSync('git', [
+    'show', '4575c1b8d98853ddf24b2c81ff92c540e890a094:scripts/data/cbh-mappings/decimation.json',
+  ], { cwd: root });
+  assert.equal(createHash('sha256').update(priorDecimationMapping).digest('hex'),
+    '9f96d6923feb5ff1de8b3df57a674fba0cc050725fa4caf64f5f4b2e994e1da2');
+  const decimation = JSON.parse(priorDecimationMapping);
   const realm = await readJson(path.join(root, 'test', 'fixtures', 'cbh-batch-two-realm-overlap.json'));
   const priorHulkReport = execFileSync('git', [
     'show', '173b4efa9df259b35fb44bde766b2c67a79b7dc9:scripts/data/cbh-overlaps/world-war-hulk.json',

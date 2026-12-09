@@ -9,6 +9,7 @@ import { parseChecklist } from '../src/js/lib/markdown.js';
 import { curatedLedgerDigestFor, curatedRelationshipReportDigestFor } from '../scripts/lib/owner-guide.mjs';
 import { approvalDigestFor } from '../scripts/lib/cbh-inventory.mjs';
 import { sourceCreditRevisions } from '../scripts/lib/source-credit-revisions.mjs';
+import { beforePublishedCorrectionIssueIds } from './helpers/published-correction-history.mjs';
 
 const valid = {
   id: 'civil-war',
@@ -703,7 +704,13 @@ test('every order authored here records how it was derived', async () => {
       assert.equal(ledger.ledgerDigest, curatedLedgerDigestFor(ledger));
       assert.ok(ledger.source?.url && ledger.source?.boundary);
       assert.ok(Array.isArray(ledger.sourceRows) && ledger.sourceRows.length > 0);
-      assert.deepEqual(ledger.resolvedVector, parseChecklist(md).entries.map((row) => row.issueId));
+      // The signed Claremont ledger stays the pre-F authoring record. Its checklist never listed the
+      // two placeholders item F resolved, so the pinned plan projects the checklist back, minus them.
+      const checklist = parseChecklist(md).entries.map((row) => row.issueId);
+      const resolved = entry.id === 'xmen-claremont-era'
+        ? beforePublishedCorrectionIssueIds(entry.id, checklist).filter((issueId) => issueId > 0)
+        : checklist;
+      assert.deepEqual(ledger.resolvedVector, resolved);
     }
   }
 });

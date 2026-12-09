@@ -1,0 +1,1681 @@
+{
+  "id": "fantastic-four-by-john-byrne",
+  "name": "John Byrne's Fantastic Four",
+  "description": "John Byrne's run takes the Fantastic Four from Galactus's hunger to She-Hulk joining the team.",
+  "source": null,
+  "sourceOrigin": "Selected by the Recap Page team",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T05:28:58.563Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 68,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 13029,
+      "title": "Fantastic Four (1961) #220",
+      "number": "220",
+      "url": "https://www.marvel.com/comics/issue/13029/fantastic_four_1961_220",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1980-07-01T00:00:00+0000",
+      "mu": "1980-07-01T00:00:00+0000",
+      "digitalId": 12916,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/518d5566b7ee5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Sinnott",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13030,
+      "title": "Fantastic Four (1961) #221",
+      "number": "221",
+      "url": "https://www.marvel.com/comics/issue/13030/fantastic_four_1961_221",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1980-08-01T00:00:00+0000",
+      "mu": "1980-08-01T00:00:00+0000",
+      "digitalId": 12917,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/50b41e87ead1e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Sinnott",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13042,
+      "title": "Fantastic Four (1961) #232",
+      "number": "232",
+      "url": "https://www.marvel.com/comics/issue/13042/fantastic_four_1961_232",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1981-07-01T00:00:00+0000",
+      "mu": "1981-07-01T00:00:00+0000",
+      "digitalId": 1072,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/5bb5088921825",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13043,
+      "title": "Fantastic Four (1961) #233",
+      "number": "233",
+      "url": "https://www.marvel.com/comics/issue/13043/fantastic_four_1961_233",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1981-08-01T00:00:00+0000",
+      "mu": "1981-08-01T00:00:00+0000",
+      "digitalId": 19417,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/50ad7f1f6849f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13044,
+      "title": "Fantastic Four (1961) #234",
+      "number": "234",
+      "url": "https://www.marvel.com/comics/issue/13044/fantastic_four_1961_234",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1981-09-01T00:00:00+0000",
+      "mu": "1981-09-01T00:00:00+0000",
+      "digitalId": 19418,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/50ad7e6a8fcf1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13045,
+      "title": "Fantastic Four (1961) #235",
+      "number": "235",
+      "url": "https://www.marvel.com/comics/issue/13045/fantastic_four_1961_235",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1981-10-01T00:00:00+0000",
+      "mu": "1981-10-01T00:00:00+0000",
+      "digitalId": 19419,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/90/50ad7db1da7c1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13046,
+      "title": "Fantastic Four (1961) #236",
+      "number": "236",
+      "url": "https://www.marvel.com/comics/issue/13046/fantastic_four_1961_236",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1981-11-10T00:00:00+0000",
+      "mu": "2009-10-16T00:00:00+0000",
+      "digitalId": 5882,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/70/5ac23f110de1f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 68,
+      "creators": []
+    },
+    {
+      "issueId": 13047,
+      "title": "Fantastic Four (1961) #237",
+      "number": "237",
+      "url": "https://www.marvel.com/comics/issue/13047/fantastic_four_1961_237",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1981-12-01T00:00:00+0000",
+      "mu": "1981-12-01T00:00:00+0000",
+      "digitalId": 19420,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/20/50b41d6e21a0b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13048,
+      "title": "Fantastic Four (1961) #238",
+      "number": "238",
+      "url": "https://www.marvel.com/comics/issue/13048/fantastic_four_1961_238",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1982-01-01T00:00:00+0000",
+      "mu": "1982-01-01T00:00:00+0000",
+      "digitalId": 19421,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/50ad7848932a0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Austin",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13049,
+      "title": "Fantastic Four (1961) #239",
+      "number": "239",
+      "url": "https://www.marvel.com/comics/issue/13049/fantastic_four_1961_239",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1982-02-01T00:00:00+0000",
+      "mu": "1982-02-01T00:00:00+0000",
+      "digitalId": 19422,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/50ad77cf03da6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13051,
+      "title": "Fantastic Four (1961) #240",
+      "number": "240",
+      "url": "https://www.marvel.com/comics/issue/13051/fantastic_four_1961_240",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1982-03-01T00:00:00+0000",
+      "mu": "1982-03-01T00:00:00+0000",
+      "digitalId": 19423,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/5ac2585f6afa6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13052,
+      "title": "Fantastic Four (1961) #241",
+      "number": "241",
+      "url": "https://www.marvel.com/comics/issue/13052/fantastic_four_1961_241",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1982-04-01T00:00:00+0000",
+      "mu": "1982-04-01T00:00:00+0000",
+      "digitalId": 5883,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5abd0a70e5e86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13053,
+      "title": "Fantastic Four (1961) #242",
+      "number": "242",
+      "url": "https://www.marvel.com/comics/issue/13053/fantastic_four_1961_242",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1982-05-01T00:00:00+0000",
+      "mu": "1982-05-01T00:00:00+0000",
+      "digitalId": 5884,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/5abd179519431",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13054,
+      "title": "Fantastic Four (1961) #243",
+      "number": "243",
+      "url": "https://www.marvel.com/comics/issue/13054/fantastic_four_1961_243",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1982-06-01T00:00:00+0000",
+      "mu": "1982-06-01T00:00:00+0000",
+      "digitalId": 5885,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/20/5abd2fcad8ac9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13055,
+      "title": "Fantastic Four (1961) #244",
+      "number": "244",
+      "url": "https://www.marvel.com/comics/issue/13055/fantastic_four_1961_244",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1982-07-01T00:00:00+0000",
+      "mu": "1982-07-01T00:00:00+0000",
+      "digitalId": 5886,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/5abd473c721d3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13056,
+      "title": "Fantastic Four (1961) #245",
+      "number": "245",
+      "url": "https://www.marvel.com/comics/issue/13056/fantastic_four_1961_245",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1982-08-01T00:00:00+0000",
+      "mu": "1982-08-01T00:00:00+0000",
+      "digitalId": 5887,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5abe41555be14",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13057,
+      "title": "Fantastic Four (1961) #246",
+      "number": "246",
+      "url": "https://www.marvel.com/comics/issue/13057/fantastic_four_1961_246",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1982-09-01T00:00:00+0000",
+      "mu": "1982-09-01T00:00:00+0000",
+      "digitalId": 5888,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/5abe49c9cbf83",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13058,
+      "title": "Fantastic Four (1961) #247",
+      "number": "247",
+      "url": "https://www.marvel.com/comics/issue/13058/fantastic_four_1961_247",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1982-10-01T00:00:00+0000",
+      "mu": "1982-10-01T00:00:00+0000",
+      "digitalId": 5889,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/a0/5abe53b4ab047",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13059,
+      "title": "Fantastic Four (1961) #248",
+      "number": "248",
+      "url": "https://www.marvel.com/comics/issue/13059/fantastic_four_1961_248",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1982-11-01T00:00:00+0000",
+      "mu": "1982-11-01T00:00:00+0000",
+      "digitalId": 5890,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/20/5abe6b889f43f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13060,
+      "title": "Fantastic Four (1961) #249",
+      "number": "249",
+      "url": "https://www.marvel.com/comics/issue/13060/fantastic_four_1961_249",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1982-12-01T00:00:00+0000",
+      "mu": "1982-12-01T00:00:00+0000",
+      "digitalId": 5891,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5abe6bedd79f9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13062,
+      "title": "Fantastic Four (1961) #250",
+      "number": "250",
+      "url": "https://www.marvel.com/comics/issue/13062/fantastic_four_1961_250",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1983-01-01T00:00:00+0000",
+      "mu": "1983-01-01T00:00:00+0000",
+      "digitalId": 5892,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/5abe87bd36259",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13063,
+      "title": "Fantastic Four (1961) #251",
+      "number": "251",
+      "url": "https://www.marvel.com/comics/issue/13063/fantastic_four_1961_251",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1983-02-01T00:00:00+0000",
+      "mu": "1983-02-01T00:00:00+0000",
+      "digitalId": 738,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5abe90e13559d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13064,
+      "title": "Fantastic Four (1961) #252",
+      "number": "252",
+      "url": "https://www.marvel.com/comics/issue/13064/fantastic_four_1961_252",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1983-03-01T00:00:00+0000",
+      "mu": "1983-03-01T00:00:00+0000",
+      "digitalId": 5894,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/a0/5ac222fa1eb38",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13065,
+      "title": "Fantastic Four (1961) #253",
+      "number": "253",
+      "url": "https://www.marvel.com/comics/issue/13065/fantastic_four_1961_253",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1983-04-01T00:00:00+0000",
+      "mu": "1983-04-01T00:00:00+0000",
+      "digitalId": 5895,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/20/5ac2300b01187",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13066,
+      "title": "Fantastic Four (1961) #254",
+      "number": "254",
+      "url": "https://www.marvel.com/comics/issue/13066/fantastic_four_1961_254",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1983-05-01T00:00:00+0000",
+      "mu": "1983-05-01T00:00:00+0000",
+      "digitalId": 5896,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/5ac239e258fdd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13067,
+      "title": "Fantastic Four (1961) #255",
+      "number": "255",
+      "url": "https://www.marvel.com/comics/issue/13067/fantastic_four_1961_255",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1983-06-01T00:00:00+0000",
+      "mu": "1983-06-01T00:00:00+0000",
+      "digitalId": 5897,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/03/5ac2464318660",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13068,
+      "title": "Fantastic Four (1961) #256",
+      "number": "256",
+      "url": "https://www.marvel.com/comics/issue/13068/fantastic_four_1961_256",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1983-07-01T00:00:00+0000",
+      "mu": "1983-07-01T00:00:00+0000",
+      "digitalId": 5898,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/5ac2541a529bf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13069,
+      "title": "Fantastic Four (1961) #257",
+      "number": "257",
+      "url": "https://www.marvel.com/comics/issue/13069/fantastic_four_1961_257",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1983-08-01T00:00:00+0000",
+      "mu": "1983-08-01T00:00:00+0000",
+      "digitalId": 5899,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5ac2709a47e60",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13070,
+      "title": "Fantastic Four (1961) #258",
+      "number": "258",
+      "url": "https://www.marvel.com/comics/issue/13070/fantastic_four_1961_258",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1983-09-01T00:00:00+0000",
+      "mu": "1983-09-01T00:00:00+0000",
+      "digitalId": 1834,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/a0/5ac27a1e4fa0e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13071,
+      "title": "Fantastic Four (1961) #259",
+      "number": "259",
+      "url": "https://www.marvel.com/comics/issue/13071/fantastic_four_1961_259",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1983-10-01T00:00:00+0000",
+      "mu": "1983-10-01T00:00:00+0000",
+      "digitalId": 5901,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5ac282674ac96",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13073,
+      "title": "Fantastic Four (1961) #260",
+      "number": "260",
+      "url": "https://www.marvel.com/comics/issue/13073/fantastic_four_1961_260",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1983-11-01T00:00:00+0000",
+      "mu": "1983-11-01T00:00:00+0000",
+      "digitalId": 5902,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/20/5ac28b2aabdb0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13074,
+      "title": "Fantastic Four (1961) #261",
+      "number": "261",
+      "url": "https://www.marvel.com/comics/issue/13074/fantastic_four_1961_261",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1983-12-01T00:00:00+0000",
+      "mu": "1983-12-01T00:00:00+0000",
+      "digitalId": 5903,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5abd3f4d57275",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13075,
+      "title": "Fantastic Four (1961) #262",
+      "number": "262",
+      "url": "https://www.marvel.com/comics/issue/13075/fantastic_four_1961_262",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1984-01-01T00:00:00+0000",
+      "mu": "1984-01-01T00:00:00+0000",
+      "digitalId": 5904,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/f0/5bb50ccd53fc5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 8695,
+      "title": "Fantastic Four Annual (1963) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/8695/fantastic_four_annual_1963_17",
+      "seriesId": 2012,
+      "seriesName": "Fantastic Four Annual (1963 - 1994)",
+      "onSale": "1983-01-01T00:00:00+0000",
+      "mu": "1983-01-01T00:00:00+0000",
+      "digitalId": 5962,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/4c364f641c97b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13076,
+      "title": "Fantastic Four (1961) #263",
+      "number": "263",
+      "url": "https://www.marvel.com/comics/issue/13076/fantastic_four_1961_263",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1984-02-01T00:00:00+0000",
+      "mu": "1984-02-01T00:00:00+0000",
+      "digitalId": 5905,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/4c7d51f80d81e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13077,
+      "title": "Fantastic Four (1961) #264",
+      "number": "264",
+      "url": "https://www.marvel.com/comics/issue/13077/fantastic_four_1961_264",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1984-03-01T00:00:00+0000",
+      "mu": "1984-03-01T00:00:00+0000",
+      "digitalId": 5906,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/4c366414c92b0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13078,
+      "title": "Fantastic Four (1961) #265",
+      "number": "265",
+      "url": "https://www.marvel.com/comics/issue/13078/fantastic_four_1961_265",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1984-04-01T00:00:00+0000",
+      "mu": "1984-04-01T00:00:00+0000",
+      "digitalId": 5907,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/4babed329f731",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13079,
+      "title": "Fantastic Four (1961) #266",
+      "number": "266",
+      "url": "https://www.marvel.com/comics/issue/13079/fantastic_four_1961_266",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1984-05-01T00:00:00+0000",
+      "mu": "1984-05-01T00:00:00+0000",
+      "digitalId": 5908,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/4c3662a864eec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kerry Gammill",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13080,
+      "title": "Fantastic Four (1961) #267",
+      "number": "267",
+      "url": "https://www.marvel.com/comics/issue/13080/fantastic_four_1961_267",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1984-06-01T00:00:00+0000",
+      "mu": "1984-06-01T00:00:00+0000",
+      "digitalId": 5909,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/10/58939fbc5aef2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13081,
+      "title": "Fantastic Four (1961) #268",
+      "number": "268",
+      "url": "https://www.marvel.com/comics/issue/13081/fantastic_four_1961_268",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1984-07-01T00:00:00+0000",
+      "mu": "1984-07-01T00:00:00+0000",
+      "digitalId": 1835,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/03/58939823c1a71",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13082,
+      "title": "Fantastic Four (1961) #269",
+      "number": "269",
+      "url": "https://www.marvel.com/comics/issue/13082/fantastic_four_1961_269",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1984-08-01T00:00:00+0000",
+      "mu": "1984-08-01T00:00:00+0000",
+      "digitalId": 5911,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/4bb7904d13f3f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13084,
+      "title": "Fantastic Four (1961) #270",
+      "number": "270",
+      "url": "https://www.marvel.com/comics/issue/13084/fantastic_four_1961_270",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1984-09-01T00:00:00+0000",
+      "mu": "1984-09-01T00:00:00+0000",
+      "digitalId": 5912,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/4bb78fd45a043",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13085,
+      "title": "Fantastic Four (1961) #271",
+      "number": "271",
+      "url": "https://www.marvel.com/comics/issue/13085/fantastic_four_1961_271",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1984-10-01T00:00:00+0000",
+      "mu": "1984-10-01T00:00:00+0000",
+      "digitalId": 5913,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/80/4bb78fc83a2de",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13086,
+      "title": "Fantastic Four (1961) #272",
+      "number": "272",
+      "url": "https://www.marvel.com/comics/issue/13086/fantastic_four_1961_272",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1984-11-01T00:00:00+0000",
+      "mu": "1984-11-01T00:00:00+0000",
+      "digitalId": 5914,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/4bb78fba43196",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13087,
+      "title": "Fantastic Four (1961) #273",
+      "number": "273",
+      "url": "https://www.marvel.com/comics/issue/13087/fantastic_four_1961_273",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1984-12-01T00:00:00+0000",
+      "mu": "1984-12-01T00:00:00+0000",
+      "digitalId": 5915,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/4bb78fb4d0e69",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 13088,
+      "title": "Fantastic Four (1961) #274",
+      "number": "274",
+      "url": "https://www.marvel.com/comics/issue/13088/fantastic_four_1961_274",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1985-01-01T00:00:00+0000",
+      "mu": "1985-01-01T00:00:00+0000",
+      "digitalId": 5916,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/4bb78f6636424",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Gordon",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13089,
+      "title": "Fantastic Four (1961) #275",
+      "number": "275",
+      "url": "https://www.marvel.com/comics/issue/13089/fantastic_four_1961_275",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1985-02-01T00:00:00+0000",
+      "mu": "1985-02-01T00:00:00+0000",
+      "digitalId": 5917,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/4bb78f611f8d8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Gordon",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13090,
+      "title": "Fantastic Four (1961) #276",
+      "number": "276",
+      "url": "https://www.marvel.com/comics/issue/13090/fantastic_four_1961_276",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1985-03-01T00:00:00+0000",
+      "mu": "1985-03-01T00:00:00+0000",
+      "digitalId": 1123,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/4bc4803feb49e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jerry Ordway",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13091,
+      "title": "Fantastic Four (1961) #277",
+      "number": "277",
+      "url": "https://www.marvel.com/comics/issue/13091/fantastic_four_1961_277",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1985-04-01T00:00:00+0000",
+      "mu": "1985-04-01T00:00:00+0000",
+      "digitalId": 5919,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/685c04f0cfda3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jerry Ordway",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13092,
+      "title": "Fantastic Four (1961) #278",
+      "number": "278",
+      "url": "https://www.marvel.com/comics/issue/13092/fantastic_four_1961_278",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1985-05-01T00:00:00+0000",
+      "mu": "1985-05-01T00:00:00+0000",
+      "digitalId": 5920,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/4c366d7377d71",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13093,
+      "title": "Fantastic Four (1961) #279",
+      "number": "279",
+      "url": "https://www.marvel.com/comics/issue/13093/fantastic_four_1961_279",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1985-06-01T00:00:00+0000",
+      "mu": "1985-06-01T00:00:00+0000",
+      "digitalId": 5921,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/90/62e84df9c829f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jerry Ordway",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13095,
+      "title": "Fantastic Four (1961) #280",
+      "number": "280",
+      "url": "https://www.marvel.com/comics/issue/13095/fantastic_four_1961_280",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1985-07-01T00:00:00+0000",
+      "mu": "1985-07-01T00:00:00+0000",
+      "digitalId": 5922,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/4c366bdb8f472",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jerry Ordway",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13096,
+      "title": "Fantastic Four (1961) #281",
+      "number": "281",
+      "url": "https://www.marvel.com/comics/issue/13096/fantastic_four_1961_281",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1985-08-01T00:00:00+0000",
+      "mu": "1985-08-01T00:00:00+0000",
+      "digitalId": 5923,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/4c366bc18f3ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jerry Ordway",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13097,
+      "title": "Fantastic Four (1961) #282",
+      "number": "282",
+      "url": "https://www.marvel.com/comics/issue/13097/fantastic_four_1961_282",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1985-09-01T00:00:00+0000",
+      "mu": "1985-09-01T00:00:00+0000",
+      "digitalId": 5924,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/4c366bbc6e4f1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jerry Ordway",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13098,
+      "title": "Fantastic Four (1961) #283",
+      "number": "283",
+      "url": "https://www.marvel.com/comics/issue/13098/fantastic_four_1961_283",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1985-10-01T00:00:00+0000",
+      "mu": "1985-10-01T00:00:00+0000",
+      "digitalId": 5925,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/4c366bacf1c63",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jerry Ordway",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13099,
+      "title": "Fantastic Four (1961) #284",
+      "number": "284",
+      "url": "https://www.marvel.com/comics/issue/13099/fantastic_four_1961_284",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1985-11-01T00:00:00+0000",
+      "mu": "1985-11-01T00:00:00+0000",
+      "digitalId": 5926,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/4c366a62ada5d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Gordon",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13100,
+      "title": "Fantastic Four (1961) #285",
+      "number": "285",
+      "url": "https://www.marvel.com/comics/issue/13100/fantastic_four_1961_285",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1985-12-01T00:00:00+0000",
+      "mu": "1985-12-01T00:00:00+0000",
+      "digitalId": 4046,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/4bb8627c1c4b3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 13101,
+      "title": "Fantastic Four (1961) #286",
+      "number": "286",
+      "url": "https://www.marvel.com/comics/issue/13101/fantastic_four_1961_286",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1986-01-01T00:00:00+0000",
+      "mu": "1986-01-01T00:00:00+0000",
+      "digitalId": 5927,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/4c366a5371c01",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Terry Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13102,
+      "title": "Fantastic Four (1961) #287",
+      "number": "287",
+      "url": "https://www.marvel.com/comics/issue/13102/fantastic_four_1961_287",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1986-02-01T00:00:00+0000",
+      "mu": "1986-02-01T00:00:00+0000",
+      "digitalId": 8168,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/70/4bb8a3c8adde9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Sinnott",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13103,
+      "title": "Fantastic Four (1961) #288",
+      "number": "288",
+      "url": "https://www.marvel.com/comics/issue/13103/fantastic_four_1961_288",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1986-03-01T00:00:00+0000",
+      "mu": "1986-03-01T00:00:00+0000",
+      "digitalId": 8169,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/d0/4bb850ebb8ad1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Sinnott",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13104,
+      "title": "Fantastic Four (1961) #289",
+      "number": "289",
+      "url": "https://www.marvel.com/comics/issue/13104/fantastic_four_1961_289",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1986-04-01T00:00:00+0000",
+      "mu": "1986-04-01T00:00:00+0000",
+      "digitalId": 8170,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/4bb84fbd7f494",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Gordon",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13106,
+      "title": "Fantastic Four (1961) #290",
+      "number": "290",
+      "url": "https://www.marvel.com/comics/issue/13106/fantastic_four_1961_290",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1986-05-01T00:00:00+0000",
+      "mu": "1986-05-01T00:00:00+0000",
+      "digitalId": 8171,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/90/4bb671300e06d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Gordon",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13107,
+      "title": "Fantastic Four (1961) #291",
+      "number": "291",
+      "url": "https://www.marvel.com/comics/issue/13107/fantastic_four_1961_291",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1986-06-01T00:00:00+0000",
+      "mu": "1986-06-01T00:00:00+0000",
+      "digitalId": 8172,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/4bb84fb85ee51",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "P. Craig Russell",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13108,
+      "title": "Fantastic Four (1961) #292",
+      "number": "292",
+      "url": "https://www.marvel.com/comics/issue/13108/fantastic_four_1961_292",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1986-07-01T00:00:00+0000",
+      "mu": "1986-07-01T00:00:00+0000",
+      "digitalId": 8173,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/4bb84fb30ee58",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Gordon",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13109,
+      "title": "Fantastic Four (1961) #293",
+      "number": "293",
+      "url": "https://www.marvel.com/comics/issue/13109/fantastic_four_1961_293",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1986-08-01T00:00:00+0000",
+      "mu": "1986-08-01T00:00:00+0000",
+      "digitalId": 8174,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/4bb84fae6d95f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Gordon",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13110,
+      "title": "Fantastic Four (1961) #294",
+      "number": "294",
+      "url": "https://www.marvel.com/comics/issue/13110/fantastic_four_1961_294",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1986-09-01T00:00:00+0000",
+      "mu": "1986-09-01T00:00:00+0000",
+      "digitalId": 8175,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/80/4bb6712ab7abb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Gordon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jerry Ordway",
+          "role": "penciler"
+        },
+        {
+          "name": "John Byrne",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8696,
+      "title": "Fantastic Four Annual (1963) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/8696/fantastic_four_annual_1963_18",
+      "seriesId": 2012,
+      "seriesName": "Fantastic Four Annual (1963 - 1994)",
+      "onSale": "1984-07-01T00:00:00+0000",
+      "mu": "1984-07-01T00:00:00+0000",
+      "digitalId": 5963,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/d0/4bb793bdad2d0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Gustovich",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bright",
+          "role": "penciler"
+        },
+        {
+          "name": "John Byrne",
+          "role": "writer"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8697,
+      "title": "Fantastic Four Annual (1963) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/8697/fantastic_four_annual_1963_19",
+      "seriesId": 2012,
+      "seriesName": "Fantastic Four Annual (1963 - 1994)",
+      "onSale": "1985-11-01T00:00:00+0000",
+      "mu": "1985-11-01T00:00:00+0000",
+      "digitalId": 5964,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/4c365d7a150b1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Sinnott",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        }
+      ]
+    }
+  ]
+}

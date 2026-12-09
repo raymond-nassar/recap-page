@@ -136,6 +136,8 @@ const laterHistoricalAdditions = new Set([
   'acts-of-vengeance',
   'marvels-infinity-saga-gauntlet-wars-crusade-reading-order',
   'the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order',
+  'wolverine-1982', 'silver-surfer-thanos-quest', 'weapon-x-1991', 'hulk-future-imperfect-1992',
+  'wolverine-1988-100', 'inhumans-1998', 'avengers-ultron-unlimited',
 ]);
 const laterMcuCompanionIds = [
   'mcu-prep-thunderbolts', 'wandavision',

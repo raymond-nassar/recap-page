@@ -62,7 +62,8 @@ test('UX10 U06: shared native navigation preserves age-card order and independen
   const entries = publishingCategoryStories(stories, 'marvel-knights-heroes-return')
     .flatMap((story) => story.lists.map((list) => ({ id: `list:${list.id}`, name: list.name })));
   const h = await navigationFixture({ entries });
-  assert.equal(entries.length, 82);
+  // Inhumans (1998) and Avengers: Ultron Unlimited joined this period in 5.3.0.
+  assert.equal(entries.length, 84);
   assert.deepEqual(h.select.children.filter((option) => option.value).map((option) => option.value),
     entries.map(({ id }) => `entry:${id}`));
   assert.equal(h.select.children.some((option) => option.value === 'next-unfinished'), false);

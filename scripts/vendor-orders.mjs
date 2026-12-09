@@ -83,6 +83,14 @@ async function loadOrders() {
     throw new Error(`curated-lists.json is not valid:\n  - ${errors.join('\n  - ')}`);
   }
   if (!entries.length) throw new Error('curated-lists.json defines no reading lists');
+  // The app's manifest parser keeps only the fields the app reads, and a recorded writer is a
+  // catalog field alone, so it is carried over here rather than taught to the shipped parser.
+  const recordedWriters = new Map((raw.lists ?? [])
+    .filter((list) => Object.hasOwn(list ?? {}, 'writers'))
+    .map((list) => [list.id, list.writers]));
+  for (const entry of entries) {
+    if (recordedWriters.has(entry.id)) entry.writers = recordedWriters.get(entry.id);
+  }
   return { entries, paths, sectionalGuides: raw.sectionalGuides };
 }
 
@@ -661,6 +669,20 @@ export function catalogWriters(payload) {
     .map(([name]) => name);
 }
 
+// A creator run names its writer even where the provider does not credit one: John Byrne is
+// credited as writer on 6 of his 68 Fantastic Four issues and Garth Ennis on 7 of 49 Punisher
+// issues, under the quarter floor, and a creator run with no writers empties the Creators page.
+// So a manifest may record them, and only a list that does is affected.
+export function catalogEntryWriters(order, payload) {
+  if (!Object.hasOwn(order ?? {}, 'writers')) return catalogWriters(payload);
+  const { writers } = order;
+  if (!Array.isArray(writers) || !writers.length
+    || !writers.every((name) => typeof name === 'string' && name.trim() === name && name)) {
+    throw new Error(`${order.id} records writers that are not a list of names`);
+  }
+  return [...writers];
+}
+
 // The other bundled lists each list wholly contains, so a finished list never suggests one the
 // reader has just read every issue of, without the device loading every order to find out (#1060).
 // Derived from the pinned payloads, like the writers. A list that holds the source and more stays
@@ -709,7 +731,7 @@ export function validateVendoredCatalog(catalog, payloadById, { ownerAdditionApp
 // Derived from the payload rather than restated, so the issue count a reader sees before
 // importing can never drift from the file they will actually import.
 function catalogEntry(order, payload) {
-  const writers = catalogWriters(payload);
+  const writers = catalogEntryWriters(order, payload);
   const characters = !order.characters?.length && Object.hasOwn(eventReadingOrders, order.id)
     ? readingOrderSubjects(payload.items)
     : order.characters ?? [];

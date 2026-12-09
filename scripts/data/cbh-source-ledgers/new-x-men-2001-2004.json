@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 1,
+  "id": "new-x-men-2001-2004",
+  "status": "draft-not-reviewed",
+  "titleDecision": "New X-Men (2001-2004)",
+  "descriptionProposal": "Comic Book Herald's selected New X-Men stories, #114 to #156, with the Annual after #116. The final two issues are written by Chuck Austen.",
+  "source": {
+    "provider": "Comic Book Herald",
+    "page": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
+    "section": "New X-Men",
+    "retrievedAt": "2026-12-07",
+    "boundary": "#114 to #156, with Annual #1 immediately after #116"
+  },
+  "creditEvidence": {
+    "basis": "Credits are copied from already shipped issue payloads, not fetched from Marvel.",
+    "shippedPayloads": [
+      "src/data/marvel_knights_to_planet_x.json",
+      "src/data/modern_x_men_fast_track.json"
+    ],
+    "sourceNotes": "The current article is the selection authority. Separate credit evidence does not establish a different selection. Comic Vine identifies Morrison as writer of issues 114 through 154; issues 155 and 156 have Chuck Austen as writer in the shipped payload.",
+    "independentWriterSource": {
+      "url": "https://comics.overstreetaccess.com/volumes/84726/new-x-men-2001",
+      "retrievedAt": "2026-12-07",
+      "basis": "The series page credits Grant Morrison as writer of issues 114 to 154 and Chuck Austen as writer of issues 155 and 156. It does not establish the annual's credit or this guide's source order."
+    },
+    "secondaryCreditSource": {
+      "url": "https://comicvine.gamespot.com/new-x-men/4050-9121/",
+      "retrievedAt": "2026-12-07",
+      "retrieval": "Web search result snippet; not fetched directly."
+    },
+    "knownGuestWriters": [
+      155,
+      156
+    ]
+  },
+  "counts": {
+    "sourcePositions": 44,
+    "exact": 44,
+    "gaps": 0
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "New X-Men #114",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "114",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14933,
+      "resolvedIssueTitle": "New X-Men (2001) #114",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14933/new_x-men_2001_114",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "New X-Men #115",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "115",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14934,
+      "resolvedIssueTitle": "New X-Men (2001) #115",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14934/new_x-men_2001_115",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "New X-Men #116",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "116",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14935,
+      "resolvedIssueTitle": "New X-Men (2001) #116",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14935/new_x-men_2001_116",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "New X-Men Annual #1",
+      "sourceRangeReference": "New X-Men annual #1",
+      "issueNumber": "1",
+      "seriesYear": 2001,
+      "seriesId": 3704,
+      "selectedIssueId": 18997,
+      "resolvedIssueTitle": "NEW X-MEN ANNUAL 1 (2001) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18997/new_x-men_annual_1_2001_1",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 5,
+      "sourceIssueReference": "New X-Men #117",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "117",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14936,
+      "resolvedIssueTitle": "New X-Men (2001) #117",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14936/new_x-men_2001_117",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 6,
+      "sourceIssueReference": "New X-Men #118",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "118",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14937,
+      "resolvedIssueTitle": "New X-Men (2001) #118",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14937/new_x-men_2001_118",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 7,
+      "sourceIssueReference": "New X-Men #119",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "119",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14938,
+      "resolvedIssueTitle": "New X-Men (2001) #119",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14938/new_x-men_2001_119",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 8,
+      "sourceIssueReference": "New X-Men #120",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "120",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14939,
+      "resolvedIssueTitle": "New X-Men (2001) #120",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14939/new_x-men_2001_120",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 9,
+      "sourceIssueReference": "New X-Men #121",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "121",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14940,
+      "resolvedIssueTitle": "New X-Men (2001) #121",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14940/new_x-men_2001_121",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 10,
+      "sourceIssueReference": "New X-Men #122",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "122",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14941,
+      "resolvedIssueTitle": "New X-Men (2001) #122",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14941/new_x-men_2001_122",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 11,
+      "sourceIssueReference": "New X-Men #123",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "123",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14942,
+      "resolvedIssueTitle": "New X-Men (2001) #123",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14942/new_x-men_2001_123",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "New X-Men #124",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "124",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14943,
+      "resolvedIssueTitle": "New X-Men (2001) #124",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14943/new_x-men_2001_124",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 13,
+      "sourceIssueReference": "New X-Men #125",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "125",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14944,
+      "resolvedIssueTitle": "New X-Men (2001) #125",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14944/new_x-men_2001_125",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 14,
+      "sourceIssueReference": "New X-Men #126",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "126",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14945,
+      "resolvedIssueTitle": "New X-Men (2001) #126",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14945/new_x-men_2001_126",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 15,
+      "sourceIssueReference": "New X-Men #127",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "127",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14946,
+      "resolvedIssueTitle": "New X-Men (2001) #127",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14946/new_x-men_2001_127",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 16,
+      "sourceIssueReference": "New X-Men #128",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "128",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14947,
+      "resolvedIssueTitle": "New X-Men (2001) #128",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14947/new_x-men_2001_128",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 17,
+      "sourceIssueReference": "New X-Men #129",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "129",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14948,
+      "resolvedIssueTitle": "New X-Men (2001) #129",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14948/new_x-men_2001_129",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 18,
+      "sourceIssueReference": "New X-Men #130",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "130",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14949,
+      "resolvedIssueTitle": "New X-Men (2001) #130",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14949/new_x-men_2001_130",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 19,
+      "sourceIssueReference": "New X-Men #131",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "131",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14950,
+      "resolvedIssueTitle": "New X-Men (2001) #131",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14950/new_x-men_2001_131",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 20,
+      "sourceIssueReference": "New X-Men #132",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "132",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14951,
+      "resolvedIssueTitle": "New X-Men (2001) #132",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14951/new_x-men_2001_132",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceIssueReference": "New X-Men #133",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "133",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14952,
+      "resolvedIssueTitle": "New X-Men (2001) #133",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14952/new_x-men_2001_133",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 22,
+      "sourceIssueReference": "New X-Men #134",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "134",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14953,
+      "resolvedIssueTitle": "New X-Men (2001) #134",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14953/new_x-men_2001_134",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 23,
+      "sourceIssueReference": "New X-Men #135",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "135",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14954,
+      "resolvedIssueTitle": "New X-Men (2001) #135",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14954/new_x-men_2001_135",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 24,
+      "sourceIssueReference": "New X-Men #136",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "136",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14955,
+      "resolvedIssueTitle": "New X-Men (2001) #136",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14955/new_x-men_2001_136",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 25,
+      "sourceIssueReference": "New X-Men #137",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "137",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14956,
+      "resolvedIssueTitle": "New X-Men (2001) #137",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14956/new_x-men_2001_137",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 26,
+      "sourceIssueReference": "New X-Men #138",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "138",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14957,
+      "resolvedIssueTitle": "New X-Men (2001) #138",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14957/new_x-men_2001_138",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 27,
+      "sourceIssueReference": "New X-Men #139",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "139",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14958,
+      "resolvedIssueTitle": "New X-Men (2001) #139",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14958/new_x-men_2001_139",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 28,
+      "sourceIssueReference": "New X-Men #140",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "140",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14959,
+      "resolvedIssueTitle": "New X-Men (2001) #140",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14959/new_x-men_2001_140",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 29,
+      "sourceIssueReference": "New X-Men #141",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "141",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14960,
+      "resolvedIssueTitle": "New X-Men (2001) #141",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14960/new_x-men_2001_141",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 30,
+      "sourceIssueReference": "New X-Men #142",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "142",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14961,
+      "resolvedIssueTitle": "New X-Men (2001) #142",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14961/new_x-men_2001_142",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 31,
+      "sourceIssueReference": "New X-Men #143",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "143",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14962,
+      "resolvedIssueTitle": "New X-Men (2001) #143",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14962/new_x-men_2001_143",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 32,
+      "sourceIssueReference": "New X-Men #144",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "144",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14963,
+      "resolvedIssueTitle": "New X-Men (2001) #144",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14963/new_x-men_2001_144",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 33,
+      "sourceIssueReference": "New X-Men #145",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "145",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14964,
+      "resolvedIssueTitle": "New X-Men (2001) #145",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14964/new_x-men_2001_145",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 34,
+      "sourceIssueReference": "New X-Men #146",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "146",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 14965,
+      "resolvedIssueTitle": "New X-Men (2001) #146",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14965/new_x-men_2001_146",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 35,
+      "sourceIssueReference": "New X-Men #147",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "147",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 125,
+      "resolvedIssueTitle": "New X-Men (2001) #147",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/125/new_x-men_2001_147",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 36,
+      "sourceIssueReference": "New X-Men #148",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "148",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 136,
+      "resolvedIssueTitle": "New X-Men (2001) #148",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/136/new_x-men_2001_148",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 37,
+      "sourceIssueReference": "New X-Men #149",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "149",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 124,
+      "resolvedIssueTitle": "New X-Men (2001) #149",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/124/new_x-men_2001_149",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 38,
+      "sourceIssueReference": "New X-Men #150",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "150",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 123,
+      "resolvedIssueTitle": "New X-Men (2001) #150",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/123/new_x-men_2001_150",
+      "writerCreditsInShippedPayloads": [
+        "Grant Morrison"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 39,
+      "sourceIssueReference": "New X-Men #151",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "151",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 122,
+      "resolvedIssueTitle": "New X-Men (2001) #151",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/122/new_x-men_2001_151",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 40,
+      "sourceIssueReference": "New X-Men #152",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "152",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 121,
+      "resolvedIssueTitle": "New X-Men (2001) #152",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/121/new_x-men_2001_152",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 41,
+      "sourceIssueReference": "New X-Men #153",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "153",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 120,
+      "resolvedIssueTitle": "New X-Men (2001) #153",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/120/new_x-men_2001_153",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 42,
+      "sourceIssueReference": "New X-Men #154",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "154",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 420,
+      "resolvedIssueTitle": "New X-Men (2001) #154",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/420/new_x-men_2001_154",
+      "writerCreditsInShippedPayloads": [],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 43,
+      "sourceIssueReference": "New X-Men #155",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "155",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 451,
+      "resolvedIssueTitle": "New X-Men (2001) #155",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/451/new_x-men_2001_155",
+      "writerCreditsInShippedPayloads": [
+        "Chuck Austen"
+      ],
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 44,
+      "sourceIssueReference": "New X-Men #156",
+      "sourceRangeReference": "New X-Men #114 to #156",
+      "issueNumber": "156",
+      "seriesYear": 2001,
+      "seriesId": 2281,
+      "selectedIssueId": 486,
+      "resolvedIssueTitle": "New X-Men (2001) #156",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/486/new_x-men_2001_156",
+      "writerCreditsInShippedPayloads": [
+        "Chuck Austen"
+      ],
+      "resolutionStatus": "exact"
+    }
+  ]
+}

@@ -1,0 +1,1529 @@
+{
+  "id": "original-sin",
+  "name": "Original Sin",
+  "description": "The Watcher's murder exposes secrets across the Marvel Universe.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-19-original-sin/",
+  "sourceSection": "Original Sin Issue By Issue Reading List",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T08:08:31.318Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 56,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 50642,
+      "title": "Original Sin (2014)",
+      "number": "0",
+      "url": "https://www.marvel.com/comics/issue/50642/original_sin_2014",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-04-23T00:00:00+0000",
+      "mu": "2014-10-20T00:00:00+0000",
+      "digitalId": 33563,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/80/53501bbc5ed13",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49491,
+      "title": "Original Sin (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/49491/original_sin_2014_1",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-05-07T00:00:00+0000",
+      "mu": "2014-11-03T00:00:00+0000",
+      "digitalId": 33799,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/30/53679929d330f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48325,
+      "title": "Mighty Avengers (2013) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/48325/mighty_avengers_2013_10",
+      "seriesId": 18309,
+      "seriesName": "Mighty Avengers (2013 - 2014)",
+      "onSale": "2014-05-28T00:00:00+0000",
+      "mu": "2014-11-24T00:00:00+0000",
+      "digitalId": 33957,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/53751cebcbd7a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49498,
+      "title": "Original Sin (2014) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/49498/original_sin_2014_2",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-05-21T00:00:00+0000",
+      "mu": "2014-11-17T00:00:00+0000",
+      "digitalId": 33970,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/536d1a03d9287",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48798,
+      "title": "Nova (2013) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/48798/nova_2013_18",
+      "seriesId": 16411,
+      "seriesName": "Nova (2013 - 2015)",
+      "onSale": "2014-06-18T00:00:00+0000",
+      "mu": "2014-12-15T00:00:00+0000",
+      "digitalId": 33863,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/5395dbcdb563e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paco Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50850,
+      "title": "Original Sin (2014) #3.1",
+      "number": "3.1",
+      "url": "https://www.marvel.com/comics/issue/50850/original_sin_2014_3.1",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-06-25T00:00:00+0000",
+      "mu": "2014-12-29T00:00:00+0000",
+      "digitalId": 33934,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/539a0ded9c8a0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "J. G. Jones",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50891,
+      "title": "Original Sin (2014) #3.2",
+      "number": "3.2",
+      "url": "https://www.marvel.com/comics/issue/50891/original_sin_2014_3.2",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-07-16T00:00:00+0000",
+      "mu": "2015-01-19T00:00:00+0000",
+      "digitalId": 34264,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/53bc08a38012f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "J. G. Jones",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50895,
+      "title": "Original Sin (2014) #3.3",
+      "number": "3.3",
+      "url": "https://www.marvel.com/comics/issue/50895/original_sin_2014_3.3",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-07-30T00:00:00+0000",
+      "mu": "2015-01-26T00:00:00+0000",
+      "digitalId": 34270,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/5c0018e49851f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "J. G. Jones",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50925,
+      "title": "Original Sin (2014) #3.4",
+      "number": "3.4",
+      "url": "https://www.marvel.com/comics/issue/50925/original_sin_2014_3.4",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-08-06T00:00:00+0000",
+      "mu": "2015-02-02T16:48:48+0000",
+      "digitalId": 34650,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/70/53d7eac9bb6dc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "J. G. Jones",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50888,
+      "title": "Original Sin (2014) #5.1",
+      "number": "5.1",
+      "url": "https://www.marvel.com/comics/issue/50888/original_sin_2014_5.1",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-07-09T00:00:00+0000",
+      "mu": "2015-01-12T00:00:00+0000",
+      "digitalId": 34259,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/53b2dcc52316c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50892,
+      "title": "Original Sin (2014) #5.2",
+      "number": "5.2",
+      "url": "https://www.marvel.com/comics/issue/50892/original_sin_2014_5.2",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-07-23T00:00:00+0000",
+      "mu": "2015-01-26T00:00:00+0000",
+      "digitalId": 34271,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/53c433b501e9c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50926,
+      "title": "Original Sin (2014) #5.3",
+      "number": "5.3",
+      "url": "https://www.marvel.com/comics/issue/50926/original_sin_2014_5.3",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-08-06T00:00:00+0000",
+      "mu": "2015-02-02T00:00:00+0000",
+      "digitalId": 34652,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/53d7ed270a097",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50927,
+      "title": "Original Sin (2014) #5.4",
+      "number": "5.4",
+      "url": "https://www.marvel.com/comics/issue/50927/original_sin_2014_5.4",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-08-27T00:00:00+0000",
+      "mu": "2015-02-23T00:00:00+0000",
+      "digitalId": 34653,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/53f7acaf77dd7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 45803,
+      "title": "The Amazing Spider-Man (2014) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/45803/the_amazing_spider-man_2014_4",
+      "seriesId": 17285,
+      "seriesName": "The Amazing Spider-Man (2014 - 2015)",
+      "onSale": "2014-07-23T00:00:00+0000",
+      "mu": "2015-01-19T00:00:00+0000",
+      "digitalId": 34261,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/53c424e569105",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Humberto Ramos",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 45804,
+      "title": "The Amazing Spider-Man (2014) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/45804/the_amazing_spider-man_2014_5",
+      "seriesId": 17285,
+      "seriesName": "The Amazing Spider-Man (2014 - 2015)",
+      "onSale": "2014-08-13T00:00:00+0000",
+      "mu": "2015-02-02T00:00:00+0000",
+      "digitalId": 34603,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/53dbe3834297d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Humberto Ramos",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50851,
+      "title": "Original Sin: Secret Avengers Infinite Comic (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/50851/original_sin_secret_avengers_infinite_comic_2014_1",
+      "seriesId": 19032,
+      "seriesName": "Original Sin: Secret Avengers Infinite Comic (2014)",
+      "onSale": "2014-06-04T00:00:00-0400",
+      "mu": "2016-02-01T00:00:00-0500",
+      "digitalId": 33938,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/55ca1376ae853",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ales Kot",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48617,
+      "title": "Deadpool (2012) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/48617/deadpool_2012_29",
+      "seriesId": 16542,
+      "seriesName": "Deadpool (2012 - 2015)",
+      "onSale": "2014-05-28T00:00:00+0000",
+      "mu": "2014-11-24T00:00:00+0000",
+      "digitalId": 33964,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5373cc54ed4bb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Posehn",
+          "role": "writer"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49776,
+      "title": "Fantastic Four (2014) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/49776/fantastic_four_2014_6",
+      "seriesId": 18700,
+      "seriesName": "Fantastic Four (2014 - 2015)",
+      "onSale": "2014-06-25T00:00:00+0000",
+      "mu": "2014-12-29T00:00:00+0000",
+      "digitalId": 33879,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/03/5399d24275b18",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "James Robinson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49777,
+      "title": "Fantastic Four (2014) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/49777/fantastic_four_2014_7",
+      "seriesId": 18700,
+      "seriesName": "Fantastic Four (2014 - 2015)",
+      "onSale": "2014-07-09T00:00:00+0000",
+      "mu": "2015-01-12T00:00:00+0000",
+      "digitalId": 34152,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/53b2d5e4855a3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "James Robinson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49778,
+      "title": "Fantastic Four (2014) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/49778/fantastic_four_2014_8",
+      "seriesId": 18700,
+      "seriesName": "Fantastic Four (2014 - 2015)",
+      "onSale": "2014-08-13T00:00:00+0000",
+      "mu": "2015-02-09T00:00:00+0000",
+      "digitalId": 34559,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/40/53dfcca374dbf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "James Robinson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49036,
+      "title": "Daredevil (2014) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/49036/daredevil_2014_6",
+      "seriesId": 18457,
+      "seriesName": "Daredevil (2014 - 2015)",
+      "onSale": "2014-07-23T00:00:00+0000",
+      "mu": "2015-01-19T00:00:00+0000",
+      "digitalId": 34135,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/535ad4690137c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49037,
+      "title": "Daredevil (2014) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/49037/daredevil_2014_7",
+      "seriesId": 18457,
+      "seriesName": "Daredevil (2014 - 2015)",
+      "onSale": "2014-08-20T00:00:00+0000",
+      "mu": "2015-02-16T00:00:00+0000",
+      "digitalId": 34608,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/53f26d544ba82",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48383,
+      "title": "Avengers (2012) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/48383/avengers_2012_29",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-05-14T00:00:00+0000",
+      "mu": "2014-11-10T00:00:00+0000",
+      "digitalId": 33848,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/574468a7c66be",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48384,
+      "title": "Avengers (2012) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/48384/avengers_2012_30",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-05-28T00:00:00+0000",
+      "mu": "2014-11-24T00:00:00+0000",
+      "digitalId": 33965,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5373c9684ca11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48385,
+      "title": "Avengers (2012) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/48385/avengers_2012_31",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-06-18T00:00:00+0000",
+      "mu": "2014-12-15T00:00:00+0000",
+      "digitalId": 33858,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/5392161bbd1ae",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48386,
+      "title": "Avengers (2012) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/48386/avengers_2012_32",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-07-09T00:00:00+0000",
+      "mu": "2015-01-12T00:00:00+0000",
+      "digitalId": 34100,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/53b2c02428aef",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48387,
+      "title": "Avengers (2012) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/48387/avengers_2012_33",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-07-30T00:00:00+0000",
+      "mu": "2015-01-26T00:00:00+0000",
+      "digitalId": 34136,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/53cd3764c3f13",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50852,
+      "title": "Original Sin: Secret Avengers Infinite Comic (2014) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/50852/original_sin_secret_avengers_infinite_comic_2014_2",
+      "seriesId": 19032,
+      "seriesName": "Original Sin: Secret Avengers Infinite Comic (2014)",
+      "onSale": "2014-07-04T00:00:00-0400",
+      "mu": "2016-02-01T00:00:00-0500",
+      "digitalId": 33940,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/20/55ca140ba113f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ales Kot",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48326,
+      "title": "Mighty Avengers (2013) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/48326/mighty_avengers_2013_11",
+      "seriesId": 18309,
+      "seriesName": "Mighty Avengers (2013 - 2014)",
+      "onSale": "2014-06-11T00:00:00+0000",
+      "mu": "2014-12-08T00:00:00+0000",
+      "digitalId": 33844,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/538f7e6e266db",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48327,
+      "title": "Mighty Avengers (2013) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/48327/mighty_avengers_2013_12",
+      "seriesId": 18309,
+      "seriesName": "Mighty Avengers (2013 - 2014)",
+      "onSale": "2014-07-23T00:00:00+0000",
+      "mu": "2015-01-26T00:00:00+0000",
+      "digitalId": 34140,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/53c4305344b55",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48359,
+      "title": "All-New Invaders (2014) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/48359/all-new_invaders_2014_6",
+      "seriesId": 18315,
+      "seriesName": "All-New Invaders (2014 - 2015)",
+      "onSale": "2014-06-11T00:00:00+0000",
+      "mu": "2014-12-08T00:00:00+0000",
+      "digitalId": 33837,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/538de332108e0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "James Robinson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48360,
+      "title": "All-New Invaders (2014) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/48360/all-new_invaders_2014_7",
+      "seriesId": 18315,
+      "seriesName": "All-New Invaders (2014 - 2015)",
+      "onSale": "2014-07-09T00:00:00+0000",
+      "mu": "2015-01-05T00:00:00+0000",
+      "digitalId": 34116,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/53b1c11d36972",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "James Robinson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48618,
+      "title": "Deadpool (2012) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/48618/deadpool_2012_30",
+      "seriesId": 16542,
+      "seriesName": "Deadpool (2012 - 2015)",
+      "onSale": "2014-06-11T00:00:00+0000",
+      "mu": "2014-12-08T00:00:00+0000",
+      "digitalId": 33842,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/538e12d8de16b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Posehn",
+          "role": "writer"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48619,
+      "title": "Deadpool (2012) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/48619/deadpool_2012_31",
+      "seriesId": 16542,
+      "seriesName": "Deadpool (2012 - 2015)",
+      "onSale": "2014-07-09T00:00:00+0000",
+      "mu": "2015-01-12T00:00:00+0000",
+      "digitalId": 34113,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/53b2d1379f1d2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Posehn",
+          "role": "writer"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48620,
+      "title": "Deadpool (2012) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/48620/deadpool_2012_32",
+      "seriesId": 16542,
+      "seriesName": "Deadpool (2012 - 2015)",
+      "onSale": "2014-07-23T00:00:00+0000",
+      "mu": "2015-01-19T00:00:00+0000",
+      "digitalId": 34131,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/53c428c175a70",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Posehn",
+          "role": "writer"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48621,
+      "title": "Deadpool (2012) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/48621/deadpool_2012_33",
+      "seriesId": 16542,
+      "seriesName": "Deadpool (2012 - 2015)",
+      "onSale": "2014-08-13T00:00:00+0000",
+      "mu": "2015-02-09T00:00:00+0000",
+      "digitalId": 34558,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/80/53dfc7aaf02a0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Posehn",
+          "role": "writer"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49505,
+      "title": "Original Sin (2014) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/49505/original_sin_2014_3",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-06-04T00:00:00+0000",
+      "mu": "2014-12-08T00:00:00+0000",
+      "digitalId": 33833,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/30/5388e50407113",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50847,
+      "title": "Original Sins (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/50847/original_sins_2014_1",
+      "seriesId": 19030,
+      "seriesName": "Original Sins (2014)",
+      "onSale": "2014-06-11T00:00:00+0000",
+      "mu": "2014-12-15T00:00:00+0000",
+      "digitalId": 33932,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/53908bb3bf0f9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 50848,
+      "title": "Original Sins (2014) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/50848/original_sins_2014_2",
+      "seriesId": 19030,
+      "seriesName": "Original Sins (2014)",
+      "onSale": "2014-06-25T00:00:00+0000",
+      "mu": "2014-12-29T00:00:00+0000",
+      "digitalId": 33933,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/03/539b147155a38",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 50889,
+      "title": "Original Sins (2014) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/50889/original_sins_2014_3",
+      "seriesId": 19030,
+      "seriesName": "Original Sins (2014)",
+      "onSale": "2014-07-09T00:00:00+0000",
+      "mu": "2015-01-12T00:00:00+0000",
+      "digitalId": 34260,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/90/53b2f03eb3ccc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50893,
+      "title": "Original Sins (2014) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/50893/original_sins_2014_4",
+      "seriesId": 19030,
+      "seriesName": "Original Sins (2014)",
+      "onSale": "2014-07-23T00:00:00+0000",
+      "mu": "2015-01-26T00:00:00+0000",
+      "digitalId": 34272,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/03/53c438f712935",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "James Robinson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48799,
+      "title": "Nova (2013) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/48799/nova_2013_19",
+      "seriesId": 16411,
+      "seriesName": "Nova (2013 - 2015)",
+      "onSale": "2014-07-16T00:00:00+0000",
+      "mu": "2015-01-19T00:00:00+0000",
+      "digitalId": 34145,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/53bb038821882",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paco Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48800,
+      "title": "Nova (2013) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/48800/nova_2013_20",
+      "seriesId": 16411,
+      "seriesName": "Nova (2013 - 2015)",
+      "onSale": "2014-08-20T00:00:00+0000",
+      "mu": "2015-02-16T00:00:00+0000",
+      "digitalId": 34620,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/60/53f34c887684d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David a. Williams",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49512,
+      "title": "Original Sin (2014) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/49512/original_sin_2014_4",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-06-18T00:00:00+0000",
+      "mu": "2014-12-15T00:00:00+0000",
+      "digitalId": 33896,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/5395df6268a3c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49518,
+      "title": "Original Sin (2014) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/49518/original_sin_2014_5",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-07-02T00:00:00+0000",
+      "mu": "2015-05-06T00:00:00+0000",
+      "digitalId": 34253,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/c0/53ad9d15a0019",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 49522,
+      "title": "Original Sin (2014) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/49522/original_sin_2014_6",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-07-16T00:00:00+0000",
+      "mu": "2015-01-19T00:00:00+0000",
+      "digitalId": 34265,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/70/53bc0f07d3bba",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50941,
+      "title": "Original Sins (2014) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/50941/original_sins_2014_5",
+      "seriesId": 19030,
+      "seriesName": "Original Sins (2014)",
+      "onSale": "2014-08-20T00:00:00+0000",
+      "mu": "2015-02-16T00:00:00+0000",
+      "digitalId": 34722,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/53f34dae92c9a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49526,
+      "title": "Original Sin (2014) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/49526/original_sin_2014_7",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-08-13T00:00:00+0000",
+      "mu": "2015-02-09T00:00:00+0000",
+      "digitalId": 34677,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/53e11ee069ce0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49530,
+      "title": "Original Sin (2014) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/49530/original_sin_2014_8",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-09-03T00:00:00+0000",
+      "mu": "2015-03-02T00:00:00+0000",
+      "digitalId": 34719,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/55142ce66d72f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": []
+    },
+    {
+      "issueId": 48388,
+      "title": "Avengers (2012) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/48388/avengers_2012_34",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-08-27T00:00:00+0000",
+      "mu": "2015-02-23T00:00:00+0000",
+      "digitalId": 34607,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/53f5002b88ac7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50967,
+      "title": "Original Sin Annual (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/50967/original_sin_annual_2014_1",
+      "seriesId": 19080,
+      "seriesName": "Original Sin Annual (2014)",
+      "onSale": "2014-10-15T00:00:00+0000",
+      "mu": "2015-04-20T00:00:00+0000",
+      "digitalId": 34962,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/5434344f558cc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Latour",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48637,
+      "title": "Guardians of the Galaxy (2013) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/48637/guardians_of_the_galaxy_2013_18",
+      "seriesId": 16410,
+      "seriesName": "Guardians of the Galaxy (2013 - 2015)",
+      "onSale": "2014-08-27T00:00:00+0000",
+      "mu": "2015-02-23T00:00:00+0000",
+      "digitalId": 34636,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/5367a942c29e3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48638,
+      "title": "Guardians of the Galaxy (2013) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/48638/guardians_of_the_galaxy_2013_19",
+      "seriesId": 16410,
+      "seriesName": "Guardians of the Galaxy (2013 - 2015)",
+      "onSale": "2014-09-24T00:00:00+0000",
+      "mu": "2015-03-30T00:00:00+0000",
+      "digitalId": 34794,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/03/54173392468cc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48681,
+      "title": "Uncanny X-Men (2013) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/48681/uncanny_x-men_2013_23",
+      "seriesId": 17602,
+      "seriesName": "Uncanny X-Men (2013 - 2015)",
+      "onSale": "2014-07-16T00:00:00+0000",
+      "mu": "2015-01-19T00:00:00+0000",
+      "digitalId": 34142,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/50/53becb5cc8be6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48682,
+      "title": "Uncanny X-Men (2013) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/48682/uncanny_x-men_2013_24",
+      "seriesId": 17602,
+      "seriesName": "Uncanny X-Men (2013 - 2015)",
+      "onSale": "2014-07-30T00:00:00+0000",
+      "mu": "2015-01-26T00:00:00+0000",
+      "digitalId": 34122,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/53ceb465ab790",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48683,
+      "title": "Uncanny X-Men (2013) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/48683/uncanny_x-men_2013_25",
+      "seriesId": 17602,
+      "seriesName": "Uncanny X-Men (2013 - 2015)",
+      "onSale": "2014-09-03T00:00:00+0000",
+      "mu": "2015-03-09T00:00:00+0000",
+      "digitalId": 34644,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/53ff8331a4b0c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

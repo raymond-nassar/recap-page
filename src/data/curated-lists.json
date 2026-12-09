@@ -43,6 +43,30 @@
       ]
     },
     {
+      "id": "fear-itself",
+      "name": "Fear Itself",
+      "description": "A powerful enemy turns fear into a weapon against Marvel's heroes.",
+      "type": "event",
+      "depth": "complete",
+      "beginner": false,
+      "coverIssueId": 39849,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-15-fear-itself/",
+      "sourceSection": null,
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "fear_itself.json",
+      "characters": [
+        "Sin",
+        "Odin"
+      ],
+      "expect": 154,
+      "timeline": 2011,
+      "sourceFile": "fear-itself.md"
+    },
+    {
       "id": "x-men-schism",
       "name": "X-Men: Schism",
       "description": "Cyclops, Wolverine and the X-Men head into the split this 2011 event is named for, in X-Men: Schism. The main story pauses for the Generation Hope tie-ins before returning to Schism.",
@@ -241,6 +265,33 @@
       "timeline": 2012
     },
     {
+      "id": "avengers-vs-x-men",
+      "name": "Avengers vs. X-Men",
+      "description": "The Avengers and the X-Men clash over the return of the Phoenix Force.",
+      "type": "event",
+      "depth": "complete",
+      "beginner": false,
+      "coverIssueId": 41188,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-16-avengers-vs-x-men/",
+      "sourceSection": "Issue by Issue Avengers vs. X-Men Reading List",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "avengers_vs_x_men.json",
+      "characters": [
+        "Avengers",
+        "X-Men",
+        "Phoenix",
+        "Cyclops",
+        "Iron Man"
+      ],
+      "expect": 74,
+      "timeline": 2012,
+      "sourceFile": "avengers-vs-x-men.md"
+    },
+    {
       "id": "minimum-carnage",
       "name": "Minimum Carnage",
       "description": "Carnage's rampage puts Venom and Scarlet Spider on his trail as he threatens more victims. The Alpha and Omega specials frame the story, with Scarlet Spider and Venom alternating between them.",
@@ -353,6 +404,30 @@
       ]
     },
     {
+      "id": "age-of-ultron",
+      "name": "Age of Ultron",
+      "description": "Ultron has taken over, and the surviving heroes must fight to change their future.",
+      "type": "event",
+      "depth": "complete",
+      "beginner": false,
+      "coverIssueId": 47001,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/age-of-ultron-reading-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "age_of_ultron.json",
+      "characters": [
+        "Ultron",
+        "Spider-Man"
+      ],
+      "expect": 25,
+      "timeline": 2013,
+      "sourceFile": "age-of-ultron.md"
+    },
+    {
       "id": "avengers-enemy-within",
       "name": "Avengers: The Enemy Within",
       "description": "The five-part crossover through The Enemy Within, Avengers Assemble, and Captain Marvel.",
@@ -383,6 +458,31 @@
       "expect": 5,
       "timeline": 2013,
       "coverIssueId": 47565
+    },
+    {
+      "id": "infinity",
+      "name": "Infinity",
+      "description": "Thanos attacks Earth while the Avengers face a cosmic threat.",
+      "type": "event",
+      "depth": "partial",
+      "beginner": false,
+      "coverIssueId": 47120,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-18-infinity/",
+      "sourceSection": null,
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "infinity.json",
+      "characters": [
+        "Thanos",
+        "Avengers",
+        "Captain America"
+      ],
+      "expect": 86,
+      "timeline": 2013,
+      "sourceFile": "infinity.md"
     },
     {
       "id": "x-men-battle-of-the-atom",
@@ -6894,7 +6994,7 @@
     {
       "id": "venom-reading-order",
       "name": "Venom",
-      "description": "Out of the 1984 Secret Wars comes a black costume that goes on to bond with host after host for decades. Secret Wars and Spider-Man's black costume saga lead to Eddie Brock in Lethal Protector and the years that follow. Most of the closing 2025 and 2026 entries, Queen in Black among them, have no details, covers or Unlimited links.",
+      "description": "Out of the 1984 Secret Wars comes a black costume that goes on to bond with host after host for decades. Secret Wars and Spider-Man's black costume saga lead to Eddie Brock in Lethal Protector and the years that follow. Most of the closing 2025 and 2026 entries, Queen in Black among them, have no details or covers.",
       "type": "character-run",
       "spotlightKind": "complete-guide",
       "depth": "complete",
@@ -7198,7 +7298,7 @@
     {
       "id": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
       "name": "Apocalypse / X-Men: Age of Apocalypse",
-      "description": "In 1995 the X-books give way to replacement titles set in the Age of Apocalypse, and later series keep returning to that world. Legion Quest leads to X-Men: Alpha and titles such as Generation Next, Gambit and the X-Ternals, Weapon X, X-Man and Amazing X-Men. Blink and Uncanny Avengers follow, then X-Men: Heir of Apocalypse. Later entries are placeholders.",
+      "description": "In 1995 the X-books give way to replacement titles set in the Age of Apocalypse, and later series keep returning to that world. Legion Quest leads to X-Men: Alpha and titles such as Generation Next, Gambit and the X-Ternals, Weapon X, X-Man and Amazing X-Men. Blink and Uncanny Avengers follow, then X-Men: Heir of Apocalypse.",
       "type": "character-run",
       "depth": "partial",
       "storyTypes": [
@@ -7240,7 +7340,7 @@
         "X-Men of Apocalypse",
         "Comic Book Herald"
       ],
-      "expect": 262,
+      "expect": 258,
       "coverIssueId": 12386,
       "universeIds": [
         "age-of-apocalypse"
@@ -7511,7 +7611,7 @@
       "description": "Captain America battles the Red Skull across the decades, from modern spy thrillers back to his classic wartime adventures with Bucky. It opens in the spy thriller years and later doubles back to the Red Skull's classics. That Captain America run leads through Reborn and Rebirth to Man Out of Time. Captain America and Bucky follows, then Tales of Suspense, The Life and Times of the Red Skull and The Captain.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "selected",
       "storyTypes": [
         "espionage",
         "thriller",
@@ -7606,7 +7706,7 @@
       "description": "Doom's legend is built here in layers: his origin and its retellings, his sieges of the Fantastic Four, and his bids for cosmic power. It moves from Fantastic Four to the Ultimate retelling, Books of Doom and Werner von Doom. Doomquest in Iron Man, the Silver Surfer and the Power Cosmic, Secret Wars, Infinity Gauntlet and Infamous Iron Man follow.",
       "type": "character-run",
       "spotlightKind": "other",
-      "depth": "essential",
+      "depth": "partial",
       "storyTypes": [
         "political",
         "magic-supernatural",
@@ -7650,7 +7750,7 @@
       "description": "Peter Parker grows up as Spider-Man over half a century, from the spider bite that changes his life to deadly duels with Kraven, the Hobgoblin and Doctor Octopus. The Hobgoblin, the Jean DeWolff story, Kraven's Last Hunt, Harry Osborn, Coming Home, the Gauntlet and Superior Spider-Man lead to Life Story. Amazing Spider-Man #600, #606 and #611 and the Big Time issues #648 to 652 are optional preludes.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "selected",
       "storyTypes": [
         "crime-noir"
       ],
@@ -7695,7 +7795,7 @@
       "description": "Thor fights for Asgard and Earth from his first days on Midgard to the War of the Realms, facing Surtur's fire, the God Butcher and Ragnarok. A cosmic run brings Ego, the High Evolutionary and Mangog, then Firelord and the Surtur Saga with Beta Ray Bill. Ragnarok, Asgard over Oklahoma, the God Butcher and Malekith stories and a new Thor's run lead to the finale.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "partial",
       "storyTypes": [
         "myth-fantasy"
       ],
@@ -7741,7 +7841,7 @@
       "description": "Deadpool, the mercenary who never stops talking, jokes his way through two decades of solo runs, a team-up with Cable and a spree that kills the Marvel Universe. Circle Chase and Deadpool (1997) lead to Cable & Deadpool, the 2008 run, Merc with a Mouth, Uncanny X-Force and the 2012 series. Killustrated, Kills Deadpool, Kills the Marvel Universe and Night of the Living Deadpool close it.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "partial",
       "storyTypes": [
         "comedy"
       ],
@@ -7770,9 +7870,10 @@
         "Cable",
         "Wolverine"
       ],
-      "expect": 38,
+      "expect": 45,
       "timeline": null,
-      "coverIssueId": 8462
+      "coverIssueId": 8462,
+      "readingNote": "We added seven comics to Comic Book Herald's picks to finish three stories."
     },
     {
       "id": "blade-best-of",
@@ -7780,7 +7881,7 @@
       "description": "Blade, the half vampire who hunts vampires, takes on the undead across the Marvel world, from a clash with Wolverine to a vampire war on the X-Men. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "selected",
       "beginner": true,
       "coverIssueId": 5133,
       "group": null,
@@ -7808,7 +7909,7 @@
       "description": "Serial killer Cletus Kasady bonds with an alien symbiote to become Carnage, then terrorizes a small town and hunts everyone who ever wore a symbiote. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "selected",
       "beginner": true,
       "coverIssueId": 66388,
       "group": null,
@@ -7836,7 +7937,7 @@
       "description": "Blind lawyer Matt Murdock defends Hell's Kitchen, from his brawl with Namor to a reunion with the assassin Elektra and the Kingpin's ruthless attack in Born Again. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "selected",
       "beginner": true,
       "coverIssueId": 8420,
       "group": null,
@@ -7864,7 +7965,7 @@
       "description": "Robbie Reyes becomes a new Ghost Rider behind the wheel of a muscle car, and the Cosmic Ghost Rider tears a path of chaos through Marvel history. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "selected",
       "beginner": true,
       "coverIssueId": 10262,
       "group": null,
@@ -7892,7 +7993,7 @@
       "description": "Clint Barton starts out as a villain fooled by the Black Widow, joins the Avengers, and later spends his days off protecting his neighbors with Kate Bishop. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "selected",
       "beginner": true,
       "coverIssueId": 11300,
       "group": null,
@@ -7920,7 +8021,7 @@
       "description": "Bruce Banner relives his first gray nights as the Hulk, wages war on the heroes who wronged him, and is pulled into a ruined future ruled by a tyrant called the Maestro. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "selected",
       "beginner": true,
       "coverIssueId": 16088,
       "group": null,
@@ -7948,7 +8049,7 @@
       "description": "Kang the Conqueror bends time to rule it, fighting heroes from King Arthur's court to the Old West and even facing a council of his other selves. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "selected",
       "beginner": true,
       "coverIssueId": 11055,
       "group": null,
@@ -7976,7 +8077,7 @@
       "description": "Thor's brother Loki, the god of mischief, schemes against Asgard, then sets out to prove the god of lies can change, even as a secret agent trying to rewrite his own story. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "selected",
       "beginner": true,
       "coverIssueId": 11681,
       "group": null,
@@ -8004,7 +8105,7 @@
       "description": "Magneto survives Auschwitz and grows into the X-Men's greatest foe, a man whose fight to protect mutants keeps blurring the line between hero and villain. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "selected",
       "beginner": true,
       "coverIssueId": 21976,
       "group": null,
@@ -8032,7 +8133,7 @@
       "description": "Marc Spector, the fist of the moon god Khonshu, fights killers on the streets of New York while struggling to tell which of his lives is real. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "selected",
       "beginner": true,
       "coverIssueId": 57854,
       "group": null,
@@ -8060,7 +8161,7 @@
       "description": "Spider-Man faces six of his deadliest enemies at once, from Doctor Octopus's first team in 1964 to the Ultimate Six. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "selected",
       "beginner": true,
       "coverIssueId": 16883,
       "group": null,
@@ -8088,7 +8189,7 @@
       "description": "Eddie Brock bonds with an alien symbiote to take revenge on Spider-Man, then becomes a protector who digs into the dark history of the symbiotes themselves. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "selected",
       "beginner": true,
       "coverIssueId": 6702,
       "group": null,
@@ -8116,7 +8217,7 @@
       "description": "Follow Logan from the Weapon X experiment that laced his bones with metal to a fight for his life in the jungle, then watch Laura Kinney make her own way as X-23. These comics follow the order of Comic Book Herald's list, not the order they came out.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "partial",
       "beginner": true,
       "coverIssueId": 14150,
       "group": null,
@@ -8135,7 +8236,7 @@
         "Comic Book Herald",
         "best-of"
       ],
-      "expect": 67,
+      "expect": 71,
       "timeline": null
     },
     {
@@ -8144,7 +8245,7 @@
       "description": "After an origin story and a first meeting with Agatha Harkness, the Scarlet Witch's power is tested by Chthon and by her own inner world. Vision and the Scarlet Witch leads to Children's Crusade and Ragnarok Now. A solo series and Quicksilver: No Surrender lead to No Road Home.",
       "type": "character-run",
       "spotlightKind": "best-of",
-      "depth": "essential",
+      "depth": "partial",
       "storyTypes": [
         "magic-supernatural"
       ],
@@ -8868,6 +8969,34 @@
       "coverIssueId": 39673
     },
     {
+      "id": "wolverine-1982",
+      "name": "Wolverine (1982)",
+      "description": "Wolverine travels to Japan to find Mariko Yashida and confronts her powerful father.",
+      "type": "character-run",
+      "spotlightKind": "other",
+      "depth": "complete",
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "wolverine-1982.md",
+      "sourcePage": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
+      "sourceSection": "21) Wolverine",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "wolverine_1982.json",
+      "characters": [
+        "Wolverine"
+      ],
+      "keywords": [
+        "Wolverine",
+        "Japan"
+      ],
+      "expect": 4,
+      "timeline": 1982,
+      "coverIssueId": 12168
+    },
+    {
       "id": "marvel-super-heroes-secret-wars",
       "storylines": true,
       "name": "Marvel Super Heroes Secret Wars",
@@ -9285,6 +9414,39 @@
       "coverIssueId": 8702
     },
     {
+      "id": "silver-surfer-thanos-quest",
+      "name": "Silver Surfer and The Thanos Quest",
+      "description": "The Silver Surfer confronts a returned Thanos, who is searching for the Infinity Gems.",
+      "type": "character-run",
+      "spotlightKind": "other",
+      "depth": "selected",
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "silver-surfer-thanos-quest.md",
+      "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "sourceSection": "1990:",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "silver_surfer_thanos_quest.json",
+      "characters": [
+        "Silver Surfer",
+        "Thanos"
+      ],
+      "keywords": [
+        "Silver Surfer",
+        "Thanos",
+        "Infinity Gems"
+      ],
+      "expect": 7,
+      "timeline": 1990,
+      "coverIssueId": 15169,
+      "storyTypes": [
+        "space-opera"
+      ]
+    },
+    {
       "id": "x-tinction-agenda",
       "name": "X-Tinction Agenda",
       "description": "A raid on Xavier's school sends the X-Men and their allies to Genosha in search of captured friends. The crossover rotates through Uncanny X-Men, New Mutants and X-Factor.",
@@ -9366,6 +9528,36 @@
       "coverIssueId": 9286
     },
     {
+      "id": "weapon-x-1991",
+      "name": "Weapon X (1991)",
+      "description": "A secret program experiments on Wolverine, bonding metal to his bones and turning him into a weapon.",
+      "type": "event",
+      "depth": "complete",
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "weapon-x-1991.md",
+      "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "sourceSection": "1991:",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "weapon_x_1991.json",
+      "characters": [
+        "Wolverine"
+      ],
+      "keywords": [
+        "Weapon X",
+        "Wolverine"
+      ],
+      "expect": 13,
+      "timeline": 1991,
+      "coverIssueId": 10155,
+      "storyTypes": [
+        "science-fiction"
+      ]
+    },
+    {
       "id": "operation-galactic-storm",
       "name": "Operation: Galactic Storm",
       "description": "A war between the Kree and Shi'ar threatens Earth and draws the Avengers into an interstellar conflict. It cycles through Captain America, West Coast Avengers, Quasar, Wonder Man, Avengers, Iron Man and Thor, before returning to Quasar.",
@@ -9404,6 +9596,39 @@
       "expect": 22,
       "timeline": 1992,
       "coverIssueId": 7779
+    },
+    {
+      "id": "hulk-future-imperfect-1992",
+      "name": "Hulk: Future Imperfect (1992)",
+      "description": "The Hulk is pulled into a ruined future where the tyrant Maestro rules.",
+      "type": "character-run",
+      "depth": "complete",
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "hulk-future-imperfect-1992.md",
+      "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "sourceSection": "1992:",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "hulk_future_imperfect_1992.json",
+      "characters": [
+        "Hulk",
+        "Maestro"
+      ],
+      "keywords": [
+        "Hulk",
+        "Future Imperfect",
+        "Maestro"
+      ],
+      "expect": 2,
+      "timeline": 1992,
+      "coverIssueId": 16088,
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "spotlightKind": "other"
     },
     {
       "id": "dead-mans-hand",
@@ -9662,6 +9887,37 @@
       "expect": 9,
       "timeline": 1994,
       "coverIssueId": 13857
+    },
+    {
+      "id": "wolverine-1988-100",
+      "name": "Wolverine (1988) #100",
+      "description": "Genesis captures Wolverine and tries to put metal back on his bones.",
+      "type": "character-run",
+      "spotlightKind": "other",
+      "depth": "selected",
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "wolverine-1988-100.md",
+      "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "sourceSection": "1996:",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "wolverine_1988_100.json",
+      "characters": [
+        "Wolverine"
+      ],
+      "keywords": [
+        "Wolverine",
+        "Genesis"
+      ],
+      "expect": 1,
+      "timeline": 1996,
+      "coverIssueId": 14038,
+      "storyTypes": [
+        "science-fiction"
+      ]
     },
     {
       "id": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
@@ -10540,6 +10796,36 @@
       "timeline": 1998
     },
     {
+      "id": "inhumans-1998",
+      "name": "Inhumans (1998)",
+      "description": "Black Bolt and the Inhumans defend their city of Attilan against threats from outside and within. Comic Book Herald's 80-year list recommends only the first two issues; this list includes the full 12-issue series.",
+      "type": "character-run",
+      "spotlightKind": "other",
+      "depth": "complete",
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "inhumans-1998.md",
+      "sourcePage": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
+      "sourceSection": "Inhumans",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "inhumans_1998.json",
+      "characters": [
+        "Inhumans",
+        "Black Bolt"
+      ],
+      "keywords": [
+        "Inhumans",
+        "Black Bolt",
+        "Attilan"
+      ],
+      "expect": 12,
+      "timeline": 1998,
+      "coverIssueId": 9298
+    },
+    {
       "id": "spider-man-identity-crisis",
       "name": "Spider-Man: Identity Crisis",
       "description": "During the 1998 Identity Crisis, Spider-Man takes on other identities, including Ricochet, Dusk, Hornet and Prodigy. The Amazing Spider-Man, Sensational Spider-Man, Spider-Man and Spectacular Spider-Man are read title by title rather than by month.",
@@ -10645,6 +10931,38 @@
       "expect": 8,
       "timeline": 1999,
       "coverIssueId": 12393
+    },
+    {
+      "id": "avengers-ultron-unlimited",
+      "name": "Avengers: Ultron Unlimited",
+      "description": "The Avengers face Ultron and his robot army after he takes over a small nation.",
+      "type": "event",
+      "depth": "complete",
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "avengers-ultron-unlimited.md",
+      "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "sourceSection": "1999:",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "avengers_ultron_unlimited.json",
+      "characters": [
+        "Avengers",
+        "Ultron"
+      ],
+      "keywords": [
+        "Avengers",
+        "Ultron Unlimited",
+        "Ultron"
+      ],
+      "expect": 4,
+      "timeline": 1999,
+      "coverIssueId": 17500,
+      "storyTypes": [
+        "science-fiction"
+      ]
     },
     {
       "id": "ultimate-marvel-intro",
@@ -11852,6 +12170,30 @@
       "coverIssueId": 104
     },
     {
+      "id": "decimation",
+      "name": "Decimation",
+      "description": "After House of M, mutants face a world changed by the loss of their powers.",
+      "type": "event",
+      "depth": "partial",
+      "beginner": false,
+      "coverIssueId": 3095,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+      "sourceSection": "Issue by Issue Decimation Reading Order",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "decimation.json",
+      "characters": [
+        "X-Men",
+        "Scarlet Witch"
+      ],
+      "expect": 57,
+      "timeline": 2005,
+      "sourceFile": "decimation.md"
+    },
+    {
       "id": "spider-man-the-other",
       "name": "Spider-Man: The Other",
       "description": "The twelve-part crossover alternating Friendly Neighborhood Spider-Man, Marvel Knights Spider-Man, and Amazing Spider-Man.",
@@ -12382,6 +12724,32 @@
       "expect": 19,
       "timeline": 2010,
       "coverIssueId": 34517
+    },
+    {
+      "id": "original-sin",
+      "name": "Original Sin",
+      "description": "The Watcher's murder exposes secrets across the Marvel Universe.",
+      "type": "event",
+      "depth": "complete",
+      "beginner": false,
+      "coverIssueId": 49491,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-19-original-sin/",
+      "sourceSection": "Original Sin Issue By Issue Reading List",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "original_sin.json",
+      "characters": [
+        "Watcher",
+        "Nick Fury",
+        "Captain America",
+        "Iron Man"
+      ],
+      "expect": 56,
+      "timeline": 2014,
+      "sourceFile": "original-sin.md"
     },
     {
       "id": "axis",
@@ -13615,6 +13983,422 @@
       "expect": 20,
       "timeline": 2016,
       "coverIssueId": 61594
+    },
+    {
+      "id": "daredevil-by-frank-miller",
+      "name": "Frank Miller's Daredevil",
+      "description": "Frank Miller writes and draws Daredevil, adding Elektra, the Hand and Bullseye's rivalry, then returns for Born Again.",
+      "type": "creator-run",
+      "depth": "selected",
+      "storyTypes": [
+        "martial-arts",
+        "crime-noir"
+      ],
+      "beginner": false,
+      "sourceFile": "daredevil-by-frank-miller.md",
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "out": "daredevil_by_frank_miller.json",
+      "characters": [
+        "Daredevil",
+        "Elektra",
+        "Bullseye"
+      ],
+      "keywords": [
+        "Frank Miller",
+        "Born Again",
+        "The Hand"
+      ],
+      "timeline": null
+    },
+    {
+      "id": "fantastic-four-by-john-byrne",
+      "name": "John Byrne's Fantastic Four",
+      "description": "John Byrne's run takes the Fantastic Four from Galactus's hunger to She-Hulk joining the team.",
+      "type": "creator-run",
+      "depth": "selected",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "writers": [
+        "John Byrne"
+      ],
+      "beginner": false,
+      "sourceFile": "fantastic-four-by-john-byrne.md",
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "out": "fantastic_four_by_john_byrne.json",
+      "characters": [
+        "Fantastic Four",
+        "Galactus",
+        "She-Hulk"
+      ],
+      "keywords": [
+        "John Byrne"
+      ],
+      "timeline": null
+    },
+    {
+      "id": "new-avengers-2004-by-brian-michael-bendis",
+      "name": "New Avengers (2004)",
+      "description": "After the Avengers fall apart, Captain America and Iron Man gather a new team whose secrets lead into Civil War and the Skrull invasion.",
+      "type": "creator-run",
+      "depth": "selected",
+      "storyTypes": [
+        "political",
+        "espionage"
+      ],
+      "beginner": false,
+      "sourceFile": "new-avengers-2004-by-brian-michael-bendis.md",
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "out": "new_avengers_2004_by_brian_michael_bendis.json",
+      "characters": [
+        "Avengers",
+        "Captain America",
+        "Iron Man",
+        "Skrulls"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "Civil War",
+        "Skrull invasion"
+      ],
+      "timeline": null
+    },
+    {
+      "id": "new-avengers-2010-by-brian-michael-bendis",
+      "name": "New Avengers (2010)",
+      "description": "Luke Cage leads his own team of Avengers, protecting New York while raising a family with Jessica Jones.",
+      "type": "creator-run",
+      "depth": "selected",
+      "storyTypes": [
+        "everyday-life"
+      ],
+      "beginner": false,
+      "sourceFile": "new-avengers-2010-by-brian-michael-bendis.md",
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "out": "new_avengers_2010_by_brian_michael_bendis.json",
+      "characters": [
+        "Avengers",
+        "Luke Cage",
+        "Jessica Jones"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "New York"
+      ],
+      "timeline": null
+    },
+    {
+      "id": "punisher-by-garth-ennis",
+      "name": "Garth Ennis's Punisher",
+      "description": "Frank Castle returns to New York for a dark, often funny war on organized crime.",
+      "type": "creator-run",
+      "depth": "selected",
+      "storyTypes": [
+        "crime-noir",
+        "comedy"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Garth Ennis"
+      ],
+      "beginner": false,
+      "sourceFile": "punisher-by-garth-ennis.md",
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "out": "punisher_by_garth_ennis.json",
+      "characters": [
+        "Punisher",
+        "Frank Castle"
+      ],
+      "keywords": [
+        "Garth Ennis",
+        "New York",
+        "organized crime"
+      ],
+      "timeline": null
+    },
+    {
+      "id": "ultimate-comics-spider-man-by-brian-michael-bendis",
+      "name": "Miles Morales: Ultimate Comics Spider-Man",
+      "description": "Teenager Miles Morales gains spider powers and takes up the name Spider-Man.",
+      "type": "creator-run",
+      "depth": "selected",
+      "storyTypes": [
+        "coming-of-age"
+      ],
+      "beginner": false,
+      "sourceFile": "ultimate-comics-spider-man-by-brian-michael-bendis.md",
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "out": "ultimate_comics_spider_man_by_brian_michael_bendis.json",
+      "characters": [
+        "Miles Morales",
+        "Spider-Man"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "Ultimate Comics"
+      ],
+      "timeline": null
+    },
+    {
+      "id": "ultimate-spider-man-by-brian-michael-bendis",
+      "name": "Ultimate Spider-Man by Brian Michael Bendis",
+      "description": "Teenage Peter Parker becomes Spider-Man in a fresh universe, balancing school, Mary Jane and his first villains.",
+      "type": "creator-run",
+      "depth": "selected",
+      "storyTypes": [
+        "coming-of-age",
+        "everyday-life"
+      ],
+      "beginner": false,
+      "sourceFile": "ultimate-spider-man-by-brian-michael-bendis.md",
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "out": "ultimate_spider_man_by_brian_michael_bendis.json",
+      "characters": [
+        "Spider-Man",
+        "Peter Parker",
+        "Mary Jane Watson"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "Ultimate Spider-Man"
+      ],
+      "timeline": null
+    },
+    {
+      "id": "age-of-apocalypse-selected-stories",
+      "name": "Age of Apocalypse: Selected stories",
+      "description": "Legion changes the past, leaving Apocalypse in control. Magneto's X-Men fight to save their world.",
+      "type": "character-run",
+      "spotlightKind": "other",
+      "depth": "selected",
+      "storyTypes": [
+        "science-fiction",
+        "war"
+      ],
+      "beginner": false,
+      "timeline": null,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "age-of-apocalypse-selected-stories.md",
+      "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1779",
+      "sourceOrigin": "Recap Page",
+      "sourceLicense": null,
+      "sourceCredits": [
+        {
+          "name": "Recap Page",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1779"
+        },
+        {
+          "name": "Comic Book Herald",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/age-of-apocalypse-reading-order/"
+        }
+      ],
+      "readingNote": "We chose these comics from Comic Book Herald's longer guide.",
+      "out": "age_of_apocalypse_selected_stories.json",
+      "characters": [
+        "Apocalypse",
+        "X-Men",
+        "Legion",
+        "X-Man",
+        "Magneto",
+        "Cyclops",
+        "Phoenix"
+      ],
+      "keywords": [
+        "Age of Apocalypse",
+        "Apocalypse",
+        "Legion Quest",
+        "Comic Book Herald"
+      ],
+      "expect": 44,
+      "coverIssueId": 12386
+    },
+    {
+      "id": "captain-america-by-ed-brubaker",
+      "name": "Ed Brubaker's Captain America",
+      "description": "Ed Brubaker and artist Steve Epting bring Bucky Barnes back into Steve Rogers' life as the Winter Soldier. This list follows Bucky from Steve's wartime partner to the man who carries his shield.",
+      "type": "creator-run",
+      "depth": "partial",
+      "storyTypes": [
+        "war"
+      ],
+      "beginner": false,
+      "sourceFile": "captain-america-by-ed-brubaker.md",
+      "sourcePage": "https://www.comicbookherald.com/captain-america-reading-order-modern-marvel-era/",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "out": "captain_america_by_ed_brubaker.json",
+      "characters": [
+        "Captain America",
+        "Steve Rogers",
+        "Bucky Barnes",
+        "Winter Soldier"
+      ],
+      "keywords": [
+        "Ed Brubaker",
+        "Steve Epting",
+        "Winter Soldier"
+      ],
+      "timeline": null,
+      "expect": 115
+    },
+    {
+      "id": "thor-by-walt-simonson",
+      "name": "Thor by Walt Simonson",
+      "description": "A mysterious alien warrior proves worthy of Thor's hammer, while an ancient fire demon prepares a war that will reach both Asgard and Earth.",
+      "type": "creator-run",
+      "depth": "selected",
+      "sourceFile": "thor-by-walt-simonson.md",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "out": "thor_by_walt_simonson.json",
+      "expect": 46,
+      "characters": [
+        "Thor",
+        "Beta Ray Bill"
+      ],
+      "keywords": [
+        "Walt Simonson",
+        "Asgard"
+      ],
+      "storyTypes": [
+        "myth-fantasy"
+      ],
+      "timeline": null,
+      "sourcePage": "https://www.comicbookherald.com/the-25-essential-trades-to-marvel-comics-from-1961-to-2000/"
+    },
+    {
+      "id": "new-avengers-2013-by-jonathan-hickman",
+      "name": "New Avengers by Jonathan Hickman",
+      "description": "Black Panther, Iron Man, Mister Fantastic and their secret council try to stop whole worlds from crashing into Earth. Their choices lead straight to Secret Wars.",
+      "type": "creator-run",
+      "depth": "selected",
+      "sourceFile": "new-avengers-2013-by-jonathan-hickman.md",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "out": "new_avengers_2013_by_jonathan_hickman.json",
+      "expect": 33,
+      "characters": [
+        "Black Panther",
+        "Iron Man",
+        "Mister Fantastic"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Secret Wars"
+      ],
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "timeline": null,
+      "sourcePage": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/"
+    },
+    {
+      "id": "silver-surfer-by-dan-slott",
+      "name": "Silver Surfer by Dan Slott",
+      "description": "The Silver Surfer travels the universe with Dawn Greenwood, a woman from Earth who wants to see everything. It covers both series Dan Slott wrote with artist Mike Allred.",
+      "type": "creator-run",
+      "depth": "selected",
+      "sourceFile": "silver-surfer-by-dan-slott.md",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "out": "silver_surfer_by_dan_slott.json",
+      "expect": 29,
+      "characters": [
+        "Silver Surfer",
+        "Dawn Greenwood"
+      ],
+      "keywords": [
+        "Dan Slott",
+        "Mike Allred"
+      ],
+      "storyTypes": [
+        "space-opera"
+      ],
+      "timeline": null,
+      "sourcePage": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/"
+    },
+    {
+      "id": "hawkeye-by-matt-fraction",
+      "name": "Hawkeye by Matt Fraction",
+      "description": "When he isn't an Avenger, Clint Barton protects his apartment building from gangsters, with help from Kate Bishop and a dog named Lucky.",
+      "type": "creator-run",
+      "depth": "selected",
+      "sourceFile": "hawkeye-by-matt-fraction.md",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "out": "hawkeye_by_matt_fraction.json",
+      "expect": 22,
+      "characters": [
+        "Hawkeye",
+        "Clint Barton",
+        "Kate Bishop"
+      ],
+      "keywords": [
+        "Matt Fraction"
+      ],
+      "storyTypes": [
+        "everyday-life"
+      ],
+      "timeline": null,
+      "sourcePage": "https://www.comicbookherald.com/hawkeye-reading-order/"
+    },
+    {
+      "id": "new-x-men-by-grant-morrison",
+      "name": "New X-Men by Grant Morrison",
+      "description": "A new enemy strikes at the heart of the mutant world, and the X-Men open their school to a new generation of students.",
+      "type": "creator-run",
+      "depth": "selected",
+      "sourceFile": "new-x-men-by-grant-morrison.md",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "out": "new_x_men_by_grant_morrison.json",
+      "expect": 43,
+      "characters": [
+        "X-Men"
+      ],
+      "keywords": [
+        "Grant Morrison"
+      ],
+      "timeline": null,
+      "sourcePage": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/"
+    },
+    {
+      "id": "daredevil-by-brian-michael-bendis",
+      "name": "Daredevil by Brian Michael Bendis",
+      "description": "Matt Murdock protects Hell's Kitchen while a new threat closes in on his double life as Daredevil. Issues by other writers in between are left out.",
+      "type": "creator-run",
+      "depth": "selected",
+      "sourceFile": "daredevil-by-brian-michael-bendis.md",
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "out": "daredevil_by_brian_michael_bendis.json",
+      "expect": 55,
+      "characters": [
+        "Daredevil",
+        "Matt Murdock"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "Hell's Kitchen"
+      ],
+      "storyTypes": [
+        "crime-noir"
+      ],
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "timeline": null
     }
   ],
   "paths": [

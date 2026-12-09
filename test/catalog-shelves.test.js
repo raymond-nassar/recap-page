@@ -132,8 +132,8 @@ test('each bundled Reading List resolves through its grouped story to one canoni
 test('Character Spotlight taxonomy accounts for every reading and preserves grouped stories', () => {
   const spotlights = shelfLists(catalog.lists, 'spotlights');
   // #897: the fifteen young readers' lists moved to their own screen, so they are counted there.
-  assert.equal(spotlights.length, 87);
-  assert.equal(groupCatalog(spotlights).length, 87);
+  assert.equal(spotlights.length, 93);
+  assert.equal(groupCatalog(spotlights).length, 93);
   assert.equal(spotlights.some((list) => list.audience === 'young-readers'), false);
 
 
@@ -143,7 +143,7 @@ test('Character Spotlight taxonomy accounts for every reading and preserves grou
   const expected = [
     ['best-of', 23, 23],
     ['complete-guide', 38, 38],
-    ['other', 26, 26],
+    ['other', 32, 32],
 
   ];
   for (const [kind, readingCount, storyCount] of expected) {
@@ -321,6 +321,10 @@ test('every bundled Reading List remains reachable without the retired Storyline
   }
   const companions = mcuPrepSections(catalog.lists, null).flatMap((section) => section.entries.map(({ list }) => list.id));
   if (enabled('marvel-on-screen')) for (const id of companions) reachable.add(id);
+  // The Creators screen lists every creator run, so a run with no genre or year is still browsable there.
+  if (enabled('creators')) {
+    for (const list of catalog.lists.filter(({ type }) => type === 'creator-run')) reachable.add(list.id);
+  }
 
   const newcomerGuides = registeredCuratedGuides.filter(({ surface }) => surface === 'new-to-comics');
   if (newcomerGuides.length) {

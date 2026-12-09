@@ -5,6 +5,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { libraryDigestFor } from '../../scripts/lib/cbh-inventory.mjs';
+import { depthRevisions } from '../../scripts/lib/classification-depth-revisions.mjs';
 import { currentDescriptionLayers, descriptionRevisions } from '../../scripts/lib/description-revisions.mjs';
 import { READING_ORDER_REVISIONS } from '../../src/js/lib/readingOrderRevisions.js';
 import {
@@ -134,14 +135,17 @@ export function descriptionManifestAtReview(current, vectors, expectedDigest) {
   // Some reviews saw the earlier copy revisions but predate the Setup guide's new sentence.
   const beforeYoungReaders = { ...manifest, lists: manifest.lists.map(beforeYoungReadersDescriptionEntry) };
   const beforePointer = { ...beforeYoungReaders, lists: beforeYoungReaders.lists.map(beforeKrakoaPointerEntry) };
-  return [
+  const candidates = [
     current,
     manifest,
     beforeYoungReaders,
     beforePointer,
     { ...beforePointer, lists: beforePointer.lists.map(beforeSetupGuideDescriptionEntry) },
     descriptionRevisions.undoManifest(manifest),
-  ].find((candidate) => libraryDigestFor(candidate, vectors) === expectedDigest);
+  ];
+  const matches = (candidate) => libraryDigestFor(candidate, vectors) === expectedDigest;
+  return candidates.find(matches)
+    ?? candidates.map((candidate) => depthRevisions.undoManifest(candidate)).find(matches);
 }
 
 export function beforeReadingListCorrectionEntry(entry) {

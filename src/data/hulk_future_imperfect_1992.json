@@ -1,0 +1,73 @@
+{
+  "id": "hulk-future-imperfect-1992",
+  "name": "Hulk: Future Imperfect (1992)",
+  "description": "The Hulk is pulled into a ruined future where the tyrant Maestro rules.",
+  "source": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+  "sourceSection": "1992:",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T08:56:26.247Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 2,
+  "collections": 1,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 16088,
+      "title": "Hulk: Future Imperfect (1992) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/16088/hulk_future_imperfect_1992_1",
+      "seriesId": 2582,
+      "seriesName": "Hulk: Future Imperfect (1992 - 1993)",
+      "onSale": "1992-12-01T00:00:00+0000",
+      "mu": "1992-12-01T00:00:00+0000",
+      "digitalId": 9862,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/4bb87f7a4cc30",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "George Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Hulk: Future Imperfect #1 to #2"
+    },
+    {
+      "issueId": 16089,
+      "title": "Hulk: Future Imperfect (1992) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/16089/hulk_future_imperfect_1992_2",
+      "seriesId": 2582,
+      "seriesName": "Hulk: Future Imperfect (1992 - 1993)",
+      "onSale": "1993-01-01T00:00:00+0000",
+      "mu": "1993-01-01T00:00:00+0000",
+      "digitalId": 10662,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/4d2779861dfa3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "George Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Hulk: Future Imperfect #1 to #2"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "id": "inhumans-1998",
+  "inventoryId": "inhumans-1998",
+  "sourceUrl": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
+  "sourceSection": "Inhumans",
+  "sourceRetrievedAt": "2026-12-07",
+  "sourceBoundary": "The Inhumans section of the Best 100 article dates the series to 1998 to 1999 and explicitly selects issues #1 to #12.",
+  "excludedSourceReferences": [],
+  "expectedCount": 12,
+  "proposedManifest": {
+    "id": "inhumans-1998",
+    "name": "Inhumans (1998)",
+    "description": "Black Bolt and the Inhumans defend their city of Attilan against threats from outside and within. Comic Book Herald's 80-year list recommends only the first two issues; this list includes the full 12-issue series.",
+    "type": "character-run",
+    "spotlightKind": "other",
+    "depth": "complete",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "inhumans-1998.md",
+    "sourcePage": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
+    "sourceSection": "Inhumans",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "inhumans_1998.json",
+    "characters": [
+      "Inhumans",
+      "Black Bolt"
+    ],
+    "keywords": [
+      "Inhumans",
+      "Black Bolt",
+      "Attilan"
+    ],
+    "expect": 12,
+    "timeline": 1998,
+    "coverIssueId": 9298
+  },
+  "insertionAnchor": {
+    "beforeId": "spider-man-identity-crisis"
+  },
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Inhumans (1998) 12 rows from a unique heading in the retained rendered-markdown extraction 2def183a (97 sections), excerpt de11f6ee.",
+    "reviewedAt": "2026-12-08T22:38:03.7519488-08:00"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Inhumans #1",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "1",
+      "seriesId": 2026,
+      "candidateIssueId": 9298,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source dates the selection to 1998 to 1999 and links the captured 1998 series."
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Inhumans #2",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "2",
+      "seriesId": 2026,
+      "candidateIssueId": 9302,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source dates the selection to 1998 to 1999 and links the captured 1998 series."
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Inhumans #3",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "3",
+      "seriesId": 2026,
+      "candidateIssueId": 9303,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source dates the selection to 1998 to 1999 and links the captured 1998 series."
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Inhumans #4",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "4",
+      "seriesId": 2026,
+      "candidateIssueId": 9316,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source dates the selection to 1998 to 1999 and links the captured 1998 series."
+    },
+    {
+      "sourcePosition": 5,
+      "sourceIssueReference": "Inhumans #5",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "5",
+      "seriesId": 2026,
+      "candidateIssueId": 9305,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source dates the selection to 1998 to 1999 and links the captured 1998 series."
+    },
+    {
+      "sourcePosition": 6,
+      "sourceIssueReference": "Inhumans #6",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "6",
+      "seriesId": 2026,
+      "candidateIssueId": 9306,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source dates the selection to 1998 to 1999 and links the captured 1998 series."
+    },
+    {
+      "sourcePosition": 7,
+      "sourceIssueReference": "Inhumans #7",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "7",
+      "seriesId": 2026,
+      "candidateIssueId": 9307,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source dates the selection to 1998 to 1999 and links the captured 1998 series."
+    },
+    {
+      "sourcePosition": 8,
+      "sourceIssueReference": "Inhumans #8",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "8",
+      "seriesId": 2026,
+      "candidateIssueId": 9308,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source dates the selection to 1998 to 1999 and links the captured 1998 series."
+    },
+    {
+      "sourcePosition": 9,
+      "sourceIssueReference": "Inhumans #9",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "9",
+      "seriesId": 2026,
+      "candidateIssueId": 9309,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source dates the selection to 1998 to 1999 and links the captured 1998 series."
+    },
+    {
+      "sourcePosition": 10,
+      "sourceIssueReference": "Inhumans #10",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "10",
+      "seriesId": 2026,
+      "candidateIssueId": 9299,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source dates the selection to 1998 to 1999 and links the captured 1998 series."
+    },
+    {
+      "sourcePosition": 11,
+      "sourceIssueReference": "Inhumans #11",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "11",
+      "seriesId": 2026,
+      "candidateIssueId": 9300,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source dates the selection to 1998 to 1999 and links the captured 1998 series."
+    },
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "Inhumans #12",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "12",
+      "seriesId": 2026,
+      "candidateIssueId": 9301,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The source dates the selection to 1998 to 1999 and links the captured 1998 series."
+    }
+  ],
+  "packetDigest": "1cb34be43fd9d306ff36367403d0cf197bfcd7289cf8c167690c8a4e4fde0535"
+}

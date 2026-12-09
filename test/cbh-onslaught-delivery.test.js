@@ -1,5 +1,6 @@
 import { currentReadingCensus } from './helpers/current-reading-library.mjs';
 import { beforeIdentityCatalog, beforeIdentityChecklist, beforeIdentityPayload } from './helpers/owner-identity-history.mjs';
+import { beforePublishedCorrectionCatalog, beforePublishedCorrectionText } from './helpers/published-correction-history.mjs';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
@@ -26,9 +27,10 @@ import { descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
 
 const id = 'the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order';
 const sourceUrl = 'https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/x-men-onslaught-reading-order/';
+// Item F later corrected four published guides; these tests pin the library from before it.
 const readJson = async (file) => {
-  const value = JSON.parse(await readFile(file, 'utf8'));
-  return file === 'src/data/catalog.json' ? beforeIdentityCatalog(value)
+  const value = JSON.parse(beforePublishedCorrectionText(file, await readFile(file, 'utf8')));
+  return file === 'src/data/catalog.json' ? beforeIdentityCatalog(beforePublishedCorrectionCatalog(value))
     : file === 'src/data/the_complete_marvel_reading_order_guide_x_men_onslaught_reading_order.json'
       ? beforeIdentityPayload('the_complete_marvel_reading_order_guide_x_men_onslaught_reading_order.json', value) : value;
 };

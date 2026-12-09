@@ -1,5 +1,8 @@
 import { currentReadingCensus } from './helpers/current-reading-library.mjs';
 import { beforeIdentityCatalog, beforeIdentityChecklist, beforeIdentityPayload } from './helpers/owner-identity-history.mjs';
+import {
+  beforePublishedCorrectionCatalog, beforePublishedCorrectionManifestEntry, beforePublishedCorrectionText,
+} from './helpers/published-correction-history.mjs';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
@@ -26,9 +29,10 @@ import { descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
 
 const id = 'the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order';
 const source = 'https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/age-of-apocalypse-reading-order/';
+// Item F later resolved this guide's remaining placeholders; these tests pin the publication beneath it.
 const readJson = async (file) => {
-  const value = JSON.parse(await readFile(file, 'utf8'));
-  return file === 'src/data/catalog.json' ? beforeIdentityCatalog(value)
+  const value = JSON.parse(beforePublishedCorrectionText(file, await readFile(file, 'utf8')));
+  return file === 'src/data/catalog.json' ? beforeIdentityCatalog(beforePublishedCorrectionCatalog(value))
     : file === 'src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json'
       ? beforeIdentityPayload('the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json', value) : value;
 };
@@ -187,7 +191,8 @@ test('AoA relationship report is rebuilt from every peer at its review', async (
 
 test('AoA published checklist preserves 262 positions under factual section headings', async () => {
   const [markdown, manifest, inventory] = await Promise.all([
-    readFile(`src/data/orders/${id}.md`, 'utf8').then((text) => beforeIdentityChecklist(id, text)),
+    readFile(`src/data/orders/${id}.md`, 'utf8').then((text) =>
+      beforeIdentityChecklist(id, beforePublishedCorrectionText(`src/data/orders/${id}.md`, text))),
     readJson('src/data/curated-lists.json'),
     readJson('scripts/data/cbh-character-inventory.json'),
   ]);
@@ -219,13 +224,15 @@ test('AoA published checklist preserves 262 positions under factual section head
   // The retired X-Men pair's slot passed to its separately addable replacements.
   assert.equal(manifest.lists[manifest.lists.findIndex((entry) => entry.id === id) + 1].id,
     'xmen-silver-age');
-  assert.deepEqual(withoutDiscoveryTags(descriptionRevisions.undoEntry(manifest.lists.find((entry) => entry.id === id))), packet.proposedManifest);
+  assert.deepEqual(withoutDiscoveryTags(descriptionRevisions.undoEntry(beforePublishedCorrectionManifestEntry(
+    manifest.lists.find((entry) => entry.id === id)))), packet.proposedManifest);
   assert.doesNotThrow(() => validateInventoryState(inventory));
 });
 
 test('AoA vendor preserves the complete 262-position reading vector and qualified gaps', async () => {
   const [markdown, payload, catalogRaw, inventory] = await Promise.all([
-    readFile(`src/data/orders/${id}.md`, 'utf8').then((text) => beforeIdentityChecklist(id, text)),
+    readFile(`src/data/orders/${id}.md`, 'utf8').then((text) =>
+      beforeIdentityChecklist(id, beforePublishedCorrectionText(`src/data/orders/${id}.md`, text))),
     readJson(`src/data/${packet.proposedManifest.out}`),
     readJson('src/data/catalog.json'),
     readJson('scripts/data/cbh-character-inventory.json'),

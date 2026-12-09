@@ -58,6 +58,7 @@ import { descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
 import { deriveSectionalPartMappings } from '../scripts/lib/cbh-sectional-parts.mjs';
 import { buildReportForMapping } from '../scripts/report-order-overlap.mjs';
 import { selectPreparationGuides } from '../scripts/prepare-cbh-batch.mjs';
+import { issueIdsFromValue } from '../scripts/lib/cbh-overlap.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dataDir = path.join(root, 'src', 'data');
@@ -67,6 +68,35 @@ const PACKET_IDS = FIRST_PACKET_IDS;
 
 async function readJson(filePath) {
   return JSON.parse(await readFile(filePath, 'utf8'));
+}
+
+// The shipped supplemental inventory holds a reviewed section of a published parent page, and
+// validateInventoryState refuses any such record without the proof preparation assembles.
+async function shippedParentSourceProofs(records) {
+  const manifest = await readJson(path.join(dataDir, 'curated-lists.json'));
+  const packet = (id) => readJson(path.join(root, 'scripts', 'data', 'cbh-packets', `${id}.json`));
+  const proofs = new Map();
+  for (const record of records.filter((entry) => entry.parentSource != null)) {
+    const parentId = record.parentSource.id;
+    const [entry] = manifest.lists.filter((candidate) => candidate.id === parentId);
+    const [childPacket, parentPacket, parentMapping, parentReport, parentPayload] = await Promise.all([
+      packet(record.id),
+      packet(parentId),
+      readJson(path.join(mappingsDir, `${parentId}.json`)),
+      readJson(path.join(overlapsDir, `${parentId}.json`)),
+      readJson(path.join(dataDir, entry.out)),
+    ]);
+    proofs.set(record.id, {
+      childPacket,
+      parentPacket,
+      parentMapping,
+      parentReport,
+      parentInventoryRecord: records.find((candidate) => candidate.id === parentId),
+      parentCatalogEntry: entry,
+      parentIssueIds: issueIdsFromValue(parentPayload).map(String),
+    });
+  }
+  return proofs;
 }
 
 function mappingIds(mapping) {
@@ -246,12 +276,21 @@ function genericMapping(packet, id = packet.id) {
 test('the approved Blood Hunt source stays on its supplemental registration and still fails closed', async (t) => {
   const supplementalFile = path.join(root, 'scripts', 'data', 'cbh-supplemental-inventory.json');
   const supplemental = await readJson(supplementalFile);
-  validateInventoryState(supplemental);
+  validateInventoryState(supplemental, { parentSourceProofs: await shippedParentSourceProofs(supplemental) });
   assert.deepEqual(supplemental.map((entry) => entry.id), [
     'blood-hunt',
     'the-25-essential-trades-to-marvel-comics-from-1961-to-2000',
     'the-55-best-marvel-comics-of-the-1980s',
     'the-best-marvel-cosmic-stories-of-all-time',
+    'weapon-x-1991',
+    'hulk-future-imperfect-1992',
+    'inhumans-1998',
+    'avengers-ultron-unlimited',
+    'silver-surfer-thanos-quest',
+    'x-factor-x-aminations',
+    'wolverine-1988-100',
+    'deadpool-1997-first-eleven-and-annual',
+    'wolverine-1982',
   ]);
   const record = supplemental[0];
   assert.equal(record.guideType, 'event');
@@ -353,6 +392,41 @@ test('the approved Blood Hunt source stays on its supplemental registration and 
       inventoryPaths: inventories.slice(1, 4).map((file) => path.join(inventoryDir, file)),
     }), /unknown inventory record/);
   });
+});
+
+test('shorter guides reserve their actual source sections and are ready only once approved', async () => {
+  const supplemental = await readJson(path.join(root, 'scripts', 'data', 'cbh-supplemental-inventory.json'));
+  const parentSourceProofs = await shippedParentSourceProofs(supplemental);
+  const eightyYears = 'https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/';
+  const best100 = 'https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/';
+  const expected = [
+    { id: 'weapon-x-1991', url: eightyYears, sourceSection: '1991:', deliveryStatus: 'ready' },
+    { id: 'hulk-future-imperfect-1992', url: eightyYears, sourceSection: '1992:', deliveryStatus: 'ready' },
+    { id: 'inhumans-1998', url: best100, sourceSection: 'Inhumans', deliveryStatus: 'ready' },
+    { id: 'avengers-ultron-unlimited', url: eightyYears, sourceSection: '1999:', deliveryStatus: 'ready' },
+    { id: 'silver-surfer-thanos-quest', url: eightyYears, sourceSection: '1990:', deliveryStatus: 'ready' },
+    { id: 'x-factor-x-aminations', url: eightyYears, sourceSection: '1993:', deliveryStatus: 'pending' },
+    { id: 'wolverine-1988-100', url: eightyYears, sourceSection: '1996:', deliveryStatus: 'ready' },
+    { id: 'deadpool-1997-first-eleven-and-annual', url: eightyYears, sourceSection: '1997:', deliveryStatus: 'pending' },
+  ];
+  for (const { id, url, sourceSection, deliveryStatus } of expected) {
+    const record = supplemental.find((entry) => entry.id === id);
+    assert.ok(record, `${id} must have a maintained source registration`);
+    assert.equal(record.url, url);
+    assert.equal(record.sourceSection, sourceSection);
+    assert.equal(record.disposition, 'new-order');
+    assert.equal(record.deliveryStatus, deliveryStatus);
+    assert.deepEqual(record.catalogIds, []);
+  }
+  assert.doesNotThrow(() => validateInventoryState(supplemental, { parentSourceProofs }));
+
+  const existing = supplemental.find((entry) => entry.id === 'weapon-x-1991');
+  const wholePage = { ...existing };
+  delete wholePage.sourceSection;
+  const duplicate = { ...existing, id: 'duplicate-source-section', position: supplemental.length + 1 };
+  assert.throws(() => validateInventoryState([...supplemental, duplicate], { parentSourceProofs }), /Duplicate inventory source section/);
+  const parent = { ...wholePage, id: 'whole-eighty-years', position: supplemental.length + 1 };
+  assert.throws(() => validateInventoryState([...supplemental, parent], { parentSourceProofs }), /Duplicate inventory url/);
 });
 
 test('sectional authoring installs one hidden parent and its bound spec, never independent source parts', async (t) => {

@@ -3,19 +3,36 @@ import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { assertApprovedRelationshipReview, buildMarkdown } from '../scripts/author-cbh-packet.mjs';
 import { libraryDigestExcludingOrders, withoutDiscoveryTags } from '../scripts/lib/cbh-inventory.mjs';
+import { depthRevisions } from '../scripts/lib/classification-depth-revisions.mjs';
 import { buildComparisonReport } from '../scripts/lib/cbh-overlap.mjs';
 import { mappedTrackingId } from '../scripts/lib/cbh-service-identity.mjs';
-import { spotlightDescriptionLayer } from '../scripts/lib/description-revisions.mjs';
+import { retiredServiceDescriptionLayer, spotlightDescriptionLayer } from '../scripts/lib/description-revisions.mjs';
 import { loadLibrarySnapshot } from '../scripts/report-order-overlap.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
+import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from './helpers/deadpool-additions-history.mjs';
+import {
+  beforePublishedCorrectionManifest, beforePublishedCorrectionManifestEntry, beforePublishedCorrectionOrders,
+  beforePublishedCorrectionText,
+} from './helpers/published-correction-history.mjs';
 
 const ids = ['blade', 'carnage', 'daredevil', 'ghost-rider', 'hawkeye', 'hulk', 'kang',
   'loki', 'magneto', 'moon-knight', 'sinister-six', 'venom', 'wolverine'].map((id) => `${id}-best-of`);
 // Critic's Picks lists merged after this approval are local curated additions, which the
 // batch guide holds outside any frozen peer digest, so the replay leaves them out.
 const laterCuratedAdditions = ['x-men-red-2022', 'doom-2024', 'fantastic-four-by-ryan-north',
-  'ultimate-spider-man-2024', 'the-ultimates-by-deniz-camp', 'aliens-vs-avengers'];
+  'ultimate-spider-man-2024', 'the-ultimates-by-deniz-camp', 'aliens-vs-avengers',
+  'fear-itself', 'avengers-vs-x-men', 'age-of-ultron', 'infinity', 'decimation', 'original-sin',
+  'wolverine-1982', 'silver-surfer-thanos-quest', 'weapon-x-1991', 'hulk-future-imperfect-1992',
+  'wolverine-1988-100', 'inhumans-1998', 'avengers-ultron-unlimited',
+  'daredevil-by-frank-miller', 'fantastic-four-by-john-byrne', 'new-avengers-2004-by-brian-michael-bendis',
+  'new-avengers-2010-by-brian-michael-bendis', 'punisher-by-garth-ennis',
+  'ultimate-comics-spider-man-by-brian-michael-bendis', 'ultimate-spider-man-by-brian-michael-bendis',
+  'age-of-apocalypse-selected-stories', 'captain-america-by-ed-brubaker', 'thor-by-walt-simonson',
+  'new-avengers-2013-by-jonathan-hickman', 'silver-surfer-by-dan-slott', 'hawkeye-by-matt-fraction',
+  'new-x-men-by-grant-morrison', 'daredevil-by-brian-michael-bendis'];
 const json = async (file) => JSON.parse(await readFile(new URL(`../${file}`, import.meta.url), 'utf8'));
+// This delivery predates item F, which later filled the four Wolverine gaps in place.
+const beforeF = async (file) => beforePublishedCorrectionText(file, await readFile(new URL(`../${file}`, import.meta.url), 'utf8'));
 const packets = await Promise.all(ids.map((id) => json(`scripts/data/cbh-packets/${id}.json`)));
 const mappings = await Promise.all(ids.map((id) => json(`scripts/data/cbh-mappings/${id}.json`)));
 const reports = await Promise.all(ids.map((id) => json(`scripts/data/cbh-overlaps/${id}.json`)));
@@ -30,10 +47,10 @@ test('thirteen ranked Spotlights preserve 694 exact rows, four gaps, one repeat 
     const mapping = mappings[index];
     const entry = manifest.lists.find(({ id }) => id === packet.id);
     const card = catalog.lists.find(({ id }) => id === packet.id);
-    const payload = await json(`src/data/${entry.out}`);
-    const markdown = await readFile(new URL(`../src/data/orders/${entry.sourceFile}`, import.meta.url), 'utf8');
+    const payload = JSON.parse(await beforeF(`src/data/${entry.out}`));
+    const markdown = await beforeF(`src/data/orders/${entry.sourceFile}`);
     const parsed = parseChecklist(markdown);
-    assert.deepEqual(withoutDiscoveryTags(entry), packet.proposedManifest);
+    assert.deepEqual(depthRevisions.undoEntry(withoutDiscoveryTags(beforePublishedCorrectionManifestEntry(entry))), packet.proposedManifest);
     assert.equal(card.spotlightKind, 'best-of');
     assert.equal(card.type, 'character-run');
     assert.equal(card.recommendedBy.length, 1);
@@ -57,8 +74,15 @@ test('thirteen ranked Spotlights preserve 694 exact rows, four gaps, one repeat 
 });
 
 test('all 5746 source, visible-child and peer relationships retain the actual independent approval', async () => {
-  const library = await loadLibrarySnapshot();
-  library.manifest = spotlightDescriptionLayer.undoManifest(library.manifest);
+  // This approval predates the owner's seven Deadpool additions, so it saw the sealed 38-row guide.
+  const snapshot = await loadLibrarySnapshot();
+  const library = {
+    ...snapshot,
+    manifest: beforeDeadpoolAdditionsManifest(beforePublishedCorrectionManifest(snapshot.manifest)),
+    orderIssueIds: beforeDeadpoolAdditionsOrders(beforePublishedCorrectionOrders(snapshot.orderIssueIds)),
+  };
+  library.manifest = depthRevisions.undoManifest(
+    spotlightDescriptionLayer.undoManifest(retiredServiceDescriptionLayer.undoManifest(library.manifest)));
   const digest = libraryDigestExcludingOrders(library, [...ids, ...laterCuratedAdditions]);
   assert.equal(digest, '1e901cda12e03ccc6df6d85d8de0404e1378deec37cc6f0639882ee15eea7c85');
   const allOrders = await Promise.all([

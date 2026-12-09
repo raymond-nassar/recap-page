@@ -2145,3 +2145,18 @@ publication if the manifest cannot retain them. Cards and guide details link Com
 both indexes, and Preview and the open list show the approved note. Comic Book Reading Orders requires
 its name and exact source link on the list card. The normal independent source, mapping and
 current-library relationship reviews remain mandatory; an index record is not an approval.
+
+## Reapply a published correction
+
+Four published guides carry a reviewed correction plan in
+`scripts/data/cbh-source-ledgers/<guide id>-published-correction-v1/`:
+`the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order`,
+`wolverine-reading-order`, `wolverine-best-of` and `xmen-claremont-era`. Running
+`node scripts/apply-published-correction.mjs --only=<guide id>` applies one plan to its guide. It
+rewrites only that guide's payload and checklist, uses the provider records retained beside the
+plan, so it needs no network, and refuses a pre-image, position or target the review did not name.
+
+Re-vendoring any of the four guides rebuilds its payload from the source packet and reverts the
+correction without warning. After a re-vendor, reapply the route to the reviewed pre-image.
+`test/published-corrections.test.js` compares each shipped guide with the route's output, so it
+fails on a revert.
