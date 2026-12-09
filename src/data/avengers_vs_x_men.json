@@ -1,0 +1,2367 @@
+{
+  "id": "avengers-vs-x-men",
+  "name": "Avengers vs. X-Men",
+  "description": "The Avengers and the X-Men clash over the return of the Phoenix Force.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-16-avengers-vs-x-men/",
+  "sourceSection": "Issue by Issue Avengers vs. X-Men Reading List",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T08:08:30.138Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 74,
+  "collections": 1,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 39772,
+      "title": "Avengers: X-Sanction (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/39772/avengers_x-sanction_2011_1",
+      "seriesId": 14703,
+      "seriesName": "Avengers: X-Sanction (2011 - 2012)",
+      "onSale": "2011-12-14T00:00:00+0000",
+      "mu": "2013-02-09T00:00:00+0000",
+      "digitalId": 24949,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/56b8e6f116794",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39771,
+      "title": "Avengers: X-Sanction (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/39771/avengers_x-sanction_2011_2",
+      "seriesId": 14703,
+      "seriesName": "Avengers: X-Sanction (2011 - 2012)",
+      "onSale": "2012-01-04T00:00:00+0000",
+      "mu": "2013-02-04T00:00:00+0000",
+      "digitalId": 25025,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/56bb4592540ee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dexter Vines",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39770,
+      "title": "Avengers: X-Sanction (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/39770/avengers_x-sanction_2011_3",
+      "seriesId": 14703,
+      "seriesName": "Avengers: X-Sanction (2011 - 2012)",
+      "onSale": "2012-02-01T00:00:00+0000",
+      "mu": "2013-02-05T00:00:00+0000",
+      "digitalId": 25396,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/4f26cb4f496a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dexter Vines",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40249,
+      "title": "Avengers Academy (2010) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/40249/avengers_academy_2010_26",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2012-02-22T00:00:00+0000",
+      "mu": "2013-03-11T00:01:00+0000",
+      "digitalId": 25626,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/58d2b4a807a3f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cory Hamscher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Grummett",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35232,
+      "title": "Avengers (2010) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/35232/avengers_2010_24",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2012-03-14T00:00:00+0000",
+      "mu": "2012-10-16T00:00:00+0000",
+      "digitalId": 25811,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/56bca96b8ea71",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39769,
+      "title": "Avengers: X-Sanction (2011) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/39769/avengers_x-sanction_2011_4",
+      "seriesId": 14703,
+      "seriesName": "Avengers: X-Sanction (2011 - 2012)",
+      "onSale": "2012-03-21T00:00:00+0000",
+      "mu": "2013-02-06T00:00:00+0000",
+      "digitalId": 25839,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/80/56bcbb54a1a3d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42332,
+      "title": "Avengers Vs. X-Men (2012)",
+      "number": "0",
+      "url": "https://www.marvel.com/comics/issue/42332/avengers_vs_x-men_2012",
+      "seriesId": 15305,
+      "seriesName": "Avengers Vs. X-Men (2012)",
+      "onSale": "2012-03-28T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 25730,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/90/4f74807d9748d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": []
+    },
+    {
+      "issueId": 41188,
+      "title": "Avengers Vs. X-Men (2012) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/41188/avengers_vs_x-men_2012_1",
+      "seriesId": 15305,
+      "seriesName": "Avengers Vs. X-Men (2012)",
+      "onSale": "2012-04-04T00:00:00+0000",
+      "mu": "2013-03-04T00:00:00+0000",
+      "digitalId": 25732,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/90/4f7dc878b57fe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40163,
+      "title": "Uncanny X-Men (2011) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/40163/uncanny_x-men_2011_10",
+      "seriesId": 14914,
+      "seriesName": "Uncanny X-Men (2011 - 2012)",
+      "onSale": "2012-04-11T00:00:00+0000",
+      "mu": "2013-04-01T00:00:00+0000",
+      "digitalId": 26079,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/51895d6d1a2dc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38585,
+      "title": "Wolverine & the X-Men (2011) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/38585/wolverine_the_x-men_2011_9",
+      "seriesId": 13910,
+      "seriesName": "Wolverine & the X-Men (2011 - 2014)",
+      "onSale": "2012-04-18T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 26153,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/51e44be3004a8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40405,
+      "title": "Avengers (2010) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/40405/avengers_2010_25",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2012-04-18T00:00:00+0000",
+      "mu": "2012-10-16T00:00:00+0000",
+      "digitalId": 26156,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/70/4f6b59c68fdf5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Walter M. Simonson",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35241,
+      "title": "New Avengers (2010) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/35241/new_avengers_2010_24",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-04-11T00:00:00+0000",
+      "mu": "2012-04-11T00:00:00+0000",
+      "digitalId": 26080,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/4f183f642d472",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Will Conrad",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41191,
+      "title": "Avengers Vs. X-Men (2012) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/41191/avengers_vs_x-men_2012_2",
+      "seriesId": 15305,
+      "seriesName": "Avengers Vs. X-Men (2012)",
+      "onSale": "2012-04-18T00:00:00+0000",
+      "mu": "2012-04-18T00:00:00+0000",
+      "digitalId": 25733,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/515f1a2cbc874",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42492,
+      "title": "Avengers Vs. X-Men: Versus (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/42492/avengers_vs_x-men_versus_2011_1",
+      "seriesId": 16230,
+      "seriesName": "Avengers Vs. X-Men: Versus (2011 - 2012)",
+      "onSale": "2012-04-25T00:00:00+0000",
+      "mu": "2012-04-25T00:00:00+0000",
+      "digitalId": 26219,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/4f9accbf89a3e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stuart Immonen",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        },
+        {
+          "name": "Kathryn Immonen",
+          "role": "writer"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40160,
+      "title": "Uncanny X-Men (2011) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/40160/uncanny_x-men_2011_11",
+      "seriesId": 14914,
+      "seriesName": "Uncanny X-Men (2011 - 2012)",
+      "onSale": "2012-04-25T00:00:00+0000",
+      "mu": "2012-04-25T00:00:00+0000",
+      "digitalId": 26208,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/80/51895d6029688",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40706,
+      "title": "Secret Avengers (2010) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/40706/secret_avengers_2010_26",
+      "seriesId": 9799,
+      "seriesName": "Secret Avengers (2010 - 2012)",
+      "onSale": "2012-04-25T00:00:00+0000",
+      "mu": "2012-04-25T00:00:00+0000",
+      "digitalId": 26210,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/518d167a487c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Renato Guedes",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40738,
+      "title": "New Avengers (2010) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/40738/new_avengers_2010_25",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-04-25T00:00:00+0000",
+      "mu": "2012-04-25T00:00:00+0000",
+      "digitalId": 26211,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/e0/4f9ad89f99327",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Will Conrad",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40251,
+      "title": "Avengers Academy (2010) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/40251/avengers_academy_2010_29",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2012-05-02T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 26284,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/4fa435b1d73c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cory Hamscher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Grummett",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41187,
+      "title": "Avengers Vs. X-Men (2012) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/41187/avengers_vs_x-men_2012_3",
+      "seriesId": 15305,
+      "seriesName": "Avengers Vs. X-Men (2012)",
+      "onSale": "2012-05-02T00:00:00+0000",
+      "mu": "2012-05-02T00:00:00+0000",
+      "digitalId": 25734,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/4fa4390203731",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38583,
+      "title": "Wolverine & the X-Men (2011) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/38583/wolverine_the_x-men_2011_10",
+      "seriesId": 13910,
+      "seriesName": "Wolverine & the X-Men (2011 - 2014)",
+      "onSale": "2012-05-09T00:00:00+0000",
+      "mu": "2012-05-09T00:00:00+0000",
+      "digitalId": 26368,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/4fac0c31d1848",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jaime Mendoza",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40737,
+      "title": "New Avengers (2010) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/40737/new_avengers_2010_26",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-05-09T00:00:00+0000",
+      "mu": "2012-05-09T00:00:00+0000",
+      "digitalId": 26373,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/4fabf1a1adc2f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40155,
+      "title": "Uncanny X-Men (2011) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/40155/uncanny_x-men_2011_12",
+      "seriesId": 14914,
+      "seriesName": "Uncanny X-Men (2011 - 2012)",
+      "onSale": "2012-05-16T00:00:00+0000",
+      "mu": "2012-05-16T00:00:00+0000",
+      "digitalId": 26429,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/90/51895d5957d46",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40250,
+      "title": "Avengers Academy (2010) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/40250/avengers_academy_2010_30",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2012-05-16T00:00:00+0000",
+      "mu": "2012-05-16T00:00:00+0000",
+      "digitalId": 26436,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/03/4f35635306a99",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cory Hamscher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Don Ho",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Grummett",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40410,
+      "title": "Avengers (2010) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/40410/avengers_2010_26",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2012-05-16T00:00:00+0000",
+      "mu": "2012-05-16T00:00:00+0000",
+      "digitalId": 26487,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/4f37fc922af67",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40406,
+      "title": "Avengers (2010) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/40406/avengers_2010_27",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2012-06-13T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 26621,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/51685ee793f01",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walter M. Simonson",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41193,
+      "title": "Avengers Vs. X-Men (2012) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/41193/avengers_vs_x-men_2012_4",
+      "seriesId": 15305,
+      "seriesName": "Avengers Vs. X-Men (2012)",
+      "onSale": "2012-05-16T00:00:00+0000",
+      "mu": "2012-05-16T00:00:00+0000",
+      "digitalId": 25735,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/80/515f1a31c0d36",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42491,
+      "title": "Avengers Vs. X-Men: Versus (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/42491/avengers_vs_x-men_versus_2011_2",
+      "seriesId": 16230,
+      "seriesName": "Avengers Vs. X-Men: Versus (2011 - 2012)",
+      "onSale": "2012-05-16T00:00:00+0000",
+      "mu": "2012-05-16T00:00:00+0000",
+      "digitalId": 26414,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/5a7dde3074b96",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38580,
+      "title": "Wolverine & the X-Men (2011) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/38580/wolverine_the_x-men_2011_11",
+      "seriesId": 13910,
+      "seriesName": "Wolverine & the X-Men (2011 - 2014)",
+      "onSale": "2012-05-30T00:00:00+0000",
+      "mu": "2012-05-30T00:00:00+0000",
+      "digitalId": 26508,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/30/515c39a799914",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nick Bradshaw",
+          "role": "cover artist"
+        },
+        {
+          "name": "Norman Lee",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40705,
+      "title": "Secret Avengers (2010) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/40705/secret_avengers_2010_27",
+      "seriesId": 9799,
+      "seriesName": "Secret Avengers (2010 - 2012)",
+      "onSale": "2012-05-23T00:00:00+0000",
+      "mu": "2012-05-23T00:00:00+0000",
+      "digitalId": 26509,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/03/518d166b70611",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Renato Guedes",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40841,
+      "title": "X-Men Legacy (2008) #266",
+      "number": "266",
+      "url": "https://www.marvel.com/comics/issue/40841/x-men_legacy_2008_266",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2012-05-09T00:00:00+0000",
+      "mu": "2012-05-09T00:00:00+0000",
+      "digitalId": 26367,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/51a4e816d7da2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jordi Tarragona Garcia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Rafa Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40843,
+      "title": "X-Men Legacy (2008) #267",
+      "number": "267",
+      "url": "https://www.marvel.com/comics/issue/40843/x-men_legacy_2008_267",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2012-05-30T00:00:00+0000",
+      "mu": "2012-05-30T00:00:00+0000",
+      "digitalId": 26543,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/51a4e8086f4e9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jordi Tarragona Garcia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Rafa Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40152,
+      "title": "Uncanny X-Men (2011) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/40152/uncanny_x-men_2011_13",
+      "seriesId": 14914,
+      "seriesName": "Uncanny X-Men (2011 - 2012)",
+      "onSale": "2012-06-06T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 26666,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/03/51895ec070726",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40253,
+      "title": "Avengers Academy (2010) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/40253/avengers_academy_2010_31",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2012-06-06T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 26677,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/4f62521e7a6ec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cory Hamscher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Grummett",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41190,
+      "title": "Avengers Vs. X-Men (2012) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/41190/avengers_vs_x-men_2012_5",
+      "seriesId": 15305,
+      "seriesName": "Avengers Vs. X-Men (2012)",
+      "onSale": "2012-06-06T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 25736,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/90/515f1a1dcd1ce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42490,
+      "title": "Avengers Vs. X-Men: Versus (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/42490/avengers_vs_x-men_versus_2011_3",
+      "seriesId": 16230,
+      "seriesName": "Avengers Vs. X-Men: Versus (2011 - 2012)",
+      "onSale": "2012-06-13T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 26415,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/70/5a7ddeb1a9f5d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40847,
+      "title": "X-Men Legacy (2008) #268",
+      "number": "268",
+      "url": "https://www.marvel.com/comics/issue/40847/x-men_legacy_2008_268",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2012-06-13T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 26727,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/30/51a4e801a0bcc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40153,
+      "title": "Uncanny X-Men (2011) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/40153/uncanny_x-men_2011_14",
+      "seriesId": 14914,
+      "seriesName": "Uncanny X-Men (2011 - 2012)",
+      "onSale": "2012-06-20T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 26622,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/51895eace923e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40254,
+      "title": "Avengers Academy (2010) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/40254/avengers_academy_2010_32",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2012-06-20T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 26837,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/58e4fda3a3724",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeffrey Huet",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Timothy Green II",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40709,
+      "title": "Secret Avengers (2010) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/40709/secret_avengers_2010_28",
+      "seriesId": 9799,
+      "seriesName": "Secret Avengers (2010 - 2012)",
+      "onSale": "2012-06-20T00:00:00+0000",
+      "mu": "2013-04-15T00:00:00+0000",
+      "digitalId": 26826,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/518d17adc9f6c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40740,
+      "title": "New Avengers (2010) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/40740/new_avengers_2010_27",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-06-20T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 26732,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/517ae83ba9996",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41189,
+      "title": "Avengers Vs. X-Men (2012) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/41189/avengers_vs_x-men_2012_6",
+      "seriesId": 15305,
+      "seriesName": "Avengers Vs. X-Men (2012)",
+      "onSale": "2012-06-20T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 25738,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/515f1a190481b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42489,
+      "title": "Avengers Vs. X-Men: Versus (2011) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/42489/avengers_vs_x-men_versus_2011_4",
+      "seriesId": 16230,
+      "seriesName": "Avengers Vs. X-Men: Versus (2011 - 2012)",
+      "onSale": "2012-07-11T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 26416,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/5a7dde93377f5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brandon Peterson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kaare Andrews",
+          "role": "writer"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40404,
+      "title": "Avengers (2010) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/40404/avengers_2010_28",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2012-07-25T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 27294,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/51685ed92f8ab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Walter M. Simonson",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40151,
+      "title": "Uncanny X-Men (2011) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/40151/uncanny_x-men_2011_15",
+      "seriesId": 14914,
+      "seriesName": "Uncanny X-Men (2011 - 2012)",
+      "onSale": "2012-07-04T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 27093,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/51895ea06b163",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38578,
+      "title": "Wolverine & the X-Men (2011) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/38578/wolverine_the_x-men_2011_12",
+      "seriesId": 13910,
+      "seriesName": "Wolverine & the X-Men (2011 - 2014)",
+      "onSale": "2012-06-27T00:00:00+0000",
+      "mu": "2013-04-15T00:00:00+0000",
+      "digitalId": 26728,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/51e44bbc7d94c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Bradshaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40409,
+      "title": "Avengers (2010) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/40409/avengers_2010_29",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2012-08-15T00:00:00+0000",
+      "mu": "2013-03-08T12:33:33+0000",
+      "digitalId": 27474,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/60/51685e8a54579",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41192,
+      "title": "Avengers Vs. X-Men (2012) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/41192/avengers_vs_x-men_2012_7",
+      "seriesId": 15305,
+      "seriesName": "Avengers Vs. X-Men (2012)",
+      "onSale": "2012-07-04T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 25739,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/70/515f1a0a1fe60",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42488,
+      "title": "Avengers Vs. X-Men: Versus (2011) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/42488/avengers_vs_x-men_versus_2011_5",
+      "seriesId": 16230,
+      "seriesName": "Avengers Vs. X-Men: Versus (2011 - 2012)",
+      "onSale": "2012-08-29T00:00:00+0000",
+      "mu": "2013-05-22T09:54:36+0000",
+      "digitalId": 26619,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/5a7dde7894b54",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40150,
+      "title": "Uncanny X-Men (2011) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/40150/uncanny_x-men_2011_16",
+      "seriesId": 14914,
+      "seriesName": "Uncanny X-Men (2011 - 2012)",
+      "onSale": "2012-07-18T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 27193,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/a0/51895e99a8085",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40149,
+      "title": "Uncanny X-Men (2011) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/40149/uncanny_x-men_2011_17",
+      "seriesId": 14914,
+      "seriesName": "Uncanny X-Men (2011 - 2012)",
+      "onSale": "2012-08-22T00:00:00+0000",
+      "mu": "2013-07-31T09:23:51+0000",
+      "digitalId": 27519,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/5900b261111a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40088,
+      "title": "Wolverine & the X-Men (2011) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/40088/wolverine_the_x-men_2011_13",
+      "seriesId": 13910,
+      "seriesName": "Wolverine & the X-Men (2011 - 2014)",
+      "onSale": "2012-07-11T00:00:00+0000",
+      "mu": "2013-04-15T00:00:00+0000",
+      "digitalId": 27161,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/51e44ca7e28b9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Bradshaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40739,
+      "title": "New Avengers (2010) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/40739/new_avengers_2010_28",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-07-11T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 27170,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/517ae82cb075f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40741,
+      "title": "New Avengers (2010) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/40741/new_avengers_2010_29",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-08-08T00:00:00+0000",
+      "mu": "2013-07-31T10:13:49+0000",
+      "digitalId": 26623,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/517ae8fe5e518",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40089,
+      "title": "Wolverine & the X-Men (2011) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/40089/wolverine_the_x-men_2011_14",
+      "seriesId": 13910,
+      "seriesName": "Wolverine & the X-Men (2011 - 2014)",
+      "onSale": "2012-07-25T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 27280,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/51e44c9dc0f00",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Norman Lee",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41275,
+      "title": "Avengers Vs. X-Men (2012) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/41275/avengers_vs_x-men_2012_8",
+      "seriesId": 15305,
+      "seriesName": "Avengers Vs. X-Men (2012)",
+      "onSale": "2012-07-17T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 25755,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/90/515f1c14111fe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40264,
+      "title": "Avengers Academy (2010) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/40264/avengers_academy_2010_33",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2012-07-18T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 27202,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/58e4feca4f3cf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeffrey Huet",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Timothy Green II",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40258,
+      "title": "Avengers Academy (2010) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/40258/avengers_academy_2010_34",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2012-08-01T00:00:00+0000",
+      "mu": "2013-03-08T12:34:15+0000",
+      "digitalId": 27355,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/60/58e5000367824",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cory Hamscher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Grummett",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41277,
+      "title": "Avengers Vs. X-Men (2012) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/41277/avengers_vs_x-men_2012_9",
+      "seriesId": 15305,
+      "seriesName": "Avengers Vs. X-Men (2012)",
+      "onSale": "2012-08-01T00:00:00+0000",
+      "mu": "2013-03-08T13:03:00+0000",
+      "digitalId": 25756,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/40/515f1c002c52b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41276,
+      "title": "Avengers Vs. X-Men (2012) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/41276/avengers_vs_x-men_2012_10",
+      "seriesId": 15305,
+      "seriesName": "Avengers Vs. X-Men (2012)",
+      "onSale": "2012-08-15T00:00:00+0000",
+      "mu": "2013-03-08T13:02:25+0000",
+      "digitalId": 25757,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/515f1da757387",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40085,
+      "title": "Wolverine & the X-Men (2011) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/40085/wolverine_the_x-men_2011_15",
+      "seriesId": 13910,
+      "seriesName": "Wolverine & the X-Men (2011 - 2014)",
+      "onSale": "2012-08-29T00:00:00+0000",
+      "mu": "2013-07-16T09:56:53+0000",
+      "digitalId": 27567,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/51e44c92e6c47",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Norman Lee",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40084,
+      "title": "Wolverine & the X-Men (2011) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/40084/wolverine_the_x-men_2011_16",
+      "seriesId": 13910,
+      "seriesName": "Wolverine & the X-Men (2011 - 2014)",
+      "onSale": "2012-09-12T00:00:00+0000",
+      "mu": "2013-03-08T14:18:57+0000",
+      "digitalId": 27660,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/51e44c8942a00",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41279,
+      "title": "Avengers Vs. X-Men (2012) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/41279/avengers_vs_x-men_2012_11",
+      "seriesId": 15305,
+      "seriesName": "Avengers Vs. X-Men (2012)",
+      "onSale": "2012-09-12T00:00:00+0000",
+      "mu": "2013-03-08T13:03:34+0000",
+      "digitalId": 25758,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/515f1c0536333",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40736,
+      "title": "New Avengers (2010) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/40736/new_avengers_2010_30",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-09-12T00:00:00+0000",
+      "mu": "2013-04-15T00:00:00+0000",
+      "digitalId": 27657,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/517ae8f604121",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41278,
+      "title": "Avengers Vs. X-Men (2012) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/41278/avengers_vs_x-men_2012_12",
+      "seriesId": 15305,
+      "seriesName": "Avengers Vs. X-Men (2012)",
+      "onSale": "2012-10-03T00:00:00+0000",
+      "mu": "2012-10-03T00:00:00+0000",
+      "digitalId": 25759,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/515f1bf1860a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40087,
+      "title": "Wolverine & the X-Men (2011) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/40087/wolverine_the_x-men_2011_18",
+      "seriesId": 13910,
+      "seriesName": "Wolverine & the X-Men (2011 - 2014)",
+      "onSale": "2012-10-10T00:00:00+0000",
+      "mu": "2012-10-10T00:00:00+0000",
+      "digitalId": 27799,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/593eb1d79b019",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Norman Lee",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42487,
+      "title": "Avengers Vs. X-Men: Versus (2011) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/42487/avengers_vs_x-men_versus_2011_6",
+      "seriesId": 16230,
+      "seriesName": "Avengers Vs. X-Men: Versus (2011 - 2012)",
+      "onSale": "2012-10-03T00:00:00+0000",
+      "mu": "2012-10-03T00:00:00+0000",
+      "digitalId": 26620,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5a7dde4603cb6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Arthur Adams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Reilly Brown",
+          "role": "penciler"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        },
+        {
+          "name": "Christopher Hastings",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        },
+        {
+          "name": "Kathryn Immonen",
+          "role": "writer"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        },
+        {
+          "name": "Yves Bigerel",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40148,
+      "title": "Uncanny X-Men (2011) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/40148/uncanny_x-men_2011_18",
+      "seriesId": 14914,
+      "seriesName": "Uncanny X-Men (2011 - 2012)",
+      "onSale": "2012-09-12T00:00:00+0000",
+      "mu": "2013-03-08T14:08:08+0000",
+      "digitalId": 27651,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/51895fae75cf3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42342,
+      "title": "Uncanny X-Men (2011) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/42342/uncanny_x-men_2011_19",
+      "seriesId": 14914,
+      "seriesName": "Uncanny X-Men (2011 - 2012)",
+      "onSale": "2012-10-03T00:00:00+0000",
+      "mu": "2012-10-03T00:00:00+0000",
+      "digitalId": 27753,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/30/51895f9c58331",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dale Eaglesham",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40400,
+      "title": "Avengers (2010) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/40400/avengers_2010_30",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2012-09-19T00:00:00+0000",
+      "mu": "2013-03-11T00:00:00+0000",
+      "digitalId": 27690,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/60/51685f6919ae7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Sunny Gho",
+          "role": "penciler"
+        },
+        {
+          "name": "Walter M. Simonson",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 44526,
+      "title": "Avx: Consequences (2012) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/44526/avx_consequences_2012_1",
+      "seriesId": 16510,
+      "seriesName": "Avx: Consequences (2012)",
+      "onSale": "2012-10-10T00:00:00+0000",
+      "mu": "2012-10-10T00:00:00+0000",
+      "digitalId": 27801,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/578e5f3566330",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Patch Zircher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "AvX: Consequences #1-#5"
+    },
+    {
+      "issueId": 45721,
+      "title": "Avx: Consequences (2012) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/45721/avx_consequences_2012_2",
+      "seriesId": 16510,
+      "seriesName": "Avx: Consequences (2012)",
+      "onSale": "2012-10-17T00:00:00+0000",
+      "mu": "2012-10-17T00:00:00+0000",
+      "digitalId": 27850,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/578e6210cdee7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Allen Martinez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Shane Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Kurth",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "AvX: Consequences #1-#5"
+    },
+    {
+      "issueId": 45724,
+      "title": "Avx: Consequences (2012) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/45724/avx_consequences_2012_3",
+      "seriesId": 16510,
+      "seriesName": "Avx: Consequences (2012)",
+      "onSale": "2012-10-24T00:00:00+0000",
+      "mu": "2012-10-24T00:00:00+0000",
+      "digitalId": 27874,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/30/50b4fc214120d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Scot Eaton",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "AvX: Consequences #1-#5"
+    },
+    {
+      "issueId": 45935,
+      "title": "Avx: Consequences (2012) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/45935/avx_consequences_2012_4",
+      "seriesId": 16510,
+      "seriesName": "Avx: Consequences (2012)",
+      "onSale": "2012-10-31T00:00:00+0000",
+      "mu": "2013-07-31T08:47:19+0000",
+      "digitalId": 27907,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/a0/578e620551931",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Patch Zircher",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "AvX: Consequences #1-#5"
+    },
+    {
+      "issueId": 43696,
+      "title": "Avx: Consequences (2012) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/43696/avx_consequences_2012_5",
+      "seriesId": 16510,
+      "seriesName": "Avx: Consequences (2012)",
+      "onSale": "2012-11-07T00:00:00+0000",
+      "mu": "2013-05-06T00:00:00+0000",
+      "digitalId": 27968,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/578e61da1a38d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Patch Zircher",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "AvX: Consequences #1-#5"
+    }
+  ]
+}

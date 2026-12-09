@@ -1,0 +1,5055 @@
+{
+  "id": "fear-itself",
+  "name": "Fear Itself",
+  "description": "A powerful enemy turns fear into a weapon against Marvel's heroes.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-15-fear-itself/",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T08:08:30.765Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 154,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 38521,
+      "title": "FEAR ITSELF: BOOK OF THE SKULL 1 (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38521/fear_itself_book_of_the_skull_1_2011_1",
+      "seriesId": 13822,
+      "seriesName": "FEAR ITSELF: BOOK OF THE SKULL 1 (2011)",
+      "onSale": "2011-03-16T00:00:00+0000",
+      "mu": "2011-03-16T00:00:00+0000",
+      "digitalId": 20007,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/03/5bb6706074527",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Scot Eaton",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38453,
+      "title": "Fear Itself: Sin's Past (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38453/fear_itself_sins_past_2011_1",
+      "seriesId": 13858,
+      "seriesName": "Fear Itself: Sin's Past (2011)",
+      "onSale": "2011-04-20T00:00:00+0000",
+      "mu": "2012-04-09T00:00:00+0000",
+      "digitalId": 20611,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/5bb65ff167ada",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 64,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "penciler"
+        },
+        {
+          "name": "Rich Buckler",
+          "role": "penciler"
+        },
+        {
+          "name": "Stefano Landini",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Mccann",
+          "role": "writer"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39849,
+      "title": "Fear Itself (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/39849/fear_itself_2010_1",
+      "seriesId": 13691,
+      "seriesName": "Fear Itself (2010 - 2011)",
+      "onSale": "2011-04-06T00:00:00+0000",
+      "mu": "2012-03-20T00:00:00+0000",
+      "digitalId": 20378,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/4f621a599bd54",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 38499,
+      "title": "Fear Itself: The Home Front (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38499/fear_itself_the_home_front_2010_1",
+      "seriesId": 13881,
+      "seriesName": "Fear Itself: The Home Front (2010)",
+      "onSale": "2011-04-06T00:00:00+0000",
+      "mu": "2012-03-15T00:00:00+0000",
+      "digitalId": 20374,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/5bb4cf65ddec9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Elia Bonetti",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Mayhew",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39901,
+      "title": "Journey Into Mystery (2011) #622",
+      "number": "622",
+      "url": "https://www.marvel.com/comics/issue/39901/journey_into_mystery_2011_622",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2011-04-13T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 20480,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/5a83537da94a8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31533,
+      "title": "Invincible Iron Man (2008) #503",
+      "number": "503",
+      "url": "https://www.marvel.com/comics/issue/31533/invincible_iron_man_2008_503",
+      "seriesId": 4889,
+      "seriesName": "Invincible Iron Man (2008 - 2012)",
+      "onSale": "2011-04-20T00:00:00+0000",
+      "mu": "2012-02-21T00:00:00+0000",
+      "digitalId": 20582,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/4f6398c11af5e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38442,
+      "title": "Fear Itself: Spider-Man (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38442/fear_itself_spider-man_2011_1",
+      "seriesId": 13854,
+      "seriesName": "Fear Itself: Spider-Man (2011)",
+      "onSale": "2011-05-04T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 29018,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5bb75b839fb1f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Michael Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39848,
+      "title": "Fear Itself: The Worthy (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/39848/fear_itself_the_worthy_2011_1",
+      "seriesId": 13827,
+      "seriesName": "Fear Itself: The Worthy (2011)",
+      "onSale": "2011-07-27T00:00:00+0000",
+      "mu": "2011-07-27T00:00:00+0000",
+      "digitalId": 22416,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/5bb61278b568e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 8,
+      "creators": [
+        {
+          "name": "Christos Gage",
+          "role": "penciler"
+        },
+        {
+          "name": "Clayton Henry",
+          "role": "penciler"
+        },
+        {
+          "name": "Declan Shalvey",
+          "role": "penciler"
+        },
+        {
+          "name": "Elia Bonetti",
+          "role": "penciler"
+        },
+        {
+          "name": "Eric Canete",
+          "role": "penciler"
+        },
+        {
+          "name": "Javier Pulido",
+          "role": "penciler"
+        },
+        {
+          "name": "Jelena Kevic Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Mario Alberti",
+          "role": "penciler"
+        },
+        {
+          "name": "Sergio Cariello",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Tieri",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        },
+        {
+          "name": "Roberto Aguirre-Sacasa",
+          "role": "writer"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        },
+        {
+          "name": "Tom Peyer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38928,
+      "title": "Fear Itself (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/38928/fear_itself_2010_2",
+      "seriesId": 13691,
+      "seriesName": "Fear Itself (2010 - 2011)",
+      "onSale": "2011-05-04T00:00:00+0000",
+      "mu": "2012-03-13T00:00:00+0000",
+      "digitalId": 20818,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/4f621b10e0f9b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40887,
+      "title": "Journey Into Mystery (2011) #623",
+      "number": "623",
+      "url": "https://www.marvel.com/comics/issue/40887/journey_into_mystery_2011_623",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2011-05-11T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 20940,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/10/5a84478059481",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29199,
+      "title": "Avengers (2010) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/29199/avengers_2010_13",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2011-05-18T00:00:00+0000",
+      "mu": "2012-02-28T00:00:00+0000",
+      "digitalId": 21094,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/5a26dc6135fb2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jaime Mendoza",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wayne Faucher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29768,
+      "title": "Herc (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/29768/herc_2010_3",
+      "seriesId": 9898,
+      "seriesName": "Herc (2010 - 2011)",
+      "onSale": "2011-05-18T00:00:00+0000",
+      "mu": "2012-03-19T00:00:00+0000",
+      "digitalId": 21099,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/6000a34a49265",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Stevens",
+          "role": "penciler"
+        },
+        {
+          "name": "Neil Edwards",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35658,
+      "title": "Thunderbolts (2006) #158",
+      "number": "158",
+      "url": "https://www.marvel.com/comics/issue/35658/thunderbolts_2006_158",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2011-06-01T00:00:00+0000",
+      "mu": "2012-09-06T00:00:00+0000",
+      "digitalId": 21288,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5644dd2f23aec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Declan Shalvey",
+          "role": "penciler"
+        },
+        {
+          "name": "Kev Walker",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Tieri",
+          "role": "writer"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        },
+        {
+          "name": "Jennifer Van Meter",
+          "role": "writer"
+        },
+        {
+          "name": "Vc Joe Caramagna",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38497,
+      "title": "Fear Itself: The Home Front (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/38497/fear_itself_the_home_front_2010_2",
+      "seriesId": 13881,
+      "seriesName": "Fear Itself: The Home Front (2010)",
+      "onSale": "2011-05-04T00:00:00+0000",
+      "mu": "2012-03-21T00:00:00+0000",
+      "digitalId": 20812,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5bb4db0e535e3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Elia Bonetti",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Mayhew",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31535,
+      "title": "Invincible Iron Man (2008) #504",
+      "number": "504",
+      "url": "https://www.marvel.com/comics/issue/31535/invincible_iron_man_2008_504",
+      "seriesId": 4889,
+      "seriesName": "Invincible Iron Man (2008 - 2012)",
+      "onSale": "2011-05-18T00:00:00+0000",
+      "mu": "2012-02-23T00:00:00+0000",
+      "digitalId": 21138,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/4f6390a833dc7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31536,
+      "title": "Invincible Iron Man (2008) #505",
+      "number": "505",
+      "url": "https://www.marvel.com/comics/issue/31536/invincible_iron_man_2008_505",
+      "seriesId": 4889,
+      "seriesName": "Invincible Iron Man (2008 - 2012)",
+      "onSale": "2011-06-15T00:00:00+0000",
+      "mu": "2012-02-29T00:00:00+0000",
+      "digitalId": 21686,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/4f6391d010812",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38969,
+      "title": "Fear Itself: Deadpool (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38969/fear_itself_deadpool_2011_1",
+      "seriesId": 14095,
+      "seriesName": "Fear Itself: Deadpool (2011)",
+      "onSale": "2011-06-08T00:00:00+0000",
+      "mu": "2012-04-05T00:00:00+0000",
+      "digitalId": 21426,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/4f7dceb9df2e8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bong Dazo",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 38447,
+      "title": "Fear Itself: Youth in Revolt (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38447/fear_itself_youth_in_revolt_2011_1",
+      "seriesId": 13855,
+      "seriesName": "Fear Itself: Youth in Revolt (2011)",
+      "onSale": "2011-05-11T00:00:00+0000",
+      "mu": "2012-04-19T00:00:00+0000",
+      "digitalId": 20946,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/4f858a1dd04d3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Norton",
+          "role": "penciler"
+        },
+        {
+          "name": "Sean Mckeever",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38947,
+      "title": "Fear Itself: Wolverine (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38947/fear_itself_wolverine_2011_1",
+      "seriesId": 14065,
+      "seriesName": "Fear Itself: Wolverine (2011)",
+      "onSale": "2011-07-06T00:00:00+0000",
+      "mu": "2012-04-10T00:00:00+0000",
+      "digitalId": 22387,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5bb774c4f2f8b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Roland Boschi",
+          "role": "penciler"
+        },
+        {
+          "name": "Seth Peck",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38945,
+      "title": "Fear Itself: Wolverine (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/38945/fear_itself_wolverine_2011_2",
+      "seriesId": 14065,
+      "seriesName": "Fear Itself: Wolverine (2011)",
+      "onSale": "2011-08-03T00:00:00+0000",
+      "mu": "2012-04-10T00:00:00+0000",
+      "digitalId": 23148,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5bb77c1f8ed02",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Roland Boschi",
+          "role": "penciler"
+        },
+        {
+          "name": "Seth Peck",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35154,
+      "title": "Secret Avengers (2010) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/35154/secret_avengers_2010_13",
+      "seriesId": 9799,
+      "seriesName": "Secret Avengers (2010 - 2012)",
+      "onSale": "2011-05-25T00:00:00+0000",
+      "mu": "2012-05-30T00:00:00+0000",
+      "digitalId": 21222,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/578f7ee531c67",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adi Granov",
+          "role": "penciler"
+        },
+        {
+          "name": "Scot George Eaton",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29794,
+      "title": "Iron Man 2.0 (2011) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/29794/iron_man_2.0_2011_5",
+      "seriesId": 9924,
+      "seriesName": "Iron Man 2.0 (2011)",
+      "onSale": "2011-05-25T00:00:00+0000",
+      "mu": "2013-01-18T00:00:00+0000",
+      "digitalId": 21242,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/515f2c9b61f88",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29795,
+      "title": "Iron Man 2.0 (2011) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/29795/iron_man_2.0_2011_6",
+      "seriesId": 9924,
+      "seriesName": "Iron Man 2.0 (2011)",
+      "onSale": "2011-06-22T00:00:00+0000",
+      "mu": "2013-01-21T00:00:00+0000",
+      "digitalId": 21787,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/03/515f2c9649091",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ariel Olivetti",
+          "role": "penciler"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38043,
+      "title": "Fear Itself (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/38043/fear_itself_2010_3",
+      "seriesId": 13691,
+      "seriesName": "Fear Itself (2010 - 2011)",
+      "onSale": "2011-06-01T00:00:00+0000",
+      "mu": "2012-03-13T00:00:00+0000",
+      "digitalId": 21389,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/5b69b17d9c761",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29769,
+      "title": "Herc (2010) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/29769/herc_2010_4",
+      "seriesId": 9898,
+      "seriesName": "Herc (2010 - 2011)",
+      "onSale": "2011-06-01T00:00:00+0000",
+      "mu": "2012-03-26T00:00:00+0000",
+      "digitalId": 21294,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/30/6000a34a4eee0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Kaluta",
+          "role": "penciler"
+        },
+        {
+          "name": "Neil Edwards",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38977,
+      "title": "Fear Itself: FF (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38977/fear_itself_ff_2011_1",
+      "seriesId": 14102,
+      "seriesName": "Fear Itself: FF (2011)",
+      "onSale": "2011-07-20T00:00:00+0000",
+      "mu": "2011-11-25T00:00:00+0000",
+      "digitalId": 22701,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/5644de7f2886b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cory Hamscher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gabriele Dell'otto",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Grummett",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38570,
+      "title": "Alpha Flight (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38570/alpha_flight_2011_1",
+      "seriesId": 13907,
+      "seriesName": "Alpha Flight (2011 - 2012)",
+      "onSale": "2011-06-15T00:00:00+0000",
+      "mu": "2012-05-22T00:00:00+0000",
+      "digitalId": 21664,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/52c5b39329c81",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Dale Eaglesham",
+          "role": "penciler"
+        },
+        {
+          "name": "Phil Jimenez",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38445,
+      "title": "Fear Itself: Youth in Revolt (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/38445/fear_itself_youth_in_revolt_2011_2",
+      "seriesId": 13855,
+      "seriesName": "Fear Itself: Youth in Revolt (2011)",
+      "onSale": "2011-06-15T00:00:00+0000",
+      "mu": "2012-04-11T00:00:00+0000",
+      "digitalId": 21683,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/4f858ab59a45e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Norton",
+          "role": "penciler"
+        },
+        {
+          "name": "Sean Mckeever",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35654,
+      "title": "Thunderbolts (2006) #159",
+      "number": "159",
+      "url": "https://www.marvel.com/comics/issue/35654/thunderbolts_2006_159",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2011-06-22T00:00:00+0000",
+      "mu": "2012-09-06T00:00:00+0000",
+      "digitalId": 21816,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/5c269a676d782",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Declan Shalvey",
+          "role": "penciler"
+        },
+        {
+          "name": "Kev Walker",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Tieri",
+          "role": "writer"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        },
+        {
+          "name": "Jennifer Van Meter",
+          "role": "writer"
+        },
+        {
+          "name": "Vc Joe Caramagna",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36482,
+      "title": "Avengers Academy (2010) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/36482/avengers_academy_2010_15",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2011-06-15T00:00:00+0000",
+      "mu": "2012-05-17T00:00:00+0000",
+      "digitalId": 21666,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/58d513bfd2ff4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36481,
+      "title": "Avengers Academy (2010) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/36481/avengers_academy_2010_16",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2011-07-20T00:00:00+0000",
+      "mu": "2012-05-18T00:00:00+0000",
+      "digitalId": 22667,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/58d51a8620582",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38849,
+      "title": "Ghost Rider (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38849/ghost_rider_2011_1",
+      "seriesId": 14018,
+      "seriesName": "Ghost Rider (2011 - 2012)",
+      "onSale": "2011-07-13T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 22630,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/70/5644e1496997a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Arturo Lozzi",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Clark",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37343,
+      "title": "Secret Avengers (2010) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/37343/secret_avengers_2010_14",
+      "seriesId": 9799,
+      "seriesName": "Secret Avengers (2010 - 2012)",
+      "onSale": "2011-06-22T00:00:00+0000",
+      "mu": "2012-05-30T00:00:00+0000",
+      "digitalId": 21770,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/578f7fdb71385",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adi Granov",
+          "role": "penciler"
+        },
+        {
+          "name": "Scot George Eaton",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37046,
+      "title": "Hulk (2008) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/37046/hulk_2008_37",
+      "seriesId": 3374,
+      "seriesName": "Hulk (2008 - 2012)",
+      "onSale": "2011-07-20T00:00:00+0000",
+      "mu": "2012-02-17T00:00:00+0000",
+      "digitalId": 22694,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/4f5780e19cba7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlo Pagulayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Elena Casagrande",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29200,
+      "title": "Avengers (2010) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/29200/avengers_2010_14",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2011-06-15T00:00:00+0000",
+      "mu": "2012-02-28T00:00:00+0000",
+      "digitalId": 21665,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/c0/5a26dee2baa54",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38946,
+      "title": "Fear Itself: Wolverine (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/38946/fear_itself_wolverine_2011_3",
+      "seriesId": 14065,
+      "seriesName": "Fear Itself: Wolverine (2011)",
+      "onSale": "2011-09-07T00:00:00+0000",
+      "mu": "2012-04-11T00:00:00+0000",
+      "digitalId": 23806,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/5bb78602cbf69",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Lucas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Roland Boschi",
+          "role": "penciler"
+        },
+        {
+          "name": "Seth Peck",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37051,
+      "title": "Hulk (2008) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/37051/hulk_2008_38",
+      "seriesId": 3374,
+      "seriesName": "Hulk (2008 - 2012)",
+      "onSale": "2011-08-03T00:00:00+0000",
+      "mu": "2012-02-21T00:00:00+0000",
+      "digitalId": 23166,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/4f5783b3bfa5b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlo Pagulayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Elena Casagrande",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29201,
+      "title": "Avengers (2010) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/29201/avengers_2010_15",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2011-07-20T00:00:00+0000",
+      "mu": "2012-02-28T00:00:00+0000",
+      "digitalId": 22669,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/5a26e104298c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jaime Mendoza",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Irwin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wayne Faucher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Morry Hollowell",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38847,
+      "title": "Ghost Rider (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/38847/ghost_rider_2011_2",
+      "seriesId": 14018,
+      "seriesName": "Ghost Rider (2011 - 2012)",
+      "onSale": "2011-08-10T00:00:00+0000",
+      "mu": "2012-11-26T00:00:00+0000",
+      "digitalId": 23347,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/5644dd95b950b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Justin Ponsor",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Clark",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38846,
+      "title": "Ghost Rider (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/38846/ghost_rider_2011_3",
+      "seriesId": 14018,
+      "seriesName": "Ghost Rider (2011 - 2012)",
+      "onSale": "2011-09-14T00:00:00+0000",
+      "mu": "2012-11-27T00:00:00+0000",
+      "digitalId": 23862,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5c34c7b066cc0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Ching",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38848,
+      "title": "Ghost Rider (2011) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/38848/ghost_rider_2011_4",
+      "seriesId": 14018,
+      "seriesName": "Ghost Rider (2011 - 2012)",
+      "onSale": "2011-10-12T00:00:00+0000",
+      "mu": "2012-11-28T00:00:04+0000",
+      "digitalId": 24260,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/60/5c34cb82e0a0a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Edgar Delgado",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Clark",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35646,
+      "title": "Thunderbolts (2006) #160",
+      "number": "160",
+      "url": "https://www.marvel.com/comics/issue/35646/thunderbolts_2006_160",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2011-07-06T00:00:00+0000",
+      "mu": "2012-09-13T00:00:00+0000",
+      "digitalId": 22410,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/5c2e1cb5f01cf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Declan Shalvey",
+          "role": "penciler"
+        },
+        {
+          "name": "J.S. Rossbach",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29796,
+      "title": "Iron Man 2.0 (2011) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/29796/iron_man_2.0_2011_7",
+      "seriesId": 9924,
+      "seriesName": "Iron Man 2.0 (2011)",
+      "onSale": "2011-07-20T00:00:00+0000",
+      "mu": "2011-07-20T00:00:00+0000",
+      "digitalId": 22687,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/515f2e9a788c8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carmine DI Giandomenico",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ariel Olivetti",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39878,
+      "title": "Journey Into Mystery (2011) #624",
+      "number": "624",
+      "url": "https://www.marvel.com/comics/issue/39878/journey_into_mystery_2011_624",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2011-06-08T00:00:00+0000",
+      "mu": "2011-06-08T00:00:00+0000",
+      "digitalId": 21455,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5a8451cc49c5b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38861,
+      "title": "Fear Itself: Fearsome Four (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38861/fear_itself_fearsome_four_2011_1",
+      "seriesId": 14022,
+      "seriesName": "Fear Itself: Fearsome Four (2011)",
+      "onSale": "2011-06-08T00:00:00+0000",
+      "mu": "2012-04-05T00:00:00+0000",
+      "digitalId": 21418,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/5bb3cfe9c773b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Kaluta",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Bodenheim",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38862,
+      "title": "Fear Itself: Fearsome Four (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/38862/fear_itself_fearsome_four_2011_2",
+      "seriesId": 14022,
+      "seriesName": "Fear Itself: Fearsome Four (2011)",
+      "onSale": "2011-07-20T00:00:00+0000",
+      "mu": "2012-04-06T00:00:00+0000",
+      "digitalId": 22679,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/a0/4f7dcd1c31a3a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Kaluta",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Bodenheim",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Bisley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38863,
+      "title": "Fear Itself: Fearsome Four (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/38863/fear_itself_fearsome_four_2011_3",
+      "seriesId": 14022,
+      "seriesName": "Fear Itself: Fearsome Four (2011)",
+      "onSale": "2011-08-17T00:00:00+0000",
+      "mu": "2012-04-06T00:00:00+0000",
+      "digitalId": 23445,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5bb3d90e14fb6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Flint Henry",
+          "role": "penciler"
+        },
+        {
+          "name": "Michael Kaluta",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Bodenheim",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38860,
+      "title": "Fear Itself: Fearsome Four (2011) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/38860/fear_itself_fearsome_four_2011_4",
+      "seriesId": 14022,
+      "seriesName": "Fear Itself: Fearsome Four (2011)",
+      "onSale": "2011-09-21T00:00:00+0000",
+      "mu": "2012-04-06T00:00:00+0000",
+      "digitalId": 24002,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/4f7dce1b3f3a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Frank Martin",
+          "role": "penciler"
+        },
+        {
+          "name": "Michael Kaluta",
+          "role": "penciler"
+        },
+        {
+          "name": "Ray-Anthony Height",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Ketcham",
+          "role": "penciler"
+        },
+        {
+          "name": "Timothy Green II",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Grummett",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35635,
+      "title": "Thunderbolts (2006) #161",
+      "number": "161",
+      "url": "https://www.marvel.com/comics/issue/35635/thunderbolts_2006_161",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2011-08-03T00:00:00+0000",
+      "mu": "2012-09-13T00:00:00+0000",
+      "digitalId": 23179,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5c2e224a95ddf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "J.S. Rossbach",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35639,
+      "title": "Thunderbolts (2006) #162",
+      "number": "162",
+      "url": "https://www.marvel.com/comics/issue/35639/thunderbolts_2006_162",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2011-08-17T00:00:00+0000",
+      "mu": "2012-09-13T00:00:00+0000",
+      "digitalId": 23428,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/5c2e269cb6ebc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Declan Shalvey",
+          "role": "penciler"
+        },
+        {
+          "name": "J.S. Rossbach",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38498,
+      "title": "Fear Itself: The Home Front (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/38498/fear_itself_the_home_front_2010_3",
+      "seriesId": 13881,
+      "seriesName": "Fear Itself: The Home Front (2010)",
+      "onSale": "2011-06-15T00:00:00+0000",
+      "mu": "2012-03-21T00:00:00+0000",
+      "digitalId": 21674,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5bb4e456ee94b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Elia Bonetti",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Chaykin",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Mayhew",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37192,
+      "title": "Heroes for Hire (2010) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/37192/heroes_for_hire_2010_9",
+      "seriesId": 13330,
+      "seriesName": "Heroes for Hire (2010 - 2011)",
+      "onSale": "2011-07-06T00:00:00+0000",
+      "mu": "2012-02-03T00:00:00+0000",
+      "digitalId": 22393,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/56438bdd24213",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jay Anacleto",
+          "role": "penciler"
+        },
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37191,
+      "title": "Heroes for Hire (2010) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/37191/heroes_for_hire_2010_10",
+      "seriesId": 13330,
+      "seriesName": "Heroes for Hire (2010 - 2011)",
+      "onSale": "2011-08-03T00:00:00+0000",
+      "mu": "2012-03-01T00:00:00+0000",
+      "digitalId": 23182,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/56438bb32ff45",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Haberlin",
+          "role": "penciler"
+        },
+        {
+          "name": "Jay Anacleto",
+          "role": "penciler"
+        },
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37193,
+      "title": "Heroes for Hire (2010) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/37193/heroes_for_hire_2010_11",
+      "seriesId": 13330,
+      "seriesName": "Heroes for Hire (2010 - 2011)",
+      "onSale": "2011-09-07T00:00:00+0000",
+      "mu": "2012-03-01T00:00:00+0000",
+      "digitalId": 23753,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/56438c33ab080",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38495,
+      "title": "Fear Itself: The Home Front (2010) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/38495/fear_itself_the_home_front_2010_4",
+      "seriesId": 13881,
+      "seriesName": "Fear Itself: The Home Front (2010)",
+      "onSale": "2011-07-20T00:00:00+0000",
+      "mu": "2012-03-23T00:00:00+0000",
+      "digitalId": 22693,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/90/5bb501b5d33ec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Elia Bonetti",
+          "role": "penciler"
+        },
+        {
+          "name": "M.C. Wyman",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Mayhew",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        },
+        {
+          "name": "Howard Chaykin",
+          "role": "writer"
+        },
+        {
+          "name": "Kevin Grevioux",
+          "role": "writer"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38443,
+      "title": "Fear Itself: Spider-Man (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/38443/fear_itself_spider-man_2011_2",
+      "seriesId": 13854,
+      "seriesName": "Fear Itself: Spider-Man (2011)",
+      "onSale": "2011-06-08T00:00:00+0000",
+      "mu": "2012-07-06T00:00:00+0000",
+      "digitalId": 21446,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/5bb7655e7f1e9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Michael Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38450,
+      "title": "Fear Itself: Spider-Man (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/38450/fear_itself_spider-man_2011_3",
+      "seriesId": 13854,
+      "seriesName": "Fear Itself: Spider-Man (2011)",
+      "onSale": "2011-07-13T00:00:00+0000",
+      "mu": "2012-07-06T00:00:00+0000",
+      "digitalId": 22568,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/5bb76ba672b05",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Michael Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36785,
+      "title": "Black Panther: The Man Without Fear (2010) #521",
+      "number": "521",
+      "url": "https://www.marvel.com/comics/issue/36785/black_panther_the_man_without_fear_2010_521",
+      "seriesId": 15691,
+      "seriesName": "Black Panther: The Man Without Fear (2010 - 2011)",
+      "onSale": "2011-07-13T00:00:00+0000",
+      "mu": "2012-03-30T00:00:00+0000",
+      "digitalId": 22517,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/5980e02ee3b03",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Francavilla",
+          "role": "penciler"
+        },
+        {
+          "name": "Patch Zircher",
+          "role": "penciler"
+        },
+        {
+          "name": "David Liss",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36787,
+      "title": "Black Panther: The Man Without Fear (2010) #522",
+      "number": "522",
+      "url": "https://www.marvel.com/comics/issue/36787/black_panther_the_man_without_fear_2010_522",
+      "seriesId": 15691,
+      "seriesName": "Black Panther: The Man Without Fear (2010 - 2011)",
+      "onSale": "2011-08-10T00:00:00+0000",
+      "mu": "2012-04-30T00:00:00+0000",
+      "digitalId": 23315,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/5981d6c4257f0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Francavilla",
+          "role": "penciler"
+        },
+        {
+          "name": "Patch Zircher",
+          "role": "penciler"
+        },
+        {
+          "name": "David Liss",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36786,
+      "title": "Black Panther: The Man Without Fear (2010) #523",
+      "number": "523",
+      "url": "https://www.marvel.com/comics/issue/36786/black_panther_the_man_without_fear_2010_523",
+      "seriesId": 15691,
+      "seriesName": "Black Panther: The Man Without Fear (2010 - 2011)",
+      "onSale": "2011-09-14T00:00:00+0000",
+      "mu": "2012-04-30T00:00:00+0000",
+      "digitalId": 23815,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5981ee1aa3b91",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 38968,
+      "title": "Fear Itself: Deadpool (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/38968/fear_itself_deadpool_2011_2",
+      "seriesId": 14095,
+      "seriesName": "Fear Itself: Deadpool (2011)",
+      "onSale": "2011-07-20T00:00:00+0000",
+      "mu": "2012-04-05T00:00:00+0000",
+      "digitalId": 22677,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5644decaa4372",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bong Dazo",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Pimentel",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 38967,
+      "title": "Fear Itself: Deadpool (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/38967/fear_itself_deadpool_2011_3",
+      "seriesId": 14095,
+      "seriesName": "Fear Itself: Deadpool (2011)",
+      "onSale": "2011-08-17T00:00:00+0000",
+      "mu": "2012-04-05T00:00:00+0000",
+      "digitalId": 23448,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/4f7ddeb4f171f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bong Dazo",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 39003,
+      "title": "Fear Itself: Uncanny X-Force (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/39003/fear_itself_uncanny_x-force_2011_1",
+      "seriesId": 14151,
+      "seriesName": "Fear Itself: Uncanny X-Force (2011)",
+      "onSale": "2011-07-06T00:00:00+0000",
+      "mu": "2012-04-10T00:00:00+0000",
+      "digitalId": 22386,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5bb791f811fb0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38449,
+      "title": "Fear Itself: Youth in Revolt (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/38449/fear_itself_youth_in_revolt_2011_3",
+      "seriesId": 13855,
+      "seriesName": "Fear Itself: Youth in Revolt (2011)",
+      "onSale": "2011-07-06T00:00:00+0000",
+      "mu": "2012-04-11T00:00:00+0000",
+      "digitalId": 22389,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/03/4f8595415310c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Norton",
+          "role": "penciler"
+        },
+        {
+          "name": "Sean Mckeever",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38448,
+      "title": "Fear Itself: Youth in Revolt (2011) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/38448/fear_itself_youth_in_revolt_2011_4",
+      "seriesId": 13855,
+      "seriesName": "Fear Itself: Youth in Revolt (2011)",
+      "onSale": "2011-08-24T00:00:00+0000",
+      "mu": "2012-04-11T00:00:00+0000",
+      "digitalId": 23545,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/4f8595e1559d2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Norton",
+          "role": "penciler"
+        },
+        {
+          "name": "Sean Mckeever",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38444,
+      "title": "Fear Itself: Youth in Revolt (2011) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/38444/fear_itself_youth_in_revolt_2011_5",
+      "seriesId": 13855,
+      "seriesName": "Fear Itself: Youth in Revolt (2011)",
+      "onSale": "2011-09-21T00:00:00+0000",
+      "mu": "2012-04-12T00:00:00+0000",
+      "digitalId": 23997,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/4e77803989dc4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Sean Mckeever",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38446,
+      "title": "Fear Itself: Youth in Revolt (2011) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/38446/fear_itself_youth_in_revolt_2011_6",
+      "seriesId": 13855,
+      "seriesName": "Fear Itself: Youth in Revolt (2011)",
+      "onSale": "2011-10-19T00:00:00+0000",
+      "mu": "2012-04-12T00:00:00+0000",
+      "digitalId": 24374,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/a0/4f85884743f9a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Guisseppe Cammuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Norton",
+          "role": "penciler"
+        },
+        {
+          "name": "Sean Mckeever",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41482,
+      "title": "Journey Into Mystery (2011) #625",
+      "number": "625",
+      "url": "https://www.marvel.com/comics/issue/41482/journey_into_mystery_2011_625",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2011-07-13T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 22631,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/5a8459a94ae86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38042,
+      "title": "Fear Itself (2010) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/38042/fear_itself_2010_4",
+      "seriesId": 13691,
+      "seriesName": "Fear Itself (2010 - 2011)",
+      "onSale": "2011-07-06T00:00:00+0000",
+      "mu": "2012-03-13T00:00:00+0000",
+      "digitalId": 22439,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/04/4f7af8b599bbc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36320,
+      "title": "Uncanny X-Men (1963) #540",
+      "number": "540",
+      "url": "https://www.marvel.com/comics/issue/36320/uncanny_x-men_1963_540",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2011-07-06T00:00:00+0000",
+      "mu": "2012-03-14T00:00:00+0000",
+      "digitalId": 22438,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/592d9f68cc4e0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39004,
+      "title": "Fear Itself: Uncanny X-Force (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/39004/fear_itself_uncanny_x-force_2011_2",
+      "seriesId": 14151,
+      "seriesName": "Fear Itself: Uncanny X-Force (2011)",
+      "onSale": "2011-08-10T00:00:00+0000",
+      "mu": "2012-04-10T00:00:00+0000",
+      "digitalId": 23341,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/40/5bb7a89d188d8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39002,
+      "title": "Fear Itself: Uncanny X-Force (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/39002/fear_itself_uncanny_x-force_2011_3",
+      "seriesId": 14151,
+      "seriesName": "Fear Itself: Uncanny X-Force (2011)",
+      "onSale": "2011-09-21T00:00:00+0000",
+      "mu": "2012-04-10T00:00:00+0000",
+      "digitalId": 23998,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/04/5bb7af6e9b97c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Lucas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35256,
+      "title": "New Avengers (2010) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/35256/new_avengers_2010_14",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2011-07-13T00:00:00+0000",
+      "mu": "2012-03-20T00:00:00+0000",
+      "digitalId": 22530,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/577521efdddee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35254,
+      "title": "New Avengers (2010) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/35254/new_avengers_2010_15",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2011-08-10T00:00:00+0000",
+      "mu": "2012-03-27T00:00:00+0000",
+      "digitalId": 23344,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/4f623a0e28189",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35257,
+      "title": "New Avengers (2010) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/35257/new_avengers_2010_16",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2011-09-14T00:00:00+0000",
+      "mu": "2012-03-27T00:00:00+0000",
+      "digitalId": 23856,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/57752c81bb2aa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36330,
+      "title": "Uncanny X-Men (1963) #541",
+      "number": "541",
+      "url": "https://www.marvel.com/comics/issue/36330/uncanny_x-men_1963_541",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2011-07-20T00:00:00+0000",
+      "mu": "2012-03-21T00:00:00+0000",
+      "digitalId": 22695,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/592da1346a586",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38569,
+      "title": "Alpha Flight (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/38569/alpha_flight_2011_2",
+      "seriesId": 13907,
+      "seriesName": "Alpha Flight (2011 - 2012)",
+      "onSale": "2011-07-13T00:00:00+0000",
+      "mu": "2012-08-17T14:24:39+0000",
+      "digitalId": 22506,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/5644e094cf3c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Eaglesham",
+          "role": "penciler"
+        },
+        {
+          "name": "Phil Jimenez",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38565,
+      "title": "Alpha Flight (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/38565/alpha_flight_2011_3",
+      "seriesId": 13907,
+      "seriesName": "Alpha Flight (2011 - 2012)",
+      "onSale": "2011-08-10T00:00:00+0000",
+      "mu": "2012-05-15T00:00:00+0000",
+      "digitalId": 23310,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5644e45ab9ae2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dale Eaglesham",
+          "role": "penciler"
+        },
+        {
+          "name": "Phil Jimenez",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29202,
+      "title": "Avengers (2010) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/29202/avengers_2010_16",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2011-08-17T00:00:00+0000",
+      "mu": "2012-02-28T00:00:00+0000",
+      "digitalId": 23463,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/5a26e326af2af",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41056,
+      "title": "Journey Into Mystery (2011) #626",
+      "number": "626",
+      "url": "https://www.marvel.com/comics/issue/41056/journey_into_mystery_2011_626",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2011-08-17T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 23436,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/5a8461ed5823f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36480,
+      "title": "Avengers Academy (2010) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/36480/avengers_academy_2010_17",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2011-08-03T00:00:00+0000",
+      "mu": "2012-05-18T00:00:00+0000",
+      "digitalId": 23155,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/58d51b4161fb5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Sean Chen",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36479,
+      "title": "Avengers Academy (2010) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/36479/avengers_academy_2010_18",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2011-08-17T00:00:00+0000",
+      "mu": "2012-05-18T00:00:00+0000",
+      "digitalId": 23462,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/58d51c3e65e5e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36504,
+      "title": "New Mutants (2009) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/36504/new_mutants_2009_29",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2011-08-10T00:00:00+0000",
+      "mu": "2012-02-15T00:00:00+0000",
+      "digitalId": 23328,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5155d121dc396",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36503,
+      "title": "New Mutants (2009) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/36503/new_mutants_2009_30",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2011-08-24T00:00:00+0000",
+      "mu": "2012-02-22T00:00:00+0000",
+      "digitalId": 23559,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/50/5155d13157555",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36498,
+      "title": "New Mutants (2009) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/36498/new_mutants_2009_31",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2011-09-28T00:00:00+0000",
+      "mu": "2012-02-22T00:00:00+0000",
+      "digitalId": 24041,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/5155d1c4d3450",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36322,
+      "title": "Uncanny X-Men (1963) #542",
+      "number": "542",
+      "url": "https://www.marvel.com/comics/issue/36322/uncanny_x-men_1963_542",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2011-08-17T00:00:00+0000",
+      "mu": "2012-03-21T00:00:00+0000",
+      "digitalId": 23468,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/00/592da3abc3db8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36327,
+      "title": "Uncanny X-Men (1963) #543",
+      "number": "543",
+      "url": "https://www.marvel.com/comics/issue/36327/uncanny_x-men_1963_543",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2011-09-21T00:00:00+0000",
+      "mu": "2012-03-21T00:00:00+0000",
+      "digitalId": 23927,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/4e73aa6976d75",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36490,
+      "title": "New Mutants (2009) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/36490/new_mutants_2009_32",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2011-10-26T00:00:00+0000",
+      "mu": "2012-02-22T00:00:00+0000",
+      "digitalId": 24482,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5155d1d91cdbf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Pearson",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29203,
+      "title": "Avengers (2010) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/29203/avengers_2010_17",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2011-09-21T00:00:00+0000",
+      "mu": "2012-03-06T00:00:00+0000",
+      "digitalId": 23888,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/4e78a736b697b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38567,
+      "title": "Alpha Flight (2011) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/38567/alpha_flight_2011_4",
+      "seriesId": 13907,
+      "seriesName": "Alpha Flight (2011 - 2012)",
+      "onSale": "2011-09-14T00:00:00+0000",
+      "mu": "2012-05-15T00:00:00+0000",
+      "digitalId": 23813,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/4e67d9012950d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 29770,
+      "title": "Herc (2010) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/29770/herc_2010_5",
+      "seriesId": 9898,
+      "seriesName": "Herc (2010 - 2011)",
+      "onSale": "2011-07-20T00:00:00+0000",
+      "mu": "2012-03-26T00:00:00+0000",
+      "digitalId": 22692,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/6000a34a4f895",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Horn",
+          "role": "penciler"
+        },
+        {
+          "name": "Neil Edwards",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38029,
+      "title": "Fear Itself (2010) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/38029/fear_itself_2010_5",
+      "seriesId": 13691,
+      "seriesName": "Fear Itself (2010 - 2011)",
+      "onSale": "2011-08-10T00:00:00+0000",
+      "mu": "2012-03-23T00:00:00+0000",
+      "digitalId": 23338,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/40/56310efda1aaa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38494,
+      "title": "Fear Itself: The Home Front (2010) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/38494/fear_itself_the_home_front_2010_5",
+      "seriesId": 13881,
+      "seriesName": "Fear Itself: The Home Front (2010)",
+      "onSale": "2011-08-17T00:00:00+0000",
+      "mu": "2012-03-23T00:00:00+0000",
+      "digitalId": 23443,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/c0/5bb50bf32ca75",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "M.C. Wyman",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Mayhew",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38496,
+      "title": "Fear Itself: The Home Front (2010) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/38496/fear_itself_the_home_front_2010_6",
+      "seriesId": 13881,
+      "seriesName": "Fear Itself: The Home Front (2010)",
+      "onSale": "2011-09-21T00:00:00+0000",
+      "mu": "2012-03-26T00:00:00+0000",
+      "digitalId": 24001,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/5bb51ba4988f7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Alessandro Vitti",
+          "role": "writer"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        },
+        {
+          "name": "Elliott Kalan",
+          "role": "writer"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Howard Chaykin",
+          "role": "writer"
+        },
+        {
+          "name": "Mike Mayhew",
+          "role": "writer"
+        },
+        {
+          "name": "Ty Templeton",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29771,
+      "title": "Herc (2010) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/29771/herc_2010_6",
+      "seriesId": 9898,
+      "seriesName": "Herc (2010 - 2011)",
+      "onSale": "2011-08-03T00:00:00+0000",
+      "mu": "2012-03-26T00:00:00+0000",
+      "digitalId": 23152,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/b0/6000a34a4dc00",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cory Hamscher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Horn",
+          "role": "penciler"
+        },
+        {
+          "name": "Neil Edwards",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38979,
+      "title": "Fear Itself: Black Widow (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38979/fear_itself_black_widow_2011_1",
+      "seriesId": 14104,
+      "seriesName": "Fear Itself: Black Widow (2011)",
+      "onSale": "2011-06-29T00:00:00+0000",
+      "mu": "2012-04-04T00:00:00+0000",
+      "digitalId": 22097,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/4f7de0bd64277",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Michael Ryan",
+          "role": "penciler"
+        },
+        {
+          "name": "PETER VUONG NGUYEN",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 31538,
+      "title": "Invincible Iron Man (2008) #506",
+      "number": "506",
+      "url": "https://www.marvel.com/comics/issue/31538/invincible_iron_man_2008_506",
+      "seriesId": 4889,
+      "seriesName": "Invincible Iron Man (2008 - 2012)",
+      "onSale": "2011-07-20T00:00:00+0000",
+      "mu": "2012-02-29T00:00:00+0000",
+      "digitalId": 22680,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/4f638ab3be090",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31541,
+      "title": "Invincible Iron Man (2008) #507",
+      "number": "507",
+      "url": "https://www.marvel.com/comics/issue/31541/invincible_iron_man_2008_507",
+      "seriesId": 4889,
+      "seriesName": "Invincible Iron Man (2008 - 2012)",
+      "onSale": "2011-08-17T00:00:00+0000",
+      "mu": "2012-04-26T00:00:00+0000",
+      "digitalId": 23439,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/4fa923f785bf0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38941,
+      "title": "Fear Itself: The Deep (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38941/fear_itself_the_deep_2011_1",
+      "seriesId": 14059,
+      "seriesName": "Fear Itself: The Deep (2011)",
+      "onSale": "2011-06-01T00:00:00+0000",
+      "mu": "2012-04-06T00:00:00+0000",
+      "digitalId": 21277,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5bb3ccf0d5718",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dave Meikis",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Meikis",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lee Garbett",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38942,
+      "title": "Fear Itself: The Deep (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/38942/fear_itself_the_deep_2011_2",
+      "seriesId": 14059,
+      "seriesName": "Fear Itself: The Deep (2011)",
+      "onSale": "2011-07-27T00:00:00+0000",
+      "mu": "2012-04-06T00:00:00+0000",
+      "digitalId": 22982,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/b0/5bb4b3c16b25e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dave Meikis",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Meikis",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lee Garbett",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38949,
+      "title": "Fear Itself: The Deep (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/38949/fear_itself_the_deep_2011_3",
+      "seriesId": 14059,
+      "seriesName": "Fear Itself: The Deep (2011)",
+      "onSale": "2011-08-31T00:00:00+0000",
+      "mu": "2012-04-09T00:00:00+0000",
+      "digitalId": 23704,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/5bb4c26cbdb98",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Meikis",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Lucas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lee Garbett",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38948,
+      "title": "Fear Itself: The Deep (2011) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/38948/fear_itself_the_deep_2011_4",
+      "seriesId": 14059,
+      "seriesName": "Fear Itself: The Deep (2011)",
+      "onSale": "2011-09-28T00:00:00+0000",
+      "mu": "2012-04-09T00:00:00+0000",
+      "digitalId": 24038,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/e0/5bb4ca7ec0cc7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dave Meikis",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Meikis",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Lucas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lee Garbett",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39005,
+      "title": "Tomb of Dracula Presents: Throne of Blood (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/39005/tomb_of_dracula_presents_throne_of_blood_2011_1",
+      "seriesId": 14153,
+      "seriesName": "Tomb of Dracula Presents: Throne of Blood (2011)",
+      "onSale": "2011-04-27T00:00:00+0000",
+      "mu": "2023-04-20T00:00:00+0000",
+      "digitalId": 20769,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/60/4db0a40c21079",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Goran Parlov",
+          "role": "penciler"
+        },
+        {
+          "name": "Victor Gischler",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39751,
+      "title": "Hulk Vs. Dracula (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/39751/hulk_vs_dracula_2011_1",
+      "seriesId": 14697,
+      "seriesName": "Hulk Vs. Dracula (2011)",
+      "onSale": "2011-09-14T00:00:00+0000",
+      "mu": "2012-09-12T00:00:00+0000",
+      "digitalId": 23866,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5bbb5c647a2c8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Babinski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gabriele Dell'otto",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Victor Gischler",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39752,
+      "title": "Hulk Vs. Dracula (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/39752/hulk_vs_dracula_2011_2",
+      "seriesId": 14697,
+      "seriesName": "Hulk Vs. Dracula (2011)",
+      "onSale": "2011-09-28T00:00:00+0000",
+      "mu": "2012-09-12T00:00:00+0000",
+      "digitalId": 24089,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5bbb630b66e91",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Babinski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gabriele Dell'otto",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Victor Gischler",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39750,
+      "title": "Hulk Vs. Dracula (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/39750/hulk_vs_dracula_2011_3",
+      "seriesId": 14697,
+      "seriesName": "Hulk Vs. Dracula (2011)",
+      "onSale": "2011-10-12T00:00:00+0000",
+      "mu": "2012-09-12T00:00:00+0000",
+      "digitalId": 24292,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5bbb6908750a7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Babinski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gabriele Dell'otto",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Victor Gischler",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36560,
+      "title": "Journey Into Mystery (2011) #627",
+      "number": "627",
+      "url": "https://www.marvel.com/comics/issue/36560/journey_into_mystery_2011_627",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2011-09-14T00:00:00+0000",
+      "mu": "2012-07-11T00:00:00+0000",
+      "digitalId": 23861,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/5a8476f45c045",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Richard Elson",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39902,
+      "title": "Fear Itself: Monkey King (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/39902/fear_itself_monkey_king_2011_1",
+      "seriesId": 14800,
+      "seriesName": "Fear Itself: Monkey King (2011)",
+      "onSale": "2011-09-14T00:00:00+0000",
+      "mu": "2017-05-15T00:00:00+0000",
+      "digitalId": 23716,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/5bb6689b52aec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Doe",
+          "role": "penciler"
+        },
+        {
+          "name": "Joshua Hale Fialkov",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36484,
+      "title": "Avengers Academy (2010) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/36484/avengers_academy_2010_19",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2011-09-28T00:00:00+0000",
+      "mu": "2012-05-18T00:00:00+0000",
+      "digitalId": 24028,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/58d51d198fbd4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31542,
+      "title": "Invincible Iron Man (2008) #508",
+      "number": "508",
+      "url": "https://www.marvel.com/comics/issue/31542/invincible_iron_man_2008_508",
+      "seriesId": 4889,
+      "seriesName": "Invincible Iron Man (2008 - 2012)",
+      "onSale": "2011-09-21T00:00:00+0000",
+      "mu": "2012-04-26T00:00:00+0000",
+      "digitalId": 23895,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/5900e48ce0927",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38045,
+      "title": "Fear Itself (2010) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/38045/fear_itself_2010_6",
+      "seriesId": 13691,
+      "seriesName": "Fear Itself (2010 - 2011)",
+      "onSale": "2011-09-14T00:00:00+0000",
+      "mu": "2012-03-23T00:00:00+0000",
+      "digitalId": 23816,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/4e68c38da4b74",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36557,
+      "title": "Journey Into Mystery (2011) #628",
+      "number": "628",
+      "url": "https://www.marvel.com/comics/issue/36557/journey_into_mystery_2011_628",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2011-09-28T00:00:00+0000",
+      "mu": "2012-07-11T00:00:00+0000",
+      "digitalId": 24069,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/5a848e1732731",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Allen Martinez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37344,
+      "title": "Secret Avengers (2010) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/37344/secret_avengers_2010_15",
+      "seriesId": 9799,
+      "seriesName": "Secret Avengers (2010 - 2012)",
+      "onSale": "2011-07-27T00:00:00+0000",
+      "mu": "2012-05-30T00:00:00+0000",
+      "digitalId": 22882,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/578f813decb06",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adi Granov",
+          "role": "penciler"
+        },
+        {
+          "name": "Scot George Eaton",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38493,
+      "title": "Fear Itself: The Home Front (2010) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/38493/fear_itself_the_home_front_2010_7",
+      "seriesId": 13881,
+      "seriesName": "Fear Itself: The Home Front (2010)",
+      "onSale": "2011-10-19T00:00:00+0000",
+      "mu": "2012-04-09T00:00:00+0000",
+      "digitalId": 24373,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/5bb5258165e9c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Alessandro Vitti",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Chaykin",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Mayhew",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31544,
+      "title": "Invincible Iron Man (2008) #509",
+      "number": "509",
+      "url": "https://www.marvel.com/comics/issue/31544/invincible_iron_man_2008_509",
+      "seriesId": 4889,
+      "seriesName": "Invincible Iron Man (2008 - 2012)",
+      "onSale": "2011-10-19T00:00:00+0000",
+      "mu": "2012-04-26T00:00:00+0000",
+      "digitalId": 24346,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/517abf9a23eb1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38028,
+      "title": "Fear Itself (2010) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/38028/fear_itself_2010_7",
+      "seriesId": 13691,
+      "seriesName": "Fear Itself (2010 - 2011)",
+      "onSale": "2011-10-19T00:00:00+0000",
+      "mu": "2012-04-05T00:00:00+0000",
+      "digitalId": 24343,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/4f7ddfc62178b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 64,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36555,
+      "title": "Journey Into Mystery (2011) #629",
+      "number": "629",
+      "url": "https://www.marvel.com/comics/issue/36555/journey_into_mystery_2011_629",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2011-10-19T00:00:00+0000",
+      "mu": "2012-07-11T00:00:00+0000",
+      "digitalId": 24349,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/04/5a7ddea4e88e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Allen Martinez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36487,
+      "title": "Avengers Academy (2010) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/36487/avengers_academy_2010_20",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2011-10-26T00:00:00+0000",
+      "mu": "2012-05-18T00:00:00+0000",
+      "digitalId": 24500,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5a2708bb7fd3c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36553,
+      "title": "Journey Into Mystery (2011) #630",
+      "number": "630",
+      "url": "https://www.marvel.com/comics/issue/36553/journey_into_mystery_2011_630",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2011-10-26T00:00:00+0000",
+      "mu": "2012-11-19T00:00:00+0000",
+      "digitalId": 24481,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/5a7df8cc45755",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Richard Elson",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38210,
+      "title": "The Mighty Thor (2011) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/38210/the_mighty_thor_2011_7",
+      "seriesId": 13757,
+      "seriesName": "The Mighty Thor (2011 - 2012)",
+      "onSale": "2011-10-26T00:00:00+0000",
+      "mu": "2013-01-21T00:00:00+0000",
+      "digitalId": 24299,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/50/5644ddeb9acad",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38452,
+      "title": "Fear Itself: Fellowship of Fear (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38452/fear_itself_fellowship_of_fear_2011_1",
+      "seriesId": 13857,
+      "seriesName": "Fear Itself: Fellowship of Fear (2011)",
+      "onSale": "2011-08-10T00:00:00+0000",
+      "mu": "2012-08-15T00:00:00+0000",
+      "digitalId": 23340,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/5bb62466e1099",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Crossley",
+          "role": "penciler"
+        },
+        {
+          "name": "Patrick Scherberger",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Garcia",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29204,
+      "title": "Avengers (2010) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/29204/avengers_2010_18",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2011-10-19T00:00:00+0000",
+      "mu": "2012-05-18T00:00:00+0000",
+      "digitalId": 24350,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/51685b56ac2e5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39953,
+      "title": "Fear Itself: The Fearless (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/39953/fear_itself_the_fearless_2011_1",
+      "seriesId": 14804,
+      "seriesName": "Fear Itself: The Fearless (2011 - 2012)",
+      "onSale": "2011-10-19T00:00:00+0000",
+      "mu": "2012-11-02T00:00:00+0000",
+      "digitalId": 24186,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/5bb647436763c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Lanning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Pelletier",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36489,
+      "title": "Avengers Academy (2010) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/36489/avengers_academy_2010_21",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2011-11-02T00:00:00+0000",
+      "mu": "2012-05-21T00:00:00+0000",
+      "digitalId": 24546,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/58d27e71339e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rodin Esquejo",
+          "role": "penciler"
+        },
+        {
+          "name": "Sean Chen",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39956,
+      "title": "Fear Itself: The Fearless (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/39956/fear_itself_the_fearless_2011_2",
+      "seriesId": 14804,
+      "seriesName": "Fear Itself: The Fearless (2011 - 2012)",
+      "onSale": "2011-11-02T00:00:00+0000",
+      "mu": "2012-11-05T00:00:00+0000",
+      "digitalId": 24454,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/5bb657733d071",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Lanning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Pelletier",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37683,
+      "title": "Journey Into Mystery (2011) #631",
+      "number": "631",
+      "url": "https://www.marvel.com/comics/issue/37683/journey_into_mystery_2011_631",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2011-11-09T00:00:00+0000",
+      "mu": "2012-04-08T00:00:00+0000",
+      "digitalId": 24688,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/5a7e064964a20",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Allen Martinez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeffrey Huet",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41351,
+      "title": "Battle Scars (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/41351/battle_scars_2011_1",
+      "seriesId": 15370,
+      "seriesName": "Battle Scars (2011 - 2012)",
+      "onSale": "2011-11-09T00:00:00+0000",
+      "mu": "2012-11-23T00:00:00+0000",
+      "digitalId": 24661,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/d0/4ea9adac850ba",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jason Paz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlo Pagulayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Scot George Eaton",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42180,
+      "title": "Incredible Hulk (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/42180/incredible_hulk_2011_2",
+      "seriesId": 14876,
+      "seriesName": "Incredible Hulk (2011 - 2012)",
+      "onSale": "2011-11-09T00:00:00+0000",
+      "mu": "2012-10-02T00:00:00+0000",
+      "digitalId": 24571,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/51965eaf266eb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Don Ho",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Weems",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Top Cow Rick Basaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35225,
+      "title": "Avengers (2010) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/35225/avengers_2010_19",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2011-11-16T00:00:00+0000",
+      "mu": "2012-05-17T00:00:00+0000",
+      "digitalId": 24743,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/51685b4f4f6a6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 36485,
+      "title": "Avengers Academy (2010) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/36485/avengers_academy_2010_22",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2011-11-16T00:00:00+0000",
+      "mu": "2012-06-29T00:00:00+0000",
+      "digitalId": 24748,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/51cca86a7a8d9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rebecca Buchman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Chen",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39955,
+      "title": "Fear Itself: The Fearless (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/39955/fear_itself_the_fearless_2011_3",
+      "seriesId": 14804,
+      "seriesName": "Fear Itself: The Fearless (2011 - 2012)",
+      "onSale": "2011-11-16T00:00:00+0000",
+      "mu": "2012-11-06T00:00:00+0000",
+      "digitalId": 24715,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/52c5aaf7b6f66",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Lanning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Pelletier",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31546,
+      "title": "Invincible Iron Man (2008) #510",
+      "number": "510",
+      "url": "https://www.marvel.com/comics/issue/31546/invincible_iron_man_2008_510",
+      "seriesId": 4889,
+      "seriesName": "Invincible Iron Man (2008 - 2012)",
+      "onSale": "2011-11-23T00:00:00+0000",
+      "mu": "2013-01-11T14:25:21+0000",
+      "digitalId": 24837,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/90/517abfa4307b1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38208,
+      "title": "The Mighty Thor (2011) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/38208/the_mighty_thor_2011_8",
+      "seriesId": 13757,
+      "seriesName": "The Mighty Thor (2011 - 2012)",
+      "onSale": "2011-11-23T00:00:00+0000",
+      "mu": "2013-01-22T00:00:00+0000",
+      "digitalId": 24799,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/52c5a9e7721d6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pasqual Ferry",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 39757,
+      "title": "Defenders (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/39757/defenders_2011_1",
+      "seriesId": 14701,
+      "seriesName": "Defenders (2011 - 2012)",
+      "onSale": "2011-12-07T00:00:00+0000",
+      "mu": "2013-01-25T00:00:00+0000",
+      "digitalId": 24947,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/51a5172d8e680",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39958,
+      "title": "Fear Itself: The Fearless (2011) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/39958/fear_itself_the_fearless_2011_4",
+      "seriesId": 14804,
+      "seriesName": "Fear Itself: The Fearless (2011 - 2012)",
+      "onSale": "2011-12-07T00:00:00+0000",
+      "mu": "2012-11-07T00:00:00+0000",
+      "digitalId": 24948,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/52c5ab070ee25",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Pelletier",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36488,
+      "title": "Avengers Academy (2010) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/36488/avengers_academy_2010_23",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2011-12-14T00:00:00+0000",
+      "mu": "2012-06-29T00:00:00+0000",
+      "digitalId": 25024,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/a0/51cca861e7100",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37682,
+      "title": "Journey Into Mystery (2011) #632",
+      "number": "632",
+      "url": "https://www.marvel.com/comics/issue/37682/journey_into_mystery_2011_632",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2011-12-14T00:00:00+0000",
+      "mu": "2012-10-25T00:00:00+0000",
+      "digitalId": 24992,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/5a7e103877d35",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41350,
+      "title": "Battle Scars (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/41350/battle_scars_2011_2",
+      "seriesId": 15370,
+      "seriesName": "Battle Scars (2011 - 2012)",
+      "onSale": "2011-12-14T00:00:00+0000",
+      "mu": "2012-11-26T00:00:00+0000",
+      "digitalId": 24995,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/51e3ff2db800b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlo Pagulayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        },
+        {
+          "name": "Scot George Eaton",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31549,
+      "title": "Invincible Iron Man (2008) #511",
+      "number": "511",
+      "url": "https://www.marvel.com/comics/issue/31549/invincible_iron_man_2008_511",
+      "seriesId": 4889,
+      "seriesName": "Invincible Iron Man (2008 - 2012)",
+      "onSale": "2011-12-21T00:00:00+0000",
+      "mu": "2012-07-31T00:00:00+0000",
+      "digitalId": 25094,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/517abfae35831",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Salvador Larroca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35227,
+      "title": "Avengers (2010) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/35227/avengers_2010_20",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2011-12-21T00:00:00+0000",
+      "mu": "2012-06-28T00:00:00+0000",
+      "digitalId": 25098,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/51685b3f230ab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39954,
+      "title": "Fear Itself: The Fearless (2011) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/39954/fear_itself_the_fearless_2011_5",
+      "seriesId": 14804,
+      "seriesName": "Fear Itself: The Fearless (2011 - 2012)",
+      "onSale": "2011-12-21T00:00:00+0000",
+      "mu": "2011-12-21T00:00:00+0000",
+      "digitalId": 25057,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/52c5ab13a2449",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Lanning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Pelletier",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38212,
+      "title": "The Mighty Thor (2011) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/38212/the_mighty_thor_2011_9",
+      "seriesId": 13757,
+      "seriesName": "The Mighty Thor (2011 - 2012)",
+      "onSale": "2011-12-28T00:00:00+0000",
+      "mu": "2013-01-25T00:00:00+0000",
+      "digitalId": 25152,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/52c5aa4e929bc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38380,
+      "title": "Captain America (2011) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/38380/captain_america_2011_6",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2011-12-28T00:00:00+0000",
+      "mu": "2013-02-08T00:00:00+0000",
+      "digitalId": 25147,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/5168545f3df6f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36486,
+      "title": "Avengers Academy (2010) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/36486/avengers_academy_2010_24",
+      "seriesId": 9086,
+      "seriesName": "Avengers Academy (2010 - 2012)",
+      "onSale": "2012-01-04T00:00:00+0000",
+      "mu": "2012-06-29T00:00:00+0000",
+      "digitalId": 25263,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/51cca9810c290",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cory Hamscher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rodin Esquejo",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Grummett",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39762,
+      "title": "Defenders (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/39762/defenders_2011_2",
+      "seriesId": 14701,
+      "seriesName": "Defenders (2011 - 2012)",
+      "onSale": "2012-01-04T00:00:00+0000",
+      "mu": "2013-01-28T00:00:00+0000",
+      "digitalId": 25196,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/51a517158610a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37681,
+      "title": "Journey Into Mystery (2011) #633",
+      "number": "633",
+      "url": "https://www.marvel.com/comics/issue/37681/journey_into_mystery_2011_633",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2012-01-11T00:00:00+0000",
+      "mu": "2012-07-11T00:00:00+0000",
+      "digitalId": 25208,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/c0/5a81a551dcfba",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38391,
+      "title": "Captain America (2011) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/38391/captain_america_2011_7",
+      "seriesId": 13830,
+      "seriesName": "Captain America (2011 - 2012)",
+      "onSale": "2012-01-11T00:00:00+0000",
+      "mu": "2013-02-11T00:00:00+0000",
+      "digitalId": 25202,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/b0/59b6d9459756c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41349,
+      "title": "Battle Scars (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/41349/battle_scars_2011_3",
+      "seriesId": 15370,
+      "seriesName": "Battle Scars (2011 - 2012)",
+      "onSale": "2012-01-11T00:00:00+0000",
+      "mu": "2012-11-27T00:00:00+0000",
+      "digitalId": 25205,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/515b3495b4367",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 35229,
+      "title": "Avengers (2010) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/35229/avengers_2010_21",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2012-01-18T00:00:00+0000",
+      "mu": "2012-06-28T00:00:00+0000",
+      "digitalId": 25321,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/03/51685b30577d1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40224,
+      "title": "Invincible Iron Man (2008) #512",
+      "number": "512",
+      "url": "https://www.marvel.com/comics/issue/40224/invincible_iron_man_2008_512",
+      "seriesId": 4889,
+      "seriesName": "Invincible Iron Man (2008 - 2012)",
+      "onSale": "2012-01-18T00:00:00+0000",
+      "mu": "2012-07-31T00:00:00+0000",
+      "digitalId": 25317,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/517ac04f79e34",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38214,
+      "title": "The Mighty Thor (2011) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/38214/the_mighty_thor_2011_10",
+      "seriesId": 13757,
+      "seriesName": "The Mighty Thor (2011 - 2012)",
+      "onSale": "2012-01-25T00:00:00+0000",
+      "mu": "2013-01-28T00:00:00+0000",
+      "digitalId": 25329,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/56bb6f0daec29",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38055,
+      "title": "Journey Into Mystery (2011) #634",
+      "number": "634",
+      "url": "https://www.marvel.com/comics/issue/38055/journey_into_mystery_2011_634",
+      "seriesId": 14764,
+      "seriesName": "Journey Into Mystery (2011 - 2013)",
+      "onSale": "2012-02-08T00:00:00+0000",
+      "mu": "2012-10-29T00:00:00+0000",
+      "digitalId": 25428,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/5a81b48d2bb80",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40226,
+      "title": "Invincible Iron Man (2008) #513",
+      "number": "513",
+      "url": "https://www.marvel.com/comics/issue/40226/invincible_iron_man_2008_513",
+      "seriesId": 4889,
+      "seriesName": "Invincible Iron Man (2008 - 2012)",
+      "onSale": "2012-02-15T00:00:00+0000",
+      "mu": "2012-10-03T00:00:00+0000",
+      "digitalId": 25573,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/517ac0652d637",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38207,
+      "title": "The Mighty Thor (2011) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/38207/the_mighty_thor_2011_11",
+      "seriesId": 13757,
+      "seriesName": "The Mighty Thor (2011 - 2012)",
+      "onSale": "2012-02-22T00:00:00+0000",
+      "mu": "2013-01-29T00:00:00+0000",
+      "digitalId": 25594,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/80/56bba482aa6a0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}
