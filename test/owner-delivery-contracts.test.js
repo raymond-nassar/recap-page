@@ -8,6 +8,7 @@ import { buildComparisonReport } from '../scripts/lib/cbh-overlap.mjs';
 import { loadCurrentOwnerLibrary } from '../scripts/lib/owner-current-library.mjs';
 import { withRetiredOrders } from './helpers/mcu-editorial-history.mjs';
 import { beforeIdentityOrders, identityRevisions } from './helpers/owner-identity-history.mjs';
+import { beforePublishedCorrectionManifest, beforePublishedCorrectionOrders } from './helpers/published-correction-history.mjs';
 import {
   assertCurrentReadingRoster, currentReadingCensus, registeredCatalogAdditionIds, registeredOwnerContracts,
   registeredCuratedGuides,
@@ -109,9 +110,15 @@ async function expandedReviewFixture(id) {
   const contract = structuredClone(original);
   const mappingPath = `scripts/data/owner-mappings/${contract.id}.json`;
   const reportPath = `scripts/data/owner-overlaps/${contract.id}.json`;
-  const [mapping, report, library] = await Promise.all([
+  const [mapping, report, currentLibrary] = await Promise.all([
     json(mappingPath), json(reportPath), loadCurrentOwnerLibrary(contract.id),
   ]);
+  // The helper reads every owner review as signed before item F, so this one is signed there too.
+  const library = {
+    ...currentLibrary,
+    manifest: beforePublishedCorrectionManifest(currentLibrary.manifest),
+    orders: beforePublishedCorrectionOrders(currentLibrary.orders),
+  };
   const recordedIds = new Set(report.comparisons.map(({ orderId }) => orderId));
   const cbh = contract.sourceProvider === 'comic-book-herald';
   const publication = identityRevisions.guides.filter((revision) =>

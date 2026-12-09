@@ -40,7 +40,9 @@ import {
 import { wolverineLibraryAtReview } from './wolverine-correction-history.mjs';
 import { descriptionManifestAtReview } from './reading-list-correction-history.mjs';
 import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from './deadpool-additions-history.mjs';
-import { beforePublishedCorrectionOrders } from './published-correction-history.mjs';
+import {
+  beforePublishedCorrectionManifest, beforePublishedCorrectionOrders, beforePublishedCorrectionText,
+} from './published-correction-history.mjs';
 import { assertInstallmentLaterPeer, beforeInstallmentOwnerManifest } from './modern-timeline-installment-history.mjs';
 
 const hash = (value) => createHash('sha256').update(value).digest('hex');
@@ -54,7 +56,7 @@ function digestAtRecordedDepth(manifest, expectedDigest, calculate) {
 // Every recorded owner review predates item F, so its four signed vectors are restored first.
 const libraryAtTieInApproval = (library, contract) => ({
   ...library,
-  manifest: tieInManifestAtApproval(library.manifest, contract),
+  manifest: tieInManifestAtApproval(beforePublishedCorrectionManifest(library.manifest), contract),
   orders: tieInOrdersAtApproval(beforePublishedCorrectionOrders(library.orders), contract),
 });
 
@@ -242,12 +244,29 @@ export async function assertOwnerDeliveryContract(contract, {
   };
   // Every review recorded before Team-Up #9 joined the Intro saw the 121-comic Intro. Today's Intro
   // is used only when the report's own digest names it, as a review made after the change would.
-  const today = reviewedLibrary(reviewedManifest, reviewedOrders);
-  const review = today.matchedManifest ? today : reviewedLibrary(
-    { ...reviewedManifest, lists: reviewedManifest.lists.map(beforeUltimateIntroEntry) },
-    reviewedOrders.map((row) => (row.orderId === 'ultimate-marvel-intro'
+  const beforeIntro = (manifest, orders) => [
+    { ...manifest, lists: manifest.lists.map(beforeUltimateIntroEntry) },
+    orders.map((row) => (row.orderId === 'ultimate-marvel-intro'
       ? { ...row, issueIds: beforeUltimateIntroIssueIds(row.issueIds) } : row)),
-  );
+  ];
+  // A review signed before the owner's seven Deadpool additions matched its description layer
+  // against the sealed 38-row guide, so the additions are removed before that layer is matched, and
+  // only a candidate that restores the review's own digest is kept.
+  const withoutDeadpoolAdditions = (manifest, orders) => [
+    beforeDeadpoolAdditionsManifest(manifest), beforeDeadpoolAdditionsOrders(orders),
+  ];
+  const candidates = [
+    [reviewedManifest, reviewedOrders],
+    withoutDeadpoolAdditions(reviewedManifest, reviewedOrders),
+    beforeIntro(reviewedManifest, reviewedOrders),
+    withoutDeadpoolAdditions(...beforeIntro(reviewedManifest, reviewedOrders)),
+  ];
+  let review = null;
+  for (const [manifest, orders] of candidates) {
+    review = reviewedLibrary(manifest, orders);
+    if (review.matchedManifest) break;
+  }
+  if (!review.matchedManifest) review = reviewedLibrary(...candidates[2]);
   const wolverineLibrary = review.at;
   const { manifest: liveRecordedManifest, orders: liveRecordedOrders } = wolverineLibrary;
   const expandedReview = Boolean(review.matchedManifest);
@@ -353,10 +372,14 @@ async function assertCbhOwnerBaselineContract(contract, { root, text, json, peer
     json(`scripts/data/owner-packets/${id}.json`),
     json(`scripts/data/owner-mappings/${id}.json`),
     json(`scripts/data/owner-overlaps/${id}.json`),
-    text(`src/data/orders/${id}.md`).then((value) => tieInChecklistAtApproval(id, value, contract)),
+    text(`src/data/orders/${id}.md`).then((value) => tieInChecklistAtApproval(id,
+      beforePublishedCorrectionText(`src/data/orders/${id}.md`, value), contract)),
     json('src/data/curated-lists.json'), json('src/data/catalog.json'),
   ]);
-  const payload = await json(`src/data/${packet.proposedManifest.out}`);
+  const payloadFile = `src/data/${packet.proposedManifest.out}`;
+  const payload = await json(payloadFile);
+  // The captured baseline predates item F, so only its signed result is mapped back for that check.
+  const baselinePayload = JSON.parse(beforePublishedCorrectionText(payloadFile, JSON.stringify(payload)));
   const originalPacket = await json(`scripts/data/cbh-packets/${id}.json`);
   const originalMapping = await json(`scripts/data/cbh-mappings/${id}.json`);
   assert.deepEqual(packet.sourceReview, originalPacket.sourceReview);
@@ -373,11 +396,11 @@ async function assertCbhOwnerBaselineContract(contract, { root, text, json, peer
   assert.equal(packet.sourceIssueBearingBlocksSha256, contract.sourceIssueBearingBlocksSha256);
   assert.deepEqual(sourceCountsForPacket(packet), contract.sourceCounts);
   assertMappingMatchesPacketOccurrences(packet, mapping);
-  assertCbhBaselinePayload(contract, mapping, payload, markdown);
+  assertCbhBaselinePayload(contract, mapping, baselinePayload, markdown);
   assert.equal(descriptionRevisions.undoEntry(payload).description, contract.description);
   assert.equal(payload.sourceOrigin, contract.sourceOrigin);
   assert.equal(contract.sourceOrigin, CBH_SOURCE_PROVIDER.sourceOrigin);
-  const approvalManifest = tieInManifestAtApproval(manifest, contract);
+  const approvalManifest = tieInManifestAtApproval(beforePublishedCorrectionManifest(manifest), contract);
   const approvalEntry = withoutDiscoveryTags(descriptionRevisions.undoEntry(
     approvalManifest.lists.find((entry) => entry.id === id),
   ));
