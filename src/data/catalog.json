@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T08:08:31.318Z",
+  "generatedAt": "2026-12-09T08:56:29.176Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -64,7 +64,10 @@
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
-      "characters": [],
+      "characters": [
+        "Sin",
+        "Odin"
+      ],
       "keywords": [],
       "group": null,
       "groupName": null,
@@ -348,7 +351,13 @@
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 1,
-      "characters": [],
+      "characters": [
+        "Avengers",
+        "X-Men",
+        "Phoenix",
+        "Cyclops",
+        "Iron Man"
+      ],
       "keywords": [],
       "group": null,
       "groupName": null,
@@ -532,7 +541,10 @@
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 1,
-      "characters": [],
+      "characters": [
+        "Ultron",
+        "Spider-Man"
+      ],
       "keywords": [],
       "group": null,
       "groupName": null,
@@ -607,7 +619,11 @@
       "emptyRecordCount": 0,
       "ownerConfirmedIdentityCount": 2,
       "collections": 15,
-      "characters": [],
+      "characters": [
+        "Thanos",
+        "Avengers",
+        "Captain America"
+      ],
       "keywords": [],
       "group": null,
       "groupName": null,
@@ -3422,6 +3438,7 @@
         "phoenix-saga",
         "dark-phoenix-saga",
         "days-of-future-past",
+        "wolverine-1982",
         "marvel-super-heroes-secret-wars"
       ],
       "count": 319,
@@ -3476,6 +3493,7 @@
       "contains": [
         "dark-phoenix-saga",
         "days-of-future-past",
+        "wolverine-1982",
         "marvel-super-heroes-secret-wars"
       ],
       "count": 188,
@@ -3533,7 +3551,8 @@
         "epic"
       ],
       "contains": [
-        "kree-skrull-war"
+        "kree-skrull-war",
+        "silver-surfer-thanos-quest"
       ],
       "count": 74,
       "placeholderCount": 0,
@@ -5435,6 +5454,7 @@
       "contains": [
         "civil-war-essential",
         "marvel-knights-to-planet-x-50",
+        "avengers-ultron-unlimited",
         "avengers-disassembled"
       ],
       "count": 497,
@@ -7479,6 +7499,9 @@
         "comedy",
         "science-fiction"
       ],
+      "contains": [
+        "weapon-x-1991"
+      ],
       "count": 43,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -7886,7 +7909,8 @@
         "dark"
       ],
       "contains": [
-        "marvel-super-heroes-secret-wars"
+        "marvel-super-heroes-secret-wars",
+        "avengers-ultron-unlimited"
       ],
       "count": 91,
       "placeholderCount": 0,
@@ -8243,6 +8267,7 @@
         "Jim Starlin"
       ],
       "contains": [
+        "silver-surfer-thanos-quest",
         "blood-and-thunder"
       ],
       "count": 225,
@@ -8657,6 +8682,7 @@
       ],
       "contains": [
         "thanos-war",
+        "silver-surfer-thanos-quest",
         "blood-and-thunder"
       ],
       "count": 272,
@@ -8704,7 +8730,8 @@
         "comedy"
       ],
       "contains": [
-        "civil-war-essential"
+        "civil-war-essential",
+        "avengers-ultron-unlimited"
       ],
       "count": 389,
       "placeholderCount": 0,
@@ -8817,7 +8844,9 @@
         "hunt-for-wolverine",
         "house-of-m-essential",
         "phoenix-saga",
+        "wolverine-1982",
         "fatal-attractions",
+        "wolverine-1988-100",
         "marvel-knights-to-planet-x-05",
         "marvel-knights-to-planet-x-15",
         "marvel-knights-to-planet-x-29",
@@ -8936,6 +8965,7 @@
         "imperial",
         "planet-hulk",
         "marvel-super-heroes-secret-wars",
+        "hulk-future-imperfect-1992",
         "marvel-knights-to-planet-x-17",
         "marvel-knights-to-planet-x-25",
         "marvel-knights-to-planet-x-31",
@@ -9519,6 +9549,7 @@
         "science-fiction"
       ],
       "contains": [
+        "inhumans-1998",
         "silent-war"
       ],
       "count": 255,
@@ -9621,6 +9652,7 @@
         "phoenix-saga",
         "dark-phoenix-saga",
         "days-of-future-past",
+        "wolverine-1982",
         "fatal-attractions",
         "magneto-war"
       ],
@@ -9798,6 +9830,7 @@
         "phoenix-saga",
         "dark-phoenix-saga",
         "days-of-future-past",
+        "wolverine-1982",
         "mutant-massacre"
       ],
       "count": 258,
@@ -10643,7 +10676,8 @@
       ],
       "contains": [
         "immortal-hulk",
-        "planet-hulk"
+        "planet-hulk",
+        "hulk-future-imperfect-1992"
       ],
       "count": 85,
       "placeholderCount": 0,
@@ -10960,6 +10994,9 @@
       "spotlightKind": "best-of",
       "writers": [
         "Larry Hama"
+      ],
+      "contains": [
+        "weapon-x-1991"
       ],
       "count": 67,
       "placeholderCount": 0,
@@ -11970,6 +12007,44 @@
       "updatedAt": "2026-08-24T06:16:17.494Z"
     },
     {
+      "id": "wolverine-1982",
+      "file": "wolverine_1982.json",
+      "name": "Wolverine (1982)",
+      "description": "Wolverine travels to Japan to find Mariko Yashida and confronts her powerful father.",
+      "type": "character-run",
+      "depth": "complete",
+      "spotlightKind": "other",
+      "writers": [
+        "Chris Claremont"
+      ],
+      "count": 4,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 1,
+      "characters": [
+        "Wolverine"
+      ],
+      "keywords": [
+        "Wolverine",
+        "Japan"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1982,
+      "coverIssueId": 12168,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/5854497f12e1f",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
+      "sourceSection": "21) Wolverine",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T08:56:28.573Z"
+    },
+    {
       "id": "marvel-super-heroes-secret-wars",
       "file": "marvel_super_heroes_secret_wars.json",
       "name": "Marvel Super Heroes Secret Wars",
@@ -12519,6 +12594,49 @@
       "updatedAt": "2026-08-25T04:20:54.117Z"
     },
     {
+      "id": "silver-surfer-thanos-quest",
+      "file": "silver_surfer_thanos_quest.json",
+      "name": "Silver Surfer and The Thanos Quest",
+      "description": "The Silver Surfer confronts a returned Thanos, who is searching for the Infinity Gems.",
+      "type": "character-run",
+      "depth": "selected",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "writers": [
+        "Jim Starlin"
+      ],
+      "count": 7,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 1,
+      "characters": [
+        "Silver Surfer",
+        "Thanos"
+      ],
+      "keywords": [
+        "Silver Surfer",
+        "Thanos",
+        "Infinity Gems"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1990,
+      "coverIssueId": 15169,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/c0/5c92865415542",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "sourceSection": "1990:",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T08:56:27.407Z"
+    },
+    {
       "id": "x-tinction-agenda",
       "file": "x_tinction_agenda.json",
       "name": "X-Tinction Agenda",
@@ -12583,6 +12701,9 @@
       "writers": [
         "Jim Starlin"
       ],
+      "contains": [
+        "silver-surfer-thanos-quest"
+      ],
       "count": 191,
       "placeholderCount": 17,
       "emptyRecordCount": 11,
@@ -12617,6 +12738,46 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-09-29T06:36:18.233Z"
+    },
+    {
+      "id": "weapon-x-1991",
+      "file": "weapon_x_1991.json",
+      "name": "Weapon X (1991)",
+      "description": "A secret program experiments on Wolverine, bonding metal to his bones and turning him into a weapon.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "writers": [
+        "Gerard Jones"
+      ],
+      "count": 13,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 1,
+      "characters": [
+        "Wolverine"
+      ],
+      "keywords": [
+        "Weapon X",
+        "Wolverine"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1991,
+      "coverIssueId": 10155,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/a0/66c64d8f69e7c",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "sourceSection": "1991:",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T08:56:28.017Z"
     },
     {
       "id": "operation-galactic-storm",
@@ -12663,6 +12824,49 @@
       "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
       "sourceLicense": null,
       "updatedAt": "2026-08-25T07:01:21.148Z"
+    },
+    {
+      "id": "hulk-future-imperfect-1992",
+      "file": "hulk_future_imperfect_1992.json",
+      "name": "Hulk: Future Imperfect (1992)",
+      "description": "The Hulk is pulled into a ruined future where the tyrant Maestro rules.",
+      "type": "character-run",
+      "depth": "complete",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "writers": [
+        "Peter David"
+      ],
+      "count": 2,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 1,
+      "characters": [
+        "Hulk",
+        "Maestro"
+      ],
+      "keywords": [
+        "Hulk",
+        "Future Imperfect",
+        "Maestro"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1992,
+      "coverIssueId": 16088,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/4bb87f7a4cc30",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "sourceSection": "1992:",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T08:56:26.247Z"
     },
     {
       "id": "dead-mans-hand",
@@ -12988,6 +13192,47 @@
       "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
       "sourceLicense": null,
       "updatedAt": "2026-08-25T15:53:03.208Z"
+    },
+    {
+      "id": "wolverine-1988-100",
+      "file": "wolverine_1988_100.json",
+      "name": "Wolverine (1988) #100",
+      "description": "Genesis captures Wolverine and tries to put metal back on his bones.",
+      "type": "character-run",
+      "depth": "selected",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "writers": [
+        "Larry Hama"
+      ],
+      "count": 1,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 1,
+      "characters": [
+        "Wolverine"
+      ],
+      "keywords": [
+        "Wolverine",
+        "Genesis"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1996,
+      "coverIssueId": 14038,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/59c529ec74e47",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "sourceSection": "1996:",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T08:56:29.176Z"
     },
     {
       "id": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
@@ -16460,6 +16705,46 @@
       "updatedAt": "2026-08-27T09:11:14.577Z"
     },
     {
+      "id": "inhumans-1998",
+      "file": "inhumans_1998.json",
+      "name": "Inhumans (1998)",
+      "description": "Black Bolt and the Inhumans defend their city of Attilan against threats from outside and within. Comic Book Herald's 80-year list recommends only the first two issues; this list includes the full 12-issue series.",
+      "type": "character-run",
+      "depth": "complete",
+      "spotlightKind": "other",
+      "writers": [
+        "Paul Jenkins"
+      ],
+      "count": 12,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 1,
+      "characters": [
+        "Inhumans",
+        "Black Bolt"
+      ],
+      "keywords": [
+        "Inhumans",
+        "Black Bolt",
+        "Attilan"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1998,
+      "coverIssueId": 9298,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/53766fb162cda",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
+      "sourceSection": "Inhumans",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T08:56:26.843Z"
+    },
+    {
       "id": "spider-man-identity-crisis",
       "file": "spider_man_identity_crisis.json",
       "name": "Spider-Man: Identity Crisis",
@@ -16597,6 +16882,48 @@
       "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
       "sourceLicense": null,
       "updatedAt": "2026-08-26T04:25:58.012Z"
+    },
+    {
+      "id": "avengers-ultron-unlimited",
+      "file": "avengers_ultron_unlimited.json",
+      "name": "Avengers: Ultron Unlimited",
+      "description": "The Avengers face Ultron and his robot army after he takes over a small nation.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "writers": [
+        "Kurt Busiek"
+      ],
+      "count": 4,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 1,
+      "characters": [
+        "Avengers",
+        "Ultron"
+      ],
+      "keywords": [
+        "Avengers",
+        "Ultron Unlimited",
+        "Ultron"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1999,
+      "coverIssueId": 17500,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/58540cc26f8fc",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "sourceSection": "1999:",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T08:56:25.678Z"
     },
     {
       "id": "ultimate-marvel-intro",
@@ -18193,7 +18520,10 @@
       "emptyRecordCount": 0,
       "ownerConfirmedIdentityCount": 5,
       "collections": 11,
-      "characters": [],
+      "characters": [
+        "X-Men",
+        "Scarlet Witch"
+      ],
       "keywords": [],
       "group": null,
       "groupName": null,
@@ -18443,6 +18773,7 @@
         "the-night-gwen-stacy-died",
         "original-clone-saga",
         "kravens-last-hunt",
+        "silver-surfer-thanos-quest",
         "marvel-knights-to-planet-x-07",
         "marvel-knights-to-planet-x-21",
         "marvel-knights-to-planet-x-24",
@@ -20088,7 +20419,12 @@
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
-      "characters": [],
+      "characters": [
+        "Watcher",
+        "Nick Fury",
+        "Captain America",
+        "Iron Man"
+      ],
       "keywords": [],
       "group": null,
       "groupName": null,
