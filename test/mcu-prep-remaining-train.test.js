@@ -1,6 +1,7 @@
 import test from 'node:test';
 import { assertInstallmentLaterPeer } from './helpers/modern-timeline-installment-history.mjs';
 import { assertXmenEraLaterPeer, beforeXmenEraManifest } from './helpers/xmen-era-history.mjs';
+import { beforePublishedCorrectionManifest, beforePublishedCorrectionOrders } from './helpers/published-correction-history.mjs';
 import { beforeMcuEditorialEntry } from '../scripts/lib/mcu-editorial.mjs';
 import { withRetiredComparisons, withRetiredOrders } from './helpers/mcu-editorial-history.mjs';
 import assert from 'node:assert/strict';
@@ -112,7 +113,7 @@ test('original remaining MCU Prep train preserves its six guides, six gaps and r
   for (const [index, fixture] of fixtures.entries()) {
     const { id, rows, groups } = fixture;
     const contract = registeredOwnerContracts.find((entry) => entry.id === id);
-    const reviewOrders = tieInOrdersAtApproval(library.orders, contract);
+    const reviewOrders = tieInOrdersAtApproval(beforePublishedCorrectionOrders(library.orders), contract);
     const { source, packet, mapping, report } = allEvidence.get(id);
     const expectedIds = rows.map((row) => row[1]);
     const expectedPositions = rows.map((row) => row[0]);
@@ -197,7 +198,7 @@ test('original remaining MCU Prep train preserves its six guides, six gaps and r
     const recordedOrders = withRetiredOrders(reviewOrders.filter((row) => recordedIds.has(row.orderId)), recordedIds);
     assert.equal(recordedOrders.length, recordedIds.size, `${id}: recorded peer missing from the current union`);
     const recordedManifest = { ...manifest,
-      lists: beforeXmenEraManifest(manifest, recordedIds).lists.filter((row) => recordedIds.has(row.id)) };
+      lists: beforeXmenEraManifest(beforePublishedCorrectionManifest(manifest), recordedIds).lists.filter((row) => recordedIds.has(row.id)) };
     const recordedIssueIds = recordedOrders.map((row) => ({
       id: row.orderId, issueIds: row.issueIds.map(String),
     }));
