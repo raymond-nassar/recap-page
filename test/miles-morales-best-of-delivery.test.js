@@ -175,9 +175,10 @@ test('Miles Morales best-of classifies its relationships against the full curren
   assert.equal(report.candidateCount, 84);
   assert.equal(report.comparisonCount, catalog.lists.length - 1);
   assert.equal(report.comparisons.filter((entry) => entry.relationship === 'candidate-subset').length, 1);
-  assert.equal(report.comparisons.filter((entry) => entry.relationship === 'partial').length, 19);
+  assert.equal(report.comparisons.filter((entry) => entry.relationship === 'partial').length, 20);
+  // The 5.3.0 Ultimate Comics Spider-Man by Bendis guide shares 15 of these comics, the twentieth partial.
   assert.equal(report.comparisons.filter((entry) => entry.relationship === 'none').length,
-    report.comparisonCount - 20);
+    report.comparisonCount - 21);
   assert.equal(report.comparisons.filter((entry) => entry.relationship === 'exact').length, 0);
   assert.equal(report.comparisons.filter((entry) => entry.relationship === 'existing-subset').length, 0);
   assert.deepEqual(report.comparisons.map((entry) => entry.orderId),
@@ -202,6 +203,7 @@ test('Miles Morales best-of classifies its relationships against the full curren
     ['spider-man-2099-reading-order', 'partial'],
     ['spider-verse', 'partial'],
     ['the-maker-reading-order', 'partial'],
+    ['ultimate-comics-spider-man-by-brian-michael-bendis', 'partial'],
     ['ultimate-spider-man-reading-order', 'partial'],
     ['venom-best-of', 'partial'],
     ['venom-reading-order', 'partial'],
