@@ -1,0 +1,145 @@
+{
+  "id": "wolverine-1982",
+  "name": "Wolverine (1982)",
+  "description": "Wolverine travels to Japan to find Mariko Yashida and confronts her powerful father.",
+  "source": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
+  "sourceSection": "21) Wolverine",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T08:56:28.573Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 4,
+  "collections": 1,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 12168,
+      "title": "Wolverine (1982) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/12168/wolverine_1982_1",
+      "seriesId": 2096,
+      "seriesName": "Wolverine (1982)",
+      "onSale": "1982-09-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 576,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/5854497f12e1f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Josef Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Year: 1982; Issues: #1 to #4"
+    },
+    {
+      "issueId": 12169,
+      "title": "Wolverine (1982) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/12169/wolverine_1982_2",
+      "seriesId": 2096,
+      "seriesName": "Wolverine (1982)",
+      "onSale": "1982-10-01T00:00:00+0000",
+      "mu": "1982-10-01T00:00:00+0000",
+      "digitalId": 3637,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/58544a5f26d13",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Year: 1982; Issues: #1 to #4"
+    },
+    {
+      "issueId": 12170,
+      "title": "Wolverine (1982) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/12170/wolverine_1982_3",
+      "seriesId": 2096,
+      "seriesName": "Wolverine (1982)",
+      "onSale": "1982-11-01T00:00:00+0000",
+      "mu": "1982-11-01T00:00:00+0000",
+      "digitalId": 3640,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/58544b22a59e6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Year: 1982; Issues: #1 to #4"
+    },
+    {
+      "issueId": 12171,
+      "title": "Wolverine (1982) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/12171/wolverine_1982_4",
+      "seriesId": 2096,
+      "seriesName": "Wolverine (1982)",
+      "onSale": "1982-12-01T00:00:00+0000",
+      "mu": "1982-12-01T00:00:00+0000",
+      "digitalId": 3643,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/58544bee7b291",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Year: 1982; Issues: #1 to #4"
+    }
+  ]
+}

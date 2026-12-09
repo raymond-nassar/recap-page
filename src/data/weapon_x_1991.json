@@ -1,0 +1,669 @@
+{
+  "id": "weapon-x-1991",
+  "name": "Weapon X (1991)",
+  "description": "A secret program experiments on Wolverine, bonding metal to his bones and turning him into a weapon.",
+  "source": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+  "sourceSection": "1991:",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T08:56:28.017Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 13,
+  "collections": 1,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 10155,
+      "title": "Marvel Comics Presents (1988) #72",
+      "number": "72",
+      "url": "https://www.marvel.com/comics/issue/10155/marvel_comics_presents_1988_72",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-03-15T00:00:00+0000",
+      "mu": "1991-03-15T00:00:00+0000",
+      "digitalId": 3039,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/a0/66c64d8f69e7c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Ivy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Dwayne Turner",
+          "role": "penciler"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Gulacy",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        },
+        {
+          "name": "Gerard Jones",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Marvel Comics Presents #72 to #84"
+    },
+    {
+      "issueId": 10156,
+      "title": "Marvel Comics Presents (1988) #73",
+      "number": "73",
+      "url": "https://www.marvel.com/comics/issue/10156/marvel_comics_presents_1988_73",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-03-30T00:00:00+0000",
+      "mu": "1991-03-30T00:00:00+0000",
+      "digitalId": 6378,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/90/66c64d8f6e88b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dave Cockrum",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Mooney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Gulacy",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerard Jones",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Marvel Comics Presents #72 to #84"
+    },
+    {
+      "issueId": 10157,
+      "title": "Marvel Comics Presents (1988) #74",
+      "number": "74",
+      "url": "https://www.marvel.com/comics/issue/10157/marvel_comics_presents_1988_74",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-04-05T00:00:00+0000",
+      "mu": "1991-04-05T00:00:00+0000",
+      "digitalId": 6379,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/66c64d8f67d42",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Adkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Randy Emberlin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Staton",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Gulacy",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Mcdaniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerard Jones",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Marvel Comics Presents #72 to #84"
+    },
+    {
+      "issueId": 10158,
+      "title": "Marvel Comics Presents (1988) #75",
+      "number": "75",
+      "url": "https://www.marvel.com/comics/issue/10158/marvel_comics_presents_1988_75",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-04-30T00:00:00+0000",
+      "mu": "1991-04-30T00:00:00+0000",
+      "digitalId": 6380,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/b0/66c64d8f68386",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Ivy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Dave Cockrum",
+          "role": "penciler"
+        },
+        {
+          "name": "Gavin Curtis",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Gulacy",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerard Jones",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Marvel Comics Presents #72 to #84"
+    },
+    {
+      "issueId": 10159,
+      "title": "Marvel Comics Presents (1988) #76",
+      "number": "76",
+      "url": "https://www.marvel.com/comics/issue/10159/marvel_comics_presents_1988_76",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-05-15T00:00:00+0000",
+      "mu": "1991-05-15T00:00:00+0000",
+      "digitalId": 6381,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/a0/66c64d8f71598",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dave Cockrum",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Gulacy",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerard Jones",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Campanella",
+          "role": "writer"
+        },
+        {
+          "name": "Simon Furman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Marvel Comics Presents #72 to #84"
+    },
+    {
+      "issueId": 10160,
+      "title": "Marvel Comics Presents (1988) #77",
+      "number": "77",
+      "url": "https://www.marvel.com/comics/issue/10160/marvel_comics_presents_1988_77",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-06-05T00:00:00+0000",
+      "mu": "1991-06-05T00:00:00+0000",
+      "digitalId": 6382,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/66c64db2041ec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Nichols",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rob Campanella",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Grant Miehm",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Gulacy",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Lyle",
+          "role": "penciler"
+        },
+        {
+          "name": "Doug Murray",
+          "role": "writer"
+        },
+        {
+          "name": "Gerard Jones",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Marvel Comics Presents #72 to #84"
+    },
+    {
+      "issueId": 10161,
+      "title": "Marvel Comics Presents (1988) #78",
+      "number": "78",
+      "url": "https://www.marvel.com/comics/issue/10161/marvel_comics_presents_1988_78",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-06-30T00:00:00+0000",
+      "mu": "1991-06-30T00:00:00+0000",
+      "digitalId": 6383,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/66c64db2bd75f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Lyle",
+          "role": "penciler"
+        },
+        {
+          "name": "Doug Murray",
+          "role": "writer"
+        },
+        {
+          "name": "Dwight Jon Zimmerman",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Marvel Comics Presents #72 to #84"
+    },
+    {
+      "issueId": 10162,
+      "title": "Marvel Comics Presents (1988) #79",
+      "number": "79",
+      "url": "https://www.marvel.com/comics/issue/10162/marvel_comics_presents_1988_79",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-07-05T00:00:00+0000",
+      "mu": "1991-07-05T00:00:00+0000",
+      "digitalId": 6384,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/66c64db2d5e5f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Geiger",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Lyle",
+          "role": "penciler"
+        },
+        {
+          "name": "Doug Murray",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Campanella",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Marvel Comics Presents #72 to #84"
+    },
+    {
+      "issueId": 10164,
+      "title": "Marvel Comics Presents (1988) #80",
+      "number": "80",
+      "url": "https://www.marvel.com/comics/issue/10164/marvel_comics_presents_1988_80",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-07-30T00:00:00+0000",
+      "mu": "1991-07-30T00:00:00+0000",
+      "digitalId": 6386,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/66c64db33cfab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rosas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Ditko",
+          "role": "penciler"
+        },
+        {
+          "name": "Danny Fingeroth",
+          "role": "writer"
+        },
+        {
+          "name": "Jo Duffy",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Marvel Comics Presents #72 to #84"
+    },
+    {
+      "issueId": 10165,
+      "title": "Marvel Comics Presents (1988) #81",
+      "number": "81",
+      "url": "https://www.marvel.com/comics/issue/10165/marvel_comics_presents_1988_81",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-08-01T00:00:00+0000",
+      "mu": "1991-08-01T00:00:00+0000",
+      "digitalId": 6387,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/66c64db45a3d9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Hilary Barta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Windsor-Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "James Fry",
+          "role": "penciler"
+        },
+        {
+          "name": "Marshall Rogers",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Ditko",
+          "role": "penciler"
+        },
+        {
+          "name": "Dana Moreshead",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Marvel Comics Presents #72 to #84"
+    },
+    {
+      "issueId": 10166,
+      "title": "Marvel Comics Presents (1988) #82",
+      "number": "82",
+      "url": "https://www.marvel.com/comics/issue/10166/marvel_comics_presents_1988_82",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-08-15T00:00:00+0000",
+      "mu": "1991-08-15T00:00:00+0000",
+      "digitalId": 6388,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/66c64db4e6ca2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Brad Vancata",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jose Marzan Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dwayne Turner",
+          "role": "penciler"
+        },
+        {
+          "name": "Sal Velluto",
+          "role": "penciler"
+        },
+        {
+          "name": "Marcus Mclaurin",
+          "role": "writer"
+        },
+        {
+          "name": "Marie Javins",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Marvel Comics Presents #72 to #84"
+    },
+    {
+      "issueId": 10167,
+      "title": "Marvel Comics Presents (1988) #83",
+      "number": "83",
+      "url": "https://www.marvel.com/comics/issue/10167/marvel_comics_presents_1988_83",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-08-30T00:00:00+0000",
+      "mu": "1991-08-30T00:00:00+0000",
+      "digitalId": 6389,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/66c64dd9b913a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Donald Hudson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Erik Larsen",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jose Marzan Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dwayne Turner",
+          "role": "penciler"
+        },
+        {
+          "name": "John Stanisci",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Ditko",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        },
+        {
+          "name": "Marcus Mclaurin",
+          "role": "writer"
+        },
+        {
+          "name": "Marie Javins",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Marvel Comics Presents #72 to #84"
+    },
+    {
+      "issueId": 10168,
+      "title": "Marvel Comics Presents (1988) #84",
+      "number": "84",
+      "url": "https://www.marvel.com/comics/issue/10168/marvel_comics_presents_1988_84",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1991-09-05T00:00:00+0000",
+      "mu": "1991-09-05T00:00:00+0000",
+      "digitalId": 6390,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/66c64ddb28b06",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jose Marzan Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dwayne Turner",
+          "role": "penciler"
+        },
+        {
+          "name": "Marcus Mclaurin",
+          "role": "writer"
+        },
+        {
+          "name": "Marie Javins",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Marvel Comics Presents #72 to #84"
+    }
+  ]
+}

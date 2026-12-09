@@ -1,0 +1,49 @@
+{
+  "id": "wolverine-1988-100",
+  "name": "Wolverine (1988) #100",
+  "description": "Genesis captures Wolverine and tries to put metal back on his bones.",
+  "source": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+  "sourceSection": "1996:",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T08:56:29.176Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 1,
+  "collections": 1,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 14038,
+      "title": "Wolverine (1988) #100",
+      "number": "100",
+      "url": "https://www.marvel.com/comics/issue/14038/wolverine_1988_100",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1996-04-01T00:00:00+0000",
+      "mu": "1996-04-01T00:00:00+0000",
+      "digitalId": 40561,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/59c529ec74e47",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Wolverine 100"
+    }
+  ]
+}

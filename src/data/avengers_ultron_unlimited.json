@@ -1,0 +1,145 @@
+{
+  "id": "avengers-ultron-unlimited",
+  "name": "Avengers: Ultron Unlimited",
+  "description": "The Avengers face Ultron and his robot army after he takes over a small nation.",
+  "source": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+  "sourceSection": "1999:",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T08:56:25.678Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 4,
+  "collections": 1,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 17500,
+      "title": "Avengers (1998) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/17500/avengers_1998_19",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1999-08-01T00:00:00+0000",
+      "mu": "2012-07-20T00:00:00+0000",
+      "digitalId": 16193,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/58540cc26f8fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers #19 to #22"
+    },
+    {
+      "issueId": 17502,
+      "title": "Avengers (1998) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/17502/avengers_1998_20",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1999-09-01T00:00:00+0000",
+      "mu": "2012-12-10T11:28:06+0000",
+      "digitalId": 16203,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/58540da5bdc24",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers #19 to #22"
+    },
+    {
+      "issueId": 17503,
+      "title": "Avengers (1998) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/17503/avengers_1998_21",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1999-10-01T00:00:00+0000",
+      "mu": "2012-07-23T00:00:00+0000",
+      "digitalId": 16215,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/90/58595924577e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers #19 to #22"
+    },
+    {
+      "issueId": 17504,
+      "title": "Avengers (1998) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/17504/avengers_1998_22",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1999-11-01T00:00:00+0000",
+      "mu": "2012-07-23T00:00:00+0000",
+      "digitalId": 16218,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/70/585959e0b9571",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers #19 to #22"
+    }
+  ]
+}
