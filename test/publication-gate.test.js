@@ -243,6 +243,8 @@ test('no tracked file carries a credential or one machine\'s private detail', ()
 // so hid anything real that was ever committed to one of those two paths. Keyed to one hit in one
 // file, it can go stale instead: the fixture it names can be reworded or removed, and an allowance
 // covering nothing is one nobody will notice is no longer needed.
+const SUPERSEDED_LEDGER_REVIEWS = new Set(['new-avengers-2013-by-jonathan-hickman', 'silver-surfer-by-dan-slott']
+  .map((id) => `scripts/data/curated-source-ledgers/${id}.json`));
 test('every allowance still covers a hit that is really there, in a file that is really tracked', () => {
   assert.ok(ALLOWED.size > 0, 'the allowances are enumerated');
   const named = new Map(PATTERNS);
@@ -268,6 +270,19 @@ test('every allowance still covers a hit that is really there, in a file that is
       assert.ok(JSON.parse(historical).sourceReview.authorityIdentity.includes(hit),
         'the historical hit belongs to the source-review identity');
       assert.ok(!hits.has(hit), 'the current packet uses a public source-review identity');
+      continue;
+    }
+    // The F round v2 re-signing replaced these two ledgers' relationship reviews with ones that
+    // record no session, so the identity now lives only in the v6 signature in reachable history,
+    // which the history scan still reads and this allowance still has to cover.
+    if (SUPERSEDED_LEDGER_REVIEWS.has(file) && pattern === 'a session or workspace identifier') {
+      const commit = 'c942f6e7b559bd39f5b58dbc66289de5dff05d7c';
+      assert.ok(git(['rev-list', 'HEAD']).split(/\r?\n/).includes(commit),
+        'the commit that recorded the v6 signature remains reachable');
+      const historical = JSON.parse(git(['show', `${commit}:${file}`]));
+      assert.ok(historical.relationshipReview.recordedAtNote.includes(hit),
+        `${file}: the historical hit belongs to the signed relationship review`);
+      assert.ok(!hits.has(hit), `${file}: the current ledger records no session`);
       continue;
     }
     assert.ok(hits.has(hit), `${file} still contains the allowed hit for ${pattern}`);
