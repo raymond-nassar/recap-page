@@ -81,7 +81,7 @@ test('the favorite question names each character or team once, most popular firs
     'Moon Knight', 'Sinister Six', 'Venom', 'Wolverine']) {
     assert.equal(names.filter((name) => name === subject).length, 1, `${subject} is one canonical choice`);
   }
-  assert.equal(names.length, 74, 'the 87 Character spotlights name 74 different subjects');
+  assert.equal(names.length, 74, 'the 93 Character spotlights name 74 different subjects');
   for (const name of names) {
     assert.doesNotMatch(name, /Reading (List|Order)|\bBest\b|Comics|Essential|Primer|Fast Track|Only Doom/,
       `${name} is a subject, not a guide title`);
