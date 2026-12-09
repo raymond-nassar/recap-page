@@ -1,12 +1,12 @@
 {
   "parentId": "marvel-knights-to-planet-x",
-  "generatedAt": "2026-12-09T05:29:00.372Z",
-  "pairCount": 104,
+  "generatedAt": "2026-12-09T10:16:00.684Z",
+  "pairCount": 117,
   "chapterCountWithOverlap": 56,
-  "existingListCount": 30,
-  "sharedOccurrenceCount": 549,
+  "existingListCount": 32,
+  "sharedOccurrenceCount": 621,
   "internalChildOverlapCount": 0,
-  "matrixSha256": "9ca1d403d81ff463709af16738256531b2bb6dba5a17c2c9d04c895e62c05e51",
+  "matrixSha256": "8a486a732e19cf5587b89ec92801516392a29e14e42bd8208caca35b19cf88ce",
   "existingLists": [
     {
       "id": "amazing-spider-man-reading-order-modern-marvel-era",
@@ -15,6 +15,10 @@
     {
       "id": "daredevil-best-of",
       "sharedCount": 19
+    },
+    {
+      "id": "daredevil-by-brian-michael-bendis",
+      "sharedCount": 29
     },
     {
       "id": "daredevil-reading-order",
@@ -75,6 +79,10 @@
     {
       "id": "modern-x-men-fast-track",
       "sharedCount": 42
+    },
+    {
+      "id": "new-x-men-by-grant-morrison",
+      "sharedCount": 43
     },
     {
       "id": "nightcrawler-best-of",
@@ -247,6 +255,16 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-05",
+      "existingListId": "new-x-men-by-grant-morrison",
+      "sharedCount": 3,
+      "sharedIssueIds": [
+        14933,
+        14934,
+        14935
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-05",
       "existingListId": "professor-x-reading-order",
       "sharedCount": 3,
       "sharedIssueIds": [
@@ -276,6 +294,17 @@
         4622,
         4623,
         4624
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-06",
+      "existingListId": "daredevil-by-brian-michael-bendis",
+      "sharedCount": 4,
+      "sharedIssueIds": [
+        15616,
+        15617,
+        15618,
+        15619
       ]
     },
     {
@@ -388,6 +417,19 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-12",
+      "existingListId": "new-x-men-by-grant-morrison",
+      "sharedCount": 6,
+      "sharedIssueIds": [
+        14936,
+        14937,
+        14938,
+        14939,
+        14940,
+        14941
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-12",
       "existingListId": "professor-x-reading-order",
       "sharedCount": 1,
       "sharedIssueIds": [
@@ -467,6 +509,17 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-15",
+      "existingListId": "new-x-men-by-grant-morrison",
+      "sharedCount": 4,
+      "sharedIssueIds": [
+        14942,
+        14943,
+        14944,
+        14945
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-15",
       "existingListId": "wolverine-reading-order",
       "sharedCount": 4,
       "sharedIssueIds": [
@@ -536,6 +589,19 @@
       "sharedIssueIds": [
         18963,
         18964
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-20",
+      "existingListId": "daredevil-by-brian-michael-bendis",
+      "sharedCount": 6,
+      "sharedIssueIds": [
+        15627,
+        15628,
+        15629,
+        15630,
+        15632,
+        15633
       ]
     },
     {
@@ -624,6 +690,22 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-26",
+      "existingListId": "daredevil-by-brian-michael-bendis",
+      "sharedCount": 9,
+      "sharedIssueIds": [
+        15634,
+        15635,
+        15636,
+        15637,
+        15638,
+        15639,
+        15640,
+        15641,
+        15643
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-26",
       "existingListId": "daredevil-reading-order",
       "sharedCount": 9,
       "sharedIssueIds": [
@@ -694,6 +776,15 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-29",
+      "existingListId": "new-x-men-by-grant-morrison",
+      "sharedCount": 2,
+      "sharedIssueIds": [
+        14946,
+        14947
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-29",
       "existingListId": "wolverine-reading-order",
       "sharedCount": 2,
       "sharedIssueIds": [
@@ -734,6 +825,18 @@
     {
       "chapterId": "marvel-knights-to-planet-x-32",
       "existingListId": "modern-x-men-fast-track",
+      "sharedCount": 5,
+      "sharedIssueIds": [
+        14948,
+        14949,
+        14950,
+        14951,
+        14952
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-32",
+      "existingListId": "new-x-men-by-grant-morrison",
       "sharedCount": 5,
       "sharedIssueIds": [
         14948,
@@ -864,6 +967,18 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-42",
+      "existingListId": "new-x-men-by-grant-morrison",
+      "sharedCount": 5,
+      "sharedIssueIds": [
+        14953,
+        14954,
+        14955,
+        14956,
+        14957
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-42",
       "existingListId": "wolverine-reading-order",
       "sharedCount": 5,
       "sharedIssueIds": [
@@ -908,6 +1023,18 @@
         17174,
         17175,
         17176
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-45",
+      "existingListId": "daredevil-by-brian-michael-bendis",
+      "sharedCount": 5,
+      "sharedIssueIds": [
+        15644,
+        15645,
+        15646,
+        15647,
+        15648
       ]
     },
     {
@@ -1014,6 +1141,18 @@
     {
       "chapterId": "marvel-knights-to-planet-x-53",
       "existingListId": "daredevil-best-of",
+      "sharedCount": 5,
+      "sharedIssueIds": [
+        15649,
+        15650,
+        15651,
+        15652,
+        15654
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-53",
+      "existingListId": "daredevil-by-brian-michael-bendis",
       "sharedCount": 5,
       "sharedIssueIds": [
         15649,
@@ -1281,6 +1420,20 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-73",
+      "existingListId": "new-x-men-by-grant-morrison",
+      "sharedCount": 7,
+      "sharedIssueIds": [
+        14958,
+        14959,
+        14960,
+        14961,
+        14962,
+        14963,
+        14964
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-73",
       "existingListId": "wolverine-reading-order",
       "sharedCount": 7,
       "sharedIssueIds": [
@@ -1389,6 +1542,24 @@
         121,
         120,
         420
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-78",
+      "existingListId": "new-x-men-by-grant-morrison",
+      "sharedCount": 11,
+      "sharedIssueIds": [
+        14965,
+        125,
+        136,
+        124,
+        123,
+        122,
+        121,
+        120,
+        420,
+        451,
+        486
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T08:56:29.176Z",
+  "generatedAt": "2026-12-09T10:16:18.419Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -297,7 +297,8 @@
         "Jonathan Hickman"
       ],
       "contains": [
-        "fantastic-four-hickman"
+        "fantastic-four-hickman",
+        "new-avengers-2013-by-jonathan-hickman"
       ],
       "count": 219,
       "placeholderCount": 0,
@@ -3439,7 +3440,8 @@
         "dark-phoenix-saga",
         "days-of-future-past",
         "wolverine-1982",
-        "marvel-super-heroes-secret-wars"
+        "marvel-super-heroes-secret-wars",
+        "thor-by-walt-simonson"
       ],
       "count": 319,
       "placeholderCount": 0,
@@ -5721,6 +5723,9 @@
       "tones": [
         "epic"
       ],
+      "contains": [
+        "new-avengers-2013-by-jonathan-hickman"
+      ],
       "count": 700,
       "placeholderCount": 8,
       "emptyRecordCount": 3,
@@ -5828,7 +5833,8 @@
         "hawkeye-best-of",
         "kree-skrull-war",
         "avengers-defenders-war",
-        "avengers-disassembled"
+        "avengers-disassembled",
+        "hawkeye-by-matt-fraction"
       ],
       "count": 663,
       "placeholderCount": 1,
@@ -8072,7 +8078,8 @@
         "epic"
       ],
       "contains": [
-        "avengers-defenders-war"
+        "avengers-defenders-war",
+        "silver-surfer-by-dan-slott"
       ],
       "count": 295,
       "placeholderCount": 0,
@@ -10628,6 +10635,9 @@
       "spotlightKind": "best-of",
       "writers": [
         "Matt Fraction"
+      ],
+      "contains": [
+        "hawkeye-by-matt-fraction"
       ],
       "count": 35,
       "placeholderCount": 0,
@@ -21524,6 +21534,9 @@
       "writers": [
         "Dan Slott"
       ],
+      "contains": [
+        "silver-surfer-by-dan-slott"
+      ],
       "count": 347,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -22466,6 +22479,256 @@
       "sourceOrigin": "Comic Book Herald",
       "sourceLicense": null,
       "updatedAt": "2026-12-09T05:29:49.353Z"
+    },
+    {
+      "id": "thor-by-walt-simonson",
+      "file": "thor_by_walt_simonson.json",
+      "name": "Thor by Walt Simonson",
+      "description": "A mysterious alien warrior proves worthy of Thor's hammer, while an ancient fire demon prepares a war that will reach both Asgard and Earth.",
+      "type": "creator-run",
+      "depth": "selected",
+      "storyTypes": [
+        "myth-fantasy"
+      ],
+      "writers": [
+        "Walt Simonson"
+      ],
+      "count": 46,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Thor",
+        "Beta Ray Bill"
+      ],
+      "keywords": [
+        "Walt Simonson",
+        "Asgard"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 11665,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/4bb5cd6927cf0",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-25-essential-trades-to-marvel-comics-from-1961-to-2000/",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T10:16:15.566Z"
+    },
+    {
+      "id": "new-avengers-2013-by-jonathan-hickman",
+      "file": "new_avengers_2013_by_jonathan_hickman.json",
+      "name": "New Avengers by Jonathan Hickman",
+      "description": "Black Panther, Iron Man, Mister Fantastic and their secret council try to stop whole worlds from crashing into Earth. Their choices lead straight to Secret Wars.",
+      "type": "creator-run",
+      "depth": "selected",
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "count": 33,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Black Panther",
+        "Iron Man",
+        "Mister Fantastic"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Secret Wars"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 43512,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/03/5164719b5f233",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T10:16:16.138Z"
+    },
+    {
+      "id": "silver-surfer-by-dan-slott",
+      "file": "silver_surfer_by_dan_slott.json",
+      "name": "Silver Surfer by Dan Slott",
+      "description": "The Silver Surfer travels the universe with Dawn Greenwood, a woman from Earth who wants to see everything. It covers both series Dan Slott wrote with artist Mike Allred.",
+      "type": "creator-run",
+      "depth": "selected",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "writers": [
+        "Dan Slott"
+      ],
+      "count": 29,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Silver Surfer",
+        "Dawn Greenwood"
+      ],
+      "keywords": [
+        "Dan Slott",
+        "Mike Allred"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 48328,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/53286d4a5deac",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T10:16:16.684Z"
+    },
+    {
+      "id": "hawkeye-by-matt-fraction",
+      "file": "hawkeye_by_matt_fraction.json",
+      "name": "Hawkeye by Matt Fraction",
+      "description": "When he isn't an Avenger, Clint Barton protects his apartment building from gangsters, with help from Kate Bishop and a dog named Lucky.",
+      "type": "creator-run",
+      "depth": "selected",
+      "storyTypes": [
+        "everyday-life"
+      ],
+      "writers": [
+        "Matt Fraction"
+      ],
+      "count": 22,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Hawkeye",
+        "Clint Barton",
+        "Kate Bishop"
+      ],
+      "keywords": [
+        "Matt Fraction"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 42768,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/51a515296fe75",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/hawkeye-reading-order/",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T10:16:17.277Z"
+    },
+    {
+      "id": "new-x-men-by-grant-morrison",
+      "file": "new_x_men_by_grant_morrison.json",
+      "name": "New X-Men by Grant Morrison",
+      "description": "A new enemy strikes at the heart of the mutant world, and the X-Men open their school to a new generation of students.",
+      "type": "creator-run",
+      "depth": "selected",
+      "writers": [
+        "Grant Morrison"
+      ],
+      "contains": [
+        "marvel-knights-to-planet-x-05",
+        "marvel-knights-to-planet-x-15",
+        "marvel-knights-to-planet-x-29",
+        "marvel-knights-to-planet-x-32",
+        "marvel-knights-to-planet-x-42",
+        "marvel-knights-to-planet-x-73"
+      ],
+      "count": 43,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "X-Men"
+      ],
+      "keywords": [
+        "Grant Morrison"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 14933,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/5140cda8ce9af",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T10:16:17.845Z"
+    },
+    {
+      "id": "daredevil-by-brian-michael-bendis",
+      "file": "daredevil_by_brian_michael_bendis.json",
+      "name": "Daredevil by Brian Michael Bendis",
+      "description": "Matt Murdock protects Hell's Kitchen while a new threat closes in on his double life as Daredevil. Issues by other writers in between are left out.",
+      "type": "creator-run",
+      "depth": "selected",
+      "storyTypes": [
+        "crime-noir"
+      ],
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "contains": [
+        "marvel-knights-to-planet-x-20",
+        "marvel-knights-to-planet-x-26",
+        "marvel-knights-to-planet-x-45",
+        "marvel-knights-to-planet-x-53"
+      ],
+      "count": 55,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Daredevil",
+        "Matt Murdock"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "Hell's Kitchen"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 15616,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5b435d1a3e757",
+        "ext": "jpg"
+      },
+      "source": null,
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T10:16:18.419Z"
     }
   ],
   "sectionalGuides": [
