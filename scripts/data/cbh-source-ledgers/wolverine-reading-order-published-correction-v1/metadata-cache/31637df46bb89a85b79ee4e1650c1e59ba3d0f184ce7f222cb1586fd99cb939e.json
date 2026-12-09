@@ -1,0 +1,48 @@
+{
+  "url": "https://marvel.emreparker.com/v1/issues/20674",
+  "urlSha256": "31637df46bb89a85b79ee4e1650c1e59ba3d0f184ce7f222cb1586fd99cb939e",
+  "status": 200,
+  "fetchedAt": "2026-12-09T09:22:37.962Z",
+  "bodySha256": "2d4c73ad2c5256b70bd963121c0c8312f8bd42cdf13cad72a81e4d7613079c9c",
+  "body": {
+    "id": 20674,
+    "digitalId": 10828,
+    "title": "Giant-Size Astonishing X-Men (2008) #1",
+    "issueNumber": "1",
+    "description": "To save the world, one of the X-Men must make the ultimate sacrifice! Joss Whedon and John Cassaday ended their seminal run with a bang.",
+    "modified": "2020-09-18T01:08:09+0000",
+    "pageCount": 64,
+    "detailUrl": "https://www.marvel.com/comics/issue/20674/giant-size_astonishing_x-men_2008_1",
+    "seriesId": 3801,
+    "seriesName": "Giant-Size Astonishing X-Men (2008)",
+    "onSaleDate": "2008-05-28T00:00:00+0000",
+    "unlimitedDate": "2004-01-01T00:00:00+0000",
+    "yearPage": 2008,
+    "creators": [
+      {
+        "id": 4306,
+        "name": "Laura Martin",
+        "role": "colorist"
+      },
+      {
+        "id": 12581,
+        "name": "Vc Chris Eliopoulos",
+        "role": "letterer"
+      },
+      {
+        "id": 162,
+        "name": "John Cassaday",
+        "role": "penciler"
+      },
+      {
+        "id": 799,
+        "name": "Joss Whedon",
+        "role": "writer"
+      }
+    ],
+    "cover": {
+      "path": "http://i.annihil.us/u/prod/marvel/i/mg/a/03/5f6a144615747",
+      "extension": "jpg"
+    }
+  }
+}

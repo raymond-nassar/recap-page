@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "xmen-claremont-era",
+  "payloadFile": "src/data/xmen_claremont_era.json",
+  "checklistFile": "src/data/orders/xmen-claremont-era.md",
+  "scope": "Published payload and checklist projection only. Authoring records, signed fields, relationship reports and saved-list compatibility are not changed by this plan.",
+  "before": {
+    "count": 258,
+    "placeholders": 2,
+    "payloadSha256": "abc56b28c051ea9acbe043d68fe014edd54ae8ccfad2443d617c9833bc5ee9d7",
+    "checklistSha256": "159764f282c031f98057d24c168f174a76f5041d352571f186f34b28c9a23126",
+    "vectorDigest": "7fee2e83efffecf336d21215b4d87112cc6ce961d0defcf610781d9ee6f9e17f"
+  },
+  "approved": {
+    "count": 258,
+    "vectorDigest": "79e99b0c69b79954c3a5aef7f7098413ab995002e073d45adcdc9e0d61a7b4c3",
+    "approvalDigest": "78773d99cd9f1d333ff8c2c53077786fd0a5b5eecd6d24ccd8de6af2b41ae991",
+    "fullReportDigest": "8f444cc843f214ac244cc205674463d41d2bcd12633bf95afbaf74d6ea999437",
+    "decision": "approved",
+    "scope": "published payload correction",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "bundleSha256": "5947ec2f729a94ee5d07329d6dd78729dbf60f27ad52de2cafce7be9dae1f3a9",
+    "reviewHead": "a8ac8af0a5c09a28f2b4aab76987bf71eafb81fe",
+    "reviewedAt": "2026-12-08T21:21:01.5288531-08:00",
+    "reapproval": "F-published-corrections"
+  },
+  "operations": [
+    {
+      "kind": "replace",
+      "index": 209,
+      "sourcePosition": 210,
+      "expandedSourcePosition": 272,
+      "coreSourcePosition": 228,
+      "previousIssueId": -585053461,
+      "previousTitle": "Power Pack (1984) #27",
+      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1312",
+      "issueId": 40978,
+      "title": "Power Pack (1984) #27",
+      "url": "https://www.marvel.com/comics/issue/40978/power_pack_1984_27",
+      "identityEvidence": "owner-confirmed-identity",
+      "ownerDecision": "Q110",
+      "ownerListingViewer": "13329",
+      "providerLookup": {
+        "url": "https://marvel.emreparker.com/v1/issues/40978",
+        "status": 404,
+        "retrievedAt": "2026-12-09T09:22:39.800Z",
+        "rawBodySha256": "9d72d2f425ddf6126f7cec22cecc878e8e4de2c721de7a8873ffef959ca5481c"
+      }
+    },
+    {
+      "kind": "replace",
+      "index": 210,
+      "sourcePosition": 211,
+      "expandedSourcePosition": 273,
+      "coreSourcePosition": 229,
+      "previousIssueId": -434054890,
+      "previousTitle": "Power Pack (1984) #28",
+      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1312",
+      "issueId": 81743,
+      "title": "Power Pack (1984) #28",
+      "url": "https://www.marvel.com/comics/issue/81743/power_pack_1984_28",
+      "identityEvidence": "owner-confirmed-identity",
+      "ownerDecision": "Q110",
+      "ownerListingViewer": null,
+      "providerLookup": {
+        "url": "https://marvel.emreparker.com/v1/issues/81743",
+        "status": 404,
+        "retrievedAt": "2026-12-09T09:22:41.798Z",
+        "rawBodySha256": "164654a181342861d6022878d0f40798309fa874eaddd36a3cabc0400857087e"
+      }
+    }
+  ]
+}

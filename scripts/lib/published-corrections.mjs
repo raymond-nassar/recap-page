@@ -1,0 +1,292 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import path from 'node:path';
+import {
+  applyVendorPayloadRevisions, cleanText, loadCachedMetadata, loadDateCorrections, vendorIssueItem,
+} from '../vendor-orders.mjs';
+import { parseChecklist } from '../../src/js/lib/markdown.js';
+import { digestCanonicalJson } from './cbh-inventory.mjs';
+import { placeholderId } from './placeholder-id.mjs';
+import { legacyIdentityChecked, legacyIdentityKeyFor } from './wolverine-title-repairs.mjs';
+
+// Four published guides whose corrections were approved by vector digest in the 5.3.0
+// consolidated review (bundle 5947ec2f, head a8ac8af0). Each change there is a payload and
+// checklist projection only: authoring records, signed fields and relationship reports were not
+// re-reviewed, so this route rewrites nothing but the two published files and refuses every
+// position the review did not name. The approved digest is pinned here as well as in the plan,
+// so a plan edited to describe a different result cannot also move its own acceptance target.
+const planPath = (id) => path.join(
+  'scripts', 'data', 'cbh-source-ledgers', `${id}-published-correction-v1`, 'correction-plan.json',
+);
+
+export const PUBLISHED_CORRECTION_ROUTES = Object.freeze({
+  'the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order': Object.freeze({
+    plan: planPath('the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order'),
+    planDigest: '4ed8123374c391387cd4b38e1fabd9cd743fdb1decf400e0df10f9cfec5f6de6',
+    count: 258,
+    vectorDigest: '46310d4901cb14d64e05803c7c2123ea365810760de76bed61387e253e5aba03',
+  }),
+  'wolverine-reading-order': Object.freeze({
+    plan: planPath('wolverine-reading-order'),
+    planDigest: '961ef5ecd58537bd63e51ccbfcc2349f7db46888c980dad3e963075e726b456c',
+    count: 1272,
+    vectorDigest: '374388a57a60586b711ae6829a194c20137ef24e3a73b55001aa8ac23900f74d',
+  }),
+  'wolverine-best-of': Object.freeze({
+    plan: planPath('wolverine-best-of'),
+    planDigest: 'bda3a92d68b08389a3ba3f93ffa667dd328507fdd03a6f4a410f1d783b127d1e',
+    count: 71,
+    vectorDigest: 'c55b8c4e03d317028d802f95779610e560c09cd77763b6f42171e6c39c641792',
+  }),
+  'xmen-claremont-era': Object.freeze({
+    plan: planPath('xmen-claremont-era'),
+    planDigest: '5ad863a6188256ffa9ade518d85807e46526c4932268036a29b40bc3256b1ac1',
+    count: 258,
+    vectorDigest: '79e99b0c69b79954c3a5aef7f7098413ab995002e073d45adcdc9e0d61a7b4c3',
+  }),
+});
+
+const OWNER_CONFIRMED = 'owner-confirmed-identity';
+const PROVIDER_DETAIL = 'provider-detail';
+const DISPOSITIONS = new Set(['owner-removed', 'source-mistake']);
+const sha256 = (text) => createHash('sha256').update(text, 'utf8').digest('hex');
+// Checkouts differ only in line endings, so the pins hold the LF form a Linux checkout reads.
+const lf = (bytes) => Buffer.from(bytes).toString('utf8').replace(/\r\n/g, '\n');
+const parse = (id, checklist) => legacyIdentityChecked(id, parseChecklist(checklist, { legacyIdentityKeys: true }));
+const ordered = ({ entries, unresolved }) => [...entries, ...unresolved].sort((a, b) => a.index - b.index);
+const vectorDigest = (items) => digestCanonicalJson(items.map((item) => item.issueId));
+
+function assertMaintainedBaseline(published, parsed, rows) {
+  const { id, items } = published;
+  assert.equal(published.count, items.length, 'Stale published count');
+  assert.equal(published.placeholders, parsed.unresolved.length, 'Stale published placeholder count');
+  assert.deepEqual(published.unresolved, parsed.unresolved, 'Published unresolved rows differ from the checklist');
+  assert.equal(rows.length, items.length, 'Published vector length differs from the checklist');
+  for (const [index, row] of rows.entries()) {
+    const item = items[index];
+    const isGap = row.issueId === undefined;
+    const expectedId = isGap
+      ? placeholderId(id, legacyIdentityKeyFor(row) ?? row.title, row.sourceKey)
+      : row.issueId;
+    assert.equal(row.index, index, 'Checklist indices are not contiguous');
+    assert.equal(item.issueId, expectedId, `Stale published issue id at index ${index}`);
+    assert.equal(item.placeholder === true, isGap, `Stale published placeholder at index ${index}`);
+    assert.equal(item.collectedIn ?? null, row.section ? cleanText(row.section) : null,
+      `Stale published section at index ${index}`);
+  }
+}
+
+function checkboxLine({ title, url, identityEvidence }, sourceKey) {
+  assert.ok(typeof title === 'string' && title === cleanText(title) && !/[[\]\\<>]/u.test(title),
+    `Correction title cannot be written as a checklist link: ${title}`);
+  assert.match(url, /^https:\/\/www\.marvel\.com\/comics\/issue\/[1-9]\d*\/[a-z0-9_-]+$/u,
+    `Correction address is not an exact Marvel issue page: ${url}`);
+  const occurrence = sourceKey == null ? '' : ` <!-- mrt:source-occurrence=${sourceKey} -->`;
+  const evidence = identityEvidence === OWNER_CONFIRMED ? ` <!-- mrt:identity-evidence=${OWNER_CONFIRMED} -->` : '';
+  return `- [ ] [${title}${occurrence}${evidence}](${url})`;
+}
+
+function assertTarget(row, label) {
+  assert.ok(Number.isSafeInteger(row.issueId) && row.issueId > 0, `${label} needs a positive issue id`);
+  assert.equal(new URL(row.url).pathname.split('/')[3], String(row.issueId), `${label} address names another issue`);
+  assert.ok([OWNER_CONFIRMED, PROVIDER_DETAIL].includes(row.identityEvidence), `${label} has no identity evidence kind`);
+  if (row.identityEvidence === PROVIDER_DETAIL) {
+    assert.match(row.metadataBodySha256 ?? '', /^[a-f0-9]{64}$/u, `${label} lacks its provider receipt digest`);
+  } else {
+    assert.ok(!Object.hasOwn(row, 'metadataBodySha256'), `${label} is owner-confirmed and cannot claim a provider receipt`);
+    assert.ok(/^Q\d+$/u.test(row.ownerDecision ?? '')
+      || /^https:\/\/github\.com\/raymond-nassar\/recap-page\/issues\/\d+#issuecomment-\d+$/u.test(row.confirmationSource ?? ''),
+    `${label} lacks the owner decision that confirmed it`);
+  }
+}
+
+// The plan must be the reviewed one, and the route table must pin it, before anything is read.
+export function assertRoutePlan(plan, route = PUBLISHED_CORRECTION_ROUTES[plan?.id]) {
+  assert.ok(route, `No published correction route for ${plan?.id}`);
+  assert.equal(digestCanonicalJson(plan), route.planDigest, 'Published correction plan differs from review');
+  assert.equal(plan.approved.vectorDigest, route.vectorDigest, 'Plan names a different approved vector');
+  assert.equal(plan.approved.count, route.count, 'Plan names a different approved count');
+  return route;
+}
+
+// Projects the approved corrected payload and checklist from the exact published pre-image.
+// Every position outside the plan's operations is carried over unchanged and asserted to be so.
+export async function preparePublishedCorrection({
+  payloadBytes, checklistBytes, plan, route, metadataCacheDir, generatedAt,
+}) {
+  assertRoutePlan(plan, route ?? PUBLISHED_CORRECTION_ROUTES[plan.id]);
+  assert.equal(new Date(generatedAt).toISOString(), generatedAt, 'Correction requires an exact generation timestamp');
+  const payloadText = lf(payloadBytes);
+  const checklist = lf(checklistBytes);
+  assert.equal(sha256(payloadText), plan.before.payloadSha256, 'Stale published payload bytes');
+  assert.equal(sha256(checklist), plan.before.checklistSha256, 'Stale published checklist bytes');
+
+  const published = JSON.parse(payloadText);
+  assert.equal(published.id, plan.id, 'Published payload names a different guide');
+  assert.equal(published.count, plan.before.count, 'Stale published count');
+  assert.equal(vectorDigest(published.items), plan.before.vectorDigest, 'Stale published issue vector');
+  const before = parse(plan.id, checklist);
+  const beforeRows = ordered(before);
+  assertMaintainedBaseline(published, before, beforeRows);
+
+  const replace = new Map();
+  const omit = new Map();
+  const insert = new Map();
+  const touched = new Set();
+  for (const op of plan.operations) {
+    if (op.kind === 'insert') {
+      assert.ok(Number.isInteger(op.afterIndex) && op.afterIndex >= 0 && op.afterIndex < beforeRows.length
+        && !insert.has(op.afterIndex), `Insertion point ${op.afterIndex} is not a reviewed published row`);
+      assert.ok(Array.isArray(op.rows) && op.rows.length > 0, 'Insertion adds no rows');
+      assert.ok(typeof op.section === 'string' && op.section === cleanText(op.section) && op.section.length > 0,
+        'Inserted rows need their source section');
+      op.rows.forEach((row, at) => assertTarget(row, `Inserted row ${at} after index ${op.afterIndex}`));
+      insert.set(op.afterIndex, op);
+      continue;
+    }
+    const { index } = op;
+    const previous = beforeRows[index];
+    assert.ok(Number.isInteger(index) && previous && !touched.has(index), `Slot ${index} is not a reviewed published row`);
+    touched.add(index);
+    // Only a placeholder may change: a resolved comic is a saved identity the review did not reopen.
+    assert.ok(previous.issueId === undefined && published.items[index].placeholder === true
+      && published.items[index].issueId === op.previousIssueId && op.previousIssueId < 0,
+    `Slot ${index} is not the reviewed placeholder`);
+    assert.equal(cleanText(previous.title), cleanText(op.previousTitle), `Slot ${index} prints a different title`);
+    if (previous.sourceKey != null) {
+      assert.equal(previous.sourceKey, String(op.sourcePosition), `Slot ${index} is a different source position`);
+    }
+    if (op.kind === 'replace') {
+      assertTarget(op, `Slot ${index}`);
+      replace.set(index, op);
+    } else {
+      assert.equal(op.kind, 'omit', `Unknown correction operation ${op.kind}`);
+      assert.ok(DISPOSITIONS.has(op.disposition), `Slot ${index} has no reviewed omission disposition`);
+      omit.set(index, op);
+    }
+  }
+  assert.ok(replace.size + omit.size + insert.size > 0, 'Correction plan changes nothing');
+
+  // An omitted position leaves the reading list but never the record: each one keeps its source
+  // position, printed title and reason in the plan, and one record may not stand for two slots.
+  const omissions = plan.ownerOmissions ?? [];
+  assert.equal(omissions.length, omit.size, 'Every omitted position needs exactly one provenance record');
+  for (const op of omit.values()) {
+    const record = omissions.filter((row) => row.sourcePosition === op.sourcePosition);
+    assert.equal(record.length, 1, `Omitted source position ${op.sourcePosition} has no single provenance record`);
+    const [row] = record;
+    assert.ok(row.resolutionStatus === op.disposition && row.selectedIssueId === null
+      && row.visibleRow === false && cleanText(row.sourceIssueReference) === cleanText(op.previousTitle)
+      && typeof row.removalReason === 'string' && row.removalReason.length > 0,
+    `Omitted source position ${op.sourcePosition} provenance differs from its slot`);
+    if (op.disposition === 'owner-removed') {
+      assert.match(row.gapIssue ?? '', /^https:\/\/github\.com\/raymond-nassar\/recap-page\/issues\/\d+$/u,
+        `Owner-removed position ${op.sourcePosition} needs its tracking Issue`);
+    }
+  }
+
+  // Rewrite the checklist one item line at a time, keeping headings and every other line verbatim.
+  const lines = checklist.split('\n');
+  const out = [];
+  let index = 0;
+  for (const line of lines) {
+    const { entries, unresolved } = parseChecklist(line);
+    if (entries.length + unresolved.length === 0) {
+      out.push(line);
+      continue;
+    }
+    const previous = beforeRows[index];
+    if (replace.has(index)) out.push(checkboxLine(replace.get(index), previous.sourceKey));
+    else if (!omit.has(index)) out.push(line);
+    if (insert.has(index)) {
+      const op = insert.get(index);
+      out.push(`## ${op.section}`);
+      for (const row of op.rows) {
+        out.push(checkboxLine(row, previous.sourceKey == null ? null : String(row.sourcePosition)));
+      }
+    }
+    index += 1;
+  }
+  assert.equal(index, beforeRows.length, 'Could not address the published checklist line by line');
+  const nextChecklist = out.join('\n');
+
+  // Build the expected successor rows, then hold the reparsed checklist to them exactly.
+  const plannedRows = [];
+  for (const [at, row] of beforeRows.entries()) {
+    if (replace.has(at)) plannedRows.push({ at, op: replace.get(at), section: row.section });
+    else if (!omit.has(at)) plannedRows.push({ at, row });
+    if (insert.has(at)) {
+      const op = insert.get(at);
+      for (const inserted of op.rows) plannedRows.push({ op: inserted, section: op.section });
+    }
+  }
+  const after = parse(plan.id, nextChecklist);
+  const afterRows = ordered(after);
+  assert.equal(afterRows.length, plannedRows.length, 'Correction changed the checklist length unexpectedly');
+  assert.equal(afterRows.length, plan.approved.count, 'Correction does not produce the approved count');
+  const oldToNew = new Map();
+  const items = [];
+  const receipts = [];
+  for (const [at, planned] of plannedRows.entries()) {
+    const row = afterRows[at];
+    if (planned.row) {
+      assert.deepEqual(row, { ...planned.row, index: at }, `Correction changed an unreviewed checklist row at ${planned.at}`);
+      oldToNew.set(planned.at, at);
+      items.push(published.items[planned.at]);
+      continue;
+    }
+    const { op } = planned;
+    assert.ok(row.issueId === op.issueId && row.url === op.url && row.title === op.title
+      && (row.section ?? null) === (planned.section ?? null)
+      && (row.identityEvidenceKind ?? null) === (op.identityEvidence === OWNER_CONFIRMED ? OWNER_CONFIRMED : null),
+    `Correction did not write the reviewed row at ${at}`);
+    items.push(row);
+    if (op.identityEvidence === PROVIDER_DETAIL) receipts.push({ at, op });
+  }
+
+  const ids = receipts.map(({ op }) => op.issueId);
+  if (ids.length) assert.ok(metadataCacheDir, 'Correction requires the reviewed provider detail receipts');
+  const { meta, records } = ids.length
+    ? await loadCachedMetadata(ids, metadataCacheDir)
+    : { meta: new Map(), records: new Map() };
+  const dateCorrections = await loadDateCorrections({ id: plan.id }, after.entries);
+  for (const [at, planned] of plannedRows.entries()) {
+    if (planned.row) continue;
+    const { op } = planned;
+    const entry = afterRows[at];
+    if (op.identityEvidence === OWNER_CONFIRMED) {
+      items[at] = vendorIssueItem(entry, {}, { orderId: plan.id });
+      continue;
+    }
+    assert.ok(meta.has(op.issueId) && records.get(op.issueId).bodySha256 === op.metadataBodySha256,
+      `Correction needs the reviewed successful detail receipt for issue ${op.issueId}`);
+    const detail = meta.get(op.issueId);
+    assert.equal(cleanText(detail.title), op.title, `Provider detail for issue ${op.issueId} names another comic`);
+    items[at] = vendorIssueItem(entry, detail, { orderId: plan.id, correction: dateCorrections.get(op.issueId) });
+  }
+
+  const collections = published.sectionKind === 'reading-blocks'
+    ? 0 : new Set(items.map((item) => item.collectedIn).filter(Boolean)).size;
+  const payload = applyVendorPayloadRevisions({
+    ...published,
+    generatedAt,
+    count: items.length,
+    collections,
+    placeholders: after.unresolved.length,
+    unresolved: after.unresolved,
+    items,
+  }, path.basename(plan.payloadFile));
+
+  assert.deepEqual(payload.unresolved, published.unresolved
+    .filter((row) => oldToNew.has(row.index))
+    .map((row) => ({ ...row, index: oldToNew.get(row.index) })),
+  'Correction changed unresolved rows outside its reviewed slots');
+  for (const [oldIndex, newIndex] of oldToNew) {
+    assert.deepEqual(payload.items[newIndex], published.items[oldIndex], `Correction changed a published item at index ${oldIndex}`);
+  }
+  assert.equal(new Set(payload.items.map((item) => item.issueId)).size, payload.items.length,
+    'Correction would duplicate an issue id');
+  assert.equal(payload.count, plan.approved.count, 'Correction does not produce the approved count');
+  assert.equal(vectorDigest(payload.items), plan.approved.vectorDigest, 'Correction does not produce the approved vector');
+  return { checklist: nextChecklist, payload, vectorDigest: vectorDigest(payload.items) };
+}

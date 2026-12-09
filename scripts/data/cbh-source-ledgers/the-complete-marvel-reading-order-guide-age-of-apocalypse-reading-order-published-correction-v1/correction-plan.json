@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "id": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+  "payloadFile": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+  "checklistFile": "src/data/orders/the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order.md",
+  "scope": "Published payload and checklist projection only. Authoring records, signed fields, relationship reports and saved-list compatibility are not changed by this plan.",
+  "before": {
+    "count": 262,
+    "placeholders": 12,
+    "payloadSha256": "c9c751d11b39192ce915959b7df99f25697c24c8b32fb8eb5946a3f2c5f96b4a",
+    "checklistSha256": "f4c0e9cc3dd988a87c077da0cd21e1f7f5cbc5ddcd006a2511a264f188b74a32",
+    "vectorDigest": "356c2e098c54030153ca2d83dcbd36a778c4eaf8d4ff70d31a73937ed85cec47"
+  },
+  "approved": {
+    "count": 258,
+    "vectorDigest": "46310d4901cb14d64e05803c7c2123ea365810760de76bed61387e253e5aba03",
+    "approvalDigest": "faedfa4f409e250520719bf790c633ce30bb7f0ac3ce6db589a6090e6cf337ea",
+    "fullReportDigest": "d8e04b0a35e7e00ee0d9b783bfc0868fcc6b0d98318bbdcce30dd96d30c4a2f8",
+    "decision": "approved",
+    "scope": "published payload correction",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "bundleSha256": "5947ec2f729a94ee5d07329d6dd78729dbf60f27ad52de2cafce7be9dae1f3a9",
+    "reviewHead": "a8ac8af0a5c09a28f2b4aab76987bf71eafb81fe",
+    "reviewedAt": "2026-12-08T21:21:01.5288531-08:00",
+    "reapproval": "F-published-corrections"
+  },
+  "operations": [
+    {
+      "kind": "omit",
+      "index": 14,
+      "sourcePosition": 15,
+      "previousIssueId": -2013186194,
+      "previousTitle": "X-Men: Age of Apocalypse Ashcan Edition #1",
+      "priorGapEvidenceDigest": "4e09f4cec4f24df52c7be728c28242ffbc9bb927e3054269eaa4def3a04a41c7",
+      "disposition": "owner-removed"
+    },
+    {
+      "kind": "omit",
+      "index": 20,
+      "sourcePosition": 21,
+      "previousIssueId": -67526843,
+      "previousTitle": "X-Man (1995) #-1",
+      "priorGapEvidenceDigest": "9cff3abe17eaa62dead86b68e0510171d4d39c33aac45f73a9fb22c3fb527fa8",
+      "disposition": "owner-removed"
+    },
+    {
+      "kind": "replace",
+      "index": 97,
+      "sourcePosition": 100,
+      "previousIssueId": -118032769,
+      "previousTitle": "Power Pack (1984) #27",
+      "priorGapEvidenceDigest": "7eaf157ff91b13a12364e7c825c3e4bccf6661198f08af311db4bf6122ba2b07",
+      "issueId": 40978,
+      "title": "Power Pack (1984) #27",
+      "url": "https://www.marvel.com/comics/issue/40978/power_pack_1984_27",
+      "identityEvidence": "owner-confirmed-identity",
+      "ownerDecision": "Q110",
+      "ownerListingViewer": "13329",
+      "providerLookup": {
+        "url": "https://marvel.emreparker.com/v1/issues/40978",
+        "status": 404,
+        "retrievedAt": "2026-12-09T09:22:39.800Z",
+        "rawBodySha256": "9d72d2f425ddf6126f7cec22cecc878e8e4de2c721de7a8873ffef959ca5481c"
+      }
+    },
+    {
+      "kind": "replace",
+      "index": 128,
+      "sourcePosition": 131,
+      "previousIssueId": -403745163,
+      "previousTitle": "Adventures of Cyclops & Phoenix #2",
+      "priorGapEvidenceDigest": "f28dd0fc4113c1472d1efd755db00f1efa8127d34083c7121e0342ee127b710e",
+      "issueId": 50993,
+      "title": "Adventures of Cyclops & Phoenix (1994) #2",
+      "url": "https://www.marvel.com/comics/issue/50993/adventures_of_cyclops_phoenix_1994_2",
+      "identityEvidence": "owner-confirmed-identity",
+      "confirmingActor": "raymond-nassar",
+      "confirmedAt": "2026-12-09",
+      "confirmationSource": "https://github.com/raymond-nassar/recap-page/issues/633#issuecomment-7539891733",
+      "confirmationRetrievedAt": "2026-12-09",
+      "providerLookup": {
+        "url": "https://marvel.emreparker.com/v1/issues/50993",
+        "status": 404,
+        "retrievedAt": "2026-12-08T01:35:57.3534807Z",
+        "rawBodySha256": "27c495fa86bd68550d1579883c8c32a7fe732e151ab2f888dafd88a5ff37e5d5"
+      }
+    },
+    {
+      "kind": "replace",
+      "index": 129,
+      "sourcePosition": 132,
+      "previousIssueId": -454078020,
+      "previousTitle": "Adventures of Cyclops & Phoenix #3",
+      "priorGapEvidenceDigest": "0c694640d3b7a8b7492966d161b4bb4f9b0bcdbd240c094b21cae1ae88064a16",
+      "issueId": 50994,
+      "title": "Adventures of Cyclops & Phoenix (1994) #3",
+      "url": "https://www.marvel.com/comics/issue/50994/adventures_of_cyclops_phoenix_1994_3",
+      "identityEvidence": "owner-confirmed-identity",
+      "confirmingActor": "raymond-nassar",
+      "confirmedAt": "2026-12-09",
+      "confirmationSource": "https://github.com/raymond-nassar/recap-page/issues/633#issuecomment-7539891733",
+      "confirmationRetrievedAt": "2026-12-09",
+      "providerLookup": {
+        "url": "https://marvel.emreparker.com/v1/issues/50994",
+        "status": 404,
+        "retrievedAt": "2026-12-08T01:35:59.5991680Z",
+        "rawBodySha256": "01f66d3997adcd0338f5c6af483e2d1ac23404f6a0d0e4ab4c3b673a670767d8"
+      }
+    },
+    {
+      "kind": "replace",
+      "index": 130,
+      "sourcePosition": 133,
+      "previousIssueId": -437300401,
+      "previousTitle": "Adventures of Cyclops & Phoenix #4",
+      "priorGapEvidenceDigest": "f327f22b3863a051b7de2bb971767b14cfd3e9f40a2b6f1171377a7e02f4ba1f",
+      "issueId": 50995,
+      "title": "Adventures of Cyclops & Phoenix (1994) #4",
+      "url": "https://www.marvel.com/comics/issue/50995/adventures_of_cyclops_phoenix_1994_4",
+      "identityEvidence": "owner-confirmed-identity",
+      "confirmingActor": "raymond-nassar",
+      "confirmedAt": "2026-12-09",
+      "confirmationSource": "https://github.com/raymond-nassar/recap-page/issues/633#issuecomment-7539891733",
+      "confirmationRetrievedAt": "2026-12-09",
+      "providerLookup": {
+        "url": "https://marvel.emreparker.com/v1/issues/50995",
+        "status": 404,
+        "retrievedAt": "2026-12-08T01:36:01.4882275Z",
+        "rawBodySha256": "29b32fa94118afdf6b065b5ebe8277634493394f4945164b37afa19be84a4a93"
+      }
+    },
+    {
+      "kind": "replace",
+      "index": 255,
+      "sourcePosition": 269,
+      "previousIssueId": -1595621581,
+      "previousTitle": "X-Men of Apocalypse (2025) #1",
+      "priorGapEvidenceDigest": "32740c7510f04f9a1fb164b1efaab8a0feab97a8c147654a3647c70f4ef3df68",
+      "issueId": 126993,
+      "title": "X-Men of Apocalypse (2025) #1",
+      "url": "https://www.marvel.com/comics/issue/126993/x-men_of_apocalypse_2025_1",
+      "identityEvidence": "owner-confirmed-identity",
+      "ownerDecision": "Q110",
+      "ownerListingViewer": "25442",
+      "providerLookup": {
+        "url": "https://marvel.emreparker.com/v1/issues/126993",
+        "status": 404,
+        "retrievedAt": "2026-12-09T09:22:43.497Z",
+        "rawBodySha256": "d1c600b118da836597a778eec8a4535a792d0f606de61b0ac48fed2fdc05d93d"
+      }
+    },
+    {
+      "kind": "replace",
+      "index": 256,
+      "sourcePosition": 270,
+      "previousIssueId": -1645807343,
+      "previousTitle": "X-Men of Apocalypse (2025) #2",
+      "priorGapEvidenceDigest": "db0b2da5633bcc9f0dbb3502aefdb00d461856bafd99b58946c09d2c138775a2",
+      "issueId": 126994,
+      "title": "X-Men of Apocalypse (2025) #2",
+      "url": "https://www.marvel.com/comics/issue/126994/x-men_of_apocalypse_2025_2",
+      "identityEvidence": "owner-confirmed-identity",
+      "ownerDecision": "Q110",
+      "ownerListingViewer": "25438",
+      "providerLookup": {
+        "url": "https://marvel.emreparker.com/v1/issues/126994",
+        "status": 404,
+        "retrievedAt": "2026-12-09T09:22:45.185Z",
+        "rawBodySha256": "ced4670ed4661bfa7183d8888151e59c3c45f1638734ec6ee9c5cc2588790a0a"
+      }
+    },
+    {
+      "kind": "replace",
+      "index": 257,
+      "sourcePosition": 271,
+      "previousIssueId": -1662584962,
+      "previousTitle": "X-Men of Apocalypse (2025) #3",
+      "priorGapEvidenceDigest": "942ed3be07a508c5b3091c344bd36fb1d70bb52b76d103db4604e5462da1a1ae",
+      "issueId": 126995,
+      "title": "X-Men of Apocalypse (2025) #3",
+      "url": "https://www.marvel.com/comics/issue/126995/x-men_of_apocalypse_2025_3",
+      "identityEvidence": "owner-confirmed-identity",
+      "ownerDecision": "Q110",
+      "ownerListingViewer": "25439",
+      "providerLookup": {
+        "url": "https://marvel.emreparker.com/v1/issues/126995",
+        "status": 404,
+        "retrievedAt": "2026-12-09T09:22:47.147Z",
+        "rawBodySha256": "052c885bf51c0e639e3b46dd3409ff1f99a2e26cc4ea0ca8b01e913106117802"
+      }
+    },
+    {
+      "kind": "replace",
+      "index": 258,
+      "sourcePosition": 272,
+      "previousIssueId": -1612252105,
+      "previousTitle": "X-Men of Apocalypse (2025) #4",
+      "priorGapEvidenceDigest": "0aeac3ff5bf9c7b22dc81d15fbd30b814e9a9eb7a524c72e494c373e7c93257c",
+      "issueId": 126996,
+      "title": "X-Men of Apocalypse (2025) #4",
+      "url": "https://www.marvel.com/comics/issue/126996/x-men_of_apocalypse_2025_4",
+      "identityEvidence": "owner-confirmed-identity",
+      "ownerDecision": "Q110",
+      "ownerListingViewer": "36152",
+      "providerLookup": {
+        "url": "https://marvel.emreparker.com/v1/issues/126996",
+        "status": 404,
+        "retrievedAt": "2026-12-09T09:22:48.867Z",
+        "rawBodySha256": "ebe5e55ee03007772b026e340d818e83223697a0d059cb9a53e5eb12ee562bc0"
+      }
+    },
+    {
+      "kind": "omit",
+      "index": 259,
+      "sourcePosition": 273,
+      "previousIssueId": -1629029724,
+      "previousTitle": "X-Men of Apocalypse (2025) #5",
+      "priorGapEvidenceDigest": "5ba3fd2710bb2125e9c7522317d30ad9f676814913884385bc516ad51ddebf51",
+      "disposition": "source-mistake"
+    },
+    {
+      "kind": "omit",
+      "index": 260,
+      "sourcePosition": 274,
+      "previousIssueId": -1712917819,
+      "previousTitle": "X-Men of Apocalypse (2025) #6",
+      "priorGapEvidenceDigest": "9595e80344b7bdee5bd85b003acf47e1f5ccc1ae04721ffe9cde9ef7e0107260",
+      "disposition": "source-mistake"
+    }
+  ],
+  "ownerOmissions": [
+    {
+      "sourcePosition": 15,
+      "sourceIssueReference": "X-Men: Age of Apocalypse Ashcan Edition #1",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
+      "resolutionStatus": "owner-removed",
+      "selectedIssueId": null,
+      "visibleRow": false,
+      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/632",
+      "previousPlaceholderIssueId": -2013186194,
+      "parentGapEvidenceDigest": "4e09f4cec4f24df52c7be728c28242ffbc9bb927e3054269eaa4def3a04a41c7",
+      "ownerDecision": "Q111",
+      "removalReason": "owner could not find the original; removed by owner direction 2026-12-08"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceIssueReference": "X-Man (1995) #-1",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Dawn",
+      "resolutionStatus": "owner-removed",
+      "selectedIssueId": null,
+      "visibleRow": false,
+      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/630",
+      "previousPlaceholderIssueId": -67526843,
+      "parentGapEvidenceDigest": "9cff3abe17eaa62dead86b68e0510171d4d39c33aac45f73a9fb22c3fb527fa8",
+      "ownerDecision": "Q111",
+      "removalReason": "owner could not find the original; removed by owner direction 2026-12-08"
+    },
+    {
+      "sourcePosition": 273,
+      "sourceIssueReference": "X-Men of Apocalypse (2025) #5",
+      "sourceGroup": "Apocalypse history and later Age of Apocalypse stories: 2024 and 2025",
+      "resolutionStatus": "source-mistake",
+      "selectedIssueId": null,
+      "visibleRow": false,
+      "previousPlaceholderIssueId": -1629029724,
+      "parentGapEvidenceDigest": "5ba3fd2710bb2125e9c7522317d30ad9f676814913884385bc516ad51ddebf51",
+      "ownerDecision": "Q109",
+      "removalReason": "Source mistake, record visibly without substituting Alpha or Omega."
+    },
+    {
+      "sourcePosition": 274,
+      "sourceIssueReference": "X-Men of Apocalypse (2025) #6",
+      "sourceGroup": "Apocalypse history and later Age of Apocalypse stories: 2024 and 2025",
+      "resolutionStatus": "source-mistake",
+      "selectedIssueId": null,
+      "visibleRow": false,
+      "previousPlaceholderIssueId": -1712917819,
+      "parentGapEvidenceDigest": "9595e80344b7bdee5bd85b003acf47e1f5ccc1ae04721ffe9cde9ef7e0107260",
+      "ownerDecision": "Q109",
+      "removalReason": "Source mistake, record visibly without substituting Alpha or Omega."
+    }
+  ]
+}
