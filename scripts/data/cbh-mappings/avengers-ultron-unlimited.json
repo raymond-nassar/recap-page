@@ -1,0 +1,198 @@
+{
+  "id": "avengers-ultron-unlimited",
+  "inventoryId": "avengers-ultron-unlimited",
+  "packetDigest": "c1032f5ef36befc3382d8ce86f7fcaebae95dd4ed0f7000f63d67f852495d3d2",
+  "sourceUrl": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+  "sourceSection": "1999:",
+  "sourceRetrievedAt": "2026-12-09",
+  "sourceContentSha256": "7ca4d6d403aa48b0c488d96f918f4099b58468617a9edb47a58c9d2317e05d4d",
+  "sourceRetrievalStatus": "retrieved",
+  "approvedSourceCount": 4,
+  "excludedSourceReferences": [],
+  "reviewStatus": "pending-independent-review",
+  "proposedManifest": {
+    "id": "avengers-ultron-unlimited",
+    "name": "Avengers: Ultron Unlimited",
+    "description": "The Avengers face Ultron and his robot army after he takes over a small nation.",
+    "type": "event",
+    "depth": "complete",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "avengers-ultron-unlimited.md",
+    "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1999:",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "avengers_ultron_unlimited.json",
+    "characters": [
+      "Avengers",
+      "Ultron"
+    ],
+    "keywords": [
+      "Avengers",
+      "Ultron Unlimited",
+      "Ultron"
+    ],
+    "expect": 4,
+    "timeline": 1999,
+    "coverIssueId": 17500,
+    "storyTypes": [
+      "science-fiction"
+    ]
+  },
+  "candidateMetadata": [
+    {
+      "id": 17500,
+      "title": "Avengers",
+      "issueTitle": "Avengers (1998) #19",
+      "seriesTitle": "Avengers",
+      "apiSeriesName": "Avengers (1998 - 2004)",
+      "seriesId": 354,
+      "issueNumber": "19",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/17500/avengers_1998_19",
+      "onSaleDate": "1999-08-01T00:00:00+0000"
+    },
+    {
+      "id": 17502,
+      "title": "Avengers",
+      "issueTitle": "Avengers (1998) #20",
+      "seriesTitle": "Avengers",
+      "apiSeriesName": "Avengers (1998 - 2004)",
+      "seriesId": 354,
+      "issueNumber": "20",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/17502/avengers_1998_20",
+      "onSaleDate": "1999-09-01T00:00:00+0000"
+    },
+    {
+      "id": 17503,
+      "title": "Avengers",
+      "issueTitle": "Avengers (1998) #21",
+      "seriesTitle": "Avengers",
+      "apiSeriesName": "Avengers (1998 - 2004)",
+      "seriesId": 354,
+      "issueNumber": "21",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/17503/avengers_1998_21",
+      "onSaleDate": "1999-10-01T00:00:00+0000"
+    },
+    {
+      "id": 17504,
+      "title": "Avengers",
+      "issueTitle": "Avengers (1998) #22",
+      "seriesTitle": "Avengers",
+      "apiSeriesName": "Avengers (1998 - 2004)",
+      "seriesId": 354,
+      "issueNumber": "22",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/17504/avengers_1998_22",
+      "onSaleDate": "1999-11-01T00:00:00+0000"
+    }
+  ],
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Avengers #19",
+      "sourceRangeReference": "Avengers #19 to #22",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 1998,
+      "issueNumber": "19",
+      "seriesId": 354,
+      "candidateIssueId": 17500,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "17500"
+      ],
+      "selectedIssueId": 17500,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17500/avengers_1998_19",
+      "resolvedIssueTitle": "Avengers (1998) #19",
+      "note": "Marvel series 354 (Avengers (1998 - 2004)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        17500
+      ]
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Avengers #20",
+      "sourceRangeReference": "Avengers #19 to #22",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 1998,
+      "issueNumber": "20",
+      "seriesId": 354,
+      "candidateIssueId": 17502,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "17502"
+      ],
+      "selectedIssueId": 17502,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17502/avengers_1998_20",
+      "resolvedIssueTitle": "Avengers (1998) #20",
+      "note": "Marvel series 354 (Avengers (1998 - 2004)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        17502
+      ]
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Avengers #21",
+      "sourceRangeReference": "Avengers #19 to #22",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 1998,
+      "issueNumber": "21",
+      "seriesId": 354,
+      "candidateIssueId": 17503,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "17503"
+      ],
+      "selectedIssueId": 17503,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17503/avengers_1998_21",
+      "resolvedIssueTitle": "Avengers (1998) #21",
+      "note": "Marvel series 354 (Avengers (1998 - 2004)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        17503
+      ]
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Avengers #22",
+      "sourceRangeReference": "Avengers #19 to #22",
+      "normalizedSeriesTitle": "Avengers",
+      "seriesYear": 1998,
+      "issueNumber": "22",
+      "seriesId": 354,
+      "candidateIssueId": 17504,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "17504"
+      ],
+      "selectedIssueId": 17504,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17504/avengers_1998_22",
+      "resolvedIssueTitle": "Avengers (1998) #22",
+      "note": "Marvel series 354 (Avengers (1998 - 2004)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        17504
+      ]
+    }
+  ],
+  "mappingDigest": "234421ef6784c0a13148f79c76ce424d11ea960f1f79e71217a3604d47603065"
+}

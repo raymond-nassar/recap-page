@@ -44,8 +44,8 @@
   "sourceReview": {
     "authorityType": "stronger-model",
     "authorityIdentity": "claude-opus-5.5",
-    "rationale": "Exact source extent matches the retained Comic Book Herald window (SHA-256 301932D2...) for Inhumans; 12 rows in source order, every candidate issue ID confirmed against the retained provider caches by series and issue number, no repeats, excludedSourceReferences is empty, attribution \"Compiled for this project from Comic Book Herald's guide\". Extent follows the Best 100 Inhumans entry \"Issues: #1 to #12\". Proposal file SHA-256 751d523f3de987c3a37a4779cd2e99bd06e360d14547b209466f41abbd345852.",
-    "reviewedAt": "2026-12-08T11:32:02.9242049-08:00"
+    "rationale": "Inhumans (1998) 12 rows from a unique heading in the retained rendered-markdown extraction 2def183a (97 sections), excerpt de11f6ee.",
+    "reviewedAt": "2026-12-08T22:38:03.7519488-08:00"
   },
   "rows": [
     {
@@ -193,5 +193,5 @@
       "selectionNote": "The source dates the selection to 1998 to 1999 and links the captured 1998 series."
     }
   ],
-  "packetDigest": "8791ac37801209a9ce8ebdba953b668b1b159d0004caa24cf092a52bd4c746da"
+  "packetDigest": "1cb34be43fd9d306ff36367403d0cf197bfcd7289cf8c167690c8a4e4fde0535"
 }

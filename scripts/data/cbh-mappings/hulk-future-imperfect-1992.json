@@ -1,0 +1,125 @@
+{
+  "id": "hulk-future-imperfect-1992",
+  "inventoryId": "hulk-future-imperfect-1992",
+  "packetDigest": "3dec55dfa51bd7aa42cd1f8012216b449c3d8431edcb6938afb011e4b19eb4eb",
+  "sourceUrl": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+  "sourceSection": "1992:",
+  "sourceRetrievedAt": "2026-12-09",
+  "sourceContentSha256": "7ca4d6d403aa48b0c488d96f918f4099b58468617a9edb47a58c9d2317e05d4d",
+  "sourceRetrievalStatus": "retrieved",
+  "approvedSourceCount": 2,
+  "excludedSourceReferences": [],
+  "reviewStatus": "pending-independent-review",
+  "proposedManifest": {
+    "id": "hulk-future-imperfect-1992",
+    "name": "Hulk: Future Imperfect (1992)",
+    "description": "The Hulk is pulled into a ruined future where the tyrant Maestro rules.",
+    "type": "character-run",
+    "depth": "complete",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "hulk-future-imperfect-1992.md",
+    "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1992:",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "hulk_future_imperfect_1992.json",
+    "characters": [
+      "Hulk",
+      "Maestro"
+    ],
+    "keywords": [
+      "Hulk",
+      "Future Imperfect",
+      "Maestro"
+    ],
+    "expect": 2,
+    "timeline": 1992,
+    "coverIssueId": 16088,
+    "storyTypes": [
+      "science-fiction"
+    ],
+    "spotlightKind": "other"
+  },
+  "candidateMetadata": [
+    {
+      "id": 16088,
+      "title": "Hulk: Future Imperfect",
+      "issueTitle": "Hulk: Future Imperfect (1992) #1",
+      "seriesTitle": "Hulk: Future Imperfect",
+      "apiSeriesName": "Hulk: Future Imperfect (1992 - 1993)",
+      "seriesId": 2582,
+      "issueNumber": "1",
+      "seriesYear": 1992,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/16088/hulk_future_imperfect_1992_1",
+      "onSaleDate": "1992-12-01T00:00:00+0000"
+    },
+    {
+      "id": 16089,
+      "title": "Hulk: Future Imperfect",
+      "issueTitle": "Hulk: Future Imperfect (1992) #2",
+      "seriesTitle": "Hulk: Future Imperfect",
+      "apiSeriesName": "Hulk: Future Imperfect (1992 - 1993)",
+      "seriesId": 2582,
+      "issueNumber": "2",
+      "seriesYear": 1992,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/16089/hulk_future_imperfect_1992_2",
+      "onSaleDate": "1993-01-01T00:00:00+0000"
+    }
+  ],
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Hulk: Future Imperfect #1",
+      "sourceRangeReference": "Hulk: Future Imperfect #1 to #2",
+      "normalizedSeriesTitle": "Hulk: Future Imperfect",
+      "seriesYear": 1992,
+      "issueNumber": "1",
+      "seriesId": 2582,
+      "candidateIssueId": 16088,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "16088"
+      ],
+      "selectedIssueId": 16088,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16088/hulk_future_imperfect_1992_1",
+      "resolvedIssueTitle": "Hulk: Future Imperfect (1992) #1",
+      "note": "Marvel series 2582 (Hulk: Future Imperfect (1992 - 1993)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        16088
+      ]
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Hulk: Future Imperfect #2",
+      "sourceRangeReference": "Hulk: Future Imperfect #1 to #2",
+      "normalizedSeriesTitle": "Hulk: Future Imperfect",
+      "seriesYear": 1992,
+      "issueNumber": "2",
+      "seriesId": 2582,
+      "candidateIssueId": 16089,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "16089"
+      ],
+      "selectedIssueId": 16089,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16089/hulk_future_imperfect_1992_2",
+      "resolvedIssueTitle": "Hulk: Future Imperfect (1992) #2",
+      "note": "Marvel series 2582 (Hulk: Future Imperfect (1992 - 1993)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        16089
+      ]
+    }
+  ],
+  "mappingDigest": "a4f8198d9f42bde23bb511f1011821e8b2e2b0be9180a271225111253273f08b"
+}

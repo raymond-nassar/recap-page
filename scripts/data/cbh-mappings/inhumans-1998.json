@@ -1,0 +1,491 @@
+{
+  "id": "inhumans-1998",
+  "inventoryId": "inhumans-1998",
+  "packetDigest": "1cb34be43fd9d306ff36367403d0cf197bfcd7289cf8c167690c8a4e4fde0535",
+  "sourceUrl": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
+  "sourceSection": "Inhumans",
+  "sourceRetrievedAt": "2026-12-07",
+  "sourceRetrievalStatus": "retrieved",
+  "approvedSourceCount": 12,
+  "excludedSourceReferences": [],
+  "reviewStatus": "pending-independent-review",
+  "proposedManifest": {
+    "id": "inhumans-1998",
+    "name": "Inhumans (1998)",
+    "description": "Black Bolt and the Inhumans defend their city of Attilan against threats from outside and within. Comic Book Herald's 80-year list recommends only the first two issues; this list includes the full 12-issue series.",
+    "type": "character-run",
+    "spotlightKind": "other",
+    "depth": "complete",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "inhumans-1998.md",
+    "sourcePage": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
+    "sourceSection": "Inhumans",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "inhumans_1998.json",
+    "characters": [
+      "Inhumans",
+      "Black Bolt"
+    ],
+    "keywords": [
+      "Inhumans",
+      "Black Bolt",
+      "Attilan"
+    ],
+    "expect": 12,
+    "timeline": 1998,
+    "coverIssueId": 9298
+  },
+  "candidateMetadata": [
+    {
+      "id": 9298,
+      "title": "Inhumans",
+      "issueTitle": "Inhumans (1998) #1",
+      "seriesTitle": "Inhumans",
+      "apiSeriesName": "Inhumans (1998 - 1999)",
+      "seriesId": 2026,
+      "issueNumber": "1",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/9298/inhumans_1998_1",
+      "onSaleDate": "1998-11-01T00:00:00+0000"
+    },
+    {
+      "id": 9302,
+      "title": "Inhumans",
+      "issueTitle": "Inhumans (1998) #2",
+      "seriesTitle": "Inhumans",
+      "apiSeriesName": "Inhumans (1998 - 1999)",
+      "seriesId": 2026,
+      "issueNumber": "2",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/9302/inhumans_1998_2",
+      "onSaleDate": "1998-12-01T00:00:00+0000"
+    },
+    {
+      "id": 9303,
+      "title": "Inhumans",
+      "issueTitle": "Inhumans (1998) #3",
+      "seriesTitle": "Inhumans",
+      "apiSeriesName": "Inhumans (1998 - 1999)",
+      "seriesId": 2026,
+      "issueNumber": "3",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/9303/inhumans_1998_3",
+      "onSaleDate": "1999-01-01T00:00:00+0000"
+    },
+    {
+      "id": 9316,
+      "title": "Inhumans",
+      "issueTitle": "Inhumans (1998) #4",
+      "seriesTitle": "Inhumans",
+      "apiSeriesName": "Inhumans (1998 - 1999)",
+      "seriesId": 2026,
+      "issueNumber": "4",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/9316/inhumans_1998_4",
+      "onSaleDate": "1999-02-01T00:00:00+0000"
+    },
+    {
+      "id": 9305,
+      "title": "Inhumans",
+      "issueTitle": "Inhumans (1998) #5",
+      "seriesTitle": "Inhumans",
+      "apiSeriesName": "Inhumans (1998 - 1999)",
+      "seriesId": 2026,
+      "issueNumber": "5",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/9305/inhumans_1998_5",
+      "onSaleDate": "1999-03-01T00:00:00+0000"
+    },
+    {
+      "id": 9306,
+      "title": "Inhumans",
+      "issueTitle": "Inhumans (1998) #6",
+      "seriesTitle": "Inhumans",
+      "apiSeriesName": "Inhumans (1998 - 1999)",
+      "seriesId": 2026,
+      "issueNumber": "6",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/9306/inhumans_1998_6",
+      "onSaleDate": "1999-04-01T00:00:00+0000"
+    },
+    {
+      "id": 9307,
+      "title": "Inhumans",
+      "issueTitle": "Inhumans (1998) #7",
+      "seriesTitle": "Inhumans",
+      "apiSeriesName": "Inhumans (1998 - 1999)",
+      "seriesId": 2026,
+      "issueNumber": "7",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/9307/inhumans_1998_7",
+      "onSaleDate": "1999-05-01T00:00:00+0000"
+    },
+    {
+      "id": 9308,
+      "title": "Inhumans",
+      "issueTitle": "Inhumans (1998) #8",
+      "seriesTitle": "Inhumans",
+      "apiSeriesName": "Inhumans (1998 - 1999)",
+      "seriesId": 2026,
+      "issueNumber": "8",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/9308/inhumans_1998_8",
+      "onSaleDate": "1999-06-01T00:00:00+0000"
+    },
+    {
+      "id": 9309,
+      "title": "Inhumans",
+      "issueTitle": "Inhumans (1998) #9",
+      "seriesTitle": "Inhumans",
+      "apiSeriesName": "Inhumans (1998 - 1999)",
+      "seriesId": 2026,
+      "issueNumber": "9",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/9309/inhumans_1998_9",
+      "onSaleDate": "1999-07-01T00:00:00+0000"
+    },
+    {
+      "id": 9299,
+      "title": "Inhumans",
+      "issueTitle": "Inhumans (1998) #10",
+      "seriesTitle": "Inhumans",
+      "apiSeriesName": "Inhumans (1998 - 1999)",
+      "seriesId": 2026,
+      "issueNumber": "10",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/9299/inhumans_1998_10",
+      "onSaleDate": "1999-08-01T00:00:00+0000"
+    },
+    {
+      "id": 9300,
+      "title": "Inhumans",
+      "issueTitle": "Inhumans (1998) #11",
+      "seriesTitle": "Inhumans",
+      "apiSeriesName": "Inhumans (1998 - 1999)",
+      "seriesId": 2026,
+      "issueNumber": "11",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/9300/inhumans_1998_11",
+      "onSaleDate": "1999-09-01T00:00:00+0000"
+    },
+    {
+      "id": 9301,
+      "title": "Inhumans",
+      "issueTitle": "Inhumans (1998) #12",
+      "seriesTitle": "Inhumans",
+      "apiSeriesName": "Inhumans (1998 - 1999)",
+      "seriesId": 2026,
+      "issueNumber": "12",
+      "seriesYear": 1998,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/9301/inhumans_1998_12",
+      "onSaleDate": "1999-10-01T00:00:00+0000"
+    }
+  ],
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Inhumans #1",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "1",
+      "seriesId": 2026,
+      "candidateIssueId": 9298,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "9298"
+      ],
+      "selectedIssueId": 9298,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9298/inhumans_1998_1",
+      "resolvedIssueTitle": "Inhumans (1998) #1",
+      "note": "Marvel series 2026 (Inhumans (1998 - 1999)) is the reviewed metadata series for this source reference. The source dates the selection to 1998 to 1999 and links the captured 1998 series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        9298
+      ]
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Inhumans #2",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "2",
+      "seriesId": 2026,
+      "candidateIssueId": 9302,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "9302"
+      ],
+      "selectedIssueId": 9302,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9302/inhumans_1998_2",
+      "resolvedIssueTitle": "Inhumans (1998) #2",
+      "note": "Marvel series 2026 (Inhumans (1998 - 1999)) is the reviewed metadata series for this source reference. The source dates the selection to 1998 to 1999 and links the captured 1998 series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        9302
+      ]
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Inhumans #3",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "3",
+      "seriesId": 2026,
+      "candidateIssueId": 9303,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "9303"
+      ],
+      "selectedIssueId": 9303,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9303/inhumans_1998_3",
+      "resolvedIssueTitle": "Inhumans (1998) #3",
+      "note": "Marvel series 2026 (Inhumans (1998 - 1999)) is the reviewed metadata series for this source reference. The source dates the selection to 1998 to 1999 and links the captured 1998 series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        9303
+      ]
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Inhumans #4",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "4",
+      "seriesId": 2026,
+      "candidateIssueId": 9316,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "9316"
+      ],
+      "selectedIssueId": 9316,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9316/inhumans_1998_4",
+      "resolvedIssueTitle": "Inhumans (1998) #4",
+      "note": "Marvel series 2026 (Inhumans (1998 - 1999)) is the reviewed metadata series for this source reference. The source dates the selection to 1998 to 1999 and links the captured 1998 series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        9316
+      ]
+    },
+    {
+      "sourcePosition": 5,
+      "sourceIssueReference": "Inhumans #5",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "5",
+      "seriesId": 2026,
+      "candidateIssueId": 9305,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "9305"
+      ],
+      "selectedIssueId": 9305,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9305/inhumans_1998_5",
+      "resolvedIssueTitle": "Inhumans (1998) #5",
+      "note": "Marvel series 2026 (Inhumans (1998 - 1999)) is the reviewed metadata series for this source reference. The source dates the selection to 1998 to 1999 and links the captured 1998 series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        9305
+      ]
+    },
+    {
+      "sourcePosition": 6,
+      "sourceIssueReference": "Inhumans #6",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "6",
+      "seriesId": 2026,
+      "candidateIssueId": 9306,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "9306"
+      ],
+      "selectedIssueId": 9306,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9306/inhumans_1998_6",
+      "resolvedIssueTitle": "Inhumans (1998) #6",
+      "note": "Marvel series 2026 (Inhumans (1998 - 1999)) is the reviewed metadata series for this source reference. The source dates the selection to 1998 to 1999 and links the captured 1998 series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        9306
+      ]
+    },
+    {
+      "sourcePosition": 7,
+      "sourceIssueReference": "Inhumans #7",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "7",
+      "seriesId": 2026,
+      "candidateIssueId": 9307,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "9307"
+      ],
+      "selectedIssueId": 9307,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9307/inhumans_1998_7",
+      "resolvedIssueTitle": "Inhumans (1998) #7",
+      "note": "Marvel series 2026 (Inhumans (1998 - 1999)) is the reviewed metadata series for this source reference. The source dates the selection to 1998 to 1999 and links the captured 1998 series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        9307
+      ]
+    },
+    {
+      "sourcePosition": 8,
+      "sourceIssueReference": "Inhumans #8",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "8",
+      "seriesId": 2026,
+      "candidateIssueId": 9308,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "9308"
+      ],
+      "selectedIssueId": 9308,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9308/inhumans_1998_8",
+      "resolvedIssueTitle": "Inhumans (1998) #8",
+      "note": "Marvel series 2026 (Inhumans (1998 - 1999)) is the reviewed metadata series for this source reference. The source dates the selection to 1998 to 1999 and links the captured 1998 series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        9308
+      ]
+    },
+    {
+      "sourcePosition": 9,
+      "sourceIssueReference": "Inhumans #9",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "9",
+      "seriesId": 2026,
+      "candidateIssueId": 9309,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "9309"
+      ],
+      "selectedIssueId": 9309,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9309/inhumans_1998_9",
+      "resolvedIssueTitle": "Inhumans (1998) #9",
+      "note": "Marvel series 2026 (Inhumans (1998 - 1999)) is the reviewed metadata series for this source reference. The source dates the selection to 1998 to 1999 and links the captured 1998 series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        9309
+      ]
+    },
+    {
+      "sourcePosition": 10,
+      "sourceIssueReference": "Inhumans #10",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "10",
+      "seriesId": 2026,
+      "candidateIssueId": 9299,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "9299"
+      ],
+      "selectedIssueId": 9299,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9299/inhumans_1998_10",
+      "resolvedIssueTitle": "Inhumans (1998) #10",
+      "note": "Marvel series 2026 (Inhumans (1998 - 1999)) is the reviewed metadata series for this source reference. The source dates the selection to 1998 to 1999 and links the captured 1998 series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        9299
+      ]
+    },
+    {
+      "sourcePosition": 11,
+      "sourceIssueReference": "Inhumans #11",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "11",
+      "seriesId": 2026,
+      "candidateIssueId": 9300,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "9300"
+      ],
+      "selectedIssueId": 9300,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9300/inhumans_1998_11",
+      "resolvedIssueTitle": "Inhumans (1998) #11",
+      "note": "Marvel series 2026 (Inhumans (1998 - 1999)) is the reviewed metadata series for this source reference. The source dates the selection to 1998 to 1999 and links the captured 1998 series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        9300
+      ]
+    },
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "Inhumans #12",
+      "sourceRangeReference": "Inhumans #1 to #12",
+      "normalizedSeriesTitle": "Inhumans",
+      "seriesYear": 1998,
+      "issueNumber": "12",
+      "seriesId": 2026,
+      "candidateIssueId": 9301,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "9301"
+      ],
+      "selectedIssueId": 9301,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9301/inhumans_1998_12",
+      "resolvedIssueTitle": "Inhumans (1998) #12",
+      "note": "Marvel series 2026 (Inhumans (1998 - 1999)) is the reviewed metadata series for this source reference. The source dates the selection to 1998 to 1999 and links the captured 1998 series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        9301
+      ]
+    }
+  ],
+  "mappingDigest": "e94635c281978911294ed31563b40bcf429b0b80ee072a82999c01092d9657de"
+}

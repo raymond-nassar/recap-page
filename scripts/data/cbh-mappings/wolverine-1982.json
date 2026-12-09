@@ -1,0 +1,211 @@
+{
+  "id": "wolverine-1982",
+  "inventoryId": "wolverine-1982",
+  "packetDigest": "7cb028592a9b88e7f620ccb02949fd234a58829c96049556a133f077ede42982",
+  "sourceUrl": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
+  "sourceSection": "21) Wolverine",
+  "parentSource": {
+    "id": "the-55-best-marvel-comics-of-the-1980s",
+    "packetDigest": "19af5015013e2af5660234d3d2423e0e83808b1dd3342441b2e7af3d4ab7c4b2",
+    "mappingDigest": "bb19d93db20fe1207d10cf856504bfacf05a481b3d58f40b24629be9ab00326d",
+    "reportDigest": "9705a757ed351f8843ee1005502d4ea699321eafe01a029a39d926f3c8efa009",
+    "approvalDigest": "b9502042af30c2f969724e7843dd6e6a51d535693abc580fc55cc8ce715afcd2",
+    "sourceGroup": "21) Wolverine",
+    "positions": [
+      98,
+      99,
+      100,
+      101
+    ]
+  },
+  "sourceRetrievedAt": "2026-12-07",
+  "sourceRetrievalStatus": "retrieved",
+  "approvedSourceCount": 4,
+  "excludedSourceReferences": [],
+  "reviewStatus": "pending-independent-review",
+  "proposedManifest": {
+    "id": "wolverine-1982",
+    "name": "Wolverine (1982)",
+    "description": "Wolverine travels to Japan to find Mariko Yashida and confronts her powerful father.",
+    "type": "character-run",
+    "spotlightKind": "other",
+    "depth": "complete",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "wolverine-1982.md",
+    "sourcePage": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
+    "sourceSection": "21) Wolverine",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "wolverine_1982.json",
+    "characters": [
+      "Wolverine"
+    ],
+    "keywords": [
+      "Wolverine",
+      "Japan"
+    ],
+    "expect": 4,
+    "timeline": 1982,
+    "coverIssueId": 12168
+  },
+  "candidateMetadata": [
+    {
+      "id": 12168,
+      "title": "Wolverine",
+      "issueTitle": "Wolverine (1982) #1",
+      "seriesTitle": "Wolverine",
+      "apiSeriesName": "Wolverine (1982)",
+      "seriesId": 2096,
+      "issueNumber": "1",
+      "seriesYear": 1982,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/12168/wolverine_1982_1",
+      "onSaleDate": "1982-09-10T00:00:00+0000"
+    },
+    {
+      "id": 12169,
+      "title": "Wolverine",
+      "issueTitle": "Wolverine (1982) #2",
+      "seriesTitle": "Wolverine",
+      "apiSeriesName": "Wolverine (1982)",
+      "seriesId": 2096,
+      "issueNumber": "2",
+      "seriesYear": 1982,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/12169/wolverine_1982_2",
+      "onSaleDate": "1982-10-01T00:00:00+0000"
+    },
+    {
+      "id": 12170,
+      "title": "Wolverine",
+      "issueTitle": "Wolverine (1982) #3",
+      "seriesTitle": "Wolverine",
+      "apiSeriesName": "Wolverine (1982)",
+      "seriesId": 2096,
+      "issueNumber": "3",
+      "seriesYear": 1982,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/12170/wolverine_1982_3",
+      "onSaleDate": "1982-11-01T00:00:00+0000"
+    },
+    {
+      "id": 12171,
+      "title": "Wolverine",
+      "issueTitle": "Wolverine (1982) #4",
+      "seriesTitle": "Wolverine",
+      "apiSeriesName": "Wolverine (1982)",
+      "seriesId": 2096,
+      "issueNumber": "4",
+      "seriesYear": 1982,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/12171/wolverine_1982_4",
+      "onSaleDate": "1982-12-01T00:00:00+0000"
+    }
+  ],
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Wolverine #1",
+      "sourceRangeReference": "Year: 1982; Issues: #1 to #4",
+      "sourceGroup": "21) Wolverine",
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1982,
+      "issueNumber": "1",
+      "seriesId": 2096,
+      "candidateIssueId": 12168,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "12168"
+      ],
+      "selectedIssueId": 12168,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12168/wolverine_1982_1",
+      "resolvedIssueTitle": "Wolverine (1982) #1",
+      "note": "Marvel series 2096 (Wolverine (1982)) is the reviewed metadata series for this source reference. The page prints story year 1982, not a volume year. The volume is accepted only where the provider cover dates confirm that year.",
+      "status": "exact",
+      "selectedIssueIds": [
+        12168
+      ]
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Wolverine #2",
+      "sourceRangeReference": "Year: 1982; Issues: #1 to #4",
+      "sourceGroup": "21) Wolverine",
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1982,
+      "issueNumber": "2",
+      "seriesId": 2096,
+      "candidateIssueId": 12169,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "12169"
+      ],
+      "selectedIssueId": 12169,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12169/wolverine_1982_2",
+      "resolvedIssueTitle": "Wolverine (1982) #2",
+      "note": "Marvel series 2096 (Wolverine (1982)) is the reviewed metadata series for this source reference. The page prints story year 1982, not a volume year. The volume is accepted only where the provider cover dates confirm that year.",
+      "status": "exact",
+      "selectedIssueIds": [
+        12169
+      ]
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Wolverine #3",
+      "sourceRangeReference": "Year: 1982; Issues: #1 to #4",
+      "sourceGroup": "21) Wolverine",
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1982,
+      "issueNumber": "3",
+      "seriesId": 2096,
+      "candidateIssueId": 12170,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "12170"
+      ],
+      "selectedIssueId": 12170,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12170/wolverine_1982_3",
+      "resolvedIssueTitle": "Wolverine (1982) #3",
+      "note": "Marvel series 2096 (Wolverine (1982)) is the reviewed metadata series for this source reference. The page prints story year 1982, not a volume year. The volume is accepted only where the provider cover dates confirm that year.",
+      "status": "exact",
+      "selectedIssueIds": [
+        12170
+      ]
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Wolverine #4",
+      "sourceRangeReference": "Year: 1982; Issues: #1 to #4",
+      "sourceGroup": "21) Wolverine",
+      "normalizedSeriesTitle": "Wolverine",
+      "seriesYear": 1982,
+      "issueNumber": "4",
+      "seriesId": 2096,
+      "candidateIssueId": 12171,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "12171"
+      ],
+      "selectedIssueId": 12171,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12171/wolverine_1982_4",
+      "resolvedIssueTitle": "Wolverine (1982) #4",
+      "note": "Marvel series 2096 (Wolverine (1982)) is the reviewed metadata series for this source reference. The page prints story year 1982, not a volume year. The volume is accepted only where the provider cover dates confirm that year.",
+      "status": "exact",
+      "selectedIssueIds": [
+        12171
+      ]
+    }
+  ],
+  "mappingDigest": "03cbba02c399000c99cb487ea50409d1805f9671c639289cbe048b2d939d775a"
+}

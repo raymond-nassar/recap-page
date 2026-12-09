@@ -4,7 +4,7 @@
   "inventoryId": "hulk-future-imperfect-1992",
   "sourceUrl": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
   "sourceSection": "1992:",
-  "sourceRetrievedAt": "2026-12-07",
+  "sourceRetrievedAt": "2026-12-09",
   "sourceBoundary": "The selection at 1992: begins with Hulk: Future Imperfect #1 to #2 and ends before 1993:.",
   "excludedSourceReferences": [],
   "expectedCount": 2,
@@ -44,12 +44,6 @@
   "insertionAnchor": {
     "beforeId": "dead-mans-hand"
   },
-  "sourceReview": {
-    "authorityType": "stronger-model",
-    "authorityIdentity": "claude-opus-5.5",
-    "rationale": "Exact source extent matches the retained Comic Book Herald window (SHA-256 301932D2...) for 1992:; 2 rows in source order, every candidate issue ID confirmed against the retained provider caches by series and issue number, no repeats, excludedSourceReferences is empty, attribution \"Compiled for this project from Comic Book Herald's guide\". Proposal file SHA-256 1f7b2b84a602b70422b61aa185c381079040f90286a76d553257fdc39c701a6e.",
-    "reviewedAt": "2026-12-08T11:32:02.9242049-08:00"
-  },
   "rows": [
     {
       "sourcePosition": 1,
@@ -76,5 +70,12 @@
       "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
     }
   ],
-  "packetDigest": "ba671616ef0e048152e5178b68389a0ff3caac73a811fea61c2c66985a0128c9"
+  "sourceContentSha256": "7ca4d6d403aa48b0c488d96f918f4099b58468617a9edb47a58c9d2317e05d4d",
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Exact source extent matches the retained single-chunk full-page capture of https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/ retrieved 2026-12-09 (13967 bytes, SHA-256 7ca4d6d403aa48b0c488d96f918f4099b58468617a9edb47a58c9d2317e05d4d, equal to sourceContentSha256; untruncated, ending at the page comment form under the 20000 character fetch limit). Recounted here: the page has exactly 81 year lines, 1939 to 2019, each once and in order, so \"1992: Hulk: Future Imperfect #1 to #2\" occurs once on the whole page, \"Future Imperfect\" occurs once, and the section ends at 1993:. 2 rows in source order with no repeats and empty excludedSourceReferences, byte identical to frozen packet ba671616ef0e048152e5178b68389a0ff3caac73a811fea61c2c66985a0128c9 whose issue identities were approved on 2026-12-08; only sourceRetrievedAt and sourceContentSha256 changed. Attribution \"Compiled for this project from Comic Book Herald's guide\".",
+    "reviewedAt": "2026-12-09T00:08:44.0968064-08:00"
+  },
+  "packetDigest": "3dec55dfa51bd7aa42cd1f8012216b449c3d8431edcb6938afb011e4b19eb4eb"
 }

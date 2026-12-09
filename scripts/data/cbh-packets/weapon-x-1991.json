@@ -4,7 +4,7 @@
   "inventoryId": "weapon-x-1991",
   "sourceUrl": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
   "sourceSection": "1991:",
-  "sourceRetrievedAt": "2026-12-07",
+  "sourceRetrievedAt": "2026-12-09",
   "sourceBoundary": "The selection at 1991: begins with Marvel Comics Presents #72 to #84 and ends before 1992:.",
   "excludedSourceReferences": [],
   "expectedCount": 13,
@@ -40,12 +40,6 @@
   },
   "insertionAnchor": {
     "beforeId": "operation-galactic-storm"
-  },
-  "sourceReview": {
-    "authorityType": "stronger-model",
-    "authorityIdentity": "claude-opus-5.5",
-    "rationale": "Exact source extent matches the retained Comic Book Herald window (SHA-256 301932D2...) for 1991:; 13 rows in source order, every candidate issue ID confirmed against the retained provider caches by series and issue number, no repeats, excludedSourceReferences is empty, attribution \"Compiled for this project from Comic Book Herald's guide\". Proposal file SHA-256 4aa3df52d89047c5ab7fef1d6b2f6f59ff73236d0efd849cf11de7343354f768.",
-    "reviewedAt": "2026-12-08T11:32:02.9242049-08:00"
   },
   "rows": [
     {
@@ -205,5 +199,12 @@
       "selectionNote": "The printed range has no series year; the exact candidate comes from the captured provider series."
     }
   ],
-  "packetDigest": "37c3841309ebd15f25e6b320b105531283c7e20561fb773ee18bd77680f6a610"
+  "sourceContentSha256": "7ca4d6d403aa48b0c488d96f918f4099b58468617a9edb47a58c9d2317e05d4d",
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Exact source extent matches the retained single-chunk full-page capture of https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/ retrieved 2026-12-09 (13967 bytes, SHA-256 7ca4d6d403aa48b0c488d96f918f4099b58468617a9edb47a58c9d2317e05d4d, equal to sourceContentSha256; untruncated, ending at the page comment form under the 20000 character fetch limit). Recounted here: the page has exactly 81 year lines, 1939 to 2019, each once and in order, so \"1991: Marvel Comics Presents #72 to #84\" occurs once on the whole page, \"Weapon X\" occurs once, and the section ends at 1992:. 13 rows in source order with no repeats and empty excludedSourceReferences, byte identical to frozen packet 37c3841309ebd15f25e6b320b105531283c7e20561fb773ee18bd77680f6a610 whose issue identities were approved on 2026-12-08; only sourceRetrievedAt and sourceContentSha256 changed. Attribution \"Compiled for this project from Comic Book Herald's guide\".",
+    "reviewedAt": "2026-12-09T00:08:44.0968064-08:00"
+  },
+  "packetDigest": "a1376fb9c5540359c309504c8242e01574603d6151ee4b72b0686c285b562ee8"
 }

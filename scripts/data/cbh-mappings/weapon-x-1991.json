@@ -1,0 +1,529 @@
+{
+  "id": "weapon-x-1991",
+  "inventoryId": "weapon-x-1991",
+  "packetDigest": "a1376fb9c5540359c309504c8242e01574603d6151ee4b72b0686c285b562ee8",
+  "sourceUrl": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+  "sourceSection": "1991:",
+  "sourceRetrievedAt": "2026-12-09",
+  "sourceContentSha256": "7ca4d6d403aa48b0c488d96f918f4099b58468617a9edb47a58c9d2317e05d4d",
+  "sourceRetrievalStatus": "retrieved",
+  "approvedSourceCount": 13,
+  "excludedSourceReferences": [],
+  "reviewStatus": "pending-independent-review",
+  "proposedManifest": {
+    "id": "weapon-x-1991",
+    "name": "Weapon X (1991)",
+    "description": "A secret program experiments on Wolverine, bonding metal to his bones and turning him into a weapon.",
+    "type": "event",
+    "depth": "complete",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "weapon-x-1991.md",
+    "sourcePage": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+    "sourceSection": "1991:",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "weapon_x_1991.json",
+    "characters": [
+      "Wolverine"
+    ],
+    "keywords": [
+      "Weapon X",
+      "Wolverine"
+    ],
+    "expect": 13,
+    "timeline": 1991,
+    "coverIssueId": 10155,
+    "storyTypes": [
+      "science-fiction"
+    ]
+  },
+  "candidateMetadata": [
+    {
+      "id": 10155,
+      "title": "Marvel Comics Presents",
+      "issueTitle": "Marvel Comics Presents (1988) #72",
+      "seriesTitle": "Marvel Comics Presents",
+      "apiSeriesName": "Marvel Comics Presents (1988 - 1995)",
+      "seriesId": 2039,
+      "issueNumber": "72",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/10155/marvel_comics_presents_1988_72",
+      "onSaleDate": "1991-03-15T00:00:00+0000"
+    },
+    {
+      "id": 10156,
+      "title": "Marvel Comics Presents",
+      "issueTitle": "Marvel Comics Presents (1988) #73",
+      "seriesTitle": "Marvel Comics Presents",
+      "apiSeriesName": "Marvel Comics Presents (1988 - 1995)",
+      "seriesId": 2039,
+      "issueNumber": "73",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/10156/marvel_comics_presents_1988_73",
+      "onSaleDate": "1991-03-30T00:00:00+0000"
+    },
+    {
+      "id": 10157,
+      "title": "Marvel Comics Presents",
+      "issueTitle": "Marvel Comics Presents (1988) #74",
+      "seriesTitle": "Marvel Comics Presents",
+      "apiSeriesName": "Marvel Comics Presents (1988 - 1995)",
+      "seriesId": 2039,
+      "issueNumber": "74",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/10157/marvel_comics_presents_1988_74",
+      "onSaleDate": "1991-04-05T00:00:00+0000"
+    },
+    {
+      "id": 10158,
+      "title": "Marvel Comics Presents",
+      "issueTitle": "Marvel Comics Presents (1988) #75",
+      "seriesTitle": "Marvel Comics Presents",
+      "apiSeriesName": "Marvel Comics Presents (1988 - 1995)",
+      "seriesId": 2039,
+      "issueNumber": "75",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/10158/marvel_comics_presents_1988_75",
+      "onSaleDate": "1991-04-30T00:00:00+0000"
+    },
+    {
+      "id": 10159,
+      "title": "Marvel Comics Presents",
+      "issueTitle": "Marvel Comics Presents (1988) #76",
+      "seriesTitle": "Marvel Comics Presents",
+      "apiSeriesName": "Marvel Comics Presents (1988 - 1995)",
+      "seriesId": 2039,
+      "issueNumber": "76",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/10159/marvel_comics_presents_1988_76",
+      "onSaleDate": "1991-05-15T00:00:00+0000"
+    },
+    {
+      "id": 10160,
+      "title": "Marvel Comics Presents",
+      "issueTitle": "Marvel Comics Presents (1988) #77",
+      "seriesTitle": "Marvel Comics Presents",
+      "apiSeriesName": "Marvel Comics Presents (1988 - 1995)",
+      "seriesId": 2039,
+      "issueNumber": "77",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/10160/marvel_comics_presents_1988_77",
+      "onSaleDate": "1991-06-05T00:00:00+0000"
+    },
+    {
+      "id": 10161,
+      "title": "Marvel Comics Presents",
+      "issueTitle": "Marvel Comics Presents (1988) #78",
+      "seriesTitle": "Marvel Comics Presents",
+      "apiSeriesName": "Marvel Comics Presents (1988 - 1995)",
+      "seriesId": 2039,
+      "issueNumber": "78",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/10161/marvel_comics_presents_1988_78",
+      "onSaleDate": "1991-06-30T00:00:00+0000"
+    },
+    {
+      "id": 10162,
+      "title": "Marvel Comics Presents",
+      "issueTitle": "Marvel Comics Presents (1988) #79",
+      "seriesTitle": "Marvel Comics Presents",
+      "apiSeriesName": "Marvel Comics Presents (1988 - 1995)",
+      "seriesId": 2039,
+      "issueNumber": "79",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/10162/marvel_comics_presents_1988_79",
+      "onSaleDate": "1991-07-05T00:00:00+0000"
+    },
+    {
+      "id": 10164,
+      "title": "Marvel Comics Presents",
+      "issueTitle": "Marvel Comics Presents (1988) #80",
+      "seriesTitle": "Marvel Comics Presents",
+      "apiSeriesName": "Marvel Comics Presents (1988 - 1995)",
+      "seriesId": 2039,
+      "issueNumber": "80",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/10164/marvel_comics_presents_1988_80",
+      "onSaleDate": "1991-07-30T00:00:00+0000"
+    },
+    {
+      "id": 10165,
+      "title": "Marvel Comics Presents",
+      "issueTitle": "Marvel Comics Presents (1988) #81",
+      "seriesTitle": "Marvel Comics Presents",
+      "apiSeriesName": "Marvel Comics Presents (1988 - 1995)",
+      "seriesId": 2039,
+      "issueNumber": "81",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/10165/marvel_comics_presents_1988_81",
+      "onSaleDate": "1991-08-01T00:00:00+0000"
+    },
+    {
+      "id": 10166,
+      "title": "Marvel Comics Presents",
+      "issueTitle": "Marvel Comics Presents (1988) #82",
+      "seriesTitle": "Marvel Comics Presents",
+      "apiSeriesName": "Marvel Comics Presents (1988 - 1995)",
+      "seriesId": 2039,
+      "issueNumber": "82",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/10166/marvel_comics_presents_1988_82",
+      "onSaleDate": "1991-08-15T00:00:00+0000"
+    },
+    {
+      "id": 10167,
+      "title": "Marvel Comics Presents",
+      "issueTitle": "Marvel Comics Presents (1988) #83",
+      "seriesTitle": "Marvel Comics Presents",
+      "apiSeriesName": "Marvel Comics Presents (1988 - 1995)",
+      "seriesId": 2039,
+      "issueNumber": "83",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/10167/marvel_comics_presents_1988_83",
+      "onSaleDate": "1991-08-30T00:00:00+0000"
+    },
+    {
+      "id": 10168,
+      "title": "Marvel Comics Presents",
+      "issueTitle": "Marvel Comics Presents (1988) #84",
+      "seriesTitle": "Marvel Comics Presents",
+      "apiSeriesName": "Marvel Comics Presents (1988 - 1995)",
+      "seriesId": 2039,
+      "issueNumber": "84",
+      "seriesYear": 1988,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/10168/marvel_comics_presents_1988_84",
+      "onSaleDate": "1991-09-05T00:00:00+0000"
+    }
+  ],
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Marvel Comics Presents #72",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "72",
+      "seriesId": 2039,
+      "candidateIssueId": 10155,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "10155"
+      ],
+      "selectedIssueId": 10155,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10155/marvel_comics_presents_1988_72",
+      "resolvedIssueTitle": "Marvel Comics Presents (1988) #72",
+      "note": "Marvel series 2039 (Marvel Comics Presents (1988 - 1995)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        10155
+      ]
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Marvel Comics Presents #73",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "73",
+      "seriesId": 2039,
+      "candidateIssueId": 10156,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "10156"
+      ],
+      "selectedIssueId": 10156,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10156/marvel_comics_presents_1988_73",
+      "resolvedIssueTitle": "Marvel Comics Presents (1988) #73",
+      "note": "Marvel series 2039 (Marvel Comics Presents (1988 - 1995)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        10156
+      ]
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Marvel Comics Presents #74",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "74",
+      "seriesId": 2039,
+      "candidateIssueId": 10157,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "10157"
+      ],
+      "selectedIssueId": 10157,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10157/marvel_comics_presents_1988_74",
+      "resolvedIssueTitle": "Marvel Comics Presents (1988) #74",
+      "note": "Marvel series 2039 (Marvel Comics Presents (1988 - 1995)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        10157
+      ]
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Marvel Comics Presents #75",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "75",
+      "seriesId": 2039,
+      "candidateIssueId": 10158,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "10158"
+      ],
+      "selectedIssueId": 10158,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10158/marvel_comics_presents_1988_75",
+      "resolvedIssueTitle": "Marvel Comics Presents (1988) #75",
+      "note": "Marvel series 2039 (Marvel Comics Presents (1988 - 1995)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        10158
+      ]
+    },
+    {
+      "sourcePosition": 5,
+      "sourceIssueReference": "Marvel Comics Presents #76",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "76",
+      "seriesId": 2039,
+      "candidateIssueId": 10159,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "10159"
+      ],
+      "selectedIssueId": 10159,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10159/marvel_comics_presents_1988_76",
+      "resolvedIssueTitle": "Marvel Comics Presents (1988) #76",
+      "note": "Marvel series 2039 (Marvel Comics Presents (1988 - 1995)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        10159
+      ]
+    },
+    {
+      "sourcePosition": 6,
+      "sourceIssueReference": "Marvel Comics Presents #77",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "77",
+      "seriesId": 2039,
+      "candidateIssueId": 10160,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "10160"
+      ],
+      "selectedIssueId": 10160,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10160/marvel_comics_presents_1988_77",
+      "resolvedIssueTitle": "Marvel Comics Presents (1988) #77",
+      "note": "Marvel series 2039 (Marvel Comics Presents (1988 - 1995)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        10160
+      ]
+    },
+    {
+      "sourcePosition": 7,
+      "sourceIssueReference": "Marvel Comics Presents #78",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "78",
+      "seriesId": 2039,
+      "candidateIssueId": 10161,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "10161"
+      ],
+      "selectedIssueId": 10161,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10161/marvel_comics_presents_1988_78",
+      "resolvedIssueTitle": "Marvel Comics Presents (1988) #78",
+      "note": "Marvel series 2039 (Marvel Comics Presents (1988 - 1995)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        10161
+      ]
+    },
+    {
+      "sourcePosition": 8,
+      "sourceIssueReference": "Marvel Comics Presents #79",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "79",
+      "seriesId": 2039,
+      "candidateIssueId": 10162,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "10162"
+      ],
+      "selectedIssueId": 10162,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10162/marvel_comics_presents_1988_79",
+      "resolvedIssueTitle": "Marvel Comics Presents (1988) #79",
+      "note": "Marvel series 2039 (Marvel Comics Presents (1988 - 1995)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        10162
+      ]
+    },
+    {
+      "sourcePosition": 9,
+      "sourceIssueReference": "Marvel Comics Presents #80",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "80",
+      "seriesId": 2039,
+      "candidateIssueId": 10164,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "10164"
+      ],
+      "selectedIssueId": 10164,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10164/marvel_comics_presents_1988_80",
+      "resolvedIssueTitle": "Marvel Comics Presents (1988) #80",
+      "note": "Marvel series 2039 (Marvel Comics Presents (1988 - 1995)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        10164
+      ]
+    },
+    {
+      "sourcePosition": 10,
+      "sourceIssueReference": "Marvel Comics Presents #81",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "81",
+      "seriesId": 2039,
+      "candidateIssueId": 10165,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "10165"
+      ],
+      "selectedIssueId": 10165,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10165/marvel_comics_presents_1988_81",
+      "resolvedIssueTitle": "Marvel Comics Presents (1988) #81",
+      "note": "Marvel series 2039 (Marvel Comics Presents (1988 - 1995)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        10165
+      ]
+    },
+    {
+      "sourcePosition": 11,
+      "sourceIssueReference": "Marvel Comics Presents #82",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "82",
+      "seriesId": 2039,
+      "candidateIssueId": 10166,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "10166"
+      ],
+      "selectedIssueId": 10166,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10166/marvel_comics_presents_1988_82",
+      "resolvedIssueTitle": "Marvel Comics Presents (1988) #82",
+      "note": "Marvel series 2039 (Marvel Comics Presents (1988 - 1995)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        10166
+      ]
+    },
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "Marvel Comics Presents #83",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "83",
+      "seriesId": 2039,
+      "candidateIssueId": 10167,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "10167"
+      ],
+      "selectedIssueId": 10167,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10167/marvel_comics_presents_1988_83",
+      "resolvedIssueTitle": "Marvel Comics Presents (1988) #83",
+      "note": "Marvel series 2039 (Marvel Comics Presents (1988 - 1995)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        10167
+      ]
+    },
+    {
+      "sourcePosition": 13,
+      "sourceIssueReference": "Marvel Comics Presents #84",
+      "sourceRangeReference": "Marvel Comics Presents #72 to #84",
+      "normalizedSeriesTitle": "Marvel Comics Presents",
+      "seriesYear": 1988,
+      "issueNumber": "84",
+      "seriesId": 2039,
+      "candidateIssueId": 10168,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "10168"
+      ],
+      "selectedIssueId": 10168,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10168/marvel_comics_presents_1988_84",
+      "resolvedIssueTitle": "Marvel Comics Presents (1988) #84",
+      "note": "Marvel series 2039 (Marvel Comics Presents (1988 - 1995)) is the reviewed metadata series for this source reference. The printed range has no series year; the exact candidate comes from the captured provider series.",
+      "status": "exact",
+      "selectedIssueIds": [
+        10168
+      ]
+    }
+  ],
+  "mappingDigest": "b994cd75a8d5f471baece44977ea3033b2727439e15bd3ee20fb8c64eab3830e"
+}

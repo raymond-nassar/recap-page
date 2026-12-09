@@ -4,7 +4,7 @@
   "inventoryId": "silver-surfer-thanos-quest",
   "sourceUrl": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
   "sourceSection": "1990:",
-  "sourceRetrievedAt": "2026-12-07",
+  "sourceRetrievedAt": "2026-12-09",
   "sourceBoundary": "The selection at 1990: is Silver Surfer / Thanos Quest #34 to #38 / #1 to #2 and ends before 1991:.",
   "excludedSourceReferences": [],
   "expectedCount": 7,
@@ -43,12 +43,6 @@
   },
   "insertionAnchor": {
     "beforeId": "x-tinction-agenda"
-  },
-  "sourceReview": {
-    "authorityType": "stronger-model",
-    "authorityIdentity": "claude-opus-5.5",
-    "rationale": "Exact source extent matches the retained Comic Book Herald window (SHA-256 301932D2...) for 1990:; 7 rows in source order, every candidate issue ID confirmed against the retained provider caches by series and issue number, no repeats, excludedSourceReferences is empty, attribution \"Compiled for this project from Comic Book Herald's guide\". Proposal file SHA-256 820d9ff0e628aac8f9f959819505489e44764bf52d151ec0e88d7e89d51032e6.",
-    "reviewedAt": "2026-12-08T11:32:02.9242049-08:00"
   },
   "rows": [
     {
@@ -136,5 +130,12 @@
       "selectionNote": "The printed source does not name a series year; the captured exact issue details support this identity."
     }
   ],
-  "packetDigest": "503e80b436e85687c157ac98feb4faf15614b8e61b9b1135478f730794fd7a78"
+  "sourceContentSha256": "7ca4d6d403aa48b0c488d96f918f4099b58468617a9edb47a58c9d2317e05d4d",
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "rationale": "Exact source extent matches the retained single-chunk full-page capture of https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/ retrieved 2026-12-09 (13967 bytes, SHA-256 7ca4d6d403aa48b0c488d96f918f4099b58468617a9edb47a58c9d2317e05d4d, equal to sourceContentSha256; untruncated, ending at the page comment form under the 20000 character fetch limit). Recounted here: the page has exactly 81 year lines, 1939 to 2019, each once and in order, so \"1990: Silver Surfer / Thanos Quest #34 to #38 / #1 to #2\" occurs once on the whole page, \"Thanos Quest\" occurs once, and the section ends at 1991:. 7 rows in source order with no repeats and empty excludedSourceReferences, byte identical to frozen packet 503e80b436e85687c157ac98feb4faf15614b8e61b9b1135478f730794fd7a78 whose issue identities were approved on 2026-12-08; only sourceRetrievedAt and sourceContentSha256 changed. Attribution \"Compiled for this project from Comic Book Herald's guide\".",
+    "reviewedAt": "2026-12-09T00:08:44.0968064-08:00"
+  },
+  "packetDigest": "2133e16d8ccbe8b0acdf7d632b71c448766eacbbfab19a653e86587731ed0722"
 }
