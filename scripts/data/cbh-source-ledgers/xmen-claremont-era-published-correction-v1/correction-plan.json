@@ -3,7 +3,7 @@
   "id": "xmen-claremont-era",
   "payloadFile": "src/data/xmen_claremont_era.json",
   "checklistFile": "src/data/orders/xmen-claremont-era.md",
-  "scope": "Published payload and checklist projection only. Authoring records, signed fields, relationship reports and saved-list compatibility are not changed by this plan.",
+  "scope": "Published payload and checklist projection only. Authoring records, signed fields and relationship reports are not changed by this plan.",
   "before": {
     "count": 258,
     "placeholders": 2,

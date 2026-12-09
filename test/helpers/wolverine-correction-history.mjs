@@ -42,7 +42,7 @@ export const wolverineIssue1257Resolutions = v3Plan.replacements;
 // Item F: the one Wolverine slot its plan replaces. The plan is pinned by digest; review a8ac8af0
 // signed the vector it produces.
 const itemF = read('scripts/data/cbh-source-ledgers/wolverine-reading-order-published-correction-v1/correction-plan.json');
-assert.equal(digestCanonicalJson(itemF), '961ef5ecd58537bd63e51ccbfcc2349f7db46888c980dad3e963075e726b456c');
+assert.equal(digestCanonicalJson(itemF), '8daf151778bfdc71f2d7d21b8b0efa20e42813fbe07da702c28a31855ef9a21b');
 export const wolverineItemFResolutions = itemF.operations;
 // The last main commit that still held the published two-slot (v2) Wolverine files.
 export const wolverineV2PublicationCommit = '6760ffc90026b05d3667e25615910e84e6bdcdec';

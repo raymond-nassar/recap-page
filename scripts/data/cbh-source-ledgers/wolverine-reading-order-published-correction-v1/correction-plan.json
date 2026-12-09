@@ -3,7 +3,7 @@
   "id": "wolverine-reading-order",
   "payloadFile": "src/data/wolverine_reading_order.json",
   "checklistFile": "src/data/orders/wolverine-reading-order.md",
-  "scope": "Published payload and checklist projection only. Authoring records, signed fields, relationship reports and saved-list compatibility are not changed by this plan.",
+  "scope": "Published payload and checklist projection only. Authoring records, signed fields and relationship reports are not changed by this plan.",
   "before": {
     "count": 1272,
     "placeholders": 726,

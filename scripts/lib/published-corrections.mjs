@@ -22,25 +22,25 @@ const planPath = (id) => path.join(
 export const PUBLISHED_CORRECTION_ROUTES = Object.freeze({
   'the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order': Object.freeze({
     plan: planPath('the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order'),
-    planDigest: '348c3fa3d14e12eb70787aaa51fb1b65416240908fd20a7283a0ec7aea9a6fce',
+    planDigest: '8d5da1ca38e426d7c18190a49a29e54e6c602c46348dc3ce98f79ced49ab6dab',
     count: 258,
     vectorDigest: '46310d4901cb14d64e05803c7c2123ea365810760de76bed61387e253e5aba03',
   }),
   'wolverine-reading-order': Object.freeze({
     plan: planPath('wolverine-reading-order'),
-    planDigest: '961ef5ecd58537bd63e51ccbfcc2349f7db46888c980dad3e963075e726b456c',
+    planDigest: '8daf151778bfdc71f2d7d21b8b0efa20e42813fbe07da702c28a31855ef9a21b',
     count: 1272,
     vectorDigest: '374388a57a60586b711ae6829a194c20137ef24e3a73b55001aa8ac23900f74d',
   }),
   'wolverine-best-of': Object.freeze({
     plan: planPath('wolverine-best-of'),
-    planDigest: '185ad096936ec90bbdfa346000b776a551304ad079f4428828f12a57bb96edd2',
+    planDigest: '0fdfb1e1002826e610420c3d4e20487385d6e37b06e0f410c10313f764aab345',
     count: 71,
     vectorDigest: 'c55b8c4e03d317028d802f95779610e560c09cd77763b6f42171e6c39c641792',
   }),
   'xmen-claremont-era': Object.freeze({
     plan: planPath('xmen-claremont-era'),
-    planDigest: '5ad863a6188256ffa9ade518d85807e46526c4932268036a29b40bc3256b1ac1',
+    planDigest: 'db467d2fbaf057668daccf6d37644dec56df9ad5e2d3b37a656d657f57714dfd',
     count: 258,
     vectorDigest: '79e99b0c69b79954c3a5aef7f7098413ab995002e073d45adcdc9e0d61a7b4c3',
   }),

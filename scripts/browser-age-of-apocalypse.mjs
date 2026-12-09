@@ -21,7 +21,7 @@ const correction = JSON.parse(readFileSync(new URL(
   `./data/cbh-source-ledgers/${id}-published-correction-v1/correction-plan.json`, import.meta.url,
 )));
 assert.equal(digestCanonicalJson(correction),
-  '348c3fa3d14e12eb70787aaa51fb1b65416240908fd20a7283a0ec7aea9a6fce');
+  '8d5da1ca38e426d7c18190a49a29e54e6c602c46348dc3ce98f79ced49ab6dab');
 const omitted = new Set(correction.operations.filter((op) => op.kind === 'omit').map((op) => op.sourcePosition));
 const parsed = parseChecklist(readFileSync(new URL(`../src/data/orders/${id}.md`, import.meta.url), 'utf8'));
 const authored = [...parsed.entries, ...parsed.unresolved].sort((a, b) => a.index - b.index);

@@ -3,7 +3,7 @@
   "id": "wolverine-best-of",
   "payloadFile": "src/data/wolverine_best_of.json",
   "checklistFile": "src/data/orders/wolverine-best-of.md",
-  "scope": "Published payload and checklist projection only. Authoring records, signed fields, relationship reports and saved-list compatibility are not changed by this plan.",
+  "scope": "Published payload and checklist projection only. Authoring records, signed fields and relationship reports are not changed by this plan.",
   "before": {
     "count": 67,
     "placeholders": 0,
