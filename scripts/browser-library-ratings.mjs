@@ -84,8 +84,19 @@ async function seed(page, { bulk = 125, settings = {} } = {}) {
     const model = await import('/js/lib/model.js');
     const raw = await (await fetch(indexPath, { cache: 'no-cache' })).json();
     const fold = (s) => String(s).toLowerCase();
-    const multi = raw.issueGuides.find(([, ordinals]) => ordinals.length >= 4);
-    const character = raw.guides[multi[1][0]][2][0];
+    // The guide line lists only guides naming the filtered character, so the disclosure needs four
+    // that share one. Picking the first issue with four guides of any kind broke when the 5.3.0
+    // lists made issue 40 first: of its four guides only one names Black Widow.
+    const sharedBy = ([, ordinals]) => {
+      for (const o of ordinals) {
+        for (const label of raw.guides[o][2]) {
+          if (ordinals.filter((p) => raw.guides[p][2].some((c) => fold(c) === fold(label))).length >= 4) return label;
+        }
+      }
+      return null;
+    };
+    const multi = raw.issueGuides.find((tuple) => sharedBy(tuple));
+    const character = sharedBy(multi);
     const charGuides = new Set(raw.guides.map((g, i) => (g[2].some((c) => fold(c) === fold(character)) ? i : -1)).filter((i) => i >= 0));
     const charIssues = raw.issueGuides.filter(([id, ords]) => id !== multi[0] && ords.some((o) => charGuides.has(o)))
       .slice(0, 3).map(([id]) => id);
