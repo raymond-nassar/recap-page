@@ -6,9 +6,9 @@
   "sourceSection": "The Best Deadpool Comics To Start With!",
   "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
   "sourceLicense": null,
-  "generatedAt": "2026-09-03T16:22:51.603Z",
+  "generatedAt": "2026-12-09T01:21:12.222Z",
   "apiBase": "https://marvel.emreparker.com/v1",
-  "count": 38,
+  "count": 45,
   "collections": 8,
   "placeholders": 0,
   "unresolved": [],
@@ -293,6 +293,38 @@
       "digitalId": 10519,
       "cover": {
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/4bb61cf290946",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Harry Candelario",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "2. Deadpool Classic Omnibus Vol. 1"
+    },
+    {
+      "issueId": 8456,
+      "title": "Deadpool: The Circle Chase (1993) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/8456/deadpool_the_circle_chase_1993_4",
+      "seriesId": 2003,
+      "seriesName": "Deadpool: The Circle Chase (1993)",
+      "onSale": "1993-11-01T00:00:00+0000",
+      "mu": "1993-11-01T00:00:00+0000",
+      "digitalId": 10520,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/4bb61ced66c29",
         "ext": "jpg"
       },
       "description": null,
@@ -639,6 +671,49 @@
       "collectedIn": "6. Uncanny X-Force - The Rick Remender Run"
     },
     {
+      "issueId": 32585,
+      "title": "Uncanny X-Force (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/32585/uncanny_x-force_2010_3",
+      "seriesId": 9976,
+      "seriesName": "Uncanny X-Force (2010 - 2012)",
+      "onSale": "2010-12-15T00:00:00+0000",
+      "mu": "2011-11-01T11:13:37+0000",
+      "digitalId": 18476,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/70/58bdf8f469723",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "6. Uncanny X-Force - The Rick Remender Run"
+    },
+    {
+      "issueId": 32586,
+      "title": "Uncanny X-Force (2010) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/32586/uncanny_x-force_2010_4",
+      "seriesId": 9976,
+      "seriesName": "Uncanny X-Force (2010 - 2012)",
+      "onSale": "2011-01-26T00:00:00+0000",
+      "mu": "2012-12-03T00:00:00+0000",
+      "digitalId": 19007,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/58bdfa15d976b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        }
+      ],
+      "collectedIn": "6. Uncanny X-Force - The Rick Remender Run"
+    },
+    {
       "issueId": 43797,
       "title": "Deadpool (2012) #1",
       "number": "1",
@@ -691,6 +766,130 @@
           "name": "Tony Moore",
           "role": "cover artist"
         },
+        {
+          "name": "Brian Posehn",
+          "role": "writer"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "8. Deadpool (Marvel NOW!) - The Gerry Duggan and Brian Posehn run"
+    },
+    {
+      "issueId": 44870,
+      "title": "Deadpool (2012) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/44870/deadpool_2012_3",
+      "seriesId": 16542,
+      "seriesName": "Deadpool (2012 - 2015)",
+      "onSale": "2012-12-05T00:00:00+0000",
+      "mu": "2013-06-03T00:00:00+0000",
+      "digitalId": 28104,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/a0/5351659262b83",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Geoff Darrow",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Posehn",
+          "role": "writer"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "8. Deadpool (Marvel NOW!) - The Gerry Duggan and Brian Posehn run"
+    },
+    {
+      "issueId": 46038,
+      "title": "Deadpool (2012) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/46038/deadpool_2012_4",
+      "seriesId": 16542,
+      "seriesName": "Deadpool (2012 - 2015)",
+      "onSale": "2013-01-23T00:00:00+0000",
+      "mu": "2013-07-22T00:00:00+0000",
+      "digitalId": 28105,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/5351659d72aa4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tony Moore",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Posehn",
+          "role": "writer"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "8. Deadpool (Marvel NOW!) - The Gerry Duggan and Brian Posehn run"
+    },
+    {
+      "issueId": 46040,
+      "title": "Deadpool (2012) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/46040/deadpool_2012_5",
+      "seriesId": 16542,
+      "seriesName": "Deadpool (2012 - 2015)",
+      "onSale": "2013-02-20T00:00:00+0000",
+      "mu": "2013-08-19T00:00:00+0000",
+      "digitalId": 28429,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/535165ac58339",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Geoff Darrow",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Posehn",
+          "role": "writer"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "8. Deadpool (Marvel NOW!) - The Gerry Duggan and Brian Posehn run"
+    },
+    {
+      "issueId": 46042,
+      "title": "Deadpool (2012) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/46042/deadpool_2012_6",
+      "seriesId": 16542,
+      "seriesName": "Deadpool (2012 - 2015)",
+      "onSale": "2013-03-20T00:00:00+0000",
+      "mu": "2013-09-16T00:00:00+0000",
+      "digitalId": 28792,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/a0/535165b560a0b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
         {
           "name": "Brian Posehn",
           "role": "writer"

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T05:38:30.000Z",
+  "generatedAt": "2026-12-09T01:21:12.222Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -10235,7 +10235,7 @@
       "writers": [
         "Cullen Bunn"
       ],
-      "count": 38,
+      "count": 45,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 8,
@@ -10272,10 +10272,11 @@
         }
       ],
       "source": "https://www.comicbookherald.com/deadpool-reading-order/",
+      "readingNote": "We added seven comics to Comic Book Herald's picks to finish three stories.",
       "sourceSection": "The Best Deadpool Comics To Start With!",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-09-03T16:22:51.603Z"
+      "updatedAt": "2026-12-09T01:21:12.222Z"
     },
     {
       "id": "blade-best-of",
