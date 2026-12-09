@@ -58,6 +58,10 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "out": "fear_itself.json",
+      "characters": [
+        "Sin",
+        "Odin"
+      ],
       "expect": 154,
       "timeline": 2011,
       "sourceFile": "fear-itself.md"
@@ -276,6 +280,13 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "out": "avengers_vs_x_men.json",
+      "characters": [
+        "Avengers",
+        "X-Men",
+        "Phoenix",
+        "Cyclops",
+        "Iron Man"
+      ],
       "expect": 74,
       "timeline": 2012,
       "sourceFile": "avengers-vs-x-men.md"
@@ -408,6 +419,10 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "out": "age_of_ultron.json",
+      "characters": [
+        "Ultron",
+        "Spider-Man"
+      ],
       "expect": 25,
       "timeline": 2013,
       "sourceFile": "age-of-ultron.md"
@@ -460,6 +475,11 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "out": "infinity.json",
+      "characters": [
+        "Thanos",
+        "Avengers",
+        "Captain America"
+      ],
       "expect": 86,
       "timeline": 2013,
       "sourceFile": "infinity.md"
@@ -11948,6 +11968,10 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "out": "decimation.json",
+      "characters": [
+        "X-Men",
+        "Scarlet Witch"
+      ],
       "expect": 57,
       "timeline": 2005,
       "sourceFile": "decimation.md"
@@ -12500,6 +12524,12 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "out": "original_sin.json",
+      "characters": [
+        "Watcher",
+        "Nick Fury",
+        "Captain America",
+        "Iron Man"
+      ],
       "expect": 56,
       "timeline": 2014,
       "sourceFile": "original-sin.md"
