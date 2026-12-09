@@ -447,7 +447,48 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   assert.equal(spotlightLinks.length, 105);
   assert.ok(spotlightLinks.every(({ issueId }) => spotlightIds.has(issueId)));
   assert.equal(digest(spotlightLinks), '300e1a6c2b100a72e8c95c09fd63b72919f4396a0b360d771f305c6b129cd338');
-  const slugLinks = links.links.filter(({ match }) => match === 'details-slug');
+  // 5.3.0: the reading-link refresh after the final catalog rebuild matched 164 comics in the
+  // release's 28 new guides and item F's corrected guides against the approved export, and left 29
+  // pending. They are new, so every earlier pin below stays as it was. Power Pack #27 is the one
+  // slug match among them, and Iron Man (1968) #5 to #7 were already listed but first matched here.
+  const release530Guides = new Set([
+    'fear-itself', 'avengers-vs-x-men', 'age-of-ultron', 'infinity', 'wolverine-1982',
+    'silver-surfer-thanos-quest', 'weapon-x-1991', 'hulk-future-imperfect-1992', 'wolverine-1988-100',
+    'inhumans-1998', 'avengers-ultron-unlimited', 'decimation', 'original-sin', 'daredevil-by-frank-miller',
+    'fantastic-four-by-john-byrne', 'new-avengers-2004-by-brian-michael-bendis',
+    'new-avengers-2010-by-brian-michael-bendis', 'punisher-by-garth-ennis',
+    'ultimate-comics-spider-man-by-brian-michael-bendis', 'ultimate-spider-man-by-brian-michael-bendis',
+    'age-of-apocalypse-selected-stories', 'captain-america-by-ed-brubaker', 'thor-by-walt-simonson',
+    'new-avengers-2013-by-jonathan-hickman', 'silver-surfer-by-dan-slott', 'hawkeye-by-matt-fraction',
+    'new-x-men-by-grant-morrison', 'daredevil-by-brian-michael-bendis',
+    'the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order', 'xmen-claremont-era',
+    'wolverine-best-of',
+  ]);
+  const release530Ids = new Set(read('catalog.json').lists.filter(({ id }) => release530Guides.has(id))
+    .flatMap(({ file }) => read(file).items.map(({ issueId }) => issueId)));
+  assert.equal(release530Guides.size, 31);
+  const release530Viewers = new Set([
+    149, 150, 151, 258, 259, 271, 273, 1975, 2417, 2419, 3004, 3046, 3064, 3123, 3150, 3348, 3372, 3424, 3425,
+    3486, 3542, 3543, 3897, 3948, 3950, 4029, 4075, 4077, 4107, 4187, 4189, 15874, 20646, 20837, 20975, 21183,
+    21333, 21512, 21715, 21942, 22271, 22479, 28482, 29768, 29769, 29770, 29771, 29794, 29795, 29796, 32788,
+    32789, 32792, 32793, 36490, 36498, 36503, 36504, 37046, 37051, 38380, 38381, 38382, 38385, 38386, 38387,
+    38388, 38389, 38390, 38391, 38392, 38393, 38444, 38445, 38446, 38447, 38448, 38449, 38452, 38453, 38493,
+    38494, 38496, 38565, 38567, 38569, 38570, 38578, 38860, 38861, 38862, 38863, 38941, 38942, 38948, 38949,
+    38967, 38968, 38969, 38979, 39002, 39003, 39004, 39005, 39700, 39902, 39953, 39954, 39955, 39956, 39958,
+    40153, 40390, 40391, 40392, 40394, 40395, 40396, 40397, 40733, 40734, 40735, 40746, 40978, 41349, 41350,
+    41351, 42490, 45878, 45882, 45883, 47145, 47343, 47355, 47394, 47395, 47396, 48007, 48008, 48009, 48010,
+    48510, 48511, 48512, 48513, 48560, 48561, 48617, 48618, 48619, 48620, 48621, 49317, 49349, 49350, 49776,
+    49777, 49778, 50900, 50901, 50902, 50903, 50904, 50906,
+  ]);
+  const release530Links = links.links.filter(({ issueId }) => release530Viewers.has(issueId));
+  assert.equal(release530Links.length, 164);
+  assert.ok(release530Links.every(({ issueId, basis, source }) => release530Ids.has(issueId)
+    && basis === 'exact' && source === 'continuity-guide-discord-2026-11-19'));
+  assert.equal(digest(release530Links.map(({ issueId, viewer }) => [issueId, viewer])),
+    'e66907a22cc155a7d0a03008be6e2cdf8b89a884a0277c700cbde78bbf0794f5');
+  assert.deepEqual(release530Links.filter(({ match }) => match === 'details-slug')
+    .map(({ issueId, viewer }) => [issueId, viewer]), [[40978, 13329]]);
+  const slugLinks = links.links.filter(({ issueId, match }) => match === 'details-slug' && !release530Viewers.has(issueId));
   assert.equal(slugLinks.length, 738);
   assert.equal(digest(slugLinks.map(({ issueId, viewer }) => [issueId, viewer])),
     'b0b340b06b2e08d59ef3859ffb84cc98f335a5282f0c93b969b9c069e4d098c1');
@@ -471,7 +512,7 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !actsViewers.has(issueId) && !krakoaAdded.has(issueId)
     && !fullListViewers.has(issueId) && !wolverine1257Viewers.has(issueId) && !makerViewers.has(issueId)
     && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId) && !criticPickViewers.has(issueId)
-    && !spotlightAdded.has(issueId) && !blankFirstAppearance.has(issueId));
+    && !spotlightAdded.has(issueId) && !blankFirstAppearance.has(issueId) && !release530Viewers.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;
@@ -488,8 +529,14 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   assert.ok(cbhPagePending.every((id) => cbhPageIds.has(id)));
   const spotlightPending = [5429, 65025, 74189];
   assert.ok(spotlightPending.every((id) => spotlightIds.has(id)));
+  const release530Pending = [
+    3209, 3417, 3532, 3980, 3983, 4373, 17203, 20016, 20017, 20018, 20019, 28550, 38521, 39750, 39751, 39752,
+    42491, 42492, 47073, 47849, 47850, 50993, 50994, 50995, 81743, 126993, 126994, 126995, 126996,
+  ];
+  assert.ok(release530Pending.every((id) => release530Ids.has(id) && !release530Viewers.has(id)));
   const laterPending = new Set([
     ...actsPending, ...krakoaPending, ...fullListPending, ...modernAdditionPending, ...cbhPagePending, ...spotlightPending,
+    ...release530Pending,
   ]);
   assert.ok([...laterPending].every((id) => currentPending.includes(id)
     && !links.links.some(({ issueId }) => issueId === id) && !mu.issueIds.includes(id)));
