@@ -770,6 +770,55 @@
       },
       "rowCount": 56,
       "surface": "modern-timeline"
+    },
+    {
+      "id": "wolverine-1982",
+      "insertionAnchor": {
+        "beforeId": "marvel-super-heroes-secret-wars"
+      },
+      "rowCount": 4
+    },
+    {
+      "id": "silver-surfer-thanos-quest",
+      "insertionAnchor": {
+        "beforeId": "x-tinction-agenda"
+      },
+      "rowCount": 7
+    },
+    {
+      "id": "weapon-x-1991",
+      "insertionAnchor": {
+        "beforeId": "operation-galactic-storm"
+      },
+      "rowCount": 13
+    },
+    {
+      "id": "hulk-future-imperfect-1992",
+      "insertionAnchor": {
+        "beforeId": "dead-mans-hand"
+      },
+      "rowCount": 2
+    },
+    {
+      "id": "wolverine-1988-100",
+      "insertionAnchor": {
+        "beforeId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order"
+      },
+      "rowCount": 1
+    },
+    {
+      "id": "inhumans-1998",
+      "insertionAnchor": {
+        "beforeId": "spider-man-identity-crisis"
+      },
+      "rowCount": 12
+    },
+    {
+      "id": "avengers-ultron-unlimited",
+      "insertionAnchor": {
+        "beforeId": "ultimate-marvel-intro"
+      },
+      "rowCount": 4
     }
   ]
 }

@@ -256,26 +256,36 @@ export async function assertOwnerDeliveryContract(contract, {
     ? historicalSpiderManSelectionLibraryDigest
     : (manifest, orders) => digestAtRecordedDepth(manifest, contract.libraryDigest,
       (candidate) => recordedEditorialDigest(candidate, orders));
-  const recordedVectors = vectorsFor(recordedOrders);
   const identityUpdate = identityRevisions.guides.some((entry) => entry.id === id);
   const cutoff = identityUpdate ? mapping.relationshipReview.reviewedAt : '';
-  const identityManifest = {
-    ...recordedManifest, lists: recordedManifest.lists.map((entry) => beforeIdentityEntry(entry, cutoff)),
+  const libraryDigestOf = (atManifest, atOrders) => {
+    const recordedVectors = vectorsFor(atOrders);
+    const identityManifest = {
+      ...atManifest, lists: atManifest.lists.map((entry) => beforeIdentityEntry(entry, cutoff)),
+    };
+    const identityVectors = beforeIdentityOrders(recordedVectors, cutoff);
+    const recordedCurrentDigest = expandedReview ? null : digestAtRecordedDepth(identityManifest, contract.libraryDigest,
+      (candidate) => libraryDigestFor(candidate, identityVectors));
+    // A guide reviewed after every recorded identity and editorial revision saw today's library as it
+    // stood, so its recorded subset needs no historical reconstruction. Only its own stated digest can
+    // select this, and the digest must still match.
+    const plainRecordedDigest = expandedReview ? null : digestAtRecordedDepth(atManifest, contract.libraryDigest,
+      (candidate) => libraryDigestFor(candidate, recordedVectors));
+    return expandedReview ? report.libraryDigest : registeredOwnerBaselineRows.has(id)
+      ? report.libraryDigest
+      : (contract.libraryDigest === recordedCurrentDigest
+        ? recordedCurrentDigest
+        : (contract.libraryDigest != null && contract.libraryDigest === plainRecordedDigest
+          ? plainRecordedDigest : digestLibrary(atManifest, recordedVectors, { presentIds: [id, ...peerIds] })));
   };
-  const identityVectors = beforeIdentityOrders(recordedVectors, cutoff);
-  const recordedCurrentDigest = expandedReview ? null : digestAtRecordedDepth(identityManifest, contract.libraryDigest,
-    (candidate) => libraryDigestFor(candidate, identityVectors));
-  // A guide reviewed after every recorded identity and editorial revision saw today's library as it
-  // stood, so its recorded subset needs no historical reconstruction. Only its own stated digest can
-  // select this, and the digest must still match.
-  const plainRecordedDigest = expandedReview ? null : digestAtRecordedDepth(recordedManifest, contract.libraryDigest,
-    (candidate) => libraryDigestFor(candidate, recordedVectors));
-  const currentLibraryDigest = expandedReview ? report.libraryDigest : registeredOwnerBaselineRows.has(id)
-    ? report.libraryDigest
-    : (contract.libraryDigest === recordedCurrentDigest
-      ? recordedCurrentDigest
-      : (contract.libraryDigest != null && contract.libraryDigest === plainRecordedDigest
-        ? plainRecordedDigest : digestLibrary(recordedManifest, recordedVectors, { presentIds: [id, ...peerIds] })));
+  let currentLibraryDigest = libraryDigestOf(recordedManifest, recordedOrders);
+  // A review signed before the owner's seven Deadpool additions saw the sealed 38-row guide, so the
+  // additions are removed only when that, and nothing else, restores the review's own digest.
+  if (contract.libraryDigest != null && currentLibraryDigest !== contract.libraryDigest) {
+    const priorDigest = libraryDigestOf(beforeDeadpoolAdditionsManifest(recordedManifest),
+      beforeDeadpoolAdditionsOrders(recordedOrders));
+    if (priorDigest === contract.libraryDigest) currentLibraryDigest = priorDigest;
+  }
   if (contract.libraryDigest != null) assert.equal(currentLibraryDigest, contract.libraryDigest);
   const currentComparisonOrders = withRetiredOrders(
     library.orders.filter((row) => recordedIds.has(row.orderId)), recordedIds,

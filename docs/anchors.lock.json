@@ -5929,8 +5929,8 @@
     "fp": "d0d49cc2bd58b659",
     "head": "const { captureSha256, ...baseline } = JSON.parse(readFileSync("
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:306-335|0": {
-    "anchor": "test/helpers/owner-delivery-contract.mjs:306-335",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:316-345|0": {
+    "anchor": "test/helpers/owner-delivery-contract.mjs:316-345",
     "fp": "40c251c4ae5eb17d",
     "head": "async function assertRegisteredLaterPeer(id, later, { contracts, json, candidateIds, currentCandidat"
   },

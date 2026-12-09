@@ -96,7 +96,14 @@ test('historical review reconstruction preserves other changes and current appro
   const ids = ['blade', 'carnage', 'daredevil', 'ghost-rider', 'hawkeye', 'hulk', 'kang',
     'loki', 'magneto', 'moon-knight', 'sinister-six', 'venom', 'wolverine'].map((id) => `${id}-best-of`);
   const later = ['x-men-red-2022', 'doom-2024', 'fantastic-four-by-ryan-north',
-    'ultimate-spider-man-2024', 'the-ultimates-by-deniz-camp', 'aliens-vs-avengers'];
+    'ultimate-spider-man-2024', 'the-ultimates-by-deniz-camp', 'aliens-vs-avengers',
+    'fear-itself', 'avengers-vs-x-men', 'age-of-ultron', 'infinity', 'decimation', 'original-sin',
+    'wolverine-1982', 'silver-surfer-thanos-quest', 'weapon-x-1991', 'hulk-future-imperfect-1992',
+    'wolverine-1988-100', 'inhumans-1998', 'avengers-ultron-unlimited',
+    'daredevil-by-frank-miller', 'fantastic-four-by-john-byrne', 'new-avengers-2004-by-brian-michael-bendis',
+    'new-avengers-2010-by-brian-michael-bendis', 'punisher-by-garth-ennis',
+    'ultimate-comics-spider-man-by-brian-michael-bendis', 'ultimate-spider-man-by-brian-michael-bendis',
+    'age-of-apocalypse-selected-stories', 'captain-america-by-ed-brubaker'];
   const snapshot = await loadLibrarySnapshot();
   const library = {
     ...snapshot,
