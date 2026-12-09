@@ -7770,9 +7770,10 @@
         "Cable",
         "Wolverine"
       ],
-      "expect": 38,
+      "expect": 45,
       "timeline": null,
-      "coverIssueId": 8462
+      "coverIssueId": 8462,
+      "readingNote": "We added seven comics to Comic Book Herald's picks to finish three stories."
     },
     {
       "id": "blade-best-of",
