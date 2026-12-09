@@ -1,0 +1,2364 @@
+{
+  "id": "new-avengers-2004-by-brian-michael-bendis",
+  "name": "New Avengers (2004)",
+  "description": "After the Avengers fall apart, Captain America and Iron Man gather a new team whose secrets lead into Civil War and the Skrull invasion.",
+  "source": null,
+  "sourceOrigin": "Selected by the Recap Page team",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T05:28:59.157Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 74,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 40,
+      "title": "New Avengers (2004) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/40/new_avengers_2004_1",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2004-12-01T00:00:00+0000",
+      "mu": "2004-12-01T00:00:00+0000",
+      "digitalId": 2248,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/5149eb485fbf8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Finch",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1438,
+      "title": "New Avengers (2004) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/1438/new_avengers_2004_2",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2004-12-29T00:00:00+0000",
+      "mu": "2010-04-21T00:00:00+0000",
+      "digitalId": 2255,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/4f7da88490208",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Finch",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1532,
+      "title": "New Avengers (2004) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/1532/new_avengers_2004_3",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2005-02-02T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 2256,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/80/4f7daa5793897",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Finch",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1628,
+      "title": "New Avengers (2004) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/1628/new_avengers_2004_4",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2005-03-23T00:00:00+0000",
+      "mu": "2007-04-28T00:00:00+0000",
+      "digitalId": 2257,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/4f7dabc27bd16",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Finch",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1720,
+      "title": "New Avengers (2004) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/1720/new_avengers_2004_5",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2005-04-27T00:00:00+0000",
+      "mu": "2007-04-28T00:00:00+0000",
+      "digitalId": 2258,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/4f7dad200e939",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Finch",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1829,
+      "title": "New Avengers (2004) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/1829/new_avengers_2004_6",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2005-06-22T00:00:00+0000",
+      "mu": "2005-06-22T00:00:00+0000",
+      "digitalId": 2259,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/4f7dae738407f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Finch",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1975,
+      "title": "New Avengers (2004) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/1975/new_avengers_2004_7",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2005-07-13T00:00:00+0000",
+      "mu": "2005-07-13T00:00:00+0000",
+      "digitalId": 2260,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/4f7db39021b77",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2149,
+      "title": "New Avengers (2004) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/2149/new_avengers_2004_8",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2005-08-03T00:00:00+0000",
+      "mu": "2005-08-03T00:00:00+0000",
+      "digitalId": 2261,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/4f7db48e58b01",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2187,
+      "title": "New Avengers (2004) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/2187/new_avengers_2004_9",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2005-08-24T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 2262,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/4f7db64f51c31",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Finch",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2626,
+      "title": "New Avengers (2004) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/2626/new_avengers_2004_10",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2005-09-21T00:00:00+0000",
+      "mu": "2005-09-21T00:00:00+0000",
+      "digitalId": 2249,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/4f7dfbda0e3b9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2417,
+      "title": "New Avengers (2004) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/2417/new_avengers_2004_11",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2005-09-28T00:00:00+0000",
+      "mu": "2005-09-28T00:00:00+0000",
+      "digitalId": 2250,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/4f7e00708ff3f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Finch",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2419,
+      "title": "New Avengers (2004) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/2419/new_avengers_2004_12",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2005-10-26T00:00:00+0000",
+      "mu": "2005-10-26T00:00:00+0000",
+      "digitalId": 2251,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/4f7e01949a402",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3004,
+      "title": "New Avengers (2004) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/3004/new_avengers_2004_13",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2005-11-30T00:00:00+0000",
+      "mu": "2005-11-30T00:00:00+0000",
+      "digitalId": 2252,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/4f7e028703618",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Finch",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3123,
+      "title": "New Avengers (2004) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/3123/new_avengers_2004_14",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2005-12-28T00:00:00+0000",
+      "mu": "2005-12-28T00:00:00+0000",
+      "digitalId": 2253,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/4f7e037894ea0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Frank Cho",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3348,
+      "title": "New Avengers (2004) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/3348/new_avengers_2004_15",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2006-01-25T00:00:00+0000",
+      "mu": "2006-01-25T00:00:00+0000",
+      "digitalId": 3402,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/4f7e051ada1c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Frank Cho",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3464,
+      "title": "New Avengers (2004) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/3464/new_avengers_2004_16",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2006-02-15T00:00:00+0000",
+      "mu": "2006-02-15T00:00:00+0000",
+      "digitalId": 3403,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/e0/5196646a80915",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dexter Vines",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3882,
+      "title": "New Avengers (2004) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/3882/new_avengers_2004_17",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2006-03-22T00:00:00+0000",
+      "mu": "2006-03-22T00:00:00+0000",
+      "digitalId": 2254,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/51966464e330c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joe Pimentel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4069,
+      "title": "New Avengers (2004) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/4069/new_avengers_2004_18",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2006-04-19T00:00:00+0000",
+      "mu": "2006-04-19T00:00:00+0000",
+      "digitalId": 6515,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/4f7f060e95f62",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joe Pimentel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3984,
+      "title": "NEW AVENGERS: ILLUMINATI ONE-SHOT 1 (2006) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/3984/new_avengers_illuminati_one-shot_1_2006_1",
+      "seriesId": 43504,
+      "seriesName": "NEW AVENGERS: ILLUMINATI ONE-SHOT 1 (2006 - Present)",
+      "onSale": "2006-04-19T00:00:00+0000",
+      "mu": "2006-04-19T00:00:00+0000",
+      "digitalId": 1193,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/55ba3e95d3a92",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4107,
+      "title": "New Avengers Annual (2006) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/4107/new_avengers_annual_2006_1",
+      "seriesId": 1066,
+      "seriesName": "New Avengers Annual (2006)",
+      "onSale": "2006-04-26T00:00:00+0000",
+      "mu": "2008-12-02T00:00:00+0000",
+      "digitalId": 6523,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/519647bac7745",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 4182,
+      "title": "New Avengers (2004) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/4182/new_avengers_2004_19",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2006-05-24T00:00:00+0000",
+      "mu": "2006-05-24T00:00:00+0000",
+      "digitalId": 6516,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/4f7f0476036a8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joe Pimentel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4282,
+      "title": "New Avengers (2004) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/4282/new_avengers_2004_20",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2006-06-21T00:00:00+0000",
+      "mu": "2006-06-21T00:00:00+0000",
+      "digitalId": 6517,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/4f7f0422bd5b9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4283,
+      "title": "New Avengers (2004) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/4283/new_avengers_2004_21",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2006-06-28T00:00:00+0000",
+      "mu": "2006-06-28T00:00:00+0000",
+      "digitalId": 6518,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/c0/571fbc2daae2d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4438,
+      "title": "New Avengers (2004) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/4438/new_avengers_2004_22",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2006-07-26T00:00:00+0000",
+      "mu": "2006-07-26T00:00:00+0000",
+      "digitalId": 6519,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/571fbde825568",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4807,
+      "title": "New Avengers (2004) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/4807/new_avengers_2004_23",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2006-08-23T00:00:00+0000",
+      "mu": "2006-08-23T00:00:00+0000",
+      "digitalId": 6520,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/571fc01eef200",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 5096,
+      "title": "New Avengers (2004) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/5096/new_avengers_2004_24",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2006-10-25T00:00:00+0000",
+      "mu": "2006-10-25T00:00:00+0000",
+      "digitalId": 6521,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/571fc19f09d09",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pasqual Ferry",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 5248,
+      "title": "New Avengers (2004) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/5248/new_avengers_2004_25",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2006-11-15T00:00:00+0000",
+      "mu": "2006-11-15T00:00:00+0000",
+      "digitalId": 6522,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/571fc2eaf2796",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Livesay",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 5413,
+      "title": "New Avengers (2004) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/5413/new_avengers_2004_26",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2006-12-20T00:00:00+0000",
+      "mu": "2006-12-20T00:00:00+0000",
+      "digitalId": 4082,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/4f7effdc01f82",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 5723,
+      "title": "New Avengers: Illuminati (2006) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/5723/new_avengers_illuminati_2006_1",
+      "seriesId": 1137,
+      "seriesName": "New Avengers: Illuminati (2006 - 2008)",
+      "onSale": "2006-12-20T00:00:00+0000",
+      "mu": "2011-06-23T12:53:00+0000",
+      "digitalId": 6525,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/570e6223be57c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 5963,
+      "title": "New Avengers (2004) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/5963/new_avengers_2004_27",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2007-02-07T00:00:00+0000",
+      "mu": "2007-02-07T00:00:00+0000",
+      "digitalId": 7900,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/4f7efef8c2e2c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 5864,
+      "title": "New Avengers: Illuminati (2006) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/5864/new_avengers_illuminati_2006_2",
+      "seriesId": 1137,
+      "seriesName": "New Avengers: Illuminati (2006 - 2008)",
+      "onSale": "2007-02-21T00:00:00+0000",
+      "mu": "2007-02-21T00:00:00+0000",
+      "digitalId": 8447,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/570e66a49ca66",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        },
+        {
+          "name": "Brian Reed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6122,
+      "title": "New Avengers (2004) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/6122/new_avengers_2004_28",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2007-03-14T00:00:00+0000",
+      "mu": "2007-03-14T00:00:00+0000",
+      "digitalId": 8437,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/4f7efe9c3df10",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6265,
+      "title": "New Avengers (2004) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/6265/new_avengers_2004_29",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2007-04-11T00:00:00+0000",
+      "mu": "2007-04-11T00:00:00+0000",
+      "digitalId": 8438,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/20/4f7efe35583ce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13437,
+      "title": "New Avengers (2004) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/13437/new_avengers_2004_30",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2007-05-09T00:00:00+0000",
+      "mu": "2007-05-09T00:00:00+0000",
+      "digitalId": 8439,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/4f7efdd1067ef",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13481,
+      "title": "New Avengers: Illuminati (2006) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/13481/new_avengers_illuminati_2006_3",
+      "seriesId": 1137,
+      "seriesName": "New Avengers: Illuminati (2006 - 2008)",
+      "onSale": "2007-05-30T00:00:00+0000",
+      "mu": "2007-05-30T00:00:00+0000",
+      "digitalId": 8448,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/570e66638cb8d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        },
+        {
+          "name": "Brian Reed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15819,
+      "title": "New Avengers (2004) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/15819/new_avengers_2004_31",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2007-06-13T00:00:00+0000",
+      "mu": "2007-06-13T00:00:00+0000",
+      "digitalId": 8440,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/4f7efd53b2590",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15938,
+      "title": "New Avengers (2004) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/15938/new_avengers_2004_32",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2007-07-11T00:00:00+0000",
+      "mu": "2007-07-11T00:00:00+0000",
+      "digitalId": 8441,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/90/4f7efcd860779",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15968,
+      "title": "New Avengers: Illuminati (2006) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/15968/new_avengers_illuminati_2006_4",
+      "seriesId": 1137,
+      "seriesName": "New Avengers: Illuminati (2006 - 2008)",
+      "onSale": "2007-08-01T00:00:00+0000",
+      "mu": "2007-08-01T00:00:00+0000",
+      "digitalId": 8449,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/570e66cbea8a3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dave Meikis",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        },
+        {
+          "name": "Brian Reed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16121,
+      "title": "New Avengers (2004) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/16121/new_avengers_2004_33",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2007-08-08T00:00:00+0000",
+      "mu": "2007-08-08T00:00:00+0000",
+      "digitalId": 8442,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/90/4f7efc7dabecc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16469,
+      "title": "New Avengers (2004) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/16469/new_avengers_2004_34",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2007-09-12T00:00:00+0000",
+      "mu": "2007-09-12T00:00:00+0000",
+      "digitalId": 8443,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/4f7efc1352346",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16470,
+      "title": "New Avengers (2004) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/16470/new_avengers_2004_35",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2007-10-10T00:00:00+0000",
+      "mu": "2007-10-10T00:00:00+0000",
+      "digitalId": 8444,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/90/4f7efbb3a6ecf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17254,
+      "title": "New Avengers: Illuminati (2006) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/17254/new_avengers_illuminati_2006_5",
+      "seriesId": 1137,
+      "seriesName": "New Avengers: Illuminati (2006 - 2008)",
+      "onSale": "2007-11-07T00:00:00+0000",
+      "mu": "2007-11-07T00:00:00+0000",
+      "digitalId": 8450,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/10/570e6712c9775",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        },
+        {
+          "name": "Brian Reed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17225,
+      "title": "New Avengers (2004) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/17225/new_avengers_2004_36",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2007-11-14T00:00:00+0000",
+      "mu": "2007-11-14T00:00:00+0000",
+      "digitalId": 8445,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/80/4f7efb324efa4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17357,
+      "title": "New Avengers (2004) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/17357/new_avengers_2004_37",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2007-12-12T00:00:00+0000",
+      "mu": "2007-12-12T00:00:00+0000",
+      "digitalId": 8446,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/4f7efadc9afd4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17633,
+      "title": "New Avengers Annual (2006) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/17633/new_avengers_annual_2006_2",
+      "seriesId": 1066,
+      "seriesName": "New Avengers Annual (2006)",
+      "onSale": "2008-01-30T00:00:00+0000",
+      "mu": "2008-12-30T00:00:00+0000",
+      "digitalId": 11340,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/519647dc9f36c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jeffrey Huet",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20646,
+      "title": "New Avengers (2004) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/20646/new_avengers_2004_38",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2008-02-13T00:00:00+0000",
+      "mu": "2008-02-13T00:00:00+0000",
+      "digitalId": 10604,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/c0/4f7efa69e8864",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Gaydos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20837,
+      "title": "New Avengers (2004) #39",
+      "number": "39",
+      "url": "https://www.marvel.com/comics/issue/20837/new_avengers_2004_39",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2008-03-26T00:00:00+0000",
+      "mu": "2008-03-26T00:00:00+0000",
+      "digitalId": 11331,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/5ca4fe0236d34",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Mack",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20975,
+      "title": "New Avengers (2004) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/20975/new_avengers_2004_40",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2008-04-30T00:00:00+0000",
+      "mu": "2008-04-30T00:00:00+0000",
+      "digitalId": 10639,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/5ca50046a8d71",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aleksi Briclot",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21183,
+      "title": "New Avengers (2004) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/21183/new_avengers_2004_41",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2008-05-28T00:00:00+0000",
+      "mu": "2008-05-28T00:00:00+0000",
+      "digitalId": 11332,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/4f7ef8e6509d0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Billy Tan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aleksi Briclot",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21333,
+      "title": "New Avengers (2004) #42",
+      "number": "42",
+      "url": "https://www.marvel.com/comics/issue/21333/new_avengers_2004_42",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2008-06-25T00:00:00+0000",
+      "mu": "2008-06-25T00:00:00+0000",
+      "digitalId": 11333,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/4f7ef88b64a03",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aleksi Briclot",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21512,
+      "title": "New Avengers (2004) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/21512/new_avengers_2004_43",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2008-07-23T00:00:00+0000",
+      "mu": "2008-07-23T00:00:00+0000",
+      "digitalId": 11334,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/04/5773ecec9be9e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Billy Tan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aleksi Briclot",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21715,
+      "title": "New Avengers (2004) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/21715/new_avengers_2004_44",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2008-08-27T00:00:00+0000",
+      "mu": "2008-08-27T00:00:00+0000",
+      "digitalId": 11335,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/5773ecde71cde",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matthew Banning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Aleksi Briclot",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21942,
+      "title": "New Avengers (2004) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/21942/new_avengers_2004_45",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2008-09-24T00:00:00+0000",
+      "mu": "2008-09-24T00:00:00+0000",
+      "digitalId": 11336,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5773ecd05663b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aleksi Briclot",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22271,
+      "title": "New Avengers (2004) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/22271/new_avengers_2004_46",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2008-10-22T00:00:00+0000",
+      "mu": "2008-10-22T00:00:00+0000",
+      "digitalId": 11337,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/5773ecc19ce46",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matthew Banning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Aleksi Briclot",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22479,
+      "title": "New Avengers (2004) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/22479/new_avengers_2004_47",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2008-12-03T00:00:00+0000",
+      "mu": "2008-12-03T00:00:00+0000",
+      "digitalId": 11338,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/5773ea5dde94d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matthew Banning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Gaydos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aleksi Briclot",
+          "role": "penciler"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22880,
+      "title": "New Avengers (2004) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/22880/new_avengers_2004_48",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2008-12-24T00:00:00+0000",
+      "mu": "2009-07-24T00:00:00+0000",
+      "digitalId": 11339,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/5773ea4e0b0dc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Banning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23088,
+      "title": "New Avengers (2004) #49",
+      "number": "49",
+      "url": "https://www.marvel.com/comics/issue/23088/new_avengers_2004_49",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2009-01-28T00:00:00+0000",
+      "mu": "2010-01-01T00:00:00+0000",
+      "digitalId": 13088,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/5773ea806cfd3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Banning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matthew Banning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23583,
+      "title": "New Avengers (2004) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/23583/new_avengers_2004_50",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2009-02-25T00:00:00+0000",
+      "mu": "2010-01-01T00:00:00+0000",
+      "digitalId": 13980,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/90/5ca50b348d203",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bryan Hitch",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Aja",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dexter Vines",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matt Banning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Gaydos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "David Lopez",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23747,
+      "title": "New Avengers (2004) #51",
+      "number": "51",
+      "url": "https://www.marvel.com/comics/issue/23747/new_avengers_2004_51",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2009-03-25T00:00:00+0000",
+      "mu": "2009-08-18T00:00:00+0000",
+      "digitalId": 13058,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/90/5773ea00cea12",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Banning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matthew Banning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23938,
+      "title": "New Avengers (2004) #52",
+      "number": "52",
+      "url": "https://www.marvel.com/comics/issue/23938/new_avengers_2004_52",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2009-04-22T00:00:00+0000",
+      "mu": "2010-01-01T00:00:00+0000",
+      "digitalId": 13528,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/5773e90f6cd22",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Banning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24145,
+      "title": "New Avengers (2004) #53",
+      "number": "53",
+      "url": "https://www.marvel.com/comics/issue/24145/new_avengers_2004_53",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2009-05-28T00:00:00+0000",
+      "mu": "2010-01-01T00:00:00+0000",
+      "digitalId": 12498,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/03/5773e905001e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Banning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26031,
+      "title": "New Avengers (2004) #54",
+      "number": "54",
+      "url": "https://www.marvel.com/comics/issue/26031/new_avengers_2004_54",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2009-06-24T00:00:00+0000",
+      "mu": "2010-01-01T00:00:00+0000",
+      "digitalId": 12688,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/5773e8eff2441",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Banning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26033,
+      "title": "New Avengers (2004) #55",
+      "number": "55",
+      "url": "https://www.marvel.com/comics/issue/26033/new_avengers_2004_55",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2009-07-29T00:00:00+0000",
+      "mu": "2010-02-26T00:00:00+0000",
+      "digitalId": 13466,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/5773e8e143a75",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26035,
+      "title": "New Avengers (2004) #56",
+      "number": "56",
+      "url": "https://www.marvel.com/comics/issue/26035/new_avengers_2004_56",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2009-08-26T00:00:00+0000",
+      "mu": "2011-09-09T16:27:42+0000",
+      "digitalId": 16390,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/5773e7d8f3312",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26036,
+      "title": "New Avengers (2004) #57",
+      "number": "57",
+      "url": "https://www.marvel.com/comics/issue/26036/new_avengers_2004_57",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2009-09-23T00:00:00+0000",
+      "mu": "2010-11-09T00:00:00+0000",
+      "digitalId": 13467,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/5773e801c7334",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26037,
+      "title": "New Avengers (2004) #58",
+      "number": "58",
+      "url": "https://www.marvel.com/comics/issue/26037/new_avengers_2004_58",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2009-10-28T00:00:00+0000",
+      "mu": "2010-11-16T00:00:00+0000",
+      "digitalId": 13717,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/5773e6451f4e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26038,
+      "title": "New Avengers (2004) #59",
+      "number": "59",
+      "url": "https://www.marvel.com/comics/issue/26038/new_avengers_2004_59",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2009-11-25T00:00:00+0000",
+      "mu": "2011-02-22T00:00:00+0000",
+      "digitalId": 17632,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/5773e60d6594e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26024,
+      "title": "New Avengers Annual (2009) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/26024/new_avengers_annual_2009_3",
+      "seriesId": 8140,
+      "seriesName": "New Avengers Annual (2009)",
+      "onSale": "2009-12-09T00:00:00-0500",
+      "mu": "2011-04-05T00:00:00-0400",
+      "digitalId": 17635,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/56425a92ad43c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Mike Mayhew",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26039,
+      "title": "New Avengers (2004) #60",
+      "number": "60",
+      "url": "https://www.marvel.com/comics/issue/26039/new_avengers_2004_60",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2009-12-23T00:00:00+0000",
+      "mu": "2015-10-19T00:00:00+0000",
+      "digitalId": 17634,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5773e57c2cdaf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29016,
+      "title": "New Avengers (2004) #61",
+      "number": "61",
+      "url": "https://www.marvel.com/comics/issue/29016/new_avengers_2004_61",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2010-01-27T00:00:00+0000",
+      "mu": "2011-06-06T00:00:00+0000",
+      "digitalId": 13721,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/5773e4eca07ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Serge Lapointe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29017,
+      "title": "New Avengers (2004) #62",
+      "number": "62",
+      "url": "https://www.marvel.com/comics/issue/29017/new_avengers_2004_62",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2010-02-24T00:00:00+0000",
+      "mu": "2010-11-23T00:00:00+0000",
+      "digitalId": 13931,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/5773e352f0f99",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29018,
+      "title": "New Avengers (2004) #63",
+      "number": "63",
+      "url": "https://www.marvel.com/comics/issue/29018/new_avengers_2004_63",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2010-03-24T00:00:00+0000",
+      "mu": "2010-12-21T00:00:00+0000",
+      "digitalId": 14138,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/5773e4164c917",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29944,
+      "title": "New Avengers (2004) #64",
+      "number": "64",
+      "url": "https://www.marvel.com/comics/issue/29944/new_avengers_2004_64",
+      "seriesId": 753,
+      "seriesName": "New Avengers (2004 - 2010)",
+      "onSale": "2010-04-28T00:00:00+0000",
+      "mu": "2011-01-04T00:00:00+0000",
+      "digitalId": 14417,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/5773e19684c7e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31473,
+      "title": "New Avengers Finale (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/31473/new_avengers_finale_2010_1",
+      "seriesId": 9720,
+      "seriesName": "New Avengers Finale (2010)",
+      "onSale": "2010-05-12T00:00:00+0000",
+      "mu": "2011-01-25T00:00:00+0000",
+      "digitalId": 14569,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/80/5e611102e3dbd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 80,
+      "creators": [
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

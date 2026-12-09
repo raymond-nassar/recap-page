@@ -1,0 +1,1624 @@
+{
+  "id": "age-of-apocalypse-selected-stories",
+  "name": "Age of Apocalypse: Selected stories",
+  "description": "Legion changes the past, leaving Apocalypse in control. Magneto's X-Men fight to save their world.",
+  "source": "https://github.com/raymond-nassar/recap-page/issues/1779",
+  "sourceOrigin": "Recap Page",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T05:29:30.907Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 44,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 13861,
+      "title": "Uncanny X-Men (1963) #320",
+      "number": "320",
+      "url": "https://www.marvel.com/comics/issue/13861/uncanny_x-men_1963_320",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1995-01-01T00:00:00+0000",
+      "mu": "2013-08-12T10:50:00+0000",
+      "digitalId": 30448,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/59133580df95e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roger Cruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14329,
+      "title": "X-Men (1991) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/14329/x-men_1991_40",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1995-01-01T00:00:00+0000",
+      "mu": "1995-01-01T00:00:00+0000",
+      "digitalId": 33247,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5b105db3e19c5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13862,
+      "title": "Uncanny X-Men (1963) #321",
+      "number": "321",
+      "url": "https://www.marvel.com/comics/issue/13862/uncanny_x-men_1963_321",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1995-02-01T00:00:00+0000",
+      "mu": "2013-08-12T10:51:59+0000",
+      "digitalId": 30449,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/5111512c03575",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14330,
+      "title": "X-Men (1991) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/14330/x-men_1991_41",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1995-02-01T00:00:00+0000",
+      "mu": "1995-02-01T00:00:00+0000",
+      "digitalId": 33248,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/90/5b1140bfb2c7e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7394,
+      "title": "Cable (1993) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/7394/cable_1993_20",
+      "seriesId": 1995,
+      "seriesName": "Cable (1993 - 2002)",
+      "onSale": "1995-02-01T00:00:00+0000",
+      "mu": "1995-02-01T00:00:00+0000",
+      "digitalId": 33230,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/56e2e79e4da63",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Hilary Barta",
+          "role": "cover artist"
+        },
+        {
+          "name": "W.C. Carani",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ian Churchill",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12386,
+      "title": "X-Men: Alpha (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/12386/x-men_alpha_1995_1",
+      "seriesId": 2104,
+      "seriesName": "X-Men: Alpha (1995)",
+      "onSale": "1995-02-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3112,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/599b1cf83439a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Panosian",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Roger Cruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20038,
+      "title": "Generation Next (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/20038/generation_next_1995_1",
+      "seriesId": 3734,
+      "seriesName": "Generation Next (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 6002,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/5d38bc819ff4c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Buckingham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17735,
+      "title": "Astonishing X-Men (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/17735/astonishing_x-men_1995_1",
+      "seriesId": 3619,
+      "seriesName": "Astonishing X-Men (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 5097,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/70/58f60d98d95f0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16077,
+      "title": "Gambit and the X-Ternals (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/16077/gambit_and_the_x-ternals_1995_1",
+      "seriesId": 2578,
+      "seriesName": "Gambit and the X-Ternals (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 3909,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/90/5adde1a0603a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Kevin Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tony Daniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18099,
+      "title": "Weapon X (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18099/weapon_x_1995_1",
+      "seriesId": 3635,
+      "seriesName": "Weapon X (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 7509,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/59440c555b02c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Warner",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Karl Kesel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20044,
+      "title": "Factor X (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/20044/factor_x_1995_1",
+      "seriesId": 3737,
+      "seriesName": "Factor X (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 5850,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/f0/5adddc16a6b8a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 18177,
+      "title": "X-Man (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18177/x-man_1995_1",
+      "seriesId": 3643,
+      "seriesName": "X-Man (1995 - 2000)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 9962,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/59663c1bb6136",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Sellers",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18253,
+      "title": "X-Calibre (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18253/x-calibre_1995_1",
+      "seriesId": 3644,
+      "seriesName": "X-Calibre (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 7712,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/5adde7028774e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Phil Moy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Lashley",
+          "role": "penciler"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17731,
+      "title": "Amazing X-Men (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/17731/amazing_x-men_1995_1",
+      "seriesId": 3618,
+      "seriesName": "Amazing X-Men (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 5056,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/4bb7f1c4a261e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18172,
+      "title": "X-Men Chronicles (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18172/x-men_chronicles_1995_1",
+      "seriesId": 3640,
+      "seriesName": "X-Men Chronicles (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 7795,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/595fdbbb12d86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18173,
+      "title": "X-Men Chronicles (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18173/x-men_chronicles_1995_2",
+      "seriesId": 3640,
+      "seriesName": "X-Men Chronicles (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 7796,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/51e708e26075e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Wiacek",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Moncuse",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ian Churchill",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17736,
+      "title": "Astonishing X-Men (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/17736/astonishing_x-men_1995_2",
+      "seriesId": 3619,
+      "seriesName": "Astonishing X-Men (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 5105,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/58f6144d1efa9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17732,
+      "title": "Amazing X-Men (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/17732/amazing_x-men_1995_2",
+      "seriesId": 3618,
+      "seriesName": "Amazing X-Men (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 5057,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/4bb7ea5f133c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16078,
+      "title": "Gambit and the X-Ternals (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/16078/gambit_and_the_x-ternals_1995_2",
+      "seriesId": 2578,
+      "seriesName": "Gambit and the X-Ternals (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 5999,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/b0/5adde23ce1432",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Christian",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tony Daniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20039,
+      "title": "Generation Next (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/20039/generation_next_1995_2",
+      "seriesId": 3734,
+      "seriesName": "Generation Next (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 6003,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5d39a82a562b6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Buckingham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18100,
+      "title": "Weapon X (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18100/weapon_x_1995_2",
+      "seriesId": 3635,
+      "seriesName": "Weapon X (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 7521,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/59440e3f0da1f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18254,
+      "title": "X-Calibre (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18254/x-calibre_1995_2",
+      "seriesId": 3644,
+      "seriesName": "X-Calibre (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 7713,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/4bb7995446d81",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Edde Wagner",
+          "role": "cover artist"
+        },
+        {
+          "name": "Harry Candelario",
+          "role": "cover artist"
+        },
+        {
+          "name": "Phil Moy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Renato Arlem",
+          "role": "penciler"
+        },
+        {
+          "name": "Roger Cruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20045,
+      "title": "Factor X (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/20045/factor_x_1995_2",
+      "seriesId": 3737,
+      "seriesName": "Factor X (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 5851,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/90/5addde2004be4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 18188,
+      "title": "X-Man (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18188/x-man_1995_2",
+      "seriesId": 3643,
+      "seriesName": "X-Man (1995 - 2000)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 7756,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/59663f12bd361",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18255,
+      "title": "X-Calibre (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/18255/x-calibre_1995_3",
+      "seriesId": 3644,
+      "seriesName": "X-Calibre (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 7714,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/5adde8e89cffa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Phil Moy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Lashley",
+          "role": "penciler"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20046,
+      "title": "Factor X (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/20046/factor_x_1995_3",
+      "seriesId": 3737,
+      "seriesName": "Factor X (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 5852,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/5adddfa73ed68",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 17737,
+      "title": "Astonishing X-Men (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/17737/astonishing_x-men_1995_3",
+      "seriesId": 3619,
+      "seriesName": "Astonishing X-Men (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 5107,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/60/58f6167e528a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17733,
+      "title": "Amazing X-Men (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/17733/amazing_x-men_1995_3",
+      "seriesId": 3618,
+      "seriesName": "Amazing X-Men (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 5058,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/4bb7ea521c5ec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18199,
+      "title": "X-Man (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/18199/x-man_1995_3",
+      "seriesId": 3643,
+      "seriesName": "X-Man (1995 - 2000)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 7757,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/5966408423a2f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Sellers",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18165,
+      "title": "X-Universe (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18165/x-universe_1995_1",
+      "seriesId": 3638,
+      "seriesName": "X-Universe (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 7883,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5adde9d022e83",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18101,
+      "title": "Weapon X (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/18101/weapon_x_1995_3",
+      "seriesId": 3635,
+      "seriesName": "Weapon X (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 7532,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/594422a72f8e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Sellers",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20040,
+      "title": "Generation Next (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/20040/generation_next_1995_3",
+      "seriesId": 3734,
+      "seriesName": "Generation Next (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 6004,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/5d39ad3cf042d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Buckingham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16079,
+      "title": "Gambit and the X-Ternals (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/16079/gambit_and_the_x-ternals_1995_3",
+      "seriesId": 2578,
+      "seriesName": "Gambit and the X-Ternals (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 6000,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/20/5adde5e2c80fa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17738,
+      "title": "Astonishing X-Men (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/17738/astonishing_x-men_1995_4",
+      "seriesId": 3619,
+      "seriesName": "Astonishing X-Men (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 5109,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/58f618ea1ef3d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20041,
+      "title": "Generation Next (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/20041/generation_next_1995_4",
+      "seriesId": 3734,
+      "seriesName": "Generation Next (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 6005,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/5d39b6c865d53",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Buckingham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16080,
+      "title": "Gambit and the X-Ternals (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/16080/gambit_and_the_x-ternals_1995_4",
+      "seriesId": 2578,
+      "seriesName": "Gambit and the X-Ternals (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 6001,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/5adde69032d3b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18210,
+      "title": "X-Man (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/18210/x-man_1995_4",
+      "seriesId": 3643,
+      "seriesName": "X-Man (1995 - 2000)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 7758,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/596642bec04fb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18256,
+      "title": "X-Calibre (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/18256/x-calibre_1995_4",
+      "seriesId": 3644,
+      "seriesName": "X-Calibre (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 7715,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/5adde94ee2a4d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rosas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Lashley",
+          "role": "penciler"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20047,
+      "title": "Factor X (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/20047/factor_x_1995_4",
+      "seriesId": 3737,
+      "seriesName": "Factor X (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 5853,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5adde085048cb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 18102,
+      "title": "Weapon X (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/18102/weapon_x_1995_4",
+      "seriesId": 3635,
+      "seriesName": "Weapon X (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 7534,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/594424ce19e9d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17734,
+      "title": "Amazing X-Men (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/17734/amazing_x-men_1995_4",
+      "seriesId": 3618,
+      "seriesName": "Amazing X-Men (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 5059,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/4bb7ea45b846b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18166,
+      "title": "X-Universe (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18166/x-universe_1995_2",
+      "seriesId": 3638,
+      "seriesName": "X-Universe (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 7884,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5addea2e48696",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12370,
+      "title": "X-MEN OMEGA 1 (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/12370/x-men_omega_1_1995_1",
+      "seriesId": 2101,
+      "seriesName": "X-MEN OMEGA 1 (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 3113,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/51e6fca118f42",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Harry Candelario",
+          "role": "cover artist"
+        },
+        {
+          "name": "Karl Kesel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roger Cruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12371,
+      "title": "X-MEN PRIME 1 (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/12371/x-men_prime_1_1995_1",
+      "seriesId": 2102,
+      "seriesName": "X-MEN PRIME 1 (1995)",
+      "onSale": "1995-07-01T00:00:00+0000",
+      "mu": "1995-07-01T00:00:00+0000",
+      "digitalId": 3114,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/51e710eca04f3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Hector Collazo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "P. Craig Russell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ben Herrera",
+          "role": "penciler"
+        },
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Matsuda",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Pelletier",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

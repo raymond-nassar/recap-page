@@ -1,0 +1,1059 @@
+{
+  "id": "new-avengers-2010-by-brian-michael-bendis",
+  "name": "New Avengers (2010)",
+  "description": "Luke Cage leads his own team of Avengers, protecting New York while raising a family with Jessica Jones.",
+  "source": null,
+  "sourceOrigin": "Selected by the Recap Page team",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T05:28:59.757Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 36,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 32702,
+      "title": "New Avengers (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/32702/new_avengers_2010_1",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2010-06-16T00:00:00+0000",
+      "mu": "2011-05-11T00:00:00+0000",
+      "digitalId": 14948,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/5773edbd9f4da",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32711,
+      "title": "New Avengers (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/32711/new_avengers_2010_2",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2010-07-21T00:00:00+0000",
+      "mu": "2011-06-29T00:00:00+0000",
+      "digitalId": 15260,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/5773f3fee4c4d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32712,
+      "title": "New Avengers (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/32712/new_avengers_2010_3",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2010-08-18T00:00:00+0000",
+      "mu": "2011-08-16T00:00:00+0000",
+      "digitalId": 15756,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5773fa414cc5c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32714,
+      "title": "New Avengers (2010) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/32714/new_avengers_2010_4",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2010-09-09T00:00:00+0000",
+      "mu": "2011-10-03T00:00:00+0000",
+      "digitalId": 16010,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/57740e62f020b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32717,
+      "title": "New Avengers (2010) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/32717/new_avengers_2010_5",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2010-10-13T00:00:00+0000",
+      "mu": "2011-10-27T00:00:00+0000",
+      "digitalId": 16746,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/03/57741606b2f70",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32719,
+      "title": "New Avengers (2010) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/32719/new_avengers_2010_6",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2010-11-10T00:00:00+0000",
+      "mu": "2011-11-29T00:00:00+0000",
+      "digitalId": 17590,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/5774223cdad14",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32720,
+      "title": "New Avengers (2010) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/32720/new_avengers_2010_7",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2010-12-08T00:00:00+0000",
+      "mu": "2010-12-08T00:00:00+0000",
+      "digitalId": 18247,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/4f6235e3705a4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32722,
+      "title": "New Avengers (2010) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/32722/new_avengers_2010_8",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2011-01-26T00:00:00+0000",
+      "mu": "2013-11-08T15:47:00+0000",
+      "digitalId": 18996,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/4f62369dd4656",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32725,
+      "title": "New Avengers (2010) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/32725/new_avengers_2010_9",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2011-02-09T00:00:00+0000",
+      "mu": "2012-01-17T00:00:00+0000",
+      "digitalId": 19192,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/4f62371e92ec1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32704,
+      "title": "New Avengers (2010) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/32704/new_avengers_2010_10",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2011-03-09T00:00:00+0000",
+      "mu": "2012-03-20T00:00:00+0000",
+      "digitalId": 19939,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/577424b647f5d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32706,
+      "title": "New Avengers (2010) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/32706/new_avengers_2010_11",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2011-04-13T00:00:00+0000",
+      "mu": "2012-03-20T00:00:00+0000",
+      "digitalId": 20469,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/57742a4ad3af9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32709,
+      "title": "New Avengers (2010) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/32709/new_avengers_2010_12",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2011-05-11T00:00:00+0000",
+      "mu": "2012-03-20T00:00:00+0000",
+      "digitalId": 20949,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/03/57743245d2d66",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35261,
+      "title": "New Avengers (2010) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/35261/new_avengers_2010_13",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2011-06-08T00:00:00+0000",
+      "mu": "2012-03-20T00:00:00+0000",
+      "digitalId": 21419,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/57751b6aa5f84",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Howard Chaykin",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35256,
+      "title": "New Avengers (2010) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/35256/new_avengers_2010_14",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2011-07-13T00:00:00+0000",
+      "mu": "2012-03-20T00:00:00+0000",
+      "digitalId": 22530,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/577521efdddee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35254,
+      "title": "New Avengers (2010) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/35254/new_avengers_2010_15",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2011-08-10T00:00:00+0000",
+      "mu": "2012-03-27T00:00:00+0000",
+      "digitalId": 23344,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/4f623a0e28189",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37168,
+      "title": "New Avengers Annual (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/37168/new_avengers_annual_2011_1",
+      "seriesId": 13315,
+      "seriesName": "New Avengers Annual (2011)",
+      "onSale": "2011-09-07T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 23743,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/04/4e5fdc57af68d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": []
+    },
+    {
+      "issueId": 35257,
+      "title": "New Avengers (2010) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/35257/new_avengers_2010_16",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2011-09-14T00:00:00+0000",
+      "mu": "2012-03-27T00:00:00+0000",
+      "digitalId": 23856,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/57752c81bb2aa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39700,
+      "title": "New Avengers (2010) #16.1",
+      "number": "16.1",
+      "url": "https://www.marvel.com/comics/issue/39700/new_avengers_2010_16.1",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2011-09-28T00:00:00+0000",
+      "mu": "2012-03-27T00:00:00+0000",
+      "digitalId": 24524,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/517ae7302b5ce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Neal Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35247,
+      "title": "New Avengers (2010) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/35247/new_avengers_2010_17",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2011-10-12T00:00:00+0000",
+      "mu": "2012-05-30T00:00:00+0000",
+      "digitalId": 24262,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/40/5775341626597",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Rain Beredo",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35246,
+      "title": "New Avengers (2010) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/35246/new_avengers_2010_18",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2011-11-09T00:00:00+0000",
+      "mu": "2012-08-15T00:00:00+0000",
+      "digitalId": 24648,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/4eab0abcc1d2d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35250,
+      "title": "New Avengers (2010) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/35250/new_avengers_2010_19",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2011-12-14T00:00:00+0000",
+      "mu": "2012-08-16T00:00:00+0000",
+      "digitalId": 25037,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/517ae72505b86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 35239,
+      "title": "New Avengers (2010) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/35239/new_avengers_2010_20",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-01-11T00:00:00+0000",
+      "mu": "2012-08-16T00:00:00+0000",
+      "digitalId": 25291,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/517ae711de20b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35251,
+      "title": "New Avengers (2010) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/35251/new_avengers_2010_21",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-02-15T00:00:00+0000",
+      "mu": "2012-08-16T00:00:00+0000",
+      "digitalId": 25574,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/56bb9df797da5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35242,
+      "title": "New Avengers (2010) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/35242/new_avengers_2010_22",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-02-29T00:00:00+0000",
+      "mu": "2012-10-09T00:00:00+0000",
+      "digitalId": 25662,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/56bbac674308c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35243,
+      "title": "New Avengers (2010) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/35243/new_avengers_2010_23",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-03-28T00:00:00+0000",
+      "mu": "2012-03-28T00:00:00+0000",
+      "digitalId": 25878,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/10/4f749086cbcff",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Will Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 35241,
+      "title": "New Avengers (2010) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/35241/new_avengers_2010_24",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-04-11T00:00:00+0000",
+      "mu": "2012-04-11T00:00:00+0000",
+      "digitalId": 26080,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/4f183f642d472",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Will Conrad",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40738,
+      "title": "New Avengers (2010) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/40738/new_avengers_2010_25",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-04-25T00:00:00+0000",
+      "mu": "2012-04-25T00:00:00+0000",
+      "digitalId": 26211,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/e0/4f9ad89f99327",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Will Conrad",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40737,
+      "title": "New Avengers (2010) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/40737/new_avengers_2010_26",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-05-09T00:00:00+0000",
+      "mu": "2012-05-09T00:00:00+0000",
+      "digitalId": 26373,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/4fabf1a1adc2f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40740,
+      "title": "New Avengers (2010) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/40740/new_avengers_2010_27",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-06-20T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 26732,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/517ae83ba9996",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40739,
+      "title": "New Avengers (2010) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/40739/new_avengers_2010_28",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-07-11T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 27170,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/517ae82cb075f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40741,
+      "title": "New Avengers (2010) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/40741/new_avengers_2010_29",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-08-08T00:00:00+0000",
+      "mu": "2013-07-31T10:13:49+0000",
+      "digitalId": 26623,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/517ae8fe5e518",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40736,
+      "title": "New Avengers (2010) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/40736/new_avengers_2010_30",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-09-12T00:00:00+0000",
+      "mu": "2013-04-15T00:00:00+0000",
+      "digitalId": 27657,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/517ae8f604121",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40735,
+      "title": "New Avengers (2010) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/40735/new_avengers_2010_31",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-10-17T00:00:00+0000",
+      "mu": "2012-10-17T00:00:00+0000",
+      "digitalId": 27835,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/517ae8eeebca5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Gaydos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40734,
+      "title": "New Avengers (2010) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/40734/new_avengers_2010_32",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-11-07T00:00:00+0000",
+      "mu": "2013-05-06T00:00:00+0000",
+      "digitalId": 27908,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/517ae98c7366a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40733,
+      "title": "New Avengers (2010) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/40733/new_avengers_2010_33",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-11-14T00:00:00+0000",
+      "mu": "2013-05-13T00:00:00+0000",
+      "digitalId": 27995,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/517ae98357e86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Avon Oeming",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40746,
+      "title": "New Avengers (2010) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/40746/new_avengers_2010_34",
+      "seriesId": 9922,
+      "seriesName": "New Avengers (2010 - 2012)",
+      "onSale": "2012-11-28T00:00:00+0000",
+      "mu": "2013-05-27T00:00:00+0000",
+      "digitalId": 28146,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/40/517ae97cbb997",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Becky Cloonan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Farel Dalrymple",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rebecca Doyle",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yves Bigerel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

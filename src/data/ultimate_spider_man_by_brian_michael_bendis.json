@@ -1,0 +1,5284 @@
+{
+  "id": "ultimate-spider-man-by-brian-michael-bendis",
+  "name": "Ultimate Spider-Man by Brian Michael Bendis",
+  "description": "Teenage Peter Parker becomes Spider-Man in a fresh universe, balancing school, Mary Jane and his first villains.",
+  "source": null,
+  "sourceOrigin": "Selected by the Recap Page team",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T05:29:01.657Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 163,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 4372,
+      "title": "Ultimate Spider-Man (2000) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/4372/ultimate_spider-man_2000_1",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2000-09-06T00:00:00+0000",
+      "mu": "2000-09-06T00:00:00+0000",
+      "digitalId": 2679,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/519b7e7eb534a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Bill Jemas",
+          "role": "writer"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14846,
+      "title": "Ultimate Spider-Man (2000) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/14846/ultimate_spider-man_2000_2",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2000-10-04T00:00:00+0000",
+      "mu": "2000-10-04T00:00:00+0000",
+      "digitalId": 3076,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/4bc46aa7c3fd7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Bill Jemas",
+          "role": "writer"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14857,
+      "title": "Ultimate Spider-Man (2000) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/14857/ultimate_spider-man_2000_3",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2000-11-01T00:00:00+0000",
+      "mu": "2000-11-01T00:00:00+0000",
+      "digitalId": 3549,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/591dee26519af",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Bill Jemas",
+          "role": "writer"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14868,
+      "title": "Ultimate Spider-Man (2000) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/14868/ultimate_spider-man_2000_4",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2000-12-06T00:00:00+0000",
+      "mu": "2000-12-06T00:00:00+0000",
+      "digitalId": 3550,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/591def0726c7c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Panosian",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Bill Jemas",
+          "role": "writer"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14879,
+      "title": "Ultimate Spider-Man (2000) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/14879/ultimate_spider-man_2000_5",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2001-01-03T00:00:00+0000",
+      "mu": "2001-01-03T00:00:00+0000",
+      "digitalId": 3551,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/591def950b586",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Bill Jemas",
+          "role": "writer"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14890,
+      "title": "Ultimate Spider-Man (2000) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/14890/ultimate_spider-man_2000_6",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2001-02-07T00:00:00+0000",
+      "mu": "2001-02-07T00:00:00+0000",
+      "digitalId": 3250,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/591df0828fb1c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Bill Jemas",
+          "role": "writer"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14901,
+      "title": "Ultimate Spider-Man (2000) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/14901/ultimate_spider-man_2000_7",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2001-03-07T00:00:00+0000",
+      "mu": "2001-03-07T00:00:00+0000",
+      "digitalId": 3077,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/591df1a138732",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Bill Jemas",
+          "role": "writer"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14912,
+      "title": "Ultimate Spider-Man (2000) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/14912/ultimate_spider-man_2000_8",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2001-04-04T00:00:00+0000",
+      "mu": "2001-04-04T00:00:00+0000",
+      "digitalId": 3553,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/514c90d6da8a8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14923,
+      "title": "Ultimate Spider-Man (2000) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/14923/ultimate_spider-man_2000_9",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2001-05-02T00:00:00+0000",
+      "mu": "2001-05-02T00:00:00+0000",
+      "digitalId": 3554,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/591df2817b5f2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14836,
+      "title": "Ultimate Spider-Man (2000) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/14836/ultimate_spider-man_2000_10",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2001-06-06T00:00:00+0000",
+      "mu": "2001-06-06T00:00:00+0000",
+      "digitalId": 3555,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/590788af1b0ea",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14837,
+      "title": "Ultimate Spider-Man (2000) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/14837/ultimate_spider-man_2000_11",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2001-07-04T00:00:00+0000",
+      "mu": "2001-07-04T00:00:00+0000",
+      "digitalId": 3558,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/590787fb2eb5b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14838,
+      "title": "Ultimate Spider-Man (2000) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/14838/ultimate_spider-man_2000_12",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2001-08-01T00:00:00+0000",
+      "mu": "2001-08-01T00:00:00+0000",
+      "digitalId": 3559,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/b0/59078719c3024",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14839,
+      "title": "Ultimate Spider-Man (2000) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/14839/ultimate_spider-man_2000_13",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2001-09-05T00:00:00+0000",
+      "mu": "2008-12-29T00:00:00+0000",
+      "digitalId": 3561,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/f0/5907864504d82",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 14840,
+      "title": "Ultimate Spider-Man (2000) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/14840/ultimate_spider-man_2000_14",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2001-10-03T00:00:00+0000",
+      "mu": "2001-10-03T00:00:00+0000",
+      "digitalId": 3563,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/590785bf72f62",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14841,
+      "title": "Ultimate Spider-Man (2000) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/14841/ultimate_spider-man_2000_15",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2001-11-07T00:00:00+0000",
+      "mu": "2001-11-07T00:00:00+0000",
+      "digitalId": 3565,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/03/5907850f352b6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14842,
+      "title": "Ultimate Spider-Man (2000) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/14842/ultimate_spider-man_2000_16",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2001-12-05T00:00:00+0000",
+      "mu": "2001-12-05T00:00:00+0000",
+      "digitalId": 3567,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/58e28c178e4b4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14843,
+      "title": "Ultimate Spider-Man (2000) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/14843/ultimate_spider-man_2000_17",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-01-02T00:00:00+0000",
+      "mu": "2002-01-02T00:00:00+0000",
+      "digitalId": 3569,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/58e295eea8aa7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14844,
+      "title": "Ultimate Spider-Man (2000) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/14844/ultimate_spider-man_2000_18",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-02-06T00:00:00+0000",
+      "mu": "2002-02-06T00:00:00+0000",
+      "digitalId": 3571,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/58e2a01ceffd8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14845,
+      "title": "Ultimate Spider-Man (2000) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/14845/ultimate_spider-man_2000_19",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-02-20T00:00:00+0000",
+      "mu": "2002-02-20T00:00:00+0000",
+      "digitalId": 3573,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/58e2a9d2ec0cb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14847,
+      "title": "Ultimate Spider-Man (2000) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/14847/ultimate_spider-man_2000_20",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-03-06T00:00:00+0000",
+      "mu": "2002-03-06T00:00:00+0000",
+      "digitalId": 3575,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/58e2b15694400",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14848,
+      "title": "Ultimate Spider-Man (2000) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/14848/ultimate_spider-man_2000_21",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-04-03T00:00:00+0000",
+      "mu": "2002-04-03T00:00:00+0000",
+      "digitalId": 3578,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/58e4f0cb96b16",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4373,
+      "title": "ULTIMATE SPIDER-MAN 1/2 (2002) #0.5",
+      "number": "0.5",
+      "url": "https://www.marvel.com/comics/issue/4373/ultimate_spider-man_12_2002_0.5",
+      "seriesId": 29432,
+      "seriesName": "ULTIMATE SPIDER-MAN 1/2 (2002 - Present)",
+      "onSale": "2002-04-24T00:00:00+0000",
+      "mu": "2002-04-24T00:00:00+0000",
+      "digitalId": 902,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/4bc334fb193c5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rodney Ramos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14849,
+      "title": "Ultimate Spider-Man (2000) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/14849/ultimate_spider-man_2000_22",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-05-01T00:00:00+0000",
+      "mu": "2002-05-01T00:00:00+0000",
+      "digitalId": 3580,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/58e500e8d433e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14850,
+      "title": "Ultimate Spider-Man (2000) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/14850/ultimate_spider-man_2000_23",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-06-05T00:00:00+0000",
+      "mu": "2002-06-05T00:00:00+0000",
+      "digitalId": 3581,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/58e509b2c62f2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14851,
+      "title": "Ultimate Spider-Man (2000) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/14851/ultimate_spider-man_2000_24",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-07-03T00:00:00+0000",
+      "mu": "2002-07-03T00:00:00+0000",
+      "digitalId": 3583,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/58e5107d60c8a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14852,
+      "title": "Ultimate Spider-Man (2000) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/14852/ultimate_spider-man_2000_25",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-08-07T00:00:00+0000",
+      "mu": "2002-08-07T00:00:00+0000",
+      "digitalId": 3585,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/e0/58e5186c9f9f6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14853,
+      "title": "Ultimate Spider-Man (2000) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/14853/ultimate_spider-man_2000_26",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-09-04T00:00:00+0000",
+      "mu": "2002-09-04T00:00:00+0000",
+      "digitalId": 3587,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/58e51f34881bb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14854,
+      "title": "Ultimate Spider-Man (2000) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/14854/ultimate_spider-man_2000_27",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-09-18T00:00:00+0000",
+      "mu": "2002-09-18T00:00:00+0000",
+      "digitalId": 3589,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/58e528da9bce4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14855,
+      "title": "Ultimate Spider-Man (2000) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/14855/ultimate_spider-man_2000_28",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-10-02T00:00:00+0000",
+      "mu": "2002-10-02T00:00:00+0000",
+      "digitalId": 3592,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/70/58e6507078649",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14856,
+      "title": "Ultimate Spider-Man (2000) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/14856/ultimate_spider-man_2000_29",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-10-16T00:00:00+0000",
+      "mu": "2002-10-16T00:00:00+0000",
+      "digitalId": 3593,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/58e69b152dfcb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14858,
+      "title": "Ultimate Spider-Man (2000) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/14858/ultimate_spider-man_2000_30",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-11-06T00:00:00+0000",
+      "mu": "2002-11-06T00:00:00+0000",
+      "digitalId": 3596,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/58e6626363978",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14859,
+      "title": "Ultimate Spider-Man (2000) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/14859/ultimate_spider-man_2000_31",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-11-20T00:00:00+0000",
+      "mu": "2002-11-20T00:00:00+0000",
+      "digitalId": 3598,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/4bc36333730c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14860,
+      "title": "Ultimate Spider-Man (2000) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/14860/ultimate_spider-man_2000_32",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-12-04T00:00:00+0000",
+      "mu": "2002-12-04T00:00:00+0000",
+      "digitalId": 3599,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/4bc363388cf7a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14861,
+      "title": "Ultimate Spider-Man (2000) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/14861/ultimate_spider-man_2000_33",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2002-12-18T00:00:00+0000",
+      "mu": "2002-12-18T00:00:00+0000",
+      "digitalId": 3601,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/4bc3633d983d4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rodney Ramos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14862,
+      "title": "Ultimate Spider-Man (2000) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/14862/ultimate_spider-man_2000_34",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-01-01T00:00:00+0000",
+      "mu": "2003-01-01T00:00:00+0000",
+      "digitalId": 3603,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/4bc363425ee80",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14863,
+      "title": "Ultimate Spider-Man (2000) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/14863/ultimate_spider-man_2000_35",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-01-15T00:00:00+0000",
+      "mu": "2003-01-15T00:00:00+0000",
+      "digitalId": 3605,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/4bc3634770c47",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14864,
+      "title": "Ultimate Spider-Man (2000) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/14864/ultimate_spider-man_2000_36",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-02-05T00:00:00+0000",
+      "mu": "2003-02-05T00:00:00+0000",
+      "digitalId": 3607,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/4bc3634c2b39c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14865,
+      "title": "Ultimate Spider-Man (2000) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/14865/ultimate_spider-man_2000_37",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-03-05T00:00:00+0000",
+      "mu": "2003-03-05T00:00:00+0000",
+      "digitalId": 3608,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/4bc36351073fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14866,
+      "title": "Ultimate Spider-Man (2000) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/14866/ultimate_spider-man_2000_38",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-03-19T00:00:00+0000",
+      "mu": "2003-03-19T00:00:00+0000",
+      "digitalId": 3609,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/4bc36355e369b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14867,
+      "title": "Ultimate Spider-Man (2000) #39",
+      "number": "39",
+      "url": "https://www.marvel.com/comics/issue/14867/ultimate_spider-man_2000_39",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-04-02T00:00:00+0000",
+      "mu": "2003-04-02T00:00:00+0000",
+      "digitalId": 3610,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/4bc3635a9d1ec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14869,
+      "title": "Ultimate Spider-Man (2000) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/14869/ultimate_spider-man_2000_40",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-05-07T00:00:00+0000",
+      "mu": "2003-05-07T00:00:00+0000",
+      "digitalId": 3611,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/4bc3635f90368",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14870,
+      "title": "Ultimate Spider-Man (2000) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/14870/ultimate_spider-man_2000_41",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-05-21T00:00:00+0000",
+      "mu": "2003-05-21T00:00:00+0000",
+      "digitalId": 3612,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/4bc363644f4f4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14871,
+      "title": "Ultimate Spider-Man (2000) #42",
+      "number": "42",
+      "url": "https://www.marvel.com/comics/issue/14871/ultimate_spider-man_2000_42",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-06-04T00:00:00+0000",
+      "mu": "2003-06-04T00:00:00+0000",
+      "digitalId": 3613,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/4bc3636928d35",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14872,
+      "title": "Ultimate Spider-Man (2000) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/14872/ultimate_spider-man_2000_43",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-07-02T00:00:00+0000",
+      "mu": "2003-07-02T00:00:00+0000",
+      "digitalId": 3614,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/60/4bc3636dd1100",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14873,
+      "title": "Ultimate Spider-Man (2000) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/14873/ultimate_spider-man_2000_44",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-08-06T00:00:00+0000",
+      "mu": "2003-08-06T00:00:00+0000",
+      "digitalId": 3615,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/4bc363727b3e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14874,
+      "title": "Ultimate Spider-Man (2000) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/14874/ultimate_spider-man_2000_45",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-08-20T00:00:00+0000",
+      "mu": "2003-08-20T00:00:00+0000",
+      "digitalId": 4699,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/40/4bc34ab31afb3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14875,
+      "title": "Ultimate Spider-Man (2000) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/14875/ultimate_spider-man_2000_46",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-09-10T00:00:00+0000",
+      "mu": "2003-09-10T00:00:00+0000",
+      "digitalId": 4700,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/80/4bc34aa427116",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 151,
+      "title": "Ultimate Spider-Man (2000) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/151/ultimate_spider-man_2000_47",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-10-01T00:00:00+0000",
+      "mu": "2003-10-01T00:00:00+0000",
+      "digitalId": 4115,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/58e3e2c01bf66",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 150,
+      "title": "Ultimate Spider-Man (2000) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/150/ultimate_spider-man_2000_48",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-10-15T00:00:00+0000",
+      "mu": "2003-10-15T00:00:00+0000",
+      "digitalId": 4111,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/4bc3317552d2c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 149,
+      "title": "Ultimate Spider-Man (2000) #49",
+      "number": "49",
+      "url": "https://www.marvel.com/comics/issue/149/ultimate_spider-man_2000_49",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-11-05T00:00:00+0000",
+      "mu": "2003-11-05T00:00:00+0000",
+      "digitalId": 4108,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/4bc3317078ded",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 259,
+      "title": "Ultimate Spider-Man (2000) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/259/ultimate_spider-man_2000_50",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-12-03T00:00:00+0000",
+      "mu": "2003-12-03T00:00:00+0000",
+      "digitalId": 4107,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/58e3e3b518b06",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 273,
+      "title": "Ultimate Spider-Man (2000) #51",
+      "number": "51",
+      "url": "https://www.marvel.com/comics/issue/273/ultimate_spider-man_2000_51",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2003-12-17T00:00:00+0000",
+      "mu": "2003-12-17T00:00:00+0000",
+      "digitalId": 4109,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/4bc3349aaa281",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 271,
+      "title": "Ultimate Spider-Man (2000) #52",
+      "number": "52",
+      "url": "https://www.marvel.com/comics/issue/271/ultimate_spider-man_2000_52",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-01-07T00:00:00+0000",
+      "mu": "2004-01-07T00:00:00+0000",
+      "digitalId": 4112,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/58e3e45156bdf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 258,
+      "title": "Ultimate Spider-Man (2000) #53",
+      "number": "53",
+      "url": "https://www.marvel.com/comics/issue/258/ultimate_spider-man_2000_53",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-02-04T00:00:00+0000",
+      "mu": "2004-02-04T00:00:00+0000",
+      "digitalId": 4110,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/58e3e4b2d9122",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 399,
+      "title": "Ultimate Spider-Man (2000) #54",
+      "number": "54",
+      "url": "https://www.marvel.com/comics/issue/399/ultimate_spider-man_2000_54",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-03-10T00:00:00+0000",
+      "mu": "2004-03-10T00:00:00+0000",
+      "digitalId": 4091,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/58e3e5a210eb3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 426,
+      "title": "Ultimate Spider-Man (2000) #55",
+      "number": "55",
+      "url": "https://www.marvel.com/comics/issue/426/ultimate_spider-man_2000_55",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-03-24T00:00:00+0000",
+      "mu": "2004-03-24T00:00:00+0000",
+      "digitalId": 4092,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/58e3e6a0ce6d1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 462,
+      "title": "Ultimate Spider-Man (2000) #56",
+      "number": "56",
+      "url": "https://www.marvel.com/comics/issue/462/ultimate_spider-man_2000_56",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-04-07T00:00:00+0000",
+      "mu": "2004-04-07T00:00:00+0000",
+      "digitalId": 4093,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/58e3e75b78088",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 488,
+      "title": "Ultimate Spider-Man (2000) #57",
+      "number": "57",
+      "url": "https://www.marvel.com/comics/issue/488/ultimate_spider-man_2000_57",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-04-21T00:00:00+0000",
+      "mu": "2004-04-21T00:00:00+0000",
+      "digitalId": 4094,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/58e3e8266bb53",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 627,
+      "title": "Ultimate Spider-Man (2000) #58",
+      "number": "58",
+      "url": "https://www.marvel.com/comics/issue/627/ultimate_spider-man_2000_58",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-05-05T00:00:00+0000",
+      "mu": "2004-05-05T00:00:00+0000",
+      "digitalId": 4097,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/58e3e88b4680c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 657,
+      "title": "Ultimate Spider-Man (2000) #59",
+      "number": "59",
+      "url": "https://www.marvel.com/comics/issue/657/ultimate_spider-man_2000_59",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-05-19T00:00:00+0000",
+      "mu": "2004-05-19T00:00:00+0000",
+      "digitalId": 4098,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/58e3e971a3d31",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 687,
+      "title": "Ultimate Spider-Man (2000) #60",
+      "number": "60",
+      "url": "https://www.marvel.com/comics/issue/687/ultimate_spider-man_2000_60",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-06-02T00:00:00+0000",
+      "mu": "2004-06-02T00:00:00+0000",
+      "digitalId": 4099,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/51d329434fe1b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 717,
+      "title": "Ultimate Spider-Man (2000) #61",
+      "number": "61",
+      "url": "https://www.marvel.com/comics/issue/717/ultimate_spider-man_2000_61",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-06-16T00:00:00+0000",
+      "mu": "2004-06-16T00:00:00+0000",
+      "digitalId": 4100,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/58e68db16b9a8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 600,
+      "title": "Ultimate Spider-Man (2000) #62",
+      "number": "62",
+      "url": "https://www.marvel.com/comics/issue/600/ultimate_spider-man_2000_62",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-07-07T00:00:00+0000",
+      "mu": "2004-07-07T00:00:00+0000",
+      "digitalId": 4096,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/50/58e68f6336066",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 538,
+      "title": "Ultimate Spider-Man (2000) #63",
+      "number": "63",
+      "url": "https://www.marvel.com/comics/issue/538/ultimate_spider-man_2000_63",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-08-04T00:00:00+0000",
+      "mu": "2004-08-04T00:00:00+0000",
+      "digitalId": 4095,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/58e6970585ee2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 759,
+      "title": "Ultimate Spider-Man (2000) #64",
+      "number": "64",
+      "url": "https://www.marvel.com/comics/issue/759/ultimate_spider-man_2000_64",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-08-18T00:00:00+0000",
+      "mu": "2004-08-18T00:00:00+0000",
+      "digitalId": 4101,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/10/58e6998575ece",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 787,
+      "title": "Ultimate Spider-Man (2000) #65",
+      "number": "65",
+      "url": "https://www.marvel.com/comics/issue/787/ultimate_spider-man_2000_65",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-09-01T00:00:00+0000",
+      "mu": "2004-09-01T00:00:00+0000",
+      "digitalId": 4102,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/58e69a90c0ab4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 876,
+      "title": "Ultimate Spider-Man (2000) #66",
+      "number": "66",
+      "url": "https://www.marvel.com/comics/issue/876/ultimate_spider-man_2000_66",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-10-06T00:00:00+0000",
+      "mu": "2004-10-06T00:00:00+0000",
+      "digitalId": 4103,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/58e69b6c80f03",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 899,
+      "title": "Ultimate Spider-Man (2000) #67",
+      "number": "67",
+      "url": "https://www.marvel.com/comics/issue/899/ultimate_spider-man_2000_67",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-10-20T00:00:00+0000",
+      "mu": "2004-10-20T00:00:00+0000",
+      "digitalId": 4104,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/60/58e69cb4468cf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12,
+      "title": "Ultimate Spider-Man (2000) #68",
+      "number": "68",
+      "url": "https://www.marvel.com/comics/issue/12/ultimate_spider-man_2000_68",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-11-03T00:00:00+0000",
+      "mu": "2004-11-03T00:00:00+0000",
+      "digitalId": 4089,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/04/58e69de9d1fed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13,
+      "title": "Ultimate Spider-Man (2000) #69",
+      "number": "69",
+      "url": "https://www.marvel.com/comics/issue/13/ultimate_spider-man_2000_69",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-11-17T00:00:00+0000",
+      "mu": "2004-11-17T00:00:00+0000",
+      "digitalId": 4090,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/58e6a01533a80",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1416,
+      "title": "Ultimate Spider-Man (2000) #70",
+      "number": "70",
+      "url": "https://www.marvel.com/comics/issue/1416/ultimate_spider-man_2000_70",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2004-12-15T00:00:00+0000",
+      "mu": "2004-12-15T00:00:00+0000",
+      "digitalId": 4105,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/58e6a16fcbf58",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1515,
+      "title": "Ultimate Spider-Man (2000) #71",
+      "number": "71",
+      "url": "https://www.marvel.com/comics/issue/1515/ultimate_spider-man_2000_71",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-01-19T00:00:00+0000",
+      "mu": "2005-01-19T00:00:00+0000",
+      "digitalId": 2680,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/58e51ca78d09f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1665,
+      "title": "Ultimate Spider-Man (2000) #72",
+      "number": "72",
+      "url": "https://www.marvel.com/comics/issue/1665/ultimate_spider-man_2000_72",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-02-02T00:00:00+0000",
+      "mu": "2005-02-02T00:00:00+0000",
+      "digitalId": 1135,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/58e51d442af74",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1759,
+      "title": "Ultimate Spider-Man (2000) #73",
+      "number": "73",
+      "url": "https://www.marvel.com/comics/issue/1759/ultimate_spider-man_2000_73",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-03-02T00:00:00+0000",
+      "mu": "2005-03-02T00:00:00+0000",
+      "digitalId": 2681,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/58e51df15438b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1760,
+      "title": "Ultimate Spider-Man (2000) #74",
+      "number": "74",
+      "url": "https://www.marvel.com/comics/issue/1760/ultimate_spider-man_2000_74",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-03-16T00:00:00+0000",
+      "mu": "2005-03-16T00:00:00+0000",
+      "digitalId": 2682,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/58e51e49b665b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1865,
+      "title": "Ultimate Spider-Man (2000) #75",
+      "number": "75",
+      "url": "https://www.marvel.com/comics/issue/1865/ultimate_spider-man_2000_75",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-04-06T00:00:00+0000",
+      "mu": "2005-04-06T00:00:00+0000",
+      "digitalId": 2683,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/00/58e51eccb5aa3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1866,
+      "title": "Ultimate Spider-Man (2000) #76",
+      "number": "76",
+      "url": "https://www.marvel.com/comics/issue/1866/ultimate_spider-man_2000_76",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-04-20T00:00:00+0000",
+      "mu": "2005-04-20T00:00:00+0000",
+      "digitalId": 2684,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/4bc46e75c43f0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1973,
+      "title": "Ultimate Spider-Man (2000) #77",
+      "number": "77",
+      "url": "https://www.marvel.com/comics/issue/1973/ultimate_spider-man_2000_77",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-05-11T00:00:00+0000",
+      "mu": "2005-05-11T00:00:00+0000",
+      "digitalId": 2685,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/58e51f664d51e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2078,
+      "title": "Ultimate Spider-Man (2000) #78",
+      "number": "78",
+      "url": "https://www.marvel.com/comics/issue/2078/ultimate_spider-man_2000_78",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-06-08T00:00:00+0000",
+      "mu": "2005-06-08T00:00:00+0000",
+      "digitalId": 2686,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/58e51fd8b4df1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2184,
+      "title": "Ultimate Spider-Man (2000) #79",
+      "number": "79",
+      "url": "https://www.marvel.com/comics/issue/2184/ultimate_spider-man_2000_79",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-07-06T00:00:00+0000",
+      "mu": "2005-07-06T00:00:00+0000",
+      "digitalId": 2687,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/4bc46e70c3b66",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2185,
+      "title": "Ultimate Spider-Man (2000) #80",
+      "number": "80",
+      "url": "https://www.marvel.com/comics/issue/2185/ultimate_spider-man_2000_80",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-07-20T00:00:00+0000",
+      "mu": "2005-07-20T00:00:00+0000",
+      "digitalId": 2688,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/58e52094b71da",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2304,
+      "title": "Ultimate Spider-Man (2000) #81",
+      "number": "81",
+      "url": "https://www.marvel.com/comics/issue/2304/ultimate_spider-man_2000_81",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-08-03T00:00:00+0000",
+      "mu": "2005-08-03T00:00:00+0000",
+      "digitalId": 2689,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/20/58e5214485e94",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2816,
+      "title": "Ultimate Spider-Man (2000) #82",
+      "number": "82",
+      "url": "https://www.marvel.com/comics/issue/2816/ultimate_spider-man_2000_82",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-09-07T00:00:00+0000",
+      "mu": "2005-09-07T00:00:00+0000",
+      "digitalId": 2690,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/58e5220c9d2f7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2415,
+      "title": "Ultimate Spider-Man (2000) #83",
+      "number": "83",
+      "url": "https://www.marvel.com/comics/issue/2415/ultimate_spider-man_2000_83",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-09-28T00:00:00+0000",
+      "mu": "2005-09-28T00:00:00+0000",
+      "digitalId": 2691,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/4bc46e6bc4a5f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 2416,
+      "title": "Ultimate Spider-Man (2000) #84",
+      "number": "84",
+      "url": "https://www.marvel.com/comics/issue/2416/ultimate_spider-man_2000_84",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-10-19T00:00:00+0000",
+      "mu": "2005-10-19T00:00:00+0000",
+      "digitalId": 2692,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/58e522c3728cd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3002,
+      "title": "Ultimate Spider-Man (2000) #85",
+      "number": "85",
+      "url": "https://www.marvel.com/comics/issue/3002/ultimate_spider-man_2000_85",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-11-02T00:00:00+0000",
+      "mu": "2005-11-02T00:00:00+0000",
+      "digitalId": 2693,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/58e52337e4fd4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13539,
+      "title": "Ultimate Spider-Man Annual (2005) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/13539/ultimate_spider-man_annual_2005_1",
+      "seriesId": 1054,
+      "seriesName": "Ultimate Spider-Man Annual (2005 - 2008)",
+      "onSale": "2005-08-17T00:00:00+0000",
+      "mu": "2005-08-17T00:00:00+0000",
+      "digitalId": 1251,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/4bc380dbad399",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jaime Mendoza",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3003,
+      "title": "Ultimate Spider-Man (2000) #86",
+      "number": "86",
+      "url": "https://www.marvel.com/comics/issue/3003/ultimate_spider-man_2000_86",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-11-16T00:00:00+0000",
+      "mu": "2005-11-16T00:00:00+0000",
+      "digitalId": 737,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/58e7d06a10a7a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3121,
+      "title": "Ultimate Spider-Man (2000) #87",
+      "number": "87",
+      "url": "https://www.marvel.com/comics/issue/3121/ultimate_spider-man_2000_87",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-12-07T00:00:00+0000",
+      "mu": "2005-12-07T00:00:00+0000",
+      "digitalId": 2694,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/58e7e0c9a24a8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3194,
+      "title": "Ultimate Spider-Man (2000) #88",
+      "number": "88",
+      "url": "https://www.marvel.com/comics/issue/3194/ultimate_spider-man_2000_88",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2005-12-28T00:00:00+0000",
+      "mu": "2005-12-28T00:00:00+0000",
+      "digitalId": 2695,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/58e7f63f5aa1c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3399,
+      "title": "Ultimate Spider-Man (2000) #89",
+      "number": "89",
+      "url": "https://www.marvel.com/comics/issue/3399/ultimate_spider-man_2000_89",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2006-01-25T00:00:00+0000",
+      "mu": "2006-01-25T00:00:00+0000",
+      "digitalId": 7337,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/58eb87265688a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3514,
+      "title": "Ultimate Spider-Man (2000) #90",
+      "number": "90",
+      "url": "https://www.marvel.com/comics/issue/3514/ultimate_spider-man_2000_90",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2006-02-22T00:00:00+0000",
+      "mu": "2006-02-22T00:00:00+0000",
+      "digitalId": 7338,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/58eb912ed16d8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3917,
+      "title": "Ultimate Spider-Man (2000) #91",
+      "number": "91",
+      "url": "https://www.marvel.com/comics/issue/3917/ultimate_spider-man_2000_91",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2006-03-08T00:00:00+0000",
+      "mu": "2006-03-08T00:00:00+0000",
+      "digitalId": 1045,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/58eb9db48cc3b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3918,
+      "title": "Ultimate Spider-Man (2000) #92",
+      "number": "92",
+      "url": "https://www.marvel.com/comics/issue/3918/ultimate_spider-man_2000_92",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2006-03-29T00:00:00+0000",
+      "mu": "2006-03-29T00:00:00+0000",
+      "digitalId": 7340,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/58eba73ac7849",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4045,
+      "title": "Ultimate Spider-Man (2000) #93",
+      "number": "93",
+      "url": "https://www.marvel.com/comics/issue/4045/ultimate_spider-man_2000_93",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2006-04-12T00:00:00+0000",
+      "mu": "2006-04-12T00:00:00+0000",
+      "digitalId": 7341,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/58ebb19199965",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4158,
+      "title": "Ultimate Spider-Man (2000) #94",
+      "number": "94",
+      "url": "https://www.marvel.com/comics/issue/4158/ultimate_spider-man_2000_94",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2006-05-03T00:00:00+0000",
+      "mu": "2006-05-03T00:00:00+0000",
+      "digitalId": 7342,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/70/58ebb9ebe4ba4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4159,
+      "title": "Ultimate Spider-Man (2000) #95",
+      "number": "95",
+      "url": "https://www.marvel.com/comics/issue/4159/ultimate_spider-man_2000_95",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2006-05-31T00:00:00+0000",
+      "mu": "2006-05-31T00:00:00+0000",
+      "digitalId": 7343,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/58ebce6666373",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4267,
+      "title": "Ultimate Spider-Man (2000) #96",
+      "number": "96",
+      "url": "https://www.marvel.com/comics/issue/4267/ultimate_spider-man_2000_96",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2006-06-28T00:00:00+0000",
+      "mu": "2006-06-28T00:00:00+0000",
+      "digitalId": 7344,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/50/58ebd8b5347f9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4426,
+      "title": "Ultimate Spider-Man (2000) #97",
+      "number": "97",
+      "url": "https://www.marvel.com/comics/issue/4426/ultimate_spider-man_2000_97",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2006-07-12T00:00:00+0000",
+      "mu": "2006-07-12T00:00:00+0000",
+      "digitalId": 2979,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/58ebe5751afd8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jonathan Sibal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4744,
+      "title": "Ultimate Spider-Man (2000) #98",
+      "number": "98",
+      "url": "https://www.marvel.com/comics/issue/4744/ultimate_spider-man_2000_98",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2006-08-02T00:00:00+0000",
+      "mu": "2006-08-02T00:00:00+0000",
+      "digitalId": 4818,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/70/58ebecedb23f4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4745,
+      "title": "Ultimate Spider-Man (2000) #99",
+      "number": "99",
+      "url": "https://www.marvel.com/comics/issue/4745/ultimate_spider-man_2000_99",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2006-08-23T00:00:00+0000",
+      "mu": "2006-08-23T00:00:00+0000",
+      "digitalId": 7346,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/40/58ecdcf20acb9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 5042,
+      "title": "Ultimate Spider-Man (2000) #100",
+      "number": "100",
+      "url": "https://www.marvel.com/comics/issue/5042/ultimate_spider-man_2000_100",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2006-09-27T00:00:00+0000",
+      "mu": "2006-09-27T00:00:00+0000",
+      "digitalId": 7330,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/50/58ecee1aaa94d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 64,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 5218,
+      "title": "Ultimate Spider-Man (2000) #101",
+      "number": "101",
+      "url": "https://www.marvel.com/comics/issue/5218/ultimate_spider-man_2000_101",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2006-10-25T00:00:00+0000",
+      "mu": "2006-10-25T00:00:00+0000",
+      "digitalId": 7331,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/58f11a114379a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 5374,
+      "title": "Ultimate Spider-Man (2000) #102",
+      "number": "102",
+      "url": "https://www.marvel.com/comics/issue/5374/ultimate_spider-man_2000_102",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2006-11-22T00:00:00+0000",
+      "mu": "2006-11-22T00:00:00+0000",
+      "digitalId": 7332,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/58f11c9122a82",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 5642,
+      "title": "Ultimate Spider-Man (2000) #103",
+      "number": "103",
+      "url": "https://www.marvel.com/comics/issue/5642/ultimate_spider-man_2000_103",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2006-12-20T00:00:00+0000",
+      "mu": "2006-12-20T00:00:00+0000",
+      "digitalId": 7333,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/58f11e746d108",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 5788,
+      "title": "Ultimate Spider-Man (2000) #104",
+      "number": "104",
+      "url": "https://www.marvel.com/comics/issue/5788/ultimate_spider-man_2000_104",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2007-01-17T00:00:00+0000",
+      "mu": "2007-01-17T00:00:00+0000",
+      "digitalId": 8695,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/58f126f00e567",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Richard Isanove",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 5951,
+      "title": "Ultimate Spider-Man (2000) #105",
+      "number": "105",
+      "url": "https://www.marvel.com/comics/issue/5951/ultimate_spider-man_2000_105",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2007-02-07T00:00:00+0000",
+      "mu": "2007-02-07T00:00:00+0000",
+      "digitalId": 8696,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/58f1255e3fffd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Richard Isanove",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4781,
+      "title": "Ultimate Spider-Man Annual (2005) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/4781/ultimate_spider-man_annual_2005_2",
+      "seriesId": 1054,
+      "seriesName": "Ultimate Spider-Man Annual (2005 - 2008)",
+      "onSale": "2006-08-09T00:00:00+0000",
+      "mu": "2006-08-09T00:00:00+0000",
+      "digitalId": 10003,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/20/58ed3a0e9b9f8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6079,
+      "title": "Ultimate Spider-Man (2000) #106",
+      "number": "106",
+      "url": "https://www.marvel.com/comics/issue/6079/ultimate_spider-man_2000_106",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2007-03-07T00:00:00+0000",
+      "mu": "2007-03-07T00:00:00+0000",
+      "digitalId": 8697,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/4bc5a54c2531e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Richard Isanove",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6166,
+      "title": "Ultimate Spider-Man (2000) #107",
+      "number": "107",
+      "url": "https://www.marvel.com/comics/issue/6166/ultimate_spider-man_2000_107",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2007-03-28T00:00:00+0000",
+      "mu": "2007-03-28T00:00:00+0000",
+      "digitalId": 8698,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/4bb87b4a1f219",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Richard Isanove",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6282,
+      "title": "Ultimate Spider-Man (2000) #108",
+      "number": "108",
+      "url": "https://www.marvel.com/comics/issue/6282/ultimate_spider-man_2000_108",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2007-04-18T00:00:00+0000",
+      "mu": "2007-04-18T00:00:00+0000",
+      "digitalId": 8699,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/58f12c38cb8f6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Richard Isanove",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13427,
+      "title": "Ultimate Spider-Man (2000) #109",
+      "number": "109",
+      "url": "https://www.marvel.com/comics/issue/13427/ultimate_spider-man_2000_109",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2007-05-16T00:00:00+0000",
+      "mu": "2007-05-16T00:00:00+0000",
+      "digitalId": 8700,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/58f12d7d96684",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Richard Isanove",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15809,
+      "title": "Ultimate Spider-Man (2000) #110",
+      "number": "110",
+      "url": "https://www.marvel.com/comics/issue/15809/ultimate_spider-man_2000_110",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2007-06-20T00:00:00+0000",
+      "mu": "2010-06-14T00:00:00+0000",
+      "digitalId": 8702,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/58f12ee2f2562",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Richard Isanove",
+          "role": "penciler"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15926,
+      "title": "Ultimate Spider-Man (2000) #111",
+      "number": "111",
+      "url": "https://www.marvel.com/comics/issue/15926/ultimate_spider-man_2000_111",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2007-07-18T00:00:00+0000",
+      "mu": "2007-07-18T00:00:00+0000",
+      "digitalId": 8703,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5e7a70efb0b55",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Richard Isanove",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16108,
+      "title": "Ultimate Spider-Man (2000) #112",
+      "number": "112",
+      "url": "https://www.marvel.com/comics/issue/16108/ultimate_spider-man_2000_112",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2007-08-15T00:00:00+0000",
+      "mu": "2007-08-15T00:00:00+0000",
+      "digitalId": 8705,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/58e7c324da0c1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Richard Isanove",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16450,
+      "title": "Ultimate Spider-Man (2000) #113",
+      "number": "113",
+      "url": "https://www.marvel.com/comics/issue/16450/ultimate_spider-man_2000_113",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2007-09-12T00:00:00+0000",
+      "mu": "2007-09-12T00:00:00+0000",
+      "digitalId": 8706,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/58e7c43556410",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Morry Hollowell",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Richard Isanove",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16451,
+      "title": "Ultimate Spider-Man (2000) #114",
+      "number": "114",
+      "url": "https://www.marvel.com/comics/issue/16451/ultimate_spider-man_2000_114",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2007-09-26T00:00:00+0000",
+      "mu": "2007-09-26T00:00:00+0000",
+      "digitalId": 8707,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/58e7c495307dc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Richard Isanove",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16452,
+      "title": "Ultimate Spider-Man (2000) #115",
+      "number": "115",
+      "url": "https://www.marvel.com/comics/issue/16452/ultimate_spider-man_2000_115",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2007-10-24T00:00:00+0000",
+      "mu": "2008-09-15T00:00:00+0000",
+      "digitalId": 8708,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/58e7c56bd2848",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17213,
+      "title": "Ultimate Spider-Man (2000) #116",
+      "number": "116",
+      "url": "https://www.marvel.com/comics/issue/17213/ultimate_spider-man_2000_116",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2007-11-28T00:00:00+0000",
+      "mu": "2007-11-28T00:00:00+0000",
+      "digitalId": 8709,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/10/58e7d3ac9f0f7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Richard Isanove",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17343,
+      "title": "Ultimate Spider-Man (2000) #117",
+      "number": "117",
+      "url": "https://www.marvel.com/comics/issue/17343/ultimate_spider-man_2000_117",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2007-12-26T00:00:00+0000",
+      "mu": "2007-12-26T00:00:00+0000",
+      "digitalId": 8710,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/58e7d4a902287",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17584,
+      "title": "Ultimate Spider-Man (2000) #118",
+      "number": "118",
+      "url": "https://www.marvel.com/comics/issue/17584/ultimate_spider-man_2000_118",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2008-01-30T00:00:00+0000",
+      "mu": "2008-12-22T00:00:00+0000",
+      "digitalId": 11696,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/58e7d53c9cf30",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20637,
+      "title": "Ultimate Spider-Man (2000) #119",
+      "number": "119",
+      "url": "https://www.marvel.com/comics/issue/20637/ultimate_spider-man_2000_119",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2008-02-27T00:00:00+0000",
+      "mu": "2009-01-26T00:00:00+0000",
+      "digitalId": 11697,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/a0/58e7d5d961e77",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20829,
+      "title": "Ultimate Spider-Man (2000) #120",
+      "number": "120",
+      "url": "https://www.marvel.com/comics/issue/20829/ultimate_spider-man_2000_120",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2008-03-26T00:00:00+0000",
+      "mu": "2009-02-16T00:00:00+0000",
+      "digitalId": 11698,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/50/58e7d67438272",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22373,
+      "title": "Ultimate Spider-Man Annual (2005) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/22373/ultimate_spider-man_annual_2005_3",
+      "seriesId": 1054,
+      "seriesName": "Ultimate Spider-Man Annual (2005 - 2008)",
+      "onSale": "2008-10-29T00:00:00+0000",
+      "mu": "2009-09-21T00:00:00+0000",
+      "digitalId": 11708,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/58a32a04923e0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "David Lafuente Garcia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Brooks",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20966,
+      "title": "Ultimate Spider-Man (2000) #121",
+      "number": "121",
+      "url": "https://www.marvel.com/comics/issue/20966/ultimate_spider-man_2000_121",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2008-04-23T00:00:00+0000",
+      "mu": "2009-03-30T00:00:00+0000",
+      "digitalId": 11699,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/58e7d733a355d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21176,
+      "title": "Ultimate Spider-Man (2000) #122",
+      "number": "122",
+      "url": "https://www.marvel.com/comics/issue/21176/ultimate_spider-man_2000_122",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2008-05-29T00:00:00+0000",
+      "mu": "2009-04-27T00:00:00+0000",
+      "digitalId": 11700,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/58e7d7d16dd28",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21325,
+      "title": "Ultimate Spider-Man (2000) #123",
+      "number": "123",
+      "url": "https://www.marvel.com/comics/issue/21325/ultimate_spider-man_2000_123",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2008-06-25T00:00:00+0000",
+      "mu": "2009-01-29T00:00:00+0000",
+      "digitalId": 11701,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/a0/58e7d8d465c86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21506,
+      "title": "Ultimate Spider-Man (2000) #124",
+      "number": "124",
+      "url": "https://www.marvel.com/comics/issue/21506/ultimate_spider-man_2000_124",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2008-07-30T00:00:00+0000",
+      "mu": "2009-06-22T00:00:00+0000",
+      "digitalId": 11702,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/58e7da05c1d26",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21708,
+      "title": "Ultimate Spider-Man (2000) #125",
+      "number": "125",
+      "url": "https://www.marvel.com/comics/issue/21708/ultimate_spider-man_2000_125",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2008-08-27T00:00:00+0000",
+      "mu": "2009-06-06T00:00:00+0000",
+      "digitalId": 11703,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/58e7da6ecca71",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21936,
+      "title": "Ultimate Spider-Man (2000) #126",
+      "number": "126",
+      "url": "https://www.marvel.com/comics/issue/21936/ultimate_spider-man_2000_126",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2008-09-24T00:00:00+0000",
+      "mu": "2009-08-24T00:00:00+0000",
+      "digitalId": 11704,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/58ecd7cd76ebd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22265,
+      "title": "Ultimate Spider-Man (2000) #127",
+      "number": "127",
+      "url": "https://www.marvel.com/comics/issue/22265/ultimate_spider-man_2000_127",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2008-10-22T00:00:00+0000",
+      "mu": "2010-07-12T00:00:00+0000",
+      "digitalId": 11705,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/58ecd9aa048a2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22471,
+      "title": "Ultimate Spider-Man (2000) #128",
+      "number": "128",
+      "url": "https://www.marvel.com/comics/issue/22471/ultimate_spider-man_2000_128",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2008-11-26T00:00:00+0000",
+      "mu": "2010-07-26T00:00:00+0000",
+      "digitalId": 11706,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/58ecdacfde6dc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22868,
+      "title": "Ultimate Spider-Man (2000) #129",
+      "number": "129",
+      "url": "https://www.marvel.com/comics/issue/22868/ultimate_spider-man_2000_129",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2008-12-24T00:00:00+0000",
+      "mu": "2009-09-15T00:00:00+0000",
+      "digitalId": 11707,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/58ecdc135a783",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23080,
+      "title": "Ultimate Spider-Man (2000) #130",
+      "number": "130",
+      "url": "https://www.marvel.com/comics/issue/23080/ultimate_spider-man_2000_130",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2009-01-28T00:00:00+0000",
+      "mu": "2010-01-07T00:00:00+0000",
+      "digitalId": 13133,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/58ecdc84c413d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23571,
+      "title": "Ultimate Spider-Man (2000) #131",
+      "number": "131",
+      "url": "https://www.marvel.com/comics/issue/23571/ultimate_spider-man_2000_131",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2009-02-25T00:00:00+0000",
+      "mu": "2011-02-07T00:00:00+0000",
+      "digitalId": 15440,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/58ecdd69100a6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23741,
+      "title": "Ultimate Spider-Man (2000) #132",
+      "number": "132",
+      "url": "https://www.marvel.com/comics/issue/23741/ultimate_spider-man_2000_132",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2009-05-13T00:00:00+0000",
+      "mu": "2011-02-14T00:00:00+0000",
+      "digitalId": 15362,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/58ece38c23330",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23931,
+      "title": "Ultimate Spider-Man (2000) #133",
+      "number": "133",
+      "url": "https://www.marvel.com/comics/issue/23931/ultimate_spider-man_2000_133",
+      "seriesId": 466,
+      "seriesName": "Ultimate Spider-Man (2000 - 2009)",
+      "onSale": "2009-06-03T00:00:00+0000",
+      "mu": "2011-02-21T00:00:00+0000",
+      "digitalId": 12528,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/58ece4293e25b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26854,
+      "title": "Ultimate Spider-Man (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/26854/ultimate_spider-man_2009_1",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2009-08-12T00:00:00+0000",
+      "mu": "2009-08-12T00:00:00+0000",
+      "digitalId": 13987,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/58efae8d00f6f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26859,
+      "title": "Ultimate Spider-Man (2009) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/26859/ultimate_spider-man_2009_2",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2009-09-02T00:00:00+0000",
+      "mu": "2011-02-07T00:00:00+0000",
+      "digitalId": 16890,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/58efc14474ca5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27951,
+      "title": "Ultimate Spider-Man (2009) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/27951/ultimate_spider-man_2009_3",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2009-10-07T00:00:00+0000",
+      "mu": "2011-02-14T00:00:00+0000",
+      "digitalId": 16948,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/58efc2025a92e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27952,
+      "title": "Ultimate Spider-Man (2009) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/27952/ultimate_spider-man_2009_4",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2009-11-04T00:00:00+0000",
+      "mu": "2011-02-21T00:00:00+0000",
+      "digitalId": 17672,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/70/58efc2f89a8f3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente Garcia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27953,
+      "title": "Ultimate Spider-Man (2009) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/27953/ultimate_spider-man_2009_5",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2009-12-03T00:00:00+0000",
+      "mu": "2011-10-24T00:00:00+0000",
+      "digitalId": 18511,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/58efc3973620f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27954,
+      "title": "Ultimate Spider-Man (2009) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/27954/ultimate_spider-man_2009_6",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2010-01-06T00:00:00+0000",
+      "mu": "2011-10-24T00:00:00+0000",
+      "digitalId": 18288,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/70/58f0d5648af89",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27955,
+      "title": "Ultimate Spider-Man (2009) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/27955/ultimate_spider-man_2009_7",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2010-02-10T00:00:00+0000",
+      "mu": "2010-08-02T00:00:00+0000",
+      "digitalId": 13830,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/58f0d644bc768",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Takeshi Miyazawa",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27956,
+      "title": "Ultimate Spider-Man (2009) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/27956/ultimate_spider-man_2009_8",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2010-03-10T00:00:00+0000",
+      "mu": "2010-09-13T00:00:00+0000",
+      "digitalId": 14027,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/58f0d70e3d5be",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Takeshi Miyazawa",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27957,
+      "title": "Ultimate Spider-Man (2009) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/27957/ultimate_spider-man_2009_9",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2010-04-21T00:00:00+0000",
+      "mu": "2011-01-03T00:00:00+0000",
+      "digitalId": 14367,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/58f0d7de0eb90",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27948,
+      "title": "Ultimate Spider-Man (2009) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/27948/ultimate_spider-man_2009_10",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2010-05-12T00:00:00+0000",
+      "mu": "2011-01-10T00:00:00+0000",
+      "digitalId": 14574,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/58f0d86f3b803",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27949,
+      "title": "Ultimate Spider-Man (2009) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/27949/ultimate_spider-man_2009_11",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2010-06-09T00:00:00+0000",
+      "mu": "2011-03-04T00:00:00+0000",
+      "digitalId": 14900,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/58f0d95e4e271",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27950,
+      "title": "Ultimate Spider-Man (2009) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/27950/ultimate_spider-man_2009_12",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2010-07-14T00:00:00+0000",
+      "mu": "2011-05-23T00:00:00+0000",
+      "digitalId": 15219,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/58f0da151833a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 28480,
+      "title": "Ultimate Spider-Man (2009) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/28480/ultimate_spider-man_2009_13",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2010-08-11T00:00:00+0000",
+      "mu": "2011-08-01T00:00:00+0000",
+      "digitalId": 15648,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/58f0da848b2c0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente Garcia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 28481,
+      "title": "Ultimate Spider-Man (2009) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/28481/ultimate_spider-man_2009_14",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2010-09-22T00:00:00+0000",
+      "mu": "2011-09-26T00:00:00+0000",
+      "digitalId": 16181,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/58f0db2b3bc76",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 28482,
+      "title": "Ultimate Spider-Man (2009) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/28482/ultimate_spider-man_2009_15",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2010-10-27T00:00:00+0000",
+      "mu": "2011-10-17T00:00:00+0000",
+      "digitalId": 17046,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/58f0dc9416bb5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente Garcia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37461,
+      "title": "Ultimate Spider-Man (2009) #150",
+      "number": "150",
+      "url": "https://www.marvel.com/comics/issue/37461/ultimate_spider-man_2009_150",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2010-11-24T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 29577,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/58f4e2379ae40",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 104,
+      "creators": [
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37460,
+      "title": "Ultimate Spider-Man (2009) #151",
+      "number": "151",
+      "url": "https://www.marvel.com/comics/issue/37460/ultimate_spider-man_2009_151",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2010-12-22T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 18538,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/e0/58f4fd73a8898",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37462,
+      "title": "Ultimate Spider-Man (2009) #152",
+      "number": "152",
+      "url": "https://www.marvel.com/comics/issue/37462/ultimate_spider-man_2009_152",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2011-01-26T00:00:00+0000",
+      "mu": "2011-12-05T00:00:00+0000",
+      "digitalId": 19003,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/58f507f9d06db",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "J. Scott Campbell",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37459,
+      "title": "Ultimate Spider-Man (2009) #153",
+      "number": "153",
+      "url": "https://www.marvel.com/comics/issue/37459/ultimate_spider-man_2009_153",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2011-02-09T00:00:00+0000",
+      "mu": "2011-02-09T00:00:00+0000",
+      "digitalId": 19168,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/514ca8a38b7bc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Tadeo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Avalon Lan Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "David Lafuente",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37466,
+      "title": "Ultimate Spider-Man (2009) #154",
+      "number": "154",
+      "url": "https://www.marvel.com/comics/issue/37466/ultimate_spider-man_2009_154",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2011-02-23T00:00:00+0000",
+      "mu": "2011-02-23T00:00:00+0000",
+      "digitalId": 19835,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/b0/514cad2b25e5c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lafuente",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dexter Vines",
+          "role": "cover artist"
+        },
+        {
+          "name": "Elena Casagrande",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37463,
+      "title": "Ultimate Spider-Man (2009) #155",
+      "number": "155",
+      "url": "https://www.marvel.com/comics/issue/37463/ultimate_spider-man_2009_155",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2011-03-09T00:00:00+0000",
+      "mu": "2011-03-09T00:00:00+0000",
+      "digitalId": 19889,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/03/514ca95620288",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37465,
+      "title": "Ultimate Spider-Man (2009) #156",
+      "number": "156",
+      "url": "https://www.marvel.com/comics/issue/37465/ultimate_spider-man_2009_156",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2011-03-23T00:00:00+0000",
+      "mu": "2011-03-23T00:00:00+0000",
+      "digitalId": 19969,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/e0/514caa02a34c1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Lanning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Justin Ponsor",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37464,
+      "title": "Ultimate Spider-Man (2009) #157",
+      "number": "157",
+      "url": "https://www.marvel.com/comics/issue/37464/ultimate_spider-man_2009_157",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2011-04-13T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 20350,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/514caa26360c9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Lanning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37458,
+      "title": "Ultimate Spider-Man (2009) #158",
+      "number": "158",
+      "url": "https://www.marvel.com/comics/issue/37458/ultimate_spider-man_2009_158",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2011-05-18T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 20753,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/514caa6f4faa6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Lanning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37454,
+      "title": "Ultimate Spider-Man (2009) #159",
+      "number": "159",
+      "url": "https://www.marvel.com/comics/issue/37454/ultimate_spider-man_2009_159",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2011-06-08T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 21230,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/514caaf8d786a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Lanning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37457,
+      "title": "Ultimate Spider-Man (2009) #160",
+      "number": "160",
+      "url": "https://www.marvel.com/comics/issue/37457/ultimate_spider-man_2009_160",
+      "seriesId": 8509,
+      "seriesName": "Ultimate Spider-Man (2009 - 2012)",
+      "onSale": "2011-06-22T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 21635,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/4dfa30576e64b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

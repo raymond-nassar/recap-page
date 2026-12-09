@@ -1,0 +1,790 @@
+{
+  "id": "ultimate-comics-spider-man-by-brian-michael-bendis",
+  "name": "Miles Morales: Ultimate Comics Spider-Man",
+  "description": "Teenager Miles Morales gains spider powers and takes up the name Spider-Man.",
+  "source": null,
+  "sourceOrigin": "Selected by the Recap Page team",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T05:29:01.032Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 29,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 38394,
+      "title": "Ultimate Comics Spider-Man (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38394/ultimate_comics_spider-man_2011_1",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2011-09-14T00:00:00+0000",
+      "mu": "2011-09-14T00:00:00+0000",
+      "digitalId": 23712,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/4e67d6122b965",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sara Pichelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kaare Andrews",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38395,
+      "title": "Ultimate Comics Spider-Man (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/38395/ultimate_comics_spider-man_2011_2",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2011-09-28T00:00:00+0000",
+      "mu": "2012-11-05T00:00:00+0000",
+      "digitalId": 23843,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/4e7ce8a3c4ae3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kaare Andrews",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38396,
+      "title": "Ultimate Comics Spider-Man (2011) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/38396/ultimate_comics_spider-man_2011_3",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2011-10-12T00:00:00+0000",
+      "mu": "2012-11-06T00:00:00+0000",
+      "digitalId": 23930,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/58ee2ef4a1f1b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kaare Andrews",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38400,
+      "title": "Ultimate Comics Spider-Man (2011) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/38400/ultimate_comics_spider-man_2011_4",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2011-11-09T00:00:00+0000",
+      "mu": "2012-11-07T00:00:00+0000",
+      "digitalId": 24567,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/58ee3a35812bd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kaare Andrews",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38397,
+      "title": "Ultimate Comics Spider-Man (2011) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/38397/ultimate_comics_spider-man_2011_5",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2011-12-21T00:00:00+0000",
+      "mu": "2012-11-08T00:00:00+0000",
+      "digitalId": 18510,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/58ee478c402a5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38401,
+      "title": "Ultimate Comics Spider-Man (2011) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/38401/ultimate_comics_spider-man_2011_6",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2012-01-18T00:00:00+0000",
+      "mu": "2013-02-25T00:00:00+0000",
+      "digitalId": 25256,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/56bb681c37957",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38403,
+      "title": "Ultimate Comics Spider-Man (2011) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/38403/ultimate_comics_spider-man_2011_7",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2012-02-22T00:00:00+0000",
+      "mu": "2013-02-25T00:00:00+0000",
+      "digitalId": 25592,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/56bba73c3b493",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38402,
+      "title": "Ultimate Comics Spider-Man (2011) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/38402/ultimate_comics_spider-man_2011_8",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2012-03-07T00:00:00+0000",
+      "mu": "2013-02-25T00:00:00+0000",
+      "digitalId": 25697,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/56bca2187ac5f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 38398,
+      "title": "Ultimate Comics Spider-Man (2011) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/38398/ultimate_comics_spider-man_2011_9",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2012-04-04T00:00:00+0000",
+      "mu": "2013-02-25T00:00:00+0000",
+      "digitalId": 25741,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/4f7b1d707925f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kaare Andrews",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38399,
+      "title": "Ultimate Comics Spider-Man (2011) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/38399/ultimate_comics_spider-man_2011_10",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2012-05-02T00:00:00+0000",
+      "mu": "2013-04-08T17:00:04+0000",
+      "digitalId": 25742,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/56cb2e4ca37ed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kaare Andrews",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38383,
+      "title": "Ultimate Comics Spider-Man (2011) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/38383/ultimate_comics_spider-man_2011_11",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2012-06-06T00:00:00+0000",
+      "mu": "2012-06-06T00:00:00+0000",
+      "digitalId": 25744,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/d0/58ee8816c9486",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kaare Andrews",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38384,
+      "title": "Ultimate Comics Spider-Man (2011) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/38384/ultimate_comics_spider-man_2011_12",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2012-07-04T00:00:00+0000",
+      "mu": "2013-04-08T17:01:23+0000",
+      "digitalId": 25746,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/90/58ee8ebc47884",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40758,
+      "title": "Ultimate Comics Spider-Man (2011) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/40758/ultimate_comics_spider-man_2011_13",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2012-08-01T00:00:00+0000",
+      "mu": "2013-06-25T00:00:00+0000",
+      "digitalId": 27346,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/58f0d3914f327",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40760,
+      "title": "Ultimate Comics Spider-Man (2011) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/40760/ultimate_comics_spider-man_2011_14",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2012-09-05T00:00:00+0000",
+      "mu": "2013-03-08T14:04:30+0000",
+      "digitalId": 27594,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/58f0da135a7d7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40759,
+      "title": "Ultimate Comics Spider-Man (2011) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/40759/ultimate_comics_spider-man_2011_15",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2012-09-19T00:00:00+0000",
+      "mu": "2013-07-31T11:54:14+0000",
+      "digitalId": 27680,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/58f0e1e3d1dba",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40763,
+      "title": "Ultimate Comics Spider-Man (2011) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/40763/ultimate_comics_spider-man_2011_16",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2012-10-17T00:00:00+0000",
+      "mu": "2012-10-17T00:00:00+0000",
+      "digitalId": 27832,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/58f0e83a7e01b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gabriel Hernandez Walta",
+          "role": "penciler"
+        },
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40762,
+      "title": "Ultimate Comics Spider-Man (2011) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/40762/ultimate_comics_spider-man_2011_17",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2012-11-21T00:00:00+0000",
+      "mu": "2013-05-20T00:00:00+0000",
+      "digitalId": 28016,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/80/58f0eeb4d9b3b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40761,
+      "title": "Ultimate Comics Spider-Man (2011) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/40761/ultimate_comics_spider-man_2011_18",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2012-12-19T00:00:00+0000",
+      "mu": "2013-06-24T00:00:00+0000",
+      "digitalId": 28283,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/58f0f7379dd14",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46915,
+      "title": "Ultimate Comics Spider-Man (2011) #16.1",
+      "number": "16.1",
+      "url": "https://www.marvel.com/comics/issue/46915/ultimate_comics_spider-man_2011_16.1",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2012-10-31T00:00:00+0000",
+      "mu": "2012-10-31T00:00:00+0000",
+      "digitalId": 27904,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/5994b9afd6215",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41138,
+      "title": "Ultimate Comics Spider-Man (2011) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/41138/ultimate_comics_spider-man_2011_19",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2013-01-02T00:00:00+0000",
+      "mu": "2013-07-01T00:00:00+0000",
+      "digitalId": 28305,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/58f0fd7c48d12",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 41137,
+      "title": "Ultimate Comics Spider-Man (2011) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/41137/ultimate_comics_spider-man_2011_20",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2013-02-06T00:00:00+0000",
+      "mu": "2013-08-05T00:00:00+0000",
+      "digitalId": 28499,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/58f1140178c53",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46546,
+      "title": "Ultimate Comics Spider-Man (2011) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/46546/ultimate_comics_spider-man_2011_21",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2013-03-20T00:00:00+0000",
+      "mu": "2013-09-23T00:00:00+0000",
+      "digitalId": 28986,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/58ed334422b00",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46547,
+      "title": "Ultimate Comics Spider-Man (2011) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/46547/ultimate_comics_spider-man_2011_22",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2013-04-24T00:00:00+0000",
+      "mu": "2013-10-28T00:00:00+0000",
+      "digitalId": 29572,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5162df0dd5e27",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46548,
+      "title": "Ultimate Comics Spider-Man (2011) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/46548/ultimate_comics_spider-man_2011_23",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2013-05-15T00:00:00+0000",
+      "mu": "2013-11-18T00:00:00+0000",
+      "digitalId": 29385,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5183d93732c0f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46549,
+      "title": "Ultimate Comics Spider-Man (2011) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/46549/ultimate_comics_spider-man_2011_24",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2013-06-19T00:00:00+0000",
+      "mu": "2013-12-23T00:00:00+0000",
+      "digitalId": 30243,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/51b7980e019cf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46550,
+      "title": "Ultimate Comics Spider-Man (2011) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/46550/ultimate_comics_spider-man_2011_25",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2013-07-17T00:00:00+0000",
+      "mu": "2014-01-20T00:00:00+0000",
+      "digitalId": 30656,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/a0/51dace1a4a960",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46551,
+      "title": "Ultimate Comics Spider-Man (2011) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/46551/ultimate_comics_spider-man_2011_26",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2013-08-28T00:00:00+0000",
+      "mu": "2014-02-24T00:00:00+0000",
+      "digitalId": 31341,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/521391db9ab92",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46552,
+      "title": "Ultimate Comics Spider-Man (2011) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/46552/ultimate_comics_spider-man_2011_27",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2013-09-25T00:00:00+0000",
+      "mu": "2014-03-31T00:00:00+0000",
+      "digitalId": 31594,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/03/5237624f3f320",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46553,
+      "title": "Ultimate Comics Spider-Man (2011) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/46553/ultimate_comics_spider-man_2011_28",
+      "seriesId": 13831,
+      "seriesName": "Ultimate Comics Spider-Man (2011 - 2013)",
+      "onSale": "2013-10-23T00:00:00+0000",
+      "mu": "2014-04-21T00:00:00+0000",
+      "digitalId": 31733,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/525da536bf0fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2469 @@
+{
+  "schemaVersion": 1,
+  "id": "age-of-apocalypse-selected-stories",
+  "guideIssue": "https://github.com/raymond-nassar/recap-page/issues/1779",
+  "source": {
+    "provider": "project-curated",
+    "url": "https://github.com/raymond-nassar/recap-page/issues/1779",
+    "decisionArtifact": "https://github.com/raymond-nassar/recap-page/issues/1779/artifacts/2",
+    "decisionArtifactSha256": "64e08c9aa887aa42f12cf968bb3a08fc880e01e07f0d29bf4265e0eb12fe72a1",
+    "retrievedAt": "2026-12-07",
+    "boundary": "The owner-selected parent positions 1-17, 27-53, and 56, including one unresolved distinct Ashcan occurrence.",
+    "sourceReconciliation": "The 1990s article recommends Age of Apocalypse without enumerating this subset. The project selected the positions; Comic Book Herald is not asserted to have selected the subset.",
+    "recommendedContext": {
+      "url": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
+      "retrievedAt": "2026-12-07",
+      "reference": "Age of Apocalypse (endless issues)"
+    },
+    "historicalParent": {
+      "id": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+      "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/age-of-apocalypse-reading-order/",
+      "retrievedAt": "2026-09-29",
+      "sourceLedger": "https://github.com/raymond-nassar/recap-page/blob/ddf44c3604d426245fc12f8e6b61ff624934d7e9/scripts/data/cbh-source-ledgers/the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order.json",
+      "sourceContentSha256": "102e3bd2bc5f69ff6143c6e63298beb8d43a3077331189bb2754497c4fae582b",
+      "packetDigest": "274a748d6a65c2f756d24c30c3a73bf079264c178f9a4fa4e889cb5ff0f7ef90",
+      "mappingDigest": "259d1c984325a903788a6d549ce02da76aa9b24341628d802a77fdfdfbe82bbf",
+      "reviewBoundary": "The historical approval is for the broad parent and does not approve this subset."
+    },
+    "permission": "Factual identities and project-selected ordering only; no source prose, image bytes, or separate license grant is asserted."
+  },
+  "proposedPlacement": {
+    "id": "age-of-apocalypse-selected-stories",
+    "name": "Age of Apocalypse: Selected stories",
+    "description": "Legion changes the past, leaving Apocalypse in control. Magneto's X-Men fight to save their world.",
+    "type": "character-run",
+    "spotlightKind": "other",
+    "depth": "selected",
+    "storyTypes": [
+      "science-fiction",
+      "war"
+    ],
+    "beginner": false,
+    "timeline": null,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "age-of-apocalypse-selected-stories.md",
+    "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1779",
+    "sourceOrigin": "Recap Page",
+    "sourceLicense": null,
+    "sourceCredits": [
+      {
+        "name": "Recap Page",
+        "url": "https://github.com/raymond-nassar/recap-page/issues/1779"
+      },
+      {
+        "name": "Comic Book Herald",
+        "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/age-of-apocalypse-reading-order/"
+      }
+    ],
+    "readingNote": "We chose these comics from Comic Book Herald's longer guide.",
+    "out": "age_of_apocalypse_selected_stories.json",
+    "characters": [
+      "Apocalypse",
+      "X-Men",
+      "Legion",
+      "X-Man",
+      "Magneto",
+      "Cyclops",
+      "Phoenix"
+    ],
+    "keywords": [
+      "Age of Apocalypse",
+      "Apocalypse",
+      "Legion Quest",
+      "Comic Book Herald"
+    ],
+    "expect": 44,
+    "coverIssueId": 12386
+  },
+  "counts": {
+    "sourcePositions": 45,
+    "resolved": 44,
+    "gaps": 0,
+    "repeats": 0,
+    "ownerRemoved": 1
+  },
+  "sourceRows": [
+    {
+      "sourcePosition": 1,
+      "parentPosition": 1,
+      "printedPosition": 4,
+      "sourceIssueReference": "Uncanny X-Men (1963) #320",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
+      "seriesYear": 1963,
+      "issueNumber": "320",
+      "seriesId": 2258,
+      "selectedIssueId": 13861,
+      "resolvedIssueTitle": "Uncanny X-Men (1963) #320",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13861/uncanny_x-men_1963_320",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/13861"
+    },
+    {
+      "sourcePosition": 2,
+      "parentPosition": 2,
+      "printedPosition": 5,
+      "sourceIssueReference": "X-Men (1991) #40",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
+      "seriesYear": 1991,
+      "issueNumber": "40",
+      "seriesId": 2265,
+      "selectedIssueId": 14329,
+      "resolvedIssueTitle": "X-Men (1991) #40",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14329/x-men_1991_40",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/14329"
+    },
+    {
+      "sourcePosition": 3,
+      "parentPosition": 3,
+      "printedPosition": 6,
+      "sourceIssueReference": "Uncanny X-Men (1963) #321",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
+      "seriesYear": 1963,
+      "issueNumber": "321",
+      "seriesId": 2258,
+      "selectedIssueId": 13862,
+      "resolvedIssueTitle": "Uncanny X-Men (1963) #321",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13862/uncanny_x-men_1963_321",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/13862"
+    },
+    {
+      "sourcePosition": 4,
+      "parentPosition": 4,
+      "printedPosition": 7,
+      "sourceIssueReference": "X-Men (1991) #41",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
+      "seriesYear": 1991,
+      "issueNumber": "41",
+      "seriesId": 2265,
+      "selectedIssueId": 14330,
+      "resolvedIssueTitle": "X-Men (1991) #41",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14330/x-men_1991_41",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/14330"
+    },
+    {
+      "sourcePosition": 5,
+      "parentPosition": 5,
+      "printedPosition": 8,
+      "sourceIssueReference": "Cable (1993) #20",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
+      "seriesYear": 1993,
+      "issueNumber": "20",
+      "seriesId": 1995,
+      "selectedIssueId": 7394,
+      "resolvedIssueTitle": "Cable (1993) #20",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/7394/cable_1993_20",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/7394"
+    },
+    {
+      "sourcePosition": 6,
+      "parentPosition": 6,
+      "printedPosition": 9,
+      "sourceIssueReference": "X-Men Alpha (1995) #1",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
+      "seriesYear": 1995,
+      "issueNumber": "1",
+      "seriesId": 2104,
+      "selectedIssueId": 12386,
+      "resolvedIssueTitle": "X-Men: Alpha (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12386/x-men_alpha_1995_1",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/12386"
+    },
+    {
+      "sourcePosition": 7,
+      "parentPosition": 7,
+      "printedPosition": 10,
+      "sourceIssueReference": "Generation Next #1",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
+      "seriesYear": 1995,
+      "issueNumber": "1",
+      "seriesId": 3734,
+      "selectedIssueId": 20038,
+      "resolvedIssueTitle": "Generation Next (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20038/generation_next_1995_1",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20038"
+    },
+    {
+      "sourcePosition": 8,
+      "parentPosition": 8,
+      "printedPosition": 11,
+      "sourceIssueReference": "Astonishing X-Men (1995) #1",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
+      "seriesYear": 1995,
+      "issueNumber": "1",
+      "seriesId": 3619,
+      "selectedIssueId": 17735,
+      "resolvedIssueTitle": "Astonishing X-Men (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17735/astonishing_x-men_1995_1",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17735"
+    },
+    {
+      "sourcePosition": 9,
+      "parentPosition": 9,
+      "printedPosition": 12,
+      "sourceIssueReference": "Gambit and the X-Ternals #1",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
+      "seriesYear": 1995,
+      "issueNumber": "1",
+      "seriesId": 2578,
+      "selectedIssueId": 16077,
+      "resolvedIssueTitle": "Gambit and the X-Ternals (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16077/gambit_and_the_x-ternals_1995_1",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/16077"
+    },
+    {
+      "sourcePosition": 10,
+      "parentPosition": 10,
+      "printedPosition": 13,
+      "sourceIssueReference": "Weapon X #1",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
+      "seriesYear": 1995,
+      "issueNumber": "1",
+      "seriesId": 3635,
+      "selectedIssueId": 18099,
+      "resolvedIssueTitle": "Weapon X (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18099/weapon_x_1995_1",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18099"
+    },
+    {
+      "sourcePosition": 11,
+      "parentPosition": 11,
+      "printedPosition": 14,
+      "sourceIssueReference": "Factor X #1",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
+      "seriesYear": 1995,
+      "issueNumber": "1",
+      "seriesId": 3737,
+      "selectedIssueId": 20044,
+      "resolvedIssueTitle": "Factor X (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20044/factor_x_1995_1",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20044"
+    },
+    {
+      "sourcePosition": 12,
+      "parentPosition": 12,
+      "printedPosition": 15,
+      "sourceIssueReference": "X-Man (1995) #1",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
+      "seriesYear": 1995,
+      "issueNumber": "1",
+      "seriesId": 3643,
+      "selectedIssueId": 18177,
+      "resolvedIssueTitle": "X-Man (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18177/x-man_1995_1",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18177"
+    },
+    {
+      "sourcePosition": 13,
+      "parentPosition": 13,
+      "printedPosition": 16,
+      "sourceIssueReference": "X-Calibre #1",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
+      "seriesYear": 1995,
+      "issueNumber": "1",
+      "seriesId": 3644,
+      "selectedIssueId": 18253,
+      "resolvedIssueTitle": "X-Calibre (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18253/x-calibre_1995_1",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18253"
+    },
+    {
+      "sourcePosition": 14,
+      "parentPosition": 14,
+      "printedPosition": 17,
+      "sourceIssueReference": "Amazing X-Men (1995) #1",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
+      "seriesYear": 1995,
+      "issueNumber": "1",
+      "seriesId": 3618,
+      "selectedIssueId": 17731,
+      "resolvedIssueTitle": "Amazing X-Men (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17731/amazing_x-men_1995_1",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17731"
+    },
+    {
+      "sourcePosition": 15,
+      "parentPosition": 15,
+      "printedPosition": 18,
+      "sourceIssueReference": "X-Men: Age of Apocalypse Ashcan Edition #1",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Alpha and Legion Quest",
+      "seriesYear": null,
+      "issueNumber": "1",
+      "resolutionStatus": "owner-removed",
+      "selectedIssueId": null,
+      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/632",
+      "parentGapEvidenceDigest": "4e09f4cec4f24df52c7be728c28242ffbc9bb927e3054269eaa4def3a04a41c7",
+      "auditBasis": "Source separately selects X-Men: Age of Apocalypse Ashcan Edition #1 and Age of Apocalypse: The Chosen #1. No narrow provider search returned the former; independent 1994 X-Men Ashcan Edition is a lead, not an established alias. Do not collapse these two selected slots. Scope issue #621; gap issue #632. These were bounded list/search results only; the exact original identity remains unresolved. No provider-wide absence, publication or availability determination is claimed.",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/age-of-apocalypse-reading-order/",
+          "retrievedAt": "2026-09-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Age%20of%20Apocalypse%20Ashcan&limit=100",
+          "retrievedAt": "2026-09-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=X-Men%20Ashcan%20Edition%201994&limit=100",
+          "retrievedAt": "2026-09-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/632",
+          "retrievedAt": "2026-09-29"
+        }
+      ],
+      "removalReason": "owner could not find the original; removed by owner direction 2026-12-08"
+    },
+    {
+      "sourcePosition": 16,
+      "parentPosition": 16,
+      "printedPosition": 19,
+      "sourceIssueReference": "X-Men Chronicles (1995) #1",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Dawn",
+      "seriesYear": 1995,
+      "issueNumber": "1",
+      "seriesId": 3640,
+      "selectedIssueId": 18172,
+      "resolvedIssueTitle": "X-Men Chronicles (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18172/x-men_chronicles_1995_1",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18172"
+    },
+    {
+      "sourcePosition": 17,
+      "parentPosition": 17,
+      "printedPosition": 20,
+      "sourceIssueReference": "X-Men Chronicles (1995) #2",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Dawn",
+      "seriesYear": 1995,
+      "issueNumber": "2",
+      "seriesId": 3640,
+      "selectedIssueId": 18173,
+      "resolvedIssueTitle": "X-Men Chronicles (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18173/x-men_chronicles_1995_2",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18173"
+    },
+    {
+      "sourcePosition": 18,
+      "parentPosition": 27,
+      "printedPosition": 30,
+      "sourceIssueReference": "Astonishing X-Men (1995) #2",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Reign",
+      "seriesYear": 1995,
+      "issueNumber": "2",
+      "seriesId": 3619,
+      "selectedIssueId": 17736,
+      "resolvedIssueTitle": "Astonishing X-Men (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17736/astonishing_x-men_1995_2",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17736"
+    },
+    {
+      "sourcePosition": 19,
+      "parentPosition": 28,
+      "printedPosition": 31,
+      "sourceIssueReference": "Amazing X-Men (1995) #2",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Reign",
+      "seriesYear": 1995,
+      "issueNumber": "2",
+      "seriesId": 3618,
+      "selectedIssueId": 17732,
+      "resolvedIssueTitle": "Amazing X-Men (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17732/amazing_x-men_1995_2",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17732"
+    },
+    {
+      "sourcePosition": 20,
+      "parentPosition": 29,
+      "printedPosition": 32,
+      "sourceIssueReference": "Gambit and the X-Ternals #2",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Reign",
+      "seriesYear": 1995,
+      "issueNumber": "2",
+      "seriesId": 2578,
+      "selectedIssueId": 16078,
+      "resolvedIssueTitle": "Gambit and the X-Ternals (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16078/gambit_and_the_x-ternals_1995_2",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/16078"
+    },
+    {
+      "sourcePosition": 21,
+      "parentPosition": 30,
+      "printedPosition": 33,
+      "sourceIssueReference": "Generation Next #2",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Reign",
+      "seriesYear": 1995,
+      "issueNumber": "2",
+      "seriesId": 3734,
+      "selectedIssueId": 20039,
+      "resolvedIssueTitle": "Generation Next (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20039/generation_next_1995_2",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20039"
+    },
+    {
+      "sourcePosition": 22,
+      "parentPosition": 31,
+      "printedPosition": 34,
+      "sourceIssueReference": "Weapon X #2",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Reign",
+      "seriesYear": 1995,
+      "issueNumber": "2",
+      "seriesId": 3635,
+      "selectedIssueId": 18100,
+      "resolvedIssueTitle": "Weapon X (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18100/weapon_x_1995_2",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18100"
+    },
+    {
+      "sourcePosition": 23,
+      "parentPosition": 32,
+      "printedPosition": 35,
+      "sourceIssueReference": "X-Calibre #2",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Reign",
+      "seriesYear": 1995,
+      "issueNumber": "2",
+      "seriesId": 3644,
+      "selectedIssueId": 18254,
+      "resolvedIssueTitle": "X-Calibre (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18254/x-calibre_1995_2",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18254"
+    },
+    {
+      "sourcePosition": 24,
+      "parentPosition": 33,
+      "printedPosition": 36,
+      "sourceIssueReference": "Factor X #2",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Reign",
+      "seriesYear": 1995,
+      "issueNumber": "2",
+      "seriesId": 3737,
+      "selectedIssueId": 20045,
+      "resolvedIssueTitle": "Factor X (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20045/factor_x_1995_2",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20045"
+    },
+    {
+      "sourcePosition": 25,
+      "parentPosition": 34,
+      "printedPosition": 37,
+      "sourceIssueReference": "X-Man (1995) #2",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Reign",
+      "seriesYear": 1995,
+      "issueNumber": "2",
+      "seriesId": 3643,
+      "selectedIssueId": 18188,
+      "resolvedIssueTitle": "X-Man (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18188/x-man_1995_2",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18188"
+    },
+    {
+      "sourcePosition": 26,
+      "parentPosition": 35,
+      "printedPosition": 38,
+      "sourceIssueReference": "X-Calibre #3",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Reign",
+      "seriesYear": 1995,
+      "issueNumber": "3",
+      "seriesId": 3644,
+      "selectedIssueId": 18255,
+      "resolvedIssueTitle": "X-Calibre (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18255/x-calibre_1995_3",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18255"
+    },
+    {
+      "sourcePosition": 27,
+      "parentPosition": 36,
+      "printedPosition": 39,
+      "sourceIssueReference": "Factor X #3",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Reign",
+      "seriesYear": 1995,
+      "issueNumber": "3",
+      "seriesId": 3737,
+      "selectedIssueId": 20046,
+      "resolvedIssueTitle": "Factor X (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20046/factor_x_1995_3",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20046"
+    },
+    {
+      "sourcePosition": 28,
+      "parentPosition": 37,
+      "printedPosition": 40,
+      "sourceIssueReference": "Astonishing X-Men (1995) #3",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Reign",
+      "seriesYear": 1995,
+      "issueNumber": "3",
+      "seriesId": 3619,
+      "selectedIssueId": 17737,
+      "resolvedIssueTitle": "Astonishing X-Men (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17737/astonishing_x-men_1995_3",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17737"
+    },
+    {
+      "sourcePosition": 29,
+      "parentPosition": 38,
+      "printedPosition": 41,
+      "sourceIssueReference": "Amazing X-Men (1995) #3",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Reign",
+      "seriesYear": 1995,
+      "issueNumber": "3",
+      "seriesId": 3618,
+      "selectedIssueId": 17733,
+      "resolvedIssueTitle": "Amazing X-Men (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17733/amazing_x-men_1995_3",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17733"
+    },
+    {
+      "sourcePosition": 30,
+      "parentPosition": 39,
+      "printedPosition": 42,
+      "sourceIssueReference": "X-Man (1995) #3",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Reign",
+      "seriesYear": 1995,
+      "issueNumber": "3",
+      "seriesId": 3643,
+      "selectedIssueId": 18199,
+      "resolvedIssueTitle": "X-Man (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18199/x-man_1995_3",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18199"
+    },
+    {
+      "sourcePosition": 31,
+      "parentPosition": 40,
+      "printedPosition": 43,
+      "sourceIssueReference": "X-Universe #1",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Reign",
+      "seriesYear": 1995,
+      "issueNumber": "1",
+      "seriesId": 3638,
+      "selectedIssueId": 18165,
+      "resolvedIssueTitle": "X-Universe (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18165/x-universe_1995_1",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18165"
+    },
+    {
+      "sourcePosition": 32,
+      "parentPosition": 41,
+      "printedPosition": 44,
+      "sourceIssueReference": "Weapon X #3",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Omega",
+      "seriesYear": 1995,
+      "issueNumber": "3",
+      "seriesId": 3635,
+      "selectedIssueId": 18101,
+      "resolvedIssueTitle": "Weapon X (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18101/weapon_x_1995_3",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18101"
+    },
+    {
+      "sourcePosition": 33,
+      "parentPosition": 42,
+      "printedPosition": 45,
+      "sourceIssueReference": "Generation Next #3",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Omega",
+      "seriesYear": 1995,
+      "issueNumber": "3",
+      "seriesId": 3734,
+      "selectedIssueId": 20040,
+      "resolvedIssueTitle": "Generation Next (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20040/generation_next_1995_3",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20040"
+    },
+    {
+      "sourcePosition": 34,
+      "parentPosition": 43,
+      "printedPosition": 46,
+      "sourceIssueReference": "Gambit and the X-Ternals #3",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Omega",
+      "seriesYear": 1995,
+      "issueNumber": "3",
+      "seriesId": 2578,
+      "selectedIssueId": 16079,
+      "resolvedIssueTitle": "Gambit and the X-Ternals (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16079/gambit_and_the_x-ternals_1995_3",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/16079"
+    },
+    {
+      "sourcePosition": 35,
+      "parentPosition": 44,
+      "printedPosition": 47,
+      "sourceIssueReference": "Astonishing X-Men (1995) #4",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Omega",
+      "seriesYear": 1995,
+      "issueNumber": "4",
+      "seriesId": 3619,
+      "selectedIssueId": 17738,
+      "resolvedIssueTitle": "Astonishing X-Men (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17738/astonishing_x-men_1995_4",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17738"
+    },
+    {
+      "sourcePosition": 36,
+      "parentPosition": 45,
+      "printedPosition": 48,
+      "sourceIssueReference": "Generation Next #4",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Omega",
+      "seriesYear": 1995,
+      "issueNumber": "4",
+      "seriesId": 3734,
+      "selectedIssueId": 20041,
+      "resolvedIssueTitle": "Generation Next (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20041/generation_next_1995_4",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20041"
+    },
+    {
+      "sourcePosition": 37,
+      "parentPosition": 46,
+      "printedPosition": 49,
+      "sourceIssueReference": "Gambit and the X-Ternals #4",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Omega",
+      "seriesYear": 1995,
+      "issueNumber": "4",
+      "seriesId": 2578,
+      "selectedIssueId": 16080,
+      "resolvedIssueTitle": "Gambit and the X-Ternals (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16080/gambit_and_the_x-ternals_1995_4",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/16080"
+    },
+    {
+      "sourcePosition": 38,
+      "parentPosition": 47,
+      "printedPosition": 50,
+      "sourceIssueReference": "X-Man (1995) #4",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Omega",
+      "seriesYear": 1995,
+      "issueNumber": "4",
+      "seriesId": 3643,
+      "selectedIssueId": 18210,
+      "resolvedIssueTitle": "X-Man (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18210/x-man_1995_4",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18210"
+    },
+    {
+      "sourcePosition": 39,
+      "parentPosition": 48,
+      "printedPosition": 51,
+      "sourceIssueReference": "X-Calibre #4",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Omega",
+      "seriesYear": 1995,
+      "issueNumber": "4",
+      "seriesId": 3644,
+      "selectedIssueId": 18256,
+      "resolvedIssueTitle": "X-Calibre (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18256/x-calibre_1995_4",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18256"
+    },
+    {
+      "sourcePosition": 40,
+      "parentPosition": 49,
+      "printedPosition": 52,
+      "sourceIssueReference": "Factor X #4",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Omega",
+      "seriesYear": 1995,
+      "issueNumber": "4",
+      "seriesId": 3737,
+      "selectedIssueId": 20047,
+      "resolvedIssueTitle": "Factor X (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20047/factor_x_1995_4",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/20047"
+    },
+    {
+      "sourcePosition": 41,
+      "parentPosition": 50,
+      "printedPosition": 53,
+      "sourceIssueReference": "Weapon X #4",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Omega",
+      "seriesYear": 1995,
+      "issueNumber": "4",
+      "seriesId": 3635,
+      "selectedIssueId": 18102,
+      "resolvedIssueTitle": "Weapon X (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18102/weapon_x_1995_4",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18102"
+    },
+    {
+      "sourcePosition": 42,
+      "parentPosition": 51,
+      "printedPosition": 54,
+      "sourceIssueReference": "Amazing X-Men (1995) #4",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Omega",
+      "seriesYear": 1995,
+      "issueNumber": "4",
+      "seriesId": 3618,
+      "selectedIssueId": 17734,
+      "resolvedIssueTitle": "Amazing X-Men (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17734/amazing_x-men_1995_4",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/17734"
+    },
+    {
+      "sourcePosition": 43,
+      "parentPosition": 52,
+      "printedPosition": 55,
+      "sourceIssueReference": "X-Universe #2",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Omega",
+      "seriesYear": 1995,
+      "issueNumber": "2",
+      "seriesId": 3638,
+      "selectedIssueId": 18166,
+      "resolvedIssueTitle": "X-Universe (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18166/x-universe_1995_2",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/18166"
+    },
+    {
+      "sourcePosition": 44,
+      "parentPosition": 53,
+      "printedPosition": 56,
+      "sourceIssueReference": "X-Men Omega (1995) #1",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Omega",
+      "seriesYear": 1995,
+      "issueNumber": "1",
+      "seriesId": 2101,
+      "selectedIssueId": 12370,
+      "resolvedIssueTitle": "X-MEN OMEGA 1 (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12370/x-men_omega_1_1995_1",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/12370"
+    },
+    {
+      "sourcePosition": 45,
+      "parentPosition": 56,
+      "printedPosition": 59,
+      "sourceIssueReference": "X-Men: Prime [unnumbered]",
+      "sourceGroup": "Preferred modern Age of Apocalypse order: Twilight",
+      "seriesYear": 1995,
+      "issueNumber": "1",
+      "seriesId": 2102,
+      "selectedIssueId": 12371,
+      "resolvedIssueTitle": "X-MEN PRIME 1 (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12371/x-men_prime_1_1995_1",
+      "resolutionStatus": "exact",
+      "metadataUrl": "https://marvel.emreparker.com/v1/issues/12371"
+    }
+  ],
+  "resolvedVector": [
+    13861,
+    14329,
+    13862,
+    14330,
+    7394,
+    12386,
+    20038,
+    17735,
+    16077,
+    18099,
+    20044,
+    18177,
+    18253,
+    17731,
+    18172,
+    18173,
+    17736,
+    17732,
+    16078,
+    20039,
+    18100,
+    18254,
+    20045,
+    18188,
+    18255,
+    20046,
+    17737,
+    17733,
+    18199,
+    18165,
+    18101,
+    20040,
+    16079,
+    17738,
+    20041,
+    16080,
+    18210,
+    18256,
+    20047,
+    18102,
+    17734,
+    18166,
+    12370,
+    12371
+  ],
+  "repeats": [],
+  "qualifiedNonWholeExcerpts": [
+    {
+      "printedPosition": 1,
+      "sourceBlock": 19,
+      "reference": "X-Men #38",
+      "identity": "X-Men (1991) #38",
+      "disposition": "qualified-non-whole-fragment"
+    },
+    {
+      "printedPosition": 2,
+      "sourceBlock": 20,
+      "reference": "Uncanny X-Men #319",
+      "identity": "Uncanny X-Men (1963) #319",
+      "disposition": "qualified-non-whole-fragment"
+    },
+    {
+      "printedPosition": 3,
+      "sourceBlock": 22,
+      "reference": "X-Men #39",
+      "identity": "X-Men (1991) #39",
+      "disposition": "qualified-non-whole-fragment"
+    }
+  ],
+  "excludedParentOccurrences": [
+    {
+      "parentPosition": 18,
+      "printedPosition": 21,
+      "reference": "Tales From the Age of Apocalypse #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 18796
+    },
+    {
+      "parentPosition": 19,
+      "printedPosition": 22,
+      "reference": "Tales From the Age of Apocalypse #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 18797
+    },
+    {
+      "parentPosition": 20,
+      "printedPosition": 23,
+      "reference": "X-Men: Age of Apocalypse One Shot [unnumbered]",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 1930
+    },
+    {
+      "parentPosition": 21,
+      "printedPosition": 24,
+      "reference": "X-Man (1995) #-1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 22,
+      "printedPosition": 25,
+      "reference": "Blink (AoA miniseries) #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 17870
+    },
+    {
+      "parentPosition": 23,
+      "printedPosition": 26,
+      "reference": "Blink (AoA miniseries) #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 17871
+    },
+    {
+      "parentPosition": 24,
+      "printedPosition": 27,
+      "reference": "Blink (AoA miniseries) #3",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 17872
+    },
+    {
+      "parentPosition": 25,
+      "printedPosition": 28,
+      "reference": "Blink (AoA miniseries) #4",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 17873
+    },
+    {
+      "parentPosition": 26,
+      "printedPosition": 29,
+      "reference": "X-Man Annual (1996) [unnumbered]",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 18174
+    },
+    {
+      "parentPosition": 54,
+      "printedPosition": 57,
+      "reference": "X-Men: Age of Apocalypse One Shot [unnumbered]",
+      "disposition": "backward-repeat",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 55,
+      "printedPosition": 58,
+      "reference": "Hulk: Broken Worlds #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 24235
+    },
+    {
+      "parentPosition": 57,
+      "printedPosition": 60,
+      "reference": "X-Man (1995) #53",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 18225
+    },
+    {
+      "parentPosition": 58,
+      "printedPosition": 61,
+      "reference": "X-Man (1995) #54",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 18226
+    },
+    {
+      "parentPosition": 59,
+      "printedPosition": 62,
+      "reference": "X-Men: Age of Apocalypse (2005) #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 1741
+    },
+    {
+      "parentPosition": 60,
+      "printedPosition": 63,
+      "reference": "X-Men: Age of Apocalypse (2005) #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 1742
+    },
+    {
+      "parentPosition": 61,
+      "printedPosition": 64,
+      "reference": "Exiles (2001) #60",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 1716
+    },
+    {
+      "parentPosition": 62,
+      "printedPosition": 65,
+      "reference": "Exiles (2001) #61",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 1717
+    },
+    {
+      "parentPosition": 63,
+      "printedPosition": 66,
+      "reference": "X-Men: Age of Apocalypse (2005) #3",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 1743
+    },
+    {
+      "parentPosition": 64,
+      "printedPosition": 67,
+      "reference": "X-Men: Age of Apocalypse (2005) #4",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 1744
+    },
+    {
+      "parentPosition": 65,
+      "printedPosition": 68,
+      "reference": "X-Men: Age of Apocalypse (2005) #5",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 1745
+    },
+    {
+      "parentPosition": 66,
+      "printedPosition": 69,
+      "reference": "X-Men: Age of Apocalypse (2005) #6",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 1853
+    },
+    {
+      "parentPosition": 67,
+      "printedPosition": 72,
+      "reference": "Exiles (2001) #84",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 4418
+    },
+    {
+      "parentPosition": 68,
+      "printedPosition": 73,
+      "reference": "Exiles: Days of Then and Now [unnumbered]",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 17659
+    },
+    {
+      "parentPosition": 69,
+      "printedPosition": 74,
+      "reference": "What If? Legion Had Killed Magneto #77",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 18383
+    },
+    {
+      "parentPosition": 70,
+      "printedPosition": 75,
+      "reference": "What If? The Age of Apocalypse Had Not Ended #81",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 18388
+    },
+    {
+      "parentPosition": 71,
+      "printedPosition": 76,
+      "reference": "What If? X-Men Age of Apocalypse [unnumbered]",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 5653
+    },
+    {
+      "parentPosition": 72,
+      "printedPosition": 77,
+      "reference": "X-Men: The Rise of Apocalypse #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 60189
+    },
+    {
+      "parentPosition": 73,
+      "printedPosition": 78,
+      "reference": "X-Men: The Rise of Apocalypse #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 60190
+    },
+    {
+      "parentPosition": 74,
+      "printedPosition": 79,
+      "reference": "X-Men: The Rise of Apocalypse #3",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 60191
+    },
+    {
+      "parentPosition": 75,
+      "printedPosition": 80,
+      "reference": "X-Men: The Rise of Apocalypse #4",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 60192
+    },
+    {
+      "parentPosition": 76,
+      "printedPosition": 85,
+      "reference": "X-Men: Apocalypse/Dracula #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 3527
+    },
+    {
+      "parentPosition": 77,
+      "printedPosition": 86,
+      "reference": "X-Men: Apocalypse/Dracula #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 3931
+    },
+    {
+      "parentPosition": 78,
+      "printedPosition": 87,
+      "reference": "X-Men: Apocalypse/Dracula #3",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 4057
+    },
+    {
+      "parentPosition": 79,
+      "printedPosition": 88,
+      "reference": "X-Men: Apocalypse/Dracula #4",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 4171
+    },
+    {
+      "parentPosition": 80,
+      "printedPosition": 89,
+      "reference": "Black Knight: Exodus [unnumbered]",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 42826
+    },
+    {
+      "parentPosition": 81,
+      "printedPosition": 90,
+      "reference": "Fantastic Four (1961) #19",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12994
+    },
+    {
+      "parentPosition": 82,
+      "printedPosition": 91,
+      "reference": "Avengers (1963) #263",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 7134
+    },
+    {
+      "parentPosition": 83,
+      "printedPosition": 92,
+      "reference": "Fantastic Four (1961) #286",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 13101
+    },
+    {
+      "parentPosition": 84,
+      "printedPosition": 93,
+      "reference": "X-Factor (1986) #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12174
+    },
+    {
+      "parentPosition": 85,
+      "printedPosition": 94,
+      "reference": "X-Factor (1986) #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12235
+    },
+    {
+      "parentPosition": 86,
+      "printedPosition": 95,
+      "reference": "X-Factor (1986) #3",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12246
+    },
+    {
+      "parentPosition": 87,
+      "printedPosition": 96,
+      "reference": "X-Factor (1986) #4",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12257
+    },
+    {
+      "parentPosition": 88,
+      "printedPosition": 97,
+      "reference": "X-Factor (1986) #5",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12268
+    },
+    {
+      "parentPosition": 89,
+      "printedPosition": 98,
+      "reference": "X-Factor (1986) #6",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12279
+    },
+    {
+      "parentPosition": 90,
+      "printedPosition": 99,
+      "reference": "X-Factor (1986) #7",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12290
+    },
+    {
+      "parentPosition": 91,
+      "printedPosition": 100,
+      "reference": "X-Factor (1986) #8",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12301
+    },
+    {
+      "parentPosition": 92,
+      "printedPosition": 101,
+      "reference": "X-Factor (1986) #9",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12312
+    },
+    {
+      "parentPosition": 93,
+      "printedPosition": 102,
+      "reference": "X-Factor Annual (1986) #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 23509
+    },
+    {
+      "parentPosition": 94,
+      "printedPosition": 103,
+      "reference": "Uncanny X-Men (1963) #210",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 13751
+    },
+    {
+      "parentPosition": 95,
+      "printedPosition": 104,
+      "reference": "X-Factor (1986) #9",
+      "disposition": "backward-repeat",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 96,
+      "printedPosition": 105,
+      "reference": "Uncanny X-Men (1963) #211",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 13752
+    },
+    {
+      "parentPosition": 97,
+      "printedPosition": 106,
+      "reference": "X-Factor (1986) #10",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12175
+    },
+    {
+      "parentPosition": 98,
+      "printedPosition": 107,
+      "reference": "New Mutants (1983) #46",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 10384
+    },
+    {
+      "parentPosition": 99,
+      "printedPosition": 108,
+      "reference": "Thor (1966) #373",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 11701
+    },
+    {
+      "parentPosition": 100,
+      "printedPosition": 109,
+      "reference": "Power Pack (1984) #27",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 101,
+      "printedPosition": 110,
+      "reference": "Uncanny X-Men (1963) #212",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 13753
+    },
+    {
+      "parentPosition": 102,
+      "printedPosition": 111,
+      "reference": "Thor (1966) #374",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 11702
+    },
+    {
+      "parentPosition": 103,
+      "printedPosition": 112,
+      "reference": "X-Factor (1986) #11",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12186
+    },
+    {
+      "parentPosition": 104,
+      "printedPosition": 113,
+      "reference": "Daredevil (1964) #238",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 8227
+    },
+    {
+      "parentPosition": 105,
+      "printedPosition": 114,
+      "reference": "Uncanny X-Men (1963) #213",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 13754
+    },
+    {
+      "parentPosition": 106,
+      "printedPosition": 115,
+      "reference": "X-Factor (1986) #18",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12233
+    },
+    {
+      "parentPosition": 107,
+      "printedPosition": 116,
+      "reference": "X-Factor (1986) #19",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12234
+    },
+    {
+      "parentPosition": 108,
+      "printedPosition": 117,
+      "reference": "X-Factor (1986) #20",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12236
+    },
+    {
+      "parentPosition": 109,
+      "printedPosition": 118,
+      "reference": "X-Factor (1986) #21",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12237
+    },
+    {
+      "parentPosition": 110,
+      "printedPosition": 119,
+      "reference": "X-Factor (1986) #22",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12238
+    },
+    {
+      "parentPosition": 111,
+      "printedPosition": 120,
+      "reference": "X-Factor (1986) #23",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12239
+    },
+    {
+      "parentPosition": 112,
+      "printedPosition": 121,
+      "reference": "X-Factor (1986) #24",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12240
+    },
+    {
+      "parentPosition": 113,
+      "printedPosition": 122,
+      "reference": "X-Factor (1986) #25",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12241
+    },
+    {
+      "parentPosition": 114,
+      "printedPosition": 123,
+      "reference": "X-Factor (1986) #26",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12242
+    },
+    {
+      "parentPosition": 115,
+      "printedPosition": 124,
+      "reference": "Cable: Blood and Metal (1992) #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 23285
+    },
+    {
+      "parentPosition": 116,
+      "printedPosition": 125,
+      "reference": "Cable: Blood and Metal (1992) #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 23286
+    },
+    {
+      "parentPosition": 117,
+      "printedPosition": 126,
+      "reference": "Uncanny X-Men (1963) #294",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 13835
+    },
+    {
+      "parentPosition": 118,
+      "printedPosition": 127,
+      "reference": "X-Factor (1986) #84",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12306
+    },
+    {
+      "parentPosition": 119,
+      "printedPosition": 128,
+      "reference": "X-Men (1991) #14",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 14300
+    },
+    {
+      "parentPosition": 120,
+      "printedPosition": 129,
+      "reference": "X-Force (1991) #16",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 17979
+    },
+    {
+      "parentPosition": 121,
+      "printedPosition": 130,
+      "reference": "Uncanny X-Men (1963) #295",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 13836
+    },
+    {
+      "parentPosition": 122,
+      "printedPosition": 131,
+      "reference": "X-Factor (1986) #85",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12307
+    },
+    {
+      "parentPosition": 123,
+      "printedPosition": 132,
+      "reference": "X-Men (1991) #15",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 14301
+    },
+    {
+      "parentPosition": 124,
+      "printedPosition": 133,
+      "reference": "X-Force (1991) #17",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 17980
+    },
+    {
+      "parentPosition": 125,
+      "printedPosition": 134,
+      "reference": "Uncanny X-Men (1963) #296",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 13837
+    },
+    {
+      "parentPosition": 126,
+      "printedPosition": 135,
+      "reference": "X-Factor (1986) #86",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 12308
+    },
+    {
+      "parentPosition": 127,
+      "printedPosition": 136,
+      "reference": "X-Men (1991) #16",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 14302
+    },
+    {
+      "parentPosition": 128,
+      "printedPosition": 137,
+      "reference": "X-Force (1991) #18",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 17981
+    },
+    {
+      "parentPosition": 129,
+      "printedPosition": 138,
+      "reference": "Uncanny X-Men (1963) #297",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 13838
+    },
+    {
+      "parentPosition": 130,
+      "printedPosition": 139,
+      "reference": "Adventures of Cyclops & Phoenix #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 50992
+    },
+    {
+      "parentPosition": 131,
+      "printedPosition": 140,
+      "reference": "Adventures of Cyclops & Phoenix #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 132,
+      "printedPosition": 141,
+      "reference": "Adventures of Cyclops & Phoenix #3",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 133,
+      "printedPosition": 142,
+      "reference": "Adventures of Cyclops & Phoenix #4",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 134,
+      "printedPosition": 81,
+      "reference": "Further Adventures of Cyclops & Phoenix #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 60185
+    },
+    {
+      "parentPosition": 135,
+      "printedPosition": 82,
+      "reference": "Further Adventures of Cyclops & Phoenix #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 60186
+    },
+    {
+      "parentPosition": 136,
+      "printedPosition": 83,
+      "reference": "Further Adventures of Cyclops & Phoenix #3",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 60187
+    },
+    {
+      "parentPosition": 137,
+      "printedPosition": 84,
+      "reference": "Further Adventures of Cyclops & Phoenix #4",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 60188
+    },
+    {
+      "parentPosition": 138,
+      "printedPosition": 143,
+      "reference": "Askani'son #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 139,
+      "printedPosition": 144,
+      "reference": "Askani'son #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 140,
+      "printedPosition": 145,
+      "reference": "Askani'son #3",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 141,
+      "printedPosition": 146,
+      "reference": "Askani'son #4",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 142,
+      "printedPosition": 147,
+      "reference": "X-Men: Phoenix #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 51001
+    },
+    {
+      "parentPosition": 143,
+      "printedPosition": 148,
+      "reference": "X-Men: Phoenix #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 51002
+    },
+    {
+      "parentPosition": 144,
+      "printedPosition": 149,
+      "reference": "X-Men: Phoenix #3",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 51003
+    },
+    {
+      "parentPosition": 145,
+      "printedPosition": 150,
+      "reference": "X-Men: Books of Askani [unnumbered]",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 51000
+    },
+    {
+      "parentPosition": 146,
+      "printedPosition": 152,
+      "reference": "X-Man (1995) #59",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 18231
+    },
+    {
+      "parentPosition": 147,
+      "printedPosition": 153,
+      "reference": "Uncanny X-Men (1963) #376",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 13917
+    },
+    {
+      "parentPosition": 148,
+      "printedPosition": 154,
+      "reference": "Cable (1993) #75",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 7454
+    },
+    {
+      "parentPosition": 149,
+      "printedPosition": 155,
+      "reference": "X-Men (1991) #96",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 14390
+    },
+    {
+      "parentPosition": 150,
+      "printedPosition": 156,
+      "reference": "Wolverine (1988) #146",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 14088
+    },
+    {
+      "parentPosition": 151,
+      "printedPosition": 157,
+      "reference": "Wolverine (1988) #147",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 14089
+    },
+    {
+      "parentPosition": 152,
+      "printedPosition": 158,
+      "reference": "Uncanny X-Men Annual (1999) [unnumbered]",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 23179
+    },
+    {
+      "parentPosition": 153,
+      "printedPosition": 159,
+      "reference": "Uncanny X-Men (1963) #377",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 13918
+    },
+    {
+      "parentPosition": 154,
+      "printedPosition": 160,
+      "reference": "Cable (1993) #76",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 7455
+    },
+    {
+      "parentPosition": 155,
+      "printedPosition": 161,
+      "reference": "X-Man (1995) #60",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 18233
+    },
+    {
+      "parentPosition": 156,
+      "printedPosition": 162,
+      "reference": "X-Men (1991) #97",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 14391
+    },
+    {
+      "parentPosition": 157,
+      "printedPosition": 163,
+      "reference": "Uncanny X-Men (1963) #378",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 13919
+    },
+    {
+      "parentPosition": 158,
+      "printedPosition": 164,
+      "reference": "Cable (1993) #77",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 7456
+    },
+    {
+      "parentPosition": 159,
+      "printedPosition": 165,
+      "reference": "Wolverine (1988) #148",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 14090
+    },
+    {
+      "parentPosition": 160,
+      "printedPosition": 166,
+      "reference": "X-Men Unlimited (1993) #26",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 18128
+    },
+    {
+      "parentPosition": 161,
+      "printedPosition": 167,
+      "reference": "X-Men (1991) #98",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 14392
+    },
+    {
+      "parentPosition": 162,
+      "printedPosition": null,
+      "reference": "X-Men: The Search for Cyclops (2000) #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 23519
+    },
+    {
+      "parentPosition": 163,
+      "printedPosition": null,
+      "reference": "X-Men: The Search for Cyclops (2000) #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 23520
+    },
+    {
+      "parentPosition": 164,
+      "printedPosition": null,
+      "reference": "X-Men: The Search for Cyclops (2000) #3",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 23521
+    },
+    {
+      "parentPosition": 165,
+      "printedPosition": null,
+      "reference": "X-Men: The Search for Cyclops (2000) #4",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 23522
+    },
+    {
+      "parentPosition": 166,
+      "printedPosition": 168,
+      "reference": "X-Men (1991) #182",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 3534
+    },
+    {
+      "parentPosition": 167,
+      "printedPosition": 169,
+      "reference": "X-Men (1991) #183",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 3539
+    },
+    {
+      "parentPosition": 168,
+      "printedPosition": 170,
+      "reference": "X-Men (1991) #184",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 3945
+    },
+    {
+      "parentPosition": 169,
+      "printedPosition": 171,
+      "reference": "X-Men (1991) #185",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 4068
+    },
+    {
+      "parentPosition": 170,
+      "printedPosition": 172,
+      "reference": "X-Men (1991) #186",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 4181
+    },
+    {
+      "parentPosition": 171,
+      "printedPosition": 173,
+      "reference": "X-Men (1991) #187",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 4281
+    },
+    {
+      "parentPosition": 172,
+      "printedPosition": 174,
+      "reference": "X-Men: The Times and Life of Lucas Bishop #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 23667
+    },
+    {
+      "parentPosition": 173,
+      "printedPosition": 175,
+      "reference": "X-Men: The Times and Life of Lucas Bishop #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 23848
+    },
+    {
+      "parentPosition": 174,
+      "printedPosition": 176,
+      "reference": "X-Men: The Times and Life of Lucas Bishop #3",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 24054
+    },
+    {
+      "parentPosition": 175,
+      "printedPosition": 177,
+      "reference": "X-Men: Messiah War One-Shot [unnumbered]",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 27620
+    },
+    {
+      "parentPosition": 176,
+      "printedPosition": 178,
+      "reference": "Cable (2008) #13",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 23971
+    },
+    {
+      "parentPosition": 177,
+      "printedPosition": 179,
+      "reference": "X-Force (2008) #14",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 23969
+    },
+    {
+      "parentPosition": 178,
+      "printedPosition": 180,
+      "reference": "Cable (2008) #14",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 24171
+    },
+    {
+      "parentPosition": 179,
+      "printedPosition": 181,
+      "reference": "X-Force (2008) #15",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 24170
+    },
+    {
+      "parentPosition": 180,
+      "printedPosition": 182,
+      "reference": "Cable (2008) #15",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 24631
+    },
+    {
+      "parentPosition": 181,
+      "printedPosition": 183,
+      "reference": "X-Force (2008) #16",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 27253
+    },
+    {
+      "parentPosition": 182,
+      "printedPosition": 184,
+      "reference": "Uncanny X-Force (2010) #8",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 32595
+    },
+    {
+      "parentPosition": 183,
+      "printedPosition": 185,
+      "reference": "Uncanny X-Force (2010) #9",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 32597
+    },
+    {
+      "parentPosition": 184,
+      "printedPosition": 186,
+      "reference": "Uncanny X-Force (2010) #10",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 32574
+    },
+    {
+      "parentPosition": 185,
+      "printedPosition": 187,
+      "reference": "Uncanny X-Force (2010) #11",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 32577
+    },
+    {
+      "parentPosition": 186,
+      "printedPosition": 188,
+      "reference": "Uncanny X-Force (2010) #12",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 32578
+    },
+    {
+      "parentPosition": 187,
+      "printedPosition": 189,
+      "reference": "Uncanny X-Force (2010) #13",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 35294
+    },
+    {
+      "parentPosition": 188,
+      "printedPosition": 190,
+      "reference": "Uncanny X-Force (2010) #14",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 35300
+    },
+    {
+      "parentPosition": 189,
+      "printedPosition": 191,
+      "reference": "Uncanny X-Force (2010) #15",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 35298
+    },
+    {
+      "parentPosition": 190,
+      "printedPosition": 192,
+      "reference": "Uncanny X-Force (2010) #16",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 36153
+    },
+    {
+      "parentPosition": 191,
+      "printedPosition": 193,
+      "reference": "Uncanny X-Force (2010) #17",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 35296
+    },
+    {
+      "parentPosition": 192,
+      "printedPosition": 194,
+      "reference": "Uncanny X-Force (2010) #18",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 35297
+    },
+    {
+      "parentPosition": 193,
+      "printedPosition": 195,
+      "reference": "Uncanny X-Force (2010) #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 32573
+    },
+    {
+      "parentPosition": 194,
+      "printedPosition": 196,
+      "reference": "Uncanny X-Force (2010) #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 32581
+    },
+    {
+      "parentPosition": 195,
+      "printedPosition": 197,
+      "reference": "Uncanny X-Force (2010) #3",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 32585
+    },
+    {
+      "parentPosition": 196,
+      "printedPosition": 198,
+      "reference": "Uncanny X-Force (2010) #4",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 32586
+    },
+    {
+      "parentPosition": 197,
+      "printedPosition": 199,
+      "reference": "Uncanny X-Force (2010) #5",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 32589
+    },
+    {
+      "parentPosition": 198,
+      "printedPosition": 200,
+      "reference": "Uncanny X-Force (2010) #6",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 32591
+    },
+    {
+      "parentPosition": 199,
+      "printedPosition": 201,
+      "reference": "Uncanny X-Force (2010) #7",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 32593
+    },
+    {
+      "parentPosition": 200,
+      "printedPosition": 202,
+      "reference": "Uncanny X-Force (2010) #8",
+      "disposition": "backward-repeat",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 201,
+      "printedPosition": 203,
+      "reference": "Uncanny X-Force (2010) #9",
+      "disposition": "backward-repeat",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 202,
+      "printedPosition": 204,
+      "reference": "Uncanny X-Force (2010) #10",
+      "disposition": "backward-repeat",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 203,
+      "printedPosition": 205,
+      "reference": "Uncanny X-Force (2010) #11",
+      "disposition": "backward-repeat",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 204,
+      "printedPosition": 206,
+      "reference": "Uncanny X-Force (2010) #12",
+      "disposition": "backward-repeat",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 205,
+      "printedPosition": 207,
+      "reference": "Uncanny X-Force (2010) #13",
+      "disposition": "backward-repeat",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 206,
+      "printedPosition": 208,
+      "reference": "Uncanny X-Force (2010) #14",
+      "disposition": "backward-repeat",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 207,
+      "printedPosition": 209,
+      "reference": "Uncanny X-Force (2010) #15",
+      "disposition": "backward-repeat",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 208,
+      "printedPosition": 210,
+      "reference": "Uncanny X-Force (2010) #16",
+      "disposition": "backward-repeat",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 209,
+      "printedPosition": 211,
+      "reference": "Uncanny X-Force (2010) #17",
+      "disposition": "backward-repeat",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 210,
+      "printedPosition": 212,
+      "reference": "Uncanny X-Force (2010) #18",
+      "disposition": "backward-repeat",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 211,
+      "printedPosition": 213,
+      "reference": "Uncanny X-Force (2010) #19",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 40454
+    },
+    {
+      "parentPosition": 212,
+      "printedPosition": 214,
+      "reference": "Uncanny X-Force (2010) #19.1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 41162
+    },
+    {
+      "parentPosition": 213,
+      "printedPosition": 215,
+      "reference": "Age of Apocalypse (2012) #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 41274
+    },
+    {
+      "parentPosition": 214,
+      "printedPosition": 216,
+      "reference": "Age of Apocalypse (2012) #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 41270
+    },
+    {
+      "parentPosition": 215,
+      "printedPosition": 217,
+      "reference": "Age of Apocalypse (2012) #3",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 41264
+    },
+    {
+      "parentPosition": 216,
+      "printedPosition": 218,
+      "reference": "Age of Apocalypse (2012) #4",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 41268
+    },
+    {
+      "parentPosition": 217,
+      "printedPosition": 219,
+      "reference": "Age of Apocalypse (2012) #5",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 41269
+    },
+    {
+      "parentPosition": 218,
+      "printedPosition": null,
+      "reference": "Age of Apocalypse (2012) #6",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 41273
+    },
+    {
+      "parentPosition": 219,
+      "printedPosition": null,
+      "reference": "Age of Apocalypse (2012) #7",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 41263
+    },
+    {
+      "parentPosition": 220,
+      "printedPosition": null,
+      "reference": "Age of Apocalypse (2012) #8",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 41267
+    },
+    {
+      "parentPosition": 221,
+      "printedPosition": null,
+      "reference": "Age of Apocalypse (2012) #9",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 41265
+    },
+    {
+      "parentPosition": 222,
+      "printedPosition": null,
+      "reference": "Age of Apocalypse (2012) #10",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 41271
+    },
+    {
+      "parentPosition": 223,
+      "printedPosition": null,
+      "reference": "Age of Apocalypse (2012) #11",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 41272
+    },
+    {
+      "parentPosition": 224,
+      "printedPosition": null,
+      "reference": "Age of Apocalypse (2012) #12",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 41266
+    },
+    {
+      "parentPosition": 225,
+      "printedPosition": null,
+      "reference": "Age of Apocalypse (2012) #13",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 47069
+    },
+    {
+      "parentPosition": 226,
+      "printedPosition": null,
+      "reference": "Age of Apocalypse (2012) #14",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 47070
+    },
+    {
+      "parentPosition": 227,
+      "printedPosition": 220,
+      "reference": "Wolverine & The X-Men (2011) #4",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 38576
+    },
+    {
+      "parentPosition": 228,
+      "printedPosition": 221,
+      "reference": "Uncanny X-Force (2010) #25",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 40444
+    },
+    {
+      "parentPosition": 229,
+      "printedPosition": 222,
+      "reference": "Uncanny X-Force (2010) #26",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 40443
+    },
+    {
+      "parentPosition": 230,
+      "printedPosition": 223,
+      "reference": "Uncanny X-Force (2010) #27",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 40447
+    },
+    {
+      "parentPosition": 231,
+      "printedPosition": 224,
+      "reference": "Uncanny X-Force (2010) #28",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 40445
+    },
+    {
+      "parentPosition": 232,
+      "printedPosition": 225,
+      "reference": "Uncanny X-Force (2010) #29",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 40440
+    },
+    {
+      "parentPosition": 233,
+      "printedPosition": 226,
+      "reference": "Uncanny X-Force (2010) #30",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 40442
+    },
+    {
+      "parentPosition": 234,
+      "printedPosition": 227,
+      "reference": "Uncanny X-Force (2010) #31",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 40449
+    },
+    {
+      "parentPosition": 235,
+      "printedPosition": 228,
+      "reference": "Uncanny X-Force (2010) #32",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 40438
+    },
+    {
+      "parentPosition": 236,
+      "printedPosition": 229,
+      "reference": "Uncanny X-Force (2010) #33",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 40439
+    },
+    {
+      "parentPosition": 237,
+      "printedPosition": 230,
+      "reference": "Uncanny X-Force (2010) #34",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 40446
+    },
+    {
+      "parentPosition": 238,
+      "printedPosition": 231,
+      "reference": "Uncanny X-Force (2010) #35",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 40450
+    },
+    {
+      "parentPosition": 239,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 43339
+    },
+    {
+      "parentPosition": 240,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 43338
+    },
+    {
+      "parentPosition": 241,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #3",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 43337
+    },
+    {
+      "parentPosition": 242,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #4",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 43336
+    },
+    {
+      "parentPosition": 243,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #5",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 43335
+    },
+    {
+      "parentPosition": 244,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #6",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 43334
+    },
+    {
+      "parentPosition": 245,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #7",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 43333
+    },
+    {
+      "parentPosition": 246,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #8",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 43332
+    },
+    {
+      "parentPosition": 247,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #9",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 43331
+    },
+    {
+      "parentPosition": 248,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #10",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 43330
+    },
+    {
+      "parentPosition": 249,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #11",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 43329
+    },
+    {
+      "parentPosition": 250,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #12",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 43328
+    },
+    {
+      "parentPosition": 251,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #13",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 49216
+    },
+    {
+      "parentPosition": 252,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #14",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 49217
+    },
+    {
+      "parentPosition": 253,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #15",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 49218
+    },
+    {
+      "parentPosition": 254,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #16",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 49219
+    },
+    {
+      "parentPosition": 255,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #17",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 49220
+    },
+    {
+      "parentPosition": 256,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #18",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 49221
+    },
+    {
+      "parentPosition": 257,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #19",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 49222
+    },
+    {
+      "parentPosition": 258,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #20",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 49223
+    },
+    {
+      "parentPosition": 259,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #21",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 49224
+    },
+    {
+      "parentPosition": 260,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #22",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 49225
+    },
+    {
+      "parentPosition": 261,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #23",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 49226
+    },
+    {
+      "parentPosition": 262,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #24",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 49227
+    },
+    {
+      "parentPosition": 263,
+      "printedPosition": null,
+      "reference": "Uncanny Avengers (2012) #25",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 49228
+    },
+    {
+      "parentPosition": 264,
+      "printedPosition": 232,
+      "reference": "X-Men: Heir of Apocalypse (2024) #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 113671
+    },
+    {
+      "parentPosition": 265,
+      "printedPosition": 233,
+      "reference": "X-Men: Heir of Apocalypse (2024) #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 113672
+    },
+    {
+      "parentPosition": 266,
+      "printedPosition": 234,
+      "reference": "X-Men: Heir of Apocalypse (2024) #3",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 113673
+    },
+    {
+      "parentPosition": 267,
+      "printedPosition": 235,
+      "reference": "X-Men: Heir of Apocalypse (2024) #4",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 113674
+    },
+    {
+      "parentPosition": 268,
+      "printedPosition": 236,
+      "reference": "Giant-Size Age of Apocalypse (2025) #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 123234
+    },
+    {
+      "parentPosition": 269,
+      "printedPosition": 237,
+      "reference": "X-Men of Apocalypse (2025) #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 270,
+      "printedPosition": 238,
+      "reference": "X-Men of Apocalypse (2025) #2",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 271,
+      "printedPosition": 239,
+      "reference": "X-Men of Apocalypse (2025) #3",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 272,
+      "printedPosition": 240,
+      "reference": "X-Men of Apocalypse (2025) #4",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 273,
+      "printedPosition": 241,
+      "reference": "X-Men of Apocalypse (2025) #5",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 274,
+      "printedPosition": 242,
+      "reference": "X-Men of Apocalypse (2025) #6",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": null
+    },
+    {
+      "parentPosition": 275,
+      "printedPosition": 246,
+      "reference": "Age of Apocalypse: The Chosen (1995) #1",
+      "disposition": "whole-original-candidate",
+      "selectedIssueId": 17701
+    }
+  ],
+  "ledgerDigest": "6b92f4d267cc1e31383af1f7e9c7144be86f369b2bffc9e49a328fa05db555e6"
+}
