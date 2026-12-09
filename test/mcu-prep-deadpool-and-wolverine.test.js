@@ -2,6 +2,9 @@ import { currentReadingCensus, legacyOwnerPeers } from './helpers/current-readin
 import test from 'node:test';
 import { withRetiredOrders } from './helpers/mcu-editorial-history.mjs';
 import { beforeXmenEraCatalogLists, beforeXmenEraOrders, retiredXmenIds } from './helpers/xmen-era-history.mjs';
+import {
+  beforeDeadpoolAdditionsOrders, deadpoolAdditionIds, deadpoolGuideId,
+} from './helpers/deadpool-additions-history.mjs';
 import { mcuEditorial } from '../scripts/lib/mcu-editorial.mjs';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
@@ -226,6 +229,16 @@ test('approved relationships cover the complete library including generated chil
     originalReport: report, originalApprovalDigest: mapping.relationshipReview.approvalDigest,
   });
   const current = buildComparisonReport({ candidateIds: expectedVector, orders: expectedPeers });
+  // The Deadpool best-of additions were approved after this review, so the review is read against the
+  // peers as they stood before them; the only current difference is that guide gaining those comics.
+  const peersAtReview = beforeDeadpoolAdditionsOrders(expectedPeers);
+  const atReview = buildComparisonReport({ candidateIds: expectedVector, orders: peersAtReview });
+  const movedByAdditions = current.comparisons.filter((entry, index) =>
+    JSON.stringify(entry) !== JSON.stringify(atReview.comparisons[index]));
+  assert.deepEqual(movedByAdditions.map((entry) => entry.orderId), [deadpoolGuideId]);
+  const priorShared = new Set(atReview.comparisons.find((entry) => entry.orderId === deadpoolGuideId).sharedIds);
+  assert.ok(movedByAdditions[0].sharedIds.filter((issueId) => !priorShared.has(issueId))
+    .every((issueId) => deadpoolAdditionIds.has(issueId)));
   const recordedPeerIds = new Set(recorded.comparisons.map((entry) => entry.orderId));
   const activePeerIds = new Set(expectedPeers.map((entry) => entry.id));
   assert.deepEqual(current.comparisons.map((entry) => entry.orderId).sort(),
@@ -236,12 +249,12 @@ test('approved relationships cover the complete library including generated chil
     'mcu-prep-moon-knight', 'mcu-prep-fantastic-four-first-steps', 'mcu-prep-spider-man-brand-new-day', 'mcu-prep-she-hulk', 'mcu-prep-ms-marvel', 'mcu-prep-captain-america-brave-new-world', 'avengers-doomsday-secret-wars', 'mcu-prep-daredevil-born-again']);
   assert.deepEqual(recorded.comparisons.filter((entry) => !activePeerIds.has(entry.orderId))
     .map((entry) => entry.orderId), ['marvel-multiverse', 'spider-man-no-way-home-owner-selected', ...retiredXmenIds]);
-  assert.deepEqual(current.comparisons.filter((entry) => recordedPeerIds.has(entry.orderId)),
+  assert.deepEqual(atReview.comparisons.filter((entry) => recordedPeerIds.has(entry.orderId)),
     recorded.comparisons.filter((entry) => activePeerIds.has(entry.orderId)));
   assert.deepEqual(legacyOwnerPeers(current.comparisons).filter((entry) => !recordedPeerIds.has(entry.orderId))
     .map((entry) => [entry.relationship, entry.sharedCount, entry.sharedIds]),
   legacyOwnerPeers(addedPeerIds).map(() => ['none', 0, []]));
-  assert.deepEqual(legacyOwnerPeers(current.comparisons).filter((entry) => entry.relationship !== 'none'),
+  assert.deepEqual(legacyOwnerPeers(atReview.comparisons).filter((entry) => entry.relationship !== 'none'),
     report.comparisons.filter((entry) => entry.relationship !== 'none'),
     'A new or changed nonempty relationship does not inherit the frozen approval');
   assert.equal(extension.publishedBase, '7e18d3fc7c115de3afd6e38807e86b52c75cbf29');
@@ -258,7 +271,7 @@ test('approved relationships cover the complete library including generated chil
   assert.ok(expectedPeers.some((entry) => !catalogIds.has(entry.id)));
   assert.ok(current.comparisons.every((comparison) => comparison.relationship !== 'exact'));
   const publicationPeers = new Set(report.comparisons.map((entry) => entry.orderId));
-  const reviewedPeers = withRetiredOrders(expectedPeers.filter((entry) => publicationPeers.has(entry.id)), publicationPeers);
+  const reviewedPeers = withRetiredOrders(peersAtReview.filter((entry) => publicationPeers.has(entry.id)), publicationPeers);
   const reviewed = buildComparisonReport({ candidateIds: expectedVector.map(String), orders: reviewedPeers });
   assert.deepEqual(report.comparisons, reviewed.comparisons);
   const archived = mcuEditorial.withdrawal.catalogEntry;
