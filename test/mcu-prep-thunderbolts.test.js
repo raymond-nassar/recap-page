@@ -433,6 +433,14 @@ test('Thunderbolts preserves frozen approval and rechecks the complete current v
       assert.deepEqual(current.comparisons.find((entry) => entry.orderId === guide).sharedIds, row.sharedIds);
       return [guide, row.sharedCount];
     }));
+  // The Brubaker run is a later curated guide whose signed ledger review carries its own partial
+  // relationship with Thunderbolts.
+  const brubakerRow = (await readJson('scripts/data/curated-source-ledgers/captain-america-by-ed-brubaker.json'))
+    .relationshipReview.report.comparisons.find((entry) => entry.orderId === id);
+  assert.equal(brubakerRow.relationship, 'partial');
+  assert.deepEqual(current.comparisons.find((entry) => entry.orderId === 'captain-america-by-ed-brubaker').sharedIds,
+    brubakerRow.sharedIds);
+  laterGuidePartials.push(['captain-america-by-ed-brubaker', brubakerRow.sharedCount]);
   // #1594: the Road's six reviewed Thunderbolts comics are read in Avengers: Standoff instead, which
   // still shares every one of them.
   const roadRow = (await readJson('scripts/data/cbh-overlaps/road-to-secret-empire.json')).comparisons
