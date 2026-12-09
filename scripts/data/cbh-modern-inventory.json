@@ -83,13 +83,13 @@
     "guideType": "event",
     "window": "Q1",
     "disposition": "new-order",
-    "reason": "Blocked: Generation M #1-5 are absent from repository metadata and the Day After one-shot overlaps house-of-m",
+    "reason": "Issue #1778 owner-confirmed Generation M #1-5 as catalog rows, and the 57-row order and its relationships were approved in the 2026-12-08 re-signing review, so the order is prepared for authoring.",
     "sourceRetrievedAt": "2026-08-21",
     "overlapIds": [
       "house-of-m"
     ],
     "catalogIds": [],
-    "deliveryStatus": "blocked"
+    "deliveryStatus": "ready"
   },
   {
     "position": 7,
@@ -554,11 +554,11 @@
     "guideType": "event",
     "window": "Q4",
     "disposition": "new-order",
-    "reason": "Blocked: Infinity: Against the Tide #1-2 are absent from repository metadata and the unnumbered Thanos epilogue has 6 candidates",
+    "reason": "Issue #1778 owner-confirmed Infinity: Against the Tide #1-2 as catalog rows, and the relationships were approved in the 2026-12-08 re-signing review, so the order is prepared for authoring.",
     "sourceRetrievedAt": "2026-08-21",
     "overlapIds": [],
     "catalogIds": [],
-    "deliveryStatus": "blocked"
+    "deliveryStatus": "ready"
   },
   {
     "position": 35,

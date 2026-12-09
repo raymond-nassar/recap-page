@@ -385,6 +385,26 @@
       "coverIssueId": 47565
     },
     {
+      "id": "infinity",
+      "name": "Infinity",
+      "description": "Thanos attacks Earth while the Avengers face a cosmic threat.",
+      "type": "event",
+      "depth": "partial",
+      "beginner": false,
+      "coverIssueId": 47120,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-18-infinity/",
+      "sourceSection": null,
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "infinity.json",
+      "expect": 86,
+      "timeline": 2013,
+      "sourceFile": "infinity.md"
+    },
+    {
       "id": "x-men-battle-of-the-atom",
       "name": "X-Men: Battle of the Atom",
       "description": "Young X-Men brought forward in time face pressure to return home as other teams disagree over their future. All-New X-Men, X-Men, Uncanny X-Men and Wolverine & the X-Men alternate between the event's opening and closing chapters.",
@@ -11851,6 +11871,26 @@
       "expect": 5,
       "timeline": 2004,
       "coverIssueId": 104
+    },
+    {
+      "id": "decimation",
+      "name": "Decimation",
+      "description": "After House of M, mutants face a world changed by the loss of their powers.",
+      "type": "event",
+      "depth": "partial",
+      "beginner": false,
+      "coverIssueId": 3095,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+      "sourceSection": "Issue by Issue Decimation Reading Order",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "decimation.json",
+      "expect": 57,
+      "timeline": 2005,
+      "sourceFile": "decimation.md"
     },
     {
       "id": "spider-man-the-other",
