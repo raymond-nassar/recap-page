@@ -10,6 +10,7 @@ import { withRetiredOrders } from './helpers/mcu-editorial-history.mjs';
 import { beforeIdentityOrders, identityRevisions } from './helpers/owner-identity-history.mjs';
 import {
   assertCurrentReadingRoster, currentReadingCensus, registeredCatalogAdditionIds, registeredOwnerContracts,
+  registeredCuratedGuides,
 } from './helpers/current-reading-library.mjs';
 
 const json = async (name) => JSON.parse(await readFile(new URL(`../${name}`, import.meta.url), 'utf8'));
@@ -34,6 +35,39 @@ test('the live source and visible rosters match an independent baseline plus exp
     ...registeredOwnerContracts,
     { id: 'synthetic-future-owner', insertionAnchor: { beforeId: manifest.lists[0].id } },
   ]);
+});
+
+test('explicit curated appends retain registration order and do not excuse a missing anchor', async () => {
+  const [manifest, catalog] = await Promise.all([json('src/data/curated-lists.json'), json('src/data/catalog.json')]);
+  const registered = [
+    ...registeredCuratedGuides,
+    { id: 'synthetic-first-curated-append', rowCount: 1, insertionAnchor: { append: true } },
+    { id: 'synthetic-second-curated-append', rowCount: 1, insertionAnchor: { append: true } },
+  ];
+  const tail = registered.slice(-2).map(({ id }) => ({ id }));
+  const append = (roster, additions = tail) => ({ ...roster, lists: [...roster.lists, ...additions] });
+  const sources = append(manifest);
+  const visible = append(catalog);
+  assertCurrentReadingRoster(sources, visible, registeredOwnerContracts, registered);
+
+  const reversed = [...tail].reverse();
+  assert.throws(() => assertCurrentReadingRoster(
+    append(manifest, reversed), visible, registeredOwnerContracts, registered,
+  ), /source roster/);
+  assert.throws(() => assertCurrentReadingRoster(
+    sources, append(catalog, reversed), registeredOwnerContracts, registered,
+  ), /visible roster/);
+
+  for (const invalidAnchor of [undefined, {}, { beforeId: 'unknown-anchor' }, {
+    beforeId: manifest.lists[0].id, append: true,
+  }]) {
+    assert.throws(() => assertCurrentReadingRoster(sources, visible, registeredOwnerContracts, [
+      ...registered.slice(0, -1), { ...registered.at(-1), insertionAnchor: invalidAnchor },
+    ]), /approved anchor/);
+  }
+  assert.throws(() => assertCurrentReadingRoster(sources, visible, [
+    ...registeredOwnerContracts, { id: tail[0].id, insertionAnchor: { append: true } },
+  ], registered), /approved anchor/);
 });
 
 test('Brand New Day registration preserves its baseline rows, display groups and roster count', async () => {

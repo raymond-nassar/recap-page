@@ -39,6 +39,7 @@ import {
 } from './amazing-spider-man-history.mjs';
 import { wolverineLibraryAtReview } from './wolverine-correction-history.mjs';
 import { descriptionManifestAtReview } from './reading-list-correction-history.mjs';
+import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from './deadpool-additions-history.mjs';
 import { assertInstallmentLaterPeer, beforeInstallmentOwnerManifest } from './modern-timeline-installment-history.mjs';
 
 const hash = (value) => createHash('sha256').update(value).digest('hex');
@@ -391,15 +392,26 @@ async function assertCbhOwnerBaselineContract(contract, { root, text, json, peer
   const liveVectors = liveRecordedOrders.map((entry) => ({ id: entry.orderId, issueIds: entry.issueIds.map(String) }));
   const matchedManifest = descriptionManifestAtReview(liveRecordedManifest, liveVectors, report.libraryDigest);
   const expandedReview = Boolean(matchedManifest);
-  const orders = expandedReview ? liveRecordedOrders : beforeAmazingSpiderManSupplementOrders(liveRecordedOrders);
+  let orders = expandedReview ? liveRecordedOrders : beforeAmazingSpiderManSupplementOrders(liveRecordedOrders);
   const recordedManifest = matchedManifest
     ?? descriptionRevisions.undoManifest(beforeAmazingSpiderManSupplementManifest(liveRecordedManifest));
-  const recordedVectors = orders.map((entry) => ({ id: entry.orderId, issueIds: entry.issueIds.map(String) }));
+  const libraryDigestAtReview = (manifest, peerOrders) => {
+    const vectors = peerOrders.map((entry) => ({ id: entry.orderId, issueIds: entry.issueIds.map(String) }));
+    return digestAtRecordedDepth(manifest, report.libraryDigest,
+      (candidate) => libraryDigestFor(candidate, vectors));
+  };
+  let libraryDigest = libraryDigestAtReview(recordedManifest, orders);
+  if (libraryDigest !== report.libraryDigest) {
+    const beforeAdditions = beforeDeadpoolAdditionsOrders(orders);
+    const priorDigest = libraryDigestAtReview(beforeDeadpoolAdditionsManifest(recordedManifest), beforeAdditions);
+    if (priorDigest === report.libraryDigest) {
+      libraryDigest = priorDigest;
+      orders = beforeAdditions;
+    }
+  }
   const current = {
     candidateId: id, packetDigest: mapping.packetDigest, mappingDigest: mapping.mappingDigest,
-    libraryDigest: digestAtRecordedDepth(recordedManifest, report.libraryDigest,
-      (candidate) => libraryDigestFor(candidate, recordedVectors)),
-    peerDigests: {}, sourceCounts: sourceCountsForPacket(mapping),
+    libraryDigest, peerDigests: {}, sourceCounts: sourceCountsForPacket(mapping),
     ...buildComparisonReport({ candidateIds: mapping.rows.map((row) => row.selectedIssueId), orders }),
   };
   current.reportDigest = reportDigestFor(current);

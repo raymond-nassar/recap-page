@@ -12,6 +12,7 @@ import { ultimateSelectionDelta, ultimateSelectionEmptyDelta } from '../../scrip
 import { xmenFirstClassDelta } from './xmen-first-class-history.mjs';
 import { ultimateIntroCorrectionDelta } from './ultimate-marvel-intro-history.mjs';
 import { tieInRevisions } from './mcu-tie-in-history.mjs';
+import { deadpoolAdditionDelta } from './deadpool-additions-history.mjs';
 import { xmenEraItemDelta, xmenEraPlaceholderDelta, xmenEraReplacements } from './xmen-era-history.mjs';
 import {
   assertInstallmentVisibleRoster, installmentCompleteDelta, installmentIds, installmentItemDelta, installmentParentId,
@@ -138,7 +139,8 @@ export const currentReadingCensus = Object.freeze({
   complete: baseline.payloadCounts.complete + addedRows - addedPlaceholderRows - registeredCuratedEmptyRecords.rows
     + spiderManSelectionItemDelta
     + amazingSpiderManSupplementDelta + wolverineCorrectionItemDelta + thorCorrectionItemDelta
-    + ultimateSelectionDelta - ultimateSelectionEmptyDelta + xmenFirstClassDelta + ultimateIntroCorrectionDelta + tieInRows - 2
+    + ultimateSelectionDelta - ultimateSelectionEmptyDelta + xmenFirstClassDelta + ultimateIntroCorrectionDelta
+    + tieInRows + deadpoolAdditionDelta - 2
     + xmenEraItemDelta - xmenEraPlaceholderDelta + wolverineGapResolutions.length + wolverineIssue1257Resolutions.length
     + identityRevisions.guides.filter((entry) => entry.placeholderReplacement)
       .reduce((total, entry) => total + entry.issueIds.length, 0) + installmentCompleteDelta - avengersSideTrim
@@ -147,7 +149,8 @@ export const currentReadingCensus = Object.freeze({
     + winterSoldierServiceRecords.length - roadReadElsewhere.emptyRecords,
   totalItems: baseline.payloadCounts.total + addedRows + spiderManSelectionItemDelta
     + amazingSpiderManSupplementDelta + wolverineCorrectionItemDelta + thorCorrectionItemDelta
-    + ultimateSelectionDelta + xmenFirstClassDelta + ultimateIntroCorrectionDelta + tieInRows - 2 + xmenEraItemDelta
+    + ultimateSelectionDelta + xmenFirstClassDelta + ultimateIntroCorrectionDelta + tieInRows + deadpoolAdditionDelta
+    - 2 + xmenEraItemDelta
     + installmentItemDelta - avengersSideTrim - roadReadElsewhere.rows,
   // The X-Men era guides replace the retired pair in discovery, but both retired payloads stay on
   // disk for saved lists, so each replacement adds an item file.
@@ -162,11 +165,22 @@ function expectedRosters(contracts, curatedGuides = registeredCuratedGuides) {
     assert.ok(at >= 0, 'The installment source requires its original insertion neighborhood.');
     expectedSources.splice(at, 0, entry.id);
   }
-  for (const contract of [...contracts, ...curatedGuides]) {
-    if (baselineOwnerIds.has(contract.id)) continue;
-    const at = expectedSources.indexOf(contract.insertionAnchor?.beforeId);
-    assert.ok(at >= 0, 'Registered source insertion needs its approved anchor.');
-    expectedSources.splice(at, 0, contract.id);
+  const insertBefore = ({ id, insertionAnchor }) => {
+    const at = expectedSources.indexOf(insertionAnchor?.beforeId);
+    assert.ok(at >= 0 && !Object.hasOwn(insertionAnchor, 'append'),
+      'Registered source insertion needs its approved anchor.');
+    expectedSources.splice(at, 0, id);
+  };
+  for (const contract of contracts) {
+    if (!baselineOwnerIds.has(contract.id)) insertBefore(contract);
+  }
+  for (const guide of curatedGuides) {
+    const anchor = guide.insertionAnchor;
+    if (anchor?.append === true && Object.keys(anchor).length === 1) {
+      expectedSources.push(guide.id);
+    } else {
+      insertBefore(guide);
+    }
   }
   const expectedVisible = expectedSources.flatMap((id) =>
     id === installmentParentId ? [...installmentPartIds, ...installmentStorylineIds] : baseline.families[id] ?? [id]);

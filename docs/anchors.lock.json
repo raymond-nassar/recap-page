@@ -5924,13 +5924,13 @@
     "fp": "3a6bffed9d7bfbb0",
     "head": "export function sortCatalog(lists) {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:21-155|0": {
-    "anchor": "test/helpers/current-reading-library.mjs:21-155",
-    "fp": "4ba77d0d26624b70",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:22-158|0": {
+    "anchor": "test/helpers/current-reading-library.mjs:22-158",
+    "fp": "d0d49cc2bd58b659",
     "head": "const { captureSha256, ...baseline } = JSON.parse(readFileSync("
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:305-334|0": {
-    "anchor": "test/helpers/owner-delivery-contract.mjs:305-334",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:306-335|0": {
+    "anchor": "test/helpers/owner-delivery-contract.mjs:306-335",
     "fp": "40c251c4ae5eb17d",
     "head": "async function assertRegisteredLaterPeer(id, later, { contracts, json, candidateIds, currentCandidat"
   },
@@ -5989,8 +5989,8 @@
     "fp": "1894fdf77af94db4",
     "head": "'owner-confirmed': {"
   },
-  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|test/helpers/owner-delivery-contract.mjs:136-164|0": {
-    "anchor": "test/helpers/owner-delivery-contract.mjs:136-164",
+  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|test/helpers/owner-delivery-contract.mjs:137-165|0": {
+    "anchor": "test/helpers/owner-delivery-contract.mjs:137-165",
     "fp": "dbe332822758972a",
     "head": "if (row.identityEvidenceKind === 'owner-confirmed-identity') {"
   },

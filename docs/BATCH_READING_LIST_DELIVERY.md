@@ -139,10 +139,10 @@ a named release means that known complete set, not a new list assembled from arb
 ## Gate non-MCU regression compatibility early
 
 Before writing data, name the current roster, census and reciprocal relationship check owners in
-the actual delivery plan. `test/helpers/current-reading-library.mjs:21-155` retains the immutable
+the actual delivery plan. `test/helpers/current-reading-library.mjs:22-158` retains the immutable
 baseline, keeps owner deliveries distinct from local curated additions, and counts explicitly
 registered Modern Timeline events separately from MCU additions. Later owner-peer checks in
-`test/helpers/owner-delivery-contract.mjs:305-334` require registered contracts, current approval
+`test/helpers/owner-delivery-contract.mjs:306-335` require registered contracts, current approval
 evidence and reciprocal dispositions. A derived bridge part uses its reviewed parent's authority.
 Local curated additions retain roster and issue-count
 registration without a frozen whole-library peer-approval digest. A new Reading Path changes every
