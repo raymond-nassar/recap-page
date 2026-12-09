@@ -10,6 +10,10 @@ import { retiredServiceDescriptionLayer, spotlightDescriptionLayer } from '../sc
 import { loadLibrarySnapshot } from '../scripts/report-order-overlap.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
 import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from './helpers/deadpool-additions-history.mjs';
+import {
+  beforePublishedCorrectionManifest, beforePublishedCorrectionManifestEntry, beforePublishedCorrectionOrders,
+  beforePublishedCorrectionText,
+} from './helpers/published-correction-history.mjs';
 
 const ids = ['blade', 'carnage', 'daredevil', 'ghost-rider', 'hawkeye', 'hulk', 'kang',
   'loki', 'magneto', 'moon-knight', 'sinister-six', 'venom', 'wolverine'].map((id) => `${id}-best-of`);
@@ -23,8 +27,12 @@ const laterCuratedAdditions = ['x-men-red-2022', 'doom-2024', 'fantastic-four-by
   'daredevil-by-frank-miller', 'fantastic-four-by-john-byrne', 'new-avengers-2004-by-brian-michael-bendis',
   'new-avengers-2010-by-brian-michael-bendis', 'punisher-by-garth-ennis',
   'ultimate-comics-spider-man-by-brian-michael-bendis', 'ultimate-spider-man-by-brian-michael-bendis',
-  'age-of-apocalypse-selected-stories', 'captain-america-by-ed-brubaker'];
+  'age-of-apocalypse-selected-stories', 'captain-america-by-ed-brubaker', 'thor-by-walt-simonson',
+  'new-avengers-2013-by-jonathan-hickman', 'silver-surfer-by-dan-slott', 'hawkeye-by-matt-fraction',
+  'new-x-men-by-grant-morrison', 'daredevil-by-brian-michael-bendis'];
 const json = async (file) => JSON.parse(await readFile(new URL(`../${file}`, import.meta.url), 'utf8'));
+// This delivery predates item F, which later filled the four Wolverine gaps in place.
+const beforeF = async (file) => beforePublishedCorrectionText(file, await readFile(new URL(`../${file}`, import.meta.url), 'utf8'));
 const packets = await Promise.all(ids.map((id) => json(`scripts/data/cbh-packets/${id}.json`)));
 const mappings = await Promise.all(ids.map((id) => json(`scripts/data/cbh-mappings/${id}.json`)));
 const reports = await Promise.all(ids.map((id) => json(`scripts/data/cbh-overlaps/${id}.json`)));
@@ -39,10 +47,10 @@ test('thirteen ranked Spotlights preserve 694 exact rows, four gaps, one repeat 
     const mapping = mappings[index];
     const entry = manifest.lists.find(({ id }) => id === packet.id);
     const card = catalog.lists.find(({ id }) => id === packet.id);
-    const payload = await json(`src/data/${entry.out}`);
-    const markdown = await readFile(new URL(`../src/data/orders/${entry.sourceFile}`, import.meta.url), 'utf8');
+    const payload = JSON.parse(await beforeF(`src/data/${entry.out}`));
+    const markdown = await beforeF(`src/data/orders/${entry.sourceFile}`);
     const parsed = parseChecklist(markdown);
-    assert.deepEqual(depthRevisions.undoEntry(withoutDiscoveryTags(entry)), packet.proposedManifest);
+    assert.deepEqual(depthRevisions.undoEntry(withoutDiscoveryTags(beforePublishedCorrectionManifestEntry(entry))), packet.proposedManifest);
     assert.equal(card.spotlightKind, 'best-of');
     assert.equal(card.type, 'character-run');
     assert.equal(card.recommendedBy.length, 1);
@@ -70,8 +78,8 @@ test('all 5746 source, visible-child and peer relationships retain the actual in
   const snapshot = await loadLibrarySnapshot();
   const library = {
     ...snapshot,
-    manifest: beforeDeadpoolAdditionsManifest(snapshot.manifest),
-    orderIssueIds: beforeDeadpoolAdditionsOrders(snapshot.orderIssueIds),
+    manifest: beforeDeadpoolAdditionsManifest(beforePublishedCorrectionManifest(snapshot.manifest)),
+    orderIssueIds: beforeDeadpoolAdditionsOrders(beforePublishedCorrectionOrders(snapshot.orderIssueIds)),
   };
   library.manifest = depthRevisions.undoManifest(
     spotlightDescriptionLayer.undoManifest(retiredServiceDescriptionLayer.undoManifest(library.manifest)));

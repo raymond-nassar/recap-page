@@ -1,5 +1,10 @@
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { digestCanonicalJson } from '../../scripts/lib/cbh-inventory.mjs';
 import { xmenEraReplacements } from './xmen-era-history.mjs';
 
 // Item F's four signed plans change published payloads in place, so the library census moves by
@@ -30,3 +35,144 @@ const delta = plans.reduce((total, plan) => {
 }, { complete: 0, placeholders: 0, items: 0, clearedEntries: 0 });
 
 export const publishedCorrectionDelta = Object.freeze(delta);
+
+// Earlier reviews and pins saw these four guides as published before item F. Projection accepts
+// only the plans and vectors signed in content-authority review a8ac8af0, never a plan's own
+// claim, so a changed row or a re-written plan cannot be projected back onto a signed history.
+const SIGNED = new Map([
+  ['the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order', [
+    '348c3fa3d14e12eb70787aaa51fb1b65416240908fd20a7283a0ec7aea9a6fce',
+    '46310d4901cb14d64e05803c7c2123ea365810760de76bed61387e253e5aba03']],
+  ['wolverine-reading-order', [
+    '961ef5ecd58537bd63e51ccbfcc2349f7db46888c980dad3e963075e726b456c',
+    '374388a57a60586b711ae6829a194c20137ef24e3a73b55001aa8ac23900f74d']],
+  ['wolverine-best-of', [
+    '185ad096936ec90bbdfa346000b776a551304ad079f4428828f12a57bb96edd2',
+    'c55b8c4e03d317028d802f95779610e560c09cd77763b6f42171e6c39c641792']],
+  ['xmen-claremont-era', [
+    '5ad863a6188256ffa9ade518d85807e46526c4932268036a29b40bc3256b1ac1',
+    '79e99b0c69b79954c3a5aef7f7098413ab995002e073d45adcdc9e0d61a7b4c3']],
+]);
+// The commit before item F was applied, and the commit that applied it.
+const BEFORE_F_COMMIT = '551b65859a901d479584f73c8f57c7b7f992866c';
+const ITEM_F_COMMIT = '8ba9e9a110b3dc7b78df420b1fdc4c2a1fba3695';
+const root = fileURLToPath(new URL('../..', import.meta.url));
+const show = (file, commit) => execFileSync('git', ['show', `${commit}:${file}`], {
+  cwd: root, encoding: 'utf8', maxBuffer: 64 << 20,
+}).replace(/\r\n/g, '\n');
+const sha256 = (text) => createHash('sha256').update(text).digest('hex');
+const ids = (items) => items.map((item) => item.issueId);
+
+function signedPlan(id) {
+  const signed = SIGNED.get(id);
+  assert.ok(signed, `${id} has no signed item F correction`);
+  const plan = plans.find((row) => row.id === id);
+  assert.equal(digestCanonicalJson(plan), signed[0], `${id}: correction plan differs from the signed plan`);
+  assert.equal(plan.approved.vectorDigest, signed[1], `${id}: plan claims a vector that was not signed`);
+  return plan;
+}
+assert.deepEqual(plans.map(({ id }) => id).sort(), [...SIGNED.keys()].sort());
+
+// The guide's issue vector after its signed plan, from the vector published before it.
+export function afterPublishedCorrectionIssueIds(id, before) {
+  const plan = signedPlan(id);
+  assert.equal(digestCanonicalJson(before), plan.before.vectorDigest, `${id}: not the vector item F corrected`);
+  const replace = new Map(kinds(plan, 'replace').map((op) => [op.index, op]));
+  const omit = new Set(kinds(plan, 'omit').map((op) => op.index));
+  const insert = new Map(kinds(plan, 'insert').map((op) => [op.afterIndex, op]));
+  const after = [];
+  before.forEach((issueId, index) => {
+    if (!omit.has(index)) {
+      const op = replace.get(index);
+      if (op) assert.equal(issueId, op.previousIssueId, `${id}: slot ${index} is not the signed placeholder`);
+      after.push(op ? op.issueId : issueId);
+    }
+    for (const row of insert.get(index)?.rows ?? []) after.push(row.issueId);
+  });
+  assert.equal(digestCanonicalJson(after), SIGNED.get(id)[1], `${id}: projection misses the signed vector`);
+  return after;
+}
+
+// The published payload or checklist text from before item F. Only the exact signed result maps
+// back; text that already predates item F passes through unchanged.
+export function beforePublishedCorrectionText(file, text) {
+  const name = path.posix.normalize(file.replace(/\\/g, '/'));
+  const plan = plans.find((row) => row.payloadFile === name || row.checklistFile === name);
+  if (!plan) return text;
+  signedPlan(plan.id);
+  const payload = name === plan.payloadFile;
+  const lf = text.replace(/\r\n/g, '\n');
+  const beforeText = show(name, BEFORE_F_COMMIT);
+  assert.equal(sha256(beforeText), payload ? plan.before.payloadSha256 : plan.before.checklistSha256);
+  if (lf === beforeText) return text;
+  if (payload) {
+    const after = ids(JSON.parse(lf).items);
+    assert.equal(digestCanonicalJson(after), SIGNED.get(plan.id)[1], `${plan.id}: payload is not the signed item F result`);
+    assert.deepEqual(after, afterPublishedCorrectionIssueIds(plan.id, ids(JSON.parse(beforeText).items)));
+  } else {
+    assert.equal(lf, show(name, ITEM_F_COMMIT), `${plan.id}: checklist is not the signed item F result`);
+  }
+  return beforeText;
+}
+
+// The issue vector published before item F, for the signed item F vector only. Any other vector,
+// including one from before item F, passes through for the older history helpers to judge.
+const beforeVectors = new Map();
+export function beforePublishedCorrectionIssueIds(id, current) {
+  if (!SIGNED.has(id)) return current;
+  const numbers = current.map(Number);
+  if (digestCanonicalJson(numbers) !== SIGNED.get(id)[1]) return current;
+  const plan = signedPlan(id);
+  if (!beforeVectors.has(id)) {
+    const before = ids(JSON.parse(show(plan.payloadFile, BEFORE_F_COMMIT)).items);
+    assert.deepEqual(afterPublishedCorrectionIssueIds(id, before), numbers);
+    beforeVectors.set(id, before);
+  }
+  const before = beforeVectors.get(id);
+  return typeof current[0] === 'string' ? before.map(String) : [...before];
+}
+
+// Library orders keyed by either `id` or `orderId`, with each signed item F vector restored.
+export function beforePublishedCorrectionOrders(orders) {
+  return orders.map((order) => {
+    const id = order.orderId ?? order.id;
+    const issueIds = beforePublishedCorrectionIssueIds(id, order.issueIds);
+    return issueIds === order.issueIds ? order : { ...order, issueIds };
+  });
+}
+
+// The catalog card from before item F: only the fields a signed plan moves may differ.
+const MOVED = ['count', 'placeholderCount', 'ownerConfirmedIdentityCount', 'collections', 'updatedAt'];
+let beforeCatalog;
+export function beforePublishedCorrectionCatalogEntry(entry) {
+  if (!SIGNED.has(entry.id)) return entry;
+  const plan = signedPlan(entry.id);
+  beforeCatalog ??= JSON.parse(show('src/data/catalog.json', BEFORE_F_COMMIT));
+  const previous = beforeCatalog.lists.find(({ id }) => id === entry.id);
+  if (JSON.stringify(entry) === JSON.stringify(previous)) return entry;
+  assert.equal(entry.count, plan.approved.count, `${entry.id}: card count is not the signed item F result`);
+  const inverse = { ...entry };
+  for (const key of MOVED) {
+    if (Object.hasOwn(previous, key)) inverse[key] = previous[key];
+    else delete inverse[key];
+  }
+  assert.deepEqual(inverse, previous, `${entry.id}: item F moved a card field it does not own`);
+  return inverse;
+}
+
+export function beforePublishedCorrectionCatalog(catalog) {
+  return { ...catalog, lists: catalog.lists.map(beforePublishedCorrectionCatalogEntry) };
+}
+
+// A manifest list with its expected count from before item F. Only the signed approved count is
+// moved back, so a count edited for any other reason still reaches the history that judges it.
+export function beforePublishedCorrectionManifestEntry(entry) {
+  if (!SIGNED.has(entry.id) || entry.expect == null) return entry;
+  const plan = signedPlan(entry.id);
+  if (entry.expect !== plan.approved.count || plan.before.count === plan.approved.count) return entry;
+  return { ...entry, expect: plan.before.count };
+}
+
+export function beforePublishedCorrectionManifest(manifest) {
+  return { ...manifest, lists: manifest.lists.map(beforePublishedCorrectionManifestEntry) };
+}

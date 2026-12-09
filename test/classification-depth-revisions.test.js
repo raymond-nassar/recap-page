@@ -12,6 +12,9 @@ import {
   historicalReadingChoiceCatalogEntry, historicalSpiderManSelectionLibraryDigest,
 } from './helpers/reading-choice-history.mjs';
 import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from './helpers/deadpool-additions-history.mjs';
+import {
+  beforePublishedCorrectionManifest, beforePublishedCorrectionOrders,
+} from './helpers/published-correction-history.mjs';
 
 const json = async (file) => JSON.parse(await readFile(new URL(`../${file}`, import.meta.url), 'utf8'));
 const record = await json('scripts/data/classification-depth-revision.json');
@@ -103,12 +106,14 @@ test('historical review reconstruction preserves other changes and current appro
     'daredevil-by-frank-miller', 'fantastic-four-by-john-byrne', 'new-avengers-2004-by-brian-michael-bendis',
     'new-avengers-2010-by-brian-michael-bendis', 'punisher-by-garth-ennis',
     'ultimate-comics-spider-man-by-brian-michael-bendis', 'ultimate-spider-man-by-brian-michael-bendis',
-    'age-of-apocalypse-selected-stories', 'captain-america-by-ed-brubaker'];
+    'age-of-apocalypse-selected-stories', 'captain-america-by-ed-brubaker',
+    'thor-by-walt-simonson', 'new-avengers-2013-by-jonathan-hickman', 'silver-surfer-by-dan-slott',
+    'hawkeye-by-matt-fraction', 'new-x-men-by-grant-morrison', 'daredevil-by-brian-michael-bendis'];
   const snapshot = await loadLibrarySnapshot();
   const library = {
     ...snapshot,
-    manifest: beforeDeadpoolAdditionsManifest(snapshot.manifest),
-    orderIssueIds: beforeDeadpoolAdditionsOrders(snapshot.orderIssueIds),
+    manifest: beforeDeadpoolAdditionsManifest(beforePublishedCorrectionManifest(snapshot.manifest)),
+    orderIssueIds: beforeDeadpoolAdditionsOrders(beforePublishedCorrectionOrders(snapshot.orderIssueIds)),
   };
   const current = spotlightDescriptionLayer.undoManifest(retiredServiceDescriptionLayer.undoManifest(library.manifest));
   const old = depthRevisions.undoManifest(current);

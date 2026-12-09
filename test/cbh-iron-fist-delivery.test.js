@@ -14,6 +14,7 @@ import {
 } from '../scripts/lib/cbh-inventory.mjs';
 import { placeholderId } from '../scripts/lib/placeholder-id.mjs';
 import { beforeIdentityCatalog, beforeIdentityChecklist, beforeIdentityPayload } from './helpers/owner-identity-history.mjs';
+import { beforePublishedCorrectionCatalog } from './helpers/published-correction-history.mjs';
 import { beforeWolverineCorrectionChapterOverlaps } from './helpers/wolverine-correction-history.mjs';
 
 import { parseCatalog } from '../src/js/lib/catalog.js';
@@ -27,7 +28,7 @@ import { descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
 const id = 'iron-fist-reading-order';
 const readJson = async (path) => {
   const value = JSON.parse(await readFile(path, 'utf8'));
-  return path === 'src/data/catalog.json' ? beforeIdentityCatalog(value)
+  return path === 'src/data/catalog.json' ? beforeIdentityCatalog(beforePublishedCorrectionCatalog(value))
     : path === 'src/data/iron_fist_reading_order.json' ? beforeIdentityPayload('iron_fist_reading_order.json', value) : value;
 };
 const packetPath = `scripts/data/cbh-packets/${id}.json`;

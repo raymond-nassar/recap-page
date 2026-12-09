@@ -23,6 +23,7 @@ import {
   registeredLegacyIdentityKey, repairWolverineChecklist, repairWolverineTitles, wolverineTitleRepairs,
 } from '../scripts/lib/wolverine-title-repairs.mjs';
 import { marvelComicsAppLinkPairs } from '../src/data/marvelComicsAppLinks.js';
+import { beforePublishedCorrectionText } from './helpers/published-correction-history.mjs';
 
 const id = 'wolverine-reading-order';
 const readJson = async (file) => JSON.parse(await readFile(file, 'utf8'));
@@ -386,8 +387,9 @@ test('issue 1257 changes only its ten approved Wolverine slots from the publishe
   const checklistFile = `src/data/orders/${id}.md`;
   const previousText = readPublishedWolverineV2(prior.files.payload);
   const previousChecklist = readPublishedWolverineV2(checklistFile);
-  const payloadText = await readFile(prior.files.payload, 'utf8');
-  const checklistText = await readFile(checklistFile, 'utf8');
+  // Item F later resolves one more slot; this test pins the issue 1257 publication beneath it.
+  const payloadText = beforePublishedCorrectionText(prior.files.payload, await readFile(prior.files.payload, 'utf8'));
+  const checklistText = beforePublishedCorrectionText(checklistFile, await readFile(checklistFile, 'utf8'));
   const v3Plan = await readJson(`scripts/data/cbh-source-ledgers/${id}-identity-correction-v3/gap-delta-plan.json`);
   assert.equal(v3Plan.planDigest, '42c36a6548b2dc6be6c0ce095c7566c776c1c1fcd9038a0b579e66e899e0ab39');
   assert.equal(sha256(previousText), v3Plan.payloadSha256);

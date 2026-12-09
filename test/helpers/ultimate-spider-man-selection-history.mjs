@@ -15,6 +15,8 @@ import {
   beforeReadingListCorrectionPayloadText, beforeReadingListCorrectionCatalogEntry,
 } from './reading-list-correction-history.mjs';
 
+const ultimateLaterContained = ['ultimate-comics-spider-man-by-brian-michael-bendis'];
+
 let captured;
 export function ultimateSelectionHistory() {
   if (!captured) {
@@ -98,6 +100,12 @@ export function beforeUltimateSelectionCatalogEntry(entry) {
   if (entry.id !== ultimateSelection.id) return entry;
   const baseline = ultimateSelectionHistory();
   const adapt = (value) => Object.hasOwn(entry, 'out') ? { ...value, out: value.file } : value;
+  // The 5.3.0 Ultimate Comics run is a subset of this guide, so the catalog rebuild links it here.
+  // That link is the only later addition this inverse accepts and sets aside.
+  if (JSON.stringify(entry.contains) === JSON.stringify(ultimateLaterContained)) {
+    const { contains, ...rest } = entry;
+    entry = rest;
+  }
   assertRecorded(entry, adapt(baseline.catalog), adapt(baseline.currentCatalog), 'catalog');
   return adapt(baseline.catalog);
 }

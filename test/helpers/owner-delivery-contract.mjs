@@ -40,6 +40,7 @@ import {
 import { wolverineLibraryAtReview } from './wolverine-correction-history.mjs';
 import { descriptionManifestAtReview } from './reading-list-correction-history.mjs';
 import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from './deadpool-additions-history.mjs';
+import { beforePublishedCorrectionOrders } from './published-correction-history.mjs';
 import { assertInstallmentLaterPeer, beforeInstallmentOwnerManifest } from './modern-timeline-installment-history.mjs';
 
 const hash = (value) => createHash('sha256').update(value).digest('hex');
@@ -50,10 +51,11 @@ function digestAtRecordedDepth(manifest, expectedDigest, calculate) {
   return previous === expectedDigest ? previous : current;
 }
 
+// Every recorded owner review predates item F, so its four signed vectors are restored first.
 const libraryAtTieInApproval = (library, contract) => ({
   ...library,
   manifest: tieInManifestAtApproval(library.manifest, contract),
-  orders: tieInOrdersAtApproval(library.orders, contract),
+  orders: tieInOrdersAtApproval(beforePublishedCorrectionOrders(library.orders), contract),
 });
 
 // An owner review records every current path, including one naming the guide under review or a

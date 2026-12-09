@@ -23,6 +23,7 @@ import { beforeXmenEraManifest, beforeXmenEraOrders } from './helpers/xmen-era-h
 import { loadBeforeWolverineCorrectionLibrary } from './helpers/reading-choice-history.mjs';
 import { beforeTieInManifest, beforeTieInOrders } from './helpers/mcu-tie-in-history.mjs';
 import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from './helpers/deadpool-additions-history.mjs';
+import { beforePublishedCorrectionManifest, beforePublishedCorrectionOrders } from './helpers/published-correction-history.mjs';
 
 const readJson = async (file) => JSON.parse(await readFile(new URL(`../${file}`, import.meta.url), 'utf8'));
 const contract = await readJson('test/fixtures/cbh-modern-event-review.json');
@@ -159,7 +160,8 @@ test('the signed comparisons cover the complete reviewed library and both mapped
   // The review also predates the #1715 creator-name removal.
   const library = {
     ...current,
-    manifest: depthRevisions.undoManifest(currentDescriptionLayers.undoManifest(current.manifest)),
+    manifest: depthRevisions.undoManifest(currentDescriptionLayers.undoManifest(
+      beforePublishedCorrectionManifest(current.manifest))),
   };
   const reviewedIds = new Set(contract.orderIds);
   assert.equal(reviewedIds.size, 341);
@@ -167,7 +169,7 @@ test('the signed comparisons cover the complete reviewed library and both mapped
   // other inverses are exact: each refuses anything but its own recorded change, so the signed
   // library comes back only when the suffixes are precisely the reviewed additions.
   const orders = beforeDeadpoolAdditionsOrders(beforeWolverineCorrectionOrders(beforeTieInOrders(
-    beforeXmenEraOrders(library.orders)
+    beforeXmenEraOrders(beforePublishedCorrectionOrders(library.orders))
       .sort((left, right) => left.orderId.localeCompare(right.orderId)).filter((order) => reviewedIds.has(order.orderId)),
   )));
   assert.deepEqual(orders.map((order) => order.orderId), contract.orderIds);

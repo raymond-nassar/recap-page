@@ -145,6 +145,8 @@ const CREATOR_LISTS = new Set([
   'new-avengers-2010-by-brian-michael-bendis', 'punisher-by-garth-ennis',
   'ultimate-comics-spider-man-by-brian-michael-bendis', 'ultimate-spider-man-by-brian-michael-bendis',
   'captain-america-by-ed-brubaker',
+  'thor-by-walt-simonson', 'new-avengers-2013-by-jonathan-hickman', 'silver-surfer-by-dan-slott',
+  'hawkeye-by-matt-fraction', 'new-x-men-by-grant-morrison', 'daredevil-by-brian-michael-bendis',
 ]);
 // Named in descriptions before #1715 but credited in no list's writers field.
 const UNCREDITED_CREATORS = ['Walt Simonson', 'Kelly Thompson', 'Marv Wolfman', 'Tom Taylor', 'Mariko Tamaki',
