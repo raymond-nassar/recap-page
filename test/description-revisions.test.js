@@ -140,6 +140,11 @@ const CREATOR_LISTS = new Set([
   'hickman-minimal', 'hickman-full', 'donny-cates-marvel-universe-reading-order-2017', 'hickman-x-men',
   'planet-hulk-reading-order-and-greg-pak-hulk-comics-guide', 'jed-mackay-reading-list', 'al-ewing-reading-list',
   'chip-zdarsky-reading-list', 'dan-slott-reading-list',
+  // The 5.3.0 creator runs, each about its own writer's run.
+  'daredevil-by-frank-miller', 'fantastic-four-by-john-byrne', 'new-avengers-2004-by-brian-michael-bendis',
+  'new-avengers-2010-by-brian-michael-bendis', 'punisher-by-garth-ennis',
+  'ultimate-comics-spider-man-by-brian-michael-bendis', 'ultimate-spider-man-by-brian-michael-bendis',
+  'captain-america-by-ed-brubaker',
 ]);
 // Named in descriptions before #1715 but credited in no list's writers field.
 const UNCREDITED_CREATORS = ['Walt Simonson', 'Kelly Thompson', 'Marv Wolfman', 'Tom Taylor', 'Mariko Tamaki',

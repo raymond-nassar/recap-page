@@ -225,10 +225,13 @@ test('catalogContains needs every issue inside, ignores empty orders, and keeps 
 
 test('every catalog entry carries the writers its own bundled order credits', async () => {
   const catalog = JSON.parse(await readFile(path.join('src', 'data', 'catalog.json'), 'utf8'));
+  const manifest = JSON.parse(await readFile(path.join('src', 'data', 'curated-lists.json'), 'utf8'));
+  // A creator run whose writer the provider credits too rarely names them in its manifest entry instead.
+  const recorded = new Map(manifest.lists.filter((list) => list.writers).map((list) => [list.id, list.writers]));
   let withWriters = 0;
   for (const entry of catalog.lists) {
     const payload = JSON.parse(await readFile(path.join('src', 'data', entry.file), 'utf8'));
-    const writers = catalogWriters(payload);
+    const writers = recorded.get(entry.id) ?? catalogWriters(payload);
     assert.deepEqual(entry.writers ?? [], writers, entry.id);
     if (writers.length) withWriters += 1;
   }
