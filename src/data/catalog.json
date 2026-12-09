@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:07:39.435Z",
+  "generatedAt": "2026-12-09T08:08:31.318Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -52,6 +52,34 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-22T00:30:07.251Z"
+    },
+    {
+      "id": "fear-itself",
+      "file": "fear_itself.json",
+      "name": "Fear Itself",
+      "description": "A powerful enemy turns fear into a weapon against Marvel's heroes.",
+      "type": "event",
+      "depth": "complete",
+      "count": 154,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2011,
+      "coverIssueId": 39849,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/4f621a599bd54",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-15-fear-itself/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T08:08:30.765Z"
     },
     {
       "id": "x-men-schism",
@@ -307,6 +335,38 @@
       "updatedAt": "2026-11-17T04:57:08.071Z"
     },
     {
+      "id": "avengers-vs-x-men",
+      "file": "avengers_vs_x_men.json",
+      "name": "Avengers vs. X-Men",
+      "description": "The Avengers and the X-Men clash over the return of the Phoenix Force.",
+      "type": "event",
+      "depth": "complete",
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "count": 74,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 1,
+      "characters": [],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2012,
+      "coverIssueId": 41188,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/90/4f7dc878b57fe",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-16-avengers-vs-x-men/",
+      "sourceSection": "Issue by Issue Avengers vs. X-Men Reading List",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T08:08:30.138Z"
+    },
+    {
       "id": "minimum-carnage",
       "file": "minimum_carnage.json",
       "name": "Minimum Carnage",
@@ -457,6 +517,38 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-22T05:06:19.778Z"
+    },
+    {
+      "id": "age-of-ultron",
+      "file": "age_of_ultron.json",
+      "name": "Age of Ultron",
+      "description": "Ultron has taken over, and the surviving heroes must fight to change their future.",
+      "type": "event",
+      "depth": "complete",
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "count": 25,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 1,
+      "characters": [],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2013,
+      "coverIssueId": 47001,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/51ed8cf71fd82",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/age-of-ultron-reading-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T08:08:29.549Z"
     },
     {
       "id": "avengers-enemy-within",
@@ -19984,6 +20076,35 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-21T09:58:39.872Z"
+    },
+    {
+      "id": "original-sin",
+      "file": "original_sin.json",
+      "name": "Original Sin",
+      "description": "The Watcher's murder exposes secrets across the Marvel Universe.",
+      "type": "event",
+      "depth": "complete",
+      "count": 56,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2014,
+      "coverIssueId": 49491,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/30/53679929d330f",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-19-original-sin/",
+      "sourceSection": "Original Sin Issue By Issue Reading List",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T08:08:31.318Z"
     },
     {
       "id": "axis",
