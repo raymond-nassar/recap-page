@@ -122,6 +122,16 @@ const ROUND_2B_REVIEW_FILES = [
   'ultimate-comics-spider-man-by-brian-michael-bendis',
   'ultimate-spider-man-by-brian-michael-bendis',
 ].map((id) => `scripts/data/curated-source-ledgers/${id}.json`);
+const FINAL_5_3_0_REVIEW_FILES = [
+  'age-of-apocalypse-selected-stories',
+  'captain-america-by-ed-brubaker',
+  'daredevil-by-brian-michael-bendis',
+  'hawkeye-by-matt-fraction',
+  'new-avengers-2013-by-jonathan-hickman',
+  'new-x-men-by-grant-morrison',
+  'silver-surfer-by-dan-slott',
+  'thor-by-walt-simonson',
+].map((id) => `scripts/data/curated-source-ledgers/${id}.json`);
 const STORE_PUBLISHER_FILES = [
   'docs/MICROSOFT_STORE.md',
   'docs/MICROSOFT_STORE_SUBMISSION.md',
@@ -156,6 +166,10 @@ export const ALLOWED = new Map([
   ...ROUND_2B_REVIEW_FILES.map((file) => [
     `${file}|a session or workspace identifier|${ROUND_2B_REVIEW_SESSION}`,
     'the exact reviewer session recorded inside the signed round 2b creator-run relationship review',
+  ]),
+  ...FINAL_5_3_0_REVIEW_FILES.map((file) => [
+    `${file}|a session or workspace identifier|${ROUND_2B_REVIEW_SESSION}`,
+    'the exact reviewer session recorded inside the signed 5.3.0 final relationship round for this curated ledger',
   ]),
   ...STORE_PUBLISHER_FILES.map((file) => [
     `${file}|a session or workspace identifier|${STORE_PUBLISHER}`,

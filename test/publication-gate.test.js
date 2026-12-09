@@ -344,7 +344,7 @@ test('the approved Doom reviewer identity is allowed only in its two provenance 
   assert.deepEqual([...elsewhere.keys()], [pattern], 'the reviewer identity is not allowed in other Doom artifacts');
 });
 
-test('the round 2b reviewer identity is allowed only in its seven signed creator-run ledgers', () => {
+test('the reviewer identity is allowed only in the fifteen curated ledgers its signed rounds recorded it in', () => {
   const session = '55cc2aff-4ee1-4e4e-' + 'ab35-16b0fe8029d1';
   const files = [
     'daredevil-by-frank-miller',
@@ -354,13 +354,21 @@ test('the round 2b reviewer identity is allowed only in its seven signed creator
     'punisher-by-garth-ennis',
     'ultimate-comics-spider-man-by-brian-michael-bendis',
     'ultimate-spider-man-by-brian-michael-bendis',
+    'age-of-apocalypse-selected-stories',
+    'captain-america-by-ed-brubaker',
+    'daredevil-by-brian-michael-bendis',
+    'hawkeye-by-matt-fraction',
+    'new-avengers-2013-by-jonathan-hickman',
+    'new-x-men-by-grant-morrison',
+    'silver-surfer-by-dan-slott',
+    'thor-by-walt-simonson',
   ].map((id) => `scripts/data/curated-source-ledgers/${id}.json`);
   const pattern = 'a session or workspace identifier';
   const expected = files.map((file) => `${file}|${pattern}|${session}`).sort();
   const actual = [...ALLOWED.keys()]
     .filter((key) => key.split('|')[1] === pattern && key.split('|')[2] === session)
     .sort();
-  assert.deepEqual(actual, expected, 'the reviewer identity has only its seven signed ledger sites');
+  assert.deepEqual(actual, expected, 'the reviewer identity has only its fifteen signed ledger sites');
 
   const credential = 'token' + " = 'a-real-looking-credential-value'";
   for (const file of files) {
@@ -378,7 +386,7 @@ test('the round 2b reviewer identity is allowed only in its seven signed creator
   }
 
   const elsewhere = new Map();
-  findings('scripts/data/curated-source-ledgers/captain-america-by-ed-brubaker.json', session, elsewhere);
+  findings('scripts/data/curated-source-ledgers/captain-america-by-ed-brubaker-draft.json', session, elsewhere);
   assert.deepEqual([...elsewhere.keys()], [pattern], 'the reviewer identity is not allowed in other ledgers');
 });
 
