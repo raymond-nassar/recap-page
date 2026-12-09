@@ -19,8 +19,8 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [Infinity (2013) #1 <!-- mrt:source-occurrence=10 -->](https://www.marvel.com/comics/issue/47120/infinity_2013_1)
 - [ ] [New Avengers (2013) #8 <!-- mrt:source-occurrence=11 -->](https://www.marvel.com/comics/issue/43522/new_avengers_2013_8)
 ## Infinity: Against the Tide #1 & #2 (Marvel Infinite Digital Comics)
-- [ ] [Infinity: Against The Tide Infinite Comic (2013) #1 <!-- mrt:source-occurrence=12 -->](https://www.marvel.com/comics/issue/47849/)
-- [ ] [Infinity: Against The Tide Infinite Comic (2013) #2 <!-- mrt:source-occurrence=13 -->](https://www.marvel.com/comics/issue/47850/)
+- [ ] [Infinity: Against The Tide Infinite Comic (2013) #1 <!-- mrt:source-occurrence=12 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/47849/)
+- [ ] [Infinity: Against The Tide Infinite Comic (2013) #2 <!-- mrt:source-occurrence=13 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/47850/)
 ## Nova #8 - #9
 - [ ] [Nova (2013) #8 <!-- mrt:source-occurrence=14 -->](https://www.marvel.com/comics/issue/43312/nova_2013_8)
 - [ ] [Nova (2013) #9 <!-- mrt:source-occurrence=15 -->](https://www.marvel.com/comics/issue/43311/nova_2013_9)

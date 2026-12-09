@@ -39,11 +39,11 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [X-Men: The 198 (2006) #4 <!-- mrt:source-occurrence=26 -->](https://www.marvel.com/comics/issue/4075/x-men_the_198_2006_4)
 - [ ] [X-Men: The 198 (2006) #5 <!-- mrt:source-occurrence=27 -->](https://www.marvel.com/comics/issue/4187/x-men_the_198_2006_5)
 ## Generation M #1-5
-- [ ] [Generation M (2005) #1 <!-- mrt:source-occurrence=28 -->](https://www.marvel.com/comics/issue/17203/)
-- [ ] [Generation M (2005) #2 <!-- mrt:source-occurrence=29 -->](https://www.marvel.com/comics/issue/3209/)
-- [ ] [Generation M (2005) #3 <!-- mrt:source-occurrence=30 -->](https://www.marvel.com/comics/issue/3417/)
-- [ ] [Generation M (2005) #4 <!-- mrt:source-occurrence=31 -->](https://www.marvel.com/comics/issue/3532/)
-- [ ] [Generation M (2005) #5 <!-- mrt:source-occurrence=32 -->](https://www.marvel.com/comics/issue/3980/)
+- [ ] [Generation M (2005) #1 <!-- mrt:source-occurrence=28 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/17203/)
+- [ ] [Generation M (2005) #2 <!-- mrt:source-occurrence=29 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/3209/)
+- [ ] [Generation M (2005) #3 <!-- mrt:source-occurrence=30 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/3417/)
+- [ ] [Generation M (2005) #4 <!-- mrt:source-occurrence=31 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/3532/)
+- [ ] [Generation M (2005) #5 <!-- mrt:source-occurrence=32 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/3980/)
 ## X-Factor #1-6
 - [ ] [X-Factor (2005) #1 <!-- mrt:source-occurrence=33 -->](https://www.marvel.com/comics/issue/3046/x-factor_2005_1)
 - [ ] [X-Factor (2005) #2 <!-- mrt:source-occurrence=34 -->](https://www.marvel.com/comics/issue/3150/x-factor_2005_2)
