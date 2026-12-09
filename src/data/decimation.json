@@ -1,0 +1,1428 @@
+{
+  "id": "decimation",
+  "name": "Decimation",
+  "description": "After House of M, mutants face a world changed by the loss of their powers.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+  "sourceSection": "Issue by Issue Decimation Reading Order",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T07:07:39.435Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 57,
+  "collections": 11,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 3095,
+      "title": "DECIMATION: HOUSE OF M - THE DAY AFTER 1 (2005) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/3095/decimation_house_of_m_-_the_day_after_1_2005_1",
+      "seriesId": 974,
+      "seriesName": "DECIMATION: HOUSE OF M - THE DAY AFTER 1 (2005)",
+      "onSale": "2005-11-09T00:00:00+0000",
+      "mu": "2005-11-09T00:00:00+0000",
+      "digitalId": 470,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/5b327f16191b3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Don Hillsman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Norm Rapmund",
+          "role": "cover artist"
+        },
+        {
+          "name": "Robert Hunter",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aaron Lopresti",
+          "role": "penciler"
+        },
+        {
+          "name": "Randall Green",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3425,
+      "title": "Sentinel Squad O*N*E (2006) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/3425/sentinel_squad_one_2006_1",
+      "seriesId": 990,
+      "seriesName": "Sentinel Squad O*N*E (2006)",
+      "onSale": "2006-01-18T00:00:00+0000",
+      "mu": "2006-01-18T00:00:00+0000",
+      "digitalId": 1078,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/a0/5b4c9cdfb0ee9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "Sentinel Squad #1-5"
+    },
+    {
+      "issueId": 3543,
+      "title": "Sentinel Squad O*N*E (2006) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/3543/sentinel_squad_one_2006_2",
+      "seriesId": 990,
+      "seriesName": "Sentinel Squad O*N*E (2006)",
+      "onSale": "2006-02-15T00:00:00+0000",
+      "mu": "2006-02-15T00:00:00+0000",
+      "digitalId": 6823,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5b4ca5549215e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "Sentinel Squad #1-5"
+    },
+    {
+      "issueId": 3950,
+      "title": "Sentinel Squad O*N*E (2006) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/3950/sentinel_squad_one_2006_3",
+      "seriesId": 990,
+      "seriesName": "Sentinel Squad O*N*E (2006)",
+      "onSale": "2006-03-08T00:00:00+0000",
+      "mu": "2006-03-08T00:00:00+0000",
+      "digitalId": 6824,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/00/5b4cadeda81cf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "Sentinel Squad #1-5"
+    },
+    {
+      "issueId": 4077,
+      "title": "Sentinel Squad O*N*E (2006) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/4077/sentinel_squad_one_2006_4",
+      "seriesId": 990,
+      "seriesName": "Sentinel Squad O*N*E (2006)",
+      "onSale": "2006-04-19T00:00:00+0000",
+      "mu": "2006-04-19T00:00:00+0000",
+      "digitalId": 6825,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/50/5b4cb67e8768e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "Sentinel Squad #1-5"
+    },
+    {
+      "issueId": 4189,
+      "title": "Sentinel Squad O*N*E (2006) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/4189/sentinel_squad_one_2006_5",
+      "seriesId": 990,
+      "seriesName": "Sentinel Squad O*N*E (2006)",
+      "onSale": "2006-05-03T00:00:00+0000",
+      "mu": "2006-05-03T00:00:00+0000",
+      "digitalId": 6826,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/5b4cbc5b2a8f2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "Sentinel Squad #1-5"
+    },
+    {
+      "issueId": 3059,
+      "title": "New X-Men (2004) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/3059/new_x-men_2004_20",
+      "seriesId": 749,
+      "seriesName": "New X-Men (2004 - 2008)",
+      "onSale": "2005-11-09T00:00:00+0000",
+      "mu": "2005-11-09T00:00:00+0000",
+      "digitalId": 169,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5702ae23cbb93",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [],
+      "collectedIn": "Sentinel Squad #1-5"
+    },
+    {
+      "issueId": 3064,
+      "title": "Mutopia X (2005) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/3064/mutopia_x_2005_5",
+      "seriesId": 915,
+      "seriesName": "Mutopia X (2005)",
+      "onSale": "2005-11-16T00:00:00+0000",
+      "mu": "2005-11-16T00:00:00+0000",
+      "digitalId": 2225,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5e5fe3f0833d0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Alejandro Sicat",
+          "role": "cover artist"
+        },
+        {
+          "name": "Avalon Lan Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "David Hine",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Sentinel Squad #1-5"
+    },
+    {
+      "issueId": 3027,
+      "title": "X-Men (2004) #177",
+      "number": "177",
+      "url": "https://www.marvel.com/comics/issue/3027/x-men_2004_177",
+      "seriesId": 403,
+      "seriesName": "X-Men (2004 - 2007)",
+      "onSale": "2005-11-16T00:00:00+0000",
+      "mu": "2005-11-16T00:00:00+0000",
+      "digitalId": 2820,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/4bc612b84e389",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Men #177-179"
+    },
+    {
+      "issueId": 3028,
+      "title": "X-Men (2004) #178",
+      "number": "178",
+      "url": "https://www.marvel.com/comics/issue/3028/x-men_2004_178",
+      "seriesId": 403,
+      "seriesName": "X-Men (2004 - 2007)",
+      "onSale": "2005-11-30T00:00:00+0000",
+      "mu": "2005-11-30T00:00:00+0000",
+      "digitalId": 2821,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/d0/4d25190847538",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Men #177-179"
+    },
+    {
+      "issueId": 3136,
+      "title": "X-Men (2004) #179",
+      "number": "179",
+      "url": "https://www.marvel.com/comics/issue/3136/x-men_2004_179",
+      "seriesId": 403,
+      "seriesName": "X-Men (2004 - 2007)",
+      "onSale": "2005-12-14T00:00:00+0000",
+      "mu": "2005-12-14T00:00:00+0000",
+      "digitalId": 2822,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/4d250f358434a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Avalon Studios",
+          "role": "cover artist"
+        },
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Men #177-179"
+    },
+    {
+      "issueId": 3154,
+      "title": "New X-Men (2004) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/3154/new_x-men_2004_21",
+      "seriesId": 749,
+      "seriesName": "New X-Men (2004 - 2008)",
+      "onSale": "2005-12-14T00:00:00+0000",
+      "mu": "2005-12-14T00:00:00+0000",
+      "digitalId": 2305,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5702ae3be334d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "New X-Men #21-23"
+    },
+    {
+      "issueId": 3376,
+      "title": "New X-Men (2004) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/3376/new_x-men_2004_22",
+      "seriesId": 749,
+      "seriesName": "New X-Men (2004 - 2008)",
+      "onSale": "2006-01-11T00:00:00+0000",
+      "mu": "2006-01-11T00:00:00+0000",
+      "digitalId": 3968,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/5702adf018892",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "New X-Men #21-23"
+    },
+    {
+      "issueId": 3494,
+      "title": "New X-Men (2004) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/3494/new_x-men_2004_23",
+      "seriesId": 749,
+      "seriesName": "New X-Men (2004 - 2008)",
+      "onSale": "2006-02-22T00:00:00+0000",
+      "mu": "2006-02-22T00:00:00+0000",
+      "digitalId": 3969,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/57028d4dc5a69",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "New X-Men #21-23"
+    },
+    {
+      "issueId": 3137,
+      "title": "X-Men (2004) #180",
+      "number": "180",
+      "url": "https://www.marvel.com/comics/issue/3137/x-men_2004_180",
+      "seriesId": 403,
+      "seriesName": "X-Men (2004 - 2007)",
+      "onSale": "2005-12-28T00:00:00+0000",
+      "mu": "2005-12-28T00:00:00+0000",
+      "digitalId": 2823,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/c0/4d250e4f27aab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roger Cruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Men #180-181"
+    },
+    {
+      "issueId": 3364,
+      "title": "X-Men (2004) #181",
+      "number": "181",
+      "url": "https://www.marvel.com/comics/issue/3364/x-men_2004_181",
+      "seriesId": 403,
+      "seriesName": "X-Men (2004 - 2007)",
+      "onSale": "2006-01-25T00:00:00+0000",
+      "mu": "2006-01-25T00:00:00+0000",
+      "digitalId": 7778,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/58b082dd0f9f4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roger Cruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Men #180-181"
+    },
+    {
+      "issueId": 3213,
+      "title": "Son of M (2005) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/3213/son_of_m_2005_1",
+      "seriesId": 980,
+      "seriesName": "Son of M (2005 - 2006)",
+      "onSale": "2005-12-14T00:00:00+0000",
+      "mu": "2005-12-14T00:00:00+0000",
+      "digitalId": 1059,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/a0/5cad003095c26",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Son of M #1-6"
+    },
+    {
+      "issueId": 3421,
+      "title": "Son of M (2005) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/3421/son_of_m_2005_2",
+      "seriesId": 980,
+      "seriesName": "Son of M (2005 - 2006)",
+      "onSale": "2006-01-11T00:00:00+0000",
+      "mu": "2006-01-11T00:00:00+0000",
+      "digitalId": 6897,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5cad08461c59f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "Son of M #1-6"
+    },
+    {
+      "issueId": 3536,
+      "title": "Son of M (2005) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/3536/son_of_m_2005_3",
+      "seriesId": 980,
+      "seriesName": "Son of M (2005 - 2006)",
+      "onSale": "2006-02-08T00:00:00+0000",
+      "mu": "2006-02-08T00:00:00+0000",
+      "digitalId": 6898,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/5cadf208b0fd8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "Son of M #1-6"
+    },
+    {
+      "issueId": 3941,
+      "title": "Son of M (2005) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/3941/son_of_m_2005_4",
+      "seriesId": 980,
+      "seriesName": "Son of M (2005 - 2006)",
+      "onSale": "2006-03-08T00:00:00+0000",
+      "mu": "2010-03-02T00:00:00+0000",
+      "digitalId": 6899,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/5cadf7360bf6e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Hine",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Son of M #1-6"
+    },
+    {
+      "issueId": 4064,
+      "title": "Son of M (2005) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/4064/son_of_m_2005_5",
+      "seriesId": 980,
+      "seriesName": "Son of M (2005 - 2006)",
+      "onSale": "2006-04-12T00:00:00+0000",
+      "mu": "2006-04-12T00:00:00+0000",
+      "digitalId": 6900,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/5cadfd515d134",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "Son of M #1-6"
+    },
+    {
+      "issueId": 4176,
+      "title": "Son of M (2005) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/4176/son_of_m_2005_6",
+      "seriesId": 980,
+      "seriesName": "Son of M (2005 - 2006)",
+      "onSale": "2006-05-31T00:00:00+0000",
+      "mu": "2006-05-31T00:00:00+0000",
+      "digitalId": 6901,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/80/5cae350e00f4b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "Son of M #1-6"
+    },
+    {
+      "issueId": 3424,
+      "title": "X-Men: The 198 (2006) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/3424/x-men_the_198_2006_1",
+      "seriesId": 985,
+      "seriesName": "X-Men: The 198 (2006)",
+      "onSale": "2006-01-11T00:00:00+0000",
+      "mu": "2006-01-11T00:00:00+0000",
+      "digitalId": 1089,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/56f5af6850606",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "X-Men: The 198 #1-5"
+    },
+    {
+      "issueId": 3542,
+      "title": "X-Men: The 198 (2006) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/3542/x-men_the_198_2006_2",
+      "seriesId": 985,
+      "seriesName": "X-Men: The 198 (2006)",
+      "onSale": "2006-02-08T00:00:00+0000",
+      "mu": "2006-02-08T00:00:00+0000",
+      "digitalId": 7854,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/56f5aff2f000b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "X-Men: The 198 #1-5"
+    },
+    {
+      "issueId": 3948,
+      "title": "X-Men: The 198 (2006) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/3948/x-men_the_198_2006_3",
+      "seriesId": 985,
+      "seriesName": "X-Men: The 198 (2006)",
+      "onSale": "2006-03-08T00:00:00+0000",
+      "mu": "2006-03-08T00:00:00+0000",
+      "digitalId": 7855,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/56f5aff810ae7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "X-Men: The 198 #1-5"
+    },
+    {
+      "issueId": 4075,
+      "title": "X-Men: The 198 (2006) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/4075/x-men_the_198_2006_4",
+      "seriesId": 985,
+      "seriesName": "X-Men: The 198 (2006)",
+      "onSale": "2006-04-12T00:00:00+0000",
+      "mu": "2006-04-12T00:00:00+0000",
+      "digitalId": 7856,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/56f5afdfa8704",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "X-Men: The 198 #1-5"
+    },
+    {
+      "issueId": 4187,
+      "title": "X-Men: The 198 (2006) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/4187/x-men_the_198_2006_5",
+      "seriesId": 985,
+      "seriesName": "X-Men: The 198 (2006)",
+      "onSale": "2006-05-10T00:00:00+0000",
+      "mu": "2006-05-10T00:00:00+0000",
+      "digitalId": 7857,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/56f5afb176ce4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [],
+      "collectedIn": "X-Men: The 198 #1-5"
+    },
+    {
+      "issueId": 17203,
+      "title": "Generation M (2005) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/17203/",
+      "seriesId": null,
+      "seriesName": null,
+      "onSale": null,
+      "mu": null,
+      "digitalId": null,
+      "cover": null,
+      "description": null,
+      "pageCount": null,
+      "creators": [],
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity",
+      "collectedIn": "Generation M #1-5"
+    },
+    {
+      "issueId": 3209,
+      "title": "Generation M (2005) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/3209/",
+      "seriesId": null,
+      "seriesName": null,
+      "onSale": null,
+      "mu": null,
+      "digitalId": null,
+      "cover": null,
+      "description": null,
+      "pageCount": null,
+      "creators": [],
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity",
+      "collectedIn": "Generation M #1-5"
+    },
+    {
+      "issueId": 3417,
+      "title": "Generation M (2005) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/3417/",
+      "seriesId": null,
+      "seriesName": null,
+      "onSale": null,
+      "mu": null,
+      "digitalId": null,
+      "cover": null,
+      "description": null,
+      "pageCount": null,
+      "creators": [],
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity",
+      "collectedIn": "Generation M #1-5"
+    },
+    {
+      "issueId": 3532,
+      "title": "Generation M (2005) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/3532/",
+      "seriesId": null,
+      "seriesName": null,
+      "onSale": null,
+      "mu": null,
+      "digitalId": null,
+      "cover": null,
+      "description": null,
+      "pageCount": null,
+      "creators": [],
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity",
+      "collectedIn": "Generation M #1-5"
+    },
+    {
+      "issueId": 3980,
+      "title": "Generation M (2005) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/3980/",
+      "seriesId": null,
+      "seriesName": null,
+      "onSale": null,
+      "mu": null,
+      "digitalId": null,
+      "cover": null,
+      "description": null,
+      "pageCount": null,
+      "creators": [],
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity",
+      "collectedIn": "Generation M #1-5"
+    },
+    {
+      "issueId": 3046,
+      "title": "X-Factor (2005) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/3046/x-factor_2005_1",
+      "seriesId": 1035,
+      "seriesName": "X-Factor (2005 - 2013)",
+      "onSale": "2005-12-14T00:00:00+0000",
+      "mu": "2008-01-31T00:00:00+0000",
+      "digitalId": 2801,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5852f0b61ebe7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Sook",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Factor #1-6"
+    },
+    {
+      "issueId": 3150,
+      "title": "X-Factor (2005) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/3150/x-factor_2005_2",
+      "seriesId": 1035,
+      "seriesName": "X-Factor (2005 - 2013)",
+      "onSale": "2005-12-28T00:00:00+0000",
+      "mu": "2005-12-28T00:00:00+0000",
+      "digitalId": 2802,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/59483535612db",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dennis Calero",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Sook",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Factor #1-6"
+    },
+    {
+      "issueId": 3372,
+      "title": "X-Factor (2005) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/3372/x-factor_2005_3",
+      "seriesId": 1035,
+      "seriesName": "X-Factor (2005 - 2013)",
+      "onSale": "2006-02-01T00:00:00+0000",
+      "mu": "2006-02-01T00:00:00+0000",
+      "digitalId": 3657,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/5949307b0f99d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dennis Calero",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Sook",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Factor #1-6"
+    },
+    {
+      "issueId": 3486,
+      "title": "X-Factor (2005) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/3486/x-factor_2005_4",
+      "seriesId": 1035,
+      "seriesName": "X-Factor (2005 - 2013)",
+      "onSale": "2006-03-01T00:00:00+0000",
+      "mu": "2006-03-01T00:00:00+0000",
+      "digitalId": 3658,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/59493ae7155cc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dennis Calero",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Sook",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Factor #1-6"
+    },
+    {
+      "issueId": 3897,
+      "title": "X-Factor (2005) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/3897/x-factor_2005_5",
+      "seriesId": 1035,
+      "seriesName": "X-Factor (2005 - 2013)",
+      "onSale": "2006-03-22T00:00:00+0000",
+      "mu": "2006-03-22T00:00:00+0000",
+      "digitalId": 3659,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/03/5949471362f2b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dennis Calero",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Factor #1-6"
+    },
+    {
+      "issueId": 4029,
+      "title": "X-Factor (2005) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/4029/x-factor_2005_6",
+      "seriesId": 1035,
+      "seriesName": "X-Factor (2005 - 2013)",
+      "onSale": "2006-04-26T00:00:00+0000",
+      "mu": "2006-04-26T00:00:00+0000",
+      "digitalId": 3660,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/59494ece21992",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dennis Calero",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Factor #1-6"
+    },
+    {
+      "issueId": 3591,
+      "title": "X-Men: Deadly Genesis (2005) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/3591/x-men_deadly_genesis_2005_1",
+      "seriesId": 345,
+      "seriesName": "X-Men: Deadly Genesis (2005 - 2006)",
+      "onSale": "2005-11-16T00:00:00+0000",
+      "mu": "2005-11-16T00:00:00+0000",
+      "digitalId": 1194,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/03/570293252a4f3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Garry Leach",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kris Justice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pete Woods",
+          "role": "penciler"
+        },
+        {
+          "name": "Trevor Hairsine",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Men: Deadly Genesis #1-6"
+    },
+    {
+      "issueId": 3593,
+      "title": "X-Men: Deadly Genesis (2005) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/3593/x-men_deadly_genesis_2005_2",
+      "seriesId": 345,
+      "seriesName": "X-Men: Deadly Genesis (2005 - 2006)",
+      "onSale": "2005-12-21T00:00:00+0000",
+      "mu": "2005-12-21T00:00:00+0000",
+      "digitalId": 2868,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/40/57028d991e836",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pete Woods",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Hairsine",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Men: Deadly Genesis #1-6"
+    },
+    {
+      "issueId": 3595,
+      "title": "X-Men: Deadly Genesis (2005) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/3595/x-men_deadly_genesis_2005_3",
+      "seriesId": 345,
+      "seriesName": "X-Men: Deadly Genesis (2005 - 2006)",
+      "onSale": "2006-01-25T00:00:00+0000",
+      "mu": "2006-01-25T00:00:00+0000",
+      "digitalId": 10057,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/570292fcb9f63",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Nelson Decastro",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pete Woods",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Hairsine",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Men: Deadly Genesis #1-6"
+    },
+    {
+      "issueId": 3629,
+      "title": "X-Men: Deadly Genesis (2005) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/3629/x-men_deadly_genesis_2005_4",
+      "seriesId": 345,
+      "seriesName": "X-Men: Deadly Genesis (2005 - 2006)",
+      "onSale": "2006-02-15T00:00:00+0000",
+      "mu": "2006-02-15T00:00:00+0000",
+      "digitalId": 7827,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/570292f318eed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Pete Woods",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Hairsine",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Men: Deadly Genesis #1-6"
+    },
+    {
+      "issueId": 3999,
+      "title": "X-Men: Deadly Genesis (2005) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/3999/x-men_deadly_genesis_2005_5",
+      "seriesId": 345,
+      "seriesName": "X-Men: Deadly Genesis (2005 - 2006)",
+      "onSale": "2006-03-29T00:00:00+0000",
+      "mu": "2006-03-29T00:00:00+0000",
+      "digitalId": 7828,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/570292c8e5217",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Men: Deadly Genesis #1-6"
+    },
+    {
+      "issueId": 3628,
+      "title": "X-Men: Deadly Genesis (2005) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/3628/x-men_deadly_genesis_2005_6",
+      "seriesId": 345,
+      "seriesName": "X-Men: Deadly Genesis (2005 - 2006)",
+      "onSale": "2006-05-10T00:00:00+0000",
+      "mu": "2006-05-10T00:00:00+0000",
+      "digitalId": 4851,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/90/4bb7c309cc1a2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Hairsine",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "X-Men: Deadly Genesis #1-6"
+    },
+    {
+      "issueId": 4434,
+      "title": "Uncanny X-Men (1963) #475",
+      "number": "475",
+      "url": "https://www.marvel.com/comics/issue/4434/uncanny_x-men_1963_475",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2006-07-05T00:00:00+0000",
+      "mu": "2008-03-05T00:00:00+0000",
+      "digitalId": 2735,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/4d24f578060ce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 - #486)"
+    },
+    {
+      "issueId": 4435,
+      "title": "Uncanny X-Men (1963) #476",
+      "number": "476",
+      "url": "https://www.marvel.com/comics/issue/4435/uncanny_x-men_1963_476",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2006-07-19T00:00:00+0000",
+      "mu": "2008-02-20T00:00:00+0000",
+      "digitalId": 7458,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/4bb846781bced",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 - #486)"
+    },
+    {
+      "issueId": 4753,
+      "title": "Uncanny X-Men (1963) #477",
+      "number": "477",
+      "url": "https://www.marvel.com/comics/issue/4753/uncanny_x-men_1963_477",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2006-08-02T00:00:00+0000",
+      "mu": "2009-04-08T00:00:00+0000",
+      "digitalId": 7459,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/4d24ee0233bc6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 - #486)"
+    },
+    {
+      "issueId": 5049,
+      "title": "Uncanny X-Men (1963) #478",
+      "number": "478",
+      "url": "https://www.marvel.com/comics/issue/5049/uncanny_x-men_1963_478",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2006-09-06T00:00:00+0000",
+      "mu": "2009-04-15T00:00:00+0000",
+      "digitalId": 7460,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/4d24ec6a0c942",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 - #486)"
+    },
+    {
+      "issueId": 5201,
+      "title": "Uncanny X-Men (1963) #479",
+      "number": "479",
+      "url": "https://www.marvel.com/comics/issue/5201/uncanny_x-men_1963_479",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2006-10-11T00:00:00+0000",
+      "mu": "2009-04-22T00:00:00+0000",
+      "digitalId": 7461,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/4d24dfec21b27",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 - #486)"
+    },
+    {
+      "issueId": 5498,
+      "title": "Uncanny X-Men (1963) #480",
+      "number": "480",
+      "url": "https://www.marvel.com/comics/issue/5498/uncanny_x-men_1963_480",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2006-11-01T00:00:00+0000",
+      "mu": "2009-07-29T00:00:00+0000",
+      "digitalId": 7462,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/4d2518318fab4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 - #486)"
+    },
+    {
+      "issueId": 5631,
+      "title": "Uncanny X-Men (1963) #481",
+      "number": "481",
+      "url": "https://www.marvel.com/comics/issue/5631/uncanny_x-men_1963_481",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2006-12-06T00:00:00+0000",
+      "mu": "2009-12-09T00:00:00+0000",
+      "digitalId": 7463,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/4d24e37fd830f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 - #486)"
+    },
+    {
+      "issueId": 5777,
+      "title": "Uncanny X-Men (1963) #482",
+      "number": "482",
+      "url": "https://www.marvel.com/comics/issue/5777/uncanny_x-men_1963_482",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2007-01-03T00:00:00+0000",
+      "mu": "2009-12-16T00:00:00+0000",
+      "digitalId": 8729,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/4bb87f8fa5824",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 - #486)"
+    },
+    {
+      "issueId": 5942,
+      "title": "Uncanny X-Men (1963) #483",
+      "number": "483",
+      "url": "https://www.marvel.com/comics/issue/5942/uncanny_x-men_1963_483",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2007-02-07T00:00:00+0000",
+      "mu": "2009-12-23T00:00:00+0000",
+      "digitalId": 8730,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/4d24fb528a44c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clayton Henry",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brubaker",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 - #486)"
+    },
+    {
+      "issueId": 6077,
+      "title": "Uncanny X-Men (1963) #484",
+      "number": "484",
+      "url": "https://www.marvel.com/comics/issue/6077/uncanny_x-men_1963_484",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2007-03-07T00:00:00+0000",
+      "mu": "2010-03-22T00:00:00+0000",
+      "digitalId": 8731,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/4d24e144d8cca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 - #486)"
+    },
+    {
+      "issueId": 6223,
+      "title": "Uncanny X-Men (1963) #485",
+      "number": "485",
+      "url": "https://www.marvel.com/comics/issue/6223/uncanny_x-men_1963_485",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2007-04-11T00:00:00+0000",
+      "mu": "2010-03-23T00:00:00+0000",
+      "digitalId": 8732,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/4d2521eeb27be",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 - #486)"
+    },
+    {
+      "issueId": 13423,
+      "title": "Uncanny X-Men (1963) #486",
+      "number": "486",
+      "url": "https://www.marvel.com/comics/issue/13423/uncanny_x-men_1963_486",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2007-05-16T00:00:00+0000",
+      "mu": "2010-03-24T00:00:00+0000",
+      "digitalId": 8733,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/59243d1e1c437",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire (#475 - #486)"
+    },
+    {
+      "issueId": 15874,
+      "title": "X-Men: Endangered Species (2007) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/15874/x-men_endangered_species_2007_1",
+      "seriesId": 2402,
+      "seriesName": "X-Men: Endangered Species (2007)",
+      "onSale": "2007-06-20T00:00:00+0000",
+      "mu": "2008-05-21T00:00:00+0000",
+      "digitalId": 8870,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/30/56f953a644953",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "X-Men: Endangered Species (One-shot, back-up issues)"
+    }
+  ]
+}
