@@ -5994,8 +5994,8 @@
     "fp": "dbe332822758972a",
     "head": "if (row.identityEvidenceKind === 'owner-confirmed-identity') {"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/lib/owner-guide.mjs:898-920|0": {
-    "anchor": "scripts/lib/owner-guide.mjs:898-920",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/lib/owner-guide.mjs:899-921|0": {
+    "anchor": "scripts/lib/owner-guide.mjs:899-921",
     "fp": "ceccab946c09b48f",
     "head": "function ownerIdentityParts(identity) {"
   },
@@ -6234,23 +6234,23 @@
     "fp": "ff29af84034caf13",
     "head": "test('blank issues stay enabled, because the security policy sends reporters through one', () => {"
   },
-  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:118-126|0": {
-    "anchor": "scripts/lib/owner-guide.mjs:118-126",
+  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:119-127|0": {
+    "anchor": "scripts/lib/owner-guide.mjs:119-127",
     "fp": "d3a8cc117f1eb2b1",
     "head": "const parsed = parseChecklist(`- ${item[2]}`);"
   },
-  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:134-146|0": {
-    "anchor": "scripts/lib/owner-guide.mjs:134-146",
+  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:135-147|0": {
+    "anchor": "scripts/lib/owner-guide.mjs:135-147",
     "fp": "bcd89ece0069ab9a",
     "head": "function directIssues(selection) {"
   },
-  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:349-352|0": {
-    "anchor": "scripts/lib/owner-guide.mjs:349-352",
+  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:350-353|0": {
+    "anchor": "scripts/lib/owner-guide.mjs:350-353",
     "fp": "e96ba7857949d9a5",
     "head": "if (identity.resolutionStatus === 'ambiguous' && row.candidateIssueId != null"
   },
-  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:386-391|0": {
-    "anchor": "scripts/lib/owner-guide.mjs:386-391",
+  "docs/READING_LIST_DELIVERY.md|intake-of-order-only-exports|scripts/lib/owner-guide.mjs:387-392|0": {
+    "anchor": "scripts/lib/owner-guide.mjs:387-392",
     "fp": "464aa76365f5cc19",
     "head": "const identityConflict = [row.candidateIssueId, row.originalIssueId]"
   },

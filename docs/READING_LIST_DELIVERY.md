@@ -241,11 +241,11 @@ program changes still need their own bounded integration decisions.
 
 An **Export order only** checklist keeps each Marvel Comics issue link in the private original.
 Intake extracts the issue ID into its selection and the request's candidate metadata IDs
-(`scripts/lib/owner-guide.mjs:118-126`, `scripts/owner-guide.mjs:243`). For a direct
+(`scripts/lib/owner-guide.mjs:119-127`, `scripts/owner-guide.mjs:243`). For a direct
 `Series (2020) #1` selection, preparation carries that ID as a candidate and uses it to distinguish
 exact metadata matches. A conflicting candidate remains unresolved rather than being substituted
-(`scripts/lib/owner-guide.mjs:134-146`, `scripts/lib/owner-guide.mjs:349-352`,
-`scripts/lib/owner-guide.mjs:386-391`). A title outside the direct-reference form needs an explicit
+(`scripts/lib/owner-guide.mjs:135-147`, `scripts/lib/owner-guide.mjs:350-353`,
+`scripts/lib/owner-guide.mjs:387-392`). A title outside the direct-reference form needs an explicit
 expansion even when linked; a link alone does not grant source or identity approval.
 
 ## Convert a supplied .cbl into intake Markdown

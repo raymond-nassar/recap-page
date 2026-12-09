@@ -11,6 +11,7 @@ import { readOwnerGuideRegistry } from '../scripts/lib/owner-guide-registry.mjs'
 import { assertCbhBaselinePayload } from '../scripts/lib/owner-cbh-baseline.mjs';
 import { hasDedicatedCbhOwnerScenario } from '../scripts/browser-owner-guide.mjs';
 import { beforePublishedCorrectionText } from './helpers/published-correction-history.mjs';
+import { PUBLISHED_CORRECTION_ROUTES } from '../scripts/lib/published-corrections.mjs';
 
 const read = (file) => readFile(new URL(`../${file}`, import.meta.url), 'utf8');
 const json = async (file) => JSON.parse(await read(file));
@@ -41,7 +42,7 @@ for (const [index, id] of CBH_OWNER_BASELINE_IDS.entries()) {
     ];
     const before = await Promise.all(protectedFiles.map(textHash));
     const generatedAt = '2026-10-22T20:00:00.000Z';
-    const proposal = await prepareOwnerGuideIdentityUpdate({
+    const request = {
       schemaVersion: 1, id, generatedAt,
       identities: [{
         sourcePosition: gap.sourcePosition, issueId, label, url,
@@ -49,7 +50,17 @@ for (const [index, id] of CBH_OWNER_BASELINE_IDS.entries()) {
         confirmationSource: 'https://github.com/raymond-nassar/recap-page/issues/1000#issuecomment-1000',
         confirmationRetrievedAt: '2026-10-22', providerStatus: 404, provider404At: '2026-10-22',
       }],
-    });
+    };
+    if (Object.hasOwn(PUBLISHED_CORRECTION_ROUTES, id)) {
+      // Item F corrected this guide after its packet was approved, so the packet route must refuse
+      // rather than rebuild the guide from rows the signed correction removed.
+      await assert.rejects(prepareOwnerGuideIdentityUpdate(request),
+        /differs from its approved packet because a signed published correction was applied; change its identities through the published correction route\./);
+      assert.deepEqual(await Promise.all(protectedFiles.map(textHash)), before,
+        'A refused identity update must not write any captured input or shipped output.');
+      return;
+    }
+    const proposal = await prepareOwnerGuideIdentityUpdate(request);
     assert.equal(proposal.status, 'awaiting-owner-approval');
     assert.equal(proposal.outputs.length, 8);
     assert.deepEqual(proposal.review.exactDuplicates, []);

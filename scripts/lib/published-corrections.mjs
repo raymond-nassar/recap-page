@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import {
   applyVendorPayloadRevisions, cleanText, loadCachedMetadata, loadDateCorrections, vendorIssueItem,
@@ -117,6 +118,17 @@ export function assertRoutePlan(plan, route = PUBLISHED_CORRECTION_ROUTES[plan?.
   assert.equal(plan.approved.vectorDigest, route.vectorDigest, 'Plan names a different approved vector');
   assert.equal(plan.approved.count, route.count, 'Plan names a different approved count');
   return route;
+}
+
+// True only when this guide's pinned plan validates and the published payload already holds that
+// plan's approved vector. A signed correction rewrites the payload but never the packet it was
+// authored from, so callers use this to explain a refusal rather than to decide one.
+export function hasAppliedPublishedCorrection(payload, root) {
+  const route = PUBLISHED_CORRECTION_ROUTES[payload?.id];
+  if (!route || !Array.isArray(payload.items)) return false;
+  const plan = JSON.parse(readFileSync(path.join(root, route.plan), 'utf8'));
+  assertRoutePlan(plan, route);
+  return payload.count === plan.approved.count && vectorDigest(payload.items) === plan.approved.vectorDigest;
 }
 
 // Projects the approved corrected payload and checklist from the exact published pre-image.

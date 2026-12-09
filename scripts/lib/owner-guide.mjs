@@ -29,6 +29,7 @@ import {
 } from './owner-cbh-baseline.mjs';
 import { beforeMcuEditorialEntry, mcuEditorial } from './mcu-editorial.mjs';
 import { OWNER_EXTERNAL_SUPPLEMENT_KIND, supplementItemKind } from './owner-external-supplement.mjs';
+import { hasAppliedPublishedCorrection } from './published-corrections.mjs';
 import { OWNER_GCD_SUPPLEMENT } from '../../src/js/lib/model.js';
 import { gcdDetailsCreditMarkdown } from '../../src/js/views/shared/details-credit.js';
 
@@ -1415,8 +1416,11 @@ async function buildOwnerGuideIdentityUpdate(request, { root = ROOT } = {}) {
   const currentManifestEntry = withoutDiscoveryTags(publishedManifestEntry);
   const approvedManifestEntry = canonicalJson(currentManifestEntry) === canonicalJson(packet.proposedManifest)
     ? currentManifestEntry : beforeMcuEditorialEntry(currentManifestEntry);
-  assert.equal(canonicalJson(approvedManifestEntry),
-    canonicalJson(packet.proposedManifest), 'The registered manifest differs from its approved packet.');
+  const manifestMatches = canonicalJson(approvedManifestEntry) === canonicalJson(packet.proposedManifest);
+  assert.equal(canonicalJson(approvedManifestEntry), canonicalJson(packet.proposedManifest),
+    !manifestMatches && hasAppliedPublishedCorrection(payload, root)
+      ? 'The registered manifest differs from its approved packet because a signed published correction was applied; change its identities through the published correction route.'
+      : 'The registered manifest differs from its approved packet.');
   assert.equal(contract.proposalDigest, mapping.relationshipReview.proposalDigest);
   assert.equal(contract.approvalDigest, mapping.relationshipReview.approvalDigest);
   assertMappingMatchesPacketOccurrences(packet, mapping);

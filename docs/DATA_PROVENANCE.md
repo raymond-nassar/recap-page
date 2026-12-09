@@ -3118,7 +3118,7 @@ Hell's Angel remains in Marvel Ages, not Modern Timeline; its visible source cre
 [timeline decision](https://github.com/raymond-nassar/recap-page/issues/1543#issuecomment-7042912985). Original selection and approval records remain unchanged.
 
 The owner-guide contract requires a positive ID, exact matching owner-supplied Marvel URL, named
-confirming actor, confirmation date and linked repository comment (`scripts/lib/owner-guide.mjs:898-920`).
+confirming actor, confirmation date and linked repository comment (`scripts/lib/owner-guide.mjs:899-921`).
 The vendor excludes these entries from metadata lookup and passes an empty detail object to the
 item mapper (`scripts/vendor-orders.mjs:464-473`, `scripts/vendor-orders.mjs:979-989`).
 Unless a row carries the external supplement described below, the published rows carry only their
