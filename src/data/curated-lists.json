@@ -43,6 +43,26 @@
       ]
     },
     {
+      "id": "fear-itself",
+      "name": "Fear Itself",
+      "description": "A powerful enemy turns fear into a weapon against Marvel's heroes.",
+      "type": "event",
+      "depth": "complete",
+      "beginner": false,
+      "coverIssueId": 39849,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-15-fear-itself/",
+      "sourceSection": null,
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "fear_itself.json",
+      "expect": 154,
+      "timeline": 2011,
+      "sourceFile": "fear-itself.md"
+    },
+    {
       "id": "x-men-schism",
       "name": "X-Men: Schism",
       "description": "Cyclops, Wolverine and the X-Men head into the split this 2011 event is named for, in X-Men: Schism. The main story pauses for the Generation Hope tie-ins before returning to Schism.",
@@ -241,6 +261,26 @@
       "timeline": 2012
     },
     {
+      "id": "avengers-vs-x-men",
+      "name": "Avengers vs. X-Men",
+      "description": "The Avengers and the X-Men clash over the return of the Phoenix Force.",
+      "type": "event",
+      "depth": "complete",
+      "beginner": false,
+      "coverIssueId": 41188,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-16-avengers-vs-x-men/",
+      "sourceSection": "Issue by Issue Avengers vs. X-Men Reading List",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "avengers_vs_x_men.json",
+      "expect": 74,
+      "timeline": 2012,
+      "sourceFile": "avengers-vs-x-men.md"
+    },
+    {
       "id": "minimum-carnage",
       "name": "Minimum Carnage",
       "description": "Carnage's rampage puts Venom and Scarlet Spider on his trail as he threatens more victims. The Alpha and Omega specials frame the story, with Scarlet Spider and Venom alternating between them.",
@@ -351,6 +391,26 @@
       "universeIds": [
         "age-of-apocalypse"
       ]
+    },
+    {
+      "id": "age-of-ultron",
+      "name": "Age of Ultron",
+      "description": "Ultron has taken over, and the surviving heroes must fight to change their future.",
+      "type": "event",
+      "depth": "complete",
+      "beginner": false,
+      "coverIssueId": 47001,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/age-of-ultron-reading-list/",
+      "sourceSection": "The Complete Issue by Issue Reading Order",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "age_of_ultron.json",
+      "expect": 25,
+      "timeline": 2013,
+      "sourceFile": "age-of-ultron.md"
     },
     {
       "id": "avengers-enemy-within",
@@ -12423,6 +12483,26 @@
       "expect": 19,
       "timeline": 2010,
       "coverIssueId": 34517
+    },
+    {
+      "id": "original-sin",
+      "name": "Original Sin",
+      "description": "The Watcher's murder exposes secrets across the Marvel Universe.",
+      "type": "event",
+      "depth": "complete",
+      "beginner": false,
+      "coverIssueId": 49491,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-19-original-sin/",
+      "sourceSection": "Original Sin Issue By Issue Reading List",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "original_sin.json",
+      "expect": 56,
+      "timeline": 2014,
+      "sourceFile": "original-sin.md"
     },
     {
       "id": "axis",

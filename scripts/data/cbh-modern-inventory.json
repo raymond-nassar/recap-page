@@ -453,13 +453,13 @@
     "guideType": "event",
     "window": "Q3",
     "disposition": "new-order",
-    "reason": "Blocked: complete overlap found 15 shared issues with heroic-age-avengers, with no approved disposition",
+    "reason": "The 154-row order and its relationships, including the heroic-age-avengers overlap, were approved in the 2026-12-08 re-signing review, so the order is prepared for authoring.",
     "sourceRetrievedAt": "2026-08-21",
     "overlapIds": [
       "heroic-age-avengers"
     ],
     "catalogIds": [],
-    "deliveryStatus": "blocked"
+    "deliveryStatus": "ready"
   },
   {
     "position": 29,
@@ -485,13 +485,13 @@
     "guideType": "event",
     "window": "Q3",
     "disposition": "new-order",
-    "reason": "Blocked: complete overlap found 17 shared issues with heroic-age-avengers, with no approved disposition",
+    "reason": "The 74-row order and its relationships, including the heroic-age-avengers overlap, were approved in the 2026-12-08 re-signing review, so the order is prepared for authoring.",
     "sourceRetrievedAt": "2026-08-21",
     "overlapIds": [
       "heroic-age-avengers"
     ],
     "catalogIds": [],
-    "deliveryStatus": "blocked"
+    "deliveryStatus": "ready"
   },
   {
     "position": 31,
@@ -537,14 +537,14 @@
     "guideType": "event",
     "window": "Q4",
     "disposition": "new-order",
-    "reason": "Blocked: complete overlap found 1 shared issue with heroic-age-avengers and 1 with spider-man-best-of, with no approved disposition",
+    "reason": "The 25-row order and its relationships, including the heroic-age-avengers and spider-man-best-of overlaps, were approved in the 2026-12-08 re-signing review, so the order is prepared for authoring.",
     "sourceRetrievedAt": "2026-08-21",
     "overlapIds": [
       "heroic-age-avengers",
       "spider-man-best-of"
     ],
     "catalogIds": [],
-    "deliveryStatus": "blocked"
+    "deliveryStatus": "ready"
   },
   {
     "position": 34,
@@ -568,7 +568,7 @@
     "guideType": "event",
     "window": "Q4",
     "disposition": "new-order",
-    "reason": "Blocked: complete overlap found 6 shared issues with each Hickman order and 2 with the final Spider-Verse peer, with no approved disposition",
+    "reason": "The 56-row order and its relationships, including the Hickman and spider-verse overlaps, were approved in the 2026-12-08 re-signing review, so the order is prepared for authoring.",
     "sourceRetrievedAt": "2026-08-21",
     "overlapIds": [
       "hickman-full",
@@ -576,7 +576,7 @@
       "spider-verse"
     ],
     "catalogIds": [],
-    "deliveryStatus": "blocked"
+    "deliveryStatus": "ready"
   },
   {
     "position": 36,
