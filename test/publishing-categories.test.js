@@ -30,6 +30,10 @@ const modernPeriods = PUBLISHING_CATEGORIES.filter((category) => category.parent
 // Disassembled and Siege lists (#1626) add three more dated lists there, in 2004 and 2010.
 // The Comic Book Herald essential trades page is dated 1961 and its 1980s page 1980, so Silver and
 // Bronze gain one each; its cosmic page names no year and stays undated.
+// The 5.3.0 batch dates thirteen more: six events (Decimation and Fear Itself in the event era;
+// Avengers vs. X-Men, Age of Ultron, Infinity and Original Sin in Marvel NOW) and seven guides
+// (Wolverine 1982 in Bronze; Thanos Quest in Copper; Weapon X, Future Imperfect and Wolverine #100
+// in Early Modern; Inhumans 1998 and Ultron Unlimited in Marvel Knights). Its creator runs are undated.
 const storylines = installmentStorylineIds.length;
 
 const one = (year, type = 'event') => ({
@@ -116,8 +120,8 @@ test('every shared year belongs to the later period and never to both', () => {
 test('the shipped dated catalog partitions once by age and once by Modern subperiod', () => {
   const dated = stories.filter((story) => storyYear(story) !== null);
   const modern = publishingCategoryStories(stories, 'modern');
-  assert.equal(dated.length, 270 + storylines);
-  assert.equal(modern.length, 241 + storylines);
+  assert.equal(dated.length, 283 + storylines);
+  assert.equal(modern.length, 252 + storylines);
 
   for (const story of dated) {
     assert.equal(
@@ -144,8 +148,8 @@ test('the shipped dated catalog partitions once by age and once by Modern subper
       .reduce((sum, story) => sum + story.lists.length, 0),
     0,
   );
-  assert.equal(topLists, 270 + storylines);
-  assert.equal(periodLists, 241 + storylines);
+  assert.equal(topLists, 283 + storylines);
+  assert.equal(periodLists, 252 + storylines);
 });
 
 test('undated stories are not guessed into any publishing category', () => {
@@ -167,16 +171,16 @@ test('publishing categories cross canonical shelves without changing shelf owner
 test('only populated publishing categories are available and counts use Reading Lists', () => {
   const ages = availablePublishingCategories(stories);
   assert.deepEqual(ages.map(({ key }) => key), ['silver', 'bronze', 'copper', 'modern']);
-  assert.deepEqual(ages.map(({ count }) => count), [5, 12, 12, 241 + storylines]);
+  assert.deepEqual(ages.map(({ count }) => count), [5, 13, 13, 252 + storylines]);
 
   const periods = availablePublishingCategories(stories, 'modern');
   assert.deepEqual(
     periods.map(({ key, count }) => [key, count]),
     [
-      ['early-modern', 18],
-      ['marvel-knights-heroes-return', 82],
-      ['event-era', 48 + storylines],
-      ['marvel-now', 11],
+      ['early-modern', 21],
+      ['marvel-knights-heroes-return', 84],
+      ['event-era', 50 + storylines],
+      ['marvel-now', 15],
       ['all-new-all-different', 13],
       ['fresh-start', 19],
       ['current', 50],
@@ -188,26 +192,26 @@ test('only populated publishing categories are available and counts use Reading 
 
 test('the Marvel Ages gateway groups populated leaves without double-counting Modern', () => {
   const groups = publishingAgeGroups(stories);
-  assert.equal(groups.count, 270 + storylines);
+  assert.equal(groups.count, 283 + storylines);
   assert.equal(groups.stories.reduce(
     (total, story) => total + story.lists.length,
     0,
   ), groups.count);
   assert.deepEqual(
     groups.earlier.map(({ key, count }) => [key, count]),
-    [['silver', 5], ['bronze', 12], ['copper', 12]],
+    [['silver', 5], ['bronze', 13], ['copper', 13]],
   );
   assert.deepEqual(
     [groups.modern?.key, groups.modern?.count],
-    ['modern', 241 + storylines],
+    ['modern', 252 + storylines],
   );
   assert.deepEqual(
     groups.modernChildren.map(({ key, count }) => [key, count]),
     [
-      ['early-modern', 18],
-      ['marvel-knights-heroes-return', 82],
-      ['event-era', 48 + storylines],
-      ['marvel-now', 11],
+      ['early-modern', 21],
+      ['marvel-knights-heroes-return', 84],
+      ['event-era', 50 + storylines],
+      ['marvel-now', 15],
       ['all-new-all-different', 13],
       ['fresh-start', 19],
       ['current', 50],
