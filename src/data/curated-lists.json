@@ -7340,7 +7340,7 @@
         "X-Men of Apocalypse",
         "Comic Book Herald"
       ],
-      "expect": 262,
+      "expect": 258,
       "coverIssueId": 12386,
       "universeIds": [
         "age-of-apocalypse"
@@ -8236,7 +8236,7 @@
         "Comic Book Herald",
         "best-of"
       ],
-      "expect": 67,
+      "expect": 71,
       "timeline": null
     },
     {
