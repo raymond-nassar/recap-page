@@ -112,6 +112,16 @@ const DOOM_REVIEW_FILES = [
   'scripts/data/owner-packets/one-world-under-doom.json',
   'scripts/data/owner-mappings/one-world-under-doom.json',
 ];
+const ROUND_2B_REVIEW_SESSION = '55cc2aff-4ee1-4e4e-' + 'ab35-16b0fe8029d1';
+const ROUND_2B_REVIEW_FILES = [
+  'daredevil-by-frank-miller',
+  'fantastic-four-by-john-byrne',
+  'new-avengers-2004-by-brian-michael-bendis',
+  'new-avengers-2010-by-brian-michael-bendis',
+  'punisher-by-garth-ennis',
+  'ultimate-comics-spider-man-by-brian-michael-bendis',
+  'ultimate-spider-man-by-brian-michael-bendis',
+].map((id) => `scripts/data/curated-source-ledgers/${id}.json`);
 const STORE_PUBLISHER_FILES = [
   'docs/MICROSOFT_STORE.md',
   'docs/MICROSOFT_STORE_SUBMISSION.md',
@@ -142,6 +152,10 @@ export const ALLOWED = new Map([
   ...DOOM_REVIEW_FILES.map((file) => [
     `${file}|a session or workspace identifier|${DOOM_REVIEW_SESSION}`,
     'the exact coordinator identity bound into the approved One World Under Doom source and relationship review',
+  ]),
+  ...ROUND_2B_REVIEW_FILES.map((file) => [
+    `${file}|a session or workspace identifier|${ROUND_2B_REVIEW_SESSION}`,
+    'the exact reviewer session recorded inside the signed round 2b creator-run relationship review',
   ]),
   ...STORE_PUBLISHER_FILES.map((file) => [
     `${file}|a session or workspace identifier|${STORE_PUBLISHER}`,

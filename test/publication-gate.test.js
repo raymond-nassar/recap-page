@@ -344,6 +344,44 @@ test('the approved Doom reviewer identity is allowed only in its two provenance 
   assert.deepEqual([...elsewhere.keys()], [pattern], 'the reviewer identity is not allowed in other Doom artifacts');
 });
 
+test('the round 2b reviewer identity is allowed only in its seven signed creator-run ledgers', () => {
+  const session = '55cc2aff-4ee1-4e4e-' + 'ab35-16b0fe8029d1';
+  const files = [
+    'daredevil-by-frank-miller',
+    'fantastic-four-by-john-byrne',
+    'new-avengers-2004-by-brian-michael-bendis',
+    'new-avengers-2010-by-brian-michael-bendis',
+    'punisher-by-garth-ennis',
+    'ultimate-comics-spider-man-by-brian-michael-bendis',
+    'ultimate-spider-man-by-brian-michael-bendis',
+  ].map((id) => `scripts/data/curated-source-ledgers/${id}.json`);
+  const pattern = 'a session or workspace identifier';
+  const expected = files.map((file) => `${file}|${pattern}|${session}`).sort();
+  const actual = [...ALLOWED.keys()]
+    .filter((key) => key.split('|')[1] === pattern && key.split('|')[2] === session)
+    .sort();
+  assert.deepEqual(actual, expected, 'the reviewer identity has only its seven signed ledger sites');
+
+  const credential = 'token' + " = 'a-real-looking-credential-value'";
+  for (const file of files) {
+    const accepted = new Map();
+    findings(file, session, accepted);
+    assert.equal(accepted.size, 0, `${file}: signed relationship review provenance`);
+
+    const rejected = new Map();
+    findings(file, '00000000-0000-4000-8000-0000000000' + '04', rejected);
+    assert.deepEqual([...rejected.keys()], [pattern], `${file}: other identifiers remain findings`);
+
+    const secret = new Map();
+    findings(file, credential, secret);
+    assert.deepEqual([...secret.keys()], ['a secret assigned in code'], `${file}: credentials remain findings`);
+  }
+
+  const elsewhere = new Map();
+  findings('scripts/data/curated-source-ledgers/captain-america-by-ed-brubaker.json', session, elsewhere);
+  assert.deepEqual([...elsewhere.keys()], [pattern], 'the reviewer identity is not allowed in other ledgers');
+});
+
 test('Android reader identifier allowances are exact public or synthetic fixtures, not file exemptions', () => {
   const publicDrn = '03baf094-d1bf-4eb6-8533-' + '0840ebc0d0b9';
   const fixtureDrn = '00000000-0000-4000-8000-' + '000000000099';
