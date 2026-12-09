@@ -13623,13 +13623,25 @@
       "description": "Frank Miller writes and draws Daredevil, adding Elektra, the Hand and Bullseye's rivalry, then returns for Born Again.",
       "type": "creator-run",
       "depth": "selected",
+      "storyTypes": [
+        "martial-arts",
+        "crime-noir"
+      ],
       "beginner": false,
       "sourceFile": "daredevil-by-frank-miller.md",
       "sourceOrigin": "Selected by the Recap Page team",
       "sourceLicense": null,
       "out": "daredevil_by_frank_miller.json",
-      "characters": [],
-      "keywords": [],
+      "characters": [
+        "Daredevil",
+        "Elektra",
+        "Bullseye"
+      ],
+      "keywords": [
+        "Frank Miller",
+        "Born Again",
+        "The Hand"
+      ],
       "timeline": null
     },
     {
@@ -13638,13 +13650,25 @@
       "description": "John Byrne's run takes the Fantastic Four from Galactus's hunger to She-Hulk joining the team.",
       "type": "creator-run",
       "depth": "selected",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "writers": [
+        "John Byrne"
+      ],
       "beginner": false,
       "sourceFile": "fantastic-four-by-john-byrne.md",
       "sourceOrigin": "Selected by the Recap Page team",
       "sourceLicense": null,
       "out": "fantastic_four_by_john_byrne.json",
-      "characters": [],
-      "keywords": [],
+      "characters": [
+        "Fantastic Four",
+        "Galactus",
+        "She-Hulk"
+      ],
+      "keywords": [
+        "John Byrne"
+      ],
       "timeline": null
     },
     {
@@ -13653,13 +13677,26 @@
       "description": "After the Avengers fall apart, Captain America and Iron Man gather a new team whose secrets lead into Civil War and the Skrull invasion.",
       "type": "creator-run",
       "depth": "selected",
+      "storyTypes": [
+        "political",
+        "espionage"
+      ],
       "beginner": false,
       "sourceFile": "new-avengers-2004-by-brian-michael-bendis.md",
       "sourceOrigin": "Selected by the Recap Page team",
       "sourceLicense": null,
       "out": "new_avengers_2004_by_brian_michael_bendis.json",
-      "characters": [],
-      "keywords": [],
+      "characters": [
+        "Avengers",
+        "Captain America",
+        "Iron Man",
+        "Skrulls"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "Civil War",
+        "Skrull invasion"
+      ],
       "timeline": null
     },
     {
@@ -13668,13 +13705,23 @@
       "description": "Luke Cage leads his own team of Avengers, protecting New York while raising a family with Jessica Jones.",
       "type": "creator-run",
       "depth": "selected",
+      "storyTypes": [
+        "everyday-life"
+      ],
       "beginner": false,
       "sourceFile": "new-avengers-2010-by-brian-michael-bendis.md",
       "sourceOrigin": "Selected by the Recap Page team",
       "sourceLicense": null,
       "out": "new_avengers_2010_by_brian_michael_bendis.json",
-      "characters": [],
-      "keywords": [],
+      "characters": [
+        "Avengers",
+        "Luke Cage",
+        "Jessica Jones"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "New York"
+      ],
       "timeline": null
     },
     {
@@ -13683,13 +13730,30 @@
       "description": "Frank Castle returns to New York for a dark, often funny war on organized crime.",
       "type": "creator-run",
       "depth": "selected",
+      "storyTypes": [
+        "crime-noir",
+        "comedy"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Garth Ennis"
+      ],
       "beginner": false,
       "sourceFile": "punisher-by-garth-ennis.md",
       "sourceOrigin": "Selected by the Recap Page team",
       "sourceLicense": null,
       "out": "punisher_by_garth_ennis.json",
-      "characters": [],
-      "keywords": [],
+      "characters": [
+        "Punisher",
+        "Frank Castle"
+      ],
+      "keywords": [
+        "Garth Ennis",
+        "New York",
+        "organized crime"
+      ],
       "timeline": null
     },
     {
@@ -13698,13 +13762,22 @@
       "description": "Teenager Miles Morales gains spider powers and takes up the name Spider-Man.",
       "type": "creator-run",
       "depth": "selected",
+      "storyTypes": [
+        "coming-of-age"
+      ],
       "beginner": false,
       "sourceFile": "ultimate-comics-spider-man-by-brian-michael-bendis.md",
       "sourceOrigin": "Selected by the Recap Page team",
       "sourceLicense": null,
       "out": "ultimate_comics_spider_man_by_brian_michael_bendis.json",
-      "characters": [],
-      "keywords": [],
+      "characters": [
+        "Miles Morales",
+        "Spider-Man"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "Ultimate Comics"
+      ],
       "timeline": null
     },
     {
@@ -13713,13 +13786,24 @@
       "description": "Teenage Peter Parker becomes Spider-Man in a fresh universe, balancing school, Mary Jane and his first villains.",
       "type": "creator-run",
       "depth": "selected",
+      "storyTypes": [
+        "coming-of-age",
+        "everyday-life"
+      ],
       "beginner": false,
       "sourceFile": "ultimate-spider-man-by-brian-michael-bendis.md",
       "sourceOrigin": "Selected by the Recap Page team",
       "sourceLicense": null,
       "out": "ultimate_spider_man_by_brian_michael_bendis.json",
-      "characters": [],
-      "keywords": [],
+      "characters": [
+        "Spider-Man",
+        "Peter Parker",
+        "Mary Jane Watson"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "Ultimate Spider-Man"
+      ],
       "timeline": null
     },
     {
@@ -13778,14 +13862,26 @@
       "description": "Ed Brubaker and artist Steve Epting bring Bucky Barnes back into Steve Rogers' life as the Winter Soldier. This list follows Bucky from Steve's wartime partner to the man who carries his shield.",
       "type": "creator-run",
       "depth": "partial",
+      "storyTypes": [
+        "war"
+      ],
       "beginner": false,
       "sourceFile": "captain-america-by-ed-brubaker.md",
       "sourcePage": "https://www.comicbookherald.com/captain-america-reading-order-modern-marvel-era/",
       "sourceOrigin": "Comic Book Herald",
       "sourceLicense": null,
       "out": "captain_america_by_ed_brubaker.json",
-      "characters": [],
-      "keywords": [],
+      "characters": [
+        "Captain America",
+        "Steve Rogers",
+        "Bucky Barnes",
+        "Winter Soldier"
+      ],
+      "keywords": [
+        "Ed Brubaker",
+        "Steve Epting",
+        "Winter Soldier"
+      ],
       "timeline": null,
       "expect": 115
     }
