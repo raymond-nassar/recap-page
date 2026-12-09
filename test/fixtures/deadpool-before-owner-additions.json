@@ -1,0 +1,220 @@
+{
+  "captureSha256": "1927f9a8c8715a655d7bc707ef0ce84c656d5bd6a0793afd9ed932fc053d1460",
+  "sourceCommit": "6c218f01a45ddb62ff81c7a90d59a50327cdfb0d",
+  "manifestEntry": {
+    "id": "deadpool-best-of",
+    "name": "The Best Deadpool Comics To Start With!",
+    "description": "Deadpool, the mercenary who never stops talking, jokes his way through two decades of solo runs, a team-up with Cable and a spree that kills the Marvel Universe. Circle Chase and Deadpool (1997) lead to Cable & Deadpool, the 2008 run, Merc with a Mouth, Uncanny X-Force and the 2012 series. Killustrated, Kills Deadpool, Kills the Marvel Universe and Night of the Living Deadpool close it.",
+    "type": "character-run",
+    "spotlightKind": "best-of",
+    "depth": "essential",
+    "storyTypes": [
+      "comedy"
+    ],
+    "beginner": true,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "deadpool-best-of.md",
+    "sourcePage": "https://www.comicbookherald.com/deadpool-reading-order/",
+    "sourceSection": "The Best Deadpool Comics To Start With!",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "deadpool_best_of.json",
+    "characters": [
+      "Deadpool",
+      "Cable",
+      "Wolverine",
+      "Spider-Man",
+      "X-Force",
+      "Lady Deadpool"
+    ],
+    "keywords": [
+      "Comic Book Herald",
+      "best-of",
+      "Deadpool",
+      "Cable",
+      "Wolverine"
+    ],
+    "expect": 38,
+    "timeline": null,
+    "coverIssueId": 8462
+  },
+  "catalogEntry": {
+    "id": "deadpool-best-of",
+    "file": "deadpool_best_of.json",
+    "name": "The Best Deadpool Comics To Start With!",
+    "description": "Deadpool, the mercenary who never stops talking, jokes his way through two decades of solo runs, a team-up with Cable and a spree that kills the Marvel Universe. Circle Chase and Deadpool (1997) lead to Cable & Deadpool, the 2008 run, Merc with a Mouth, Uncanny X-Force and the 2012 series. Killustrated, Kills Deadpool, Kills the Marvel Universe and Night of the Living Deadpool close it.",
+    "type": "character-run",
+    "depth": "essential",
+    "spotlightKind": "best-of",
+    "storyTypes": [
+      "comedy"
+    ],
+    "writers": [
+      "Cullen Bunn"
+    ],
+    "count": 38,
+    "placeholderCount": 0,
+    "emptyRecordCount": 0,
+    "collections": 8,
+    "characters": [
+      "Deadpool",
+      "Cable",
+      "Wolverine",
+      "Spider-Man",
+      "X-Force",
+      "Lady Deadpool"
+    ],
+    "keywords": [
+      "Comic Book Herald",
+      "best-of",
+      "Deadpool",
+      "Cable",
+      "Wolverine"
+    ],
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "beginner": true,
+    "timeline": null,
+    "coverIssueId": 8462,
+    "cover": {
+      "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/e0/4f20226fb8142",
+      "ext": "jpg"
+    },
+    "source": "https://www.comicbookherald.com/deadpool-reading-order/",
+    "sourceSection": "The Best Deadpool Comics To Start With!",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "updatedAt": "2026-09-03T16:22:51.603Z"
+  },
+  "issueIds": [
+    "8462",
+    "8473",
+    "8484",
+    "8495",
+    "8471",
+    "8478",
+    "8453",
+    "8454",
+    "8455",
+    "430",
+    "479",
+    "644",
+    "22021",
+    "22019",
+    "22348",
+    "27873",
+    "27798",
+    "27799",
+    "32573",
+    "32581",
+    "43797",
+    "43801",
+    "46862",
+    "46863",
+    "46864",
+    "46865",
+    "47678",
+    "47679",
+    "47680",
+    "47681",
+    "41553",
+    "41552",
+    "41551",
+    "41554",
+    "49101",
+    "49102",
+    "49103",
+    "49104"
+  ],
+  "payloadSha256": "0afa6b6e39c15dd473c6a1b5b01a74d37432fc9f4470a8173ee457cd327d5185",
+  "itemVectorSha256": "bb8868e37526314182ce1cbba29fd547fa5554ab33c6131ddf95a04c0d1d9c6a",
+  "readingNote": "We added seven comics to Comic Book Herald's picks to finish three stories.",
+  "additions": [
+    {
+      "issueId": 8456,
+      "afterSourcePosition": 9,
+      "guidePosition": 10
+    },
+    {
+      "issueId": 32585,
+      "afterSourcePosition": 20,
+      "guidePosition": 22
+    },
+    {
+      "issueId": 32586,
+      "afterSourcePosition": 20,
+      "guidePosition": 23
+    },
+    {
+      "issueId": 44870,
+      "afterSourcePosition": 24,
+      "guidePosition": 26
+    },
+    {
+      "issueId": 46038,
+      "afterSourcePosition": 24,
+      "guidePosition": 27
+    },
+    {
+      "issueId": 46040,
+      "afterSourcePosition": 24,
+      "guidePosition": 28
+    },
+    {
+      "issueId": 46042,
+      "afterSourcePosition": 24,
+      "guidePosition": 29
+    }
+  ],
+  "composedIssueIds": [
+    "8462",
+    "8473",
+    "8484",
+    "8495",
+    "8471",
+    "8478",
+    "8453",
+    "8454",
+    "8455",
+    "8456",
+    "430",
+    "479",
+    "644",
+    "22021",
+    "22019",
+    "22348",
+    "27873",
+    "27798",
+    "27799",
+    "32573",
+    "32581",
+    "32585",
+    "32586",
+    "43797",
+    "43801",
+    "44870",
+    "46038",
+    "46040",
+    "46042",
+    "46862",
+    "46863",
+    "46864",
+    "46865",
+    "47678",
+    "47679",
+    "47680",
+    "47681",
+    "41553",
+    "41552",
+    "41551",
+    "41554",
+    "49101",
+    "49102",
+    "49103",
+    "49104"
+  ],
+  "composedVectorDigest": "820d8090aaa60c037c1001997acdf030e5bc873275e01cdd50e5c39b54d27058"
+}

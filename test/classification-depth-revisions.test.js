@@ -11,6 +11,7 @@ import { descriptionManifestAtReview } from './helpers/reading-list-correction-h
 import {
   historicalReadingChoiceCatalogEntry, historicalSpiderManSelectionLibraryDigest,
 } from './helpers/reading-choice-history.mjs';
+import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from './helpers/deadpool-additions-history.mjs';
 
 const json = async (file) => JSON.parse(await readFile(new URL(`../${file}`, import.meta.url), 'utf8'));
 const record = await json('scripts/data/classification-depth-revision.json');
@@ -96,7 +97,12 @@ test('historical review reconstruction preserves other changes and current appro
     'loki', 'magneto', 'moon-knight', 'sinister-six', 'venom', 'wolverine'].map((id) => `${id}-best-of`);
   const later = ['x-men-red-2022', 'doom-2024', 'fantastic-four-by-ryan-north',
     'ultimate-spider-man-2024', 'the-ultimates-by-deniz-camp', 'aliens-vs-avengers'];
-  const library = await loadLibrarySnapshot();
+  const snapshot = await loadLibrarySnapshot();
+  const library = {
+    ...snapshot,
+    manifest: beforeDeadpoolAdditionsManifest(snapshot.manifest),
+    orderIssueIds: beforeDeadpoolAdditionsOrders(snapshot.orderIssueIds),
+  };
   const current = spotlightDescriptionLayer.undoManifest(retiredServiceDescriptionLayer.undoManifest(library.manifest));
   const old = depthRevisions.undoManifest(current);
   const excluded = [...ids, ...later];

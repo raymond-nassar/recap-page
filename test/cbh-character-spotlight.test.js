@@ -41,6 +41,7 @@ import {
   loadHistoricalReadingChoiceLibrary,
   historicalReadingChoiceManifest,
 } from './helpers/reading-choice-history.mjs';
+import { beforeDeadpoolAdditionsPayloadText } from './helpers/deadpool-additions-history.mjs';
 import { descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -3028,13 +3029,25 @@ test('the Deadpool Best of guide preserves its source groups, repeats, MAX exclu
   assert.deepEqual(mapping.sourceGapResolutions, packet.sourceGapResolutions);
   assert.equal(mapping.sourceGaps, undefined);
   assert.deepEqual(sourcePositionsForPacket(packet), mapping.rows.map((row) => row.sourcePosition));
-  assert.equal(generated.count, 38);
+  // The live guide composes the owner's seven additions after the reviewed 38 source rows; the
+  // historical replay removes exactly those and must reproduce the sealed pre-addition payload.
+  assert.equal(generated.count, 45);
+  assert.equal(parseChecklist(markdown).entries.length, 45);
+  const sealed = JSON.parse(beforeDeadpoolAdditionsPayloadText(JSON.stringify(generated)));
+  assert.equal(sealed.count, 38);
+  assert.equal(sealed.items.length, 38);
+  assert.deepEqual(sealed.items.map((item) => String(item.issueId)),
+    mapping.rows.map((row) => String(row.selectedIssueId)));
   assert.equal(generated.placeholders, 0);
   assert.deepEqual(generated.unresolved, []);
   assert.ok(generated.items.every((item) => !item.title.startsWith('Deadpool MAX')));
-  assert.equal(parseChecklist(markdown).entries.length, 38);
   assert.equal(report.candidateCount, 38);
-  assert.equal(report.comparisonCount, 138);
+  assert.equal(report.comparisonCount, 224);
+  assert.equal(report.libraryDigest, '4efdd7caa17e18dbb9505b82c0213f7097bf2f4b1cfaec277fce68f9466b19e0');
+  assert.equal(report.reportDigest, 'c9e6ed4fc31ae7765e2ffcfd93c541e35f8ca7f9f3074fa44c73eb2bea3d0e4a');
+  assert.equal(mapping.relationshipReview.reportDigest, report.reportDigest);
+  assert.equal(mapping.relationshipReview.approvalDigest,
+    '8288ac03a6914cfbad5bdae43dcaddd2c4f60a6cf3f22cd36f5f9da18e64d291');
   assert.deepEqual(
     report.comparisons.find((comparison) => comparison.orderId === 'guardians-of-the-galaxy-reading-order'),
     {
