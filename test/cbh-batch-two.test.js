@@ -120,6 +120,7 @@ test('batch two preserves the approved queue, exact substitutions, and catalog c
       'secret-war',
       'house-of-m',
       'house-of-m-essential',
+      'decimation',
       'spider-man-the-other',
       'planet-hulk',
       'civil-war',

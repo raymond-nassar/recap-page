@@ -514,37 +514,49 @@
     },
     {
       "id": "x-men-red-2022",
-      "insertionAnchor": { "beforeId": "judgment-day" },
+      "insertionAnchor": {
+        "beforeId": "judgment-day"
+      },
       "rowCount": 18,
       "surface": "modern-timeline"
     },
     {
       "id": "fantastic-four-by-ryan-north",
-      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "insertionAnchor": {
+        "beforeId": "blood-hunt"
+      },
       "rowCount": 33,
       "surface": "creators"
     },
     {
       "id": "ultimate-spider-man-2024",
-      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "insertionAnchor": {
+        "beforeId": "blood-hunt"
+      },
       "rowCount": 24,
       "surface": "creators"
     },
     {
       "id": "the-ultimates-by-deniz-camp",
-      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "insertionAnchor": {
+        "beforeId": "blood-hunt"
+      },
       "rowCount": 24,
       "surface": "creators"
     },
     {
       "id": "doom-2024",
-      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "insertionAnchor": {
+        "beforeId": "blood-hunt"
+      },
       "rowCount": 1,
       "surface": "creators"
     },
     {
       "id": "aliens-vs-avengers",
-      "insertionAnchor": { "beforeId": "blood-hunt" },
+      "insertionAnchor": {
+        "beforeId": "blood-hunt"
+      },
       "rowCount": 4,
       "surface": "creators"
     },
@@ -710,6 +722,54 @@
       },
       "rowCount": 115,
       "surface": "creators"
+    },
+    {
+      "id": "infinity",
+      "insertionAnchor": {
+        "beforeId": "x-men-battle-of-the-atom"
+      },
+      "rowCount": 86,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "decimation",
+      "insertionAnchor": {
+        "beforeId": "spider-man-the-other"
+      },
+      "rowCount": 57,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "age-of-ultron",
+      "insertionAnchor": {
+        "beforeId": "avengers-enemy-within"
+      },
+      "rowCount": 25,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "avengers-vs-x-men",
+      "insertionAnchor": {
+        "beforeId": "minimum-carnage"
+      },
+      "rowCount": 74,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "fear-itself",
+      "insertionAnchor": {
+        "beforeId": "x-men-schism"
+      },
+      "rowCount": 154,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "original-sin",
+      "insertionAnchor": {
+        "beforeId": "axis"
+      },
+      "rowCount": 56,
+      "surface": "modern-timeline"
     }
   ]
 }
