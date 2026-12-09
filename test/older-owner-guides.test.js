@@ -10,6 +10,7 @@ import { prepareOwnerGuideIdentityUpdate } from '../scripts/lib/owner-guide.mjs'
 import { readOwnerGuideRegistry } from '../scripts/lib/owner-guide-registry.mjs';
 import { assertCbhBaselinePayload } from '../scripts/lib/owner-cbh-baseline.mjs';
 import { hasDedicatedCbhOwnerScenario } from '../scripts/browser-owner-guide.mjs';
+import { beforePublishedCorrectionText } from './helpers/published-correction-history.mjs';
 
 const read = (file) => readFile(new URL(`../${file}`, import.meta.url), 'utf8');
 const json = async (file) => JSON.parse(await read(file));
@@ -97,7 +98,10 @@ test('the five CBH owner registrations preserve exact historical captures and ev
     const payloadFile = Object.keys(contract.cbhBaseline.files).find((file) =>
       file.startsWith('src/data/') && file.endsWith('.json'));
     const markdownFile = `src/data/orders/${id}.md`;
-    const payload = await json(payloadFile);
+    // Item F's pinned plans changed the Age of Apocalypse payload and checklist after this capture,
+    // so both are read as published before item F; the other four pass through unchanged.
+    const payload = JSON.parse(beforePublishedCorrectionText(payloadFile, await read(payloadFile)));
+    const markdownText = beforePublishedCorrectionText(markdownFile, await read(markdownFile));
     const original = JSON.parse(historicalText(contract.cbhBaseline.sourceCommit, payloadFile));
     const mapping = await json(`scripts/data/owner-mappings/${id}.json`);
     const additions = new Map(mapping.rows.filter((row) =>
@@ -119,12 +123,12 @@ test('the five CBH owner registrations preserve exact historical captures and ev
       const position = /<!-- mrt:source-occurrence=(\d+) -->/.exec(line);
       return position ? [[Number(position[1]), line]] : [];
     }));
-    const inverseMarkdown = (await read(markdownFile)).replace(/\r\n/g, '\n').split('\n').map((line) => {
+    const inverseMarkdown = markdownText.replace(/\r\n/g, '\n').split('\n').map((line) => {
       const position = /<!-- mrt:source-occurrence=(\d+) -->/.exec(line);
       return position && additions.has(Number(position[1])) ? originalLines.get(Number(position[1])) : line;
     }).join('\n');
     assert.equal(inverseMarkdown, originalMarkdown, 'Every unmodified checklist line must survive.');
-    assertCbhBaselinePayload(contract, mapping, payload, await read(markdownFile));
+    assertCbhBaselinePayload(contract, mapping, payload, markdownText);
     for (const [file, expected] of Object.entries(contract.cbhBaseline.files)) {
       assert.equal(hash(historicalText(contract.cbhBaseline.sourceCommit, file)), expected, file);
       if (file !== payloadFile && file !== markdownFile) assert.equal(await textHash(file), expected, file);
