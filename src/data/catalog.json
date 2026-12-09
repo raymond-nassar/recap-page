@@ -8864,7 +8864,7 @@
         "marvel-knights-to-planet-x-73"
       ],
       "count": 1272,
-      "placeholderCount": 726,
+      "placeholderCount": 725,
       "emptyRecordCount": 2,
       "collections": 0,
       "characters": [
@@ -8891,7 +8891,7 @@
       "source": "https://www.comicbookherald.com/wolverine-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-12-01T09:45:11.413Z"
+      "updatedAt": "2026-12-09T09:32:42.506Z"
     },
     {
       "id": "hope-summers-reading-order",
@@ -9720,10 +9720,10 @@
         "messiah-war",
         "age-of-apocalypse-selected-stories"
       ],
-      "count": 262,
-      "placeholderCount": 12,
+      "count": 258,
+      "placeholderCount": 0,
       "emptyRecordCount": 0,
-      "ownerConfirmedIdentityCount": 4,
+      "ownerConfirmedIdentityCount": 12,
       "collections": 12,
       "characters": [
         "Apocalypse",
@@ -9764,7 +9764,7 @@
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/age-of-apocalypse-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-10-22T22:50:39.538Z"
+      "updatedAt": "2026-12-09T09:32:42.506Z"
     },
     {
       "id": "xmen-silver-age",
@@ -9841,8 +9841,9 @@
         "mutant-massacre"
       ],
       "count": 258,
-      "placeholderCount": 2,
+      "placeholderCount": 0,
       "emptyRecordCount": 0,
+      "ownerConfirmedIdentityCount": 2,
       "collections": 0,
       "characters": [
         "X-Men",
@@ -9882,7 +9883,7 @@
       "source": "https://www.comicbookherald.com/chris-claremont-era-x-men-reading-order-guide/",
       "sourceOrigin": "Based on a reader's outline and Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-11-21T08:17:12.502Z"
+      "updatedAt": "2026-12-09T09:32:42.506Z"
     },
     {
       "id": "shadow-king-reading-order",
@@ -11008,10 +11009,11 @@
       "contains": [
         "weapon-x-1991"
       ],
-      "count": 67,
+      "count": 71,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
-      "collections": 9,
+      "ownerConfirmedIdentityCount": 4,
+      "collections": 10,
       "characters": [
         "Wolverine"
       ],
@@ -11040,7 +11042,7 @@
       "source": "https://www.comicbookherald.com/best-wolverine-comics/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-12-05T03:51:31.990Z"
+      "updatedAt": "2026-12-09T09:32:42.506Z"
     },
     {
       "id": "scarlet-witch-best-of",
