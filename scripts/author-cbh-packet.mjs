@@ -359,7 +359,11 @@ export function selectedIssueIds(mapping) {
 
 export function mappedIssueCheckbox(row, { findOnly = false } = {}) {
   if (findOnly) return findOnlyChecklistLine(row);
-  const annotation = `<!-- mrt:source-occurrence=${row.sourcePosition} -->`;
+  // Vendoring reads owner confirmation only from this marker, so a row written without it is
+  // looked up at the provider as if its identity came from there.
+  const evidence = row.identityEvidenceKind === 'owner-confirmed-identity'
+    ? ' <!-- mrt:identity-evidence=owner-confirmed-identity -->' : '';
+  const annotation = `<!-- mrt:source-occurrence=${row.sourcePosition} -->${evidence}`;
   const url = serviceIdentityFor(row)?.url ?? row.marvelIssueUrl;
   return `- [ ] [${escapeLinkText(checklistTitleForRow(row))} ${annotation}](${url})`;
 }

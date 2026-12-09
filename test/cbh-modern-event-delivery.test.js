@@ -276,3 +276,19 @@ test('both event checklists, payloads and timeline cards preserve the approved s
     }
   }
 });
+
+test('owner-confirmed event rows keep the marker that stops vendoring from looking them up', async () => {
+  const marked = (rows) => rows.filter((row) => row.identityEvidenceKind === 'owner-confirmed-identity')
+    .map((row) => Number(row.issueId));
+  for (const [id, expected] of [
+    ['infinity', [47849, 47850]],
+    ['decimation', [17203, 3209, 3417, 3532, 3980]],
+  ]) {
+    const { mapping } = await guideEvidence(id);
+    const confirmed = mapping.rows.filter((row) => row.identityEvidenceKind === 'owner-confirmed-identity');
+    assert.deepEqual(confirmed.map((row) => row.selectedIssueId).sort(), [...expected].sort(), id);
+    const entries = parseChecklist(buildMarkdown(mapping)).entries;
+    assert.deepEqual(marked(entries).sort(), [...expected].sort(), id);
+    assert.equal(entries.length - marked(entries).length, mapping.rows.length - confirmed.length, id);
+  }
+});
