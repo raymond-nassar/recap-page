@@ -372,7 +372,8 @@ test('the shipped Modern Timeline carries all chapters into the Avengers era', (
   assert.ok(['list:one-world-under-doom', 'list:captain-america-2025-our-secret-wars',
     'list:avengers-armageddon']
     .every((key) => latestSection.stories.some((story) => story.key === key)));
-  assert.equal(olderEvents.length, 39);
+  // Weapon X (1991), authored from round R, is the fortieth event dated before the timeline starts.
+  assert.equal(olderEvents.length, 40);
   assert.deepEqual(
     selectedStories.slice(0, 2).map(({ lists: [first] }) => [first.name, first.timeline]),
     [
@@ -411,7 +412,8 @@ test('the shipped Modern Timeline carries all chapters into the Avengers era', (
   assert.equal(selectedLists.some(({ id }) => id === MODERN_TIMELINE_FEATURED_ID), false);
   assert.deepEqual(
     excluded.map(({ id }) => id),
-    ['spider-man-identity-crisis', 'hunt-for-xavier', 'eighth-day', 'magneto-war', 'maximum-security', 'marvel-1602'],
+    ['spider-man-identity-crisis', 'hunt-for-xavier', 'eighth-day', 'magneto-war', 'avengers-ultron-unlimited',
+      'maximum-security', 'marvel-1602'],
   );
   assert.ok(excluded.every(({ id }) => periodIds.has(id)));
   assert.equal(datedSections[0].from, MODERN_TIMELINE_START_YEAR);
