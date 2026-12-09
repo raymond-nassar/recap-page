@@ -37,6 +37,13 @@
     "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
     "sourceLicense": null,
     "out": "avengers_vs_x_men.json",
+    "characters": [
+      "Avengers",
+      "X-Men",
+      "Phoenix",
+      "Cyclops",
+      "Iron Man"
+    ],
     "expect": 74,
     "timeline": 2012,
     "sourceFile": "avengers-vs-x-men.md"
@@ -798,5 +805,5 @@
       "manualSeriesSelectionApproved": false
     }
   ],
-  "packetDigest": "9c6e9afa3004178855baa879fe26f09b50c7358b6598815eb05968ff8819d6e4"
+  "packetDigest": "42e776c9b513ff589d983875a8d2bec78af7e82ff3cd89a30d0060c4af1bada2"
 }

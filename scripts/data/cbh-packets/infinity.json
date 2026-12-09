@@ -33,6 +33,11 @@
     "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
     "sourceLicense": null,
     "out": "infinity.json",
+    "characters": [
+      "Thanos",
+      "Avengers",
+      "Captain America"
+    ],
     "expect": 86,
     "timeline": 2013,
     "sourceFile": "infinity.md"
@@ -1044,7 +1049,7 @@
       "selectionNote": "The source names Iron Man #20.INH. Provider issue #20.1 is the candidate for the Inhumanity tie-in, rather than ordinary #20. Independent review required."
     }
   ],
-  "packetDigest": "f0003f7881554fe18a223c8ae544f7528bb270ef0e0e1e93a8f1d675e5059fc0",
+  "packetDigest": "d017ad22b4e8e8445e3e63966b379da6eb1f10de02f9e0a6db46c43170a4c771",
   "sourceGapResolutions": [
     {
       "sourcePosition": 12,

@@ -34,6 +34,12 @@
     "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
     "sourceLicense": null,
     "out": "original_sin.json",
+    "characters": [
+      "Watcher",
+      "Nick Fury",
+      "Captain America",
+      "Iron Man"
+    ],
     "expect": 56,
     "timeline": 2014,
     "sourceFile": "original-sin.md"
@@ -619,5 +625,5 @@
       "manualSeriesSelectionApproved": false
     }
   ],
-  "packetDigest": "04d3431bd26ea5a72aa97e7ba8f3858bf4204d7156116c8d96fb79985190df1b"
+  "packetDigest": "d5850894b63fef9bba94390aaeb4efdbed4665085888c66c99e3a94cdedddc35"
 }

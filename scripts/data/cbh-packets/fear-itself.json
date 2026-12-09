@@ -55,6 +55,10 @@
     "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
     "sourceLicense": null,
     "out": "fear_itself.json",
+    "characters": [
+      "Sin",
+      "Odin"
+    ],
     "expect": 154,
     "timeline": 2011,
     "sourceFile": "fear-itself.md"
@@ -1616,5 +1620,5 @@
       "manualSeriesSelectionApproved": false
     }
   ],
-  "packetDigest": "686196cc3acc4d2fc495925d6aed392af813c7f4103d3b343b800f202ff05514"
+  "packetDigest": "0baa105d0f19bf14a7799be402d34db1e3646f9d93ee2417773137fc774ead4f"
 }

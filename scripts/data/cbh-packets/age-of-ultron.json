@@ -30,6 +30,10 @@
     "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
     "sourceLicense": null,
     "out": "age_of_ultron.json",
+    "characters": [
+      "Ultron",
+      "Spider-Man"
+    ],
     "expect": 25,
     "timeline": 2013,
     "sourceFile": "age-of-ultron.md"
@@ -309,5 +313,5 @@
       "manualSeriesSelectionApproved": false
     }
   ],
-  "packetDigest": "e5b6ada673b0168af0b909eb035af02b1c76e374d4d007e8ce4a4b211659c3b5"
+  "packetDigest": "a54094b28441e219c5dbb898676494fc8d8c7a20b2fe475e3b4c27ab7bd2d753"
 }

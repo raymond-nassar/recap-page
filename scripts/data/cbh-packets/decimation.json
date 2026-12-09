@@ -63,6 +63,10 @@
     "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
     "sourceLicense": null,
     "out": "decimation.json",
+    "characters": [
+      "X-Men",
+      "Scarlet Witch"
+    ],
     "expect": 57,
     "timeline": 2005,
     "sourceFile": "decimation.md"
@@ -703,7 +707,7 @@
       "selectionNote": "CBH names the one-shot and an unspecified backup span together. The one-shot remains one issue; the proposed backup expansion is recorded separately and requires independent review."
     }
   ],
-  "packetDigest": "402070badc3a91c6769d98159b6bced18cf8ad3f27ed1ead8dba07ec82839aa2",
+  "packetDigest": "3c4f5233a33848ab3aee5abd7e8372e79eb650ec0ac22a13b57e571c4b428252",
   "sourceGapResolutions": [
     {
       "sourcePosition": 28,
