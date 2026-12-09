@@ -502,11 +502,13 @@ without shared originals, for 55 partial and 146 without shared originals in all
 Source-required shared comics are not removed.
 The Age of Apocalypse and Apocalypse guide follows both separately numbered routes on the
 current Comic Book Herald page and retains its older-edition order as factual provenance.
-Its 275 selected occurrences become 262 distinct checklist entries after 13 backward
+Its 275 selected occurrences first became 262 distinct checklist entries after 13 backward
 references: 246 exact issue identities and 16 visible, unresolved original-identity questions.
-The Ashcan edition remains an exact-edition question rather than an assumed alias of another
-comic, and six later numbered X-Men of Apocalypse positions remain visible questions rather
-than being replaced with other issues. The five assigned question bundles are
+The Ashcan edition was kept as an exact-edition question rather than an assumed alias of another
+comic, and six later numbered X-Men of Apocalypse positions were kept as visible questions rather
+than being replaced with other issues. The
+[published corrections of December 2026](#published-corrections-of-december-2026) record how
+those questions were later settled. The five assigned question bundles are
 [#630](https://github.com/raymond-nassar/recap-page/issues/630) through
 [#634](https://github.com/raymond-nassar/recap-page/issues/634). An unresolved original
 identity is not a claim about publication, provider-wide absence or reading availability.
@@ -3344,8 +3346,10 @@ inverses are retained in the
 [identity revision record](../scripts/data/owner-identity-revisions.json).
 Iron Fist retains 414 positions, now with 396 exact identities and 18 placeholders.
 Onslaught retains 74 positions, now with 73 exact identities and the Hot Shots
-placeholder. Age of Apocalypse retains 262 positions, now with 250 exact identities
-and twelve placeholders. Every unconfirmed source position and original group
+placeholder. Age of Apocalypse then retained 262 positions, with 250 exact identities
+and twelve placeholders, until the
+[published corrections of December 2026](#published-corrections-of-december-2026) resolved or
+removed all twelve. Every unconfirmed source position and original group
 remains; neither the twenty-five replacements nor their new URLs change shared
 issue relationships with the rest of the library. Guide descriptions are unchanged.
 
@@ -3920,8 +3924,10 @@ and the earlier published snapshot. The First Class identities and metadata were
 expanded list; the supplied Marvel pages were not fetched. The two First Class specials are not
 among the named series. The remaining 246 positions stay in their prior order.
 
-Power Pack (1984) #27 and #28 remain as existing placeholders, with their provider lookup and
-follow-up in [Issue #1312](https://github.com/raymond-nassar/recap-page/issues/1312). The expanded
+Power Pack (1984) #27 and #28 were kept as existing placeholders, with their provider lookup and
+follow-up in [Issue #1312](https://github.com/raymond-nassar/recap-page/issues/1312), until the
+[published corrections of December 2026](#published-corrections-of-december-2026) gave both their
+owner-confirmed identities. The expanded
 list keeps all 404 comics; its copy no longer claims the two lists share the same spine. The
 core list has no Universe association because its source does not establish one. Existing saved
 lists are snapshots and retain their previous contents and progress.
@@ -4815,3 +4821,45 @@ unchanged; its regenerated active table omits only these twelve newly linked com
 24 comic identities, order, covers, saved progress and availability states are unchanged.
 Captain America (2025) #16 already had its supplied address and needs no correction.
 A direct link does not guarantee availability or prove an installed-app handoff.
+
+## Published corrections of December 2026
+
+In December 2026 four published guides were corrected through the published-correction route.
+Each guide has one correction plan, and the independent content-authority review of December 8,
+2026 approved the exact issue order each plan produces. A plan rewrites only its guide's
+published file and checklist. Authoring records, signed fields and relationship reports are not
+changed. A reader's saved progress, notes and ratings follow the eleven replaced placeholders to
+their resolved comics through the app's identity correction records.
+
+The Age of Apocalypse guide goes from 262 positions with twelve placeholders to 258 positions
+with none. Eight placeholders receive owner-confirmed identities: Power Pack (1984) #27 (40978)
+at source position 100, Adventures of Cyclops & Phoenix (1994) #2 to #4 (50993 to 50995) at
+source positions 131 to 133, and X-Men of Apocalypse (2025) #1 to #4 (126993 to 126996) at source
+positions 269 to 272. Four positions are omitted from the published list and kept in the plan's
+provenance with the reason it records:
+
+- Source position 15, X-Men: Age of Apocalypse Ashcan Edition #1, removed by the owner because
+  the comic could not be found.
+- Source position 21, X-Man (1995) #-1, removed by the owner for the same reason.
+- Source positions 273 and 274, X-Men of Apocalypse (2025) #5 and #6, recorded as source
+  mistakes rather than replaced with another issue.
+
+The Wolverine reading order keeps 1,272 positions, and its placeholders go from 726 to 725.
+Source position 509, printed as Astonishing X-Men Annual #1, becomes Giant-Size Astonishing
+X-Men (2008) #1 (20674). The best Wolverine stories list grows from 67 to 71 comics: the
+owner-confirmed Havok & Wolverine: Meltdown #1 to #4 (20016 to 20019) are inserted at source
+positions 26 to 29. The Claremont era X-Men list keeps 258 positions, and its two placeholders,
+Power Pack (1984) #27 and #28, become the owner-confirmed 40978 and 81743.
+
+Each plan records its provider lookups. The request for 20674 returned HTTP 200 and supplies that
+comic's details. The requests for 40978, 81743, 126993 to 126996 and the four Meltdown comics,
+20016 to 20019, returned HTTP 404, so those rows keep the owner-confirmed shape, with no inferred
+details. The Adventures of Cyclops & Phoenix rows carry earlier provider lookups, which also
+returned HTTP 404, and keep the same shape. A 404 is not evidence that a comic does not exist or
+cannot be read.
+
+This work is Part of [#630](https://github.com/raymond-nassar/recap-page/issues/630),
+[#632](https://github.com/raymond-nassar/recap-page/issues/632) and
+[#1312](https://github.com/raymond-nassar/recap-page/issues/1312). Re-vendoring any of the four
+guides reverts its correction; the [maintainer instructions](MAINTAINING.md#reapply-a-published-correction)
+say how to reapply it. No source narrative or image bytes are copied.
