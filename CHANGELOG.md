@@ -13,6 +13,48 @@ Releases are tagged `v<version>`. Quote the version shown under **About this app
 
 ## Unreleased
 
+## 5.3.0
+
+### What's new for readers
+
+- 28 new reading lists: six Modern Timeline events (Fear Itself, Avengers vs. X-Men, Age of Ultron, Infinity, Decimation and Original Sin), seven classic stories including Wolverine (1982), The Thanos Quest and Hulk: Future Imperfect, and fifteen more lists, mostly creator runs, such as Frank Miller's Daredevil, Walt Simonson's Thor and Brian Michael Bendis's Ultimate Spider-Man.
+- The Age of Apocalypse, Wolverine, best Wolverine stories and Claremont X-Men lists now name comics that were placeholders before. Two comics that could not be found were removed from the Age of Apocalypse list.
+- Pages that offered a row of picker buttons now use a single dropdown, and Critic's Picks has a new dropdown to show one character or team. Dropdowns on Character spotlights, the Modern Timeline, Critic's Picks and Creators now match the other dropdowns in the app.
+- Search boxes have an X to clear them.
+- A fresh launch opens Home, and the beginner page, Library, Search and backup screens are simpler.
+- Story summaries now open on the publisher's site through a Story Summary link.
+- Starting the app is safer after a restore was interrupted.
+
+### Saved data and upgrading
+
+Your saved lists, progress, notes, ratings and backups carry forward from 5.2.0 unchanged. You
+don't need to export, reinstall or rebuild anything. Where a list now names a comic that was a
+placeholder, your progress, notes and rating on that placeholder move to the named comic in that
+list only. If you saved the Power Pack #27 placeholder in both the Claremont X-Men and Age of
+Apocalypse lists, both stay as they are. If you go back to 5.2.0, it can still open everything
+you saved in 5.3.0.
+
+### Release scope
+
+This minor version adds compatible features and interface changes within the 5.0 generation.
+Reading data remains schema 4, the complete backup remains format 1, and storage keys and the
+import-draft format are unchanged. The catalog grows from 447 to 475 lists, with none removed.
+
+The merged records since the v5.2.0 tag are #1782 (development tool updates), #1783 (workflow
+Node setup update), #1784 (Android build tool update), #1790 (dropdowns, clear buttons, simpler
+screens, Story Summary links and safer start after an interrupted restore), #1791 (matching
+dropdown style) and #1795 (28 reading lists and resolved placeholders).
+The Unreleased section contained no additional notes.
+
+Unresolved source positions remain recorded in #630, #632 and #1312. The interrupted restore,
+simpler screens, story summary and dropdown issues #1787, #1788, #1789 and #1792 stay open for
+their remaining work, and the Android reading check failure stays open in #1794.
+
+The development tool, workflow and Android build tool updates change maintainer tooling, not
+reader features. This record prepares shared app version 5.3.0 and Windows package version
+5.3.0.0. Android and iOS build numbers, exact packages, channel availability and publication
+approvals remain separate decisions.
+
 ## 5.2.0
 
 ### What's new for readers

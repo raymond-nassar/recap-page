@@ -76,16 +76,17 @@ test('iOS projects platform-specific highlights without changing the generated s
   const features = walk(h.nodes.content).find((item) => item.dataset.homeUpdatesSection === 'features');
   const rendered = walk(features).filter((item) => item.tag === 'li').map((item) => item.textContent);
   assert.deepEqual(rendered, sourceFeatures.filter((feature) => !/\bAndroid\b/.test(feature)),
-    'every current highlight except the Android-only line applies on iPhone and iPad');
-  assert.ok(sourceFeatures.includes('The Android app is a little smaller to download.'));
-  assert.match(text, /Open Critic's Picks from Home/);
-  assert.match(text, /After Mark All Read, the app tells you when Undo is no longer available/);
+    'every current highlight applies on iPhone and iPad');
+  assert.ok(!sourceFeatures.some((feature) => /\bAndroid\b/.test(feature)),
+    'the current release has no Android-only highlight to project out');
+  assert.match(text, /28 new reading lists: six Modern Timeline events/);
+  assert.match(text, /Search boxes have an X to clear them\./);
   assert.doesNotMatch(text, /\b(?:Android|Windows|Edge|Google(?: Drive| Play)?|Microsoft Store)\b/);
   assert.deepEqual(homeUpdatesContent.batch.features, sourceFeatures);
   const web = harness({ content: homeUpdatesContent });
   web.view.wire();
   const webText = walk(web.nodes.content).map((item) => item.textContent).join(' ');
-  assert.match(webText, /The Android app is a little smaller to download/);
+  assert.match(webText, /Story summaries now open on the publisher's site through a Story Summary link/);
 });
 
 test('iOS retains the historical iCloud and Windows release-copy projections', () => {
