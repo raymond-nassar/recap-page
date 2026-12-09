@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import {
   createDescriptionLayer, createDescriptionRevisions, creatorNameLayer, currentDescriptionLayers, describeDescriptionRevision, descriptionRevisions, planDescriptionRevisions,
-  retiredServiceDescriptionLayer, sealChapterDescriptionRevisions, sealDescriptionRevisions, spotlightDescriptionLayer, validateChapterDescriptionRevisions,
+  resolvedPlaceholderDescriptionLayer, retiredServiceDescriptionLayer, sealChapterDescriptionRevisions, sealDescriptionRevisions, spotlightDescriptionLayer, validateChapterDescriptionRevisions,
   validateDescriptionRevisions,
 } from '../scripts/lib/description-revisions.mjs';
 import { loadLibrarySnapshot } from '../scripts/report-order-overlap.mjs';
@@ -67,16 +67,16 @@ async function fixture(overrides = {}) {
 }
 
 test('the committed description revision record is sealed and matches published copy', async () => {
-  const manifest = spotlightDescriptionLayer.undoManifest(retiredServiceDescriptionLayer.undoManifest(
-    await json('src/data/curated-lists.json')));
-  const catalog = spotlightDescriptionLayer.undoManifest(retiredServiceDescriptionLayer.undoManifest(
-    await json('src/data/catalog.json')));
+  const latest = (value) => retiredServiceDescriptionLayer.undoManifest(resolvedPlaceholderDescriptionLayer.undoManifest(value));
+  const manifest = spotlightDescriptionLayer.undoManifest(latest(await json('src/data/curated-lists.json')));
+  const catalog = spotlightDescriptionLayer.undoManifest(latest(await json('src/data/catalog.json')));
   for (const edit of descriptionRevisions.entries) {
     // Histories before #1715 return its replaced copy, which is what they last saw.
     const shown = creatorNameLayer.undoEntry({ id: edit.id, description: edit.after }).description;
     const payload = JSON.parse(beforeUltimateSelectionPayloadText(edit.file,
       spotlightDescriptionLayer.undoPayloadText(edit.file,
-        retiredServiceDescriptionLayer.undoPayloadText(edit.file, await text(`src/data/${edit.file}`)))));
+        retiredServiceDescriptionLayer.undoPayloadText(edit.file, resolvedPlaceholderDescriptionLayer.undoPayloadText(
+          edit.file, await text(`src/data/${edit.file}`))))));
     assert.equal(payload.description, shown, `${edit.id}: payload copy`);
     const retired = retiredXmenEntry(edit.id);
     if (retired) {
@@ -475,4 +475,41 @@ test('Venom uses the description planner without accepting altered comics', asyn
   assert.equal(output.payloads[0].content, source);
   payload.items[0].title += ' changed';
   assert.throws(() => plan(`${JSON.stringify(payload, null, 2)}\n`), /non-description payload changed/);
+});
+
+const AOA_ID = 'the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order';
+const AOA_FILE = 'the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json';
+const AOA_SENTENCE = ' Later entries are placeholders.';
+
+test('Age of Apocalypse drops only its placeholder sentence once item F resolved those rows', async () => {
+  const [manifest, catalog, source] = await Promise.all([
+    json('src/data/curated-lists.json'), json('src/data/catalog.json'), text(`src/data/${AOA_FILE}`),
+  ]);
+  const historical = descriptionRevisions.entries.find(({ id }) => id === AOA_ID);
+  assert.ok(historical.after.endsWith(AOA_SENTENCE));
+  const after = historical.after.slice(0, -AOA_SENTENCE.length);
+  assert.equal(manifest.lists.find(({ id }) => id === AOA_ID).description, after);
+  assert.equal(catalog.lists.find(({ id }) => id === AOA_ID).description, after);
+  assert.equal(JSON.parse(source).description, after);
+
+  const layer = resolvedPlaceholderDescriptionLayer;
+  assert.equal(layer.record.issue, 634);
+  assert.deepEqual(layer.entries, [{ id: AOA_ID, file: AOA_FILE, before: historical.after, after }]);
+  const tampered = structuredClone({ ...layer.record, sha256: (await json('scripts/data/resolved-placeholder-description-layer.json')).sha256 });
+  tampered.entries[0].after = `${after} Added.`;
+  assert.throws(() => createDescriptionLayer(tampered), /digest changed/);
+
+  const latest = manifest.lists.find(({ id }) => id === AOA_ID);
+  const prior = { ...latest, description: historical.after };
+  const original = { ...latest, description: historical.before };
+  assert.deepEqual(currentDescriptionLayers.redoEntry(prior), latest);
+  assert.deepEqual(descriptionRevisions.beforeEntry(latest), original);
+  assert.deepEqual(descriptionRevisions.afterEntry(original), latest);
+  assert.deepEqual(descriptionRevisions.redoEntry(original), latest);
+  assert.deepEqual(descriptionRevisions.undoEntry(latest), original);
+  assert.deepEqual(JSON.parse(layer.undoPayloadText(AOA_FILE, source)), { ...JSON.parse(source), description: historical.after });
+  assert.equal(descriptionRevisions.undoPayloadText(AOA_FILE, source),
+    descriptionRevisions.undoPayloadText(AOA_FILE, layer.undoPayloadText(AOA_FILE, source)));
+  const venom = manifest.lists.find(({ id }) => id === VENOM_ID);
+  assert.deepEqual(layer.undoEntry(venom), venom);
 });

@@ -705,7 +705,7 @@ test('every order authored here records how it was derived', async () => {
       assert.ok(ledger.source?.url && ledger.source?.boundary);
       assert.ok(Array.isArray(ledger.sourceRows) && ledger.sourceRows.length > 0);
       // The signed Claremont ledger stays the pre-F authoring record. Its checklist never listed the
-      // two placeholders item F resolved, so the signed plan projects the checklist back, minus them.
+      // two placeholders item F resolved, so the pinned plan projects the checklist back, minus them.
       const checklist = parseChecklist(md).entries.map((row) => row.issueId);
       const resolved = entry.id === 'xmen-claremont-era'
         ? beforePublishedCorrectionIssueIds(entry.id, checklist).filter((issueId) => issueId > 0)

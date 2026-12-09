@@ -5,15 +5,16 @@ import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { digestCanonicalJson } from '../../scripts/lib/cbh-inventory.mjs';
+import { resolvedPlaceholderDescriptionLayer } from '../../scripts/lib/description-revisions.mjs';
 import { xmenEraReplacements } from './xmen-era-history.mjs';
 
-// Item F's four signed plans change published payloads in place, so the library census moves by
+// Item F's four pinned plans change published payloads in place, so the library census moves by
 // exactly what their operations say. The X-Men era guides already measure their own placeholders
 // live, so a plan for one of them adds nothing here beyond the entry that stops carrying gaps.
 const base = new URL('../../scripts/data/cbh-source-ledgers/', import.meta.url);
 const plans = readdirSync(base).filter((name) => name.endsWith('-published-correction-v1'))
   .map((name) => JSON.parse(readFileSync(new URL(`${name}/correction-plan.json`, base), 'utf8')));
-assert.equal(plans.length, 4, 'Item F carries exactly four signed published corrections.');
+assert.equal(plans.length, 4, 'Item F carries exactly four pinned published corrections.');
 
 const eraIds = new Set(xmenEraReplacements.values());
 const kinds = (plan, kind) => plan.operations.filter((op) => op.kind === kind);
@@ -37,8 +38,9 @@ const delta = plans.reduce((total, plan) => {
 export const publishedCorrectionDelta = Object.freeze(delta);
 
 // Earlier reviews and pins saw these four guides as published before item F. Projection accepts
-// only the plans and vectors signed in content-authority review a8ac8af0, never a plan's own
-// claim, so a changed row or a re-written plan cannot be projected back onto a signed history.
+// only these plans, pinned by digest, and the vectors they produce, which content-authority review
+// a8ac8af0 signed. A plan's own claim is never trusted, so a changed row or a re-written plan cannot
+// be projected back onto a signed history.
 const SIGNED = new Map([
   ['the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order', [
     '348c3fa3d14e12eb70787aaa51fb1b65416240908fd20a7283a0ec7aea9a6fce',
@@ -65,15 +67,15 @@ const ids = (items) => items.map((item) => item.issueId);
 
 function signedPlan(id) {
   const signed = SIGNED.get(id);
-  assert.ok(signed, `${id} has no signed item F correction`);
+  assert.ok(signed, `${id} has no pinned item F correction`);
   const plan = plans.find((row) => row.id === id);
-  assert.equal(digestCanonicalJson(plan), signed[0], `${id}: correction plan differs from the signed plan`);
+  assert.equal(digestCanonicalJson(plan), signed[0], `${id}: correction plan differs from the pinned plan`);
   assert.equal(plan.approved.vectorDigest, signed[1], `${id}: plan claims a vector that was not signed`);
   return plan;
 }
 assert.deepEqual(plans.map(({ id }) => id).sort(), [...SIGNED.keys()].sort());
 
-// The guide's issue vector after its signed plan, from the vector published before it.
+// The guide's issue vector after its pinned plan, from the vector published before it.
 export function afterPublishedCorrectionIssueIds(id, before) {
   const plan = signedPlan(id);
   assert.equal(digestCanonicalJson(before), plan.before.vectorDigest, `${id}: not the vector item F corrected`);
@@ -141,11 +143,13 @@ export function beforePublishedCorrectionOrders(orders) {
   });
 }
 
-// The catalog card from before item F: only the fields a signed plan moves may differ.
+// The catalog card from before item F: only the fields a pinned plan moves may differ.
 const MOVED = ['count', 'placeholderCount', 'ownerConfirmedIdentityCount', 'collections', 'updatedAt'];
 let beforeCatalog;
-export function beforePublishedCorrectionCatalogEntry(entry) {
-  if (!SIGNED.has(entry.id)) return entry;
+export function beforePublishedCorrectionCatalogEntry(current) {
+  if (!SIGNED.has(current.id)) return current;
+  // #634 deleted the placeholder sentence after item F resolved those rows, so undo it first.
+  const entry = resolvedPlaceholderDescriptionLayer.undoEntry(current);
   const plan = signedPlan(entry.id);
   beforeCatalog ??= JSON.parse(show('src/data/catalog.json', BEFORE_F_COMMIT));
   const previous = beforeCatalog.lists.find(({ id }) => id === entry.id);
@@ -166,8 +170,10 @@ export function beforePublishedCorrectionCatalog(catalog) {
 
 // A manifest list with its expected count from before item F. Only the signed approved count is
 // moved back, so a count edited for any other reason still reaches the history that judges it.
-export function beforePublishedCorrectionManifestEntry(entry) {
-  if (!SIGNED.has(entry.id) || entry.expect == null) return entry;
+export function beforePublishedCorrectionManifestEntry(current) {
+  if (!SIGNED.has(current.id)) return current;
+  const entry = resolvedPlaceholderDescriptionLayer.undoEntry(current);
+  if (entry.expect == null) return entry;
   const plan = signedPlan(entry.id);
   if (entry.expect !== plan.approved.count || plan.before.count === plan.approved.count) return entry;
   return { ...entry, expect: plan.before.count };

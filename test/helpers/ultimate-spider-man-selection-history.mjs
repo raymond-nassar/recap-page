@@ -103,8 +103,8 @@ export function beforeUltimateSelectionCatalogEntry(entry) {
   // The 5.3.0 Ultimate Comics run is a subset of this guide, so the catalog rebuild links it here.
   // That link is the only later addition this inverse accepts and sets aside.
   if (JSON.stringify(entry.contains) === JSON.stringify(ultimateLaterContained)) {
-    const { contains, ...rest } = entry;
-    entry = rest;
+    entry = { ...entry };
+    delete entry.contains;
   }
   assertRecorded(entry, adapt(baseline.catalog), adapt(baseline.currentCatalog), 'catalog');
   return adapt(baseline.catalog);

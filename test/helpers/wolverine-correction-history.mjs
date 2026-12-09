@@ -39,7 +39,8 @@ const v3Dir = 'scripts/data/cbh-source-ledgers/wolverine-reading-order-identity-
 const { planDigest: v3PlanDigest, ...v3Plan } = read(`${v3Dir}/gap-delta-plan.json`);
 assert.equal(digestCanonicalJson(v3Plan), v3PlanDigest);
 export const wolverineIssue1257Resolutions = v3Plan.replacements;
-// Item F: the one Wolverine slot its signed plan replaces. The plan digest is the literal routed one.
+// Item F: the one Wolverine slot its plan replaces. The plan is pinned by digest; review a8ac8af0
+// signed the vector it produces.
 const itemF = read('scripts/data/cbh-source-ledgers/wolverine-reading-order-published-correction-v1/correction-plan.json');
 assert.equal(digestCanonicalJson(itemF), '961ef5ecd58537bd63e51ccbfcc2349f7db46888c980dad3e963075e726b456c');
 export const wolverineItemFResolutions = itemF.operations;
