@@ -639,6 +639,77 @@
         "beforeId": "scarlet-witch-best-of"
       },
       "rowCount": 67
+    },
+    {
+      "id": "daredevil-by-frank-miller",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 33,
+      "surface": "creators"
+    },
+    {
+      "id": "fantastic-four-by-john-byrne",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 68,
+      "surface": "creators"
+    },
+    {
+      "id": "new-avengers-2004-by-brian-michael-bendis",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 74,
+      "surface": "creators"
+    },
+    {
+      "id": "new-avengers-2010-by-brian-michael-bendis",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 36,
+      "surface": "creators"
+    },
+    {
+      "id": "punisher-by-garth-ennis",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 49,
+      "surface": "creators"
+    },
+    {
+      "id": "ultimate-comics-spider-man-by-brian-michael-bendis",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 29,
+      "surface": "creators"
+    },
+    {
+      "id": "ultimate-spider-man-by-brian-michael-bendis",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 163,
+      "surface": "creators"
+    },
+    {
+      "id": "age-of-apocalypse-selected-stories",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 44
+    },
+    {
+      "id": "captain-america-by-ed-brubaker",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 115,
+      "surface": "creators"
     }
   ]
 }

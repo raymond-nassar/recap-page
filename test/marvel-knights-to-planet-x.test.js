@@ -51,6 +51,7 @@ const currentOverlaps = [
   ['modern-x-men-fast-track', 42],
   ['nightcrawler-best-of', 16],
   ['professor-x-reading-order', 4],
+  ['punisher-by-garth-ennis', 38],
   ['punisher-reading-order', 38],
   ['question-of-the-week-do-you-have-a-hulk-reading-order', 32],
   ['runaways-reading-order', 12],
