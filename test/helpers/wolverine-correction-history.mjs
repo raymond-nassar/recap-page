@@ -23,6 +23,8 @@ import {
 } from './winter-soldier-correction-history.mjs';
 
 const root = fileURLToPath(new URL('../..', import.meta.url));
+// Item F's Wolverine vector as signed in content-authority review a8ac8af0 (decision 1).
+const ITEM_F_APPROVED_VECTOR_DIGEST = '374388a57a60586b711ae6829a194c20137ef24e3a73b55001aa8ac23900f74d';
 const read = (file) => JSON.parse(readFileSync(path.join(root, file), 'utf8'));
 const ledger = read('scripts/data/cbh-source-ledgers/wolverine-reading-order-series-correction.json');
 const prior = ledger.priorPublication;
@@ -115,6 +117,16 @@ function correctionHistory() {
     issue1257Ids[index] = String(issueId);
   }
   history.issue1257Ids = issue1257Ids;
+  const itemF = read('scripts/data/cbh-source-ledgers/wolverine-reading-order-published-correction-v1/correction-plan.json');
+  const itemFIds = issue1257Ids.slice();
+  for (const { index, previousIssueId, issueId } of itemF.operations) {
+    assert.equal(itemFIds[index], String(previousIssueId));
+    itemFIds[index] = String(issueId);
+  }
+  // The plan's own digest is not trusted: it must equal the vector signed in review a8ac8af0.
+  assert.equal(itemF.approved.vectorDigest, ITEM_F_APPROVED_VECTOR_DIGEST);
+  assert.equal(digestCanonicalJson(itemFIds.map(Number)), ITEM_F_APPROVED_VECTOR_DIGEST);
+  history.itemFIds = itemFIds;
   return history;
 }
 
@@ -137,9 +149,9 @@ export function beforeWolverineCorrectionManifest(manifest) {
 }
 
 export function beforeWolverineCorrectionIssueIds(ids) {
-  const { originalIds, currentIds, successorIds, xgoldIds, issue1257Ids } = correctionHistory();
+  const { originalIds, currentIds, successorIds, xgoldIds, issue1257Ids, itemFIds } = correctionHistory();
   const actual = JSON.stringify(ids.map(String));
-  const accepted = [originalIds, currentIds, successorIds, xgoldIds, issue1257Ids]
+  const accepted = [originalIds, currentIds, successorIds, xgoldIds, issue1257Ids, itemFIds]
     .some((order) => JSON.stringify(order) === actual);
   assert.ok(accepted,
     'Wolverine history accepts only the captured prior vector or the exact reviewed correction.');
