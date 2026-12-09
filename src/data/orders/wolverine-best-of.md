@@ -31,6 +31,11 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [Wolverine (1988) #55 <!-- mrt:source-occurrence=23 -->](https://www.marvel.com/comics/issue/14176/wolverine_1988_55)
 - [ ] [Wolverine (1988) #56 <!-- mrt:source-occurrence=24 -->](https://www.marvel.com/comics/issue/14177/wolverine_1988_56)
 - [ ] [Wolverine (1988) #57 <!-- mrt:source-occurrence=25 -->](https://www.marvel.com/comics/issue/14178/wolverine_1988_57)
+## Havok & Wolverine: Meltdown #1-4
+- [ ] [Havok & Wolverine: Meltdown #1 <!-- mrt:source-occurrence=26 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/20016/havok_and_wolverine_meltdown_1988_1)
+- [ ] [Havok & Wolverine: Meltdown #2 <!-- mrt:source-occurrence=27 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/20017/havok_and_wolverine_meltdown_1988_2)
+- [ ] [Havok & Wolverine: Meltdown #3 <!-- mrt:source-occurrence=28 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/20018/havok_and_wolverine_meltdown_1988_3)
+- [ ] [Havok & Wolverine: Meltdown #4 <!-- mrt:source-occurrence=29 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/20019/havok_and_wolverine_meltdown_1988_4)
 ## Wolverine (2010) #15-16
 - [ ] [Wolverine (2010) #15 <!-- mrt:source-occurrence=30 -->](https://www.marvel.com/comics/issue/36471/wolverine_2010_15)
 - [ ] [Wolverine (2010) #16 <!-- mrt:source-occurrence=31 -->](https://www.marvel.com/comics/issue/36467/wolverine_2010_16)

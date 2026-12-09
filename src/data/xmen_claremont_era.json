@@ -5,27 +5,12 @@
   "source": "https://www.comicbookherald.com/chris-claremont-era-x-men-reading-order-guide/",
   "sourceOrigin": "Based on a reader's outline and Comic Book Herald's guide",
   "sourceLicense": null,
-  "generatedAt": "2026-11-21T08:17:12.502Z",
+  "generatedAt": "2026-12-09T09:32:42.506Z",
   "apiBase": "https://marvel.emreparker.com/v1",
   "count": 258,
   "collections": 0,
-  "placeholders": 2,
-  "unresolved": [
-    {
-      "title": "Power Pack (1984) #27",
-      "url": null,
-      "read": false,
-      "index": 209,
-      "section": null
-    },
-    {
-      "title": "Power Pack (1984) #28",
-      "url": null,
-      "read": false,
-      "index": 210,
-      "section": null
-    }
-  ],
+  "placeholders": 0,
+  "unresolved": [],
   "items": [
     {
       "issueId": 8797,
@@ -6425,10 +6410,10 @@
       ]
     },
     {
-      "issueId": -585053461,
+      "issueId": 40978,
       "title": "Power Pack (1984) #27",
       "number": "27",
-      "url": null,
+      "url": "https://www.marvel.com/comics/issue/40978/power_pack_1984_27",
       "seriesId": null,
       "seriesName": null,
       "onSale": null,
@@ -6438,13 +6423,14 @@
       "description": null,
       "pageCount": null,
       "creators": [],
-      "placeholder": true
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity"
     },
     {
-      "issueId": -434054890,
+      "issueId": 81743,
       "title": "Power Pack (1984) #28",
       "number": "28",
-      "url": null,
+      "url": "https://www.marvel.com/comics/issue/81743/power_pack_1984_28",
       "seriesId": null,
       "seriesName": null,
       "onSale": null,
@@ -6454,7 +6440,8 @@
       "description": null,
       "pageCount": null,
       "creators": [],
-      "placeholder": true
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity"
     },
     {
       "issueId": 12186,

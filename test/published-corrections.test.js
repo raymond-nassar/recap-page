@@ -93,6 +93,18 @@ test('published corrections refuse an unreviewed slot, target, operation or omis
   })), /successful detail receipt/);
 });
 
+test('each shipped corrected guide is exactly the route output from the reviewed pre-image', async () => {
+  for (const id of Object.keys(PUBLISHED_CORRECTION_ROUTES)) {
+    const plan = await loadPlan(id);
+    const shipped = JSON.parse(await readFile(plan.payloadFile, 'utf8'));
+    const { payload, checklist } = await preparePublishedCorrection({
+      ...inputFor(id, plan), generatedAt: shipped.generatedAt,
+    });
+    assert.deepEqual(shipped, payload, `${id} payload`);
+    assert.equal((await readFile(plan.checklistFile, 'utf8')).replace(/\r\n/g, '\n'), checklist, `${id} checklist`);
+  }
+});
+
 test('published corrections refuse a stale pre-image', async () => {
   const plan = await loadPlan('wolverine-best-of');
   const input = inputFor('wolverine-best-of', plan);

@@ -5,11 +5,11 @@
   "source": "https://www.comicbookherald.com/wolverine-reading-order/",
   "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
   "sourceLicense": null,
-  "generatedAt": "2026-12-01T09:45:11.413Z",
+  "generatedAt": "2026-12-09T09:32:42.506Z",
   "apiBase": "https://marvel.emreparker.com/v1",
   "count": 1272,
   "collections": 0,
-  "placeholders": 726,
+  "placeholders": 725,
   "unresolved": [
     {
       "title": "Iron Fist #15",
@@ -2046,13 +2046,6 @@
       "url": null,
       "read": false,
       "index": 460,
-      "section": null
-    },
-    {
-      "title": "Astonishing X-Men Annual #1",
-      "url": null,
-      "read": false,
-      "index": 485,
       "section": null
     },
     {
@@ -15558,20 +15551,31 @@
       ]
     },
     {
-      "issueId": -61910344,
-      "title": "Astonishing X-Men Annual #1",
+      "issueId": 20674,
+      "title": "Giant-Size Astonishing X-Men (2008) #1",
       "number": "1",
-      "url": null,
-      "seriesId": null,
-      "seriesName": null,
-      "onSale": null,
-      "mu": null,
-      "digitalId": null,
-      "cover": null,
+      "url": "https://www.marvel.com/comics/issue/20674/giant-size_astonishing_x-men_2008_1",
+      "seriesId": 3801,
+      "seriesName": "Giant-Size Astonishing X-Men (2008)",
+      "onSale": "2008-05-28T00:00:00+0000",
+      "mu": "2004-01-01T00:00:00+0000",
+      "digitalId": 10828,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/5f6a144615747",
+        "ext": "jpg"
+      },
       "description": null,
-      "pageCount": null,
-      "creators": [],
-      "placeholder": true
+      "pageCount": 64,
+      "creators": [
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Joss Whedon",
+          "role": "writer"
+        }
+      ]
     },
     {
       "issueId": 40,

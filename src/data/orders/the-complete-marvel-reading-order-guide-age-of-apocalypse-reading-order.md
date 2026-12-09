@@ -21,14 +21,12 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [X-Man (1995) #1 <!-- mrt:source-occurrence=12 -->](https://www.marvel.com/comics/issue/18177/x-man_1995_1)
 - [ ] [X-Calibre (1995) #1 <!-- mrt:source-occurrence=13 -->](https://www.marvel.com/comics/issue/18253/x-calibre_1995_1)
 - [ ] [Amazing X-Men (1995) #1 <!-- mrt:source-occurrence=14 -->](https://www.marvel.com/comics/issue/17731/amazing_x-men_1995_1)
-- [ ] X-Men: Age of Apocalypse Ashcan Edition #1 <!-- mrt:source-occurrence=15 -->
 ## Preferred modern Age of Apocalypse order: Dawn
 - [ ] [X-Men Chronicles (1995) #1 <!-- mrt:source-occurrence=16 -->](https://www.marvel.com/comics/issue/18172/x-men_chronicles_1995_1)
 - [ ] [X-Men Chronicles (1995) #2 <!-- mrt:source-occurrence=17 -->](https://www.marvel.com/comics/issue/18173/x-men_chronicles_1995_2)
 - [ ] [Tales from the Age of Apocalyspse: By the Light (1996) #1 <!-- mrt:source-occurrence=18 -->](https://www.marvel.com/comics/issue/18796/tales_from_the_age_of_apocalyspse_by_the_light_1996_1)
 - [ ] [Tales from the Age of Apocalypse: Sinster Bloodlines (1997) #1 <!-- mrt:source-occurrence=19 -->](https://www.marvel.com/comics/issue/18797/tales_from_the_age_of_apocalypse_sinster_bloodlines_1997_1)
 - [ ] [X-MEN: AGE OF APOCALYPSE ONE-SHOT (2005) #1 <!-- mrt:source-occurrence=20 -->](https://www.marvel.com/comics/issue/1930/x-men_age_of_apocalypse_one-shot_2005_1)
-- [ ] X-Man (1995) #-1 <!-- mrt:source-occurrence=21 -->
 - [ ] [Blink (2001) #1 <!-- mrt:source-occurrence=22 -->](https://www.marvel.com/comics/issue/17870/blink_2001_1)
 - [ ] [Blink (2001) #2 <!-- mrt:source-occurrence=23 -->](https://www.marvel.com/comics/issue/17871/blink_2001_2)
 - [ ] [Blink (2001) #3 <!-- mrt:source-occurrence=24 -->](https://www.marvel.com/comics/issue/17872/blink_2001_3)
@@ -109,7 +107,7 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [X-Factor (1986) #10 <!-- mrt:source-occurrence=97 -->](https://www.marvel.com/comics/issue/12175/x-factor_1986_10)
 - [ ] [New Mutants (1983) #46 <!-- mrt:source-occurrence=98 -->](https://www.marvel.com/comics/issue/10384/new_mutants_1983_46)
 - [ ] [Thor (1966) #373 <!-- mrt:source-occurrence=99 -->](https://www.marvel.com/comics/issue/11701/thor_1966_373)
-- [ ] Power Pack (1984) #27 <!-- mrt:source-occurrence=100 -->
+- [ ] [Power Pack (1984) #27 <!-- mrt:source-occurrence=100 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/40978/power_pack_1984_27)
 - [ ] [Uncanny X-Men (1963) #212 <!-- mrt:source-occurrence=101 -->](https://www.marvel.com/comics/issue/13753/uncanny_x-men_1963_212)
 - [ ] [Thor (1966) #374 <!-- mrt:source-occurrence=102 -->](https://www.marvel.com/comics/issue/11702/thor_1966_374)
 - [ ] [X-Factor (1986) #11 <!-- mrt:source-occurrence=103 -->](https://www.marvel.com/comics/issue/12186/x-factor_1986_11)
@@ -140,9 +138,9 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [X-Force (1991) #18 <!-- mrt:source-occurrence=128 -->](https://www.marvel.com/comics/issue/17981/x-force_1991_18)
 - [ ] [Uncanny X-Men (1963) #297 <!-- mrt:source-occurrence=129 -->](https://www.marvel.com/comics/issue/13838/uncanny_x-men_1963_297)
 - [ ] [Adventures of Cyclops & Phoenix (1994) #1 <!-- mrt:source-occurrence=130 -->](https://www.marvel.com/comics/issue/50992/adventures_of_cyclops_phoenix_1994_1)
-- [ ] Adventures of Cyclops & Phoenix #2 <!-- mrt:source-occurrence=131 -->
-- [ ] Adventures of Cyclops & Phoenix #3 <!-- mrt:source-occurrence=132 -->
-- [ ] Adventures of Cyclops & Phoenix #4 <!-- mrt:source-occurrence=133 -->
+- [ ] [Adventures of Cyclops & Phoenix (1994) #2 <!-- mrt:source-occurrence=131 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/50993/adventures_of_cyclops_phoenix_1994_2)
+- [ ] [Adventures of Cyclops & Phoenix (1994) #3 <!-- mrt:source-occurrence=132 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/50994/adventures_of_cyclops_phoenix_1994_3)
+- [ ] [Adventures of Cyclops & Phoenix (1994) #4 <!-- mrt:source-occurrence=133 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/50995/adventures_of_cyclops_phoenix_1994_4)
 - [ ] [Further Adventures of Cyclops & Phoenix (1996) #1 <!-- mrt:source-occurrence=134 -->](https://www.marvel.com/comics/issue/60185/further_adventures_of_cyclops_phoenix_1996_1)
 - [ ] [Further Adventures of Cyclops & Phoenix (1996) #2 <!-- mrt:source-occurrence=135 -->](https://www.marvel.com/comics/issue/60186/further_adventures_of_cyclops_phoenix_1996_2)
 - [ ] [Further Adventures of Cyclops & Phoenix (1996) #3 <!-- mrt:source-occurrence=136 -->](https://www.marvel.com/comics/issue/60187/further_adventures_of_cyclops_phoenix_1996_3)
@@ -272,11 +270,9 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [X-Men: Heir of Apocalypse (2024) #3 <!-- mrt:source-occurrence=266 -->](https://www.marvel.com/comics/issue/113673/x-men_heir_of_apocalypse_2024_3)
 - [ ] [X-Men: Heir of Apocalypse (2024) #4 <!-- mrt:source-occurrence=267 -->](https://www.marvel.com/comics/issue/113674/x-men_heir_of_apocalypse_2024_4)
 - [ ] [GIANT-SIZE AGE OF APOCALYPSE (2025) #1 <!-- mrt:source-occurrence=268 -->](https://www.marvel.com/comics/issue/123234/giant-size_age_of_apocalypse_2025_1)
-- [ ] X-Men of Apocalypse (2025) #1 <!-- mrt:source-occurrence=269 -->
-- [ ] X-Men of Apocalypse (2025) #2 <!-- mrt:source-occurrence=270 -->
-- [ ] X-Men of Apocalypse (2025) #3 <!-- mrt:source-occurrence=271 -->
-- [ ] X-Men of Apocalypse (2025) #4 <!-- mrt:source-occurrence=272 -->
-- [ ] X-Men of Apocalypse (2025) #5 <!-- mrt:source-occurrence=273 -->
-- [ ] X-Men of Apocalypse (2025) #6 <!-- mrt:source-occurrence=274 -->
+- [ ] [X-Men of Apocalypse (2025) #1 <!-- mrt:source-occurrence=269 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/126993/x-men_of_apocalypse_2025_1)
+- [ ] [X-Men of Apocalypse (2025) #2 <!-- mrt:source-occurrence=270 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/126994/x-men_of_apocalypse_2025_2)
+- [ ] [X-Men of Apocalypse (2025) #3 <!-- mrt:source-occurrence=271 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/126995/x-men_of_apocalypse_2025_3)
+- [ ] [X-Men of Apocalypse (2025) #4 <!-- mrt:source-occurrence=272 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/126996/x-men_of_apocalypse_2025_4)
 ## Older-edition companion: The Chosen
 - [ ] [Age of Apocalypse: The Chosen (1995) #1 <!-- mrt:source-occurrence=275 -->](https://www.marvel.com/comics/issue/17701/age_of_apocalypse_the_chosen_1995_1)

@@ -223,8 +223,8 @@ Based on a reader's outline and Comic Book Herald's guide: https://www.comicbook
 - [ ] [X-Factor (1986) #10](https://www.marvel.com/comics/issue/12175/x-factor_1986_10)
 - [ ] [Thor (1966) #373](https://www.marvel.com/comics/issue/11701/thor_1966_373)
 - [ ] [Thor (1966) #374](https://www.marvel.com/comics/issue/11702/thor_1966_374)
-- [ ] Power Pack (1984) #27
-- [ ] Power Pack (1984) #28
+- [ ] [Power Pack (1984) #27 <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/40978/power_pack_1984_27)
+- [ ] [Power Pack (1984) #28 <!-- mrt:identity-evidence=owner-confirmed-identity -->](https://www.marvel.com/comics/issue/81743/power_pack_1984_28)
 - [ ] [X-Factor (1986) #11](https://www.marvel.com/comics/issue/12186/x-factor_1986_11)
 - [ ] [Uncanny X-Men (1963) #212](https://www.marvel.com/comics/issue/13753/uncanny_x-men_1963_212)
 - [ ] [Daredevil (1964) #238](https://www.marvel.com/comics/issue/8227/daredevil_1964_238)
