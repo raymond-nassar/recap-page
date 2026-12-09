@@ -4,6 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { digestCanonicalJson } from '../scripts/lib/cbh-inventory.mjs';
+import { resolvedPlaceholderDescriptionLayer } from '../scripts/lib/description-revisions.mjs';
 import { PUBLISHED_CORRECTION_ROUTES, preparePublishedCorrection } from '../scripts/lib/published-corrections.mjs';
 
 // The published files every plan pins were last written before the corrections, at this commit.
@@ -108,7 +109,8 @@ test('each shipped corrected guide is exactly the route output from the reviewed
     const { payload, checklist } = await preparePublishedCorrection({
       ...inputFor(id, plan), generatedAt: shipped.generatedAt,
     });
-    assert.deepEqual(shipped, payload, `${id} payload`);
+    // #634's layer later deletes the Age of Apocalypse sentence the route's placeholders made false.
+    assert.deepEqual(shipped, resolvedPlaceholderDescriptionLayer.redoEntry(payload), `${id} payload`);
     assert.equal((await readFile(plan.checklistFile, 'utf8')).replace(/\r\n/g, '\n'), checklist, `${id} checklist`);
   }
 });
