@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:29:49.353Z",
+  "generatedAt": "2026-12-09T07:07:39.435Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -499,6 +499,38 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-22T05:06:19.789Z"
+    },
+    {
+      "id": "infinity",
+      "file": "infinity.json",
+      "name": "Infinity",
+      "description": "Thanos attacks Earth while the Avengers face a cosmic threat.",
+      "type": "event",
+      "depth": "partial",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "count": 86,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "ownerConfirmedIdentityCount": 2,
+      "collections": 15,
+      "characters": [],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2013,
+      "coverIssueId": 47120,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/a0/5abc01506bfee",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-18-infinity/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T07:07:33.787Z"
     },
     {
       "id": "x-men-battle-of-the-atom",
@@ -18056,6 +18088,36 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-21T09:58:39.860Z"
+    },
+    {
+      "id": "decimation",
+      "file": "decimation.json",
+      "name": "Decimation",
+      "description": "After House of M, mutants face a world changed by the loss of their powers.",
+      "type": "event",
+      "depth": "partial",
+      "count": 57,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "ownerConfirmedIdentityCount": 5,
+      "collections": 11,
+      "characters": [],
+      "keywords": [],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2005,
+      "coverIssueId": 3095,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/5b327f16191b3",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/guide-part-5-decimation/",
+      "sourceSection": "Issue by Issue Decimation Reading Order",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-09T07:07:39.435Z"
     },
     {
       "id": "spider-man-the-other",
