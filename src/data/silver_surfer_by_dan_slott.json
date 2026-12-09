@@ -1,0 +1,795 @@
+{
+  "id": "silver-surfer-by-dan-slott",
+  "name": "Silver Surfer by Dan Slott",
+  "description": "The Silver Surfer travels the universe with Dawn Greenwood, a woman from Earth who wants to see everything. It covers both series Dan Slott wrote with artist Mike Allred.",
+  "source": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
+  "sourceOrigin": "Comic Book Herald",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T10:16:16.684Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 29,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 48328,
+      "title": "Silver Surfer (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/48328/silver_surfer_2014_1",
+      "seriesId": 18310,
+      "seriesName": "Silver Surfer (2014 - 2015)",
+      "onSale": "2014-03-26T00:00:00+0000",
+      "mu": "2014-03-26T00:00:00+0000",
+      "digitalId": 33457,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/53286d4a5deac",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48329,
+      "title": "Silver Surfer (2014) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/48329/silver_surfer_2014_2",
+      "seriesId": 18310,
+      "seriesName": "Silver Surfer (2014 - 2015)",
+      "onSale": "2014-04-30T00:00:00+0000",
+      "mu": "2014-10-27T00:00:00+0000",
+      "digitalId": 33573,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/53581dc319b2e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48330,
+      "title": "Silver Surfer (2014) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/48330/silver_surfer_2014_3",
+      "seriesId": 18310,
+      "seriesName": "Silver Surfer (2014 - 2015)",
+      "onSale": "2014-06-18T00:00:00+0000",
+      "mu": "2014-12-22T00:00:00+0000",
+      "digitalId": 33955,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/539602521c77a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48331,
+      "title": "Silver Surfer (2014) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/48331/silver_surfer_2014_4",
+      "seriesId": 18310,
+      "seriesName": "Silver Surfer (2014 - 2015)",
+      "onSale": "2014-07-16T00:00:00+0000",
+      "mu": "2015-01-19T00:00:00+0000",
+      "digitalId": 33885,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/53bebc5c7ab55",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48332,
+      "title": "Silver Surfer (2014) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/48332/silver_surfer_2014_5",
+      "seriesId": 18310,
+      "seriesName": "Silver Surfer (2014 - 2015)",
+      "onSale": "2014-08-27T00:00:00+0000",
+      "mu": "2015-02-23T00:00:00+0000",
+      "digitalId": 34175,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/53f7b1182fe75",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48333,
+      "title": "Silver Surfer (2014) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/48333/silver_surfer_2014_6",
+      "seriesId": 18310,
+      "seriesName": "Silver Surfer (2014 - 2015)",
+      "onSale": "2014-10-01T00:00:00+0000",
+      "mu": "2015-04-06T00:00:00+0000",
+      "digitalId": 34640,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/5423376551fae",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48334,
+      "title": "Silver Surfer (2014) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/48334/silver_surfer_2014_7",
+      "seriesId": 18310,
+      "seriesName": "Silver Surfer (2014 - 2015)",
+      "onSale": "2014-11-12T00:00:00+0000",
+      "mu": "2015-05-11T00:00:00+0000",
+      "digitalId": 34768,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/545d004f0c7d7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48335,
+      "title": "Silver Surfer (2014) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/48335/silver_surfer_2014_8",
+      "seriesId": 18310,
+      "seriesName": "Silver Surfer (2014 - 2015)",
+      "onSale": "2015-01-14T00:00:00+0000",
+      "mu": "2015-06-29T00:00:00+0000",
+      "digitalId": 35790,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/54aeaf1e249fb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48336,
+      "title": "Silver Surfer (2014) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/48336/silver_surfer_2014_9",
+      "seriesId": 18310,
+      "seriesName": "Silver Surfer (2014 - 2015)",
+      "onSale": "2015-02-18T00:00:00+0000",
+      "mu": "2015-07-20T00:00:00+0000",
+      "digitalId": 35791,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/54da1efa7177e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48337,
+      "title": "Silver Surfer (2014) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/48337/silver_surfer_2014_10",
+      "seriesId": 18310,
+      "seriesName": "Silver Surfer (2014 - 2015)",
+      "onSale": "2015-03-11T00:00:00+0000",
+      "mu": "2015-08-17T00:00:00+0000",
+      "digitalId": 35793,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/90/54fda79ddd1fa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48338,
+      "title": "Silver Surfer (2014) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/48338/silver_surfer_2014_11",
+      "seriesId": 18310,
+      "seriesName": "Silver Surfer (2014 - 2015)",
+      "onSale": "2015-04-29T00:00:00+0000",
+      "mu": "2015-10-26T00:00:00+0000",
+      "digitalId": 37707,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/03/553e86371a527",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48339,
+      "title": "Silver Surfer (2014) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/48339/silver_surfer_2014_12",
+      "seriesId": 18310,
+      "seriesName": "Silver Surfer (2014 - 2015)",
+      "onSale": "2015-06-10T00:00:00+0000",
+      "mu": "2015-12-14T00:00:00+0000",
+      "digitalId": 38492,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/566f246d555de",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52509,
+      "title": "Silver Surfer (2014) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/52509/silver_surfer_2014_13",
+      "seriesId": 18310,
+      "seriesName": "Silver Surfer (2014 - 2015)",
+      "onSale": "2015-07-15T00:00:00+0000",
+      "mu": "2015-12-28T00:00:00+0000",
+      "digitalId": 39131,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/55a289c350c1e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52510,
+      "title": "Silver Surfer (2014) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/52510/silver_surfer_2014_14",
+      "seriesId": 18310,
+      "seriesName": "Silver Surfer (2014 - 2015)",
+      "onSale": "2015-09-02T00:00:00+0000",
+      "mu": "2016-01-11T00:00:00+0000",
+      "digitalId": 39850,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5693dc50344bc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52511,
+      "title": "Silver Surfer (2014) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/52511/silver_surfer_2014_15",
+      "seriesId": 18310,
+      "seriesName": "Silver Surfer (2014 - 2015)",
+      "onSale": "2015-11-25T00:00:00+0000",
+      "mu": "2016-05-30T00:00:00+0000",
+      "digitalId": 40160,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/564e1f32de22d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55656,
+      "title": "Silver Surfer (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/55656/silver_surfer_2016_1",
+      "seriesId": 20502,
+      "seriesName": "Silver Surfer (2016 - 2017)",
+      "onSale": "2016-01-20T00:00:00+0000",
+      "mu": "2016-01-20T00:00:00+0000",
+      "digitalId": 40925,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/5682e10926ac8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55658,
+      "title": "Silver Surfer (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/55658/silver_surfer_2016_2",
+      "seriesId": 20502,
+      "seriesName": "Silver Surfer (2016 - 2017)",
+      "onSale": "2016-02-17T00:00:00+0000",
+      "mu": "2016-08-22T00:00:00+0000",
+      "digitalId": 41127,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/56bb6744e1351",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55660,
+      "title": "Silver Surfer (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/55660/silver_surfer_2016_3",
+      "seriesId": 20502,
+      "seriesName": "Silver Surfer (2016 - 2017)",
+      "onSale": "2016-04-13T00:00:00+0000",
+      "mu": "2016-10-10T00:00:00+0000",
+      "digitalId": 41490,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/56faeaed16e78",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55661,
+      "title": "Silver Surfer (2016) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/55661/silver_surfer_2016_4",
+      "seriesId": 20502,
+      "seriesName": "Silver Surfer (2016 - 2017)",
+      "onSale": "2016-05-18T00:00:00+0000",
+      "mu": "2016-11-21T00:00:00+0000",
+      "digitalId": 41731,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/572b9e3a26a8e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55662,
+      "title": "Silver Surfer (2016) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/55662/silver_surfer_2016_5",
+      "seriesId": 20502,
+      "seriesName": "Silver Surfer (2016 - 2017)",
+      "onSale": "2016-07-06T00:00:00+0000",
+      "mu": "2017-01-09T00:00:00+0000",
+      "digitalId": 41557,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/577538e5cc282",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55663,
+      "title": "Silver Surfer (2016) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/55663/silver_surfer_2016_6",
+      "seriesId": 20502,
+      "seriesName": "Silver Surfer (2016 - 2017)",
+      "onSale": "2016-08-31T00:00:00+0000",
+      "mu": "2017-03-06T00:00:00+0000",
+      "digitalId": 42083,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/30/57bb6e8e9c91d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55664,
+      "title": "Silver Surfer (2016) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/55664/silver_surfer_2016_7",
+      "seriesId": 20502,
+      "seriesName": "Silver Surfer (2016 - 2017)",
+      "onSale": "2016-10-26T00:00:00+0000",
+      "mu": "2017-05-01T00:00:00+0000",
+      "digitalId": 42287,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/57f54f514d77a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 55665,
+      "title": "Silver Surfer (2016) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/55665/silver_surfer_2016_8",
+      "seriesId": 20502,
+      "seriesName": "Silver Surfer (2016 - 2017)",
+      "onSale": "2016-12-21T00:00:00+0000",
+      "mu": "2017-06-26T00:00:00+0000",
+      "digitalId": 42798,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/5854277a4f02e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55666,
+      "title": "Silver Surfer (2016) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/55666/silver_surfer_2016_9",
+      "seriesId": 20502,
+      "seriesName": "Silver Surfer (2016 - 2017)",
+      "onSale": "2017-03-08T00:00:00+0000",
+      "mu": "2017-03-08T00:00:00+0000",
+      "digitalId": 43248,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/58b877bbeb274",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55667,
+      "title": "Silver Surfer (2016) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/55667/silver_surfer_2016_10",
+      "seriesId": 20502,
+      "seriesName": "Silver Surfer (2016 - 2017)",
+      "onSale": "2017-04-12T00:00:00+0000",
+      "mu": "2017-04-12T00:00:00+0000",
+      "digitalId": 43837,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/e0/58e7f799debf4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55668,
+      "title": "Silver Surfer (2016) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/55668/silver_surfer_2016_11",
+      "seriesId": 20502,
+      "seriesName": "Silver Surfer (2016 - 2017)",
+      "onSale": "2017-05-10T00:00:00+0000",
+      "mu": "2017-11-13T00:00:00+0000",
+      "digitalId": 44506,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/80/5908c68119696",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55669,
+      "title": "Silver Surfer (2016) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/55669/silver_surfer_2016_12",
+      "seriesId": 20502,
+      "seriesName": "Silver Surfer (2016 - 2017)",
+      "onSale": "2017-06-21T00:00:00+0000",
+      "mu": "2017-06-21T00:00:00+0000",
+      "digitalId": 44995,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/5941a9a9b965c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55670,
+      "title": "Silver Surfer (2016) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/55670/silver_surfer_2016_13",
+      "seriesId": 20502,
+      "seriesName": "Silver Surfer (2016 - 2017)",
+      "onSale": "2017-08-16T00:00:00+0000",
+      "mu": "2018-02-19T00:00:00+0000",
+      "digitalId": 45259,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/f0/5988e33e4898c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55671,
+      "title": "Silver Surfer (2016) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/55671/silver_surfer_2016_14",
+      "seriesId": 20502,
+      "seriesName": "Silver Surfer (2016 - 2017)",
+      "onSale": "2017-10-25T00:00:00+0000",
+      "mu": "2018-04-30T00:00:00+0000",
+      "digitalId": 45459,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/59e7af4d10624",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

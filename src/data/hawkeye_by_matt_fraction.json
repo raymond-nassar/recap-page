@@ -1,0 +1,610 @@
+{
+  "id": "hawkeye-by-matt-fraction",
+  "name": "Hawkeye by Matt Fraction",
+  "description": "When he isn't an Avenger, Clint Barton protects his apartment building from gangsters, with help from Kate Bishop and a dog named Lucky.",
+  "source": "https://www.comicbookherald.com/hawkeye-reading-order/",
+  "sourceOrigin": "Comic Book Herald",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-09T10:16:17.277Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 22,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 42768,
+      "title": "Hawkeye (2012) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/42768/hawkeye_2012_1",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2012-08-01T00:00:00+0000",
+      "mu": "2013-03-08T13:30:00+0000",
+      "digitalId": 27349,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/51a515296fe75",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42785,
+      "title": "Hawkeye (2012) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/42785/hawkeye_2012_2",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2012-09-05T00:00:00+0000",
+      "mu": "2013-03-08T13:31:06+0000",
+      "digitalId": 27600,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/51a5153d7944c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42786,
+      "title": "Hawkeye (2012) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/42786/hawkeye_2012_3",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2012-10-17T00:00:00+0000",
+      "mu": "2013-04-15T00:00:00+0000",
+      "digitalId": 27836,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/51a5151f8681f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42764,
+      "title": "Hawkeye (2012) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/42764/hawkeye_2012_4",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2012-11-21T00:00:00+0000",
+      "mu": "2013-05-20T00:00:00+0000",
+      "digitalId": 28030,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/03/51a51531e9548",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Pulido",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42770,
+      "title": "Hawkeye (2012) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/42770/hawkeye_2012_5",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2012-12-05T00:00:00+0000",
+      "mu": "2013-06-03T00:00:00+0000",
+      "digitalId": 28165,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/50/51a5151113edc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42782,
+      "title": "Hawkeye (2012) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/42782/hawkeye_2012_6",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2012-12-19T00:00:00+0000",
+      "mu": "2013-06-24T00:00:00+0000",
+      "digitalId": 28280,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/d0/51a51604031a0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42755,
+      "title": "Hawkeye (2012) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/42755/hawkeye_2012_7",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2013-01-30T00:00:00+0000",
+      "mu": "2013-07-29T00:00:00+0000",
+      "digitalId": 28403,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/51a515fc2bb35",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jesse Alan Hamm",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Lieber",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42771,
+      "title": "Hawkeye (2012) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/42771/hawkeye_2012_8",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2013-02-27T00:00:00+0000",
+      "mu": "2013-08-26T00:00:00+0000",
+      "digitalId": 28709,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/51a515f5b5fce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42784,
+      "title": "Hawkeye (2012) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/42784/hawkeye_2012_9",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2013-04-10T00:00:00+0000",
+      "mu": "2013-10-14T00:00:00+0000",
+      "digitalId": 29052,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/c0/573ccc8dcba01",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42765,
+      "title": "Hawkeye (2012) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/42765/hawkeye_2012_10",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2013-05-01T00:00:00+0000",
+      "mu": "2013-11-04T00:00:00+0000",
+      "digitalId": 29568,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/573dbf31c4a7c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Francavilla",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42772,
+      "title": "Hawkeye (2012) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/42772/hawkeye_2012_11",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2013-06-26T00:00:00+0000",
+      "mu": "2013-12-30T00:00:00+0000",
+      "digitalId": 29856,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/51c9c9b1ae073",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42769,
+      "title": "Hawkeye (2012) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/42769/hawkeye_2012_12",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2013-07-10T00:00:00+0000",
+      "mu": "2014-01-06T16:41:13+0000",
+      "digitalId": 30508,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/51d1cc5a9f18c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Francavilla",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46867,
+      "title": "Hawkeye (2012) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/46867/hawkeye_2012_13",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2013-10-16T00:00:00+0000",
+      "mu": "2014-04-14T00:00:00+0000",
+      "digitalId": 31512,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/5253107df0df4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46868,
+      "title": "Hawkeye (2012) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/46868/hawkeye_2012_14",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2013-11-27T00:00:00+0000",
+      "mu": "2014-04-28T00:00:00+0000",
+      "digitalId": 31740,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/528524c756de4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46869,
+      "title": "Hawkeye (2012) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/46869/hawkeye_2012_15",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2014-01-22T00:00:00+0000",
+      "mu": "2014-08-25T00:00:00+0000",
+      "digitalId": 33233,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/530b92511a464",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46870,
+      "title": "Hawkeye (2012) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/46870/hawkeye_2012_16",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2014-02-26T00:00:00+0000",
+      "mu": "2014-07-21T00:00:00+0000",
+      "digitalId": 32910,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/52d6f97fc13af",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Annie Wu",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46871,
+      "title": "Hawkeye (2012) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/46871/hawkeye_2012_17",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2014-03-12T00:00:00+0000",
+      "mu": "2014-09-08T00:00:00+0000",
+      "digitalId": 33354,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/5314f5ee4b203",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46872,
+      "title": "Hawkeye (2012) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/46872/hawkeye_2012_18",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2014-03-26T00:00:00+0000",
+      "mu": "2014-09-29T00:00:00+0000",
+      "digitalId": 33465,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/531f6dd08e503",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48639,
+      "title": "Hawkeye (2012) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/48639/hawkeye_2012_19",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2014-07-30T00:00:00+0000",
+      "mu": "2015-01-26T00:00:00+0000",
+      "digitalId": 33577,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/80/53cd705ebdd7f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48640,
+      "title": "Hawkeye (2012) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/48640/hawkeye_2012_20",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2014-09-10T00:00:00+0000",
+      "mu": "2015-03-09T00:00:00+0000",
+      "digitalId": 33927,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/5408b7aae7c7a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48641,
+      "title": "Hawkeye (2012) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/48641/hawkeye_2012_21",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2015-02-04T00:00:00+0000",
+      "mu": "2015-06-29T00:00:00+0000",
+      "digitalId": 34156,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/54c2825aaaa9d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48642,
+      "title": "Hawkeye (2012) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/48642/hawkeye_2012_22",
+      "seriesId": 16309,
+      "seriesName": "Hawkeye (2012 - 2015)",
+      "onSale": "2015-07-15T00:00:00+0000",
+      "mu": "2016-11-21T00:00:00+0000",
+      "digitalId": 34968,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/80/559eab6f96386",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

@@ -14251,6 +14251,154 @@
       ],
       "timeline": null,
       "expect": 115
+    },
+    {
+      "id": "thor-by-walt-simonson",
+      "name": "Thor by Walt Simonson",
+      "description": "A mysterious alien warrior proves worthy of Thor's hammer, while an ancient fire demon prepares a war that will reach both Asgard and Earth.",
+      "type": "creator-run",
+      "depth": "selected",
+      "sourceFile": "thor-by-walt-simonson.md",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "out": "thor_by_walt_simonson.json",
+      "expect": 46,
+      "characters": [
+        "Thor",
+        "Beta Ray Bill"
+      ],
+      "keywords": [
+        "Walt Simonson",
+        "Asgard"
+      ],
+      "storyTypes": [
+        "myth-fantasy"
+      ],
+      "timeline": null,
+      "sourcePage": "https://www.comicbookherald.com/the-25-essential-trades-to-marvel-comics-from-1961-to-2000/"
+    },
+    {
+      "id": "new-avengers-2013-by-jonathan-hickman",
+      "name": "New Avengers by Jonathan Hickman",
+      "description": "Black Panther, Iron Man, Mister Fantastic and their secret council try to stop whole worlds from crashing into Earth. Their choices lead straight to Secret Wars.",
+      "type": "creator-run",
+      "depth": "selected",
+      "sourceFile": "new-avengers-2013-by-jonathan-hickman.md",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "out": "new_avengers_2013_by_jonathan_hickman.json",
+      "expect": 33,
+      "characters": [
+        "Black Panther",
+        "Iron Man",
+        "Mister Fantastic"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Secret Wars"
+      ],
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "timeline": null,
+      "sourcePage": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/"
+    },
+    {
+      "id": "silver-surfer-by-dan-slott",
+      "name": "Silver Surfer by Dan Slott",
+      "description": "The Silver Surfer travels the universe with Dawn Greenwood, a woman from Earth who wants to see everything. It covers both series Dan Slott wrote with artist Mike Allred.",
+      "type": "creator-run",
+      "depth": "selected",
+      "sourceFile": "silver-surfer-by-dan-slott.md",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "out": "silver_surfer_by_dan_slott.json",
+      "expect": 29,
+      "characters": [
+        "Silver Surfer",
+        "Dawn Greenwood"
+      ],
+      "keywords": [
+        "Dan Slott",
+        "Mike Allred"
+      ],
+      "storyTypes": [
+        "space-opera"
+      ],
+      "timeline": null,
+      "sourcePage": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/"
+    },
+    {
+      "id": "hawkeye-by-matt-fraction",
+      "name": "Hawkeye by Matt Fraction",
+      "description": "When he isn't an Avenger, Clint Barton protects his apartment building from gangsters, with help from Kate Bishop and a dog named Lucky.",
+      "type": "creator-run",
+      "depth": "selected",
+      "sourceFile": "hawkeye-by-matt-fraction.md",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "out": "hawkeye_by_matt_fraction.json",
+      "expect": 22,
+      "characters": [
+        "Hawkeye",
+        "Clint Barton",
+        "Kate Bishop"
+      ],
+      "keywords": [
+        "Matt Fraction"
+      ],
+      "storyTypes": [
+        "everyday-life"
+      ],
+      "timeline": null,
+      "sourcePage": "https://www.comicbookherald.com/hawkeye-reading-order/"
+    },
+    {
+      "id": "new-x-men-by-grant-morrison",
+      "name": "New X-Men by Grant Morrison",
+      "description": "A new enemy strikes at the heart of the mutant world, and the X-Men open their school to a new generation of students.",
+      "type": "creator-run",
+      "depth": "selected",
+      "sourceFile": "new-x-men-by-grant-morrison.md",
+      "sourceOrigin": "Comic Book Herald",
+      "sourceLicense": null,
+      "out": "new_x_men_by_grant_morrison.json",
+      "expect": 43,
+      "characters": [
+        "X-Men"
+      ],
+      "keywords": [
+        "Grant Morrison"
+      ],
+      "timeline": null,
+      "sourcePage": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/"
+    },
+    {
+      "id": "daredevil-by-brian-michael-bendis",
+      "name": "Daredevil by Brian Michael Bendis",
+      "description": "Matt Murdock protects Hell's Kitchen while a new threat closes in on his double life as Daredevil. Issues by other writers in between are left out.",
+      "type": "creator-run",
+      "depth": "selected",
+      "sourceFile": "daredevil-by-brian-michael-bendis.md",
+      "sourceOrigin": "Selected by the Recap Page team",
+      "sourceLicense": null,
+      "out": "daredevil_by_brian_michael_bendis.json",
+      "expect": 55,
+      "characters": [
+        "Daredevil",
+        "Matt Murdock"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "Hell's Kitchen"
+      ],
+      "storyTypes": [
+        "crime-noir"
+      ],
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "timeline": null
     }
   ],
   "paths": [

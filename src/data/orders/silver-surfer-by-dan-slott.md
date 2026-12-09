@@ -1,0 +1,35 @@
+# Silver Surfer by Dan Slott
+
+The Silver Surfer travels the universe with Dawn Greenwood, a woman from Earth who wants to see everything. It covers both series Dan Slott wrote with artist Mike Allred.
+
+The [source ledger](../../../scripts/data/curated-source-ledgers/silver-surfer-by-dan-slott.json) records the source positions, exact matches and any missing comics.
+
+- [ ] [Silver Surfer (2014) #1 <!-- mrt:source-occurrence=1 -->](https://www.marvel.com/comics/issue/48328/silver_surfer_2014_1)
+- [ ] [Silver Surfer (2014) #2 <!-- mrt:source-occurrence=2 -->](https://www.marvel.com/comics/issue/48329/silver_surfer_2014_2)
+- [ ] [Silver Surfer (2014) #3 <!-- mrt:source-occurrence=3 -->](https://www.marvel.com/comics/issue/48330/silver_surfer_2014_3)
+- [ ] [Silver Surfer (2014) #4 <!-- mrt:source-occurrence=4 -->](https://www.marvel.com/comics/issue/48331/silver_surfer_2014_4)
+- [ ] [Silver Surfer (2014) #5 <!-- mrt:source-occurrence=5 -->](https://www.marvel.com/comics/issue/48332/silver_surfer_2014_5)
+- [ ] [Silver Surfer (2014) #6 <!-- mrt:source-occurrence=6 -->](https://www.marvel.com/comics/issue/48333/silver_surfer_2014_6)
+- [ ] [Silver Surfer (2014) #7 <!-- mrt:source-occurrence=7 -->](https://www.marvel.com/comics/issue/48334/silver_surfer_2014_7)
+- [ ] [Silver Surfer (2014) #8 <!-- mrt:source-occurrence=8 -->](https://www.marvel.com/comics/issue/48335/silver_surfer_2014_8)
+- [ ] [Silver Surfer (2014) #9 <!-- mrt:source-occurrence=9 -->](https://www.marvel.com/comics/issue/48336/silver_surfer_2014_9)
+- [ ] [Silver Surfer (2014) #10 <!-- mrt:source-occurrence=10 -->](https://www.marvel.com/comics/issue/48337/silver_surfer_2014_10)
+- [ ] [Silver Surfer (2014) #11 <!-- mrt:source-occurrence=11 -->](https://www.marvel.com/comics/issue/48338/silver_surfer_2014_11)
+- [ ] [Silver Surfer (2014) #12 <!-- mrt:source-occurrence=12 -->](https://www.marvel.com/comics/issue/48339/silver_surfer_2014_12)
+- [ ] [Silver Surfer (2014) #13 <!-- mrt:source-occurrence=13 -->](https://www.marvel.com/comics/issue/52509/silver_surfer_2014_13)
+- [ ] [Silver Surfer (2014) #14 <!-- mrt:source-occurrence=14 -->](https://www.marvel.com/comics/issue/52510/silver_surfer_2014_14)
+- [ ] [Silver Surfer (2014) #15 <!-- mrt:source-occurrence=15 -->](https://www.marvel.com/comics/issue/52511/silver_surfer_2014_15)
+- [ ] [Silver Surfer (2016) #1 <!-- mrt:source-occurrence=16 -->](https://www.marvel.com/comics/issue/55656/silver_surfer_2016_1)
+- [ ] [Silver Surfer (2016) #2 <!-- mrt:source-occurrence=17 -->](https://www.marvel.com/comics/issue/55658/silver_surfer_2016_2)
+- [ ] [Silver Surfer (2016) #3 <!-- mrt:source-occurrence=18 -->](https://www.marvel.com/comics/issue/55660/silver_surfer_2016_3)
+- [ ] [Silver Surfer (2016) #4 <!-- mrt:source-occurrence=19 -->](https://www.marvel.com/comics/issue/55661/silver_surfer_2016_4)
+- [ ] [Silver Surfer (2016) #5 <!-- mrt:source-occurrence=20 -->](https://www.marvel.com/comics/issue/55662/silver_surfer_2016_5)
+- [ ] [Silver Surfer (2016) #6 <!-- mrt:source-occurrence=21 -->](https://www.marvel.com/comics/issue/55663/silver_surfer_2016_6)
+- [ ] [Silver Surfer (2016) #7 <!-- mrt:source-occurrence=22 -->](https://www.marvel.com/comics/issue/55664/silver_surfer_2016_7)
+- [ ] [Silver Surfer (2016) #8 <!-- mrt:source-occurrence=23 -->](https://www.marvel.com/comics/issue/55665/silver_surfer_2016_8)
+- [ ] [Silver Surfer (2016) #9 <!-- mrt:source-occurrence=24 -->](https://www.marvel.com/comics/issue/55666/silver_surfer_2016_9)
+- [ ] [Silver Surfer (2016) #10 <!-- mrt:source-occurrence=25 -->](https://www.marvel.com/comics/issue/55667/silver_surfer_2016_10)
+- [ ] [Silver Surfer (2016) #11 <!-- mrt:source-occurrence=26 -->](https://www.marvel.com/comics/issue/55668/silver_surfer_2016_11)
+- [ ] [Silver Surfer (2016) #12 <!-- mrt:source-occurrence=27 -->](https://www.marvel.com/comics/issue/55669/silver_surfer_2016_12)
+- [ ] [Silver Surfer (2016) #13 <!-- mrt:source-occurrence=28 -->](https://www.marvel.com/comics/issue/55670/silver_surfer_2016_13)
+- [ ] [Silver Surfer (2016) #14 <!-- mrt:source-occurrence=29 -->](https://www.marvel.com/comics/issue/55671/silver_surfer_2016_14)
