@@ -131,6 +131,7 @@ async function captureScreen(page, screen, output) {
     };
   }, screen.view, KEY, screenState(screen), screen.heading);
   audit.text = missing.length === 0;
+  if (screen.control) audit.control = await page.evaluate(playControlInFrame, screen.control);
   if (Object.values(audit).some((value) => value !== true)) {
     throw new Error(`${screen.file} pre-capture audit failed: ${JSON.stringify(audit)}; not in the frame: ${JSON.stringify(missing)}`);
   }
@@ -138,6 +139,15 @@ async function captureScreen(page, screen, output) {
   const record = inspectAsset(screen.file, bytes);
   await writeFile(join(output, screen.file), bytes);
   return record;
+}
+
+export function playControlInFrame(selector) {
+  const control = document.querySelector(selector);
+  const box = control?.getBoundingClientRect();
+  const navigation = document.querySelector('.rail-header')?.getBoundingClientRect();
+  return Boolean(box && navigation && box.width > 0 && box.height > 0
+    && box.left >= 0 && box.right <= document.documentElement.clientWidth
+    && box.top >= 0 && box.bottom <= navigation.top);
 }
 
 export async function capturePlayAssets() {

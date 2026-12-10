@@ -9,16 +9,20 @@ import { CLOUD_FIXTURE, cloudFixtureResponse } from './listing-fixtures.mjs';
 export const ORIGIN = `http://${HOST}:${DEFAULT_PORT}`;
 export const FIXTURE_API = `${ORIGIN}/__play_preview_api__`;
 export const VIEWPORT = Object.freeze({ width: 360, height: 640, deviceScaleFactor: 3, isMobile: true, hasTouch: true });
+const ABOUT_PRIVACY_HEADING = 'h3:has(+ p > [data-cloud-copy="on"])';
 export const SCREENS = Object.freeze([
   { file: 'dark-01-home.png', route: '#/home', view: 'view-home', theme: 'dark', state: 'empty', dismissNotice: true, text: ['Explore', 'New to comics?', 'Modern Timeline'] },
   { file: 'dark-02-genres.png', route: '#/genres', view: 'view-genres', theme: 'dark', text: ['Browse Genres', 'Popular places to start'] },
-  { file: 'dark-03-modern-timeline.png', route: '#/catalog?path=modern-avengers', view: 'view-catalog', theme: 'dark', text: ['Modern Timeline', 'Show full timeline', 'Jump to stop'] },
+  { file: 'dark-03-modern-timeline.png', route: '#/catalog?path=modern-avengers', view: 'view-catalog', theme: 'dark',
+    scroll: '#catalog-h', control: '#catalog-path-jump', text: ['Modern Timeline', 'Show full timeline', 'Jump to stop'] },
   { file: 'dark-04-reading-progress.png', route: '#/read/play-lantern', view: 'view-read', theme: 'dark', scroll: '#reading-overview', heading: '#hero-progress', text: ['3 of 8 read', 'Coming up'],
     alt: 'Dark Android reading progress for a fictional list, three of eight read, with the next comics coming up.' },
   { file: '01-library-preview.png', route: '#/library', view: 'view-library', text: ['Library', 'Fictional: Lantern Harbor', 'Fictional: Paper Moons'] },
   { file: '02-reading-preview.png', route: '#/read/play-lantern', view: 'view-read', scroll: '#hero', heading: '#hero-title',
     text: ['Fictional: Lantern Harbor', 'Done'] },
-  { file: '03-about-onedrive.png', route: '#/about', view: 'view-about', scroll: '#view-about h3:nth-of-type(5)', heading: 'h3:nth-of-type(5)', text: ['Your data', 'only to your own OneDrive'] },
+  { file: '03-about-onedrive.png', route: '#/about', view: 'view-about',
+    scroll: `#view-about ${ABOUT_PRIVACY_HEADING}`, heading: ABOUT_PRIVACY_HEADING,
+    text: ['Your data', 'only to your own OneDrive', "Recap Page's developer has no access to them."] },
   { file: '04-backup-settings.png', route: '#/data', view: 'view-data', scroll: '#cloud-backup', heading: '#cloud-backup h3', text: ['Cloud backup', 'Sign in with Microsoft', 'OneDrive'] },
 ]);
 export const ASSETS = Object.freeze([

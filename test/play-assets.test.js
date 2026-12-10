@@ -13,6 +13,7 @@ import {
   dismissListingNotice, framedText, openListingScreen,
 } from '../scripts/listing-fixtures.mjs';
 import { SCREENSHOTS, frameDesktopScreen } from '../scripts/capture-store-assets.mjs';
+import { playControlInFrame } from '../scripts/capture-play-assets.mjs';
 
 const icon = playIcon();
 const feature = featureGraphic();
@@ -69,6 +70,23 @@ test('desktop About framing leaves the heading in the viewport at a fractional o
   };
   await runInNewContext(`(${frameDesktopScreen})(${JSON.stringify(scroll)})`, context);
   assert.ok(anchor.getBoundingClientRect().top >= 0 && anchor.getBoundingClientRect().top < 1);
+});
+
+test('Play rejects a timeline dropdown that extends behind the bottom navigation', () => {
+  const navigationTop = 582;
+  const selector = SCREENS.find(({ file }) => file === 'dark-03-modern-timeline.png').control;
+  const frame = runInNewContext(`(${playControlInFrame})`, {
+    document: {
+      documentElement: { clientWidth: 360 },
+      querySelector: (query) => query === '.rail-header'
+        ? { getBoundingClientRect: () => ({ top: navigationTop }) }
+        : { getBoundingClientRect: () => box },
+    },
+  });
+  let box = { width: 328, height: 44, left: 16, right: 344, top: 552, bottom: 596 };
+  assert.equal(frame(selector), false);
+  box = { ...box, top: 538, bottom: 582 };
+  assert.equal(frame(selector), true);
 });
 
 test('framed text never includes offscreen lines of a partly visible text node', () => {
