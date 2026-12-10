@@ -51,7 +51,7 @@ import {
 import { parseColour, ratio } from './check-palette.mjs';
 import { isDeepStrictEqual } from 'node:util';
 import { readerIssueId } from '../src/js/lib/markdown.js';
-import { SCHEMA_VERSION, addIssuesToList, createEmptyState, createList, normalizeIssue, pendingIssueIds } from '../src/js/lib/model.js';
+import { SCHEMA_VERSION, addIssuesToList, createEmptyState, createList, exportBackup, migrate, normalizeIssue, pendingIssueIds } from '../src/js/lib/model.js';
 import { homeUpdatesContent } from '../src/js/lib/homeUpdatesContent.js';
 import { HOME_UPDATES_SEEN_KEY } from '../src/js/lib/homeUpdatesSeen.js';
 import { formatRoute, parseRoute } from '../src/js/lib/route.js';
@@ -13699,6 +13699,10 @@ const SCENARIOS = [
         nonReading.view === 'view-about' && nonReading.open === false && nonReading.rows === 0,
         JSON.stringify(nonReading));
 
+      // About's boot defers its unread-filter save until the startup check finishes. Leaving before
+      // it saved made the next boot show 219 rows instead of the intended 217 on Windows (#1798).
+      await page.waitForFunction(() => JSON.parse(localStorage.getItem('mrt.settings'))?.filter === 'unread',
+        { timeout: 15000 });
       await open(page, `/?long=1&boot=full#/read/${encodeURIComponent(listId)}?full=1`);
       await page.waitForSelector('#rows .row', { timeout: 15000 });
       const explicitFull = await page.evaluate(() => ({
@@ -13706,7 +13710,7 @@ const SCENARIOS = [
         open: document.querySelector('#full')?.open,
         rows: document.querySelectorAll('#rows .row').length,
       }));
-      t.check('a direct full=1 route opens all rows without rewriting its address',
+      t.check('a direct full=1 route opens the restored filter rows without rewriting its address',
         explicitFull.hash.endsWith('?full=1') && explicitFull.open && explicitFull.rows === 217,
         JSON.stringify(explicitFull));
 
@@ -26376,7 +26380,10 @@ async function runReaderLauncherFeedback(page, t) {
     { id: 'L18', query: 'd=700001&r=comics', state: 'comics', intended: website },
     { id: 'L19', query: 'i=900002&r=comics', state: 'comics', intended: website },
   ];
-  const rawState = {};
+  const rawState = {
+    raw: JSON.stringify({ writeToken: 'reader-launcher-fixture', ...exportBackup(migrate(fixtureReadingState())) }),
+    selected: null,
+  };
   let useTap = false;
   const taps = [];
   const listener = (message) => {
@@ -26385,20 +26392,22 @@ async function runReaderLauncherFeedback(page, t) {
   page.on('console', listener);
   try {
     page.__ux11Step = 'synthetic-seed';
-    await open(page, '/');
-    await seedFixtureState(page);
-    // The app's startup cleanup rewrites saved data that still carries issue descriptions, which the
-    // fixture's do, once the tab lock answers. Every row compares the launcher's saved bytes with these,
-    // so they are read after that write. #1324: on hosted run 43689605558 they were read 7 ms before it,
-    // and 23 rows then failed only their byte comparisons.
-    await page.waitForFunction(() => {
-      const raw = localStorage.getItem('mrt.state.v2');
-      if (!raw) return false;
-      return !Object.values(JSON.parse(raw).issues ?? {})
-        .some((issue) => issue && Object.prototype.hasOwnProperty.call(issue, 'description'));
-    }, { timeout: 15000 });
-    Object.assign(rawState, await page.evaluate(() => ({ raw: localStorage.getItem('mrt.state.v2'),
-      selected: localStorage.getItem('mrt.selectedList') })));
+    // Launcher checks need stable saved bytes, not a legacy migration. Windows preparation #1798
+    // stopped waiting for that unrelated cleanup; seed current data before boot instead.
+    const seed = await page.evaluateOnNewDocument((raw) => {
+      localStorage.setItem('mrt.state.v2', raw);
+      localStorage.setItem('mrt.settings', JSON.stringify({
+        filter: 'all', covers: true, theme: 'system', apiBase: '',
+      }));
+    }, rawState.raw);
+    try {
+      await open(page, '/?catalog=browser-check');
+    } finally {
+      await page.removeScriptToEvaluateOnNewDocument(seed.identifier);
+    }
+    t.check('the current-format fixture reaches the app without rewriting saved data',
+      await page.evaluate((expected) => localStorage.getItem('mrt.state.v2') === expected.raw
+        && localStorage.getItem('mrt.selectedList') === expected.selected, rawState));
     for (const f of fixtures) {
       const query = f.query ?? '';
       const nonce = `${f.id}-${Date.now()}`;
