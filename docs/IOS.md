@@ -643,7 +643,7 @@ The 5.3.0 screenshots come from source `2df3b059ddf430fdf255fa939c14d2535a661ba7
 captured by [iOS run 48622341289](https://github.com/raymond-nassar/recap-page/actions/runs/48622341289)
 on Xcode 26.6 and iOS 26.5. Both creative images were regenerated: the header is unchanged and the
 search results image uses the refreshed screenshots. The manifests preserve dimensions, bytes
-and SHA-256. The new images await approval; upload and publication require separate approval.
+and SHA-256. The owner approved the revised captions; upload and publication require separate approval.
 
 The images show the updated Home, the Modern Timeline dropdown, and the simpler Library.
 The reading frame shows the next comic on all three devices. Progress is also visible on
@@ -653,11 +653,11 @@ build's empty iCloud fixture to show Connect iCloud, with no account details vis
 The capture clears the test Simulator app's local storage before each screen. Use a disposable
 Simulator, not one with reading data you want to keep. A reader's installed app is not affected.
 
-| Order | Previously approved caption | iPad | iPhone |
+| Order | Caption | iPad | iPhone |
 |---|---|---|---|
-| 1 | Start from Home: guided reading paths, genres and character spotlights. | Expanded sidebar | Yes |
+| 1 | Find a starting point, try Critic's Picks, or explore Modern Timeline and Genres. | Expanded sidebar | Yes |
 | 2 | Follow the Modern Timeline one reading path at a time, starting with The Modern Avengers. | Collapsed sidebar | Yes |
-| 3 | See where you are in a reading list and what to read next. | Collapsed sidebar | Yes |
+| 3 | See the next comic in a reading list and mark it as read. | Collapsed sidebar | Yes |
 | 4 | Browse reading lists by genre and tone, or start with popular picks. | Collapsed sidebar | Yes |
 | 5 | Preview a character spotlight, such as Professor X, before adding it. | Expanded sidebar | Yes |
 | 6 | Keep every reading list in your library, with progress saved on your device. | Expanded sidebar | Yes |

@@ -16,8 +16,8 @@ the desktop set planned for Play and the cloud fixture are recorded in
 
 The 5.3.0 phone packet was captured from
 `921fbd895d35131da4f473c88ff4fa60f053fc30`, with `sourceDirty: false`.
-Its manifest records dimensions, bytes and SHA-256 for every image. The new images await owner
-approval; the saved descriptions are unchanged. Capture-time publication flags remain unset.
+Its manifest records dimensions, bytes and SHA-256 for every image. The owner approved the
+revised Home description. Capture-time publication flags remain unset.
 The packet does not authorize an upload or establish native-device acceptance. The listing icon,
 feature artwork and project home graphic remain unchanged.
 

@@ -26,7 +26,7 @@
       "sha256": "e5692101fe3e41e8e5a2b487e9545f9446154426e5364630e0103808de271ddb",
       "appearance": "dark",
       "route": "#/home",
-      "caption": "Start from Home: guided reading paths, genres and character spotlights.",
+      "caption": "Find a starting point, try Critic's Picks, or explore Modern Timeline and Genres.",
       "sidebar": "expanded",
       "device": "iPad Pro 13-inch (M5)",
       "runtime": "iOS 26.5"
@@ -56,7 +56,7 @@
       "sha256": "48b659c71be650bc7adeefc02635196ea12105648bb17aef0581a4ec939b7ba8",
       "appearance": "dark",
       "route": "#/read/play-lantern",
-      "caption": "See where you are in a reading list and what to read next.",
+      "caption": "See the next comic in a reading list and mark it as read.",
       "sidebar": "collapsed",
       "device": "iPad Pro 13-inch (M5)",
       "runtime": "iOS 26.5"
@@ -131,7 +131,7 @@
       "sha256": "d6cb2944303873645dc94bfb6a887d718783fd0ade82bcfb240060197852f9d5",
       "appearance": "dark",
       "route": "#/home",
-      "caption": "Start from Home: guided reading paths, genres and character spotlights.",
+      "caption": "Find a starting point, try Critic's Picks, or explore Modern Timeline and Genres.",
       "device": "iPhone 17 Pro",
       "runtime": "iOS 26.5"
     },
@@ -159,7 +159,7 @@
       "sha256": "b78b5ea057db580efe97f731b0c63b91ac37999e741ddce3ffcb7bf522fd8c23",
       "appearance": "dark",
       "route": "#/read/play-lantern",
-      "caption": "See where you are in a reading list and what to read next.",
+      "caption": "See the next comic in a reading list and mark it as read.",
       "device": "iPhone 17 Pro",
       "runtime": "iOS 26.5"
     },
@@ -229,7 +229,7 @@
       "sha256": "3de2310e20411875749c11af10a461918a062e2c3426765fa738b130c2f1cf2e",
       "appearance": "dark",
       "route": "#/home",
-      "caption": "Start from Home: guided reading paths, genres and character spotlights.",
+      "caption": "Find a starting point, try Critic's Picks, or explore Modern Timeline and Genres.",
       "device": "iPhone 17 Pro Max",
       "runtime": "iOS 26.5"
     },
@@ -257,7 +257,7 @@
       "sha256": "1a73a44c01afff3f613973969581b182382b1adeb9b5fd77e75a12948ccc6a0a",
       "appearance": "dark",
       "route": "#/read/play-lantern",
-      "caption": "See where you are in a reading list and what to read next.",
+      "caption": "See the next comic in a reading list and mark it as read.",
       "device": "iPhone 17 Pro Max",
       "runtime": "iOS 26.5"
     },

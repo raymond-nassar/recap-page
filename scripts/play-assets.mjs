@@ -31,7 +31,7 @@ export const ASSETS = Object.freeze([
   ...SCREENS.map(({ file, view, alt }) => ({
     file, width: 1080, height: 1920, channels: 3,
     alt: alt ?? {
-      'view-home': 'Dark Android Home with a Modern Timeline starting action, Search and a Modern Timeline discovery card.',
+      'view-home': "Dark Android Home with Find a starting point, Critic's Picks, the Modern Timeline card, and Search.",
       'view-genres': 'Dark Android Genres with genre and tone filters and popular places to start.',
       'view-catalog': 'Dark Android Modern Timeline with the Modern Avengers reading path.',
       'view-library': 'Android library layout with fictional demonstration lists.',

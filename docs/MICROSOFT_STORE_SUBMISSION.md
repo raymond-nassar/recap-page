@@ -338,9 +338,9 @@ For the 5.3.0 image refresh, the desktop capture source is
 `921fbd895d35131da4f473c88ff4fa60f053fc30`. Both records report `sourceDirty: false`.
 The app and packaging files match the 5.3.0 source at `3216dc30d70867cef42b6feb3b60e6f0ffcf17cf`.
 The owner approved the previous 4.7.0 images and captions on November 18, 2026.
-The images here are new and await approval. The captions and Play image descriptions retain
-their previously approved wording for comparison. No capture record grants permission to upload
-or publish.
+The owner approved the revised captions and Play Home image description for this refresh.
+The other captions and image descriptions retain their approved wording. No capture record
+or caption approval grants permission to upload or publish.
 
 The six screenshots were captured at 1920 x 1080 from installed Edge with an isolated temporary
 profile and a fresh disposable context for each image. Cover art was off. Home, Genres and
@@ -387,9 +387,9 @@ the first four images, matching its existing four-image desktop set. The final t
 their storage and disconnect wording must not be presented as Android or Chromebook behavior.
 Play's phone set below shows the Android OneDrive wording instead.
 
-| File | Previously approved caption |
+| File | Caption |
 |---|---|
-| `01-home-discovery.png` | Home offers a first step on Modern Timeline and category cards for Genres, Character spotlights, Young readers, and more. |
+| `01-home-discovery.png` | Find a starting point on Home, or explore Modern Timeline, Genres, Character spotlights, and Young readers. |
 | `02-browse-reading-lists.png` | Genres, reached from Home's category cards, sorts Reading Lists by genre and tone and suggests popular places to start. |
 | `03-reading-paths.png` | Modern Timeline follows the Modern Avengers Reading Path stop by stop and marks the first stop. |
 | `04-reading-progress.png` | A fictional Reading List keeps the next comic, reading order, and completion progress together, with three of eight read. |
@@ -422,13 +422,13 @@ release acceptance. The Modern Timeline frame shows the stop selector and Jump b
 the bottom navigation. The light Library and reading images show the saved lists and next comic;
 About and Backup & settings complete the eight-image phone set.
 
-| File | Bytes | Previously approved caption |
+| File | Bytes | Caption |
 |---|---:|---|
-| `dark-01-home.png` | 164940 | Dark Home offers a first reading step on Modern Timeline, with Search and a Modern Timeline discovery card. |
+| `dark-01-home.png` | 164940 | Dark Home shows Find a starting point, Critic's Picks, the Modern Timeline card, and Search. |
 | `dark-02-genres.png` | 187940 | Dark Genres sorts Reading Lists by genre and tone and suggests popular places to start. |
 | `dark-03-modern-timeline.png` | 159231 | Dark Modern Timeline offers the Modern Avengers path and controls for choosing a stop. |
 | `dark-04-reading-progress.png` | 301205 | Dark reading view shows a fictional list three of eight read, with the next comics coming up. |
-| `01-library-preview.png` | 133486 | Library separates a fictional list in progress from one not yet started. |
+| `01-library-preview.png` | 133486 | Library shows two fictional lists: one in progress and one not yet started. |
 | `02-reading-preview.png` | 176280 | Light reading view puts the next fictional comic and its Done button first, with cover art off. |
 | `03-about-onedrive.png` | 265337 | About explains Android app storage and optional uploads only to your own OneDrive. |
 | `04-backup-settings.png` | 223787 | Cloud backup offers Microsoft sign-in and explains optional OneDrive backups before connecting an account. |
@@ -437,8 +437,8 @@ Every phone image was inspected for private content, cover art and framing. Abou
 private Android storage and optional OneDrive backup disclosure above the bottom navigation.
 Settings shows Microsoft sign-in and explains backup behavior without connecting an account.
 The same privacy and framing checks apply to the desktop images planned for Play. Neither set
-contains the obsolete About image. The owner approves the new images and any caption changes
-before a listing uses them. These are prepared assets, not approval to publish or a new
+contains the obsolete About image. The captions here are approved, but the owner still approves
+each store upload separately. These are prepared assets, not approval to publish or a new
 certification request.
 
 Omit trailers, 16:9 Super hero art, game poster art, box art, Xbox art, and Holographic art. The
