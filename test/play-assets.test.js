@@ -12,7 +12,7 @@ import { LOCAL_SERVER_HEALTH_PATH } from '../src/js/lib/localServer.js';
 import {
   dismissListingNotice, framedText, openListingScreen,
 } from '../scripts/listing-fixtures.mjs';
-import { SCREENSHOTS } from '../scripts/capture-store-assets.mjs';
+import { SCREENSHOTS, frameDesktopScreen } from '../scripts/capture-store-assets.mjs';
 
 const icon = playIcon();
 const feature = featureGraphic();
@@ -49,6 +49,26 @@ test('Play capture accepts finished retained animations but rejects unsettled on
     const document = { getAnimations: () => states.map((playState) => ({ playState })) };
     assert.equal(runInNewContext(expression, { document }), expected, states.join(', '));
   }
+});
+
+test('desktop About framing leaves the heading in the viewport at a fractional offset', async () => {
+  const { scroll } = SCREENSHOTS.find(({ file }) => file === '05-about-onedrive.png');
+  const headingOffset = 974.703125;
+  let scrollY = 250;
+  const anchor = {
+    getBoundingClientRect: () => ({ top: headingOffset - scrollY }),
+    scrollIntoView() { scrollY = Math.round(headingOffset); },
+  };
+  const context = {
+    document: {
+      fonts: { ready: Promise.resolve() },
+      querySelector: (selector) => selector === scroll ? anchor : null,
+    },
+    scrollY,
+    scrollTo(_x, y) { scrollY = Math.round(y); },
+  };
+  await runInNewContext(`(${frameDesktopScreen})(${JSON.stringify(scroll)})`, context);
+  assert.ok(anchor.getBoundingClientRect().top >= 0 && anchor.getBoundingClientRect().top < 1);
 });
 
 test('framed text never includes offscreen lines of a partly visible text node', () => {

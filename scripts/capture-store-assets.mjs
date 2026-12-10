@@ -119,12 +119,7 @@ async function auditAndCapture(page, origin, screenshot, output) {
   await page.waitForSelector(screenshot.wait, { timeout: 15000 });
   await prepareCloudView(page, screenshot.view);
   await dismissListingNotice(page, screenshot.dismissNotice);
-  await page.evaluate(async (scroll) => {
-    await document.fonts.ready;
-    if (scroll) document.querySelector(scroll).scrollIntoView({ block: 'start' });
-    else scrollTo(0, 0);
-    document.activeElement?.blur();
-  }, screenshot.scroll);
+  await page.evaluate(frameDesktopScreen, screenshot.scroll);
 
   const audit = await page.evaluate((expectedView, requiredText, frame, headingSelector) => {
     const visible = document.querySelector('.view:not([hidden])');
@@ -166,6 +161,14 @@ async function auditAndCapture(page, origin, screenshot, output) {
   });
   console.log(`captured ${screenshot.file}: ${screenshot.text.join(' | ')}`);
   return audit;
+}
+
+export async function frameDesktopScreen(scroll) {
+  await document.fonts.ready;
+  // Edge rounded the About heading's offset from 974.70 to 975, placing it above the frame.
+  const top = scroll ? document.querySelector(scroll).getBoundingClientRect().top + scrollY : 0;
+  scrollTo(0, Math.floor(top));
+  document.activeElement?.blur();
 }
 
 async function captureShell(directory, prefix = '') {
