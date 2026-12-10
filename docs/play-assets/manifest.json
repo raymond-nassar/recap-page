@@ -3,13 +3,13 @@
   "status": "preview-unapproved",
   "releaseAcceptance": false,
   "source": {
-    "sourceRevision": "c9e77da5d695e8e38296fb08a90e8f11083e450d",
-    "sourceTree": "c2fdc603b373fb6055e8bc64e49002c6d1c75bc3",
+    "sourceRevision": "921fbd895d35131da4f473c88ff4fa60f053fc30",
+    "sourceTree": "02ad75f87bffb6d64c5623c414778e58a0970f80",
     "sourceDirty": false,
     "files": [
       {
         "path": "package.json",
-        "sha256": "dc1e3015118c51b2eaf2c5e7b2728810961760d6954e8d48ebe819e2d16b8ce6"
+        "sha256": "bb9d1167476930480682b648b4d5e6d8f4956d33b99572002125b318ebfe2b8f"
       },
       {
         "path": "packaging/android/web/app.js",
@@ -29,11 +29,11 @@
       },
       {
         "path": "packaging/android/web/mobile-ui.js",
-        "sha256": "70e524eaadb2e08f8af3894341731b463c4974c2f4f7016972296a6ce1538dc4"
+        "sha256": "8085e9f4320dd6b6360d7bec92ba65e6cf871bee9a678725c7c47b54b59af553"
       },
       {
         "path": "packaging/android/web/mobile.css",
-        "sha256": "78e2fadbbdd11ab300872edc3ec6a9e54319495d0520907bf730b641f1924043"
+        "sha256": "7e94078868a0e83517b4ef335299503870d9e3bdc20defdfba5e4d2430f2a1ca"
       },
       {
         "path": "scripts/build-icons.mjs",
@@ -41,7 +41,7 @@
       },
       {
         "path": "scripts/capture-play-assets.mjs",
-        "sha256": "1b17cedbdada1c5930c1690d7e2050b76b91d16040f782e58d73814c2823f6b2"
+        "sha256": "695fce024596a07a36c7191d20a3a9b85186e840e9cad3b49a878d2c159ff6f7"
       },
       {
         "path": "scripts/lib/release-identity.mjs",
@@ -49,19 +49,19 @@
       },
       {
         "path": "scripts/listing-fixtures.mjs",
-        "sha256": "d908e9992c392963f3e2efab8fe98b46ac9111ef158a2751da235184a0cc5390"
+        "sha256": "47ce657afe02a7dd5fbad419137482f1673cd5db3cbdb19bbdd5322240aa1f9e"
       },
       {
         "path": "scripts/play-assets.mjs",
-        "sha256": "7cdcfac105c3cd7dfbc49ec922fcdcf6263102e6ea27bc47034088092a63637f"
+        "sha256": "4e254b1946b50028dbb8cf9168730c3f5e25aa2edf27efecc8c2f3a16f3f3ede"
       },
       {
         "path": "scripts/prepare-android.mjs",
-        "sha256": "874241201156ba4b25e68cd628260401df0c5216c46bea3febc9a1585a3c00fa"
+        "sha256": "dbccd8315a1565443cf772f7be48b5be96d45f8dc4982c66ca6d73d6234b8720"
       },
       {
         "path": "server.mjs",
-        "sha256": "c3266b624f40eee0ddcfa40ca3d47af222ca9e3aa3ec41a77def4c89950c086d"
+        "sha256": "395d1ef3df52655e1471ecbfe3e3270f4f234b715e0256fba4ebfefa1227e45e"
       },
       {
         "path": "src/brands/g-logo.png",
@@ -73,23 +73,31 @@
       },
       {
         "path": "src/data/catalog.json",
-        "sha256": "e7e8cdf06aab6c9953705cb364cd5fd75714a8f44382ad5a4f22f559ac105662"
+        "sha256": "97bf9dd0678b3b55f5a0b1ab9e15dec93fa67cd08e8f9dff5ab14c0b93b9331b"
       },
       {
         "path": "src/data/collectedEditionCatalog.js",
-        "sha256": "f865a2a0ff5b2365eef18ccf3d139ce062ec80b87d446f71c97098b99fc301c1"
+        "sha256": "4421feb7a625e4e7586f6eb1f49564dd9a9d1cea3ca4149d49b91a17698b236f"
       },
       {
         "path": "src/data/collectedEditionEvidence.js",
-        "sha256": "23f863fb2107f445c20459279dd92a087ef25eb18f0a658ec14e4e158e802c06"
+        "sha256": "31a53c41507948bca282385f7c712d59c41e36463df849e02f77f0a675748730"
+      },
+      {
+        "path": "src/data/eventReadingOrders.js",
+        "sha256": "889679c546c92fb92b7edfb2f09a6991c4794ecda4fad726c6e3706d20361116"
+      },
+      {
+        "path": "src/data/identityCorrections.js",
+        "sha256": "792e375b1d7a528414df8d25f974888bf35496a2445489b866d17c791bf3e43b"
       },
       {
         "path": "src/data/marvelComicsAppLinks.js",
-        "sha256": "cbcf9bc4083e8d8d44e6027473ebb555713e2cfa38593017f418349c6a9c22db"
+        "sha256": "f4b080e363ad4c0a44719553ab48a93fc217700982e6121374b610fbab5b942b"
       },
       {
         "path": "src/data/marvelComicsAppMuIssues.js",
-        "sha256": "faee3ed46d4067b56c7b376c131b3b66ffc6caecf935d5ee5cc0adddd3af5335"
+        "sha256": "6b99e8c3bdcd3ba467b829d640d136b4d8b35798061646cef5f59bc664326b82"
       },
       {
         "path": "src/data/universeCatalog.js",
@@ -121,11 +129,11 @@
       },
       {
         "path": "src/index.html",
-        "sha256": "23a28616c9a3bc0e80742deab9e348d164e701cbe5f529bce61a4bb8bb31b7c6"
+        "sha256": "f938279acabf7f10b98cbaadd127861e458c83a3df5ad2455151b818fe29cde2"
       },
       {
         "path": "src/js/api.js",
-        "sha256": "82422b9fc41cd765dba3bf21d35e7b1dc783c3329ef02064e0222a209d6583f0"
+        "sha256": "d275f6cd14af242b7ab5e54aeb1a02cd357e584ab146a9e8fd9659299727bdea"
       },
       {
         "path": "src/js/ask.js",
@@ -157,7 +165,15 @@
       },
       {
         "path": "src/js/lib/catalog.js",
-        "sha256": "6e66e0c46427402876d5749526395e25bccccad274e2d3d100f79a721974a543"
+        "sha256": "109edb2b0e5562b9d17c61aadca1ea5df4c675884895368f0877705806640935"
+      },
+      {
+        "path": "src/js/lib/cblImport.js",
+        "sha256": "611f2afe508167a1a747909ae439d246be1697959e80d25a1e60bd771900c1a8"
+      },
+      {
+        "path": "src/js/lib/cblLookup.js",
+        "sha256": "a56b30fcda436238eee21d372ae48e146ab193c63bf701f9d663b88cbd495703"
       },
       {
         "path": "src/js/lib/cloudBackup.js",
@@ -201,19 +217,23 @@
       },
       {
         "path": "src/js/lib/completeBackup.js",
-        "sha256": "b191df964d701323cc3f11b79e90d8910c04d8b4fd8b568dcbb34adf3bec198d"
+        "sha256": "2ac0a82584e9cb473adc3b7fd8c0c16f13166677f79e8b34337a29ca90772733"
       },
       {
         "path": "src/js/lib/completeRestore.js",
-        "sha256": "899013f3d493dcad4ab0d92605e9225787138d4f23cad13bd676e187ead40bf3"
+        "sha256": "1de11843b2b778373fa471f6cc80aeee5c0b46263db2cf407cb6a2ddabe72b81"
       },
       {
         "path": "src/js/lib/coverHost.js",
-        "sha256": "a4061a0c4da9f85287b5e8638b091cc5f66ebeccb574d24b9a51f4186035f5ad"
+        "sha256": "477618560335dedff66a3c327ccee3a6bc40e96b706f49d51e2b94fe2eb7f6f5"
+      },
+      {
+        "path": "src/js/lib/criticPickNames.js",
+        "sha256": "d77ac514342ba957197b5642bd41a810c1b4d10da6f662ca2ddb94e54201abed"
       },
       {
         "path": "src/js/lib/curated.js",
-        "sha256": "84e0193d21ea87b02d43fcdf4e8d6a5da5c2765fafe9a2abb1c57629e068d0b4"
+        "sha256": "5c3b7698557ab97b4f7adb470628f22620d7dbfe334c369cd5d408843a3bb1b0"
       },
       {
         "path": "src/js/lib/dialogShell.js",
@@ -229,15 +249,19 @@
       },
       {
         "path": "src/js/lib/homeUpdatesContent.js",
-        "sha256": "49da95f61e71078f36687c5ba26ddab75007dbbf90677c6ecd1496fa5a58f578"
+        "sha256": "d3359b666fdc4b52f2fe7bd5180df93faf6afa8a4d16c5e3660cfaa3a2c8a651"
       },
       {
         "path": "src/js/lib/homeUpdatesSeen.js",
         "sha256": "ec69921ad7af981dca22ac865870b2315d3d0bca9faf937da321c7f0a5becfc5"
       },
       {
+        "path": "src/js/lib/identityReconcile.js",
+        "sha256": "b4d5f8892f90870ec359113c1eca57f8c34448a0b0c88bb7f98c9b512785eb40"
+      },
+      {
         "path": "src/js/lib/importDraft.js",
-        "sha256": "fe9b7813c27a4d1b81074ccf29699be834f24ef950a8ccac682275b02854ba29"
+        "sha256": "1ca2e5e1ee45f335bb932c63c43878e33819e181e4a17691d5280aa89eb3109c"
       },
       {
         "path": "src/js/lib/install.js",
@@ -245,15 +269,19 @@
       },
       {
         "path": "src/js/lib/issueFocus.js",
-        "sha256": "1b13d4d8bcb7b1ee213de4f99eed4ba96e4841c42bfa19fad3e08d923f04c96e"
+        "sha256": "b2df96979bc96c8824210fc93909db86fb5fdc74f27b4a3696ab84bc96f1c325"
       },
       {
         "path": "src/js/lib/issuePageUrl.js",
         "sha256": "e6e5fcf1cea10e5d5efc06008c4858ab72e62791655a6989e7e436e05035e46f"
       },
       {
+        "path": "src/js/lib/legacyReadingOrders.js",
+        "sha256": "d26138874dcfdd7f48ea10b78976c7f2994f593dbd68917b1665f5e35d253953"
+      },
+      {
         "path": "src/js/lib/library.js",
-        "sha256": "58d55282b9cb9917eb70563829a2a283cf1c15e1f4f03a955e1a12890a9c4be7"
+        "sha256": "86bf9e28757269271449f6385cdb293624f8dbd5cffaed7955346c44fd899f39"
       },
       {
         "path": "src/js/lib/libraryLinks.js",
@@ -269,7 +297,7 @@
       },
       {
         "path": "src/js/lib/listCorrection.js",
-        "sha256": "2ca412f57cedddbc5aedd8f3b29612abef9490d4942bd72b0ff324c355c396a9"
+        "sha256": "0ea6787441beea6c9e6eebc11d746af5b7c4e476f5640ee96cb3f13aaf14a467"
       },
       {
         "path": "src/js/lib/listHistory.js",
@@ -281,7 +309,7 @@
       },
       {
         "path": "src/js/lib/listRevisionSave.js",
-        "sha256": "48fb52a9989eb7eddcf36a8c49a8f2c4913a43d487a2ca5002aba9a9614cbb9f"
+        "sha256": "19580422c07f7aa279f76517dd7f7dcc9bf94979e5f6b23c517ede7f07a22ff3"
       },
       {
         "path": "src/js/lib/listSearch.js",
@@ -293,15 +321,15 @@
       },
       {
         "path": "src/js/lib/markdown.js",
-        "sha256": "0c95fd2e4953133e037672f01f619aff619770fd3cc21025dc97ce9a2e964b20"
+        "sha256": "66e0f1276c9c85b32011fa4ef4ce9d9175993db442b89903d247a53662ffddf6"
       },
       {
         "path": "src/js/lib/marvelComicsApp.js",
-        "sha256": "b3a71b60aef777e5c6e97f0e8297f909557c1aa4c69149330e70955cf220863a"
+        "sha256": "85bbc87e66cf9ef043bbb8a51f199b8955b449b78212461ff2169db653d18293"
       },
       {
         "path": "src/js/lib/marvelComicsAppUrl.js",
-        "sha256": "7b07cdd657c215be3ff01f72d72f440a35b7a034b7555dfefdb53ebaf0d129b4"
+        "sha256": "75a1e6e7556c9fae1d12625d2519077d6ef167f5922bf8b666063708c6b4b4f8"
       },
       {
         "path": "src/js/lib/mcuPrep.js",
@@ -317,7 +345,7 @@
       },
       {
         "path": "src/js/lib/model.js",
-        "sha256": "a21dcc82e3288a485bda308943da9ce2faf7207200262017039cdbe2cba430f9"
+        "sha256": "79071149d9ca22c04e5e15b889f9daedaed0cec6f3e6ea772a95959164b7d0ce"
       },
       {
         "path": "src/js/lib/nameIndex.js",
@@ -329,7 +357,7 @@
       },
       {
         "path": "src/js/lib/noticeDismissal.js",
-        "sha256": "7ce982be14e787a21f9ba99cc98c2c5d9b3e0a2651d3492972d496dd0447ff8a"
+        "sha256": "520caedb2cb156bb0b925271561e6a61d96933e22e4ca945cdaf975e3b925071"
       },
       {
         "path": "src/js/lib/offline.js",
@@ -337,7 +365,7 @@
       },
       {
         "path": "src/js/lib/offlineContent.js",
-        "sha256": "c807fcad280c3032e4ece01e98c15e3d36068941c28c7ec363778a2ccd236628"
+        "sha256": "80e5577d837a5b25d82da7dc5454fae11b7a68cf344dc4dab5d3f13c3b51d549"
       },
       {
         "path": "src/js/lib/platform.js",
@@ -357,15 +385,19 @@
       },
       {
         "path": "src/js/lib/readerDestination.js",
-        "sha256": "7ee0e512f1b9fdbcf26283963e9f42d7459a788c07cd201f02efca08f30d30da"
+        "sha256": "87d6d153ba6f67413cd4a7e5ced4d005613b3847e8b739d16d05244c54de33b5"
       },
       {
         "path": "src/js/lib/readingFilters.js",
-        "sha256": "64ac1764ea977776dbf29a7a5a71b8356aae5ea83af5a807e1c1c1935c2d4f73"
+        "sha256": "d044968a24f29ed1298134f43cb1122d77fa3603cd95fa08f901a9d78bad9fe6"
+      },
+      {
+        "path": "src/js/lib/readingOrderChoices.js",
+        "sha256": "d4b7d23ae6e072036f15dbcdd8b8d8ea4f4b26151d3123bc373a2f5f53156ca9"
       },
       {
         "path": "src/js/lib/readingOrderRevisions.js",
-        "sha256": "a3a908528ea9726b1988f743df0aae46a4ceaacc73dcee0b8584487b1fa760ff"
+        "sha256": "1f13d24731dbe8589f0d03f64bf8d6f4f0776d0ba7d31b91c32e61d1b18f0216"
       },
       {
         "path": "src/js/lib/reconnect.js",
@@ -373,7 +405,7 @@
       },
       {
         "path": "src/js/lib/route.js",
-        "sha256": "22e05c0e66c4e49d2cfc7b0e1aa34703d963b16bd604abd7ba36ed80e13b2dbc"
+        "sha256": "41233684b0a8be2a50fa778dbada3b507b1464af537fb9408a648b56ae6f42c1"
       },
       {
         "path": "src/js/lib/saveEducation.js",
@@ -382,6 +414,14 @@
       {
         "path": "src/js/lib/searchSpelling.js",
         "sha256": "557d44eaa7a8b77faab73dbbf96ff01c8b9db51840e90880b7494459c0969dc1"
+      },
+      {
+        "path": "src/js/lib/sectionalGuide.js",
+        "sha256": "bddef4ff4189a9df33e9584d85c57905255ef23c61e4e6f914058d7237beecac"
+      },
+      {
+        "path": "src/js/lib/seriesCredits.js",
+        "sha256": "417edaca659998eefe413eac0158e0276f75e2a8f49ce1167cc8e4010aba9696"
       },
       {
         "path": "src/js/lib/shortcuts.js",
@@ -396,6 +436,10 @@
         "sha256": "8e967f68d264f73e54e48ff7c9e75026185e254d1c7efb001b4e54be79e7cdaf"
       },
       {
+        "path": "src/js/lib/sourceCredits.js",
+        "sha256": "a99239721125921f06f6c353d872cd19320c5f966afb76c0ecdb64dd5d76cd7e"
+      },
+      {
         "path": "src/js/lib/startupConsent.js",
         "sha256": "b87dfd228ca4585ef560e524571e2b45b202a0eaf6fd1be3cf0349eda1f409a0"
       },
@@ -408,8 +452,12 @@
         "sha256": "fdae360cdf2241911ad41fdd4c28e127d348f59833b365946e4928d9acce77e4"
       },
       {
+        "path": "src/js/lib/tieInRatings.js",
+        "sha256": "822caaf71f099ce4e91acf7932b01cf41e56fc05dcfd30a448d3f4e9c23ff7cd"
+      },
+      {
         "path": "src/js/lib/tooltips.js",
-        "sha256": "5ddba02a3e313dd01402767df613473818bc1fbcc0019a8f616916907e7ee71b"
+        "sha256": "0d45eb65557512cff20ec4d11f84ce712042d948912ece8a6db5dc4629e5c513"
       },
       {
         "path": "src/js/lib/uiIcon.js",
@@ -425,7 +473,11 @@
       },
       {
         "path": "src/js/lib/version.js",
-        "sha256": "a904a05635aa71efdadfca29cc4b87211edbcf4ef119b81324033ce25d862d6d"
+        "sha256": "f0d6b6b7eb74c14dfdbc5dff5db9e05233ed069e99a7a4612bacfc232cae3de9"
+      },
+      {
+        "path": "src/js/lib/viewerJoin.js",
+        "sha256": "96e87885e53b215a2ef06024a1adfe04692054aa53c43133a8c9c6bec7c054fe"
       },
       {
         "path": "src/js/lib/wiki.js",
@@ -437,31 +489,27 @@
       },
       {
         "path": "src/js/main.js",
-        "sha256": "0aa0c74f9587119259f1bd3691d2d259648759cde1eefbcd7a349cf58f4e92a4"
+        "sha256": "e8bf797bd1860ece7d8a8072f0724619ae4b734e8ccac6c2a54dcbcc78af5ca4"
       },
       {
         "path": "src/js/reader.js",
-        "sha256": "edc45c39afb32a721ed8c4765ffae5c970c7351d3b84e4f8f674301af672029c"
+        "sha256": "e90642af99da00c1adf92f5b801da4c19961b24da4d66b0a9aa6a0dc11794144"
       },
       {
         "path": "src/js/storage.js",
-        "sha256": "5fd1d6cb855e3a1c633d831610fdb19b57d2d242100c170ef1921057f3a1b26b"
-      },
-      {
-        "path": "src/js/synopsis.js",
-        "sha256": "947b3baf03fac1e0701ec884996d5ccaca68b5f201c9f4185852e3d3df532f40"
+        "sha256": "0d8612c8d8b41dd0333174936c2b3ba3cd78b820caa9db6bfc1ff5d5dd89c9d6"
       },
       {
         "path": "src/js/views/add.js",
-        "sha256": "086b9b3f476cf54c5ed93e999a42fdbacd8b829f506c50775689641cdca5f662"
+        "sha256": "80f8104fe142db0ab4b23239b48372d73708b05194ddc2c0d38b7d0403157406"
       },
       {
         "path": "src/js/views/bulk-read.js",
-        "sha256": "f8e35740e94b3cc8f2ea13992743c10987e346ea9122e5ff3a75ad41a5fa4863"
+        "sha256": "c1979f7f3968a69eb4e9ce3130c21fa9d917e215d21c30d3963b1b55812de02c"
       },
       {
         "path": "src/js/views/catalog.js",
-        "sha256": "a3fd8dc942fd2d939481bb24ab4b3bc07ddacd692b47fe127a5ed7e24dcb8813"
+        "sha256": "cbc413ac63118e98ac49cd6cc43a356dfe014bac7bed874b95d272ae8fdf8f64"
       },
       {
         "path": "src/js/views/cloud.js",
@@ -469,35 +517,39 @@
       },
       {
         "path": "src/js/views/completion.js",
-        "sha256": "58ff9de873a215f5da4306b22b6e8f4d43285bc941828a85181c5e417b1fb882"
+        "sha256": "23d990f5a2b961c30dad7c9b6b4cf45240f89be088bba52bb74465b04dcfd597"
+      },
+      {
+        "path": "src/js/views/creators.js",
+        "sha256": "a5fdc5380e46f3be48befb85a2fa439ab3919d15c7a963d7c7585232fea794df"
       },
       {
         "path": "src/js/views/data.js",
-        "sha256": "674bc7a2d7168222831854d82a66091d53bf7049771ec0983f1a17a73ab5529c"
+        "sha256": "f8f9d5a688594fda752dbc07a5e895969340678219793805096bcf7772df2e83"
       },
       {
         "path": "src/js/views/home-updates.js",
-        "sha256": "f97b925b1f6b4df1157090fac17bfe376b23cc4a25105351968f34251489a1ff"
+        "sha256": "da6e3f722d84249b2ffde3e1b50b92886f9fff4d78c3e1f9423fe553cd94ed29"
       },
       {
         "path": "src/js/views/home.js",
-        "sha256": "55c78524e9005654e2ce9fdf960af4c5b32325e6d8393086bff5442de14ce2d6"
+        "sha256": "16c7c4317f68834daf82a51502a98605c26bcf661bd932d5d383b4edf737080a"
       },
       {
         "path": "src/js/views/issue-rating.js",
-        "sha256": "dfb512922213cfeffc8231f8d235cbbc13b89644a5bde3b3c61b30afe6c5be9b"
+        "sha256": "c08da0c31b12d2293e8322192ca9042ed4c0acf1aaee9e39096757b04e2118ae"
       },
       {
         "path": "src/js/views/issue.js",
-        "sha256": "e6a3e6a932a2ff9c3738839e71ef11e78e6bcae150fe2c23be8dcbeabead384c"
+        "sha256": "0e04bd07d73eda8feb23c0316d69ebc006aa2a7d66ba45954ef00c7488e0513c"
       },
       {
         "path": "src/js/views/library.js",
-        "sha256": "28a622449edd5b7983de7f7747d814eae7b06e3c7ab075683eb0ace0e5a58644"
+        "sha256": "ff6b719eb61d17ceb90c71c3a7dbb1bbf97428727b2b515f0f7e962c178c4078"
       },
       {
         "path": "src/js/views/list-revisions.js",
-        "sha256": "88d150288a34c9eda04b90391549cf9b403b98d9902289f6c35dc568ccb63e09"
+        "sha256": "8161508686cc2a16c173694d3edd8cb3cb45c7debd3af9805567bbea1513c9a5"
       },
       {
         "path": "src/js/views/markdown-export.js",
@@ -505,11 +557,11 @@
       },
       {
         "path": "src/js/views/mcu-prep.js",
-        "sha256": "5c9e73d7f169ed59fd5d33eecb4798f961839a3d875657bbdfb701b1ddcb02b0"
+        "sha256": "d2e98725603f6af1970ff8579be878cc2636d26f85b2d01246fac353249c3637"
       },
       {
         "path": "src/js/views/preview.js",
-        "sha256": "a212856579c4c4350b596a418ce1a8ae5b914fce430ec2686e93eb3995e2da17"
+        "sha256": "f50feb1c519f6a5a1b249c87e0f3dd19bb56514ca06fa6c1cf669a05e451ac77"
       },
       {
         "path": "src/js/views/progress.js",
@@ -517,59 +569,99 @@
       },
       {
         "path": "src/js/views/rated-comics.js",
-        "sha256": "a08ef7cb3e885e2ffd7ad3175ecf8a8015304d71e5b87aee7937d04a5dc7c2e4"
+        "sha256": "60c1ad4467d819d3effb3dc34c8d850c81b1e25758d1ce3f6de6d1059e2859f3"
       },
       {
         "path": "src/js/views/reader-link.js",
-        "sha256": "eea358ad062f2f8cc748b9e1b6311fc26e8dbbc888f98ab30ba0f68387ff9759"
+        "sha256": "20c728b00799c703ea4c3f30e79659b776c685e2742111fdf88032d7b7133c7b"
+      },
+      {
+        "path": "src/js/views/reading-order-switch.js",
+        "sha256": "4539918ad9c4fc2cbb8e155805e8b0165ca47874fbb8e2543b12fe303d8e4cc2"
       },
       {
         "path": "src/js/views/reading.js",
-        "sha256": "42c99263d0566e7a928fb74414ee075f42a145cb793e3d86fc509b12828df66e"
+        "sha256": "345e2c866ab4d180dd72a62a89854007950d6a4456f72aa4d326ed8c4d3db675"
       },
       {
         "path": "src/js/views/recovery.js",
-        "sha256": "14e7edd094bf20eded583f51530fe67c730aa36863ab2c2184256a92423609c4"
+        "sha256": "19c57c5d5f9fbc9dda1eec441ec71d3e29381d1fc219c33fada97c65c21cadfa"
       },
       {
         "path": "src/js/views/search-lists.js",
-        "sha256": "4cb53118aa1e6f3387ae975b7cc149eb59f039816bac13b5e3b158a4295fc017"
+        "sha256": "24859dea879e5a1be545a67c4a35cf016376c9910561873c4801e5d182bf74ce"
+      },
+      {
+        "path": "src/js/views/seriesCredits.js",
+        "sha256": "d1a6a31e8e9451b54c089bc12b21c61e60b2750c71ac1d0f1dff501489c56047"
       },
       {
         "path": "src/js/views/shared/catalog-presentation.js",
-        "sha256": "c4c9e4faee1a8e5a2bb3b02643a4266429831e816864a3b079b102b503b3b268"
+        "sha256": "9fabbd3531e29166362d64460319fef134e5013d07d0e61799f8178e08feb3ec"
+      },
+      {
+        "path": "src/js/views/shared/clear-field.js",
+        "sha256": "b2958b76e9d7d8ab1b5c4be42c00146d25f4d9bb197088521f345c3dfdcb69b1"
       },
       {
         "path": "src/js/views/shared/collected-editions.js",
-        "sha256": "513a4cc08cfcdde4011c7d68c2c4f951ef9148b5aefaab93ef1eb286eb72f378"
+        "sha256": "3208ffc766b61ccdbcc60f0647e7e26a9c0feec98f30d9fa2af751828692d395"
       },
       {
         "path": "src/js/views/shared/collection-navigation.js",
-        "sha256": "3ffa9d84b4d818bf528dc4a8f0e71418c2c47225c580acd5c232e896723d56aa"
+        "sha256": "68be2218f183e580ea759ffd72194939ef71a0f8bbee214474fc5bdd40ed90fe"
       },
       {
         "path": "src/js/views/shared/details-credit.js",
         "sha256": "9abcf18665bc5b1bcb18574950a34162e6d77afae707ad9d7b03e171898b6bc6"
       },
       {
+        "path": "src/js/views/shared/event-reading-order.js",
+        "sha256": "9238160ad05d63f6ccd39a3dab5967f512de024aa770db591eefd10d613bd1cb"
+      },
+      {
         "path": "src/js/views/shared/feedback.js",
-        "sha256": "44f3ab3630b504f542d3f905eaee51eaa9b04770c1ac6907b6a3f6ea86e6c99b"
+        "sha256": "e1d9c37174c52fa1439005eabc8de3041d7eb08894bcb9f0896723b5fae3e33f"
       },
       {
         "path": "src/js/views/shared/field-validation.js",
         "sha256": "665fb3a673b0e36efca1a64a9a1417afad7750ae1cdac2d58ed55d86871b33a4"
       },
       {
+        "path": "src/js/views/shared/filter-select.js",
+        "sha256": "e4a8bca31d43d89deb2ab53f4d0a94e74f777f987d687eb68f0f4ef626cd7f2a"
+      },
+      {
         "path": "src/js/views/shared/library-link-filter.js",
         "sha256": "b61a7f25a29cfef9755d252c908dcc0639641ffc8b7d31a7b38b27c64bb9f6f4"
       },
       {
+        "path": "src/js/views/shared/offline-status.js",
+        "sha256": "1dbaffdf6bf6fe34fd33366989e267d7c32394d24fa67a8c62ba6313da67cbea"
+      },
+      {
         "path": "src/js/views/shared/reading-options.js",
-        "sha256": "041b84f1521ab6292c10788de7361e6b86ada6cd9a03a189ee9c463ed0753a35"
+        "sha256": "f675ebe959998803cfb131c661f0661269da3932e197cc680d2386075cab7e77"
+      },
+      {
+        "path": "src/js/views/shared/return-to-top.js",
+        "sha256": "e168d7afacc8dc77cbeb13a08f568bcc557e8db50791f51bfb48d9e867e7a034"
       },
       {
         "path": "src/js/views/shared/saved-lists.js",
         "sha256": "e3bec67a3109830afbd4e76fed0f6e649092fbbff4a8cad2fdf6c05fb4e59e1d"
+      },
+      {
+        "path": "src/js/views/shared/sectional-reading.js",
+        "sha256": "85e789f143062c36b1236b2295ce4be1cdfece2bbe18aa92d7f1d79a51edc08c"
+      },
+      {
+        "path": "src/js/views/shared/tie-in-ratings.js",
+        "sha256": "d04fb1e4f2817f1bf00c01246491cc728510eb0fa3cf66c03b7541fbd9ce5bb5"
+      },
+      {
+        "path": "src/js/views/starting-point.js",
+        "sha256": "822f5b3922aa5863a647e22b721871e9ea726641063f2bbe56b4fd96148040bd"
       },
       {
         "path": "src/js/views/story-types.js",
@@ -577,7 +669,7 @@
       },
       {
         "path": "src/js/views/universes.js",
-        "sha256": "05d73e22e71c9347bc51581f7296d74d4c0eed56d574af5306eaa4f74233c157"
+        "sha256": "a8ebcab464506f682f8b2fb18eb4245b7c320b73d7a3d83a2983247e622943c9"
       },
       {
         "path": "src/manifest.webmanifest",
@@ -585,14 +677,14 @@
       },
       {
         "path": "src/styles.css",
-        "sha256": "71b56dc3123bee9fb39c89dd3675475a4cd62e05c68283f91a4c0a972eeeaee7"
+        "sha256": "6240d7fc4b2d5b93ba5178684049cac365503e84f1529753d039b32f4b60dca7"
       }
     ]
   },
-  "androidManifestSha256": "e3616a221901495cebcb0a443d9715f43a544594da016b388cf872ba445a8a0c",
+  "androidManifestSha256": "bae19c86743a7202a24b45d3c09905d87acc73f945d73b0494ccc1b30c34f80e",
   "renderer": {
     "name": "Microsoft Edge",
-    "version": "Edg/157.0.4341.60",
+    "version": "Edg/158.0.4370.61",
     "method": "Desktop Edge rendering generated Android web assets with an emulated phone viewport.",
     "viewport": {
       "width": 360,
@@ -617,7 +709,7 @@
       {
         "file": "dark-03-modern-timeline.png",
         "route": "#/catalog?path=modern-avengers",
-        "scrollTarget": "top"
+        "scrollTarget": "#catalog-h"
       },
       {
         "file": "dark-04-reading-progress.png",
@@ -637,7 +729,7 @@
       {
         "file": "03-about-onedrive.png",
         "route": "#/about",
-        "scrollTarget": "#view-about h3:nth-of-type(5)"
+        "scrollTarget": "#view-about h3:has(+ p > [data-cloud-copy=\"on\"])"
       },
       {
         "file": "04-backup-settings.png",
@@ -704,9 +796,9 @@
       "width": 1080,
       "height": 1920,
       "channels": 3,
-      "alt": "Dark Android Home with a Modern Timeline starting action, Search and a Modern Timeline discovery card.",
-      "bytes": 246449,
-      "sha256": "c7e8c07c3f51f2137d3beed7cbd43d250f50600a590a03c4c8bb0a9c13e802d9"
+      "alt": "Dark Android Home with Find a starting point, Critic's Picks, the Modern Timeline card, and Search.",
+      "bytes": 164940,
+      "sha256": "af144f1d159b0e8950fca7836de68c6cf909b9a560968f86278abdddfdffd626"
     },
     {
       "file": "dark-02-genres.png",
@@ -714,8 +806,8 @@
       "height": 1920,
       "channels": 3,
       "alt": "Dark Android Genres with genre and tone filters and popular places to start.",
-      "bytes": 187510,
-      "sha256": "62bbeb9add26645f04586eb4eb19adc815f45dee5cefb1e4e733c81960c3285f"
+      "bytes": 187940,
+      "sha256": "8cf102a546cba4858ae7549f3c5bdc473ce2608100b7974d67873fac3dd9834d"
     },
     {
       "file": "dark-03-modern-timeline.png",
@@ -723,8 +815,8 @@
       "height": 1920,
       "channels": 3,
       "alt": "Dark Android Modern Timeline with the Modern Avengers reading path.",
-      "bytes": 163802,
-      "sha256": "6ff06a28f953b3ef8d11269fdaf7d837b4c4729bf95e076f4183dcd0f4e7a955"
+      "bytes": 159231,
+      "sha256": "727f99a5f5d85a4f152d493a9ac386bf81f178834dc146418351f04112eab2e8"
     },
     {
       "file": "dark-04-reading-progress.png",
@@ -732,8 +824,8 @@
       "height": 1920,
       "channels": 3,
       "alt": "Dark Android reading progress for a fictional list, three of eight read, with the next comics coming up.",
-      "bytes": 238005,
-      "sha256": "59e5c47c9eacffe432fffa7543bf1c638723edae66c6e63ad05f5eba304c95e1"
+      "bytes": 301205,
+      "sha256": "ce2c6a7e03ed48f530d54ca672e30cb5580bb9998c42a323825364fa29be9dac"
     },
     {
       "file": "01-library-preview.png",
@@ -741,8 +833,8 @@
       "height": 1920,
       "channels": 3,
       "alt": "Android library layout with fictional demonstration lists.",
-      "bytes": 133461,
-      "sha256": "8d61691ca707ce6da970034c2cdebd4b94add40fd6c6b3e80a82edc6cc2412fd"
+      "bytes": 133486,
+      "sha256": "d34d10f1b6e68578a1ac37f97c8b961e08cf52d25869e93767a9178a03c292b0"
     },
     {
       "file": "02-reading-preview.png",
@@ -750,8 +842,8 @@
       "height": 1920,
       "channels": 3,
       "alt": "Android next-comic layout with a fictional comic and original cover-off placeholder.",
-      "bytes": 193690,
-      "sha256": "d698aefd0a4c9d53b121740bc325013a17e4347fa82b37631c769a1035ff8531"
+      "bytes": 176280,
+      "sha256": "168d8b916330ce8c040e83b0fcc444f0021ed84ef73721bfbbd664b243c37403"
     },
     {
       "file": "03-about-onedrive.png",
@@ -759,8 +851,8 @@
       "height": 1920,
       "channels": 3,
       "alt": "Android privacy text explaining optional backup only to your own OneDrive.",
-      "bytes": 254195,
-      "sha256": "0900db876df6bc0f78bfed6c455af99c4396bbce3950b433347d60dabbe656b6"
+      "bytes": 265337,
+      "sha256": "a8664182bfd7023ee92dd72f73df1a5cf076d08928126b3e09c3d9f8150a78f4"
     },
     {
       "file": "04-backup-settings.png",
@@ -768,8 +860,8 @@
       "height": 1920,
       "channels": 3,
       "alt": "Android cloud backup settings before sign-in, with optional OneDrive explained.",
-      "bytes": 210272,
-      "sha256": "346ec28af78307eb78c12f9a401ae865ba16891d7a04f74b5fdca5f1ad8a0d97"
+      "bytes": 223787,
+      "sha256": "6b5c8aa1d82c778c03db06c70bc0ecb84b18036e662a14e2af096a4c5413d76c"
     }
   ]
 }

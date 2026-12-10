@@ -8,7 +8,7 @@
       "file": "docs/ios-app-store-assets/iphone-6.9/06-library.png",
       "width": 1320,
       "height": 2868,
-      "sha256": "ded29d9059b86cde3d4113b73ce200b0209b43bb4810427fa715e3eece785050",
+      "sha256": "d566ebd96abd2f6450c9c30aca022b35a2b1dd265355965d5560230b3a3567b3",
       "chunks": [
         "sRGB"
       ]
@@ -17,7 +17,7 @@
       "file": "docs/ios-app-store-assets/iphone-6.9/03-reading-list.png",
       "width": 1320,
       "height": 2868,
-      "sha256": "38ceffab427544cbb064addc896530fcb57c4f18886f60adf69cd9c4dcb5bafc",
+      "sha256": "1a73a44c01afff3f613973969581b182382b1adeb9b5fd77e75a12948ccc6a0a",
       "chunks": [
         "sRGB"
       ]
@@ -26,7 +26,7 @@
       "file": "docs/ios-app-store-assets/iphone-6.9/01-home.png",
       "width": 1320,
       "height": 2868,
-      "sha256": "bbbdcd4675500fe873332110a22d5ad1a8d6767c8dc63776cf31ce8152823dd6",
+      "sha256": "3de2310e20411875749c11af10a461918a062e2c3426765fa738b130c2f1cf2e",
       "chunks": [
         "sRGB"
       ]
@@ -57,8 +57,8 @@
       "file": "search-results.png",
       "width": 3840,
       "height": 2560,
-      "bytes": 1350123,
-      "sha256": "845e57bd9acc3e77545c1ad8c6690cfb17552705dec0627129839dbb81f09352",
+      "bytes": 1340301,
+      "sha256": "e7819b42536f78b915c3729f10131026d116024cc55a297a3b00e65a6412f49e",
       "alt": "Three iPhone screens of the app with made-up reading lists on deep purple.",
       "safeArea": {
         "left": 836,

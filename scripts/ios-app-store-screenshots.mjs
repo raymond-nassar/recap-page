@@ -41,7 +41,7 @@ export const SCREENS = Object.freeze([
   {
     name: '01-home', route: '#/home', view: 'view-home', theme: 'dark', state: 'empty',
     text: ['Recap Page'], dismissNotice: true,
-    caption: 'Start from Home: guided reading paths, genres and character spotlights.',
+    caption: "Find a starting point, try Critic's Picks, or explore Modern Timeline and Genres.",
   },
   {
     name: '02-modern-timeline', route: '#/catalog?path=modern-avengers', view: 'view-catalog', theme: 'dark',
@@ -52,7 +52,7 @@ export const SCREENS = Object.freeze([
     name: '03-reading-list', route: '#/read/play-lantern', view: 'view-read', theme: 'dark',
     scroll: '#hero', ipadPageTop: true, heroFrame: true,
     text: ['Fictional: Lantern Harbor', '3 of 8 read'],
-    caption: 'See where you are in a reading list and what to read next.',
+    caption: 'See the next comic in a reading list and mark it as read.',
   },
   {
     name: '04-genres', route: '#/genres', view: 'view-genres', theme: 'dark',

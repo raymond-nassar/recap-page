@@ -12,7 +12,8 @@ import { LOCAL_SERVER_HEALTH_PATH } from '../src/js/lib/localServer.js';
 import {
   dismissListingNotice, framedText, openListingScreen,
 } from '../scripts/listing-fixtures.mjs';
-import { SCREENSHOTS } from '../scripts/capture-store-assets.mjs';
+import { SCREENSHOTS, frameDesktopScreen } from '../scripts/capture-store-assets.mjs';
+import { playControlInFrame } from '../scripts/capture-play-assets.mjs';
 
 const icon = playIcon();
 const feature = featureGraphic();
@@ -49,6 +50,43 @@ test('Play capture accepts finished retained animations but rejects unsettled on
     const document = { getAnimations: () => states.map((playState) => ({ playState })) };
     assert.equal(runInNewContext(expression, { document }), expected, states.join(', '));
   }
+});
+
+test('desktop About framing leaves the heading in the viewport at a fractional offset', async () => {
+  const { scroll } = SCREENSHOTS.find(({ file }) => file === '05-about-onedrive.png');
+  const headingOffset = 974.703125;
+  let scrollY = 250;
+  const anchor = {
+    getBoundingClientRect: () => ({ top: headingOffset - scrollY }),
+    scrollIntoView() { scrollY = Math.round(headingOffset); },
+  };
+  const context = {
+    document: {
+      fonts: { ready: Promise.resolve() },
+      querySelector: (selector) => selector === scroll ? anchor : null,
+    },
+    scrollY,
+    scrollTo(_x, y) { scrollY = Math.round(y); },
+  };
+  await runInNewContext(`(${frameDesktopScreen})(${JSON.stringify(scroll)})`, context);
+  assert.ok(anchor.getBoundingClientRect().top >= 0 && anchor.getBoundingClientRect().top < 1);
+});
+
+test('Play rejects a timeline dropdown that extends behind the bottom navigation', () => {
+  const navigationTop = 582;
+  const selector = SCREENS.find(({ file }) => file === 'dark-03-modern-timeline.png').control;
+  const frame = runInNewContext(`(${playControlInFrame})`, {
+    document: {
+      documentElement: { clientWidth: 360 },
+      querySelector: (query) => query === '.rail-header'
+        ? { getBoundingClientRect: () => ({ top: navigationTop }) }
+        : { getBoundingClientRect: () => box },
+    },
+  });
+  let box = { width: 328, height: 44, left: 16, right: 344, top: 552, bottom: 596 };
+  assert.equal(frame(selector), false);
+  box = { ...box, top: 538, bottom: 582 };
+  assert.equal(frame(selector), true);
 });
 
 test('framed text never includes offscreen lines of a partly visible text node', () => {
@@ -91,11 +129,11 @@ test('framed text never includes offscreen lines of a partly visible text node',
 
 test('only the desktop and Play Home captures dismiss the December 7 notice before framing', async () => {
   assert.equal(ASSETS.find(({ file }) => file === 'dark-01-home.png').alt,
-    'Dark Android Home with a Modern Timeline starting action, Search and a Modern Timeline discovery card.',
-    'owner-approved notice-free Home alt text, November 3, 2026');
+    "Dark Android Home with Find a starting point, Critic's Picks, the Modern Timeline card, and Search.",
+    'owner-approved notice-free Home alt text');
   assert.ok(readFileSync(new URL('../docs/MICROSOFT_STORE_SUBMISSION.md', import.meta.url), 'utf8')
-    .includes('Dark Home offers a first reading step on Modern Timeline, with Search and a Modern Timeline discovery card.'),
-  'owner-approved notice-free Home description, November 3, 2026');
+    .includes("Dark Home shows Find a starting point, Critic's Picks, the Modern Timeline card, and Search."),
+  'owner-approved notice-free Home caption');
   assert.deepEqual(SCREENSHOTS.filter(({ dismissNotice }) => dismissNotice).map(({ file }) => file), ['01-home-discovery.png']);
   assert.deepEqual(SCREENS.filter(({ dismissNotice }) => dismissNotice).map(({ file }) => file), ['dark-01-home.png']);
   for (const script of ['capture-store-assets.mjs', 'capture-play-assets.mjs']) {

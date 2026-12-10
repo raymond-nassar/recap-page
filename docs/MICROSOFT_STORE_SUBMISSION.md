@@ -327,20 +327,20 @@ By owner decision, the 4.4.0 Microsoft Store submission changes only the app pac
 Once 4.4.0 is live, a separate listing-only Partner Center submission through Playwright uploads
 this refreshed Windows set with the approved captions
 ([owner approval](https://github.com/raymond-nassar/recap-page/issues/1015#issuecomment-6624904685)).
-Google Play and the App Store refresh their screenshots with 4.4.0. The final captures come from
-the recorded sources below. Google Play shows
+Google Play and the App Store refresh their screenshots with 4.4.0. The saved captures come from
+the recorded sources below. The last Play listing observation shows
 the set the owner uploaded on 2026-10-31, which predates Genres and still shows Storylines.
 No upload, submission or certification step is part of this work.
 #1015 stays open until the stores show the refreshed sets.
 
-For the 4.7.0 image refresh, the desktop capture source is
-`ede4424f9ba8a7c47821bc9304b2281d4d5a30b8`, with the same tree as the 4.7.0 release merge
-`bb48263071fe1379ccc23269af8f6abe3e5204ce`. The Play capture source is
-`c9e77da5d695e8e38296fb08a90e8f11083e450d`. Both capture records report `sourceDirty: false`.
-The owner approved all 40 images across the three stores and the caption and description changes
-on November 18, 2026. Image approval is not upload or publication approval; the manifests retain
-their capture-time publication flags. The Play manifest's two image descriptions use the approved
-wording without changing its source hashes or image bytes.
+For the 5.3.0 image refresh, the desktop capture source is
+`2df3b059ddf430fdf255fa939c14d2535a661ba7`. The Play capture source is
+`921fbd895d35131da4f473c88ff4fa60f053fc30`. Both records report `sourceDirty: false`.
+The app and packaging files match the 5.3.0 source at `3216dc30d70867cef42b6feb3b60e6f0ffcf17cf`.
+The owner approved the previous 4.7.0 images and captions on November 18, 2026.
+The owner approved the revised captions and Play Home image description for this refresh.
+The other captions and image descriptions retain their approved wording. No capture record
+or caption approval grants permission to upload or publish.
 
 The six screenshots were captured at 1920 x 1080 from installed Edge with an isolated temporary
 profile and a fresh disposable context for each image. Cover art was off. Home, Genres and
@@ -369,16 +369,16 @@ MainActivity answer. Sign-in, account reads and uploads are forbidden. About and
 must expose every cloud-on text variant and hide every cloud-off variant before capture.
 
 Home's December 7 notice is dismissed through the app's Dismiss button before framing.
-About is naturally scrolled toward Your data and the version. Backup & settings is scrolled to
+Desktop About shows Your data and the version; the phone starts at Your data. Settings shows
 Cloud backup with About cloud backup expanded. No production copy or layout is rewritten for
 the images. The commands audit cover-off state, image sources, private text, old privacy promises,
 viewport overflow, visible headings and expected text shown inside the captured frame. Play also
 checks unchanged synthetic saved data, the generated Android shell and settled, visible bottom
 navigation.
 
-Desktop `01-home-discovery.png` and phone `dark-01-home.png` show Home's What's new control with
-its New badge, and desktop `05-about-onedrive.png` shows the app version. Both sets were recaptured
-from the 4.4.0 release source. The About capture requires the version in `package.json`.
+Both Home images show Find a starting point, Critic's Picks and the Modern Timeline card.
+The phone Home also shows What's new with its New badge. Desktop `05-about-onedrive.png` shows
+the app version; the desktop About capture requires the version in `package.json`.
 
 ### Desktop captions for the next listing update
 
@@ -387,9 +387,9 @@ the first four images, matching its existing four-image desktop set. The final t
 their storage and disconnect wording must not be presented as Android or Chromebook behavior.
 Play's phone set below shows the Android OneDrive wording instead.
 
-| File | Caption for the next listing update |
+| File | Caption |
 |---|---|
-| `01-home-discovery.png` | Home offers a first step on Modern Timeline and category cards for Genres, Character spotlights, Young readers, and more. |
+| `01-home-discovery.png` | Find a starting point on Home, or explore Modern Timeline, Genres, Character spotlights, and Young readers. |
 | `02-browse-reading-lists.png` | Genres, reached from Home's category cards, sorts Reading Lists by genre and tone and suggests popular places to start. |
 | `03-reading-paths.png` | Modern Timeline follows the Modern Avengers Reading Path stop by stop and marks the first stop. |
 | `04-reading-progress.png` | A fictional Reading List keeps the next comic, reading order, and completion progress together, with three of eight read. |
@@ -405,12 +405,12 @@ Prepared desktop asset measurements:
 
 | File | Dimensions | Bytes | SHA-256 |
 |---|---:|---:|---|
-| `01-home-discovery.png` | 1920 x 1080 | 166466 | `294D694E2D937E7802F62C6448B04C7AADE50804246EFFD4291C3B058F1046D5` |
-| `02-browse-reading-lists.png` | 1920 x 1080 | 234917 | `40FF2EB47D72BF75FB51A8DD3FC9C9D6E9A6CC7D42AAE08A3D5871F5ECC364D1` |
-| `03-reading-paths.png` | 1920 x 1080 | 114168 | `316EBF330134676F047F85EFC72573EE8FCE196298C5118608741748A5FDDD55` |
-| `04-reading-progress.png` | 1920 x 1080 | 193604 | `5F31095DB82573A358287BE59625A4BEEE4FA7BA9663275792012173328F02ED` |
-| `05-about-onedrive.png` | 1920 x 1080 | 117899 | `0A0DB2E73C0E0FDBDF79FF4E287739510327A6A19DF24DC5171F413F15E6B04C` |
-| `06-backup-settings.png` | 1920 x 1080 | 100011 | `BCE6CB838E2B186F11BF3B10A99AFD14C504D42A0705A66916B7DD1DA4FA677F` |
+| `01-home-discovery.png` | 1920 x 1080 | 184730 | `59DB0B60FA3478E3936590DBDAF32360F4C06A081494CBD37A1457ABB5D97904` |
+| `02-browse-reading-lists.png` | 1920 x 1080 | 227421 | `84B4569371C8334196095F489CF1A8C4890E8057ADD34C39D9E53E09AA0C6D22` |
+| `03-reading-paths.png` | 1920 x 1080 | 114475 | `88282FACD218B227C011DEF6AF61B5E2976070AE6E3440BAED2244C313BF2521` |
+| `04-reading-progress.png` | 1920 x 1080 | 186357 | `F563A9406F712170E12EDAA02FA45F7B24AC6F5CB10D2CC1DA26990234B753A7` |
+| `05-about-onedrive.png` | 1920 x 1080 | 100931 | `5BD49F19F85B15E9CA4818789F0D86249997AC6F279B30E9595CCB669C3C779E` |
+| `06-backup-settings.png` | 1920 x 1080 | 100034 | `37B5A01346BC2640B6B67F3879A6CC9069052379DC0EAD51A9D50E02BFD0809C` |
 | `store-tile-300.png` | 300 x 300 | 3060 | `F61B2F972D66CEF3ECBB6723FBE222ADA2C9234A83B4CEB1A8F90336C95C3ECF` |
 
 ### Google Play phone captions and measurements
@@ -418,28 +418,28 @@ Prepared desktop asset measurements:
 All eight files below are in `docs\play-assets`, at 1080 x 1920, 24-bit RGB PNG with no alpha.
 They use the generated Android entry and mobile stylesheet, rendered in desktop Edge at
 360 x 640 CSS pixels, touch/mobile mode and scale 3. They are not native-device captures or
-release acceptance. The four dark images are now reproducible, rather than an undocumented
-manual set. The light Library and reading images replace `android-library-preview` and
-`android-reading-preview`; About and Backup & settings complete the eight-image phone set.
+release acceptance. The Modern Timeline frame shows the stop selector and Jump button above
+the bottom navigation. The light Library and reading images show the saved lists and next comic;
+About and Backup & settings complete the eight-image phone set.
 
-| File | Bytes | Caption for the next listing update |
+| File | Bytes | Caption |
 |---|---:|---|
-| `dark-01-home.png` | 246449 | Dark Home offers a first reading step on Modern Timeline, with Search and a Modern Timeline discovery card. |
-| `dark-02-genres.png` | 187510 | Dark Genres sorts Reading Lists by genre and tone and suggests popular places to start. |
-| `dark-03-modern-timeline.png` | 163802 | Dark Modern Timeline offers the Modern Avengers path and controls for choosing a stop. |
-| `dark-04-reading-progress.png` | 238005 | Dark reading view shows a fictional list three of eight read, with the next comics coming up. |
-| `01-library-preview.png` | 133461 | Library separates a fictional list in progress from one not yet started. |
-| `02-reading-preview.png` | 193690 | Light reading view puts the next fictional comic and its Done button first, with cover art off. |
-| `03-about-onedrive.png` | 254195 | About explains Android app storage and optional uploads only to your own OneDrive. |
-| `04-backup-settings.png` | 210272 | Cloud backup offers Microsoft sign-in and explains optional OneDrive backups before connecting an account. |
+| `dark-01-home.png` | 164940 | Dark Home shows Find a starting point, Critic's Picks, the Modern Timeline card, and Search. |
+| `dark-02-genres.png` | 187940 | Dark Genres sorts Reading Lists by genre and tone and suggests popular places to start. |
+| `dark-03-modern-timeline.png` | 159231 | Dark Modern Timeline offers the Modern Avengers path and controls for choosing a stop. |
+| `dark-04-reading-progress.png` | 301205 | Dark reading view shows a fictional list three of eight read, with the next comics coming up. |
+| `01-library-preview.png` | 133486 | Library shows two fictional lists: one in progress and one not yet started. |
+| `02-reading-preview.png` | 176280 | Light reading view puts the next fictional comic and its Done button first, with cover art off. |
+| `03-about-onedrive.png` | 265337 | About explains Android app storage and optional uploads only to your own OneDrive. |
+| `04-backup-settings.png` | 223787 | Cloud backup offers Microsoft sign-in and explains optional OneDrive backups before connecting an account. |
 
-Every phone image was inspected for private content and copy made untrue by OneDrive. The six
-replacement images contain no claim that progress or notes are never sent anywhere. The added
-About and settings images explicitly show optional OneDrive transfer and private Android storage.
-The same audit applies to the desktop images planned for Play. The obsolete About image is not
-in either saved packet. These are prepared assets, not approval to publish or a new certification
-request. No further owner decision is needed to save them. Any change to these captions needs the
-owner's approval before a listing uses it.
+Every phone image was inspected for private content, cover art and framing. About shows the
+private Android storage and optional OneDrive backup disclosure above the bottom navigation.
+Settings shows Microsoft sign-in and explains backup behavior without connecting an account.
+The same privacy and framing checks apply to the desktop images planned for Play. Neither set
+contains the obsolete About image. The captions here are approved, but the owner still approves
+each store upload separately. These are prepared assets, not approval to publish or a new
+certification request.
 
 Omit trailers, 16:9 Super hero art, game poster art, box art, Xbox art, and Holographic art. The
 300 x 300 tile is the only new Store logo. A Super hero image is optional promotional artwork with
