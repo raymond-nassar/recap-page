@@ -174,7 +174,7 @@ sed -i '/^hw.lcd.width=/d; /^hw.lcd.height=/d; /^hw.lcd.density=/d; /^hw.keyboar
 printf '\nhw.lcd.width=1080\nhw.lcd.height=2400\nhw.lcd.density=420\nhw.keyboard=no\n' >> "$CONFIG"
 cp "$CONFIG" "$EVIDENCE/avd-config.ini"
 "$SDK/emulator/emulator" -avd recap-native -port 5554 -no-window -no-audio -no-boot-anim \
-  -no-snapshot -no-metrics -gpu swiftshader -memory 2048 -cores 2 > "$EVIDENCE/emulator.log" 2>&1 &
+  -no-snapshot -no-metrics -gpu swangle_indirect -memory 2048 -cores 2 > "$EVIDENCE/emulator.log" 2>&1 &
 EMULATOR_PID=$!
 timeout 120 adb -s "$ANDROID_SERIAL" wait-for-device
 booted=false
