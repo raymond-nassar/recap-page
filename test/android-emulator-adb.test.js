@@ -72,6 +72,11 @@ function block(start, end) {
   return runner.slice(from, to);
 }
 
+test('native emulator uses the indirect ANGLE SwiftShader renderer', () => {
+  assert.match(runner, /-gpu swangle_indirect\b/);
+  assert.doesNotMatch(runner, /-gpu swiftshader\b/);
+});
+
 test('adb root survives one dropped connection and fails boundedly when root never returns', async () => {
   const root = block('test "$booted" = true\n', '\nadb shell iptables -I OUTPUT');
   const body = `booted=true\n${root}\nprintf 'rooted\\n' >> "$EVENTS"`;
