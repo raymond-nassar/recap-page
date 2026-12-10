@@ -9,17 +9,17 @@ stay unchanged.
 By owner decision, Google Play and the App Store refresh their screenshots with **4.4.0**, as part
 of #1015. The Microsoft Store keeps its current screenshots during the automated 4.4.0 app submission;
 once 4.4.0 is live, a separate listing-only Partner Center submission through Playwright uploads
-the refreshed Windows set with the approved captions. The live Play listing shows the set uploaded on 2026-10-31,
+the refreshed Windows set with the approved captions. The last recorded Play listing showed the set uploaded on 2026-10-31,
 which predates Genres and still shows Storylines. No upload step is part of this work. Captions, measurements,
 the desktop set planned for Play and the cloud fixture are recorded in
 [the Store submission document](MICROSOFT_STORE_SUBMISSION.md#listing-assets).
 
-The current 4.7.0 phone packet was captured from
-`c9e77da5d695e8e38296fb08a90e8f11083e450d`, with `sourceDirty: false`.
-Its manifest records dimensions, bytes and SHA-256 for every image. The owner approved the image
-bytes and the updated descriptions on November 18, 2026. Capture-time publication flags remain
-unset; this image approval does not authorize an upload or establish native-device acceptance.
-The project home's feature graphic already has the current wordmark and remains unchanged.
+The 5.3.0 phone packet was captured from
+`921fbd895d35131da4f473c88ff4fa60f053fc30`, with `sourceDirty: false`.
+Its manifest records dimensions, bytes and SHA-256 for every image. The new images await owner
+approval; the saved descriptions are unchanged. Capture-time publication flags remain unset.
+The packet does not authorize an upload or establish native-device acceptance. The listing icon,
+feature artwork and project home graphic remain unchanged.
 
 ## Generate an unapproved preview packet
 
@@ -75,9 +75,10 @@ captures or release acceptance. Filenames and the manifest state
 that distinction; keep the manifest with the images. The library is captured from the top. The light
 reading view is scrolled to its next-issue card, and the dark one to the progress and Coming up
 rows that a phone shows below that card, without changing layout or hiding controls.
-Scrolling down hides the phone's bottom navigation, so the capture then scrolls just past the card
-and returns, as a reader does to bring the bar back, and waits for every animation to finish.
-Original CSS cover-off placeholders stay visible.
+Modern Timeline is scrolled to keep its stop selector above the bottom navigation, and About
+starts at Your data so the OneDrive disclosure fits. Scrolling down hides the phone's bottom
+navigation, so the capture then scrolls just past the target and returns, as a reader does to bring
+the bar back, and waits for every animation to finish. Original cover-off placeholders stay visible.
 
 Each screen uses an isolated, disposable browser context. Home uses empty saved state and dismisses
 the December 7 notice through the app's Dismiss button before framing. The

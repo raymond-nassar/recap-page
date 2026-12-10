@@ -633,27 +633,27 @@ and [external testers](https://developer.apple.com/help/app-store-connect/test-a
 The [App Store screenshot assets](ios-app-store-assets/) show the Simulator app with the same
 fictional lists as the Google Play listing. They contain no personal reading data, notes, accounts
 or comic cover art. The Home notice is dismissed. Images 1 through 4 use the dark theme and dark
-Simulator appearance; images 5 through 7 use the light theme and light Simulator appearance. The
-capture supplies no story summary, because the app no longer loads one (#1789). The metadata
-health check uses the Play preview's fictional response; other requests outside the app bundle are
-blocked.
+Simulator appearance; images 5 through 7 use the light theme and light Simulator appearance.
+The fictional comics have no Story Summary link. The metadata health check uses the Play
+preview's fictional response; other requests outside the app bundle are blocked.
 
 By owner decision, the App Store and Google Play refresh their screenshots with 4.4.0;
 the Microsoft Store updates its listing separately after the automated 4.4.0 app submission is live.
-The current screenshots come from source `c9e77da5d695e8e38296fb08a90e8f11083e450d`,
-captured by [iOS run 44379346800](https://github.com/raymond-nassar/recap-page/actions/runs/44379346800)
-for the 4.7.0 image refresh. The creative was regenerated with the unchanged script from these
-screenshots. Each manifest preserves dimensions, bytes and SHA-256. The owner approved the images
-on November 18, 2026; upload and publication still require separate approval.
+The 5.3.0 screenshots come from source `2df3b059ddf430fdf255fa939c14d2535a661ba7`,
+captured by [iOS run 48622341289](https://github.com/raymond-nassar/recap-page/actions/runs/48622341289)
+on Xcode 26.6 and iOS 26.5. Both creative images were regenerated: the header is unchanged and the
+search results image uses the refreshed screenshots. The manifests preserve dimensions, bytes
+and SHA-256. The new images await approval; upload and publication require separate approval.
 
-The checked-in images show Genres in place of the retired Storylines screen and the updated Home
-screen. Image 7 shows the Cloud backup card. That screen alone launches the app signed in to the Debug build's fake iCloud
-account, which holds no backup, so the card offers only Connect iCloud. Its caption is in the table.
+The images show the updated Home, the Modern Timeline dropdown, and the simpler Library.
+The reading frame shows the next comic on all three devices. Progress is also visible on
+iPad and iPhone 17 Pro Max; the iPad frame includes Coming up. Cloud backup uses the Debug
+build's empty iCloud fixture to show Connect iCloud, with no account details visible.
 
 The capture clears the test Simulator app's local storage before each screen. Use a disposable
 Simulator, not one with reading data you want to keep. A reader's installed app is not affected.
 
-| Order | Caption | iPad | iPhone |
+| Order | Previously approved caption | iPad | iPhone |
 |---|---|---|---|
 | 1 | Start from Home: guided reading paths, genres and character spotlights. | Expanded sidebar | Yes |
 | 2 | Follow the Modern Timeline one reading path at a time, starting with The Modern Avengers. | Collapsed sidebar | Yes |
@@ -702,8 +702,8 @@ To regenerate them:
    Store Connect. Captures use a separate concurrency group, so they do not cancel ordinary test
    runs on the same branch, and pushes do not cancel a capture.
 3. Inspect every image for the intended screen, theme, clean status bar and framing. Copy the
-   artifact's `docs/ios-app-store-assets` output into this directory, preserving the manifest.
-   The manifest identifies the exact source revision and Simulator runtime used for that run.
+   three screenshot sets and their manifest, not the bundled creative. The manifest identifies
+   the source revision and Simulator runtime. Regenerate the creative from the new screenshots.
 
 ## App Store submission
 
