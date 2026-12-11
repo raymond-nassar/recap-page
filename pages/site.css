@@ -347,8 +347,7 @@ h1 {
   font-weight: 400;
 }
 
-.opening-copy > .opening-truth,
-.opening-copy > .platform-status {
+.opening-copy > .opening-truth {
   font-size: 0.875rem;
 }
 
@@ -410,6 +409,58 @@ h1 {
   font-size: 0.9375rem;
 }
 
+.store-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.store-row .button {
+  min-height: 2.75rem;
+  padding: var(--space-1) var(--space-3);
+  font-size: 0.9375rem;
+}
+
+.opening-copy .store-download {
+  font-size: 0.875rem;
+}
+
+.store-setup {
+  max-width: 38rem;
+  margin-bottom: var(--space-4);
+  color: var(--opening-muted);
+  font-size: 0.875rem;
+}
+
+.store-setup summary {
+  min-height: 2.75rem;
+  padding-block: var(--space-2);
+  color: var(--opening-text);
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.store-setup dl {
+  margin: 0;
+}
+
+.store-setup dt {
+  margin-top: var(--space-2);
+  color: var(--opening-text);
+  font-weight: 500;
+}
+
+.store-setup dd {
+  margin: 0;
+}
+
+.store-setup a,
+.store-setup code {
+  color: var(--opening-text);
+}
+
 .site-menu-toggle {
   min-height: 2.75rem;
   min-width: 2.75rem;
@@ -425,12 +476,6 @@ h1 {
 .site-menu-toggle[hidden],
 .section-nav[hidden] {
   display: none;
-}
-
-.platform-status {
-  margin: var(--space-3) 0 0;
-  color: var(--opening-muted);
-  font-size: 0.875rem;
 }
 
 .guided-tour {
@@ -742,8 +787,7 @@ h1 {
 .timeline-layout,
 .explore-layout,
 .mcu-layout,
-.source-layout,
-.faq-layout {
+.source-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(18rem, 0.9fr);
   align-items: center;
@@ -755,8 +799,6 @@ h1 {
 .explore-heading h2,
 .mcu-layout h2,
 .source-layout h2,
-.platform-heading h2,
-.faq-layout h2,
 .feedback-layout h2 {
   margin-bottom: var(--space-2);
   font-size: clamp(2rem, 4vw, 3.4rem);
@@ -769,8 +811,6 @@ h1 {
 .explore-heading > p,
 .mcu-layout > div > p,
 .source-layout > div > p,
-.platform-heading > p,
-.faq-layout > div > p,
 .feedback-layout > p {
   color: var(--muted);
   font-size: 1.05rem;
@@ -778,8 +818,7 @@ h1 {
 
 .example-detail,
 .timeline-examples details,
-.explore-spread details,
-.desktop-setup {
+.explore-spread details {
   margin-top: var(--space-3);
   padding: var(--space-3);
   border: var(--frame) solid var(--line);
@@ -789,8 +828,7 @@ h1 {
 
 .example-detail summary,
 .timeline-examples summary,
-.explore-spread summary,
-.desktop-setup summary {
+.explore-spread summary {
   color: var(--text);
   cursor: pointer;
   font-weight: 500;
@@ -798,8 +836,7 @@ h1 {
 
 .example-detail > p,
 .timeline-examples details > p,
-.explore-spread details > p,
-.desktop-setup > p {
+.explore-spread details > p {
   margin-block: var(--space-2) 0;
   color: var(--muted);
 }
@@ -959,75 +996,6 @@ h1 {
 .button--outline:hover {
   background: rgb(255 255 255 / 14%);
   color: #ffffff;
-}
-
-.platform-heading {
-  max-width: 52rem;
-  margin-bottom: var(--space-4);
-}
-
-.platform-picker {
-  width: fit-content;
-  min-width: min(100%, 22rem);
-  margin-bottom: var(--space-4);
-}
-
-.platform-spread {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--space-2);
-}
-
-.platform-spread article {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: var(--space-2);
-  min-height: 100%;
-  padding: var(--space-3);
-  border: var(--frame) solid var(--line);
-  border-top: var(--frame-heavy) solid var(--blue);
-  background: var(--surface);
-}
-
-.platform-spread article[hidden] {
-  display: none;
-}
-
-.platform-spread h3 {
-  margin-bottom: 0;
-  font-size: 1.2rem;
-}
-
-.platform-spread p {
-  flex: 1 1 auto;
-  margin-bottom: var(--space-1);
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
-.platform-spread .button {
-  width: 100%;
-  padding-inline: var(--space-2);
-  font-size: 0.875rem;
-}
-
-/* Approved by the owner on 2026-11-18 to return to the pre-redesign target sizes; at text height these
-   measured 22.39 pixels tall. */
-.platform-spread article > a:not(.button) {
-  display: inline-flex;
-  align-items: center;
-  min-height: 1.5rem;
-  font-size: 0.875rem;
-  font-weight: 500;
-}
-
-.desktop-setup {
-  margin-top: var(--space-4);
-}
-
-.faq-layout {
-  align-items: start;
 }
 
 .feedback-section {
@@ -1221,36 +1189,6 @@ h1 {
   color: var(--muted);
 }
 
-.platform-section {
-  background: var(--surface);
-}
-
-.platform-picker {
-  display: grid;
-  grid-template-columns: minmax(12rem, 0.65fr) minmax(0, 1.35fr);
-  gap: var(--space-5);
-  align-items: start;
-  padding: var(--space-4);
-  border: var(--frame) solid var(--line);
-  border-radius: var(--radius-1);
-  background: var(--page);
-}
-
-.platform-picker label {
-  display: grid;
-  gap: var(--space-2);
-  font-weight: 500;
-}
-
-.platform-picker select {
-  min-height: 3rem;
-  padding: var(--space-2);
-  border: var(--frame) solid var(--line);
-  border-radius: var(--radius-1);
-  background: var(--surface);
-  color: var(--text);
-}
-
 .platform-result {
   min-height: 7rem;
   padding-left: var(--space-4);
@@ -1420,51 +1358,6 @@ h1 {
   display: grid;
   gap: var(--space-2);
   padding-left: var(--space-4);
-}
-
-.faq-section {
-  background: var(--page);
-}
-
-.faq-list {
-  border-top: var(--frame) solid var(--line);
-}
-
-.faq-list details {
-  border-bottom: var(--frame) solid var(--line);
-}
-
-.faq-list summary {
-  position: relative;
-  padding: var(--space-3) var(--space-5) var(--space-3) 0;
-  color: var(--text);
-  cursor: pointer;
-  font-size: 1.1rem;
-  font-weight: 500;
-  list-style: none;
-}
-
-.faq-list summary::-webkit-details-marker {
-  display: none;
-}
-
-.faq-list summary::after {
-  position: absolute;
-  right: var(--space-1);
-  color: var(--accent-fill);
-  content: "+";
-  font-size: 1.5rem;
-  line-height: 1;
-}
-
-.faq-list details[open] summary::after {
-  content: "−";
-}
-
-.faq-list details > p {
-  max-width: 55rem;
-  margin-bottom: var(--space-4);
-  color: var(--muted);
 }
 
 .support-section {
@@ -1656,14 +1549,9 @@ body.document-page {
   .timeline-layout,
   .explore-layout,
   .mcu-layout,
-  .source-layout,
-  .faq-layout {
+  .source-layout {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-4);
-  }
-
-  .platform-spread {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -1783,11 +1671,6 @@ body.document-page {
     padding: var(--space-3);
   }
 
-  .platform-picker {
-    width: 100%;
-  }
-
-  .platform-spread,
   .explore-spread {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -1880,6 +1763,11 @@ body.document-page {
   h3,
   .opening-copy > p:not(.eyebrow),
   .opening-mission,
+  .store-setup,
+  .store-setup summary,
+  .store-setup dt,
+  .store-setup dd,
+  .store-setup code,
   .tour-heading h2,
   .tour-heading p,
   .guided-tour > p,
@@ -1910,7 +1798,8 @@ body.document-page {
     border-color: CanvasText !important;
   }
 
-  .opening-copy .text-link {
+  .opening-copy .text-link,
+  .store-setup a {
     color: LinkText;
   }
 

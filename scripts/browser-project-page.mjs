@@ -92,10 +92,14 @@ try {
     check(await frame.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('mrt.state.v2')).read).length === 1), `${width}: actual model marks progress`);
     check(await page.evaluate(() => localStorage.getItem('mrt.state.v2') === 'reader-data-must-not-change' && sessionStorage.getItem('tour-sentinel') === 'keep'), `${width}: parent saved data unchanged`);
     await frame.$eval('#demo-install', (button) => button.click());
-    await page.waitForFunction(() => document.activeElement === document.querySelector('#platform-picker'));
-    check(await page.$eval('#platform-picker', (el) => el === document.activeElement), `${width}: tour hands off to install choice`);
-    await page.select('#platform-picker', 'ipad');
-    check(await page.$$eval('[data-platform]', (cards) => cards.filter((card) => !card.hidden).map((card) => card.dataset.platform).join() === 'ipad'), `${width}: device filter works`);
+    await page.waitForFunction(() => document.activeElement === document.querySelector('#get-started a'));
+    check(await page.$eval('#get-started a', (el) => el === document.activeElement && el.textContent.trim() === 'Microsoft Store'), `${width}: tour hands off to the store row`);
+    const storeRowInView = () => {
+      const box = document.querySelector('#get-started').getBoundingClientRect();
+      return box.top >= 0 && box.bottom <= innerHeight;
+    };
+    await page.waitForFunction(storeRowInView, { timeout: 5000 }).catch(() => {});
+    check(await page.evaluate(storeRowInView), `${width}: store row is in view`);
     await page.$eval('[data-tour-expand]', (button) => button.click());
     check(await page.$eval('[data-tour-expand]', (button) => button.getAttribute('aria-expanded') === 'true'), `${width}: expanded view`);
     for (const context of [page, frame]) {

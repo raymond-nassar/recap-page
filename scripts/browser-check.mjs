@@ -16248,65 +16248,52 @@ const SCENARIOS = [
         };
         requestAnimationFrame(frame);
       }));
-      // The #1421 redesign replaced the five route cards with one card per device, which the
-      // device picker filters.
-      const platformCards = ['windows', 'android', 'iphone', 'ipad'];
+      // The owner replaced the lower device cards with a compact store row under the opening
+      // description on 2026-12-11, with the device details collapsed directly beneath it.
       const sectionLayouts = [
         '.opening-grid', '.feature-layout', '.timeline-layout', '.explore-layout', '.explore-spread',
-        '.mcu-layout', '.source-layout', '.faq-layout',
+        '.mcu-layout', '.source-layout',
       ];
-      const platformGrid = () => page.$eval('#get-started .platform-spread', (grid) => ({
-        width: innerWidth,
-        overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
-        columns: getComputedStyle(grid).gridTemplateColumns.split(' ').length,
-        cards: [...grid.querySelectorAll('[data-platform]')].map((card) => {
-          const box = card.getBoundingClientRect();
-          return {
-            name: card.dataset.platform,
-            heading: card.querySelector('h3')?.textContent.trim() ?? '',
-            copy: card.querySelector('p')?.textContent.trim() ?? '',
-            left: Math.round(box.left),
-            top: Math.round(box.top),
-            visible: !card.hidden && box.height > 0,
-            clipped: card.scrollWidth - card.clientWidth > 1,
-            links: [...card.querySelectorAll('a')].map((link) => {
-              const linkBox = link.getBoundingClientRect();
-              return {
-                name: link.textContent.trim(),
-                href: link.getAttribute('href'),
-                button: link.classList.contains('button'),
-                height: linkBox.height,
-                inside: linkBox.left >= box.left - 0.5 && linkBox.right <= box.right + 0.5,
-              };
-            }),
-          };
-        }),
-      }));
-      const platformWraps = (grid, columns) => {
-        const [windows, android, iPhone, iPad] = grid.cards;
-        const tops = grid.cards.map((card) => card.top);
-        return grid.overflow <= 1
-          && grid.columns === columns
-          && JSON.stringify(grid.cards.map(({ name }) => name)) === JSON.stringify(platformCards)
-          && JSON.stringify(grid.cards.map(({ heading }) => heading))
-            === JSON.stringify(['Windows', 'Android', 'iPhone', 'iPad'])
-          && grid.cards.every((card) => card.visible && !card.clipped
-            && card.links.length >= 1
-            && card.links[0].button && card.links[0].height >= 44
-            && card.links.every((link) => link.inside && link.height >= 24))
-          && windows.links[0].name === 'Open Microsoft Store' && windows.links[0].href === storeListing
-          && android.links[0].name === 'Open Google Play' && android.links[0].href === playListing
-          && [iPhone, iPad].every((card) => card.links.length === 1
-            && card.links[0].name === 'Open the App Store' && card.links[0].href === appStoreListing
-            && card.copy === 'Install and update through the App Store. iCloud backup is optional.')
-          && (columns === 1
-            ? grid.cards.every((card, index) => card.left === windows.left
-              && (index === 0 || card.top > tops[index - 1]))
-            : columns === 2
-              ? android.top === windows.top && iPad.top === iPhone.top
-                && iPhone.top > windows.top && iPhone.left === windows.left
-              : tops.every((top) => top === windows.top)
-                && grid.cards.every((card, index) => index === 0 || card.left > grid.cards[index - 1].left));
+      const storeRow = () => page.$eval('#get-started', (row) => {
+        const lede = document.querySelector('#overview .lede').getBoundingClientRect();
+        const setup = row.nextElementSibling;
+        return {
+          width: innerWidth,
+          overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+          label: row.getAttribute('aria-label'),
+          belowLede: row.getBoundingClientRect().top >= lede.bottom,
+          setup: setup?.matches('details.store-setup')
+            ? { open: setup.open, summary: setup.querySelector('summary').textContent.trim() }
+            : null,
+          links: [...row.querySelectorAll('a')].map((link) => {
+            const box = link.getBoundingClientRect();
+            const style = getComputedStyle(link);
+            return {
+              name: link.textContent.trim(),
+              href: link.getAttribute('href'),
+              button: link.classList.contains('button'),
+              bordered: Number.parseFloat(style.borderTopWidth) > 0,
+              fontSize: Number.parseFloat(style.fontSize),
+              top: Math.round(box.top),
+              left: box.left,
+              right: box.right,
+              height: box.height,
+            };
+          }),
+        };
+      });
+      const storeRowFits = (row, oneLine) => {
+        const [windows, play, apple, download] = row.links ?? [];
+        return row.overflow <= 1 && row.label === 'Get Recap Page' && row.belowLede
+          && row.setup?.summary === 'Requirements and setup'
+          && JSON.stringify(row.links.map(({ name }) => name))
+            === JSON.stringify(['Microsoft Store', 'Google Play', 'App Store', 'Download for Windows'])
+          && windows.href === storeListing && play.href === playListing && apple.href === appStoreListing
+          && download.href.endsWith('/releases/latest/download/marvel-reading-tracker-windows.zip')
+          && [windows, play, apple].every((link) => link.button && link.bordered && link.height >= 44)
+          && !download.button && download.height >= 24 && download.fontSize < windows.fontSize
+          && row.links.every((link) => link.left >= 0 && link.right <= row.width)
+          && (!oneLine || [play, apple].every((link) => link.top === windows.top));
       };
       const webRequests = [];
       const browserErrors = [];
@@ -16456,7 +16443,6 @@ const SCENARIOS = [
             'mcu-prep',
             'guides',
             'get-started',
-            'faq',
             'feedback',
             'support-project',
           ].filter((id) => {
@@ -16482,7 +16468,7 @@ const SCENARIOS = [
         t.check('desktop renders every project-home region without horizontal overflow',
           desktop.width === 1280
           && desktop.overflow <= 1
-          && desktop.regions.length === 11
+          && desktop.regions.length === 10
           && desktop.navigation.length === 7
           && desktop.navigation.every((item) => item.visible && item.target),
           JSON.stringify(desktop));
@@ -16507,8 +16493,8 @@ const SCENARIOS = [
             form: new URL(link.href).searchParams.get('template'),
           })),
         }));
-        t.check('suggestions are immediately after the questions and offer all four exact forms',
-          suggestions.previous === 'faq' && suggestions.next === 'support-project'
+        t.check('suggestions are immediately after the guide sources and offer all four exact forms',
+          suggestions.previous === 'guides' && suggestions.next === 'support-project'
           && suggestions.heading === 'Suggestions and corrections'
           && JSON.stringify(suggestions.routes) === JSON.stringify([
             { name: 'Suggest an improvement', form: 'feature.yml' },
@@ -16557,12 +16543,12 @@ const SCENARIOS = [
             href: link.getAttribute('href'),
           })),
         }));
-        t.check('the overview names every platform the app is available on',
+        t.check('the overview keeps its two opening links without repeating the platform list',
           JSON.stringify(overview.navigation)
             === JSON.stringify([
               'Try the demo', 'Reading orders', 'Timeline', 'Explore', 'MCU Prep', 'Get the app', 'Guide sources',
             ])
-          && overview.status === 'For Windows, Android, iPhone, and iPad.'
+          && overview.status === null
           && JSON.stringify(overview.actions) === JSON.stringify([
             { name: 'Try the demo', href: '#demo' },
             { name: 'See what you can explore', href: '#reading-orders' },
@@ -16574,43 +16560,40 @@ const SCENARIOS = [
           await page.keyboard.press('Enter');
           await page.waitForFunction(() => location.hash === '#get-started');
         });
-        const devices = await page.$eval('#get-started', (section) => ({
-          copy: section.innerText.replace(/\s+/g, ' '),
-          forced: matchMedia('(forced-colors: active)').matches,
-          cards: [...section.querySelectorAll('[data-platform]')].map((card) => ({
-            name: card.dataset.platform,
-            copy: card.querySelector('p')?.textContent.trim() ?? '',
-            actions: [...card.querySelectorAll('a')].map((link) => ({
-              name: link.textContent.trim(),
-              href: link.getAttribute('href'),
-              button: link.classList.contains('button'),
-              // Under --forced-colors the plain link reported a painted background too, since forced
-              // colours paint every element Canvas. The primary action's border survives there.
-              bordered: Number.parseFloat(getComputedStyle(link).borderTopWidth) > 0,
-              height: link.getBoundingClientRect().height,
-            })),
-          })),
+        await settleScroll();
+        const arrived = await page.$eval('#get-started', (row) => {
+          const box = row.getBoundingClientRect();
+          return { top: Math.round(box.top), bottom: Math.round(box.bottom), innerHeight };
+        });
+        const topRow = await storeRow();
+        t.check('the Get the app link lands on the compact store row below the opening description',
+          arrived.top >= 0 && arrived.bottom <= arrived.innerHeight
+          && storeRowFits(topRow, true) && topRow.setup.open === false,
+          JSON.stringify({ arrived, topRow }));
+        await page.$eval('.store-setup summary', (summary) => summary.focus());
+        await page.keyboard.press('Enter');
+        const setup = await page.$eval('.store-setup', (details) => ({
+          open: details.open,
+          copy: details.innerText.replace(/\s+/g, ' '),
+          links: [...details.querySelectorAll('a')].map((link) => link.getAttribute('href')),
+          visible: [...details.querySelectorAll('dt, dd')].every((item) => item.checkVisibility()),
         }));
-        const [windowsCard, androidCard] = devices.cards;
-        t.check('the app section leads each device with its store and keeps the plain second routes',
-          devices.cards.length === 4
-          && windowsCard.copy === 'Install and update through Microsoft Store, or download the desktop app.'
-          && androidCard.copy === 'Android 8 or later, with an up-to-date Android System WebView.'
-          && devices.cards.every((card) => card.actions[0].button && card.actions[0].bordered
-            && card.actions[0].height >= 44)
-          && windowsCard.actions.length === 2
-          && windowsCard.actions[0].href === storeListing
-          && windowsCard.actions[1].name === 'Download for Windows'
-          && windowsCard.actions[1].href.endsWith('/releases/latest/download/marvel-reading-tracker-windows.zip')
-          && androidCard.actions.length === 2
-          && androidCard.actions[0].name === 'Open Google Play' && androidCard.actions[0].href === playListing
-          && androidCard.actions[1].name === 'Android app details'
-          && androidCard.actions[1].href.endsWith('/docs/ANDROID.md')
-          && [windowsCard, androidCard].every((card) => !card.actions[1].button
-            && card.actions[1].bordered === devices.forced
-            && card.actions[1].height >= 24)
-          && !/beta/i.test(devices.copy),
-          JSON.stringify(devices));
+        await page.keyboard.press('Enter');
+        const setupClosed = await page.$eval('.store-setup', (details) => !details.open);
+        t.check('Requirements and setup opens and closes by keyboard with every device detail',
+          setup.open && setupClosed && setup.visible
+          && [
+            'Install and update through Microsoft Store, or download the desktop app.',
+            'Android 8 or later, with an up-to-date Android System WebView.',
+            'Uninstalling Android deletes its saved data. Save and check a backup first.',
+            'Install and update through the App Store. iCloud backup is optional.',
+            'Requires Node.js 20 or newer.',
+            'http://127.0.0.1:8787/',
+          ].every((text) => setup.copy.includes(text))
+          && setup.links.length === 2
+          && setup.links[0].endsWith('/docs/ANDROID.md') && setup.links[1].endsWith('/docs/RUNNING.md')
+          && !/beta/i.test(setup.copy),
+          JSON.stringify(setup));
 
         await page.$eval('.section-nav a[href="#guides"]', (link) => link.focus());
         await page.keyboard.press('Enter');
@@ -16629,22 +16612,22 @@ const SCENARIOS = [
           ]),
           JSON.stringify(documentation));
 
-        const wideGrid = await platformGrid();
-        t.check('the four device cards sit side by side at desktop width',
-          platformWraps(wideGrid, 4),
-          JSON.stringify(wideGrid));
+        const wideRow = await storeRow();
+        t.check('the three store buttons share one line at desktop width',
+          storeRowFits(wideRow, true),
+          JSON.stringify(wideRow));
 
         await page.setViewport({ width: 768, height: 900 });
         await page.waitForFunction(() => innerWidth === 768);
-        const middleGrid = await platformGrid();
-        t.check('the four device cards keep two clean columns at a middle width',
-          platformWraps(middleGrid, 2),
-          JSON.stringify(middleGrid));
+        const middleRow = await storeRow();
+        t.check('the store row fits a middle width',
+          storeRowFits(middleRow, false),
+          JSON.stringify(middleRow));
         const middleColumns = await page.evaluate((layouts) => layouts.map((selector) => (
           getComputedStyle(document.querySelector(selector)).gridTemplateColumns.split(' ').length
         )), sectionLayouts);
         t.check('section layouts stack to one column at a middle width, with the explore panels in two',
-          JSON.stringify(middleColumns) === JSON.stringify([1, 1, 1, 1, 2, 1, 1, 1]),
+          JSON.stringify(middleColumns) === JSON.stringify([1, 1, 1, 1, 2, 1, 1]),
           JSON.stringify(middleColumns));
 
         await page.setViewport({ width: 320, height: 900 });
@@ -16693,10 +16676,10 @@ const SCENARIOS = [
             item.visible && item.height >= 44 && item.width >= 44 && item.width <= 296
           )),
           JSON.stringify(narrow.navigation));
-        const narrowGrid = await platformGrid();
-        t.check('the four device cards stack in one column at 320 CSS pixels',
-          platformWraps(narrowGrid, 1),
-          JSON.stringify(narrowGrid));
+        const narrowRow = await storeRow();
+        t.check('the store row wraps inside 320 CSS pixels with touch-sized store buttons',
+          storeRowFits(narrowRow, false),
+          JSON.stringify(narrowRow));
 
         const client = await page.createCDPSession();
         const forcedColorsRequested = process.argv.includes('--forced-colors');
@@ -29569,14 +29552,14 @@ async function checkWebsitePanelContrast(page, t) {
   };
   const introductoryCopy = [
     '.feature-copy > p', '.timeline-layout > div > p', '.explore-heading > p',
-    '.mcu-layout > div > p', '.source-layout > div > p', '.platform-heading > p',
-    '.faq-layout > div > p', '.feedback-layout > p',
+    '.mcu-layout > div > p', '.source-layout > div > p', '.feedback-layout > p',
+    '.store-setup summary', '.store-setup dt', '.store-setup dd',
   ].join(', ');
-  const disclosure = await page.$eval('.mcu-example details', (element) => {
+  const disclosures = await page.$$eval('.mcu-example details, .store-setup', (elements) => elements.map((element) => {
     const open = element.open;
     element.open = true;
     return open;
-  });
+  }));
   try {
     for (const theme of ['light', 'dark']) {
       for (const forced of [false, true]) {
@@ -29618,13 +29601,18 @@ async function checkWebsitePanelContrast(page, t) {
               && (!forced || row.forcedColorAdjust === 'auto')),
             JSON.stringify(measured));
           console.log(`  Panel contrast ${label}: ${JSON.stringify(measured)}`);
-          await checkWebsitePresentation(page, t, label);
           if (forced) await checkWebsitePaintedContrast(page, t, label);
+          // The opened setup details push the preview down, and a reader first sees them closed.
+          await page.$eval('.store-setup', (element) => { element.open = false; });
+          await checkWebsitePresentation(page, t, label);
+          await page.$eval('.store-setup', (element) => { element.open = true; });
         }
       }
     }
   } finally {
-    await page.$eval('.mcu-example details', (element, open) => { element.open = open; }, disclosure);
+    await page.$$eval('.mcu-example details, .store-setup', (elements, open) => {
+      elements.forEach((element, index) => { element.open = open[index]; });
+    }, disclosures);
     await page.setViewport(viewport);
     await page.emulateMediaFeatures([
       { name: 'prefers-color-scheme', value: '' },
@@ -29636,8 +29624,8 @@ async function checkWebsitePanelContrast(page, t) {
 async function checkWebsitePaintedContrast(page, t, label) {
   const { decodePng } = await import('./lib/painted-contrast.mjs');
   const rows = await page.$$eval([
-    '.opening-mission', '.opening-copy .text-link', '.reading-preview .preview-caption',
-    '.mcu-example > p', '.source-layout > div > p', '.source-copy > p',
+    '.opening-mission', '.opening-copy .text-link', '.store-row .button', '.store-setup dd',
+    '.reading-preview .preview-caption', '.mcu-example > p', '.source-layout > div > p', '.source-copy > p',
   ].join(', '), (elements) => elements.map((element) => {
     const box = element.getBoundingClientRect();
     return {
@@ -29711,7 +29699,7 @@ async function checkWebsitePresentation(page, t, label) {
     && design.weight >= 400 && design.weight <= 600 && design.tracking >= -2
     && design.weights.every((weight) => [400, 500, 600].includes(weight))
     && design.headings.every((text) => !/[.!?]$/.test(text))
-    && design.headingBars.length >= 10 && design.headingBars.every(Boolean)
+    && design.headingBars.length >= 8 && design.headingBars.every(Boolean)
     && design.dotGrid === 'none' && design.sectionMotion.every((name) => name === 'none')
     && design.preview?.visible && design.preview.top < (label.includes('390x') ? 760 : 900)
     && design.preview.issue === '#501' && design.preview.source

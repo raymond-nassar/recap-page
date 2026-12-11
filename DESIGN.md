@@ -120,7 +120,7 @@ The page uses Recap Page's established purple identity to frame real reading pat
 
 ## Colors
 
-The light palette pairs warm lavender-white surfaces with deep purple structure, dark plum text, and distinct blue and red wayfinding accents. The opening and feature sections use denser purple or dark surfaces to create contrast with the white reading panels. `pages/site.css:1-24` `pages/site.css:261-268` `pages/site.css:879-943`
+The light palette pairs warm lavender-white surfaces with deep purple structure, dark plum text, and distinct blue and red wayfinding accents. The opening and feature sections use denser purple or dark surfaces to create contrast with the white reading panels. `pages/site.css:1-24` `pages/site.css:261-268` `pages/site.css:916-980`
 
 ### Primary
 - **Recap Purple** (`#6124b8`): Primary actions, selected states, and navigation emphasis.
@@ -166,17 +166,17 @@ The light palette pairs warm lavender-white surfaces with deep purple structure,
 
 ## Layout
 
-Content sits in a centered shell capped at 76rem with 1.5rem minimum side gutters. The opening is an unequal two-column spread, with the direct introduction beside a reading-list preview and optional guided demo. The preview uses real Avengers Disassembled issue identities with explicitly labelled sample progress; the issue number is its visual focus. The mission sits below both columns at normal body weight. At 58rem the opening becomes one column, and the page continues as text-and-proof layouts with native disclosure examples. The spacing scale runs from 0.375rem to 4.5rem; controls and related copy stay compact. Sections have no scroll-linked entrances. `pages/site.css:31-38` `pages/site.css:131-133` `pages/site.css:270-275` `pages/site.css:341-348` `pages/index.html:85-101` `pages/site.css:1641-1668`
+Content sits in a centered shell capped at 76rem with 1.5rem minimum side gutters. The opening is an unequal two-column spread, with the direct introduction beside a reading-list preview and optional guided demo. Directly below the opening description, a compact row of outlined store buttons, with the Windows download as a smaller link, is the only place to get the app; its requirements and setup notes stay in one collapsed disclosure beneath it. The page has no separate questions section. The preview uses real Avengers Disassembled issue identities with explicitly labelled sample progress; the issue number is its visual focus. The mission sits below both columns at normal body weight. At 58rem the opening becomes one column, and the page continues as text-and-proof layouts with native disclosure examples. The spacing scale runs from 0.375rem to 4.5rem; controls and related copy stay compact. Sections have no scroll-linked entrances. `pages/site.css:31-38` `pages/site.css:131-133` `pages/site.css:270-275` `pages/site.css:341-348` `pages/index.html:109-125` `pages/site.css:1534-1556`
 
 ## Elevation & Depth
 
-Most surfaces use flat tonal layering and visible borders rather than floating cards. The guided demo gets the one prominent offset shadow so it reads as the working example in the opening; keyboard focus uses a separate high-contrast ring. `pages/site.css:125-127` `pages/site.css:436-442`
+Most surfaces use flat tonal layering and visible borders rather than floating cards. The guided demo gets the one prominent offset shadow so it reads as the working example in the opening; keyboard focus uses a separate high-contrast ring. `pages/site.css:125-127` `pages/site.css:481-487`
 
 **The Framed-First Rule.** Use borders and surface contrast for structure. Reserve shadows for the hero demo and use focus rings only to communicate interaction.
 
 ## Shapes
 
-The form language is mostly square: a 0.25rem corner radius for controls, links, and disclosure panels, with a 0.75rem radius reserved for the guided demo. Frames are crisp 2px or 4px strokes. Do not soften the panels into generic rounded cards. `pages/site.css:39-41` `pages/site.css:362-372` `pages/site.css:436-442`
+The form language is mostly square: a 0.25rem corner radius for controls, links, and disclosure panels, with a 0.75rem radius reserved for the guided demo. Frames are crisp 2px or 4px strokes. Do not soften the panels into generic rounded cards. `pages/site.css:39-41` `pages/site.css:361-371` `pages/site.css:481-487`
 
 ## Components
 
@@ -212,7 +212,7 @@ The actual app's Library and reading view run inside a scripts-only sandbox with
 ### Do:
 - **Do** keep purple as the dominant accent and use blue and red to orient readers.
 - **Do** preserve visible borders, crisp panel geometry, and generous separation between sections.
-- **Do** keep the reduced-motion, dark-mode, forced-color, and keyboard-focus treatments intact. `pages/site.css:45-62` `pages/site.css:125-127` `pages/site.css:1814-1827` `pages/site.css:1829-1876`
+- **Do** keep the reduced-motion, dark-mode, forced-color, and keyboard-focus treatments intact. `pages/site.css:45-62` `pages/site.css:125-127` `pages/site.css:1697-1710` `pages/site.css:1712-1759`
 
 ### Don't:
 - **Don't** use rounded-card grids as the default page structure.

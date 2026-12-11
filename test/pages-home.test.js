@@ -69,6 +69,8 @@ const APP_ORIGIN = 'http://127.0.0.1:8787/';
 const REPOSITORY = 'https://github.com/raymond-nassar/recap-page';
 const PLAY_LISTING = 'https://play.google.com/store/apps/details?id=io.github.raymondnassar.recappage';
 const APP_STORE_LISTING = 'https://apps.apple.com/us/app/recap-page/id6828494712';
+const MICROSOFT_STORE_LISTING = 'https://apps.microsoft.com/detail/9PDJ7XR9Q40Q';
+const WINDOWS_DOWNLOAD = `${REPOSITORY}/releases/latest/download/marvel-reading-tracker-windows.zip`;
 const QUESTION_FORM_URL = `${REPOSITORY}/issues/new?template=project-question.yml`;
 const QUESTION_CONTEXT_LINKS = [
   `${REPOSITORY}#readme`,
@@ -151,32 +153,46 @@ function links(source) {
   });
 }
 
-test('the project home accurately describes its Android listing and available store apps', () => {
+function storeRow() {
+  return section('overview').match(/<div id="get-started"[\s\S]*?<\/div>/)?.[0] ?? '';
+}
+
+function storeSetup() {
+  return section('overview').match(/<details class="store-setup">[\s\S]*?<\/details>/)?.[0] ?? '';
+}
+
+test('the opening offers every store in a compact row with device details one step away', () => {
   const gradle = readFileSync(join(ROOT, 'packaging', 'android', 'app', 'build.gradle'), 'utf8');
   const applicationId = /^\s*applicationId '([\w.]+)'$/m.exec(gradle)?.[1];
   assert.equal(PLAY_LISTING, `https://play.google.com/store/apps/details?id=${applicationId}`);
 
-  const platforms = [...section('get-started').matchAll(/<article data-platform="([^"]+)">([\s\S]*?)<\/article>/g)];
-  assert.deepEqual(platforms.map(([, id]) => id), ['windows', 'android', 'iphone', 'ipad']);
-  const android = platforms[1][2];
-  assert.match(android, /Android 8 or later, with an up-to-date Android System WebView/);
-  assert.deepEqual(links(android).map(({ href, name }) => [href, name]), [
-    [PLAY_LISTING, 'Open Google Play'],
-    [`${REPOSITORY}/blob/main/docs/ANDROID.md`, 'Android app details'],
+  const opening = section('overview');
+  const row = storeRow();
+  assert.match(row, /^<div id="get-started" class="store-row" role="group" aria-label="Get Recap Page">/);
+  assert.deepEqual(links(row).map(({ href, name, button }) => [href, name, button]), [
+    [MICROSOFT_STORE_LISTING, 'Microsoft Store', true],
+    [PLAY_LISTING, 'Google Play', true],
+    [APP_STORE_LISTING, 'App Store', true],
+    [WINDOWS_DOWNLOAD, 'Download for Windows', false],
   ]);
-  for (const ios of platforms.slice(2)) {
-    assert.ok(links(ios[2]).some(({ href }) => href === APP_STORE_LISTING));
-  }
-  assert.match(section('overview'), /curated reading lists with real sources, not AI-generated orders/);
-  assert.match(section('get-started'), /Uninstalling Android deletes its saved data/);
-});
+  assert.ok(opening.indexOf('class="lede"') < opening.indexOf(row), 'the store row follows the opening description');
+  assert.match(opening.slice(opening.indexOf(row) + row.length), /^\s*<details class="store-setup">/);
 
-test('device filtering remains an enhancement over the full no-script platform list', () => {
-  const picker = section('get-started');
-  assert.match(picker, /<select id="platform-picker" aria-controls="platform-details">/);
-  assert.match(picker, /<option value="all">Show all devices<\/option>/);
-  assert.equal((picker.match(/<article data-platform=/g) ?? []).length, 4);
-  assert.match(readFileSync(join(ROOT, 'pages', 'site.js'), 'utf8'), /card\.hidden = platformPicker\.value !== 'all'/);
+  const setup = storeSetup();
+  assert.match(setup, /<summary>Requirements and setup<\/summary>/);
+  assert.doesNotMatch(setup, /<details[^>]*\bopen\b/);
+  const details = plain(setup);
+  assert.match(details, /Install and update through Microsoft Store, or download the desktop app/);
+  assert.match(details, /Android 8 or later, with an up-to-date Android System WebView/);
+  assert.match(details, /Uninstalling Android deletes its saved data\. Save and check a backup first/);
+  assert.match(details, /Install and update through the App Store\. iCloud backup is optional/);
+  assert.deepEqual(links(setup).map(({ href, name }) => [href, name]), [
+    [`${REPOSITORY}/blob/main/docs/ANDROID.md`, 'Android app details'],
+    [`${REPOSITORY}/blob/main/docs/RUNNING.md`, 'Setup guide'],
+  ]);
+
+  assert.match(opening, /<p class="opening-truth">\s*These are curated reading lists with real sources\.\s*<\/p>/);
+  assert.doesNotMatch(html, /For Windows, Android, iPhone, and iPad|platform-picker|data-platform|id="faq"|Common questions/);
 });
 
 test('the guide demo keeps comic art remote and the app screenshot has a real alternative', () => {
@@ -283,7 +299,6 @@ test('the page exposes its main tasks as semantic HTML and keeps JavaScript exte
     'mcu-prep',
     'guides',
     'get-started',
-    'faq',
     'feedback',
     'support-project',
   ];
@@ -400,7 +415,7 @@ test('all links and fragments resolve to the approved destinations', () => {
 });
 
 test('desktop setup documents the exact progress-preserving origin', () => {
-  const setup = section('get-started');
+  const setup = storeSetup();
   assert.match(setup, new RegExp(`<code>${APP_ORIGIN.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}</code>`));
   assert.doesNotMatch(setup, /localhost|flexible origin/i);
   assert.match(setup, /Keep the same browser profile and address to see your progress/);

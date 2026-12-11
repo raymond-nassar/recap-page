@@ -1,5 +1,5 @@
 const demo = document.querySelector('[data-guided-demo]');
-const platformPicker = document.querySelector('#platform-picker');
+const storeRow = document.querySelector('#get-started');
 const menuToggle = document.querySelector('#site-menu-toggle');
 const menu = document.querySelector('#site-menu');
 
@@ -103,8 +103,8 @@ if (demo) {
       clearTimeout(loadingTimer);
       failDemo('The demo could not start. Use Reset demo to try again.');
     } else if (event.data?.type === 'recap-demo-install') {
-      document.querySelector('#get-started').scrollIntoView();
-      platformPicker.focus({ preventScroll: true });
+      storeRow.scrollIntoView();
+      storeRow.querySelector('a').focus({ preventScroll: true });
     }
   });
   expand.addEventListener('click', () => {
@@ -112,14 +112,5 @@ if (demo) {
     guidedTour.classList.toggle('is-expanded', expanded);
     expand.setAttribute('aria-expanded', String(expanded));
     expand.textContent = expanded ? 'Collapse demo' : 'Expand demo';
-  });
-}
-
-if (platformPicker) {
-  const platformCards = document.querySelectorAll('[data-platform]');
-  platformPicker.addEventListener('change', () => {
-    for (const card of platformCards) {
-      card.hidden = platformPicker.value !== 'all' && card.dataset.platform !== platformPicker.value;
-    }
   });
 }
