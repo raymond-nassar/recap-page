@@ -270,7 +270,7 @@ test('the page exposes its main tasks as semantic HTML and keeps JavaScript exte
   assert.equal((html.match(/<header\b/g) ?? []).length, 1);
   assert.equal((html.match(/<main\b/g) ?? []).length, 1);
   assert.equal((html.match(/<footer\b/g) ?? []).length, 1);
-  assert.match(html, /<nav class="section-nav" aria-label="Site">/);
+  assert.match(html, /<nav class="section-nav" aria-label="Site" id="site-menu">/);
   assert.match(html, /<a class="skip-link" href="#main">Skip to main content<\/a>/);
 
   const requiredIds = [
@@ -574,7 +574,7 @@ test('motion, focus, narrow layout and forced colours have explicit contracts', 
   assert.match(css, /@media \(prefers-reduced-motion: reduce\)\s*\{[\s\S]*scroll-behavior: auto !important/);
   assert.match(css, /@media \(forced-colors: active\)\s*\{[\s\S]*border: var\(--frame\) solid CanvasText/);
   assert.match(css, /@media \(forced-colors: active\)\s*\{[\s\S]*outline: 0\.2rem solid Highlight/);
-  assert.match(css, /transition: background-color 140ms ease, color 140ms ease, transform 140ms ease/);
+  assert.match(css, /transition: background-color 140ms ease, color 140ms ease/);
 });
 
 test('the design uses its palette and semantic colors consistently', () => {

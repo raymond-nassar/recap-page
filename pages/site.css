@@ -116,6 +116,11 @@ button:disabled {
   opacity: 0.65;
 }
 
+strong,
+b {
+  font-weight: 600;
+}
+
 :focus-visible {
   outline: 0.2rem solid var(--focus);
   outline-offset: 0.2rem;
@@ -138,7 +143,7 @@ button:disabled {
   border-radius: var(--radius-1);
   background: var(--surface);
   color: var(--text);
-  font-weight: 850;
+  font-weight: 500;
 }
 
 .skip-link:focus {
@@ -221,7 +226,7 @@ button:disabled {
 .section-nav a {
   color: var(--text);
   font-size: 0.9375rem;
-  font-weight: 750;
+  font-weight: 500;
   text-decoration: none;
 }
 
@@ -262,21 +267,6 @@ button:disabled {
   color: var(--opening-text);
 }
 
-.opening::before {
-  position: absolute;
-  z-index: -1;
-  top: 0;
-  right: 0;
-  width: min(42rem, 70vw);
-  height: 100%;
-  background-image: radial-gradient(circle, rgb(255 255 255 / 24%) 0.11rem, transparent 0.14rem);
-  background-position: center;
-  background-size: 1.15rem 1.15rem;
-  content: "";
-  mask-image: linear-gradient(110deg, transparent, #000 65%);
-  opacity: 0.6;
-}
-
 .opening-grid {
   display: grid;
   grid-template-columns: minmax(0, 0.82fr) minmax(28rem, 1.18fr);
@@ -293,7 +283,7 @@ button:disabled {
   margin: 0 0 var(--space-2);
   color: var(--opening-muted);
   font-size: 0.8rem;
-  font-weight: 850;
+  font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -309,7 +299,27 @@ h1,
 h2,
 h3 {
   font-family: "Franklin Gothic Medium", "Arial Narrow", "Trebuchet MS", sans-serif;
+  font-weight: 500;
   line-height: 1.12;
+}
+
+.section h2::after,
+.document-content h2::after {
+  display: block;
+  width: var(--space-6);
+  margin-top: var(--space-2);
+  border-top: var(--frame-heavy) solid var(--blue);
+  content: "";
+}
+
+.section:nth-of-type(3n + 2) h2::after,
+.document-content h2:nth-of-type(3n + 2)::after {
+  border-color: var(--accent-fill);
+}
+
+.section:nth-of-type(3n) h2::after,
+.document-content h2:nth-of-type(3n)::after {
+  border-color: var(--red);
 }
 
 h1 {
@@ -317,8 +327,8 @@ h1 {
   margin-bottom: var(--space-3);
   color: var(--opening-text);
   font-size: clamp(2.8rem, 6vw, 5.75rem);
-  font-weight: 950;
-  letter-spacing: -0.065em;
+  font-weight: 500;
+  letter-spacing: -0.02em;
 }
 
 .opening-copy > p:not(.eyebrow) {
@@ -328,15 +338,18 @@ h1 {
   font-size: clamp(1.05rem, 1.6vw, 1.25rem);
 }
 
-.opening-copy > .opening-mission {
+.opening-mission {
+  grid-column: 1 / -1;
+  max-width: 62rem;
+  margin: 0;
+  color: var(--opening-muted);
   font-size: 1rem;
-  font-weight: 700;
+  font-weight: 400;
 }
 
-.opening-truth {
-  padding-left: var(--space-3);
-  border-left: var(--frame-heavy) solid #d3b6ff;
-  font-weight: 800;
+.opening-copy > .opening-truth,
+.opening-copy > .platform-status {
+  font-size: 0.875rem;
 }
 
 .action-row {
@@ -357,14 +370,10 @@ h1 {
   background: var(--accent-fill);
   color: var(--accent-ink);
   cursor: pointer;
-  font-weight: 850;
+  font-weight: 500;
   text-align: center;
   text-decoration: none;
-  transition: background-color 140ms ease, color 140ms ease, transform 140ms ease;
-}
-
-.button:hover {
-  transform: translateY(-0.125rem);
+  transition: background-color 140ms ease, color 140ms ease;
 }
 
 .button-primary {
@@ -391,7 +400,31 @@ h1 {
 
 .text-link {
   color: #ffffff;
-  font-weight: 800;
+  font-weight: 500;
+}
+
+.opening-copy .text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-size: 0.9375rem;
+}
+
+.site-menu-toggle {
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  padding: var(--space-1) var(--space-2);
+  border: var(--frame) solid var(--line);
+  border-radius: var(--radius-1);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.site-menu-toggle[hidden],
+.section-nav[hidden] {
+  display: none;
 }
 
 .platform-status {
@@ -436,7 +469,73 @@ h1 {
   margin: 0;
   color: #20172b;
   font-size: 1.3rem;
-  letter-spacing: -0.035em;
+  letter-spacing: 0;
+}
+
+.reading-preview {
+  padding: var(--space-3);
+  border: var(--frame) solid #675a74;
+  border-radius: var(--radius-1);
+  background: #fbf9ff;
+  color: #20172b;
+}
+
+.reading-preview p {
+  margin-bottom: var(--space-1);
+}
+
+.reading-preview .preview-caption,
+.preview-credit,
+.preview-progress {
+  color: #51465d;
+  font-size: 0.875rem;
+}
+
+.preview-title {
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+.reading-preview progress {
+  display: block;
+  width: 100%;
+  height: 0.75rem;
+  accent-color: #6124b8;
+}
+
+.preview-next {
+  margin-block: var(--space-3);
+  padding-left: var(--space-3);
+  border-left: var(--frame-heavy) solid #6124b8;
+}
+
+.preview-number {
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 3.5rem;
+  font-weight: 500;
+  line-height: 1.12;
+  font-variant-numeric: tabular-nums;
+}
+
+.preview-issues {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0 0 var(--space-3);
+  padding: 0;
+  list-style: none;
+  font-size: 0.875rem;
+}
+
+.preview-issues li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding-block: var(--space-1);
+  border-bottom: var(--frame) solid #675a74;
+}
+
+.reading-preview .preview-credit {
+  margin-bottom: 0;
 }
 
 .tour-heading p {
@@ -459,7 +558,7 @@ h1 {
   gap: var(--space-1);
   color: #342640;
   font-size: 0.8rem;
-  font-weight: 800;
+  font-weight: 500;
 }
 
 .tour-controls select {
@@ -481,7 +580,7 @@ h1 {
   color: #342640;
   cursor: pointer;
   font-size: 0.825rem;
-  font-weight: 800;
+  font-weight: 500;
 }
 
 .reset-demo:hover {
@@ -538,7 +637,7 @@ h1 {
   background: rgb(255 255 255 / 94%);
   color: #27163a;
   font-size: 0.75rem;
-  font-weight: 800;
+  font-weight: 500;
 }
 
 .tour-readout {
@@ -556,7 +655,7 @@ h1 {
   border-radius: var(--radius-1);
   color: #5b1021;
   font-size: 0.75rem;
-  font-weight: 850;
+  font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -565,7 +664,7 @@ h1 {
   margin-bottom: var(--space-2);
   color: #20172b;
   font-size: clamp(1.2rem, 2vw, 1.75rem);
-  letter-spacing: -0.04em;
+  letter-spacing: 0;
 }
 
 .tour-readout p {
@@ -576,7 +675,7 @@ h1 {
 
 .tour-issue {
   font-size: 1.125rem !important;
-  font-weight: 850;
+  font-weight: 500;
 }
 
 .tour-actions {
@@ -661,8 +760,8 @@ h1 {
 .feedback-layout h2 {
   margin-bottom: var(--space-2);
   font-size: clamp(2rem, 4vw, 3.4rem);
-  font-weight: 900;
-  letter-spacing: -0.055em;
+  font-weight: 500;
+  letter-spacing: 0;
 }
 
 .feature-copy > p,
@@ -694,7 +793,7 @@ h1 {
 .desktop-setup summary {
   color: var(--text);
   cursor: pointer;
-  font-weight: 850;
+  font-weight: 500;
 }
 
 .example-detail > p,
@@ -721,7 +820,7 @@ h1 {
 .mcu-example > a {
   display: inline-block;
   margin-top: var(--space-2);
-  font-weight: 800;
+  font-weight: 500;
 }
 
 .screen-proof {
@@ -742,7 +841,7 @@ h1 {
   padding: var(--space-2) var(--space-1) 0;
   color: var(--muted);
   font-size: 0.875rem;
-  font-weight: 750;
+  font-weight: 500;
 }
 
 .timeline-section {
@@ -804,7 +903,7 @@ h1 {
 .mcu-example details summary {
   color: var(--mcu-text);
   cursor: pointer;
-  font-weight: 850;
+  font-weight: 500;
 }
 
 .mcu-example details > p,
@@ -814,9 +913,9 @@ h1 {
 
 .mcu-label {
   font-size: 0.8rem;
-  font-weight: 850;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .mcu-example a {
@@ -920,7 +1019,7 @@ h1 {
   align-items: center;
   min-height: 1.5rem;
   font-size: 0.875rem;
-  font-weight: 750;
+  font-weight: 500;
 }
 
 .desktop-setup {
@@ -954,7 +1053,7 @@ h1 {
 }
 
 .feedback-links a {
-  font-weight: 800;
+  font-weight: 500;
 }
 
 .support-section {
@@ -974,7 +1073,7 @@ h1 {
 .support-layout h2 {
   margin-bottom: var(--space-1);
   font-size: 1.6rem;
-  letter-spacing: -0.04em;
+  letter-spacing: 0;
 }
 
 .support-layout p {
@@ -1019,7 +1118,7 @@ h1 {
 
 .footer-layout nav a {
   font-size: 0.875rem;
-  font-weight: 750;
+  font-weight: 500;
 }
 
 .section-heading {
@@ -1034,8 +1133,8 @@ h1 {
 .section-heading h2 {
   margin-bottom: var(--space-2);
   font-size: clamp(2rem, 4vw, 3.4rem);
-  font-weight: 900;
-  letter-spacing: -0.055em;
+  font-weight: 500;
+  letter-spacing: 0;
 }
 
 .section-heading p {
@@ -1066,14 +1165,14 @@ h1 {
   margin-bottom: var(--space-3);
   color: var(--accent-fill);
   font-size: 0.8rem;
-  font-weight: 900;
+  font-weight: 500;
   letter-spacing: 0.1em;
 }
 
 .benefit-card h3 {
   margin-bottom: var(--space-2);
   font-size: 1.35rem;
-  letter-spacing: -0.035em;
+  letter-spacing: 0;
 }
 
 .benefit-card p {
@@ -1108,8 +1207,8 @@ h1 {
   color: var(--accent-fill);
   content: "0" counter(step);
   font-size: 2.25rem;
-  font-weight: 950;
-  letter-spacing: -0.06em;
+  font-weight: 500;
+  letter-spacing: 0;
 }
 
 .step-list h3 {
@@ -1140,7 +1239,7 @@ h1 {
 .platform-picker label {
   display: grid;
   gap: var(--space-2);
-  font-weight: 850;
+  font-weight: 500;
 }
 
 .platform-picker select {
@@ -1169,7 +1268,7 @@ h1 {
 }
 
 .platform-result a {
-  font-weight: 800;
+  font-weight: 500;
 }
 
 .platform-noscript {
@@ -1257,7 +1356,7 @@ h1 {
   margin-bottom: var(--space-2);
   color: #ffffff;
   font-size: clamp(1.8rem, 3.5vw, 2.75rem);
-  letter-spacing: -0.05em;
+  letter-spacing: 0;
 }
 
 .mcu-panel p:not(.eyebrow) {
@@ -1341,7 +1440,7 @@ h1 {
   color: var(--text);
   cursor: pointer;
   font-size: 1.1rem;
-  font-weight: 850;
+  font-weight: 500;
   list-style: none;
 }
 
@@ -1386,7 +1485,7 @@ h1 {
 .support-panel h2 {
   margin-bottom: var(--space-1);
   font-size: 1.6rem;
-  letter-spacing: -0.04em;
+  letter-spacing: 0;
 }
 
 .support-panel p {
@@ -1426,7 +1525,7 @@ h1 {
 
 .footer-links a {
   font-size: 0.875rem;
-  font-weight: 750;
+  font-weight: 500;
 }
 
 body.document-page {
@@ -1456,7 +1555,7 @@ body.document-page {
 .document-content h3,
 .document-content h4 {
   color: var(--text);
-  letter-spacing: -0.035em;
+  letter-spacing: 0;
 }
 
 .document-content h1 {
@@ -1599,6 +1698,27 @@ body.document-page {
     gap: var(--space-1) var(--space-2);
   }
 
+  .masthead > .masthead-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+
+  .masthead-inner .section-nav {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  .masthead-inner .section-nav ul {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .masthead-inner .section-nav a {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
   /* The owner chose on 2026-11-18 to make the phone menu links 44 pixels tall again; at text height
      they measured 19 pixels locally and 20 on the hosted runner. The width floor keeps the shortest
      link, at 34 pixels, a full target too. */
@@ -1616,11 +1736,24 @@ body.document-page {
   }
 
   h1 {
-    font-size: clamp(2.6rem, 13vw, 4.3rem);
+    max-width: 16ch;
+    font-size: clamp(2.25rem, 10vw, 2.75rem);
   }
 
   .section {
     padding-block: var(--space-6);
+  }
+
+  .opening {
+    padding-block: var(--space-4);
+  }
+
+  .opening-copy > p:not(.eyebrow) {
+    margin-bottom: var(--space-2);
+  }
+
+  .preview-issues {
+    display: none;
   }
 
   .guided-tour {
@@ -1693,30 +1826,6 @@ body.document-page {
   }
 }
 
-@keyframes section-arrive {
-  from {
-    filter: blur(1px);
-    opacity: 0.9;
-    transform: translateY(0.75rem);
-  }
-
-  to {
-    filter: blur(0);
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  @supports (animation-timeline: view()) {
-    main > .section:not(.opening) {
-      animation: section-arrive linear;
-      animation-timeline: view();
-      animation-range: entry 0% entry 26%;
-    }
-  }
-}
-
 @media (forced-colors: active) {
   .site-name picture {
     display: none;
@@ -1730,7 +1839,7 @@ body.document-page {
     overflow: visible;
     clip: auto;
     color: CanvasText;
-    font-weight: 900;
+    font-weight: 500;
   }
 
   a,
@@ -1741,6 +1850,8 @@ body.document-page {
   .timeline li,
   .source-note,
   .document-content,
+  .guided-tour,
+  .mcu-example,
   .mcu-panel,
   .support-panel {
     border: var(--frame) solid CanvasText;
@@ -1748,14 +1859,18 @@ body.document-page {
 
   .opening,
   .source-section,
+  .guided-tour,
+  .mcu-example,
   .mcu-panel,
   .benefit-card,
   .step-list li,
   .timeline li,
   .source-note,
   .source-copy,
+  .reading-preview,
   .document-content,
   .support-panel {
+    --muted: CanvasText;
     background: Canvas;
     color: CanvasText;
   }
@@ -1764,6 +1879,10 @@ body.document-page {
   h2,
   h3,
   .opening-copy > p:not(.eyebrow),
+  .opening-mission,
+  .tour-heading h2,
+  .tour-heading p,
+  .guided-tour > p,
   .opening-proof,
   .source-section h2,
   .source-section p,
@@ -1775,9 +1894,33 @@ body.document-page {
     color: CanvasText;
   }
 
+  .reading-preview,
+  .reading-preview p,
+  .reading-preview .preview-caption,
+  .mcu-example details > p,
+  .mcu-example details > ol,
+  .preview-next,
+  .preview-issues li {
+    border-color: CanvasText;
+    color: CanvasText;
+  }
+
+  .section h2::after,
+  .document-content h2::after {
+    border-color: CanvasText !important;
+  }
+
+  .opening-copy .text-link {
+    color: LinkText;
+  }
+
   .button,
   .button-primary,
   .button-secondary,
+  .guided-tour .button-primary,
+  .guided-tour .button-secondary,
+  .guided-tour .button-primary:hover,
+  .guided-tour .button-secondary:hover,
   .mcu-panel .button {
     border: var(--frame) solid ButtonText;
     background: ButtonFace;

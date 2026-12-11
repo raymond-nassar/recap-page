@@ -3,7 +3,7 @@
 THESIS: A Marvel reading order is a sourced path, not a pile of comics.
 OWN-WORLD: Recap Page purple, framed comic panels, generous white space, and blue/red wayfinding marks.
 STORY: New readers discover a path, try tracking one issue, then choose a platform.
-FIRST VIEWPORT: Wordmark and compact navigation above a direct headline beside the guided reading demo.
+FIRST VIEWPORT: Wordmark and compact navigation above a direct headline beside a reading-list preview.
 FORM: Purple comic-index page with an unequal proof spread, grounded structure 7, surface seed d32612da and direction seed c5e19b1b.
 -->
 <html lang="en">
@@ -36,9 +36,10 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
           </picture>
           <span class="site-name-text" aria-hidden="true">Recap Page</span>
         </p>
-        <nav class="section-nav" aria-label="Site">
+        <button id="site-menu-toggle" class="site-menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" hidden>Menu</button>
+        <nav class="section-nav" aria-label="Site" id="site-menu">
           <ul>
-            <li><a href="#demo">Try it</a></li>
+            <li><a href="#demo">Try the demo</a></li>
             <li><a href="#reading-orders">Reading orders</a></li>
             <li><a href="#timeline">Timeline</a></li>
             <li><a href="#explore">Explore</a></li>
@@ -54,18 +55,15 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
       <section id="overview" class="opening section" aria-labelledby="overview-title">
         <div class="shell opening-grid">
           <div class="opening-copy">
-            <h1 id="overview-title">Every Marvel story has a place. Keep yours.</h1>
+            <h1 id="overview-title">Keep your place in every Marvel story</h1>
             <p class="lede">
               Find a reading order, see how the stories connect, and pick up right where you left off.
-            </p>
-            <p class="opening-mission">
-              Our mission is to make Marvel reading orders easier to follow, so you can keep your place and enjoy the story.
             </p>
             <p class="opening-truth">
               These are curated reading lists with real sources, not AI-generated orders.
             </p>
             <p class="action-row">
-              <a class="button" href="#demo">Try the guided demo</a>
+              <a class="text-link" href="#demo">Try the demo</a>
               <a class="text-link" href="#reading-orders">See what you can explore</a>
             </p>
             <p class="platform-status">For Windows, Android, iPhone, and iPad.</p>
@@ -73,7 +71,7 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
 
           <section id="demo" class="guided-tour" aria-labelledby="demo-title">
             <div class="tour-heading">
-              <h2 id="demo-title">Choose a list. Find your next comic.</h2>
+              <h2 id="demo-title">Try the demo</h2>
               <p>The real app, with a guided overlay and three-comic samples. Nothing is saved.</p>
               <button
                 class="button button-secondary tour-expand"
@@ -84,6 +82,23 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
                 hidden
               >Expand demo</button>
             </div>
+            <div class="reading-preview" data-reading-preview role="group" aria-label="Sample reading progress">
+              <p class="preview-caption">Sample reading list</p>
+              <p class="preview-title">Avengers Disassembled</p>
+              <p class="preview-progress">1 of 5 comics read</p>
+              <progress max="5" value="1" aria-label="Sample: 1 of 5 comics read"></progress>
+              <div class="preview-next">
+                <p class="preview-caption">Next comic</p>
+                <p class="preview-number">#501</p>
+                <p>Avengers (1998)</p>
+              </div>
+              <ol class="preview-issues" aria-label="First three comics">
+                <li><span>Avengers (1998) #500</span><span>Read</span></li>
+                <li><span>Avengers (1998) #501</span><span>Next</span></li>
+                <li><span>Avengers (1998) #502</span><span>After that</span></li>
+              </ol>
+              <p class="preview-credit">From Comic Book Herald's guide</p>
+            </div>
             <div id="tour-screen" class="tour-screen" data-guided-demo hidden>
               <iframe
                 title="Recap Page guided app demo"
@@ -92,8 +107,8 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
                 data-tour-frame
               ></iframe>
             </div>
-            <p data-tour-status role="status" aria-live="polite">Start the guided tour to load the app and its sample covers.</p>
-            <button type="button" class="button button-primary" data-tour-start hidden>Start guided tour</button>
+            <p class="tour-status" data-tour-status role="status" aria-live="polite">Try the demo with temporary sample data.</p>
+            <button type="button" class="button button-primary" data-tour-start hidden>Try the demo</button>
             <button type="button" class="reset-demo" data-tour-reset hidden>Reset demo</button>
             <p class="tour-boundary">Recap Page tracks your place. Comics are read separately, and this demo never opens a reader.</p>
             <p class="cover-disclosure">
@@ -105,13 +120,16 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
               </p>
             </noscript>
           </section>
+          <p class="opening-mission">
+            Our mission is to make Marvel reading orders easier to follow, so you can keep your place and enjoy the story.
+          </p>
         </div>
       </section>
 
       <section id="reading-orders" class="section feature-section" aria-labelledby="orders-title">
         <div class="shell feature-layout feature-layout--orders">
           <div class="feature-copy">
-            <h2 id="orders-title">Not a random pile. A path someone put together.</h2>
+            <h2 id="orders-title">Curated reading orders</h2>
             <p>
               Follow a story in sequence, from a character's first appearance to a crossover and its aftermath.
               Each list keeps its own order; the same issue stays marked read across lists.
@@ -140,7 +158,7 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
               loading="lazy"
               alt="Recap Page reading view showing the next issue, Read and Done actions, reading progress, and list options"
             />
-            <figcaption>One ordered list. A clear next step.</figcaption>
+            <figcaption>Your next comic in reading order</figcaption>
           </figure>
         </div>
       </section>
@@ -148,7 +166,7 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
       <section id="timeline" class="section timeline-section" aria-labelledby="timeline-title">
         <div class="shell timeline-layout">
           <div>
-            <h2 id="timeline-title">See where a story fits.</h2>
+            <h2 id="timeline-title">The Modern Timeline</h2>
             <p>
               Modern Timeline puts selected events and Reading Paths in story context, so you can choose
               a place to begin without treating every comic as one giant checklist.
@@ -179,7 +197,7 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
       <section id="explore" class="section feature-section" aria-labelledby="explore-title">
         <div class="shell explore-layout">
           <div class="explore-heading">
-            <h2 id="explore-title">Start with what you like.</h2>
+            <h2 id="explore-title">Explore Marvel</h2>
             <p>Not sure about an event name? Explore Marvel from more than one direction.</p>
           </div>
           <div class="explore-spread">
@@ -206,7 +224,7 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
       <section id="mcu-prep" class="section mcu-section" aria-labelledby="mcu-title">
         <div class="shell mcu-layout">
           <div>
-            <h2 id="mcu-title">Get ready for the themes behind the screen.</h2>
+            <h2 id="mcu-title">Comics behind the MCU</h2>
             <p>
               MCU Prep connects comics to characters and themes in an MCU project; it does not predict what the
               screen story will adapt.
@@ -236,7 +254,7 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
       <section id="guides" class="section source-section" aria-labelledby="guides-title">
         <div class="shell source-layout">
           <div>
-            <h2 id="guides-title">Real guides. Visible sources.</h2>
+            <h2 id="guides-title">Reading guides and their sources</h2>
             <p>
               Reading lists are curated by people, drawn from published guides, selected by the project,
               or assembled from issue metadata. Each list tells you which it is.
@@ -262,7 +280,7 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
       <section id="get-started" class="section platform-section" aria-labelledby="platform-title">
         <div class="shell">
           <div class="platform-heading">
-            <h2 id="platform-title">Pick your screen. Keep your place.</h2>
+            <h2 id="platform-title">Get Recap Page</h2>
             <p>Choose your device for setup details. All four versions are here.</p>
           </div>
           <label class="platform-picker" for="platform-picker">
@@ -318,7 +336,7 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
       <section id="faq" class="section faq-section" aria-labelledby="faq-title">
         <div class="shell faq-layout">
           <div>
-            <h2 id="faq-title">A few things to know.</h2>
+            <h2 id="faq-title">Common questions</h2>
             <p>Clear answers before you start.</p>
           </div>
           <div class="faq-list">
@@ -366,7 +384,7 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
 
       <section id="feedback" class="section feedback-section" aria-labelledby="feedback-title">
         <div class="shell feedback-layout">
-          <h2 id="feedback-title">Help shape what comes next.</h2>
+          <h2 id="feedback-title">Suggestions and corrections</h2>
           <p>Requests are reviewed. Replies can take time or may be declined.</p>
           <div class="feedback-links">
             <a href="https://github.com/raymond-nassar/recap-page/issues/new?template=feature.yml">Suggest an improvement</a>
@@ -384,7 +402,7 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
 
       <section id="support-project" class="section support-section" aria-labelledby="support-title">
         <div class="shell support-layout">
-          <h2 id="support-title">Enjoying the app?</h2>
+          <h2 id="support-title">Support the project</h2>
           <p>
             If Recap Page helps you follow a story, you can support its continued development.
             This is optional and does not unlock features.
