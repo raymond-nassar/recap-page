@@ -42,7 +42,7 @@ import {
   selectRecentReleases,
 } from '../scripts/lib/pages-releases.mjs';
 import { readerFeatures, releaseRecords } from '../scripts/generate-home-updates.mjs';
-import { DEMO_INPUTS } from '../scripts/lib/pages-demo.mjs';
+import { DEMO_INPUTS, renderAppDemo } from '../scripts/lib/pages-demo.mjs';
 import { homeUpdatesContent } from '../src/js/lib/homeUpdatesContent.js';
 import {
   BODY,
@@ -191,6 +191,15 @@ test('the guide demo keeps comic art remote and the app screenshot has a real al
   assert.match(html, /stores cover links, not image files/);
   const script = readFileSync(join(ROOT, 'pages', 'site.js'), 'utf8');
   assert.doesNotMatch(script, /\b(?:localStorage|sessionStorage|fetch|XMLHttpRequest)\b/);
+});
+
+test('the guided demo resolves re-exported modules from its opaque sandbox', async () => {
+  const demo = await renderAppDemo(ROOT);
+  const map = JSON.parse(demo.match(/<script type="importmap">([\s\S]*?)<\/script>/)[1]);
+  const url = map.imports['https://recap.invalid/js/lib/cblLookup.js'];
+  const module = Buffer.from(url.slice(url.indexOf(',') + 1), 'base64').toString('utf8');
+  assert.match(module, /export \{ cblSearchQuery \} from 'https:\/\/recap\.invalid\/js\/lib\/cblImport\.js';/);
+  assert.ok(map.imports['https://recap.invalid/js/lib/cblImport.js']);
 });
 
 test('home and generated mastheads use separate wordmark artwork with a forced-colors text fallback', () => {
