@@ -47,7 +47,10 @@ try {
     };
   });
   async function ready() {
-    await page.waitForFunction(() => document.querySelector('[data-tour-status]').textContent.startsWith('Sample ready.'));
+    await page.waitForFunction(() => {
+      const start = document.querySelector('[data-tour-start]');
+      return start.hidden && !start.disabled && !document.querySelector('[data-guided-demo]').hidden;
+    });
     const frame = page.frames().find((frame) => frame.url().startsWith(`${origin}/recap-page/demo.html`));
     assert.ok(frame);
     await frame.waitForFunction(() => document.body.dataset.demoReady === 'true');
@@ -55,7 +58,10 @@ try {
   }
   async function reset() {
     await page.$eval('[data-tour-reset]', (button) => button.click());
-    await page.waitForFunction(() => document.querySelector('[data-tour-status]').textContent.startsWith('Sample ready.'));
+    await page.waitForFunction(() => {
+      const start = document.querySelector('[data-tour-start]');
+      return start.hidden && !start.disabled && !document.querySelector('[data-guided-demo]').hidden;
+    });
     return ready();
   }
   for (const [width, height] of [[1280, 900], [390, 844]]) {

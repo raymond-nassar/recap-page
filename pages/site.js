@@ -99,7 +99,7 @@ if (demo) {
       if (document.activeElement === start) frame.focus();
       start.hidden = true;
       start.disabled = false;
-      status.textContent = 'Sample ready. Choose a list inside the app. No saved reading data is accessed.';
+      status.textContent = '';
     } else if (event.data?.type === 'recap-demo-error') {
       clearTimeout(loadingTimer);
       failDemo('The demo could not start. Use Reset demo to try again.');

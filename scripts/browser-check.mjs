@@ -29828,12 +29828,20 @@ async function checkWebsiteDemo(page, t) {
     await page.$eval('[data-tour-frame]', (frame) => Boolean(frame.src) && !document.querySelector('[data-guided-demo]').hidden
       && document.querySelector('[data-reading-preview]').hidden),
     await page.$eval('[data-tour-status]', (element) => element.textContent));
+  const readyStatus = await page.$eval('[data-tour-status]', (element) => ({
+    text: element.textContent, height: element.getBoundingClientRect().height,
+  }));
+  t.check('a ready demo clears its status instead of leaving a success paragraph',
+    readyStatus.text === '' && readyStatus.height === 0, JSON.stringify(readyStatus));
   await page.$eval('[data-tour-expand]', (button) => button.click());
   t.check('the demo still expands with an accurate disclosure state',
     await page.$eval('[data-tour-expand]', (button) => button.getAttribute('aria-expanded') === 'true'
       && document.querySelector('.guided-tour').classList.contains('is-expanded')));
   await page.$eval('[data-tour-reset]', (button) => button.click());
-  await page.waitForFunction(() => document.querySelector('[data-tour-status]').textContent.startsWith('Sample ready.'), { timeout: 20000 });
+  await page.waitForFunction(() => {
+    const start = document.querySelector('[data-tour-start]');
+    return start.hidden && !start.disabled;
+  }, { timeout: 20000 });
   t.check('reset loads the sample again without leaving a stale pending state',
     await page.$eval('[data-tour-start]', (button) => button.hidden && !button.disabled));
   const resetFrame = await (await page.$('[data-tour-frame]')).contentFrame();
