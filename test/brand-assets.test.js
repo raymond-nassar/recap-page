@@ -34,5 +34,7 @@ test('the app uses the SVG with its original accessible heading and forced-color
 });
 
 test('the public mission follows the concrete introduction', () => {
-  assert.match(read('pages/index.html'), /Find a reading order, see how the stories connect, and pick up right where you left off\.\s*<\/p>[\s\S]*<p class="opening-mission">\s*Our mission is to make Marvel reading orders easier to follow, so you can keep your place and enjoy the story\.\s*<\/p>/);
+  const html = read('pages/index.html');
+  assert.match(html, /Find a reading order, see how the stories connect, and pick up right where you left off\.\s*<\/p>[\s\S]*<p class="opening-mission">\s*Our mission is to make Marvel reading orders easier to follow, so you can keep your place and enjoy the story\.\s*<\/p>/);
+  assert.match(html, /data-reading-preview[\s\S]*?<\/section>\s*<p class="opening-mission">/);
 });
