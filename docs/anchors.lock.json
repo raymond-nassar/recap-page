@@ -1744,13 +1744,13 @@
     "fp": "bc548c5ef2d5325d",
     "head": "outline: 0.2rem solid var(--focus);"
   },
-  "DESIGN.md|do|pages/site.css:1657-1670|0": {
-    "anchor": "pages/site.css:1657-1670",
+  "DESIGN.md|do|pages/site.css:1667-1680|0": {
+    "anchor": "pages/site.css:1667-1680",
     "fp": "7823f8c2ca563a38",
     "head": "@media (prefers-reduced-motion: reduce) {"
   },
-  "DESIGN.md|do|pages/site.css:1672-1718|0": {
-    "anchor": "pages/site.css:1672-1718",
+  "DESIGN.md|do|pages/site.css:1682-1728|0": {
+    "anchor": "pages/site.css:1682-1728",
     "fp": "cc32d3ef02dadeb5",
     "head": "@media (forced-colors: active) {"
   },
@@ -1789,9 +1789,9 @@
     "fp": "90f27d63ac672f9c",
     "head": "width: min(calc(100% - var(--space-4) * 2), var(--content));"
   },
-  "DESIGN.md|layout|pages/site.css:1492-1520|0": {
-    "anchor": "pages/site.css:1492-1520",
-    "fp": "976a14bd1302c9a1",
+  "DESIGN.md|layout|pages/site.css:1492-1530|0": {
+    "anchor": "pages/site.css:1492-1530",
+    "fp": "5631136254b441dd",
     "head": "@media (max-width: 58rem) {"
   },
   "DESIGN.md|layout|pages/site.css:270-275|0": {

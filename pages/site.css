@@ -1499,10 +1499,20 @@ body.document-page {
     width: 100%;
     max-width: 38rem;
     margin-inline: auto;
+    text-align: center;
   }
 
   .opening-copy h1 {
     max-width: none;
+    text-wrap: balance;
+  }
+
+  .store-row {
+    justify-content: center;
+  }
+
+  .store-setup dl {
+    text-align: left;
   }
 
   .guided-tour {

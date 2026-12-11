@@ -16636,7 +16636,8 @@ const SCENARIOS = [
           JSON.stringify(middleColumns));
 
         // The owner's side panel measured 805x661, where the stacked introduction sat against the left
-        // gutter with a three-line, 12ch headline and an empty right half.
+        // gutter with a three-line, 12ch headline and an empty right half. The owner chose centered copy,
+        // with the expanded setup details kept left-aligned for reading.
         await page.setViewport({ width: 805, height: 661 });
         await page.waitForFunction(() => innerWidth === 805);
         const hero = await page.evaluate(() => {
@@ -16645,20 +16646,24 @@ const SCENARIOS = [
           const heading = document.querySelector('h1');
           const headline = box(heading);
           const description = box(document.querySelector('.opening-copy > p:not(.eyebrow)'));
-          const store = box(document.querySelector('#get-started a'));
+          const row = box(document.querySelector('#get-started'));
+          const links = [...document.querySelectorAll('#get-started > a')].map(box);
           return {
             left: copy.left, right: innerWidth - copy.right, width: copy.width,
-            headlineWidth: headline.width, descriptionLeft: description.left, storeLeft: store.left,
+            headlineWidth: headline.width, descriptionWidth: description.width,
+            storeLeftGap: Math.min(...links.map((link) => link.left)) - row.left,
+            storeRightGap: row.right - Math.max(...links.map((link) => link.right)),
             headlineLines: Math.round(headline.height / Number.parseFloat(getComputedStyle(heading).lineHeight)),
-            align: [heading, document.querySelector('.opening-copy > p:not(.eyebrow)')].map((element) => getComputedStyle(element).textAlign),
+            align: ['h1', '.opening-copy > p:not(.eyebrow)', '.store-setup summary', '.store-setup dl']
+              .map((selector) => getComputedStyle(document.querySelector(selector)).textAlign),
             overflow: document.documentElement.scrollWidth > innerWidth,
           };
         });
-        t.check('at 805 pixels the stacked introduction is a centered, left-aligned column with a two-line headline',
+        t.check('at 805 pixels the stacked introduction is a centered column with centered copy, store row and setup summary',
           Math.abs(hero.left - hero.right) <= 1 && hero.left > 60 && hero.width <= 640
           && Math.abs(hero.headlineWidth - hero.width) <= 1 && hero.headlineLines === 2
-          && [hero.descriptionLeft, hero.storeLeft].every((left) => Math.abs(left - hero.left) <= 1)
-          && hero.align.every((value) => ['start', 'left'].includes(value)) && !hero.overflow,
+          && Math.abs(hero.descriptionWidth - hero.width) <= 1 && Math.abs(hero.storeLeftGap - hero.storeRightGap) <= 1
+          && JSON.stringify(hero.align) === JSON.stringify(['center', 'center', 'center', 'left']) && !hero.overflow,
           JSON.stringify(hero));
 
         await page.setViewport({ width: 320, height: 900 });
