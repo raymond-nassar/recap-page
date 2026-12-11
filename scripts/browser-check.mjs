@@ -16326,8 +16326,8 @@ const SCENARIOS = [
       const nextFrames = () => page.evaluate(() => new Promise((done) => {
         requestAnimationFrame(() => requestAnimationFrame(done));
       }));
-      // GitHub's hosted Windows runner reports reduced motion, and under it the site gives every
-      // element a 0.01 ms transition, so a focus change starts transitions of the transform and
+      // GitHub's hosted Windows runner reports reduced motion. The site's former 0.01 ms rule
+      // still let a focus change start transitions of the transform and
       // outline. Measured locally with reduced motion emulated, the skip link read straight after Tab
       // sits at top -73.75 with its unfocused transform and a running transform transition, exactly
       // hosted run 44453089729's reading, which still held it after two frames. So a focus reading
@@ -16355,10 +16355,18 @@ const SCENARIOS = [
           const wordmark = await page.$eval('.site-name img', (image) => ({
             src: image.currentSrc,
             background: getComputedStyle(document.body).backgroundColor,
+            forced: matchMedia('(forced-colors: active)').matches,
+            imageVisible: image.checkVisibility(),
+            fallbackVisible: getComputedStyle(document.querySelector('.site-name-text')).clip === 'auto'
+              && document.querySelector('.site-name-text').getBoundingClientRect().width > 1,
+            fallback: document.querySelector('.site-name-text').textContent.trim(),
           }));
-          t.check(`${label} selects the fixed ${theme}-surface wordmark`,
+          t.check(`${label} selects the ${wordmark.forced ? `text wordmark with a ${theme} preference` : `fixed ${theme}-surface wordmark`}`,
             wordmark.src.endsWith(`/assets/${file}`)
-              && wordmark.background === (file === 'wordmark.svg' ? 'rgb(251, 249, 255)' : 'rgb(21, 17, 28)'),
+              && (wordmark.forced
+                ? !wordmark.imageVisible && wordmark.fallbackVisible && wordmark.fallback === 'Recap Page'
+                : wordmark.imageVisible && !wordmark.fallbackVisible
+                  && wordmark.background === (file === 'wordmark.svg' ? 'rgb(251, 249, 255)' : 'rgb(21, 17, 28)')),
             JSON.stringify(wordmark));
         }
         await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: '' }]);
@@ -16568,6 +16576,7 @@ const SCENARIOS = [
         });
         const devices = await page.$eval('#get-started', (section) => ({
           copy: section.innerText.replace(/\s+/g, ' '),
+          forced: matchMedia('(forced-colors: active)').matches,
           cards: [...section.querySelectorAll('[data-platform]')].map((card) => ({
             name: card.dataset.platform,
             copy: card.querySelector('p')?.textContent.trim() ?? '',
@@ -16597,7 +16606,8 @@ const SCENARIOS = [
           && androidCard.actions[0].name === 'Open Google Play' && androidCard.actions[0].href === playListing
           && androidCard.actions[1].name === 'Android app details'
           && androidCard.actions[1].href.endsWith('/docs/ANDROID.md')
-          && [windowsCard, androidCard].every((card) => !card.actions[1].button && !card.actions[1].bordered
+          && [windowsCard, androidCard].every((card) => !card.actions[1].button
+            && card.actions[1].bordered === devices.forced
             && card.actions[1].height >= 24)
           && !/beta/i.test(devices.copy),
           JSON.stringify(devices));
@@ -16701,18 +16711,16 @@ const SCENARIOS = [
         // starts. The kinds seen then are recorded, and the assertion reads the frame a reader sees.
         const immediate = await page.evaluate(() => [...new Set(document.getAnimations()
           .map((animation) => `${animation.constructor.name}:${animation.transitionProperty ?? animation.animationName ?? ''}`))]);
-        await nextFrames();
+        await settledFrames();
         const reduced = await page.evaluate(() => ({
           active: matchMedia('(prefers-reduced-motion: reduce)').matches,
           animations: document.getAnimations().length,
-          // The reduced-motion rule shortens every duration to 0.01ms rather than removing it,
-          // which computed style reports as 1e-05s, so anything longer is still moving.
           durations: [...document.querySelectorAll('a, button, summary, main > .section')]
             .flatMap((element) => {
               const style = getComputedStyle(element);
               return [style.animationDuration, style.transitionDuration];
             })
-            .filter((duration) => duration.split(',').some((part) => Number.parseFloat(part) > 0.00001)),
+            .filter((duration) => duration.split(',').some((part) => Number.parseFloat(part) > 0)),
         }));
         t.check('reduced motion leaves no animation or transition running',
           reduced.active && reduced.animations === 0 && reduced.durations.length === 0,
@@ -16773,7 +16781,7 @@ const SCENARIOS = [
                 // instead of the old border.
                 currentMark: style ? (() => {
                   const probe = document.createElement('span');
-                  probe.style.color = 'var(--accent-fill)';
+                  probe.style.color = matchMedia('(forced-colors: active)').matches ? 'LinkText' : 'var(--accent-fill)';
                   document.body.append(probe);
                   const accent = getComputedStyle(probe).color;
                   probe.remove();
