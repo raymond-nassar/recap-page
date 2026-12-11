@@ -300,7 +300,6 @@ test('the page exposes its main tasks as semantic HTML and keeps JavaScript exte
     'guides',
     'get-started',
     'feedback',
-    'support-project',
   ];
   const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]));
   for (const id of requiredIds) assert.ok(ids.has(id), `missing required page region ${id}`);
@@ -334,16 +333,20 @@ test('the project home keeps its copy concise and its navigation focused', () =>
   const words = visibleCopy.match(/\S+/g) ?? [];
   assert.ok(words.length <= 1100, `${words.length} words exceed the 1100-word feature-tour budget`);
   const navigation = html.match(/<nav class="section-nav"[^>]*>[\s\S]*?<\/nav>/)?.[0] ?? '';
-  assert.deepEqual(links(navigation).map(({ href }) => href), [
-    '#demo', '#reading-orders', '#timeline', '#explore', '#mcu-prep', '#get-started', '#guides',
+  assert.deepEqual(links(navigation).map(({ href, name }) => [name, href]), [
+    ['Try the demo', '#demo'], ['Features', '#reading-orders'], ['Get the app', '#get-started'], ['Guide sources', '#guides'],
   ]);
+  assert.doesNotMatch(html, /class="action-row"|See what you can explore/);
 });
 
-test('the project distinguishes guide permissions and includes all four feedback routes', () => {
-  const guideCopy = plain(section('guides'));
-  assert.match(guideCopy, /Some publishers have explicitly permitted building from eligible public reading orders/);
-  assert.match(guideCopy, /without granting a broader license/);
-  assert.match(guideCopy, /not a blanket license over its editorial work or Marvel's comics/);
+test('the home links guide permissions to the sources page and keeps feedback and support in the footer', () => {
+  assert.match(plain(section('guides')), /Each list tells you which it is\./);
+  assert.deepEqual(links(section('guides')).map(({ href }) => href), ['./data-sources.html']);
+  const sources = readFileSync(join(ROOT, 'pages', 'data-sources.md'), 'utf8');
+  assert.match(sources, /the Marvel\s+Master Reading Order, and any reading orders that are Patreon exclusives/);
+  assert.match(sources, /That covers crediting and linking\. It grants nothing over Marvel's material/);
+  const footer = html.match(/<footer\b[\s\S]*?<\/footer>/)?.[0] ?? '';
+  assert.ok(footer.includes(section('feedback')), 'the feedback routes sit in the footer');
   assert.deepEqual(links(section('feedback')).filter(({ href }) => href.includes('/issues/new?template=')), [
     { href: `${REPOSITORY}/issues/new?template=feature.yml`, button: false, name: 'Suggest an improvement' },
     { href: `${REPOSITORY}/issues/new?template=reading-list.yml`, button: false, name: 'Request a reading list' },
@@ -351,9 +354,11 @@ test('the project distinguishes guide permissions and includes all four feedback
     { href: `${REPOSITORY}/issues/new?template=bug.yml`, button: false, name: 'Report a bug' },
   ]);
   assert.match(plain(section('feedback')), /Requests are reviewed\. Replies can take time or may be declined/);
-  assert.deepEqual(links(section('support-project')).filter(({ href }) => href === 'https://ko-fi.com/panelstacklabs').map(({ name }) => name), [
+  assert.deepEqual(links(html).filter(({ href }) => href === 'https://ko-fi.com/panelstacklabs').map(({ name }) => name), [
     'Buy Ray a Coffee',
   ]);
+  assert.ok(footer.includes('https://ko-fi.com/panelstacklabs'));
+  assert.doesNotMatch(html, /id="support-project"/);
 });
 
 test('the reading list request form asks only for the list and an optional permitted guide', () => {
@@ -605,7 +610,6 @@ test('the design uses its palette and semantic colors consistently', () => {
   assert.match(rule('.footer'), /border-top: var\(--frame\) solid var\(--line\)/);
   assert.match(rule('.opening'), /background: var\(--opening-bg\)/);
   assert.match(rule('.source-section'), /background: var\(--source-bg\)/);
-  assert.match(rule('.source-copy a'), /color: var\(--source-link\)/);
   assert.match(source, /@media \(forced-colors: active\)\s*\{[\s\S]*\.site-name picture\s*\{\s*display: none;/);
   assert.match(source, /--focus:/);
 });
@@ -872,7 +876,9 @@ test('each document page renders its Markdown source with the site shell', () =>
     assert.ok(page.includes(renderFooter()), `${destination} footer matches the shared footer`);
   }
   assert.ok(html.includes(`href="${SITE_ICON}"`), 'project home icon matches');
-  assert.ok(html.replace(/\r\n/g, '\n').includes(renderFooter()), 'project home footer matches the shared footer');
+  // The home footer leads with its own feedback routes; the rest is the shared footer.
+  const homeFooter = html.replace(/\r\n/g, '\n').replace(/\n {6}<section id="feedback"[\s\S]*?<\/section>/, '');
+  assert.ok(homeFooter.includes(renderFooter()), 'project home footer matches the shared footer');
 });
 
 test('document page main text says exactly what the Markdown says', () => {

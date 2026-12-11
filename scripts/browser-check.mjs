@@ -16444,7 +16444,6 @@ const SCENARIOS = [
             'guides',
             'get-started',
             'feedback',
-            'support-project',
           ].filter((id) => {
             const element = document.getElementById(id);
             return element && element.getBoundingClientRect().height > 0;
@@ -16464,14 +16463,26 @@ const SCENARIOS = [
           })),
           columns: layouts.map((selector) => getComputedStyle(document.querySelector(selector))
             .gridTemplateColumns.split(' ').length),
+          grouped: ['timeline', 'explore', 'mcu-prep'].map((id) => {
+            const style = getComputedStyle(document.getElementById(id));
+            return { background: style.backgroundColor, top: Number.parseFloat(style.paddingTop),
+              bottom: Number.parseFloat(style.paddingBottom) };
+          }),
+          sectionPadding: Number.parseFloat(getComputedStyle(document.getElementById('reading-orders')).paddingBottom),
         }), sectionLayouts);
         t.check('desktop renders every project-home region without horizontal overflow',
           desktop.width === 1280
           && desktop.overflow <= 1
-          && desktop.regions.length === 10
-          && desktop.navigation.length === 7
+          && desktop.regions.length === 9
+          && desktop.navigation.length === 4
           && desktop.navigation.every((item) => item.visible && item.target),
           JSON.stringify(desktop));
+        // The owner asked on 2026-12-11 for Timeline, Explore and MCU Prep to sit closer together.
+        t.check('Timeline, Explore and MCU Prep share one background with compact spacing between them',
+          new Set(desktop.grouped.map(({ background }) => background)).size === 1
+          && desktop.grouped.every(({ bottom }) => bottom < desktop.sectionPadding / 2)
+          && desktop.grouped.slice(1).every(({ top }) => top === 0),
+          JSON.stringify({ grouped: desktop.grouped, sectionPadding: desktop.sectionPadding }));
         t.check('the reading screenshot loads at full size beside two-column desktop sections',
           desktop.images.length === 1
           && desktop.images.every((image) => (
@@ -16485,16 +16496,15 @@ const SCENARIOS = [
           webRequests.join(' / '));
 
         const suggestions = await page.$eval('#feedback', (section) => ({
-          previous: section.previousElementSibling.id,
-          next: section.nextElementSibling.id,
+          footer: section.parentElement.matches('footer') && !section.previousElementSibling,
           heading: section.querySelector('h2').textContent,
           routes: [...section.querySelectorAll('a')].map((link) => ({
             name: link.textContent.trim(),
             form: new URL(link.href).searchParams.get('template'),
           })),
         }));
-        t.check('suggestions are immediately after the guide sources and offer all four exact forms',
-          suggestions.previous === 'guides' && suggestions.next === 'support-project'
+        t.check('suggestions lead the footer and offer all four exact forms',
+          suggestions.footer
           && suggestions.heading === 'Suggestions and corrections'
           && JSON.stringify(suggestions.routes) === JSON.stringify([
             { name: 'Suggest an improvement', form: 'feature.yml' },
@@ -16543,16 +16553,11 @@ const SCENARIOS = [
             href: link.getAttribute('href'),
           })),
         }));
-        t.check('the overview keeps its two opening links without repeating the platform list',
+        t.check('the overview has four navigation links and no extra opening links or platform list',
           JSON.stringify(overview.navigation)
-            === JSON.stringify([
-              'Try the demo', 'Reading orders', 'Timeline', 'Explore', 'MCU Prep', 'Get the app', 'Guide sources',
-            ])
+            === JSON.stringify(['Try the demo', 'Features', 'Get the app', 'Guide sources'])
           && overview.status === null
-          && JSON.stringify(overview.actions) === JSON.stringify([
-            { name: 'Try the demo', href: '#demo' },
-            { name: 'See what you can explore', href: '#reading-orders' },
-          ]),
+          && overview.actions.length === 0,
           JSON.stringify(overview));
 
         await t.step('open-get-started-section', async () => {
@@ -16671,7 +16676,7 @@ const SCENARIOS = [
           && narrow.clipped.length === 0,
           JSON.stringify(narrow));
         t.check('every primary route remains visible and touch-sized at the narrow layout',
-          narrow.navigation.length === 7
+          narrow.navigation.length === 4
           && narrow.navigation.every((item) => (
             item.visible && item.height >= 44 && item.width >= 44 && item.width <= 296
           )),
@@ -29552,7 +29557,7 @@ async function checkWebsitePanelContrast(page, t) {
   };
   const introductoryCopy = [
     '.feature-copy > p', '.timeline-layout > div > p', '.explore-heading > p',
-    '.mcu-layout > div > p', '.source-layout > div > p', '.feedback-layout > p',
+    '.mcu-layout > div > p', '.source-layout > div > p', '.footer-feedback > p',
     '.store-setup summary', '.store-setup dt', '.store-setup dd',
   ].join(', ');
   const disclosures = await page.$$eval('.mcu-example details, .store-setup', (elements) => elements.map((element) => {
@@ -29625,7 +29630,7 @@ async function checkWebsitePaintedContrast(page, t, label) {
   const { decodePng } = await import('./lib/painted-contrast.mjs');
   const rows = await page.$$eval([
     '.opening-copy .text-link', '.store-row .button', '.store-setup dd',
-    '.reading-preview .preview-caption', '.mcu-example > p', '.source-layout > div > p', '.source-copy > p',
+    '.reading-preview .preview-caption', '.mcu-example > p', '.source-layout > div > p',
   ].join(', '), (elements) => elements.map((element) => {
     const box = element.getBoundingClientRect();
     return {
@@ -29699,12 +29704,12 @@ async function checkWebsitePresentation(page, t, label) {
     && design.weight >= 400 && design.weight <= 600 && design.tracking >= -2
     && design.weights.every((weight) => [400, 500, 600].includes(weight))
     && design.headings.every((text) => !/[.!?]$/.test(text))
-    && design.headingBars.length >= 8 && design.headingBars.every(Boolean)
+    && design.headingBars.length === 7 && design.headingBars.every(Boolean)
     && design.dotGrid === 'none' && design.sectionMotion.every((name) => name === 'none')
     && design.preview?.visible && design.preview.top < (label.includes('390x') ? 760 : 900)
     && design.preview.issue === '#501' && design.preview.source
     && design.start === 'Try the demo'
-    && design.demoLinks.length === 2
+    && design.demoLinks.length === 1
     && design.demoLinks.every((link) => link.name === 'Try the demo' && !link.primary)
     && design.removedCopy.length === 0 && design.status === '' && design.labelCase === 'none'
     && ['normal', '0px'].includes(design.labelTracking),
@@ -29715,7 +29720,7 @@ async function checkWebsiteMenuAndDemo(page, t) {
   await page.setViewport({ width: 390, height: 844 });
   await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));
   const menu = await page.$('#site-menu-toggle');
-  t.check('phones start with one collapsed menu instead of seven links', Boolean(menu)
+  t.check('phones start with one collapsed menu instead of four links', Boolean(menu)
     && await menu.evaluate((element) => element.checkVisibility() && element.getAttribute('aria-expanded') === 'false'
       && document.querySelector('#site-menu').hidden));
   if (!menu) {
@@ -29733,7 +29738,7 @@ async function checkWebsiteMenuAndDemo(page, t) {
     }),
   }));
   t.check('opening the phone menu focuses its first link and preserves 44px targets',
-    opened.focused && opened.expanded === 'true' && opened.targets.length === 7 && opened.targets.every(Boolean),
+    opened.focused && opened.expanded === 'true' && opened.targets.length === 4 && opened.targets.every(Boolean),
     JSON.stringify(opened));
   await page.keyboard.press('Escape');
   t.check('Escape closes the menu and restores its button',

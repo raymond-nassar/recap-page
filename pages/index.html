@@ -40,10 +40,7 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
         <nav class="section-nav" aria-label="Site" id="site-menu">
           <ul>
             <li><a href="#demo">Try the demo</a></li>
-            <li><a href="#reading-orders">Reading orders</a></li>
-            <li><a href="#timeline">Timeline</a></li>
-            <li><a href="#explore">Explore</a></li>
-            <li><a href="#mcu-prep">MCU Prep</a></li>
+            <li><a href="#reading-orders">Features</a></li>
             <li><a href="#get-started">Get the app</a></li>
             <li><a href="#guides">Guide sources</a></li>
           </ul>
@@ -86,10 +83,6 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
             </details>
             <p class="opening-truth">
               These are curated reading lists with real sources.
-            </p>
-            <p class="action-row">
-              <a class="text-link" href="#demo">Try the demo</a>
-              <a class="text-link" href="#reading-orders">See what you can explore</a>
             </p>
           </div>
 
@@ -183,7 +176,7 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
         </div>
       </section>
 
-      <section id="timeline" class="section timeline-section" aria-labelledby="timeline-title">
+      <section id="timeline" class="section timeline-section section--grouped" aria-labelledby="timeline-title">
         <div class="shell timeline-layout">
           <div>
             <h2 id="timeline-title">The Modern Timeline</h2>
@@ -214,7 +207,7 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
         </div>
       </section>
 
-      <section id="explore" class="section feature-section" aria-labelledby="explore-title">
+      <section id="explore" class="section feature-section section--grouped" aria-labelledby="explore-title">
         <div class="shell explore-layout">
           <div class="explore-heading">
             <h2 id="explore-title">Explore Marvel</h2>
@@ -241,7 +234,7 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
         </div>
       </section>
 
-      <section id="mcu-prep" class="section mcu-section" aria-labelledby="mcu-title">
+      <section id="mcu-prep" class="section mcu-section section--grouped" aria-labelledby="mcu-title">
         <div class="shell mcu-layout">
           <div>
             <h2 id="mcu-title">Comics behind the MCU</h2>
@@ -280,56 +273,30 @@ FORM: Purple comic-index page with an unequal proof spread, grounded structure 7
               or assembled from issue metadata. Each list tells you which it is.
             </p>
           </div>
-          <div class="source-copy">
-            <p>
-              Some publishers have explicitly permitted building from eligible public reading orders
-              when their work is credited and linked. Others have approved credit and links without
-              granting a broader license. Their terms and exclusions are kept separate.
-            </p>
-            <p>
-              Comic Book Reading Orders permits eligible public guides with credit and a link to the
-              exact guide. Its Marvel Master Reading Order and Patreon-only orders are excluded.
-              Comic Book Herald's recorded response approves continued crediting and linking; it is
-              not a blanket license over its editorial work or Marvel's comics.
-            </p>
+          <div class="source-action">
             <a class="button button--outline" href="./data-sources.html">See guide credits and permissions</a>
           </div>
         </div>
       </section>
 
-      <section id="feedback" class="section feedback-section" aria-labelledby="feedback-title">
-        <div class="shell feedback-layout">
-          <h2 id="feedback-title">Suggestions and corrections</h2>
-          <p>Requests are reviewed. Replies can take time or may be declined.</p>
-          <div class="feedback-links">
-            <a href="https://github.com/raymond-nassar/recap-page/issues/new?template=feature.yml">Suggest an improvement</a>
-            <a href="https://github.com/raymond-nassar/recap-page/issues/new?template=reading-list.yml">Request a reading list</a>
-            <a href="https://github.com/raymond-nassar/recap-page/issues/new?template=data-order.yml">Correct a reading list</a>
-            <a href="https://github.com/raymond-nassar/recap-page/issues/new?template=bug.yml">Report a bug</a>
-          </div>
-          <p>
-            <a href="./being-built.html">See what's being built</a>
-            <span aria-hidden="true"> · </span>
-            <a href="./whats-new.html">Read what's new</a>
-          </p>
-        </div>
-      </section>
-
-      <section id="support-project" class="section support-section" aria-labelledby="support-title">
-        <div class="shell support-layout">
-          <h2 id="support-title">Support the project</h2>
-          <p>
-            If Recap Page helps you follow a story, you can support its continued development.
-            This is optional and does not unlock features.
-          </p>
-          <a class="button button--support" href="https://ko-fi.com/panelstacklabs" rel="noreferrer">
-            Buy Ray a Coffee
-          </a>
-        </div>
-      </section>
     </main>
 
     <footer class="footer">
+      <section id="feedback" class="shell footer-feedback" aria-labelledby="feedback-title">
+        <h2 id="feedback-title">Suggestions and corrections</h2>
+        <p>Requests are reviewed. Replies can take time or may be declined.</p>
+        <div class="feedback-links">
+          <a href="https://github.com/raymond-nassar/recap-page/issues/new?template=feature.yml">Suggest an improvement</a>
+          <a href="https://github.com/raymond-nassar/recap-page/issues/new?template=reading-list.yml">Request a reading list</a>
+          <a href="https://github.com/raymond-nassar/recap-page/issues/new?template=data-order.yml">Correct a reading list</a>
+          <a href="https://github.com/raymond-nassar/recap-page/issues/new?template=bug.yml">Report a bug</a>
+        </div>
+        <p>
+          <a href="./being-built.html">See what's being built</a>
+          <span aria-hidden="true"> · </span>
+          <a href="./whats-new.html">Read what's new</a>
+        </p>
+      </section>
       <div class="shell footer-layout">
         <div>
           <p class="hosting-note">

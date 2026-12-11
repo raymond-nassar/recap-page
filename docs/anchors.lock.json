@@ -1734,9 +1734,9 @@
     "fp": "9e9549a26697b238",
     "head": ".opening {"
   },
-  "DESIGN.md|colors|pages/site.css:912-976|0": {
-    "anchor": "pages/site.css:912-976",
-    "fp": "6fdbffa5e929c5c2",
+  "DESIGN.md|colors|pages/site.css:914-972|0": {
+    "anchor": "pages/site.css:914-972",
+    "fp": "950a81d89c5a1fcb",
     "head": ".mcu-example {"
   },
   "DESIGN.md|do|pages/site.css:125-127|0": {
@@ -1744,14 +1744,14 @@
     "fp": "bc548c5ef2d5325d",
     "head": "outline: 0.2rem solid var(--focus);"
   },
-  "DESIGN.md|do|pages/site.css:1693-1706|0": {
-    "anchor": "pages/site.css:1693-1706",
+  "DESIGN.md|do|pages/site.css:1651-1664|0": {
+    "anchor": "pages/site.css:1651-1664",
     "fp": "7823f8c2ca563a38",
     "head": "@media (prefers-reduced-motion: reduce) {"
   },
-  "DESIGN.md|do|pages/site.css:1708-1755|0": {
-    "anchor": "pages/site.css:1708-1755",
-    "fp": "1c7acdf546ef645d",
+  "DESIGN.md|do|pages/site.css:1666-1712|0": {
+    "anchor": "pages/site.css:1666-1712",
+    "fp": "cc32d3ef02dadeb5",
     "head": "@media (forced-colors: active) {"
   },
   "DESIGN.md|do|pages/site.css:45-62|0": {
@@ -1764,8 +1764,8 @@
     "fp": "bc548c5ef2d5325d",
     "head": "outline: 0.2rem solid var(--focus);"
   },
-  "DESIGN.md|elevation-depth|pages/site.css:472-478|0": {
-    "anchor": "pages/site.css:472-478",
+  "DESIGN.md|elevation-depth|pages/site.css:467-473|0": {
+    "anchor": "pages/site.css:467-473",
     "fp": "cd27979506d3e723",
     "head": ".guided-tour {"
   },
@@ -1779,8 +1779,8 @@
     "fp": "11333ea759f7a369",
     "head": "#demo-guide {"
   },
-  "DESIGN.md|layout|pages/index.html:109-125|0": {
-    "anchor": "pages/index.html:109-125",
+  "DESIGN.md|layout|pages/index.html:102-118|0": {
+    "anchor": "pages/index.html:102-118",
     "fp": "2d9ce286f2d249e4",
     "head": "<div class=\"reading-preview\" data-reading-preview role=\"group\" aria-label=\"Sample reading progress\">"
   },
@@ -1789,8 +1789,8 @@
     "fp": "90f27d63ac672f9c",
     "head": "width: min(calc(100% - var(--space-4) * 2), var(--content));"
   },
-  "DESIGN.md|layout|pages/site.css:1530-1552|0": {
-    "anchor": "pages/site.css:1530-1552",
+  "DESIGN.md|layout|pages/site.css:1492-1514|0": {
+    "anchor": "pages/site.css:1492-1514",
     "fp": "19c5db339eced112",
     "head": "@media (max-width: 58rem) {"
   },
@@ -1814,8 +1814,8 @@
     "fp": "228612eda2f072d7",
     "head": ".opening {"
   },
-  "DESIGN.md|shapes|pages/site.css:352-362|0": {
-    "anchor": "pages/site.css:352-362",
+  "DESIGN.md|shapes|pages/site.css:347-357|0": {
+    "anchor": "pages/site.css:347-357",
     "fp": "14c30e9f881dcf71",
     "head": ".button {"
   },
@@ -1824,8 +1824,8 @@
     "fp": "8e2ef122780752a8",
     "head": "--radius-1: 0.25rem;"
   },
-  "DESIGN.md|shapes|pages/site.css:472-478|0": {
-    "anchor": "pages/site.css:472-478",
+  "DESIGN.md|shapes|pages/site.css:467-473|0": {
+    "anchor": "pages/site.css:467-473",
     "fp": "cd27979506d3e723",
     "head": ".guided-tour {"
   },
@@ -1834,8 +1834,8 @@
     "fp": "aff006149b022950",
     "head": "h1,"
   },
-  "DESIGN.md|typography|pages/site.css:325-332|0": {
-    "anchor": "pages/site.css:325-332",
+  "DESIGN.md|typography|pages/site.css:326-333|0": {
+    "anchor": "pages/site.css:326-333",
     "fp": "236a538f7aa4c1b8",
     "head": "h1 {"
   },
