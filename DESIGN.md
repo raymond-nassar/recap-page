@@ -120,7 +120,7 @@ The page uses Recap Page's established purple identity to frame real reading pat
 
 ## Colors
 
-The light palette pairs warm lavender-white surfaces with deep purple structure, dark plum text, and distinct blue and red wayfinding accents. The opening and feature sections use denser purple or dark surfaces to create contrast with the white reading panels. `pages/site.css:1-24` `pages/site.css:256-268` `pages/site.css:780-839`
+The light palette pairs warm lavender-white surfaces with deep purple structure, dark plum text, and distinct blue and red wayfinding accents. The opening and feature sections use denser purple or dark surfaces to create contrast with the white reading panels. `pages/site.css:1-24` `pages/site.css:256-268` `pages/site.css:780-841`
 
 ### Primary
 - **Recap Purple** (`#6124b8`): Primary actions, selected states, and navigation emphasis.
@@ -166,7 +166,7 @@ The light palette pairs warm lavender-white surfaces with deep purple structure,
 
 ## Layout
 
-Content sits in a centered shell capped at 76rem with 1.5rem minimum side gutters. The opening is an unequal two-column spread, with the direct introduction beside the guided reading demo. It collapses to a single column at narrower widths, and the page continues as a sequence of text-and-proof layouts with native disclosure examples. The spacing scale runs from 0.375rem to 4.5rem; section separation is generous, while controls and related copy stay compact. Supporting sections use a brief scroll-linked entrance only when the browser supports it and reduced motion is not requested. `pages/site.css:31-38` `pages/site.css:126-128` `pages/site.css:280-285` `pages/site.css:1540-1569` `pages/site.css:1708-1713`
+Content sits in a centered shell capped at 76rem with 1.5rem minimum side gutters. The opening is an unequal two-column spread, with the direct introduction beside the guided reading demo. It collapses to a single column at narrower widths, and the page continues as a sequence of text-and-proof layouts with native disclosure examples. The spacing scale runs from 0.375rem to 4.5rem; section separation is generous, while controls and related copy stay compact. Supporting sections use a brief scroll-linked entrance only when the browser supports it and reduced motion is not requested. `pages/site.css:31-38` `pages/site.css:126-128` `pages/site.css:280-285` `pages/site.css:1542-1571` `pages/site.css:1710-1715`
 
 ## Elevation & Depth
 
@@ -212,7 +212,7 @@ The actual app's Library and reading view run inside a scripts-only sandbox with
 ### Do:
 - **Do** keep purple as the dominant accent and use blue and red to orient readers.
 - **Do** preserve visible borders, crisp panel geometry, and generous separation between sections.
-- **Do** keep the reduced-motion, dark-mode, forced-color, and keyboard-focus treatments intact. `pages/site.css:45-62` `pages/site.css:120-122` `pages/site.css:1679-1713` `pages/site.css:1718-1762`
+- **Do** keep the reduced-motion, dark-mode, forced-color, and keyboard-focus treatments intact. `pages/site.css:45-62` `pages/site.css:120-122` `pages/site.css:1681-1715` `pages/site.css:1720-1764`
 
 ### Don't:
 - **Don't** use rounded-card grids as the default page structure.

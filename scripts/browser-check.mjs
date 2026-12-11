@@ -16393,6 +16393,7 @@ const SCENARIOS = [
 
         await page.setViewport({ width: 1280, height: 900 });
         await page.goto(url, { waitUntil: 'load' });
+        await checkWebsitePanelContrast(page, t);
         await checkWordmark('Home');
         await page.keyboard.press('Tab');
         // An undrawn outline still computes to its 3 pixel default width in Edge 157, so the outline
@@ -29545,6 +29546,75 @@ MUTATIONS.push({
     '',
   ),
 });
+
+async function checkWebsitePanelContrast(page, t) {
+  const viewport = page.viewport();
+  const rgb = (value) => {
+    const parsed = parseColour((value?.match(/^rgb\((\d+), (\d+), (\d+)\)$/) ?? []).slice(1).join(' '));
+    if (!parsed) throw new Error(`Unsupported website contrast color: ${value}`);
+    return parsed;
+  };
+  const introductoryCopy = [
+    '.feature-copy > p', '.timeline-layout > div > p', '.explore-heading > p',
+    '.mcu-layout > div > p', '.source-layout > div > p', '.platform-heading > p',
+    '.faq-layout > div > p', '.feedback-layout > p',
+  ].join(', ');
+  const disclosure = await page.$eval('.mcu-example details', (element) => {
+    const open = element.open;
+    element.open = true;
+    return open;
+  });
+  try {
+    for (const theme of ['light', 'dark']) {
+      for (const forced of [false, true]) {
+        await page.emulateMediaFeatures([
+          { name: 'prefers-color-scheme', value: theme },
+          { name: 'forced-colors', value: forced ? 'active' : 'none' },
+        ]);
+        for (const [width, height] of [[1280, 900], [390, 844]]) {
+          await page.setViewport({ width, height });
+          await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));
+          const rows = await page.evaluate((selector) => {
+            const elements = [...new Set(document.querySelectorAll(
+              `${selector}, .mcu-example p, .mcu-example li`,
+            ))];
+            return elements.map((element) => {
+              const style = getComputedStyle(element);
+              let surface = element;
+              while (surface && /^rgba\([\d, ]+, 0\)$/.test(getComputedStyle(surface).backgroundColor)) {
+                surface = surface.parentElement;
+              }
+              return {
+                text: element.textContent.trim().replace(/\s+/g, ' '),
+                foreground: style.color,
+                background: surface ? getComputedStyle(surface).backgroundColor : null,
+                visible: element.getBoundingClientRect().height > 0,
+                forcedColorAdjust: style.forcedColorAdjust,
+              };
+            });
+          }, introductoryCopy);
+          const measured = rows.map((row) => ({
+            ...row,
+            ratio: row.background ? ratio(rgb(row.foreground), rgb(row.background)) : 0,
+          }));
+          const label = `${theme}${forced ? ' forced colors' : ''} ${width}x${height}`;
+          t.check(`${label}: introductory and expanded panel text clears 4.5:1`,
+            measured.length >= 15 && measured.every((row) => row.visible && row.ratio >= 4.5
+              && (!forced || row.forcedColorAdjust === 'auto')),
+            JSON.stringify(measured));
+          console.log(`  Panel contrast ${label}: ${JSON.stringify(measured)}`);
+        }
+      }
+    }
+  } finally {
+    await page.$eval('.mcu-example details', (element, open) => { element.open = open; }, disclosure);
+    await page.setViewport(viewport);
+    await page.emulateMediaFeatures([
+      { name: 'prefers-color-scheme', value: '' },
+      { name: 'forced-colors', value: process.argv.includes('--forced-colors') ? 'active' : 'none' },
+    ]);
+  }
+}
 
 // Without this an unexpected throw leaves an unhandled rejection, which Node reports as a bare
 // stack and exits 1 on. Exit 1 is this check's word for "an assertion failed", so an internal

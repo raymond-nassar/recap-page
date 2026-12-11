@@ -778,6 +778,7 @@ h1 {
 }
 
 .mcu-example {
+  --muted: var(--mcu-muted);
   padding: var(--space-4);
   border: var(--frame-heavy) solid #27163a;
   border-radius: var(--radius-1);
@@ -823,6 +824,7 @@ h1 {
 }
 
 .source-section {
+  --muted: var(--source-muted);
   background: var(--source-bg);
   color: var(--source-text);
 }
