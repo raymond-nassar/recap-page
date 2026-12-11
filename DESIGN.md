@@ -166,7 +166,7 @@ The light palette pairs warm lavender-white surfaces with deep purple structure,
 
 ## Layout
 
-Content sits in a centered shell capped at 76rem with 1.5rem minimum side gutters. The opening is an unequal two-column spread, with the direct introduction beside a reading-list preview and optional guided demo. Directly below the opening description, a compact row of outlined store buttons, with the Windows download as a smaller link, is the only place to get the app; its requirements and setup notes stay in one collapsed disclosure beneath it. The page has no separate questions section. Timeline, Explore and MCU Prep share one background with compact spacing, the guide sources section keeps a brief explanation and one credits link, and feedback, updates and the optional support link sit together in the footer. The preview uses real Avengers Disassembled issue identities with explicitly labelled sample progress; the issue number is its visual focus. At 58rem the opening becomes one column, and the page continues as text-and-proof layouts with native disclosure examples. The spacing scale runs from 0.375rem to 4.5rem; controls and related copy stay compact. Sections have no scroll-linked entrances. `pages/site.css:31-38` `pages/site.css:131-133` `pages/site.css:270-275` `pages/index.html:102-118` `pages/site.css:1492-1514`
+Content sits in a centered shell capped at 76rem with 1.5rem minimum side gutters. The opening is an unequal two-column spread, with the direct introduction beside a reading-list preview and optional guided demo. Directly below the opening description, a compact row of outlined store buttons, with the Windows download as a smaller link, is the only place to get the app; its requirements and setup notes stay in one collapsed disclosure beneath it. The page has no separate questions section. Timeline, Explore and MCU Prep share one background with compact spacing, the guide sources section keeps a brief explanation and one credits link, and feedback, updates and the optional support link sit together in the footer. The preview uses real Avengers Disassembled issue identities with explicitly labelled sample progress; the issue number is its visual focus. At 58rem the opening becomes one column, its introduction centered in a column no wider than the description with text kept left-aligned, and the page continues as text-and-proof layouts with native disclosure examples. The spacing scale runs from 0.375rem to 4.5rem; controls and related copy stay compact. Sections have no scroll-linked entrances. `pages/site.css:31-38` `pages/site.css:131-133` `pages/site.css:270-275` `pages/index.html:102-118` `pages/site.css:1492-1520`
 
 ## Elevation & Depth
 
@@ -212,7 +212,7 @@ The actual app's Library and reading view run inside a scripts-only sandbox with
 ### Do:
 - **Do** keep purple as the dominant accent and use blue and red to orient readers.
 - **Do** preserve visible borders, crisp panel geometry, and generous separation between sections.
-- **Do** keep the reduced-motion, dark-mode, forced-color, and keyboard-focus treatments intact. `pages/site.css:45-62` `pages/site.css:125-127` `pages/site.css:1651-1664` `pages/site.css:1666-1712`
+- **Do** keep the reduced-motion, dark-mode, forced-color, and keyboard-focus treatments intact. `pages/site.css:45-62` `pages/site.css:125-127` `pages/site.css:1657-1670` `pages/site.css:1672-1718`
 
 ### Don't:
 - **Don't** use rounded-card grids as the default page structure.

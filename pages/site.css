@@ -1496,7 +1496,13 @@ body.document-page {
   }
 
   .opening-copy {
-    max-width: 48rem;
+    width: 100%;
+    max-width: 38rem;
+    margin-inline: auto;
+  }
+
+  .opening-copy h1 {
+    max-width: none;
   }
 
   .guided-tour {
