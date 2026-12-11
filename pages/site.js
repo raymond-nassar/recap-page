@@ -29,12 +29,13 @@ if (menuToggle && menu) {
     const link = event.target.closest('a[href^="#"]');
     if (!phone.matches || !link || event.button !== 0
       || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    const heading = document.querySelector(link.getAttribute('href'))?.querySelector('h2');
+    const target = document.querySelector(link.getAttribute('href'));
+    const heading = target?.querySelector('h2');
+    // The store row has no heading, so focus its first store link, as the demo's install handoff does.
+    const destination = heading ?? target?.querySelector('a[href]');
     closeMenu();
-    if (heading) {
-      heading.tabIndex = -1;
-      requestAnimationFrame(() => heading.focus({ preventScroll: true }));
-    }
+    if (heading) heading.tabIndex = -1;
+    if (destination) requestAnimationFrame(() => destination.focus({ preventScroll: true }));
   });
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape' && menuToggle.getAttribute('aria-expanded') === 'true') {

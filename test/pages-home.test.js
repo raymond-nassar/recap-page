@@ -442,7 +442,6 @@ test('published local screenshots have accurate dimensions and useful alternativ
 
 test('the site does not imply access to private progress or publish a public question form', () => {
   assert.match(html, /This site cannot access your saved reading data/);
-  assert.match(html, /this demo never opens a reader/i);
   assert.doesNotMatch(html, new RegExp(QUESTION_FORM_URL.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
   assert.doesNotMatch(html, /github\.com\/users\/raymond-nassar\/projects\/1/);
 

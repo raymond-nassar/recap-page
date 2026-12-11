@@ -29574,8 +29574,8 @@ async function checkWebsitePanelContrast(page, t) {
           const rows = await page.evaluate((selector) => {
             const elements = [...new Set(document.querySelectorAll(
               `${selector}, .mcu-example p, .mcu-example li, .reading-preview p, .preview-issues span,
-                .opening-copy p, .opening-copy a, .opening-mission, .guided-tour > p, .guided-tour > button`,
-            ))].filter((element) => element.checkVisibility());
+                .opening-copy p, .opening-copy a, .guided-tour > p, .guided-tour > button`,
+            ))].filter((element) => element.checkVisibility() && element.textContent.trim());
             return elements.map((element) => {
               const style = getComputedStyle(element);
               let surface = element;
@@ -29624,7 +29624,7 @@ async function checkWebsitePanelContrast(page, t) {
 async function checkWebsitePaintedContrast(page, t, label) {
   const { decodePng } = await import('./lib/painted-contrast.mjs');
   const rows = await page.$$eval([
-    '.opening-mission', '.opening-copy .text-link', '.store-row .button', '.store-setup dd',
+    '.opening-copy .text-link', '.store-row .button', '.store-setup dd',
     '.reading-preview .preview-caption', '.mcu-example > p', '.source-layout > div > p', '.source-copy > p',
   ].join(', '), (elements) => elements.map((element) => {
     const box = element.getBoundingClientRect();
@@ -29688,8 +29688,8 @@ async function checkWebsitePresentation(page, t, label) {
       demoLinks: [...document.querySelectorAll('a[href="#demo"]')].map((element) => ({
         name: element.textContent.trim(), primary: element.classList.contains('button'),
       })),
-      mission: document.querySelector('.opening-mission')?.textContent.trim().replace(/\s+/g, ' '),
-      missionWeight: getComputedStyle(document.querySelector('.opening-mission')).fontWeight,
+      removedCopy: ['.opening-mission', '.tour-boundary'].filter((selector) => document.querySelector(selector)),
+      status: document.querySelector('[data-tour-status]').textContent,
       labelCase: getComputedStyle(document.querySelector('.mcu-label')).textTransform,
       labelTracking: getComputedStyle(document.querySelector('.mcu-label')).letterSpacing,
     };
@@ -29706,8 +29706,7 @@ async function checkWebsitePresentation(page, t, label) {
     && design.start === 'Try the demo'
     && design.demoLinks.length === 2
     && design.demoLinks.every((link) => link.name === 'Try the demo' && !link.primary)
-    && design.mission === 'Our mission is to make Marvel reading orders easier to follow, so you can keep your place and enjoy the story.'
-    && design.missionWeight === '400' && design.labelCase === 'none'
+    && design.removedCopy.length === 0 && design.status === '' && design.labelCase === 'none'
     && ['normal', '0px'].includes(design.labelTracking),
     JSON.stringify(design));
 }
@@ -29750,6 +29749,22 @@ async function checkWebsiteMenuAndDemo(page, t) {
   t.check('a menu destination closes the menu and focuses its section heading',
     await page.evaluate(() => document.querySelector('#site-menu').hidden
       && document.activeElement === document.querySelector('#demo-title') && location.hash === '#demo'));
+  await menu.focus();
+  await page.keyboard.press('Enter');
+  await page.$eval('#site-menu a[href="#get-started"]', (link) => link.focus());
+  await page.keyboard.press('Enter');
+  // A fragment without a focusable target first sends focus to the document, so read after the handoff frame.
+  await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));
+  const storeFocus = await page.evaluate(() => ({
+    menuHidden: document.querySelector('#site-menu').hidden,
+    hash: location.hash,
+    focused: document.activeElement === document.querySelector('#get-started a[href]'),
+    tabIndex: document.activeElement.tabIndex,
+    active: document.activeElement.textContent.trim() || document.activeElement.tagName,
+  }));
+  t.check('Get the app from the keyboard menu focuses the first store link and keeps it in the Tab order',
+    storeFocus.menuHidden && storeFocus.hash === '#get-started' && storeFocus.focused && storeFocus.tabIndex === 0,
+    JSON.stringify(storeFocus));
   await menu.click();
   await page.setViewport({ width: 1280, height: 900 });
   await page.waitForFunction(() => !document.querySelector('#site-menu').hidden);
