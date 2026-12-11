@@ -357,7 +357,9 @@ test('the home links guide permissions to the sources page and keeps feedback an
   assert.deepEqual(links(html).filter(({ href }) => href === 'https://ko-fi.com/panelstacklabs').map(({ name }) => name), [
     'Buy Ray a Coffee',
   ]);
-  assert.ok(footer.includes('https://ko-fi.com/panelstacklabs'));
+  assert.deepEqual(links(footer).filter(({ href }) => href === 'https://ko-fi.com/panelstacklabs').map(({ name }) => name), [
+    'Buy Ray a Coffee',
+  ]);
   assert.doesNotMatch(html, /id="support-project"/);
 });
 
