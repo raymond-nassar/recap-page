@@ -1729,29 +1729,29 @@
     "fp": "88baf98dab454544",
     "head": ":root {"
   },
-  "DESIGN.md|colors|pages/site.css:256-268|0": {
-    "anchor": "pages/site.css:256-268",
-    "fp": "dbf8edc1b1a33d54",
+  "DESIGN.md|colors|pages/site.css:261-268|0": {
+    "anchor": "pages/site.css:261-268",
+    "fp": "9e9549a26697b238",
     "head": ".opening {"
   },
-  "DESIGN.md|colors|pages/site.css:780-839|0": {
-    "anchor": "pages/site.css:780-839",
-    "fp": "6751f60875ce3ebc",
+  "DESIGN.md|colors|pages/site.css:914-972|0": {
+    "anchor": "pages/site.css:914-972",
+    "fp": "950a81d89c5a1fcb",
     "head": ".mcu-example {"
   },
-  "DESIGN.md|do|pages/site.css:120-122|0": {
-    "anchor": "pages/site.css:120-122",
+  "DESIGN.md|do|pages/site.css:125-127|0": {
+    "anchor": "pages/site.css:125-127",
     "fp": "bc548c5ef2d5325d",
     "head": "outline: 0.2rem solid var(--focus);"
   },
-  "DESIGN.md|do|pages/site.css:1679-1713|0": {
-    "anchor": "pages/site.css:1679-1713",
-    "fp": "e4e8cd35309f2789",
+  "DESIGN.md|do|pages/site.css:1667-1680|0": {
+    "anchor": "pages/site.css:1667-1680",
+    "fp": "7823f8c2ca563a38",
     "head": "@media (prefers-reduced-motion: reduce) {"
   },
-  "DESIGN.md|do|pages/site.css:1718-1762|0": {
-    "anchor": "pages/site.css:1718-1762",
-    "fp": "cf5524dbd198eada",
+  "DESIGN.md|do|pages/site.css:1682-1728|0": {
+    "anchor": "pages/site.css:1682-1728",
+    "fp": "cc32d3ef02dadeb5",
     "head": "@media (forced-colors: active) {"
   },
   "DESIGN.md|do|pages/site.css:45-62|0": {
@@ -1759,13 +1759,13 @@
     "fp": "1156fe99080a7951",
     "head": "@media (prefers-color-scheme: dark) {"
   },
-  "DESIGN.md|elevation-depth|pages/site.css:120-122|0": {
-    "anchor": "pages/site.css:120-122",
+  "DESIGN.md|elevation-depth|pages/site.css:125-127|0": {
+    "anchor": "pages/site.css:125-127",
     "fp": "bc548c5ef2d5325d",
     "head": "outline: 0.2rem solid var(--focus);"
   },
-  "DESIGN.md|elevation-depth|pages/site.css:403-409|0": {
-    "anchor": "pages/site.css:403-409",
+  "DESIGN.md|elevation-depth|pages/site.css:467-473|0": {
+    "anchor": "pages/site.css:467-473",
     "fp": "cd27979506d3e723",
     "head": ".guided-tour {"
   },
@@ -1779,23 +1779,23 @@
     "fp": "11333ea759f7a369",
     "head": "#demo-guide {"
   },
-  "DESIGN.md|layout|pages/site.css:126-128|0": {
-    "anchor": "pages/site.css:126-128",
+  "DESIGN.md|layout|pages/index.html:102-118|0": {
+    "anchor": "pages/index.html:102-118",
+    "fp": "2d9ce286f2d249e4",
+    "head": "<div class=\"reading-preview\" data-reading-preview role=\"group\" aria-label=\"Sample reading progress\">"
+  },
+  "DESIGN.md|layout|pages/site.css:131-133|0": {
+    "anchor": "pages/site.css:131-133",
     "fp": "90f27d63ac672f9c",
     "head": "width: min(calc(100% - var(--space-4) * 2), var(--content));"
   },
-  "DESIGN.md|layout|pages/site.css:1540-1569|0": {
-    "anchor": "pages/site.css:1540-1569",
-    "fp": "f0397ce7c8fae8c4",
+  "DESIGN.md|layout|pages/site.css:1492-1530|0": {
+    "anchor": "pages/site.css:1492-1530",
+    "fp": "5631136254b441dd",
     "head": "@media (max-width: 58rem) {"
   },
-  "DESIGN.md|layout|pages/site.css:1708-1713|0": {
-    "anchor": "pages/site.css:1708-1713",
-    "fp": "252e8812c730d291",
-    "head": "@media (prefers-reduced-motion: no-preference) {"
-  },
-  "DESIGN.md|layout|pages/site.css:280-285|0": {
-    "anchor": "pages/site.css:280-285",
+  "DESIGN.md|layout|pages/site.css:270-275|0": {
+    "anchor": "pages/site.css:270-275",
     "fp": "ea1cbc31022d4675",
     "head": ".opening-grid {"
   },
@@ -1806,16 +1806,16 @@
   },
   "DESIGN.md|overview|pages/index.html:3-6|0": {
     "anchor": "pages/index.html:3-6",
-    "fp": "47f13a456323fad3",
+    "fp": "54330fb1db910476",
     "head": "THESIS: A Marvel reading order is a sourced path, not a pile of comics."
   },
-  "DESIGN.md|overview|pages/site.css:256-285|0": {
-    "anchor": "pages/site.css:256-285",
-    "fp": "cb11c22115f3e725",
+  "DESIGN.md|overview|pages/site.css:261-275|0": {
+    "anchor": "pages/site.css:261-275",
+    "fp": "228612eda2f072d7",
     "head": ".opening {"
   },
-  "DESIGN.md|shapes|pages/site.css:349-359|0": {
-    "anchor": "pages/site.css:349-359",
+  "DESIGN.md|shapes|pages/site.css:347-357|0": {
+    "anchor": "pages/site.css:347-357",
     "fp": "14c30e9f881dcf71",
     "head": ".button {"
   },
@@ -1824,15 +1824,20 @@
     "fp": "8e2ef122780752a8",
     "head": "--radius-1: 0.25rem;"
   },
-  "DESIGN.md|shapes|pages/site.css:403-409|0": {
-    "anchor": "pages/site.css:403-409",
+  "DESIGN.md|shapes|pages/site.css:467-473|0": {
+    "anchor": "pages/site.css:467-473",
     "fp": "cd27979506d3e723",
     "head": ".guided-tour {"
   },
-  "DESIGN.md|typography|pages/site.css:311-321|0": {
-    "anchor": "pages/site.css:311-321",
-    "fp": "0e31f96eba7bcc2e",
-    "head": "font-family: \"Franklin Gothic Medium\", \"Arial Narrow\", \"Trebuchet MS\", sans-serif;"
+  "DESIGN.md|typography|pages/site.css:298-304|0": {
+    "anchor": "pages/site.css:298-304",
+    "fp": "aff006149b022950",
+    "head": "h1,"
+  },
+  "DESIGN.md|typography|pages/site.css:326-333|0": {
+    "anchor": "pages/site.css:326-333",
+    "fp": "236a538f7aa4c1b8",
+    "head": "h1 {"
   },
   "DESIGN.md|typography|pages/site.css:81|0": {
     "anchor": "pages/site.css:81",

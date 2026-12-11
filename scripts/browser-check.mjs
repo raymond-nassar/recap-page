@@ -16248,65 +16248,52 @@ const SCENARIOS = [
         };
         requestAnimationFrame(frame);
       }));
-      // The #1421 redesign replaced the five route cards with one card per device, which the
-      // device picker filters.
-      const platformCards = ['windows', 'android', 'iphone', 'ipad'];
+      // The owner replaced the lower device cards with a compact store row under the opening
+      // description on 2026-12-11, with the device details collapsed directly beneath it.
       const sectionLayouts = [
         '.opening-grid', '.feature-layout', '.timeline-layout', '.explore-layout', '.explore-spread',
-        '.mcu-layout', '.source-layout', '.faq-layout',
+        '.mcu-layout', '.source-layout',
       ];
-      const platformGrid = () => page.$eval('#get-started .platform-spread', (grid) => ({
-        width: innerWidth,
-        overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
-        columns: getComputedStyle(grid).gridTemplateColumns.split(' ').length,
-        cards: [...grid.querySelectorAll('[data-platform]')].map((card) => {
-          const box = card.getBoundingClientRect();
-          return {
-            name: card.dataset.platform,
-            heading: card.querySelector('h3')?.textContent.trim() ?? '',
-            copy: card.querySelector('p')?.textContent.trim() ?? '',
-            left: Math.round(box.left),
-            top: Math.round(box.top),
-            visible: !card.hidden && box.height > 0,
-            clipped: card.scrollWidth - card.clientWidth > 1,
-            links: [...card.querySelectorAll('a')].map((link) => {
-              const linkBox = link.getBoundingClientRect();
-              return {
-                name: link.textContent.trim(),
-                href: link.getAttribute('href'),
-                button: link.classList.contains('button'),
-                height: linkBox.height,
-                inside: linkBox.left >= box.left - 0.5 && linkBox.right <= box.right + 0.5,
-              };
-            }),
-          };
-        }),
-      }));
-      const platformWraps = (grid, columns) => {
-        const [windows, android, iPhone, iPad] = grid.cards;
-        const tops = grid.cards.map((card) => card.top);
-        return grid.overflow <= 1
-          && grid.columns === columns
-          && JSON.stringify(grid.cards.map(({ name }) => name)) === JSON.stringify(platformCards)
-          && JSON.stringify(grid.cards.map(({ heading }) => heading))
-            === JSON.stringify(['Windows', 'Android', 'iPhone', 'iPad'])
-          && grid.cards.every((card) => card.visible && !card.clipped
-            && card.links.length >= 1
-            && card.links[0].button && card.links[0].height >= 44
-            && card.links.every((link) => link.inside && link.height >= 24))
-          && windows.links[0].name === 'Open Microsoft Store' && windows.links[0].href === storeListing
-          && android.links[0].name === 'Open Google Play' && android.links[0].href === playListing
-          && [iPhone, iPad].every((card) => card.links.length === 1
-            && card.links[0].name === 'Open the App Store' && card.links[0].href === appStoreListing
-            && card.copy === 'Install and update through the App Store. iCloud backup is optional.')
-          && (columns === 1
-            ? grid.cards.every((card, index) => card.left === windows.left
-              && (index === 0 || card.top > tops[index - 1]))
-            : columns === 2
-              ? android.top === windows.top && iPad.top === iPhone.top
-                && iPhone.top > windows.top && iPhone.left === windows.left
-              : tops.every((top) => top === windows.top)
-                && grid.cards.every((card, index) => index === 0 || card.left > grid.cards[index - 1].left));
+      const storeRow = () => page.$eval('#get-started', (row) => {
+        const lede = document.querySelector('#overview .lede').getBoundingClientRect();
+        const setup = row.nextElementSibling;
+        return {
+          width: innerWidth,
+          overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+          label: row.getAttribute('aria-label'),
+          belowLede: row.getBoundingClientRect().top >= lede.bottom,
+          setup: setup?.matches('details.store-setup')
+            ? { open: setup.open, summary: setup.querySelector('summary').textContent.trim() }
+            : null,
+          links: [...row.querySelectorAll('a')].map((link) => {
+            const box = link.getBoundingClientRect();
+            const style = getComputedStyle(link);
+            return {
+              name: link.textContent.trim(),
+              href: link.getAttribute('href'),
+              button: link.classList.contains('button'),
+              bordered: Number.parseFloat(style.borderTopWidth) > 0,
+              fontSize: Number.parseFloat(style.fontSize),
+              top: Math.round(box.top),
+              left: box.left,
+              right: box.right,
+              height: box.height,
+            };
+          }),
+        };
+      });
+      const storeRowFits = (row, oneLine) => {
+        const [windows, play, apple, download] = row.links ?? [];
+        return row.overflow <= 1 && row.label === 'Get Recap Page' && row.belowLede
+          && row.setup?.summary === 'Requirements and setup'
+          && JSON.stringify(row.links.map(({ name }) => name))
+            === JSON.stringify(['Microsoft Store', 'Google Play', 'App Store', 'Download for Windows'])
+          && windows.href === storeListing && play.href === playListing && apple.href === appStoreListing
+          && download.href.endsWith('/releases/latest/download/marvel-reading-tracker-windows.zip')
+          && [windows, play, apple].every((link) => link.button && link.bordered && link.height >= 44)
+          && !download.button && download.height >= 24 && download.fontSize < windows.fontSize
+          && row.links.every((link) => link.left >= 0 && link.right <= row.width)
+          && (!oneLine || [play, apple].every((link) => link.top === windows.top));
       };
       const webRequests = [];
       const browserErrors = [];
@@ -16326,8 +16313,8 @@ const SCENARIOS = [
       const nextFrames = () => page.evaluate(() => new Promise((done) => {
         requestAnimationFrame(() => requestAnimationFrame(done));
       }));
-      // GitHub's hosted Windows runner reports reduced motion, and under it the site gives every
-      // element a 0.01 ms transition, so a focus change starts transitions of the transform and
+      // GitHub's hosted Windows runner reports reduced motion. The site's former 0.01 ms rule
+      // still let a focus change start transitions of the transform and
       // outline. Measured locally with reduced motion emulated, the skip link read straight after Tab
       // sits at top -73.75 with its unfocused transform and a running transform transition, exactly
       // hosted run 44453089729's reading, which still held it after two frames. So a focus reading
@@ -16355,10 +16342,18 @@ const SCENARIOS = [
           const wordmark = await page.$eval('.site-name img', (image) => ({
             src: image.currentSrc,
             background: getComputedStyle(document.body).backgroundColor,
+            forced: matchMedia('(forced-colors: active)').matches,
+            imageVisible: image.checkVisibility(),
+            fallbackVisible: getComputedStyle(document.querySelector('.site-name-text')).clip === 'auto'
+              && document.querySelector('.site-name-text').getBoundingClientRect().width > 1,
+            fallback: document.querySelector('.site-name-text').textContent.trim(),
           }));
-          t.check(`${label} selects the fixed ${theme}-surface wordmark`,
+          t.check(`${label} selects the ${wordmark.forced ? `text wordmark with a ${theme} preference` : `fixed ${theme}-surface wordmark`}`,
             wordmark.src.endsWith(`/assets/${file}`)
-              && wordmark.background === (file === 'wordmark.svg' ? 'rgb(251, 249, 255)' : 'rgb(21, 17, 28)'),
+              && (wordmark.forced
+                ? !wordmark.imageVisible && wordmark.fallbackVisible && wordmark.fallback === 'Recap Page'
+                : wordmark.imageVisible && !wordmark.fallbackVisible
+                  && wordmark.background === (file === 'wordmark.svg' ? 'rgb(251, 249, 255)' : 'rgb(21, 17, 28)')),
             JSON.stringify(wordmark));
         }
         await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: '' }]);
@@ -16392,6 +16387,9 @@ const SCENARIOS = [
         const url = pageUrl('index.html');
 
         await page.setViewport({ width: 1280, height: 900 });
+        await page.goto(url, { waitUntil: 'load' });
+        await checkWebsitePanelContrast(page, t);
+        await checkWebsiteMenuAndDemo(page, t);
         await page.goto(url, { waitUntil: 'load' });
         await checkWordmark('Home');
         await page.keyboard.press('Tab');
@@ -16445,9 +16443,7 @@ const SCENARIOS = [
             'mcu-prep',
             'guides',
             'get-started',
-            'faq',
             'feedback',
-            'support-project',
           ].filter((id) => {
             const element = document.getElementById(id);
             return element && element.getBoundingClientRect().height > 0;
@@ -16467,14 +16463,26 @@ const SCENARIOS = [
           })),
           columns: layouts.map((selector) => getComputedStyle(document.querySelector(selector))
             .gridTemplateColumns.split(' ').length),
+          grouped: ['timeline', 'explore', 'mcu-prep'].map((id) => {
+            const style = getComputedStyle(document.getElementById(id));
+            return { background: style.backgroundColor, top: Number.parseFloat(style.paddingTop),
+              bottom: Number.parseFloat(style.paddingBottom) };
+          }),
+          sectionPadding: Number.parseFloat(getComputedStyle(document.getElementById('reading-orders')).paddingBottom),
         }), sectionLayouts);
         t.check('desktop renders every project-home region without horizontal overflow',
           desktop.width === 1280
           && desktop.overflow <= 1
-          && desktop.regions.length === 11
-          && desktop.navigation.length === 7
+          && desktop.regions.length === 9
+          && desktop.navigation.length === 4
           && desktop.navigation.every((item) => item.visible && item.target),
           JSON.stringify(desktop));
+        // The owner asked on 2026-12-11 for Timeline, Explore and MCU Prep to sit closer together.
+        t.check('Timeline, Explore and MCU Prep share one background with compact spacing between them',
+          new Set(desktop.grouped.map(({ background }) => background)).size === 1
+          && desktop.grouped.every(({ bottom }) => bottom < desktop.sectionPadding / 2)
+          && desktop.grouped.slice(1).every(({ top }) => top === 0),
+          JSON.stringify({ grouped: desktop.grouped, sectionPadding: desktop.sectionPadding }));
         t.check('the reading screenshot loads at full size beside two-column desktop sections',
           desktop.images.length === 1
           && desktop.images.every((image) => (
@@ -16488,17 +16496,16 @@ const SCENARIOS = [
           webRequests.join(' / '));
 
         const suggestions = await page.$eval('#feedback', (section) => ({
-          previous: section.previousElementSibling.id,
-          next: section.nextElementSibling.id,
+          footer: section.parentElement.matches('footer') && !section.previousElementSibling,
           heading: section.querySelector('h2').textContent,
           routes: [...section.querySelectorAll('a')].map((link) => ({
             name: link.textContent.trim(),
             form: new URL(link.href).searchParams.get('template'),
           })),
         }));
-        t.check('suggestions are immediately after the questions and offer all four exact forms',
-          suggestions.previous === 'faq' && suggestions.next === 'support-project'
-          && suggestions.heading === 'Help shape what comes next.'
+        t.check('suggestions lead the footer and offer all four exact forms',
+          suggestions.footer
+          && suggestions.heading === 'Suggestions and corrections'
           && JSON.stringify(suggestions.routes) === JSON.stringify([
             { name: 'Suggest an improvement', form: 'feature.yml' },
             { name: 'Request a reading list', form: 'reading-list.yml' },
@@ -16546,16 +16553,11 @@ const SCENARIOS = [
             href: link.getAttribute('href'),
           })),
         }));
-        t.check('the overview names every platform the app is available on',
+        t.check('the overview has four navigation links and no extra opening links or platform list',
           JSON.stringify(overview.navigation)
-            === JSON.stringify([
-              'Try it', 'Reading orders', 'Timeline', 'Explore', 'MCU Prep', 'Get the app', 'Guide sources',
-            ])
-          && overview.status === 'For Windows, Android, iPhone, and iPad.'
-          && JSON.stringify(overview.actions) === JSON.stringify([
-            { name: 'Try the guided demo', href: '#demo' },
-            { name: 'See what you can explore', href: '#reading-orders' },
-          ]),
+            === JSON.stringify(['Try the demo', 'Features', 'Get the app', 'Guide sources'])
+          && overview.status === null
+          && overview.actions.length === 0,
           JSON.stringify(overview));
 
         await t.step('open-get-started-section', async () => {
@@ -16563,41 +16565,40 @@ const SCENARIOS = [
           await page.keyboard.press('Enter');
           await page.waitForFunction(() => location.hash === '#get-started');
         });
-        const devices = await page.$eval('#get-started', (section) => ({
-          copy: section.innerText.replace(/\s+/g, ' '),
-          cards: [...section.querySelectorAll('[data-platform]')].map((card) => ({
-            name: card.dataset.platform,
-            copy: card.querySelector('p')?.textContent.trim() ?? '',
-            actions: [...card.querySelectorAll('a')].map((link) => ({
-              name: link.textContent.trim(),
-              href: link.getAttribute('href'),
-              button: link.classList.contains('button'),
-              // Under --forced-colors the plain link reported a painted background too, since forced
-              // colours paint every element Canvas. The primary action's border survives there.
-              bordered: Number.parseFloat(getComputedStyle(link).borderTopWidth) > 0,
-              height: link.getBoundingClientRect().height,
-            })),
-          })),
+        await settleScroll();
+        const arrived = await page.$eval('#get-started', (row) => {
+          const box = row.getBoundingClientRect();
+          return { top: Math.round(box.top), bottom: Math.round(box.bottom), innerHeight };
+        });
+        const topRow = await storeRow();
+        t.check('the Get the app link lands on the compact store row below the opening description',
+          arrived.top >= 0 && arrived.bottom <= arrived.innerHeight
+          && storeRowFits(topRow, true) && topRow.setup.open === false,
+          JSON.stringify({ arrived, topRow }));
+        await page.$eval('.store-setup summary', (summary) => summary.focus());
+        await page.keyboard.press('Enter');
+        const setup = await page.$eval('.store-setup', (details) => ({
+          open: details.open,
+          copy: details.innerText.replace(/\s+/g, ' '),
+          links: [...details.querySelectorAll('a')].map((link) => link.getAttribute('href')),
+          visible: [...details.querySelectorAll('dt, dd')].every((item) => item.checkVisibility()),
         }));
-        const [windowsCard, androidCard] = devices.cards;
-        t.check('the app section leads each device with its store and keeps the plain second routes',
-          devices.cards.length === 4
-          && windowsCard.copy === 'Install and update through Microsoft Store, or download the desktop app.'
-          && androidCard.copy === 'Android 8 or later, with an up-to-date Android System WebView.'
-          && devices.cards.every((card) => card.actions[0].button && card.actions[0].bordered
-            && card.actions[0].height >= 44)
-          && windowsCard.actions.length === 2
-          && windowsCard.actions[0].href === storeListing
-          && windowsCard.actions[1].name === 'Download for Windows'
-          && windowsCard.actions[1].href.endsWith('/releases/latest/download/marvel-reading-tracker-windows.zip')
-          && androidCard.actions.length === 2
-          && androidCard.actions[0].name === 'Open Google Play' && androidCard.actions[0].href === playListing
-          && androidCard.actions[1].name === 'Android app details'
-          && androidCard.actions[1].href.endsWith('/docs/ANDROID.md')
-          && [windowsCard, androidCard].every((card) => !card.actions[1].button && !card.actions[1].bordered
-            && card.actions[1].height >= 24)
-          && !/beta/i.test(devices.copy),
-          JSON.stringify(devices));
+        await page.keyboard.press('Enter');
+        const setupClosed = await page.$eval('.store-setup', (details) => !details.open);
+        t.check('Requirements and setup opens and closes by keyboard with every device detail',
+          setup.open && setupClosed && setup.visible
+          && [
+            'Install and update through Microsoft Store, or download the desktop app.',
+            'Android 8 or later, with an up-to-date Android System WebView.',
+            'Uninstalling Android deletes its saved data. Save and check a backup first.',
+            'Install and update through the App Store. iCloud backup is optional.',
+            'Requires Node.js 20 or newer.',
+            'http://127.0.0.1:8787/',
+          ].every((text) => setup.copy.includes(text))
+          && setup.links.length === 2
+          && setup.links[0].endsWith('/docs/ANDROID.md') && setup.links[1].endsWith('/docs/RUNNING.md')
+          && !/beta/i.test(setup.copy),
+          JSON.stringify(setup));
 
         await page.$eval('.section-nav a[href="#guides"]', (link) => link.focus());
         await page.keyboard.press('Enter');
@@ -16616,26 +16617,60 @@ const SCENARIOS = [
           ]),
           JSON.stringify(documentation));
 
-        const wideGrid = await platformGrid();
-        t.check('the four device cards sit side by side at desktop width',
-          platformWraps(wideGrid, 4),
-          JSON.stringify(wideGrid));
+        const wideRow = await storeRow();
+        t.check('the three store buttons share one line at desktop width',
+          storeRowFits(wideRow, true),
+          JSON.stringify(wideRow));
 
         await page.setViewport({ width: 768, height: 900 });
         await page.waitForFunction(() => innerWidth === 768);
-        const middleGrid = await platformGrid();
-        t.check('the four device cards keep two clean columns at a middle width',
-          platformWraps(middleGrid, 2),
-          JSON.stringify(middleGrid));
+        const middleRow = await storeRow();
+        t.check('the store row fits a middle width',
+          storeRowFits(middleRow, false),
+          JSON.stringify(middleRow));
         const middleColumns = await page.evaluate((layouts) => layouts.map((selector) => (
           getComputedStyle(document.querySelector(selector)).gridTemplateColumns.split(' ').length
         )), sectionLayouts);
         t.check('section layouts stack to one column at a middle width, with the explore panels in two',
-          JSON.stringify(middleColumns) === JSON.stringify([1, 1, 1, 1, 2, 1, 1, 1]),
+          JSON.stringify(middleColumns) === JSON.stringify([1, 1, 1, 1, 2, 1, 1]),
           JSON.stringify(middleColumns));
+
+        // The owner's side panel measured 805x661, where the stacked introduction sat against the left
+        // gutter with a three-line, 12ch headline and an empty right half. The owner chose centered copy,
+        // with the expanded setup details kept left-aligned for reading.
+        await page.setViewport({ width: 805, height: 661 });
+        await page.waitForFunction(() => innerWidth === 805);
+        const hero = await page.evaluate(() => {
+          const box = (element) => element.getBoundingClientRect();
+          const copy = box(document.querySelector('.opening-copy'));
+          const heading = document.querySelector('h1');
+          const headline = box(heading);
+          const description = box(document.querySelector('.opening-copy > p:not(.eyebrow)'));
+          const row = box(document.querySelector('#get-started'));
+          const links = [...document.querySelectorAll('#get-started > a')].map(box);
+          return {
+            left: copy.left, right: innerWidth - copy.right, width: copy.width,
+            headlineWidth: headline.width, descriptionWidth: description.width,
+            storeLeftGap: Math.min(...links.map((link) => link.left)) - row.left,
+            storeRightGap: row.right - Math.max(...links.map((link) => link.right)),
+            headlineLines: Math.round(headline.height / Number.parseFloat(getComputedStyle(heading).lineHeight)),
+            align: ['h1', '.opening-copy > p:not(.eyebrow)', '.store-setup summary', '.store-setup dl']
+              .map((selector) => getComputedStyle(document.querySelector(selector)).textAlign),
+            overflow: document.documentElement.scrollWidth > innerWidth,
+          };
+        });
+        t.check('at 805 pixels the stacked introduction is a centered column with centered copy, store row and setup summary',
+          Math.abs(hero.left - hero.right) <= 1 && hero.left > 60 && hero.width <= 640
+          && Math.abs(hero.headlineWidth - hero.width) <= 1 && hero.headlineLines === 2
+          && Math.abs(hero.descriptionWidth - hero.width) <= 1 && Math.abs(hero.storeLeftGap - hero.storeRightGap) <= 1
+          && JSON.stringify(hero.align) === JSON.stringify(['center', 'center', 'center', 'left']) && !hero.overflow,
+          JSON.stringify(hero));
 
         await page.setViewport({ width: 320, height: 900 });
         await page.waitForFunction(() => innerWidth === 320);
+        await page.waitForFunction(() => document.querySelector('#site-menu').hidden);
+        await page.$eval('#site-menu-toggle', (button) => button.click());
+        await page.waitForFunction(() => !document.querySelector('#site-menu').hidden);
         // Hosted diagnostic 44440853105 read "shell" and "platform-picker" as clipped in the frame
         // of the resize, which this tree passed locally and on hosted run 44436509980, so the read
         // waits for the frame a reader sees.
@@ -16672,15 +16707,15 @@ const SCENARIOS = [
           && narrow.clipped.length === 0,
           JSON.stringify(narrow));
         t.check('every primary route remains visible and touch-sized at the narrow layout',
-          narrow.navigation.length === 7
+          narrow.navigation.length === 4
           && narrow.navigation.every((item) => (
             item.visible && item.height >= 44 && item.width >= 44 && item.width <= 296
           )),
           JSON.stringify(narrow.navigation));
-        const narrowGrid = await platformGrid();
-        t.check('the four device cards stack in one column at 320 CSS pixels',
-          platformWraps(narrowGrid, 1),
-          JSON.stringify(narrowGrid));
+        const narrowRow = await storeRow();
+        t.check('the store row wraps inside 320 CSS pixels with touch-sized store buttons',
+          storeRowFits(narrowRow, false),
+          JSON.stringify(narrowRow));
 
         const client = await page.createCDPSession();
         const forcedColorsRequested = process.argv.includes('--forced-colors');
@@ -16695,18 +16730,16 @@ const SCENARIOS = [
         // starts. The kinds seen then are recorded, and the assertion reads the frame a reader sees.
         const immediate = await page.evaluate(() => [...new Set(document.getAnimations()
           .map((animation) => `${animation.constructor.name}:${animation.transitionProperty ?? animation.animationName ?? ''}`))]);
-        await nextFrames();
+        await settledFrames();
         const reduced = await page.evaluate(() => ({
           active: matchMedia('(prefers-reduced-motion: reduce)').matches,
           animations: document.getAnimations().length,
-          // The reduced-motion rule shortens every duration to 0.01ms rather than removing it,
-          // which computed style reports as 1e-05s, so anything longer is still moving.
           durations: [...document.querySelectorAll('a, button, summary, main > .section')]
             .flatMap((element) => {
               const style = getComputedStyle(element);
               return [style.animationDuration, style.transitionDuration];
             })
-            .filter((duration) => duration.split(',').some((part) => Number.parseFloat(part) > 0.00001)),
+            .filter((duration) => duration.split(',').some((part) => Number.parseFloat(part) > 0)),
         }));
         t.check('reduced motion leaves no animation or transition running',
           reduced.active && reduced.animations === 0 && reduced.durations.length === 0,
@@ -16767,7 +16800,7 @@ const SCENARIOS = [
                 // instead of the old border.
                 currentMark: style ? (() => {
                   const probe = document.createElement('span');
-                  probe.style.color = 'var(--accent-fill)';
+                  probe.style.color = matchMedia('(forced-colors: active)').matches ? 'LinkText' : 'var(--accent-fill)';
                   document.body.append(probe);
                   const accent = getComputedStyle(probe).color;
                   probe.remove();
@@ -29545,6 +29578,322 @@ MUTATIONS.push({
     '',
   ),
 });
+
+async function checkWebsitePanelContrast(page, t) {
+  const viewport = page.viewport();
+  const rgb = (value) => {
+    const parsed = parseColour((value?.match(/^rgb\((\d+), (\d+), (\d+)\)$/) ?? []).slice(1).join(' '));
+    if (!parsed) throw new Error(`Unsupported website contrast color: ${value}`);
+    return parsed;
+  };
+  const introductoryCopy = [
+    '.feature-copy > p', '.timeline-layout > div > p', '.explore-heading > p',
+    '.mcu-layout > div > p', '.source-layout > div > p', '.footer-feedback > p',
+    '.store-setup summary', '.store-setup dt', '.store-setup dd',
+  ].join(', ');
+  const disclosures = await page.$$eval('.mcu-example details, .store-setup', (elements) => elements.map((element) => {
+    const open = element.open;
+    element.open = true;
+    return open;
+  }));
+  try {
+    for (const theme of ['light', 'dark']) {
+      for (const forced of [false, true]) {
+        await page.emulateMediaFeatures([
+          { name: 'prefers-color-scheme', value: theme },
+          { name: 'forced-colors', value: forced ? 'active' : 'none' },
+        ]);
+        for (const [width, height] of [[1280, 900], [390, 844]]) {
+          await page.setViewport({ width, height });
+          await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));
+          await page.evaluate(() => Promise.all(document.getAnimations().map((animation) => animation.finished)));
+          const rows = await page.evaluate((selector) => {
+            const elements = [...new Set(document.querySelectorAll(
+              `${selector}, .mcu-example p, .mcu-example li, .reading-preview p, .preview-issues span,
+                .opening-copy p, .opening-copy a, .guided-tour > p, .guided-tour > button`,
+            ))].filter((element) => element.checkVisibility() && element.textContent.trim());
+            return elements.map((element) => {
+              const style = getComputedStyle(element);
+              let surface = element;
+              while (surface && /^rgba\([\d, ]+, 0\)$/.test(getComputedStyle(surface).backgroundColor)) {
+                surface = surface.parentElement;
+              }
+              return {
+                text: element.textContent.trim().replace(/\s+/g, ' '),
+                foreground: style.color,
+                background: surface ? getComputedStyle(surface).backgroundColor : null,
+                visible: element.getBoundingClientRect().height > 0,
+                forcedColorAdjust: style.forcedColorAdjust,
+              };
+            });
+          }, introductoryCopy);
+          const measured = rows.map((row) => ({
+            ...row,
+            ratio: row.background ? ratio(rgb(row.foreground), rgb(row.background)) : 0,
+          }));
+          const label = `${theme}${forced ? ' forced colors' : ''} ${width}x${height}`;
+          t.check(`${label}: introductory and expanded panel text clears 4.5:1`,
+            measured.length >= 15 && measured.every((row) => row.visible && row.ratio >= 4.5
+              && (!forced || row.forcedColorAdjust === 'auto')),
+            JSON.stringify(measured));
+          console.log(`  Panel contrast ${label}: ${JSON.stringify(measured)}`);
+          if (forced) await checkWebsitePaintedContrast(page, t, label);
+          // The opened setup details push the preview down, and a reader first sees them closed.
+          await page.$eval('.store-setup', (element) => { element.open = false; });
+          await checkWebsitePresentation(page, t, label);
+          await page.$eval('.store-setup', (element) => { element.open = true; });
+        }
+      }
+    }
+  } finally {
+    await page.$$eval('.mcu-example details, .store-setup', (elements, open) => {
+      elements.forEach((element, index) => { element.open = open[index]; });
+    }, disclosures);
+    await page.setViewport(viewport);
+    await page.emulateMediaFeatures([
+      { name: 'prefers-color-scheme', value: '' },
+      { name: 'forced-colors', value: process.argv.includes('--forced-colors') ? 'active' : 'none' },
+    ]);
+  }
+}
+
+async function checkWebsitePaintedContrast(page, t, label) {
+  const { decodePng } = await import('./lib/painted-contrast.mjs');
+  const rows = await page.$$eval([
+    '.opening-copy .text-link', '.store-row .button', '.store-setup dd',
+    '.reading-preview .preview-caption', '.mcu-example > p', '.source-layout > div > p',
+  ].join(', '), (elements) => elements.map((element) => {
+    const box = element.getBoundingClientRect();
+    return {
+      text: element.textContent.trim().replace(/\s+/g, ' '),
+      left: Math.floor(box.left + scrollX), top: Math.floor(box.top + scrollY),
+      right: Math.floor(box.right + scrollX), bottom: Math.floor(box.bottom + scrollY),
+    };
+  }));
+  const png = Buffer.from(await page.screenshot({ fullPage: true }));
+  if (process.env.MRT_WEBSITE_EVIDENCE) {
+    const { mkdir, writeFile } = await import('node:fs/promises');
+    await mkdir(process.env.MRT_WEBSITE_EVIDENCE, { recursive: true });
+    await writeFile(join(process.env.MRT_WEBSITE_EVIDENCE, `${label.replaceAll(' ', '-')}.png`), png);
+  }
+  const shot = decodePng(png);
+  const measured = rows.map((row) => {
+    const counts = new Map();
+    for (let y = row.top; y < row.bottom; y += 1) {
+      for (let x = row.left; x < row.right; x += 1) {
+        const key = shot.pixel(x, y).join(',');
+        counts.set(key, (counts.get(key) ?? 0) + 1);
+      }
+    }
+    const colors = [...counts].sort((a, b) => b[1] - a[1]);
+    const background = colors[0][0].split(',').map(Number);
+    const contrast = Math.max(...colors.filter(([, count]) => count >= 2)
+      .map(([color]) => ratio(color.split(',').map(Number), background)));
+    return { text: row.text, background, ratio: contrast };
+  });
+  t.check(`${label}: forced-color text remains readable in the actual painted page`,
+    measured.length >= 9 && measured.every((row) => row.ratio >= 4.5), JSON.stringify(measured));
+  console.log(`  Painted contrast ${label}: ${JSON.stringify(measured)}`);
+}
+
+async function checkWebsitePresentation(page, t, label) {
+  const design = await page.evaluate(() => {
+    const heading = document.querySelector('h1');
+    const preview = document.querySelector('[data-reading-preview]');
+    const start = document.querySelector('[data-tour-start]');
+    const style = getComputedStyle(heading);
+    return {
+      headline: heading.textContent.trim(),
+      weight: Number(style.fontWeight),
+      tracking: Number.parseFloat(style.letterSpacing) || 0,
+      headings: [...document.querySelectorAll('h2')].map((element) => element.textContent.trim()),
+      headingBars: [...document.querySelectorAll('h2')].map((element) => {
+        const mark = getComputedStyle(element, '::after');
+        return mark.borderTopStyle === 'solid' && Number.parseFloat(mark.borderTopWidth) >= 4;
+      }),
+      weights: [...new Set([...document.querySelectorAll('body *')].map((element) => Number(getComputedStyle(element).fontWeight)))],
+      dotGrid: getComputedStyle(document.querySelector('.opening'), '::before').backgroundImage,
+      sectionMotion: [...document.querySelectorAll('main > .section')].map((element) => getComputedStyle(element).animationName),
+      preview: preview ? {
+        visible: preview.checkVisibility(),
+        top: preview.getBoundingClientRect().top,
+        issue: preview.querySelector('.preview-number')?.textContent,
+        source: preview.textContent.includes('Comic Book Herald'),
+      } : null,
+      start: start?.textContent.trim(),
+      demoLinks: [...document.querySelectorAll('a[href="#demo"]')].map((element) => ({
+        name: element.textContent.trim(), primary: element.classList.contains('button'),
+      })),
+      removedCopy: ['.opening-mission', '.tour-boundary'].filter((selector) => document.querySelector(selector)),
+      status: document.querySelector('[data-tour-status]').textContent,
+      labelCase: getComputedStyle(document.querySelector('.mcu-label')).textTransform,
+      labelTracking: getComputedStyle(document.querySelector('.mcu-label')).letterSpacing,
+    };
+  });
+  t.check(`${label}: the opening shows a real issue preview with one demo action and restrained type`,
+    design.headline === 'Keep your place in every Marvel story'
+    && design.weight >= 400 && design.weight <= 600 && design.tracking >= -2
+    && design.weights.every((weight) => [400, 500, 600].includes(weight))
+    && design.headings.every((text) => !/[.!?]$/.test(text))
+    && design.headingBars.length === 7 && design.headingBars.every(Boolean)
+    && design.dotGrid === 'none' && design.sectionMotion.every((name) => name === 'none')
+    && design.preview?.visible && design.preview.top < (label.includes('390x') ? 760 : 900)
+    && design.preview.issue === '#501' && design.preview.source
+    && design.start === 'Try the demo'
+    && design.demoLinks.length === 1
+    && design.demoLinks.every((link) => link.name === 'Try the demo' && !link.primary)
+    && design.removedCopy.length === 0 && design.status === '' && design.labelCase === 'none'
+    && ['normal', '0px'].includes(design.labelTracking),
+    JSON.stringify(design));
+}
+
+async function checkWebsiteMenuAndDemo(page, t) {
+  await page.setViewport({ width: 390, height: 844 });
+  await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));
+  const menu = await page.$('#site-menu-toggle');
+  t.check('phones start with one collapsed menu instead of four links', Boolean(menu)
+    && await menu.evaluate((element) => element.checkVisibility() && element.getAttribute('aria-expanded') === 'false'
+      && document.querySelector('#site-menu').hidden));
+  if (!menu) {
+    await page.setViewport({ width: 1280, height: 900 });
+    return;
+  }
+  await menu.focus();
+  await page.keyboard.press('Enter');
+  const opened = await page.$eval('#site-menu', (nav) => ({
+    focused: document.activeElement === nav.querySelector('a'),
+    expanded: document.querySelector('#site-menu-toggle').getAttribute('aria-expanded'),
+    targets: [...nav.querySelectorAll('a')].map((link) => {
+      const box = link.getBoundingClientRect();
+      return box.height >= 44 && box.width >= 44;
+    }),
+  }));
+  t.check('opening the phone menu focuses its first link and preserves 44px targets',
+    opened.focused && opened.expanded === 'true' && opened.targets.length === 4 && opened.targets.every(Boolean),
+    JSON.stringify(opened));
+  await page.keyboard.press('Escape');
+  t.check('Escape closes the menu and restores its button',
+    await menu.evaluate((element) => document.activeElement === element
+      && element.getAttribute('aria-expanded') === 'false' && document.querySelector('#site-menu').hidden));
+  await menu.click();
+  await page.$eval('.opening-copy', (element) => element.click());
+  t.check('an outside click dismisses the phone menu without leaving focus in hidden links',
+    await menu.evaluate((element) => document.querySelector('#site-menu').hidden && document.activeElement === element));
+  await menu.click();
+  await page.$eval('#site-menu a[href="#demo"]', (link) => link.click());
+  await page.waitForFunction(() => document.activeElement === document.querySelector('#demo-title'));
+  t.check('a menu destination closes the menu and focuses its section heading',
+    await page.evaluate(() => document.querySelector('#site-menu').hidden
+      && document.activeElement === document.querySelector('#demo-title') && location.hash === '#demo'));
+  await menu.focus();
+  await page.keyboard.press('Enter');
+  await page.$eval('#site-menu a[href="#get-started"]', (link) => link.focus());
+  await page.keyboard.press('Enter');
+  // A fragment without a focusable target first sends focus to the document, so read after the handoff frame.
+  await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));
+  const storeFocus = await page.evaluate(() => ({
+    menuHidden: document.querySelector('#site-menu').hidden,
+    hash: location.hash,
+    focused: document.activeElement === document.querySelector('#get-started a[href]'),
+    tabIndex: document.activeElement.tabIndex,
+    active: document.activeElement.textContent.trim() || document.activeElement.tagName,
+  }));
+  t.check('Get the app from the keyboard menu focuses the first store link and keeps it in the Tab order',
+    storeFocus.menuHidden && storeFocus.hash === '#get-started' && storeFocus.focused && storeFocus.tabIndex === 0,
+    JSON.stringify(storeFocus));
+  await menu.click();
+  await page.setViewport({ width: 1280, height: 900 });
+  await page.waitForFunction(() => !document.querySelector('#site-menu').hidden);
+  t.check('resizing keeps the desktop navigation visible without hiding focused links',
+    await page.$eval('#site-menu', (nav) => !nav.hidden && nav.contains(document.activeElement)));
+  await page.setViewport({ width: 390, height: 844 });
+  await page.waitForFunction(() => document.querySelector('#site-menu').hidden);
+  t.check('resizing to a phone returns focus from a hidden menu to its button',
+    await menu.evaluate((element) => document.activeElement === element && document.querySelector('#site-menu').hidden));
+  await page.setViewport({ width: 1280, height: 900 });
+  const sample = await page.browserContext().newPage();
+  const errors = [];
+  sample.on('pageerror', (error) => errors.push(error.message));
+  sample.on('console', (message) => { if (message.type() === 'error') errors.push(message.text()); });
+  await sample.setRequestInterception(true);
+  const demoUrl = new URL('demo.html', page.url()).href;
+  const demoResponse = await fetch(demoUrl);
+  if (!demoResponse.ok) throw new Error(`Cannot load website demo fixture: ${demoResponse.status}`);
+  // The tour uses its real modules and sample comics, without cover addresses so the check
+  // exercises the app's built-in fallback instead of depending on Marvel's image server.
+  const demoHtml = (await demoResponse.text()).replace(/"cover":\{[^}]*\}/g, '"cover":null');
+  sample.on('request', async (request) => {
+    if (request.url() === demoUrl) {
+      await request.respond({ status: 200, contentType: 'text/html', body: demoHtml });
+    } else if (new URL(request.url()).hostname === 'i.annihil.us') {
+      errors.push('The cover-free demo fixture requested a remote cover');
+      await request.abort();
+    } else await request.continue();
+  });
+  try {
+    await sample.setViewport({ width: 390, height: 844 });
+    await sample.goto(new URL('index.html', page.url()).href, { waitUntil: 'load' });
+    await checkWebsiteDemo(sample, t);
+    t.check('the real sandboxed tour produces no console or page errors', errors.length === 0, JSON.stringify(errors));
+  } finally {
+    await sample.close();
+  }
+  const noScript = await page.browserContext().newPage();
+  try {
+    await noScript.setJavaScriptEnabled(false);
+    await noScript.setViewport({ width: 390, height: 844 });
+    await noScript.goto(new URL('index.html', page.url()).href, { waitUntil: 'load' });
+    t.check('without JavaScript the phone navigation and reading preview remain available',
+      await noScript.evaluate(() => document.querySelector('#site-menu-toggle').hidden
+        && !document.querySelector('#site-menu').hidden
+        && [...document.querySelectorAll('#site-menu a')].every((link) => link.getBoundingClientRect().height >= 44)
+        && document.querySelector('[data-reading-preview]').checkVisibility()
+        && document.querySelector('[data-tour-start]').hidden));
+  } finally {
+    await noScript.close();
+  }
+}
+
+async function checkWebsiteDemo(page, t) {
+  await page.$eval('[data-tour-start]', (button) => button.click());
+  await page.waitForFunction(() => document.querySelector('[data-tour-start]').hidden
+    || document.querySelector('[data-tour-status]').textContent.includes('could not'), { timeout: 25000 });
+  const appFrame = await (await page.$('[data-tour-frame]')).contentFrame();
+  console.log(`  Guided demo: ${await appFrame.$eval('#demo-step', (element) => element.textContent)}`);
+  t.check('the real guided demo loads and replaces its static preview',
+    await page.$eval('[data-tour-frame]', (frame) => Boolean(frame.src) && !document.querySelector('[data-guided-demo]').hidden
+      && document.querySelector('[data-reading-preview]').hidden),
+    await page.$eval('[data-tour-status]', (element) => element.textContent));
+  const readyStatus = await page.$eval('[data-tour-status]', (element) => ({
+    text: element.textContent, height: element.getBoundingClientRect().height,
+  }));
+  t.check('a ready demo clears its status instead of leaving a success paragraph',
+    readyStatus.text === '' && readyStatus.height === 0, JSON.stringify(readyStatus));
+  await page.$eval('[data-tour-expand]', (button) => button.click());
+  t.check('the demo still expands with an accurate disclosure state',
+    await page.$eval('[data-tour-expand]', (button) => button.getAttribute('aria-expanded') === 'true'
+      && document.querySelector('.guided-tour').classList.contains('is-expanded')));
+  await page.$eval('[data-tour-reset]', (button) => button.click());
+  await page.waitForFunction(() => {
+    const start = document.querySelector('[data-tour-start]');
+    return start.hidden && !start.disabled;
+  }, { timeout: 20000 });
+  t.check('reset loads the sample again without leaving a stale pending state',
+    await page.$eval('[data-tour-start]', (button) => button.hidden && !button.disabled));
+  const resetFrame = await (await page.$('[data-tour-frame]')).contentFrame();
+  await page.$eval('[data-tour-expand]', (button) => button.focus());
+  await resetFrame.evaluate(() => parent.postMessage({ type: 'recap-demo-error' }, '*'));
+  await page.waitForFunction(() => document.querySelector('[data-tour-status]').textContent.includes('could not start'));
+  t.check('a failed sample restores the readable preview and an enabled retry button',
+    await page.$eval('[data-tour-start]', (button) => !button.hidden && !button.disabled
+      && !document.querySelector('[data-reading-preview]').hidden && document.querySelector('[data-guided-demo]').hidden
+      && !document.querySelector('.guided-tour').classList.contains('is-expanded')
+      && document.querySelector('[data-tour-expand]').getAttribute('aria-expanded') === 'false'
+      && document.activeElement === button));
+  await page.$eval('[data-tour-start]', (button) => button.click());
+  await page.waitForFunction(() => document.querySelector('[data-tour-start]').hidden, { timeout: 20000 });
+  t.check('retry can reach the ready sample again', true);
+}
 
 // Without this an unexpected throw leaves an unhandled rejection, which Node reports as a bare
 // stack and exits 1 on. Exit 1 is this check's word for "an assertion failed", so an internal

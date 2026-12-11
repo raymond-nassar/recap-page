@@ -32,7 +32,7 @@ export async function renderAppDemo(root) {
     visited.add(path);
     let source = await readFile(join(root, 'src', ...path.split('/')), 'utf8');
     const dependencies = [];
-    source = source.replace(/(^import\s+(?:[^;'"]+?\s+from\s+)?)(['"])(\.[^'"]+)\2;/gm, (_, prefix, quote, specifier) => {
+    source = source.replace(/(^(?:import\s+(?:[^;'"]+?\s+from\s+)?|export\s+[^;'"]+?\s+from\s+))(['"])(\.[^'"]+)\2;/gm, (_, prefix, quote, specifier) => {
       const dependency = posix.normalize(posix.join(posix.dirname(path), specifier));
       dependencies.push(dependency);
       return `${prefix}${quote}${MODULE_ORIGIN}${dependency}${quote};`;

@@ -42,7 +42,7 @@ import {
   selectRecentReleases,
 } from '../scripts/lib/pages-releases.mjs';
 import { readerFeatures, releaseRecords } from '../scripts/generate-home-updates.mjs';
-import { DEMO_INPUTS } from '../scripts/lib/pages-demo.mjs';
+import { DEMO_INPUTS, renderAppDemo } from '../scripts/lib/pages-demo.mjs';
 import { homeUpdatesContent } from '../src/js/lib/homeUpdatesContent.js';
 import {
   BODY,
@@ -69,6 +69,8 @@ const APP_ORIGIN = 'http://127.0.0.1:8787/';
 const REPOSITORY = 'https://github.com/raymond-nassar/recap-page';
 const PLAY_LISTING = 'https://play.google.com/store/apps/details?id=io.github.raymondnassar.recappage';
 const APP_STORE_LISTING = 'https://apps.apple.com/us/app/recap-page/id6828494712';
+const MICROSOFT_STORE_LISTING = 'https://apps.microsoft.com/detail/9PDJ7XR9Q40Q';
+const WINDOWS_DOWNLOAD = `${REPOSITORY}/releases/latest/download/marvel-reading-tracker-windows.zip`;
 const QUESTION_FORM_URL = `${REPOSITORY}/issues/new?template=project-question.yml`;
 const QUESTION_CONTEXT_LINKS = [
   `${REPOSITORY}#readme`,
@@ -151,32 +153,46 @@ function links(source) {
   });
 }
 
-test('the project home accurately describes its Android listing and available store apps', () => {
+function storeRow() {
+  return section('overview').match(/<div id="get-started"[\s\S]*?<\/div>/)?.[0] ?? '';
+}
+
+function storeSetup() {
+  return section('overview').match(/<details class="store-setup">[\s\S]*?<\/details>/)?.[0] ?? '';
+}
+
+test('the opening offers every store in a compact row with device details one step away', () => {
   const gradle = readFileSync(join(ROOT, 'packaging', 'android', 'app', 'build.gradle'), 'utf8');
   const applicationId = /^\s*applicationId '([\w.]+)'$/m.exec(gradle)?.[1];
   assert.equal(PLAY_LISTING, `https://play.google.com/store/apps/details?id=${applicationId}`);
 
-  const platforms = [...section('get-started').matchAll(/<article data-platform="([^"]+)">([\s\S]*?)<\/article>/g)];
-  assert.deepEqual(platforms.map(([, id]) => id), ['windows', 'android', 'iphone', 'ipad']);
-  const android = platforms[1][2];
-  assert.match(android, /Android 8 or later, with an up-to-date Android System WebView/);
-  assert.deepEqual(links(android).map(({ href, name }) => [href, name]), [
-    [PLAY_LISTING, 'Open Google Play'],
-    [`${REPOSITORY}/blob/main/docs/ANDROID.md`, 'Android app details'],
+  const opening = section('overview');
+  const row = storeRow();
+  assert.match(row, /^<div id="get-started" class="store-row" role="group" aria-label="Get Recap Page">/);
+  assert.deepEqual(links(row).map(({ href, name, button }) => [href, name, button]), [
+    [MICROSOFT_STORE_LISTING, 'Microsoft Store', true],
+    [PLAY_LISTING, 'Google Play', true],
+    [APP_STORE_LISTING, 'App Store', true],
+    [WINDOWS_DOWNLOAD, 'Download for Windows', false],
   ]);
-  for (const ios of platforms.slice(2)) {
-    assert.ok(links(ios[2]).some(({ href }) => href === APP_STORE_LISTING));
-  }
-  assert.match(section('overview'), /curated reading lists with real sources, not AI-generated orders/);
-  assert.match(section('get-started'), /Uninstalling Android deletes its saved data/);
-});
+  assert.ok(opening.indexOf('class="lede"') < opening.indexOf(row), 'the store row follows the opening description');
+  assert.match(opening.slice(opening.indexOf(row) + row.length), /^\s*<details class="store-setup">/);
 
-test('device filtering remains an enhancement over the full no-script platform list', () => {
-  const picker = section('get-started');
-  assert.match(picker, /<select id="platform-picker" aria-controls="platform-details">/);
-  assert.match(picker, /<option value="all">Show all devices<\/option>/);
-  assert.equal((picker.match(/<article data-platform=/g) ?? []).length, 4);
-  assert.match(readFileSync(join(ROOT, 'pages', 'site.js'), 'utf8'), /card\.hidden = platformPicker\.value !== 'all'/);
+  const setup = storeSetup();
+  assert.match(setup, /<summary>Requirements and setup<\/summary>/);
+  assert.doesNotMatch(setup, /<details[^>]*\bopen\b/);
+  const details = plain(setup);
+  assert.match(details, /Install and update through Microsoft Store, or download the desktop app/);
+  assert.match(details, /Android 8 or later, with an up-to-date Android System WebView/);
+  assert.match(details, /Uninstalling Android deletes its saved data\. Save and check a backup first/);
+  assert.match(details, /Install and update through the App Store\. iCloud backup is optional/);
+  assert.deepEqual(links(setup).map(({ href, name }) => [href, name]), [
+    [`${REPOSITORY}/blob/main/docs/ANDROID.md`, 'Android app details'],
+    [`${REPOSITORY}/blob/main/docs/RUNNING.md`, 'Setup guide'],
+  ]);
+
+  assert.match(opening, /<p class="opening-truth">\s*These are curated reading lists with real sources\.\s*<\/p>/);
+  assert.doesNotMatch(html, /For Windows, Android, iPhone, and iPad|platform-picker|data-platform|id="faq"|Common questions/);
 });
 
 test('the guide demo keeps comic art remote and the app screenshot has a real alternative', () => {
@@ -191,6 +207,15 @@ test('the guide demo keeps comic art remote and the app screenshot has a real al
   assert.match(html, /stores cover links, not image files/);
   const script = readFileSync(join(ROOT, 'pages', 'site.js'), 'utf8');
   assert.doesNotMatch(script, /\b(?:localStorage|sessionStorage|fetch|XMLHttpRequest)\b/);
+});
+
+test('the guided demo resolves re-exported modules from its opaque sandbox', async () => {
+  const demo = await renderAppDemo(ROOT);
+  const map = JSON.parse(demo.match(/<script type="importmap">([\s\S]*?)<\/script>/)[1]);
+  const url = map.imports['https://recap.invalid/js/lib/cblLookup.js'];
+  const module = Buffer.from(url.slice(url.indexOf(',') + 1), 'base64').toString('utf8');
+  assert.match(module, /export \{ cblSearchQuery \} from 'https:\/\/recap\.invalid\/js\/lib\/cblImport\.js';/);
+  assert.ok(map.imports['https://recap.invalid/js/lib/cblImport.js']);
 });
 
 test('home and generated mastheads use separate wordmark artwork with a forced-colors text fallback', () => {
@@ -261,7 +286,7 @@ test('the page exposes its main tasks as semantic HTML and keeps JavaScript exte
   assert.equal((html.match(/<header\b/g) ?? []).length, 1);
   assert.equal((html.match(/<main\b/g) ?? []).length, 1);
   assert.equal((html.match(/<footer\b/g) ?? []).length, 1);
-  assert.match(html, /<nav class="section-nav" aria-label="Site">/);
+  assert.match(html, /<nav class="section-nav" aria-label="Site" id="site-menu">/);
   assert.match(html, /<a class="skip-link" href="#main">Skip to main content<\/a>/);
 
   const requiredIds = [
@@ -274,9 +299,7 @@ test('the page exposes its main tasks as semantic HTML and keeps JavaScript exte
     'mcu-prep',
     'guides',
     'get-started',
-    'faq',
     'feedback',
-    'support-project',
   ];
   const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]));
   for (const id of requiredIds) assert.ok(ids.has(id), `missing required page region ${id}`);
@@ -310,16 +333,20 @@ test('the project home keeps its copy concise and its navigation focused', () =>
   const words = visibleCopy.match(/\S+/g) ?? [];
   assert.ok(words.length <= 1100, `${words.length} words exceed the 1100-word feature-tour budget`);
   const navigation = html.match(/<nav class="section-nav"[^>]*>[\s\S]*?<\/nav>/)?.[0] ?? '';
-  assert.deepEqual(links(navigation).map(({ href }) => href), [
-    '#demo', '#reading-orders', '#timeline', '#explore', '#mcu-prep', '#get-started', '#guides',
+  assert.deepEqual(links(navigation).map(({ href, name }) => [name, href]), [
+    ['Try the demo', '#demo'], ['Features', '#reading-orders'], ['Get the app', '#get-started'], ['Guide sources', '#guides'],
   ]);
+  assert.doesNotMatch(html, /class="action-row"|See what you can explore/);
 });
 
-test('the project distinguishes guide permissions and includes all four feedback routes', () => {
-  const guideCopy = plain(section('guides'));
-  assert.match(guideCopy, /Some publishers have explicitly permitted building from eligible public reading orders/);
-  assert.match(guideCopy, /without granting a broader license/);
-  assert.match(guideCopy, /not a blanket license over its editorial work or Marvel's comics/);
+test('the home links guide permissions to the sources page and keeps feedback and support in the footer', () => {
+  assert.match(plain(section('guides')), /Each list tells you which it is\./);
+  assert.deepEqual(links(section('guides')).map(({ href }) => href), ['./data-sources.html']);
+  const sources = readFileSync(join(ROOT, 'pages', 'data-sources.md'), 'utf8');
+  assert.match(sources, /the Marvel\s+Master Reading Order, and any reading orders that are Patreon exclusives/);
+  assert.match(sources, /That covers crediting and linking\. It grants nothing over Marvel's material/);
+  const footer = html.match(/<footer\b[\s\S]*?<\/footer>/)?.[0] ?? '';
+  assert.ok(footer.includes(section('feedback')), 'the feedback routes sit in the footer');
   assert.deepEqual(links(section('feedback')).filter(({ href }) => href.includes('/issues/new?template=')), [
     { href: `${REPOSITORY}/issues/new?template=feature.yml`, button: false, name: 'Suggest an improvement' },
     { href: `${REPOSITORY}/issues/new?template=reading-list.yml`, button: false, name: 'Request a reading list' },
@@ -327,9 +354,13 @@ test('the project distinguishes guide permissions and includes all four feedback
     { href: `${REPOSITORY}/issues/new?template=bug.yml`, button: false, name: 'Report a bug' },
   ]);
   assert.match(plain(section('feedback')), /Requests are reviewed\. Replies can take time or may be declined/);
-  assert.deepEqual(links(section('support-project')).filter(({ href }) => href === 'https://ko-fi.com/panelstacklabs').map(({ name }) => name), [
+  assert.deepEqual(links(html).filter(({ href }) => href === 'https://ko-fi.com/panelstacklabs').map(({ name }) => name), [
     'Buy Ray a Coffee',
   ]);
+  assert.deepEqual(links(footer).filter(({ href }) => href === 'https://ko-fi.com/panelstacklabs').map(({ name }) => name), [
+    'Buy Ray a Coffee',
+  ]);
+  assert.doesNotMatch(html, /id="support-project"/);
 });
 
 test('the reading list request form asks only for the list and an optional permitted guide', () => {
@@ -391,7 +422,7 @@ test('all links and fragments resolve to the approved destinations', () => {
 });
 
 test('desktop setup documents the exact progress-preserving origin', () => {
-  const setup = section('get-started');
+  const setup = storeSetup();
   assert.match(setup, new RegExp(`<code>${APP_ORIGIN.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}</code>`));
   assert.doesNotMatch(setup, /localhost|flexible origin/i);
   assert.match(setup, /Keep the same browser profile and address to see your progress/);
@@ -418,7 +449,6 @@ test('published local screenshots have accurate dimensions and useful alternativ
 
 test('the site does not imply access to private progress or publish a public question form', () => {
   assert.match(html, /This site cannot access your saved reading data/);
-  assert.match(html, /this demo never opens a reader/i);
   assert.doesNotMatch(html, new RegExp(QUESTION_FORM_URL.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
   assert.doesNotMatch(html, /github\.com\/users\/raymond-nassar\/projects\/1/);
 
@@ -565,7 +595,7 @@ test('motion, focus, narrow layout and forced colours have explicit contracts', 
   assert.match(css, /@media \(prefers-reduced-motion: reduce\)\s*\{[\s\S]*scroll-behavior: auto !important/);
   assert.match(css, /@media \(forced-colors: active\)\s*\{[\s\S]*border: var\(--frame\) solid CanvasText/);
   assert.match(css, /@media \(forced-colors: active\)\s*\{[\s\S]*outline: 0\.2rem solid Highlight/);
-  assert.match(css, /transition: background-color 140ms ease, color 140ms ease, transform 140ms ease/);
+  assert.match(css, /transition: background-color 140ms ease, color 140ms ease/);
 });
 
 test('the design uses its palette and semantic colors consistently', () => {
@@ -582,7 +612,6 @@ test('the design uses its palette and semantic colors consistently', () => {
   assert.match(rule('.footer'), /border-top: var\(--frame\) solid var\(--line\)/);
   assert.match(rule('.opening'), /background: var\(--opening-bg\)/);
   assert.match(rule('.source-section'), /background: var\(--source-bg\)/);
-  assert.match(rule('.source-copy a'), /color: var\(--source-link\)/);
   assert.match(source, /@media \(forced-colors: active\)\s*\{[\s\S]*\.site-name picture\s*\{\s*display: none;/);
   assert.match(source, /--focus:/);
 });
@@ -849,7 +878,9 @@ test('each document page renders its Markdown source with the site shell', () =>
     assert.ok(page.includes(renderFooter()), `${destination} footer matches the shared footer`);
   }
   assert.ok(html.includes(`href="${SITE_ICON}"`), 'project home icon matches');
-  assert.ok(html.replace(/\r\n/g, '\n').includes(renderFooter()), 'project home footer matches the shared footer');
+  // The home footer leads with its own feedback routes; the rest is the shared footer.
+  const homeFooter = html.replace(/\r\n/g, '\n').replace(/\n {6}<section id="feedback"[\s\S]*?<\/section>/, '');
+  assert.ok(homeFooter.includes(renderFooter()), 'project home footer matches the shared footer');
 });
 
 test('document page main text says exactly what the Markdown says', () => {

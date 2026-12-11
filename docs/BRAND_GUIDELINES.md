@@ -63,9 +63,9 @@ Do not copy the guide's print sizes, ambiguous leading or unrelated template cop
 
 Welcome new and experienced Marvel readers, without age targeting. The internal vision is to be
 an accessible, enjoyable companion for both. Keep public descriptions concrete and truthful about
-what the app does; the guide's About text informs tone, not new feature promises. The website's
-approved mission is: "Our mission is to make Marvel reading orders easier to follow, so you can
-keep your place and enjoy the story."
+what the app does; the guide's About text informs tone, not new feature promises. The approved
+mission, quoted on the app's About screen, is: "Our mission is to make Marvel reading orders
+easier to follow, so you can keep your place and enjoy the story."
 
 The guide does not authorize an editorial service, social banner kit, stationery, merchandise or
 signage in this repository. A [website link preview](https://github.com/raymond-nassar/recap-page/issues/1213)
