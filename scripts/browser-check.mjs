@@ -16326,8 +16326,8 @@ const SCENARIOS = [
       const nextFrames = () => page.evaluate(() => new Promise((done) => {
         requestAnimationFrame(() => requestAnimationFrame(done));
       }));
-      // GitHub's hosted Windows runner reports reduced motion. The site's former 0.01 ms rule
-      // still let a focus change start transitions of the transform and
+      // GitHub's hosted Windows runner reports reduced motion, and under it the site gives every
+      // element a 0.01 ms transition, so a focus change starts transitions of the transform and
       // outline. Measured locally with reduced motion emulated, the skip link read straight after Tab
       // sits at top -73.75 with its unfocused transform and a running transform transition, exactly
       // hosted run 44453089729's reading, which still held it after two frames. So a focus reading
@@ -16715,12 +16715,14 @@ const SCENARIOS = [
         const reduced = await page.evaluate(() => ({
           active: matchMedia('(prefers-reduced-motion: reduce)').matches,
           animations: document.getAnimations().length,
+          // The reduced-motion rule shortens every duration to 0.01ms rather than removing it,
+          // which computed style reports as 1e-05s, so anything longer is still moving.
           durations: [...document.querySelectorAll('a, button, summary, main > .section')]
             .flatMap((element) => {
               const style = getComputedStyle(element);
               return [style.animationDuration, style.transitionDuration];
             })
-            .filter((duration) => duration.split(',').some((part) => Number.parseFloat(part) > 0)),
+            .filter((duration) => duration.split(',').some((part) => Number.parseFloat(part) > 0.00001)),
         }));
         t.check('reduced motion leaves no animation or transition running',
           reduced.active && reduced.animations === 0 && reduced.durations.length === 0,
