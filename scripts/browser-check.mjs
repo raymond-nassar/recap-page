@@ -9282,6 +9282,37 @@ const SCENARIOS = [
       const ordinary = await measure(1);
       t.check('while at the ordinary text size every link is reached and the panel does not scroll',
         ordinary.links.every((link) => link.reached) && !ordinary.panelScrolls, JSON.stringify(ordinary));
+
+      // iOS run 49106407448: the iPad audit read each Explore row as its 19pt high words inside the
+      // 44pt row. The shipping iOS adaptation makes each row one named native target, as it already
+      // does for the other rail links; Apple's audit in CI remains the native proof.
+      const controller = readFileSync(new URL('../packaging/ios/RecapPage/WebViewController.swift', import.meta.url), 'utf8');
+      const adapter = controller.match(/private static let accessibleTargetScript = #"""([\s\S]*?)"""#/)?.[1];
+      if (!adapter) throw new Error('Missing iOS accessible target adaptation');
+      await page.evaluate(adapter);
+      for (const scale of [1, 53 / 17]) {
+        await page.evaluate((value) => document.documentElement.style.setProperty('--ios-text-scale', String(value)), scale);
+        const rows = await page.$$eval('#explore-nav li:not([hidden]) > a.ri', (links) => links.map((link) => ({
+          adapted: link.dataset.iosAccessibleTarget === 'true',
+          name: link.getAttribute('aria-label'),
+          text: link.textContent.trim().replace(/\s+/g, ' '),
+          hiddenChildren: link.children.length > 0 && [...link.childNodes].every((node) => node.nodeType === Node.ELEMENT_NODE
+            ? node.getAttribute('aria-hidden') === 'true' : !node.textContent.trim()),
+          width: link.getBoundingClientRect().width,
+          height: link.getBoundingClientRect().height,
+        })));
+        const axRows = [];
+        for (const handle of await page.$$('#explore-nav li:not([hidden]) > a.ri')) {
+          const ax = await page.accessibility.snapshot({ root: handle });
+          axRows.push({ role: ax?.role, name: ax?.name, children: ax?.children?.length ?? 0 });
+          await handle.dispose();
+        }
+        t.check(`on iOS each Explore row is one 44px link named by its words at ${scale === 1 ? 'default' : 'largest'} text`,
+          rows.length === 8 && rows.every((row, index) => row.adapted && row.name === row.text && row.hiddenChildren
+            && row.width >= 44 && row.height >= 44
+            && axRows[index].role === 'link' && axRows[index].name === row.name && axRows[index].children === 0),
+          JSON.stringify({ rows, axRows }));
+      }
     },
   },
   {
