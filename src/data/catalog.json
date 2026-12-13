@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T03:04:10.068Z",
+  "generatedAt": "2026-12-13T04:55:35.938Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -299,6 +299,7 @@
       "contains": [
         "avengers-before-infinity",
         "fantastic-four-hickman",
+        "avengers-road-to-time-runs-out",
         "new-avengers-2013-by-jonathan-hickman"
       ],
       "count": 219,
@@ -610,7 +611,7 @@
       "id": "avengers-before-infinity",
       "file": "avengers_before_infinity.json",
       "name": "Avengers by Jonathan Hickman: Before Infinity",
-      "description": "The Avengers grow into a team big enough to guard the whole world, while a secret group of heroes tries to stop other universes from crashing into ours. Read this first to get the most out of Infinity.",
+      "description": "Begin Jonathan Hickman's Avengers and New Avengers before Infinity. The Avengers expand their team while a secret group of heroes tries to stop universes from colliding.",
       "type": "event",
       "depth": "complete",
       "storyTypes": [
@@ -841,7 +842,7 @@
       "id": "avengers-time-runs-out",
       "file": "avengers_time_runs_out.json",
       "name": "Avengers: Time Runs Out",
-      "description": "Eight months later, the last worlds are colliding and the heroes have turned on each other. Jonathan Hickman's Avengers and New Avengers end here, leading straight into Secret Wars.",
+      "description": "Eight months later, the Avengers are divided and the remaining universes are colliding. Finish Jonathan Hickman's Avengers and New Avengers before Secret Wars.",
       "type": "event",
       "depth": "complete",
       "storyTypes": [
@@ -20527,6 +20528,60 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-21T09:58:39.872Z"
+    },
+    {
+      "id": "avengers-road-to-time-runs-out",
+      "file": "avengers_road_to_time_runs_out.json",
+      "name": "Avengers: The Road to Time Runs Out",
+      "description": "Continue Avengers and New Avengers between Infinity and Time Runs Out, as the heroes search for a way to stop the collisions between universes.",
+      "type": "event",
+      "depth": "partial",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic",
+        "dark"
+      ],
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "count": 15,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Avengers",
+        "New Avengers",
+        "Illuminati",
+        "Captain America",
+        "Iron Man",
+        "Black Panther"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Avengers",
+        "New Avengers",
+        "Illuminati",
+        "Incursions",
+        "Time Runs Out",
+        "Marvel NOW!"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2014,
+      "coverIssueId": 46931,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/90/52af620531f1b",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/secret-wars-reading-order/#secretwars6",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Secret Wars guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-13T04:55:35.938Z"
     },
     {
       "id": "original-sin",

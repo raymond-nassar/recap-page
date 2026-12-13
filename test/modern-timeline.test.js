@@ -107,7 +107,7 @@ test('Siege keeps the full approved Avengers and Thunderbolts reading in the cat
   assert.deepEqual(vector.slice(utopiaAt, utopiaAt + 6), [27513, 26966, 24812, 26967, 24813, 27512]);
 });
 
-test('Hickman Avengers lead-ups sit just before Infinity and Secret Wars and repeat no timeline comic', () => {
+test('Hickman Avengers lead-ups sit just before Infinity, Original Sin and Secret Wars and repeat no timeline comic', () => {
   const selected = modernTimelineLists(catalog.lists);
   const at = (id) => selected.findIndex((item) => item.id === id);
   const items = (id) => JSON.parse(readFileSync(join(ROOT, 'src', 'data',
@@ -121,9 +121,15 @@ test('Hickman Avengers lead-ups sit just before Infinity and Secret Wars and rep
   const timeRunsOut = ['AW17', 'A34.1', 'A34.2', 'A35', 'NA24', 'AW18', 'AW19', 'A36', 'NA25', 'A37', 'NA26',
     'A38', 'AW20', 'AW21', 'NA27', 'A39', 'NA28', 'A40', 'NA29', 'A41', 'NA30', 'A42', 'NA31', 'NA32', 'A43',
     'NA33', 'A44'];
-  for (const [id, event, vector, firstPosition] of [
-    ['avengers-before-infinity', 'infinity', before, 1],
-    ['avengers-time-runs-out', 'secret-wars-2015-event-tie-ins', timeRunsOut, 60],
+  // Position 45, New Avengers Annual #1, is an open identity gap (#1813), and the optional Captain
+  // America detour at 58 and 59 was left out when the owner approved this list's contents.
+  const road = ['A24', 'NA14', 'NA15', 'A25', 'A26', 'A27', 'A28', ...range('NA', 16, 23)];
+  const positions = (first, last, skip = []) => range('', first, last).map(Number)
+    .filter((position) => !skip.includes(position));
+  for (const [id, event, vector, sourcePositions] of [
+    ['avengers-before-infinity', 'infinity', before, positions(1, 20)],
+    ['avengers-road-to-time-runs-out', 'original-sin', road, positions(42, 57, [45])],
+    ['avengers-time-runs-out', 'secret-wars-2015-event-tie-ins', timeRunsOut, positions(60, 86)],
   ]) {
     assert.ok(at(id) >= 0, `${id} is on the timeline`);
     assert.equal(at(event), at(id) + 1, `${id} leads straight into ${event}`);
@@ -131,13 +137,16 @@ test('Hickman Avengers lead-ups sit just before Infinity and Secret Wars and rep
     assert.deepEqual(items(id).map(label), vector, id);
     const checklist = readFileSync(join(ROOT, 'src', 'data', 'orders', `${id}.md`), 'utf8');
     assert.deepEqual([...checklist.matchAll(/mrt:source-occurrence=(\d+)/g)].map((match) => Number(match[1])),
-      vector.map((_, index) => firstPosition + index), `${id} keeps its section VI positions`);
+      sourcePositions, `${id} keeps its section VI positions`);
     const own = new Set(items(id).map((item) => item.issueId));
     for (const other of selected) if (other.id !== id) {
       assert.deepEqual(items(other.id).filter((item) => own.has(item.issueId)).map((item) => item.title), [],
         `${id} repeats a comic ${other.id} already reads`);
     }
   }
+  const roadChecklist = readFileSync(join(ROOT, 'src', 'data', 'orders', 'avengers-road-to-time-runs-out.md'), 'utf8');
+  assert.match(roadChecklist, /\| 45 \| New Avengers Annual #1 \|/);
+  assert.match(roadChecklist, /issues\/1813\)/);
   assert.deepEqual(items('infinity').filter((item) => /^Avengers \(2012\) #1[4-7]$/.test(item.title))
     .map((item) => item.title), range('Avengers (2012) #', 14, 17));
 });

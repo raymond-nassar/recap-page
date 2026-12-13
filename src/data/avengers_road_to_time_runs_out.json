@@ -1,0 +1,421 @@
+{
+  "id": "avengers-road-to-time-runs-out",
+  "name": "Avengers: The Road to Time Runs Out",
+  "description": "Continue Avengers and New Avengers between Infinity and Time Runs Out, as the heroes search for a way to stop the collisions between universes.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/secret-wars-reading-order/#secretwars6",
+  "sourceOrigin": "Project-curated selection from Comic Book Herald's Secret Wars guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-13T04:55:35.938Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 15,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 46931,
+      "title": "Avengers (2012) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/46931/avengers_2012_24",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2013-12-25T00:00:00+0000",
+      "mu": "2014-06-23T00:00:00+0000",
+      "digitalId": 32476,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/90/52af620531f1b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48784,
+      "title": "New Avengers (2013) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/48784/new_avengers_2013_14",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2014-02-05T00:00:00+0000",
+      "mu": "2014-08-04T00:00:00+0000",
+      "digitalId": 32824,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/52e6ca21298c3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48785,
+      "title": "New Avengers (2013) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/48785/new_avengers_2013_15",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2014-03-19T00:00:00+0000",
+      "mu": "2014-09-15T00:00:00+0000",
+      "digitalId": 33028,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/577580a3bd921",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46933,
+      "title": "Avengers (2012) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/46933/avengers_2012_25",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-01-22T00:00:00+0000",
+      "mu": "2014-07-14T00:00:00+0000",
+      "digitalId": 32797,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/52d5b2602a64f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46934,
+      "title": "Avengers (2012) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/46934/avengers_2012_26",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-02-12T00:00:00+0000",
+      "mu": "2014-02-12T00:00:00+0000",
+      "digitalId": 32963,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/52fa84c4b0de1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48381,
+      "title": "Avengers (2012) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/48381/avengers_2012_27",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-03-26T00:00:00+0000",
+      "mu": "2014-09-22T00:00:00+0000",
+      "digitalId": 33344,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/531f3757869cc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48382,
+      "title": "Avengers (2012) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/48382/avengers_2012_28",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-04-30T00:00:00+0000",
+      "mu": "2014-10-27T00:00:00+0000",
+      "digitalId": 33587,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5745c1f6a19a2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Agustin Alessio",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48786,
+      "title": "New Avengers (2013) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/48786/new_avengers_2013_16",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2014-03-26T00:00:00+0000",
+      "mu": "2014-09-29T00:00:00+0000",
+      "digitalId": 33490,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/5322065bc6e3e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48787,
+      "title": "New Avengers (2013) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/48787/new_avengers_2013_17",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2014-04-30T00:00:00+0000",
+      "mu": "2014-10-27T00:00:00+0000",
+      "digitalId": 33575,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/a0/577582b58679b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48788,
+      "title": "New Avengers (2013) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/48788/new_avengers_2013_18",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2014-05-14T00:00:00+0000",
+      "mu": "2014-11-10T00:00:00+0000",
+      "digitalId": 33875,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/50/5369445139c97",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dustin Weaver",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48789,
+      "title": "New Avengers (2013) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/48789/new_avengers_2013_19",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2014-06-11T00:00:00+0000",
+      "mu": "2014-12-08T00:00:00+0000",
+      "digitalId": 33845,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/538f824b9b06c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dustin Weaver",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48790,
+      "title": "New Avengers (2013) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/48790/new_avengers_2013_20",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2014-06-25T00:00:00+0000",
+      "mu": "2014-12-29T00:00:00+0000",
+      "digitalId": 33882,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/5399e4ea43590",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dustin Weaver",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48791,
+      "title": "New Avengers (2013) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/48791/new_avengers_2013_21",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2014-07-30T00:00:00+0000",
+      "mu": "2015-01-26T00:00:00+0000",
+      "digitalId": 34147,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/53ce7617680fa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dustin Weaver",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48792,
+      "title": "New Avengers (2013) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/48792/new_avengers_2013_22",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2014-08-06T00:00:00+0000",
+      "mu": "2015-02-02T00:00:00+0000",
+      "digitalId": 34548,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/53d6b288aecf4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50095,
+      "title": "New Avengers (2013) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/50095/new_avengers_2013_23",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2014-08-20T00:00:00+0000",
+      "mu": "2015-02-16T00:00:00+0000",
+      "digitalId": 34624,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/10/53f34c0999706",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}
