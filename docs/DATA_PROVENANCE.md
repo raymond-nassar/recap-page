@@ -1208,7 +1208,7 @@ authored paths with 10, 12 and 4 stops from the curated manifest at
 `src/data/curated-lists.json:15270-15321`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:24929-25066`.
+`src/data/catalog.json:24931-25068`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -3151,8 +3151,30 @@ when it carries both a cover and credits, only when every field names exactly on
 URL and the wiki source is a pinned revision, and only when the cover is on the pinned host. A
 Grand Comics Database source, approved on 2026-11-16 and described below, may supply only the
 on-sale date and credits, never alongside a wiki source, and only values equal to its pinned record
-(`scripts/lib/owner-external-supplement.mjs:47-123`). The inventory refuses a supplement anywhere
-else (`scripts/lib/cbh-inventory.mjs:1379-1385`).
+(`scripts/lib/owner-external-supplement.mjs:47-123`). The inventory refuses a supplement on any
+other mapping row (`scripts/lib/cbh-inventory.mjs:1379-1385`). A curated list has no mapping, so
+since 2026-12-13 its reviewed source ledger row may carry the supplement instead, under the same
+validator. Vendoring reads it only from that list's own ledger with an intact digest, and only for
+the one owner-confirmed checklist line at the row's position and address, so it can neither reach a
+provider-backed comic nor sit unused (`scripts/vendor-orders.mjs:1224-1262`).
+
+The first curated use is position 21 of Krakoa before Fall of the House of X, X-Men: Hellfire Gala
+Last Rites Infinity Comic (2023) #1. The provider has no record of it: three searches for its title
+found nothing, and the provider answers HTTP 404 for marvel.com issue 114387 and its series 39211.
+On 2026-12-13 the owner named the comic and supplied its Marvel Comics app reader link in
+[#1821](https://github.com/raymond-nassar/recap-page/issues/1821#issuecomment-7675893341). The
+coordinator matched that exact title to marvel.com issue 114387 and recorded the match as its own,
+not the owner's, in
+[a later comment](https://github.com/raymond-nassar/recap-page/issues/1821#issuecomment-7677296812);
+the owner confirms it before delivery. The cover address comes from that issue's marvel.com page,
+after header-only requests, which read neither image, found the same two files on the page's host
+and the pinned host. The release date, August 14, 2023, and the writer, penciler and cover artist
+credits come from revision 11339234 of the Fandom page X-Men: Hellfire Gala Last Rites Infinity
+Comic Vol 1 1, retrieved on 2026-12-13. That revision leaves the page count blank, so the ledger
+records it as missing rather than guessed. The marvel.com page also names a digital comic number,
+which is not used, because a supplement never supplies an app link or availability (constraints 6
+and 7). The app link is the owner's reader link, viewer 23332, recorded as a maintainer-supplied
+pairing.
 
 The vendored item copies exactly those fields and adds `metadataSourceKind:
 "owner-external-supplement"`, a closed value recorded per comic. It still keeps `seriesId`,
@@ -3160,7 +3182,8 @@ The vendored item copies exactly those fields and adds `metadataSourceKind:
 owner-confirmed evidence kind, so the app still treats the comic as having no provider metadata and
 its availability stays unknown (constraints 6 and 7). The delivery contract holds every supplemented
 item to exactly what its mapping row records and every other owner-confirmed item to the old empty
-shape (`test/helpers/owner-delivery-contract.mjs:146-174`).
+shape (`test/helpers/owner-delivery-contract.mjs:146-174`). The Modern Timeline lead-up contract
+holds a supplemented curated ledger row's item to the same rule (`test/modern-timeline.test.js:232-240`).
 
 The app carries only the optional `identityEvidenceKind` marker in the existing normalized issue
 record so the reading view can distinguish an owner-confirmed identity from an ordinary missing
@@ -4772,13 +4795,14 @@ route: its checklist under `src/data/orders` names the Comic Book Herald page an
 order from, and keeps that section's position number for every comic it publishes. Section names were
 checked on the live pages on 2026-12-13 and are written as the pages print them, with the repository's
 straight apostrophe. Every comic resolved exactly by issue id against
-[the metadata provider](https://marvel.emreparker.com/v1), retrieved on 2026-12-12.
+[the metadata provider](https://marvel.emreparker.com/v1), retrieved on 2026-12-12, except the Fall of
+X lead-up's positions 21 and 22, described below.
 
 | List | Placed directly before | Source positions kept | Published |
 |---|---|---|---|
 | [Krakoa before X of Swords](../src/data/orders/krakoa-before-x-of-swords.md) | X-Men: X of Swords | 1 to 7 and 9 to 16 | 15 |
 | [Krakoa before Inferno](../src/data/orders/krakoa-before-inferno.md) | X-Men: Inferno | 1 to 6 and 8 | 7 |
-| [Krakoa before Fall of the House of X](../src/data/orders/krakoa-before-fall-of-the-house-of-x.md) | Fall of the House of X & Rise of the Powers of X | 27 positions from 1 to 146, with 21 and 22 open | 27 |
+| [Krakoa before Fall of the House of X](../src/data/orders/krakoa-before-fall-of-the-house-of-x.md) | Fall of the House of X & Rise of the Powers of X | 29 positions from 1 to 146 | 29 |
 | [Daredevil before Devil's Reign](../src/data/orders/daredevil-before-devils-reign.md) | Devil's Reign | 14 to 50 | 37 |
 | [Avengers before Heroes Reborn](../src/data/orders/avengers-before-heroes-reborn.md) | Heroes Reborn | 7 to 12 and 21 to 45 | 31 |
 | [Doctor Strange before The Death of Doctor Strange](../src/data/orders/doctor-strange-before-the-death-of-doctor-strange.md) | The Death of Doctor Strange | 18 to 27 | 10 |
@@ -4788,7 +4812,7 @@ straight apostrophe. Every comic resolved exactly by issue id against
 | [Blade and Moon Knight before Blood Hunt](../src/data/orders/blade-and-moon-knight-before-blood-hunt.md) | Blood Hunt | 8 to 34, 36 to 39 and 45 | 32 |
 | [Doctor Doom before One World Under Doom](../src/data/orders/doctor-doom-before-one-world-under-doom.md) | One World Under Doom | 1 to 3 and 5 | 4 |
 
-The eleven lists publish 234 exact comics, and two source positions are open gaps. Each sits in its
+The eleven lists publish 236 comics and leave no source position open. Each sits in its
 event's year and repeats no comic another Modern Timeline list reads; the positions an event or an
 earlier list already covers are left out and named in that checklist's introduction. Where two events
 share one run, each takes the part that leads into it: Hellions (2020) #15 is read before Inferno, and
@@ -4797,10 +4821,13 @@ Avengers (2018) #32 and #45 before Heroes Reborn rather than Blood Hunt.
 The Death of Doctor Strange page gives no road to the event. Its lead-up is a contextual catch-up from
 section VIII of the Comic Book Herald Doctor Strange guide: Doctor Strange (2018) #18 to #20, the
 2019 Annual and Dr. Strange (2019) #1 to #6. It is not a recommended build-up. The Fall of X lead-up is a trim of the page's
-much larger checklist. Its positions 21 and 22, the two Hellfire Gala 2023 entries, have no single
-exact metadata record and are kept as explicit gaps in
-[#1821](https://github.com/raymond-nassar/recap-page/issues/1821), which also points to
-[#563](https://github.com/raymond-nassar/recap-page/issues/563). Dark Web follows the page's road in
+much larger checklist. Its positions 21 and 22, the two Hellfire Gala 2023 entries, were open gaps
+until the owner resolved them in [#1821](https://github.com/raymond-nassar/recap-page/issues/1821) on
+2026-12-13. Position 22 is the standard X-Men: Hellfire Gala (2023) #1, provider record 115803, which
+the owner chose over its vertical Infinity Comics edition, 106802. Position 21 is the Last Rites
+Infinity Comic, an owner-confirmed comic whose details come from the owner-approved external
+supplement described earlier. The choice covers this list only; the Hope Summers guide's placeholder
+for the same Gala stays with [#563](https://github.com/raymond-nassar/recap-page/issues/563). Dark Web follows the page's road in
 the order it reads, so its positions are not ascending, and leaves out the four Amazing Spider-Man
 (2018) .BEY specials. Blood Hunt names its page's road section, and five of its 32 comics, Doctor Strange (2023) #11 to #14 and Avengers (2023)
 #13, come from the same
