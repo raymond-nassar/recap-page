@@ -2048,6 +2048,7 @@ const SCENARIOS = [
           href: link?.getAttribute('href'),
           target: link?.target, rel: link?.rel,
           radius: link ? parseFloat(getComputedStyle(link).borderRadius) : 0,
+          controlRadius: parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--radius-lg')),
           width: rect?.width, height: rect?.height,
           overflow: document.documentElement.scrollWidth > innerWidth,
         };
@@ -2060,8 +2061,11 @@ const SCENARIOS = [
         && saved.name.includes(CATALOG.lists[0].name) && saved.name.includes(saved.label)
         && saved.target === '_blank' && saved.rel === 'noopener noreferrer',
         JSON.stringify(saved));
-      t.check('the curator pill is secondary, rounded and at least 24 by 24 pixels',
-        saved.width >= 24 && saved.height >= 24 && saved.radius >= saved.height / 2 && !saved.overflow,
+      // The Visit control was a pill until the owner approved P9 on 2026-12-12: pills mean chips and
+      // filters, so it now takes the shared control radius and stays distinct by its blue tint.
+      t.check('the curator link is secondary, takes the control radius and is at least 24 by 24 pixels',
+        saved.width >= 24 && saved.height >= 24 && saved.controlRadius > 0 && saved.radius === saved.controlRadius
+        && !saved.overflow,
         JSON.stringify(saved));
       await page.focus('#order-desc > summary');
       await page.keyboard.press('Enter');
@@ -12189,7 +12193,7 @@ const SCENARIOS = [
       t.check('the chooser drops the series page and keeps the issue',
         offered.length === 1 && offered[0].title === 'Fixture Vol 7 26', JSON.stringify(offered));
       t.check('and shows the facts it would fill in',
-        /2026-03-04/.test(offered[0]?.meta ?? '') && /32 pages/.test(offered[0]?.meta ?? ''), JSON.stringify(offered));
+        /Mar 4, 2026/.test(offered[0]?.meta ?? '') && /32 pages/.test(offered[0]?.meta ?? ''), JSON.stringify(offered));
       // The allowlist is the whole of the licence position, so it is checked where a reader would
       // see it break rather than only in a unit test.
       t.check('and no prose from the page reaches the form',
@@ -14501,7 +14505,10 @@ const SCENARIOS = [
           probes.push(pixels(getComputedStyle(probe), 'width'));
           probe.remove();
         }
+        // The phone-only prompt group is display:none here, and a control nobody can see is not a
+        // target, so only rendered children are measured.
         const actions = [...document.querySelector('.row .ract').children]
+          .filter((control) => control.checkVisibility())
           .map((control) => control.getBoundingClientRect());
         const targetDistances = actions.slice(1).map((rect, index) => {
           const previous = actions[index];
@@ -27096,7 +27103,9 @@ SCENARIOS.push({
       await actual.setRequestInterception(true);
       const outsideRequests = [];
       actual.on('request', (request) => {
-        if (new URL(request.url()).origin === origin) void request.continue();
+        // An inline data address, such as the notice marks P6 paints, never leaves the page.
+        const url = new URL(request.url());
+        if (url.origin === origin || url.protocol === 'data:') void request.continue();
         else {
           outsideRequests.push(request.url());
           void request.abort();

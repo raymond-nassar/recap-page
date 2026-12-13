@@ -1316,6 +1316,12 @@ async function applyReferenceCard(page, ref) {
       else if (style.textContent === current.ios) replace(style, sheets.ios, 'ios overlay');
     }
     for (const [id, name] of Object.entries(classes)) document.querySelector(`#btn-chero-${id}`).className = name;
+    // P3, approved by the owner on 2026-12-12, caps text weights at 600. A content-sized button is
+    // narrower at the lower weight, so the cap is applied to the reference before it is measured and
+    // every box and style is still compared exactly.
+    for (const button of document.querySelectorAll('#chero-actions .btn')) {
+      if (Number(getComputedStyle(button).fontWeight) > 600) button.style.fontWeight = '600';
+    }
     const wrapper = document.querySelector('.chero-primary-actions');
     if (wrapper && !wrapped) wrapper.replaceWith(...wrapper.childNodes);
     return swaps;
