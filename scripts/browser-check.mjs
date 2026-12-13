@@ -10493,6 +10493,8 @@ const SCENARIOS = [
       // that is the shape constraint 7 says the browser blocks. The recorder itself was installed
       // before the app loaded, in preparePage.
       await page.evaluate(() => { window.__opened = []; });
+      const noticeKey = 'mrt.readerClosure.dismissed.v1';
+      const noticeBefore = await page.evaluate((key) => localStorage.getItem(key), noticeKey);
 
       await revealReadingControl(page, 'button.mini[data-act="open"][data-key="900001"]');
       await page.evaluate(() => {
@@ -10534,6 +10536,18 @@ const SCENARIOS = [
       t.check('the tab goes to our own launcher, not straight to Marvel', url.includes('/open.html?'), url);
       t.check('carrying the website destination rather than the recorded Unlimited book', websiteOnly(native), url);
       t.check('and opened without handing over a window reference', (opened[0]?.features ?? '').includes('noopener'), opened[0]?.features);
+
+      // S3 (owner, 2026-12-12): the first Read that hands a comic over retires the Read notice, under the
+      // close button's own key and identity. It stays put during the press and is gone on return.
+      const noticeAfter = await page.evaluate((key) => ({
+        stored: localStorage.getItem(key),
+        stillShown: !document.querySelector('#reader-closure-notice').hidden,
+      }), noticeKey);
+      await page.evaluate(() => dispatchEvent(new Event('focus')));
+      const noticeReturned = await page.evaluate(() => document.querySelector('#reader-closure-notice').hidden);
+      t.check('the first Read remembers the Read notice as seen, leaving it in place until the reader returns',
+        noticeBefore === null && noticeAfter.stored === 'marvel-comics-app-viewer' && noticeAfter.stillShown && noticeReturned,
+        JSON.stringify({ noticeBefore, noticeAfter, noticeReturned }));
 
       // The second issue has no digitalId. It must still open synchronously, the same way.
       await page.evaluate(() => {
