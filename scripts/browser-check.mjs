@@ -4759,9 +4759,8 @@ const SCENARIOS = [
         && imported.first === 'X-Men: Messiah Complex (2007) #1'
         && imported.last === 'Immortal X-Men (2022) #13',
         JSON.stringify(imported));
-      t.check('import keeps the six researched gaps at their exact canonical positions',
+      t.check('import keeps the five researched gaps at their exact canonical positions',
         JSON.stringify(imported.gaps) === JSON.stringify([
-          { index: 237, issueId: -447689596, title: 'X-Men: Hellfire Gala (2023) #1' },
           { index: 240, issueId: -498022453, title: 'X-Men Unlimited Infinity Comic (2021) #101' },
           { index: 241, issueId: -514800072, title: 'X-Men Unlimited Infinity Comic (2021) #102' },
           { index: 242, issueId: -531577691, title: 'X-Men Unlimited Infinity Comic (2021) #103' },

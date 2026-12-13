@@ -432,10 +432,10 @@
   "ledgerDigest": "58a0a34079d6b9cf4776079edbcf8fc88eda6f1690a0d675fe847ea33a27fed6",
   "relationshipReview": {
     "status": "approved",
-    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
     "authorityType": "stronger-model",
-    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-    "reviewedAt": "2026-12-13T07:29:00Z",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+    "reviewedAt": "2026-12-13T21:10:12Z",
     "report": {
       "candidateId": "hercules-before-chaos-war",
       "ledgerDigest": "58a0a34079d6b9cf4776079edbcf8fc88eda6f1690a0d675fe847ea33a27fed6",
@@ -3449,34 +3449,35 @@
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Hercules before Chaos War is a focused Modern Timeline stop leading into Chaos War. Agents of Atlas is a separate list that also reads 5 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "rationale": "Hercules before Chaos War is a focused Modern Timeline stop leading into Chaos War. Agents of Atlas is a separate list that also reads 4 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T07:29:00Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "rationale": "Hercules before Chaos War is a focused Modern Timeline stop leading into Chaos War. Agents of Atlas is a separate list that also reads 5 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The five shared comics are Incredible Hercules (2008) #138 to #141 and Assault on New Olympus Prologue One-Shot (2009) #1, which both lists now read.",
+        "reviewedAt": "2026-12-13T21:10:12Z"
       }
     ],
     "dispositions": [
       {
         "orderId": "agents-of-atlas-reading-order",
         "relationship": "partial",
-        "sharedCount": 4,
+        "sharedCount": 5,
         "sharedIds": [
           "25438",
           "25439",
           "25440",
-          "28315"
+          "28315",
+          "29277"
         ],
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "reviewedAt": "2026-12-13T07:29:00Z",
-        "rationale": "Hercules before Chaos War is a focused Modern Timeline stop leading into Chaos War. Agents of Atlas is a separate list that also reads 4 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "4ab46858cf56ad4aab7d986c4d98e1fa50855458c53268131f179811206c5917",
-        "reportDigest": "d789a43a3a9a6fc071b48b573e8adcf481f29d55fe48d59eeacb4022a4e450d4"
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "reviewedAt": "2026-12-13T21:10:12Z",
+        "rationale": "Hercules before Chaos War is a focused Modern Timeline stop leading into Chaos War. Agents of Atlas is a separate list that also reads 5 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The five shared comics are Incredible Hercules (2008) #138 to #141 and Assault on New Olympus Prologue One-Shot (2009) #1, which both lists now read.",
+        "ledgerDigest": "58a0a34079d6b9cf4776079edbcf8fc88eda6f1690a0d675fe847ea33a27fed6",
+        "reportDigest": "16bb751d54b168e5056afb97a4549ac3b66735d8aacf9bd22ec3ecc82817ce6a"
       }
     ],
-    "approvalDigest": "e7ef4cfabe1f6a01c1bbd6e3b82d3acd2e41e5996eb14b5718ed4862f3a7d4af"
+    "approvalDigest": "f11ecfd7649fab33ec5ac0a6128512a7e15337f875dca2dfd2f8e9d594c1a4ea"
   }
 }

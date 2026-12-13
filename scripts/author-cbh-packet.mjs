@@ -81,6 +81,7 @@ const GAP_DELTA_ROUTES = Object.freeze({
     plan: path.join('scripts', 'data', 'cbh-source-ledgers',
       'emma-frost-reading-order-identity-correction-v1', 'gap-delta-plan.json'),
     peerIds: Object.freeze([]),
+    insertionAnchor: Object.freeze({ beforeId: 'doctor-octopus-otto-octavius-reading-order' }),
     sourcePositions: Object.freeze([788]),
   }),
   // Hope's review compares against Emma's corrected mapping, because both fill the same
@@ -831,8 +832,15 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
     assert(mapping.id === id, `${id} external peer mapping id changed`);
     if (gapDeltaPaths) {
       const published = library.orderIssueIds.find((entry) => entry.id === id);
-      assert(!published || isDeepStrictEqual(published.issueIds, selectedIssueIds(mapping)),
-        `${id} published issue vector differs from the reviewed gap-delta successor peer`);
+      if (published) {
+        const entry = currentLists.find((entry) => entry.id === id);
+        const payload = inputs.json(path.join(payloadDir, entry.out || `${id}.json`));
+        // Service-only comics also have negative keys, so only explicit gaps are omitted.
+        const gaps = new Set((payload.items ?? []).filter((item) => item.placeholder === true)
+          .map((item) => String(item.issueId)));
+        assert(isDeepStrictEqual(published.issueIds.filter((issueId) => !gaps.has(issueId)), selectedIssueIds(mapping)),
+          `${id} published issue vector differs from the reviewed gap-delta successor peer`);
+      }
     }
     return mapping;
   }));
@@ -990,7 +998,7 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
   }
 
   const nextManifest = wolverine18PeerEvidence || gapDeltaPaths
-    ? mergePublishedWolverineCorrection(current, entries[0], insertionAnchors[entries[0].id])
+    ? mergePublishedWolverineCorrection(current, entries[0], gapDeltaRoute?.insertionAnchor ?? insertionAnchors[entries[0].id])
     : { ...current, lists: mergePacketEntries(existing, entries, insertionAnchors) };
   if (sectionalGuides.size) {
     nextManifest.sectionalGuides = [

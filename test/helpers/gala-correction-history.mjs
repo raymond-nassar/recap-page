@@ -32,6 +32,25 @@ export function beforeGalaIssueIds(id, ids) {
   return before;
 }
 
+export const galaPlaceholderResolutions = [...corrections.keys()];
+
+export function beforeGalaOrders(orders) {
+  return orders.map((order) => {
+    const id = order.id ?? order.orderId;
+    if (!corrections.has(id)) return order;
+    const ids = beforeGalaIssueIds(id, order.issueIds);
+    return { ...order, issueIds: typeof order.issueIds[0] === 'number' ? ids.map(Number) : ids };
+  });
+}
+
+export function beforeGalaPayloadText(file, text) {
+  const base = path.basename(file instanceof URL ? fileURLToPath(file) : file);
+  for (const correction of corrections.values()) {
+    if (base === correction.file) return beforeGalaText(`src/data/${base}`, text);
+  }
+  return text;
+}
+
 export function beforeGalaCatalogEntry(entry) {
   const correction = corrections.get(entry.id);
   if (!correction) return entry;
@@ -41,7 +60,8 @@ export function beforeGalaCatalogEntry(entry) {
 }
 
 export function beforeGalaText(file, text) {
-  const relative = path.relative(root, path.resolve(root, file)).split(path.sep).join('/');
+  const absolute = file instanceof URL ? fileURLToPath(file) : path.resolve(root, file);
+  const relative = path.relative(root, absolute).split(path.sep).join('/');
   for (const [id, correction] of corrections) {
     if (relative === `src/data/${correction.file}`) {
       beforeGalaIssueIds(id, JSON.parse(text).items.map(({ issueId }) => issueId));

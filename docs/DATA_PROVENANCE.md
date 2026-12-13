@@ -1700,9 +1700,9 @@ The packet records the old gap and its exact transition; the original source led
 unchanged. The guide remains `partial` and `other`.
 
 The original source-library report covered 183 other orders: 69 partial relationships, two existing
-subsets and 112 without shared issues. The prepared correction report covers 386 current source
+subsets and 112 without shared issues. The renewed correction report covers 386 current source
 orders: 113 partial relationships, two existing subsets and 271 without shared issues.
-Its renewed relationship authority remains a delivery gate. All source-required shared comics
+Independent review `review-gala-bd701c9a` approved every comparison. All source-required shared comics
 remain. Original metadata hydration reconstructed 417 pinned payloads and used 374 fresh provider
 issue responses; the correction reuses the genuine 115803 receipt recorded for Krakoa. Fifteen
 sparse pinned records regain titles and series names from separately pinned exact mapping
@@ -1836,10 +1836,17 @@ Only that placeholder changes; the original source ledger and every other comic 
 The original complete-library report compared all 188 other source orders. Seventeen partial relationships
 and two intentional existing subsets preserve every shared source-required comic; 169 comparisons
 have no shared issue. Nebula adds one verified none relationship and every earlier non-none
-shared-ID set was unchanged. The prepared correction report covers 386 current source orders:
+shared-ID set was unchanged. The renewed correction report covers 386 current source orders:
 35 partial relationships, two existing subsets and 349 with no shared issue. It binds Emma's
-corrected mapping as a peer; both directions share 104 comics. Its renewed relationship authority
-remains a delivery gate. The card stays `partial` and `other` and credits Comic Book Herald.
+corrected mapping as a peer; both directions share 104 comics. Independent review
+`review-gala-bd701c9a` approved every comparison. The card stays `partial` and `other` and credits Comic Book Herald.
+
+The independent source approvals for
+[Emma Frost](../scripts/data/cbh-source-ledgers/emma-frost-reading-order-identity-correction-v1/source-approval.txt)
+and [Hope Summers](../scripts/data/cbh-source-ledgers/hope-summers-reading-order-identity-correction-v1/source-approval.txt)
+are retained verbatim beside their approved gap-delta plans. Each plan binds its source approval's
+UTF-8 bytes with LF line endings, its relationship approval and its exact predecessor files.
+The reviewer used stronger-model authority, not owner approval.
 
 Both Gala corrections use the existing saved-identity reconciliation table. One unambiguous
 saved placeholder moves to 115803 with its read state, notes, rating, availability override,
