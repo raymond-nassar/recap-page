@@ -15869,7 +15869,7 @@ const SCENARIOS = [
           weight: getComputedStyle(document.querySelector('.rail-toggle-label')).fontWeight,
         }));
         t.check(`${width}px: an open More sheet emphasizes its label`,
-          openWeight.expanded === 'true' && openWeight.weight === '700', JSON.stringify(openWeight));
+          openWeight.expanded === 'true' && openWeight.weight === '600', JSON.stringify(openWeight));
         await page.keyboard.press('Escape');
         await page.waitForFunction(() => !document.querySelector('#more-sheet').open);
       }

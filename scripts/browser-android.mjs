@@ -1930,9 +1930,8 @@ async function categoryLabelReadability(page, label, viewport) {
       check(card.overlaps.length === 0,
         `${label} ${view}: ${category.key}: icon, arrow and text do not overlap ${JSON.stringify(card.overlaps)}`);
       if (viewport.desktop) {
-        check(card.parts[0].transform === 'uppercase'
-          && Math.abs(card.parts[0].tracking - caption * 0.16) < 0.01,
-        `${label} ${view}: ${category.key}: desktop eyebrow treatment retained`);
+        check(card.parts[0].transform === 'none' && !(card.parts[0].tracking > 0),
+          `${label} ${view}: ${category.key}: desktop eyebrow stays in sentence case without tracking`);
       }
     }
     check(new Set(result.cards.map((card) => card.symbol)).size === result.cards.length,
@@ -2410,8 +2409,8 @@ async function readingAccessibility(page, result, id) {
       const dom = domFacts[index];
       assert.ok(dom.termTag === 'DT' && dom.definitionTag === 'DD'
         && dom.key === fact.key && dom.value === fact.value, `${id}: exact original dt/dd pair ${index}`);
-      assert.ok(dom.textTransform === 'uppercase' && dom.renderedKey === fact.key.toUpperCase(),
-        `${id}: only the inherited uppercase presentation may change the label spelling`);
+      assert.ok(dom.textTransform === 'none' && dom.renderedKey === fact.key,
+        `${id}: the label is shown exactly as written, in sentence case`);
       const term = tree.findIndex((entry, at) => at > previous
         && entry.role === 'StaticText' && entry.name === dom.renderedKey);
       if (dom.note) {

@@ -254,6 +254,33 @@ test('the app and its launch page write their theme tags through the one shared 
   assert.doesNotMatch(open, /meta\[name="(?:color-scheme|theme-color)"\]/, 'open.js writes a theme tag of its own again');
 });
 
+// The app UI review found spaced-out capitals on small labels and 700 to 900 weights the strongest
+// remaining tells of a generated look. Artwork keeps its own: the cover fallbacks, the rail initial
+// and the All read cheer are drawn letters, not interface text.
+const ARTWORK_TYPE = new Set([
+  '.ri .init', '.fallback .fs', '.fallback .fn', '.tile .tf .s', '.tile .tf .n', '.row .rf',
+  '.ocard-art .of .ofs', '.rcov-f', '.cover-fallback.cover-fallback::before, .cover-fallback.cover-fallback::after',
+  '.wrapup-cheer',
+]);
+test('interface text is never set in tracked capitals or above weight 600', () => {
+  const offenders = [];
+  for (const file of ['src/styles.css', 'packaging/android/web/mobile.css']) {
+    for (const [, selector, body] of read(file).matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
+      const name = selector.replace(/\/\*[\s\S]*?\*\//g, '').trim().replace(/\s+/g, ' ');
+      if (ARTWORK_TYPE.has(name)) continue;
+      if (/text-transform:\s*uppercase/.test(body)) offenders.push(`${file} ${name}: uppercase`);
+      for (const [, weight] of body.matchAll(/font-weight:\s*(\d+|bold(?:er)?)/g)) {
+        if (!/^\d+$/.test(weight) || Number(weight) > 600) offenders.push(`${file} ${name}: weight ${weight}`);
+      }
+      if (/font-size:\s*var\(--t-caption\)/.test(body) && /letter-spacing:\s*\.\d/.test(body)) {
+        offenders.push(`${file} ${name}: tracked caption`);
+      }
+    }
+  }
+  assert.deepEqual(offenders, []);
+  assert.match(css, /\nh1, h2 \{ letter-spacing: -\.015em; \}/, 'h3 and smaller keep normal tracking');
+});
+
 test('the two light token blocks declare exactly the same tokens', () => {
   // The light palette is written out twice on purpose: once for the explicit override and once
   // inside the prefers-color-scheme query, because the module is deferred and a JS-only
