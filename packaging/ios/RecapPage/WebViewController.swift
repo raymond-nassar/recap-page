@@ -153,6 +153,12 @@ final class WebViewController: UIViewController, WKUIDelegate {
                 injectionTime: .atDocumentStart,
                 forMainFrameOnly: true))
         }
+        if DebugSupport.blanksReadSheetBackground {
+            controller.addUserScript(WKUserScript(
+                source: DebugSupport.readSheetBlankBackgroundScript,
+                injectionTime: .atDocumentStart,
+                forMainFrameOnly: true))
+        }
         #endif
     }
 
@@ -401,6 +407,13 @@ final class WebViewController: UIViewController, WKUIDelegate {
         #if DEBUG
         if DebugSupport.recordsHandOffs {
             DebugSupport.recordLauncherOpened(child)
+        }
+        // The click's rule is in place by now; read the main page back once it has painted.
+        if DebugSupport.blanksReadSheetBackground {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1) { [weak self] in
+                guard let main = self?.webView else { return }
+                DebugSupport.checkReadSheetBackground(in: main, page: "main")
+            }
         }
         #endif
         presentNextReadSheet()
