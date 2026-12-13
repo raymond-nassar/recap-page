@@ -3022,6 +3022,155 @@ export async function selectPreparationGuides(onlyIds, {
   return selected;
 }
 
+export function buildPreparedGuideMapping(guide, seriesById) {
+  const candidateMetadata = [];
+  const sourcePositions = guide.isFrozenPacket
+    ? sourcePositionsForPacket(guide)
+    : guide.rows.map((_, index) => index + 1);
+  const rows = guide.rows.map((sourceRow, index) => {
+    const serviceRow = prepareServiceMappingRow(sourceRow, sourcePositions[index]);
+    if (serviceRow) return serviceRow;
+    const series = Object.values(SERIES).find((entry) =>
+      entry.id === sourceRow.seriesId && entry.title === sourceRow.normalizedSeriesTitle);
+    const body = sourceRow.seriesId == null ? null : seriesById.get(sourceRow.seriesId);
+    const seriesItems = (Array.isArray(body?.items) ? body.items : []).filter((item) =>
+      issueUrl(item.detailUrl));
+    const matches = seriesItems.filter((item) => {
+      if (sourceRow.candidateIssueId != null) return Number(item.id) === sourceRow.candidateIssueId;
+      const metadataIssueNumber = sourceRow.metadataIssueNumber ?? sourceRow.issueNumber;
+      if (metadataIssueNumber == null) return true;
+      return String(item.issueNumber) === metadataIssueNumber;
+    });
+    const candidateSeriesTitle = apiSeriesTitle(body?.series_name);
+    const candidateSeriesYear = apiSeriesYear(body?.series_name);
+    const manualSeriesSelection = (
+      normalizeTitle(candidateSeriesTitle) !== normalizeTitle(sourceRow.normalizedSeriesTitle)
+    );
+    const candidates = matches.map((item) => {
+      const candidateSeriesId = item.seriesId ?? body?.series_id ?? null;
+      return {
+        id: item.id,
+        title: candidateSeriesTitle,
+        issueTitle: item.title,
+        seriesTitle: candidateSeriesTitle,
+        apiSeriesName: body.series_name,
+        seriesId: candidateSeriesId,
+        issueNumber: String(item.issueNumber),
+        seriesYear: candidateSeriesYear,
+        manualSeriesSelection,
+        manualSeriesSelectionApproved: (
+          manualSeriesSelection && sourceRow.manualSeriesSelectionApproved === true
+        ),
+        detailUrl: item.detailUrl,
+        onSaleDate: item.onSaleDate,
+      };
+    });
+    candidateMetadata.push(...candidates);
+
+    return {
+      sourcePosition: sourcePositions[index],
+      sourceIssueReference: sourceRow.sourceIssueReference,
+      sourceRangeReference: sourceRow.sourceRangeReference,
+      ...(sourceRow.sourceGroup == null ? {} : { sourceGroup: sourceRow.sourceGroup }),
+      normalizedSeriesTitle: sourceRow.normalizedSeriesTitle,
+      seriesYear: sourceRow.seriesYear,
+      issueNumber: sourceRow.issueNumber,
+      ...(sourceRow.metadataIssueNumber == null
+        ? {}
+        : { metadataIssueNumber: sourceRow.metadataIssueNumber }),
+      seriesId: sourceRow.seriesId,
+      candidateIssueId: sourceRow.candidateIssueId,
+      manualSeriesSelectionApproved: sourceRow.manualSeriesSelectionApproved,
+      ...(sourceRow.selectionNote == null ? {} : { selectionNote: sourceRow.selectionNote }),
+      resolutionStatus: matches.length === 0 ? 'unmatched' : (matches.length > 1 ? 'ambiguous' : null),
+      candidateIssueIds: candidates.map((candidate) => candidate.id),
+      selectedIssueId: null,
+      marvelIssueUrl: matches.length === 1 ? matches[0].detailUrl : null,
+      resolvedIssueTitle: matches.length === 1 ? resolvedIssueTitle(matches[0], sourceRow) : null,
+      note: `${reviewedSeriesNote(series ?? {
+        id: sourceRow.seriesId,
+        title: sourceRow.normalizedSeriesTitle,
+      }, body?.series_name ?? 'metadata unavailable')}${sourceRow.selectionNote ? ` ${sourceRow.selectionNote}` : ''}`,
+    };
+  });
+
+  const manifestProposal = guide.isFrozenPacket
+    ? guide.proposedManifest
+    : (MANIFEST_PROPOSALS[guide.id] ?? null);
+  const coverRow = manifestProposal?.coverPosition
+    ? rows[manifestProposal.coverPosition - 1]
+    : null;
+  const proposedManifest = guide.isFrozenPacket ? { ...manifestProposal } : (manifestProposal ? {
+    id: guide.id,
+    name: manifestProposal.name,
+    description: manifestProposal.description,
+    type: 'event',
+    depth: 'complete',
+    beginner: false,
+    group: null,
+    groupName: null,
+    variant: null,
+    sourceFile: `${guide.id}.md`,
+    sourcePage: guide.sourceUrl,
+    ...(guide.sourceSection ? { sourceSection: guide.sourceSection } : {}),
+    sourceOrigin: "Compiled for this project from Comic Book Herald's guide",
+    sourceLicense: null,
+    out: `${guide.id.replaceAll('-', '_')}.json`,
+    characters: manifestProposal.characters,
+    keywords: manifestProposal.keywords,
+    expect: rows.length,
+    timeline: guide.proposedTimeline,
+    coverIssueId: coverRow?.candidateIssueIds?.length === 1 ? coverRow.candidateIssueIds[0] : null,
+    coverSourcePosition: manifestProposal.coverPosition,
+    coverSourceReference: coverRow?.sourceIssueReference ?? null,
+  } : {
+    type: 'event',
+    depth: 'complete',
+    beginner: false,
+    group: null,
+    variant: null,
+    timeline: guide.proposedTimeline,
+    coverSourceReference: guide.proposedCoverReference,
+  });
+
+  return {
+    id: guide.id,
+    inventoryId: guide.inventoryId ?? guide.id,
+    ...(guide.packetDigest ? { packetDigest: guide.packetDigest } : {}),
+    sourceUrl: guide.sourceUrl,
+    ...(guide.sourceSection ? { sourceSection: guide.sourceSection } : {}),
+    ...(guide.parentSource ? { parentSource: guide.parentSource } : {}),
+    sourceRetrievedAt: guide.sourceRetrievedAt ?? RETRIEVED_AT,
+    ...(Object.hasOwn(guide, 'sourceContentSha256')
+      ? { sourceContentSha256: guide.sourceContentSha256 }
+      : {}),
+    ...(Object.hasOwn(guide, 'sourceExpansion')
+      ? { sourceExpansion: guide.sourceExpansion }
+      : {}),
+    // Approval compares these with the packet's for every resolution kind, not only service ones.
+    ...(Object.hasOwn(guide, 'sourceGapResolutions')
+      ? { sourceGapResolutions: guide.sourceGapResolutions }
+      : {}),
+    sourceRetrievalStatus: guide.sourceUnavailable ? guide.sourceError : 'retrieved',
+    approvedSourceCount: guide.sourceUnavailable
+      ? null
+      : (guide.approvedSourceCount ?? rows.length),
+    excludedSourceReferences: guide.excludedSourceReferences ?? [],
+    ...(guide.sourceOccurrenceCount == null
+      ? {}
+      : {
+        sourceOccurrenceCount: guide.sourceOccurrenceCount,
+        repeatedSourceReferences: guide.repeatedSourceReferences,
+        excludedSourceRows: guide.excludedSourceRows,
+        ...(guide.sourceGaps == null ? {} : { sourceGaps: guide.sourceGaps }),
+      }),
+    reviewStatus: guide.sourceUnavailable ? 'blocked-source-unavailable' : 'pending-independent-review',
+    proposedManifest,
+    candidateMetadata,
+    rows,
+  };
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const forceApproved = args.includes('--force-approved');
@@ -3091,150 +3240,8 @@ async function main() {
       });
       continue;
     }
-    const candidateMetadata = [];
-    const sourcePositions = guide.isFrozenPacket
-      ? sourcePositionsForPacket(guide)
-      : guide.rows.map((_, index) => index + 1);
-    const rows = guide.rows.map((sourceRow, index) => {
-      const serviceRow = prepareServiceMappingRow(sourceRow, sourcePositions[index]);
-      if (serviceRow) return serviceRow;
-      const series = Object.values(SERIES).find((entry) =>
-        entry.id === sourceRow.seriesId && entry.title === sourceRow.normalizedSeriesTitle);
-      const body = sourceRow.seriesId == null ? null : seriesById.get(sourceRow.seriesId);
-      const seriesItems = (Array.isArray(body?.items) ? body.items : []).filter((item) =>
-        issueUrl(item.detailUrl));
-      const matches = seriesItems.filter((item) => {
-        if (sourceRow.candidateIssueId != null) return Number(item.id) === sourceRow.candidateIssueId;
-        const metadataIssueNumber = sourceRow.metadataIssueNumber ?? sourceRow.issueNumber;
-        if (metadataIssueNumber == null) return true;
-        return String(item.issueNumber) === metadataIssueNumber;
-      });
-      const candidateSeriesTitle = apiSeriesTitle(body?.series_name);
-      const candidateSeriesYear = apiSeriesYear(body?.series_name);
-      const manualSeriesSelection = (
-        normalizeTitle(candidateSeriesTitle) !== normalizeTitle(sourceRow.normalizedSeriesTitle)
-      );
-      const candidates = matches.map((item) => {
-        const candidateSeriesId = item.seriesId ?? body?.series_id ?? null;
-        return {
-          id: item.id,
-          title: candidateSeriesTitle,
-          issueTitle: item.title,
-          seriesTitle: candidateSeriesTitle,
-          apiSeriesName: body.series_name,
-          seriesId: candidateSeriesId,
-          issueNumber: String(item.issueNumber),
-          seriesYear: candidateSeriesYear,
-          manualSeriesSelection,
-          manualSeriesSelectionApproved: (
-            manualSeriesSelection && sourceRow.manualSeriesSelectionApproved === true
-          ),
-          detailUrl: item.detailUrl,
-          onSaleDate: item.onSaleDate,
-        };
-      });
-      candidateMetadata.push(...candidates);
-
-      return {
-        sourcePosition: sourcePositions[index],
-        sourceIssueReference: sourceRow.sourceIssueReference,
-        sourceRangeReference: sourceRow.sourceRangeReference,
-        ...(sourceRow.sourceGroup == null ? {} : { sourceGroup: sourceRow.sourceGroup }),
-        normalizedSeriesTitle: sourceRow.normalizedSeriesTitle,
-        seriesYear: sourceRow.seriesYear,
-        issueNumber: sourceRow.issueNumber,
-        ...(sourceRow.metadataIssueNumber == null
-          ? {}
-          : { metadataIssueNumber: sourceRow.metadataIssueNumber }),
-        seriesId: sourceRow.seriesId,
-        candidateIssueId: sourceRow.candidateIssueId,
-        manualSeriesSelectionApproved: sourceRow.manualSeriesSelectionApproved,
-        resolutionStatus: matches.length === 0 ? 'unmatched' : (matches.length > 1 ? 'ambiguous' : null),
-        candidateIssueIds: candidates.map((candidate) => candidate.id),
-        selectedIssueId: null,
-        marvelIssueUrl: matches.length === 1 ? matches[0].detailUrl : null,
-        resolvedIssueTitle: matches.length === 1 ? resolvedIssueTitle(matches[0], sourceRow) : null,
-        note: `${reviewedSeriesNote(series ?? {
-          id: sourceRow.seriesId,
-          title: sourceRow.normalizedSeriesTitle,
-        }, body?.series_name ?? 'metadata unavailable')}${sourceRow.selectionNote ? ` ${sourceRow.selectionNote}` : ''}`,
-      };
-    });
-
-    const manifestProposal = guide.isFrozenPacket
-      ? guide.proposedManifest
-      : (MANIFEST_PROPOSALS[guide.id] ?? null);
-    const coverRow = manifestProposal?.coverPosition
-      ? rows[manifestProposal.coverPosition - 1]
-      : null;
-    const proposedManifest = guide.isFrozenPacket ? { ...manifestProposal } : (manifestProposal ? {
-      id: guide.id,
-      name: manifestProposal.name,
-      description: manifestProposal.description,
-      type: 'event',
-      depth: 'complete',
-      beginner: false,
-      group: null,
-      groupName: null,
-      variant: null,
-      sourceFile: `${guide.id}.md`,
-      sourcePage: guide.sourceUrl,
-      ...(guide.sourceSection ? { sourceSection: guide.sourceSection } : {}),
-      sourceOrigin: "Compiled for this project from Comic Book Herald's guide",
-      sourceLicense: null,
-      out: `${guide.id.replaceAll('-', '_')}.json`,
-      characters: manifestProposal.characters,
-      keywords: manifestProposal.keywords,
-      expect: rows.length,
-      timeline: guide.proposedTimeline,
-      coverIssueId: coverRow?.candidateIssueIds?.length === 1 ? coverRow.candidateIssueIds[0] : null,
-      coverSourcePosition: manifestProposal.coverPosition,
-      coverSourceReference: coverRow?.sourceIssueReference ?? null,
-    } : {
-      type: 'event',
-      depth: 'complete',
-      beginner: false,
-      group: null,
-      variant: null,
-      timeline: guide.proposedTimeline,
-      coverSourceReference: guide.proposedCoverReference,
-    });
-
-    const mapping = {
-      id: guide.id,
-      inventoryId: guide.inventoryId ?? guide.id,
-      ...(guide.packetDigest ? { packetDigest: guide.packetDigest } : {}),
-      sourceUrl: guide.sourceUrl,
-      ...(guide.sourceSection ? { sourceSection: guide.sourceSection } : {}),
-      ...(guide.parentSource ? { parentSource: guide.parentSource } : {}),
-      sourceRetrievedAt: guide.sourceRetrievedAt ?? RETRIEVED_AT,
-      ...(Object.hasOwn(guide, 'sourceContentSha256')
-        ? { sourceContentSha256: guide.sourceContentSha256 }
-        : {}),
-      ...(Object.hasOwn(guide, 'sourceExpansion')
-        ? { sourceExpansion: guide.sourceExpansion }
-        : {}),
-      ...(guide.sourceGapResolutions?.some((resolution) => resolution.resolutionKind === 'exact-service-issue')
-        ? { sourceGapResolutions: guide.sourceGapResolutions }
-        : {}),
-      sourceRetrievalStatus: guide.sourceUnavailable ? guide.sourceError : 'retrieved',
-      approvedSourceCount: guide.sourceUnavailable
-        ? null
-        : (guide.approvedSourceCount ?? rows.length),
-      excludedSourceReferences: guide.excludedSourceReferences ?? [],
-      ...(guide.sourceOccurrenceCount == null
-        ? {}
-        : {
-          sourceOccurrenceCount: guide.sourceOccurrenceCount,
-          repeatedSourceReferences: guide.repeatedSourceReferences,
-          excludedSourceRows: guide.excludedSourceRows,
-          ...(guide.sourceGaps == null ? {} : { sourceGaps: guide.sourceGaps }),
-        }),
-      reviewStatus: guide.sourceUnavailable ? 'blocked-source-unavailable' : 'pending-independent-review',
-      proposedManifest,
-      candidateMetadata,
-      rows,
-    };
+    const mapping = buildPreparedGuideMapping(guide, seriesById);
+    const { rows } = mapping;
     const hasResolutionBlocker = (
       guide.sourceUnavailable
       || rows.some((row) => row.resolutionStatus === 'unmatched' || row.resolutionStatus === 'ambiguous')
