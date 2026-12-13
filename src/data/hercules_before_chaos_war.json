@@ -1,0 +1,1197 @@
+{
+  "id": "hercules-before-chaos-war",
+  "name": "Hercules before Chaos War",
+  "description": "Hercules and Amadeus Cho face rival gods on the road to Chaos War, ending with Prince of Power. The guide's \"Siege of Olympus Prologue\" is left out until we can confirm which comic it means.",
+  "source": "https://www.comicbookherald.com/hercules-marvel-reading-order/",
+  "sourceOrigin": "Project-curated selection from Comic Book Herald's Hercules guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-13T05:57:17.806Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 31,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 21175,
+      "title": "Incredible Hercules (2008) #117",
+      "number": "117",
+      "url": "https://www.marvel.com/comics/issue/21175/incredible_hercules_2008_117",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2008-05-21T00:00:00+0000",
+      "mu": "2008-05-21T00:00:00+0000",
+      "digitalId": 10580,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/60/51520473d5944",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roger Bonet",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Rafa Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21324,
+      "title": "Incredible Hercules (2008) #118",
+      "number": "118",
+      "url": "https://www.marvel.com/comics/issue/21324/incredible_hercules_2008_118",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2008-06-18T00:00:00+0000",
+      "mu": "2008-06-18T00:00:00+0000",
+      "digitalId": 10581,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/b0/5152048086586",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roger Bonet",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Rafa Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21505,
+      "title": "Incredible Hercules (2008) #119",
+      "number": "119",
+      "url": "https://www.marvel.com/comics/issue/21505/incredible_hercules_2008_119",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2008-07-16T00:00:00+0000",
+      "mu": "2008-07-16T00:00:00+0000",
+      "digitalId": 10582,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/5152048e9e7dc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roger Bonet",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Rafa Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21707,
+      "title": "Incredible Hercules (2008) #120",
+      "number": "120",
+      "url": "https://www.marvel.com/comics/issue/21707/incredible_hercules_2008_120",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2008-08-20T00:00:00+0000",
+      "mu": "2008-08-20T00:00:00+0000",
+      "digitalId": 10583,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/5152049a94911",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Adams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roger Bonet",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Rafa Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Salva Espin",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21935,
+      "title": "Incredible Hercules (2008) #121",
+      "number": "121",
+      "url": "https://www.marvel.com/comics/issue/21935/incredible_hercules_2008_121",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2008-09-17T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 10584,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/5c3777c4cb1ab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Clayton Henry",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Suydam",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22264,
+      "title": "Incredible Hercules (2008) #122",
+      "number": "122",
+      "url": "https://www.marvel.com/comics/issue/22264/incredible_hercules_2008_122",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2008-10-29T00:00:00+0000",
+      "mu": "2008-10-29T00:00:00+0000",
+      "digitalId": 11939,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/5c37877139bab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Salva Espin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Suydam",
+          "role": "penciler"
+        },
+        {
+          "name": "Clayton Henry",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22470,
+      "title": "Incredible Hercules (2008) #123",
+      "number": "123",
+      "url": "https://www.marvel.com/comics/issue/22470/incredible_hercules_2008_123",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2008-11-26T00:00:00+0000",
+      "mu": "2008-11-26T00:00:00+0000",
+      "digitalId": 11940,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/5c3796cc3bcd6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Clayton Henry",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salva Espin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22867,
+      "title": "Incredible Hercules (2008) #124",
+      "number": "124",
+      "url": "https://www.marvel.com/comics/issue/22867/incredible_hercules_2008_124",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2008-12-31T00:00:00+0000",
+      "mu": "2008-12-31T00:00:00+0000",
+      "digitalId": 11941,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/60/5c37a78068948",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bob Layton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clayton Henry",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salva Espin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23079,
+      "title": "Incredible Hercules (2008) #125",
+      "number": "125",
+      "url": "https://www.marvel.com/comics/issue/23079/incredible_hercules_2008_125",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2009-01-28T00:00:00+0000",
+      "mu": "2009-01-28T00:00:00+0000",
+      "digitalId": 12967,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5c37b40f910de",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Clayton Henry",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salva Espin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23570,
+      "title": "Incredible Hercules (2008) #126",
+      "number": "126",
+      "url": "https://www.marvel.com/comics/issue/23570/incredible_hercules_2008_126",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2009-02-25T00:00:00+0000",
+      "mu": "2009-02-25T00:00:00+0000",
+      "digitalId": 12969,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5c37bd25d11b6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Greg Adams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Takeshi Miyazawa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Rodney Buchemi",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23740,
+      "title": "Incredible Hercules (2008) #127",
+      "number": "127",
+      "url": "https://www.marvel.com/comics/issue/23740/incredible_hercules_2008_127",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2009-03-25T00:00:00+0000",
+      "mu": "2009-03-25T00:00:00+0000",
+      "digitalId": 12970,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5c3ca01ef338d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cory Hamscher",
+          "role": "cover artist"
+        },
+        {
+          "name": "David a. Williams",
+          "role": "penciler"
+        },
+        {
+          "name": "Dietrich Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23930,
+      "title": "Incredible Hercules (2008) #128",
+      "number": "128",
+      "url": "https://www.marvel.com/comics/issue/23930/incredible_hercules_2008_128",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2009-04-22T00:00:00+0000",
+      "mu": "2009-04-22T00:00:00+0000",
+      "digitalId": 14103,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/5c3ca6f954486",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Terry Pallot",
+          "role": "cover artist"
+        },
+        {
+          "name": "David a. Williams",
+          "role": "penciler"
+        },
+        {
+          "name": "Dietrich Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24137,
+      "title": "Incredible Hercules (2008) #129",
+      "number": "129",
+      "url": "https://www.marvel.com/comics/issue/24137/incredible_hercules_2008_129",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2009-05-28T00:00:00+0000",
+      "mu": "2010-01-01T00:00:00+0000",
+      "digitalId": 12478,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/70/5c3cb05e0fb3a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Terry Pallot",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25429,
+      "title": "Incredible Hercules (2008) #130",
+      "number": "130",
+      "url": "https://www.marvel.com/comics/issue/25429/incredible_hercules_2008_130",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2009-06-24T00:00:00+0000",
+      "mu": "2009-06-24T00:00:00+0000",
+      "digitalId": 12704,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/b0/5c3cb75accbb3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Terry Pallot",
+          "role": "cover artist"
+        },
+        {
+          "name": "David a. Williams",
+          "role": "penciler"
+        },
+        {
+          "name": "Rodney Buchemi",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25430,
+      "title": "Incredible Hercules (2008) #131",
+      "number": "131",
+      "url": "https://www.marvel.com/comics/issue/25430/incredible_hercules_2008_131",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2009-07-22T00:00:00+0000",
+      "mu": "2009-07-22T00:00:00+0000",
+      "digitalId": 14194,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/f0/59bbfa2c12c7c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gary Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Pallot",
+          "role": "cover artist"
+        },
+        {
+          "name": "David a. Williams",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25431,
+      "title": "Incredible Hercules (2008) #132",
+      "number": "132",
+      "url": "https://www.marvel.com/comics/issue/25431/incredible_hercules_2008_132",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2009-08-12T00:00:00+0000",
+      "mu": "2009-08-12T00:00:00+0000",
+      "digitalId": 16388,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5c3cc6582a6c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nelson Decastro",
+          "role": "cover artist"
+        },
+        {
+          "name": "Reilly Brown",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25433,
+      "title": "Incredible Hercules (2008) #133",
+      "number": "133",
+      "url": "https://www.marvel.com/comics/issue/25433/incredible_hercules_2008_133",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2009-08-26T00:00:00+0000",
+      "mu": "2011-06-17T00:00:00+0000",
+      "digitalId": 16601,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/59bbf934482a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25434,
+      "title": "Incredible Hercules (2008) #134",
+      "number": "134",
+      "url": "https://www.marvel.com/comics/issue/25434/incredible_hercules_2008_134",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2009-09-10T00:00:00+0000",
+      "mu": "2010-11-08T00:00:00+0000",
+      "digitalId": 16439,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/5c3cdee297791",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nelson Decastro",
+          "role": "cover artist"
+        },
+        {
+          "name": "Reilly Brown",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25435,
+      "title": "Incredible Hercules (2008) #135",
+      "number": "135",
+      "url": "https://www.marvel.com/comics/issue/25435/incredible_hercules_2008_135",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2009-09-23T00:00:00+0000",
+      "mu": "2010-11-22T00:00:00+0000",
+      "digitalId": 16587,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/59bbf96046008",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25436,
+      "title": "Incredible Hercules (2008) #136",
+      "number": "136",
+      "url": "https://www.marvel.com/comics/issue/25436/incredible_hercules_2008_136",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2009-10-14T00:00:00+0000",
+      "mu": "2011-02-25T00:00:00+0000",
+      "digitalId": 17014,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/5c38b7e5a6588",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nelson Decastro",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rafael Albuquerque",
+          "role": "cover artist"
+        },
+        {
+          "name": "Reilly Brown",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25437,
+      "title": "Incredible Hercules (2008) #137",
+      "number": "137",
+      "url": "https://www.marvel.com/comics/issue/25437/incredible_hercules_2008_137",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2009-10-28T00:00:00+0000",
+      "mu": "2010-11-25T00:00:00+0000",
+      "digitalId": 17004,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/5c38c16229c76",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rafael Albuquerque",
+          "role": "cover artist"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25438,
+      "title": "Incredible Hercules (2008) #138",
+      "number": "138",
+      "url": "https://www.marvel.com/comics/issue/25438/incredible_hercules_2008_138",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2009-11-25T00:00:00+0000",
+      "mu": "2010-11-30T00:00:00+0000",
+      "digitalId": 14776,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/5c38d4532274a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Adi Granov",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25439,
+      "title": "Incredible Hercules (2008) #139",
+      "number": "139",
+      "url": "https://www.marvel.com/comics/issue/25439/incredible_hercules_2008_139",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2009-12-23T00:00:00+0000",
+      "mu": "2010-12-02T00:00:00+0000",
+      "digitalId": 14777,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/5c38ea94bde99",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Reilly Brown",
+          "role": "penciler"
+        },
+        {
+          "name": "Rodney Buchemi",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25440,
+      "title": "Incredible Hercules (2008) #140",
+      "number": "140",
+      "url": "https://www.marvel.com/comics/issue/25440/incredible_hercules_2008_140",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2010-01-20T00:00:00+0000",
+      "mu": "2010-12-02T00:00:00+0000",
+      "digitalId": 14778,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/30/5c38f64d7fc9b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gabriel Hardman",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 28315,
+      "title": "Incredible Hercules (2008) #141",
+      "number": "141",
+      "url": "https://www.marvel.com/comics/issue/28315/incredible_hercules_2008_141",
+      "seriesId": 3762,
+      "seriesName": "Incredible Hercules (2008 - 2010)",
+      "onSale": "2010-02-17T00:00:00+0000",
+      "mu": "2011-03-04T00:00:00+0000",
+      "digitalId": 14809,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/c0/5c3901c1a4efb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Garner",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30722,
+      "title": "Hercules: Fall of an Avenger (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/30722/hercules_fall_of_an_avenger_2010_1",
+      "seriesId": 9350,
+      "seriesName": "Hercules: Fall of an Avenger (2010)",
+      "onSale": "2010-03-17T00:00:00+0000",
+      "mu": "2010-12-10T00:00:00+0000",
+      "digitalId": 14085,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/a0/5c3cad1cb43cf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jason Paz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ariel Olivetti",
+          "role": "penciler"
+        },
+        {
+          "name": "Reilly Brown",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        },
+        {
+          "name": "Paul Tobin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30723,
+      "title": "Hercules: Fall of an Avenger (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/30723/hercules_fall_of_an_avenger_2010_2",
+      "seriesId": 9350,
+      "seriesName": "Hercules: Fall of an Avenger (2010)",
+      "onSale": "2010-04-21T00:00:00+0000",
+      "mu": "2010-12-24T00:00:00+0000",
+      "digitalId": 14381,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/5c3cb8d0e6a6f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jason Paz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Pallot",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ariel Olivetti",
+          "role": "penciler"
+        },
+        {
+          "name": "Reilly Brown",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        },
+        {
+          "name": "Paul Tobin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32961,
+      "title": "Heroic Age: Prince of Power (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/32961/heroic_age_prince_of_power_2010_1",
+      "seriesId": 9791,
+      "seriesName": "Heroic Age: Prince of Power (2010)",
+      "onSale": "2010-05-12T00:00:00+0000",
+      "mu": "2011-01-10T00:00:00+0000",
+      "digitalId": 14542,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/5aecc236927e8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Isaac Cordova",
+          "role": "penciler"
+        },
+        {
+          "name": "Reilly Brown",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32962,
+      "title": "Heroic Age: Prince of Power (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/32962/heroic_age_prince_of_power_2010_2",
+      "seriesId": 9791,
+      "seriesName": "Heroic Age: Prince of Power (2010)",
+      "onSale": "2010-06-09T00:00:00+0000",
+      "mu": "2011-03-11T00:00:00+0000",
+      "digitalId": 14914,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/5aecc22dc88fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Khoi Pham",
+          "role": "penciler"
+        },
+        {
+          "name": "Reilly Brown",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32965,
+      "title": "Heroic Age: Prince of Power (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/32965/heroic_age_prince_of_power_2010_3",
+      "seriesId": 9791,
+      "seriesName": "Heroic Age: Prince of Power (2010)",
+      "onSale": "2010-07-21T00:00:00+0000",
+      "mu": "2011-06-27T00:00:00+0000",
+      "digitalId": 15251,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/50/5aecc21162232",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Humberto Ramos",
+          "role": "penciler"
+        },
+        {
+          "name": "Reilly Brown",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 32967,
+      "title": "Heroic Age: Prince of Power (2010) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/32967/heroic_age_prince_of_power_2010_4",
+      "seriesId": 9791,
+      "seriesName": "Heroic Age: Prince of Power (2010)",
+      "onSale": "2010-08-25T00:00:00+0000",
+      "mu": "2011-08-08T00:00:00+0000",
+      "digitalId": 15798,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/90/5aecc26e20b42",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Archer",
+          "role": "penciler"
+        },
+        {
+          "name": "Reilly Brown",
+          "role": "penciler"
+        },
+        {
+          "name": "Salva Espin",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

@@ -207,10 +207,20 @@ test('Eternals preserves its frozen human approval and rechecks the complete cur
     expectedOrderIds: [...publicationPeers],
     packetValidation: { provider: OWNER_SOURCE_PROVIDER },
   }));
-  assert.deepEqual(current.comparisons.filter((entry) => entry.relationship !== 'none'),
-    report.comparisons.filter((entry) => entry.relationship !== 'none'),
-    'A new or changed nonempty relationship does not inherit the frozen approval');
-  for (const entry of current.comparisons.filter((comparison) => !publicationPeers.has(comparison.orderId))) {
+  // Eternals before Judgment Day is a later curated lead-up whose own ledger review carries its
+  // partial relationship with this guide, so it does not join the frozen approval.
+  const laterLeadUp = 'eternals-before-judgment-day';
+  const leadUpRow = (await readJson(`scripts/data/curated-source-ledgers/${laterLeadUp}.json`))
+    .relationshipReview.report.comparisons.find((entry) => entry.orderId === id);
+  assert.equal(leadUpRow.relationship, 'partial');
+  assert.deepEqual(current.comparisons.find((entry) => entry.orderId === laterLeadUp).sharedIds,
+    leadUpRow.sharedIds);
+  assert.deepEqual(current.comparisons.filter((entry) => entry.relationship !== 'none'
+    && entry.orderId !== laterLeadUp),
+  report.comparisons.filter((entry) => entry.relationship !== 'none'),
+  'A new or changed nonempty relationship does not inherit the frozen approval');
+  for (const entry of current.comparisons.filter((comparison) => !publicationPeers.has(comparison.orderId)
+    && comparison.orderId !== laterLeadUp)) {
     assert.equal(entry.relationship, 'none');
     assert.equal(entry.sharedCount, 0);
     assert.deepEqual(entry.sharedIds, []);

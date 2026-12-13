@@ -1,0 +1,242 @@
+{
+  "id": "skrulls-before-empyre",
+  "name": "Skrulls before Empyre",
+  "description": "Meet a family of Skrull agents living undercover on Earth, then follow the murder mystery in Incoming! that sets up Empyre.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/empyre-reading-order/",
+  "sourceOrigin": "Project-curated selection from Comic Book Herald's Empyre guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-13T05:44:35.054Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 74557,
+      "title": "Meet the Skrulls (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/74557/meet_the_skrulls_2019_1",
+      "seriesId": 26809,
+      "seriesName": "Meet the Skrulls (2019)",
+      "onSale": "2019-03-06T00:00:00+0000",
+      "mu": "2019-09-09T00:00:00+0000",
+      "digitalId": 50882,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/5c76fa28c9754",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcos Martin",
+          "role": "penciler"
+        },
+        {
+          "name": "Niko Henrichon",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74559,
+      "title": "Meet the Skrulls (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/74559/meet_the_skrulls_2019_2",
+      "seriesId": 26809,
+      "seriesName": "Meet the Skrulls (2019)",
+      "onSale": "2019-03-20T00:00:00+0000",
+      "mu": "2019-09-23T00:00:00+0000",
+      "digitalId": 50883,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/5c88185747fd2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcos Martin",
+          "role": "penciler"
+        },
+        {
+          "name": "Niko Henrichon",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74560,
+      "title": "Meet the Skrulls (2019) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/74560/meet_the_skrulls_2019_3",
+      "seriesId": 26809,
+      "seriesName": "Meet the Skrulls (2019)",
+      "onSale": "2019-04-17T00:00:00+0000",
+      "mu": "2019-10-21T00:00:00+0000",
+      "digitalId": 51091,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/40/5cacf2bce2a11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcos Martin",
+          "role": "penciler"
+        },
+        {
+          "name": "Niko Henrichon",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74561,
+      "title": "Meet the Skrulls (2019) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/74561/meet_the_skrulls_2019_4",
+      "seriesId": 26809,
+      "seriesName": "Meet the Skrulls (2019)",
+      "onSale": "2019-05-01T00:00:00+0000",
+      "mu": "2019-11-04T00:00:00+0000",
+      "digitalId": 51366,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/5cc1fdf865832",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcos Martin",
+          "role": "penciler"
+        },
+        {
+          "name": "Niko Henrichon",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74562,
+      "title": "Meet the Skrulls (2019) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/74562/meet_the_skrulls_2019_5",
+      "seriesId": 26809,
+      "seriesName": "Meet the Skrulls (2019)",
+      "onSale": "2019-06-05T00:00:00+0000",
+      "mu": "2019-12-09T00:00:00+0000",
+      "digitalId": 51683,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/5ced977aa0b4d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcos Martin",
+          "role": "penciler"
+        },
+        {
+          "name": "Niko Henrichon",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 76984,
+      "title": "Incoming! (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/76984/incoming_2019_1",
+      "seriesId": 27620,
+      "seriesName": "Incoming! (2019)",
+      "onSale": "2019-12-26T00:00:00+0000",
+      "mu": "2020-06-29T00:00:00+0000",
+      "digitalId": 53263,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/5df908fde11be",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 96,
+      "creators": [
+        {
+          "name": "Carmen Carnero",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jorge Fornes",
+          "role": "cover artist"
+        },
+        {
+          "name": "Patrick Gleason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rafael Fonteriz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        },
+        {
+          "name": "Eve Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}
