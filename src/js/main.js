@@ -4660,6 +4660,7 @@ const catalogView = createCatalogView({
       stop: $('#catalog-next-stop'),
       progress: $('#catalog-next-progress'),
       go: $('#catalog-next-go'),
+      browse: $('#catalog-next-browse'),
     }),
   },
   getState: () => store.state,

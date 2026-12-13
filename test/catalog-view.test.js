@@ -301,7 +301,7 @@ function catalogHarness({
   const setup = node();
   const next = {
     section: node({ hidden: true, classList: { toggle(name, on) { this[name] = on; } } }),
-    heading: node(), stop: node(), go: node(),
+    heading: node(), stop: node(), go: node(), browse: node({ hidden: true }),
     progress: node({ classList: { toggle(name, on) { this[name] = on; } } }),
   };
   const stopPaints = [];
@@ -430,6 +430,7 @@ test('the Continue bar waits for some reading, names the next stop and its progr
   assert.equal(h.next.progress.classList['is-empty'], false);
   assert.equal(h.next.progress.textContent, '1 of 2 read');
   assert.equal(h.next.go.hidden, false);
+  assert.equal(h.next.browse.hidden, true);
 
   h.setState(savedState([{ id: 'saved-first', catalogId: 'first', itemIds: [1, 2] }], [1, 2]));
   h.view.refreshProgress();
@@ -445,6 +446,7 @@ test('the Continue bar waits for some reading, names the next stop and its progr
   assert.equal(h.next.heading.textContent, 'You have read every stop so far.');
   assert.equal(h.next.stop.hidden, true);
   assert.equal(h.next.go.hidden, true);
+  assert.equal(h.next.browse.hidden, false, 'Browse Reading Lists takes its place once every stop is read');
 });
 
 test('Timeline stops are numbered in the canonical order and say Read or how many are read, and nothing when unstarted', async () => {

@@ -1008,7 +1008,7 @@ test('pills are kept for chips: Visit takes the button shape and a list card sta
     'Visit keeps the blue the owner asked for');
   assert.match(css, /\.yours \.badge \{ justify-self: start; border: 0; border-radius: 0; padding: 0;/);
   const home = read('src/index.html');
-  assert.match(home, /<a href="#\/new-to-comics" class="btn primary" data-view="new-to-comics">/,
+  assert.match(home, /<a href="#\/new-to-comics" class="btn primary" id="home-find-start" data-view="new-to-comics">/,
     'the starting point is one size with Critic\'s Picks beside it');
   assert.doesNotMatch(css, /#home-new-reader \.btn \.gi/, 'no rule draws a divider inside the button');
 });

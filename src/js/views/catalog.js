@@ -323,6 +323,7 @@ export function createCatalogView({
     nodes.heading.textContent = complete ? 'You have read every stop so far.' : 'Your next stop';
     nodes.stop.hidden = complete;
     nodes.go.hidden = complete;
+    if (nodes.browse) nodes.browse.hidden = !complete;
     nodes.progress.hidden = complete;
     if (complete) return;
     nodes.stop.textContent = `Stop ${stop.number} of ${position.total}: ${position.storyName}`;

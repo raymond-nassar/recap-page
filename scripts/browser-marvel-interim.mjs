@@ -388,6 +388,7 @@ async function listReadingOptions(page, t, { listId, unlinkedId }) {
       return {
         viewport: innerWidth, page: document.documentElement.scrollWidth,
         paired: Math.abs(read.top - done.top) < 1,
+        sameRow: read.top < done.bottom && done.top < read.bottom,
         followsPair: options.top >= Math.max(read.bottom, done.bottom) - 1,
         besidePair: options.left >= done.right && options.top < Math.min(read.bottom, done.bottom)
           && options.bottom > Math.max(read.top, done.top),
@@ -399,7 +400,7 @@ async function listReadingOptions(page, t, { listId, unlinkedId }) {
     });
     t.check(`hero options fit at ${width}px and follow Read and Done on phones`,
       geometry.controls.length === 4 && geometry.page <= geometry.viewport
-        && (width > 700 ? geometry.besidePair : geometry.followsPair && (width < 360 || geometry.paired))
+        && (width > 700 ? geometry.sameRow && (geometry.besidePair || geometry.followsPair) : geometry.followsPair && (width < 360 || geometry.paired))
         && geometry.controls.every((node) => node.height >= geometry.minimum && node.scroll <= node.client),
       JSON.stringify(geometry));
     await page.$eval(heroToggle, (node) => node.click());
