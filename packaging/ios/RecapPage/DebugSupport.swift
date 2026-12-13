@@ -12,6 +12,7 @@ enum DebugSupport {
     static let restoreTestSeedKey = "RECAP_IOS_RESTORE_TEST_SEED"
     static let presentationTestSeedKey = "RECAP_IOS_PRESENTATION_TEST_SEED"
     static let readHandoffTestKey = "RECAP_IOS_READ_HANDOFF_TEST"
+    static let readSheetConditionKey = "RECAP_IOS27_READ_SHEET_CONDITION"
     static let recordHandOffsKey = "RECAP_IOS_RECORD_HANDOFFS"
     static let marvelComicsAppOpensKey = "RECAP_IOS_MARVEL_APP_OPENS"
     static let liveCorsCheckKey = "RECAP_IOS_LIVE_CORS_CHECK"
@@ -75,6 +76,44 @@ enum DebugSupport {
     static var readHandoffTestEnabled: Bool {
         environment[readHandoffTestKey] == "1"
     }
+
+    /// Temporary, for the #1446 iPad Read sheet investigation only: hides the app drawn behind the
+    /// sheet, the sheet's decorative mark, or both, so one run can tell which one Apple's
+    /// "Potentially inaccessible text" finding needs. Remove it once that run's evidence is kept.
+    static var readSheetConditionScript: String? {
+        guard let condition = environment[readSheetConditionKey],
+              ["background", "mark", "both"].contains(condition) else { return nil }
+        return readSheetConditionTemplate.replacingOccurrences(of: "__CONDITION__", with: condition)
+    }
+
+    private static let readSheetConditionTemplate = #"""
+    (() => {
+      const condition = '__CONDITION__';
+      const style = (css) => {
+        const add = () => {
+          const element = document.createElement('style');
+          element.textContent = css;
+          (document.head || document.documentElement).append(element);
+        };
+        if (document.documentElement) add();
+        else new MutationObserver((_, observer) => {
+          if (!document.documentElement) return;
+          observer.disconnect();
+          add();
+        }).observe(document, { childList: true });
+      };
+      if (location.pathname === '/open.html') {
+        if (condition === 'mark' || condition === 'both') style('.mark { visibility: hidden !important; }');
+        return;
+      }
+      if (condition !== 'background' && condition !== 'both') return;
+      // Only once the Read test button is pressed, so the layout probe measures the page as usual.
+      document.addEventListener('click', (event) => {
+        if (!event.target?.closest?.('#recap-ios-read-test')) return;
+        style('body, body * { visibility: hidden !important; }');
+      }, true);
+    })();
+    """#
 
     static var recordsHandOffs: Bool {
         environment[recordHandOffsKey] == "1"

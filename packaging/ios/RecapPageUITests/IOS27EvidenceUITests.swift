@@ -50,10 +50,14 @@ final class IOS27EvidenceUITests: XCTestCase {
         // Each section records its own error, so one that cannot finish still leaves the others' evidence.
         // The single-launch sections go first so a spent budget can cost only repeated taps.
         var outcomes: [String: String] = [:]
-        outcomes["home-counter"] = section("home-counter", recordHomeCounter)
-        outcomes["read-sheet-audit"] = section("read-sheet-audit", recordReadSheetAudit)
-        outcomes["modern-timeline"] = section("modern-timeline", recordModernTimelineTargets)
-        outcomes["keyboard"] = section("keyboard", recordKeyboardDismissal)
+        if ProcessInfo.processInfo.environment["RECAP_IOS27_SECTIONS"] == "read-sheet-conditions" {
+            outcomes["read-sheet-conditions"] = section("read-sheet-conditions", recordReadSheetConditions)
+        } else {
+            outcomes["home-counter"] = section("home-counter", recordHomeCounter)
+            outcomes["read-sheet-audit"] = section("read-sheet-audit", recordReadSheetAudit)
+            outcomes["modern-timeline"] = section("modern-timeline", recordModernTimelineTargets)
+            outcomes["keyboard"] = section("keyboard", recordKeyboardDismissal)
+        }
         let environment = ProcessInfo.processInfo.environment
         try record("ios27-evidence", [
             "device": environment["SIMULATOR_DEVICE_NAME"] ?? UIDevice.current.model,
@@ -313,6 +317,56 @@ final class IOS27EvidenceUITests: XCTestCase {
         ])
     }
 
+    // MARK: Temporary, the iPad Read sheet finding under four conditions (#1446 investigation)
+
+    // Run 47370971744's iPad sheet audit found one "Potentially inaccessible text" with no element. The
+    // inset iPad sheet leaves the dimmed app drawn around it, and the sheet draws a decorative mark, so
+    // each condition is a fresh launch: A as before, B with the app behind blanked, C with the mark
+    // hidden, D with both. The app's Debug-only script applies B and C; Release builds have neither.
+    private func recordReadSheetConditions() throws {
+        let conditions: [(name: String, value: String?)] = [
+            ("A-baseline", nil), ("B-background", "background"), ("C-mark", "mark"), ("D-both", "both"),
+        ]
+        var results: [[String: Any]] = []
+        var summary: [[Any]] = []
+        for condition in conditions {
+            var entry: [String: Any] = ["condition": condition.name]
+            do {
+                let app = try launch(readHandoffTest: true, readSheetCondition: condition.value)
+                defer { app.terminate() }
+                _ = try probeResult(of: app)
+                let openRead = app.buttons["Open Read test"]
+                guard openRead.waitForExistence(timeout: 30) else {
+                    throw EvidenceError(description: "the Open Read test button did not appear")
+                }
+                openRead.tap()
+                let close = app.buttons["ios-read-sheet-close"]
+                guard close.waitForExistence(timeout: 30) else {
+                    throw EvidenceError(description: "the Read sheet was not presented")
+                }
+                entry["window"] = frame(app.windows.firstMatch)
+                capture(app, named: "ios27-read-sheet-\(condition.name)")
+                entry["staticTexts"] = descendants(of: try app.snapshot())
+                    .filter { $0.elementType == .staticText }
+                    .prefix(200)
+                    .map { ["label": $0.label, "frame": NSCoder.string(for: $0.frame)] }
+                let full = audit(app, for: .all)
+                entry["fullAudit"] = full
+                entry["elementDetectionAudit"] = audit(app, for: .elementDetection)
+                entry["sheetPresentAfterAudits"] = close.exists
+                let types = ((full["issues"] as? [[String: Any]]) ?? []).compactMap {
+                    $0["type"] as? XCUIAccessibilityAuditType.RawValue
+                }
+                summary.append([condition.name, types, close.exists])
+            } catch {
+                entry["error"] = "\(error)"
+                summary.append([condition.name, "error: \(error)"])
+            }
+            results.append(entry)
+        }
+        try record("ios27-read-sheet-conditions", ["conditions": results], summary: ["conditions": summary])
+    }
+
     private func audit(_ app: XCUIApplication, for types: XCUIAccessibilityAuditType) -> [String: Any] {
         var issues: [[String: Any]] = []
         do {
@@ -337,7 +391,8 @@ final class IOS27EvidenceUITests: XCTestCase {
         category: UIContentSizeCategory = .large,
         route: String = "home",
         readHandoffTest: Bool = false,
-        emptyHomeTest: Bool = false
+        emptyHomeTest: Bool = false,
+        readSheetCondition: String? = nil
     ) throws -> XCUIApplication {
         let elapsed = Date().timeIntervalSince(startedAt)
         guard elapsed + Self.launchReserve <= Self.budget else {
@@ -361,6 +416,9 @@ final class IOS27EvidenceUITests: XCTestCase {
         if readHandoffTest {
             app.launchEnvironment["RECAP_IOS_READ_HANDOFF_TEST"] = "1"
             app.launchEnvironment["RECAP_IOS_RECORD_HANDOFFS"] = "1"
+        }
+        if let readSheetCondition {
+            app.launchEnvironment["RECAP_IOS27_READ_SHEET_CONDITION"] = readSheetCondition
         }
         app.launch()
         return app

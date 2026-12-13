@@ -153,6 +153,12 @@ final class WebViewController: UIViewController, WKUIDelegate {
                 injectionTime: .atDocumentStart,
                 forMainFrameOnly: true))
         }
+        if let condition = DebugSupport.readSheetConditionScript {
+            controller.addUserScript(WKUserScript(
+                source: condition,
+                injectionTime: .atDocumentStart,
+                forMainFrameOnly: true))
+        }
         #endif
     }
 
