@@ -126,6 +126,167 @@ export const deferNext = {
   },
 };
 
+// E2.5 to E2.8: the hero's Skip for now leaves Done's kind of result, whose Undo is recovery code, so
+// it is pressed twice and pressed after another tab's save has landed under it, not only once.
+function skipResult(page) {
+  return page.evaluate(() => {
+    const node = document.querySelector('#done-result');
+    const box = (element) => {
+      const rect = element.getBoundingClientRect();
+      return { left: Math.round(rect.left), right: Math.round(rect.right), height: Math.round(rect.height) };
+    };
+    const buttons = node ? [...node.querySelectorAll('button')] : [];
+    return {
+      text: node?.querySelector('.grow')?.textContent ?? null,
+      under: node?.previousElementSibling?.id ?? null,
+      buttons: buttons.map((button) => ({
+        label: button.textContent, name: button.getAttribute('aria-label'), visible: button.checkVisibility(),
+        box: box(button),
+      })),
+      focus: document.activeElement.id,
+      overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth,
+      width: document.documentElement.clientWidth,
+      said: [...window.__skipSaid],
+    };
+  });
+}
+
+async function skipFromHero(page) {
+  await page.evaluate(() => {
+    window.__skipSaid = [];
+    const announcer = document.querySelector('#announcer');
+    window.__skipObserver?.disconnect();
+    window.__skipObserver = new MutationObserver(() => {
+      if (announcer.textContent) window.__skipSaid.push(announcer.textContent);
+    });
+    window.__skipObserver.observe(announcer, { childList: true, characterData: true, subtree: true });
+    if (!document.querySelector('#hero-more-actions').open) document.querySelector('#hero-more-actions > summary').click();
+    const skip = document.querySelector('#btn-hero-defer');
+    skip.focus();
+    skip.click();
+  });
+  // The announcer writes after a beat and joins messages that arrive within it, so each step waits
+  // for its own message before the next press.
+  await page.waitForFunction(() => window.__skipSaid.length > 0);
+  return skipResult(page);
+}
+
+const pressUndo = (page) => page.evaluate(() => {
+  window.__skipSaid = [];
+  window.__skipUndo ??= document.querySelector('#done-result button');
+  window.__skipUndo.focus();
+  window.__skipUndo.click();
+});
+
+export const deferUndo = {
+  id: 'defer-undo',
+  title: 'Hero Skip for now shows Undo and See skipped comics, and Undo only ever puts back what it skipped',
+  async run(page, t) {
+    await setup(page);
+    const before = await saved(page);
+    const offered = await skipFromHero(page);
+    t.check('1280px: the result names the skipped comic under the hero commands, with both buttons, said once',
+      offered.text === 'Skipped Deferral fixture #1.' && offered.under === 'hero-primary-actions'
+      && offered.buttons.length === 2
+      && offered.buttons[0].label === 'Undo' && offered.buttons[0].name === 'Undo, put Deferral fixture #1 back in line'
+      && offered.buttons[1].label === 'See skipped comics' && offered.buttons[1].name === null
+      && offered.buttons.every((button) => button.visible && button.box.height >= 44)
+      && offered.focus === 'btn-hero-defer' && !offered.overflow
+      && offered.said.join('|') === 'Skipped Deferral fixture #1.', JSON.stringify(offered));
+
+    await pressUndo(page);
+    await page.waitForFunction(() => window.__skipSaid.length > 0);
+    const undone = await skipResult(page);
+    const after = await saved(page);
+    t.check('Undo puts the comic back up next through the saved list and says so',
+      await page.$eval('#hero-title', (e) => e.textContent.endsWith('#1'))
+      && after.lists.defer.deferredIssueIds.length === 0
+      && after.lists.defer.itemIds.join() === before.lists.defer.itemIds.join()
+      && JSON.stringify(after.read) === JSON.stringify(before.read)
+      && undone.text === 'Put Deferral fixture #1 back in line.' && undone.buttons.length === 0
+      && undone.said.join('|') === 'Put Deferral fixture #1 back in line.', JSON.stringify(undone));
+
+    const settled = await raw(page);
+    await pressUndo(page);
+    // Longer than the announcer's beat, so anything a stale press said would have been written.
+    await new Promise((resolve) => { setTimeout(resolve, 1500); });
+    const twice = await skipResult(page);
+    t.check('A second press of the same Undo writes and says nothing',
+      await raw(page) === settled && twice.text === undone.text && twice.said.length === 0,
+      JSON.stringify(twice));
+
+    await page.evaluate(() => { window.__skipUndo = null; });
+    await skipFromHero(page);
+    // Another tab's save that this tab has not yet heard about: the same document cannot receive its
+    // own storage event, which is exactly the window in which a press can race the other tab.
+    const foreign = await page.evaluate((key, issueId) => {
+      const state = JSON.parse(localStorage.getItem(key));
+      state.read[issueId] = 829;
+      state.writeToken = 'defer-undo-foreign';
+      localStorage.setItem(key, JSON.stringify(state));
+      return localStorage.getItem(key);
+    }, KEY, ids[2]);
+    await pressUndo(page);
+    const refused = await skipResult(page);
+    t.check('Undo after another tab changed the list refuses and keeps the other tab\'s save',
+      await raw(page) === foreign
+      && refused.text === 'Undo is no longer available because the Reading List changed.'
+      && refused.buttons.length === 0 && (await saved(page)).lists.defer.deferredIssueIds.join() === String(ids[0]),
+      JSON.stringify(refused));
+
+    await page.evaluate(() => { window.__skipUndo = null; });
+    await page.setViewport({ width: 390, height: 900 });
+    await page.goto('about:blank');
+    await page.goto(`${page.__origin}/#/read/defer`, { waitUntil: 'load' });
+    await page.waitForSelector('#view-read:not([hidden])');
+    const phone = await skipFromHero(page);
+    t.check('390px: both buttons are visible, full height and inside the page, which does not overflow',
+      phone.text === 'Skipped Deferral fixture #2.' && phone.buttons.length === 2
+      && phone.buttons.every((button) => button.visible && button.box.height >= 44
+        && button.box.left >= 0 && button.box.right <= phone.width)
+      && !phone.overflow, JSON.stringify(phone));
+
+    await deferredReviewFromResult(page, t);
+  },
+};
+
+async function deferredReviewFromResult(page, t) {
+  const history = await page.evaluate(() => window.history.length);
+  await page.evaluate(() => [...document.querySelectorAll('#done-result button')]
+    .find((button) => button.textContent === 'See skipped comics').click());
+  await page.waitForFunction(() => document.querySelector('#full').open
+    && document.querySelector('input[name="filter"][value="deferred"]').checked);
+  const review = await page.evaluate(() => ({
+    history: window.history.length, hash: location.hash, result: !!document.querySelector('#done-result'),
+    keys: [...document.querySelectorAll('#rows [data-act="read"]')].map((e) => Number(e.dataset.key)),
+    focus: document.activeElement.matches('input[name="filter"][value="deferred"]')
+      && document.activeElement.checkVisibility(),
+  }));
+  t.check('See skipped comics opens the skipped review with focus on its filter and retires the result',
+    review.history === history + 1 && review.focus && !review.result
+    && review.hash.includes('filter=deferred') && review.keys.join() === `${ids[0]},${ids[1]}`,
+    JSON.stringify(review));
+}
+
+export const deferUndoMutations = [
+  {
+    id: 'defer-undo-kept-after-foreign-save', breaks: 'defer-undo',
+    why: 'a save refused because another tab changed the list is treated as a retryable failure, so Undo stays offered',
+    rewriteReading: (source) => source.replace(
+      '} else if (!ok && doneContextHolds(result.context)) {',
+      '} else if (!ok) {',
+    ),
+  },
+  {
+    id: 'defer-undo-offered-twice', breaks: 'defer-undo',
+    why: 'Undo stays offered after it succeeds, so a second press of the same button acts again',
+    rewriteReading: (source) => source.replace(
+      'Object.assign(result, { offered: false, context: doneContext(listId, result.issueId, getState(), result.surface) });',
+      'Object.assign(result, { context: doneContext(listId, result.issueId, getState(), result.surface) });',
+    ),
+  },
+];
+
 export const deferLifecycle = {
   id: 'defer-lifecycle',
   title: 'Deferral removal Undo merges only the removed member and copies stay independent',

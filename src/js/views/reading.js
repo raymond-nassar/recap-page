@@ -614,7 +614,12 @@ export function createReadingView({
       const id = activeListId();
       if (isCompleted(getState(), id)) return;
       const issue = upNext(getState(), id);
-      if (issue) changeDeferral(id, issue.issueId, true, { hero: true });
+      if (!issue) return;
+      // One result stands at a time, and this save would withdraw an earlier Done or Skip offer
+      // anyway, so it ends before the write rather than on the repaint the write causes.
+      retireDoneResult();
+      const scrollContext = doneScrollContext('hero');
+      if (changeDeferral(id, issue.issueId, true, { hero: true }).changed) offerSkipUndo(id, issue.issueId, scrollContext);
     });
     $('#btn-review-deferred').addEventListener('click', openDeferred);
   }
@@ -1665,21 +1670,31 @@ export function createReadingView({
     (radio ?? $('#full > summary')).focus();
   }
 
-  function changeDeferral(listId, issueId, value, { hero = false } = {}) {
+  // Skip's Undo comes through here too, so putting a comic back is one path whichever control asks.
+  // Its guard is checked inside the transaction, against the state the write would replace, and a
+  // guard that fails writes and says nothing, leaving the refusal to the caller that set it.
+  function changeDeferral(listId, issueId, value, { hero = false, guard = null, focus = true } = {}) {
     let changed = false;
+    let guarded = false;
     const { ok, state } = updateState((current) => {
+      if (guard && !guard(current)) {
+        guarded = true;
+        return current;
+      }
       const next = setDeferred(current, listId, issueId, value);
       changed = next !== current;
       return next;
     });
+    if (guarded) return { ok, changed: false, guarded, state };
     if (!ok || !changed) {
       announce(ok ? 'That comic changed, so nothing new was saved.'
         : 'That change could not be saved.');
-      return;
+      return { ok, changed: false, guarded, state };
     }
     const title = state.issues[issueId]?.title ?? `Issue ${issueId}`;
     announce(value ? `Skipped ${title}.`
       : `Put ${title} back in line.`);
+    if (!focus) return { ok, changed, guarded, state };
     if (hero) {
       const target = upNext(state, listId) ? '#btn-hero-defer'
         : listReadingProgress(state, listId).deferred ? '#all-deferred-h' : '#list-wrap-up-h';
@@ -1692,6 +1707,7 @@ export function createReadingView({
     } else if (document.activeElement?.dataset?.act === 'defer') {
       focusRemovalTarget(document.activeElement, { avoidFilters: true });
     }
+    return { ok, changed, guarded, state };
   }
 
   // ---------------------------------------------------------------- Done's result and Undo
@@ -1814,6 +1830,76 @@ export function createReadingView({
     return 'Undo is available.';
   }
 
+  // Skip for now on the hero moved the comic out of the way with nothing on screen to say where it
+  // went, and the way back was the skipped filter in the full Reading List. Its result is Done's,
+  // with the same context rules, placement, expiry and withdrawal, because what Undo must find
+  // unchanged is the same: the list's order, its skipped set, the comic's read mark and the queue.
+  // Only the hero offers it; a row's Skip already sits beside its own Put back in line.
+  function offerSkipUndo(listId, issueId, scrollContext) {
+    const title = getState().issues[issueId]?.title ?? `Issue ${issueId}`;
+    const result = { kind: 'skip', issueId, title, offered: true, surface: 'hero' };
+    result.context = doneContext(listId, issueId, getState(), 'hero');
+    if (!doneResultHolds(result) || !paintDoneResult(result, `Skipped ${title}.`, 'ok', 'Undo')) return;
+    revealCoveredDone(result, scrollContext);
+  }
+
+  function doneResultButtons(result, label) {
+    if (result.kind !== 'skip') {
+      return [el('button', {
+        type: 'button', class: 'quiet', 'aria-label': labelledName(label, `mark ${result.title} unread`),
+        onclick: () => undoDone(result),
+      }, label)];
+    }
+    return [
+      el('button', {
+        type: 'button', class: 'quiet', 'aria-label': `Undo, put ${result.title} back in line`,
+        onclick: () => undoSkip(result),
+      }, label),
+      el('button', { type: 'button', class: 'quiet', onclick: openDeferred }, 'See skipped comics'),
+    ];
+  }
+
+  // Where focus goes when Skip's result is replaced or withdrawn under it: Skip itself while its
+  // disclosure is open, as Done's result hands focus to Done, and otherwise wherever Done's would.
+  function focusResultLanding(result) {
+    if (result.kind === 'skip' && !$('#hero').hidden && $('#hero-more-actions')?.open) {
+      $('#btn-hero-defer').focus({ preventScroll: true });
+    } else {
+      focusDoneLanding(result.surface);
+    }
+  }
+
+  // Undo goes through the same deferral path as Put back in line, guarded inside its transaction by
+  // the context the offer was made against, so another tab's save or an edit the withdrawal missed
+  // refuses rather than writes. A pressed Undo that is no longer offered says nothing: the button
+  // is gone, and the only approved words for this case are the refusal's, which would be untrue.
+  function undoSkip(result) {
+    if (doneResult !== result || !result.offered) return;
+    const { listId } = result.context;
+    const focused = result.node?.contains(document.activeElement);
+    let outcome;
+    result.settling = true;
+    try {
+      outcome = changeDeferral(listId, result.issueId, false, {
+        guard: (current) => doneContextHolds(result.context, current), focus: false,
+      });
+    } finally {
+      result.settling = false;
+    }
+    const { ok, changed, state } = outcome;
+    if (ok && changed && state === getState() && !isDeferred(state, listId, result.issueId)) {
+      Object.assign(result, { offered: false, context: doneContext(listId, result.issueId, getState(), result.surface) });
+      paintDoneResult(result, `Put ${result.title} back in line.`, 'ok');
+      focusResultLanding(result);
+    } else if (!ok && doneContextHolds(result.context)) {
+      // The deferral path has said the save failed and the rollback left the comic skipped, so the
+      // same offer stands for another try. A repaint during the attempt can have moved focus off it.
+      if (focused && doneResult === result && !result.node.contains(document.activeElement)) result.button?.focus();
+    } else {
+      refuseDoneUndo(result, ok);
+    }
+  }
+
   // One paragraph in the shared notice pattern. A later phase replaces it where it stands, so a
   // second click of Undo lands on the confirmation rather than on whatever would move up into its
   // place, unless the hero or end state it stood in has since been hidden.
@@ -1824,16 +1910,13 @@ export function createReadingView({
       if (doneResult === result) retireDoneResult();
       return false;
     }
-    const button = label ? el('button', {
-      type: 'button', class: 'quiet', 'aria-label': labelledName(label, `mark ${result.title} unread`),
-      onclick: () => undoDone(result),
-    }, label) : null;
+    const buttons = label ? doneResultButtons(result, label) : [];
     // Every phase is the confirmation, or the failure, of a change to saved progress, so no hint may
     // sit over it (#855): tooltips.js keeps hints clear of content marked this way.
     const node = el('p', {
-      id: 'done-result', class: `notice notice-${kind}${button ? ' notice-act' : ''}`, dataset: { keepUncovered: '' },
+      id: 'done-result', class: `notice notice-${kind}${buttons.length ? ' notice-act' : ''}`, dataset: { keepUncovered: '' },
     }, [
-      el('span', { class: 'grow', text: msg }), ...(button ? [button] : []),
+      el('span', { class: 'grow', text: msg }), ...buttons,
     ]);
     node.addEventListener('pointerenter', () => holdDoneResult(result, 'pointer', true));
     node.addEventListener('pointerleave', () => holdDoneResult(result, 'pointer', false));
@@ -1848,7 +1931,7 @@ export function createReadingView({
       result.node?.remove();
       anchor.after(node);
     }
-    Object.assign(result, { node, button, holds: new Set() });
+    Object.assign(result, { node, button: buttons[0] ?? null, holds: new Set() });
     doneResult = result;
     scheduleDoneRetire(result);
     return true;
@@ -1886,7 +1969,7 @@ export function createReadingView({
   function withdrawDoneResult(result) {
     const focused = result.node?.contains(document.activeElement);
     retireDoneResult();
-    if (focused) focusDoneLanding(result.surface);
+    if (focused) focusResultLanding(result);
   }
 
   // The Done that was pressed, which always shows a comic again after a successful Undo, and
@@ -1942,10 +2025,11 @@ export function createReadingView({
   // reached by another tab's save landing under the press or by a press the withdrawal missed.
   function refuseDoneUndo(result, speak) {
     const focused = result.node?.contains(document.activeElement);
-    const message = `Undo is no longer available because the Reading List changed. You can still mark ${result.title} unread in the full Reading List.`;
+    const message = result.kind === 'skip' ? 'Undo is no longer available because the Reading List changed.'
+      : `Undo is no longer available because the Reading List changed. You can still mark ${result.title} unread in the full Reading List.`;
     Object.assign(result, { offered: false, context: null });
     paintDoneResult(result, message, 'warn');
-    if (focused) focusDoneLanding(result.surface);
+    if (focused) focusResultLanding(result);
     if (speak) announce(message);
   }
 

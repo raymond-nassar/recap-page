@@ -3165,6 +3165,8 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 #done-result { display: block; margin: var(--space-5) 0 0; }
 #done-result .grow { margin-inline-end: var(--space-5); }
 #done-result button { vertical-align: middle; }
+/* Skip's result offers Undo and See skipped comics side by side. */
+#done-result button + button { margin-inline-start: var(--space-5); }
 .empty-state #done-result { margin: 0 auto var(--space-5); text-align: start; }
 
 .completion-wrapup { margin-block: var(--space-6); overflow-wrap: anywhere; }
