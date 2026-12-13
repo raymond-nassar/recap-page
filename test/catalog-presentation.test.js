@@ -559,6 +559,7 @@ test('compact source names credit the site in plain words, never a web address',
     ['https://comicbookreadingorders.com/marvel/events/guide/', 'Comic Book Reading Orders'],
     ['https://www.comicbookreadingorders.com/guide/', 'Comic Book Reading Orders'],
     ['https://github.com/emreparker/marvel-comics/blob/main/data/hickman_full.md', 'GitHub'],
+    ['https://github.com/raymond-nassar/recap-page/issues/303', 'Recap Page'],
     ['https://www.reddit.com/r/xmen/comments/abc/nightcrawler/', 'Reddit'],
     ['https://www.overdrive.com/collections/marvel', 'OverDrive'],
     ['https://en.wikipedia.org/wiki/House_of_M', 'Wikipedia'],
@@ -573,10 +574,17 @@ test('compact source names credit the site in plain words, never a web address',
 });
 
 // The app's own repository is not an outside source, so a card drops a line that credits only it; the
-// guide's Preview and list page still name it, and any outside credit or picks site keeps the line.
+// guide's Preview and list page still name it, and any outside credit or picks site keeps the line. A
+// credit linking the owner's intake Issue names who chose the guide, so it stays (coordinator ruling
+// on P4, 2026-12-13: 155 of the 156 cards first matched were of that kind).
 test('a card leaves out a source line that credits only Recap Page itself', () => {
-  const own = 'https://github.com/raymond-nassar/recap-page/issues/303';
+  const own = 'https://github.com/raymond-nassar/recap-page/blob/main/src/data/orders/example.md';
   assert.equal(presentation.attributionLine({ source: own }, { compact: true }), null);
+  for (const intake of ['https://github.com/raymond-nassar/recap-page/issues/303',
+    'https://github.com/raymond-nassar/recap-page/issues/898#issuecomment-6422672109']) {
+    assert.equal(creditsOnlyOwnSite({ source: intake }), false, intake);
+    assert.equal(text(presentation.attributionLine({ source: intake }, { compact: true })), 'Source: Recap Page', intake);
+  }
   assert.equal(text(presentation.attributionLine({ source: own, sourceOrigin: 'Selected by the Recap Page team' })),
     'Source: Selected by the Recap Page team');
   const card = presentation.catalogCard({ key: 'own', lists: [{ ...list, source: own }] });
@@ -700,11 +708,7 @@ test('expanded MCU guides render the team credit without changing source links o
     assert.ok(text(full).includes(`Snapshot taken ${updatedLabel(card)}`), id);
     const renderedCard = presentation.catalogCard({ key: `list:${id}`, lists: [card] });
     const compact = descendants(renderedCard).find((node) => node.class === 'result-meta result-source');
-    if (href !== herald) {
-      assert.equal(compact, undefined, `${id} card credits only Recap Page, so it carries no source line`);
-      continue;
-    }
-    assert.equal(text(compact), 'Source: Comic Book Herald', id);
+    assert.equal(text(compact), `Source: ${href === herald ? 'Comic Book Herald' : 'Recap Page'}`, id);
     assert.equal(descendants(compact).find((node) => node.tag === 'a').href, href, id);
   }
 });
