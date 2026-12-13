@@ -323,9 +323,12 @@ export function createCatalogView({
     nodes.heading.textContent = complete ? 'You have read every stop so far.' : 'Your next stop';
     nodes.stop.hidden = complete;
     nodes.go.hidden = complete;
-    nodes.progress.hidden = complete || !(stop.read > 0);
+    nodes.progress.hidden = complete;
     if (complete) return;
     nodes.stop.textContent = `Stop ${stop.number} of ${position.total}: ${position.storyName}`;
+    // The line keeps its place while empty, so progress changing in another tab never shifts the
+    // stops below the bar; measured here it moved the page by one line (22 pixels) otherwise.
+    nodes.progress.classList.toggle('is-empty', !(stop.read > 0));
     nodes.progress.textContent = `${stop.read} of ${stop.total} read`;
   }
 

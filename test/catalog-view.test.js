@@ -301,7 +301,8 @@ function catalogHarness({
   const setup = node();
   const next = {
     section: node({ hidden: true, classList: { toggle(name, on) { this[name] = on; } } }),
-    heading: node(), stop: node(), progress: node(), go: node(),
+    heading: node(), stop: node(), go: node(),
+    progress: node({ classList: { toggle(name, on) { this[name] = on; } } }),
   };
   const stopPaints = [];
   let currentState = savedState();
@@ -426,13 +427,15 @@ test('the Continue bar waits for some reading, names the next stop and its progr
   assert.equal(h.next.heading.textContent, 'Your next stop');
   assert.equal(h.next.stop.textContent, 'Stop 1 of 13: First');
   assert.equal(h.next.progress.hidden, false);
+  assert.equal(h.next.progress.classList['is-empty'], false);
   assert.equal(h.next.progress.textContent, '1 of 2 read');
   assert.equal(h.next.go.hidden, false);
 
   h.setState(savedState([{ id: 'saved-first', catalogId: 'first', itemIds: [1, 2] }], [1, 2]));
   h.view.refreshProgress();
   assert.equal(h.next.stop.textContent, 'Stop 2 of 13: Second');
-  assert.equal(h.next.progress.hidden, true, 'nothing read in the next stop yet');
+  assert.equal(h.next.progress.hidden, false, 'the line keeps its place so the stops below never shift');
+  assert.equal(h.next.progress.classList['is-empty'], true, 'nothing read in the next stop yet');
 
   h.setState(savedState(allTimelineIds.map((id, index) => ({ id: `saved-${id}`, catalogId: id, itemIds: [index + 1] })),
     allTimelineIds.map((_, index) => index + 1)));

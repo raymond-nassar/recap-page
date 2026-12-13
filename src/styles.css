@@ -3070,6 +3070,7 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
 .timeline-next.is-complete h2 { font-size: var(--t-body); color: var(--text); }
 .timeline-next-stop { grid-column: 1; margin: 0; font-size: var(--t-body-lg); font-weight: 600; overflow-wrap: anywhere; }
 .timeline-next-progress { grid-column: 1; margin: 0; color: var(--muted); font-size: var(--t-body); }
+.timeline-next-progress.is-empty { visibility: hidden; }
 .timeline-next .btn { grid-column: 2; grid-row: 1 / span 3; min-height: var(--target); justify-content: center; }
 @media (max-width: 700px) {
   .timeline-next { grid-template-columns: minmax(0, 1fr); }
