@@ -25,7 +25,7 @@ version: 2
 #                     manifest. Android's Play services dependency is a recorded exception.
 #
 # `npm audit` reported 0 vulnerabilities over the 90 packages it counted when this was written,
-# so none of the three rows is deferring a backlog that already exists.
+# so none of the original entries deferred an existing advisory.
 #
 # There is no `open-pull-requests-limit` here, and its absence is deliberate rather than an
 # omission. It caps version updates only, security pull requests are exempt from it by
@@ -81,6 +81,21 @@ updates:
         patterns:
           - "*"
       android-build-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+
+  # Browser proofs install from this separate lockfile, not the root npm tooling graph.
+  - package-ecosystem: npm
+    directory: /.github/browser-proof
+    schedule:
+      interval: weekly
+      day: monday
+    groups:
+      browser-proof:
+        patterns:
+          - "*"
+      browser-proof-security:
         applies-to: security-updates
         patterns:
           - "*"
