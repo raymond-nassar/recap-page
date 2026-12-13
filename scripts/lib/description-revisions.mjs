@@ -341,8 +341,10 @@ export const spotlightDescriptionLayer = createDescriptionLayer(readRecord('spot
 export const retiredServiceDescriptionLayer = createDescriptionLayer(readRecord('retired-service-description-layer.json'));
 export const resolvedPlaceholderDescriptionLayer =
   createDescriptionLayer(readRecord('resolved-placeholder-description-layer.json'));
+// #1815 replaced the King in Black note that Venom chapters were left out once they were added.
+export const eventChapterDescriptionLayer = createDescriptionLayer(readRecord('event-chapter-description-layer.json'));
 // Newest first. These layers own disjoint lists written over the base record's latest copy.
-const latestLayers = [resolvedPlaceholderDescriptionLayer, retiredServiceDescriptionLayer];
+const latestLayers = [eventChapterDescriptionLayer, resolvedPlaceholderDescriptionLayer, retiredServiceDescriptionLayer];
 const undoLatestEntry = (entry) => latestLayers.reduce((value, layer) => layer.undoEntry(value), entry);
 const redoLatestEntry = (entry) => latestLayers.reduceRight((value, layer) => layer.redoEntry(value), entry);
 const undoLatestManifest = (manifest) => latestLayers.reduce((value, layer) => layer.undoManifest(value), manifest);

@@ -1,13 +1,14 @@
 {
   "id": "king-in-black",
   "name": "King in Black",
-  "description": "Knull brings the symbiote god-war to Earth in King in Black, the event from 2020 to 2021. The main series runs in publication order with branded tie-ins for Namor, Thunderbolts, Black Panther, Captain America, Ghost Rider and more. Chapters in unbranded titles such as Venom are not included.",
+  "description": "Knull brings the symbiote god-war to Earth in King in Black, the event from 2020 to 2021. Read the main story alongside Venom and related comics starring Namor, Thunderbolts, Black Panther, Captain America, Ghost Rider and others.",
   "source": null,
   "sourceOrigin": "Assembled from Marvel series metadata (publication order)",
   "sourceLicense": null,
-  "generatedAt": "2026-08-05T06:45:31.621Z",
+  "generatedAt": "2026-12-13T10:23:29.094Z",
   "apiBase": "https://marvel.emreparker.com/v1",
-  "count": 38,
+  "count": 43,
+  "collections": 0,
   "placeholders": 0,
   "unresolved": [],
   "items": [
@@ -65,6 +66,33 @@
         },
         {
           "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85648,
+      "title": "Venom (2018) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/85648/venom_2018_31",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-12-09T00:00:00+0000",
+      "mu": "2021-03-15T00:00:00+0000",
+      "digitalId": 55836,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/f0/5fcaaf90a6cad",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
           "role": "penciler"
         },
         {
@@ -189,6 +217,33 @@
         },
         {
           "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89764,
+      "title": "Venom (2018) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/89764/venom_2018_32",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2021-01-06T00:00:00+0000",
+      "mu": "2021-04-12T00:00:00+0000",
+      "digitalId": 56054,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/5ff32d39dc738",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
           "role": "penciler"
         },
         {
@@ -671,6 +726,33 @@
       ]
     },
     {
+      "issueId": 89765,
+      "title": "Venom (2018) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/89765/venom_2018_33",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2021-02-03T00:00:00+0000",
+      "mu": "2021-05-10T00:00:00+0000",
+      "digitalId": 56184,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/6009e1e73cf39",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
       "issueId": 85652,
       "title": "King in Black (2020) #4",
       "number": "4",
@@ -701,6 +783,33 @@
         },
         {
           "name": "PEACH MOMOKO",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89766,
+      "title": "Venom (2018) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/89766/venom_2018_34",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2021-04-07T00:00:00+0000",
+      "mu": "2021-07-12T00:00:00+0000",
+      "digitalId": 56429,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/6066107933daa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
           "role": "writer"
         }
       ]
@@ -1245,6 +1354,69 @@
         },
         {
           "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89767,
+      "title": "Venom (2018) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/89767/venom_2018_35",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2021-06-16T00:00:00+0000",
+      "mu": "2021-09-20T00:00:00+0000",
+      "digitalId": 56529,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/60cd0f5d4423a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 96,
+      "creators": [
+        {
+          "name": "Danilo S. Beyruth",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gerardo Sandoval",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Nava",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        },
+        {
+          "name": "Phillip Kennedy Johnson",
           "role": "writer"
         }
       ]

@@ -4733,10 +4733,12 @@ position 3, is left out by the owner's choice of contents.
 
 Venom (2018) #16 and Web of Venom: Funeral Pyre #1, positions 19 and 20 of the Absolute Carnage road,
 are not in the Venom lead-up. The owner approved adding them to the start of the Absolute Carnage
-list, and Venom (2018) #31 to #35 to King in Black. Both event changes are tracked in
-[#1815](https://github.com/raymond-nassar/recap-page/issues/1815). They are held there for their
-independent reviews and, for Venom #35, for a source placement: neither the King in Black checklist
-nor section VIII of the Venom guide places that issue.
+list, tracked in [#1815](https://github.com/raymond-nassar/recap-page/issues/1815) and held there for
+its independent review. Venom (2018) #31 to #34 are in King in Black, each beside the main-series
+issue the King in Black checklist reads it with. Neither that checklist nor section VIII of the Venom
+guide places Venom #35, so it comes last, where
+[Comic Book Reading Orders' King in Black order](https://comicbookreadingorders.com/marvel/events/king-in-black-reading-order/),
+retrieved 2026-12-12, reads it. That placement has a single source.
 
 Position 38 of the Hercules section is printed as "Siege Of Olympus Prologue". The metadata provider
 has no comic by that name. An authorized Grand Comics Database lookup on 2026-12-12 found no series by

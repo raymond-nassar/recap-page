@@ -9,6 +9,7 @@ import { mappedTrackingId } from '../scripts/lib/cbh-service-identity.mjs';
 import { retiredServiceDescriptionLayer, spotlightDescriptionLayer } from '../scripts/lib/description-revisions.mjs';
 import { loadLibrarySnapshot } from '../scripts/report-order-overlap.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
+import { beforeVenomChaptersManifest, beforeVenomChaptersOrders } from './helpers/venom-chapters-history.mjs';
 import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from './helpers/deadpool-additions-history.mjs';
 import {
   beforePublishedCorrectionManifest, beforePublishedCorrectionManifestEntry, beforePublishedCorrectionOrders,
@@ -80,8 +81,8 @@ test('all 5746 source, visible-child and peer relationships retain the actual in
   const snapshot = await loadLibrarySnapshot();
   const library = {
     ...snapshot,
-    manifest: beforeDeadpoolAdditionsManifest(beforePublishedCorrectionManifest(snapshot.manifest)),
-    orderIssueIds: beforeDeadpoolAdditionsOrders(beforePublishedCorrectionOrders(snapshot.orderIssueIds)),
+    manifest: beforeDeadpoolAdditionsManifest(beforePublishedCorrectionManifest(beforeVenomChaptersManifest(snapshot.manifest))),
+    orderIssueIds: beforeDeadpoolAdditionsOrders(beforePublishedCorrectionOrders(beforeVenomChaptersOrders(snapshot.orderIssueIds))),
   };
   library.manifest = depthRevisions.undoManifest(
     spotlightDescriptionLayer.undoManifest(retiredServiceDescriptionLayer.undoManifest(library.manifest)));

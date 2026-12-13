@@ -11,6 +11,7 @@ import { descriptionManifestAtReview } from './helpers/reading-list-correction-h
 import {
   historicalReadingChoiceCatalogEntry, historicalSpiderManSelectionLibraryDigest,
 } from './helpers/reading-choice-history.mjs';
+import { beforeVenomChaptersManifest, beforeVenomChaptersOrders } from './helpers/venom-chapters-history.mjs';
 import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from './helpers/deadpool-additions-history.mjs';
 import {
   beforePublishedCorrectionManifest, beforePublishedCorrectionOrders,
@@ -114,8 +115,8 @@ test('historical review reconstruction preserves other changes and current appro
   const snapshot = await loadLibrarySnapshot();
   const library = {
     ...snapshot,
-    manifest: beforeDeadpoolAdditionsManifest(beforePublishedCorrectionManifest(snapshot.manifest)),
-    orderIssueIds: beforeDeadpoolAdditionsOrders(beforePublishedCorrectionOrders(snapshot.orderIssueIds)),
+    manifest: beforeDeadpoolAdditionsManifest(beforePublishedCorrectionManifest(beforeVenomChaptersManifest(snapshot.manifest))),
+    orderIssueIds: beforeDeadpoolAdditionsOrders(beforePublishedCorrectionOrders(beforeVenomChaptersOrders(snapshot.orderIssueIds))),
   };
   const current = spotlightDescriptionLayer.undoManifest(retiredServiceDescriptionLayer.undoManifest(library.manifest));
   const old = depthRevisions.undoManifest(current);

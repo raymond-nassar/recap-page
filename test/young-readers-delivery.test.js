@@ -11,6 +11,7 @@ import { beforeXmenEraManifest, beforeXmenEraOrders } from './helpers/xmen-era-h
 import { beforeTieInManifest, beforeTieInOrders } from './helpers/mcu-tie-in-history.mjs';
 import { loadLibrarySnapshot } from '../scripts/report-order-overlap.mjs';
 import { beforeFirstInstallmentManifest } from './helpers/first-installment-history.mjs';
+import { beforeVenomChaptersManifest, beforeVenomChaptersOrders } from './helpers/venom-chapters-history.mjs';
 import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from './helpers/deadpool-additions-history.mjs';
 import {
   beforePublishedCorrectionManifest, beforePublishedCorrectionOrders,
@@ -166,13 +167,13 @@ test('the Comic Book Herald inventory, packets and relationship approvals stay c
     manifest: depthRevisions.undoManifest(descriptionRevisions.undoManifest(
       beforeWolverineCorrectionManifest(beforeAmazingSpiderManSupplementManifest(
         beforeTieInManifest(beforeXmenEraManifest(
-          beforeDeadpoolAdditionsManifest(beforePublishedCorrectionManifest(library.manifest)))))),
+          beforeDeadpoolAdditionsManifest(beforePublishedCorrectionManifest(beforeVenomChaptersManifest(library.manifest))))))),
     )),
     // These approvals predate the X-Men era replacement and the MCU tie-in suffixes, so the retired
     // pair is restored in its slot and each extended guide returns to its original list.
     orderIssueIds: beforeWolverineCorrectionOrders(beforeAmazingSpiderManSupplementOrders(
       beforeTieInOrders(beforeXmenEraOrders(
-        beforeDeadpoolAdditionsOrders(beforePublishedCorrectionOrders(library.orderIssueIds)))))),
+        beforeDeadpoolAdditionsOrders(beforePublishedCorrectionOrders(beforeVenomChaptersOrders(library.orderIssueIds))))))),
   }, [...cbhIds, ...ownerIds, ...later, ...laterModernTimelineIds]);
   const mappings = Object.fromEntries(await Promise.all(cbhIds.map(async (id) => [id,
     await readJson(`scripts/data/cbh-mappings/${id}.json`)])));
