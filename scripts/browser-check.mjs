@@ -10998,10 +10998,10 @@ const SCENARIOS = [
       await click(page, '#search-selection-form button[type="submit"]');
       await page.waitForFunction(() => document.querySelector('#search-selection-report').textContent.includes('Added'));
       await query('search', 'UX06 fail', '.notice');
-      await page.waitForFunction(() => document.querySelector('#search-results').textContent.includes('Could not load'));
+      await page.waitForFunction(() => document.querySelector('#search-results').textContent.includes("Couldn't load the comics."));
       t.check('a new failed query retires old success and exposes the current failure',
         await page.$eval('#search-selection-report', (node) => node.textContent === '')
-          && await page.$eval('#search-results', (node) => /Could not load/.test(node.textContent)));
+          && await page.$eval('#search-results', (node) => /Couldn't load the comics\./.test(node.textContent)));
 
       await query('search', 'Fixture');
       await click(page, '#search-results input[data-comic-id="97601"]');
