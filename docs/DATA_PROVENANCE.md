@@ -416,18 +416,18 @@ orders: **null means nobody granted anything for this file, not that the file is
 
 ### Reading orders, pinned
 
-There are 488 pinned reading-order payloads under
-[`src/data/`](../src/data): 485 active visible catalog files, two active internal parents,
+There are 499 pinned reading-order payloads under
+[`src/data/`](../src/data): 496 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
-discovery but stay readable for saved lists and offline copies. The 487 active files hold
-41,101 issue records covering 21,918 distinct tracked identities. The visible files hold 39,711 of those records;
+discovery but stay readable for saved lists and offline copies. The 498 active files hold
+41,342 issue records covering 21,951 distinct tracked identities. The visible files hold 39,952 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 487 active payloads, 33,800
-records carry a cover URL and 31,637 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 498 active payloads, 34,041
+records carry a cover URL and 31,878 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
