@@ -526,6 +526,30 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...leadUpViewers].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
     })));
+  // 5.4.0: the reading-link refresh after the eleven 2020s lead-ups and the King in Black Venom
+  // chapters matched these 33 of their comics against the approved export. They are new, so every
+  // earlier pin stays as it was.
+  const leadUp2020sFiles = ['krakoa_before_x_of_swords.json', 'krakoa_before_inferno.json',
+    'krakoa_before_fall_of_the_house_of_x.json', 'daredevil_before_devils_reign.json',
+    'avengers_before_heroes_reborn.json', 'doctor_strange_before_the_death_of_doctor_strange.json',
+    'guardians_of_the_galaxy_before_the_last_annihilation.json', 'spider_man_and_madelyne_pryor_before_dark_web.json',
+    'spider_man_before_gang_war.json', 'blade_and_moon_knight_before_blood_hunt.json',
+    'doctor_doom_before_one_world_under_doom.json', 'king_in_black.json'];
+  const leadUp2020sIds = new Set(leadUp2020sFiles.flatMap((file) => read(file).items.map(({ issueId }) => issueId)));
+  const leadUp2020sViewers = new Map([
+    [77443, 31294], [77444, 31295], [77445, 31296], [77446, 31293], [77447, 31298], [83369, 34884],
+    [83371, 34881], [83372, 34882], [83373, 34887], [83374, 34885], [84357, 31306], [84358, 31307],
+    [84359, 31308], [84360, 31309], [84361, 31314], [84362, 31312], [85648, 31332], [89764, 31339],
+    [89765, 31338], [89766, 31341], [89767, 31342], [93040, 32586], [99643, 34753], [106957, 35709],
+    [106960, 35327], [106961, 35328], [106962, 35331], [106963, 35330], [106964, 35710], [106965, 35336],
+    [106966, 35335], [106967, 35338], [106968, 35340],
+  ]);
+  assert.equal(leadUp2020sViewers.size, 33);
+  assert.ok([...leadUp2020sViewers.keys()].every((id) => leadUp2020sIds.has(id)));
+  assert.deepEqual(links.links.filter(({ issueId }) => leadUp2020sViewers.has(issueId)),
+    [...leadUp2020sViewers].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
+    })));
   const previous = links.links.filter(({ issueId }) => !slugIds.has(issueId)
     && !additions.has(issueId) && !xmenEra.has(issueId)
     && !reviewed2025.has(issueId) && !wolverine18.has(issueId) && issueId !== fcbd
@@ -535,7 +559,7 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !fullListViewers.has(issueId) && !wolverine1257Viewers.has(issueId) && !makerViewers.has(issueId)
     && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId) && !criticPickViewers.has(issueId)
     && !spotlightAdded.has(issueId) && !blankFirstAppearance.has(issueId) && !release530Viewers.has(issueId)
-    && !leadUpViewers.has(issueId));
+    && !leadUpViewers.has(issueId) && !leadUp2020sViewers.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;

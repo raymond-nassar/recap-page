@@ -1559,8 +1559,8 @@
     "fp": "6fde7f377cd6f228",
     "head": "Finish reads GitHub; it never requests a merge. It requires an actual merge event and the published"
   },
-  ".github/skills/new-reading-list/SKILL.md|preserve-the-source-while-preparing-delivery|docs/MAINTAINING.md:1992|0": {
-    "anchor": "docs/MAINTAINING.md:1992",
+  ".github/skills/new-reading-list/SKILL.md|preserve-the-source-while-preparing-delivery|docs/MAINTAINING.md:1997|0": {
+    "anchor": "docs/MAINTAINING.md:1997",
     "fp": "bc5ae9fc4df20cc3",
     "head": "## Place a new reading list in a Universe"
   },
@@ -1594,8 +1594,8 @@
     "fp": "6fde7f377cd6f228",
     "head": "Finish reads GitHub; it never requests a merge. It requires an actual merge event and the published"
   },
-  ".github/skills/prepare-release/SKILL.md|classify-the-request|docs/MAINTAINING.md:1155-1161|0": {
-    "anchor": "docs/MAINTAINING.md:1155-1161",
+  ".github/skills/prepare-release/SKILL.md|classify-the-request|docs/MAINTAINING.md:1160-1166|0": {
+    "anchor": "docs/MAINTAINING.md:1160-1166",
     "fp": "69038f7c150c0982",
     "head": "## Cutting a release"
   },
@@ -5929,13 +5929,13 @@
     "fp": "3a6bffed9d7bfbb0",
     "head": "export function sortCatalog(lists) {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:23-159|0": {
-    "anchor": "test/helpers/current-reading-library.mjs:23-159",
-    "fp": "ffefe9a441c97519",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:24-162|0": {
+    "anchor": "test/helpers/current-reading-library.mjs:24-162",
+    "fp": "19539d81e2e42fe6",
     "head": "const { captureSha256, ...baseline } = JSON.parse(readFileSync("
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:337-366|0": {
-    "anchor": "test/helpers/owner-delivery-contract.mjs:337-366",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:342-371|0": {
+    "anchor": "test/helpers/owner-delivery-contract.mjs:342-371",
     "fp": "40c251c4ae5eb17d",
     "head": "async function assertRegisteredLaterPeer(id, later, { contracts, json, candidateIds, currentCandidat"
   },
@@ -5994,8 +5994,8 @@
     "fp": "1894fdf77af94db4",
     "head": "'owner-confirmed': {"
   },
-  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|test/helpers/owner-delivery-contract.mjs:141-169|0": {
-    "anchor": "test/helpers/owner-delivery-contract.mjs:141-169",
+  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|test/helpers/owner-delivery-contract.mjs:146-174|0": {
+    "anchor": "test/helpers/owner-delivery-contract.mjs:146-174",
     "fp": "dbe332822758972a",
     "head": "if (row.identityEvidenceKind === 'owner-confirmed-identity') {"
   },
@@ -6049,13 +6049,13 @@
     "fp": "ff9ba71742d8b8c0",
     "head": "\"chapterCount\": 78,"
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:24364-24501|0": {
-    "anchor": "src/data/catalog.json:24364-24501",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:24929-25066|0": {
+    "anchor": "src/data/catalog.json:24929-25066",
     "fp": "83cf4c463ae12fcd",
     "head": "\"paths\": ["
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:14829-14880|0": {
-    "anchor": "src/data/curated-lists.json:14829-14880",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:15270-15321|0": {
+    "anchor": "src/data/curated-lists.json:15270-15321",
     "fp": "e9d6db0efa235099",
     "head": "\"paths\": ["
   },
@@ -6821,7 +6821,7 @@
   },
   "SECURITY.md|about-the-app|package.json:65-71|0": {
     "anchor": "package.json:65-71",
-    "fp": "bdc4f1ca212890b6",
+    "fp": "197bd93c74147ddb",
     "head": "\"devDependencies\": {"
   },
   "SECURITY.md|in-scope|.github/workflows/ci.yml:38-39|0": {

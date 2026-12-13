@@ -266,7 +266,7 @@ test('Infinity Saga pinned payload and catalog preserve historical Storylines me
   assert.equal(entry.emptyRecordCount, 11);
   assert.ok(!Object.hasOwn(entry, 'spotlightKind'));
   assert.equal(entry.source, ledger.sourceUrl);
-  assert.equal(catalog.lists.filter((row) => row.type === 'event').length, 257); // X-Men Red (2022) joins the events, then the three Hickman Avengers lead-ups and seven more event lead-ups.
+  assert.equal(catalog.lists.filter((row) => row.type === 'event').length, 268); // X-Men Red (2022) joins the events, then the three Hickman Avengers lead-ups, seven more event lead-ups and eleven 2020s event lead-ups.
   assert.equal(catalog.lists.filter((row) => row.type === 'era').length,
     // Three later Comic Book Herald best-of pages are each delivered as one era list.
     20 + installmentPartIds.length + installmentStorylineIds.length);

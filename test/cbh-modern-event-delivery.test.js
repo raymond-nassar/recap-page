@@ -22,6 +22,7 @@ import {
 import { beforeXmenEraManifest, beforeXmenEraOrders } from './helpers/xmen-era-history.mjs';
 import { loadBeforeWolverineCorrectionLibrary } from './helpers/reading-choice-history.mjs';
 import { beforeTieInManifest, beforeTieInOrders } from './helpers/mcu-tie-in-history.mjs';
+import { beforeVenomChaptersManifest, beforeVenomChaptersOrders } from './helpers/venom-chapters-history.mjs';
 import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from './helpers/deadpool-additions-history.mjs';
 import { beforePublishedCorrectionManifest, beforePublishedCorrectionOrders } from './helpers/published-correction-history.mjs';
 
@@ -169,13 +170,13 @@ test('the signed comparisons cover the complete reviewed library and both mapped
   // other inverses are exact: each refuses anything but its own recorded change, so the signed
   // library comes back only when the suffixes are precisely the reviewed additions.
   const orders = beforeDeadpoolAdditionsOrders(beforeWolverineCorrectionOrders(beforeTieInOrders(
-    beforeXmenEraOrders(beforePublishedCorrectionOrders(library.orders))
+    beforeXmenEraOrders(beforePublishedCorrectionOrders(beforeVenomChaptersOrders(library.orders)))
       .sort((left, right) => left.orderId.localeCompare(right.orderId)).filter((order) => reviewedIds.has(order.orderId)),
   )));
   assert.deepEqual(orders.map((order) => order.orderId), contract.orderIds);
   const manifest = beforeDeadpoolAdditionsManifest(beforeWolverineCorrectionManifest(beforeTieInManifest({
-    ...beforeFirstInstallmentManifest(library.manifest),
-    lists: beforeXmenEraManifest(library.manifest).lists.filter((entry) => reviewedIds.has(entry.id)),
+    ...beforeFirstInstallmentManifest(beforeVenomChaptersManifest(library.manifest)),
+    lists: beforeXmenEraManifest(beforeVenomChaptersManifest(library.manifest)).lists.filter((entry) => reviewedIds.has(entry.id)),
     paths: library.manifest.paths.filter((entry) => reviewedPathIds.has(entry.id)),
   })));
   assert.equal(libraryDigestFor(manifest, orders.map((order) => ({

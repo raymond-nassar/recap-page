@@ -149,9 +149,9 @@ test('the current gateway offers four Explore modes, Marvel Ages and MCU Prep am
   // adds one more (#1685 to #1708). Two dated Comic Book Herald best-of pages add two more, and the six
   // owner-selected Critic's Picks runs from #1760 add six. The 5.3.0 batch adds six dated events and
   // seven dated guides; its creator runs and Age of Apocalypse selections are undated. The two Hickman
-  // Avengers lead-ups to Infinity and Secret Wars, and the stretch between them, add three more, and the
-  // seven lead-ups to later events add seven.
-  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 293 + installmentStorylineIds.length);
+  // Avengers lead-ups to Infinity and Secret Wars, and the stretch between them, add three more, the
+  // seven lead-ups to later events add seven, and the eleven lead-ups to 2020s events add eleven.
+  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 304 + installmentStorylineIds.length);
   assert.equal(categories.find(({ key }) => key === 'marvel-on-screen').count, currentReadingCensus.mcu);
   assert.equal(categories.find(({ key }) => key === 'young-readers').count, 15);
 });

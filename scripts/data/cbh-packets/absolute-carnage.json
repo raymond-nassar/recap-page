@@ -4,14 +4,17 @@
   "inventoryId": "absolute-carnage",
   "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/absolute-carnage-reading-order/",
   "sourceSection": "Absolute Carnage Comics Checklist",
-  "sourceRetrievedAt": "2026-08-22",
-  "sourceBoundary": "The 31 printed issue entries under Absolute Carnage Comics Checklist, from Absolute Carnage: Symbiote Spider-Man #1 through Scream: Curse of Carnage, in displayed order.",
+  "sourceRetrievedAt": "2026-12-13",
+  "sourceBoundary": "The last two printed issue entries under Road To Absolute Carnage, Venom #16 and Web of Venom: Funeral Pyre #1, followed by the 31 printed issue entries under Absolute Carnage Comics Checklist, from Absolute Carnage: Symbiote Spider-Man #1 through Scream: Curse of Carnage, in displayed order.",
   "excludedSourceReferences": [
-    "Road to Absolute Carnage and trade sections before the checklist",
+    "Road To Absolute Carnage, The 2000's Carnage Suite: collected-edition recommendations, including New Avengers (2004) #1 to #6 and the Spider-Man: The Many Hosts of Carnage contents line",
+    "Road To Absolute Carnage, Venom by Donny Cates and Ryan Stegman: the Venom Vol. 1 and Vol. 2 collected-edition headings and the 18 comics from Venom #1 through Free Comic Book Day (2019): Spider-Man, which the Venom before Absolute Carnage list covers",
+    "Road To Absolute Carnage, Venom by Donny Cates and Ryan Stegman: the War of the Realms guide link and its note on Venom #13 to #15, which The War of the Realms list covers",
+    "Trade sections between Road To Absolute Carnage and the checklist",
     "Recommended Tie-In labels and explanatory prose",
     "Month headings"
   ],
-  "expectedCount": 31,
+  "expectedCount": 33,
   "proposedManifest": {
     "id": "absolute-carnage",
     "name": "Absolute Carnage",
@@ -40,7 +43,7 @@
       "Venom",
       "symbiotes"
     ],
-    "expect": 31,
+    "expect": 33,
     "timeline": 2019,
     "coverIssueId": 76012
   },
@@ -49,11 +52,33 @@
   },
   "sourceReview": {
     "authorityType": "stronger-model",
-    "authorityIdentity": "GPT-5.6 Terra",
-    "rationale": "The complete named Comic Book Herald checklist was reviewed in bounded page segments through its final post-event rows; only printed issue entries were frozen in displayed order and matched to live Marvel metadata.",
-    "reviewedAt": "2026-08-22T21:12:57-07:00"
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent ac-packet-review",
+    "rationale": "Checked on 2026-12-13 against the live Comic Book Herald Absolute Carnage page, retrieved at 02:31 Pacific: Venom #16 and Web of Venom: Funeral Pyre #1 are the last two entries of Road To Absolute Carnage under Venom by Donny Cates and Ryan Stegman, and the 31 checklist rows match the page and the committed list in order. The 74068 and 75889 identities match committed Venom list data, and the corrected exclusions account for every earlier road entry.",
+    "reviewedAt": "2026-12-13T02:34:35-08:00"
   },
   "rows": [
+    {
+      "sourceIssueReference": "Venom #16",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Venom",
+      "seriesYear": 2018,
+      "issueNumber": "16",
+      "seriesId": 24310,
+      "candidateIssueId": 74068,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
+    {
+      "sourceIssueReference": "Web of Venom: Funeral Pyre #1",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Web Of Venom: Funeral Pyre",
+      "seriesYear": 2019,
+      "issueNumber": "1",
+      "seriesId": 27245,
+      "candidateIssueId": 75889,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": null
+    },
     {
       "sourceIssueReference": "Absolute Carnage: Symbiote Spider-Man #1",
       "sourceRangeReference": null,
@@ -396,5 +421,5 @@
       "selectionNote": null
     }
   ],
-  "packetDigest": "dccd00e9e36a622ecee8081f7b0b551ee6c3677fde1d7310e046e906f6785695"
+  "packetDigest": "66c879eed3c269c39a9f552bfa0f3a177b93480f981f5cb25a2d02d3ef2f9b15"
 }

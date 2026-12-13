@@ -49,12 +49,12 @@ const widthReport = (page) => page.evaluate(() => {
     && !contained(node));
   const wide = past.filter((node) => !past.some((other) => other !== node && other.contains(node)))
     .slice(0, 5).map((node) => {
-    const box = node.getBoundingClientRect();
-    return {
-      element: `${node.tagName.toLowerCase()}${node.id ? `#${node.id}` : ''}${[...node.classList].map((name) => `.${name}`).join('')}`,
-      left: Math.round(box.left), right: Math.round(box.right), width: Math.round(box.width),
-    };
-  });
+      const box = node.getBoundingClientRect();
+      return {
+        element: `${node.tagName.toLowerCase()}${node.id ? `#${node.id}` : ''}${[...node.classList].map((name) => `.${name}`).join('')}`,
+        left: Math.round(box.left), right: Math.round(box.right), width: Math.round(box.width),
+      };
+    });
   return { scrollWidth: document.documentElement.scrollWidth, innerWidth, clientWidth: edge, wide };
 });
 
@@ -151,6 +151,10 @@ export function ownerGuideScenario(contract, { savedCopyOnly = false } = {}) {
   // so a regression in that set cannot also rewrite what this check expects. Dooms Shadow left the
   // Modern Timeline under #1627 and is found in the current era of Marvel Ages, as Hell's Angel is.
   const offTimeline = ['captain-america-2025-hells-angel', 'captain-america-2025-dooms-shadow'];
+  // The 5.4.0 lead-ups joined these years after the owner approved each year order, each directly
+  // before its own event, which the Modern Timeline unit tests pin. They are left out here so the
+  // approved order of everything else is still compared exactly.
+  const laterLeadUps = ['spider-man-before-gang-war', 'doctor-doom-before-one-world-under-doom'];
   const inMarvelAges = offTimeline.includes(contract.id);
   const event = contract.surface === 'modern-timeline' && !inMarvelAges;
   // Young readers' lists are found on Young readers, the one screen #897 gave them, by name among
@@ -370,10 +374,11 @@ export function ownerGuideScenario(contract, { savedCopyOnly = false } = {}) {
           await page.waitForSelector(selector);
         }
         if (event) {
-          const placement = await page.$$eval('#catalog-results .catalog-card', (nodes, year) => ({
+          const placement = await page.$$eval('#catalog-results .catalog-card', (nodes, year, leadUps) => ({
             sameYear: nodes.filter((node) => Number(node.dataset.year) === year)
-              .map((node) => node.dataset.story.replace(/^list:/, '')),
-          }), contract.timeline);
+              .map((node) => node.dataset.story.replace(/^list:/, ''))
+              .filter((id) => !leadUps.includes(id)),
+          }), contract.timeline, laterLeadUps);
           t.check(`Modern Timeline keeps the approved year and complete same-year sequence at ${width}px`,
             isDeepStrictEqual(placement.sameYear, contract.sameYearOrder.filter((id) =>
               !offTimeline.includes(id))), JSON.stringify(placement));

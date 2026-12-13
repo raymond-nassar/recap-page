@@ -1,0 +1,1593 @@
+{
+  "id": "spider-man-and-madelyne-pryor-before-dark-web",
+  "name": "Spider-Man and Madelyne Pryor before Dark Web",
+  "description": "Ben Reilly takes over as Spider-Man, and Madelyne Pryor returns to challenge the Hellions. Follow both stories, and Peter Parker's return, up to Dark Web.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-fresh-start-reading-order/spider-man-dark-web/",
+  "sourceSection": "The Road to Dark Web",
+  "sourceOrigin": "Project-curated selection from Comic Book Herald's Dark Web and Amazing Spider-Man guides",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-13T11:38:22.593Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 48,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 89530,
+      "title": "The Amazing Spider-Man (2018) #75",
+      "number": "75",
+      "url": "https://www.marvel.com/comics/issue/89530/the_amazing_spider-man_2018_75",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-10-06T00:00:00+0000",
+      "mu": "2022-01-10T00:00:00+0000",
+      "digitalId": 57765,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/614b3ff19d809",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Ivan Fiorelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Patrick Gleason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Travel Foreman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Cody Ziglar",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89531,
+      "title": "The Amazing Spider-Man (2018) #76",
+      "number": "76",
+      "url": "https://www.marvel.com/comics/issue/89531/the_amazing_spider-man_2018_76",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-10-13T00:00:00+0000",
+      "mu": "2022-01-17T00:00:00+0000",
+      "digitalId": 57766,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/0/03/6160b692450e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Patrick Gleason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89532,
+      "title": "The Amazing Spider-Man (2018) #77",
+      "number": "77",
+      "url": "https://www.marvel.com/comics/issue/89532/the_amazing_spider-man_2018_77",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-10-27T00:00:00+0000",
+      "mu": "2022-01-31T00:00:00+0000",
+      "digitalId": 57767,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/6169ef067ff14",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89533,
+      "title": "The Amazing Spider-Man (2018) #78",
+      "number": "78",
+      "url": "https://www.marvel.com/comics/issue/89533/the_amazing_spider-man_2018_78",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-11-10T00:00:00+0000",
+      "mu": "2022-02-14T00:00:00+0000",
+      "digitalId": 57881,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/6169eeaf1f8cb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "James Towe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95749,
+      "title": "The Amazing Spider-Man (2018) #79",
+      "number": "79",
+      "url": "https://www.marvel.com/comics/issue/95749/the_amazing_spider-man_2018_79",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-11-24T00:00:00+0000",
+      "mu": "2022-02-28T00:00:00+0000",
+      "digitalId": 57882,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/619e63a189b86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Dowling",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Cody Ziglar",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95750,
+      "title": "The Amazing Spider-Man (2018) #80",
+      "number": "80",
+      "url": "https://www.marvel.com/comics/issue/95750/the_amazing_spider-man_2018_80",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-12-01T00:00:00+0000",
+      "mu": "2022-03-07T00:00:00+0000",
+      "digitalId": 57883,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/61ae1ef58ee10",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Dowling",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Cody Ziglar",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95751,
+      "title": "The Amazing Spider-Man (2018) #81",
+      "number": "81",
+      "url": "https://www.marvel.com/comics/issue/95751/the_amazing_spider-man_2018_81",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-12-15T00:00:00+0000",
+      "mu": "2022-03-21T00:00:00+0000",
+      "digitalId": 58155,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/61ae1edc7c325",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95752,
+      "title": "The Amazing Spider-Man (2018) #82",
+      "number": "82",
+      "url": "https://www.marvel.com/comics/issue/95752/the_amazing_spider-man_2018_82",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-12-22T00:00:00+0000",
+      "mu": "2022-03-28T00:00:00+0000",
+      "digitalId": 58156,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/61a92d267c89e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Fornes",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95753,
+      "title": "The Amazing Spider-Man (2018) #83",
+      "number": "83",
+      "url": "https://www.marvel.com/comics/issue/95753/the_amazing_spider-man_2018_83",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-12-29T00:00:00+0000",
+      "mu": "2022-04-04T00:00:00+0000",
+      "digitalId": 58157,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/61d4c518949cb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Patrick Gleason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 95754,
+      "title": "The Amazing Spider-Man (2018) #84",
+      "number": "84",
+      "url": "https://www.marvel.com/comics/issue/95754/the_amazing_spider-man_2018_84",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2022-01-05T00:00:00+0000",
+      "mu": "2022-04-11T00:00:00+0000",
+      "digitalId": 58158,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/61d4c41cded7e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paco Medina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Cody Ziglar",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95755,
+      "title": "The Amazing Spider-Man (2018) #85",
+      "number": "85",
+      "url": "https://www.marvel.com/comics/issue/95755/the_amazing_spider-man_2018_85",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2022-01-12T00:00:00+0000",
+      "mu": "2022-04-18T00:00:00+0000",
+      "digitalId": 58497,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/c0/61d4c418bbb0f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paco Medina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roberto Poggi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wayne Faucher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Cody Ziglar",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95756,
+      "title": "The Amazing Spider-Man (2018) #86",
+      "number": "86",
+      "url": "https://www.marvel.com/comics/issue/95756/the_amazing_spider-man_2018_86",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2022-01-19T00:00:00+0000",
+      "mu": "2022-04-25T00:00:00+0000",
+      "digitalId": 58498,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/61cf40565eda8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Dowling",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95757,
+      "title": "The Amazing Spider-Man (2018) #87",
+      "number": "87",
+      "url": "https://www.marvel.com/comics/issue/95757/the_amazing_spider-man_2018_87",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2022-01-26T00:00:00+0000",
+      "mu": "2022-05-02T00:00:00+0000",
+      "digitalId": 58499,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/61cf4019594fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98394,
+      "title": "Mary Jane & Black Cat: Beyond (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/98394/mary_jane_black_cat_beyond_2022_1",
+      "seriesId": 33948,
+      "seriesName": "Mary Jane & Black Cat: Beyond (2022)",
+      "onSale": "2022-01-26T00:00:00+0000",
+      "mu": "2022-05-02T00:00:00+0000",
+      "digitalId": 58531,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/61cf3fe292aec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "C.F. Villa",
+          "role": "cover artist"
+        },
+        {
+          "name": "J. Scott Campbell",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95758,
+      "title": "The Amazing Spider-Man (2018) #88",
+      "number": "88",
+      "url": "https://www.marvel.com/comics/issue/95758/the_amazing_spider-man_2018_88",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2022-02-02T00:00:00+0000",
+      "mu": "2022-05-09T00:00:00+0000",
+      "digitalId": 58607,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/61f98e977d4c0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Dowling",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95759,
+      "title": "The Amazing Spider-Man (2018) #89",
+      "number": "89",
+      "url": "https://www.marvel.com/comics/issue/95759/the_amazing_spider-man_2018_89",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2022-02-16T00:00:00+0000",
+      "mu": "2022-05-23T00:00:00+0000",
+      "digitalId": 58608,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/40/6201556aae021",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Patrick Gleason",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95760,
+      "title": "The Amazing Spider-Man (2018) #90",
+      "number": "90",
+      "url": "https://www.marvel.com/comics/issue/95760/the_amazing_spider-man_2018_90",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2022-02-23T00:00:00+0000",
+      "mu": "2022-05-30T00:00:00+0000",
+      "digitalId": 58609,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/62017952d165c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Owens",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wayne Faucher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Patrick Gleason",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95761,
+      "title": "The Amazing Spider-Man (2018) #91",
+      "number": "91",
+      "url": "https://www.marvel.com/comics/issue/95761/the_amazing_spider-man_2018_91",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2022-03-02T00:00:00+0000",
+      "mu": "2022-06-06T00:00:00+0000",
+      "digitalId": 58785,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/6217ed911b4c1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Fran Galan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95762,
+      "title": "The Amazing Spider-Man (2018) #92",
+      "number": "92",
+      "url": "https://www.marvel.com/comics/issue/95762/the_amazing_spider-man_2018_92",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2022-03-09T00:00:00+0000",
+      "mu": "2022-06-13T00:00:00+0000",
+      "digitalId": 58786,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/622780539e25b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Fran Galan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ze Carlos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 96827,
+      "title": "The Amazing Spider-Man (2018) #93",
+      "number": "93",
+      "url": "https://www.marvel.com/comics/issue/96827/the_amazing_spider-man_2018_93",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2022-03-30T00:00:00+0000",
+      "mu": "2022-07-04T00:00:00+0000",
+      "digitalId": 58787,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/623b2dbdb3f35",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Arthur Adams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Patrick Gleason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85938,
+      "title": "Hellions (2020) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/85938/hellions_2020_1",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2020-03-25T00:00:00+0000",
+      "mu": "2020-09-28T00:00:00+0000",
+      "digitalId": 54268,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/5e62ac573e75f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85940,
+      "title": "Hellions (2020) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/85940/hellions_2020_2",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2020-07-22T00:00:00+0000",
+      "mu": "2020-10-26T00:00:00+0000",
+      "digitalId": 54621,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/40/5e8b6cd33ccbd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85942,
+      "title": "Hellions (2020) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/85942/hellions_2020_3",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2020-08-26T00:00:00+0000",
+      "mu": "2020-11-30T00:00:00+0000",
+      "digitalId": 54896,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5f3d36c046b49",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85943,
+      "title": "Hellions (2020) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/85943/hellions_2020_4",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2020-09-16T00:00:00+0000",
+      "mu": "2020-12-21T00:00:00+0000",
+      "digitalId": 55092,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/5f5943464aab9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85946,
+      "title": "Hellions (2020) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/85946/hellions_2020_7",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2020-12-02T00:00:00+0000",
+      "mu": "2021-03-08T00:00:00+0000",
+      "digitalId": 55801,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/5fbd38734c666",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85947,
+      "title": "Hellions (2020) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/85947/hellions_2020_8",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2021-01-06T00:00:00+0000",
+      "mu": "2021-04-12T00:00:00+0000",
+      "digitalId": 56019,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/70/5ff32d120d3b0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85948,
+      "title": "Hellions (2020) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/85948/hellions_2020_9",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2021-02-03T00:00:00+0000",
+      "mu": "2021-05-10T00:00:00+0000",
+      "digitalId": 56150,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/70/6009e201e3adb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85949,
+      "title": "Hellions (2020) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/85949/hellions_2020_10",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2021-03-03T00:00:00+0000",
+      "mu": "2021-06-07T00:00:00+0000",
+      "digitalId": 56402,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/80/6030354a5b433",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93039,
+      "title": "Hellions (2020) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/93039/hellions_2020_11",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2021-05-05T00:00:00+0000",
+      "mu": "2021-08-09T00:00:00+0000",
+      "digitalId": 56796,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/608990cc15d05",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93040,
+      "title": "Hellions (2020) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/93040/hellions_2020_12",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2021-06-02T00:00:00+0000",
+      "mu": "2021-09-06T00:00:00+0000",
+      "digitalId": 56887,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/60afe2b524139",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93041,
+      "title": "Hellions (2020) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/93041/hellions_2020_13",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2021-07-07T00:00:00+0000",
+      "mu": "2021-10-11T00:00:00+0000",
+      "digitalId": 57051,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/60d5e75d43287",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roge Antonio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93042,
+      "title": "Hellions (2020) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/93042/hellions_2020_14",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2021-08-04T00:00:00+0000",
+      "mu": "2021-11-08T00:00:00+0000",
+      "digitalId": 57177,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/610411f8e23a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roge Antonio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93044,
+      "title": "Hellions (2020) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/93044/hellions_2020_16",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2021-10-06T00:00:00+0000",
+      "mu": "2022-01-10T00:00:00+0000",
+      "digitalId": 57785,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/80/614b3fbab70d1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93045,
+      "title": "Hellions (2020) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/93045/hellions_2020_17",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2021-11-10T00:00:00+0000",
+      "mu": "2022-02-14T00:00:00+0000",
+      "digitalId": 57907,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/6169eeab20375",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93046,
+      "title": "Hellions (2020) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/93046/hellions_2020_18",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2021-12-08T00:00:00+0000",
+      "mu": "2022-03-14T00:00:00+0000",
+      "digitalId": 58179,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/61ae1ef937757",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Ze Carlos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95737,
+      "title": "The Amazing Spider-Man (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/95737/the_amazing_spider-man_2022_1",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2022-04-27T00:00:00+0000",
+      "mu": "2022-08-01T00:00:00+0000",
+      "digitalId": 59117,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/6259cb878dd80",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95738,
+      "title": "The Amazing Spider-Man (2022) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/95738/the_amazing_spider-man_2022_2",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2022-05-25T00:00:00+0000",
+      "mu": "2022-08-29T00:00:00+0000",
+      "digitalId": 59118,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/62b9e20a277f9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95739,
+      "title": "The Amazing Spider-Man (2022) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/95739/the_amazing_spider-man_2022_3",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2022-06-08T00:00:00+0000",
+      "mu": "2022-09-12T00:00:00+0000",
+      "digitalId": 59330,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/62b9e1949c67f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95740,
+      "title": "The Amazing Spider-Man (2022) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/95740/the_amazing_spider-man_2022_4",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2022-06-22T00:00:00+0000",
+      "mu": "2022-09-26T00:00:00+0000",
+      "digitalId": 59331,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/62b9e120df035",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95741,
+      "title": "The Amazing Spider-Man (2022) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/95741/the_amazing_spider-man_2022_5",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2022-07-06T00:00:00+0000",
+      "mu": "2022-10-03T00:00:00+0000",
+      "digitalId": 59585,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/62b9e227d230a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95742,
+      "title": "The Amazing Spider-Man (2022) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/95742/the_amazing_spider-man_2022_6",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2022-07-27T00:00:00+0000",
+      "mu": "2022-10-03T00:00:00+0000",
+      "digitalId": 59586,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/62dab2e8e051d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 96,
+      "creators": [
+        {
+          "name": "Cliff Rathburn",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marcos Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Nauck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        },
+        {
+          "name": "Daniel Kibblesmith",
+          "role": "writer"
+        },
+        {
+          "name": "Jeff Loveness",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95743,
+      "title": "The Amazing Spider-Man (2022) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/95743/the_amazing_spider-man_2022_7",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2022-08-10T00:00:00+0000",
+      "mu": "2022-11-14T00:00:00+0000",
+      "digitalId": 59977,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/62ed83c2726ad",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95744,
+      "title": "The Amazing Spider-Man (2022) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/95744/the_amazing_spider-man_2022_8",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2022-08-24T00:00:00+0000",
+      "mu": "2022-11-28T00:00:00+0000",
+      "digitalId": 59978,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/80/630507905a478",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95745,
+      "title": "The Amazing Spider-Man (2022) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/95745/the_amazing_spider-man_2022_9",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2022-09-14T00:00:00+0000",
+      "mu": "2022-12-19T00:00:00+0000",
+      "digitalId": 60162,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/a0/631b3a262d5b4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Patrick Gleason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94090,
+      "title": "New Mutants (2019) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/94090/new_mutants_2019_25",
+      "seriesId": 27557,
+      "seriesName": "New Mutants (2019 - 2022)",
+      "onSale": "2022-05-18T00:00:00+0000",
+      "mu": "2022-08-22T00:00:00+0000",
+      "digitalId": 58534,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/627bf79e2fbc0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jan Duursema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rod Reis",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Vita Ayala",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94091,
+      "title": "New Mutants (2019) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/94091/new_mutants_2019_26",
+      "seriesId": 27557,
+      "seriesName": "New Mutants (2019 - 2022)",
+      "onSale": "2022-06-22T00:00:00+0000",
+      "mu": "2022-09-26T00:00:00+0000",
+      "digitalId": 59363,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/62b9e1026e6c5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Duursema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Vita Ayala",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94092,
+      "title": "New Mutants (2019) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/94092/new_mutants_2019_27",
+      "seriesId": 27557,
+      "seriesName": "New Mutants (2019 - 2022)",
+      "onSale": "2022-07-13T00:00:00+0000",
+      "mu": "2022-10-17T00:00:00+0000",
+      "digitalId": 59623,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/62d0457edf341",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Duursema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Vita Ayala",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94093,
+      "title": "New Mutants (2019) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/94093/new_mutants_2019_28",
+      "seriesId": 27557,
+      "seriesName": "New Mutants (2019 - 2022)",
+      "onSale": "2022-08-17T00:00:00+0000",
+      "mu": "2022-11-21T00:00:00+0000",
+      "digitalId": 60011,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/62f3c67d27d8b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Duursema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Vita Ayala",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

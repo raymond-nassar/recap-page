@@ -1,0 +1,1208 @@
+{
+  "id": "daredevil-before-devils-reign",
+  "name": "Daredevil before Devil's Reign",
+  "description": "Matt Murdock tries to make things right while Mayor Wilson Fisk tightens his grip on New York. Follow Daredevil (2019) and its 2020 annual up to Devil's Reign.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-fresh-start-reading-order/devils-reign-2022/",
+  "sourceSection": "The Road to Devil's Reign",
+  "sourceOrigin": "Project-curated selection from Comic Book Herald's Devil's Reign guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-13T11:38:22.593Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 37,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 71553,
+      "title": "Daredevil (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/71553/daredevil_2019_1",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-02-06T00:00:00+0000",
+      "mu": "2019-08-12T00:00:00+0000",
+      "digitalId": 50573,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/6124f59e91d1d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71556,
+      "title": "Daredevil (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/71556/daredevil_2019_2",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-02-27T00:00:00+0000",
+      "mu": "2019-09-02T00:00:00+0000",
+      "digitalId": 50574,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/5c6dda69ad541",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71559,
+      "title": "Daredevil (2019) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/71559/daredevil_2019_3",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-03-27T00:00:00+0000",
+      "mu": "2019-09-30T00:00:00+0000",
+      "digitalId": 50972,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/5c93f63ea5c95",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71561,
+      "title": "Daredevil (2019) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/71561/daredevil_2019_4",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-04-17T00:00:00+0000",
+      "mu": "2019-10-21T00:00:00+0000",
+      "digitalId": 51149,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/5cacf6fd9305a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71563,
+      "title": "Daredevil (2019) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/71563/daredevil_2019_5",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-05-15T00:00:00+0000",
+      "mu": "2019-11-18T00:00:00+0000",
+      "digitalId": 51420,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/5cd44eb9813b6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71565,
+      "title": "Daredevil (2019) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/71565/daredevil_2019_6",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-05-29T00:00:00+0000",
+      "mu": "2019-12-02T00:00:00+0000",
+      "digitalId": 51421,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/5ce4017b98584",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Lalit Kumar",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71566,
+      "title": "Daredevil (2019) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/71566/daredevil_2019_7",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-06-19T00:00:00+0000",
+      "mu": "2019-12-23T00:00:00+0000",
+      "digitalId": 51750,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/5d0130a885fda",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "penciler"
+        },
+        {
+          "name": "Lalit Kumar",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 71567,
+      "title": "Daredevil (2019) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/71567/daredevil_2019_8",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-07-17T00:00:00+0000",
+      "mu": "2020-01-20T00:00:00+0000",
+      "digitalId": 51952,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5d25ef0b38167",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "penciler"
+        },
+        {
+          "name": "Lalit Kumar",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 71568,
+      "title": "Daredevil (2019) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/71568/daredevil_2019_9",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-08-07T00:00:00+0000",
+      "mu": "2020-02-10T00:00:00+0000",
+      "digitalId": 52311,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/5d404f1ecf005",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Lalit Kumar",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71569,
+      "title": "Daredevil (2019) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/71569/daredevil_2019_10",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-08-21T00:00:00+0000",
+      "mu": "2020-02-24T00:00:00+0000",
+      "digitalId": 52371,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/60/5d54226c99c98",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Fornes",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71570,
+      "title": "Daredevil (2019) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/71570/daredevil_2019_11",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-09-11T00:00:00+0000",
+      "mu": "2020-03-16T00:00:00+0000",
+      "digitalId": 52526,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/5d700f319034f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71571,
+      "title": "Daredevil (2019) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/71571/daredevil_2019_12",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-10-02T00:00:00+0000",
+      "mu": "2020-04-06T00:00:00+0000",
+      "digitalId": 52733,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5d49e6c205911",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77123,
+      "title": "Daredevil (2019) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/77123/daredevil_2019_13",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-11-06T00:00:00+0000",
+      "mu": "2020-05-11T00:00:00+0000",
+      "digitalId": 52980,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5db8421555ca5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77124,
+      "title": "Daredevil (2019) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/77124/daredevil_2019_14",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-12-04T00:00:00+0000",
+      "mu": "2020-06-08T00:00:00+0000",
+      "digitalId": 53225,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5ddc134c15267",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Francesco Mobili",
+          "role": "penciler"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77125,
+      "title": "Daredevil (2019) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/77125/daredevil_2019_15",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-12-18T00:00:00+0000",
+      "mu": "2020-06-22T00:00:00+0000",
+      "digitalId": 53226,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/5defb2853c869",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mobili",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77126,
+      "title": "Daredevil (2019) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/77126/daredevil_2019_16",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-01-01T00:00:00+0000",
+      "mu": "2020-07-06T00:00:00+0000",
+      "digitalId": 53542,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/00/5e00da0c5db11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Fornes",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77127,
+      "title": "Daredevil (2019) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/77127/daredevil_2019_17",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-02-05T00:00:00+0000",
+      "mu": "2020-08-10T00:00:00+0000",
+      "digitalId": 53942,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5e2f0dc91ce11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jorge Fornes",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77128,
+      "title": "Daredevil (2019) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/77128/daredevil_2019_18",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-02-19T00:00:00+0000",
+      "mu": "2020-08-24T00:00:00+0000",
+      "digitalId": 53943,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/5e28a303060b2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Fornes",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77129,
+      "title": "Daredevil (2019) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/77129/daredevil_2019_19",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-03-04T00:00:00+0000",
+      "mu": "2020-09-07T00:00:00+0000",
+      "digitalId": 54251,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5e53eb6084d27",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77130,
+      "title": "Daredevil (2019) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/77130/daredevil_2019_20",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-06-10T00:00:00+0000",
+      "mu": "2020-10-12T00:00:00+0000",
+      "digitalId": 54596,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5e7e6a2c37da3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77131,
+      "title": "Daredevil (2019) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/77131/daredevil_2019_21",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-07-22T00:00:00+0000",
+      "mu": "2020-07-22T00:00:00+0000",
+      "digitalId": 54868,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/5f282a892d904",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89485,
+      "title": "Daredevil Annual (2020) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/89485/daredevil_annual_2020_1",
+      "seriesId": 30844,
+      "seriesName": "Daredevil Annual (2020)",
+      "onSale": "2020-08-26T00:00:00+0000",
+      "mu": "2020-11-30T00:00:00+0000",
+      "digitalId": 54869,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5f3d36d55d402",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Chip Zdarsky",
+          "role": "cover artist"
+        },
+        {
+          "name": "Christopher Mooneyham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lebeau Underwood",
+          "role": "cover artist"
+        },
+        {
+          "name": "Manuel Garcia",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 77132,
+      "title": "Daredevil (2019) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/77132/daredevil_2019_22",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-09-23T00:00:00+0000",
+      "mu": "2020-09-23T00:00:00+0000",
+      "digitalId": 55069,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5f6510d01393f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "Francesco Mobili",
+          "role": "penciler"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77133,
+      "title": "Daredevil (2019) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/77133/daredevil_2019_23",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-10-21T00:00:00+0000",
+      "mu": "2021-01-25T00:00:00+0000",
+      "digitalId": 55549,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/5f2da4b6844fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77134,
+      "title": "Daredevil (2019) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/77134/daredevil_2019_24",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-11-25T00:00:00+0000",
+      "mu": "2021-03-01T00:00:00+0000",
+      "digitalId": 55683,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/601afd77615cb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77135,
+      "title": "Daredevil (2019) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/77135/daredevil_2019_25",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-12-02T00:00:00+0000",
+      "mu": "2021-03-08T00:00:00+0000",
+      "digitalId": 55793,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/601afd75d2f91",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77136,
+      "title": "Daredevil (2019) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/77136/daredevil_2019_26",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-01-27T00:00:00+0000",
+      "mu": "2021-05-03T00:00:00+0000",
+      "digitalId": 56013,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/6009ea35ce4ee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77137,
+      "title": "Daredevil (2019) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/77137/daredevil_2019_27",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-02-10T00:00:00+0000",
+      "mu": "2021-05-17T00:00:00+0000",
+      "digitalId": 56146,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/6019701f36183",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89598,
+      "title": "Daredevil (2019) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/89598/daredevil_2019_28",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-03-10T00:00:00+0000",
+      "mu": "2021-06-14T00:00:00+0000",
+      "digitalId": 56395,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/603d21e9587e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89599,
+      "title": "Daredevil (2019) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/89599/daredevil_2019_29",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-04-14T00:00:00+0000",
+      "mu": "2021-07-19T00:00:00+0000",
+      "digitalId": 56495,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/03/606610666f8d4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dustin Weaver",
+          "role": "penciler"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89600,
+      "title": "Daredevil (2019) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/89600/daredevil_2019_30",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-05-19T00:00:00+0000",
+      "mu": "2021-05-19T00:00:00+0000",
+      "digitalId": 56791,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/60afe347009cc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89601,
+      "title": "Daredevil (2019) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/89601/daredevil_2019_31",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-06-30T00:00:00+0000",
+      "mu": "2021-10-04T00:00:00+0000",
+      "digitalId": 56879,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/609ed03435b88",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89602,
+      "title": "Daredevil (2019) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/89602/daredevil_2019_32",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-07-28T00:00:00+0000",
+      "mu": "2021-11-01T00:00:00+0000",
+      "digitalId": 57042,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/60fad327e5636",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89603,
+      "title": "Daredevil (2019) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/89603/daredevil_2019_33",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-08-11T00:00:00+0000",
+      "mu": "2021-11-15T00:00:00+0000",
+      "digitalId": 57167,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/610411a669e6d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89604,
+      "title": "Daredevil (2019) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/89604/daredevil_2019_34",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-09-08T00:00:00+0000",
+      "mu": "2021-12-13T00:00:00+0000",
+      "digitalId": 57650,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/612e8dbb1fc53",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Stefano Landini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89605,
+      "title": "Daredevil (2019) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/89605/daredevil_2019_35",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-10-27T00:00:00+0000",
+      "mu": "2021-10-27T00:00:00+0000",
+      "digitalId": 57774,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/6169eef4200d6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mobili",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Landini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89606,
+      "title": "Daredevil (2019) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/89606/daredevil_2019_36",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-12-01T00:00:00+0000",
+      "mu": "2022-03-07T00:00:00+0000",
+      "digitalId": 57891,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/619e63883aa03",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Nava",
+          "role": "cover artist"
+        },
+        {
+          "name": "Manuel Garcia",
+          "role": "penciler"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

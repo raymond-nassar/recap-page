@@ -988,6 +988,11 @@ Run the audit first. It scans the full series catalog and fails if a matching se
 the include list nor the explicit rejection record. Review the generated order's data diff before
 vendoring and committing it.
 
+An event can also carry approved chapters from unbranded titles in its `chapters` record. Each
+chapter sits after or before the main-series issue its source reads it with. A chapter whose
+source reads it after the whole event is marked `end` and must name that source. The build stops
+if an anchor is missing or a fetched title differs from the declared one.
+
 ## Rebuild series and creator indexes
 
 The metadata API has no working server-side search for series or creators, so the app uses committed

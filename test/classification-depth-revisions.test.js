@@ -11,6 +11,7 @@ import { descriptionManifestAtReview } from './helpers/reading-list-correction-h
 import {
   historicalReadingChoiceCatalogEntry, historicalSpiderManSelectionLibraryDigest,
 } from './helpers/reading-choice-history.mjs';
+import { beforeVenomChaptersManifest, beforeVenomChaptersOrders } from './helpers/venom-chapters-history.mjs';
 import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from './helpers/deadpool-additions-history.mjs';
 import {
   beforePublishedCorrectionManifest, beforePublishedCorrectionOrders,
@@ -110,12 +111,16 @@ test('historical review reconstruction preserves other changes and current appro
     'thor-by-walt-simonson', 'new-avengers-2013-by-jonathan-hickman', 'silver-surfer-by-dan-slott',
     'hawkeye-by-matt-fraction', 'new-x-men-by-grant-morrison', 'daredevil-by-brian-michael-bendis',
     'avengers-before-infinity', 'avengers-time-runs-out', 'avengers-road-to-time-runs-out',
-    'thor-before-war-of-the-realms', 'venom-before-absolute-carnage', 'eternals-before-judgment-day', 'venom-before-king-in-black', 'uncanny-avengers-before-axis', 'hercules-before-chaos-war', 'skrulls-before-empyre'];
+    'thor-before-war-of-the-realms', 'venom-before-absolute-carnage', 'eternals-before-judgment-day', 'venom-before-king-in-black', 'uncanny-avengers-before-axis', 'hercules-before-chaos-war', 'skrulls-before-empyre', 'krakoa-before-x-of-swords', 'krakoa-before-inferno', 'krakoa-before-fall-of-the-house-of-x',
+    'daredevil-before-devils-reign', 'blade-and-moon-knight-before-blood-hunt', 'doctor-doom-before-one-world-under-doom',
+    'avengers-before-heroes-reborn', 'doctor-strange-before-the-death-of-doctor-strange',
+    'guardians-of-the-galaxy-before-the-last-annihilation', 'spider-man-and-madelyne-pryor-before-dark-web',
+    'spider-man-before-gang-war'];
   const snapshot = await loadLibrarySnapshot();
   const library = {
     ...snapshot,
-    manifest: beforeDeadpoolAdditionsManifest(beforePublishedCorrectionManifest(snapshot.manifest)),
-    orderIssueIds: beforeDeadpoolAdditionsOrders(beforePublishedCorrectionOrders(snapshot.orderIssueIds)),
+    manifest: beforeDeadpoolAdditionsManifest(beforePublishedCorrectionManifest(beforeVenomChaptersManifest(snapshot.manifest))),
+    orderIssueIds: beforeDeadpoolAdditionsOrders(beforePublishedCorrectionOrders(beforeVenomChaptersOrders(snapshot.orderIssueIds))),
   };
   const current = spotlightDescriptionLayer.undoManifest(retiredServiceDescriptionLayer.undoManifest(library.manifest));
   const old = depthRevisions.undoManifest(current);

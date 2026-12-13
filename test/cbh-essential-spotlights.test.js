@@ -9,6 +9,7 @@ import { mappedTrackingId } from '../scripts/lib/cbh-service-identity.mjs';
 import { retiredServiceDescriptionLayer, spotlightDescriptionLayer } from '../scripts/lib/description-revisions.mjs';
 import { loadLibrarySnapshot } from '../scripts/report-order-overlap.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
+import { beforeVenomChaptersManifest, beforeVenomChaptersOrders } from './helpers/venom-chapters-history.mjs';
 import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from './helpers/deadpool-additions-history.mjs';
 import {
   beforePublishedCorrectionManifest, beforePublishedCorrectionManifestEntry, beforePublishedCorrectionOrders,
@@ -31,7 +32,11 @@ const laterCuratedAdditions = ['x-men-red-2022', 'doom-2024', 'fantastic-four-by
   'new-avengers-2013-by-jonathan-hickman', 'silver-surfer-by-dan-slott', 'hawkeye-by-matt-fraction',
   'new-x-men-by-grant-morrison', 'daredevil-by-brian-michael-bendis',
   'avengers-before-infinity', 'avengers-time-runs-out', 'avengers-road-to-time-runs-out',
-  'thor-before-war-of-the-realms', 'venom-before-absolute-carnage', 'eternals-before-judgment-day', 'venom-before-king-in-black', 'uncanny-avengers-before-axis', 'hercules-before-chaos-war', 'skrulls-before-empyre'];
+  'thor-before-war-of-the-realms', 'venom-before-absolute-carnage', 'eternals-before-judgment-day', 'venom-before-king-in-black', 'uncanny-avengers-before-axis', 'hercules-before-chaos-war', 'skrulls-before-empyre', 'krakoa-before-x-of-swords', 'krakoa-before-inferno', 'krakoa-before-fall-of-the-house-of-x',
+  'daredevil-before-devils-reign', 'blade-and-moon-knight-before-blood-hunt', 'doctor-doom-before-one-world-under-doom',
+  'avengers-before-heroes-reborn', 'doctor-strange-before-the-death-of-doctor-strange',
+  'guardians-of-the-galaxy-before-the-last-annihilation', 'spider-man-and-madelyne-pryor-before-dark-web',
+  'spider-man-before-gang-war'];
 const json = async (file) => JSON.parse(await readFile(new URL(`../${file}`, import.meta.url), 'utf8'));
 // This delivery predates item F, which later filled the four Wolverine gaps in place.
 const beforeF = async (file) => beforePublishedCorrectionText(file, await readFile(new URL(`../${file}`, import.meta.url), 'utf8'));
@@ -80,19 +85,19 @@ test('all 5746 source, visible-child and peer relationships retain the actual in
   const snapshot = await loadLibrarySnapshot();
   const library = {
     ...snapshot,
-    manifest: beforeDeadpoolAdditionsManifest(beforePublishedCorrectionManifest(snapshot.manifest)),
-    orderIssueIds: beforeDeadpoolAdditionsOrders(beforePublishedCorrectionOrders(snapshot.orderIssueIds)),
+    manifest: beforeDeadpoolAdditionsManifest(beforePublishedCorrectionManifest(beforeVenomChaptersManifest(snapshot.manifest))),
+    orderIssueIds: beforeDeadpoolAdditionsOrders(beforePublishedCorrectionOrders(beforeVenomChaptersOrders(snapshot.orderIssueIds))),
   };
   library.manifest = depthRevisions.undoManifest(
     spotlightDescriptionLayer.undoManifest(retiredServiceDescriptionLayer.undoManifest(library.manifest)));
   const digest = libraryDigestExcludingOrders(library, [...ids, ...laterCuratedAdditions]);
   assert.equal(digest, '1e901cda12e03ccc6df6d85d8de0404e1378deec37cc6f0639882ee15eea7c85');
-  const allOrders = await Promise.all([
+  const allOrders = beforeVenomChaptersOrders(await Promise.all([
     ...catalog.lists.map((entry) => ({ id: entry.id, file: entry.file })),
     ...manifest.lists.filter((entry) => entry.catalog === false).map((entry) => ({ id: entry.id, file: entry.out })),
   ].filter((entry) => !laterCuratedAdditions.includes(entry.id)).map(async (entry) => ({
     orderId: entry.id, issueIds: (await json(`src/data/${entry.file}`)).items.map(({ issueId }) => String(issueId)),
-  })));
+  }))));
   assert.equal(new Set(allOrders.map((order) => order.orderId)).size, 443);
   const totals = {};
   for (const [index, packet] of packets.entries()) {
