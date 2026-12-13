@@ -4,21 +4,22 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 
 import { HOME_CATEGORIES, PUBLISHING_CATEGORIES, availableHomeCategories } from '../src/js/lib/catalog.js';
-import { exploreItems, exploreSectionFor, showAvailableSections } from '../src/js/views/shared/explore-nav.js';
+import { exploreItems, exploreSectionFor, exploreSections, showAvailableSections } from '../src/js/views/shared/explore-nav.js';
 
 const el = (tag, props = {}, children = []) => ({ tag, ...props, children: [].concat(children) });
 const sections = { sections: HOME_CATEGORIES, periods: PUBLISHING_CATEGORIES };
 
-test('Explore lists Home\'s sections in Home\'s order, with their card glyphs and nothing else', () => {
+test('Explore lists Home\'s sections in its own approved order, with their card glyphs and nothing else', () => {
   const icons = [];
-  const items = exploreItems({ el, createIcon: (name) => { icons.push(name); return name; }, sections: HOME_CATEGORIES });
+  const items = exploreItems({ el, createIcon: (name) => { icons.push(name); return name; }, sections: exploreSections(HOME_CATEGORIES) });
   const links = items.map((item) => item.children[0]);
   assert.deepEqual(links.map((link) => link.children[1].text), [
     'Modern Timeline', 'Genres', 'Character spotlights', 'MCU Prep',
     'Marvel Ages', 'Young readers', 'Universes', 'Creators',
   ]);
-  assert.deepEqual(links.map((link) => link.href), HOME_CATEGORIES.map(({ route }) => `#/${route}`));
-  assert.deepEqual(links.map((link) => link.dataset.view), HOME_CATEGORIES.map(({ route }) => route));
+  const routes = ['catalog', 'genres', 'spotlights', 'marvel-on-screen', 'marvel-ages', 'young-readers', 'universes', 'creators'];
+  assert.deepEqual(links.map((link) => link.href), routes.map((route) => `#/${route}`));
+  assert.deepEqual(links.map((link) => link.dataset.view), routes);
   assert.deepEqual(icons, ['timeline', 'story-types', 'characters', 'screen', 'ages', 'reader', 'universes', 'creator']);
 });
 

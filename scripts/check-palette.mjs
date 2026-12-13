@@ -31,10 +31,10 @@ export const LARGE = 3;
 // text color (#873). Young readers took Reading paths' place and its green channel (#897).
 export const CATEGORY_CARDS = [
   ['the Modern Timeline card', '--accent-line', '--accent-text'],
-  ['the Genres card', '--amber-line', '--amber'],
+  ['the Marvel Ages card', '--magenta-line', '--magenta-line'],
   ['the Character spotlights card', '--teal-line', '--teal'],
   ['the MCU Prep card', '--azure-line', '--azure-line'],
-  ['the Marvel Ages card', '--magenta-line', '--magenta-line'],
+  ['the Genres card', '--amber-line', '--amber'],
   ['the Young readers card', '--green-line', '--green-line'],
   ['the Universes card', '--copper-line', '--copper-line'],
   ['the Creators card', '--cyan-line', '--cyan-line'],

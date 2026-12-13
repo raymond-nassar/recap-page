@@ -4096,19 +4096,15 @@ const SCENARIOS = [
       t.check('the four Explore paths carry compact labels and content counts',
         JSON.stringify(context.paths) === JSON.stringify([
           { key: 'timeline', label: 'Marvel Knights to Present Day', title: 'Modern Timeline', count: '14 Reading Lists' },
-          { key: 'genres', label: 'Browse by genre and tone', title: 'Genres', count: '32 Reading Lists' },
+          { key: 'marvel-ages', label: 'Publication history', title: 'Marvel Ages', count: '16 Reading Lists' },
           { key: 'character-spotlights', label: 'Browse heroes and teams', title: 'Character spotlights', count: '14 Reading Lists' },
           { key: 'marvel-on-screen', label: 'Movies and streaming', title: 'MCU Prep', count: '5 Reading Lists' },
         ]),
         JSON.stringify(context.paths));
       t.check('the shared Marvel Ages gateway replaces peer age tiles',
         JSON.stringify(context.secondary) === JSON.stringify([
-          {
-            key: 'marvel-ages',
-            label: 'Publication history',
-            title: 'Marvel Ages',
-            count: '16 Reading Lists',
-          }, { key: 'young-readers', label: 'Stories for kids', title: 'Young readers', count: '1 Reading List' }, { key: 'universes', label: 'Browse realities', title: 'Universes', count: '31 universes' },
+          { key: 'genres', label: 'Browse by genre and tone', title: 'Genres', count: '32 Reading Lists' },
+          { key: 'young-readers', label: 'Stories for kids', title: 'Young readers', count: '1 Reading List' }, { key: 'universes', label: 'Browse realities', title: 'Universes', count: '31 universes' },
           { key: 'creators', label: 'Browse by creator', title: 'Creators', count: '2 Reading Lists' },
         ]),
         JSON.stringify(context.secondary));
@@ -7759,10 +7755,10 @@ const SCENARIOS = [
       await open(page, '/');
       await page.evaluate(() => localStorage.setItem('mrt.catalog.fixture', 'publishing'));
       await open(page, '/');
-      await page.waitForSelector('#home-secondary-paths [data-category="marvel-ages"]', {
+      await page.waitForSelector('#home-primary-paths [data-category="marvel-ages"]', {
         timeout: 15000,
       });
-      await click(page, '#home-secondary-paths [data-category="marvel-ages"]');
+      await click(page, '#home-primary-paths [data-category="marvel-ages"]');
       await page.waitForSelector('#marvel-ages-modern-list .home-path', { timeout: 15000 });
 
       const ages = await page.evaluate(() => ({
@@ -7808,10 +7804,10 @@ const SCENARIOS = [
           && document.activeElement?.id === 'age-silver-h'));
 
       await open(page, '/#/browse');
-      await page.waitForSelector('#view-home:not([hidden]) [data-secondary-paths] [data-category="marvel-ages"]', {
+      await page.waitForSelector('#view-home:not([hidden]) [data-primary-paths] [data-category="marvel-ages"]', {
         timeout: 15000,
       });
-      await click(page, '#view-home [data-secondary-paths] [data-category="marvel-ages"]');
+      await click(page, '#view-home [data-primary-paths] [data-category="marvel-ages"]');
       await page.waitForSelector('#marvel-ages-earlier-list [data-category="silver"]');
       await click(page, '#marvel-ages-earlier-list [data-category="silver"]');
       await page.waitForFunction(() => location.hash === '#/age-silver');
@@ -7824,7 +7820,7 @@ const SCENARIOS = [
           && document.activeElement?.id === 'home-cat-h'));
 
       await open(page, '/');
-      await click(page, '#home-secondary-paths [data-category="marvel-ages"]');
+      await click(page, '#home-primary-paths [data-category="marvel-ages"]');
       await page.waitForSelector('#marvel-ages-modern-list [data-category="marvel-now"]');
       await click(page, '#marvel-ages-modern-list [data-category="marvel-now"]');
       await page.waitForFunction(() => location.hash === '#/age-marvel-now');
@@ -7832,7 +7828,7 @@ const SCENARIOS = [
         await page.evaluate(() => document.activeElement?.id === 'age-marvel-now-h'));
 
       await open(page, '/');
-      await click(page, '#home-secondary-paths [data-category="marvel-ages"]');
+      await click(page, '#home-primary-paths [data-category="marvel-ages"]');
       await click(page, '#marvel-ages-modern-all');
       await page.waitForSelector('#age-modern-category-list .home-path', { timeout: 15000 });
 
@@ -8140,7 +8136,7 @@ const SCENARIOS = [
       await page.waitForFunction(() => !document.querySelector('#home-paths-status')
         ?.textContent.includes('Loading'), { timeout: 15000 });
       const emptyHomeHasGateway = await page.$(
-        '#home-secondary-paths [data-category="marvel-ages"]',
+        '#home-primary-paths [data-category="marvel-ages"]',
       );
       t.check('an empty catalog hides Marvel Ages from Home', emptyHomeHasGateway === null);
       await open(page, '/?catalog=empty#/marvel-ages');
@@ -14159,7 +14155,7 @@ const SCENARIOS = [
       }));
       t.check('Home leads to no retired page, and Young readers holds the place its card had',
         homeEntry.retired === 0
-        && homeEntry.secondary.join('|') === 'marvel-ages|young-readers|universes|creators'
+        && homeEntry.secondary.join('|') === 'genres|young-readers|universes|creators'
         && homeEntry.title === 'Young readers' && homeEntry.count === '1 Reading List'
         && homeEntry.label === 'Stories for kids. Young readers. 1 Reading List.',
         JSON.stringify(homeEntry));

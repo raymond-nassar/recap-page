@@ -89,7 +89,7 @@ import { createCollectionNavigation } from './views/shared/collection-navigation
 import { attachClearButton } from './views/shared/clear-field.js';
 import { createFilterSelect } from './views/shared/filter-select.js';
 import { createReturnToTop } from './views/shared/return-to-top.js';
-import { exploreItems, exploreSectionFor, showAvailableSections } from './views/shared/explore-nav.js';
+import { exploreItems, exploreSectionFor, exploreSections, showAvailableSections } from './views/shared/explore-nav.js';
 import { criticPickNameOptions, filterByCriticPickName } from './lib/criticPickNames.js';
 import { createAddView, persistSearchSelection } from './views/add.js';
 import { createSeriesCreditsPanel } from './views/seriesCredits.js';
@@ -3650,7 +3650,7 @@ export function boot() {
   ensurePublishingViews();
   // Inside the shell, so it is inert with everything else while a restore is still settling.
   (shell ?? document.body).append(createReturnToTop({ el, focusHeading: () => focusViewHeading(view) }).button);
-  $('#explore-nav').append(...exploreItems({ el, createIcon: uiIcon, sections: HOME_CATEGORIES }));
+  $('#explore-nav').append(...exploreItems({ el, createIcon: uiIcon, sections: exploreSections(HOME_CATEGORIES) }));
   wireSidebar();
   wireNav();
   readingView.wireShortcuts();

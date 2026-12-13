@@ -11,6 +11,18 @@ export const CATEGORY_ICONS = Object.freeze({
   E8EC: 'story-types',
 });
 
+// Explore's order, approved with the navigation on 2026-12-12. Home's card order changed after that and
+// Explore was not to follow it, so the menu sorts by this list; a section it does not name goes last.
+export const EXPLORE_ORDER = Object.freeze([
+  'timeline', 'genres', 'character-spotlights', 'marvel-on-screen',
+  'marvel-ages', 'young-readers', 'universes', 'creators',
+]);
+
+export function exploreSections(definitions) {
+  const rank = (key) => (EXPLORE_ORDER.includes(key) ? EXPLORE_ORDER.indexOf(key) : EXPLORE_ORDER.length);
+  return [...definitions].sort((a, b) => rank(a.key) - rank(b.key));
+}
+
 export function categoryIcon(icon) {
   return CATEGORY_ICONS[icon] ?? icon;
 }

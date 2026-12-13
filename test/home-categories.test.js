@@ -117,16 +117,17 @@ test('creator display credits correct the approved spelling without changing pro
   assert.deepEqual(source.writers, ['Jed Mackay', 'Other Writer']);
 });
 
-test('the current gateway offers four Explore modes, MCU Prep among them, and four secondary gateways', () => {
+test('the current gateway offers four Explore modes, Marvel Ages and MCU Prep among them, and four secondary gateways', () => {
   const categories = availableHomeCategories(stories, HOME_CATEGORIES);
+  // Marvel Ages and Genres traded places on 2026-12-12, at the owner's request.
   assert.deepEqual(
     categories.map(({ key }) => key),
     [
       'timeline',
-      'genres',
+      'marvel-ages',
       'character-spotlights',
       'marvel-on-screen',
-      'marvel-ages', 'young-readers', 'universes', 'creators',
+      'genres', 'young-readers', 'universes', 'creators',
     ],
   );
   assert.deepEqual(
