@@ -260,6 +260,24 @@ test('the iOS 27 evidence class names only audit types that exist on iOS', () =>
   assert.deepEqual(used.filter((type) => !ios.has(type)), []);
 });
 
+// Temporary with the Read sheet diagnostic (#1446). Without a Swift toolchain here, the source is the
+// only thing to check: a condition that throws anywhere, or whose audit throws, must fail the test.
+test('every Read sheet condition that is not fully audited fails the evidence test', () => {
+  const swift = readFileSync(new URL('../packaging/ios/RecapPageUITests/IOS27EvidenceUITests.swift', import.meta.url), 'utf8').replace(/\r\n/g, '\n');
+  const body = swift.split(/\n {4}private func recordReadSheetConditions\(\) throws \{\n/)[1]?.split(/\n {4}\}\n/)[0];
+  assert.ok(body, 'recordReadSheetConditions exists');
+  const asserted = body.match(/XCTAssertTrue\((\w+)\.isEmpty, /)?.[1];
+  assert.ok(asserted, 'the final assertion checks a list of failed conditions');
+  assert.ok(body.lastIndexOf('XCTAssertTrue(') > body.indexOf('try record("ios27-read-sheet-conditions"'), 'evidence is recorded before the assertion');
+  const catches = [...body.matchAll(/\} catch \{\n([\s\S]*?)\n {12}\}/g)].map((m) => m[1]);
+  assert.equal(catches.length, 1, 'one catch handles every condition failure');
+  assert.match(catches[0], new RegExp(`\\b${asserted}\\.append\\(condition\\.name\\)`), 'the catch adds the condition to the asserted list');
+  // Audit errors are thrown into that catch rather than counted as zero findings.
+  const audits = body.slice(body.indexOf('audit(app, for: .all)'), body.indexOf('} catch {'));
+  assert.match(audits, /\["error"\]/, 'both audits are checked for an error');
+  assert.match(audits, /\.elementDetection\)[\s\S]*guard auditErrors\.isEmpty else \{\n\s*throw /, 'an audit error throws');
+});
+
 test('the fault-disabled restore mutation is opt-in and requires the done-row failure', async () => {
   assert.match(workflow,
     /prove_journal_fault_disabled:\n {8}description: Prove interrupted restore rejects a completed restore without the injected fault\n {8}required: false\n {8}type: boolean\n {8}default: false/);

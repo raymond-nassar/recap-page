@@ -329,7 +329,9 @@ final class IOS27EvidenceUITests: XCTestCase {
         ]
         var results: [[String: Any]] = []
         var summary: [[Any]] = []
-        var unapplied: [String] = []
+        // Every condition that did not end in two completed audits, whatever stopped it: a condition
+        // that never applied, a launch or probe that failed, a missing sheet or an audit that threw.
+        var failed: [String] = []
         for condition in conditions {
             var entry: [String: Any] = ["condition": condition.name]
             do {
@@ -349,7 +351,6 @@ final class IOS27EvidenceUITests: XCTestCase {
                 entry["checks"] = checks
                 let problems = Self.conditionProblems(condition.value, checks: checks)
                 guard problems.isEmpty else {
-                    unapplied.append(condition.name)
                     throw EvidenceError(description: "condition not applied, so not audited: \(problems.joined(separator: "; "))")
                 }
                 entry["window"] = frame(app.windows.firstMatch)
@@ -359,9 +360,17 @@ final class IOS27EvidenceUITests: XCTestCase {
                     .prefix(200)
                     .map { ["label": $0.label, "frame": NSCoder.string(for: $0.frame)] }
                 let full = audit(app, for: .all)
+                let elementDetection = audit(app, for: .elementDetection)
                 entry["fullAudit"] = full
-                entry["elementDetectionAudit"] = audit(app, for: .elementDetection)
+                entry["elementDetectionAudit"] = elementDetection
                 entry["sheetPresentAfterAudits"] = close.exists
+                // An audit that threw reported only what it saw before stopping, so its issue count is
+                // not a finding count; both results stay in the entry above.
+                let auditErrors = [("full", full), ("elementDetection", elementDetection)]
+                    .compactMap { pair in pair.1["error"].map { "\(pair.0) audit failed: \($0)" } }
+                guard auditErrors.isEmpty else {
+                    throw EvidenceError(description: auditErrors.joined(separator: "; "))
+                }
                 let types = ((full["issues"] as? [[String: Any]]) ?? []).compactMap {
                     $0["type"] as? XCUIAccessibilityAuditType.RawValue
                 }
@@ -369,12 +378,13 @@ final class IOS27EvidenceUITests: XCTestCase {
             } catch {
                 entry["error"] = "\(error)"
                 summary.append([condition.name, "error: \(error)"])
+                failed.append(condition.name)
             }
             results.append(entry)
         }
         try record("ios27-read-sheet-conditions", ["conditions": results], summary: ["conditions": summary])
-        // Recorded first so the evidence survives; a condition that did not apply must not read as one.
-        XCTAssertTrue(unapplied.isEmpty, "read sheet conditions that did not apply: \(unapplied)")
+        // Recorded first so the evidence survives; an unaudited condition must not read as a clean one.
+        XCTAssertTrue(failed.isEmpty, "read sheet conditions without two completed audits: \(failed)")
     }
 
     // Reads both pages' condition checks from the hand-off recorder once each has reported.
