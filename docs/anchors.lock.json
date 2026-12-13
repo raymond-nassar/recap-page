@@ -6409,8 +6409,8 @@
     "fp": "94990e1841fd1e69",
     "head": "$('#reading-filters').append(...READING_FILTERS.map((option) => el('label', { class: 'fp' }, ["
   },
-  "docs/UX_STUDY.md|keyboard|src/styles.css:1135|0": {
-    "anchor": "src/styles.css:1135",
+  "docs/UX_STUDY.md|keyboard|src/styles.css:1146|0": {
+    "anchor": "src/styles.css:1146",
     "fp": "7077ab405dd69458",
     "head": ".fp input { position: absolute; opacity: 0; width: 1px; height: 1px; }"
   },
@@ -6464,8 +6464,8 @@
     "fp": "d6b7b7835c5a01ad",
     "head": "function wire(key) {"
   },
-  "docs/UX_STUDY.md|sweep-result|src/styles.css:2629-2631|0": {
-    "anchor": "src/styles.css:2629-2631",
+  "docs/UX_STUDY.md|sweep-result|src/styles.css:2640-2642|0": {
+    "anchor": "src/styles.css:2640-2642",
     "fp": "6505ad8d84b22c24",
     "head": "@media (prefers-reduced-motion: reduce) {"
   },
@@ -6479,8 +6479,8 @@
     "fp": "a5b4761171505d57",
     "head": "--focus-width: 3px;"
   },
-  "docs/UX_STUDY.md|sweep-result|src/styles.css:880|0": {
-    "anchor": "src/styles.css:880",
+  "docs/UX_STUDY.md|sweep-result|src/styles.css:891|0": {
+    "anchor": "src/styles.css:891",
     "fp": "96a32dd5d332b179",
     "head": "#ring-arc { transition: stroke-dashoffset var(--motion-progress) ease; }"
   },
@@ -6489,13 +6489,13 @@
     "fp": "3cbc7d76b21e95fa",
     "head": "// Generated from src/data/hickman_full.json - real issues and real covers. The synopses this"
   },
-  "docs/UX_STUDY.md|user-preference-emulation|src/styles.css:2629-2631|0": {
-    "anchor": "src/styles.css:2629-2631",
+  "docs/UX_STUDY.md|user-preference-emulation|src/styles.css:2640-2642|0": {
+    "anchor": "src/styles.css:2640-2642",
     "fp": "6505ad8d84b22c24",
     "head": "@media (prefers-reduced-motion: reduce) {"
   },
-  "docs/UX_STUDY.md|user-preference-emulation|src/styles.css:880|0": {
-    "anchor": "src/styles.css:880",
+  "docs/UX_STUDY.md|user-preference-emulation|src/styles.css:891|0": {
+    "anchor": "src/styles.css:891",
     "fp": "96a32dd5d332b179",
     "head": "#ring-arc { transition: stroke-dashoffset var(--motion-progress) ease; }"
   },
@@ -6504,8 +6504,8 @@
     "fp": "b22251e455876ddc",
     "head": "<button type=\"button\" class=\"btn btn-lg has-tooltip\" id=\"btn-hero-read\" data-tooltip=\"Keyboard short"
   },
-  "docs/UX_STUDY.md|ux-a-001-the-primary-call-to-action-and-the-acce|src/styles.css:1063|0": {
-    "anchor": "src/styles.css:1063",
+  "docs/UX_STUDY.md|ux-a-001-the-primary-call-to-action-and-the-acce|src/styles.css:1074|0": {
+    "anchor": "src/styles.css:1074",
     "fp": "fa2e5d6a0448cd58",
     "head": "kbd { font: inherit; font-size: var(--t-caption); border: var(--stroke-1) solid rgb(var(--tint-base)"
   },
@@ -6519,13 +6519,13 @@
     "fp": "ba9fc4d401e78741",
     "head": "/* Two purples, because one cannot serve both jobs on a dark page. `--accent` is a"
   },
-  "docs/UX_STUDY.md|ux-a-002-read-rows-are-dimmed-by-a-blanket-opaci|src/styles.css:1245-1246|0": {
-    "anchor": "src/styles.css:1245-1246",
+  "docs/UX_STUDY.md|ux-a-002-read-rows-are-dimmed-by-a-blanket-opaci|src/styles.css:1256-1257|0": {
+    "anchor": "src/styles.css:1256-1257",
     "fp": "4867cdf75f778888",
     "head": ".row.is-read .rt { color: var(--read-fg); text-decoration: line-through; }"
   },
-  "docs/UX_STUDY.md|ux-a-002-read-rows-are-dimmed-by-a-blanket-opaci|src/styles.css:1248|0": {
-    "anchor": "src/styles.css:1248",
+  "docs/UX_STUDY.md|ux-a-002-read-rows-are-dimmed-by-a-blanket-opaci|src/styles.css:1259|0": {
+    "anchor": "src/styles.css:1259",
     "fp": "6ba162a32bf16415",
     "head": ".row.is-read img { opacity: .5; }"
   },
@@ -6534,23 +6534,23 @@
     "fp": "bd7ac92ad4a779e1",
     "head": "<section class=\"hero\" id=\"hero\" aria-labelledby=\"hero-title\">"
   },
-  "docs/UX_STUDY.md|ux-a-003-hero-text-contrast-is-undeterminable-be|src/styles.css:936-940|0": {
-    "anchor": "src/styles.css:936-940",
+  "docs/UX_STUDY.md|ux-a-003-hero-text-contrast-is-undeterminable-be|src/styles.css:947-951|0": {
+    "anchor": "src/styles.css:947-951",
     "fp": "095a87b1cfd6a041",
     "head": ".hero-bg {"
   },
-  "docs/UX_STUDY.md|ux-a-003-hero-text-contrast-is-undeterminable-be|src/styles.css:941-948|0": {
-    "anchor": "src/styles.css:941-948",
+  "docs/UX_STUDY.md|ux-a-003-hero-text-contrast-is-undeterminable-be|src/styles.css:952-959|0": {
+    "anchor": "src/styles.css:952-959",
     "fp": "d9fb3bc05f56276d",
     "head": "/* The top stop was #171a2099 (60% opaque). At that alpha the blurred cover art"
   },
-  "docs/UX_STUDY.md|ux-a-004-row-controls-are-below-24-by-24-pixels-|src/styles.css:1262-1265|0": {
-    "anchor": "src/styles.css:1262-1265",
+  "docs/UX_STUDY.md|ux-a-004-row-controls-are-below-24-by-24-pixels-|src/styles.css:1273-1276|0": {
+    "anchor": "src/styles.css:1273-1276",
     "fp": "67a2685668e86539",
     "head": ".cb {"
   },
-  "docs/UX_STUDY.md|ux-a-004-row-controls-are-below-24-by-24-pixels-|src/styles.css:3097-3098|0": {
-    "anchor": "src/styles.css:3097-3098",
+  "docs/UX_STUDY.md|ux-a-004-row-controls-are-below-24-by-24-pixels-|src/styles.css:3108-3109|0": {
+    "anchor": "src/styles.css:3108-3109",
     "fp": "50a15115f9d51e98",
     "head": ".row { grid-template-columns: var(--target) 44px minmax(0, 1fr) auto; }"
   },
@@ -6564,8 +6564,8 @@
     "fp": "14bfe778ef7ef450",
     "head": "function issueRowActions(item, listId, expanded = false, optionsExpanded = false) {"
   },
-  "docs/UX_STUDY.md|ux-a-005-row-actions-are-invisible-until-hover-s|src/styles.css:1306-1354|0": {
-    "anchor": "src/styles.css:1306-1354",
+  "docs/UX_STUDY.md|ux-a-005-row-actions-are-invisible-until-hover-s|src/styles.css:1317-1365|0": {
+    "anchor": "src/styles.css:1317-1365",
     "fp": "1cbfba0451f7bb2c",
     "head": ".row-actions { position: relative; justify-self: end; text-align: right; }"
   },
@@ -6619,8 +6619,8 @@
     "fp": "53b9bb8e0988cf2b",
     "head": "color-scheme: dark;"
   },
-  "docs/UX_STUDY.md|ux-a-008-the-interface-is-locked-to-a-dark-schem|src/styles.css:2629-2631|0": {
-    "anchor": "src/styles.css:2629-2631",
+  "docs/UX_STUDY.md|ux-a-008-the-interface-is-locked-to-a-dark-schem|src/styles.css:2640-2642|0": {
+    "anchor": "src/styles.css:2640-2642",
     "fp": "6505ad8d84b22c24",
     "head": "@media (prefers-reduced-motion: reduce) {"
   },
@@ -6789,33 +6789,33 @@
     "fp": "3a90f9bd69dfcf96",
     "head": "el('span', { class: 'yours-count', text: count }),"
   },
-  "scripts/check-palette.mjs|preamble|src/styles.css:1054|0": {
-    "anchor": "src/styles.css:1054",
+  "scripts/check-palette.mjs|preamble|src/styles.css:1065|0": {
+    "anchor": "src/styles.css:1065",
     "fp": "955a5533014388f9",
     "head": ".btn-g { background: rgb(var(--tint-base) / 5.882%); color: var(--text); border-color: var(--line-2)"
   },
-  "scripts/check-palette.mjs|preamble|src/styles.css:2669|0": {
-    "anchor": "src/styles.css:2669",
+  "scripts/check-palette.mjs|preamble|src/styles.css:2680|0": {
+    "anchor": "src/styles.css:2680",
     "fp": "3a5c838f7187d084",
     "head": "background: color-mix(in srgb, var(--warn) 12%, var(--panel));"
   },
-  "scripts/check-palette.mjs|preamble|src/styles.css:2693|0": {
-    "anchor": "src/styles.css:2693",
+  "scripts/check-palette.mjs|preamble|src/styles.css:2704|0": {
+    "anchor": "src/styles.css:2704",
     "fp": "1eef54d530f1e5d5",
     "head": ".blocked .btn-g { border-color: var(--muted); }"
   },
-  "scripts/check-palette.mjs|preamble|src/styles.css:609|0": {
-    "anchor": "src/styles.css:609",
+  "scripts/check-palette.mjs|preamble|src/styles.css:620|0": {
+    "anchor": "src/styles.css:620",
     "fp": "0aa89ba98945a96a",
     "head": "background: rgb(var(--tint-base) / 8%); color: var(--text); font-weight: 600;"
   },
-  "scripts/check-palette.mjs|preamble|src/styles.css:609|1": {
-    "anchor": "src/styles.css:609",
+  "scripts/check-palette.mjs|preamble|src/styles.css:620|1": {
+    "anchor": "src/styles.css:620",
     "fp": "0aa89ba98945a96a",
     "head": "background: rgb(var(--tint-base) / 8%); color: var(--text); font-weight: 600;"
   },
-  "scripts/check-palette.mjs|preamble|src/styles.css:613|0": {
-    "anchor": "src/styles.css:613",
+  "scripts/check-palette.mjs|preamble|src/styles.css:624|0": {
+    "anchor": "src/styles.css:624",
     "fp": "625387adc8d9b735",
     "head": "width: 3px; height: 60%; border-radius: 0 var(--radius-marker) var(--radius-marker) 0; background: v"
   },
