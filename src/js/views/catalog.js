@@ -396,18 +396,36 @@ export function createCatalogView({
   }
 
   // S2 (owner, 2026-12-12): the jump, the category and the library-link filters share one Filters
-  // disclosure, so the first card reaches the first screen. It starts closed on every visit and is
-  // opened, never closed, by a narrowing in force, so a filter that hides cards is never out of sight.
-  // Closing it is the reader's own choice and nothing remembers it.
+  // disclosure, so the first card reaches the first screen. It starts closed on every visit, and while
+  // a category or library-link filter is in force it is opened and kept open, so a filter that hides
+  // cards is never out of sight. Otherwise closing it is the reader's own choice, and nothing
+  // remembers it.
+  const heldPanels = new WeakSet();
+  function narrowingInForce() {
+    const state = stateByShelf.get('catalog');
+    const linking = linkFilter ? linkFilter.current('catalog').coverage !== 'off' : false;
+    return state?.facet !== 'all' || linking;
+  }
+  function holdFilterPanel(panel) {
+    if (heldPanels.has(panel) || !panel.addEventListener) return;
+    heldPanels.add(panel);
+    const held = () => !panel.hidden && narrowingInForce();
+    panel.querySelector?.('summary')?.addEventListener('click', (event) => {
+      if (panel.open && held()) event.preventDefault();
+    });
+    // A backstop for any other way the disclosure is closed.
+    panel.addEventListener('toggle', () => {
+      if (!panel.open && held()) panel.open = true;
+    });
+  }
   function syncFilterPanel() {
     const follow = elements.follow?.();
     const panel = follow?.panel;
     if (!panel) return;
+    holdFilterPanel(panel);
     const nodes = elements.shelf('catalog');
     panel.hidden = Boolean(follow.sections?.hidden && nodes.filters?.hidden && (!nodes.links || nodes.links.hidden));
-    const state = stateByShelf.get('catalog');
-    const linking = linkFilter ? linkFilter.current('catalog').coverage !== 'off' : false;
-    if (!panel.hidden && (state?.facet !== 'all' || linking)) panel.open = true;
+    if (!panel.hidden && narrowingInForce()) panel.open = true;
   }
 
   // One numbered list in the path's order rather than era and year rows: a path is read in its own

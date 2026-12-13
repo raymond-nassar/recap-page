@@ -17733,7 +17733,30 @@ SCENARIOS.push({
     await page.select('#catalog-category', facet);
     await page.waitForFunction(() => document.querySelector('#catalog-filter-panel').open, { timeout: 5000 }).catch(() => {});
     t.check('a category in force keeps Filters open', await page.$eval('#catalog-filter-panel', (node) => node.open), facet);
+    // The owner's answer of 2026-12-12 keeps Filters open while a narrowing is in force, so a reader
+    // trying to close it, by pointer or by keyboard, cannot hide a filter that is hiding cards.
+    const tryToClose = async () => {
+      await page.$eval('#catalog-filter-panel > summary', (summary) => summary.click());
+      await new Promise((resolve) => setTimeout(resolve, 100));
+      const clicked = await page.$eval('#catalog-filter-panel', (node) => node.open);
+      await page.focus('#catalog-filter-panel > summary');
+      await page.keyboard.press('Enter');
+      await new Promise((resolve) => setTimeout(resolve, 100));
+      return { clicked, pressed: await page.$eval('#catalog-filter-panel', (node) => node.open) };
+    };
+    const byCategory = await tryToClose();
+    t.check('with a category in force, trying to close Filters leaves it open',
+      byCategory.clicked && byCategory.pressed, JSON.stringify({ facet, ...byCategory }));
     await page.select('#catalog-category', 'all');
+    await page.$eval('input[name="catalog-links-coverage"][value="every"]', (input) => input.click());
+    await page.waitForFunction(() => document.querySelector('#catalog-filter-panel').open, { timeout: 5000 }).catch(() => {});
+    const byLinks = await tryToClose();
+    t.check('with a library-link filter in force, trying to close Filters leaves it open',
+      byLinks.clicked && byLinks.pressed, JSON.stringify(byLinks));
+    await page.$eval('input[name="catalog-links-coverage"][value="off"]', (input) => input.click());
+    const released = await tryToClose();
+    t.check('with no narrowing in force, Filters closes as an ordinary disclosure', !released.clicked,
+      JSON.stringify(released));
     const cleared = await page.evaluate(() => ({ facet: document.querySelector('#catalog-category').value, url: location.href }));
 
     await page.reload({ waitUntil: 'load' });
