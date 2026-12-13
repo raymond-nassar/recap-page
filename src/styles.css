@@ -791,7 +791,8 @@ a { color: var(--blue); }
   .mobile-home-label { display: inline; }
   .rail-header .brand .mark, .rail-header .gi { width: 20px; height: 20px; }
   .rail-toggle-label { font-size: var(--t-caption); }
-  .rail-header [aria-current="page"] { background: var(--card-2); border-color: var(--blue); font-weight: 600; }
+  /* data-parent-current is Home's look on a section page whose Explore link is the announced one. */
+  .rail-header :is([aria-current="page"], [data-parent-current]) { background: var(--card-2); border-color: var(--blue); font-weight: 600; }
   /* Open is not where the reader is, so More open is filled where the current page is outlined. */
   .rail-header [aria-expanded="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
   #sidebar-panel {
@@ -810,7 +811,7 @@ a { color: var(--blue); }
 }
 @media (forced-colors: active) {
   .rail-header { border-color: CanvasText; }
-  .rail-header [aria-current="page"] { border-color: Highlight; }
+  .rail-header :is([aria-current="page"], [data-parent-current]) { border-color: Highlight; }
 }
 
 /* ============================================================ main */

@@ -4364,7 +4364,7 @@ const SCENARIOS = [
       t.check('MCU Prep opens its own page under Home with five companions in source order',
         screen.hash === '#/marvel-on-screen'
         && screen.focus === 'marvel-on-screen-h'
-        && screen.rail === null && screen.home === 'page'
+        && screen.rail === 'marvel-on-screen' && screen.home === null
         && screen.count === '5 Reading Lists'
         && screen.titles.join('/') === [
           'Doctor Strange: Multiverse of Madness',
@@ -7782,7 +7782,7 @@ const SCENARIOS = [
       t.check('Home opens one chronological Marvel Ages gateway',
         ages.hash === '#/marvel-ages'
         && ages.focus === 'marvel-ages-h'
-        && ages.rail === null && ages.home === 'page'
+        && ages.rail === 'marvel-ages' && ages.home === null
         && ages.count === `${FIXTURE_PUBLISHING_GROUPS.count} Reading Lists`
         && ages.earlier.join('/') === 'silver/bronze/copper'
         && ages.modern.join('/') === FIXTURE_MODERN_PERIODS.map(({ key }) => key).join('/')
@@ -7849,7 +7849,7 @@ const SCENARIOS = [
       }));
       t.check('Modern Age has its own route and receives navigation focus',
         modernGateway.hash === '#/age-modern' && modernGateway.focus === 'age-modern-h'
-        && modernGateway.rail === null && modernGateway.home === 'page', JSON.stringify(modernGateway));
+        && modernGateway.rail === 'marvel-ages' && modernGateway.home === null, JSON.stringify(modernGateway));
       const modernCountStatus = await page.$eval('#age-modern-count', (count) => ({
         role: count.getAttribute('role'),
         text: count.textContent.trim(),
@@ -7928,7 +7928,7 @@ const SCENARIOS = [
       t.check('a leaf route draws only stories inside its effective years',
         leaf.hash === '#/age-event-era'
         && leaf.focus === 'age-event-era-h'
-        && leaf.rail === null && leaf.home === 'page'
+        && leaf.rail === 'marvel-ages' && leaf.home === null
         && leaf.years.length > 0
         && leaf.years.every((year) => year >= 2004 && year <= 2011),
         JSON.stringify(leaf));
@@ -8608,8 +8608,8 @@ const SCENARIOS = [
         current: document.querySelector('.ri[aria-current="page"]')?.dataset.view ?? null,
         home: document.querySelector('.brand')?.getAttribute('aria-current') ?? null,
       }));
-      t.check('a category page shows Home as its current section',
-        browseChild.hash === '#/genres' && browseChild.current === null && browseChild.home === 'page',
+      t.check('a category page is announced as current by its own Explore link, not by Home',
+        browseChild.hash === '#/genres' && browseChild.current === 'genres' && browseChild.home === null,
         JSON.stringify(browseChild));
 
       await click(page, '.ri[data-view="add"]');
@@ -8657,16 +8657,17 @@ const SCENARIOS = [
         return {
           rows: [...document.querySelectorAll('#sidebar .ri')].map((button) => button.dataset.view ?? 'continue'),
           childRows: document.querySelectorAll(
-            '#sidebar .ri[data-view="catalog"], #sidebar .ri[data-view="lines"], '
-              + '#sidebar .ri[data-view="spotlights"], #sidebar .ri[data-view^="add-"], '
+            '#sidebar .ri[data-view="lines"], #sidebar .ri[data-view^="add-"], '
               + '#sidebar .ri[data-view="progress"], #sidebar .ri[data-view^="library-"]',
           ).length,
           scrollHeight: scroll.scrollHeight,
           clientHeight: scroll.clientHeight,
         };
       });
-      t.check('the rail has no category, Add method, saved-list collection, or Library report rows',
-        rail.childRows === 0 && rail.rows.length <= 6,
+      // Home's eight sections are listed once under Explore (owner, 2026-12-12); nothing else grows the rail.
+      t.check('the rail lists Home\'s sections under Explore and no Add method, saved-list collection, or Library report rows',
+        rail.childRows === 0
+        && JSON.stringify(rail.rows.filter((row) => row !== 'continue')) === JSON.stringify(['library', 'add', 'catalog', 'genres', 'spotlights', 'marvel-on-screen', 'marvel-ages', 'young-readers', 'universes', 'creators', 'data', 'about']),
         JSON.stringify(rail));
       t.check('the fixed rail fits without vertical scrolling at the reference viewport',
         rail.scrollHeight <= rail.clientHeight,
@@ -15283,8 +15284,8 @@ const SCENARIOS = [
         && Math.abs(opened.sheet.right - opened.width) <= 1
         && opened.sheet.left <= opened.more.left && opened.sheet.right >= opened.more.right,
         JSON.stringify(opened));
-      t.check('the sheet lists only what the bar does not show: Continue reading, settings, About and status',
-        JSON.stringify(opened.listed) === JSON.stringify(['read', 'data', 'about'])
+      t.check('the sheet lists only what the bar does not show: Continue reading, Explore, settings, About and status',
+        JSON.stringify(opened.listed) === JSON.stringify(['read', 'catalog', 'genres', 'spotlights', 'marvel-on-screen', 'marvel-ages', 'young-readers', 'universes', 'creators', 'data', 'about'])
         && !opened.listed.some((view) => opened.barViews.includes(view))
         && opened.labels.every((label) => label.ready) && opened.status.includes('api-status'),
         JSON.stringify(opened));
@@ -15322,7 +15323,7 @@ const SCENARIOS = [
       });
       const contained = await sheetState();
       t.check('Tab, Shift+Tab and an attempt to focus the page all keep focus inside the open sheet',
-        ring === 4 && visits.every(Boolean) && contained.open && contained.focusInside,
+        ring === 12 && visits.every(Boolean) && contained.open && contained.focusInside,
         JSON.stringify({ ring, visits, contained }));
       await page.evaluate(() => document.querySelector('#navigation-scroll-fixture').remove());
 
@@ -15483,7 +15484,10 @@ const SCENARIOS = [
       await page.waitForSelector('#view-catalog:not([hidden])');
       const timelineChild = await page.evaluate(() => ({
         view: document.querySelector('.view:not([hidden])')?.id ?? null,
-        parentCurrent: document.querySelector('.brand[data-view="home"]')?.getAttribute('aria-current') === 'page'
+        // Only the section's Explore link is announced; the bar's Home keeps its look, unannounced.
+        parentCurrent: !document.querySelector('.brand[data-view="home"]')?.hasAttribute('aria-current')
+          && document.querySelector('.brand[data-view="home"]')?.hasAttribute('data-parent-current')
+          && Boolean(document.querySelector('#explore-nav .ri[data-view="catalog"][aria-current="page"]'))
           && !document.querySelector('.rail-header .mobile-link[aria-current="page"]'),
         trail: [...document.querySelectorAll('.view:not([hidden]) .breadcrumb a, .view:not([hidden]) .breadcrumb [aria-current="page"]')]
           .map((node) => node.textContent.trim()),
@@ -15581,7 +15585,7 @@ const SCENARIOS = [
           const labels = [...document.querySelectorAll('#more-sheet .ri')]
             .filter((node) => node.getClientRects().length)
             .map((node) => node.querySelector('.lbl'));
-          return labels.length === 3 && labels.every((node) => {
+          return labels.length === 11 && labels.every((node) => {
             const rect = node?.getBoundingClientRect();
             return Boolean(rect) && rect.width > 0 && rect.height > 0;
           });
@@ -15859,7 +15863,7 @@ const SCENARIOS = [
         };
       });
       t.check('320 doubled UI text keeps the bar and the sheet readable without clipping',
-        doubled.clipped.length === 0 && doubled.controls && doubled.links === 3 && doubled.bar >= 44
+        doubled.clipped.length === 0 && doubled.controls && doubled.links === 11 && doubled.bar >= 44
         && doubled.close >= 44 && doubled.sheetTop >= 0 && Math.abs(doubled.sheetBottom - doubled.barTop) <= 1,
         JSON.stringify(doubled));
       await page.keyboard.press('Escape');
@@ -19260,7 +19264,9 @@ SCENARIOS.push({
     await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
     await open(page, '/');
     await page.waitForFunction(() => document.querySelectorAll('.home-path-icon').length === 8);
-    const inventory = await page.evaluate(() => [...document.querySelectorAll('.gi')].filter((icon) => !icon.closest('.mobile-link')).map((icon) => {
+    // A Visit link waiting for its address is hidden and not yet a link, so its glyph has no control to name.
+    const inventory = await page.evaluate(() => [...document.querySelectorAll('.gi')].filter((icon) => !icon.closest('.mobile-link')
+      && (icon.closest('button, a[href]') || icon.getClientRects().length)).map((icon) => {
       const button = icon.closest('button, a[href]');
       return {
         tag: icon.tagName,
@@ -19271,16 +19277,18 @@ SCENARIOS.push({
         reference: icon.querySelector('use')?.getAttribute('href'),
       };
     }));
-    t.check('all 24 static controls retain their meaningful names', JSON.stringify(inventory.filter((i) => !i.gateway).map((i) => i.name))
+    t.check('all 32 static controls retain their meaningful names', JSON.stringify(inventory.filter((i) => !i.gateway).map((i) => i.name))
       === JSON.stringify([
-        'Collapse sidebar', 'Library', 'Search', 'Backup & settings', 'About this app', 'Find a starting point',
+        'Collapse sidebar', 'Library', 'Search',
+        'Modern Timeline', 'Genres', 'Character spotlights', 'MCU Prep', 'Marvel Ages', 'Young readers', 'Universes', 'Creators',
+        'Backup & settings', 'About this app', 'Find a starting point',
         'Enjoyed', 'Did not enjoy',
         'Everything read', 'Your ratings', 'Progress by series', 'Added by hand', 'Modern Timeline', 'Marvel Ages', 'Look up comics',
         'Modern Timeline', 'Characters', 'Series', 'Creators', 'Genres', 'Marvel Ages', 'Universes',
         'Find a series', 'Find a creator',
       ]), JSON.stringify(inventory));
-    t.check('all 40 static and generated SVGs are decorative and cannot become keyboard stops',
-      inventory.length === 40 && inventory.every((i) => i.tag === 'svg' && i.decorative));
+    t.check('all 48 static and generated SVGs are decorative and cannot become keyboard stops',
+      inventory.length === 48 && inventory.every((i) => i.tag === 'svg' && i.decorative));
     t.check('the one gateway preserves eight labelled category destinations and their icon/arrow pairs',
       await page.evaluate(() => [...document.querySelectorAll('[data-primary-paths], [data-secondary-paths]')]
         .flatMap((root) => [...root.querySelectorAll('a.home-path')])

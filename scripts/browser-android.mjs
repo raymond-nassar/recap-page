@@ -3117,7 +3117,7 @@ async function phoneHeaderCheck(page, label, viewport) {
     check(await page.$eval('#btn-rail-toggle', (node) => node.getAttribute('aria-expanded') === 'true'),
       `${label}: icon-only navigation opens its panel`);
     // UX-09 (#836): More used to open its panel at the top of the page. It is a modal sheet standing on
-    // the bar, over More, holding only what the bar does not show.
+    // the bar, over More, holding only what the bar does not show: Continue reading, Explore's sections and App.
     const sheet = await page.evaluate(() => {
       const box = (node) => node.getBoundingClientRect();
       const node = document.querySelector('#more-sheet');
@@ -3137,7 +3137,7 @@ async function phoneHeaderCheck(page, label, viewport) {
     });
     check(sheet.modal && sheet.focus === 'more-sheet-close' && sheet.onBar && sheet.overMore && sheet.inside
       && sheet.listed.includes('data') && sheet.listed.includes('about')
-      && sheet.listed.every((view) => ['read', 'data', 'about'].includes(view) && !sheet.barViews.includes(view))
+      && sheet.listed.every((view) => ['read', 'catalog', 'genres', 'spotlights', 'marvel-on-screen', 'marvel-ages', 'young-readers', 'universes', 'creators', 'data', 'about'].includes(view) && !sheet.barViews.includes(view))
       && sheet.distinct,
     `${label}: More opens a modal sheet on the bar over More, listing only what the bar does not ${JSON.stringify(sheet)}`);
     await screenshot(page, label, 'more-sheet');

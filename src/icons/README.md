@@ -51,7 +51,8 @@ this table, so reusing a glyph for something else fails it.
 
 Static markup draws symbols in navigation, Library, Search and its search controls, and draws
 the star beside Rate this comic and on the rating dialog's five buttons. The completed-list rating
-adds the two thumbs. Each Home category card has an icon and a destination arrow. The category
+adds the two thumbs. Each Home category card has an icon and a destination arrow, and its Explore row in the
+side menu and More draws the same icon. The category
 icons all differ, and each names only its own destination. The hourglass was drawn for Marvel Ages in #873, `series`,
 `creator` and `timeline` for #831, the reader behind an open book for Young readers in #897, and
 the tag for Genres in #1060. The overlapping worlds mark Universes. The left arrow marks Back only when the current history entry has an

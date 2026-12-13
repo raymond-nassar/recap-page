@@ -94,7 +94,7 @@ test('generated icons use SVG namespaces and the same decorative local sprite co
   assert.deepEqual(icon.children[0].attributes, { href: './icons/ui.svg#arrow-right' });
   const home = read('../src/js/views/home.js');
   assert.doesNotMatch(home, /String\.fromCodePoint/);
-  assert.match(home, /createIcon\(CATEGORY_ICONS\[category\.icon\] \?\? category\.icon, 'gi home-path-icon'\)/);
+  assert.match(home, /createIcon\(categoryIcon\(category\.icon\), 'gi home-path-icon'\)/);
   assert.match(home, /createIcon\('arrow-right', 'gi home-path-arrow'\)/);
   const names = [];
   const view = createHomeView({

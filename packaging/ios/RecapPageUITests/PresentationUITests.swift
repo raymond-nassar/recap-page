@@ -1327,6 +1327,15 @@ final class PresentationUITests: XCTestCase {
             }
             XCTAssertTrue(closeVisible, "the More sheet is presented")
             XCTAssertTrue(link.waitForExistence(timeout: 30), "\(linkName) is shown in More")
+            // Explore's eight sections come before App in More, so on a short phone such as the SE
+            // Backup & settings starts below the sheet's fold and the sheet scrolls to it.
+            var drags = 0
+            while !link.isHittable && drags < 4 {
+                let start = close.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+                    .withOffset(CGVector(dx: 0, dy: 300))
+                start.press(forDuration: 0.05, thenDragTo: start.withOffset(CGVector(dx: 0, dy: -240)))
+                drags += 1
+            }
         }
     }
 

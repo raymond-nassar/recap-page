@@ -89,6 +89,7 @@ import { createCollectionNavigation } from './views/shared/collection-navigation
 import { attachClearButton } from './views/shared/clear-field.js';
 import { createFilterSelect } from './views/shared/filter-select.js';
 import { createReturnToTop } from './views/shared/return-to-top.js';
+import { exploreItems, exploreSectionFor, showAvailableSections } from './views/shared/explore-nav.js';
 import { criticPickNameOptions, filterByCriticPickName } from './lib/criticPickNames.js';
 import { createAddView, persistSearchSelection } from './views/add.js';
 import { createSeriesCreditsPanel } from './views/seriesCredits.js';
@@ -1576,7 +1577,8 @@ function wireNav() {
       // Every link to the ratings browser is labelled and addressed as the unfiltered list, so it
       // must not reopen whatever filters the reader last committed there.
       if (btn.dataset.view === 'library-rated') ratedView.setCommitted({});
-      if (btn.dataset.view === 'genres' && btn.hasAttribute('data-guide-starters')) storyTypesView.set();
+      // Explore's Genres opens the page unfiltered, as Home's Genres card does.
+      if (btn.dataset.view === 'genres' && (btn.hasAttribute('data-guide-starters') || btn.closest('#explore-nav'))) storyTypesView.set();
       navigateTo(btn.dataset.view, btn.dataset.at ?? null);
     });
   }
@@ -1940,13 +1942,21 @@ function showView(next, {
     }
   }
   const parent = railParentView(next);
+  // A section's own Explore link is the one current page, so assistive technology never hears Home
+  // as a second one. On a phone the bar's Home keeps its selected look, unannounced, because the
+  // sheet holding the Explore link is closed or modal.
+  const section = exploreSectionFor(next, { sections: HOME_CATEGORIES, periods: PUBLISHING_CATEGORIES });
+  const explore = section
+    ? [...document.querySelectorAll('#explore-nav .ri')].find((link) => link.dataset.view === section && !link.parentElement.hidden) ?? null
+    : null;
   for (const btn of document.querySelectorAll('.ri[data-view], .mobile-link[data-view]')) {
-    if (btn.dataset.view === parent) btn.setAttribute('aria-current', 'page');
+    if (btn === explore || (!explore && btn.dataset.view === parent)) btn.setAttribute('aria-current', 'page');
     else btn.removeAttribute('aria-current');
   }
   const brand = $('.brand[data-view="home"]');
-  if (parent === 'home') brand.setAttribute('aria-current', 'page');
+  if (parent === 'home' && !explore) brand.setAttribute('aria-current', 'page');
   else brand.removeAttribute('aria-current');
+  brand.toggleAttribute('data-parent-current', parent === 'home' && Boolean(explore));
   renderRail();
   const shelf = CATALOG_SHELVES.find((s) => s.key === next);
   const shelfReady = shelf ? catalogView.render(shelf.key) : null;
@@ -2374,7 +2384,10 @@ function loadCatalog({ refresh = false } = {}) {
       return parseCatalog(await res.json());
     })();
     const pending = request.then((snapshot) => {
-      if (catalogLoad === pending) catalogSnapshot = snapshot;
+      if (catalogLoad === pending) {
+        catalogSnapshot = snapshot;
+        showAvailableSections($('#explore-nav'), availableHomeCategories(catalogEntries(snapshot.lists), HOME_CATEGORIES));
+      }
       return snapshot;
     }, (err) => {
       if (catalogLoad === pending) catalogLoad = null;
@@ -3637,6 +3650,7 @@ export function boot() {
   ensurePublishingViews();
   // Inside the shell, so it is inert with everything else while a restore is still settling.
   (shell ?? document.body).append(createReturnToTop({ el, focusHeading: () => focusViewHeading(view) }).button);
+  $('#explore-nav').append(...exploreItems({ el, createIcon: uiIcon, sections: HOME_CATEGORIES }));
   wireSidebar();
   wireNav();
   readingView.wireShortcuts();

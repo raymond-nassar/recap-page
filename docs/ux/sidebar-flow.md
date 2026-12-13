@@ -18,19 +18,27 @@ names stable destinations. Each hub owns the choices within it.
 | Reading | Continue reading | Appears only when an active Reading List exists |
 | Reading | Library | Opens saved lists and library-wide views |
 | Reading | Search | Opens the five ways to find and add comics |
+| Explore | Home's sections | One row per Home section card, in a fixed order: Modern Timeline, Genres, Character spotlights, MCU Prep, Marvel Ages, Young readers, Universes, Creators |
 | App | Backup & settings | Stays pinned at the bottom |
 | App | About this app | Stays pinned at the bottom |
 
 Saved Reading Lists never become additional rail rows. Continue reading shows only the active list's
-name and progress. Future browse categories and ways to add comics belong on their hubs rather than
-in the rail.
+name and progress. Home's sections are also listed under Explore in the sidebar and in More (owner,
+2026-12-12, replacing the earlier rule that browse categories belong only on their hubs). Explore is
+built from Home's category definitions and hides a section Home hides for having no Reading Lists.
+Critic's Picks and Find a starting point stay Home shortcuts with no Explore row, and ways to add
+comics still belong on Search.
 
 ## Parent Selection
 
 - Home selects the brand with `aria-current="page"` and the same visible selected treatment
   as other destination links. Other routes clear it.
-- Timeline, Genres, Character spotlights and other category pages select Home, whose cards
-  open them.
+- A section page, or a page inside one (a single universe, a Marvel Ages period), selects its own
+  Explore link with `aria-current="page"`, and Home carries no `aria-current`, so only one current
+  page is ever announced. On a phone the bar's Home keeps its selected look there through an
+  unannounced `data-parent-current` marker, because the sheet holding the Explore link is closed or
+  modal. Wide screens draw only the Explore link as selected.
+- Critic's Picks, Library links and Find a starting point have no Explore row and select Home.
 - Search issues, Find a series, Browse a creator, Import a Reading List and Add by hand select Search.
 - Everything read, Progress by series and Added by hand select Library.
 - The active reading page selects Continue reading.
@@ -59,7 +67,8 @@ returns through the actual pages visited.
 - At or below 880px, Home, Library and Search are stable icon/text bottom links beside More, each
   label one whole line; when one row would cut a label, as at 200% text, the bar takes two rows of two.
   More opens a modal sheet standing on the bar, over More, holding the rail's panel: Continue
-  reading, settings, About and status. Destinations the bar already shows are hidden there rather
+  reading, Explore's sections, settings, About and status, in that order. On short phones and in
+  landscape the sheet scrolls to reach settings. Destinations the bar already shows are hidden there rather
   than listed twice.
 - Narrow mode starts closed regardless of saved desktop choice.
 - Narrow open and closed state is ephemeral and is never written to storage.
