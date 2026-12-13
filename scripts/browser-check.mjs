@@ -17783,6 +17783,8 @@ SCENARIOS.push({
         if (innerWidth <= 700 && info.width < available - .5) errors.push(`narrow text width ${index}: ${info.width}/${available}`);
         for (const el of row.querySelectorAll('.rt, .rm > span, .rnote')) {
           const r = el.getBoundingClientRect();
+          // S1: at 620px and below an empty note prompt is not drawn in the row at all.
+          if (!r.width && !r.height) continue;
           if (r.left < info.left - .5 || r.right > info.right + .5) errors.push(`text escape ${index}`);
         }
       });
@@ -17805,8 +17807,12 @@ SCENARIOS.push({
           await page.$eval(toggle, (el) => el.getAttribute('aria-expanded') === 'true'));
         const panel = `${row} .ract`;
         const hasOptions = await page.$(`${panel} [data-act="reading-options"]`) !== null;
+        // S1 (owner, 2026-12-12): on a phone an unrated comic with no note carries its Add a note and
+        // Rate this comic prompts here, after the order commands.
+        const narrow = viewport.width <= 620;
         const actions = [
-          'open', ...(hasOptions ? ['reading-options'] : []), 'info', 'up', 'down', 'defer', 'remove',
+          'open', ...(hasOptions ? ['reading-options'] : []), 'info', 'up', 'down',
+          ...(narrow ? ['note', 'rate'] : []), 'defer', 'remove',
         ];
         await page.$eval(panel, (el) => el.scrollIntoView({ block: 'center' }));
         const panelBounds = await page.$eval(panel, (el) => {
@@ -17883,15 +17889,19 @@ SCENARIOS.push({
           await page.keyboard.up('Shift');
         }
         // Shift+Tab lands on the row's rating button, which sits after the note (owner, 19 Nov 2026).
+        // On a phone that empty prompt is in More actions instead, so focus stays in the row's text.
         t.check(`${size} row ${index}: leaving the disclosure closes it without moving focus back`,
-          await page.$eval(row, (el) => document.activeElement === el.querySelector('.rrate')
-            && el.querySelector('.row-actions-toggle').getAttribute('aria-expanded') === 'false'));
+          await page.$eval(row, (el, phone) => (phone
+            ? el.querySelector('.row-info').contains(document.activeElement) && document.activeElement.getClientRects().length > 0
+            : document.activeElement === el.querySelector('.rrate'))
+            && el.querySelector('.row-actions-toggle').getAttribute('aria-expanded') === 'false', narrow));
       }
     }
     await page.setViewport({ width: 320, height: 900 });
     await page.$eval('#rows .row', (row) => {
       row.querySelector('.rt').textContent = 'AnUnbrokenIssueTitle'.repeat(8);
       row.querySelector('.rnote').textContent = 'AnUnbrokenIssueNote'.repeat(12);
+      row.querySelector('.rnote').classList.add('has-note');
       row.querySelector('.rm > span').textContent = 'AnUnbrokenSeriesName'.repeat(8);
       const extra = row.querySelector('.badge')?.cloneNode(true) ?? Object.assign(document.createElement('span'), { className: 'badge' });
       extra.textContent = 'details pending';

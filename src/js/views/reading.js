@@ -1248,6 +1248,7 @@ export function createReadingView({
     });
     const reader = readerPresentation(item, 'saved');
     const app = Boolean(appLinkFor(item));
+    const rating = issueRating(getState(), item.issueId);
     const choices = readingChoices(item, ownList(listId)?.catalogId ?? null, { launchable: reader.launchable, app });
     let options = null;
     let optionsRoot = null;
@@ -1326,6 +1327,24 @@ export function createReadingView({
           el('span', { class: 'mini-label', text: 'Move down' }),
         ]),
       ]),
+      // S1 (owner, 2026-12-12): on a phone the empty Add a note and Rate this comic prompts gave every
+      // row two extra lines before anything was written. There they live here instead, and a saved
+      // note or rating stays in the row, where it is read and edited. Wider screens never show this.
+      !item.note || rating === null ? group(null, [
+        item.note ? null : el('button', {
+          type: 'button', class: 'mini',
+          'aria-label': `Add a note on ${item.title}`,
+          dataset: { key: item.issueId, act: 'note' },
+          onclick: () => editIssueNote(item),
+        }, 'Add a note'),
+        rating === null ? el('button', {
+          type: 'button', class: 'mini',
+          'aria-label': labelledName('Rate this comic', item.title),
+          dataset: { key: item.issueId, act: 'rate' },
+          disabled: isStateBlocked(),
+          onclick: () => rateIssue(item, { focusTarget: () => shownRateControl(item) }),
+        }, [createIcon('star', 'gi'), 'Rate this comic']) : null,
+      ], { class: 'ract-group ract-prompts' }) : null,
       !item.read || item.deferred ? group(null, [el('button', {
         type: 'button',
         class: 'mini',
@@ -1395,13 +1414,19 @@ export function createReadingView({
     if (list) playMilestone($('#list-wrap-up-cheer'));
   }
 
+  // A phone shows only one of an unrated comic's two Rate buttons, so focus goes back to the shown one.
+  function shownRateControl(item) {
+    const all = [...document.querySelectorAll('#rows [data-act="rate"]')]
+      .filter((node) => node.dataset.key === String(item.issueId));
+    return all.find((node) => node.getClientRects().length) ?? all[0] ?? null;
+  }
+
   // Rating from the list (owner, 19 Nov 2026: "It's not intuitive to know that I would have to go into
   // the comic's details to find out more and rate the comic"). The same dialog as the details page,
   // with the same words; focus comes back to this row's button, which saving redraws.
   function rateButton(item, rating) {
     const label = rating === null ? 'Rate this comic' : `Your rating: ${rating}/5`;
-    const control = () => [...document.querySelectorAll('#rows [data-act="rate"]')]
-      .find((node) => node.dataset.key === String(item.issueId)) ?? null;
+    const control = () => shownRateControl(item);
     return el('button', {
       type: 'button',
       class: `rrate${rating === null ? '' : ' is-rated'}`,

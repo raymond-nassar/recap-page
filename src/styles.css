@@ -1333,8 +1333,13 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
   text-align: left;
 }
 .row-actions .mini-label { display: inline; }
+.ract-prompts .gi { width: 1em; flex: none; }
 @media (max-width: 620px) {
   .ract-group { grid-template-columns: minmax(0, 1fr); }
+  .row-info > .rnote:not(.has-note), .row-info > .rrate:not(.is-rated) { display: none; }
+}
+@media (min-width: 621px) {
+  .ract > .ract-prompts { display: none; }
 }
 /* At 640x450 the historical note pushed Remove under the bottom navigation. Sharing the first
    row keeps both named groups intact and every command between the filters and navigation. */
