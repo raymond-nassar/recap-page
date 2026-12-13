@@ -8,7 +8,7 @@ import { labelledName } from '../lib/accname.js';
 import { isRead } from '../lib/model.js';
 import { formatRoute, isPlainNavigation } from '../lib/route.js';
 import { isIosApp } from '../lib/platform.js';
-import { visitButton } from './shared/catalog-presentation.js';
+import { addContent, visitButton } from './shared/catalog-presentation.js';
 import { uiIcon } from '../lib/uiIcon.js';
 import { editionRelations } from '../lib/collectedEditions.js';
 import {
@@ -22,7 +22,7 @@ import { SECTIONAL_GUIDE_COPY, sectionalReadingRows } from '../lib/sectionalGuid
 import { sectionalStepRows } from './shared/sectional-reading.js';
 import { eventBookRows, eventOrderControls, eventReadingLayout } from './shared/event-reading-order.js';
 
-const ADD_TEXT = '+ Add to library';
+const ADD_TEXT = 'Add to library';
 const OPEN_TEXT = 'Open list';
 
 export function createPreviewView({
@@ -114,7 +114,7 @@ export function createPreviewView({
       'aria-label': labelledName(ADD_TEXT, list.name),
       dataset: { key: list.id, act: 'main' },
       onclick: (event) => add(list, event.currentTarget),
-    }, ADD_TEXT);
+    }, addContent(ADD_TEXT, createIcon));
   }
 
   function addControls(list) {

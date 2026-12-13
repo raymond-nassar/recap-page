@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { posix } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 // Dependabot fails open. A config that omits an ecosystem is not rejected and reports nothing,
@@ -155,7 +156,17 @@ test('both kinds of update are grouped, so neither arrives one pull request per 
     for (const kind of ['version-updates', 'security-updates']) {
       const covering = entry.groups.filter((g) => g.appliesTo === kind && g.patterns.includes('*'));
       assert.equal(covering.length, 1,
-        `${entry.ecosystem} has ${covering.length} group(s) matching * for ${kind}, expected 1`);
+        `${entry.ecosystem} at ${entry.directory} has ${covering.length} group(s) matching * for ${kind}, expected 1`);
     }
+  }
+});
+
+test('each npm lockfile has its own weekly update entry', () => {
+  const directories = new Set(trackedFiles().filter((file) => /(^|\/)package-lock\.json$/.test(file))
+    .map((file) => posix.dirname(`/${file}`)));
+  const npmEntries = parseUpdates(config).filter(({ ecosystem }) => ecosystem === 'npm');
+  for (const directory of directories) {
+    const intervals = npmEntries.filter((entry) => entry.directory === directory).map(({ interval }) => interval);
+    assert.deepEqual(intervals, ['weekly'], `expected one weekly npm update entry for ${directory}`);
   }
 });

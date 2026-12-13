@@ -25,23 +25,23 @@ export const BODY = 4.5;
 export const LARGE = 3;
 
 // The category cards on Home, by the name of the surface each icon is measured on, then the
-// channel its tint is made of and the ink its icon is drawn in. The Discover More cards'
+// channel its edge is drawn from and the ink its icon is drawn in. The Discover More cards'
 // channels are set per theme (#872), so their icons are drawn straight from them. The top row's are
 // one value for both themes and cannot clear 3:1 in both, so its icons take the hue's own per-theme
 // text color (#873). Young readers took Reading paths' place and its green channel (#897).
 export const CATEGORY_CARDS = [
   ['the Modern Timeline card', '--accent-line', '--accent-text'],
-  ['the Genres card', '--amber-line', '--amber'],
+  ['the Marvel Ages card', '--magenta-line', '--magenta-line'],
   ['the Character spotlights card', '--teal-line', '--teal'],
   ['the MCU Prep card', '--azure-line', '--azure-line'],
-  ['the Marvel Ages card', '--magenta-line', '--magenta-line'],
+  ['the Genres card', '--amber-line', '--amber'],
   ['the Young readers card', '--green-line', '--green-line'],
   ['the Universes card', '--copper-line', '--copper-line'],
   ['the Creators card', '--cyan-line', '--cyan-line'],
 ];
 
 // The eleven Marvel era tiles that #875 gave an accent of their own: the era's key, the name of the
-// surface its icon is measured on, and the channel its edge, tint and icon are drawn from.
+// surface its icon is measured on, and the channel its edge and icon are drawn from.
 export const ERA_TILES = [
   ['golden', 'the Golden Age tile', '--gold-line'],
   ['silver', 'the Silver Age tile', '--silver-line'],
@@ -154,8 +154,8 @@ export const PAIRS = [
   // own fixed palette, leaving this pair to describe the skip link alone.
   //
   // The accent bar is deliberately not on that entry. `.ri[aria-current]`
-  // sets its own background at `src/styles.css:609`, a tint over the rail, and the bar at
-  // `src/styles.css:613` is its `::before`, so it can only ever land on the tint. It reads 3.44 and
+  // sets its own background at `src/styles.css:620`, a tint over the rail, and the bar at
+  // `src/styles.css:624` is its `::before`, so it can only ever land on the tint. It reads 3.44 and
   // 5.35. Putting it on `--rail` with the other two would have read 4.09 and 6.37, overstating it
   // by 0.65 in the dark theme and 1.02 in the light one, which is the mistake hit testing was for.
   ['--accent', '--rail', LARGE, 'the skip link when focused on the rail'],
@@ -174,9 +174,9 @@ export const PAIRS = [
   ['--blue', 'the Visit button on the page on hover', BODY, 'the same label while the pointer rests on it'],
   ['--blue', 'the Visit button in Preview', BODY, 'the label and glyph of the Visit button in Preview'],
   ['--blue', 'the Visit button in Preview on hover', BODY, 'the same label in Preview while the pointer rests on it'],
-  ['--muted', 'the ghost button on the unreadable-data banner', LARGE, 'the border that sets the start-fresh button apart, at `src/styles.css:2684`'],
+  ['--muted', 'the ghost button on the unreadable-data banner', LARGE, 'the border that sets the start-fresh button apart, at `src/styles.css:2704`'],
 
-  // Each category card's icon is measured on its card's tint at rest and on hover, the two surfaces it
+  // Each category card's icon is measured on its card at rest and on hover, the two surfaces it
   // is ever drawn on (#872, #873). Its 3:1 is a request rather than a WCAG duty, since the icon is
   // hidden from assistive technology and the card names itself, but #873 made the icon the card's
   // most prominent mark, and nothing else would hold the floor it was chosen against.
@@ -186,7 +186,7 @@ export const PAIRS = [
   ]),
 
   // #875. An era tile is the same component as a category card, so its icon is measured the same way,
-  // on its own tint at rest and on hover, and the floor is the one the era accents were chosen against.
+  // on its card at rest and on hover, and the floor is the one the era accents were chosen against.
   ...ERA_TILES.flatMap(([, tile, channel]) => [
     [channel, tile, LARGE, `the icon on ${tile}`],
     [channel, `${tile} on hover`, LARGE, `the icon on ${tile} while it is pointed at`],
@@ -230,13 +230,13 @@ export const SURFACES = {
     // 228 in blue. The ghost button below already carries the same correction.
     fraction: 20 / 255,
     on: '--rail',
-    css: 'rgb(var(--tint-base) / 8%) over the rail, at `src/styles.css:609`',
+    css: 'rgb(var(--tint-base) / 8%) over the rail, at `src/styles.css:620`',
   },
   'the unreadable-data banner': {
     layer: '--warn',
     fraction: 0.12,
     on: '--panel',
-    css: 'color-mix(in srgb, var(--warn) 12%, var(--panel)), at `src/styles.css:2660`',
+    css: 'color-mix(in srgb, var(--warn) 12%, var(--panel)), at `src/styles.css:2680`',
   },
   // Built on a surface rather than a token, which is the case the first version of this could not
   // express. A ghost button is a tint over whatever it is dropped onto, so on the banner it is a
@@ -246,7 +246,7 @@ export const SURFACES = {
     layer: '--tint-base',
     fraction: 0.05882,
     on: 'the unreadable-data banner',
-    css: 'rgb(var(--tint-base) / 5.882%) over the banner, at `src/styles.css:1052`',
+    css: 'rgb(var(--tint-base) / 5.882%) over the banner, at `src/styles.css:1065`',
   },
   // color-mix toward transparent lays the blue down at that alpha, quantized to eight bits as above:
   // 12% is 31/255 and 18% is 46/255.
@@ -254,19 +254,14 @@ export const SURFACES = {
   'the Visit button on the page on hover': { layer: '--blue', fraction: 46 / 255, on: '--bg', css: '--blue at 18% over the page' },
   'the Visit button in Preview': { layer: '--blue', fraction: 31 / 255, on: '--card', css: '--blue at 12% over the card' },
   'the Visit button in Preview on hover': { layer: '--blue', fraction: 46 / 255, on: '--card', css: '--blue at 18% over the card' },
-  // A category card's tint is a gradient that fades from its first stop, so each card is resolved at
-  // that stop, which is where the tint is strongest and the icon has the least contrast: 13% over the
-  // card at rest (`src/styles.css:2295-2297`) and 19% over the raised card on hover
-  // (`src/styles.css:2315-2317`).
-  ...Object.fromEntries(CATEGORY_CARDS.flatMap(([card, channel]) => [
-    [card, { layer: channel, fraction: 0.13, on: '--card', css: `${channel} at 13% over the card` }],
-    [`${card} on hover`, { layer: channel, fraction: 0.19, on: '--card-2', css: `${channel} at 19% over the raised card` }],
-  ])),
-  // An era tile's tint is a category card's tint, resolved at the same first stop (#875).
-  ...Object.fromEntries(ERA_TILES.flatMap(([, tile, channel]) => [
-    [tile, { layer: channel, fraction: 0.13, on: '--card', css: `${channel} at 13% over the card` }],
-    [`${tile} on hover`, { layer: channel, fraction: 0.19, on: '--card-2', css: `${channel} at 19% over the raised card` }],
-  ])),
+  // A category card and an era tile wore a hue wash until the app UI review removed it as decoration:
+  // each is now the plain card at rest and the raised card on hover. They stay named surfaces, with no
+  // share of the channel laid over them, so the pairs keep saying which card an icon sits on.
+  ...Object.fromEntries([...CATEGORY_CARDS.map(([card, channel]) => [card, channel]), ...ERA_TILES.map(([, tile, channel]) => [tile, channel])]
+    .flatMap(([card, channel]) => [
+      [card, { layer: channel, fraction: 0, on: '--card', css: 'the card' }],
+      [`${card} on hover`, { layer: channel, fraction: 0, on: '--card-2', css: 'the raised card' }],
+    ])),
 };
 
 export function parseHex(hex) {
@@ -817,7 +812,7 @@ export function checkAll(css) {
 // carries the bar's extent at 3:1 against what is behind it, measured above on the card, the raised
 // card, the rail and the selected rail item, and the fill only has to clear those same surfaces,
 // which `--accent` does. The bar is also never the only way to read progress, because the same
-// numbers are stated as text beside it, at `src/js/main.js:2268` in the rail and
+// numbers are stated as text beside it, at `src/js/main.js:2278` in the rail and
 // `src/js/views/shared/saved-lists.js:35` in the saved lists.
 //
 // The list stays, empty, because a gate that quietly tolerates its own findings is not a gate. The

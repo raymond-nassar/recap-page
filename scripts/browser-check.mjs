@@ -2048,6 +2048,7 @@ const SCENARIOS = [
           href: link?.getAttribute('href'),
           target: link?.target, rel: link?.rel,
           radius: link ? parseFloat(getComputedStyle(link).borderRadius) : 0,
+          controlRadius: parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--radius-lg')),
           width: rect?.width, height: rect?.height,
           overflow: document.documentElement.scrollWidth > innerWidth,
         };
@@ -2060,8 +2061,11 @@ const SCENARIOS = [
         && saved.name.includes(CATALOG.lists[0].name) && saved.name.includes(saved.label)
         && saved.target === '_blank' && saved.rel === 'noopener noreferrer',
         JSON.stringify(saved));
-      t.check('the curator pill is secondary, rounded and at least 24 by 24 pixels',
-        saved.width >= 24 && saved.height >= 24 && saved.radius >= saved.height / 2 && !saved.overflow,
+      // The Visit control was a pill until the owner approved P9 on 2026-12-12: pills mean chips and
+      // filters, so it now takes the shared control radius and stays distinct by its blue tint.
+      t.check('the curator link is secondary, takes the control radius and is at least 24 by 24 pixels',
+        saved.width >= 24 && saved.height >= 24 && saved.controlRadius > 0 && saved.radius === saved.controlRadius
+        && !saved.overflow,
         JSON.stringify(saved));
       await page.focus('#order-desc > summary');
       await page.keyboard.press('Enter');
@@ -4096,19 +4100,15 @@ const SCENARIOS = [
       t.check('the four Explore paths carry compact labels and content counts',
         JSON.stringify(context.paths) === JSON.stringify([
           { key: 'timeline', label: 'Marvel Knights to Present Day', title: 'Modern Timeline', count: '14 Reading Lists' },
-          { key: 'genres', label: 'Browse by genre and tone', title: 'Genres', count: '32 Reading Lists' },
+          { key: 'marvel-ages', label: 'Publication history', title: 'Marvel Ages', count: '16 Reading Lists' },
           { key: 'character-spotlights', label: 'Browse heroes and teams', title: 'Character spotlights', count: '14 Reading Lists' },
           { key: 'marvel-on-screen', label: 'Movies and streaming', title: 'MCU Prep', count: '5 Reading Lists' },
         ]),
         JSON.stringify(context.paths));
       t.check('the shared Marvel Ages gateway replaces peer age tiles',
         JSON.stringify(context.secondary) === JSON.stringify([
-          {
-            key: 'marvel-ages',
-            label: 'Publication history',
-            title: 'Marvel Ages',
-            count: '16 Reading Lists',
-          }, { key: 'young-readers', label: 'Stories for kids', title: 'Young readers', count: '1 Reading List' }, { key: 'universes', label: 'Browse realities', title: 'Universes', count: '31 universes' },
+          { key: 'genres', label: 'Browse by genre and tone', title: 'Genres', count: '32 Reading Lists' },
+          { key: 'young-readers', label: 'Stories for kids', title: 'Young readers', count: '1 Reading List' }, { key: 'universes', label: 'Browse realities', title: 'Universes', count: '31 universes' },
           { key: 'creators', label: 'Browse by creator', title: 'Creators', count: '2 Reading Lists' },
         ]),
         JSON.stringify(context.secondary));
@@ -4364,7 +4364,7 @@ const SCENARIOS = [
       t.check('MCU Prep opens its own page under Home with five companions in source order',
         screen.hash === '#/marvel-on-screen'
         && screen.focus === 'marvel-on-screen-h'
-        && screen.rail === null && screen.home === 'page'
+        && screen.rail === 'marvel-on-screen' && screen.home === null
         && screen.count === '5 Reading Lists'
         && screen.titles.join('/') === [
           'Doctor Strange: Multiverse of Madness',
@@ -6322,7 +6322,7 @@ const SCENARIOS = [
             act: 'preview',
           },
           {
-            text: '+ Add to library',
+            text: 'Add to library',
             name: 'Add to library: Setup to Modern Timeline',
             act: 'import',
           },
@@ -6697,7 +6697,7 @@ const SCENARIOS = [
           result.count === representatives[index].count
             && result.first === representatives[index].first
             && result.description === representatives[index].description
-            && result.add === '+ Add to library'
+            && result.add === 'Add to library'
             && result.savedCount === representatives[index].count
         )),
         JSON.stringify(representativeResults));
@@ -7615,6 +7615,7 @@ const SCENARIOS = [
         t.check(`${width}px: one continuous rail still spans the remaining years`,
           layout.rail.content !== 'none' && layout.rail.width === 2
           && layout.height > layout.rail.top + layout.rail.bottom, JSON.stringify(layout.rail));
+        await openTimelineFilters(page);
         const jumps = await page.$$eval('#catalog-section-jump option', (options) =>
           options.filter((option) => option.value).map((option) => option.value));
         t.check(`${width}px: named section jump destinations remain present`, jumps.length > 1);
@@ -7759,10 +7760,10 @@ const SCENARIOS = [
       await open(page, '/');
       await page.evaluate(() => localStorage.setItem('mrt.catalog.fixture', 'publishing'));
       await open(page, '/');
-      await page.waitForSelector('#home-secondary-paths [data-category="marvel-ages"]', {
+      await page.waitForSelector('#home-primary-paths [data-category="marvel-ages"]', {
         timeout: 15000,
       });
-      await click(page, '#home-secondary-paths [data-category="marvel-ages"]');
+      await click(page, '#home-primary-paths [data-category="marvel-ages"]');
       await page.waitForSelector('#marvel-ages-modern-list .home-path', { timeout: 15000 });
 
       const ages = await page.evaluate(() => ({
@@ -7782,7 +7783,7 @@ const SCENARIOS = [
       t.check('Home opens one chronological Marvel Ages gateway',
         ages.hash === '#/marvel-ages'
         && ages.focus === 'marvel-ages-h'
-        && ages.rail === null && ages.home === 'page'
+        && ages.rail === 'marvel-ages' && ages.home === null
         && ages.count === `${FIXTURE_PUBLISHING_GROUPS.count} Reading Lists`
         && ages.earlier.join('/') === 'silver/bronze/copper'
         && ages.modern.join('/') === FIXTURE_MODERN_PERIODS.map(({ key }) => key).join('/')
@@ -7808,10 +7809,10 @@ const SCENARIOS = [
           && document.activeElement?.id === 'age-silver-h'));
 
       await open(page, '/#/browse');
-      await page.waitForSelector('#view-home:not([hidden]) [data-secondary-paths] [data-category="marvel-ages"]', {
+      await page.waitForSelector('#view-home:not([hidden]) [data-primary-paths] [data-category="marvel-ages"]', {
         timeout: 15000,
       });
-      await click(page, '#view-home [data-secondary-paths] [data-category="marvel-ages"]');
+      await click(page, '#view-home [data-primary-paths] [data-category="marvel-ages"]');
       await page.waitForSelector('#marvel-ages-earlier-list [data-category="silver"]');
       await click(page, '#marvel-ages-earlier-list [data-category="silver"]');
       await page.waitForFunction(() => location.hash === '#/age-silver');
@@ -7824,7 +7825,7 @@ const SCENARIOS = [
           && document.activeElement?.id === 'home-cat-h'));
 
       await open(page, '/');
-      await click(page, '#home-secondary-paths [data-category="marvel-ages"]');
+      await click(page, '#home-primary-paths [data-category="marvel-ages"]');
       await page.waitForSelector('#marvel-ages-modern-list [data-category="marvel-now"]');
       await click(page, '#marvel-ages-modern-list [data-category="marvel-now"]');
       await page.waitForFunction(() => location.hash === '#/age-marvel-now');
@@ -7832,7 +7833,7 @@ const SCENARIOS = [
         await page.evaluate(() => document.activeElement?.id === 'age-marvel-now-h'));
 
       await open(page, '/');
-      await click(page, '#home-secondary-paths [data-category="marvel-ages"]');
+      await click(page, '#home-primary-paths [data-category="marvel-ages"]');
       await click(page, '#marvel-ages-modern-all');
       await page.waitForSelector('#age-modern-category-list .home-path', { timeout: 15000 });
 
@@ -7849,7 +7850,7 @@ const SCENARIOS = [
       }));
       t.check('Modern Age has its own route and receives navigation focus',
         modernGateway.hash === '#/age-modern' && modernGateway.focus === 'age-modern-h'
-        && modernGateway.rail === null && modernGateway.home === 'page', JSON.stringify(modernGateway));
+        && modernGateway.rail === 'marvel-ages' && modernGateway.home === null, JSON.stringify(modernGateway));
       const modernCountStatus = await page.$eval('#age-modern-count', (count) => ({
         role: count.getAttribute('role'),
         text: count.textContent.trim(),
@@ -7928,7 +7929,7 @@ const SCENARIOS = [
       t.check('a leaf route draws only stories inside its effective years',
         leaf.hash === '#/age-event-era'
         && leaf.focus === 'age-event-era-h'
-        && leaf.rail === null && leaf.home === 'page'
+        && leaf.rail === 'marvel-ages' && leaf.home === null
         && leaf.years.length > 0
         && leaf.years.every((year) => year >= 2004 && year <= 2011),
         JSON.stringify(leaf));
@@ -8140,7 +8141,7 @@ const SCENARIOS = [
       await page.waitForFunction(() => !document.querySelector('#home-paths-status')
         ?.textContent.includes('Loading'), { timeout: 15000 });
       const emptyHomeHasGateway = await page.$(
-        '#home-secondary-paths [data-category="marvel-ages"]',
+        '#home-primary-paths [data-category="marvel-ages"]',
       );
       t.check('an empty catalog hides Marvel Ages from Home', emptyHomeHasGateway === null);
       await open(page, '/?catalog=empty#/marvel-ages');
@@ -8608,8 +8609,8 @@ const SCENARIOS = [
         current: document.querySelector('.ri[aria-current="page"]')?.dataset.view ?? null,
         home: document.querySelector('.brand')?.getAttribute('aria-current') ?? null,
       }));
-      t.check('a category page shows Home as its current section',
-        browseChild.hash === '#/genres' && browseChild.current === null && browseChild.home === 'page',
+      t.check('a category page is announced as current by its own Explore link, not by Home',
+        browseChild.hash === '#/genres' && browseChild.current === 'genres' && browseChild.home === null,
         JSON.stringify(browseChild));
 
       await click(page, '.ri[data-view="add"]');
@@ -8657,16 +8658,17 @@ const SCENARIOS = [
         return {
           rows: [...document.querySelectorAll('#sidebar .ri')].map((button) => button.dataset.view ?? 'continue'),
           childRows: document.querySelectorAll(
-            '#sidebar .ri[data-view="catalog"], #sidebar .ri[data-view="lines"], '
-              + '#sidebar .ri[data-view="spotlights"], #sidebar .ri[data-view^="add-"], '
+            '#sidebar .ri[data-view="lines"], #sidebar .ri[data-view^="add-"], '
               + '#sidebar .ri[data-view="progress"], #sidebar .ri[data-view^="library-"]',
           ).length,
           scrollHeight: scroll.scrollHeight,
           clientHeight: scroll.clientHeight,
         };
       });
-      t.check('the rail has no category, Add method, saved-list collection, or Library report rows',
-        rail.childRows === 0 && rail.rows.length <= 6,
+      // Home's eight sections are listed once under Explore (owner, 2026-12-12); nothing else grows the rail.
+      t.check('the rail lists Home\'s sections under Explore and no Add method, saved-list collection, or Library report rows',
+        rail.childRows === 0
+        && JSON.stringify(rail.rows.filter((row) => row !== 'continue')) === JSON.stringify(['library', 'add', 'catalog', 'genres', 'spotlights', 'marvel-on-screen', 'marvel-ages', 'young-readers', 'universes', 'creators', 'data', 'about']),
         JSON.stringify(rail));
       t.check('the fixed rail fits without vertical scrolling at the reference viewport',
         rail.scrollHeight <= rail.clientHeight,
@@ -9237,6 +9239,80 @@ const SCENARIOS = [
       // The other half of the same claim. A fix that scoped the rule away entirely would pass the
       // three above and quietly cost the rail the dot it is supposed to collapse to.
       t.check('while the rail status pill still collapses to a dot', (after.status?.w ?? 99) <= 12, JSON.stringify(after.status));
+    },
+  },
+  {
+    id: 'rail-largest-text-reach',
+    title: 'at the largest iOS text size the iPad rail keeps every link where a tap reaches it',
+    async run(page, t) {
+      // iOS run 49086318758: on iPad at the largest text size, offline, in Library with a Reading
+      // List in the rail, a tap on Search landed on the pinned App group and Library stayed open.
+      await page.setViewport({ width: 1032, height: 1344 });
+      await seedFixtureState(page);
+      await page.evaluate((css) => {
+        const sheet = new CSSStyleSheet();
+        sheet.replaceSync(css);
+        document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet];
+      }, readFileSync(new URL('../packaging/ios/web/ios.css', import.meta.url), 'utf8'));
+      await page.$eval('#sidebar-nav a[data-view="library"]', (link) => link.click());
+      await page.waitForFunction(() => !document.getElementById('view-library').hidden);
+      const measure = (scale) => page.evaluate(async (value) => {
+        document.documentElement.style.setProperty('--ios-text-scale', String(value));
+        document.documentElement.dataset.iosLargestText = String(value !== 1);
+        const pill = document.querySelector('#api-status');
+        pill.hidden = false;
+        pill.className = 'pill pill-warn';
+        pill.textContent = 'Comic search is offline. Your lists and progress still work.';
+        await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+        const panel = document.getElementById('sidebar-panel');
+        const links = ['add', 'data', 'about'].map((view) => {
+          const link = document.querySelector(`#sidebar-nav a[data-view="${view}"]`);
+          const r = link.getBoundingClientRect();
+          const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+          return { view, top: Math.round(r.top), bottom: Math.round(r.bottom), reached: Boolean(hit && link.contains(hit)) };
+        });
+        return { links, readingRows: document.querySelectorAll('#list-nav .ri').length,
+          panelScrolls: panel.scrollHeight > panel.clientHeight };
+      }, scale);
+      const largest = await measure(53 / 17);
+      t.check('the rail holds a Reading List row above Search, as the iPad fixture did',
+        largest.readingRows > 0, JSON.stringify(largest));
+      t.check('and Search, Backup & settings and About this app are each reached by a tap at their center',
+        largest.links.every((link) => link.reached), JSON.stringify(largest.links));
+      const ordinary = await measure(1);
+      t.check('while at the ordinary text size every link is reached and the panel does not scroll',
+        ordinary.links.every((link) => link.reached) && !ordinary.panelScrolls, JSON.stringify(ordinary));
+
+      // iOS run 49106407448: the iPad audit read each Explore row as its 19pt high words inside the
+      // 44pt row. The shipping iOS adaptation makes each row one named native target, as it already
+      // does for the other rail links; Apple's audit in CI remains the native proof.
+      const controller = readFileSync(new URL('../packaging/ios/RecapPage/WebViewController.swift', import.meta.url), 'utf8');
+      const adapter = controller.match(/private static let accessibleTargetScript = #"""([\s\S]*?)"""#/)?.[1];
+      if (!adapter) throw new Error('Missing iOS accessible target adaptation');
+      await page.evaluate(adapter);
+      for (const scale of [1, 53 / 17]) {
+        await page.evaluate((value) => document.documentElement.style.setProperty('--ios-text-scale', String(value)), scale);
+        const rows = await page.$$eval('#explore-nav li:not([hidden]) > a.ri', (links) => links.map((link) => ({
+          adapted: link.dataset.iosAccessibleTarget === 'true',
+          name: link.getAttribute('aria-label'),
+          text: link.textContent.trim().replace(/\s+/g, ' '),
+          hiddenChildren: link.children.length > 0 && [...link.childNodes].every((node) => node.nodeType === Node.ELEMENT_NODE
+            ? node.getAttribute('aria-hidden') === 'true' : !node.textContent.trim()),
+          width: link.getBoundingClientRect().width,
+          height: link.getBoundingClientRect().height,
+        })));
+        const axRows = [];
+        for (const handle of await page.$$('#explore-nav li:not([hidden]) > a.ri')) {
+          const ax = await page.accessibility.snapshot({ root: handle });
+          axRows.push({ role: ax?.role, name: ax?.name, children: ax?.children?.length ?? 0 });
+          await handle.dispose();
+        }
+        t.check(`on iOS each Explore row is one 44px link named by its words at ${scale === 1 ? 'default' : 'largest'} text`,
+          rows.length === 8 && rows.every((row, index) => row.adapted && row.name === row.text && row.hiddenChildren
+            && row.width >= 44 && row.height >= 44
+            && axRows[index].role === 'link' && axRows[index].name === row.name && axRows[index].children === 0),
+          JSON.stringify({ rows, axRows }));
+      }
     },
   },
   {
@@ -10496,6 +10572,8 @@ const SCENARIOS = [
       // that is the shape constraint 7 says the browser blocks. The recorder itself was installed
       // before the app loaded, in preparePage.
       await page.evaluate(() => { window.__opened = []; });
+      const noticeKey = 'mrt.readerClosure.dismissed.v1';
+      const noticeBefore = await page.evaluate((key) => localStorage.getItem(key), noticeKey);
 
       await revealReadingControl(page, 'button.mini[data-act="open"][data-key="900001"]');
       await page.evaluate(() => {
@@ -10537,6 +10615,18 @@ const SCENARIOS = [
       t.check('the tab goes to our own launcher, not straight to Marvel', url.includes('/open.html?'), url);
       t.check('carrying the website destination rather than the recorded Unlimited book', websiteOnly(native), url);
       t.check('and opened without handing over a window reference', (opened[0]?.features ?? '').includes('noopener'), opened[0]?.features);
+
+      // S3 (owner, 2026-12-12): the first Read that hands a comic over retires the Read notice, under the
+      // close button's own key and identity. It stays put during the press and is gone on return.
+      const noticeAfter = await page.evaluate((key) => ({
+        stored: localStorage.getItem(key),
+        stillShown: !document.querySelector('#reader-closure-notice').hidden,
+      }), noticeKey);
+      await page.evaluate(() => dispatchEvent(new Event('focus')));
+      const noticeReturned = await page.evaluate(() => document.querySelector('#reader-closure-notice').hidden);
+      t.check('the first Read remembers the Read notice as seen, leaving it in place until the reader returns',
+        noticeBefore === null && noticeAfter.stored === 'marvel-comics-app-viewer' && noticeAfter.stillShown && noticeReturned,
+        JSON.stringify({ noticeBefore, noticeAfter, noticeReturned }));
 
       // The second issue has no digitalId. It must still open synchronously, the same way.
       await page.evaluate(() => {
@@ -10982,10 +11072,10 @@ const SCENARIOS = [
       await click(page, '#search-selection-form button[type="submit"]');
       await page.waitForFunction(() => document.querySelector('#search-selection-report').textContent.includes('Added'));
       await query('search', 'UX06 fail', '.notice');
-      await page.waitForFunction(() => document.querySelector('#search-results').textContent.includes('Could not load'));
+      await page.waitForFunction(() => document.querySelector('#search-results').textContent.includes("Couldn't load the comics."));
       t.check('a new failed query retires old success and exposes the current failure',
         await page.$eval('#search-selection-report', (node) => node.textContent === '')
-          && await page.$eval('#search-results', (node) => /Could not load/.test(node.textContent)));
+          && await page.$eval('#search-results', (node) => /Couldn't load the comics\./.test(node.textContent)));
 
       await query('search', 'Fixture');
       await click(page, '#search-results input[data-comic-id="97601"]');
@@ -12115,15 +12205,27 @@ const SCENARIOS = [
         () => document.querySelector('#creator-results .notice-act button') === null,
         { timeout: 15000 },
       );
-      const failedCreator = await page.evaluate(() => ({
-        text: document.querySelector('#creator-results')?.textContent ?? '',
-        cancel: document.querySelector('#creator-results .notice-act button')?.textContent ?? null,
-        focus: document.activeElement?.id ?? null,
-      }));
+      const failedCreator = await page.evaluate(() => {
+        const details = document.querySelector('#creator-results .notice-error + details.field-disclosure');
+        return {
+          text: document.querySelector('#creator-results .notice-error')?.textContent ?? '',
+          cancel: document.querySelector('#creator-results .notice-act button')?.textContent ?? null,
+          focus: document.activeElement?.id ?? null,
+          details: details && {
+            open: details.open, summary: details.querySelector('summary')?.textContent,
+            lines: [...details.querySelectorAll('p')].map((p) => p.textContent),
+          },
+          announced: document.querySelector('#announcer')?.textContent ?? '',
+        };
+      });
       const finalIds = await storedIds();
+      t.check('the plain failure reason keeps the raw error one click away and out of what is spoken',
+        failedCreator.details?.open === false && failedCreator.details.summary === 'Show details'
+          && failedCreator.details.lines.length > 0
+          && failedCreator.details.lines.every((line) => !failedCreator.text.includes(line) && !failedCreator.announced.includes(line)),
+        JSON.stringify(failedCreator));
       t.check('creator failure exposes a partial preview without silently saving its page',
-        /Could not load all the comics/.test(failedCreator.text)
-          && /1 comic of 3 loaded/.test(failedCreator.text)
+        /Couldn't load all the comics\. Showing 1 of 3\./.test(failedCreator.text)
           && failedCreator.cancel === null && failedCreator.focus === 'creator-q'
           && JSON.stringify(finalIds) === '[97101,97201]',
         JSON.stringify({ failedCreator, finalIds }));
@@ -12165,7 +12267,7 @@ const SCENARIOS = [
       t.check('the chooser drops the series page and keeps the issue',
         offered.length === 1 && offered[0].title === 'Fixture Vol 7 26', JSON.stringify(offered));
       t.check('and shows the facts it would fill in',
-        /2026-03-04/.test(offered[0]?.meta ?? '') && /32 pages/.test(offered[0]?.meta ?? ''), JSON.stringify(offered));
+        /Mar 4, 2026/.test(offered[0]?.meta ?? '') && /32 pages/.test(offered[0]?.meta ?? ''), JSON.stringify(offered));
       // The allowlist is the whole of the licence position, so it is checked where a reader would
       // see it break rather than only in a unit test.
       t.check('and no prose from the page reaches the form',
@@ -14146,7 +14248,7 @@ const SCENARIOS = [
       }));
       t.check('Home leads to no retired page, and Young readers holds the place its card had',
         homeEntry.retired === 0
-        && homeEntry.secondary.join('|') === 'marvel-ages|young-readers|universes|creators'
+        && homeEntry.secondary.join('|') === 'genres|young-readers|universes|creators'
         && homeEntry.title === 'Young readers' && homeEntry.count === '1 Reading List'
         && homeEntry.label === 'Stories for kids. Young readers. 1 Reading List.',
         JSON.stringify(homeEntry));
@@ -14477,7 +14579,10 @@ const SCENARIOS = [
           probes.push(pixels(getComputedStyle(probe), 'width'));
           probe.remove();
         }
+        // The phone-only prompt group is display:none here, and a control nobody can see is not a
+        // target, so only rendered children are measured.
         const actions = [...document.querySelector('.row .ract').children]
+          .filter((control) => control.checkVisibility())
           .map((control) => control.getBoundingClientRect());
         const targetDistances = actions.slice(1).map((rect, index) => {
           const previous = actions[index];
@@ -15271,8 +15376,8 @@ const SCENARIOS = [
         && Math.abs(opened.sheet.right - opened.width) <= 1
         && opened.sheet.left <= opened.more.left && opened.sheet.right >= opened.more.right,
         JSON.stringify(opened));
-      t.check('the sheet lists only what the bar does not show: Continue reading, settings, About and status',
-        JSON.stringify(opened.listed) === JSON.stringify(['read', 'data', 'about'])
+      t.check('the sheet lists only what the bar does not show: Continue reading, Explore, settings, About and status',
+        JSON.stringify(opened.listed) === JSON.stringify(['read', 'catalog', 'genres', 'spotlights', 'marvel-on-screen', 'marvel-ages', 'young-readers', 'universes', 'creators', 'data', 'about'])
         && !opened.listed.some((view) => opened.barViews.includes(view))
         && opened.labels.every((label) => label.ready) && opened.status.includes('api-status'),
         JSON.stringify(opened));
@@ -15310,7 +15415,7 @@ const SCENARIOS = [
       });
       const contained = await sheetState();
       t.check('Tab, Shift+Tab and an attempt to focus the page all keep focus inside the open sheet',
-        ring === 4 && visits.every(Boolean) && contained.open && contained.focusInside,
+        ring === 12 && visits.every(Boolean) && contained.open && contained.focusInside,
         JSON.stringify({ ring, visits, contained }));
       await page.evaluate(() => document.querySelector('#navigation-scroll-fixture').remove());
 
@@ -15471,7 +15576,10 @@ const SCENARIOS = [
       await page.waitForSelector('#view-catalog:not([hidden])');
       const timelineChild = await page.evaluate(() => ({
         view: document.querySelector('.view:not([hidden])')?.id ?? null,
-        parentCurrent: document.querySelector('.brand[data-view="home"]')?.getAttribute('aria-current') === 'page'
+        // Only the section's Explore link is announced; the bar's Home keeps its look, unannounced.
+        parentCurrent: !document.querySelector('.brand[data-view="home"]')?.hasAttribute('aria-current')
+          && document.querySelector('.brand[data-view="home"]')?.hasAttribute('data-parent-current')
+          && Boolean(document.querySelector('#explore-nav .ri[data-view="catalog"][aria-current="page"]'))
           && !document.querySelector('.rail-header .mobile-link[aria-current="page"]'),
         trail: [...document.querySelectorAll('.view:not([hidden]) .breadcrumb a, .view:not([hidden]) .breadcrumb [aria-current="page"]')]
           .map((node) => node.textContent.trim()),
@@ -15569,7 +15677,7 @@ const SCENARIOS = [
           const labels = [...document.querySelectorAll('#more-sheet .ri')]
             .filter((node) => node.getClientRects().length)
             .map((node) => node.querySelector('.lbl'));
-          return labels.length === 3 && labels.every((node) => {
+          return labels.length === 11 && labels.every((node) => {
             const rect = node?.getBoundingClientRect();
             return Boolean(rect) && rect.width > 0 && rect.height > 0;
           });
@@ -15584,7 +15692,7 @@ const SCENARIOS = [
         apiLong: (() => {
           const pill = document.querySelector('#api-status');
           pill.className = 'pill pill-warn';
-          pill.textContent = 'API unreachable. Lists and progress still work';
+          pill.textContent = 'Comic search is offline. Your lists and progress still work.';
           const style = getComputedStyle(pill);
           const rect = pill.getBoundingClientRect();
           const textRange = document.createRange();
@@ -15665,7 +15773,7 @@ const SCENARIOS = [
         && darkReduced.action?.unobscured
         && darkReduced.animations === 0
         && darkReduced.durations.length === 0
-        && darkReduced.apiLong.text === 'API unreachable. Lists and progress still work'
+        && darkReduced.apiLong.text === 'Comic search is offline. Your lists and progress still work.'
         && darkReduced.apiLong.visible
         && darkReduced.apiLong.painted
         && darkReduced.apiLong.fit
@@ -15847,7 +15955,7 @@ const SCENARIOS = [
         };
       });
       t.check('320 doubled UI text keeps the bar and the sheet readable without clipping',
-        doubled.clipped.length === 0 && doubled.controls && doubled.links === 3 && doubled.bar >= 44
+        doubled.clipped.length === 0 && doubled.controls && doubled.links === 11 && doubled.bar >= 44
         && doubled.close >= 44 && doubled.sheetTop >= 0 && Math.abs(doubled.sheetBottom - doubled.barTop) <= 1,
         JSON.stringify(doubled));
       await page.keyboard.press('Escape');
@@ -15869,7 +15977,7 @@ const SCENARIOS = [
           weight: getComputedStyle(document.querySelector('.rail-toggle-label')).fontWeight,
         }));
         t.check(`${width}px: an open More sheet emphasizes its label`,
-          openWeight.expanded === 'true' && openWeight.weight === '700', JSON.stringify(openWeight));
+          openWeight.expanded === 'true' && openWeight.weight === '600', JSON.stringify(openWeight));
         await page.keyboard.press('Escape');
         await page.waitForFunction(() => !document.querySelector('#more-sheet').open);
       }
@@ -17660,6 +17768,80 @@ SCENARIOS.push({
   },
 });
 
+// S2 (owner, 2026-12-12): the Timeline's jump and filters sit in a Filters disclosure that starts closed,
+// so a check that operates them opens it first, by its summary, as a reader would.
+async function openTimelineFilters(page) {
+  await page.evaluate(() => {
+    const panel = document.querySelector('#catalog-filter-panel');
+    if (panel && !panel.open) panel.querySelector('summary').click();
+  });
+}
+
+SCENARIOS.push({
+  id: 'timeline-filters',
+  title: 'the Timeline keeps Search in view and its jump and filters in a Filters disclosure that a narrowing holds open',
+  async run(page, t) {
+    await page.setViewport({ width: 1280, height: 900 });
+    await open(page, '/?catalog=actual#/catalog');
+    await page.waitForSelector('#catalog-results .catalog-card', { timeout: 15000 });
+    await page.waitForSelector('#catalog-section-jump option');
+    const start = await page.evaluate(() => {
+      const panel = document.querySelector('#catalog-filter-panel');
+      const search = document.querySelector('#form-catalog-search');
+      return {
+        exists: Boolean(panel), open: panel?.open, shown: Boolean(panel?.getClientRects().length),
+        summary: panel?.querySelector('summary')?.textContent,
+        holds: ['#catalog-section-jump', '#catalog-filters', '#catalog-links'].every((id) => panel?.contains(document.querySelector(id))),
+        searchOutside: Boolean(search?.getClientRects().length) && !panel?.contains(search)
+          && Boolean(search.compareDocumentPosition(panel) & Node.DOCUMENT_POSITION_FOLLOWING),
+        firstCardTop: document.querySelector('#catalog-results .catalog-card').getBoundingClientRect().top,
+      };
+    });
+    t.check('Filters starts closed, holds the jump and both filters, and Search stays above it',
+      start.exists && start.open === false && start.shown && start.summary === 'Filters' && start.holds && start.searchOutside,
+      JSON.stringify(start));
+    t.check('the first card starts within the first 1280x900 screen', start.firstCardTop < 900, String(start.firstCardTop));
+
+    await openTimelineFilters(page);
+    const facet = await page.$$eval('#catalog-category option', (options) => options.map((o) => o.value).find((v) => v && v !== 'all'));
+    await page.select('#catalog-category', facet);
+    await page.waitForFunction(() => document.querySelector('#catalog-filter-panel').open, { timeout: 5000 }).catch(() => {});
+    t.check('a category in force keeps Filters open', await page.$eval('#catalog-filter-panel', (node) => node.open), facet);
+    // The owner's answer of 2026-12-12 keeps Filters open while a narrowing is in force, so a reader
+    // trying to close it, by pointer or by keyboard, cannot hide a filter that is hiding cards.
+    const tryToClose = async () => {
+      await page.$eval('#catalog-filter-panel > summary', (summary) => summary.click());
+      await new Promise((resolve) => setTimeout(resolve, 100));
+      const clicked = await page.$eval('#catalog-filter-panel', (node) => node.open);
+      await page.focus('#catalog-filter-panel > summary');
+      await page.keyboard.press('Enter');
+      await new Promise((resolve) => setTimeout(resolve, 100));
+      return { clicked, pressed: await page.$eval('#catalog-filter-panel', (node) => node.open) };
+    };
+    const byCategory = await tryToClose();
+    t.check('with a category in force, trying to close Filters leaves it open',
+      byCategory.clicked && byCategory.pressed, JSON.stringify({ facet, ...byCategory }));
+    await page.select('#catalog-category', 'all');
+    await page.$eval('input[name="catalog-links-coverage"][value="every"]', (input) => input.click());
+    await page.waitForFunction(() => document.querySelector('#catalog-filter-panel').open, { timeout: 5000 }).catch(() => {});
+    const byLinks = await tryToClose();
+    t.check('with a library-link filter in force, trying to close Filters leaves it open',
+      byLinks.clicked && byLinks.pressed, JSON.stringify(byLinks));
+    await page.$eval('input[name="catalog-links-coverage"][value="off"]', (input) => input.click());
+    const released = await tryToClose();
+    t.check('with no narrowing in force, Filters closes as an ordinary disclosure', !released.clicked,
+      JSON.stringify(released));
+    const cleared = await page.evaluate(() => ({ facet: document.querySelector('#catalog-category').value, url: location.href }));
+
+    await page.reload({ waitUntil: 'load' });
+    await page.waitForSelector('#catalog-results .catalog-card', { timeout: 15000 });
+    const again = await page.evaluate(() => ({ open: document.querySelector('#catalog-filter-panel').open,
+      facet: document.querySelector('#catalog-category')?.value, url: location.href }));
+    t.check('nothing remembers Filters: a new visit with no narrowing starts closed', again.open === false,
+      JSON.stringify({ cleared, again }));
+  },
+});
+
 SCENARIOS.push({
   id: 'issue-443-row-actions',
   title: 'Reading List rows and first/last actions remain unobscured at narrow and desktop sizes',
@@ -17757,6 +17939,8 @@ SCENARIOS.push({
         if (innerWidth <= 700 && info.width < available - .5) errors.push(`narrow text width ${index}: ${info.width}/${available}`);
         for (const el of row.querySelectorAll('.rt, .rm > span, .rnote')) {
           const r = el.getBoundingClientRect();
+          // S1: at 620px and below an empty note prompt is not drawn in the row at all.
+          if (!r.width && !r.height) continue;
           if (r.left < info.left - .5 || r.right > info.right + .5) errors.push(`text escape ${index}`);
         }
       });
@@ -17779,8 +17963,12 @@ SCENARIOS.push({
           await page.$eval(toggle, (el) => el.getAttribute('aria-expanded') === 'true'));
         const panel = `${row} .ract`;
         const hasOptions = await page.$(`${panel} [data-act="reading-options"]`) !== null;
+        // S1 (owner, 2026-12-12): on a phone an unrated comic with no note carries its Add a note and
+        // Rate this comic prompts here, after the order commands.
+        const narrow = viewport.width <= 620;
         const actions = [
-          'open', ...(hasOptions ? ['reading-options'] : []), 'info', 'up', 'down', 'defer', 'remove',
+          'open', ...(hasOptions ? ['reading-options'] : []), 'info', 'up', 'down',
+          ...(narrow ? ['note', 'rate'] : []), 'defer', 'remove',
         ];
         await page.$eval(panel, (el) => el.scrollIntoView({ block: 'center' }));
         const panelBounds = await page.$eval(panel, (el) => {
@@ -17857,15 +18045,19 @@ SCENARIOS.push({
           await page.keyboard.up('Shift');
         }
         // Shift+Tab lands on the row's rating button, which sits after the note (owner, 19 Nov 2026).
+        // On a phone that empty prompt is in More actions instead, so focus stays in the row's text.
         t.check(`${size} row ${index}: leaving the disclosure closes it without moving focus back`,
-          await page.$eval(row, (el) => document.activeElement === el.querySelector('.rrate')
-            && el.querySelector('.row-actions-toggle').getAttribute('aria-expanded') === 'false'));
+          await page.$eval(row, (el, phone) => (phone
+            ? el.querySelector('.row-info').contains(document.activeElement) && document.activeElement.getClientRects().length > 0
+            : document.activeElement === el.querySelector('.rrate'))
+            && el.querySelector('.row-actions-toggle').getAttribute('aria-expanded') === 'false', narrow));
       }
     }
     await page.setViewport({ width: 320, height: 900 });
     await page.$eval('#rows .row', (row) => {
       row.querySelector('.rt').textContent = 'AnUnbrokenIssueTitle'.repeat(8);
       row.querySelector('.rnote').textContent = 'AnUnbrokenIssueNote'.repeat(12);
+      row.querySelector('.rnote').classList.add('has-note');
       row.querySelector('.rm > span').textContent = 'AnUnbrokenSeriesName'.repeat(8);
       const extra = row.querySelector('.badge')?.cloneNode(true) ?? Object.assign(document.createElement('span'), { className: 'badge' });
       extra.textContent = 'details pending';
@@ -19248,7 +19440,9 @@ SCENARIOS.push({
     await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
     await open(page, '/');
     await page.waitForFunction(() => document.querySelectorAll('.home-path-icon').length === 8);
-    const inventory = await page.evaluate(() => [...document.querySelectorAll('.gi')].filter((icon) => !icon.closest('.mobile-link')).map((icon) => {
+    // A Visit link waiting for its address is hidden and not yet a link, so its glyph has no control to name.
+    const inventory = await page.evaluate(() => [...document.querySelectorAll('.gi')].filter((icon) => !icon.closest('.mobile-link')
+      && (icon.closest('button, a[href]') || icon.getClientRects().length)).map((icon) => {
       const button = icon.closest('button, a[href]');
       return {
         tag: icon.tagName,
@@ -19259,16 +19453,18 @@ SCENARIOS.push({
         reference: icon.querySelector('use')?.getAttribute('href'),
       };
     }));
-    t.check('all 24 static controls retain their meaningful names', JSON.stringify(inventory.filter((i) => !i.gateway).map((i) => i.name))
+    t.check('all 32 static controls retain their meaningful names', JSON.stringify(inventory.filter((i) => !i.gateway).map((i) => i.name))
       === JSON.stringify([
-        'Collapse sidebar', 'Library', 'Search', 'Backup & settings', 'About this app', 'Find a starting point',
+        'Collapse sidebar', 'Library', 'Search',
+        'Modern Timeline', 'Genres', 'Character spotlights', 'MCU Prep', 'Marvel Ages', 'Young readers', 'Universes', 'Creators',
+        'Backup & settings', 'About this app', 'Find a starting point',
         'Enjoyed', 'Did not enjoy',
         'Everything read', 'Your ratings', 'Progress by series', 'Added by hand', 'Modern Timeline', 'Marvel Ages', 'Look up comics',
         'Modern Timeline', 'Characters', 'Series', 'Creators', 'Genres', 'Marvel Ages', 'Universes',
         'Find a series', 'Find a creator',
       ]), JSON.stringify(inventory));
-    t.check('all 40 static and generated SVGs are decorative and cannot become keyboard stops',
-      inventory.length === 40 && inventory.every((i) => i.tag === 'svg' && i.decorative));
+    t.check('all 48 static and generated SVGs are decorative and cannot become keyboard stops',
+      inventory.length === 48 && inventory.every((i) => i.tag === 'svg' && i.decorative));
     t.check('the one gateway preserves eight labelled category destinations and their icon/arrow pairs',
       await page.evaluate(() => [...document.querySelectorAll('[data-primary-paths], [data-secondary-paths]')]
         .flatMap((root) => [...root.querySelectorAll('a.home-path')])
@@ -21000,7 +21196,7 @@ async function responsiveCard(page) {
     title: 'Avengers/Defenders War',
     description: firstSentence(RESPONSIVE_TITLE.description),
     credit: 'Source: Comic Book Reading Orders',
-    options: ['+ Add to library'],
+    options: ['Add to library'],
   };
   const qualified = title.text === expected.title
     && anatomy.display.description === expected.description
@@ -21230,7 +21426,7 @@ SCENARIOS.push(responsiveOwner({
     const expected = {
       description: firstSentence(RESPONSIVE_TITLE.description),
       credit: 'Source: Comic Book Reading Orders',
-      options: ['+ Add to library'],
+      options: ['Add to library'],
     };
     const qualified = title.text === 'Avengers/Defenders War'
       && JSON.stringify(display) === JSON.stringify(expected);
@@ -21767,6 +21963,7 @@ SCENARIOS.push(responsiveOwner({
       // Jump to a section, the native select the whole timeline now carries.
       await open(page, '/?catalog=actual#/catalog');
       await page.waitForSelector('#catalog-section-jump option');
+      await openTimelineFilters(page);
       await page.evaluate((value) => { document.documentElement.dataset.theme = value; }, theme);
       const pathField = await fieldBox('#catalog-section-jump');
       await page.focus('#catalog-section-jump');
@@ -27006,7 +27203,9 @@ SCENARIOS.push({
       await actual.setRequestInterception(true);
       const outsideRequests = [];
       actual.on('request', (request) => {
-        if (new URL(request.url()).origin === origin) void request.continue();
+        // An inline data address, such as the notice marks P6 paints, never leaves the page.
+        const url = new URL(request.url());
+        if (url.origin === origin || url.protocol === 'data:') void request.continue();
         else {
           outsideRequests.push(request.url());
           void request.abort();

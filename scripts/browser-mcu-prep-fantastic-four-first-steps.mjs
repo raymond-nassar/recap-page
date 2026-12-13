@@ -184,14 +184,19 @@ export const firstStepsActualData = {
       text: node.textContent,
       source: node.querySelector('a[href*="/issues/701"]')?.href,
       path: Boolean(node.querySelector('details')),
+      credit: Boolean(node.querySelector('.result-source')),
     }));
-    t.check('Browse discovers the owner-attributed 28-original companion without a reading path',
-      card.name === payload.name && card.text.includes('28 comics') && card.source === sourceUrl
+    // Owner, 2026-12-12 23:08: "hide all "Source: Recap Page" credits." The card carries no credit, and the
+    // owner intake stays linked from the guide's Preview.
+    t.check('Browse discovers the owner-attributed 28-original companion without a reading path or a Recap Page credit',
+      card.name === payload.name && card.text.includes('28 comics') && card.source === undefined && !card.credit
       && !card.path, JSON.stringify(card));
     await page.$eval(`${cardSelector} [data-act="preview"]`, (node) => node.click());
     await page.waitForFunction(() =>
       document.querySelectorAll('#preview[open] .preview-issue-link').length === 28);
     const preview = await renderedRows(page, 'preview');
+    const previewLink = await page.$eval('#preview', (node) => node.querySelector('#preview-source a')?.href);
+    t.check('Preview links the owner intake', previewLink === sourceUrl, JSON.stringify({ previewLink }));
     checkVector(t, 'Preview binds every position to the exact original and guide-owned collection', preview.rows);
     t.check('Preview retains five groups and scopes the whole Point One qualification to New Dawn',
       JSON.stringify(preview.headings) === JSON.stringify(groups), JSON.stringify(preview.headings));

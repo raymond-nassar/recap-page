@@ -180,7 +180,7 @@ for (const phrase of screen.text) {
 // hidden, before the app answers that it has iCloud backup. Waiting for the control itself to show
 // is what makes the card's phrases mean anything here.
 if (screen.control) await waitFor(() => shown(document.querySelector(screen.control)), screen.control);
-await waitFor(() => document.getElementById('api-status')?.textContent.startsWith('API OK'), 'fixture metadata health');
+await waitFor(() => document.getElementById('api-status')?.classList.contains('pill-ok'), 'fixture metadata health');
 if (document.activeElement && document.activeElement !== document.body) document.activeElement.blur();
 await document.fonts.ready;
 await nextFrame();

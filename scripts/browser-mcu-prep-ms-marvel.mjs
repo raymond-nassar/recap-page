@@ -140,12 +140,14 @@ export const msMarvelActualData = {
         text: node.textContent,
         source: node.querySelector('a[href*="/issues/702"]')?.href,
         sourceName: node.querySelector('a[href*="/issues/702"]')?.getAttribute('aria-label'),
+        credit: Boolean(node.querySelector('.result-source')),
       }));
-      t.check(`Browse finds one eighteen-original owner-linked Ms. Marvel card at ${width}px`,
+      // Owner, 2026-12-12 23:08: "hide all "Source: Recap Page" credits." The card carries no credit, and the
+      // owner intake stays linked from the guide's Preview.
+      t.check(`Browse finds one eighteen-original Ms. Marvel card with no Recap Page credit at ${width}px`,
         await page.$$eval(card, (nodes) => nodes.length) === 1
         && facts.name === name && facts.text.includes('18 comics')
-        && facts.source === sourceUrl && facts.text.includes('Source: Recap Page')
-        && facts.sourceName === `Source of ${name}: Recap Page`, JSON.stringify(facts));
+        && facts.source === undefined && !facts.credit && !facts.text.includes('Source: Recap Page'), JSON.stringify(facts));
       await click(page, `${card} [data-act="preview"]`);
       await page.waitForFunction(() =>
         document.querySelectorAll('#preview[open] .preview-issue-link').length === 18);

@@ -134,6 +134,58 @@ export const issueRatings = {
       rowStart.unrated.endsWith('Rate this comic') && rowStart.unratedName === 'Rate this comic: Rating fixture #1'
         && rowStart.rated.endsWith('Your rating: 0.5/5') && rowStart.ratedName === 'Your rating: 0.5/5. Edit rating for Print fixture.'
         && rowStart.starsHidden && rowStart.underNote, JSON.stringify(rowStart));
+    // S1 (owner, 2026-12-12): at 620px and below an empty Add a note or Rate this comic prompt moves into
+    // More actions, while a saved note or rating stays in the row. Wider screens keep both in the row.
+    const phoneRows = () => page.evaluate(() => {
+      const shown = (node) => Boolean(node && node.getClientRects().length);
+      const row = (key) => [...document.querySelectorAll('#rows .row')].find((node) => node.querySelector(`[data-key="${key}"]`));
+      const inRow = (key, act) => shown(row(key).querySelector(`.row-info > [data-act="${act}"]`));
+      const inPanel = (key, act) => row(key).querySelector(`.ract-prompts [data-act="${act}"]`)?.textContent ?? null;
+      return {
+        notedRow: inRow(1001, 'note'), unratedRow: inRow(1001, 'rate'), ratedRow: inRow(-42, 'rate'), emptyNoteRow: inRow(-42, 'note'),
+        panelRate: inPanel(1001, 'rate'), panelNote: inPanel(1001, 'note'), panelRated: inPanel(-42, 'rate'), panelEmptyNote: inPanel(-42, 'note'),
+        panelShown: shown(row(1001).querySelector('.ract-prompts')),
+      };
+    });
+    await page.setViewport({ width: 390, height: 844 });
+    const phone = await phoneRows();
+    t.check('on a phone, saved notes and ratings stay in the row and only the empty prompts move to More actions',
+      phone.notedRow && !phone.unratedRow && phone.ratedRow && !phone.emptyNoteRow
+        && phone.panelRate?.endsWith('Rate this comic') && phone.panelNote === null && phone.panelRated === null
+        && phone.panelEmptyNote === 'Add a note', JSON.stringify(phone));
+    // Pressed with the keyboard, so focus really moves: opening a dialog takes focus out of More, which
+    // closes it and hides the prompt that opened the dialog (review of 0e69c12d, finding 1).
+    const press = async (selector) => { await page.focus(selector); await page.keyboard.press('Enter'); };
+    const focusAfterEscape = async (dialog) => {
+      await page.keyboard.press('Escape');
+      await page.waitForFunction((d) => !document.querySelector(d)?.open, { timeout: 5000 }, dialog).catch(() => {});
+      await new Promise((resolve) => setTimeout(resolve, 100));
+      return page.evaluate(() => {
+        const active = document.activeElement;
+        return { act: active?.dataset?.act ?? active?.tagName, key: active?.dataset?.key ?? null, shown: Boolean(active?.getClientRects().length) };
+      });
+    };
+    const more1001 = '#rows .row-actions-toggle[data-key="1001"]';
+    await press(more1001);
+    const panelRate = '#rows .ract-prompts [data-act="rate"][data-key="1001"]';
+    t.check('More actions shows the moved prompt', await visible(panelRate));
+    await press(panelRate);
+    t.check('the moved prompt opens the same rating editor', await page.evaluate(() =>
+      document.querySelector('#issue-rating-dialog').open
+      && document.querySelector('#issue-rating-comic').textContent === 'Rating fixture #1'));
+    const afterRate = await focusAfterEscape('#issue-rating-dialog');
+    t.check('cancelling the moved Rate prompt returns focus to that comic\'s More actions button, which is shown',
+      afterRate.act === 'more' && afterRate.key === '1001' && afterRate.shown, JSON.stringify(afterRate));
+    await press('#rows .row-actions-toggle[data-key="-42"]');
+    await press('#rows .ract-prompts [data-act="note"][data-key="-42"]');
+    t.check('the moved Add a note prompt opens the note editor', await page.evaluate(() => Boolean(document.querySelector('dialog[open]'))));
+    const afterNote = await focusAfterEscape('dialog[open]');
+    t.check('cancelling the moved Add a note prompt returns focus to that comic\'s More actions button, which is shown',
+      afterNote.act === 'more' && afterNote.key === '-42' && afterNote.shown, JSON.stringify(afterNote));
+    await page.setViewport({ width: 1280, height: 900 });
+    const wide = await phoneRows();
+    t.check('wider screens keep both prompts in the row and none in More actions',
+      wide.notedRow && wide.unratedRow && wide.ratedRow && wide.emptyNoteRow && !wide.panelShown, JSON.stringify(wide));
     const beforeRow = await page.evaluate(() => JSON.parse(localStorage.getItem('mrt.state.v2')));
     await click(rowRate(1001));
     t.check('the row opens the same rating editor for that comic', await page.evaluate(() =>

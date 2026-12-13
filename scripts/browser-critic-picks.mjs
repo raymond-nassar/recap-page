@@ -52,6 +52,11 @@ export const criticPicks = {
     }, lists, orders);
     await page.goto(`${page.__origin}/#/catalog`, { waitUntil: 'load' });
     await page.waitForSelector('#catalog-results .catalog-card', { visible: true });
+    // S2 (owner, 2026-12-12): the Timeline's filters start in a closed Filters disclosure, opened as a reader would.
+    await page.evaluate(() => {
+      const panel = document.querySelector('#catalog-filter-panel');
+      if (panel && !panel.open) panel.querySelector('summary').click();
+    });
     const facet = '#catalog-category option[value="critics"]';
     const pill = await page.$eval(facet, (option) => ({
       label: option.textContent, visible: option.closest('select').checkVisibility(),

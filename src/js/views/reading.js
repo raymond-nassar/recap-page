@@ -17,7 +17,7 @@ import {
   upNext,
   coverUrl,
   isDeferred, setDeferred, queuedIssueIds, listReadingProgress, issueRating,
-  OWNER_EXTERNAL_SUPPLEMENT, OWNER_GCD_SUPPLEMENT,
+  OWNER_EXTERNAL_SUPPLEMENT, OWNER_GCD_SUPPLEMENT, releaseDateLabel,
 } from '../lib/model.js';
 import { localDayString } from '../lib/availability.js';
 import { readerAction, readerName } from '../lib/readerDestination.js';
@@ -1137,7 +1137,7 @@ export function createReadingView({
               tieInRatingLabels(el, list.catalogId, item),
               detailsBadge(el, item),
               item.source === 'manual' ? el('span', { class: 'badge badge-unknown' }, 'by hand') : null,
-              ymd(item.onSale) ? el('span', { text: ymd(item.onSale) }) : null,
+              ymd(item.onSale) ? el('span', { text: releaseDateLabel(item.onSale) }) : null,
             ]),
             collectedEditionLabels(el, list.catalogId, item),
             el('button', {
@@ -1248,6 +1248,7 @@ export function createReadingView({
     });
     const reader = readerPresentation(item, 'saved');
     const app = Boolean(appLinkFor(item));
+    const rating = issueRating(getState(), item.issueId);
     const choices = readingChoices(item, ownList(listId)?.catalogId ?? null, { launchable: reader.launchable, app });
     let options = null;
     let optionsRoot = null;
@@ -1326,6 +1327,32 @@ export function createReadingView({
           el('span', { class: 'mini-label', text: 'Move down' }),
         ]),
       ]),
+      // S1 (owner, 2026-12-12): on a phone the empty Add a note and Rate this comic prompts gave every
+      // row two extra lines before anything was written. There they live here instead, and a saved
+      // note or rating stays in the row, where it is read and edited. Wider screens never show this.
+      !item.note || rating === null ? group(null, [
+        item.note ? null : el('button', {
+          type: 'button', class: 'mini',
+          'aria-label': `Add a note on ${item.title}`,
+          dataset: { key: item.issueId, act: 'note' },
+          // Opening the dialog closes More, so the dialog's own return lands on a button that is no
+          // longer drawn and focus falls to the page. It goes to this comic's shown control instead.
+          onclick: async () => {
+            await editIssueNote(item);
+            const active = document.activeElement;
+            if (!active || active === document.body || !active.getClientRects().length) {
+              visibleRowControl(item, 'note')?.focus();
+            }
+          },
+        }, 'Add a note'),
+        rating === null ? el('button', {
+          type: 'button', class: 'mini',
+          'aria-label': labelledName('Rate this comic', item.title),
+          dataset: { key: item.issueId, act: 'rate' },
+          disabled: isStateBlocked(),
+          onclick: () => rateIssue(item, { focusTarget: () => visibleRowControl(item, 'rate') }),
+        }, [el('span', { class: 'star-mark', 'aria-hidden': 'true' }), 'Rate this comic']) : null,
+      ], { class: 'ract-group ract-prompts' }) : null,
       !item.read || item.deferred ? group(null, [el('button', {
         type: 'button',
         class: 'mini',
@@ -1395,13 +1422,21 @@ export function createReadingView({
     if (list) playMilestone($('#list-wrap-up-cheer'));
   }
 
+  // A row draws a comic's note and Rate controls in one of two places, and on a phone the prompts sit
+  // inside More, which closes when a dialog opens. So focus returns to whichever of this comic's
+  // controls is drawn now, and to its More actions button when none is, never to a hidden one.
+  function visibleRowControl(item, act) {
+    const shown = (wanted) => [...document.querySelectorAll(`#rows [data-act="${wanted}"]`)]
+      .find((node) => node.dataset.key === String(item.issueId) && node.getClientRects().length) ?? null;
+    return shown(act) ?? shown('more');
+  }
+
   // Rating from the list (owner, 19 Nov 2026: "It's not intuitive to know that I would have to go into
   // the comic's details to find out more and rate the comic"). The same dialog as the details page,
   // with the same words; focus comes back to this row's button, which saving redraws.
   function rateButton(item, rating) {
     const label = rating === null ? 'Rate this comic' : `Your rating: ${rating}/5`;
-    const control = () => [...document.querySelectorAll('#rows [data-act="rate"]')]
-      .find((node) => node.dataset.key === String(item.issueId)) ?? null;
+    const control = () => visibleRowControl(item, 'rate');
     return el('button', {
       type: 'button',
       class: `rrate${rating === null ? '' : ' is-rated'}`,
@@ -1411,7 +1446,7 @@ export function createReadingView({
       // reading data cannot be read.
       disabled: isStateBlocked(),
       onclick: () => rateIssue(item, { focusTarget: control }),
-    }, [el('span', { 'aria-hidden': 'true', text: rating === null ? '☆' : '★' }), label]);
+    }, [el('span', { class: 'star-mark', 'aria-hidden': 'true' }), label]);
   }
 
   async function editIssueNote(item, isCurrent = () => true) {

@@ -95,6 +95,11 @@ export const timelineSectionsPastFreshStart = {
     });
     await page.goto(`${page.__origin}/?catalog=actual#/catalog`, { waitUntil: 'load' });
     await page.waitForSelector('#catalog-results .catalog-card', { visible: true });
+    // S2 (owner, 2026-12-12): the Timeline's filters start in a closed Filters disclosure, opened as a reader would.
+    await page.evaluate(() => {
+      const panel = document.querySelector('#catalog-filter-panel');
+      if (panel && !panel.open) panel.querySelector('summary').click();
+    });
     await page.waitForSelector('#catalog-section-jump', { visible: true });
     const sections = await page.$$eval('#catalog-section-jump option', (options) => options.map((option) => option.textContent.trim()));
     t.check('the section jump reaches past Fresh Start', sections.at(-1)?.startsWith('Fresh Start Part 2')

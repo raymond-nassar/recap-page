@@ -99,12 +99,7 @@ const REQUIRED_IDS = [
   'restore-report',
   'cache-usage',
 ];
-const NOTICE_GLYPHS = {
-  ok: '✓',
-  warn: '▲',
-  error: '×',
-  busy: '•',
-};
+const NOTICE_KINDS = ['ok', 'warn', 'error', 'busy'];
 
 function escapeRegExp(text) {
   return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -198,9 +193,9 @@ function closingParen(text, open) {
   return -1;
 }
 
-function noticeGlyph(kind) {
-  const match = CSS.match(new RegExp(`\\.notice-${kind}::before\\s*\\{[^}]*content:\\s*"([^"]+)"`, 's'));
-  assert.ok(match, `expected .notice-${kind}::before to declare a glyph`);
+function noticeMark(kind) {
+  const match = CSS.match(new RegExp(`^\\.notice-${kind}\\b[^{]*\\{ --mark: url\\("([^"]+)"\\)`, 'm'));
+  assert.ok(match, `expected .notice-${kind} to declare its mark`);
   return match[1];
 }
 
@@ -258,7 +253,7 @@ test('the local connection, API and cache reports stay with the controls they re
   assert.equal(apiCard, apiReportCard);
   assert.equal(localCard, localReportCard);
   assert.equal(cacheCard, cacheReportCard);
-  assert.equal(headingText(apiCard.html, 3), 'Metadata source');
+  assert.equal(headingText(apiCard.html, 3), 'Comic search source');
   assert.equal(headingText(localCard.html, 3), 'Local app connection');
   assert.equal(headingText(cacheCard.html, 3), 'Cached metadata');
 });
@@ -509,10 +504,6 @@ test('cover art is changed only in Settings, not in the Home or reading headers'
   assert.doesNotMatch(HTML, /data-covers-toggle|id="btn-covers"|id="covers-label"/);
 });
 
-test('each notice kind keeps its own glyph in the stylesheet', () => {
-  const actual = Object.fromEntries(
-    Object.keys(NOTICE_GLYPHS).map((kind) => [kind, noticeGlyph(kind)]),
-  );
-  assert.deepEqual(actual, NOTICE_GLYPHS);
-  assert.equal(new Set(Object.values(actual)).size, 4);
+test('each notice kind keeps its own mark in the stylesheet', () => {
+  assert.equal(new Set(NOTICE_KINDS.map(noticeMark)).size, NOTICE_KINDS.length);
 });

@@ -432,14 +432,16 @@ export const completionLifecycle = {
     await complete(page, NEXT);
     const allCompletedReader = await raw(page);
     await go(page, 'home');
+    // Completed lists left Home for the Library (owner, 2026-12-12); Library says all are completed.
     const returningHome = await page.evaluate(() => !document.querySelector('#home-first-run')
       && document.querySelector('#home-yours').hidden
-      && document.querySelector('#home-completed').textContent.includes('All your saved lists are completed'));
+      && !document.querySelector('#home-completed'));
     await go(page, 'library');
-    t.check('an all-completed library stays a returning-user library with a clear history gateway',
+    t.check('an all-completed library stays a returning-user library with a clear history gateway, and Home has none',
       returningHome && await page.evaluate(() => document.querySelector('#library-empty').hidden
         && document.querySelector('#library-yours').hidden
-        && !document.querySelector('#library-completed').hidden)
+        && !document.querySelector('#library-completed').hidden
+        && document.querySelector('#library-completed').textContent.includes('All your saved lists are completed'))
       && await raw(page) === allCompletedReader);
     await go(page, 'completed');
     await click(page, 'input[name="completed-filter"][value="all"]');
@@ -1220,8 +1222,9 @@ export const completionDestinationLinks = {
     await page.waitForFunction(() => document.querySelector('#view-home')?.hidden === false
       && document.activeElement?.id === 'home-cat-h');
     const cards = await page.evaluate(() => location.hash);
-    await page.waitForSelector('#home-completed:not([hidden])');
-    const view = '#home-completed a.btn-g[href="#/completed"]';
+    await go(page, 'library');
+    await page.waitForSelector('#library-completed:not([hidden])');
+    const view = '#library-completed a.btn-g[href="#/completed"]';
     const gateway = { ...await read(view), role: await role(view) };
     const gatewayKept = await modified(view);
     await click(page, view);

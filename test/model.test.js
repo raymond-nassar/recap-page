@@ -1,6 +1,7 @@
 import test from 'node:test';
 import { sourceOccurrences, occurrenceIssue } from '../src/js/lib/importDraft.js';
-import { publishImportOccurrences } from '../src/js/lib/model.js';
+import { publishImportOccurrences, releaseDateLabel } from '../src/js/lib/model.js';
+import { execFileSync } from 'node:child_process';
 
 test('ordered import fills multiple gaps in reverse order after an unchanged prefix', () => {
   let state = createList(createEmptyState(), { id: 'ordered', name: 'Existing' });
@@ -1669,4 +1670,15 @@ test('444 membership recovery refuses missing lists, duplicates and invalid inse
   const restored = restoreRemovedIssue(state, id, -4, { index: 3 });
   assert.deepEqual(restored.lists[id].itemIds, [1, 2, 3, -4]);
   assert.equal(Object.hasOwn(restored.lists[id].collectedIn, -4), false);
+});
+
+// Run west of UTC, where reading the day as local time would show the day before.
+test('a release date reads as the same calendar day in a short written form, in every time zone', () => {
+  const model = new URL('../src/js/lib/model.js', import.meta.url).href;
+  const out = execFileSync(process.execPath, ['--input-type=module', '-e',
+    `const { releaseDateLabel } = await import(${JSON.stringify(model)});`
+    + `console.log(JSON.stringify([new Date(0).getTimezoneOffset(), ...['2005-08-03', '2005-08-03T00:00:00-0400', '1963-03-01'].map((d) => releaseDateLabel(d, 'en-US'))]));`,
+  ], { env: { ...process.env, TZ: 'America/Los_Angeles' } }).toString();
+  assert.deepEqual(JSON.parse(out), [480, 'Aug 3, 2005', 'Aug 3, 2005', 'Mar 1, 1963']);
+  for (const raw of ['', null, '2005', '2005-02-30']) assert.equal(releaseDateLabel(raw, 'en-US'), raw ? String(raw) : '');
 });
