@@ -198,6 +198,24 @@ test('the newest runtime supplies each Simulator, and a missing one stops the ca
   assert.throws(() => chooseDevice(listing, 'iphone-6.9'), /iPhone 17 Pro Max Simulator is not available/);
 });
 
+// Run 47047044620's xcode-27 image listed a device-specific runtime beside the plain one, and a
+// numeric sort puts it last although it holds only its own device (#1722).
+test('a device-specific runtime is never taken as the newest iOS runtime', () => {
+  const listing = {
+    devices: {
+      'com.apple.CoreSimulator.SimRuntime.iOS-27-2': [
+        { name: 'iPhone 17 Pro', udid: 'pro' }, { name: 'iPhone 17 Pro Max', udid: 'max' },
+        { name: 'iPad Pro 13-inch (M5)', udid: 'ipad' },
+      ],
+      'com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4': [{ name: 'iPhone Duo', udid: 'duo' }],
+    },
+  };
+  assert.deepEqual(chooseDevice(listing, 'iphone-6.9'), { set: 'iphone-6.9', udid: 'max', name: 'iPhone 17 Pro Max', runtime: 'iOS 27.2' });
+  assert.equal(chooseDevice(listing, 'ipad-13').udid, 'ipad');
+  delete listing.devices['com.apple.CoreSimulator.SimRuntime.iOS-27-2'][0];
+  assert.throws(() => chooseDevice(listing, 'iphone-6.3'), /iPhone 17 Pro Simulator is not available on the newest iOS runtime/);
+});
+
 test('flattening drops the alpha channel, keeps the color profile and refuses translucent or blank captures', () => {
   for (const depth of [8, 16]) {
     const source = capture(6, 5, { depth, extra: [['sRGB', Buffer.from([0])], ['tEXt', Buffer.from('a\0b')]] });

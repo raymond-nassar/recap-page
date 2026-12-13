@@ -197,11 +197,20 @@ test('the fault-disabled restore mutation is opt-in and requires the done-row fa
 });
 
 test('newest, oldest, iPad and screenshot jobs use the intended Xcode runtimes', () => {
-  assert.deepEqual(jobs.filter(({ name }) => name !== 'docs_check').map(({ name, runsOn }) => [name, runsOn]),
-    [['newest', 'macos-26'], ['ipad', 'macos-26'], ['minimum', 'macos-15'], ['screenshots', 'macos-26']]);
+  // The newest and iPad jobs build with the iOS 27 SDK that uploads need after April 2027 (#1446).
+  // The minimum job stays on Xcode 26.3, whose image carries the iOS 18.5 runtime that Xcode 27.2
+  // refused to download in runs 47004114250 and 47042185795, and the screenshot capture stays on
+  // Xcode 26, whose runtime carries the iPhone 17 Pro Max its store sizes are taken on.
+  const toolchains = [
+    ['newest', 'xcode-27', 'Xcode_27.2'], ['ipad', 'xcode-27', 'Xcode_27.2'],
+    ['minimum', 'macos-15', 'Xcode_26.3'], ['screenshots', 'macos-26', 'Xcode_26.6'],
+  ];
+  const tested = jobs.filter(({ name }) => name !== 'docs_check');
+  assert.deepEqual(tested.map(({ name, runsOn }) => [name, runsOn]), toolchains.map(([name, runsOn]) => [name, runsOn]));
   const major = identity.minimumOS.split('.')[0];
-  for (const job of jobs.filter(({ name }) => name !== 'docs_check')) {
-    assert.match(job.env.DEVELOPER_DIR, /^\/Applications\/Xcode_26\.[\d.]+\.app\/Contents\/Developer$/, job.name);
+  for (const job of tested) {
+    const xcode = toolchains.find(([name]) => name === job.name)[2];
+    assert.equal(job.env.DEVELOPER_DIR, `/Applications/${xcode}.app/Contents/Developer`, job.name);
     assert.ok(job.steps.some(({ label }) => label === 'Show the toolchain'), `${job.name} prints its Xcode version`);
   }
   assert.match(workflow, /xcodebuild -version/);
@@ -346,9 +355,9 @@ ${capture}`;
 test('the newest runtime checks the 6.9-inch iPhone while iPad presentation runs in its own job', () => {
   const newest = jobSource('newest');
   const ipad = jobSource('ipad');
-  assert.match(newest, /SIMULATOR_NAME: iPhone 17 Pro Max/);
+  assert.match(newest, /SIMULATOR_NAME: iPhone 18 Pro Max/);
   assert.doesNotMatch(newest, /iPad Pro 13-inch|IPAD_UDID|IPAD_DESTINATION/);
-  assert.equal(jobs.find(({ name }) => name === 'ipad').runsOn, 'macos-26');
+  assert.equal(jobs.find(({ name }) => name === 'ipad').runsOn, 'xcode-27');
   assert.equal(ipad.match(/xcodebuild build-for-testing/g)?.length, 1);
   assert.match(ipad, /-only-testing:RecapPageUITests\/PresentationUITests/);
   assert.match(ipad, /-only-testing:RecapPageUITests\/LaunchUITests\/testCompleteRestoreAtTheCapacityTargetFitsInPlaceAndAfterARelaunch \\/);
@@ -386,6 +395,7 @@ test('the separate iPad job starts only the iPad boot before building and waits 
           { name: 'iPhone 17 Pro Max', udid: 'newest-phone' },
           { name: 'iPad Pro 13-inch (M5)', udid: 'newest-ipad' },
         ],
+        'com.apple.CoreSimulator.SimRuntime.iOS-26-5-iPhone19-4': [{ name: 'iPhone 19', udid: 'device-runtime' }],
       },
     };
     await writeFile(join(root, 'devices.json'), JSON.stringify(fixture));
@@ -548,6 +558,38 @@ async function runScript(root, script, env = {}, timeout = 15000) {
   assert.ifError(result.error);
   return result;
 }
+
+test('the newest iPhone boot ignores device-specific runtimes that sort after the plain newest one', async () => {
+  const boot = stepScript(jobSource('newest'), 'Boot the Simulator before building');
+  const root = await mkdtemp(join(tmpdir(), 'recap-ios-newest-boot-'));
+  try {
+    await writeFile(join(root, 'devices.json'), JSON.stringify({
+      devices: {
+        'com.apple.CoreSimulator.SimRuntime.iOS-27-0': [{ name: 'iPhone 18 Pro Max', udid: 'older-phone' }],
+        'com.apple.CoreSimulator.SimRuntime.iOS-27-2': [{ name: 'iPhone 18 Pro Max', udid: 'newest-phone' }],
+        'com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4': [{ name: 'iPhone 19', udid: 'device-runtime' }],
+      },
+    }));
+    const stub = `xcrun() {
+  if [ "$*" = "simctl list devices available --json" ]; then
+    cat "$RUNNER_TEMP/devices.json"
+  else
+    printf '%s\\n' "$*" >> "$RUNNER_TEMP/calls"
+  fi
+}
+`;
+    const githubEnv = join(root, 'github-env');
+    const result = await runScript(root, stub + boot, {
+      GITHUB_ENV: githubEnv, SIMULATOR_NAME: 'iPhone 18 Pro Max', SIMULATOR_RUNTIME: 'latest',
+    });
+    assert.equal(result.status, 0, result.stderr);
+    assert.equal(await readFile(join(root, 'calls'), 'utf8'),
+      'simctl boot newest-phone\nsimctl bootstatus newest-phone -b\n');
+    assert.equal(await readFile(githubEnv, 'utf8'), 'DESTINATION=platform=iOS Simulator,id=newest-phone\n');
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
 
 test('the iPhone jobs boot and wait for the chosen Simulator before building and keep all attempt bundles', async () => {
   for (const job of jobs.filter(({ name }) => ['newest', 'minimum'].includes(name))) {
@@ -1124,10 +1166,10 @@ test('TestFlight secrets are confined to the owner-protected sign and upload ste
   assert.ok(deliver.indexOf('Recheck current protection') < deliver.indexOf('Fetch the exact successful export packet'));
 });
 
-test('TestFlight export uses the iOS-18-tested toolchain and upload downloads and checks the sealed bytes', () => {
-  const minimum = jobs.find((job) => job.name === 'minimum');
-  assert.equal(deliveryJobs.find((job) => job.name === 'deliver').runsOn, minimum.runsOn);
-  assert.equal(deliveryJobs.find((job) => job.name === 'deliver').env.DEVELOPER_DIR, minimum.env.DEVELOPER_DIR);
+test('TestFlight export uses the newest job\'s iOS 27 SDK toolchain and upload downloads and checks the sealed bytes', () => {
+  const newest = jobs.find((job) => job.name === 'newest');
+  assert.equal(deliveryJobs.find((job) => job.name === 'deliver').runsOn, newest.runsOn);
+  assert.equal(deliveryJobs.find((job) => job.name === 'deliver').env.DEVELOPER_DIR, newest.env.DEVELOPER_DIR);
   assert.match(testflight, /ref: \$\{\{ needs.preflight.outputs.source_sha \}\}\n {10}path: application/);
   assert.match(testflight, /run-id: \$\{\{ inputs.export_run \}\}/);
   assert.match(testflight, /name: ios-export-\$\{\{ inputs.build_number \}\}-\$\{\{ inputs.export_run \}\}/);
