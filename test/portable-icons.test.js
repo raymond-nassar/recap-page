@@ -54,7 +54,7 @@ test('notice marks drawn by the stylesheet trace the sprite symbol of the same m
   // these paths; this keeps each copy identical to the symbol the README names for that notice.
   const symbolPath = (id) => new RegExp(`<symbol id="${id}"[^>]*>\\s*<path d="([^"]+)"/>`).exec(sprite)?.[1];
   const markPath = (selector) => {
-    const rule = new RegExp(`^${selector.replace(/[.]/g, '\\.')}[^{]*\\{ --mark: url\\("([^"]+)"\\)`, 'm').exec(css);
+    const rule = new RegExp(`^${selector.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[^{]*\\{ --mark: url\\("([^"]+)"\\)`, 'm').exec(css);
     assert.ok(rule, `${selector} sets its mark`);
     return /d='([^']+)'/.exec(decodeURIComponent(rule[1]))?.[1];
   };
