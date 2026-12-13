@@ -1,0 +1,3612 @@
+{
+  "schemaVersion": 1,
+  "id": "blade-and-moon-knight-before-blood-hunt",
+  "source": {
+    "provider": "project-curated",
+    "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+    "retrievedAt": "2026-12-12",
+    "boundary": "Project-curated selection from Comic Book Herald's Blood Hunt guide, sections The Road to Blood Hunt and Blood Hunt Graphic Novel Reading Order, retrieved 2026-12-12. Each source-occurrence number is the comic's position among those sections' issue-bearing entries, with each printed range expanded. Positions 8 to 34 are Blade: Vampire Nation (2022) #1, Moon Knight (2021) #13 to #18, Moon Knight Annual (2022) #1, Bloodline: Daughter of Blade (2023) #1 to #5, Blade (2023) #1 to #10 and Vengeance of the Moon Knight (2024) #1 to #4. Positions 36 to 39 and 45 are Doctor Strange (2023) #11 to #14 and Avengers (2023) #13. The Avengers (2018) issues at positions 1 to 7, Vengeance of the Moon Knight (2024) #5 at position 35 and Avengers (2023) #12 at position 44 are not repeated because other timeline lists already read them. Positions 40 to 43 and 46 to 48 are left out because they belong to the event or come after it. 32 exact issues are published.",
+    "permission": "The coordinator approved this project-curated lead-up on 2026-12-12 under the owner's delegation. Factual bibliographic identities and selected sequence only, no source prose or comic image bytes; no source license grant is inferred."
+  },
+  "counts": {
+    "intendedPositions": 32,
+    "resolved": 32,
+    "gaps": 0,
+    "repeats": 0
+  },
+  "sourceRows": [
+    {
+      "sourcePosition": 8,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Blade: Vampire Nation #1",
+      "selectedIssueId": 99643,
+      "resolvedIssueTitle": "Blade: Vampire Nation (2022) #1",
+      "seriesId": 34294,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/99643/blade_vampire_nation_2022_1",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 9,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Moon Knight #13",
+      "selectedIssueId": 101498,
+      "resolvedIssueTitle": "Moon Knight (2021) #13",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/101498/moon_knight_2021_13",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 10,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Moon Knight #14",
+      "selectedIssueId": 101499,
+      "resolvedIssueTitle": "Moon Knight (2021) #14",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/101499/moon_knight_2021_14",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 11,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Moon Knight #15",
+      "selectedIssueId": 101500,
+      "resolvedIssueTitle": "Moon Knight (2021) #15",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/101500/moon_knight_2021_15",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 12,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Moon Knight #16",
+      "selectedIssueId": 101501,
+      "resolvedIssueTitle": "Moon Knight (2021) #16",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/101501/moon_knight_2021_16",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 13,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Moon Knight #17",
+      "selectedIssueId": 101502,
+      "resolvedIssueTitle": "Moon Knight (2021) #17",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/101502/moon_knight_2021_17",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 14,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Moon Knight #18",
+      "selectedIssueId": 101503,
+      "resolvedIssueTitle": "Moon Knight (2021) #18",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/101503/moon_knight_2021_18",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 15,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Moon Knight Annual #1",
+      "selectedIssueId": 101175,
+      "resolvedIssueTitle": "Moon Knight Annual (2022) #1",
+      "seriesId": 34647,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/101175/moon_knight_annual_2022_1",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 16,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Bloodline: Daughter of Blade #1",
+      "selectedIssueId": 83369,
+      "resolvedIssueTitle": "Bloodline: Daughter of Blade (2023) #1",
+      "seriesId": 29488,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/83369/bloodline_daughter_of_blade_2023_1",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 17,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Bloodline: Daughter of Blade #2",
+      "selectedIssueId": 83371,
+      "resolvedIssueTitle": "Bloodline: Daughter of Blade (2023) #2",
+      "seriesId": 29488,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/83371/bloodline_daughter_of_blade_2023_2",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 18,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Bloodline: Daughter of Blade #3",
+      "selectedIssueId": 83372,
+      "resolvedIssueTitle": "Bloodline: Daughter of Blade (2023) #3",
+      "seriesId": 29488,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/83372/bloodline_daughter_of_blade_2023_3",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 19,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Bloodline: Daughter of Blade #4",
+      "selectedIssueId": 83373,
+      "resolvedIssueTitle": "Bloodline: Daughter of Blade (2023) #4",
+      "seriesId": 29488,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/83373/bloodline_daughter_of_blade_2023_4",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 20,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Bloodline: Daughter of Blade #5",
+      "selectedIssueId": 83374,
+      "resolvedIssueTitle": "Bloodline: Daughter of Blade (2023) #5",
+      "seriesId": 29488,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/83374/bloodline_daughter_of_blade_2023_5",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Blade #1",
+      "selectedIssueId": 106957,
+      "resolvedIssueTitle": "Blade (2023) #1",
+      "seriesId": 36880,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/106957/blade_2023_1",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 22,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Blade #2",
+      "selectedIssueId": 106960,
+      "resolvedIssueTitle": "Blade (2023) #2",
+      "seriesId": 36880,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/106960/blade_2023_2",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 23,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Blade #3",
+      "selectedIssueId": 106961,
+      "resolvedIssueTitle": "Blade (2023) #3",
+      "seriesId": 36880,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/106961/blade_2023_3",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 24,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Blade #4",
+      "selectedIssueId": 106962,
+      "resolvedIssueTitle": "Blade (2023) #4",
+      "seriesId": 36880,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/106962/blade_2023_4",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 25,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Blade #5",
+      "selectedIssueId": 106963,
+      "resolvedIssueTitle": "Blade (2023) #5",
+      "seriesId": 36880,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/106963/blade_2023_5",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 26,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Blade #6",
+      "selectedIssueId": 106964,
+      "resolvedIssueTitle": "Blade (2023) #6",
+      "seriesId": 36880,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/106964/blade_2023_6",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 27,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Blade #7",
+      "selectedIssueId": 106965,
+      "resolvedIssueTitle": "Blade (2023) #7",
+      "seriesId": 36880,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/106965/blade_2023_7",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 28,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Blade #8",
+      "selectedIssueId": 106966,
+      "resolvedIssueTitle": "Blade (2023) #8",
+      "seriesId": 36880,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/106966/blade_2023_8",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 29,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Blade #9",
+      "selectedIssueId": 106967,
+      "resolvedIssueTitle": "Blade (2023) #9",
+      "seriesId": 36880,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/106967/blade_2023_9",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 30,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Blade #10",
+      "selectedIssueId": 106968,
+      "resolvedIssueTitle": "Blade (2023) #10",
+      "seriesId": 36880,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/106968/blade_2023_10",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 31,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Vengeance of the Moon Knight #1",
+      "selectedIssueId": 113016,
+      "resolvedIssueTitle": "Vengeance of the Moon Knight (2024) #1",
+      "seriesId": 38821,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/113016/vengeance_of_the_moon_knight_2024_1",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 32,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Vengeance of the Moon Knight #2",
+      "selectedIssueId": 113017,
+      "resolvedIssueTitle": "Vengeance of the Moon Knight (2024) #2",
+      "seriesId": 38821,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/113017/vengeance_of_the_moon_knight_2024_2",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 33,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Vengeance of the Moon Knight #3",
+      "selectedIssueId": 113018,
+      "resolvedIssueTitle": "Vengeance of the Moon Knight (2024) #3",
+      "seriesId": 38821,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/113018/vengeance_of_the_moon_knight_2024_3",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 34,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceRangeReference": "Vengeance of the Moon Knight #4",
+      "selectedIssueId": 113019,
+      "resolvedIssueTitle": "Vengeance of the Moon Knight (2024) #4",
+      "seriesId": 38821,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/113019/vengeance_of_the_moon_knight_2024_4",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 36,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "Blood Hunt Graphic Novel Reading Order",
+      "sourceRangeReference": "Doctor Strange #11",
+      "selectedIssueId": 109697,
+      "resolvedIssueTitle": "Doctor Strange (2023) #11",
+      "seriesId": 36592,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/109697/doctor_strange_2023_11",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 37,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "Blood Hunt Graphic Novel Reading Order",
+      "sourceRangeReference": "Doctor Strange #12",
+      "selectedIssueId": 109698,
+      "resolvedIssueTitle": "Doctor Strange (2023) #12",
+      "seriesId": 36592,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/109698/doctor_strange_2023_12",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 38,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "Blood Hunt Graphic Novel Reading Order",
+      "sourceRangeReference": "Doctor Strange #13",
+      "selectedIssueId": 109699,
+      "resolvedIssueTitle": "Doctor Strange (2023) #13",
+      "seriesId": 36592,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/109699/doctor_strange_2023_13",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 39,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "Blood Hunt Graphic Novel Reading Order",
+      "sourceRangeReference": "Doctor Strange #14",
+      "selectedIssueId": 109700,
+      "resolvedIssueTitle": "Doctor Strange (2023) #14",
+      "seriesId": 36592,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/109700/doctor_strange_2023_14",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 45,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "Blood Hunt Graphic Novel Reading Order",
+      "sourceRangeReference": "Avengers #13",
+      "selectedIssueId": 113839,
+      "resolvedIssueTitle": "Avengers (2023) #13",
+      "seriesId": 34716,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/113839/avengers_2023_13",
+      "resolutionStatus": "exact"
+    }
+  ],
+  "resolvedVector": [
+    99643,
+    101498,
+    101499,
+    101500,
+    101501,
+    101502,
+    101503,
+    101175,
+    83369,
+    83371,
+    83372,
+    83373,
+    83374,
+    106957,
+    106960,
+    106961,
+    106962,
+    106963,
+    106964,
+    106965,
+    106966,
+    106967,
+    106968,
+    113016,
+    113017,
+    113018,
+    113019,
+    109697,
+    109698,
+    109699,
+    109700,
+    113839
+  ],
+  "resolvedVectorSha256": "d0ad68180d830b60b03d8d433e2b7268ed0569714e6d145375473893254e67b9",
+  "sourceGaps": [],
+  "repeats": [],
+  "removals": [
+    {
+      "sourcePosition": 1,
+      "sourceRangeReference": "Avengers (2018) #13 to #17 (positions 1 to 5)",
+      "reason": "Already read in Thor before War of the Realms on the timeline."
+    },
+    {
+      "sourcePosition": 6,
+      "sourceRangeReference": "Avengers (2018) #32 and #45 (positions 6 to 7)",
+      "reason": "Read in Avengers before Heroes Reborn."
+    },
+    {
+      "sourcePosition": 35,
+      "sourceRangeReference": "Vengeance of the Moon Knight (2024) #5",
+      "reason": "Already read in Blood Hunt on the timeline."
+    },
+    {
+      "sourcePosition": 40,
+      "sourceRangeReference": "Doctor Strange (2023) #15 to #18 (positions 40 to 43)",
+      "reason": "Read in Blood Hunt itself or after it."
+    },
+    {
+      "sourcePosition": 44,
+      "sourceRangeReference": "Avengers (2023) #12",
+      "reason": "Already read in Fall of the House of X & Rise of the Powers of X on the timeline."
+    },
+    {
+      "sourcePosition": 46,
+      "sourceRangeReference": "Avengers (2023) #14 to #16 (positions 46 to 48)",
+      "reason": "Read in Blood Hunt itself or after it."
+    }
+  ],
+  "ledgerDigest": "c37a6b9139ba64cc208fde7c8c4e8b21c1fe10e7ee351ce63af15ea6387210a5",
+  "relationshipReview": {
+    "status": "approved",
+    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "reviewedAt": "2026-12-13T12:46:28Z",
+    "report": {
+      "candidateId": "blade-and-moon-knight-before-blood-hunt",
+      "ledgerDigest": "c37a6b9139ba64cc208fde7c8c4e8b21c1fe10e7ee351ce63af15ea6387210a5",
+      "candidateCount": 32,
+      "comparisonCount": 497,
+      "comparisons": [
+        {
+          "orderId": "abomination-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "absolute-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "acts-of-vengeance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "adam-warlock-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "agatha-harkness-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-apocalypse-selected-stories",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-ultron",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-x-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "agents-of-atlas-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "al-ewing-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "aliens-vs-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "all-new-all-different-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "annihilation-conquest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ant-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "apocalypse-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "atlantis-attacks",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-armageddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-before-heroes-reborn",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-before-infinity",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-defenders-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-disassembled",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-disassembled-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-doomsday-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-enemy-within",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-road-to-time-runs-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-standoff",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-time-runs-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-ultron-unlimited",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-vs-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "axis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "best-ultron-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-panther-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-panther-reign-at-dusk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-widow-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blade-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blood-and-thunder",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blood-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "bloodties",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-dooms-shadow",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-hells-angel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-our-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-by-ed-brubaker",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-reading-order-modern-marvel-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-stand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-in-pursuit-of-flight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-ms-marvel-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-re-entry",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "carnage-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "childs-play",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "chip-zdarsky-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-after-world-war-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-avengers-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-avengers-before-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-cosmic-heroes",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-daredevil-iron-fist-and-penance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-fantastic-four-black-panther-and-silver-surfer",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-before-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-new-heroes-and-teams",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-odd-ones-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-other-worlds",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-other-worlds-and-futures",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-1",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-10",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-11",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-12",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-13",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-14",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-3",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-4",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-5",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-6",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-7",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-8",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-9",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-road-to-messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-spider-man-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-spider-man-brand-new-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-street-level-heroes",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-teams-and-legends",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-x-men-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-x-men-after-messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "clone-conspiracy",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "contest-of-champions",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "contest-of-chaos",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "damnation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dan-slott-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-before-devils-reign",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-by-frank-miller",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-hell-breaks-loose",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-phoenix-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-reign-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-reign-before-siege",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-web",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "days-of-future-past",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "days-of-future-present",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dead-mans-hand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "deadpool-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "deadpool-blood-bond",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "death-of-doctor-strange",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "decimation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "devils-reign",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-doom-before-one-world-under-doom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-doom-primer",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-octopus-otto-octavius-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-before-the-death-of-doctor-strange",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-life",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-multiverse-of-madness",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "donny-cates-marvel-universe-reading-order-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doom-2024",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doomwar",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "eighth-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "emma-frost-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "empyre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "essential-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "eternals-before-judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "evolutionary-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "falcon-sam-wilson-captain-america-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-house-x-rise-powers-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-of-the-hulks",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-of-the-mutants",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-and-power-pack",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-by-john-byrne",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-by-ryan-north",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-hickman",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-whatever-happened",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fatal-attractions",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fear-itself",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "franklin-richards-one-shots",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "gang-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "generations",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ghost-rider-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "groot-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "guardians-of-the-galaxy-before-the-last-annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "guardians-of-the-galaxy-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-by-matt-fraction",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hercules-before-chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroes-reborn-2021",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroic-age-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-full",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-minimal",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "history-of-the-marvel-universe-2019",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hope-summers-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "house-of-m",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "house-of-m-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hulk-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hulk-future-imperfect-1992",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hunt-for-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hunt-for-xavier",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "immortal-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "immortal-thor-all-weather",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "imperial",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "incredible-hulk-age-of-monsters",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinite-destinies",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-countdown-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-1998",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-vs-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-fist-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-2020",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-stark-roxxon-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "jed-mackay-reading-list",
+          "sharedCount": 16,
+          "sharedIds": [
+            "101498",
+            "101499",
+            "101500",
+            "101501",
+            "101502",
+            "101503",
+            "101175",
+            "113016",
+            "113017",
+            "113018",
+            "113019",
+            "109697",
+            "109698",
+            "109699",
+            "109700",
+            "113839"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kang-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-fall-of-the-house-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-x-of-swords",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-dawn-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-destiny-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-fall-of-x",
+          "sharedCount": 1,
+          "sharedIds": [
+            "113839"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "krakoa-house-of-x-powers-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-reign-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kravens-last-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kree-skrull-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "last-annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "loki-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "loki-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-1602",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-2099",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-black-panther",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-captain-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-spider-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-adventures-the-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-fresh-start-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-01",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-02",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-03",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-04",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-05",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-06",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-07",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-08",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-09",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-10",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-11",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-12",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-13",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-14",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-15",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-16",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-17",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-18",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-19",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-20",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-21",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-22",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-23",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-24",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-25",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-26",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-27",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-28",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-29",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-30",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-31",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-32",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-33",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-34",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-35",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-36",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-37",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-38",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-39",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-40",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-41",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-42",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-43",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-44",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-45",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-46",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-47",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-48",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-49",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-50",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-51",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-52",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-53",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-54",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-55",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-56",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-57",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-58",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-59",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-60",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-61",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-62",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-63",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-64",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-65",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-66",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-67",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-68",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-69",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-70",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-71",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-72",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-73",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-74",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-75",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-76",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-77",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-78",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-rising",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-super-hero-adventures",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-super-heroes-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-universe-guardians-of-the-galaxy-infinite-comic",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-what-if",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-zombies-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-1994",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-best-phoenix-comics",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "maximum-security",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mc2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-agatha-all-along",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-ant-man-2015",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-avengers-age-of-ultron-2015",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-avengers-infinity-war-endgame",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-black-panther-2018",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-brave-new-world",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-civil-war-2016",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-the-first-avenger-2011",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-the-winter-soldier-2014",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-marvel-2019",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-daredevil-born-again",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-deadpool-and-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-doctor-strange-2016",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-eternals",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-fantastic-four-first-steps",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-guardians-of-the-galaxy",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-2-2010",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-2008",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-3-2013",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-moon-knight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-ms-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-shang-chi-and-the-legend-of-the-ten-rings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-she-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-spider-man-brand-new-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-the-avengers-2012",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-the-incredible-hulk-2008",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-2011",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-ragnarok-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-the-dark-world-2013",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thunderbolts",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-visionquest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mephisto-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "messiah-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "midnight-massacre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-straight-out-of-brooklyn",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "minimum-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "modern-x-men-fast-track",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "monsters-unleashed",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-girl-and-devil-dinosaur",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-fist-of-khonshu",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-reading-order",
+          "sharedCount": 7,
+          "sharedIds": [
+            "101498",
+            "101499",
+            "101500",
+            "101501",
+            "101502",
+            "101503",
+            "101175"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "ms-marvel-kamala-khan-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-new-mutant",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "muir-island-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mutant-massacre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mys-tech-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "namor-sub-mariner-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nebula-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "necrosha",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2004-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2010-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2013-by-jonathan-hickman",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-ultimate-universe",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-ultimate-universe-trades",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-x-men-by-grant-morrison",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nick-fury-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nightcrawler-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nova-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "one-world-under-doom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "operation-galactic-storm",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "operation-zero-tolerance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "original-clone-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "original-sin",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phalanx-covenant",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phalanx-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phoenix-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "planet-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "power-pack-pack-attack-and-team-ups",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "professor-x-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "punisher-by-garth-ennis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "punisher-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "realm-of-kings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "reckoning-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "reed-richards-and-sue-storms-wedding",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "revolutionary-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rise-of-the-midnight-sons",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "road-to-secret-empire",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rocket-raccoon-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "runaways-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sabretooth-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "scarlet-witch-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "scarlet-witch-last-door",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "second-clone-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "second-coming",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-empire-event",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-invasion-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-wars-2015-event-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-wars-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "setup-to-modern-timeline",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shadow-king-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shadowland",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shang-chi-master-of-kung-fu-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-dark-reign-prelude",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silent-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silk-cindy-moon-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-by-dan-slott",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-thanos-quest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sinister-six-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sins-of-sinister",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "skrulls-before-empyre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-geddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-gwen-ghost-spider",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-gwen-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-island",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-2099-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-and-madelyne-pryor-before-dark-web",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-before-gang-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-far-from-home",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-identity-crisis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-no-way-home",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-the-other",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-verse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spidey",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "star-lord-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "storm-earths-mightiest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-imperative",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-55-best-marvel-comics-of-the-1980s",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-8-deaths-of-spider-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-best-marvel-cosmic-stories-of-all-time",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-death-of-ms-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-defenders-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-maker-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-night-gwen-stacy-died",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-ultimates-by-deniz-camp",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-unbeatable-squirrel-girl",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-vision-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-before-war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-by-walt-simonson",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-the-mighty-avenger",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thunderbolts-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "time-and-time-again",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-comics-spider-man-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-marvel-intro",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-2024",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "uncanny-avengers-before-axis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-before-absolute-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-before-king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venomverse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wandavision",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "war-of-kings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "weapon-x-1991",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "white-tiger-ava-ayala",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "winter-soldier-bucky-barnes-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-1982",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-1988-100",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-goes-to-hell",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "world-war-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "world-war-hulk-aftersmash",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wraith-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-23-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-cutioners-song",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-force-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-manhunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-age-of-revelation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-age-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-battle-of-the-atom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-curse-of-the-mutants",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-divided-we-stand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-extermination",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-manifest-destiny",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-nation-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-red-2022",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-regenesis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-schism",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-trial-of-jean-grey",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-utopia",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-of-swords",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-termination",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-tinction-agenda",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "xmen-claremont-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "xmen-silver-age",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "young-avengers-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        }
+      ],
+      "reportDigest": "bf49f122abe8112a8444f436690fefcd0630c13addce4843240c65a83133076b"
+    },
+    "decisions": [
+      {
+        "orderId": "jed-mackay-reading-list",
+        "sharedCount": 16,
+        "sharedIds": [
+          "101498",
+          "101499",
+          "101500",
+          "101501",
+          "101502",
+          "101503",
+          "101175",
+          "113016",
+          "113017",
+          "113018",
+          "113019",
+          "109697",
+          "109698",
+          "109699",
+          "109700",
+          "113839"
+        ],
+        "relationship": "partial",
+        "proposedDecision": "retain-both",
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 16 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 16 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
+      },
+      {
+        "orderId": "krakoa-fall-of-x",
+        "sharedCount": 1,
+        "sharedIds": [
+          "113839"
+        ],
+        "relationship": "partial",
+        "proposedDecision": "retain-both",
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
+      },
+      {
+        "orderId": "moon-knight-reading-order",
+        "sharedCount": 7,
+        "sharedIds": [
+          "101498",
+          "101499",
+          "101500",
+          "101501",
+          "101502",
+          "101503",
+          "101175"
+        ],
+        "relationship": "partial",
+        "proposedDecision": "retain-both",
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
+      }
+    ],
+    "dispositions": [
+      {
+        "orderId": "jed-mackay-reading-list",
+        "relationship": "partial",
+        "sharedCount": 16,
+        "sharedIds": [
+          "101498",
+          "101499",
+          "101500",
+          "101501",
+          "101502",
+          "101503",
+          "101175",
+          "113016",
+          "113017",
+          "113018",
+          "113019",
+          "109697",
+          "109698",
+          "109699",
+          "109700",
+          "113839"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 16 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "c37a6b9139ba64cc208fde7c8c4e8b21c1fe10e7ee351ce63af15ea6387210a5",
+        "reportDigest": "bf49f122abe8112a8444f436690fefcd0630c13addce4843240c65a83133076b"
+      },
+      {
+        "orderId": "krakoa-fall-of-x",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "113839"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "c37a6b9139ba64cc208fde7c8c4e8b21c1fe10e7ee351ce63af15ea6387210a5",
+        "reportDigest": "bf49f122abe8112a8444f436690fefcd0630c13addce4843240c65a83133076b"
+      },
+      {
+        "orderId": "moon-knight-reading-order",
+        "relationship": "partial",
+        "sharedCount": 7,
+        "sharedIds": [
+          "101498",
+          "101499",
+          "101500",
+          "101501",
+          "101502",
+          "101503",
+          "101175"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "c37a6b9139ba64cc208fde7c8c4e8b21c1fe10e7ee351ce63af15ea6387210a5",
+        "reportDigest": "bf49f122abe8112a8444f436690fefcd0630c13addce4843240c65a83133076b"
+      }
+    ],
+    "approvalDigest": "c654a368e34dfa0f2d92b47f1f12f33f3b8e6cff915db4a5ffcee43c0dcb77c4"
+  }
+}

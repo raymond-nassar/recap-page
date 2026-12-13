@@ -132,6 +132,9 @@ test('product labels use Reading List while authored guide titles retain their o
   const labels = [...guides, ...retired].reduce((copy, { name }) => copy.split(name).join(''), productCopy);
   const terms = labels
     .replace(/Comic Book Reading Orders/g, '')
+    // Two 5.4.0 lead-up checklists cite Comic Book Herald section headings by their exact wording,
+    // as sourceSection does; "Blood Hunt" itself is a guide name and is already stripped above.
+    .replace(/ Graphic Novel Reading Order|House of X and Powers of X Reading Order/g, '')
     // The owner-approved mission in docs/BRAND_GUIDELINES.md is quoted verbatim on About.
     .replace(/Our mission is to make Marvel reading orders easier to follow/g, '')
     // The owner approved the file import copy on #1433 word for word, lowercase included.

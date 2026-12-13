@@ -961,7 +961,7 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
     const parentId = parentByChild.get(entry.id);
     validateSourceIdentities([entry], existing.filter(({ id }) => (
       id !== parentId && !contained?.has(id)
-    )));
+    )), { sectionedListsAdmitWholePage: true });
   }
   assertNoDuplicates(entries.map((entry) => entry.out), 'packet output');
   assertNoDuplicates(entries.map((entry) => entry.sourceFile), 'packet source file');

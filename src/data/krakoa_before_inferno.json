@@ -1,0 +1,238 @@
+{
+  "id": "krakoa-before-inferno",
+  "name": "Krakoa before Inferno",
+  "description": "Mystique wants Destiny back, and Krakoa's leaders refuse. Follow that feud and Emma Frost's plans before Inferno.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/jonathan-hickman-x-men-reading-order/hickmans-x-men-inferno-reading-order/",
+  "sourceSection": "The Road to X-Men Inferno (2021)",
+  "sourceOrigin": "Project-curated selection from Comic Book Herald's X-Men: Inferno guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-13T11:38:22.593Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 7,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 79944,
+      "title": "X-Men (2019) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/79944/x-men_2019_6",
+      "seriesId": 27567,
+      "seriesName": "X-Men (2019 - 2021)",
+      "onSale": "2020-02-12T00:00:00+0000",
+      "mu": "2020-08-17T00:00:00+0000",
+      "digitalId": 53610,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/5e3b355d9acbc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Matteo Buffagni",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 90150,
+      "title": "X-Men (2019) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/90150/x-men_2019_20",
+      "seriesId": 27567,
+      "seriesName": "X-Men (2019 - 2021)",
+      "onSale": "2021-05-26T00:00:00+0000",
+      "mu": "2021-08-30T00:00:00+0000",
+      "digitalId": 56837,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/60afe2c089086",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mobili",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 90089,
+      "title": "Marauders (2019) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/90089/marauders_2019_21",
+      "seriesId": 27555,
+      "seriesName": "Marauders (2019 - 2022)",
+      "onSale": "2021-06-02T00:00:00+0000",
+      "mu": "2021-09-06T00:00:00+0000",
+      "digitalId": 56900,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/10/60afe2a0aa5ac",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Matteo Lolli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 90138,
+      "title": "X-Force (2019) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/90138/x-force_2019_20",
+      "seriesId": 27564,
+      "seriesName": "X-Force (2019 - Present)",
+      "onSale": "2021-06-02T00:00:00+0000",
+      "mu": "2021-09-06T00:00:00+0000",
+      "digitalId": 56923,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/60afe2874e713",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 90151,
+      "title": "X-Men (2019) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/90151/x-men_2019_21",
+      "seriesId": 27567,
+      "seriesName": "X-Men (2019 - 2021)",
+      "onSale": "2021-06-09T00:00:00+0000",
+      "mu": "2021-09-13T00:00:00+0000",
+      "digitalId": 56924,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/60afe250e1e29",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nick Dragotta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Lucas Werneck",
+          "role": "penciler"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91416,
+      "title": "Planet-Size X-Men (2021) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/91416/planet-size_x-men_2021_1",
+      "seriesId": 31330,
+      "seriesName": "Planet-Size X-Men (2021)",
+      "onSale": "2021-06-16T00:00:00+0000",
+      "mu": "2021-09-20T00:00:00+0000",
+      "digitalId": 56905,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/60cd0f64c73f5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Pepe Larraz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93043,
+      "title": "Hellions (2020) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/93043/hellions_2020_15",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2021-09-01T00:00:00+0000",
+      "mu": "2021-12-06T00:00:00+0000",
+      "digitalId": 57666,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/612e8df47986b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roge Antonio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

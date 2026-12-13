@@ -185,9 +185,9 @@ async function homeUpdatesCheck(page, label) {
       })(),
       targets: [...document.querySelectorAll('#home-updates button, #home-updates summary')]
         .filter((node) => node.getClientRects().length).map((node) => {
-        const box = node.getBoundingClientRect();
-        return { text: node.textContent.trim(), width: box.width, height: box.height };
-      }),
+          const box = node.getBoundingClientRect();
+          return { text: node.textContent.trim(), width: box.width, height: box.height };
+        }),
     }));
     check(JSON.stringify(all.features) === JSON.stringify(batch.features)
         && JSON.stringify(all.ids) === JSON.stringify(batch.listIds) && all.new,
@@ -418,10 +418,10 @@ async function spotlightSnapshot(page) {
       sheet?.open ? 'button, .fp > span, select' : '#android-spotlight-options, .spotlight-controls .fp > span, .spotlight-controls select, #spotlights-filters .fp > span, #spotlights-filters select',
     )])
       .filter(shown).map((node) => ({
-      text: node.tagName === 'SELECT' ? node.selectedOptions[0]?.textContent.trim() : node.textContent.trim(), box: box(node),
-      clipped: node.scrollWidth > node.clientWidth + 1,
-      align: getComputedStyle(node).textAlign,
-    }));
+        text: node.tagName === 'SELECT' ? node.selectedOptions[0]?.textContent.trim() : node.textContent.trim(), box: box(node),
+        clipped: node.scrollWidth > node.clientWidth + 1,
+        align: getComputedStyle(node).textAlign,
+      }));
     // A group is a row of radios or one dropdown; either reads as its options and the current choice.
     const values = (name) => {
       const select = document.querySelector(`select[name="${name}"]`);

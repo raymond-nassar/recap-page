@@ -2382,9 +2382,9 @@ const SCENARIOS = [
               const box = panel.getBoundingClientRect();
               const targets = [...document.querySelectorAll('#home-updates button, #home-updates summary')]
                 .filter((node) => node.getClientRects().length).map((node) => {
-                const bounds = node.getBoundingClientRect();
-                return { width: bounds.width, height: bounds.height };
-              });
+                  const bounds = node.getBoundingClientRect();
+                  return { width: bounds.width, height: bounds.height };
+                });
               return {
                 fits: box.left >= 0 && box.right <= innerWidth + 1 && box.height <= innerHeight * .7 + 1,
                 scroll: panel.scrollHeight > panel.clientHeight,
@@ -6388,7 +6388,8 @@ const SCENARIOS = [
         JSON.stringify(timeline));
       t.check("the Doom to Armageddon era shows the approved order without Hell's Angel",
         JSON.stringify(timeline.latestEra.cards) === JSON.stringify([
-          'list:captain-america-2025-our-secret-wars', 'list:one-world-under-doom',
+          'list:captain-america-2025-our-secret-wars', 'list:doctor-doom-before-one-world-under-doom',
+          'list:one-world-under-doom',
           'list:x-manhunt', 'list:imperial', 'list:x-men-age-of-revelation', 'list:avengers-armageddon',
         ])
         && !timeline.hellsAngel,
@@ -17113,13 +17114,13 @@ const SCENARIOS = [
               }, {}, await button.evaluate((element) => element.dataset.tooltip));
               const covered = await button.evaluate((element) => [...element.closest('.ract').querySelectorAll('button, a[href]')]
                 .filter((other) => other !== element && other.getClientRects().length).flatMap((other) => {
-                const box = other.getBoundingClientRect();
-                const x = box.left + box.width / 2;
-                const y = box.top + box.height / 2;
-                if (y < 0 || y > innerHeight) return [];
-                const hit = document.elementFromPoint(x, y);
-                return other.contains(hit) ? [] : [`${other.dataset.act ?? other.textContent.trim()} under ${hit?.className}`];
-              }));
+                  const box = other.getBoundingClientRect();
+                  const x = box.left + box.width / 2;
+                  const y = box.top + box.height / 2;
+                  if (y < 0 || y > innerHeight) return [];
+                  const hit = document.elementFromPoint(x, y);
+                  return other.contains(hit) ? [] : [`${other.dataset.act ?? other.textContent.trim()} under ${hit?.className}`];
+                }));
               t.check(`${scope}: ${phrase}'s hint leaves the row's other commands clickable`,
                 covered.length === 0, JSON.stringify(covered));
               const computed = await page.accessibility.snapshot({ root: button, interestingOnly: false });
@@ -21514,19 +21515,19 @@ SCENARIOS.push(responsiveOwner({
       if (mode === 'doubled-text' && modeBuild.documentWidth !== modeBuild.clientWidth) {
         const overflow = await page.evaluate(() => [...document.querySelectorAll('#view-about *, .rail-header *, .app-footer *')]
           .filter((node) => node.checkVisibility()).flatMap((node) => {
-          const box = node.getBoundingClientRect();
-          const range = document.createRange();
-          range.selectNodeContents(node);
-          const rects = [...range.getClientRects()].filter((rect) => rect.width > 0
+            const box = node.getBoundingClientRect();
+            const range = document.createRange();
+            range.selectNodeContents(node);
+            const rects = [...range.getClientRects()].filter((rect) => rect.width > 0
               && (rect.right > innerWidth + 1 || rect.left < -1))
-            .slice(0, 8).map(({ left, right, top, bottom }) => ({ left, right, top, bottom }));
-          if (box.right <= innerWidth + 1 && box.left >= -1 && rects.length === 0) return [];
-          const style = getComputedStyle(node);
-          return [{ id: node.id, tag: node.tagName, class: node.className,
-            text: node.textContent.slice(0, 160), left: box.left, right: box.right, rects,
-            font: style.font, wrap: style.overflowWrap, whiteSpace: style.whiteSpace,
-            minWidth: style.minWidth }];
-        }).slice(0, 30));
+              .slice(0, 8).map(({ left, right, top, bottom }) => ({ left, right, top, bottom }));
+            if (box.right <= innerWidth + 1 && box.left >= -1 && rects.length === 0) return [];
+            const style = getComputedStyle(node);
+            return [{ id: node.id, tag: node.tagName, class: node.className,
+              text: node.textContent.slice(0, 160), left: box.left, right: box.right, rects,
+              font: style.font, wrap: style.overflowWrap, whiteSpace: style.whiteSpace,
+              minWidth: style.minWidth }];
+          }).slice(0, 30));
         console.log(`UX09-OVERFLOW ${JSON.stringify({ mode, width: modeBuild.documentWidth,
           viewport: modeBuild.clientWidth, overflow })}`);
       }
@@ -26053,8 +26054,9 @@ async function runLongCollectionNavigation(page, t) {
     // owner-selected Critic's Picks lists add six more to the current era. Weapon X, Hulk: Future
     // Imperfect and Wolverine #88 to 100 (5.3.0) add three to the early modern era. The 5.4.0 event
     // lead-ups add four to Fresh Start (Thor, both Venom lists and Skrulls) and Eternals to the current era.
+    // The eleven 2020s lead-ups (5.4.0) add Krakoa before X of Swords to Fresh Start and ten to the current era.
     for (const [key, count, last] of [
-      ['fresh-start', 23, 'king-in-black'], ['current', 51, 'avengers-armageddon'],
+      ['fresh-start', 24, 'king-in-black'], ['current', 61, 'avengers-armageddon'],
       ['early-modern', 21, 'operation-zero-tolerance'],
     ]) {
       await ageReady(key);
