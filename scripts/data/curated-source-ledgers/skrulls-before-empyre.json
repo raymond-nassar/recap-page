@@ -102,11 +102,11 @@
   ],
   "ledgerDigest": "921b77eaa3a99d3ac1bf51967a24d7df3c054ec4eabf6ad90e5681846d3ad675",
   "relationshipReview": {
-    "status": "pending",
-    "reviewer": null,
-    "authorityType": null,
-    "authorityIdentity": null,
-    "reviewedAt": null,
+    "status": "approved",
+    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "reviewedAt": "2026-12-13T07:29:00Z",
     "report": {
       "candidateId": "skrulls-before-empyre",
       "ledgerDigest": "921b77eaa3a99d3ac1bf51967a24d7df3c054ec4eabf6ad90e5681846d3ad675",
@@ -3047,12 +3047,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Skrulls before Empyre is a focused Modern Timeline stop leading into Empyre. Jonathan Hickman's X-Men is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Skrulls before Empyre is a focused Modern Timeline stop leading into Empyre. Jonathan Hickman's X-Men is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "magneto-reading-order",
@@ -3064,15 +3064,48 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Skrulls before Empyre is a focused Modern Timeline stop leading into Empyre. Magneto is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Skrulls before Empyre is a focused Modern Timeline stop leading into Empyre. Magneto is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       }
     ],
-    "dispositions": [],
-    "approvalDigest": null
+    "dispositions": [
+      {
+        "orderId": "hickman-x-men",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "76984"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Skrulls before Empyre is a focused Modern Timeline stop leading into Empyre. Jonathan Hickman's X-Men is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "921b77eaa3a99d3ac1bf51967a24d7df3c054ec4eabf6ad90e5681846d3ad675",
+        "reportDigest": "6e2d6366d993223bfae6e1448881951563cecfe0a87b6df17402c49ef6f8602e"
+      },
+      {
+        "orderId": "magneto-reading-order",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "76984"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Skrulls before Empyre is a focused Modern Timeline stop leading into Empyre. Magneto is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "921b77eaa3a99d3ac1bf51967a24d7df3c054ec4eabf6ad90e5681846d3ad675",
+        "reportDigest": "6e2d6366d993223bfae6e1448881951563cecfe0a87b6df17402c49ef6f8602e"
+      }
+    ],
+    "approvalDigest": "b0b950eba45e48faf3a3db9e89cb8a83d8acdf36b6170ff9d87aeee0445cc265"
   }
 }

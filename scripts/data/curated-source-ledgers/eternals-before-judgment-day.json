@@ -214,11 +214,11 @@
   ],
   "ledgerDigest": "8c55cf78c2f7523f139937cb8b71f11ec2ab66f947027801fc2858434f398bbd",
   "relationshipReview": {
-    "status": "pending",
-    "reviewer": null,
-    "authorityType": null,
-    "authorityIdentity": null,
-    "reviewedAt": null,
+    "status": "approved",
+    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "reviewedAt": "2026-12-13T07:29:00Z",
     "report": {
       "candidateId": "eternals-before-judgment-day",
       "ledgerDigest": "8c55cf78c2f7523f139937cb8b71f11ec2ab66f947027801fc2858434f398bbd",
@@ -3177,12 +3177,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: a film companion and a timeline lead-up serve different readers.",
         "proposedRationale": "MCU Prep: Eternals prepares a film viewer with the team's origins, from Jack Kirby's first series through Neil Gaiman's revival to the first volume of Kieron Gillen's run. Eternals before Judgment Day is a Modern Timeline stop that follows Gillen's whole run, Thanos Rises, Celestia, issues 7 to 9 and The Heretic, straight into Judgment Day. Issues 1 to 6 open that story, so the lead-up cannot begin without them, and the film guide's frozen approval cannot be changed to drop them. Neither list replaces the other: the lead-up adds six comics the film guide lacks, and the film guide keeps eighteen the lead-up does not need. Progress is saved per comic, so a reader who finishes one finds those six already marked in the other and reads nothing twice.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "MCU Prep: Eternals prepares a film viewer with the team's origins, from Jack Kirby's first series through Neil Gaiman's revival to the first volume of Kieron Gillen's run. Eternals before Judgment Day is a Modern Timeline stop that follows Gillen's whole run, Thanos Rises, Celestia, issues 7 to 9 and The Heretic, straight into Judgment Day. Issues 1 to 6 open that story, so the lead-up cannot begin without them, and the film guide's frozen approval cannot be changed to drop them. Neither list replaces the other: the lead-up adds six comics the film guide lacks, and the film guide keeps eighteen the lead-up does not need. Progress is saved per comic, so a reader who finishes one finds those six already marked in the other and reads nothing twice. The Recap Page 5.4.0 coordinator approved keeping both on 2026-12-12 for this partial relationship of 6 shared comics, ids 85560 to 85565, and this review records that approval.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "thanos-reading-order",
@@ -3202,15 +3202,61 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: a whole-character guide and a focused event lead-up serve different readers.",
         "proposedRationale": "The Thanos guide is a whole-character guide that includes Eternals #1 to #9. The lead-up is a focused path into Judgment Day that adds Thanos Rises, Celestia and The Heretic. Progress is shared by comic.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "The Thanos guide is a whole-character guide that includes Eternals #1 to #9. The lead-up is a focused path into Judgment Day that adds Thanos Rises, Celestia and The Heretic. Progress is shared by comic.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       }
     ],
-    "dispositions": [],
-    "approvalDigest": null
+    "dispositions": [
+      {
+        "orderId": "mcu-prep-eternals",
+        "relationship": "partial",
+        "sharedCount": 6,
+        "sharedIds": [
+          "85560",
+          "85561",
+          "85562",
+          "85563",
+          "85564",
+          "85565"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "MCU Prep: Eternals prepares a film viewer with the team's origins, from Jack Kirby's first series through Neil Gaiman's revival to the first volume of Kieron Gillen's run. Eternals before Judgment Day is a Modern Timeline stop that follows Gillen's whole run, Thanos Rises, Celestia, issues 7 to 9 and The Heretic, straight into Judgment Day. Issues 1 to 6 open that story, so the lead-up cannot begin without them, and the film guide's frozen approval cannot be changed to drop them. Neither list replaces the other: the lead-up adds six comics the film guide lacks, and the film guide keeps eighteen the lead-up does not need. Progress is saved per comic, so a reader who finishes one finds those six already marked in the other and reads nothing twice. The Recap Page 5.4.0 coordinator approved keeping both on 2026-12-12 for this partial relationship of 6 shared comics, ids 85560 to 85565, and this review records that approval.",
+        "ledgerDigest": "8c55cf78c2f7523f139937cb8b71f11ec2ab66f947027801fc2858434f398bbd",
+        "reportDigest": "ed6b7c9563835b8c8813591fc4188b20e1d3f5066cf70e460bcd1907e620dfa2"
+      },
+      {
+        "orderId": "thanos-reading-order",
+        "relationship": "partial",
+        "sharedCount": 9,
+        "sharedIds": [
+          "85560",
+          "85561",
+          "85562",
+          "85563",
+          "85564",
+          "85565",
+          "85566",
+          "85567",
+          "85568"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "The Thanos guide is a whole-character guide that includes Eternals #1 to #9. The lead-up is a focused path into Judgment Day that adds Thanos Rises, Celestia and The Heretic. Progress is shared by comic.",
+        "ledgerDigest": "8c55cf78c2f7523f139937cb8b71f11ec2ab66f947027801fc2858434f398bbd",
+        "reportDigest": "ed6b7c9563835b8c8813591fc4188b20e1d3f5066cf70e460bcd1907e620dfa2"
+      }
+    ],
+    "approvalDigest": "e6f0c7de2490aedf43b22fcfad7d7fa46df468f33f818d23ab7e8c2b3e12cbaf"
   }
 }

@@ -330,11 +330,11 @@
   ],
   "ledgerDigest": "49c70e76f809d3b988fda91f7725baa25c593eb7151ef3e24ea39d77d2dde022",
   "relationshipReview": {
-    "status": "pending",
-    "reviewer": null,
-    "authorityType": null,
-    "authorityIdentity": null,
-    "reviewedAt": null,
+    "status": "approved",
+    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "reviewedAt": "2026-12-13T07:29:00Z",
     "report": {
       "candidateId": "venom-before-king-in-black",
       "ledgerDigest": "49c70e76f809d3b988fda91f7725baa25c593eb7151ef3e24ea39d77d2dde022",
@@ -3340,12 +3340,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Donny Cates' Marvel Universe is a separate list that also reads 15 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Donny Cates' Marvel Universe is a separate list that also reads 15 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "iron-man-reading-order",
@@ -3357,12 +3357,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Iron Man is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Iron Man is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "jed-mackay-reading-list",
@@ -3374,12 +3374,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Jed MacKay Reading List is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Jed MacKay Reading List is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "miles-morales-spider-man-reading-order",
@@ -3391,12 +3391,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Spider-Man: Miles Morales is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Spider-Man: Miles Morales is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "silk-cindy-moon-reading-order",
@@ -3408,12 +3408,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Silk / Cindy Moon is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Silk / Cindy Moon is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "silver-surfer-reading-order",
@@ -3429,12 +3429,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Silver Surfer is a separate list that also reads 5 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Silver Surfer is a separate list that also reads 5 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "the-maker-reading-order",
@@ -3446,12 +3446,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. The Maker (Ultimate Reed Richards) is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. The Maker (Ultimate Reed Richards) is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "venom-best-of",
@@ -3471,12 +3471,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. The Best of Venom is a separate list that also reads 9 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. The Best of Venom is a separate list that also reads 9 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "venom-reading-order",
@@ -3499,15 +3499,197 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Venom is a separate list that also reads 12 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Venom is a separate list that also reads 12 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       }
     ],
-    "dispositions": [],
-    "approvalDigest": null
+    "dispositions": [
+      {
+        "orderId": "donny-cates-marvel-universe-reading-order-2017",
+        "relationship": "partial",
+        "sharedCount": 15,
+        "sharedIds": [
+          "77174",
+          "77175",
+          "77176",
+          "77177",
+          "77178",
+          "74840",
+          "74841",
+          "74842",
+          "74843",
+          "74844",
+          "78627",
+          "78628",
+          "78629",
+          "78630",
+          "78631"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Donny Cates' Marvel Universe is a separate list that also reads 15 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "49c70e76f809d3b988fda91f7725baa25c593eb7151ef3e24ea39d77d2dde022",
+        "reportDigest": "966c253b701d497069d9d868ddb10ef4c9047e034aef50dba5f1ecb6eb25d35d"
+      },
+      {
+        "orderId": "iron-man-reading-order",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "85661"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Iron Man is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "49c70e76f809d3b988fda91f7725baa25c593eb7151ef3e24ea39d77d2dde022",
+        "reportDigest": "966c253b701d497069d9d868ddb10ef4c9047e034aef50dba5f1ecb6eb25d35d"
+      },
+      {
+        "orderId": "jed-mackay-reading-list",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "85661"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Jed MacKay Reading List is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "49c70e76f809d3b988fda91f7725baa25c593eb7151ef3e24ea39d77d2dde022",
+        "reportDigest": "966c253b701d497069d9d868ddb10ef4c9047e034aef50dba5f1ecb6eb25d35d"
+      },
+      {
+        "orderId": "miles-morales-spider-man-reading-order",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "85661"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Spider-Man: Miles Morales is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "49c70e76f809d3b988fda91f7725baa25c593eb7151ef3e24ea39d77d2dde022",
+        "reportDigest": "966c253b701d497069d9d868ddb10ef4c9047e034aef50dba5f1ecb6eb25d35d"
+      },
+      {
+        "orderId": "silk-cindy-moon-reading-order",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "85661"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Silk / Cindy Moon is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "49c70e76f809d3b988fda91f7725baa25c593eb7151ef3e24ea39d77d2dde022",
+        "reportDigest": "966c253b701d497069d9d868ddb10ef4c9047e034aef50dba5f1ecb6eb25d35d"
+      },
+      {
+        "orderId": "silver-surfer-reading-order",
+        "relationship": "partial",
+        "sharedCount": 5,
+        "sharedIds": [
+          "74840",
+          "74841",
+          "74842",
+          "74843",
+          "74844"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Silver Surfer is a separate list that also reads 5 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "49c70e76f809d3b988fda91f7725baa25c593eb7151ef3e24ea39d77d2dde022",
+        "reportDigest": "966c253b701d497069d9d868ddb10ef4c9047e034aef50dba5f1ecb6eb25d35d"
+      },
+      {
+        "orderId": "the-maker-reading-order",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "77179"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. The Maker (Ultimate Reed Richards) is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "49c70e76f809d3b988fda91f7725baa25c593eb7151ef3e24ea39d77d2dde022",
+        "reportDigest": "966c253b701d497069d9d868ddb10ef4c9047e034aef50dba5f1ecb6eb25d35d"
+      },
+      {
+        "orderId": "venom-best-of",
+        "relationship": "partial",
+        "sharedCount": 9,
+        "sharedIds": [
+          "77174",
+          "77175",
+          "77176",
+          "77177",
+          "77178",
+          "77179",
+          "77180",
+          "77181",
+          "80615"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. The Best of Venom is a separate list that also reads 9 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "49c70e76f809d3b988fda91f7725baa25c593eb7151ef3e24ea39d77d2dde022",
+        "reportDigest": "966c253b701d497069d9d868ddb10ef4c9047e034aef50dba5f1ecb6eb25d35d"
+      },
+      {
+        "orderId": "venom-reading-order",
+        "relationship": "partial",
+        "sharedCount": 12,
+        "sharedIds": [
+          "76950",
+          "77218",
+          "77174",
+          "77175",
+          "77176",
+          "77177",
+          "77178",
+          "77179",
+          "77180",
+          "77181",
+          "80615",
+          "80616"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Venom before King in Black is a focused Modern Timeline stop leading into King in Black. Venom is a separate list that also reads 12 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "49c70e76f809d3b988fda91f7725baa25c593eb7151ef3e24ea39d77d2dde022",
+        "reportDigest": "966c253b701d497069d9d868ddb10ef4c9047e034aef50dba5f1ecb6eb25d35d"
+      }
+    ],
+    "approvalDigest": "1235373495fbad84b263a0062ee8b616853eb5d9ed2ea5679e235e94406281fb"
   }
 }

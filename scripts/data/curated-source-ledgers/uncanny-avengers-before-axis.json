@@ -300,11 +300,11 @@
   "removals": [],
   "ledgerDigest": "cc9bc10d224a3d5bfcff52325f112b72f5dd417b59d5762e351888f64e518613",
   "relationshipReview": {
-    "status": "pending",
-    "reviewer": null,
-    "authorityType": null,
-    "authorityIdentity": null,
-    "reviewedAt": null,
+    "status": "approved",
+    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "reviewedAt": "2026-12-13T07:29:00Z",
     "report": {
       "candidateId": "uncanny-avengers-before-axis",
       "ledgerDigest": "cc9bc10d224a3d5bfcff52325f112b72f5dd417b59d5762e351888f64e518613",
@@ -3276,12 +3276,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Uncanny Avengers before AXIS is a focused Modern Timeline stop leading into AXIS. Emma Frost is a separate list that also reads 2 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Uncanny Avengers before AXIS is a focused Modern Timeline stop leading into AXIS. Emma Frost is a separate list that also reads 2 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "scarlet-witch-best-of",
@@ -3298,12 +3298,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Uncanny Avengers before AXIS is a focused Modern Timeline stop leading into AXIS. The Best of the Scarlet Witch is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Uncanny Avengers before AXIS is a focused Modern Timeline stop leading into AXIS. The Best of the Scarlet Witch is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
@@ -3347,15 +3347,92 @@
           "sharedCount": 23,
           "note": "The owner approved keeping these comics in both lists on 2026-12-12; this row records that earlier decision for the independent review."
         },
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Every comic in Uncanny Avengers before AXIS is also in Apocalypse / X-Men: Age of Apocalypse, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before AXIS. Progress is saved per comic, so a reader who finishes one finds the shared 23 already marked in the other. The owner, raymond-nassar, approved keeping these comics in both lists on 2026-12-12. This review found the relationship, shared count and shared ids identical to that approval and re-approves keep-both on that basis.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       }
     ],
-    "dispositions": [],
-    "approvalDigest": null
+    "dispositions": [
+      {
+        "orderId": "emma-frost-reading-order",
+        "relationship": "partial",
+        "sharedCount": 2,
+        "sharedIds": [
+          "43329",
+          "43328"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Uncanny Avengers before AXIS is a focused Modern Timeline stop leading into AXIS. Emma Frost is a separate list that also reads 2 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "cc9bc10d224a3d5bfcff52325f112b72f5dd417b59d5762e351888f64e518613",
+        "reportDigest": "c60772996b9390325708c054a8571736bad650f7874ee3f8792e7fe3a4001c1b"
+      },
+      {
+        "orderId": "scarlet-witch-best-of",
+        "relationship": "partial",
+        "sharedCount": 6,
+        "sharedIds": [
+          "43328",
+          "49216",
+          "49217",
+          "49218",
+          "49219",
+          "49220"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Uncanny Avengers before AXIS is a focused Modern Timeline stop leading into AXIS. The Best of the Scarlet Witch is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "cc9bc10d224a3d5bfcff52325f112b72f5dd417b59d5762e351888f64e518613",
+        "reportDigest": "c60772996b9390325708c054a8571736bad650f7874ee3f8792e7fe3a4001c1b"
+      },
+      {
+        "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+        "relationship": "candidate-subset",
+        "sharedCount": 23,
+        "sharedIds": [
+          "43339",
+          "43338",
+          "43337",
+          "43336",
+          "43335",
+          "43334",
+          "43333",
+          "43332",
+          "43331",
+          "43330",
+          "43329",
+          "43328",
+          "49216",
+          "49217",
+          "49218",
+          "49219",
+          "49220",
+          "49221",
+          "49222",
+          "49223",
+          "49224",
+          "49225",
+          "49226"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Every comic in Uncanny Avengers before AXIS is also in Apocalypse / X-Men: Age of Apocalypse, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before AXIS. Progress is saved per comic, so a reader who finishes one finds the shared 23 already marked in the other. The owner, raymond-nassar, approved keeping these comics in both lists on 2026-12-12. This review found the relationship, shared count and shared ids identical to that approval and re-approves keep-both on that basis.",
+        "ledgerDigest": "cc9bc10d224a3d5bfcff52325f112b72f5dd417b59d5762e351888f64e518613",
+        "reportDigest": "c60772996b9390325708c054a8571736bad650f7874ee3f8792e7fe3a4001c1b"
+      }
+    ],
+    "approvalDigest": "152ba0df4bf20cb9f58be63198b16002b5a32c8ebeb1b3eb00912ba2f3858082"
   }
 }

@@ -232,11 +232,11 @@
   ],
   "ledgerDigest": "8839ac822fc0711e0be6f08d5728122b5c41cd924f34c6c54875ab6c4b8ef88a",
   "relationshipReview": {
-    "status": "pending",
-    "reviewer": null,
-    "authorityType": null,
-    "authorityIdentity": null,
-    "reviewedAt": null,
+    "status": "approved",
+    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "reviewedAt": "2026-12-13T07:29:00Z",
     "report": {
       "candidateId": "avengers-road-to-time-runs-out",
       "ledgerDigest": "8839ac822fc0711e0be6f08d5728122b5c41cd924f34c6c54875ab6c4b8ef88a",
@@ -3225,12 +3225,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Avengers: The Road to Time Runs Out is a focused Modern Timeline stop leading into Original Sin. Complete Hickman Saga to Secret Wars is a separate list that also reads 15 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Avengers: The Road to Time Runs Out is a focused Modern Timeline stop leading into Original Sin. Complete Hickman Saga to Secret Wars is a separate list that also reads 15 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "namor-sub-mariner-reading-order",
@@ -3261,12 +3261,12 @@
           "sharedCount": 10,
           "note": "The owner approved keeping these comics in both lists on 2026-12-12; this row records that earlier decision for the independent review."
         },
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Avengers: The Road to Time Runs Out is a focused Modern Timeline stop leading into Original Sin. Namor (Sub-Mariner) is a separate list that also reads 10 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The owner, raymond-nassar, approved keeping these comics in both lists on 2026-12-12. This review found the relationship, shared count and shared ids identical to that approval and re-approves keep-both on that basis.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "new-avengers-2013-by-jonathan-hickman",
@@ -3287,15 +3287,96 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Avengers: The Road to Time Runs Out is a focused Modern Timeline stop leading into Original Sin. New Avengers by Jonathan Hickman is a separate list that also reads 10 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Avengers: The Road to Time Runs Out is a focused Modern Timeline stop leading into Original Sin. New Avengers by Jonathan Hickman is a separate list that also reads 10 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       }
     ],
-    "dispositions": [],
-    "approvalDigest": null
+    "dispositions": [
+      {
+        "orderId": "hickman-full",
+        "relationship": "partial",
+        "sharedCount": 15,
+        "sharedIds": [
+          "46931",
+          "48784",
+          "48785",
+          "46933",
+          "46934",
+          "48381",
+          "48382",
+          "48786",
+          "48787",
+          "48788",
+          "48789",
+          "48790",
+          "48791",
+          "48792",
+          "50095"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Avengers: The Road to Time Runs Out is a focused Modern Timeline stop leading into Original Sin. Complete Hickman Saga to Secret Wars is a separate list that also reads 15 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "8839ac822fc0711e0be6f08d5728122b5c41cd924f34c6c54875ab6c4b8ef88a",
+        "reportDigest": "ce8e513f580b0c89d78a1d1f777d87e099ef42c80b314d04c994557306d13a4a"
+      },
+      {
+        "orderId": "namor-sub-mariner-reading-order",
+        "relationship": "partial",
+        "sharedCount": 10,
+        "sharedIds": [
+          "48784",
+          "48785",
+          "48786",
+          "48787",
+          "48788",
+          "48789",
+          "48790",
+          "48791",
+          "48792",
+          "50095"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Avengers: The Road to Time Runs Out is a focused Modern Timeline stop leading into Original Sin. Namor (Sub-Mariner) is a separate list that also reads 10 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The owner, raymond-nassar, approved keeping these comics in both lists on 2026-12-12. This review found the relationship, shared count and shared ids identical to that approval and re-approves keep-both on that basis.",
+        "ledgerDigest": "8839ac822fc0711e0be6f08d5728122b5c41cd924f34c6c54875ab6c4b8ef88a",
+        "reportDigest": "ce8e513f580b0c89d78a1d1f777d87e099ef42c80b314d04c994557306d13a4a"
+      },
+      {
+        "orderId": "new-avengers-2013-by-jonathan-hickman",
+        "relationship": "partial",
+        "sharedCount": 10,
+        "sharedIds": [
+          "48784",
+          "48785",
+          "48786",
+          "48787",
+          "48788",
+          "48789",
+          "48790",
+          "48791",
+          "48792",
+          "50095"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Avengers: The Road to Time Runs Out is a focused Modern Timeline stop leading into Original Sin. New Avengers by Jonathan Hickman is a separate list that also reads 10 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "8839ac822fc0711e0be6f08d5728122b5c41cd924f34c6c54875ab6c4b8ef88a",
+        "reportDigest": "ce8e513f580b0c89d78a1d1f777d87e099ef42c80b314d04c994557306d13a4a"
+      }
+    ],
+    "approvalDigest": "f4ed9b2055527cc6d22c7a44f713222946109b8ebd8cb7e3970ffe9cfed65c69"
   }
 }

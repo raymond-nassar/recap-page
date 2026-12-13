@@ -191,7 +191,7 @@ test('event lead-ups sit just before their events, keep their source positions a
 // A ledger is the record its relationship review approves, so a payload that drifts from it, as the
 // Road ledger once did by holding 15 comics while the list published 16, would carry an approval for
 // a list nobody reads.
-test('each event lead-up publishes exactly the vector its ledger and relationship report record', () => {
+test('each event lead-up publishes exactly its ledger vector and keeps every shared list approved', () => {
   for (const id of ['avengers-before-infinity', 'avengers-road-to-time-runs-out', 'avengers-time-runs-out',
     'thor-before-war-of-the-realms', 'venom-before-absolute-carnage', 'eternals-before-judgment-day',
     'venom-before-king-in-black', 'uncanny-avengers-before-axis', 'hercules-before-chaos-war', 'skrulls-before-empyre']) {
@@ -208,6 +208,16 @@ test('each event lead-up publishes exactly the vector its ledger and relationshi
     assert.equal(report.ledgerDigest, ledger.ledgerDigest, id);
     assert.equal(report.candidateCount, vector.length, id);
     assert.equal(report.reportDigest, curatedRelationshipReportDigestFor(report), id);
+    // Every list a lead-up shares comics with needs its own approved keep-both record, bound to the
+    // ledger and report as they stand now.
+    const review = ledger.relationshipReview;
+    assert.equal(review.status, 'approved', id);
+    validateApprovalDigest(review, ledger.id);
+    const shared = report.comparisons.filter((comparison) => comparison.relationship !== 'none');
+    assert.deepEqual(review.dispositions.map((entry) => [entry.orderId, entry.relationship, entry.sharedCount,
+      entry.sharedIds, entry.decision, entry.disposition, entry.ledgerDigest, entry.reportDigest]),
+    shared.map((comparison) => [comparison.orderId, comparison.relationship, comparison.sharedCount,
+      comparison.sharedIds, 'approved', 'retain-both', ledger.ledgerDigest, report.reportDigest]), id);
   }
 });
 

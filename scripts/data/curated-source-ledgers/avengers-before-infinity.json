@@ -264,11 +264,11 @@
   "removals": [],
   "ledgerDigest": "e8465389ae61a9eb619c03f6c26f57f0d1c71cfc531af8d212396621dee6e696",
   "relationshipReview": {
-    "status": "pending",
-    "reviewer": null,
-    "authorityType": null,
-    "authorityIdentity": null,
-    "reviewedAt": null,
+    "status": "approved",
+    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "reviewedAt": "2026-12-13T07:29:00Z",
     "report": {
       "candidateId": "avengers-before-infinity",
       "ledgerDigest": "e8465389ae61a9eb619c03f6c26f57f0d1c71cfc531af8d212396621dee6e696",
@@ -3260,12 +3260,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. Avengers: Doomsday & Avengers: Secret Wars is a separate list that also reads 3 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. Avengers: Doomsday & Avengers: Secret Wars is a separate list that also reads 3 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "hickman-full",
@@ -3296,12 +3296,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lead-up is a short timeline stop inside a longer guide.",
         "proposedRationale": "Every comic in Avengers by Jonathan Hickman: Before Infinity is also in Complete Hickman Saga to Secret Wars, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Infinity. Progress is saved per comic, so a reader who finishes one finds the shared 20 already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Every comic in Avengers by Jonathan Hickman: Before Infinity is also in Complete Hickman Saga to Secret Wars, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Infinity. Progress is saved per comic, so a reader who finishes one finds the shared 20 already marked in the other. The Recap Page 5.4.0 coordinator gave central approval on 2026-12-12 to keep both: this list is a short Timeline stop of 20 comics and the other is a 219-comic guide. This review records that approval.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "hickman-minimal",
@@ -3315,12 +3315,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. Secret Wars Fast Track Trade Reading Order is a separate list that also reads 3 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. Secret Wars Fast Track Trade Reading Order is a separate list that also reads 3 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "inhumans-reading-order",
@@ -3338,12 +3338,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. Inhumans is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. Inhumans is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "namor-sub-mariner-reading-order",
@@ -3371,12 +3371,12 @@
           "sharedCount": 7,
           "note": "The owner approved keeping these comics in both lists on 2026-12-12; this row records that earlier decision for the independent review."
         },
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. Namor (Sub-Mariner) is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The owner, raymond-nassar, approved keeping these comics in both lists on 2026-12-12. This review found the relationship, shared count and shared ids identical to that approval and re-approves keep-both on that basis.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       },
       {
         "orderId": "new-avengers-2013-by-jonathan-hickman",
@@ -3394,15 +3394,153 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. New Avengers by Jonathan Hickman is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. New Avengers by Jonathan Hickman is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       }
     ],
-    "dispositions": [],
-    "approvalDigest": null
+    "dispositions": [
+      {
+        "orderId": "avengers-doomsday-secret-wars",
+        "relationship": "partial",
+        "sharedCount": 3,
+        "sharedIds": [
+          "43512",
+          "43516",
+          "43517"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. Avengers: Doomsday & Avengers: Secret Wars is a separate list that also reads 3 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "e8465389ae61a9eb619c03f6c26f57f0d1c71cfc531af8d212396621dee6e696",
+        "reportDigest": "2e5f3f821eb209895124d12b396f4fe96f9b6e73c1b17a75bb33436acf79635d"
+      },
+      {
+        "orderId": "hickman-full",
+        "relationship": "candidate-subset",
+        "sharedCount": 20,
+        "sharedIds": [
+          "43512",
+          "43516",
+          "43517",
+          "43528",
+          "43532",
+          "43533",
+          "43534",
+          "43535",
+          "43536",
+          "43518",
+          "43519",
+          "43520",
+          "43537",
+          "43538",
+          "43539",
+          "43540",
+          "43541",
+          "43542",
+          "43543",
+          "43521"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Every comic in Avengers by Jonathan Hickman: Before Infinity is also in Complete Hickman Saga to Secret Wars, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Infinity. Progress is saved per comic, so a reader who finishes one finds the shared 20 already marked in the other. The Recap Page 5.4.0 coordinator gave central approval on 2026-12-12 to keep both: this list is a short Timeline stop of 20 comics and the other is a 219-comic guide. This review records that approval.",
+        "ledgerDigest": "e8465389ae61a9eb619c03f6c26f57f0d1c71cfc531af8d212396621dee6e696",
+        "reportDigest": "2e5f3f821eb209895124d12b396f4fe96f9b6e73c1b17a75bb33436acf79635d"
+      },
+      {
+        "orderId": "hickman-minimal",
+        "relationship": "partial",
+        "sharedCount": 3,
+        "sharedIds": [
+          "43512",
+          "43516",
+          "43517"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. Secret Wars Fast Track Trade Reading Order is a separate list that also reads 3 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "e8465389ae61a9eb619c03f6c26f57f0d1c71cfc531af8d212396621dee6e696",
+        "reportDigest": "2e5f3f821eb209895124d12b396f4fe96f9b6e73c1b17a75bb33436acf79635d"
+      },
+      {
+        "orderId": "inhumans-reading-order",
+        "relationship": "partial",
+        "sharedCount": 7,
+        "sharedIds": [
+          "43512",
+          "43516",
+          "43517",
+          "43518",
+          "43519",
+          "43520",
+          "43521"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. Inhumans is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "e8465389ae61a9eb619c03f6c26f57f0d1c71cfc531af8d212396621dee6e696",
+        "reportDigest": "2e5f3f821eb209895124d12b396f4fe96f9b6e73c1b17a75bb33436acf79635d"
+      },
+      {
+        "orderId": "namor-sub-mariner-reading-order",
+        "relationship": "partial",
+        "sharedCount": 7,
+        "sharedIds": [
+          "43512",
+          "43516",
+          "43517",
+          "43518",
+          "43519",
+          "43520",
+          "43521"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. Namor (Sub-Mariner) is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The owner, raymond-nassar, approved keeping these comics in both lists on 2026-12-12. This review found the relationship, shared count and shared ids identical to that approval and re-approves keep-both on that basis.",
+        "ledgerDigest": "e8465389ae61a9eb619c03f6c26f57f0d1c71cfc531af8d212396621dee6e696",
+        "reportDigest": "2e5f3f821eb209895124d12b396f4fe96f9b6e73c1b17a75bb33436acf79635d"
+      },
+      {
+        "orderId": "new-avengers-2013-by-jonathan-hickman",
+        "relationship": "partial",
+        "sharedCount": 7,
+        "sharedIds": [
+          "43512",
+          "43516",
+          "43517",
+          "43518",
+          "43519",
+          "43520",
+          "43521"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. New Avengers by Jonathan Hickman is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "e8465389ae61a9eb619c03f6c26f57f0d1c71cfc531af8d212396621dee6e696",
+        "reportDigest": "2e5f3f821eb209895124d12b396f4fe96f9b6e73c1b17a75bb33436acf79635d"
+      }
+    ],
+    "approvalDigest": "afbe2c3ac6815b1d227b0b8932d44c107e375d898ff8e60bb97b4e5a778bc36e"
   }
 }

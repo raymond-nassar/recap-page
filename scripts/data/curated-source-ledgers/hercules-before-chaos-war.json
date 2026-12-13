@@ -410,11 +410,11 @@
   ],
   "ledgerDigest": "4ab46858cf56ad4aab7d986c4d98e1fa50855458c53268131f179811206c5917",
   "relationshipReview": {
-    "status": "pending",
-    "reviewer": null,
-    "authorityType": null,
-    "authorityIdentity": null,
-    "reviewedAt": null,
+    "status": "approved",
+    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "reviewedAt": "2026-12-13T07:29:00Z",
     "report": {
       "candidateId": "hercules-before-chaos-war",
       "ledgerDigest": "4ab46858cf56ad4aab7d986c4d98e1fa50855458c53268131f179811206c5917",
@@ -3359,15 +3359,35 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Hercules before Chaos War is a focused Modern Timeline stop leading into Chaos War. Agents of Atlas is a separate list that also reads 4 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "rationale": "Hercules before Chaos War is a focused Modern Timeline stop leading into Chaos War. Agents of Atlas is a separate list that also reads 4 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T07:29:00Z"
       }
     ],
-    "dispositions": [],
-    "approvalDigest": null
+    "dispositions": [
+      {
+        "orderId": "agents-of-atlas-reading-order",
+        "relationship": "partial",
+        "sharedCount": 4,
+        "sharedIds": [
+          "25438",
+          "25439",
+          "25440",
+          "28315"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewedAt": "2026-12-13T07:29:00Z",
+        "rationale": "Hercules before Chaos War is a focused Modern Timeline stop leading into Chaos War. Agents of Atlas is a separate list that also reads 4 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "4ab46858cf56ad4aab7d986c4d98e1fa50855458c53268131f179811206c5917",
+        "reportDigest": "d789a43a3a9a6fc071b48b573e8adcf481f29d55fe48d59eeacb4022a4e450d4"
+      }
+    ],
+    "approvalDigest": "e7ef4cfabe1f6a01c1bbd6e3b82d3acd2e41e5996eb14b5718ed4862f3a7d4af"
   }
 }
