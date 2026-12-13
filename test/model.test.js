@@ -1606,8 +1606,9 @@ test('the bundled orders really do contain issues no lookup can answer for', () 
   // exact identity without provider details, measured against the catalog before they were vendored.
   // The four reviewed published corrections replace each refused placeholder they retire with an
   // exact identity that also has no provider details, so they leave this total unchanged.
+  // Last Rites adds one detail-ineligible identity; the standard Hellfire Gala has provider details.
   assert.equal(refused.length, 1414 + xmenEraPlaceholderDelta + 36 + 41 - xgoldCorrections.length
-    - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length + 1 + 8);
+    - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length + 1 + 8 + 1);
   assert.equal(s.issues[-8000000000013474].detailsRefused, true);
   const infinity = JSON.parse(readFileSync(join(dataDir,
     'marvels_infinity_saga_gauntlet_wars_crusade_reading_order.json'), 'utf8'));
