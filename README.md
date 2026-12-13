@@ -109,7 +109,7 @@ available. You can still mark comics unread in Full Reading List.
 
 Choose **Mark as Completed** when you are finished, even if you skipped or deferred comics.
 While comics are still queued it waits in **Reading List options**. Once
-nothing is queued it moves onto the page, into the wrap-up or under **Nothing queued**.
+nothing is queued it moves onto the page, into the wrap-up or under **Only skipped comics left**.
 The list keeps its order, notes, and actual reading progress. It leaves active reading shelves,
 but remains available under **Library > Completed lists**. **Reopen list** brings it back.
 Older saved lists receive the same completion confirmation and keyboard focus after their

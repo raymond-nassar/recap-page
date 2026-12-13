@@ -47,7 +47,7 @@ export function createSavedListsPresenter({
       const list = state.lists[id];
       const { read, total } = listProgress(state, id);
       const deferred = deferredCount(state, id);
-      const count = `${read} / ${total}${deferred ? `. ${deferred} deferred` : ''}`;
+      const count = `${read} / ${total}${deferred ? `. ${deferred} skipped` : ''}`;
       const status = options.status?.(state, id);
       const detail = options.detail?.(state, id);
       const badge = status?.text ?? orderWord(completionState(read, total));

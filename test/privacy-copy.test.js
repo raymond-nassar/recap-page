@@ -191,7 +191,7 @@ test('every surface that makes the privacy claim keeps the promises and names th
       for (const [what, said] of state === 'on' ? [...REQUESTS, ...CLOUD_REQUESTS] : REQUESTS) {
         assert.match(text, said, `${at} promises without saying ${what}, which is the absolute`);
       }
-      assert.ok(text.includes('Read opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.'), `${at} must distinguish the two reading actions`);
+      assert.ok(text.includes('Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.'), `${at} must distinguish the two reading actions`);
       assert.ok(text.includes('Opening a comic or the website does not send your lists, notes or reading progress to Marvel.'), `${at} must say what those actions do not send`);
       assert.doesNotMatch(text, /web reader|missing reader link|December 7, 2026/i,
         `${at} still describes the retired reader behavior`);

@@ -319,8 +319,8 @@ test('510 Home distinguishes deferred work from completion and exposes a separat
   h.state.lists.a.deferredIssueIds = [7, 8];
   h.view.wire();
   h.view.render();
-  assert.equal(h.nodes.continueCount.textContent, '1 of 2 comics read. 1 deferred');
-  assert.equal(h.nodes.continueNext.textContent, 'Nothing queued. 1 unread comic is deferred.');
+  assert.equal(h.nodes.continueCount.textContent, '1 of 2 comics read. 1 skipped');
+  assert.equal(h.nodes.continueNext.textContent, 'Only skipped comics left. 1 unread comic is skipped.');
   assert.equal(h.nodes.continueRead.hidden, true);
   assert.equal(h.nodes.continueDeferred.hidden, false);
   assert.equal(h.nodes.continueCount.children[0].textContent, '1');
@@ -771,7 +771,7 @@ test('UX-41 Done on Continue reading hands on one press and ignores a held Enter
   }
 });
 
-test('UX-41 Home\'s Done follows Read as a secondary command, named and described as the hero\'s is', () => {
+test('UX-41 Home\'s Done follows Read as a secondary command, named as the hero\'s is', () => {
   const html = readFileSync(join(ROOT, 'src/index.html'), 'utf8');
   const card = html.match(/<section id="home-continue"[\s\S]*?\n {12}<\/section>/)?.[0] ?? '';
   assert.match(card, /<h2 id="chero-h" tabindex="-1">/, 'the card heading can take focus when Done goes');
@@ -784,10 +784,9 @@ test('UX-41 Home\'s Done follows Read as a secondary command, named and describe
   assert.equal(buttons.filter(({ attributes }) => /class="btn"/.test(attributes)).length, 1, 'and the only one');
   assert.match(done.attributes, /id="btn-chero-done"/);
   assert.match(done.attributes, /class="btn btn-g"/, 'Done is secondary');
-  assert.match(done.attributes, /aria-describedby="chero-done-help"/);
+  // The label says what Done does, so neither Done carries a description that repeats it.
+  assert.doesNotMatch(done.attributes, /aria-describedby/);
+  assert.doesNotMatch(html, /id="(?:chero|hero)-done-help"/);
   // The hero's hint names the D shortcut and goes when D is off; D never acts on Home.
   assert.doesNotMatch(done.attributes, /has-tooltip|data-tooltip|aria-keyshortcuts/);
-  const help = (id) => html.match(new RegExp(`<span id="${id}" hidden>([^<]*)</span>`))?.[1];
-  assert.ok(help('chero-done-help'), 'the description is present and hidden');
-  assert.equal(help('chero-done-help'), help('hero-done-help'), 'the same description as the hero\'s Done');
 });

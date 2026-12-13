@@ -62,7 +62,7 @@ test('the list offers All, Unread, Deferred and Read, and nothing about availabi
   // Removed at the owner's request on 19 Nov 2026: "Past Unlimited date or marked available" and
   // "Details pending" answered questions about the data rather than about reading.
   assert.deepEqual(READING_FILTERS.map((f) => [f.value, f.label]),
-    [['all', 'All'], ['unread', 'Unread'], ['deferred', 'Deferred'], ['read', 'Read']]);
+    [['all', 'All'], ['unread', 'Unread'], ['deferred', 'Skipped'], ['read', 'Read']]);
   for (const removed of LEGACY_READING_FILTERS) assert.equal(readingFilter(removed), null, removed);
   assert.deepEqual([...LEGACY_READING_FILTERS], ['unlimited', 'pending']);
 });

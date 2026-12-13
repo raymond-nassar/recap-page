@@ -46,7 +46,7 @@ function harness({
     retry: node(),
     series: node(),
     status: node(),
-    summary: node('Story Summary'),
+    summary: node('Story summary'),
     universes: node(),
     savedActions: node(),
     markRead: node(),
@@ -173,7 +173,7 @@ test('UX05 saved Issue actions bind to the actual saved comic and refresh shared
   assert.equal(h.nodes.markRead.textContent, 'Mark read');
   await h.nodes.markRead.listeners.click();
   h.view.refreshReader();
-  assert.equal(h.nodes.markRead.textContent, 'Mark as unread');
+  assert.equal(h.nodes.markRead.textContent, 'Mark unread');
   await h.nodes.editNote.listeners.click();
   h.view.refreshReader();
   assert.equal(h.nodes.note.textContent, 'Edited');
@@ -241,13 +241,13 @@ test('510 comic details report only saved-list deferral and refresh retained int
   const h = harness({ state });
   h.view.wire();
   await h.view.render({ issueId: 42, context: { kind: 'list', id: 'saved' } });
-  assert.match(h.nodes.context.textContent, /Deferred in this Reading List/);
+  assert.match(h.nodes.context.textContent, /Skipped in this Reading List/);
   h.nodes.read.listeners.click({});
   assert.equal(h.calls.read.length, 1);
   assert.deepEqual(state.read, {});
   state.read[42] = 510;
   h.view.refreshReader();
-  assert.match(h.nodes.context.textContent, /Read; deferral kept if marked unread/);
+  assert.match(h.nodes.context.textContent, /Read\. Stays skipped if marked unread/);
   state.lists.saved.deferredIssueIds = [];
   h.view.refreshReader();
   assert.doesNotMatch(h.nodes.context.textContent, /defer/i);
@@ -366,7 +366,7 @@ test('#1789 the comic page has no loading controls, hides an empty description, 
   assert.equal(h.nodes.description.hidden, true);
   assert.equal(h.nodes.summary.hidden, false);
   assert.equal(h.nodes.summary.href, 'https://www.marvelcomicsapp.com/issues/23890');
-  assert.equal(h.nodes.summary.attributes['aria-label'], 'Story Summary: Ultimate X-Men (2024) #21 on Marvel Comics');
+  assert.equal(h.nodes.summary.attributes['aria-label'], 'Story summary: Ultimate X-Men (2024) #21 on Marvel Comics');
   await h.view.render({ issueId: 42, context: null });
   assert.equal(h.nodes.summary.hidden, true, 'a comic without a viewer number has no summary link');
   assert.equal(h.nodes.summary.href, undefined);

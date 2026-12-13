@@ -10890,8 +10890,8 @@ const SCENARIOS = [
       }));
       const expected = 'https://www.marvelcomicsapp.com/issues/23890';
       const linkShown = (link) => !link.hidden && link.href === expected && link.target === '_blank'
-        && link.rel === 'noopener noreferrer' && link.text === 'Story Summary'
-        && link.label === `Story Summary: ${first.title} on Marvel Comics`;
+        && link.rel === 'noopener noreferrer' && link.text === 'Story summary'
+        && link.label === `Story summary: ${first.title} on Marvel Comics`;
       await page.evaluate(() => { location.hash = '#/read/fixture'; });
       await page.waitForFunction((title) => !document.querySelector('#view-read').hidden
         && document.querySelector('#hero-title').textContent === title, { timeout: 15000 }, first.title);
@@ -12295,7 +12295,7 @@ const SCENARIOS = [
       const unlinkedNote = await manualReport(page);
       t.check('an unlinked wiki match avoids obsolete reader-reference guidance',
         !unlinkedNote.includes('Read uses the recorded comic reference.')
-          && !unlinkedNote.includes('Read opens this comic in the Marvel Comics app.'), unlinkedNote);
+          && !unlinkedNote.includes('Open in Marvel app opens this comic in the Marvel Comics app.'), unlinkedNote);
 
       // The point of taking the id at all. A hand entry on a synthetic negative id has no link to
       // the comic's own page, because the launcher refuses to build one for an id Marvel does not
@@ -12387,7 +12387,7 @@ const SCENARIOS = [
 
       for (const [url, id, note] of [
         ['https://www.marvel.com/comics/issue/7/fixture', '7', null],
-        ['', '12459', 'Read opens this comic in the Marvel Comics app. It does not mark the comic read.'],
+        ['', '12459', 'Open in Marvel app opens this comic in the Marvel Comics app. It does not mark the comic read.'],
       ]) {
         await page.evaluate(() => {
           window.__mrtWikiId = 12459;
@@ -12410,7 +12410,7 @@ const SCENARIOS = [
         const guidanceMatches = note
           ? report.includes(note)
           : !report.includes('Read uses the recorded comic reference.')
-            && !report.includes('Read opens this comic in the Marvel Comics app.');
+            && !report.includes('Open in Marvel app opens this comic in the Marvel Comics app.');
         t.check(`the saved issue ${id} determines its direct-link guidance`,
           Boolean(saved?.issues?.[id]) && guidanceMatches && !Object.hasOwn(saved?.read ?? {}, id), report);
       }
@@ -13169,11 +13169,11 @@ const SCENARIOS = [
         };
       });
       const enabled = (value) => value.checked && value.aria === 'd'
-        && value.tooltip === 'Mark as read and continue. Keyboard shortcut: D' && value.hook
-        && value.description === 'Mark as read and continue. Turn off in Backup & settings.';
+        && value.tooltip === 'Keyboard shortcut: D' && value.hook
+        && value.description === 'Mark read and go next. Turn off in Backup & settings.';
       const disabled = (value) => !value.checked && value.aria === null
         && value.tooltip === null && !value.hook
-        && value.description === 'Disabled. Turn on in Backup & settings to mark the current comic as read and continue.';
+        && value.description === 'Off. Turn on in Backup & settings to mark the current comic read and go next.';
       t.check('older preferences keep D enabled with accurate hints', enabled(await presentation()));
       await page.$eval('#btn-hero-done', (button) => { button.focus(); button.click(); });
       t.check('Done next keeps focus after the click',
@@ -17258,7 +17258,7 @@ SCENARIOS.push({
     const opened = await readState(page);
     await page.focus('#btn-issue-mark-read');
     await click(page, '#btn-issue-mark-read');
-    await page.waitForFunction(() => document.querySelector('#btn-issue-mark-read').textContent === 'Mark as unread');
+    await page.waitForFunction(() => document.querySelector('#btn-issue-mark-read').textContent === 'Mark unread');
     const marked = await readState(page);
     t.check('Issue read action changes only the actual comic shared marker and retains focus',
       Object.hasOwn(marked.read, first.issueId)
@@ -18236,8 +18236,8 @@ SCENARIOS.push({
     const id = String(first.issueId);
     await page.$eval('#btn-issue-mark-read', (node) => node.click());
     await settle(id, true);
-    t.check('after the reload, Mark read saves the comic as read and offers Mark as unread',
-      await isRead(id) && await page.$eval('#btn-issue-mark-read', (node) => node.checkVisibility() && node.textContent === 'Mark as unread'));
+    t.check('after the reload, Mark read saves the comic as read and offers Mark unread',
+      await isRead(id) && await page.$eval('#btn-issue-mark-read', (node) => node.checkVisibility() && node.textContent === 'Mark unread'));
 
     // Another tab writes the same comic back in new objects. A static file on this origin shares its
     // storage without booting a second copy of the app.
@@ -18255,7 +18255,7 @@ SCENARIOS.push({
     await settle(id, !before);
     t.check('after another tab\'s write, the same comic keeps live actions and pressing one still saves',
       await isRead(id) === !before && await page.$eval('#btn-issue-mark-read', (node, read) => node.checkVisibility()
-        && node.textContent === (read ? 'Mark as unread' : 'Mark read'), !before), JSON.stringify({ before }));
+        && node.textContent === (read ? 'Mark unread' : 'Mark read'), !before), JSON.stringify({ before }));
 
     await page.setViewport({ width: 390, height: 844 });
     const narrow = await measure();
@@ -25130,7 +25130,7 @@ SCENARIOS.push({
     t.check('withdrawing a shortcut withdraws its visible hint and shortcut metadata',
       !(await tooltipVisual449(page, action.selector, action.tipId)).visible
       && await page.$eval(action.selector, (node) => !node.hasAttribute('aria-keyshortcuts')));
-    await page.$eval(action.selector, (node) => { node.dataset.tooltip = 'Mark as read and continue. Keyboard shortcut: D'; node.setAttribute('aria-keyshortcuts', 'd'); });
+    await page.$eval(action.selector, (node) => { node.dataset.tooltip = 'Keyboard shortcut: D'; node.setAttribute('aria-keyshortcuts', 'd'); });
     await reset();
 
     // The first Escape must not invoke the row menu's focus rescue; the second still must.

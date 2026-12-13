@@ -88,7 +88,7 @@ test('Reading List options use the same distinctive name in the page and mobile 
   assert.match(html, /<details id="list-actions"[^>]*>\s*<summary>Reading List options<\/summary>/);
   assert.match(mobile, /trigger\.textContent = 'Reading List options';/);
   assert.match(mobile, /title\.textContent = 'Reading List options';/);
-  assert.match(html, /<summary>More comic actions<\/summary>/);
+  assert.match(html, /<summary>Skip, links and more<\/summary>/);
 });
 
 test('page titles use ordinary focus-visible rather than a forced navigation box', () => {
@@ -209,7 +209,7 @@ test('reading shortcuts stay discoverable without permanent keycap clutter', () 
   assert.doesNotMatch(cta, /<kbd>/, 'a shortcut keycap is still always visible on a reading action');
   for (const [id, tooltip, ariaKey] of [
     ['btn-hero-read', 'Keyboard shortcut: Enter', 'Enter'],
-    ['btn-hero-done', 'Mark as read and continue. Keyboard shortcut: D', 'd'],
+    ['btn-hero-done', 'Keyboard shortcut: D', 'd'],
   ]) {
     const button = cta.match(new RegExp(`<button[^>]*id="${id}"[^>]*>`))?.[0] ?? '';
     assert.match(button, /class="[^"]*\bhas-tooltip\b/, `${id} has no tooltip hook`);
@@ -223,23 +223,17 @@ test('reading shortcuts stay discoverable without permanent keycap clutter', () 
 });
 
 // UX-05 (#829). Done's purpose lived only in a hover tooltip, which tooltips.js keeps visual on
-// purpose, so a screen reader heard "Done, button" and nothing more. The owner kept the short label
-// on 2026-10-24 and approved an accessible description instead. The element is hidden rather than
-// visually hidden: a description element directly referenced by aria-describedby still describes
-// when hidden, and hidden keeps it out of the reading order, so browse mode does not read it twice.
-test('UX-05 Done keeps its visible label and is described for assistive technology only', () => {
+// purpose, so a screen reader heard "Done, button" and nothing more. A hidden description filled that
+// gap until the label itself said what the button does. The owner approved removing the description
+// on 2026-12-13, so a screen reader does not hear the same action twice.
+test('UX-05 Done is named by its visible label and carries no repeated description', () => {
   const cta = html.match(/<div class="cta" id="hero-primary-actions"[^>]*>[\s\S]*?<\/div>/)[0];
   const done = cta.match(/(<button[^>]*id="btn-hero-done"[^>]*>)([\s\S]*?)<\/button>/);
   assert.ok(done, 'Done is gone from the hero command group');
   assert.equal(done[2].trim(), 'Mark read and go next', 'the visible label changed');
-  assert.match(done[1], /\baria-describedby="hero-done-help"/, 'Done is not connected to its description');
-  const help = [...html.matchAll(/<(\w+)([^>]*)\bid="hero-done-help"([^>]*)>([^<]*)<\/\1>/g)];
-  assert.equal(help.length, 1, 'the description must exist exactly once');
-  const [, , before, after, text] = help[0];
-  assert.equal(text, 'Mark as read and continue.');
-  assert.match(`${before} ${after}`, /\shidden(?:\s|$)/, 'a visible or visually hidden description is read again in browse mode');
-  assert.doesNotMatch(`${before} ${after}`, /aria-hidden|visually-hidden/);
-  assert.ok(done[1].includes('data-tooltip="Mark as read and continue. Keyboard shortcut: D"'), 'the visual tooltip changed');
+  assert.doesNotMatch(done[1], /aria-describedby/, 'Done still points at a description');
+  assert.doesNotMatch(html, /id="hero-done-help"/, 'the hidden description is still in the page');
+  assert.ok(done[1].includes('data-tooltip="Keyboard shortcut: D"'), 'the visual tooltip changed');
 });
 
 // #860. Stacked on a narrow screen, Read's hint and Done's each sat over the other button and took
@@ -269,8 +263,8 @@ test('icon-only controls expose their meaning on hover and keyboard focus', () =
   }
 
   assert.match(reading, /class: 'cb has-tooltip'/);
+  assert.doesNotMatch(reading, /Open comic page on marvel\.com/, 'the row link label already says where it goes');
   for (const tooltip of [
-    'Open comic page on marvel.com',
     'Move up',
     'Move down',
     'Remove from list',

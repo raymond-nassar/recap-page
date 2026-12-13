@@ -1979,7 +1979,7 @@ final class PresentationUITests: XCTestCase {
             capture(app, named: "t03-comic-tree-\(category.rawValue)")
 
             let markReadName = "Mark read: \(title)"
-            let markUnreadName = "Mark as unread: \(title)"
+            let markUnreadName = "Mark unread: \(title)"
             let unsavedMarkRead = app.webViews.firstMatch.buttons.matching(
                 NSPredicate(format: "label == %@", markReadName)).firstMatch
             XCTAssertFalse(unsavedMarkRead.exists, "a bundled comic outside saved data has no saved progress action")

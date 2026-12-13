@@ -811,7 +811,7 @@ test('iOS About states private app storage, device backups and what the requests
   assert.match(requestDetails, /What leaves this device, request by request/);
   assert.match(prose(requestDetails), /What leaves this device is the ordinary business/);
   const requestText = prose(requestDetails);
-  const readSentence = 'Read opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.';
+  const readSentence = 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.';
   assert.equal(requestText.split(readSentence).length - 1, 1, 'the approved Read sentence appears exactly once');
   assert.doesNotMatch(requestText.replace(readSentence, ''), /Android|OneDrive|Microsoft|browser|cloud backup/i);
   const hasSplitWordComment = (html) => {

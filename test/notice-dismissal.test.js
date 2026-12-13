@@ -23,7 +23,7 @@ function fixture(raw = null) {
 }
 
 // #1601: the approved notice, byte for byte, curly apostrophe included.
-const APPROVED = 'Read opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.';
+const APPROVED = 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.';
 
 test('the approved notice has the approved dismiss control and no obsolete FAQ link', () => {
   const html = readFileSync(new URL('../src/index.html', import.meta.url), 'utf8');

@@ -357,7 +357,7 @@ export function createReadingView({
     $('#hero-progress').hidden = !shown;
     if (!shown) return;
     const { read, total, deferred } = listReadingProgress(getState(), listId);
-    const suffix = deferred ? `. ${deferred} deferred` : '';
+    const suffix = deferred ? `. ${deferred} skipped` : '';
     paintGlance(el, { count: $('#hero-progress-count'), fill: $('#hero-progress-fill') },
       { read, total }, ` of ${total} read${suffix}`);
   }
@@ -689,7 +689,7 @@ export function createReadingView({
     const milestone = readMilestones(before, getState(), activeListId(), issue.issueId);
     const section = milestone.section && !milestone.list ? ` ${sectionSentence(milestone.section.name)}` : '';
     const said = next ? `${issue.title} marked read.${section} Next up: ${next.title}.`
-      : deferred ? `${issue.title} marked read.${section} Nothing queued. ${deferred} unread comic${deferred === 1 ? ' is' : 's are'} deferred.`
+      : deferred ? `${issue.title} marked read.${section} Only skipped comics left. ${deferred} unread comic${deferred === 1 ? ' is' : 's are'} skipped.`
         : `${issue.title} marked read. That is the whole order finished.`;
     announce(withSaveEducation([said, offerDoneUndo(issue, surface, listId, surfaceWasCurrent, scrollContext, section)].filter(Boolean).join(' '), transition));
     celebrate(milestone);
@@ -738,7 +738,7 @@ export function createReadingView({
     $('#btn-list-note').textContent = list.note ? 'Edit note' : 'Note';
     $('#ring-arc').setAttribute('stroke-dashoffset', String(RING_CIRCUMFERENCE * (1 - pct)));
     $('#ring-label').textContent = total ? `${Math.round(pct * 100)}%` : '';
-    $('#ring-sub').textContent = !total ? 'Nothing in this list' : read === total ? 'All read' : `${read} of ${total} read${deferred ? `. ${deferred} deferred` : ''}`;
+    $('#ring-sub').textContent = !total ? 'Nothing in this list' : read === total ? 'All read' : `${read} of ${total} read${deferred ? `. ${deferred} skipped` : ''}`;
 
     renderHero();
     renderShelf();
@@ -759,7 +759,7 @@ export function createReadingView({
     $('#reading-empty').hidden = !empty;
     $('#all-read').hidden = true;
     $('#all-deferred').hidden = completed || !!issue || deferred === 0;
-    $('#all-deferred-count').textContent = `${deferred} unread comic${deferred === 1 ? ' is' : 's are'} deferred in this Reading List.`;
+    $('#all-deferred-count').textContent = `${deferred} unread comic${deferred === 1 ? ' is' : 's are'} skipped in this Reading List.`;
     // Arriving at a list renders the hero alone, so it may only hide Coming up. Showing it is
     // renderShelf's call, or an empty "0 comics" heading returns under the last comic (#1243).
     if (!issue) $('#shelf-sec').hidden = true;
@@ -1104,11 +1104,11 @@ export function createReadingView({
             type: 'button',
             class: 'cb has-tooltip',
             'aria-pressed': String(item.read),
-            'aria-label': `Mark ${item.title} as ${item.read ? 'unread' : 'read'}`,
+            'aria-label': `Mark ${item.read ? 'unread' : 'read'}: ${item.title}`,
             dataset: {
               key: item.issueId,
               act: 'read',
-              tooltip: item.read ? 'Mark as unread' : 'Mark read',
+              tooltip: item.read ? 'Mark unread' : 'Mark read',
             },
             onclick: () => {
               toggleSavedRead(savedReaderIssue(getState(), item.issueId));
@@ -1132,7 +1132,7 @@ export function createReadingView({
             }),
             el('div', { class: 'rm' }, [
               item.deferred ? el('span', { class: 'badge badge-unknown' }, item.read
-                ? 'Read; deferral kept if marked unread' : 'Deferred in this list') : null,
+                ? 'Read. Stays skipped if marked unread' : 'Skipped') : null,
               item.seriesName ? el('span', { text: seriesOnly(item.seriesName) }) : null,
               tieInRatingLabels(el, list.catalogId, item),
               detailsBadge(el, item),
@@ -1296,12 +1296,12 @@ export function createReadingView({
         optionsRoot,
         detailUrl(item)
           ? el('a', {
-            class: 'mini has-tooltip',
+            class: 'mini',
             href: detailUrl(item),
             target: '_blank',
             rel: 'noopener noreferrer',
             'aria-label': `View on marvel.com: ${item.title}`,
-            dataset: { key: item.issueId, act: 'info', tooltip: 'Open comic page on marvel.com' },
+            dataset: { key: item.issueId, act: 'info' },
           }, 'View on marvel.com')
           : null,
       ], { hidden: !reader.launchable && !detailUrl(item) && !optionsRoot }),
@@ -1357,11 +1357,11 @@ export function createReadingView({
         type: 'button',
         class: 'mini',
         'aria-label': labelledName(item.deferred
-          ? item.read ? 'Clear deferral' : 'Resume in this list'
-          : 'Defer for later', item.title),
+          ? item.read ? 'Clear skip' : 'Put back in line'
+          : 'Skip for now', item.title),
         dataset: { key: item.issueId, act: 'defer' },
         onclick: () => changeDeferral(listId, item.issueId, !item.deferred),
-      }, item.deferred ? item.read ? 'Clear deferral' : 'Resume in this list' : 'Defer for later')]) : null,
+      }, item.deferred ? item.read ? 'Clear skip' : 'Put back in line' : 'Skip for now')]) : null,
       group(null, [el('button', {
         type: 'button',
         class: 'mini mini-danger has-tooltip',
@@ -1673,13 +1673,13 @@ export function createReadingView({
       return next;
     });
     if (!ok || !changed) {
-      announce(ok ? 'That comic or its deferral changed. No new change was saved.'
-        : 'That deferral change could not be saved.');
+      announce(ok ? 'That comic changed, so nothing new was saved.'
+        : 'That change could not be saved.');
       return;
     }
     const title = state.issues[issueId]?.title ?? `Issue ${issueId}`;
-    announce(value ? `${title} deferred in this Reading List.${isRead(state, issueId) ? ' The deferral will apply if marked unread.' : ' It is still unread.'}`
-      : `${title}: deferral cleared in this Reading List. Its position and read status were kept.`);
+    announce(value ? `Skipped ${title}.`
+      : `Put ${title} back in line.`);
     if (hero) {
       const target = upNext(state, listId) ? '#btn-hero-defer'
         : listReadingProgress(state, listId).deferred ? '#all-deferred-h' : '#list-wrap-up-h';

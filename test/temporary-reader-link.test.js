@@ -369,7 +369,7 @@ test('retired reader help preserves the existing replacement and uncertainty lif
 });
 
 // #1601: the approved notice, byte for byte.
-const APPROVED_NOTICE = 'Read opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.';
+const APPROVED_NOTICE = 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.';
 
 test('reader help before December 7 shows the approved notice, with no ending date or lookup wording', () => {
   const h = harness();

@@ -85,7 +85,7 @@ export const readableMarkdownExport = {
     await open('#btn-export-md');
     t.check('reading export keeps the filtered read comic and an actually deferred comic in exact order',
       await preview() === expected && await page.$eval('#rows [data-act="defer"][data-key="2"]',
-        (node) => node.textContent === 'Resume in this list'));
+        (node) => node.textContent === 'Put back in line'));
     t.check('native export dialog contains the keyboard focus',
       await page.evaluate(() => document.querySelector('#markdown-export').contains(document.activeElement)));
     t.check('personal notes and other optional details start unchecked',

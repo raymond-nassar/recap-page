@@ -103,7 +103,7 @@ connection, not the configured service.
 but that fallback is for tests and other callers. The app supplies them to keep one request budget.
 
 **Story summaries are not loaded (#1789).** The app once fetched synopsis prose into tab memory on
-request; that loading is removed. A Story Summary link opens the comic's page in the Marvel Comics
+request; that loading is removed. A Story summary link opens the comic's page in the Marvel Comics
 app instead, built from the same verified viewer id as Read. The refusals that kept prose out of
 durable storage remain: normalization drops it at `src/js/lib/model.js:239-241`, API cache writes
 strip it at `src/js/api.js:121`, and the request uses `no-store`.

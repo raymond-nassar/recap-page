@@ -280,8 +280,8 @@ export const progressGlance = {
 
       for (const pass of [
         { mode: 'queued', read: 3, expected: '3 of 12 read', bar: true },
-        { mode: 'some-deferred', read: 3, expected: '3 of 12 read. 1 deferred', bar: true },
-        { mode: 'deferred', read: 3, expected: '3 of 12 read. 9 deferred', bar: false },
+        { mode: 'some-deferred', read: 3, expected: '3 of 12 read. 1 skipped', bar: true },
+        { mode: 'deferred', read: 3, expected: '3 of 12 read. 9 skipped', bar: false },
         { mode: 'queued', read: TOTAL, expected: 'All read', bar: false },
         { mode: 'completed', read: TOTAL, expected: 'All read', bar: false },
         { mode: 'empty', read: 0, expected: 'Nothing in this list', bar: false },

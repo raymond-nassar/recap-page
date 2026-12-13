@@ -62,7 +62,7 @@ useful comic information, creators credited by role where the metadata records i
 summary loaded in this session, shown in full. With cover art off, the
 cover's stand-in takes the same place and size. A short split-screen window keeps the details card
 with **Open in Marvel app** first.
-**More comic actions** contains deferral and the external comic page.
+**Skip, links and more** contains **Skip for now** and the external comic page.
 **Trouble opening this comic?** contains the full Unlimited status and reader-link help. The
 Marvel Unlimited record and the comic's position in the list appear in its details, not on the
 reading card. An active temporary-link warning stays

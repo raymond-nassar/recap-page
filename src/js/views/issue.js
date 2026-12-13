@@ -43,7 +43,7 @@ export function createIssueView({
     if (!context) return '';
     const deferred = context.kind === 'list' && isDeferred(getState(), context.id, issueId);
     const intent = deferred
-      ? isRead(getState(), issueId) ? 'Read; deferral kept if marked unread' : 'Deferred in this Reading List'
+      ? isRead(getState(), issueId) ? 'Read. Stays skipped if marked unread' : 'Skipped in this Reading List'
       : '';
     return [context.name, context.collectedIn, intent].filter(Boolean).join(' · ');
   }
@@ -207,7 +207,7 @@ export function createIssueView({
     const actionFocused = [nodes.markRead, nodes.editNote].includes(nodes.markRead.ownerDocument?.activeElement)
       && !nodes.savedActions.hidden;
     nodes.savedActions.hidden = !saved;
-    nodes.markRead.textContent = saved && isRead(getState(), saved.issueId) ? 'Mark as unread' : 'Mark read';
+    nodes.markRead.textContent = saved && isRead(getState(), saved.issueId) ? 'Mark unread' : 'Mark read';
     nodes.editNote.textContent = saved && getState().notes[saved.issueId] ? 'Edit note' : 'Add note';
     for (const button of [nodes.markRead, nodes.editNote]) {
       button.setAttribute('aria-label', labelledName(button.textContent, currentResult.issue.title));

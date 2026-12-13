@@ -213,19 +213,19 @@ profile first. Progress is normally still at the original address.
 Each browser and profile also has separate storage. Opening Recap Page in Firefox does not show
 or remove progress saved in Edge.
 
-## Defer a comic without marking it read
+## Skip a comic without marking it read
 
-Choose **Defer for later** on the next comic or in a row's actions to continue past it without
+Choose **Skip for now** on the next comic or in a row's actions to continue past it without
 marking it read. This affects only this Reading List. The comic keeps its position and still
 appears in **All** and **Unread**.
 
-**Review deferred** on Home or Reading opens the full list with the **Deferred** filter selected.
-Choose **Resume in this list** to return a comic to the queue at its existing position.
-Progress counts only read comics; deferred unread comics are counted separately. When only
-deferred unread comics remain, you see **Nothing queued**, not the finished-order message.
+**See skipped comics** on Home or Reading opens the full list with the **Skipped** filter selected.
+Choose **Put back in line** to return a comic to the queue at its existing position.
+Progress counts only read comics; skipped unread comics are counted separately. When only
+skipped unread comics remain, you see **Only skipped comics left**, not the finished-order message.
 
-Read markers are shared across lists. Marking a deferred comic read keeps its deferral choice,
-which applies again if you mark it unread. On a read row with a retained choice, **Clear deferral**
+Read markers are shared across lists. Marking a skipped comic read keeps its skip choice,
+which applies again if you mark it unread. On a read row with a retained choice, **Clear skip**
 removes it without changing read status.
 
 Duplicated lists have independent copies of these choices. Imported lists start without
@@ -334,9 +334,9 @@ Reading keeps **Open in Marvel app** and **Mark read and go next** together. Aft
 marked read and offers **Undo** for ten seconds, or for as long as you point at it or keep keyboard
 focus in it. **Continue reading** on Home has **Mark read and go next** beside **Open in Marvel app** too, for the comic it names; its
 message and **Undo** appear under the card's buttons and end when you leave Home. **About this comic**
-opens its details without marking it read. **More comic actions** contains **Defer for later** and
-the external issue-page link. A completed list offers **Browse Reading Lists**; deferred comics retain
-their separate review and resume actions.
+opens its details without marking it read. **Skip, links and more** contains **Skip for now** and
+the external issue-page link. A completed list offers **Browse Reading Lists**; skipped comics retain
+their separate review and put-back actions.
 
 Comic details put **Open in Marvel app** or **Find on Marvel Comics** near the title. Creator information, dates and any saved note remain
 in the main view. **Trouble opening this comic?** contains the full Unlimited availability status,
@@ -413,8 +413,8 @@ not-saved warning disappears; unrelated warnings remain.
 ### Story summaries
 
 The app no longer loads story summaries. When a comic has a verified Marvel Comics app link,
-**Story Summary** on Reading and Issue Details opens that comic's page in the Marvel Comics app,
-where its summary is shown. Comics without a verified link show no Story Summary link. Summaries are
+**Story summary** on Reading and Issue Details opens that comic's page in the Marvel Comics app,
+where its summary is shown. Comics without a verified link show no Story summary link. Summaries are
 never saved in lists or backups. Titles, covers and cross-story references may still contain
 spoilers.
 

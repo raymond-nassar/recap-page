@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { HOME_UPDATES_SEEN_KEY } from '../src/js/lib/homeUpdatesSeen.js';
 
-const APPROVED_NOTICE = 'Read opens a comic directly in the Marvel Comics app. If there\u2019s no direct link, use Find on Marvel Comics to open the website.';
+const APPROVED_NOTICE = 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there\u2019s no direct link, use Find on Marvel Comics to open the website.';
 
 export async function dismissClosureNotice(page, t, { seedFixtureState, click, savedStateDifference }) {
   await localClock(page);
@@ -790,7 +790,7 @@ export async function manualLinkFeedback(page, t, { addByHand, manualReport, rea
     after?.issues?.['52447']?.url.includes('/comics/issue/52447')
       && after.issues['52447'].digitalId == null, JSON.stringify(after?.issues?.['52447']));
   t.check('the saved linked comic receives the app explanation instead of the older reference note',
-    linkedReport.includes('Read opens this comic in the Marvel Comics app. It does not mark the comic read.')
+    linkedReport.includes('Open in Marvel app opens this comic in the Marvel Comics app. It does not mark the comic read.')
       && !linkedReport.includes('Read uses the recorded comic reference.'), linkedReport);
   t.check('adding the linked comic does not change read markers or availability overrides',
     JSON.stringify(after?.read ?? {}) === JSON.stringify(before?.read ?? {})
@@ -801,7 +801,7 @@ export async function manualLinkFeedback(page, t, { addByHand, manualReport, rea
   const unlinked = await readState(page);
   t.check('an unlinked comic details URL still saves without a Read explanation',
     Boolean(unlinked?.issues?.['129648']) && unlinkedReport.includes('Added')
-      && !unlinkedReport.includes('Read opens this comic')
+      && !unlinkedReport.includes('Open in Marvel app opens this comic')
       && !unlinkedReport.includes('Read uses the recorded comic reference.'), unlinkedReport);
 }
 

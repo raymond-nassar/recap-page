@@ -7,9 +7,9 @@ export function readerAction(_now = new Date(), { app = false } = {}) {
   return app ? 'Open in Marvel app' : 'Find on Marvel Comics';
 }
 
-// Wording approved by the owner for #1601, byte for byte, apostrophe included.
+// Wording approved by the owner on 2026-12-13, byte for byte, apostrophe included.
 export function readerClosureNotice() {
-  return 'Read opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.';
+  return 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.';
 }
 
 export function readerDestination() {

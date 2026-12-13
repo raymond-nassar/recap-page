@@ -88,9 +88,9 @@ export const deferNext = {
     await filter(page, 'unread');
     t.check('Unread retains all deferred issues with explicit text',
       await page.$$eval('#rows .row', (rows) => rows.length === 3
-        && rows.filter((e) => e.textContent.includes('Deferred in this list')).length === 2));
+        && rows.filter((e) => e.textContent.includes('Skipped')).length === 2));
     await click(page, '#btn-hero-done');
-    t.check('Done reads only queued issue and focuses Nothing queued, never all-read',
+    t.check('Done reads only queued issue and focuses Only skipped comics left, never all-read',
       Object.keys((await saved(page)).read).join() === String(ids[1])
       && await page.evaluate(() => !document.querySelector('#all-deferred').hidden
         && document.querySelector('#all-read').hidden && document.activeElement.id === 'all-deferred-h'));
@@ -101,8 +101,8 @@ export const deferNext = {
     await click(page, '.brand[data-view="home"]');
     t.check('Home names actual read progress and separate deferred remainder',
       await page.$eval('#chero-count', (e) => e.textContent.includes('1 of 3 comics read')
-        && e.textContent.includes('2 deferred'))
-      && await page.$eval('#chero-next', (e) => e.textContent.includes('Nothing queued')));
+        && e.textContent.includes('2 skipped'))
+      && await page.$eval('#chero-next', (e) => e.textContent.includes('Only skipped comics left')));
     await deferredReview(page, t, '#btn-chero-deferred', 'Home');
     await click(page, row(ids[0], 'defer'));
     t.check('Resume returns the original first position, removes filtered row and preserves visible focus',
@@ -288,7 +288,7 @@ export const deferPersistence = {
       await page.goto('about:blank');
       await page.goto(`${page.__origin}/#/read/defer?full=1`, { waitUntil: 'load' });
       t.check('Reload paints retained intent on read rows with an explicit Clear action',
-        await page.$eval(row(ids[0], 'defer'), (e) => e.textContent === 'Clear deferral')
+        await page.$eval(row(ids[0], 'defer'), (e) => e.textContent === 'Clear skip')
         && (await saved(page)).read[ids[0]] === 510);
       await click(page, row(ids[0], 'defer'));
       t.check('Clearing dormant intent preserves the global read timestamp',

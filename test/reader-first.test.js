@@ -253,7 +253,7 @@ test('reading groups Read and Done together, with comic details and infrequent a
     assert.match(html, new RegExp(`<button\\b[^>]*id="${id}"[^>]*>\\s*Open in Marvel app\\s*<\\/button>`), id);
   }
   assert.match(primary, /id="btn-hero-done"[^>]*>\s*Mark read and go next\s*<\/button>/);
-  assert.match(primary, /data-tooltip="Mark as read and continue\. Keyboard shortcut: D"/);
+  assert.match(primary, /data-tooltip="Keyboard shortcut: D"/);
   assert.match(primary, /aria-keyshortcuts="d"/);
   assert.doesNotMatch(reading, /hero-reader-temporary|Temporary reader link/i);
   assert.doesNotMatch(primary, /id="btn-hero-(inspect|defer|info)"/);
@@ -262,7 +262,7 @@ test('reading groups Read and Done together, with comic details and infrequent a
   assert.doesNotMatch(reading, /id="btn-hero-inspect"/);
   assert.match(read('../src/js/views/reading.js'), /ariaLabel: `About this comic: \$\{item\.title\}`/);
   const more = disclosure(reading, 'hero-more-actions');
-  assert.match(more, /<summary>More comic actions<\/summary>/);
+  assert.match(more, /<summary>Skip, links and more<\/summary>/);
   assert.match(more, /id="btn-hero-defer"/);
   assert.match(more, /<a[^>]*id="btn-hero-info"[^>]*target="_blank"[^>]*rel="noopener noreferrer"/);
   assert.match(more, /<a[^>]*id="btn-hero-summary"[^>]*target="_blank"[^>]*rel="noopener noreferrer"/);
@@ -279,7 +279,7 @@ test('comic details put Read before artwork and destination help without retired
   assert.equal(temporaryAt, -1, 'Retired temporary-link context is absent');
   assert.ok(artworkAt < helpAt);
   const help = disclosure(issue, 'reader-link-help');
-  assert.match(help, /<summary id="reader-link-heading">Where Read opens<\/summary>/);
+  assert.match(help, /<summary id="reader-link-heading">Where this comic opens<\/summary>/);
   assert.ok(help.includes('id="reader-link-summary"'));
   const helpShell = html.match(/<details\b[^>]*id="reader-link-help"[^>]*>([\s\S]*?)<\/details>/)?.[1] ?? '';
   assert.doesNotMatch(helpShell, /Marvel Unlimited reader links are no longer accepted/);
@@ -289,7 +289,7 @@ test('comic details put Read before artwork and destination help without retired
   assert.doesNotMatch(help, /id="reader-link-temporary"/);
   assert.doesNotMatch(help, /id="issue-focus-facts"/);
   assert.ok(issue.indexOf('id="issue-focus-facts"') < helpAt, 'Normal availability belongs with the other metadata');
-  assert.match(issue, /id="btn-issue-summary"[^>]*>\s*Story Summary\s*</);
+  assert.match(issue, /id="btn-issue-summary"[^>]*>\s*Story summary\s*</);
 });
 
 test('a completed list has a Browse action without replacing deferred continuation', () => {
@@ -297,7 +297,7 @@ test('a completed list has a Browse action without replacing deferred continuati
   const completed = reading.slice(reading.indexOf('<div id="all-read"'), reading.indexOf('<section id="all-deferred"'));
   assert.match(completed, /<a href="#\/browse" class="btn" data-view="home" data-at="categories">Browse Reading Lists<\/a>/);
   assert.doesNotMatch(completed, /id="btn-review-deferred"/);
-  assert.match(reading, /id="all-deferred"[\s\S]*?id="btn-review-deferred">Review deferred/);
+  assert.match(reading, /id="all-deferred"[\s\S]*?id="btn-review-deferred">See skipped comics/);
 });
 
 test('Search leads with one box while Browse by and two quiet links keep every other route reachable', () => {
@@ -427,7 +427,7 @@ test('#1789 story summaries are linked, never loaded: no loading controls, and b
     assert.match(link[1], /\brel="noopener noreferrer"/);
     // Hidden until the view paints a verified address, so a comic with none never shows a dead link.
     assert.match(link[1], /\shidden(?=[\s>]|$)/);
-    assert.equal(link[2].trim(), 'Story Summary');
+    assert.equal(link[2].trim(), 'Story summary');
   }
 });
 

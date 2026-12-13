@@ -136,7 +136,7 @@ export const readingCardFocus = {
         options.outsideHero && !options.withoutComingUp.comingUp && options.withoutComingUp.placed
           && options.withoutComingUp.belowCard, JSON.stringify(options));
       t.check(`${pass.name}: Reading List options and More comic actions have distinct names`,
-        options.label === 'Reading List options' && options.comicLabel === 'More comic actions', JSON.stringify(options));
+        options.label === 'Reading List options' && options.comicLabel === 'Skip, links and more', JSON.stringify(options));
       if (pass.width === 1280) {
         const openOptions = await page.evaluate(() => {
           const details = document.querySelector('#list-actions');

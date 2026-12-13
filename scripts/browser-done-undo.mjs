@@ -288,40 +288,33 @@ export const doneUndo = {
   },
 };
 
-// The owner kept the one-word label on 2026-10-24 and approved a description instead. The
-// description says nothing about D, so turning D off, which strips the tooltip and the shortcut,
-// must leave it in place. Its element is hidden rather than visually hidden: a hidden node that
-// aria-describedby names directly still describes, and browse mode then reads it only once.
-const DESCRIPTION = 'Mark as read and continue.';
+// The owner kept the one-word label on 2026-10-24 and approved a hidden description, "Mark as read
+// and continue.", because "Done" alone said nothing. The label now says it, so the owner approved
+// removing the description on 2026-12-13: a screen reader would otherwise hear the same action twice.
+// Turning D off strips the tooltip and the shortcut and must not bring a description back.
 const DONE_LABEL = 'Mark read and go next';
 
 export const doneDescription = {
   id: 'done-description',
-  title: 'Mark read and go next keeps its visible label as its name and describes what it does to assistive technology, with D on or off',
+  title: 'Mark read and go next is named by its visible label alone, with no repeated description, with D on or off',
   async run(page, t) {
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
     await setup(page, 1280);
     const exposed = async () => {
       const done = await page.accessibility.snapshot({ root: await page.$('#btn-hero-done'), interestingOnly: false });
-      const hero = await page.accessibility.snapshot({ root: await page.$('#hero'), interestingOnly: false });
-      const repeated = [];
-      const visit = (node) => {
-        if (`${node.name ?? ''}`.includes('Mark as read and continue')) repeated.push(node.role);
-        for (const child of node.children ?? []) visit(child);
-      };
-      visit(hero);
       return {
-        role: done?.role, name: done?.name, description: done?.description ?? null,
-        keys: done?.keyshortcuts ?? null, repeated,
+        role: done?.role, name: done?.name, description: done?.description || null,
+        keys: done?.keyshortcuts ?? null,
         label: await page.$eval('#btn-hero-done', (button) => button.textContent.trim()),
-        boxes: await page.$$eval('#hero-done-help', (nodes) => nodes.map((node) => node.getClientRects().length)),
+        describedBy: await page.$eval('#btn-hero-done', (button) => button.getAttribute('aria-describedby')),
+        helpers: await page.$$eval('#hero-done-help, #chero-done-help', (nodes) => nodes.length),
       };
     };
     const wide = await exposed();
-    t.check('Done keeps the visible label Mark read and go next as its name and is described as marking the comic read and showing the next one',
+    t.check('Done keeps the visible label Mark read and go next as its name and carries no description',
       wide.role === 'button' && wide.name === DONE_LABEL && wide.label === DONE_LABEL && wide.keys === 'd'
-      && wide.description === DESCRIPTION, JSON.stringify(wide));
+      && wide.description === null && wide.describedBy === null && wide.helpers === 0, JSON.stringify(wide));
 
     await click(page, '.ri[data-view="data"]');
     await page.waitForSelector('#view-data:not([hidden])');
@@ -329,25 +322,25 @@ export const doneDescription = {
     await page.goBack();
     await page.waitForSelector('#view-read:not([hidden])');
     const off = await exposed();
-    t.check('turning D off removes the shortcut but keeps the description',
-      off.keys === null && off.name === DONE_LABEL && off.description === DESCRIPTION, JSON.stringify(off));
+    t.check('turning D off removes the shortcut and adds no description',
+      off.keys === null && off.name === DONE_LABEL && off.description === null && off.describedBy === null,
+      JSON.stringify(off));
 
     await page.setViewport({ width: 390, height: 844 });
     const narrow = await exposed();
-    t.check('the description draws nothing and is not read a second time in the hero, wide or narrow',
-      [wide, narrow].every((seen) => seen.boxes.join() === '0' && seen.repeated.length === 0)
-      && narrow.description === DESCRIPTION, JSON.stringify({ wide, narrow }));
+    t.check('the narrow layout names Done the same way, with no description',
+      narrow.name === DONE_LABEL && narrow.description === null && narrow.describedBy === null, JSON.stringify(narrow));
     t.check('the checks raise no page errors', errors.length === 0, errors.join(' / '));
   },
 };
 
 export const doneDescriptionMutations = [
   {
-    id: 'done-description-dropped-with-d-off', breaks: 'done-description',
-    why: 'turning D off also disconnects the description, though it says nothing about the key',
+    id: 'done-description-added-with-d-off', breaks: 'done-description',
+    why: 'turning D off connects a description that repeats what the label already says',
     rewriteMain: (source) => source.replace(
       "    done.removeAttribute('aria-keyshortcuts');",
-      "    done.removeAttribute('aria-keyshortcuts');\n    done.removeAttribute('aria-describedby');",
+      "    done.removeAttribute('aria-keyshortcuts');\n    done.setAttribute('aria-describedby', 'hero-progress-count');",
     ),
   },
 ];
@@ -420,10 +413,10 @@ export const doneHome = {
     const ax = ready ? await page.accessibility.snapshot({ root: await page.$('#btn-chero-done'), interestingOnly: false }) : null;
     const commands = await page.$$eval('#chero-actions > .chero-primary-actions > .btn', (nodes) => nodes
       .filter((node) => node.getClientRects().length).map((node) => [node.id, node.className]));
-    t.check('Done sits beside Read as a secondary command, named and described as on the hero',
+    t.check('Done sits beside Read as a secondary command, named as on the hero with no description',
       ready && commands[0]?.join() === 'btn-chero-read,btn' && commands[1]?.join() === 'btn-chero-done,btn btn-g'
       && commands.length === 2
-      && ax?.name === DONE_LABEL && ax.description === DESCRIPTION && !ax.keyshortcuts
+      && ax?.name === DONE_LABEL && !ax.description && !ax.keyshortcuts
       && start.done?.height === start.read?.height, JSON.stringify({ commands, ax, start }));
     if (!ready) {
       await other.close();
@@ -863,7 +856,7 @@ export const readDoneHints = {
           && tip?.side === 'top' && tip.ariaHidden === 'true'
           && moved.points > 0 && !moved.covers && moved.taken === 0
           && !options.covers && options.taken === 0 && gap && over
-          && after.hidden && after.focus === 'btn-hero-done' && after.described === 'hero-done-help',
+          && after.hidden && after.focus === 'btn-hero-done' && after.described === null,
           JSON.stringify({ moved, options, room, gap, over, after }));
       }
 

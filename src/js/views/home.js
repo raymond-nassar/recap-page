@@ -81,7 +81,7 @@ export function createHomeView({
     // numbers for the eye and is hidden from assistive technology in the markup, where it used to be a
     // named progress bar that a screen reader read straight before the identical count.
     paintGlance(el, { count: nodes.continueCount, fill: nodes.continueFill }, { read, total },
-      ` of ${total} comic${total === 1 ? '' : 's'} read${deferred ? `. ${deferred} deferred` : ''}`);
+      ` of ${total} comic${total === 1 ? '' : 's'} read${deferred ? `. ${deferred} skipped` : ''}`);
     nodes.continueBar.hidden = total === 0;
     nodes.continueDeferred.hidden = deferred === 0;
 
@@ -101,7 +101,7 @@ export function createHomeView({
     } else {
       nodes.continueNext.textContent = total === 0
         ? 'No comics in this Reading List yet. Open it to add comics.'
-        : deferred ? `Nothing queued. ${deferred} unread comic${deferred === 1 ? ' is' : 's are'} deferred.`
+        : deferred ? `Only skipped comics left. ${deferred} unread comic${deferred === 1 ? ' is' : 's are'} skipped.`
           : 'You have read every comic in this Reading List.';
       nodes.continueRead.hidden = true;
       nodes.continueDone.hidden = true;

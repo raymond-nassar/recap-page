@@ -459,7 +459,7 @@ test('1789 a comic links its story summary from the number Read uses, and a comi
   assert.equal(appSummaryLinkFor(null), null);
 });
 
-function fakeLink(text = '\n  Story Summary\n  ') {
+function fakeLink(text = '\n  Story summary\n  ') {
   const attributes = new Map([['href', 'https://stale.example/'], ['aria-label', 'Stale']]);
   return {
     hidden: false,
@@ -490,7 +490,7 @@ test('1789 the Story Summary link is painted for a linked comic and hidden and s
   paintSummaryLink(link, item);
   assert.equal(link.hidden, false);
   assert.equal(link.href, 'https://www.marvelcomicsapp.com/issues/23890');
-  assert.equal(link.getAttribute('aria-label'), 'Story Summary: Ultimate X-Men (2024) #21 on Marvel Comics');
+  assert.equal(link.getAttribute('aria-label'), 'Story summary: Ultimate X-Men (2024) #21 on Marvel Comics');
   assert.doesNotThrow(() => paintSummaryLink(null, item));
 });
 

@@ -441,7 +441,7 @@ function harness(overrides = {}) {
     heroDesc: node({ id: 'hero-desc' }),
     heroFacts: node({ id: 'hero-facts' }),
     btnHeroInfo: node({ id: 'btn-hero-info', text: 'View on marvel.com', tag: 'a' }),
-    btnHeroSummary: node({ id: 'btn-hero-summary', text: 'Story Summary', tag: 'a', hidden: true }),
+    btnHeroSummary: node({ id: 'btn-hero-summary', text: 'Story summary', tag: 'a', hidden: true }),
     btnHeroRead: node({ id: 'btn-hero-read', tag: 'button' }),
     heroReadingOptions: node({ id: 'hero-reading-options', hidden: true }),
     btnHeroReadingOptions: node({ id: 'btn-hero-reading-options', tag: 'button', text: 'Reading options' }),
@@ -1073,7 +1073,7 @@ test('one progress display: the comic panel carries the count while a comic is u
       assert.equal(h.nodes.ringWrap.hidden, true, `ring hidden, phone ${phone}`);
       assert.equal(h.nodes.heroProgress.hidden, false, `panel shown, phone ${phone}`);
       assert.equal(h.nodes.heroProgress.getAttribute('aria-hidden'), undefined, `panel spoken, phone ${phone}`);
-      assert.equal(heldText(h.nodes.heroProgressCount), '1 of 3 read. 1 deferred', `deferred kept, phone ${phone}`);
+      assert.equal(heldText(h.nodes.heroProgressCount), '1 of 3 read. 1 skipped', `deferred kept, phone ${phone}`);
       assert.equal(h.nodes.ringSub.classList.contains('visually-hidden'), false, `phone ${phone}`);
     }
   } finally { h.restore(); }
@@ -1095,7 +1095,7 @@ test('phone context keeps the only visible progress and reachable options when n
   const deferred = setDeferred(setDeferred(seededState(), 'list-a', 2, true), 'list-a', 3, true);
   const empty = createList(createEmptyState(), { id: 'empty', name: 'Empty' });
   for (const [label, state, completed, expected] of [
-    ['deferred', deferred, false, '1 of 3 read. 2 deferred'],
+    ['deferred', deferred, false, '1 of 3 read. 2 skipped'],
     ['completed', seededState(), true, '1 of 3 read'],
     ['empty', empty, false, 'Nothing in this list'],
   ]) {
@@ -1474,7 +1474,7 @@ test('completed lists suppress queued hero, shelf and continuation banners witho
     assert.equal(h.nodes['all-deferred'].hidden, true);
     assert.equal(h.nodes.readingBody.hidden, false);
     assert.equal(h.nodes.rows.childNodes.filter((entry) => entry.className.split(/\s+/).includes('row')).length, 3);
-    assert.equal(h.nodes.ringSub.textContent, '1 of 3 read. 1 deferred');
+    assert.equal(h.nodes.ringSub.textContent, '1 of 3 read. 1 skipped');
     assert.equal(JSON.stringify(h.state()), before);
   } finally { h.restore(); }
 });
@@ -2287,7 +2287,7 @@ test('510 Reading deferral, Done, shelf and review agree without false completio
     assert.equal(h.nodes.allRead.hidden, true);
     assert.equal(h.nodes['all-deferred'].hidden, false);
     assert.equal(globalThis.document.activeElement, h.nodes['all-deferred-h']);
-    assert.match(h.calls.announce.at(-1), /Nothing queued.*2 unread comics are deferred/);
+    assert.match(h.calls.announce.at(-1), /Only skipped comics left\. 2 unread comics are skipped\./);
     assert.deepEqual(listReadingProgress(h.state(), 'list-a'), { read: 1, total: 3, deferred: 2, queued: 0 });
     assert.deepEqual(h.state().lists['list-a'].itemIds, ids);
     h.nodes['btn-review-deferred'].fire('click');
