@@ -1,0 +1,395 @@
+{
+  "id": "spider-man-before-gang-war",
+  "name": "Spider-Man before Gang War",
+  "description": "Read the Amazing Spider-Man issues just before Gang War, from Armed and Dangerous to Spider-Man's First Hunt.",
+  "source": "https://www.comicbookherald.com/amazing-spider-man-reading-order-modern-marvel-era/",
+  "sourceSection": "Zeb Wells and John Romita Jr on Amazing Spider-Man",
+  "sourceOrigin": "Project-curated selection from Comic Book Herald's Amazing Spider-Man guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-13T11:58:56.415Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 10,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 102195,
+      "title": "The Amazing Spider-Man (2022) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/102195/the_amazing_spider-man_2022_27",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2023-06-14T00:00:00+0000",
+      "mu": "2023-06-02T10:10:00+0000",
+      "digitalId": 62735,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/648736d6e56ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102196,
+      "title": "The Amazing Spider-Man (2022) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/102196/the_amazing_spider-man_2022_28",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2023-06-28T00:00:00+0000",
+      "mu": "2023-06-08T17:09:00+0000",
+      "digitalId": 62736,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/6494a9467f62f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102197,
+      "title": "The Amazing Spider-Man (2022) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/102197/the_amazing_spider-man_2022_29",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2023-07-12T00:00:00+0000",
+      "mu": "2023-06-22T15:23:00+0000",
+      "digitalId": 62968,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/649da2ef2ed52",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102198,
+      "title": "The Amazing Spider-Man (2022) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/102198/the_amazing_spider-man_2022_30",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2023-07-26T00:00:00+0000",
+      "mu": "2023-07-07T12:28:00+0000",
+      "digitalId": 62969,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/64c2906ed0714",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cliff Rathburn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102199,
+      "title": "The Amazing Spider-Man (2022) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/102199/the_amazing_spider-man_2022_31",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2023-08-09T00:00:00+0000",
+      "mu": "2023-11-13T00:00:00+0000",
+      "digitalId": 63128,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/90/64d6455847b98",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 96,
+      "creators": [
+        {
+          "name": "Elisabetta D'AMICO",
+          "role": "cover artist"
+        },
+        {
+          "name": "Emilio Laiso",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Patrick Gleason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ze Carlos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alba Glez",
+          "role": "penciler"
+        },
+        {
+          "name": "Eric Koda",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Cale Atkinson",
+          "role": "writer"
+        },
+        {
+          "name": "Celeste Bronfman",
+          "role": "writer"
+        },
+        {
+          "name": "Kaare Andrews",
+          "role": "writer"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102200,
+      "title": "The Amazing Spider-Man (2022) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/102200/the_amazing_spider-man_2022_32",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2023-08-23T00:00:00+0000",
+      "mu": "2023-08-14T08:32:00+0000",
+      "digitalId": 63129,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/00/64ecae3fae43a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Patrick Gleason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102201,
+      "title": "The Amazing Spider-Man (2022) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/102201/the_amazing_spider-man_2022_33",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2023-09-06T00:00:00+0000",
+      "mu": "2023-08-29T09:42:00+0000",
+      "digitalId": 63642,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/65299152d64c6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Patrick Gleason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102202,
+      "title": "The Amazing Spider-Man (2022) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/102202/the_amazing_spider-man_2022_34",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2023-09-20T00:00:00+0000",
+      "mu": "2023-09-07T10:31:00+0000",
+      "digitalId": 63643,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/652990a55a46d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Patrick Gleason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102203,
+      "title": "The Amazing Spider-Man (2022) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/102203/the_amazing_spider-man_2022_35",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2023-10-11T00:00:00+0000",
+      "mu": "2023-09-13T10:43:00+0000",
+      "digitalId": 63804,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/65298fba5d152",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Patrick Gleason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102204,
+      "title": "The Amazing Spider-Man (2022) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/102204/the_amazing_spider-man_2022_36",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2023-10-25T00:00:00+0000",
+      "mu": "2023-10-05T09:49:00+0000",
+      "digitalId": 63805,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/654bb16d7f627",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

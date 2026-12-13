@@ -1,18 +1,21 @@
 {
   "id": "absolute-carnage",
   "inventoryId": "absolute-carnage",
-  "packetDigest": "dccd00e9e36a622ecee8081f7b0b551ee6c3677fde1d7310e046e906f6785695",
+  "packetDigest": "66c879eed3c269c39a9f552bfa0f3a177b93480f981f5cb25a2d02d3ef2f9b15",
   "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/absolute-carnage-reading-order/",
   "sourceSection": "Absolute Carnage Comics Checklist",
-  "sourceRetrievedAt": "2026-08-22",
+  "sourceRetrievedAt": "2026-12-13",
   "sourceRetrievalStatus": "retrieved",
-  "approvedSourceCount": 31,
+  "approvedSourceCount": 33,
   "excludedSourceReferences": [
-    "Road to Absolute Carnage and trade sections before the checklist",
+    "Road To Absolute Carnage, The 2000's Carnage Suite: collected-edition recommendations, including New Avengers (2004) #1 to #6 and the Spider-Man: The Many Hosts of Carnage contents line",
+    "Road To Absolute Carnage, Venom by Donny Cates and Ryan Stegman: the Venom Vol. 1 and Vol. 2 collected-edition headings and the 18 comics from Venom #1 through Free Comic Book Day (2019): Spider-Man, which the Venom before Absolute Carnage list covers",
+    "Road To Absolute Carnage, Venom by Donny Cates and Ryan Stegman: the War of the Realms guide link and its note on Venom #13 to #15, which The War of the Realms list covers",
+    "Trade sections between Road To Absolute Carnage and the checklist",
     "Recommended Tie-In labels and explanatory prose",
     "Month headings"
   ],
-  "reviewStatus": "approved",
+  "reviewStatus": "pending-independent-review",
   "proposedManifest": {
     "id": "absolute-carnage",
     "name": "Absolute Carnage",
@@ -41,11 +44,39 @@
       "Venom",
       "symbiotes"
     ],
-    "expect": 31,
+    "expect": 33,
     "timeline": 2019,
     "coverIssueId": 76012
   },
   "candidateMetadata": [
+    {
+      "id": 74068,
+      "title": "Venom",
+      "issueTitle": "Venom (2018) #16",
+      "seriesTitle": "Venom",
+      "apiSeriesName": "Venom (2018 - 2021)",
+      "seriesId": 24310,
+      "issueNumber": "16",
+      "seriesYear": 2018,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/74068/venom_2018_16",
+      "onSaleDate": "2019-07-10T00:00:00+0000"
+    },
+    {
+      "id": 75889,
+      "title": "Web Of Venom: Funeral Pyre",
+      "issueTitle": "Web Of Venom: Funeral Pyre (2019) #1",
+      "seriesTitle": "Web Of Venom: Funeral Pyre",
+      "apiSeriesName": "Web Of Venom: Funeral Pyre (2019)",
+      "seriesId": 27245,
+      "issueNumber": "1",
+      "seriesYear": 2019,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/75889/web_of_venom_funeral_pyre_2019_1",
+      "onSaleDate": "2019-07-24T00:00:00+0000"
+    },
     {
       "id": 77071,
       "title": "Absolute Carnage: Symbiote Spider-Man",
@@ -484,6 +515,52 @@
   "rows": [
     {
       "sourcePosition": 1,
+      "sourceIssueReference": "Venom #16",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Venom",
+      "seriesYear": 2018,
+      "issueNumber": "16",
+      "seriesId": 24310,
+      "candidateIssueId": 74068,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "74068"
+      ],
+      "selectedIssueId": 74068,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/74068/venom_2018_16",
+      "resolvedIssueTitle": "Venom (2018) #16",
+      "note": "Marvel series 24310 (Venom (2018 - 2021)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        74068
+      ]
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Web of Venom: Funeral Pyre #1",
+      "sourceRangeReference": null,
+      "normalizedSeriesTitle": "Web Of Venom: Funeral Pyre",
+      "seriesYear": 2019,
+      "issueNumber": "1",
+      "seriesId": 27245,
+      "candidateIssueId": 75889,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "75889"
+      ],
+      "selectedIssueId": 75889,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/75889/web_of_venom_funeral_pyre_2019_1",
+      "resolvedIssueTitle": "Web Of Venom: Funeral Pyre (2019) #1",
+      "note": "Marvel series 27245 (Web Of Venom: Funeral Pyre (2019)) is the reviewed metadata series for this source reference.",
+      "status": "exact",
+      "selectedIssueIds": [
+        75889
+      ]
+    },
+    {
+      "sourcePosition": 3,
       "sourceIssueReference": "Absolute Carnage: Symbiote Spider-Man #1",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage: Symbiote Spider-Man",
@@ -506,7 +583,7 @@
       ]
     },
     {
-      "sourcePosition": 2,
+      "sourcePosition": 4,
       "sourceIssueReference": "Absolute Carnage: Ghost Rider - Symbiote of Vengeance #1",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage: Symbiote Of Vengeance",
@@ -529,7 +606,7 @@
       ]
     },
     {
-      "sourcePosition": 3,
+      "sourcePosition": 5,
       "sourceIssueReference": "Absolute Carnage: Weapon Plus #1",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage: Weapon Plus",
@@ -552,7 +629,7 @@
       ]
     },
     {
-      "sourcePosition": 4,
+      "sourcePosition": 6,
       "sourceIssueReference": "Absolute Carnage #1",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage",
@@ -575,7 +652,7 @@
       ]
     },
     {
-      "sourcePosition": 5,
+      "sourcePosition": 7,
       "sourceIssueReference": "Absolute Carnage: Scream #1",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage: Scream",
@@ -598,7 +675,7 @@
       ]
     },
     {
-      "sourcePosition": 6,
+      "sourcePosition": 8,
       "sourceIssueReference": "Absolute Carnage: Scream #2",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage: Scream",
@@ -621,7 +698,7 @@
       ]
     },
     {
-      "sourcePosition": 7,
+      "sourcePosition": 9,
       "sourceIssueReference": "Absolute Carnage: Scream #3",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage: Scream",
@@ -644,7 +721,7 @@
       ]
     },
     {
-      "sourcePosition": 8,
+      "sourcePosition": 10,
       "sourceIssueReference": "Absolute Carnage: Separation Anxiety #1",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage: Separation Anxiety",
@@ -667,7 +744,7 @@
       ]
     },
     {
-      "sourcePosition": 9,
+      "sourcePosition": 11,
       "sourceIssueReference": "Absolute Carnage vs. Deadpool #1",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage Vs. Deadpool",
@@ -690,7 +767,7 @@
       ]
     },
     {
-      "sourcePosition": 10,
+      "sourcePosition": 12,
       "sourceIssueReference": "Absolute Carnage #2",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage",
@@ -713,7 +790,7 @@
       ]
     },
     {
-      "sourcePosition": 11,
+      "sourcePosition": 13,
       "sourceIssueReference": "Absolute Carnage Miles Morales #1",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage: Miles Morales",
@@ -736,7 +813,7 @@
       ]
     },
     {
-      "sourcePosition": 12,
+      "sourcePosition": 14,
       "sourceIssueReference": "Absolute Carnage Miles Morales #2",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage: Miles Morales",
@@ -759,7 +836,7 @@
       ]
     },
     {
-      "sourcePosition": 13,
+      "sourcePosition": 15,
       "sourceIssueReference": "Venom #17",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Venom",
@@ -782,7 +859,7 @@
       ]
     },
     {
-      "sourcePosition": 14,
+      "sourcePosition": 16,
       "sourceIssueReference": "Absolute Carnage Lethal Protectors #1",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage: Lethal Protectors",
@@ -805,7 +882,7 @@
       ]
     },
     {
-      "sourcePosition": 15,
+      "sourcePosition": 17,
       "sourceIssueReference": "Absolute Carnage Lethal Protectors #2",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage: Lethal Protectors",
@@ -828,7 +905,7 @@
       ]
     },
     {
-      "sourcePosition": 16,
+      "sourcePosition": 18,
       "sourceIssueReference": "Absolute Carnage vs. Deadpool #2",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage Vs. Deadpool",
@@ -851,7 +928,7 @@
       ]
     },
     {
-      "sourcePosition": 17,
+      "sourcePosition": 19,
       "sourceIssueReference": "Absolute Carnage vs. Deadpool #3",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage Vs. Deadpool",
@@ -874,7 +951,7 @@
       ]
     },
     {
-      "sourcePosition": 18,
+      "sourcePosition": 20,
       "sourceIssueReference": "Venom #18",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Venom",
@@ -897,7 +974,7 @@
       ]
     },
     {
-      "sourcePosition": 19,
+      "sourcePosition": 21,
       "sourceIssueReference": "Absolute Carnage: Avengers #1",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage: Avengers",
@@ -920,7 +997,7 @@
       ]
     },
     {
-      "sourcePosition": 20,
+      "sourcePosition": 22,
       "sourceIssueReference": "Absolute Carnage #3",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage",
@@ -943,7 +1020,7 @@
       ]
     },
     {
-      "sourcePosition": 21,
+      "sourcePosition": 23,
       "sourceIssueReference": "Absolute Carnage: Immortal Hulk #1",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage: Immortal Hulk",
@@ -966,7 +1043,7 @@
       ]
     },
     {
-      "sourcePosition": 22,
+      "sourcePosition": 24,
       "sourceIssueReference": "Venom #19",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Venom",
@@ -989,7 +1066,7 @@
       ]
     },
     {
-      "sourcePosition": 23,
+      "sourcePosition": 25,
       "sourceIssueReference": "Absolute Carnage Miles Morales #3",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage: Miles Morales",
@@ -1012,7 +1089,7 @@
       ]
     },
     {
-      "sourcePosition": 24,
+      "sourcePosition": 26,
       "sourceIssueReference": "Absolute Carnage #4",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage",
@@ -1035,7 +1112,7 @@
       ]
     },
     {
-      "sourcePosition": 25,
+      "sourcePosition": 27,
       "sourceIssueReference": "Amazing Spider-Man #30",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "The Amazing Spider-Man",
@@ -1058,7 +1135,7 @@
       ]
     },
     {
-      "sourcePosition": 26,
+      "sourcePosition": 28,
       "sourceIssueReference": "Amazing Spider-Man #31",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "The Amazing Spider-Man",
@@ -1081,7 +1158,7 @@
       ]
     },
     {
-      "sourcePosition": 27,
+      "sourcePosition": 29,
       "sourceIssueReference": "Absolute Carnage Lethal Protectors #3",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage: Lethal Protectors",
@@ -1104,7 +1181,7 @@
       ]
     },
     {
-      "sourcePosition": 28,
+      "sourcePosition": 30,
       "sourceIssueReference": "Absolute Carnage: Captain Marvel #1",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage: Captain Marvel",
@@ -1127,7 +1204,7 @@
       ]
     },
     {
-      "sourcePosition": 29,
+      "sourcePosition": 31,
       "sourceIssueReference": "Absolute Carnage #5",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Absolute Carnage",
@@ -1150,7 +1227,7 @@
       ]
     },
     {
-      "sourcePosition": 30,
+      "sourcePosition": 32,
       "sourceIssueReference": "Venom #20",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Venom",
@@ -1173,7 +1250,7 @@
       ]
     },
     {
-      "sourcePosition": 31,
+      "sourcePosition": 33,
       "sourceIssueReference": "Scream: Curse of Carnage",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Scream: Curse of Carnage",
@@ -1196,1011 +1273,5 @@
       ]
     }
   ],
-  "mappingDigest": "87bbad853038ab891fcf0d48545b5a3e9010da3e784af28f4e06f629ed43165b",
-  "approvedManifest": {
-    "id": "absolute-carnage",
-    "name": "Absolute Carnage",
-    "description": "Carnage hunts the codices left in former symbiote hosts, drawing Venom and Spider-Man into the conflict.",
-    "type": "event",
-    "depth": "complete",
-    "beginner": false,
-    "group": null,
-    "groupName": null,
-    "variant": null,
-    "sourceFile": "absolute-carnage.md",
-    "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/absolute-carnage-reading-order/",
-    "sourceSection": "Absolute Carnage Comics Checklist",
-    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
-    "sourceLicense": null,
-    "out": "absolute_carnage.json",
-    "characters": [
-      "Carnage",
-      "Venom",
-      "Spider-Man",
-      "Miles Morales"
-    ],
-    "keywords": [
-      "Absolute Carnage",
-      "Carnage",
-      "Venom",
-      "symbiotes"
-    ],
-    "expect": 31,
-    "timeline": 2019,
-    "coverIssueId": 76012
-  },
-  "packetReview": "MRT-002 final central source review",
-  "relationshipReview": {
-    "reportDigest": "f48017d37e87072a1a035d458b6a1f4cf161c26dc35eec3800374c9001139039",
-    "packetDigest": "dccd00e9e36a622ecee8081f7b0b551ee6c3677fde1d7310e046e906f6785695",
-    "mappingDigest": "87bbad853038ab891fcf0d48545b5a3e9010da3e784af28f4e06f629ed43165b",
-    "libraryDigest": "7d93408e3f6f28a4fe6029c63639628d183b243ee8dcb8ff4a13fd7b917d7750",
-    "peerDigests": {
-      "war-of-the-realms": "6a7cee46ef9ae023c87deb5aebdecd4dc5011f35e9a98e9a4b1c9e450f22c287"
-    },
-    "dispositions": [
-      {
-        "orderId": "age-of-x-man",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "all-new-all-different-avengers",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "annihilation",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "annihilation-conquest",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "apocalypse-wars",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "avengers-disassembled",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "avengers-enemy-within",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "axis",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "black-widow-reading-order",
-        "relationship": "none",
-        "sharedCount": 0,
-        "sharedIds": [],
-        "decision": "approved",
-        "authorityType": "policy",
-        "authorityIdentity": "complete-library-overlap-policy",
-        "rationale": "No shared provider issue ID.",
-        "reviewedAt": "2026-08-23T05:47:48.847Z"
-      },
-      {
-        "orderId": "captain-america-best-of",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "chaos-war",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-avengers",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "civil-war-essential",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "clone-conspiracy",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "damnation",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "dark-reign-avengers",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "dark-web",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "death-of-doctor-strange",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "devils-reign",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "doctor-doom-primer",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "doomwar",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "essential-avengers",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "fall-house-x-rise-powers-x",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "generations",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "heroes-reborn-2021",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "heroic-age-avengers",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "hickman-full",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "hickman-minimal",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "house-of-m",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "house-of-m-essential",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "hunt-for-wolverine",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "infinite-destinies",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "infinity-countdown-wars",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "inhumans-vs-x-men",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "iron-man-2020",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "judgment-day",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "king-in-black",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "last-annihilation",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "marvel-fresh-start-avengers",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "maximum-security",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "messiah-complex",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "messiah-war",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "minimum-carnage",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "monsters-unleashed",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "necrosha",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "new-ultimate-universe",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "new-ultimate-universe-trades",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "planet-hulk",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "reckoning-war",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "revolutionary-war",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "scarlet-witch-best-of",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "second-coming",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "secret-invasion",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "secret-invasion-essential",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "secret-war",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "shadowland",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "silent-war",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "sins-of-sinister",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "spider-geddon",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "spider-island",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "spider-man-best-of",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "spider-man-the-other",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "spider-verse",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "thanos-imperative",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "thanos-reading-order",
-        "sharedCount": 0,
-        "sharedIds": [],
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "The final report contains no issue shared with the Thanos guide.",
-        "authorityType": "policy",
-        "authorityIdentity": "final Thanos none-overlap policy",
-        "reviewedAt": "2026-08-23T05:47:48.847Z"
-      },
-      {
-        "orderId": "thor-best-of",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "venomverse",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "war-of-kings",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "war-of-the-realms",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "wolverine-goes-to-hell",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "world-war-hulk-aftersmash",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "x-men-age-of-x",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "x-men-battle-of-the-atom",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "x-men-curse-of-the-mutants",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "x-men-divided-we-stand",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "x-men-extermination",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "x-men-inferno",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "x-men-manifest-destiny",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "x-men-nation-x",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "x-men-regenesis",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "x-men-schism",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "x-men-trial-of-jean-grey",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "x-of-swords",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "x-termination",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "xmen-claremont",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      },
-      {
-        "orderId": "xmen-claremont-complete",
-        "relationship": "none",
-        "decision": "approved",
-        "rationale": "No shared issues require an exception.",
-        "authorityType": "policy",
-        "authorityIdentity": "relationship-policy-v1",
-        "reviewedAt": "2026-08-23T05:47:48.847Z",
-        "sharedCount": 0,
-        "sharedIds": []
-      }
-    ],
-    "authorityType": "stronger-model",
-    "authorityIdentity": "GPT-5.6 Sol",
-    "rationale": "Every comparison against the complete 86-list catalog and 1 named batch peer mappings was reviewed; 0 partial relationships required explicit approval.",
-    "reviewedAt": "2026-08-23T05:47:48.847Z",
-    "approvalDigest": "7f6541f82bd4fabc0ef18fefa12f4e24fe1de66f994b453489ae4a009ecbf146"
-  }
+  "mappingDigest": "8f075f2f02c5cf55c7f93dcc8d24ed6fe82f51479e87ae7686bc069ecf7b7f40"
 }

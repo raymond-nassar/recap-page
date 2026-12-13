@@ -167,6 +167,21 @@ test('event lead-ups sit just before their events, keep their source positions a
     ['uncanny-avengers-before-axis', 'axis', span(1, 23)],
     ['hercules-before-chaos-war', 'chaos-war', span(13, 44).filter((position) => position !== 38)],
     ['skrulls-before-empyre', 'empyre', span(44, 49)],
+    ['krakoa-before-x-of-swords', 'x-of-swords', span(1, 16).filter((position) => position !== 8)],
+    ['avengers-before-heroes-reborn', 'heroes-reborn-2021', [...span(7, 12), ...span(21, 45)]],
+    ['guardians-of-the-galaxy-before-the-last-annihilation', 'last-annihilation', [...span(1, 5), ...span(7, 14)]],
+    ['doctor-strange-before-the-death-of-doctor-strange', 'death-of-doctor-strange', span(18, 27)],
+    ['krakoa-before-inferno', 'x-men-inferno', [...span(1, 6), 8]],
+    ['daredevil-before-devils-reign', 'devils-reign', span(14, 50)],
+    // Mary Jane & Black Cat: Beyond, road position 20, is read after Amazing Spider-Man #87 as the
+    // Spider-Man guide's Beyond volume places it.
+    ['spider-man-and-madelyne-pryor-before-dark-web', 'dark-web',
+      [...span(1, 13), 20, ...span(14, 19), ...span(21, 24), ...span(27, 34), ...span(36, 46), ...span(48, 52)]],
+    ['spider-man-before-gang-war', 'gang-war', span(11, 20)],
+    ['krakoa-before-fall-of-the-house-of-x', 'fall-house-x-rise-powers-x',
+      [1, 2, 6, ...span(13, 20), 23, 26, 29, 34, 36, 37, 42, 100, 101, 113, 114, 116, 131, 141, 144, 146]],
+    ['blade-and-moon-knight-before-blood-hunt', 'blood-hunt', [...span(8, 34), ...span(36, 39), 45]],
+    ['doctor-doom-before-one-world-under-doom', 'one-world-under-doom', [1, 2, 3, 5]],
   ];
   for (const [id, next, sourcePositions] of leadUps) {
     assert.ok(at(id) >= 0, `${id} is on the timeline`);
@@ -186,6 +201,10 @@ test('event lead-ups sit just before their events, keep their source positions a
   const hercules = readFileSync(join(ROOT, 'src', 'data', 'orders', 'hercules-before-chaos-war.md'), 'utf8');
   assert.match(hercules, /\| 38 \| Siege Of Olympus Prologue \|/);
   assert.match(hercules, /issues\/1814\)/);
+  const fall = readFileSync(join(ROOT, 'src', 'data', 'orders', 'krakoa-before-fall-of-the-house-of-x.md'), 'utf8');
+  assert.match(fall, /\| 21 \| X-Men: Hellfire Gala Last Rites Infinity Comic \(2023\) \|/);
+  assert.match(fall, /\| 22 \| X-Men: Hellfire Gala \(2023\) #1 \|/);
+  assert.match(fall, /issues\/1821\)/);
 });
 
 // A ledger is the record its relationship review approves, so a payload that drifts from it, as the
@@ -194,7 +213,12 @@ test('event lead-ups sit just before their events, keep their source positions a
 test('each event lead-up publishes exactly its ledger vector and keeps every shared list approved', () => {
   for (const id of ['avengers-before-infinity', 'avengers-road-to-time-runs-out', 'avengers-time-runs-out',
     'thor-before-war-of-the-realms', 'venom-before-absolute-carnage', 'eternals-before-judgment-day',
-    'venom-before-king-in-black', 'uncanny-avengers-before-axis', 'hercules-before-chaos-war', 'skrulls-before-empyre']) {
+    'venom-before-king-in-black', 'uncanny-avengers-before-axis', 'hercules-before-chaos-war', 'skrulls-before-empyre',
+    'krakoa-before-x-of-swords', 'krakoa-before-inferno', 'krakoa-before-fall-of-the-house-of-x',
+    'daredevil-before-devils-reign', 'blade-and-moon-knight-before-blood-hunt', 'doctor-doom-before-one-world-under-doom',
+    'avengers-before-heroes-reborn', 'doctor-strange-before-the-death-of-doctor-strange',
+    'guardians-of-the-galaxy-before-the-last-annihilation', 'spider-man-and-madelyne-pryor-before-dark-web',
+    'spider-man-before-gang-war']) {
     const ledger = JSON.parse(readFileSync(join(ROOT, 'scripts', 'data', 'curated-source-ledgers', `${id}.json`), 'utf8'));
     const vector = JSON.parse(readFileSync(join(ROOT, 'src', 'data',
       catalog.lists.find((item) => item.id === id).file), 'utf8')).items.map((item) => item.issueId);
@@ -464,9 +488,10 @@ test('the shipped Modern Timeline carries all chapters into the Avengers era', (
   assert.equal(catalog.sectionalGroups.length, 1);
   assert.equal(catalog.sectionalGroups[0].options.length, 14);
   const timelineIds = selectedLists.map(({ id }) => id);
-  assert.equal(timelineIds[timelineIds.indexOf('empyre') + 1], 'x-of-swords', 'Empyre keeps its source place before X of Swords');
+  assert.deepEqual(timelineIds.slice(timelineIds.indexOf('empyre') + 1, timelineIds.indexOf('empyre') + 3),
+    ['krakoa-before-x-of-swords', 'x-of-swords'], 'Empyre keeps its source place before X of Swords and its lead-up');
   assert.deepEqual(selectedLists.slice(-6).map(({ id, timeline }) => [id, timeline]), [
-    ['captain-america-2025-our-secret-wars', 2025],
+    ['doctor-doom-before-one-world-under-doom', 2025],
     ['one-world-under-doom', 2025],
     ['x-manhunt', 2025],
     ['imperial', 2025],

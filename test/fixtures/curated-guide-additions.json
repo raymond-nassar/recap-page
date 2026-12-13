@@ -947,6 +947,94 @@
       },
       "rowCount": 6,
       "surface": "modern-timeline"
+    },
+    {
+      "id": "krakoa-before-x-of-swords",
+      "insertionAnchor": {
+        "beforeId": "x-of-swords"
+      },
+      "rowCount": 15,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "krakoa-before-inferno",
+      "insertionAnchor": {
+        "beforeId": "x-men-inferno"
+      },
+      "rowCount": 7,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "krakoa-before-fall-of-the-house-of-x",
+      "insertionAnchor": {
+        "beforeId": "fall-house-x-rise-powers-x"
+      },
+      "rowCount": 27,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "daredevil-before-devils-reign",
+      "insertionAnchor": {
+        "beforeId": "devils-reign"
+      },
+      "rowCount": 37,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "blade-and-moon-knight-before-blood-hunt",
+      "insertionAnchor": {
+        "beforeId": "blood-hunt"
+      },
+      "rowCount": 32,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "doctor-doom-before-one-world-under-doom",
+      "insertionAnchor": {
+        "beforeId": "one-world-under-doom"
+      },
+      "rowCount": 4,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "avengers-before-heroes-reborn",
+      "insertionAnchor": {
+        "beforeId": "heroes-reborn-2021"
+      },
+      "rowCount": 31,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "doctor-strange-before-the-death-of-doctor-strange",
+      "insertionAnchor": {
+        "beforeId": "death-of-doctor-strange"
+      },
+      "rowCount": 10,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "guardians-of-the-galaxy-before-the-last-annihilation",
+      "insertionAnchor": {
+        "beforeId": "last-annihilation"
+      },
+      "rowCount": 13,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "spider-man-and-madelyne-pryor-before-dark-web",
+      "insertionAnchor": {
+        "beforeId": "dark-web"
+      },
+      "rowCount": 48,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "spider-man-before-gang-war",
+      "insertionAnchor": {
+        "beforeId": "gang-war"
+      },
+      "rowCount": 10,
+      "surface": "modern-timeline"
     }
   ]
 }

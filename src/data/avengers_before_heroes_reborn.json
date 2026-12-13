@@ -1,0 +1,1062 @@
+{
+  "id": "avengers-before-heroes-reborn",
+  "name": "Avengers before Heroes Reborn",
+  "description": "The Avengers defend Earth while the Squadron Supreme of America rises as a rival team. Follow their story up to Heroes Reborn.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-fresh-start-reading-order/heroes-reborn-2021/",
+  "sourceSection": "Road to Heroes Reborn",
+  "sourceOrigin": "Project-curated selection from Comic Book Herald's Heroes Reborn guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-13T11:38:22.593Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 31,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 67764,
+      "title": "Avengers (2018) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/67764/avengers_2018_7",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2018-09-05T00:00:00+0000",
+      "mu": "2019-03-11T00:00:00+0000",
+      "digitalId": 49106,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5b882a4445d6b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sara Pichelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geoff Shaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67765,
+      "title": "Avengers (2018) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/67765/avengers_2018_8",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2018-09-19T00:00:00+0000",
+      "mu": "2019-03-25T00:00:00+0000",
+      "digitalId": 49107,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/5b999aaae9dff",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67766,
+      "title": "Avengers (2018) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/67766/avengers_2018_9",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2018-10-10T00:00:00+0000",
+      "mu": "2019-04-15T00:00:00+0000",
+      "digitalId": 49479,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/5bb531693c9df",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67767,
+      "title": "Avengers (2018) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/67767/avengers_2018_10",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2018-11-14T00:00:00+0000",
+      "mu": "2019-05-20T00:00:00+0000",
+      "digitalId": 49747,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/c0/5be372403dabe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 64,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andrea Sorrentino",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Frazer Irving",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67768,
+      "title": "Avengers (2018) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/67768/avengers_2018_11",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2018-12-12T00:00:00+0000",
+      "mu": "2019-06-17T00:00:00+0000",
+      "digitalId": 50030,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5c083b7261c9c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Karl Kesel",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67769,
+      "title": "Avengers (2018) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/67769/avengers_2018_12",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2019-01-09T00:00:00+0000",
+      "mu": "2019-07-15T00:00:00+0000",
+      "digitalId": 50366,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5c2f69e663a1b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Karl Kesel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71054,
+      "title": "Avengers (2018) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/71054/avengers_2018_21",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2019-07-10T00:00:00+0000",
+      "mu": "2020-01-13T00:00:00+0000",
+      "digitalId": 51922,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/5d1bc3444426b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jason Masters",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71055,
+      "title": "Avengers (2018) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/71055/avengers_2018_22",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2019-07-31T00:00:00+0000",
+      "mu": "2020-02-03T00:00:00+0000",
+      "digitalId": 51923,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5d3880d58bddc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alberto Alburquerque",
+          "role": "penciler"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Clay Chapman",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71056,
+      "title": "Avengers (2018) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/71056/avengers_2018_23",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2019-08-28T00:00:00+0000",
+      "mu": "2020-03-02T00:00:00+0000",
+      "digitalId": 52400,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/5d5d4ce2c8f6e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71057,
+      "title": "Avengers (2018) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/71057/avengers_2018_24",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2019-09-25T00:00:00+0000",
+      "mu": "2020-03-30T00:00:00+0000",
+      "digitalId": 52581,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/5d7f939bd005d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luciano Vecchio",
+          "role": "penciler"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71058,
+      "title": "Avengers (2018) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/71058/avengers_2018_25",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2019-10-23T00:00:00+0000",
+      "mu": "2020-04-27T00:00:00+0000",
+      "digitalId": 52720,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/50/5da4ca90ca1b2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77443,
+      "title": "Avengers (2018) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/77443/avengers_2018_26",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2019-11-20T00:00:00+0000",
+      "mu": "2020-05-25T00:00:00+0000",
+      "digitalId": 52970,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/5dc98ad7b0a98",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrea Sorrentino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Weems",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77444,
+      "title": "Avengers (2018) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/77444/avengers_2018_27",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2019-11-27T00:00:00+0000",
+      "mu": "2020-06-01T00:00:00+0000",
+      "digitalId": 52971,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/5dc9dbe8055f6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77445,
+      "title": "Avengers (2018) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/77445/avengers_2018_28",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2019-12-18T00:00:00+0000",
+      "mu": "2020-06-22T00:00:00+0000",
+      "digitalId": 53215,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/30/5defb2c11c101",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77446,
+      "title": "Avengers (2018) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/77446/avengers_2018_29",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2020-01-15T00:00:00+0000",
+      "mu": "2020-07-20T00:00:00+0000",
+      "digitalId": 53532,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/5e149e103da87",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Paco Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77447,
+      "title": "Avengers (2018) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/77447/avengers_2018_30",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2020-01-29T00:00:00+0000",
+      "mu": "2020-08-03T00:00:00+0000",
+      "digitalId": 53533,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/5e28911912fc3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Francesco Manna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Mico Suayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77448,
+      "title": "Avengers (2018) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/77448/avengers_2018_31",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2020-02-26T00:00:00+0000",
+      "mu": "2020-08-31T00:00:00+0000",
+      "digitalId": 53932,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/5e4c3617aad62",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Geraldo Borges",
+          "role": "cover artist"
+        },
+        {
+          "name": "Robert Gill",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gerardo Zaffino",
+          "role": "penciler"
+        },
+        {
+          "name": "Szymon Kudranski",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77449,
+      "title": "Avengers (2018) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/77449/avengers_2018_32",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2020-03-11T00:00:00+0000",
+      "mu": "2020-09-14T00:00:00+0000",
+      "digitalId": 54241,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/5e5835dd0f2b7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Francesco Manna",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77936,
+      "title": "Avengers (2018) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/77936/avengers_2018_33",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2020-05-27T00:00:00+0000",
+      "mu": "2020-10-05T00:00:00+0000",
+      "digitalId": 54581,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/5e8653a561386",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matteo Scalera",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77937,
+      "title": "Avengers (2018) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/77937/avengers_2018_34",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2020-07-15T00:00:00+0000",
+      "mu": "2020-10-19T00:00:00+0000",
+      "digitalId": 54853,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/5f0a75615519f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matteo Scalera",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77938,
+      "title": "Avengers (2018) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/77938/avengers_2018_35",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2020-08-19T00:00:00+0000",
+      "mu": "2020-11-23T00:00:00+0000",
+      "digitalId": 55056,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/5f2c343f3efbc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matteo Scalera",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77939,
+      "title": "Avengers (2018) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/77939/avengers_2018_36",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2020-09-30T00:00:00+0000",
+      "mu": "2021-01-04T00:00:00+0000",
+      "digitalId": 55435,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/5f65109512cd6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matteo Scalera",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77940,
+      "title": "Avengers (2018) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/77940/avengers_2018_37",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2020-10-14T00:00:00+0000",
+      "mu": "2021-01-18T00:00:00+0000",
+      "digitalId": 55545,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/5f2da4cf431d3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matteo Scalera",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 84356,
+      "title": "Avengers (2018) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/84356/avengers_2018_38",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2020-11-04T00:00:00+0000",
+      "mu": "2021-02-08T00:00:00+0000",
+      "digitalId": 55678,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/03/601af79800385",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 84357,
+      "title": "Avengers (2018) #39",
+      "number": "39",
+      "url": "https://www.marvel.com/comics/issue/84357/avengers_2018_39",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2020-12-09T00:00:00+0000",
+      "mu": "2021-03-15T00:00:00+0000",
+      "digitalId": 55784,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/70/601afd0b1c5e4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dale Keown",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "In-Hyuk Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 84358,
+      "title": "Avengers (2018) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/84358/avengers_2018_40",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2020-12-30T00:00:00+0000",
+      "mu": "2021-04-05T00:00:00+0000",
+      "digitalId": 55785,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/5fda7db707fd0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 84359,
+      "title": "Avengers (2018) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/84359/avengers_2018_41",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2021-01-20T00:00:00+0000",
+      "mu": "2021-04-26T00:00:00+0000",
+      "digitalId": 56003,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/5ff8cf33203de",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 84360,
+      "title": "Avengers (2018) #42",
+      "number": "42",
+      "url": "https://www.marvel.com/comics/issue/84360/avengers_2018_42",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2021-02-03T00:00:00+0000",
+      "mu": "2021-05-10T00:00:00+0000",
+      "digitalId": 56141,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/600eeaff5878a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luca Maresca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 84361,
+      "title": "Avengers (2018) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/84361/avengers_2018_43",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2021-03-03T00:00:00+0000",
+      "mu": "2021-06-07T00:00:00+0000",
+      "digitalId": 56386,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/61eb083d0ca77",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 84362,
+      "title": "Avengers (2018) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/84362/avengers_2018_44",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2021-04-07T00:00:00+0000",
+      "mu": "2021-07-12T00:00:00+0000",
+      "digitalId": 56482,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/605cee571554a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 84363,
+      "title": "Avengers (2018) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/84363/avengers_2018_45",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2021-04-21T00:00:00+0000",
+      "mu": "2021-07-26T00:00:00+0000",
+      "digitalId": 56483,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/606f61e695a2e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Luca Maresca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

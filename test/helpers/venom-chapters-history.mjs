@@ -66,12 +66,15 @@ function base(id) {
 export const venomChapterGuideIds = new Set(GUIDES.keys());
 export const venomChapterIssueIds = new Map([...GUIDES].map(([id, { added }]) => [id, new Set(added)]));
 
-// The rows the chapters add to the published library. A guide counts only once its live vector is
-// the approved amended one; the inverse refuses any vector that is neither that nor the base.
+// The rows the chapters add to the published library, read from the live payloads alone so the census
+// imports without Git history. A partly amended vector is refused here; the composed-position check
+// against the base runs in beforeVenomChaptersIssueIds.
 export const venomChapterItemDelta = [...GUIDES].reduce((total, [id, guide]) => {
   const live = JSON.parse(readFileSync(new URL(`../../src/data/${guide.file}`, import.meta.url), 'utf8'))
     .items.map(({ issueId }) => issueId);
-  return total + (beforeVenomChaptersIssueIds(id, live) === live ? 0 : guide.added.length);
+  const present = guide.added.filter((issueId) => live.includes(issueId)).length;
+  assert.ok(present === 0 || present === guide.added.length, `${id}: holds only some of its approved chapters`);
+  return total + present;
 }, 0);
 
 // The current vector with every approved chapter, or the base vector, maps back to the base vector.
