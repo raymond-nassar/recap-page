@@ -267,7 +267,7 @@ sequenceDiagram
     end
 ```
 
-**The transform is pure; the Store writes.** The shared read action at `src/js/views/reading.js:1388-1406` passes
+**The transform is pure; the Store writes.** The shared read action at `src/js/views/reading.js:1396-1414` passes
 a function to the Store. That transform returns new state without side effects at
 `src/js/lib/model.js:841-843`. The write, result, and notification are handled together at
 `src/js/storage.js:816-843`.
@@ -283,7 +283,7 @@ The UI restores the row and shows a notice rather than making an unsaved change 
 offered only after the mark is saved. The next Done, a change of view, and ten seconds
 (`DONE_RESULT_MS`) without the pointer on the message or keyboard focus in it each retire it. The
 offer records the view it was made in, the list's membership and deferral arrays by reference, the
-comic's read timestamp and the list's queue, at `src/js/views/reading.js:1734-1748`. The first
+comic's read timestamp and the list's queue, at `src/js/views/reading.js:1744-1758`. The first
 repaint that changes any of them withdraws it, as does a switch of list, completion, blocked storage
 or another tab's save, while a rename or a note keeps it. Undo checks the same record inside its own
 transaction, so a change that arrives without a repaint is refused rather than written over. Nothing
@@ -1058,11 +1058,11 @@ page's addresses parse to the Timeline following the path they name, with the fi
 page's own fallback, at `src/js/lib/route.js:395-401`.
 
 The catalog view owns the followed path with the rest of its narrowing, under the async generation
-that rejects stale or hidden continuations at `src/js/views/catalog.js:485-488`. It lets a path that
+that rejects stale or hidden continuations at `src/js/views/catalog.js:503-506`. It lets a path that
 no longer resolves go, follows the first path for a retired address naming none, and asks the
-controller to canonically replace that route at `src/js/views/catalog.js:532-546`. Choosing **Show
+controller to canonically replace that route at `src/js/views/catalog.js:550-564`. Choosing **Show
 the whole timeline** instead lets the path and its narrowing go and asks the controller to push
-history, at `src/js/views/catalog.js:805-824`.
+history, at `src/js/views/catalog.js:823-842`.
 
 Progress is a projection of reader state and completion onto each stop, by the Timeline's own rule:
 a stop is finished when the saved copy it is counted by is marked completed or read in full, so
@@ -1075,10 +1075,10 @@ and their DOM identities.
 
 Each stop is the Timeline's own card, with its Preview and its Add or Open. A followed path keeps the
 retired page's jump, to any stop by name or to **Next unfinished stop**, which is the stop marked
-**You are here**, at `src/js/views/catalog.js:446-470`; a jump opens, saves and marks nothing.
+**You are here**, at `src/js/views/catalog.js:464-488`; a jump opens, saves and marks nothing.
 Opening or previewing a stop records the path and that control in the current history entry, after
 any selection has settled, while its source address is retained, at `src/js/main.js:4383-4402`. After Back renders that path,
-focus returns to the control and brings it into view at `src/js/views/catalog.js:472-483`; there is
+focus returns to the control and brings it into view at `src/js/views/catalog.js:490-501`; there is
 no scroll position in saved reading data. Shared history-entry positions yield to this explicit
 opener so the focused control remains in view.
 
