@@ -4803,8 +4803,6 @@ const completionView = createCompletionView({
     collectionSection: $('#completed-section'),
     collectionResults: $('#completed-list'),
     collectionFilters: document.querySelectorAll('input[name="completed-filter"]'),
-    home: $('#view-home'),
-    homeYours: $('#home-yours'),
     library: $('#view-library'),
     libraryYours: $('#library-yours'),
     dataSafety: $('#view-data .setgroup'),
