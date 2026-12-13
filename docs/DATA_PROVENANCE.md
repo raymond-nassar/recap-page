@@ -420,14 +420,14 @@ There are 481 pinned reading-order payloads under
 [`src/data/`](../src/data): 475 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
-discovery but stay readable for saved lists and offline copies. The 477 active files hold
-40,872 issue records covering 21,876 distinct tracked identities. The visible files hold 39,482 of those records;
+discovery but stay readable for saved lists and offline copies. The 479 active files hold
+40,919 issue records covering 21,876 distinct tracked identities. The visible files hold 39,529 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 477 active payloads, 33,571
-records carry a cover URL and 31,408 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 479 active payloads, 33,618
+records carry a cover URL and 31,455 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -1205,10 +1205,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:14404-14455`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:14491-14542`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:23835-23972`.
+`src/data/catalog.json:23943-24080`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -4645,6 +4645,39 @@ its first issue in 2027, and the Ultimate Universe stays out by the owner's choi
 Each list is compared with the whole existing library, and the owner decides how overlapping lists
 relate. Comic image bytes and narrative prose are excluded, availability stays unknown, and existing
 saved data is unchanged.
+
+## Modern Timeline lead-ups to Infinity and Secret Wars
+
+The owner asked on 2026-12-12 for reading that builds up to the Modern Timeline's major events,
+naming Hickman's Avengers before Infinity and Time Runs Out before Secret Wars. Both lists follow the
+curated reading-order route and take their issue order from
+[Comic Book Herald's Secret Wars guide, section VI](https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/secret-wars-reading-order/#secretwars6),
+retrieved on 2026-12-12. Comic Book Herald's own Infinity guide also tells readers to read the earlier
+Avengers and New Avengers issues before that event. The list titles and descriptions are provisional
+until the owner approves them.
+
+Section VI holds 86 issue-bearing entries, numbered here in its order. Each list's checklist keeps the
+section's number for every comic it publishes, so nothing is renumbered.
+
+| Positions | Entries | Where they are read |
+|---|---|---|
+| 1 to 20 | New Avengers (2013) #1 to #7 and Avengers (2012) #1 to #13 | [Avengers by Jonathan Hickman: Before Infinity](../src/data/orders/avengers-before-infinity.md), 20 comics |
+| 21 to 41 | Avengers (2012) #14 to #23, Infinity (2013) #1 to #6, New Avengers (2013) #8 to #12 | the existing Infinity list, which already reads all 21 |
+| 42 to 59 | Avengers (2012) #24 to #28, New Avengers (2013) #14 to #23, New Avengers Annual #1, Captain America #21 and #22 | not yet on the timeline; proposed as a later lead-up |
+| 60 to 86 | Avengers World (2014) #17 to #21, Avengers (2012) #34.1 to #44, New Avengers (2013) #24 to #33 | [Avengers: Time Runs Out](../src/data/orders/avengers-time-runs-out.md), 27 comics |
+
+Section VI also points to other guides without listing their comics, for Original Sin, which already
+reads Avengers (2012) #29 to #34 on the timeline, for AXIS, and for the Ultimate Universe background it
+suggests before Avengers #41. Those pointers are not rows of either list. New Avengers (2013) #13 is
+not in section VI's order; the Infinity list reads it.
+
+Each list is placed directly before its event, in that event's year, the way Dark Reign sits before
+Siege, and neither repeats a comic another Modern Timeline list reads. All 47 comics resolved exactly
+by issue id against [the metadata provider](https://marvel.emreparker.com/v1), retrieved on
+2026-12-12, so there are no gaps. All 20 comics of the first list and 22 of the second were already in
+the Complete Hickman Saga to Secret Wars list, which stays off the timeline unchanged; the five
+Avengers World issues were already in a Shang-Chi guide. Comic image bytes and source commentary are
+excluded, availability stays unknown, and existing saved data is unchanged.
 
 ## Owner-selected Critic's Picks additions
 

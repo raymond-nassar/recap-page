@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:16:18.419Z",
+  "generatedAt": "2026-12-13T03:04:10.068Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -297,6 +297,7 @@
         "Jonathan Hickman"
       ],
       "contains": [
+        "avengers-before-infinity",
         "fantastic-four-hickman",
         "new-avengers-2013-by-jonathan-hickman"
       ],
@@ -606,6 +607,59 @@
       "updatedAt": "2026-08-22T05:06:19.789Z"
     },
     {
+      "id": "avengers-before-infinity",
+      "file": "avengers_before_infinity.json",
+      "name": "Avengers by Jonathan Hickman: Before Infinity",
+      "description": "The Avengers grow into a team big enough to guard the whole world, while a secret group of heroes tries to stop other universes from crashing into ours. Read this first to get the most out of Infinity.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "count": 20,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Avengers",
+        "New Avengers",
+        "Illuminati",
+        "Captain America",
+        "Iron Man",
+        "Black Panther"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Avengers",
+        "New Avengers",
+        "Illuminati",
+        "Incursions",
+        "Infinity",
+        "Marvel NOW!"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2013,
+      "coverIssueId": 43528,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/00/51646f8d43394",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/secret-wars-reading-order/#secretwars6",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Secret Wars guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-13T03:04:09.150Z"
+    },
+    {
       "id": "infinity",
       "file": "infinity.json",
       "name": "Infinity",
@@ -782,6 +836,60 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-22T05:06:19.792Z"
+    },
+    {
+      "id": "avengers-time-runs-out",
+      "file": "avengers_time_runs_out.json",
+      "name": "Avengers: Time Runs Out",
+      "description": "Eight months later, the last worlds are colliding and the heroes have turned on each other. Jonathan Hickman's Avengers and New Avengers end here, leading straight into Secret Wars.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "war"
+      ],
+      "tones": [
+        "epic",
+        "dark"
+      ],
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "count": 27,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Avengers",
+        "New Avengers",
+        "Illuminati",
+        "Doctor Doom",
+        "Captain America",
+        "Iron Man"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Time Runs Out",
+        "Avengers",
+        "New Avengers",
+        "Avengers World",
+        "Incursions",
+        "Secret Wars"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2015,
+      "coverIssueId": 48389,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/5410aed23a94b",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/secret-wars-reading-order/#secretwars6",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Secret Wars guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-13T03:04:10.068Z"
     },
     {
       "id": "secret-wars-2015-event-tie-ins",

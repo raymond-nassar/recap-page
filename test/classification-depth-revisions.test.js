@@ -108,7 +108,8 @@ test('historical review reconstruction preserves other changes and current appro
     'ultimate-comics-spider-man-by-brian-michael-bendis', 'ultimate-spider-man-by-brian-michael-bendis',
     'age-of-apocalypse-selected-stories', 'captain-america-by-ed-brubaker',
     'thor-by-walt-simonson', 'new-avengers-2013-by-jonathan-hickman', 'silver-surfer-by-dan-slott',
-    'hawkeye-by-matt-fraction', 'new-x-men-by-grant-morrison', 'daredevil-by-brian-michael-bendis'];
+    'hawkeye-by-matt-fraction', 'new-x-men-by-grant-morrison', 'daredevil-by-brian-michael-bendis',
+    'avengers-before-infinity', 'avengers-time-runs-out'];
   const snapshot = await loadLibrarySnapshot();
   const library = {
     ...snapshot,

@@ -107,6 +107,41 @@ test('Siege keeps the full approved Avengers and Thunderbolts reading in the cat
   assert.deepEqual(vector.slice(utopiaAt, utopiaAt + 6), [27513, 26966, 24812, 26967, 24813, 27512]);
 });
 
+test('Hickman Avengers lead-ups sit just before Infinity and Secret Wars and repeat no timeline comic', () => {
+  const selected = modernTimelineLists(catalog.lists);
+  const at = (id) => selected.findIndex((item) => item.id === id);
+  const items = (id) => JSON.parse(readFileSync(join(ROOT, 'src', 'data',
+    catalog.lists.find((item) => item.id === id).file), 'utf8')).items;
+  const label = (item) => item.title.replace(/^(New )?Avengers (World )?\((2012|2013|2014)\) #/,
+    (_, isNew, world) => (isNew ? 'NA' : world ? 'AW' : 'A'));
+  const range = (prefix, first, last) => Array.from({ length: last - first + 1 }, (_, i) => `${prefix}${first + i}`);
+  // Comic Book Herald's Secret Wars guide, section VI, retrieved 2026-12-12. Avengers #14 to #17
+  // follow at positions 21 to 24 and are left to the Infinity list, which already reads them.
+  const before = [...range('NA', 1, 3), ...range('A', 1, 6), ...range('NA', 4, 6), ...range('A', 7, 13), 'NA7'];
+  const timeRunsOut = ['AW17', 'A34.1', 'A34.2', 'A35', 'NA24', 'AW18', 'AW19', 'A36', 'NA25', 'A37', 'NA26',
+    'A38', 'AW20', 'AW21', 'NA27', 'A39', 'NA28', 'A40', 'NA29', 'A41', 'NA30', 'A42', 'NA31', 'NA32', 'A43',
+    'NA33', 'A44'];
+  for (const [id, event, vector, firstPosition] of [
+    ['avengers-before-infinity', 'infinity', before, 1],
+    ['avengers-time-runs-out', 'secret-wars-2015-event-tie-ins', timeRunsOut, 60],
+  ]) {
+    assert.ok(at(id) >= 0, `${id} is on the timeline`);
+    assert.equal(at(event), at(id) + 1, `${id} leads straight into ${event}`);
+    assert.equal(selected[at(id)].timeline, selected[at(event)].timeline);
+    assert.deepEqual(items(id).map(label), vector, id);
+    const checklist = readFileSync(join(ROOT, 'src', 'data', 'orders', `${id}.md`), 'utf8');
+    assert.deepEqual([...checklist.matchAll(/mrt:source-occurrence=(\d+)/g)].map((match) => Number(match[1])),
+      vector.map((_, index) => firstPosition + index), `${id} keeps its section VI positions`);
+    const own = new Set(items(id).map((item) => item.issueId));
+    for (const other of selected) if (other.id !== id) {
+      assert.deepEqual(items(other.id).filter((item) => own.has(item.issueId)).map((item) => item.title), [],
+        `${id} repeats a comic ${other.id} already reads`);
+    }
+  }
+  assert.deepEqual(items('infinity').filter((item) => /^Avengers \(2012\) #1[4-7]$/.test(item.title))
+    .map((item) => item.title), range('Avengers (2012) #', 14, 17));
+});
+
 test('Dark Reign is the Siege prelude in its order without a comic Siege: Event and tie-ins reads (#1626)', () => {
   const payload = (id) => JSON.parse(readFileSync(join(ROOT, 'src', 'data',
     catalog.lists.find((item) => item.id === id).file), 'utf8')).items.map((item) => item.issueId);

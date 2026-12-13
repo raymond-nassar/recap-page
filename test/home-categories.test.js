@@ -147,8 +147,9 @@ test('the current gateway offers four Explore modes, MCU Prep among them, and fo
   // and Siege lists add three dated lists (#1626), and each of the owner's Modern Timeline additions
   // adds one more (#1685 to #1708). Two dated Comic Book Herald best-of pages add two more, and the six
   // owner-selected Critic's Picks runs from #1760 add six. The 5.3.0 batch adds six dated events and
-  // seven dated guides; its creator runs and Age of Apocalypse selections are undated.
-  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 283 + installmentStorylineIds.length);
+  // seven dated guides; its creator runs and Age of Apocalypse selections are undated. The two Hickman
+  // Avengers lead-ups to Infinity and Secret Wars add two more.
+  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 285 + installmentStorylineIds.length);
   assert.equal(categories.find(({ key }) => key === 'marvel-on-screen').count, currentReadingCensus.mcu);
   assert.equal(categories.find(({ key }) => key === 'young-readers').count, 15);
 });

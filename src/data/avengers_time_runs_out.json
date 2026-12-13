@@ -1,0 +1,753 @@
+{
+  "id": "avengers-time-runs-out",
+  "name": "Avengers: Time Runs Out",
+  "description": "Eight months later, the last worlds are colliding and the heroes have turned on each other. Jonathan Hickman's Avengers and New Avengers end here, leading straight into Secret Wars.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/secret-wars-reading-order/#secretwars6",
+  "sourceOrigin": "Project-curated selection from Comic Book Herald's Secret Wars guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-13T03:04:10.068Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 27,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 51445,
+      "title": "Avengers World (2014) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/51445/avengers_world_2014_17",
+      "seriesId": 18398,
+      "seriesName": "Avengers World (2014 - 2015)",
+      "onSale": "2015-02-18T00:00:00+0000",
+      "mu": "2015-08-17T00:00:00+0000",
+      "digitalId": 36718,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/54d4f238241e4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeff Dekal",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Barbiere",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50951,
+      "title": "Avengers (2012) #34.1",
+      "number": "34.1",
+      "url": "https://www.marvel.com/comics/issue/50951/avengers_2012_34.1",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-09-10T00:00:00+0000",
+      "mu": "2015-03-09T00:00:00+0000",
+      "digitalId": 34832,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/5407727c64fb5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51410,
+      "title": "Avengers (2012) #34.2",
+      "number": "34.2",
+      "url": "https://www.marvel.com/comics/issue/51410/avengers_2012_34.2",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-09-15T00:00:00+0000",
+      "mu": "2015-07-13T00:00:00+0000",
+      "digitalId": 36297,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/54aafc92a4536",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Bengal",
+          "role": "penciler"
+        },
+        {
+          "name": "Sam Humphries",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48389,
+      "title": "Avengers (2012) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/48389/avengers_2012_35",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-09-17T00:00:00+0000",
+      "mu": "2015-03-16T00:00:00+0000",
+      "digitalId": 34774,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/5410aed23a94b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50096,
+      "title": "New Avengers (2013) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/50096/new_avengers_2013_24",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2014-09-24T00:00:00+0000",
+      "mu": "2015-03-30T00:00:00+0000",
+      "digitalId": 34842,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/50/54174364c0258",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gabriele Dell'otto",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51446,
+      "title": "Avengers World (2014) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/51446/avengers_world_2014_18",
+      "seriesId": 18398,
+      "seriesName": "Avengers World (2014 - 2015)",
+      "onSale": "2015-03-04T00:00:00+0000",
+      "mu": "2015-09-07T00:00:00+0000",
+      "digitalId": 36845,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/54f0a75656fd5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeff Dekal",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Barbiere",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51447,
+      "title": "Avengers World (2014) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/51447/avengers_world_2014_19",
+      "seriesId": 18398,
+      "seriesName": "Avengers World (2014 - 2015)",
+      "onSale": "2015-04-08T00:00:00+0000",
+      "mu": "2015-10-05T00:00:00+0000",
+      "digitalId": 37340,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/551ac205e9c9f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sanford Greene",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Barbiere",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48390,
+      "title": "Avengers (2012) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/48390/avengers_2012_36",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-10-08T00:00:00+0000",
+      "mu": "2015-04-06T00:00:00+0000",
+      "digitalId": 34882,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/20/54299756a3c92",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50973,
+      "title": "New Avengers (2013) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/50973/new_avengers_2013_25",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2014-10-15T00:00:00+0000",
+      "mu": "2015-04-20T00:00:00+0000",
+      "digitalId": 34977,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/543431ed1b3ae",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48391,
+      "title": "Avengers (2012) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/48391/avengers_2012_37",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-10-22T00:00:00+0000",
+      "mu": "2015-04-20T00:00:00+0000",
+      "digitalId": 34894,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/54383a52ce8a5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jamie Mckelvie",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52257,
+      "title": "New Avengers (2013) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/52257/new_avengers_2013_26",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2014-11-19T00:00:00+0000",
+      "mu": "2015-05-18T00:00:00+0000",
+      "digitalId": 35410,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5464fca1a9672",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48392,
+      "title": "Avengers (2012) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/48392/avengers_2012_38",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-11-19T00:00:00+0000",
+      "mu": "2015-05-11T00:00:00+0000",
+      "digitalId": 35385,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/54622b38a92d0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brandon Peterson",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51448,
+      "title": "Avengers World (2014) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/51448/avengers_world_2014_20",
+      "seriesId": 18398,
+      "seriesName": "Avengers World (2014 - 2015)",
+      "onSale": "2015-04-22T00:00:00+0000",
+      "mu": "2015-10-19T00:00:00+0000",
+      "digitalId": 37696,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/552ff5e441ae2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sanford Greene",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Barbiere",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51449,
+      "title": "Avengers World (2014) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/51449/avengers_world_2014_21",
+      "seriesId": 18398,
+      "seriesName": "Avengers World (2014 - 2015)",
+      "onSale": "2015-05-20T00:00:00+0000",
+      "mu": "2015-11-16T00:00:00+0000",
+      "digitalId": 38474,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5554d27ad86ef",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeff Dekal",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Barbiere",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52259,
+      "title": "New Avengers (2013) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/52259/new_avengers_2013_27",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2014-11-26T00:00:00+0000",
+      "mu": "2015-05-25T00:00:00+0000",
+      "digitalId": 35455,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/546bbcfa7f23f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48393,
+      "title": "Avengers (2012) #39",
+      "number": "39",
+      "url": "https://www.marvel.com/comics/issue/48393/avengers_2012_39",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-12-10T00:00:00+0000",
+      "mu": "2015-06-08T00:00:00+0000",
+      "digitalId": 35747,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/03/54822674178ac",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51172,
+      "title": "New Avengers (2013) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/51172/new_avengers_2013_28",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2014-12-24T00:00:00+0000",
+      "mu": "2015-06-29T00:00:00+0000",
+      "digitalId": 35866,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/670687d0b0cf5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48394,
+      "title": "Avengers (2012) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/48394/avengers_2012_40",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2015-01-14T00:00:00+0000",
+      "mu": "2015-07-06T00:00:00+0000",
+      "digitalId": 35749,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/54abfb471a37e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52261,
+      "title": "New Avengers (2013) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/52261/new_avengers_2013_29",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2015-01-28T00:00:00+0000",
+      "mu": "2015-07-27T00:00:00+0000",
+      "digitalId": 36387,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/54b97dc11bea5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gabriele Dell'otto",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48395,
+      "title": "Avengers (2012) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/48395/avengers_2012_41",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2015-02-04T00:00:00+0000",
+      "mu": "2015-08-03T00:00:00+0000",
+      "digitalId": 35750,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/54c147ab537ab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52263,
+      "title": "New Avengers (2013) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/52263/new_avengers_2013_30",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2015-02-25T00:00:00+0000",
+      "mu": "2015-08-17T00:00:00+0000",
+      "digitalId": 36685,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/54e6090362ff0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48396,
+      "title": "Avengers (2012) #42",
+      "number": "42",
+      "url": "https://www.marvel.com/comics/issue/48396/avengers_2012_42",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2015-03-04T00:00:00+0000",
+      "mu": "2015-09-07T00:00:00+0000",
+      "digitalId": 36844,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/54ece6c21db84",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Kolins",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52265,
+      "title": "New Avengers (2013) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/52265/new_avengers_2013_31",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2015-03-11T00:00:00+0000",
+      "mu": "2015-09-14T00:00:00+0000",
+      "digitalId": 36916,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/54fdaec70d4e9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "In-Hyuk Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52266,
+      "title": "New Avengers (2013) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/52266/new_avengers_2013_32",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2015-03-25T00:00:00+0000",
+      "mu": "2015-09-28T00:00:00+0000",
+      "digitalId": 36988,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5506fe05e43f2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gabriele Dell'otto",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48397,
+      "title": "Avengers (2012) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/48397/avengers_2012_43",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2015-04-01T00:00:00+0000",
+      "mu": "2015-09-21T00:00:00+0000",
+      "digitalId": 36942,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/03/55119c23c6219",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52267,
+      "title": "New Avengers (2013) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/52267/new_avengers_2013_33",
+      "seriesId": 16451,
+      "seriesName": "New Avengers (2013 - 2015)",
+      "onSale": "2015-04-29T00:00:00+0000",
+      "mu": "2015-10-26T00:00:00+0000",
+      "digitalId": 37706,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/552e8ee78b219",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Dustin Weaver",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48398,
+      "title": "Avengers (2012) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/48398/avengers_2012_44",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2015-04-29T00:00:00+0000",
+      "mu": "2015-10-26T00:00:00+0000",
+      "digitalId": 37778,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/553e4ecf080cb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Dustin Weaver",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

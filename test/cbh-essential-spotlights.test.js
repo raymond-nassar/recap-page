@@ -29,7 +29,8 @@ const laterCuratedAdditions = ['x-men-red-2022', 'doom-2024', 'fantastic-four-by
   'ultimate-comics-spider-man-by-brian-michael-bendis', 'ultimate-spider-man-by-brian-michael-bendis',
   'age-of-apocalypse-selected-stories', 'captain-america-by-ed-brubaker', 'thor-by-walt-simonson',
   'new-avengers-2013-by-jonathan-hickman', 'silver-surfer-by-dan-slott', 'hawkeye-by-matt-fraction',
-  'new-x-men-by-grant-morrison', 'daredevil-by-brian-michael-bendis'];
+  'new-x-men-by-grant-morrison', 'daredevil-by-brian-michael-bendis',
+  'avengers-before-infinity', 'avengers-time-runs-out'];
 const json = async (file) => JSON.parse(await readFile(new URL(`../${file}`, import.meta.url), 'utf8'));
 // This delivery predates item F, which later filled the four Wolverine gaps in place.
 const beforeF = async (file) => beforePublishedCorrectionText(file, await readFile(new URL(`../${file}`, import.meta.url), 'utf8'));
