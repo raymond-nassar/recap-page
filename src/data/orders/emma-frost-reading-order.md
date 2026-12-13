@@ -959,7 +959,7 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [X-Men (2021) #23 <!-- mrt:source-occurrence=786 -->](https://www.marvel.com/comics/issue/102233/x-men_2021_23)
 - [ ] [X-Men (2021) #24 <!-- mrt:source-occurrence=787 -->](https://www.marvel.com/comics/issue/102234/x-men_2021_24)
 ## Hellfire Gala 2023 #1
-- [ ] X-Men: Hellfire Gala (2023) #1 <!-- mrt:source-occurrence=788 -->
+- [ ] [X-Men: Hellfire Gala (2023) #1 <!-- mrt:source-occurrence=788 -->](https://www.marvel.com/comics/issue/115803/x-men_hellfire_gala_2023_1)
 ## Invincible Iron Man #1 to #13
 - [ ] [Invincible Iron Man (2022) #1 <!-- mrt:source-occurrence=789 -->](https://www.marvel.com/comics/issue/101529/invincible_iron_man_2022_1)
 - [ ] [Invincible Iron Man (2022) #2 <!-- mrt:source-occurrence=790 -->](https://www.marvel.com/comics/issue/101530/invincible_iron_man_2022_2)

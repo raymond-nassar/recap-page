@@ -5,20 +5,12 @@
   "source": "https://www.comicbookherald.com/hope-summers-reading-order/",
   "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
   "sourceLicense": null,
-  "generatedAt": "2026-09-29T01:17:10.187Z",
+  "generatedAt": "2026-12-13T20:25:32.028Z",
   "apiBase": "https://marvel.emreparker.com/v1",
   "count": 261,
   "collections": 54,
-  "placeholders": 6,
+  "placeholders": 5,
   "unresolved": [
-    {
-      "title": "X-Men: Hellfire Gala (2023) #1",
-      "url": null,
-      "read": false,
-      "index": 237,
-      "section": "X-Men: Hellfire Gala 2023 #1, Free Comic Book Day 2023: Avengers/X-Men #1, X-Men Unlimited Infinity Comic (2021) #100-105, Iron Man (2022) #8",
-      "sourceKey": "241"
-    },
     {
       "title": "X-Men Unlimited Infinity Comic (2021) #101",
       "url": null,
@@ -7552,20 +7544,67 @@
       "collectedIn": "X-Men Red (2022) #6-10"
     },
     {
-      "issueId": -447689596,
+      "issueId": 115803,
       "title": "X-Men: Hellfire Gala (2023) #1",
       "number": "1",
-      "url": null,
-      "seriesId": null,
-      "seriesName": null,
-      "onSale": null,
-      "mu": null,
-      "digitalId": null,
-      "cover": null,
+      "url": "https://www.marvel.com/comics/issue/115803/x-men_hellfire_gala_2023_1",
+      "seriesId": 36857,
+      "seriesName": "X-Men: Hellfire Gala (2023)",
+      "onSale": "2023-07-26T00:00:00+0000",
+      "mu": "2023-10-30T00:00:00+0000",
+      "digitalId": 64741,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/652ecad0e9d64",
+        "ext": "jpg"
+      },
       "description": null,
-      "pageCount": null,
-      "creators": [],
-      "placeholder": true,
+      "pageCount": 80,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Javier Pina",
+          "role": "penciler"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Luciano Vecchio",
+          "role": "penciler"
+        },
+        {
+          "name": "Matteo Lolli",
+          "role": "penciler"
+        },
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Phil Noto",
+          "role": "penciler"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ],
       "collectedIn": "X-Men: Hellfire Gala 2023 #1, Free Comic Book Day 2023: Avengers/X-Men #1, X-Men Unlimited Infinity Comic (2021) #100-105, Iron Man (2022) #8"
     },
     {

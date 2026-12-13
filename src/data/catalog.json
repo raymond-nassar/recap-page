@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:00:12.807Z",
+  "generatedAt": "2026-12-13T20:25:32.028Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -6440,7 +6440,7 @@
         "marvel-knights-to-planet-x-42"
       ],
       "count": 793,
-      "placeholderCount": 2,
+      "placeholderCount": 1,
       "emptyRecordCount": 0,
       "collections": 165,
       "characters": [
@@ -6472,7 +6472,7 @@
       "source": "https://www.comicbookherald.com/emma-frost-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-09-16T16:03:06.010Z"
+      "updatedAt": "2026-12-13T20:25:32.028Z"
     },
     {
       "id": "doctor-octopus-otto-octavius-reading-order",
@@ -9839,7 +9839,7 @@
         "messiah-complex"
       ],
       "count": 261,
-      "placeholderCount": 6,
+      "placeholderCount": 5,
       "emptyRecordCount": 0,
       "collections": 54,
       "characters": [
@@ -9875,7 +9875,7 @@
       "source": "https://www.comicbookherald.com/hope-summers-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-09-29T01:17:10.187Z"
+      "updatedAt": "2026-12-13T20:25:32.028Z"
     },
     {
       "id": "question-of-the-week-do-you-have-a-hulk-reading-order",

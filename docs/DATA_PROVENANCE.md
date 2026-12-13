@@ -421,13 +421,13 @@ There are 502 pinned reading-order payloads under
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
 discovery but stay readable for saved lists and offline copies. The 498 active files hold
-41,345 issue records covering 21,953 distinct tracked identities. The visible files hold 39,955 of those records;
+41,345 issue records covering 21,951 distinct tracked identities. The visible files hold 39,955 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 498 active payloads, 34,044
-records carry a cover URL and 31,881 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 498 active payloads, 34,046
+records carry a cover URL and 31,883 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -438,10 +438,10 @@ The key is `null` on every record, the vendoring script no longer writes it, and
 A further 41, 7,193 characters, were removed from the design mockups described below, which a
 first pass missed because it looked only at the files the catalog names.
 
-Of the visible records, 1,096 are unopenable placeholders for unresolved source positions and 317
+Of the visible records, 1,079 are unopenable placeholders for unresolved source positions and 317
 non-placeholder records lack optional provider metadata. Sparse records include upstream refusals,
 service-only viewer links and exact issue identities with absent optional fields but no recorded
-refusal. Those 1,413 gap positions affect 54 catalog entries: twenty-nine carry placeholders,
+refusal. Those 1,396 gap positions affect 52 catalog entries: twenty-seven carry placeholders,
 thirty-four carry empty records, and nine carry both kinds.
 One legacy item retains a placeholder flag alongside real identity and launch
 metadata, so it belongs to neither gap category. Placeholder
@@ -1674,8 +1674,8 @@ The [Emma Frost guide](https://www.comicbookherald.com/emma-frost-reading-order/
 The first cut explicitly identifies Emma's appearances; the broader collection contents remain
 evidence rather than a second reading sequence.
 
-The selected sequence preserves 802 whole-issue occurrences: 791 exact originals, two open
-metadata gaps and nine backward repeats. Its 793 canonical entries honor eleven explicit
+The selected sequence preserves 802 whole-issue occurrences: 792 exact originals, one open
+metadata gap and nine backward repeats. Its 793 canonical entries honor eleven explicit
 before, after, between or deferred-reading placements. The named original one-shots resolve
 from exact original-issue evidence, not a series-wide expansion. Generation X Ashcan Edition
 remains an unnumbered exclusion, and material from Generation X Collector's Preview is not
@@ -1690,21 +1690,25 @@ uses original issues rather than the supplied collection link. The Secret Empire
 pins Uncanny X-Men 15.Inh to issue 48673, whose metadata number is 15; no generic suffix removal
 is performed. Source labels and every correction remain in the ledger.
 
-[Issue #529](https://github.com/raymond-nassar/recap-page/issues/529) tracks Generation X Annual
-(1998) #1 and the ambiguous X-Men: Hellfire Gala (2023) #1 identity. The annual is absent from
-successful exact-year and broad-title searches; the Gala has two same-title, same-number
-provider candidates, and the source's Amazon link does not distinguish them. Neither is replaced
-by a neighboring year, a lower ID, or an availability
-assumption. Both remain visible negative-ID placeholders, and the guide is labeled `partial`
-and `other`.
+[Issue #529](https://github.com/raymond-nassar/recap-page/issues/529) retains Generation X Annual
+(1998) #1 as the remaining visible placeholder after successful exact-year and broad-title
+searches found no exact record. The owner selected the standard X-Men: Hellfire Gala (2023) #1
+for source position 788 in the
+[recorded decision](https://github.com/raymond-nassar/recap-page/issues/529#issuecomment-7679683415).
+Provider record 115803 replaces that slot alone, not the vertical Infinity edition 106802.
+The packet records the old gap and its exact transition; the original source ledger stays
+unchanged. The guide remains `partial` and `other`.
 
-The full source-library report covers 183 other orders: 69 partial relationships, two existing
-subsets and 112 without shared issues. All source-required shared comics remain. Metadata
-hydration reconstructs 417 pinned payloads and uses 374 fresh provider issue responses. Fifteen
+The original source-library report covered 183 other orders: 69 partial relationships, two existing
+subsets and 112 without shared issues. The prepared correction report covers 386 current source
+orders: 113 partial relationships, two existing subsets and 271 without shared issues.
+Its renewed relationship authority remains a delivery gate. All source-required shared comics
+remain. Original metadata hydration reconstructed 417 pinned payloads and used 374 fresh provider
+issue responses; the correction reuses the genuine 115803 receipt recorded for Krakoa. Fifteen
 sparse pinned records regain titles and series names from separately pinned exact mapping
 facts, and one regains its issue-zero number. Reused files and supplemental fields have explicit
 hash provenance; reconstructed records are not fresh HTTP responses. No synopsis prose,
-artwork bytes, runtime dependency, origin or saved-state change is introduced.
+artwork bytes, runtime dependency, origin or saved-state format change is introduced.
 
 Emma's source-file fingerprints normalize CRLF to LF before hashing UTF-8 text so Windows
 and Linux verify the same committed content. The originally observed checkout-byte hashes
@@ -1808,7 +1812,7 @@ no editorial synopsis, comic image bytes, runtime dependency or saved-state form
 
 The [Hope Summers guide](https://www.comicbookherald.com/hope-summers-reading-order/) was
 retrieved on 2026-09-28. Its five selected sections contain 264 source positions and 261 canonical
-comic identities: 255 exact originals, six open metadata gaps and three backward repeats. The
+comic identities: 256 exact originals, five open metadata gaps and three backward repeats. The
 published Reading List contains the 261 canonical entries once each. The repeat ledger retains
 Cable (2008) #21, X-Men: Regenesis (2011) #1 and X-Men: The Onslaught Revelation (2021) #1 at
 their later source positions without duplicating any runtime row.
@@ -1820,18 +1824,29 @@ and Uncanny X-Force interleave. Jean Grey #1-6 remains the complete selected col
 does not infer an issue from the unnumbered 2022 Hellfire Gala collection pointer, and it does not
 fill Marauders #6 or Immortal X-Men #6.
 
-The six visible placeholders preserve X-Men: Hellfire Gala (2023) #1 and X-Men Unlimited Infinity
-Comic (2021) #101-105 at their exact source positions. The first remains ambiguous between two
-provider records, while a complete 47-record response for its Infinity Comic series contains only
-#100 among #100-105. No lower provider ID or adjacent issue was substituted. [Issue #563](https://github.com/raymond-nassar/recap-page/issues/563)
-is assigned to `raymond-nassar` and records the exact failed lookups. [Issue #562](https://github.com/raymond-nassar/recap-page/issues/562)
-records the guide scope and approvals.
+The five visible placeholders preserve X-Men Unlimited Infinity Comic (2021) #101-105 at their
+exact source positions. A complete 47-record response for its series contains only #100 among
+#100-105. No adjacent issue was substituted.
+[Issue #563](https://github.com/raymond-nassar/recap-page/issues/563) retains those failed lookups.
+Its [owner decision](https://github.com/raymond-nassar/recap-page/issues/563#issuecomment-7679683854)
+selects the standard X-Men: Hellfire Gala (2023) #1, provider 115803, for source position 241.
+Only that placeholder changes; the original source ledger and every other comic stay unchanged.
+[Issue #562](https://github.com/raymond-nassar/recap-page/issues/562) records the guide scope and approvals.
 
-The complete-library report compares all 188 other source orders. Seventeen partial relationships
+The original complete-library report compared all 188 other source orders. Seventeen partial relationships
 and two intentional existing subsets preserve every shared source-required comic; 169 comparisons
 have no shared issue. Nebula adds one verified none relationship and every earlier non-none
-shared-ID set is unchanged. The card is `partial` and `other`, credits and links Comic Book Herald,
-and introduces no source narrative, comic image bytes, runtime dependency or saved-state change.
+shared-ID set was unchanged. The prepared correction report covers 386 current source orders:
+35 partial relationships, two existing subsets and 349 with no shared issue. It binds Emma's
+corrected mapping as a peer; both directions share 104 comics. Its renewed relationship authority
+remains a delivery gate. The card stays `partial` and `other` and credits Comic Book Herald.
+
+Both Gala corrections use the existing saved-identity reconciliation table. One unambiguous
+saved placeholder moves to 115803 with its read state, notes, rating, availability override,
+deferred flag and collection label. Renaming a list does not change that identity. A copied or
+custom list holding the old key, conflicting destination data, or both legacy keys carrying saved
+data holds the correction instead of merging distinct saved records. A later import cannot
+bypass that hold. Repeated reconciliation is a no-op; no new prompt or saved-state format is added.
 
 ## Marvel Zombies source boundary
 
@@ -4833,8 +4848,10 @@ until the owner resolved them in [#1821](https://github.com/raymond-nassar/recap
 2026-12-13. Position 22 is the standard X-Men: Hellfire Gala (2023) #1, provider record 115803, which
 the owner chose over its vertical Infinity Comics edition, 106802. Position 21 is the Last Rites
 Infinity Comic, an owner-confirmed comic whose details come from the owner-approved external
-supplement described earlier. The choice covers this list only; the Hope Summers guide's placeholder
-for the same Gala stays with [#563](https://github.com/raymond-nassar/recap-page/issues/563). Dark Web follows the page's road in
+supplement described earlier. Separate owner decisions also select the standard comic for Emma
+Frost and Hope Summers, as recorded in their source-boundary sections above. Their remaining
+gaps stay with [#529](https://github.com/raymond-nassar/recap-page/issues/529) and
+[#563](https://github.com/raymond-nassar/recap-page/issues/563). Dark Web follows the page's road in
 the order it reads, so its positions are not ascending, and leaves out the four Amazing Spider-Man
 (2018) .BEY specials. Blood Hunt names its page's road section, and five of its 32 comics, Doctor Strange (2023) #11 to #14 and Avengers (2023)
 #13, come from the same

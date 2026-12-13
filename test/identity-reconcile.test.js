@@ -175,6 +175,94 @@ test('the bundled aliases move solitary FCBD or Runaways progress and hold both 
 const itemF = identityCorrections.filter(({ evidence }) => evidence?.publishedCorrectionPlanDigest);
 const POWER_PACK_27 = 'power-pack-1984-27';
 
+const galaSlots = [
+  ['emma-frost-reading-order', -161133952],
+  ['hope-summers-reading-order', -447689596],
+];
+const GALA = 115803;
+const GALA_TITLE = 'X-Men: Hellfire Gala (2023) #1';
+
+function oldGalaLibrary(slots = galaSlots.slice(0, 1)) {
+  const state = createEmptyState();
+  for (const [catalogId, from] of slots) {
+    state.lists[catalogId] = list('My renamed list', catalogId, [101, from, 102], {
+      collectedIn: { [from]: 'A saved book label' }, deferredIssueIds: [from],
+    });
+    state.listOrder.push(catalogId);
+    state.issues[from] = issue(from, GALA_TITLE);
+    state.read[from] = 1700000000123;
+    state.notes[from] = 'Keep this note';
+    state.ratings[from] = 4;
+    state.overrides[from] = 'unavailable';
+  }
+  state.issues[101] = issue(101, 'Before');
+  state.issues[102] = issue(102, 'After');
+  return state;
+}
+
+test('Gala corrections preserve a renamed guide and saved progress, and apply only once', () => {
+  assert.equal(validateIdentityCorrections(identityCorrections).ok, true);
+  for (const slot of galaSlots) {
+    const [catalogId, from] = slot;
+    const before = oldGalaLibrary([slot]);
+    const original = JSON.stringify(before);
+    const after = reconcileIdentities(before);
+    assert.deepEqual(after.lists[catalogId].itemIds, [101, GALA, 102]);
+    assert.equal(after.lists[catalogId].name, 'My renamed list');
+    assert.deepEqual(after.lists[catalogId].deferredIssueIds, [GALA]);
+    assert.equal(after.lists[catalogId].collectedIn[GALA], 'A saved book label');
+    for (const field of ['read', 'notes', 'ratings', 'overrides']) {
+      assert.equal(after[field][GALA], before[field][from]);
+      assert.equal(after[field][from], undefined);
+    }
+    assert.equal(JSON.stringify(before), original);
+    assert.equal(reconcileIdentities(after), after);
+    const removed = oldGalaLibrary([slot]);
+    removed.lists[catalogId].itemIds = [101, 102];
+    assert.equal(reconcileIdentities(removed), removed, 'a removed placeholder is not re-added');
+    const current = oldGalaLibrary([slot]);
+    current.lists[catalogId].itemIds = [101, GALA, 102];
+    current.issues[GALA] = issue(GALA, GALA_TITLE);
+    assert.equal(reconcileIdentities(current), current, 'an already-corrected list is not rewritten');
+  }
+});
+
+test('Gala corrections hold two saved legacy keys and conflicting destination data unchanged', () => {
+  const both = oldGalaLibrary(galaSlots);
+  assert.equal(reconcileIdentities(both), both, 'even equal old values do not authorize a many-to-one merge');
+  const shell = createList(both, { id: 'later', name: 'Later guide' });
+  const imported = addIssuesToList(shell, 'later', [{ issueId: GALA, title: GALA_TITLE }]).state;
+  const refused = guardIdentityImport(both, imported);
+  assert.equal(refused.conflict, true);
+  assert.equal(refused.state, both);
+  assert.equal(refused.state.lists.later, undefined);
+  const conflict = oldGalaLibrary();
+  conflict.issues[GALA] = issue(GALA, GALA_TITLE);
+  conflict.notes[GALA] = 'A different note already saved for this comic';
+  assert.equal(reconcileIdentities(conflict), conflict);
+});
+
+test('Gala corrections protect copied lists and reuse progress on a later corrected import', () => {
+  for (const slot of galaSlots) {
+    const [catalogId, from] = slot;
+    const original = oldGalaLibrary([slot]);
+    const { state: copy, listId } = duplicateList(original, catalogId);
+    assert.equal(copy.lists[listId].catalogId, null);
+    assert.equal(reconcileIdentities(copy), copy);
+    const shell = createList(copy, { id: 'later', name: 'Later guide' });
+    const imported = addIssuesToList(shell, 'later', [{ issueId: GALA, title: GALA_TITLE }]).state;
+    assert.equal(guardIdentityImport(copy, imported).state, copy);
+    const after = reconcileIdentities(original);
+    const nextShell = createList(after, { id: 'later', name: 'Later guide' });
+    const next = addIssuesToList(nextShell, 'later', [{ issueId: GALA, title: GALA_TITLE }]).state;
+    const joined = guardIdentityImport(after, next);
+    assert.equal(joined.conflict, false);
+    assert.deepEqual(joined.state.lists.later.itemIds, [GALA]);
+    assert.equal(joined.state.notes[GALA], original.notes[from]);
+    assert.equal(joined.state.read[GALA], original.read[from]);
+  }
+});
+
 function itemFLibrary(holdings) {
   const lists = Object.create(null);
   const issues = {};

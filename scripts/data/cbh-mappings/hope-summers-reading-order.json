@@ -1,7 +1,7 @@
 {
   "id": "hope-summers-reading-order",
   "inventoryId": "hope-summers-reading-order",
-  "packetDigest": "0ce05e300bc95d08ccce057b563fb212cbb002c0bed7f24f4a5ba5d8bcb5701d",
+  "packetDigest": "cb4b564fa158e3ac35ea26a9f2cf8990df38df05fa12d1d1983fda505763d186",
   "sourceUrl": "https://www.comicbookherald.com/hope-summers-reading-order/",
   "sourceRetrievedAt": "2026-09-28",
   "sourceContentSha256": "774aa4b8c8f13a20d48718546da359d3d6fabbd17cc9a292fc746fafb3ba4aaa",
@@ -50,37 +50,6 @@
     }
   ],
   "sourceGaps": [
-    {
-      "sourcePosition": 241,
-      "sourceIssueReference": "X-Men: Hellfire Gala (2023) #1",
-      "sourceRangeReference": "X-Men: Hellfire Gala 2023 #1, Free Comic Book Day 2023: Avengers/X-Men #1, X-Men Unlimited Infinity Comic (2021) #100-105, Iron Man (2022) #8",
-      "sourceGroup": "Latest Additions",
-      "normalizedSeriesTitle": "X-Men: Hellfire Gala",
-      "seriesYear": 2023,
-      "issueNumber": "1",
-      "kind": "published-metadata-gap",
-      "status": "open",
-      "checkedAt": "2026-09-28",
-      "auditBasis": "Provider series 36857 returns two records for the same X-Men: Hellfire Gala (2023) #1 identity, IDs 106802 and 115803. Neither record is selected by arbitrary ID order.",
-      "evidenceSources": [
-        {
-          "kind": "guide",
-          "url": "https://www.comicbookherald.com/hope-summers-reading-order/",
-          "retrievedAt": "2026-09-28"
-        },
-        {
-          "kind": "metadata-api",
-          "url": "https://marvel.emreparker.com/v1/series/36857/issues?limit=200&offset=0",
-          "retrievedAt": "2026-09-28"
-        },
-        {
-          "kind": "tracking-issue",
-          "url": "https://github.com/raymond-nassar/recap-page/issues/563",
-          "retrievedAt": "2026-09-28"
-        }
-      ],
-      "evidenceDigest": "259cdf54736b5f93d7f9f796a438e4877eb4c024f89c8a9f521beb4317cd3d4c"
-    },
     {
       "sourcePosition": 244,
       "sourceIssueReference": "X-Men Unlimited Infinity Comic (2021) #101",
@@ -260,6 +229,51 @@
         }
       ],
       "evidenceDigest": "94fcac8020f9ce9c8e40625e7bcde8b7d0955d4e2460bbb95799deb91d301bc2"
+    }
+  ],
+  "sourceGapResolutions": [
+    {
+      "sourcePosition": 241,
+      "previousSourceIssueReference": "X-Men: Hellfire Gala (2023) #1",
+      "previousSourceRangeReference": "X-Men: Hellfire Gala 2023 #1, Free Comic Book Day 2023: Avengers/X-Men #1, X-Men Unlimited Infinity Comic (2021) #100-105, Iron Man (2022) #8",
+      "previousNormalizedSeriesTitle": "X-Men: Hellfire Gala",
+      "previousSeriesYear": 2023,
+      "previousIssueNumber": "1",
+      "resolutionKind": "exact-issue",
+      "selectedIssueId": 115803,
+      "resolvedNormalizedSeriesTitle": "X-Men: Hellfire Gala",
+      "resolvedSeriesYear": 2023,
+      "resolvedIssueNumber": "1",
+      "checkedAt": "2026-12-13",
+      "auditBasis": "On 2026-12-13 the owner chose the standard comic, provider issue 115803, for X-Men: Hellfire Gala (2023) #1 and asked for this guide's open Hellfire Gala gap to be filled with it. The retained provider detail record for issue 115803 (response body SHA-256 71ac3903e143e657a5c952bcff66fdd17b8282905f5e2fc050249638b72b0f06) is X-Men: Hellfire Gala (2023) #1 in series 36857, on sale 2023-07-26 with 80 pages, and its Marvel issue address carries the same issue id. Issue 106802 in the same series is the vertical Infinity Comics edition (response body SHA-256 406c20f77a281fa8db4671ebacabb48a257112ab16213b3d343235a473917525); its description begins \"The vertical, Infinity Comics edition of X-MEN: HELLFIRE GALA (2023) #1.\" The choice rests on the owner's decision, not on issue id order or Marvel Unlimited dates. The same source occurrence and published slot are retained.",
+      "evidenceSources": [
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/issues/106802",
+          "retrievedAt": "2026-12-13"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/issues/115803",
+          "retrievedAt": "2026-12-13"
+        },
+        {
+          "kind": "owner-identity-decision",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1821#issuecomment-7675893341",
+          "retrievedAt": "2026-12-13"
+        },
+        {
+          "kind": "owner-identity-decision",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/563#issuecomment-7679683854",
+          "retrievedAt": "2026-12-13"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/563",
+          "retrievedAt": "2026-12-13"
+        }
+      ],
+      "evidenceDigest": "0a7c3a838b2de094c087ebad74b162194239851b83d17c316082a024e113489a"
     }
   ],
   "reviewStatus": "approved",
@@ -3622,6 +3636,20 @@
       "manualSeriesSelectionApproved": false,
       "detailUrl": "https://www.marvel.com/comics/issue/102556/x-men_red_2022_10",
       "onSaleDate": "2023-01-04T00:00:00+0000"
+    },
+    {
+      "id": 115803,
+      "title": "X-Men: Hellfire Gala",
+      "issueTitle": "X-Men: Hellfire Gala (2023) #1",
+      "seriesTitle": "X-Men: Hellfire Gala",
+      "apiSeriesName": "X-Men: Hellfire Gala (2023)",
+      "seriesId": 36857,
+      "issueNumber": "1",
+      "seriesYear": 2023,
+      "manualSeriesSelection": false,
+      "manualSeriesSelectionApproved": false,
+      "detailUrl": "https://www.marvel.com/comics/issue/115803/x-men_hellfire_gala_2023_1",
+      "onSaleDate": "2023-07-26T00:00:00+0000"
     },
     {
       "id": 107204,
@@ -9566,6 +9594,30 @@
       ]
     },
     {
+      "sourcePosition": 241,
+      "sourceIssueReference": "X-Men: Hellfire Gala (2023) #1",
+      "sourceRangeReference": "X-Men: Hellfire Gala 2023 #1, Free Comic Book Day 2023: Avengers/X-Men #1, X-Men Unlimited Infinity Comic (2021) #100-105, Iron Man (2022) #8",
+      "sourceGroup": "Latest Additions",
+      "normalizedSeriesTitle": "X-Men: Hellfire Gala",
+      "seriesYear": 2023,
+      "issueNumber": "1",
+      "seriesId": 36857,
+      "candidateIssueId": 115803,
+      "manualSeriesSelectionApproved": false,
+      "resolutionStatus": "exact",
+      "candidateIssueIds": [
+        "115803"
+      ],
+      "selectedIssueId": 115803,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/115803/x-men_hellfire_gala_2023_1",
+      "resolvedIssueTitle": "X-Men: Hellfire Gala (2023) #1",
+      "note": "Marvel series 36857 (X-Men: Hellfire Gala (2023)) is the reviewed metadata series for this source reference. The owner chose the standard comic, issue 115803, on 2026-12-13; the vertical Infinity Comics edition, issue 106802, is not selected.",
+      "status": "exact",
+      "selectedIssueIds": [
+        115803
+      ]
+    },
+    {
       "sourcePosition": 242,
       "sourceIssueReference": "Free Comic Book Day 2023: Avengers/X-Men (2023) #1",
       "sourceRangeReference": "X-Men: Hellfire Gala 2023 #1, Free Comic Book Day 2023: Avengers/X-Men #1, X-Men Unlimited Infinity Comic (2021) #100-105, Iron Man (2022) #8",
@@ -9998,7 +10050,7 @@
       ]
     }
   ],
-  "mappingDigest": "c9cf178d67818e33418c38bf1e72bf281118801f2657ca55e1fac6dc568dea93",
+  "mappingDigest": "57582e3a5fa8176258aa7ef767ce75dd2c1b0b38e82e79dd03f921b1da938ed0",
   "packetReview": "GPT-6 Astra coordinator approves255 exact originals, six explicit open metadata gaps and three backward repeats across264 positions;261 canonical entries,partial/other. All188 current peers are compared:17 partial,2 existing-subset,169 none. Source-directed placements remain and ambiguous originals are not guessed. Exact recorded inputs and public scope#562 bind approval.",
   "approvedManifest": {
     "id": "hope-summers-reading-order",
