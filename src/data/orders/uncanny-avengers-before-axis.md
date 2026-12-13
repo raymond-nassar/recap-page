@@ -1,0 +1,27 @@
+# Uncanny Avengers before AXIS: Issue-by-Issue Reading Checklist
+
+Project-curated selection from [Comic Book Herald's AXIS guide](https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/axis-reading-order/), introduction, retrieved 2026-12-12, which recommends Rick Remender's Uncanny Avengers issues #1 to #23 as the prologue to the event. The guide prints no year; Uncanny Avengers (2012) is the only Uncanny Avengers series that existed before AXIS (2014). Each source-occurrence number is the issue's place in that range. Uncanny Avengers (2012) #8.5 is not inside the printed range and is not added. The separate Uncanny X-Force pointer is not part of this list. All 23 positions are published. Factual identities and selected sequence only; no source commentary or comic images copied. See [the data provenance record](../../../docs/DATA_PROVENANCE.md#modern-timeline-lead-ups-to-other-events).
+
+- [ ] [Uncanny Avengers (2012) #1 <!-- mrt:source-occurrence=1 -->](https://www.marvel.com/comics/issue/43339/uncanny_avengers_2012_1)
+- [ ] [Uncanny Avengers (2012) #2 <!-- mrt:source-occurrence=2 -->](https://www.marvel.com/comics/issue/43338/uncanny_avengers_2012_2)
+- [ ] [Uncanny Avengers (2012) #3 <!-- mrt:source-occurrence=3 -->](https://www.marvel.com/comics/issue/43337/uncanny_avengers_2012_3)
+- [ ] [Uncanny Avengers (2012) #4 <!-- mrt:source-occurrence=4 -->](https://www.marvel.com/comics/issue/43336/uncanny_avengers_2012_4)
+- [ ] [Uncanny Avengers (2012) #5 <!-- mrt:source-occurrence=5 -->](https://www.marvel.com/comics/issue/43335/uncanny_avengers_2012_5)
+- [ ] [Uncanny Avengers (2012) #6 <!-- mrt:source-occurrence=6 -->](https://www.marvel.com/comics/issue/43334/uncanny_avengers_2012_6)
+- [ ] [Uncanny Avengers (2012) #7 <!-- mrt:source-occurrence=7 -->](https://www.marvel.com/comics/issue/43333/uncanny_avengers_2012_7)
+- [ ] [Uncanny Avengers (2012) #8 <!-- mrt:source-occurrence=8 -->](https://www.marvel.com/comics/issue/43332/uncanny_avengers_2012_8)
+- [ ] [Uncanny Avengers (2012) #9 <!-- mrt:source-occurrence=9 -->](https://www.marvel.com/comics/issue/43331/uncanny_avengers_2012_9)
+- [ ] [Uncanny Avengers (2012) #10 <!-- mrt:source-occurrence=10 -->](https://www.marvel.com/comics/issue/43330/uncanny_avengers_2012_10)
+- [ ] [Uncanny Avengers (2012) #11 <!-- mrt:source-occurrence=11 -->](https://www.marvel.com/comics/issue/43329/uncanny_avengers_2012_11)
+- [ ] [Uncanny Avengers (2012) #12 <!-- mrt:source-occurrence=12 -->](https://www.marvel.com/comics/issue/43328/uncanny_avengers_2012_12)
+- [ ] [Uncanny Avengers (2012) #13 <!-- mrt:source-occurrence=13 -->](https://www.marvel.com/comics/issue/49216/uncanny_avengers_2012_13)
+- [ ] [Uncanny Avengers (2012) #14 <!-- mrt:source-occurrence=14 -->](https://www.marvel.com/comics/issue/49217/uncanny_avengers_2012_14)
+- [ ] [Uncanny Avengers (2012) #15 <!-- mrt:source-occurrence=15 -->](https://www.marvel.com/comics/issue/49218/uncanny_avengers_2012_15)
+- [ ] [Uncanny Avengers (2012) #16 <!-- mrt:source-occurrence=16 -->](https://www.marvel.com/comics/issue/49219/uncanny_avengers_2012_16)
+- [ ] [Uncanny Avengers (2012) #17 <!-- mrt:source-occurrence=17 -->](https://www.marvel.com/comics/issue/49220/uncanny_avengers_2012_17)
+- [ ] [Uncanny Avengers (2012) #18 <!-- mrt:source-occurrence=18 -->](https://www.marvel.com/comics/issue/49221/uncanny_avengers_2012_18)
+- [ ] [Uncanny Avengers (2012) #19 <!-- mrt:source-occurrence=19 -->](https://www.marvel.com/comics/issue/49222/uncanny_avengers_2012_19)
+- [ ] [Uncanny Avengers (2012) #20 <!-- mrt:source-occurrence=20 -->](https://www.marvel.com/comics/issue/49223/uncanny_avengers_2012_20)
+- [ ] [Uncanny Avengers (2012) #21 <!-- mrt:source-occurrence=21 -->](https://www.marvel.com/comics/issue/49224/uncanny_avengers_2012_21)
+- [ ] [Uncanny Avengers (2012) #22 <!-- mrt:source-occurrence=22 -->](https://www.marvel.com/comics/issue/49225/uncanny_avengers_2012_22)
+- [ ] [Uncanny Avengers (2012) #23 <!-- mrt:source-occurrence=23 -->](https://www.marvel.com/comics/issue/49226/uncanny_avengers_2012_23)

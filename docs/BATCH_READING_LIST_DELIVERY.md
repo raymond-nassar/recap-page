@@ -106,6 +106,7 @@ and review the order among same-year stories.
 | Ordinary event starting in 2000 | Incompatible with ordinary Modern Timeline inclusion |
 | Event without a supported year | Needs chronology evidence before proceeding |
 | Modern character or creator run | Incompatible as supplied; a recent date does not make it an event |
+| Owner-approved lead-up to one named event, selected from a source's road or prologue section | Eligible directly before that event, in its year, only for the selection the owner approved; credit the source section and the owner's choice, and repeat no Modern Timeline comic. The wider run stays incompatible |
 | Story group with an ineligible member | Needs a disposition for the group, not a silently hidden variant |
 
 An incompatible list stays visible as `needs-decision`. Ask for its disposition when encountered:

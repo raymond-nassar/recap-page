@@ -1,0 +1,641 @@
+{
+  "id": "uncanny-avengers-before-axis",
+  "name": "Uncanny Avengers before AXIS",
+  "description": "Captain America brings Avengers and X-Men together on one team. Follow their battles with the Red Skull and the Apocalypse Twins before AXIS.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/axis-reading-order/",
+  "sourceOrigin": "Project-curated selection from Comic Book Herald's AXIS guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-13T05:44:35.054Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 23,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 43339,
+      "title": "Uncanny Avengers (2012) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/43339/uncanny_avengers_2012_1",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2012-10-10T00:00:00+0000",
+      "mu": "2012-10-10T00:00:00+0000",
+      "digitalId": 27744,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/5a58efbe56107",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43338,
+      "title": "Uncanny Avengers (2012) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/43338/uncanny_avengers_2012_2",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2012-11-28T00:00:00+0000",
+      "mu": "2013-06-03T00:00:00+0000",
+      "digitalId": 27936,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/5a58f14796cef",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43337,
+      "title": "Uncanny Avengers (2012) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/43337/uncanny_avengers_2012_3",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-01-23T00:00:00+0000",
+      "mu": "2013-07-29T00:00:00+0000",
+      "digitalId": 28065,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/5a58f2b319204",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43336,
+      "title": "Uncanny Avengers (2012) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/43336/uncanny_avengers_2012_4",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-02-27T00:00:00+0000",
+      "mu": "2013-08-26T00:00:00+0000",
+      "digitalId": 28066,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5a58f3fda92d4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43335,
+      "title": "Uncanny Avengers (2012) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/43335/uncanny_avengers_2012_5",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-03-27T00:00:00+0000",
+      "mu": "2013-09-30T00:00:00+0000",
+      "digitalId": 28413,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5a58f5a3155c0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43334,
+      "title": "Uncanny Avengers (2012) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/43334/uncanny_avengers_2012_6",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-04-10T00:00:00+0000",
+      "mu": "2013-04-10T00:00:00+0000",
+      "digitalId": 29240,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5a5e334bdce55",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43333,
+      "title": "Uncanny Avengers (2012) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/43333/uncanny_avengers_2012_7",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-04-24T00:00:00+0000",
+      "mu": "2013-10-28T00:00:00+0000",
+      "digitalId": 29430,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/5a5e348765007",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43332,
+      "title": "Uncanny Avengers (2012) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/43332/uncanny_avengers_2012_8",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-05-08T00:00:00+0000",
+      "mu": "2013-11-11T00:00:00+0000",
+      "digitalId": 29431,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/5a5e369e3954f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43331,
+      "title": "Uncanny Avengers (2012) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/43331/uncanny_avengers_2012_9",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-06-19T00:00:00+0000",
+      "mu": "2013-12-23T00:00:00+0000",
+      "digitalId": 29433,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5a5e39711c6e6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43330,
+      "title": "Uncanny Avengers (2012) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/43330/uncanny_avengers_2012_10",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-07-24T00:00:00+0000",
+      "mu": "2014-01-20T00:00:00+0000",
+      "digitalId": 30647,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/51df02cfa5669",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43329,
+      "title": "Uncanny Avengers (2012) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/43329/uncanny_avengers_2012_11",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-08-28T00:00:00+0000",
+      "mu": "2014-02-24T00:00:00+0000",
+      "digitalId": 31342,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/5213bd0a78803",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43328,
+      "title": "Uncanny Avengers (2012) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/43328/uncanny_avengers_2012_12",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-09-25T00:00:00+0000",
+      "mu": "2014-03-31T00:00:00+0000",
+      "digitalId": 31595,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/523763dd4842b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49216,
+      "title": "Uncanny Avengers (2012) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/49216/uncanny_avengers_2012_13",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-10-23T00:00:00+0000",
+      "mu": "2014-04-28T00:00:00+0000",
+      "digitalId": 31750,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/525eeffb403da",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49217,
+      "title": "Uncanny Avengers (2012) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/49217/uncanny_avengers_2012_14",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-11-27T00:00:00+0000",
+      "mu": "2014-05-26T00:00:00+0000",
+      "digitalId": 32333,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/528f8c17b31eb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49218,
+      "title": "Uncanny Avengers (2012) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/49218/uncanny_avengers_2012_15",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-12-18T00:00:00+0000",
+      "mu": "2014-06-23T00:00:00+0000",
+      "digitalId": 32334,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/52a784474d61e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49219,
+      "title": "Uncanny Avengers (2012) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/49219/uncanny_avengers_2012_16",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-01-29T00:00:00+0000",
+      "mu": "2014-07-28T00:00:00+0000",
+      "digitalId": 32474,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/40/52dee0e9a9cba",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49220,
+      "title": "Uncanny Avengers (2012) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/49220/uncanny_avengers_2012_17",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-02-26T00:00:00+0000",
+      "mu": "2014-08-25T00:00:00+0000",
+      "digitalId": 33037,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5ae72e98be12f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49221,
+      "title": "Uncanny Avengers (2012) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/49221/uncanny_avengers_2012_18",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-03-26T00:00:00+0000",
+      "mu": "2014-09-29T00:00:00+0000",
+      "digitalId": 33454,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/03/5328a109854e2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49222,
+      "title": "Uncanny Avengers (2012) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/49222/uncanny_avengers_2012_19",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-04-23T00:00:00+0000",
+      "mu": "2014-10-27T00:00:00+0000",
+      "digitalId": 33571,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/5350346d67cf1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49223,
+      "title": "Uncanny Avengers (2012) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/49223/uncanny_avengers_2012_20",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-05-28T00:00:00+0000",
+      "mu": "2014-11-24T00:00:00+0000",
+      "digitalId": 33953,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/537a476a41d5c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49224,
+      "title": "Uncanny Avengers (2012) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/49224/uncanny_avengers_2012_21",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-06-25T00:00:00+0000",
+      "mu": "2014-12-29T00:00:00+0000",
+      "digitalId": 33887,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/539f4f75f2549",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49225,
+      "title": "Uncanny Avengers (2012) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/49225/uncanny_avengers_2012_22",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-07-30T00:00:00+0000",
+      "mu": "2015-01-26T00:00:00+0000",
+      "digitalId": 34176,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/53ceb0906dfb4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49226,
+      "title": "Uncanny Avengers (2012) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/49226/uncanny_avengers_2012_23",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-08-27T00:00:00+0000",
+      "mu": "2015-02-23T00:00:00+0000",
+      "digitalId": 34642,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/53fb2e143b63c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Agustin Alessio",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

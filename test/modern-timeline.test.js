@@ -75,7 +75,7 @@ test('Siege keeps the full approved Avengers and Thunderbolts reading in the cat
   // timeline reads each comic once and a saved copy of the 107-comic list keeps its catalog id.
   assert.deepEqual(selected.filter((item) => item.timeline === 2010).map((item) => item.id), [
     'dark-reign-before-siege', 'siege-tie-ins', 'doomwar', 'second-coming', 'thanos-imperative',
-    'x-men-curse-of-the-mutants', 'shadowland', 'wolverine-goes-to-hell', 'chaos-war',
+    'x-men-curse-of-the-mutants', 'shadowland', 'wolverine-goes-to-hell', 'hercules-before-chaos-war', 'chaos-war',
   ]);
   assert.equal(selected.length, currentReadingCensus.modernTimeline);
   assert.equal(selected.filter((item) => item.id === id).length, 0);
@@ -121,14 +121,14 @@ test('Hickman Avengers lead-ups sit just before Infinity, Original Sin and Secre
   const timeRunsOut = ['AW17', 'A34.1', 'A34.2', 'A35', 'NA24', 'AW18', 'AW19', 'A36', 'NA25', 'A37', 'NA26',
     'A38', 'AW20', 'AW21', 'NA27', 'A39', 'NA28', 'A40', 'NA29', 'A41', 'NA30', 'A42', 'NA31', 'NA32', 'A43',
     'NA33', 'A44'];
-  // Position 45, New Avengers Annual #1, is an open identity gap (#1813), and the optional Captain
-  // America detour at 58 and 59 was left out when the owner approved this list's contents.
-  const road = ['A24', 'NA14', 'NA15', 'A25', 'A26', 'A27', 'A28', ...range('NA', 16, 23)];
+  // The section names position 45 only as New Avengers Annual #1; the owner chose the 2014 annual
+  // (#1813). The optional Captain America detour at 58 and 59 was left out by the owner's choice.
+  const road = ['A24', 'NA14', 'NA15', 'New Avengers Annual (2014) #1', 'A25', 'A26', 'A27', 'A28', ...range('NA', 16, 23)];
   const positions = (first, last, skip = []) => range('', first, last).map(Number)
     .filter((position) => !skip.includes(position));
   for (const [id, event, vector, sourcePositions] of [
     ['avengers-before-infinity', 'infinity', before, positions(1, 20)],
-    ['avengers-road-to-time-runs-out', 'original-sin', road, positions(42, 57, [45])],
+    ['avengers-road-to-time-runs-out', 'original-sin', road, positions(42, 57)],
     ['avengers-time-runs-out', 'secret-wars-2015-event-tie-ins', timeRunsOut, positions(60, 86)],
   ]) {
     assert.ok(at(id) >= 0, `${id} is on the timeline`);
@@ -145,10 +145,47 @@ test('Hickman Avengers lead-ups sit just before Infinity, Original Sin and Secre
     }
   }
   const roadChecklist = readFileSync(join(ROOT, 'src', 'data', 'orders', 'avengers-road-to-time-runs-out.md'), 'utf8');
-  assert.match(roadChecklist, /\| 45 \| New Avengers Annual #1 \|/);
-  assert.match(roadChecklist, /issues\/1813\)/);
+  assert.doesNotMatch(roadChecklist, /Unresolved source positions/);
   assert.deepEqual(items('infinity').filter((item) => /^Avengers \(2012\) #1[4-7]$/.test(item.title))
     .map((item) => item.title), range('Avengers (2012) #', 14, 17));
+});
+
+// Each lead-up keeps the source positions it publishes, so a dropped, moved or renumbered comic
+// fails here rather than reading as a shorter list. Positions and gaps were derived from the
+// Comic Book Herald sections each checklist names, retrieved on 2026-12-12.
+test('event lead-ups sit just before their events, keep their source positions and repeat no timeline comic', () => {
+  const selected = modernTimelineLists(catalog.lists);
+  const at = (id) => selected.findIndex((item) => item.id === id);
+  const items = (id) => JSON.parse(readFileSync(join(ROOT, 'src', 'data',
+    catalog.lists.find((item) => item.id === id).file), 'utf8')).items;
+  const span = (first, last) => Array.from({ length: last - first + 1 }, (_, i) => first + i);
+  const leadUps = [
+    ['thor-before-war-of-the-realms', 'venom-before-absolute-carnage', span(1, 51)],
+    ['venom-before-absolute-carnage', 'war-of-the-realms', span(1, 18)],
+    ['eternals-before-judgment-day', 'judgment-day', [...span(7, 17), 21]],
+    ['venom-before-king-in-black', 'king-in-black', [1, 2, ...span(4, 26)]],
+    ['uncanny-avengers-before-axis', 'axis', span(1, 23)],
+    ['hercules-before-chaos-war', 'chaos-war', span(13, 44).filter((position) => position !== 38)],
+    ['skrulls-before-empyre', 'empyre', span(44, 49)],
+  ];
+  for (const [id, next, sourcePositions] of leadUps) {
+    assert.ok(at(id) >= 0, `${id} is on the timeline`);
+    assert.equal(at(next), at(id) + 1, `${id} leads straight into ${next}`);
+    assert.equal(items(id).length, sourcePositions.length, id);
+    const checklist = readFileSync(join(ROOT, 'src', 'data', 'orders', `${id}.md`), 'utf8');
+    assert.deepEqual([...checklist.matchAll(/mrt:source-occurrence=(\d+)/g)].map((match) => Number(match[1])),
+      sourcePositions, `${id} keeps its source positions`);
+    const own = new Set(items(id).map((item) => item.issueId));
+    for (const other of selected) if (other.id !== id) {
+      assert.deepEqual(items(other.id).filter((item) => own.has(item.issueId)).map((item) => item.title), [],
+        `${id} repeats a comic ${other.id} already reads`);
+    }
+  }
+  assert.equal(selected[at('thor-before-war-of-the-realms')].timeline, selected[at('war-of-the-realms')].timeline);
+  for (const [id, next] of leadUps.slice(1)) assert.equal(selected[at(id)].timeline, selected[at(next)].timeline, id);
+  const hercules = readFileSync(join(ROOT, 'src', 'data', 'orders', 'hercules-before-chaos-war.md'), 'utf8');
+  assert.match(hercules, /\| 38 \| Siege Of Olympus Prologue \|/);
+  assert.match(hercules, /issues\/1814\)/);
 });
 
 test('Dark Reign is the Siege prelude in its order without a comic Siege: Event and tie-ins reads (#1626)', () => {

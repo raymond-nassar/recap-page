@@ -1539,13 +1539,13 @@
     "fp": "f8bf631360c15213",
     "head": "Use this path for a new owner-selected MCU Prep guide, or for an owner's young readers' pick with"
   },
-  ".github/skills/new-reading-list/SKILL.md|classify-the-request-before-authoring|docs/BATCH_READING_LIST_DELIVERY.md:115-124|0": {
-    "anchor": "docs/BATCH_READING_LIST_DELIVERY.md:115-124",
+  ".github/skills/new-reading-list/SKILL.md|classify-the-request-before-authoring|docs/BATCH_READING_LIST_DELIVERY.md:116-125|0": {
+    "anchor": "docs/BATCH_READING_LIST_DELIVERY.md:116-125",
     "fp": "185df4b4b5b7d7c7",
     "head": "## Choose a source route, not a convenient author"
   },
-  ".github/skills/new-reading-list/SKILL.md|classify-the-request-before-authoring|docs/BATCH_READING_LIST_DELIVERY.md:115-124|1": {
-    "anchor": "docs/BATCH_READING_LIST_DELIVERY.md:115-124",
+  ".github/skills/new-reading-list/SKILL.md|classify-the-request-before-authoring|docs/BATCH_READING_LIST_DELIVERY.md:116-125|1": {
+    "anchor": "docs/BATCH_READING_LIST_DELIVERY.md:116-125",
     "fp": "185df4b4b5b7d7c7",
     "head": "## Choose a source route, not a convenient author"
   },
@@ -6049,13 +6049,13 @@
     "fp": "ff9ba71742d8b8c0",
     "head": "\"chapterCount\": 78,"
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:23998-24135|0": {
-    "anchor": "src/data/catalog.json:23998-24135",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:24364-24501|0": {
+    "anchor": "src/data/catalog.json:24364-24501",
     "fp": "83cf4c463ae12fcd",
     "head": "\"paths\": ["
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:14535-14586|0": {
-    "anchor": "src/data/curated-lists.json:14535-14586",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:14829-14880|0": {
+    "anchor": "src/data/curated-lists.json:14829-14880",
     "fp": "e9d6db0efa235099",
     "head": "\"paths\": ["
   },

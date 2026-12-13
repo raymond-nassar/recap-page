@@ -5,9 +5,9 @@
   "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/secret-wars-reading-order/#secretwars6",
   "sourceOrigin": "Project-curated selection from Comic Book Herald's Secret Wars guide",
   "sourceLicense": null,
-  "generatedAt": "2026-12-13T04:55:35.938Z",
+  "generatedAt": "2026-12-13T05:17:15.801Z",
   "apiBase": "https://marvel.emreparker.com/v1",
-  "count": 15,
+  "count": 16,
   "collections": 0,
   "placeholders": 0,
   "unresolved": [],
@@ -90,6 +90,29 @@
         {
           "name": "Rick Remender",
           "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50583,
+      "title": "New Avengers Annual (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/50583/new_avengers_annual_2014_1",
+      "seriesId": 18899,
+      "seriesName": "New Avengers Annual (2014)",
+      "onSale": "2014-06-25T00:00:00+0000",
+      "mu": "2014-12-29T00:00:00+0000",
+      "digitalId": 33883,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/5399f250ba316",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Marco Rudy Teixeira Retagi",
+          "role": "penciler"
         }
       ]
     },

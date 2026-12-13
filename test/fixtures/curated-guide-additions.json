@@ -889,7 +889,63 @@
       "insertionAnchor": {
         "beforeId": "original-sin"
       },
-      "rowCount": 15,
+      "rowCount": 16,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "venom-before-absolute-carnage",
+      "insertionAnchor": {
+        "beforeId": "war-of-the-realms"
+      },
+      "rowCount": 18,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "thor-before-war-of-the-realms",
+      "insertionAnchor": {
+        "beforeId": "venom-before-absolute-carnage"
+      },
+      "rowCount": 51,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "eternals-before-judgment-day",
+      "insertionAnchor": {
+        "beforeId": "judgment-day"
+      },
+      "rowCount": 12,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "venom-before-king-in-black",
+      "insertionAnchor": {
+        "beforeId": "king-in-black"
+      },
+      "rowCount": 25,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "uncanny-avengers-before-axis",
+      "insertionAnchor": {
+        "beforeId": "axis"
+      },
+      "rowCount": 23,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "hercules-before-chaos-war",
+      "insertionAnchor": {
+        "beforeId": "chaos-war"
+      },
+      "rowCount": 31,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "skrulls-before-empyre",
+      "insertionAnchor": {
+        "beforeId": "empyre"
+      },
+      "rowCount": 6,
       "surface": "modern-timeline"
     }
   ]
