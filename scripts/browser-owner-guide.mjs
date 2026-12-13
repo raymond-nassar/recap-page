@@ -340,9 +340,15 @@ export function ownerGuideScenario(contract, { savedCopyOnly = false } = {}) {
         const cardFacts = await page.$eval(selector, (node, url) => ({
           name: node.querySelector('.catalog-card-title')?.textContent.trim(),
           source: [...node.querySelectorAll('a')].find((link) => link.href === url)?.href,
+          credit: Boolean(node.querySelector('.result-source')),
         }), expectedSource);
-        t.check(`Browse retains the independent name and owner source at ${width}px`,
-          cardFacts.name === contract.name && cardFacts.source === expectedSource, JSON.stringify(cardFacts));
+        // Owner, 2026-12-12 23:08: "hide all "Source: Recap Page" credits." A card whose source is this
+        // project's own intake carries no credit; the Preview below still links that intake.
+        const ownIntake = /^https:\/\/github\.com\/raymond-nassar\/recap-page\//.test(expectedSource);
+        t.check(`Browse retains the independent name, and ${ownIntake ? 'no Recap Page credit' : 'the outside source'}, at ${width}px`,
+          cardFacts.name === contract.name
+            && (ownIntake ? cardFacts.source === undefined && !cardFacts.credit : cardFacts.source === expectedSource),
+          JSON.stringify({ ...cardFacts, expectedSource }));
         if (contract.screenReleases) {
           const releaseFacts = await page.$eval(selector, (node) => ({
             phase: node.closest('.mcu-prep-phase')?.dataset.phase,

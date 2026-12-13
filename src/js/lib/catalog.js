@@ -1679,7 +1679,7 @@ export const MARVEL_AGES_CATEGORY = {
   heading: 'Marvel Ages',
   label: 'Publication history',
   icon: 'E81C',
-  tier: 'secondary',
+  tier: 'primary',
   kind: 'publishing-index',
   description: 'Reading Lists grouped by when their stories were published.',
   select: (stories) => publishingAgeGroups(stories).stories,
@@ -1696,16 +1696,9 @@ export const HOME_CATEGORIES = [
     tier: 'primary',
     select: modernTimelineStories,
   },
-  {
-    key: STORY_TYPES_ROUTE,
-    route: STORY_TYPES_ROUTE,
-    heading: 'Genres',
-    label: 'Browse by genre and tone',
-    icon: 'E8EC',
-    tier: 'primary',
-    description: 'Find a Reading List by the kind of story and the mood you want.',
-    select: (stories) => storyTypeStories(stories),
-  },
+  // The owner swapped Genres and Marvel Ages on Home on 2026-12-12 to give Marvel Ages more priority.
+  // Explore in the navigation keeps its own order (views/shared/explore-nav.js).
+  MARVEL_AGES_CATEGORY,
   {
     key: 'character-spotlights',
     route: 'spotlights',
@@ -1726,7 +1719,16 @@ export const HOME_CATEGORIES = [
     description: 'Comics to read alongside the Marvel movies and streaming series.',
     select: typeCategory('screen-companion'),
   },
-  MARVEL_AGES_CATEGORY,
+  {
+    key: STORY_TYPES_ROUTE,
+    route: STORY_TYPES_ROUTE,
+    heading: 'Genres',
+    label: 'Browse by genre and tone',
+    icon: 'E8EC',
+    tier: 'secondary',
+    description: 'Find a Reading List by the kind of story and the mood you want.',
+    select: (stories) => storyTypeStories(stories),
+  },
   {
     key: 'young-readers',
     route: 'young-readers',

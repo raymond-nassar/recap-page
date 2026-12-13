@@ -11,7 +11,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-import { backoffAnnouncer } from '../src/js/main.js';
+import { backoffAnnouncer, friendly, healthLabel } from '../src/js/main.js';
 import { MarvelApi } from '../src/js/api.js';
 import { RateLimiter } from '../src/js/lib/limiter.js';
 
@@ -31,8 +31,8 @@ test('one second is one second, and everything else is seconds', () => {
   announce({ kind: 'ok' });
   announce(backoff(3000));
   assert.deepEqual(said, [
-    'The metadata service asked us to slow down. Waiting 1 second.',
-    'The metadata service asked us to slow down. Waiting 3 seconds.',
+    'Comic search is busy. Waiting 1 second.',
+    'Comic search is busy. Waiting 3 seconds.',
   ]);
 });
 
@@ -106,7 +106,7 @@ test('the smallest wait the limiter can produce is announced as one second, neve
 
   const { said, announce } = heard();
   announce(backoff(Math.min(...draws)));
-  assert.deepEqual(said, ['The metadata service asked us to slow down. Waiting 1 second.']);
+  assert.deepEqual(said, ['Comic search is busy. Waiting 1 second.']);
 });
 
 // ---------------------------------------------------------------------------------------------
@@ -167,9 +167,9 @@ test('a service that only answers 503 is announced fewer times than it is asked'
 
   assert.equal(calls.length, 5, 'four backoffs and the attempt that gives up');
   assert.deepEqual(said, [
-    'The metadata service asked us to slow down. Waiting 1 second.',
-    'The metadata service asked us to slow down. Waiting 3 seconds.',
-    'The metadata service asked us to slow down. Waiting 6 seconds.',
+    'Comic search is busy. Waiting 1 second.',
+    'Comic search is busy. Waiting 3 seconds.',
+    'Comic search is busy. Waiting 6 seconds.',
   ]);
 });
 
@@ -208,7 +208,7 @@ test('a stalled service is still audible, because the guard is a limit and not a
   const { api, said } = clientAnnouncing([503]);
   await assert.rejects(() => api.health());
   assert.ok(said.length >= 1, 'a stall the reader cannot hear is the fault this must not become');
-  assert.match(said[0], /^The metadata service asked us to slow down\. Waiting \d+ seconds?\.$/);
+  assert.match(said[0], /^Comic search is busy\. Waiting \d+ seconds?\.$/);
 });
 
 // The answer signal is a contract between two modules, and the test above would still pass if
@@ -242,7 +242,8 @@ test('the client reports an answer for a response and reports none when it gives
 // inline and every assertion above stays green.
 test('the view announces through the policy, not through a template at the call site', () => {
   const src = readFileSync(new URL('../src/js/main.js', import.meta.url), 'utf8');
-  const sentence = 'The metadata service asked us to slow down.';
+  // The busy reason in friendly() opens the same way, so the policy's sentence is told apart by its wait.
+  const sentence = 'Comic search is busy. Waiting ';
 
   assert.equal(
     src.split(sentence).length - 1,
@@ -264,4 +265,21 @@ test('the client reports the answer from inside the request, past the retry bran
   assert.ok(busy !== -1 && answered !== -1, 'both reports have to exist');
   assert.ok(answered > busy, 'the answer is reported after the branch that refuses to call it one');
   assert.ok(answered < src.indexOf('if (res.status === 404)'), 'and before any answer is refused');
+});
+
+// A working service that answers without a count used to read "API OK · 0 comics".
+test('the status pill names comic search and never shows a zero count on a working connection', () => {
+  assert.equal(healthLabel({ status: 'ok', issue_count: 37526 }), (37526).toLocaleString() + ' comics');
+  assert.equal(healthLabel({ status: 'ok', issue_count: 1 }), '1 comic');
+  for (const health of [{ status: 'ok' }, { status: 'ok', issue_count: 0 }, null]) {
+    assert.equal(healthLabel(health), 'Comic search is ready');
+  }
+});
+
+test('every reason a search fails is said in plain words, never as the raw error', () => {
+  assert.equal(friendly(Object.assign(new Error('x'), { name: 'AbortError' })), 'Cancelled.');
+  assert.equal(friendly(Object.assign(new Error('HTTP 404'), { status: 404 })), 'Comic search has no record of this comic.');
+  assert.equal(friendly(Object.assign(new Error('HTTP 503'), { transient: true })), 'Comic search is busy. Try again in a moment.');
+  assert.equal(friendly(new TypeError('Failed to fetch')), "Can't reach comic search. Check your connection. Your saved lists still work.");
+  assert.equal(friendly(new Error('Unexpected token < in JSON')), 'Something went wrong with comic search.');
 });

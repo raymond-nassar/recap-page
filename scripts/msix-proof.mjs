@@ -846,7 +846,7 @@ async function checkOnlineSearches(browser, origin = ORIGIN) {
     await external.goto(`${origin}/#/home`, { waitUntil: 'domcontentloaded' });
     await external.waitForFunction(
       () => document.querySelector('#api-status')?.textContent
-        === 'API unreachable. Lists and progress still work',
+        === 'Comic search is offline. Your lists and progress still work.',
     );
     await external.$eval('.ri[data-view="add"]', (button) => button.click());
     await external.waitForFunction(() => !document.querySelector('#view-add').hidden);
@@ -857,7 +857,7 @@ async function checkOnlineSearches(browser, origin = ORIGIN) {
     await external.$eval('#form-search', (form) => form.requestSubmit());
     await external.waitForFunction(
       () => document.querySelector('#search-results')?.textContent
-        .includes('Could not reach the metadata service'),
+        .includes("Can't reach comic search"),
     );
   } finally {
     await context.close();

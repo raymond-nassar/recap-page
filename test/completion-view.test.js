@@ -230,6 +230,8 @@ test('healthy history keeps exceptional tools disclosed and incidents open witho
   assert.equal(gateway.hidden, true, 'zero completed history does not lead active reading');
   await h.history.complete('a');
   await h.view.render();
+  // Completed lists belong in the Library, not on Home (owner, 2026-12-12).
+  assert.equal(h.nodes.home.children.some((section) => section.id === 'home-completed'), false);
   const browse = gateway.children.find((child) => child.id === 'library-completed-browse');
   // It opens Home's reading-list categories, which its label promises (UX-15, #830).
   assert.equal(browse.href, '#/browse');

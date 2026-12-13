@@ -171,8 +171,10 @@ final class WebViewController: UIViewController, WKUIDelegate {
     private static let accessibleTargetScript = #"""
     (() => {
       const selector = '.skip-link, #fallback, #return, .brand, #home-updates-toggle, #btn-home-browse, #btn-home-add';
+      // The iPad audit read each Explore row as its 19pt high words inside a 44pt row, eight findings
+      // at default text (run 49106407448), the shape the other rail links were already adapted for.
       const additionalTargets = '#sidebar-nav a.ri[data-view="library"], #sidebar-nav a.ri[data-view="add"], '
-        + '#sidebar-nav a.ri[data-view="data"], #sidebar-nav a.ri[data-view="about"], '
+        + '#sidebar-nav a.ri[data-view="data"], #sidebar-nav a.ri[data-view="about"], #explore-nav a.ri, '
         + '.app-back, #btn-chero-read, #btn-chero-done, #btn-chero-open, #btn-chero-deferred, '
         + '#preview-secondary button, #preview-secondary a, '
         + '.app-footer > a[data-view="about"], '

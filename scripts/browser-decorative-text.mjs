@@ -201,6 +201,23 @@ async function checkPaint(page, t, selector, ruleSelector, glyph, label) {
   }
 }
 
+// P6, approved by the owner on 2026-12-12, replaced the notices' text glyphs with one SVG mark set,
+// so these marks generate no text at all. What is left to hold is that the mark is still painted
+// beside the words and that nothing but the words reaches assistive technology.
+async function checkMark(page, t, selector, label) {
+  const mark = await page.$eval(selector, (element) => {
+    const pseudo = getComputedStyle(element, '::before');
+    return {
+      content: pseudo.content, display: pseudo.display, mask: pseudo.maskImage || pseudo.webkitMaskImage,
+      width: parseFloat(pseudo.width), height: parseFloat(pseudo.height), background: pseudo.backgroundColor,
+    };
+  });
+  t.check(`${label}: the mark is painted from an inline SVG and generates no text`,
+    mark.content === '""' && mark.display === 'inline-block' && /^url\("data:image\/svg\+xml/.test(mark.mask)
+      && mark.width > 0 && mark.height > 0 && !/rgba\(\d+, \d+, \d+, 0\)|transparent/.test(mark.background),
+    JSON.stringify(mark));
+}
+
 export const decorativeGeneratedText = {
   id: 'decorative-generated-text',
   title: 'decorative CSS symbols stay painted but do not enter accessible text',
@@ -216,7 +233,7 @@ export const decorativeGeneratedText = {
       ['notice notice-ok', '.notice-ok::before', '\u2713'],
       ['notice notice-error', '.notice-error::before', '\u00d7'],
       ['notice notice-busy', '.notice-busy::before', '\u2022'],
-      ['pill-held', '.pill-held::before', '\u2713 '],
+      ['pill-held', '.pill-held::before', '\u2713'],
     ];
     const client = await page.createCDPSession();
     const modes = [
@@ -248,7 +265,7 @@ export const decorativeGeneratedText = {
           t.check(`${mode.name}: Home exposes no triangle node`,
             !nodes.some((node) => !node.ignored && node.name?.value === glyph));
         }
-        await checkPaint(page, t, notice, rule, glyph, label);
+        await checkMark(page, t, notice, label);
       }
       await page.$eval(notice, (element, value) => { element.className = value; }, original.className);
       await page.$eval('#reader-closure-text', (element, value) => { element.textContent = value; }, original.words);

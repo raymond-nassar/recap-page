@@ -152,14 +152,19 @@ export const eternalsActualData = {
       text: node.textContent,
       source: node.querySelector('a[href*="/issues/684"]')?.href,
       path: Boolean(node.querySelector('details')),
+      credit: Boolean(node.querySelector('.result-source')),
     }));
-    t.check('the MCU Prep gateway discovers the owner-attributed 24-issue Eternals card without a reading path',
+    // Owner, 2026-12-12 23:08: "hide all "Source: Recap Page" credits." The card carries no credit, and the
+    // owner intake stays linked from the guide's Preview.
+    t.check('the MCU Prep gateway discovers the owner-attributed 24-issue Eternals card without a reading path or a Recap Page credit',
       card.name === 'Eternals' && card.text.includes('24 comics')
-      && card.source === sourceUrl && !card.path, JSON.stringify(card));
+      && card.source === undefined && !card.credit && !card.path, JSON.stringify(card));
     await page.$eval(`${cardSelector} [data-act="preview"]`, (node) => node.click());
     await page.waitForFunction(() =>
       document.querySelectorAll('#preview[open] .preview-issue-link').length === 24);
     const preview = await renderedRows(page, 'preview');
+    const previewLink = await page.$eval('#preview', (node) => node.querySelector('#preview-source a')?.href);
+    t.check('Preview links the owner intake', previewLink === sourceUrl, JSON.stringify({ previewLink }));
     checkVector(t, 'Preview preserves the exact 24 originals, titles and collection order', preview.rows);
     t.check('Preview labels only the three verified first-volume/miniseries groups',
       JSON.stringify(preview.headings) === JSON.stringify(groups), JSON.stringify(preview.headings));

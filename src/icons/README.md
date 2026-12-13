@@ -41,14 +41,18 @@ this table, so reusing a glyph for something else fails it.
 | universes | Universes | The Universes card and Search shortcut, both `#/universes` |
 | arrow-left | Back | The integrated history control before a view heading |
 | arrow-right | Goes to the linked page | The destination arrow on category cards and Find a starting point (`#/new-to-comics`) |
-| external | Opens in your browser | The Visit button that leads to a list's source website or the project home page |
+| external | Opens in your browser | The Visit button that leads to a list's source website or the project home page, and Comic page |
+| plus | Adds to your library | Add to library on catalog cards and in Preview |
+| warning | Needs attention | The mark before a warning notice, drawn by the stylesheet |
+| close | Did not work | The mark before an error notice, drawn by the stylesheet |
 | thumb-up | Enjoyed | Rating a completed Reading List |
 | thumb-down | Did not enjoy | Rating a completed Reading List |
 | star | Rating | Your ratings, `#/library-rated`, Rate this comic, and the rating dialog's five stars |
 
 Static markup draws symbols in navigation, Library, Search and its search controls, and draws
 the star beside Rate this comic and on the rating dialog's five buttons. The completed-list rating
-adds the two thumbs. Each Home category card has an icon and a destination arrow. The category
+adds the two thumbs. Each Home category card has an icon and a destination arrow, and its Explore row in the
+side menu and More draws the same icon. The category
 icons all differ, and each names only its own destination. The hourglass was drawn for Marvel Ages in #873, `series`,
 `creator` and `timeline` for #831, the reader behind an open book for Young readers in #897, and
 the tag for Genres in #1060. The overlapping worlds mark Universes. The left arrow marks Back only when the current history entry has an

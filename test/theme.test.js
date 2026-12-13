@@ -58,6 +58,13 @@ test('shared styled selects supply their own token surface and readable text in 
   }
 });
 
+test('a static card\'s padding reset leaves a select its shared field padding', () => {
+  // The !important reset beat the shared select padding, and the Theme label sat on its border.
+  assert.match(css, /\.card-static > \*:not\(select\) \{ padding: 0 !important; \}/);
+  assert.doesNotMatch(css, /\.card-static > \* \{/);
+  assert.match(read('src/index.html'), /<div class="card card-static setting">[\s\S]{0,200}<select id="opt-theme"/);
+});
+
 test('the native ask dialog authors viewport bounds and vertical scroll without replacing its controls', () => {
   // #830: the bounds and the scroll are the dialog shell's, which every question shares with Preview.
   assert.match(css, /\.ask, \.preview \{[^}]*max-height: calc\(100dvh - 2rem\); overflow-y: auto/);
@@ -245,6 +252,33 @@ test('the app and its launch page write their theme tags through the one shared 
   const open = read('src/open.js');
   assert.match(open, /applyThemeMeta\(settings\.theme\);/, 'the launch page no longer writes its head');
   assert.doesNotMatch(open, /meta\[name="(?:color-scheme|theme-color)"\]/, 'open.js writes a theme tag of its own again');
+});
+
+// The app UI review found spaced-out capitals on small labels and 700 to 900 weights the strongest
+// remaining tells of a generated look. Artwork keeps its own: the cover fallbacks, the rail initial
+// and the All read cheer are drawn letters, not interface text.
+const ARTWORK_TYPE = new Set([
+  '.ri .init', '.fallback .fs', '.fallback .fn', '.tile .tf .s', '.tile .tf .n', '.row .rf',
+  '.ocard-art .of .ofs', '.rcov-f', '.cover-fallback.cover-fallback::before, .cover-fallback.cover-fallback::after',
+  '.wrapup-cheer',
+]);
+test('interface text is never set in tracked capitals or above weight 600', () => {
+  const offenders = [];
+  for (const file of ['src/styles.css', 'packaging/android/web/mobile.css']) {
+    for (const [, selector, body] of read(file).matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
+      const name = selector.replace(/\/\*[\s\S]*?\*\//g, '').trim().replace(/\s+/g, ' ');
+      if (ARTWORK_TYPE.has(name)) continue;
+      if (/text-transform:\s*uppercase/.test(body)) offenders.push(`${file} ${name}: uppercase`);
+      for (const [, weight] of body.matchAll(/font-weight:\s*(\d+|bold(?:er)?)/g)) {
+        if (!/^\d+$/.test(weight) || Number(weight) > 600) offenders.push(`${file} ${name}: weight ${weight}`);
+      }
+      if (/font-size:\s*var\(--t-caption\)/.test(body) && /letter-spacing:\s*\.\d/.test(body)) {
+        offenders.push(`${file} ${name}: tracked caption`);
+      }
+    }
+  }
+  assert.deepEqual(offenders, []);
+  assert.match(css, /\nh1, h2 \{ letter-spacing: -\.015em; \}/, 'h3 and smaller keep normal tracking');
 });
 
 test('the two light token blocks declare exactly the same tokens', () => {
@@ -513,6 +547,14 @@ test('the palette gate measures the tint and icon ink each category card actuall
       `${key} draws its icon in another colour than the gate measures`);
   });
   assert.match(css, /\.home-path-icon \{[^}]*color: var\(--home-path-ink, rgb\(var\(--home-path-line\)\)\);/);
+});
+
+test('category cards keep their edge and icon without a hue wash or a lift on hover', () => {
+  const rule = (selector) => css.match(new RegExp(`\\n${selector.replace(/[.:]/g, (c) => `\\${c}`)} \\{([^}]*)\\}`))?.[1] ?? '';
+  assert.match(rule('.home-path'), /background: var\(--card\);/);
+  assert.doesNotMatch(rule('.home-path'), /gradient|transform/);
+  assert.equal(rule('.home-path:hover'), ' border-color: rgb(var(--home-path-line) / 68%); background: var(--card-2); ');
+  assert.match(rule('.home-path::before'), /height: 4px;\s*background: rgb\(var\(--home-path-line\)\);/);
 });
 
 test('every category card icon is measured on its own tint, so its colour cannot dim unnoticed', () => {
@@ -959,6 +1001,26 @@ function declaredPixelMinHeight(selector) {
   return Number(declaration[1]);
 }
 
+test('pills are kept for chips: Visit takes the button shape and a list card states its progress in words', () => {
+  const radius = (selector) => css.match(new RegExp(`\\n${selector} \\{[^}]*border-radius: (var\\(--[\\w-]+\\))`))?.[1];
+  assert.equal(radius('\\.btn:is\\(\\.list-source-link, \\.list-home-link\\)'), radius('\\.btn'));
+  assert.match(css, /\.btn:is\(\.list-source-link, \.list-home-link\) \{[^}]*color: var\(--blue\); border-color: var\(--blue\)/,
+    'Visit keeps the blue the owner asked for');
+  assert.match(css, /\.yours \.badge \{ justify-self: start; border: 0; border-radius: 0; padding: 0;/);
+  const home = read('src/index.html');
+  assert.match(home, /<a href="#\/new-to-comics" class="btn primary" data-view="new-to-comics">/,
+    'the starting point is one size with Critic\'s Picks beside it');
+  assert.doesNotMatch(css, /#home-new-reader \.btn \.gi/, 'no rule draws a divider inside the button');
+});
+
+test('the MCU Prep release order select wears the shared select style', () => {
+  const list = css.match(/\n(#view-data select, \.setting select,[^{]+)\{/)[1];
+  const hover = css.match(/\n(#view-data select:hover,[^{]+)\{/)[1];
+  assert.ok(list.includes('.mcu-prep-sort select'));
+  assert.ok(hover.includes('.mcu-prep-sort select:hover'));
+  assert.doesNotMatch(css, /\n\.mcu-prep-sort select \{/, 'no second, native-arrow copy of the select style');
+});
+
 test('the quiet button has a minimum height of at least 24 pixels', () => {
   assert.ok(declaredPixelMinHeight('\\.quiet') >= 24);
 });
@@ -969,4 +1031,21 @@ test('the file input has a minimum height of at least 24 pixels', () => {
 
 test('the checkbox row has a minimum height of at least 24 pixels', () => {
   assert.ok(declaredPixelMinHeight('\\.checkbox') >= 24);
+});
+
+// The note and rating controls in every reading row measured 23px tall and passed 2.5.8 only on
+// the spacing exception, so one pixel of drift would have failed it.
+test('the reading row note and rating controls meet the minimum target by themselves', () => {
+  for (const selector of ['.rnote', '.rrate']) {
+    const body = new RegExp(`\\n\\${selector} \\{([^}]*)\\}`).exec(css)?.[1];
+    assert.ok(body, `${selector} has its own rule`);
+    assert.match(body, /min-height: var\(--target-min\);/, `${selector} is at least the minimum target`);
+  }
+});
+
+// On a phone the wordmark sat above a notice and the hero; owner-approved S3 makes it smaller there.
+test('the Home wordmark is smaller on a phone than anywhere else', () => {
+  const phone = /@media \(max-width: 600px\) \{\s*#view-home \.home-brand \{ width: min\(100%, (\d+)px\); \}/.exec(css);
+  assert.ok(phone, 'the phone rule sizes the wordmark');
+  assert.ok(Number(phone[1]) <= 160, `phone wordmark is ${phone[1]}px wide`);
 });

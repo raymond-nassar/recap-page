@@ -90,6 +90,10 @@ export const selectLists = {
           await page.evaluate((hash) => { location.hash = hash; }, route.slice(1));
           await page.waitForFunction((view) => document.querySelector(`#view-${view}`)
             && !document.querySelector(`#view-${view}`).hidden, { timeout: 15000 }, route.slice(3));
+          // A dropdown in a closed disclosure, as the Timeline's Filters start (S2), is measured opened.
+          await page.evaluate(() => document.querySelectorAll('details:not([open])').forEach((node) => {
+            if (node.querySelector('select') && node.getClientRects().length) node.open = true;
+          }));
           await settle(page);
           const visible = await page.evaluate(() => [...document.querySelectorAll('select')]
             .filter((select) => select.id && select.getClientRects().length && !select.disabled)

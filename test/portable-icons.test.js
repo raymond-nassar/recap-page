@@ -40,13 +40,39 @@ test('the authored symbol set has exactly the used names and no remote or active
     .map(([, id]) => id);
   assert.deepEqual(ids.sort(), [...new Set([
     ...expected, 'storylines', 'screen', 'ages', 'reader', 'arrow-left', 'arrow-right', 'thumb-up', 'thumb-down', 'star',
-    'story-types', 'paste', 'issue-add', 'external',
+    'story-types', 'paste', 'issue-add', 'external', 'plus', 'warning', 'close',
   ])].sort());
-  assert.equal(ids.length, 26);
+  assert.equal(ids.length, 29);
   assert.doesNotMatch(sprite, /<(?:script|image|foreignObject|style|text)\b|\bhref=|\bon\w+=/i);
   assert.doesNotMatch(sprite, /[\uE000-\uF8FF]/);
   assert.match(css, /\.gi \{\s*fill: none; stroke: currentColor;/);
   assert.match(css, /\.btn-icon \.gi \{ width: 1em; \}/);
+});
+
+test('notice marks drawn by the stylesheet trace the sprite symbol of the same meaning', () => {
+  // A sprite fragment used as a CSS mask paints nothing in Edge, so the stylesheet carries copies of
+  // these paths; this keeps each copy identical to the symbol the README names for that notice.
+  const symbolPath = (id) => new RegExp(`<symbol id="${id}"[^>]*>\\s*<path d="([^"]+)"/>`).exec(sprite)?.[1];
+  const markPath = (selector) => {
+    const rule = new RegExp(`^${selector.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[^{]*\\{ --mark: url\\("([^"]+)"\\)`, 'm').exec(css);
+    assert.ok(rule, `${selector} sets its mark`);
+    return /d='([^']+)'/.exec(decodeURIComponent(rule[1]))?.[1];
+  };
+  for (const [selector, id] of [
+    ['.notice-ok', 'check'], ['.notice-warn', 'warning'], ['.notice-error', 'close'],
+    ['.star-mark', 'star'], ['.rrate.is-rated .star-mark', 'star'],
+  ]) {
+    assert.ok(symbolPath(id), `the sprite draws ${id}`);
+    assert.equal(markPath(selector), symbolPath(id), `${selector} traces ${id}`);
+  }
+});
+
+test('Add, Rate and Comic page draw sprite symbols rather than text characters a screen reader would speak', () => {
+  assert.doesNotMatch(html, /Comic page \u2197/);
+  assert.equal([...html.matchAll(/Comic page <svg class="gi list-visit-glyph" aria-hidden="true" focusable="false"><use href="\.\/icons\/ui\.svg#external"\/><\/svg>/g)].length, 2);
+  const views = ['../src/js/views/shared/catalog-presentation.js', '../src/js/views/preview.js', '../src/js/views/reading.js'].map(read).join('\n');
+  assert.doesNotMatch(views, /'\+ Add to library'|[\u2606\u2605]/);
+  assert.doesNotMatch(css, /content: "[\u2713\u25B2\u00D7\u2026]/);
 });
 
 test('generated icons use SVG namespaces and the same decorative local sprite contract', () => {
@@ -71,7 +97,7 @@ test('generated icons use SVG namespaces and the same decorative local sprite co
   assert.deepEqual(icon.children[0].attributes, { href: './icons/ui.svg#arrow-right' });
   const home = read('../src/js/views/home.js');
   assert.doesNotMatch(home, /String\.fromCodePoint/);
-  assert.match(home, /createIcon\(CATEGORY_ICONS\[category\.icon\] \?\? category\.icon, 'gi home-path-icon'\)/);
+  assert.match(home, /createIcon\(categoryIcon\(category\.icon\), 'gi home-path-icon'\)/);
   assert.match(home, /createIcon\('arrow-right', 'gi home-path-arrow'\)/);
   const names = [];
   const view = createHomeView({

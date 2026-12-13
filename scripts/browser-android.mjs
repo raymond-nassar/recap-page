@@ -15,7 +15,7 @@ import { LIST_HISTORY_FORMAT, LIST_HISTORY_KEY } from '../src/js/lib/listHistory
 import { SAVE_EDUCATION_KEY, SAVE_EDUCATION_STATE } from '../src/js/lib/saveEducation.js';
 import { issuePresentation } from '../src/js/lib/issueFocus.js';
 import { linkedReadingOptions, manualLinkFeedback } from './browser-marvel-interim.mjs';
-import { appLinkFor } from '../src/js/lib/marvelComicsApp.js';
+import { appLinkFor, appSummaryLinkFor } from '../src/js/lib/marvelComicsApp.js';
 import { editionRelations } from '../src/js/lib/collectedEditions.js';
 import { homeUpdatesContent } from '../src/js/lib/homeUpdatesContent.js';
 import { HOME_UPDATES_SEEN_KEY } from '../src/js/lib/homeUpdatesSeen.js';
@@ -1930,9 +1930,8 @@ async function categoryLabelReadability(page, label, viewport) {
       check(card.overlaps.length === 0,
         `${label} ${view}: ${category.key}: icon, arrow and text do not overlap ${JSON.stringify(card.overlaps)}`);
       if (viewport.desktop) {
-        check(card.parts[0].transform === 'uppercase'
-          && Math.abs(card.parts[0].tracking - caption * 0.16) < 0.01,
-        `${label} ${view}: ${category.key}: desktop eyebrow treatment retained`);
+        check(card.parts[0].transform === 'none' && !(card.parts[0].tracking > 0),
+          `${label} ${view}: ${category.key}: desktop eyebrow stays in sentence case without tracking`);
       }
     }
     check(new Set(result.cards.map((card) => card.symbol)).size === result.cards.length,
@@ -2291,10 +2290,11 @@ async function readingEvidence(page, profile, id = profile.id) {
   const result = await readingGeometry(page);
   result.sourceRevision = JSON.parse(await readFile(join(ANDROID_ASSET_DIR, 'build-info.json'), 'utf8')).sourceRevision;
   const state = readingState(profile);
-  const presentation = issuePresentation(state.issues[readingIssue.issueId]);
+  const issue = state.issues[readingIssue.issueId];
+  const presentation = issuePresentation(issue);
   assert.ok(result.readCount === 1 && result.readVisible && !result.readDisabled
     && Number.isFinite(result.read.bottom) && result.read.height > 0, `${id}: positive Read measurement`);
-  assert.equal(result.issue, state.issues[readingIssue.issueId].title, `${id}: exact fixture issue`);
+  assert.equal(result.issue, issue.title, `${id}: exact fixture issue`);
   if (process.env.MRT_ANDROID_SCREENSHOTS) {
     const output = process.env.MRT_ANDROID_SCREENSHOTS;
     await mkdir(output, { recursive: true });
@@ -2318,17 +2318,16 @@ async function readingEvidence(page, profile, id = profile.id) {
   `${id}: actual platform and text scale, including the compact short-screen heading`);
   check(result.ranges > 15 && !result.clipped.length && !result.overlaps.length && !result.overflow,
     `${id}: measured text/control containment ${JSON.stringify({ clipped: result.clipped, overlaps: result.overlaps })}`);
-  // Reading List options moved below the card in #1250; the comic's six controls remain inside it.
-  // M05 loads a summary, which before #1061 also brought a Hide button.
+  // Reading List options moved below the card in #1250, separate from the comic's controls.
   // #1601: Reading options need two places, so an app link alone adds no disclosure; only a
   // verified library book beside it, counted here as the product counts it, brings one.
-  const libraryLinks = editionRelations(state.lists[READING_LIST].catalogId ?? null, state.issues[readingIssue.issueId])
+  const libraryLinks = editionRelations(state.lists[READING_LIST].catalogId ?? null, issue)
     .reduce((count, edition) => count + edition.links.length, 0);
   const heroOptions = (appLinkFor(readingIssue.issueId) ? 1 : 0) + libraryLinks >= 2
     ? ['#btn-hero-reading-options'] : [];
   check(JSON.stringify(result.controls.map(({ selector }) => selector)) === JSON.stringify([
     '#btn-hero-read', '#btn-hero-done', ...heroOptions, '#hero-more-actions > summary',
-    '#btn-hero-defer', '#btn-hero-info',
+    '#btn-hero-defer', '#btn-hero-info', ...(appSummaryLinkFor(issue) ? ['#btn-hero-summary'] : []),
   ])
     && result.controls.every(({ box }) => box.width >= 48 && box.height >= (profile.desktop ? 44 : 48)),
   `${id}: all existing action hit rectangles`);
@@ -2410,8 +2409,8 @@ async function readingAccessibility(page, result, id) {
       const dom = domFacts[index];
       assert.ok(dom.termTag === 'DT' && dom.definitionTag === 'DD'
         && dom.key === fact.key && dom.value === fact.value, `${id}: exact original dt/dd pair ${index}`);
-      assert.ok(dom.textTransform === 'uppercase' && dom.renderedKey === fact.key.toUpperCase(),
-        `${id}: only the inherited uppercase presentation may change the label spelling`);
+      assert.ok(dom.textTransform === 'none' && dom.renderedKey === fact.key,
+        `${id}: the label is shown exactly as written, in sentence case`);
       const term = tree.findIndex((entry, at) => at > previous
         && entry.role === 'StaticText' && entry.name === dom.renderedKey);
       if (dom.note) {
@@ -3118,7 +3117,7 @@ async function phoneHeaderCheck(page, label, viewport) {
     check(await page.$eval('#btn-rail-toggle', (node) => node.getAttribute('aria-expanded') === 'true'),
       `${label}: icon-only navigation opens its panel`);
     // UX-09 (#836): More used to open its panel at the top of the page. It is a modal sheet standing on
-    // the bar, over More, holding only what the bar does not show.
+    // the bar, over More, holding only what the bar does not show: Continue reading, Explore's sections and App.
     const sheet = await page.evaluate(() => {
       const box = (node) => node.getBoundingClientRect();
       const node = document.querySelector('#more-sheet');
@@ -3138,7 +3137,7 @@ async function phoneHeaderCheck(page, label, viewport) {
     });
     check(sheet.modal && sheet.focus === 'more-sheet-close' && sheet.onBar && sheet.overMore && sheet.inside
       && sheet.listed.includes('data') && sheet.listed.includes('about')
-      && sheet.listed.every((view) => ['read', 'data', 'about'].includes(view) && !sheet.barViews.includes(view))
+      && sheet.listed.every((view) => ['read', 'catalog', 'genres', 'spotlights', 'marvel-on-screen', 'marvel-ages', 'young-readers', 'universes', 'creators', 'data', 'about'].includes(view) && !sheet.barViews.includes(view))
       && sheet.distinct,
     `${label}: More opens a modal sheet on the bar over More, listing only what the bar does not ${JSON.stringify(sheet)}`);
     await screenshot(page, label, 'more-sheet');
@@ -6039,7 +6038,9 @@ try {
           body: '<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300"><rect width="200" height="300" fill="#73579b"/><path d="M0 300L200 0" stroke="#fff" stroke-width="8"/></svg>',
         });
       }
-      if ((seriesReadability || noteReadability || categoryReadability || universesOnly || marvelAgesTarget || catalogReadability || readingComposition || spotlightControls || alignment || selectionBar || saveNotice || homeContinue || progressGlance || issuePoster || storyTypesOnly) && new URL(request.url()).origin !== origin) {
+      if ((seriesReadability || noteReadability || categoryReadability || universesOnly || marvelAgesTarget || catalogReadability || readingComposition || spotlightControls || alignment || selectionBar || saveNotice || homeContinue || progressGlance || issuePoster || storyTypesOnly) && new URL(request.url()).origin !== origin
+        // A stylesheet's data: mask is drawn in place and never leaves the device.
+        && new URL(request.url()).protocol !== 'data:') {
         failures.push(`Unexpected external request: ${request.url()}`);
         return request.abort();
       }

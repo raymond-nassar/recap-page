@@ -242,7 +242,7 @@
   --cyan-line: 91 208 233;
   --jade-line: 78 208 182;
   /* The placeholder shown where a cover has not loaded. The hue comes from the series name at
-     `src/js/main.js:864`; these pairs supply saturation and lightness where that local hue is
+     `src/js/main.js:865`; these pairs supply saturation and lightness where that local hue is
      consumed. Keeping the hue reference on the cover avoids resolving it before the cover exists. */
   --fallback-a: 42% 26%;
   --fallback-b: 38% 14%;
@@ -375,7 +375,7 @@ body {
   font: var(--t-body)/1.6 system-ui, "Segoe UI", sans-serif;
 }
 
-h1, h2, h3 { letter-spacing: -.015em; }
+h1, h2 { letter-spacing: -.015em; }
 button, input, textarea, select { font: inherit; }
 button { cursor: pointer; }
 a { color: var(--blue); }
@@ -530,6 +530,17 @@ a { color: var(--blue); }
 #sidebar-nav { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
 .nav-scroll { flex: 1 1 auto; min-height: 0; overflow-y: auto; }
 .nav-foot { flex: 0 0 auto; }
+/* The pinned part can grow until little of the scrolling part is left. At the largest iOS text size
+   on iPad, offline, the longer status sentence left the scrolling part 250px tall where it had been
+   370px (measured in Edge at 1032x1344), and Search sat below it in Library: VoiceOver still listed
+   it, but a tap there landed on the pinned group (iOS run 49086318758). So the scrolling part keeps
+   40% of the window, and past that the whole panel scrolls. At ordinary sizes this never binds:
+   at 1032x1344 and 1280x900 every rail position measured the same with and without it. */
+@media (min-width: 881px) {
+  #sidebar-panel { overflow-y: auto; }
+  #sidebar-nav { flex-shrink: 0; min-height: auto; }
+  .nav-scroll { flex: 1 0 40vh; min-height: 0; }
+}
 .railed .rail { padding-left: calc(var(--space-1) / 2); padding-right: calc(var(--space-1) / 2); }
 .railed .nav-scroll {
   /* Keep wheel, touch and keyboard scrolling without spending nearly half of the compact rail on
@@ -571,8 +582,8 @@ a { color: var(--blue); }
 .railed .brand { justify-content: center; padding-left: 0; padding-right: 0; }
 
 .rail-h {
-  font-size: var(--t-caption); letter-spacing: .13em; text-transform: uppercase;
-  color: var(--muted); margin: 0 var(--space-4) var(--space-4); font-weight: 600;
+  font-size: var(--t-caption);
+  color: var(--muted); margin: 0 var(--space-4) var(--space-4); font-weight: 500;
 }
 .rail-list { list-style: none; margin: 0; padding: 0; }
 
@@ -672,7 +683,8 @@ a { color: var(--blue); }
 .railed .rail-foot .pill-warn { background: var(--amber); border-color: var(--amber); }
 .railed .rail-foot .pill-muted { background: var(--muted); border-color: var(--muted); }
 
-.rail-hint { color: var(--muted); font-size: var(--t-body); margin: var(--space-3) var(--space-4); }
+.rail-hint { color: var(--muted); font-size: var(--t-body); margin: var(--space-3) 0; }
+.rail .rail-hint { margin-inline: var(--space-4); }
 .rail-foot { margin-top: auto; padding: var(--space-6) var(--space-4) 0; display: grid; gap: var(--space-3); }
 
 @media (max-width: 880px) {
@@ -790,9 +802,10 @@ a { color: var(--blue); }
   .mobile-home-label { display: inline; }
   .rail-header .brand .mark, .rail-header .gi { width: 20px; height: 20px; }
   .rail-toggle-label { font-size: var(--t-caption); }
-  .rail-header [aria-current="page"] { background: var(--card-2); border-color: var(--blue); font-weight: 700; }
+  /* data-parent-current is Home's look on a section page whose Explore link is the announced one. */
+  .rail-header :is([aria-current="page"], [data-parent-current]) { background: var(--card-2); border-color: var(--blue); font-weight: 600; }
   /* Open is not where the reader is, so More open is filled where the current page is outlined. */
-  .rail-header [aria-expanded="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 700; }
+  .rail-header [aria-expanded="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
   #sidebar-panel {
     max-height: none;
     overflow-y: visible; padding: 0;
@@ -809,7 +822,7 @@ a { color: var(--blue); }
 }
 @media (forced-colors: active) {
   .rail-header { border-color: CanvasText; }
-  .rail-header [aria-current="page"] { border-color: Highlight; }
+  .rail-header :is([aria-current="page"], [data-parent-current]) { border-color: Highlight; }
 }
 
 /* ============================================================ main */
@@ -970,8 +983,8 @@ body.nocovers .fallback, .fallback.show { display: flex; }
 .fallback .fs { font-size: var(--art-label); letter-spacing: .1em; text-transform: uppercase; opacity: .85; line-height: 1.35; }
 .fallback .fn { font-size: var(--art-n-lg); font-weight: 800; letter-spacing: -.04em; line-height: 1; }
 
-.eyebrow { font-size: var(--t-caption); letter-spacing: .16em; text-transform: uppercase; color: var(--accent-text); font-weight: 800; margin: 0; }
-.hero h2 { font-size: var(--t-title-lg); line-height: 1.1; margin: var(--space-4) 0 var(--space-3); letter-spacing: -.028em; font-weight: 700; text-wrap: balance; }
+.eyebrow { font-size: var(--t-caption); color: var(--accent-text); font-weight: 600; margin: 0; }
+.hero h2 { font-size: var(--t-title-lg); line-height: 1.1; margin: var(--space-4) 0 var(--space-3); letter-spacing: -.028em; font-weight: 600; text-wrap: balance; }
 .issue-focus { margin-top: var(--space-6); }
 .issue-focus-note {
   max-width: 58ch; margin: 0 0 var(--space-6); padding: var(--space-5) var(--space-5);
@@ -1023,7 +1036,7 @@ body.nocovers .fallback, .fallback.show { display: flex; }
 
 .facts { display: flex; gap: var(--space-8); flex-wrap: wrap; margin: 0 0 var(--space-7); } .facts[hidden] { display: none; }
 .facts > div { min-width: 0; }
-.facts dt { font-size: var(--t-caption); letter-spacing: .11em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.facts dt { font-size: var(--t-caption); color: var(--muted); font-weight: 500; }
 /* The record's note sits inside its term so it is read with the label it qualifies, and there it
    inherited the label's capitals, tracking and weight (#978). Its one sentence took three lines of
    spaced capitals on a 360px Android screen, measured in Edge, and takes two set as a sentence. */
@@ -1271,7 +1284,7 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
    the editor shows all of it. `text-align: left` is set because a button centres by default and
    a centred paragraph of prose reads as a label rather than as the reader's own writing. */
 .rnote {
-  margin-top: var(--space-2); padding: var(--space-1) 0; border: 0; background: none;
+  margin-top: var(--space-2); padding: var(--space-1) 0; border: 0; background: none; min-height: var(--target-min);
   color: var(--muted); font: inherit; font-size: var(--t-caption); text-align: left; cursor: pointer;
   max-width: 60ch; white-space: pre-wrap;
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden;
@@ -1283,7 +1296,7 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
    whether or not a note is clamped beside it. */
 .rrate {
   display: flex; gap: var(--space-2); align-items: center; width: fit-content;
-  margin-top: var(--space-1); padding: var(--space-1) 0; border: 0; background: none;
+  margin-top: var(--space-1); padding: var(--space-1) 0; border: 0; background: none; min-height: var(--target-min);
   color: var(--muted); font: inherit; font-size: var(--t-caption); cursor: pointer;
 }
 .rrate:hover { color: var(--text); }
@@ -1333,6 +1346,10 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
 .row-actions .mini-label { display: inline; }
 @media (max-width: 620px) {
   .ract-group { grid-template-columns: minmax(0, 1fr); }
+  .row-info > .rnote:not(.has-note), .row-info > .rrate:not(.is-rated) { display: none; }
+}
+@media (min-width: 621px) {
+  .ract > .ract-prompts { display: none; }
 }
 /* At 640x450 the historical note pushed Remove under the bottom navigation. Sharing the first
    row keeps both named groups intact and every command between the filters and navigation. */
@@ -1368,7 +1385,8 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
 .card > *:not(summary) { padding: 0 var(--space-6); }
 .card > *:last-child { padding-bottom: var(--space-6); }
 .card-static { padding: var(--space-6); margin-bottom: var(--space-6); }
-.card-static > * { padding: 0 !important; }
+/* A select keeps the shared field padding: the reset left the Theme label touching its border. */
+.card-static > *:not(select) { padding: 0 !important; }
 .card-static h2 { font-size: var(--t-subtitle); margin: 0 0 var(--space-4); font-weight: 600; }
 .card-static h3 { font-size: var(--t-body); margin: var(--space-7) 0 var(--space-3); font-weight: 600; }
 .guide-copy p { margin: 0 0 var(--space-5); line-height: 1.5; }
@@ -1498,7 +1516,7 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
    a file input are drawn by the platform in a style that belongs to no part of this app, and the
    file input in particular announces itself as "Choose File / No file chosen" in the middle of a
    surface where every other control is a labelled button. */
-#view-data select, .setting select, .timeline-follow select, .collection-navigation select, .rated-controls select, .story-type-choices select, #list-revision-select, .filter-select select {
+#view-data select, .setting select, .mcu-prep-sort select, .timeline-follow select, .collection-navigation select, .rated-controls select, .story-type-choices select, #list-revision-select, .filter-select select {
   appearance: none;
   background-color: var(--card-2);
   background-image: linear-gradient(45deg, transparent 50%, currentcolor 50%),
@@ -1510,7 +1528,7 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
   padding: var(--space-3) var(--space-9) var(--space-3) var(--space-5); font: inherit; font-size: var(--t-body); min-height: var(--target);
   cursor: pointer; width: 100%;
 }
-#view-data select:hover, .setting select:hover, .timeline-follow select:hover, .collection-navigation select:hover, .rated-controls select:hover, .story-type-choices select:hover, #list-revision-select:hover, .filter-select select:hover { color: var(--text); background-color: color-mix(in srgb, rgb(var(--tint-base)) 5.098%, var(--card-2)); }
+#view-data select:hover, .setting select:hover, .mcu-prep-sort select:hover, .timeline-follow select:hover, .collection-navigation select:hover, .rated-controls select:hover, .story-type-choices select:hover, #list-revision-select:hover, .filter-select select:hover { color: var(--text); background-color: color-mix(in srgb, rgb(var(--tint-base)) 5.098%, var(--card-2)); }
 /* The open list of a select is drawn by the platform, not the page, and Edge paints it from the
    select's background and each option's colours (#1298). A select is pressed while the pointer is on
    it, so a translucent hover tint above was composited onto the list's white canvas while the
@@ -1585,7 +1603,7 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
 }
 .search-scope:hover, .order-choice:hover:not(:disabled) { color: var(--text); border-color: var(--accent-text); }
 .search-scope[aria-pressed="true"], .order-choice[aria-pressed="true"] {
-  background: rgb(var(--accent-line) / 10%); color: var(--accent-text); border-color: var(--accent-text); font-weight: 700;
+  background: rgb(var(--accent-line) / 10%); color: var(--accent-text); border-color: var(--accent-text); font-weight: 600;
 }
 .search-count { margin: 0 0 var(--space-4); color: var(--dim); font-size: var(--t-body); font-variant-numeric: tabular-nums; }
 .search-panes { display: grid; gap: var(--space-6); }
@@ -1795,7 +1813,7 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
   border-left: var(--stroke-3) solid var(--accent); border-radius: var(--radius-callout);
 }
 .shelf-section:first-child { margin-top: 0; }
-.shelf-section-title { font-size: var(--t-body); font-weight: 700; margin: 0; letter-spacing: .01em; }
+.shelf-section-title { font-size: var(--t-body); font-weight: 600; margin: 0; }
 .shelf-section-blurb { color: var(--muted); font-size: var(--t-caption); margin: var(--space-2) 0 0; max-width: 64ch; }
 #catalog-results .timeline-era-head .shelf-section-blurb { max-width: none; }
 .setup-guide-feature { margin-top: var(--space-5); }
@@ -1863,7 +1881,7 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
 .timeline-year-body { display: grid; gap: var(--space-5); min-width: 0; }
 .timeline-checkpoint {
   margin: 0; padding-top: var(--space-3); border-top: var(--stroke-2) solid var(--line-2);
-  font-size: var(--t-body); font-weight: 700; scroll-margin-top: var(--space-8);
+  font-size: var(--t-body); font-weight: 600; scroll-margin-top: var(--space-8);
 }
 .timeline-year-body > .timeline-checkpoint:first-child { border-top: 0; padding-top: 0; }
 /* The words say how far an event reaches; the solid and dashed edges repeat it in shape, never in
@@ -1881,7 +1899,7 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
   min-width: 0; align-self: start; padding: var(--space-3) var(--space-4);
   border: var(--stroke-1) dashed var(--line-2); border-radius: var(--radius-md);
 }
-.timeline-family-era-name { margin: 0; font-size: var(--t-body); font-weight: 700; overflow-wrap: anywhere; }
+.timeline-family-era-name { margin: 0; font-size: var(--t-body); font-weight: 600; overflow-wrap: anywhere; }
 @media (forced-colors: active) {
   .timeline-checkpoint { border-top-color: CanvasText; }
   .timeline-family-era { border-color: CanvasText; }
@@ -1917,7 +1935,7 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
 
 .catalog-grid {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
-  gap: var(--space-5); grid-auto-rows: 1fr;
+  gap: var(--space-5); grid-auto-rows: auto;
 }
 .catalog-card {
   scroll-margin-top: 1rem; display: flex; flex-direction: column; min-width: 0;
@@ -1935,7 +1953,7 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
 }
 .timeline-position-label {
   padding: var(--space-1) var(--space-3); border: var(--stroke-1) solid var(--accent-text); border-radius: var(--radius-pill);
-  color: var(--accent-text); font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+  color: var(--accent-text); font-weight: 600;
 }
 .timeline-position-progress { color: var(--muted); }
 .timeline-position-status {
@@ -1945,9 +1963,9 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
 .timeline-position-complete {
   position: relative; z-index: 1; grid-column: 1 / -1; margin-top: var(--space-2);
 }
-.catalog-card-title { margin: 0 0 var(--space-2); font-size: var(--t-body); line-height: 1.3; overflow-wrap: anywhere; }
-/* The title opens Preview (UX-11, #830). It reads as the title, with a quiet underline as the cue
-   that it can be pressed. Its 24px minimum target sits on the class alone, because one line of
+.catalog-card-title { margin: 0 0 var(--space-2); font-size: var(--t-body); font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
+/* The title opens Preview (UX-11, #830). It reads as the title, and its underline appears on hover
+   and keyboard focus as the cue that it can be pressed. Its 24px minimum target sits on the class alone, because one line of
    card title is 18.2px tall, and a selector this light lets the Android overlay's 48px touch target
    replace it. It inherits the heading's wrapping, because that overlay gives every button
    `overflow-wrap: anywhere`, which would let a long title split beside the art again at 200 per
@@ -1956,9 +1974,9 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
 .catalog-card-title .catalog-card-preview {
   display: inline-block; max-width: 100%; padding: var(--space-1) 0; border: 0; background: none;
   color: inherit; font: inherit; text-align: inherit; overflow-wrap: inherit; cursor: pointer;
-  text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 3px;
+  text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px;
 }
-.catalog-card-title .catalog-card-preview:hover { text-decoration-color: currentColor; }
+.catalog-card-title .catalog-card-preview:is(:hover, :focus-visible) { text-decoration-color: currentColor; }
 .catalog-card-desc { margin: 0 0 var(--space-3); color: var(--dim); font-size: var(--t-body); line-height: 1.45; overflow-wrap: anywhere; }
 .catalog-card-meta { margin: 0; color: var(--muted); font-size: var(--t-caption); }
 .universe-grid { margin-top: var(--space-5); }
@@ -2019,17 +2037,30 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
   border-radius: var(--radius-pill); padding: var(--space-1) var(--space-4); font-size: var(--t-caption); font-weight: 600;
   flex: none; white-space: nowrap;
 }
-.pill-held::before { content: "✓ "; content: "✓ " / ""; }
 
 .notice { border-radius: var(--radius-md); padding: var(--space-4) var(--space-5); font-size: var(--t-body); margin: 0; border: var(--stroke-1) solid var(--line); }
 .notice-ok { color: var(--teal); border-color: rgb(var(--teal-line) / 25.098%); background: rgb(var(--teal-line) / 5.882%); }
 .notice-warn { color: var(--amber); border-color: rgb(var(--amber-line) / 25.098%); background: rgb(var(--amber-line) / 5.882%); }
 .notice-error { color: var(--red-fg-2); border-color: rgb(var(--red-line) / 33.333%); background: rgb(var(--red-line) / 7.059%); }
 .notice-busy { color: var(--muted); }
-.notice-ok::before { content: "✓"; content: "✓" / ""; margin-right: var(--space-4); }
-.notice-warn::before { content: "▲"; content: "▲" / ""; margin-right: var(--space-4); }
-.notice-error::before { content: "×"; content: "×" / ""; margin-right: var(--space-4); }
-.notice-busy::before { content: "•"; content: "•" / ""; margin-right: var(--space-4); }
+/* A notice's mark and the held chip's tick are the sprite's own drawings. A sprite symbol cannot be a
+   CSS image (measured in Edge: a mask naming one paints nothing), so each is inlined as a mask in the
+   sprite's stroke, and test/portable-icons.test.js holds every path to its symbol. Text glyphs drew in
+   a different weight and baseline on each platform beside the line icons everywhere else. */
+.notice-ok, .pill-held { --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 12 5 5L20 6'/%3E%3C/svg%3E"); }
+.notice-warn { --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3.5 2.5 20h19ZM12 10v4M12 17v.01'/%3E%3C/svg%3E"); }
+.notice-error { --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 6 12 12M18 6 6 18'/%3E%3C/svg%3E"); }
+.notice-busy { --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='3.5' fill='currentColor'/%3E%3C/svg%3E"); }
+/* One line tall with the mark centred in it, so the mark sits on the first line of a wrapped message
+   whether it flows inline or is placed beside a notice's text. */
+:is(.notice-ok, .notice-warn, .notice-error, .notice-busy, .pill-held)::before {
+  content: ""; display: inline-block; inline-size: 1em; block-size: 1lh; vertical-align: top;
+  margin-right: var(--space-4); background-color: currentColor; mask: var(--mark) center / 1em no-repeat;
+}
+.pill-held::before { margin-right: var(--space-2); }
+@media (forced-colors: active) {
+  :is(.notice-ok, .notice-warn, .notice-error, .notice-busy, .pill-held)::before { forced-color-adjust: none; background-color: CanvasText; }
+}
 
 /* A notice that carries an action, such as the undo offered after a list is deleted. The
    button is sized to the 44px target minimum rather than the notice's own type scale,
@@ -2136,7 +2167,7 @@ progress { accent-color: var(--accent); height: 6px; }
   .home-updates-list { flex-wrap: wrap; }
 }
 @media (max-width: 600px) {
-  #view-home .home-brand { width: min(100%, 200px); }
+  #view-home .home-brand { width: min(100%, 160px); }
   .home-lockup { padding: var(--space-2) 0; }
   #view-home > .head { gap: var(--space-4); }
 }
@@ -2172,7 +2203,7 @@ progress { accent-color: var(--accent); height: 6px; }
   .chero-primary-actions > .btn { min-height: var(--target); justify-content: center; padding-block: var(--space-2); }
   /* Read and the quiet actions take the comic screen's large and link treatments at those classes' own
      weight, so platform layers that outrank them there still do. */
-  .chero-primary-actions > :where(#btn-chero-read) { padding-inline: var(--space-8); font-size: var(--t-body-lg); font-weight: 700; }
+  .chero-primary-actions > :where(#btn-chero-read) { padding-inline: var(--space-8); font-size: var(--t-body-lg); font-weight: 600; }
   :where(#chero-actions) > .btn-g {
     background: none; color: var(--blue); border-color: transparent; text-decoration: underline; text-underline-offset: 3px;
   }
@@ -2224,6 +2255,10 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
    14px/400 in the muted grey, count 14px/400 in the foreground colour. */
 .yours .yours-name { color: var(--text); font-weight: 600; font-size: var(--t-body); overflow-wrap: anywhere; }
 .yours .yours-count { color: var(--muted); font-variant-numeric: tabular-nums; }
+/* On a list card the state is a word under the count, not a chip: the card's grid stretched the chip
+   to the card's full width, where it read as a second, empty control. */
+.yours .badge { justify-self: start; border: 0; border-radius: 0; padding: 0; white-space: normal; }
+.yours .badge:not(.badge-done) { color: var(--muted); }
 
 /* ---------------------------------------------------------- reading paths */
 
@@ -2251,12 +2286,9 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 }
 #home-new-reader .btn { flex: none; max-inline-size: 100%; }
 #home-new-reader p { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
-/* Critic's Picks keeps the secondary treatment so the starting point stays the one primary action. */
-.home-picks-link { min-height: var(--target-touch); }
-#home-new-reader .btn .gi {
-  box-sizing: content-box; padding-inline-start: var(--space-4);
-  border-inline-start: var(--stroke-1) solid currentColor;
-}
+/* Critic's Picks keeps the secondary treatment so the starting point stays the one primary action.
+   Both are one size, so the pair reads as a choice rather than a headline and a footnote. */
+#home-new-reader .btn { min-height: var(--target-touch); }
 /* Darken only the fill: the shared brightness filter also changes the label and arrow. */
 #home-new-reader .primary:hover { background: color-mix(in srgb, var(--accent) 90%, black); filter: none; }
 .guide-familiarity { flex-direction: column; align-items: flex-start; }
@@ -2292,11 +2324,9 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
   display: grid; grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: end; gap: var(--space-6); padding: var(--space-7);
   border: var(--stroke-1) solid var(--line-2); border-radius: var(--radius-feature);
-  background:
-    linear-gradient(145deg, rgb(var(--home-path-line) / 13%), transparent 8rem),
-    var(--card);
+  background: var(--card);
   color: var(--text); text-align: left; font: inherit; cursor: pointer;
-  transition: transform var(--motion-hover) ease, border-color var(--motion-hover) ease, background var(--motion-hover) ease;
+  transition: border-color var(--motion-hover) ease, background var(--motion-hover) ease;
 }
 .home-path::before {
   content: ''; position: absolute; inset: 0 0 auto; height: 4px;
@@ -2310,12 +2340,7 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 .home-path[data-category="young-readers"] { --home-path-line: var(--green-line); }
 .home-path[data-category="universes"] { --home-path-line: var(--copper-line); }
 .home-path[data-category="creators"] { --home-path-line: var(--cyan-line); }
-.home-path:hover {
-  transform: translateY(-2px); border-color: rgb(var(--home-path-line) / 68%);
-  background:
-    linear-gradient(145deg, rgb(var(--home-path-line) / 19%), transparent 8.5rem),
-    var(--card-2);
-}
+.home-path:hover { border-color: rgb(var(--home-path-line) / 68%); background: var(--card-2); }
 .home-path-icon {
   align-self: start; color: var(--home-path-ink, rgb(var(--home-path-line))); font-size: 1.45rem;
   line-height: 1;
@@ -2323,8 +2348,8 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 .home-path-copy { min-width: 0; display: grid; gap: var(--space-2); align-self: end; }
 .home-path-label { margin: 0; color: var(--dim); }
 .home-path-title {
-  font-size: clamp(var(--t-subtitle), 2.4vw, max(var(--t-title), 1.8rem)); font-weight: 650;
-  letter-spacing: -.025em; line-height: 1.1; overflow-wrap: anywhere;
+  font-size: clamp(var(--t-subtitle), 2.4vw, max(var(--t-title), 1.8rem)); font-weight: 600;
+  letter-spacing: -.02em; line-height: 1.1; overflow-wrap: anywhere;
 }
 .home-path-count { color: var(--muted); font-size: var(--t-caption); }
 .home-path-arrow { color: var(--dim); font-size: 1.1rem; }
@@ -2340,7 +2365,6 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 .creator-run-cards > li { display: flex; min-width: 0; }
 .creator-run-card { width: 100%; color: var(--text); text-decoration: none; }
 .creator-run-card:hover { border-color: var(--accent-text); background: var(--card-2); }
-.creator-run-card .catalog-card-title { text-decoration: underline; text-underline-offset: 3px; }
 /* In the Home and Browse gateways the icon is the card's emblem, large and at the top right (#873).
    The card's text joins the card's own grid so the eyebrow and title run the full width beneath the
    icon's row, which is what keeps their words whole at 200% text on a 320px phone; the count sits
@@ -2380,10 +2404,6 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 .mcu-prep-controls { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-5); }
 .mcu-prep-search { flex: 1 1 22rem; min-width: 0; }
 .mcu-prep-sort { flex: 0 1 15rem; min-width: 0; }
-.mcu-prep-sort select {
-  width: 100%; min-height: var(--target); padding: var(--space-4) var(--space-5);
-  border: var(--stroke-1) solid var(--line-2); border-radius: var(--radius-md); background: var(--card-2); color: var(--text);
-}
 .mcu-prep-date-help { flex-basis: 100%; margin: 0; }
 .mcu-prep-phase + .mcu-prep-phase { margin-top: var(--space-6); }
 .mcu-prep-releases {
@@ -2767,7 +2787,7 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
   /* Its margin stood an empty status row 8px tall above the card while nothing was running. */
   #view-read .list-work:not(:has(> :not([hidden]))) { margin-bottom: 0; }
 }
-.btn-lg { padding: var(--space-5) var(--space-8); font-size: var(--t-body-lg); font-weight: 700; border-radius: var(--radius-lg); }
+.btn-lg { padding: var(--space-5) var(--space-8); font-size: var(--t-body-lg); font-weight: 600; border-radius: var(--radius-lg); }
 .btn-link {
   background: none; color: var(--blue); border-color: transparent; font-weight: 600;
   padding: var(--space-5) var(--space-4); text-decoration: underline; text-underline-offset: 3px;
@@ -2851,7 +2871,7 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
 .sumbar { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--space-4); margin: var(--space-2) 0 var(--space-6); }
 @media (max-width: 640px) { .sumbar { grid-template-columns: 1fr; } }
 .sumcell { background: var(--card); border: var(--stroke-1) solid var(--line); border-radius: var(--radius-lg); padding: var(--space-5) var(--space-5); }
-.sumfig { font-size: var(--t-title); font-weight: 700; letter-spacing: -.02em; font-variant-numeric: tabular-nums; color: var(--text); line-height: 1.1; }
+.sumfig { font-size: var(--t-title); font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; color: var(--text); line-height: 1.1; }
 .sumlab { color: var(--muted); font-size: var(--t-caption); margin-top: var(--space-1); }
 
 /* A group heading is a real h2 under the view's h1, separated from its rows by a hairline rather
@@ -3027,6 +3047,10 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
 .timeline-follow-name { margin: 0; font-weight: 600; }
 .timeline-follow .btn { justify-self: start; min-height: var(--target); }
 .timeline-sections { max-width: 32rem; }
+.timeline-filter-panel { margin: var(--space-5) 0 var(--space-6); }
+.timeline-filter-panel[hidden] { display: none; }
+.timeline-filter-panel[open] { padding-bottom: var(--space-4); }
+.timeline-filter-panel > .timeline-sections { margin-top: var(--space-2); }
 /* The ratings filters sit in one row on a wide screen and stack on a narrow one. Each control keeps a
    visible label above it, the same caption treatment the Timeline's path picker uses, because a
    placeholder alone disappears the moment the reader starts typing. */
@@ -3061,7 +3085,7 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
 .path-stop-marker {
   position: absolute; left: -2.05rem; top: -.1rem; display: grid; place-items: center;
   width: 1.7rem; height: 1.7rem; border: var(--stroke-2) solid var(--accent-text); border-radius: var(--radius-circle);
-  background: var(--bg); color: var(--text); font-size: var(--t-caption); font-weight: 700;
+  background: var(--bg); color: var(--text); font-size: var(--t-caption); font-weight: 600;
 }
 .path-stop-meta { margin: 0 0 var(--space-3); color: var(--muted); font-size: var(--t-caption); }
 @media (max-width: 620px) {
@@ -3177,7 +3201,7 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 .glance-count { margin: 0; color: var(--dim); font-size: var(--t-body); font-variant-numeric: tabular-nums; }
 /* The figure is one line of its own size tall, which keeps Home's count line inside the height of the
    bar it replaced. */
-.glance-n { color: var(--accent-text); font-size: var(--t-subtitle); font-weight: 700; line-height: 1; }
+.glance-n { color: var(--accent-text); font-size: var(--t-subtitle); font-weight: 600; line-height: 1; }
 /* The words after the figure move along when it gains a digit, as text does, but the line keeps its
    width: the room the figure will need is held after the last word, in the figure's own size, so a
    count reaching 10 or 100 never rewraps the line and moves what follows it. The last word keeps the
@@ -3186,7 +3210,7 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 .glance-end { white-space: nowrap; }
 .glance-end::after {
   content: ""; display: inline-block; inline-size: calc(var(--glance-spare, 0) * 1ch);
-  font-size: var(--t-subtitle); font-weight: 700;
+  font-size: var(--t-subtitle); font-weight: 600;
 }
 /* The outline is an inset shadow, so the fill paints over it: read is solid accent end to end, and
    only what is left shows the outline. The fill is the bar's full width and slides in from the left
@@ -3242,11 +3266,11 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 
    #831. A bar label is never split: at 200% text the five-item bar cut "Home", "Library" and "Browse"
    to "Ho", "Libr" and "Bro". When one row cannot hold every label whole, the bar takes two rows of two,
-   each label beside its icon. main.js chooses by measuring the labels in bold, the weight of the
+   each label beside its icon. main.js chooses by measuring the labels at 600, the weight of the
    current page, so moving between pages never reflows the bar. Measured in Edge at 200% text, the
    widest bold label is 3.3em in Segoe UI and 3.1em in Roboto, Android's fallback. */
 @media (max-width: 880px) {
-  .rail-header.bar-measuring :is(.brand, .mobile-link, .rail-toggle) > span { font-weight: 700; }
+  .rail-header.bar-measuring :is(.brand, .mobile-link, .rail-toggle) > span { font-weight: 600; }
   .rail-header.bar-two-rows { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .rail-header.bar-two-rows :is(.brand, .mobile-link, .rail-toggle) { flex-direction: row; gap: var(--space-3); }
 }
@@ -3261,11 +3285,25 @@ select, input[type="search"], input[type="text"], input[type="url"] {
    blue, so it reads as a link rather than as an action, and stays a tint and an outline rather than a
    fill so the purple Read button remains the strongest thing on the screen. */
 .btn:is(.list-source-link, .list-home-link) {
-  border-radius: var(--radius-pill); max-width: 100%; overflow-wrap: anywhere;
+  border-radius: var(--radius-lg); max-width: 100%; overflow-wrap: anywhere;
   color: var(--blue); border-color: var(--blue); background: color-mix(in srgb, var(--blue) 12%, transparent);
 }
 .btn:is(.list-source-link, .list-home-link):hover { background: color-mix(in srgb, var(--blue) 18%, transparent); filter: none; }
 .list-visit-glyph { width: 1em; flex: none; }
+.catalog-add-glyph { width: 1em; flex: none; }
+/* A row's star is a mask traced from the sprite's star rather than a sprite reference. Measured in
+   Edge on 2026-12-13, one reference per Rate control took a 2,144-comic Reading List from 0.78 to 96
+   seconds to expand, because each reference builds its own copy of the symbol. */
+.star-mark { --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m12 2.5 2.94 5.96 6.58.96-4.76 4.64 1.12 6.56L12 17.52l-5.88 3.1 1.12-6.56L2.48 9.42l6.58-.96Z'/%3E%3C/svg%3E"); }
+.rrate.is-rated .star-mark { --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='currentColor' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m12 2.5 2.94 5.96 6.58.96-4.76 4.64 1.12 6.56L12 17.52l-5.88 3.1 1.12-6.56L2.48 9.42l6.58-.96Z'/%3E%3C/svg%3E"); }
+.star-mark {
+  font-size: var(--icon); inline-size: 1em; block-size: 1em; flex: none; display: inline-block; vertical-align: middle;
+  background-color: currentColor; mask: var(--mark) center / 100% 100% no-repeat;
+}
+@media (forced-colors: active) {
+  .star-mark { forced-color-adjust: none; background-color: ButtonText; }
+  :disabled > .star-mark { background-color: GrayText; }
+}
 
 /* An inset edge adds held-input feedback without moving a target or replacing its focus ring.
    Keep native tap highlights and selection. */

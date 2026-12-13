@@ -68,7 +68,7 @@ export class Hydrator {
         // it does not hold this issue. Trying that again spends the reader's request budget to
         // receive the same refusal, so it is recorded and leaves the queue. `api.issue` throws
         // ApiError carrying the status, which is the same field `friendly` already reads to say
-        // "Not found in the metadata snapshot."
+        // "Comic search has no record of this comic."
         if (err?.status === 404) this.store.update((s) => markDetailsRefused(s, issueId));
       }
       // A cancelled run may still be unwinding a long rate-limit wait when the user starts a

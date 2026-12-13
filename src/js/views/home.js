@@ -6,16 +6,9 @@ import { deferredCount } from '../lib/model.js';
 import { paintGlance } from '../lib/progressGlance.js';
 import { formatRoute, isPlainNavigation } from '../lib/route.js';
 import { shownName } from '../lib/accname.js';
+import { categoryIcon } from './shared/explore-nav.js';
 
 const CONTINUE_NO_LIST = 'Continue reading';
-const CATEGORY_ICONS = {
-  E736: 'timeline',
-  E77B: 'characters',
-  E714: 'screen',
-  E7BE: 'reader',
-  E81C: 'ages',
-  E8EC: 'story-types',
-};
 
 export function createHomeView({
   categoriesForCatalog,
@@ -154,7 +147,7 @@ export function createHomeView({
         onNavigateCategory(category);
       },
     }, [
-      createIcon(CATEGORY_ICONS[category.icon] ?? category.icon, 'gi home-path-icon'),
+      createIcon(categoryIcon(category.icon), 'gi home-path-icon'),
       // Each piece but the last ends in a space, which is not drawn because it ends a line, so the
       // pieces stay separate words for anything that reads the card's text rather than its boxes.
       // The axe rules pass is one: it joins sibling text as it finds it, and read this card as

@@ -89,6 +89,7 @@ import { createCollectionNavigation } from './views/shared/collection-navigation
 import { attachClearButton } from './views/shared/clear-field.js';
 import { createFilterSelect } from './views/shared/filter-select.js';
 import { createReturnToTop } from './views/shared/return-to-top.js';
+import { exploreItems, exploreSectionFor, exploreSections, showAvailableSections } from './views/shared/explore-nav.js';
 import { criticPickNameOptions, filterByCriticPickName } from './lib/criticPickNames.js';
 import { createAddView, persistSearchSelection } from './views/add.js';
 import { createSeriesCreditsPanel } from './views/seriesCredits.js';
@@ -1576,7 +1577,8 @@ function wireNav() {
       // Every link to the ratings browser is labelled and addressed as the unfiltered list, so it
       // must not reopen whatever filters the reader last committed there.
       if (btn.dataset.view === 'library-rated') ratedView.setCommitted({});
-      if (btn.dataset.view === 'genres' && btn.hasAttribute('data-guide-starters')) storyTypesView.set();
+      // Explore's Genres opens the page unfiltered, as Home's Genres card does.
+      if (btn.dataset.view === 'genres' && (btn.hasAttribute('data-guide-starters') || btn.closest('#explore-nav'))) storyTypesView.set();
       navigateTo(btn.dataset.view, btn.dataset.at ?? null);
     });
   }
@@ -1940,13 +1942,21 @@ function showView(next, {
     }
   }
   const parent = railParentView(next);
+  // A section's own Explore link is the one current page, so assistive technology never hears Home
+  // as a second one. On a phone the bar's Home keeps its selected look, unannounced, because the
+  // sheet holding the Explore link is closed or modal.
+  const section = exploreSectionFor(next, { sections: HOME_CATEGORIES, periods: PUBLISHING_CATEGORIES });
+  const explore = section
+    ? [...document.querySelectorAll('#explore-nav .ri')].find((link) => link.dataset.view === section && !link.parentElement.hidden) ?? null
+    : null;
   for (const btn of document.querySelectorAll('.ri[data-view], .mobile-link[data-view]')) {
-    if (btn.dataset.view === parent) btn.setAttribute('aria-current', 'page');
+    if (btn === explore || (!explore && btn.dataset.view === parent)) btn.setAttribute('aria-current', 'page');
     else btn.removeAttribute('aria-current');
   }
   const brand = $('.brand[data-view="home"]');
-  if (parent === 'home') brand.setAttribute('aria-current', 'page');
+  if (parent === 'home' && !explore) brand.setAttribute('aria-current', 'page');
   else brand.removeAttribute('aria-current');
+  brand.toggleAttribute('data-parent-current', parent === 'home' && Boolean(explore));
   renderRail();
   const shelf = CATALOG_SHELVES.find((s) => s.key === next);
   const shelfReady = shelf ? catalogView.render(shelf.key) : null;
@@ -2329,6 +2339,13 @@ function readerHelpAnchor(control) {
   return control.closest('.cta') ?? control;
 }
 
+// The Read notice explains what Read and Find on Marvel Comics do, so the first one that hands a comic
+// over is the reader having learned it (owner, 2026-12-12). It is remembered exactly as the notice's
+// own close button remembers it, under the same device-local key and identity, and nothing is added
+// to saved data or backups. The notice stays on screen for that press, so nothing moves under the
+// reader's finger, and the focus refresh on their return hides it.
+const closureDismissal = createNoticeDismissal({ storage: globalThis.localStorage });
+
 function openInReader(issue, event, source, control = event?.currentTarget, { app = true } = {}) {
   event?.preventDefault();
   function showHelp(message) {
@@ -2347,6 +2364,7 @@ function openInReader(issue, event, source, control = event?.currentTarget, { ap
     refuse(`${issue.title} has no Marvel reference recorded, so it cannot be opened.`);
     return;
   }
+  if (!closureDismissal.dismissed()) closureDismissal.dismiss();
   if (res.target === 'app') announce('Taking you to this comic in the Marvel Comics app.');
   else announce(`Opening the Marvel Comics website to find ${issue.title}. This is not a single-comic link.`);
   const action = readerAction(new Date(), { app: res.target === 'app' });
@@ -2374,7 +2392,10 @@ function loadCatalog({ refresh = false } = {}) {
       return parseCatalog(await res.json());
     })();
     const pending = request.then((snapshot) => {
-      if (catalogLoad === pending) catalogSnapshot = snapshot;
+      if (catalogLoad === pending) {
+        catalogSnapshot = snapshot;
+        showAvailableSections($('#explore-nav'), availableHomeCategories(catalogEntries(snapshot.lists), HOME_CATEGORIES));
+      }
       return snapshot;
     }, (err) => {
       if (catalogLoad === pending) catalogLoad = null;
@@ -3143,17 +3164,26 @@ async function checkHealth() {
   const pill = $('#api-status');
   pill.hidden = false;
   pill.className = 'pill pill-muted';
-  pill.textContent = 'Checking API…';
+  pill.textContent = 'Checking comic search';
   try {
     const h = await api.health();
     pill.className = 'pill pill-ok';
-    pill.textContent = `API OK · ${Number(h.issue_count ?? 0).toLocaleString()} comics`;
-    announceState('api', 'ok', 'The metadata service is reachable again.');
+    pill.textContent = healthLabel(h);
+    announceState('api', 'ok', 'Comic search is working again.');
   } catch {
     pill.className = 'pill pill-warn';
-    pill.textContent = 'API unreachable. Lists and progress still work';
-    announceState('api', 'down', 'The metadata service is unreachable. Your lists and reading progress still work.');
+    pill.textContent = 'Comic search is offline. Your lists and progress still work.';
+    announceState('api', 'down', 'Comic search is offline. Your lists and reading progress still work.');
   }
+}
+
+// The count is how many comic records the search service holds, as it reports them; it says nothing
+// about where a comic can be read. A service that answers without a count read "0 comics" while
+// working, so a missing or zero count says the search is ready instead.
+export function healthLabel(health) {
+  const n = Number(health?.issue_count);
+  if (!Number.isFinite(n) || n <= 0) return 'Comic search is ready';
+  return `${n.toLocaleString()} comic${n === 1 ? '' : 's'}`;
 }
 
 // A backoff is worth hearing. The same backoff four hundred times is not.
@@ -3186,7 +3216,7 @@ export function backoffAnnouncer(speak) {
     const secs = Math.round(s.ms / 1000);
     if (said.has(secs)) return false;
     said.add(secs);
-    speak(`The metadata service asked us to slow down. Waiting ${secs} second${secs === 1 ? '' : 's'}.`);
+    speak(`Comic search is busy. Waiting ${secs} second${secs === 1 ? '' : 's'}.`);
     return true;
   };
 }
@@ -3210,12 +3240,13 @@ function renderQueue() {
   pill.textContent = depth ? `${depth} request${depth === 1 ? '' : 's'} queued` : '';
 }
 
-function friendly(err) {
+// The raw error stays reachable under Show details wherever a reason is shown with it.
+export function friendly(err) {
   if (err?.name === 'AbortError') return 'Cancelled.';
-  if (err?.status === 404) return 'Not found in the metadata snapshot.';
-  if (err?.transient) return 'The metadata service is busy. Try again in a moment.';
-  if (err instanceof TypeError) return 'Could not reach the metadata service. Check your connection; your saved lists still work.';
-  return err?.message || 'Something went wrong.';
+  if (err?.status === 404) return 'Comic search has no record of this comic.';
+  if (err?.transient) return 'Comic search is busy. Try again in a moment.';
+  if (err instanceof TypeError) return "Can't reach comic search. Check your connection. Your saved lists still work.";
+  return 'Something went wrong with comic search.';
 }
 
 let publishingCategoryGeneration = 0;
@@ -3627,6 +3658,7 @@ export function boot() {
   ensurePublishingViews();
   // Inside the shell, so it is inert with everything else while a restore is still settling.
   (shell ?? document.body).append(createReturnToTop({ el, focusHeading: () => focusViewHeading(view) }).button);
+  $('#explore-nav').append(...exploreItems({ el, createIcon: uiIcon, sections: exploreSections(HOME_CATEGORIES) }));
   wireSidebar();
   wireNav();
   readingView.wireShortcuts();
@@ -3664,7 +3696,6 @@ export function boot() {
     if (VIEWS.includes(shelf.key)) catalogView.wire(shelf.key);
   }
   homeView.wire();
-  const closureDismissal = createNoticeDismissal({ storage: globalThis.localStorage });
   const closureNotice = $('#reader-closure-notice');
   $('#reader-closure-dismiss').addEventListener('click', () => {
     closureDismissal.dismiss();
@@ -3945,7 +3976,6 @@ const addView = createAddView({
   },
   warmNameIndex: (kind) => api.warmNameIndex(kind),
   withSaveEducation,
-  ymd,
   comicThumb: (issue) => searchCover(coverUrl(issue, 'portrait_medium')),
   onComicStatus: (status) => searchListsView.comicStatus(status),
   canReportComicStatus: (status) => ['add', 'add-search'].includes(view) && searchListsView.canReportComicStatus(status),
@@ -4372,6 +4402,7 @@ function rememberPathStop(list, act) {
 }
 
 const catalogPresentation = createCatalogPresentation({
+  createIcon: uiIcon,
   onFollowSectional: (id, sectionalOpener) => navigateToGuidePreview(id, { sectionalOpener }),
   el,
   elements: { query: $ },
@@ -4614,6 +4645,7 @@ const catalogView = createCatalogView({
     follow: () => ({
       wrap: $('#catalog-follow'),
       sections: $('#catalog-sections'),
+      panel: $('#catalog-filter-panel'),
       name: $('#catalog-path-name'),
       whole: $('#catalog-path-whole'),
       about: $('#catalog-path-about'),
@@ -4779,8 +4811,6 @@ const completionView = createCompletionView({
     collectionSection: $('#completed-section'),
     collectionResults: $('#completed-list'),
     collectionFilters: document.querySelectorAll('input[name="completed-filter"]'),
-    home: $('#view-home'),
-    homeYours: $('#home-yours'),
     library: $('#view-library'),
     libraryYours: $('#library-yours'),
     dataSafety: $('#view-data .setgroup'),
