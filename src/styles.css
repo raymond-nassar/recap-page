@@ -2293,11 +2293,9 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
   display: grid; grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: end; gap: var(--space-6); padding: var(--space-7);
   border: var(--stroke-1) solid var(--line-2); border-radius: var(--radius-feature);
-  background:
-    linear-gradient(145deg, rgb(var(--home-path-line) / 13%), transparent 8rem),
-    var(--card);
+  background: var(--card);
   color: var(--text); text-align: left; font: inherit; cursor: pointer;
-  transition: transform var(--motion-hover) ease, border-color var(--motion-hover) ease, background var(--motion-hover) ease;
+  transition: border-color var(--motion-hover) ease, background var(--motion-hover) ease;
 }
 .home-path::before {
   content: ''; position: absolute; inset: 0 0 auto; height: 4px;
@@ -2311,12 +2309,7 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 .home-path[data-category="young-readers"] { --home-path-line: var(--green-line); }
 .home-path[data-category="universes"] { --home-path-line: var(--copper-line); }
 .home-path[data-category="creators"] { --home-path-line: var(--cyan-line); }
-.home-path:hover {
-  transform: translateY(-2px); border-color: rgb(var(--home-path-line) / 68%);
-  background:
-    linear-gradient(145deg, rgb(var(--home-path-line) / 19%), transparent 8.5rem),
-    var(--card-2);
-}
+.home-path:hover { border-color: rgb(var(--home-path-line) / 68%); background: var(--card-2); }
 .home-path-icon {
   align-self: start; color: var(--home-path-ink, rgb(var(--home-path-line))); font-size: 1.45rem;
   line-height: 1;

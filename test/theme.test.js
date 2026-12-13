@@ -549,6 +549,14 @@ test('the palette gate measures the tint and icon ink each category card actuall
   assert.match(css, /\.home-path-icon \{[^}]*color: var\(--home-path-ink, rgb\(var\(--home-path-line\)\)\);/);
 });
 
+test('category cards keep their edge and icon without a hue wash or a lift on hover', () => {
+  const rule = (selector) => css.match(new RegExp(`\\n${selector.replace(/[.:]/g, (c) => `\\${c}`)} \\{([^}]*)\\}`))?.[1] ?? '';
+  assert.match(rule('.home-path'), /background: var\(--card\);/);
+  assert.doesNotMatch(rule('.home-path'), /gradient|transform/);
+  assert.equal(rule('.home-path:hover'), ' border-color: rgb(var(--home-path-line) / 68%); background: var(--card-2); ');
+  assert.match(rule('.home-path::before'), /height: 4px;\s*background: rgb\(var\(--home-path-line\)\);/);
+});
+
 test('every category card icon is measured on its own tint, so its colour cannot dim unnoticed', () => {
   assert.equal(CATEGORY_CARDS.length, HOME_CATEGORIES.length);
   for (const [card, , ink] of CATEGORY_CARDS) {
