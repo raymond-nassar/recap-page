@@ -264,16 +264,16 @@
   "removals": [],
   "ledgerDigest": "e8465389ae61a9eb619c03f6c26f57f0d1c71cfc531af8d212396621dee6e696",
   "relationshipReview": {
-    "status": "approved",
-    "reviewer": "raymond-nassar",
-    "authorityType": "human",
-    "authorityIdentity": "raymond-nassar",
-    "reviewedAt": "2026-12-13T04:57:07Z",
+    "status": "pending",
+    "reviewer": null,
+    "authorityType": null,
+    "authorityIdentity": null,
+    "reviewedAt": null,
     "report": {
       "candidateId": "avengers-before-infinity",
       "ledgerDigest": "e8465389ae61a9eb619c03f6c26f57f0d1c71cfc531af8d212396621dee6e696",
       "candidateCount": 20,
-      "comparisonCount": 477,
+      "comparisonCount": 486,
       "comparisons": [
         {
           "orderId": "abomination-reading-order",
@@ -611,6 +611,12 @@
         },
         {
           "orderId": "civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1018,6 +1024,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "eternals-before-judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "evolutionary-war",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1150,6 +1162,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "hercules-before-chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "heroes-reborn-2021",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1168,23 +1186,23 @@
             "43512",
             "43516",
             "43517",
-            "43518",
-            "43519",
-            "43520",
-            "43521",
             "43528",
             "43532",
             "43533",
             "43534",
             "43535",
             "43536",
+            "43518",
+            "43519",
+            "43520",
             "43537",
             "43538",
             "43539",
             "43540",
             "43541",
             "43542",
-            "43543"
+            "43543",
+            "43521"
           ],
           "relationship": "candidate-subset"
         },
@@ -1496,6 +1514,12 @@
         },
         {
           "orderId": "marvel-fresh-start-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -2705,6 +2729,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "skrulls-before-empyre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "spider-geddon",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2885,6 +2915,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "thor-before-war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "thor-best-of",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2940,6 +2976,24 @@
         },
         {
           "orderId": "ultimate-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "uncanny-avengers-before-axis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-before-absolute-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-before-king-in-black",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -3191,9 +3245,106 @@
           "relationship": "none"
         }
       ],
-      "reportDigest": "40a9a733e97ad5c5ddb468a1e7b615621b2db38f1406e310421938aad6d5b665"
+      "reportDigest": "2e5f3f821eb209895124d12b396f4fe96f9b6e73c1b17a75bb33436acf79635d"
     },
     "decisions": [
+      {
+        "orderId": "avengers-doomsday-secret-wars",
+        "sharedCount": 3,
+        "sharedIds": [
+          "43512",
+          "43516",
+          "43517"
+        ],
+        "relationship": "partial",
+        "proposedDecision": "retain-both",
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. Avengers: Doomsday & Avengers: Secret Wars is a separate list that also reads 3 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "decision": "pending",
+        "reviewer": null,
+        "authorityType": null,
+        "authorityIdentity": null,
+        "rationale": null,
+        "reviewedAt": null
+      },
+      {
+        "orderId": "hickman-full",
+        "sharedCount": 20,
+        "sharedIds": [
+          "43512",
+          "43516",
+          "43517",
+          "43528",
+          "43532",
+          "43533",
+          "43534",
+          "43535",
+          "43536",
+          "43518",
+          "43519",
+          "43520",
+          "43537",
+          "43538",
+          "43539",
+          "43540",
+          "43541",
+          "43542",
+          "43543",
+          "43521"
+        ],
+        "relationship": "candidate-subset",
+        "proposedDecision": "retain-both",
+        "proposedReason": "Keep both: the lead-up is a short timeline stop inside a longer guide.",
+        "proposedRationale": "Every comic in Avengers by Jonathan Hickman: Before Infinity is also in Complete Hickman Saga to Secret Wars, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Infinity. Progress is saved per comic, so a reader who finishes one finds the shared 20 already marked in the other.",
+        "decision": "pending",
+        "reviewer": null,
+        "authorityType": null,
+        "authorityIdentity": null,
+        "rationale": null,
+        "reviewedAt": null
+      },
+      {
+        "orderId": "hickman-minimal",
+        "sharedCount": 3,
+        "sharedIds": [
+          "43512",
+          "43516",
+          "43517"
+        ],
+        "relationship": "partial",
+        "proposedDecision": "retain-both",
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. Secret Wars Fast Track Trade Reading Order is a separate list that also reads 3 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "decision": "pending",
+        "reviewer": null,
+        "authorityType": null,
+        "authorityIdentity": null,
+        "rationale": null,
+        "reviewedAt": null
+      },
+      {
+        "orderId": "inhumans-reading-order",
+        "sharedCount": 7,
+        "sharedIds": [
+          "43512",
+          "43516",
+          "43517",
+          "43518",
+          "43519",
+          "43520",
+          "43521"
+        ],
+        "relationship": "partial",
+        "proposedDecision": "retain-both",
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. Inhumans is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "decision": "pending",
+        "reviewer": null,
+        "authorityType": null,
+        "authorityIdentity": null,
+        "rationale": null,
+        "reviewedAt": null
+      },
       {
         "orderId": "namor-sub-mariner-reading-order",
         "sharedCount": 7,
@@ -3208,20 +3359,27 @@
         ],
         "relationship": "partial",
         "proposedDecision": "retain-both",
-        "proposedReason": null,
-        "proposedRationale": null,
-        "decision": "approved",
-        "reviewer": "raymond-nassar",
-        "authorityType": "human",
-        "authorityIdentity": "raymond-nassar",
-        "rationale": "Owner answer relayed by the Next release coordinator on 2026-12-12, approving the shared-comics choice in the timeline package (\"shared_comics=true\"): keep the overlapping comics in both Avengers by Jonathan Hickman: Before Infinity and this earlier guide, with reciprocal reviews recorded.",
-        "reviewedAt": "2026-12-13T04:57:07Z"
-      }
-    ],
-    "dispositions": [
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. Namor (Sub-Mariner) is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "priorOwnerDecision": {
+          "decision": "approved",
+          "authorityType": "human",
+          "authorityIdentity": "raymond-nassar",
+          "rationale": "Owner answer relayed by the Next release coordinator on 2026-12-12, approving the shared-comics choice in the timeline package (\"shared_comics=true\"): keep the overlapping comics in both Avengers by Jonathan Hickman: Before Infinity and this earlier guide, with reciprocal reviews recorded.",
+          "reviewedAt": "2026-12-13T04:57:07Z",
+          "relationship": "partial",
+          "sharedCount": 7,
+          "note": "The owner approved keeping these comics in both lists on 2026-12-12; this row records that earlier decision for the independent review."
+        },
+        "decision": "pending",
+        "reviewer": null,
+        "authorityType": null,
+        "authorityIdentity": null,
+        "rationale": null,
+        "reviewedAt": null
+      },
       {
-        "orderId": "namor-sub-mariner-reading-order",
-        "relationship": "partial",
+        "orderId": "new-avengers-2013-by-jonathan-hickman",
         "sharedCount": 7,
         "sharedIds": [
           "43512",
@@ -3232,16 +3390,19 @@
           "43520",
           "43521"
         ],
-        "decision": "approved",
-        "disposition": "retain-both",
-        "authorityType": "human",
-        "authority": "raymond-nassar",
-        "reviewedAt": "2026-12-13T04:57:07Z",
-        "rationale": "Owner answer relayed by the Next release coordinator on 2026-12-12, approving the shared-comics choice in the timeline package (\"shared_comics=true\"): keep the overlapping comics in both Avengers by Jonathan Hickman: Before Infinity and this earlier guide, with reciprocal reviews recorded.",
-        "ledgerDigest": "e8465389ae61a9eb619c03f6c26f57f0d1c71cfc531af8d212396621dee6e696",
-        "reportDigest": "40a9a733e97ad5c5ddb468a1e7b615621b2db38f1406e310421938aad6d5b665"
+        "relationship": "partial",
+        "proposedDecision": "retain-both",
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "Avengers by Jonathan Hickman: Before Infinity is a focused Modern Timeline stop leading into Infinity. New Avengers by Jonathan Hickman is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "decision": "pending",
+        "reviewer": null,
+        "authorityType": null,
+        "authorityIdentity": null,
+        "rationale": null,
+        "reviewedAt": null
       }
     ],
-    "approvalDigest": "a86785d41162e12cf2608edd58b57cfeca4f14d8239ad010d20b6e1b00020f39"
+    "dispositions": [],
+    "approvalDigest": null
   }
 }

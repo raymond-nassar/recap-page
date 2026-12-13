@@ -612,7 +612,7 @@
       "name": "Avengers by Jonathan Hickman: Before Infinity",
       "description": "Begin Jonathan Hickman's Avengers and New Avengers before Infinity. The Avengers expand their team while a secret group of heroes tries to stop universes from colliding.",
       "type": "event",
-      "depth": "complete",
+      "depth": "essential",
       "storyTypes": [
         "science-fiction",
         "political"
@@ -843,7 +843,7 @@
       "name": "Avengers: Time Runs Out",
       "description": "Eight months later, the Avengers are divided and the remaining universes are colliding. Finish Jonathan Hickman's Avengers and New Avengers before Secret Wars.",
       "type": "event",
-      "depth": "complete",
+      "depth": "essential",
       "storyTypes": [
         "science-fiction",
         "war"
@@ -1739,7 +1739,7 @@
       "name": "Thor before War of the Realms",
       "description": "Follow Thor, Jane Foster and the Avengers as Malekith prepares for war across the realms. These selected stories lead into War of the Realms.",
       "type": "event",
-      "depth": "complete",
+      "depth": "essential",
       "storyTypes": [
         "myth-fantasy",
         "war"
@@ -1791,7 +1791,7 @@
       "name": "Venom before Absolute Carnage",
       "description": "Eddie Brock uncovers the symbiotes' past as a Carnage cult begins to gather. Follow the early part of his story before Absolute Carnage.",
       "type": "event",
-      "depth": "complete",
+      "depth": "essential",
       "storyTypes": [
         "horror",
         "science-fiction"
@@ -2894,7 +2894,7 @@
       "name": "Eternals before Judgment Day",
       "description": "The Eternals confront the cost of immortality as Thanos returns. Follow their story before Judgment Day brings them into conflict with mutantkind.",
       "type": "event",
-      "depth": "complete",
+      "depth": "essential",
       "storyTypes": [
         "myth-fantasy",
         "science-fiction"
@@ -5565,7 +5565,7 @@
       "name": "Skrulls before Empyre",
       "description": "Meet a family of Skrull agents living undercover on Earth, then follow the murder mystery in Incoming! that sets up Empyre.",
       "type": "event",
-      "depth": "complete",
+      "depth": "essential",
       "storyTypes": [
         "science-fiction",
         "espionage"
@@ -5701,7 +5701,7 @@
       "name": "Venom before King in Black",
       "description": "Eddie Brock tries to protect his son after Absolute Carnage. Follow the lead-up to King in Black, including Silver Surfer: Black and Thor (2020).",
       "type": "event",
-      "depth": "complete",
+      "depth": "essential",
       "storyTypes": [
         "horror",
         "science-fiction"
@@ -20848,7 +20848,7 @@
       "name": "Avengers: The Road to Time Runs Out",
       "description": "Continue Avengers and New Avengers between Infinity and Time Runs Out, as the heroes search for a way to stop the collisions between universes.",
       "type": "event",
-      "depth": "complete",
+      "depth": "essential",
       "storyTypes": [
         "science-fiction",
         "political"
@@ -20936,7 +20936,7 @@
       "name": "Uncanny Avengers before AXIS",
       "description": "Captain America brings Avengers and X-Men together on one team. Follow their battles with the Red Skull and the Apocalypse Twins before AXIS.",
       "type": "event",
-      "depth": "complete",
+      "depth": "essential",
       "storyTypes": [
         "adventure",
         "science-fiction"

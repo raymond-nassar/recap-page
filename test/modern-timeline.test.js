@@ -188,6 +188,29 @@ test('event lead-ups sit just before their events, keep their source positions a
   assert.match(hercules, /issues\/1814\)/);
 });
 
+// A ledger is the record its relationship review approves, so a payload that drifts from it, as the
+// Road ledger once did by holding 15 comics while the list published 16, would carry an approval for
+// a list nobody reads.
+test('each event lead-up publishes exactly the vector its ledger and relationship report record', () => {
+  for (const id of ['avengers-before-infinity', 'avengers-road-to-time-runs-out', 'avengers-time-runs-out',
+    'thor-before-war-of-the-realms', 'venom-before-absolute-carnage', 'eternals-before-judgment-day',
+    'venom-before-king-in-black', 'uncanny-avengers-before-axis', 'hercules-before-chaos-war', 'skrulls-before-empyre']) {
+    const ledger = JSON.parse(readFileSync(join(ROOT, 'scripts', 'data', 'curated-source-ledgers', `${id}.json`), 'utf8'));
+    const vector = JSON.parse(readFileSync(join(ROOT, 'src', 'data',
+      catalog.lists.find((item) => item.id === id).file), 'utf8')).items.map((item) => item.issueId);
+    assert.deepEqual(ledger.resolvedVector, vector, id);
+    assert.deepEqual(ledger.sourceRows.map((row) => row.selectedIssueId), vector, id);
+    assert.equal(ledger.resolvedVectorSha256, createHash('sha256').update(JSON.stringify(vector)).digest('hex'), id);
+    assert.equal(ledger.counts.resolved, vector.length, id);
+    assert.equal(ledger.counts.intendedPositions, vector.length + ledger.sourceGaps.length, id);
+    assert.equal(ledger.ledgerDigest, curatedLedgerDigestFor(ledger), id);
+    const { report } = ledger.relationshipReview;
+    assert.equal(report.ledgerDigest, ledger.ledgerDigest, id);
+    assert.equal(report.candidateCount, vector.length, id);
+    assert.equal(report.reportDigest, curatedRelationshipReportDigestFor(report), id);
+  }
+});
+
 test('Dark Reign is the Siege prelude in its order without a comic Siege: Event and tie-ins reads (#1626)', () => {
   const payload = (id) => JSON.parse(readFileSync(join(ROOT, 'src', 'data',
     catalog.lists.find((item) => item.id === id).file), 'utf8')).items.map((item) => item.issueId);

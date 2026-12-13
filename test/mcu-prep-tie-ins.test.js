@@ -504,6 +504,28 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [5783, 2433], [5948, 2436], [6101, 2435], [6213, 2437], [6951, 2536],
     [7332, 2549], [13461, 9937], [13507, 21499], [15843, 9938],
   ]);
+  // 5.4.0: the reading-link refresh after the Modern Timeline lead-ups matched these 42 of their
+  // comics against the approved export. They are new, so every earlier pin stays as it was.
+  const leadUpFiles = ['avengers_before_infinity.json', 'avengers_road_to_time_runs_out.json',
+    'avengers_time_runs_out.json', 'thor_before_war_of_the_realms.json', 'venom_before_absolute_carnage.json',
+    'eternals_before_judgment_day.json', 'venom_before_king_in_black.json', 'uncanny_avengers_before_axis.json',
+    'hercules_before_chaos_war.json', 'skrulls_before_empyre.json'];
+  const leadUpIds = new Set(leadUpFiles.flatMap((file) => read(file).items.map(({ issueId }) => issueId)));
+  const leadUpViewers = new Map([
+    [21175, 21898], [21324, 21899], [21505, 21897], [21707, 21901], [21935, 21903], [22264, 21900],
+    [22470, 21902], [22867, 21904], [23079, 21905], [23570, 21906], [23740, 21910], [23930, 21907],
+    [24137, 21908], [25429, 21909], [25430, 21911], [25431, 21912], [25433, 21913], [25434, 21917],
+    [25435, 21914], [25436, 21916], [25437, 21919], [30722, 14466], [30723, 14467], [32961, 14640],
+    [32962, 14646], [32965, 14643], [32967, 14644], [46512, 16809], [46513, 16810], [46514, 16811],
+    [47781, 16815], [50583, 17948], [74557, 30500], [74559, 30502], [74560, 30498], [74561, 30505],
+    [74562, 30503], [77219, 32691], [78632, 35898], [93038, 33417], [95677, 33462], [95678, 33918],
+  ]);
+  assert.equal(leadUpViewers.size, 42);
+  assert.ok([...leadUpViewers.keys()].every((id) => leadUpIds.has(id)));
+  assert.deepEqual(links.links.filter(({ issueId }) => leadUpViewers.has(issueId)),
+    [...leadUpViewers].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
+    })));
   const previous = links.links.filter(({ issueId }) => !slugIds.has(issueId)
     && !additions.has(issueId) && !xmenEra.has(issueId)
     && !reviewed2025.has(issueId) && !wolverine18.has(issueId) && issueId !== fcbd
@@ -512,7 +534,8 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !actsViewers.has(issueId) && !krakoaAdded.has(issueId)
     && !fullListViewers.has(issueId) && !wolverine1257Viewers.has(issueId) && !makerViewers.has(issueId)
     && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId) && !criticPickViewers.has(issueId)
-    && !spotlightAdded.has(issueId) && !blankFirstAppearance.has(issueId) && !release530Viewers.has(issueId));
+    && !spotlightAdded.has(issueId) && !blankFirstAppearance.has(issueId) && !release530Viewers.has(issueId)
+    && !leadUpViewers.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;

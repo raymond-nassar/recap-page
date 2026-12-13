@@ -4751,7 +4751,11 @@ Uncanny Avengers #1 to #23 are also all in the owner's Age of Apocalypse guide. 
 keep them in both, and
 [the Uncanny Avengers ledger](../scripts/data/curated-source-ledgers/uncanny-avengers-before-axis.json)
 records that decision as the reciprocal review the guide requires. Eternals (2021) #1 to #6 are also
-in the owner's MCU Prep: Eternals guide, and that shared reading awaits its own reciprocal review.
+in the owner's MCU Prep: Eternals guide. Both lists keep them, and
+[the Eternals ledger](../scripts/data/curated-source-ledgers/eternals-before-judgment-day.json)
+records the reciprocal review that guide requires. Each of the seven lists has a factual ledger in the
+same folder that records its source positions, the positions it leaves out, any gap and its
+comparison with the whole library, with a decision for every list it shares comics with.
 Comic image bytes and source commentary are excluded, availability stays unknown, and existing saved
 data is unchanged.
 

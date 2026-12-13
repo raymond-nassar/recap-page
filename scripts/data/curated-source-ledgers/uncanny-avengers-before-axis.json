@@ -300,16 +300,16 @@
   "removals": [],
   "ledgerDigest": "cc9bc10d224a3d5bfcff52325f112b72f5dd417b59d5762e351888f64e518613",
   "relationshipReview": {
-    "status": "approved",
-    "reviewer": "raymond-nassar",
-    "authorityType": "human",
-    "authorityIdentity": "raymond-nassar",
-    "reviewedAt": "2026-12-13T05:12:34Z",
+    "status": "pending",
+    "reviewer": null,
+    "authorityType": null,
+    "authorityIdentity": null,
+    "reviewedAt": null,
     "report": {
       "candidateId": "uncanny-avengers-before-axis",
       "ledgerDigest": "cc9bc10d224a3d5bfcff52325f112b72f5dd417b59d5762e351888f64e518613",
       "candidateCount": 23,
-      "comparisonCount": 484,
+      "comparisonCount": 486,
       "comparisons": [
         {
           "orderId": "abomination-reading-order",
@@ -649,6 +649,12 @@
         },
         {
           "orderId": "civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1041,8 +1047,8 @@
           "orderId": "emma-frost-reading-order",
           "sharedCount": 2,
           "sharedIds": [
-            "43328",
-            "43329"
+            "43329",
+            "43328"
           ],
           "relationship": "partial"
         },
@@ -1516,6 +1522,12 @@
         },
         {
           "orderId": "marvel-fresh-start-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -2851,18 +2863,18 @@
           "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
           "sharedCount": 23,
           "sharedIds": [
-            "43328",
-            "43329",
-            "43330",
-            "43331",
-            "43332",
-            "43333",
-            "43334",
-            "43335",
-            "43336",
-            "43337",
-            "43338",
             "43339",
+            "43338",
+            "43337",
+            "43336",
+            "43335",
+            "43334",
+            "43333",
+            "43332",
+            "43331",
+            "43330",
+            "43329",
+            "43328",
             "49216",
             "49217",
             "49218",
@@ -3250,25 +3262,65 @@
           "relationship": "none"
         }
       ],
-      "reportDigest": "c428af97eda3440bb1c8328ed8ea91e3f7fbf50973a64cce3200b38738ff2bde"
+      "reportDigest": "c60772996b9390325708c054a8571736bad650f7874ee3f8792e7fe3a4001c1b"
     },
     "decisions": [
+      {
+        "orderId": "emma-frost-reading-order",
+        "sharedCount": 2,
+        "sharedIds": [
+          "43329",
+          "43328"
+        ],
+        "relationship": "partial",
+        "proposedDecision": "retain-both",
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "Uncanny Avengers before AXIS is a focused Modern Timeline stop leading into AXIS. Emma Frost is a separate list that also reads 2 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "decision": "pending",
+        "reviewer": null,
+        "authorityType": null,
+        "authorityIdentity": null,
+        "rationale": null,
+        "reviewedAt": null
+      },
+      {
+        "orderId": "scarlet-witch-best-of",
+        "sharedCount": 6,
+        "sharedIds": [
+          "43328",
+          "49216",
+          "49217",
+          "49218",
+          "49219",
+          "49220"
+        ],
+        "relationship": "partial",
+        "proposedDecision": "retain-both",
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "Uncanny Avengers before AXIS is a focused Modern Timeline stop leading into AXIS. The Best of the Scarlet Witch is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "decision": "pending",
+        "reviewer": null,
+        "authorityType": null,
+        "authorityIdentity": null,
+        "rationale": null,
+        "reviewedAt": null
+      },
       {
         "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
         "sharedCount": 23,
         "sharedIds": [
-          "43328",
-          "43329",
-          "43330",
-          "43331",
-          "43332",
-          "43333",
-          "43334",
-          "43335",
-          "43336",
-          "43337",
-          "43338",
           "43339",
+          "43338",
+          "43337",
+          "43336",
+          "43335",
+          "43334",
+          "43333",
+          "43332",
+          "43331",
+          "43330",
+          "43329",
+          "43328",
           "49216",
           "49217",
           "49218",
@@ -3283,56 +3335,27 @@
         ],
         "relationship": "candidate-subset",
         "proposedDecision": "retain-both",
-        "proposedReason": null,
-        "proposedRationale": null,
-        "decision": "approved",
-        "reviewer": "raymond-nassar",
-        "authorityType": "human",
-        "authorityIdentity": "raymond-nassar",
-        "rationale": "Owner answer relayed by the Next release coordinator on 2026-12-12, approving the expanded timeline package (\"seven_list_package=true\"), which keeps Uncanny Avengers #1 to #23 in both this lead-up and the owner's Age of Apocalypse guide, with a reciprocal keep-both review.",
-        "reviewedAt": "2026-12-13T05:12:34Z"
+        "proposedReason": "Keep both: the lead-up is a short timeline stop inside a longer guide.",
+        "proposedRationale": "Every comic in Uncanny Avengers before AXIS is also in Apocalypse / X-Men: Age of Apocalypse, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before AXIS. Progress is saved per comic, so a reader who finishes one finds the shared 23 already marked in the other.",
+        "priorOwnerDecision": {
+          "decision": "approved",
+          "authorityType": "human",
+          "authorityIdentity": "raymond-nassar",
+          "rationale": "Owner answer relayed by the Next release coordinator on 2026-12-12, approving the expanded timeline package (\"seven_list_package=true\"), which keeps Uncanny Avengers #1 to #23 in both this lead-up and the owner's Age of Apocalypse guide, with a reciprocal keep-both review.",
+          "reviewedAt": "2026-12-13T05:12:34Z",
+          "relationship": "candidate-subset",
+          "sharedCount": 23,
+          "note": "The owner approved keeping these comics in both lists on 2026-12-12; this row records that earlier decision for the independent review."
+        },
+        "decision": "pending",
+        "reviewer": null,
+        "authorityType": null,
+        "authorityIdentity": null,
+        "rationale": null,
+        "reviewedAt": null
       }
     ],
-    "dispositions": [
-      {
-        "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
-        "relationship": "candidate-subset",
-        "sharedCount": 23,
-        "sharedIds": [
-          "43328",
-          "43329",
-          "43330",
-          "43331",
-          "43332",
-          "43333",
-          "43334",
-          "43335",
-          "43336",
-          "43337",
-          "43338",
-          "43339",
-          "49216",
-          "49217",
-          "49218",
-          "49219",
-          "49220",
-          "49221",
-          "49222",
-          "49223",
-          "49224",
-          "49225",
-          "49226"
-        ],
-        "decision": "approved",
-        "disposition": "retain-both",
-        "authorityType": "human",
-        "authority": "raymond-nassar",
-        "reviewedAt": "2026-12-13T05:12:34Z",
-        "rationale": "Owner answer relayed by the Next release coordinator on 2026-12-12, approving the expanded timeline package (\"seven_list_package=true\"), which keeps Uncanny Avengers #1 to #23 in both this lead-up and the owner's Age of Apocalypse guide, with a reciprocal keep-both review.",
-        "ledgerDigest": "cc9bc10d224a3d5bfcff52325f112b72f5dd417b59d5762e351888f64e518613",
-        "reportDigest": "c428af97eda3440bb1c8328ed8ea91e3f7fbf50973a64cce3200b38738ff2bde"
-      }
-    ],
-    "approvalDigest": "d1a5dd27c5d4c19b1898f06d1a7925e43d27c134e0bad2b52fee26f81d614f8b"
+    "dispositions": [],
+    "approvalDigest": null
   }
 }

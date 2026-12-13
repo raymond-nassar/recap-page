@@ -10,8 +10,8 @@
   },
   "counts": {
     "intendedPositions": 16,
-    "resolved": 15,
-    "gaps": 1,
+    "resolved": 16,
+    "gaps": 0,
     "repeats": 0
   },
   "sourceRows": [
@@ -47,6 +47,22 @@
       "seriesId": 16451,
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/48785/new_avengers_2013_15",
       "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 45,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/secret-wars-reading-order/#secretwars6",
+      "sourceSection": "VI) Hickman's Avengers & New Avengers: Build to Secret Wars",
+      "sourceRangeReference": "New Avengers Annual #1",
+      "selectedIssueId": 50583,
+      "resolvedIssueTitle": "New Avengers Annual (2014) #1",
+      "seriesId": 18899,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50583/new_avengers_annual_2014_1",
+      "resolutionStatus": "exact",
+      "ownerSelection": {
+        "decidedAt": "2026-12-12",
+        "note": "The section names this position only as New Avengers Annual #1, and the provider holds more than one comic by that name. The owner chose New Avengers Annual (2014) #1, issue 50583, resolving the gap held open in https://github.com/raymond-nassar/recap-page/issues/1813.",
+        "issue": "https://github.com/raymond-nassar/recap-page/issues/1813"
+      }
     },
     {
       "sourcePosition": 46,
@@ -185,6 +201,7 @@
     46931,
     48784,
     48785,
+    50583,
     46933,
     46934,
     48381,
@@ -198,16 +215,8 @@
     48792,
     50095
   ],
-  "resolvedVectorSha256": "5b5e98424f9d5c27f92275eded85f7b6314383fda64dcb9861cfae0abc2a4eef",
-  "sourceGaps": [
-    {
-      "sourcePosition": 45,
-      "sourceRangeReference": "New Avengers Annual #1",
-      "status": "open",
-      "reason": "The provider has more than one New Avengers Annual #1; New Avengers Annual (2014) #1, issue 50583, is the likely match and awaits owner confirmation.",
-      "issue": "https://github.com/raymond-nassar/recap-page/issues/1813"
-    }
-  ],
+  "resolvedVectorSha256": "a87cda429734e2acd19d1811f30a7fabf0e88dd59ed3244ba4667ac39fa93ab9",
+  "sourceGaps": [],
   "repeats": [],
   "removals": [
     {
@@ -221,18 +230,18 @@
       "reason": "Optional detour left out of the contents the owner approved on 2026-12-12."
     }
   ],
-  "ledgerDigest": "1b336d424573758f55d63d3ecaeaa13d13fa1e3781f1926e502ae20e7250b4f0",
+  "ledgerDigest": "8839ac822fc0711e0be6f08d5728122b5c41cd924f34c6c54875ab6c4b8ef88a",
   "relationshipReview": {
-    "status": "approved",
-    "reviewer": "raymond-nassar",
-    "authorityType": "human",
-    "authorityIdentity": "raymond-nassar",
-    "reviewedAt": "2026-12-13T04:57:07Z",
+    "status": "pending",
+    "reviewer": null,
+    "authorityType": null,
+    "authorityIdentity": null,
+    "reviewedAt": null,
     "report": {
       "candidateId": "avengers-road-to-time-runs-out",
-      "ledgerDigest": "1b336d424573758f55d63d3ecaeaa13d13fa1e3781f1926e502ae20e7250b4f0",
-      "candidateCount": 15,
-      "comparisonCount": 477,
+      "ledgerDigest": "8839ac822fc0711e0be6f08d5728122b5c41cd924f34c6c54875ab6c4b8ef88a",
+      "candidateCount": 16,
+      "comparisonCount": 486,
       "comparisons": [
         {
           "orderId": "abomination-reading-order",
@@ -566,6 +575,12 @@
         },
         {
           "orderId": "civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -973,6 +988,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "eternals-before-judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "evolutionary-war",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1105,6 +1126,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "hercules-before-chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "heroes-reborn-2021",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1121,12 +1148,12 @@
           "sharedCount": 15,
           "sharedIds": [
             "46931",
+            "48784",
+            "48785",
             "46933",
             "46934",
             "48381",
             "48382",
-            "48784",
-            "48785",
             "48786",
             "48787",
             "48788",
@@ -1136,7 +1163,7 @@
             "48792",
             "50095"
           ],
-          "relationship": "candidate-subset"
+          "relationship": "partial"
         },
         {
           "orderId": "hickman-minimal",
@@ -1434,6 +1461,12 @@
         },
         {
           "orderId": "marvel-fresh-start-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -2649,6 +2682,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "skrulls-before-empyre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "spider-geddon",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2829,6 +2868,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "thor-before-war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "thor-best-of",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2884,6 +2929,24 @@
         },
         {
           "orderId": "ultimate-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "uncanny-avengers-before-axis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-before-absolute-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-before-king-in-black",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -3135,9 +3198,40 @@
           "relationship": "none"
         }
       ],
-      "reportDigest": "7c9f6c0e27f9b038c0b07d3b0ad130df4dcb0889925a0a6e4bb8449a62182df5"
+      "reportDigest": "ce8e513f580b0c89d78a1d1f777d87e099ef42c80b314d04c994557306d13a4a"
     },
     "decisions": [
+      {
+        "orderId": "hickman-full",
+        "sharedCount": 15,
+        "sharedIds": [
+          "46931",
+          "48784",
+          "48785",
+          "46933",
+          "46934",
+          "48381",
+          "48382",
+          "48786",
+          "48787",
+          "48788",
+          "48789",
+          "48790",
+          "48791",
+          "48792",
+          "50095"
+        ],
+        "relationship": "partial",
+        "proposedDecision": "retain-both",
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "Avengers: The Road to Time Runs Out is a focused Modern Timeline stop leading into Original Sin. Complete Hickman Saga to Secret Wars is a separate list that also reads 15 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "decision": "pending",
+        "reviewer": null,
+        "authorityType": null,
+        "authorityIdentity": null,
+        "rationale": null,
+        "reviewedAt": null
+      },
       {
         "orderId": "namor-sub-mariner-reading-order",
         "sharedCount": 10,
@@ -3155,20 +3249,27 @@
         ],
         "relationship": "partial",
         "proposedDecision": "retain-both",
-        "proposedReason": null,
-        "proposedRationale": null,
-        "decision": "approved",
-        "reviewer": "raymond-nassar",
-        "authorityType": "human",
-        "authorityIdentity": "raymond-nassar",
-        "rationale": "Owner answer relayed by the Next release coordinator on 2026-12-12, approving the shared-comics choice in the timeline package (\"shared_comics=true\"): keep the overlapping comics in both Avengers: The Road to Time Runs Out and this earlier guide, with reciprocal reviews recorded.",
-        "reviewedAt": "2026-12-13T04:57:07Z"
-      }
-    ],
-    "dispositions": [
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "Avengers: The Road to Time Runs Out is a focused Modern Timeline stop leading into Original Sin. Namor (Sub-Mariner) is a separate list that also reads 10 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "priorOwnerDecision": {
+          "decision": "approved",
+          "authorityType": "human",
+          "authorityIdentity": "raymond-nassar",
+          "rationale": "Owner answer relayed by the Next release coordinator on 2026-12-12, approving the shared-comics choice in the timeline package (\"shared_comics=true\"): keep the overlapping comics in both Avengers: The Road to Time Runs Out and this earlier guide, with reciprocal reviews recorded.",
+          "reviewedAt": "2026-12-13T04:57:07Z",
+          "relationship": "partial",
+          "sharedCount": 10,
+          "note": "The owner approved keeping these comics in both lists on 2026-12-12; this row records that earlier decision for the independent review."
+        },
+        "decision": "pending",
+        "reviewer": null,
+        "authorityType": null,
+        "authorityIdentity": null,
+        "rationale": null,
+        "reviewedAt": null
+      },
       {
-        "orderId": "namor-sub-mariner-reading-order",
-        "relationship": "partial",
+        "orderId": "new-avengers-2013-by-jonathan-hickman",
         "sharedCount": 10,
         "sharedIds": [
           "48784",
@@ -3182,16 +3283,19 @@
           "48792",
           "50095"
         ],
-        "decision": "approved",
-        "disposition": "retain-both",
-        "authorityType": "human",
-        "authority": "raymond-nassar",
-        "reviewedAt": "2026-12-13T04:57:07Z",
-        "rationale": "Owner answer relayed by the Next release coordinator on 2026-12-12, approving the shared-comics choice in the timeline package (\"shared_comics=true\"): keep the overlapping comics in both Avengers: The Road to Time Runs Out and this earlier guide, with reciprocal reviews recorded.",
-        "ledgerDigest": "1b336d424573758f55d63d3ecaeaa13d13fa1e3781f1926e502ae20e7250b4f0",
-        "reportDigest": "7c9f6c0e27f9b038c0b07d3b0ad130df4dcb0889925a0a6e4bb8449a62182df5"
+        "relationship": "partial",
+        "proposedDecision": "retain-both",
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "Avengers: The Road to Time Runs Out is a focused Modern Timeline stop leading into Original Sin. New Avengers by Jonathan Hickman is a separate list that also reads 10 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "decision": "pending",
+        "reviewer": null,
+        "authorityType": null,
+        "authorityIdentity": null,
+        "rationale": null,
+        "reviewedAt": null
       }
     ],
-    "approvalDigest": "9b44c63ca2ae556e9e5e2a0ec37df82d7ddc34d7e33a353fc8cec31b694771a7"
+    "dispositions": [],
+    "approvalDigest": null
   }
 }

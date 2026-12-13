@@ -155,6 +155,7 @@ test('batch two preserves the approved queue, exact substitutions, and catalog c
       'x-men-curse-of-the-mutants',
       'shadowland',
       'wolverine-goes-to-hell',
+      'hercules-before-chaos-war',
       'chaos-war',
     ],
   );
