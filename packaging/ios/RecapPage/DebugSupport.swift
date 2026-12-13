@@ -80,39 +80,100 @@ enum DebugSupport {
     /// Temporary, for the #1446 iPad Read sheet investigation only: hides the app drawn behind the
     /// sheet, the sheet's decorative mark, or both, so one run can tell which one Apple's
     /// "Potentially inaccessible text" finding needs. Remove it once that run's evidence is kept.
-    static var readSheetConditionScript: String? {
+    /// The condition the test asked for, including the baseline, so every condition is checked.
+    static var readSheetCondition: String? {
         guard let condition = environment[readSheetConditionKey],
-              ["background", "mark", "both"].contains(condition) else { return nil }
+              ["baseline", "background", "mark", "both"].contains(condition) else { return nil }
+        return condition
+    }
+
+    static var readSheetConditionScript: String? {
+        guard let condition = readSheetCondition, condition != "baseline" else { return nil }
         return readSheetConditionTemplate.replacingOccurrences(of: "__CONDITION__", with: condition)
     }
 
+    // The bundled pages are served with style-src 'self', which refuses an injected <style>, so the
+    // rule goes into the page's own same-origin stylesheet through the CSSOM, which that policy
+    // allows. At document start no sheet has loaded yet, so it retries until one has.
     private static let readSheetConditionTemplate = #"""
     (() => {
       const condition = '__CONDITION__';
-      const style = (css) => {
-        const add = () => {
-          const element = document.createElement('style');
-          element.textContent = css;
-          (document.head || document.documentElement).append(element);
+      const state = (window.__recapIos27Condition = { condition, applied: [], errors: [] });
+      const ownSheet = () => Array.from(document.styleSheets).find((sheet) => {
+        if (!sheet.href || !sheet.href.startsWith(location.origin + '/')) return false;
+        try { return Boolean(sheet.cssRules); } catch { return false; }
+      });
+      const pending = [];
+      const flush = () => {
+        const sheet = ownSheet();
+        if (!sheet) return false;
+        for (const css of pending.splice(0)) {
+          try {
+            sheet.insertRule(css, sheet.cssRules.length);
+            state.applied.push({ css, sheet: sheet.href });
+          } catch (error) {
+            state.errors.push(`${css}: ${error.name}: ${error.message}`);
+          }
+        }
+        return true;
+      };
+      // A link's load event reaches a capturing document listener before the window's load, so the
+      // rule is in place before the page reports it has finished; the timer is the backstop.
+      document.addEventListener('load', () => { if (pending.length) flush(); }, true);
+      const insert = (css) => {
+        pending.push(css);
+        const deadline = Date.now() + 15000;
+        const retry = () => {
+          if (!pending.length || flush()) return;
+          if (Date.now() > deadline) {
+            state.errors.push(`${pending.splice(0).join(' ')}: no same-origin stylesheet loaded`);
+            return;
+          }
+          setTimeout(retry, 50);
         };
-        if (document.documentElement) add();
-        else new MutationObserver((_, observer) => {
-          if (!document.documentElement) return;
-          observer.disconnect();
-          add();
-        }).observe(document, { childList: true });
+        retry();
       };
       if (location.pathname === '/open.html') {
-        if (condition === 'mark' || condition === 'both') style('.mark { visibility: hidden !important; }');
+        if (condition === 'mark' || condition === 'both') insert('.mark { visibility: hidden !important; }');
         return;
       }
       if (condition !== 'background' && condition !== 'both') return;
       // Only once the Read test button is pressed, so the layout probe measures the page as usual.
       document.addEventListener('click', (event) => {
         if (!event.target?.closest?.('#recap-ios-read-test')) return;
-        style('body, body * { visibility: hidden !important; }');
+        insert('body, body * { visibility: hidden !important; }');
       }, true);
     })();
+    """#
+
+    /// Reads back, in either page, whether the requested condition took effect and what it must leave
+    /// alone, so the test can refuse to audit a condition that did not apply.
+    static let readSheetConditionCheckScript = #"""
+    (() => {
+      const visibility = (element) => element ? getComputedStyle(element).visibility : 'missing';
+      const state = window.__recapIos27Condition || null;
+      if (location.pathname === '/open.html') {
+        return JSON.stringify({
+          page: 'sheet', state,
+          mark: visibility(document.querySelector('.mark')),
+          untouched: Object.fromEntries(['h', 'p', 'fallback', 'return']
+            .map((id) => [id, visibility(document.getElementById(id))])),
+        });
+      }
+      const drawnText = Array.from(document.body ? document.body.querySelectorAll('*') : [])
+        .filter((element) => Array.from(element.childNodes)
+          .some((node) => node.nodeType === Node.TEXT_NODE && node.textContent.trim()))
+        .filter((element) => {
+          const rect = element.getBoundingClientRect();
+          return rect.width > 0 && rect.height > 0;
+        });
+      return JSON.stringify({
+        page: 'main', state,
+        body: visibility(document.body),
+        drawnTexts: drawnText.length,
+        visibleTexts: drawnText.filter((element) => visibility(element) === 'visible').length,
+      });
+    })()
     """#
 
     static var recordsHandOffs: Bool {
@@ -610,6 +671,7 @@ enum DebugSupport {
     @MainActor private static var recordedHandOffs: [String] = []
     @MainActor private static var readSheetCloseEvents: [String] = []
     @MainActor private static var readSheetStyleProbe: [String: Any]?
+    @MainActor private static var readSheetConditionChecks: [String: Any] = [:]
     @MainActor private static var handOffRecorder: UILabel?
 
     @MainActor
@@ -620,6 +682,7 @@ enum DebugSupport {
         recordedHandOffs = []
         readSheetCloseEvents = []
         readSheetStyleProbe = nil
+        readSheetConditionChecks = [:]
         let label = UILabel(frame: CGRect(x: 0, y: 0, width: 1, height: 1))
         label.accessibilityIdentifier = handOffRecorderIdentifier
         label.isAccessibilityElement = true
@@ -657,6 +720,26 @@ enum DebugSupport {
         updateHandOffRecorder()
     }
 
+    /// Temporary (#1446 investigation): one page's condition check, keyed main or sheet.
+    @MainActor
+    static func checkReadSheetCondition(in webView: WKWebView, page: String) {
+        guard readSheetCondition != nil, recordsHandOffs else { return }
+        webView.evaluateJavaScript(readSheetConditionCheckScript) { value, error in
+            Task { @MainActor in
+                if let error {
+                    readSheetConditionChecks[page] = ["error": Self.debugDescription(of: error)]
+                } else if let value = value as? String,
+                          let data = value.data(using: .utf8),
+                          let object = try? JSONSerialization.jsonObject(with: data) {
+                    readSheetConditionChecks[page] = object
+                } else {
+                    readSheetConditionChecks[page] = ["error": "The condition check returned no JSON result."]
+                }
+                updateHandOffRecorder()
+            }
+        }
+    }
+
     @MainActor
     static func recordReadSheetStyleProbe(_ value: Any?, error: Error?) {
         guard readSheetStyleProbeEnabled else { return }
@@ -685,6 +768,9 @@ enum DebugSupport {
             ]
             if let readSheetStyleProbe {
                 record["readSheetStyleProbe"] = readSheetStyleProbe
+            }
+            if !readSheetConditionChecks.isEmpty {
+                record["readSheetConditionChecks"] = readSheetConditionChecks
             }
             let data = try JSONSerialization.data(withJSONObject: record, options: [.sortedKeys])
             handOffRecorder.accessibilityLabel = String(decoding: data, as: UTF8.self)

@@ -324,11 +324,12 @@ final class IOS27EvidenceUITests: XCTestCase {
     // each condition is a fresh launch: A as before, B with the app behind blanked, C with the mark
     // hidden, D with both. The app's Debug-only script applies B and C; Release builds have neither.
     private func recordReadSheetConditions() throws {
-        let conditions: [(name: String, value: String?)] = [
-            ("A-baseline", nil), ("B-background", "background"), ("C-mark", "mark"), ("D-both", "both"),
+        let conditions: [(name: String, value: String)] = [
+            ("A-baseline", "baseline"), ("B-background", "background"), ("C-mark", "mark"), ("D-both", "both"),
         ]
         var results: [[String: Any]] = []
         var summary: [[Any]] = []
+        var unapplied: [String] = []
         for condition in conditions {
             var entry: [String: Any] = ["condition": condition.name]
             do {
@@ -343,6 +344,13 @@ final class IOS27EvidenceUITests: XCTestCase {
                 let close = app.buttons["ios-read-sheet-close"]
                 guard close.waitForExistence(timeout: 30) else {
                     throw EvidenceError(description: "the Read sheet was not presented")
+                }
+                let checks = try conditionChecks(of: app)
+                entry["checks"] = checks
+                let problems = Self.conditionProblems(condition.value, checks: checks)
+                guard problems.isEmpty else {
+                    unapplied.append(condition.name)
+                    throw EvidenceError(description: "condition not applied, so not audited: \(problems.joined(separator: "; "))")
                 }
                 entry["window"] = frame(app.windows.firstMatch)
                 capture(app, named: "ios27-read-sheet-\(condition.name)")
@@ -365,6 +373,63 @@ final class IOS27EvidenceUITests: XCTestCase {
             results.append(entry)
         }
         try record("ios27-read-sheet-conditions", ["conditions": results], summary: ["conditions": summary])
+        // Recorded first so the evidence survives; a condition that did not apply must not read as one.
+        XCTAssertTrue(unapplied.isEmpty, "read sheet conditions that did not apply: \(unapplied)")
+    }
+
+    // Reads both pages' condition checks from the hand-off recorder once each has reported.
+    private func conditionChecks(of app: XCUIApplication) throws -> [String: Any] {
+        let recorder = app.staticTexts["ios-handoff-recorder"]
+        guard recorder.waitForExistence(timeout: 30) else {
+            throw EvidenceError(description: "the hand-off recorder did not appear")
+        }
+        let parse: (String) -> [String: Any]? = { label in
+            guard let data = label.data(using: .utf8),
+                  let record = try? JSONSerialization.jsonObject(with: data) as? [String: Any] else { return nil }
+            return record["readSheetConditionChecks"] as? [String: Any]
+        }
+        let ready = XCTNSPredicateExpectation(predicate: NSPredicate { object, _ in
+            guard let element = object as? XCUIElement, let checks = parse(element.label) else { return false }
+            return checks["main"] != nil && checks["sheet"] != nil
+        }, object: recorder)
+        guard XCTWaiter.wait(for: [ready], timeout: 30) == .completed, let checks = parse(recorder.label) else {
+            throw EvidenceError(description: "both pages did not report a condition check; recorder: \(recorder.label)")
+        }
+        return checks
+    }
+
+    // What each condition must change, and what it must leave alone, before its audit means anything.
+    static func conditionProblems(_ condition: String, checks: [String: Any]) -> [String] {
+        var problems: [String] = []
+        let main = checks["main"] as? [String: Any] ?? [:]
+        let sheet = checks["sheet"] as? [String: Any] ?? [:]
+        for (page, check) in [("main", main), ("sheet", sheet)] {
+            if let error = check["error"] { problems.append("\(page) check failed: \(error)") }
+            let state = check["state"] as? [String: Any]
+            if let errors = state?["errors"] as? [String], !errors.isEmpty {
+                problems.append("\(page) rule errors: \(errors)")
+            }
+        }
+        let blank = condition == "background" || condition == "both"
+        let hideMark = condition == "mark" || condition == "both"
+        let body = main["body"] as? String
+        let visibleTexts = main["visibleTexts"] as? Int ?? -1
+        if blank {
+            if body != "hidden" { problems.append("main body is \(body ?? "unknown"), not hidden") }
+            if visibleTexts != 0 { problems.append("main page still shows \(visibleTexts) texts") }
+        } else {
+            if body != "visible" { problems.append("main body is \(body ?? "unknown"), not visible") }
+            if visibleTexts <= 0 { problems.append("main page shows no text, so the background was not left as is") }
+        }
+        let mark = sheet["mark"] as? String
+        if mark != (hideMark ? "hidden" : "visible") {
+            problems.append("sheet mark is \(mark ?? "unknown"), expected \(hideMark ? "hidden" : "visible")")
+        }
+        let untouched = sheet["untouched"] as? [String: String] ?? [:]
+        for id in ["h", "p", "fallback", "return"] where untouched[id] != "visible" {
+            problems.append("sheet #\(id) is \(untouched[id] ?? "unknown"), expected visible")
+        }
+        return problems
     }
 
     private func audit(_ app: XCUIApplication, for types: XCUIAccessibilityAuditType) -> [String: Any] {

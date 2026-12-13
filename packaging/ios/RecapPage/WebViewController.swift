@@ -406,6 +406,13 @@ final class WebViewController: UIViewController, WKUIDelegate {
         if DebugSupport.recordsHandOffs {
             DebugSupport.recordLauncherOpened(child)
         }
+        // Temporary (#1446): read the main page back once the click's rule has had time to apply.
+        if DebugSupport.readSheetCondition != nil {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1) { [weak self] in
+                guard let main = self?.webView else { return }
+                DebugSupport.checkReadSheetCondition(in: main, page: "main")
+            }
+        }
         #endif
         presentNextReadSheet()
         return child

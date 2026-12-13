@@ -76,6 +76,10 @@ final class ReadSheetController: UIViewController, WKNavigationDelegate, WKUIDel
     func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
         #if DEBUG
         recordReadSheetStylesForTesting()
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1) { [weak webView] in
+            guard let webView else { return }
+            DebugSupport.checkReadSheetCondition(in: webView, page: "sheet")
+        }
         #endif
     }
 
