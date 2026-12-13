@@ -298,8 +298,10 @@ export function chooseDevice(listing, folder) {
   const set = SETS.find((entry) => entry.folder === folder);
   if (!set) fail(`unknown set ${folder}`);
   const { devices } = typeof listing === 'string' ? JSON.parse(listing) : listing;
+  // Only plain ids such as iOS-27-2 qualify: a device-specific runtime like iOS-27-2-iPhone19-4
+  // sorts after its plain twin but holds only its own device (#1722), as in the workflow pickers.
   const runtimes = Object.keys(devices ?? {})
-    .filter((runtime) => runtime.startsWith('com.apple.CoreSimulator.SimRuntime.iOS-'))
+    .filter((runtime) => /^com\.apple\.CoreSimulator\.SimRuntime\.iOS-\d+(-\d+)*$/.test(runtime))
     .sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
   const runtime = runtimes.at(-1);
   const matches = (devices?.[runtime] ?? []).filter((entry) => set.match(entry.name))
