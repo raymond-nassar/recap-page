@@ -58,6 +58,13 @@ test('shared styled selects supply their own token surface and readable text in 
   }
 });
 
+test('a static card\'s padding reset leaves a select its shared field padding', () => {
+  // The !important reset beat the shared select padding, and the Theme label sat on its border.
+  assert.match(css, /\.card-static > \*:not\(select\) \{ padding: 0 !important; \}/);
+  assert.doesNotMatch(css, /\.card-static > \* \{/);
+  assert.match(read('src/index.html'), /<div class="card card-static setting">[\s\S]{0,200}<select id="opt-theme"/);
+});
+
 test('the native ask dialog authors viewport bounds and vertical scroll without replacing its controls', () => {
   // #830: the bounds and the scroll are the dialog shell's, which every question shares with Preview.
   assert.match(css, /\.ask, \.preview \{[^}]*max-height: calc\(100dvh - 2rem\); overflow-y: auto/);

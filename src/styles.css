@@ -1368,7 +1368,8 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
 .card > *:not(summary) { padding: 0 var(--space-6); }
 .card > *:last-child { padding-bottom: var(--space-6); }
 .card-static { padding: var(--space-6); margin-bottom: var(--space-6); }
-.card-static > * { padding: 0 !important; }
+/* A select keeps the shared field padding: the reset left the Theme label touching its border. */
+.card-static > *:not(select) { padding: 0 !important; }
 .card-static h2 { font-size: var(--t-subtitle); margin: 0 0 var(--space-4); font-weight: 600; }
 .card-static h3 { font-size: var(--t-body); margin: var(--space-7) 0 var(--space-3); font-weight: 600; }
 .guide-copy p { margin: 0 0 var(--space-5); line-height: 1.5; }
