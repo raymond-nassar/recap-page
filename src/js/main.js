@@ -1326,11 +1326,14 @@ function wireMobileNavigation() {
 }
 
 let tooltips;
-// A key hint only helps a reader with a keyboard to hand. A phone has no fine pointer, and a tap or
-// pen stroke on a touch laptop says the reader is not at the keys just now, so neither is shown one
-// (E3). The shortcut stays on the control as aria-keyshortcuts either way.
+// A key hint only helps a reader with a keyboard to hand. A touch-only device has no fine pointer
+// but a coarse one, and a tap or pen stroke on a touch laptop says the reader is not at the keys
+// just now, so neither is shown one (E3). A desktop with no pointer at all is a keyboard user's and
+// keeps them, and a key press after a tap brings them back. The shortcut stays on the control as
+// aria-keyshortcuts either way.
 let lastPointerType = null;
-const keyHintsWanted = () => window.matchMedia('(any-pointer: fine)').matches
+const keyHintsWanted = () => !(window.matchMedia('(any-pointer: coarse)').matches
+  && !window.matchMedia('(any-pointer: fine)').matches)
   && lastPointerType !== 'touch' && lastPointerType !== 'pen';
 function wireAppTooltips() {
   // A touch fires pointerover before pointerdown, so a hint can open under a finger before the tap
@@ -1339,6 +1342,7 @@ function wireAppTooltips() {
     lastPointerType = event.pointerType;
     tooltips?.refresh();
   }, { capture: true, passive: true });
+  window.addEventListener('keydown', () => { lastPointerType = null; }, { capture: true, passive: true });
   tooltips = wireTooltips({
     resolve(node) {
       const action = node.closest('.has-tooltip[data-tooltip]');

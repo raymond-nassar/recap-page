@@ -704,19 +704,36 @@ async function keyHintPointers(page, t) {
   title.stayed = await page.evaluate(() => location.hash === '#/read/undo');
   const mouseAgain = await hovered(DONE);
   // The protocol's media emulation left (any-pointer: fine) true here, measured with the launch's
-  // blink settings in place, so the page is told directly what a phone would report.
-  await page.evaluate(() => {
-    const real = window.matchMedia.bind(window);
-    window.__realMatchMedia = real;
-    window.matchMedia = (query) => (query === '(any-pointer: fine)' ? { ...real(query), matches: false } : real(query));
-  });
-  const coarse = { read: await hovered(READ), done: await hovered(DONE) };
-  await page.evaluate(() => { window.matchMedia = window.__realMatchMedia; });
+  // blink settings in place, so the page is told directly what each device would report.
+  const pointers = async (fine, coarse) => {
+    await page.evaluate((fineMatch, coarseMatch) => {
+      const real = window.__realMatchMedia ?? window.matchMedia.bind(window);
+      window.__realMatchMedia = real;
+      window.matchMedia = (query) => {
+        if (query === '(any-pointer: fine)') return { ...real(query), matches: fineMatch };
+        if (query === '(any-pointer: coarse)') return { ...real(query), matches: coarseMatch };
+        return real(query);
+      };
+    }, fine, coarse);
+    const result = { read: await hovered(READ), done: await hovered(DONE) };
+    await page.evaluate(() => { window.matchMedia = window.__realMatchMedia; });
+    return result;
+  };
+  const coarse = await pointers(false, true);
+  const keyboardOnly = await pointers(false, false);
+  await tapAt(done.x, done.y, 'touchCancel');
+  await page.keyboard.press('Shift');
+  await page.evaluate(() => document.activeElement?.blur());
+  await page.focus(DONE);
+  await settle(page);
+  const keyAfterTouch = await shown();
   const keys = await page.$$eval([READ, DONE].join(','), (nodes) => nodes.map((node) => node.getAttribute('aria-keyshortcuts')));
-  const state = { mouse, underFinger, afterTouch, focusAfterTouch, mouseAgain, coarse, keys, title };
-  t.check('1280px: Read\'s and Done\'s key hints show to a mouse, give way under a touch and after one, stay hidden with no fine pointer, and keep aria-keyshortcuts',
+  const state = { mouse, underFinger, afterTouch, focusAfterTouch, mouseAgain, coarse, keyboardOnly, keyAfterTouch, keys, title };
+  t.check('1280px: Read\'s and Done\'s key hints show to a mouse, give way under a touch and after one, stay hidden on a touch-only device, and keep aria-keyshortcuts',
     title.inert && title.stayed && mouse.read && mouse.done && !underFinger && !afterTouch.read && !afterTouch.done && !focusAfterTouch
     && mouseAgain && !coarse.read && !coarse.done && keys.join() === 'Enter,d', JSON.stringify(state));
+  t.check('1280px: a desktop with no pointer, and a key press after a tap, keep the key hints for a keyboard user',
+    keyboardOnly.read && keyboardOnly.done && keyAfterTouch, JSON.stringify(state));
   await cdp.detach();
 }
 
