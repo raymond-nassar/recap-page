@@ -77,6 +77,20 @@ const GAP_DELTA_ROUTES = Object.freeze({
     peerIds: Object.freeze([]),
     sourcePositions: Object.freeze([405]),
   }),
+  'emma-frost-reading-order': Object.freeze({
+    plan: path.join('scripts', 'data', 'cbh-source-ledgers',
+      'emma-frost-reading-order-identity-correction-v1', 'gap-delta-plan.json'),
+    peerIds: Object.freeze([]),
+    sourcePositions: Object.freeze([788]),
+  }),
+  // Hope's review compares against Emma's corrected mapping, because both fill the same
+  // Hellfire Gala comic and the published Emma vector already holds it when Hope is projected.
+  'hope-summers-reading-order': Object.freeze({
+    plan: path.join('scripts', 'data', 'cbh-source-ledgers',
+      'hope-summers-reading-order-identity-correction-v1', 'gap-delta-plan.json'),
+    peerIds: Object.freeze(['emma-frost-reading-order']),
+    sourcePositions: Object.freeze([241]),
+  }),
 });
 const SHA256 = /^[a-f0-9]{64}$/u;
 const TYPHOGRAPHIC_DASHES = /[\u2013\u2014]/g;

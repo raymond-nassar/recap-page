@@ -1514,13 +1514,13 @@
     "fp": "8b1350d747d08b62",
     "head": "export const KEY = 'mrt.state.v2';"
   },
-  ".github/skills/new-reading-list/SKILL.md|classify-the-request-before-authoring#actual-comic-book-herald-source|docs/MAINTAINING.md:663|0": {
-    "anchor": "docs/MAINTAINING.md:663",
+  ".github/skills/new-reading-list/SKILL.md|classify-the-request-before-authoring#actual-comic-book-herald-source|docs/MAINTAINING.md:676|0": {
+    "anchor": "docs/MAINTAINING.md:676",
     "fp": "e68c1d5b4a58f20e",
     "head": "## Build a Comic Book Herald packet"
   },
-  ".github/skills/new-reading-list/SKILL.md|classify-the-request-before-authoring#actual-comic-book-reading-orders-source-within-a|docs/MAINTAINING.md:840|0": {
-    "anchor": "docs/MAINTAINING.md:840",
+  ".github/skills/new-reading-list/SKILL.md|classify-the-request-before-authoring#actual-comic-book-reading-orders-source-within-a|docs/MAINTAINING.md:853|0": {
+    "anchor": "docs/MAINTAINING.md:853",
     "fp": "d8181dc2cde63c63",
     "head": "## Build a Comic Book Reading Orders historical event packet"
   },
@@ -1559,8 +1559,8 @@
     "fp": "6fde7f377cd6f228",
     "head": "Finish reads GitHub; it never requests a merge. It requires an actual merge event and the published"
   },
-  ".github/skills/new-reading-list/SKILL.md|preserve-the-source-while-preparing-delivery|docs/MAINTAINING.md:1997|0": {
-    "anchor": "docs/MAINTAINING.md:1997",
+  ".github/skills/new-reading-list/SKILL.md|preserve-the-source-while-preparing-delivery|docs/MAINTAINING.md:2010|0": {
+    "anchor": "docs/MAINTAINING.md:2010",
     "fp": "bc5ae9fc4df20cc3",
     "head": "## Place a new reading list in a Universe"
   },
@@ -1594,8 +1594,8 @@
     "fp": "6fde7f377cd6f228",
     "head": "Finish reads GitHub; it never requests a merge. It requires an actual merge event and the published"
   },
-  ".github/skills/prepare-release/SKILL.md|classify-the-request|docs/MAINTAINING.md:1160-1166|0": {
-    "anchor": "docs/MAINTAINING.md:1160-1166",
+  ".github/skills/prepare-release/SKILL.md|classify-the-request|docs/MAINTAINING.md:1173-1179|0": {
+    "anchor": "docs/MAINTAINING.md:1173-1179",
     "fp": "69038f7c150c0982",
     "head": "## Cutting a release"
   },
@@ -6004,8 +6004,8 @@
     "fp": "dbe332822758972a",
     "head": "if (row.identityEvidenceKind === 'owner-confirmed-identity') {"
   },
-  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|test/modern-timeline.test.js:232-240|0": {
-    "anchor": "test/modern-timeline.test.js:232-240",
+  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|test/modern-timeline.test.js:235-243|0": {
+    "anchor": "test/modern-timeline.test.js:235-243",
     "fp": "3e2554c968053418",
     "head": "for (const row of ledger.sourceRows) {"
   },

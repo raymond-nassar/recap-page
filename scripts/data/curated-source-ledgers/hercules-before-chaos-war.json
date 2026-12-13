@@ -10,8 +10,8 @@
   },
   "counts": {
     "intendedPositions": 32,
-    "resolved": 31,
-    "gaps": 1,
+    "resolved": 32,
+    "gaps": 0,
     "repeats": 0
   },
   "sourceRows": [
@@ -291,6 +291,34 @@
       "resolutionStatus": "exact"
     },
     {
+      "sourcePosition": 38,
+      "sourceUrl": "https://www.comicbookherald.com/hercules-marvel-reading-order/",
+      "sourceSection": "The Incredible Hercules",
+      "sourceRangeReference": "Siege Of Olympus Prologue",
+      "selectedIssueId": 29277,
+      "resolvedIssueTitle": "Assault on New Olympus Prologue One-Shot (2009) #1",
+      "seriesId": 9087,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29277/assault_on_new_olympus_prologue_one-shot_2009_1",
+      "resolutionStatus": "exact",
+      "identityDecision": {
+        "decidedBy": "raymond-nassar",
+        "decidedAt": "2026-12-13",
+        "recordedAt": "https://github.com/raymond-nassar/recap-page/issues/1814#issuecomment-7679197870",
+        "decision": "The owner chose provider record 29277, Assault on New Olympus Prologue One-Shot (2009) #1, for the guide's \"Siege Of Olympus Prologue\".",
+        "matchedBy": "Recap Page 5.4.0 coordinator session fa2d5294",
+        "placement": "The comic keeps the guide's position 38. Its on-sale date, 2009-11-04, is earlier than its neighbors at positions 37 and 39, and the owner was shown this.",
+        "previousGapReason": "The metadata provider has no comic by that name. An authorized Grand Comics Database lookup on 2026-12-12 found no series by that name; its only near match is Assault on New Olympus Prologue (2010) #1, record 690447 (https://www.comics.org/issue/690447/), which is not confirmed as the comic meant. Grand Comics Database facts under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+        "providerLookups": [
+          {
+            "url": "https://marvel.emreparker.com/v1/issues/29277",
+            "retrievedAt": "2026-12-13",
+            "bodySha256": "3eb11a79ade2bfeb5547ac05afdf13a81f6694c330bdd7674a8febdc7e55c8b2"
+          }
+        ],
+        "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1814"
+      }
+    },
+    {
       "sourcePosition": 39,
       "sourceUrl": "https://www.comicbookherald.com/hercules-marvel-reading-order/",
       "sourceSection": "The Incredible Hercules",
@@ -383,6 +411,7 @@
     25439,
     25440,
     28315,
+    29277,
     30722,
     30723,
     32961,
@@ -390,16 +419,8 @@
     32965,
     32967
   ],
-  "resolvedVectorSha256": "c4452aade5184fd18013ebc2ba2a25c0db59f3b849a54543c6c879230f56bb2d",
-  "sourceGaps": [
-    {
-      "sourcePosition": 38,
-      "sourceRangeReference": "Siege Of Olympus Prologue",
-      "status": "open",
-      "reason": "The metadata provider has no comic by that name. An authorized Grand Comics Database lookup on 2026-12-12 found no series by that name; its only near match is Assault on New Olympus Prologue (2010) #1, record 690447 (https://www.comics.org/issue/690447/), which is not confirmed as the comic meant. Grand Comics Database facts under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
-      "issue": "https://github.com/raymond-nassar/recap-page/issues/1814"
-    }
-  ],
+  "resolvedVectorSha256": "f57a1d496a2d95475b6a0f2a4154e8ffc2c7bb0099efa0117883eb8a87cc7e28",
+  "sourceGaps": [],
   "repeats": [],
   "removals": [
     {
@@ -408,7 +429,7 @@
       "reason": "Already read by the World War Hulk lists on the timeline; Incredible Hercules #116 is read in the After World War Hulk storyline."
     }
   ],
-  "ledgerDigest": "4ab46858cf56ad4aab7d986c4d98e1fa50855458c53268131f179811206c5917",
+  "ledgerDigest": "58a0a34079d6b9cf4776079edbcf8fc88eda6f1690a0d675fe847ea33a27fed6",
   "relationshipReview": {
     "status": "approved",
     "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
@@ -417,9 +438,9 @@
     "reviewedAt": "2026-12-13T07:29:00Z",
     "report": {
       "candidateId": "hercules-before-chaos-war",
-      "ledgerDigest": "4ab46858cf56ad4aab7d986c4d98e1fa50855458c53268131f179811206c5917",
-      "candidateCount": 31,
-      "comparisonCount": 486,
+      "ledgerDigest": "58a0a34079d6b9cf4776079edbcf8fc88eda6f1690a0d675fe847ea33a27fed6",
+      "candidateCount": 32,
+      "comparisonCount": 497,
       "comparisons": [
         {
           "orderId": "abomination-reading-order",
@@ -471,12 +492,13 @@
         },
         {
           "orderId": "agents-of-atlas-reading-order",
-          "sharedCount": 4,
+          "sharedCount": 5,
           "sharedIds": [
             "25438",
             "25439",
             "25440",
-            "28315"
+            "28315",
+            "29277"
           ],
           "relationship": "partial"
         },
@@ -536,6 +558,12 @@
         },
         {
           "orderId": "avengers-armageddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-before-heroes-reborn",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -632,6 +660,12 @@
         },
         {
           "orderId": "black-widow-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blade-and-moon-knight-before-blood-hunt",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1003,6 +1037,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "daredevil-before-devils-reign",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "daredevil-best-of",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1105,6 +1145,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "doctor-doom-before-one-world-under-doom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "doctor-doom-primer",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1112,6 +1158,12 @@
         },
         {
           "orderId": "doctor-octopus-otto-octavius-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-before-the-death-of-doctor-strange",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1286,6 +1338,12 @@
         },
         {
           "orderId": "groot-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "guardians-of-the-galaxy-before-the-last-annihilation",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1502,6 +1560,24 @@
         },
         {
           "orderId": "king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-fall-of-the-house-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-x-of-swords",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -2863,6 +2939,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "spider-man-and-madelyne-pryor-before-dark-web",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-before-gang-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "spider-man-best-of",
           "sharedCount": 0,
           "sharedIds": [],
@@ -3343,22 +3431,23 @@
           "relationship": "none"
         }
       ],
-      "reportDigest": "d789a43a3a9a6fc071b48b573e8adcf481f29d55fe48d59eeacb4022a4e450d4"
+      "reportDigest": "16bb751d54b168e5056afb97a4549ac3b66735d8aacf9bd22ec3ecc82817ce6a"
     },
     "decisions": [
       {
         "orderId": "agents-of-atlas-reading-order",
-        "sharedCount": 4,
+        "sharedCount": 5,
         "sharedIds": [
           "25438",
           "25439",
           "25440",
-          "28315"
+          "28315",
+          "29277"
         ],
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Hercules before Chaos War is a focused Modern Timeline stop leading into Chaos War. Agents of Atlas is a separate list that also reads 4 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Hercules before Chaos War is a focused Modern Timeline stop leading into Chaos War. Agents of Atlas is a separate list that also reads 5 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
         "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
         "authorityType": "stronger-model",

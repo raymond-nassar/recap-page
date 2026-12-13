@@ -1584,7 +1584,7 @@
         },
         {
           "orderId": "emma-frost-reading-order",
-          "sharedCount": 19,
+          "sharedCount": 20,
           "sharedIds": [
             "91742",
             "102232",
@@ -1593,6 +1593,7 @@
             "108969",
             "91743",
             "107263",
+            "115803",
             "101536",
             "107264",
             "101537",
@@ -1808,7 +1809,7 @@
         },
         {
           "orderId": "hope-summers-reading-order",
-          "sharedCount": 7,
+          "sharedCount": 8,
           "sharedIds": [
             "91742",
             "106445",
@@ -1816,6 +1817,7 @@
             "91743",
             "107263",
             "107204",
+            "115803",
             "101536"
           ],
           "relationship": "partial"
@@ -3871,12 +3873,12 @@
           "relationship": "none"
         }
       ],
-      "reportDigest": "0790cd1421e8a0d6a0d339f6fc582efaa9436bbb3558297da049e9e78e36dd3f"
+      "reportDigest": "ad4377544dc3564069e37f268629f7ce95e7c147d37d365d31f8d6a437e35815"
     },
     "decisions": [
       {
         "orderId": "emma-frost-reading-order",
-        "sharedCount": 19,
+        "sharedCount": 20,
         "sharedIds": [
           "91742",
           "102232",
@@ -3885,6 +3887,7 @@
           "108969",
           "91743",
           "107263",
+          "115803",
           "101536",
           "107264",
           "101537",
@@ -3901,7 +3904,7 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Emma Frost is a separate list that also reads 19 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Emma Frost is a separate list that also reads 20 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
         "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-1821-060020d8",
         "authorityType": "stronger-model",
@@ -3911,7 +3914,7 @@
       },
       {
         "orderId": "hope-summers-reading-order",
-        "sharedCount": 7,
+        "sharedCount": 8,
         "sharedIds": [
           "91742",
           "106445",
@@ -3919,12 +3922,13 @@
           "91743",
           "107263",
           "107204",
+          "115803",
           "101536"
         ],
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Hope Summers is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Hope Summers is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
         "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-1821-060020d8",
         "authorityType": "stronger-model",

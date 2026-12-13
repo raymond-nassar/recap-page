@@ -13425,7 +13425,7 @@
     {
       "id": "hercules-before-chaos-war",
       "name": "Hercules before Chaos War",
-      "description": "Hercules and Amadeus Cho face rival gods on the road to Chaos War, ending with Prince of Power. The guide's \"Siege of Olympus Prologue\" is left out until we can confirm which comic it means.",
+      "description": "Hercules and Amadeus Cho face rival gods on the road to Chaos War, ending with Prince of Power.",
       "type": "event",
       "depth": "partial",
       "storyTypes": [
@@ -13462,7 +13462,7 @@
         "Prince of Power",
         "Chaos War"
       ],
-      "expect": 31,
+      "expect": 32,
       "timeline": 2010,
       "coverIssueId": 21175
     },

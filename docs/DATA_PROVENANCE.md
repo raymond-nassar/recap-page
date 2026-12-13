@@ -421,13 +421,13 @@ There are 502 pinned reading-order payloads under
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
 discovery but stay readable for saved lists and offline copies. The 498 active files hold
-41,344 issue records covering 21,953 distinct tracked identities. The visible files hold 39,954 of those records;
+41,345 issue records covering 21,953 distinct tracked identities. The visible files hold 39,955 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 498 active payloads, 34,043
-records carry a cover URL and 31,880 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 498 active payloads, 34,044
+records carry a cover URL and 31,881 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -3183,7 +3183,7 @@ owner-confirmed evidence kind, so the app still treats the comic as having no pr
 its availability stays unknown (constraints 6 and 7). The delivery contract holds every supplemented
 item to exactly what its mapping row records and every other owner-confirmed item to the old empty
 shape (`test/helpers/owner-delivery-contract.mjs:146-174`). The Modern Timeline lead-up contract
-holds a supplemented curated ledger row's item to the same rule (`test/modern-timeline.test.js:232-240`).
+holds a supplemented curated ledger row's item to the same rule (`test/modern-timeline.test.js:235-243`).
 
 The app carries only the optional `identityEvidenceKind` marker in the existing normalized issue
 record so the reading view can distinguish an owner-confirmed identity from an ordinary missing
@@ -4734,10 +4734,10 @@ publishes. Every comic resolved exactly by issue id against
 | [Eternals before Judgment Day](../src/data/orders/eternals-before-judgment-day.md) | Judgment Day | 7 to 17 and 21 | 12 |
 | [Venom before King in Black](../src/data/orders/venom-before-king-in-black.md) | King in Black | 1, 2 and 4 to 26 | 25 |
 | [Uncanny Avengers before AXIS](../src/data/orders/uncanny-avengers-before-axis.md) | AXIS | 1 to 23 | 23 |
-| [Hercules before Chaos War](../src/data/orders/hercules-before-chaos-war.md) | Chaos War | 13 to 44, with 38 open | 31 |
+| [Hercules before Chaos War](../src/data/orders/hercules-before-chaos-war.md) | Chaos War | 13 to 44 | 32 |
 | [Skrulls before Empyre](../src/data/orders/skrulls-before-empyre.md) | Empyre | 44 to 49 | 6 |
 
-The seven lists publish 166 exact comics, and one source position is an open gap. Each list sits
+The seven lists publish 167 exact comics and leave no source position open. Each list sits
 in its event's year and repeats no comic another Modern Timeline list reads, so positions an event
 or an earlier list already covers are left out and named in that checklist's introduction. Thor's
 lead-up comes before the Venom one because Venom (2018) #13 to #15 are read inside War of the Realms.
@@ -4769,9 +4769,16 @@ Position 38 of the Hercules section is printed as "Siege Of Olympus Prologue". T
 has no comic by that name. An authorized Grand Comics Database lookup on 2026-12-12 found no series by
 that name, and its only near match is the Assault on New Olympus Prologue (2010) #1 one-shot,
 [record 690447](https://www.comics.org/issue/690447/). These facts come from the Grand Comics Database
-under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The position is kept as an explicit gap, and
-[#1814](https://github.com/raymond-nassar/recap-page/issues/1814), assigned to the owner, records the
-failed lookups and asks which comic it means. Incredible Hercules (2008) #116, position 12, is read
+under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The position was kept as an
+explicit gap in [#1814](https://github.com/raymond-nassar/recap-page/issues/1814), assigned to the
+owner, which records the failed lookups. On 2026-12-13
+[the owner chose](https://github.com/raymond-nassar/recap-page/issues/1814#issuecomment-7679197870)
+Assault on New Olympus Prologue (2009) #1, which the metadata provider lists as
+[issue 29277](https://marvel.emreparker.com/v1/issues/29277), retrieved on 2026-12-13, and the
+checklist reads it at position 38, between Incredible Hercules #141 and Hercules: Fall of an Avenger
+#1. Its earlier on-sale date, 2009-11-04, does not move it, because the list keeps the source's order.
+[The Hercules ledger](../scripts/data/curated-source-ledgers/hercules-before-chaos-war.json) records
+the decision and the gap it replaced. Incredible Hercules (2008) #116, position 12, is read
 in the After World War Hulk storyline and is not repeated.
 
 Uncanny Avengers #1 to #23 are also all in the owner's Age of Apocalypse guide. The owner chose to

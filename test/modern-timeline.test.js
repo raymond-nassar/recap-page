@@ -166,7 +166,7 @@ test('event lead-ups sit just before their events, keep their source positions a
     ['eternals-before-judgment-day', 'judgment-day', [...span(7, 17), 21]],
     ['venom-before-king-in-black', 'king-in-black', [1, 2, ...span(4, 26)]],
     ['uncanny-avengers-before-axis', 'axis', span(1, 23)],
-    ['hercules-before-chaos-war', 'chaos-war', span(13, 44).filter((position) => position !== 38)],
+    ['hercules-before-chaos-war', 'chaos-war', span(13, 44)],
     ['skrulls-before-empyre', 'empyre', span(44, 49)],
     ['krakoa-before-x-of-swords', 'x-of-swords', span(1, 16).filter((position) => position !== 8)],
     ['avengers-before-heroes-reborn', 'heroes-reborn-2021', [...span(7, 12), ...span(21, 45)]],
@@ -200,8 +200,11 @@ test('event lead-ups sit just before their events, keep their source positions a
   assert.equal(selected[at('thor-before-war-of-the-realms')].timeline, selected[at('war-of-the-realms')].timeline);
   for (const [id, next] of leadUps.slice(1)) assert.equal(selected[at(id)].timeline, selected[at(next)].timeline, id);
   const hercules = readFileSync(join(ROOT, 'src', 'data', 'orders', 'hercules-before-chaos-war.md'), 'utf8');
-  assert.match(hercules, /\| 38 \| Siege Of Olympus Prologue \|/);
-  assert.match(hercules, /issues\/1814\)/);
+  // #1814: the owner chose record 29277 for the guide's "Siege Of Olympus Prologue" and kept it at
+  // position 38, between Incredible Hercules #141 and Fall of an Avenger #1, so no gap is left.
+  assert.match(hercules, /<!-- mrt:source-occurrence=38 -->\]\(https:\/\/www\.marvel\.com\/comics\/issue\/29277\//);
+  assert.deepEqual(items('hercules-before-chaos-war').slice(24, 27).map((item) => item.issueId), [28315, 29277, 30722]);
+  assert.doesNotMatch(hercules, /Unresolved source positions|issues\/1814/);
   const fall = readFileSync(join(ROOT, 'src', 'data', 'orders', 'krakoa-before-fall-of-the-house-of-x.md'), 'utf8');
   // #1821: the owner named the Last Rites Infinity Comic, and chose the standard Gala over its vertical
   // Infinity Comics edition, 106802, so positions 21 and 22 are these two comics and no gap is left.

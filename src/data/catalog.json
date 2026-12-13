@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:48:44.667Z",
+  "generatedAt": "2026-12-13T20:00:12.807Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -21307,7 +21307,7 @@
       "id": "hercules-before-chaos-war",
       "file": "hercules_before_chaos_war.json",
       "name": "Hercules before Chaos War",
-      "description": "Hercules and Amadeus Cho face rival gods on the road to Chaos War, ending with Prince of Power. The guide's \"Siege of Olympus Prologue\" is left out until we can confirm which comic it means.",
+      "description": "Hercules and Amadeus Cho face rival gods on the road to Chaos War, ending with Prince of Power.",
       "type": "event",
       "depth": "partial",
       "storyTypes": [
@@ -21323,7 +21323,7 @@
         "Fred Van Lente",
         "Greg Pak"
       ],
-      "count": 31,
+      "count": 32,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
@@ -21356,7 +21356,7 @@
       "source": "https://www.comicbookherald.com/hercules-marvel-reading-order/",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's Hercules guide",
       "sourceLicense": null,
-      "updatedAt": "2026-12-13T05:57:17.806Z"
+      "updatedAt": "2026-12-13T20:00:12.807Z"
     },
     {
       "id": "chaos-war",
