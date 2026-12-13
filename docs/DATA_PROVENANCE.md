@@ -4740,8 +4740,9 @@ nor section VIII of the Venom guide places that issue.
 
 Position 38 of the Hercules section is printed as "Siege Of Olympus Prologue". The metadata provider
 has no comic by that name. An authorized Grand Comics Database lookup on 2026-12-12 found no series by
-that name, and its only near match is the Assault on New Olympus Prologue (2010) #1 one-shot, record
-690447. The position is kept as an explicit gap, and
+that name, and its only near match is the Assault on New Olympus Prologue (2010) #1 one-shot,
+[record 690447](https://www.comics.org/issue/690447/). These facts come from the Grand Comics Database
+under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The position is kept as an explicit gap, and
 [#1814](https://github.com/raymond-nassar/recap-page/issues/1814), assigned to the owner, records the
 failed lookups and asks which comic it means. Incredible Hercules (2008) #116, position 12, is read
 in the After World War Hulk storyline and is not repeated.
