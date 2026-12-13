@@ -1272,7 +1272,7 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
    the editor shows all of it. `text-align: left` is set because a button centres by default and
    a centred paragraph of prose reads as a label rather than as the reader's own writing. */
 .rnote {
-  margin-top: var(--space-2); padding: var(--space-1) 0; border: 0; background: none;
+  margin-top: var(--space-2); padding: var(--space-1) 0; border: 0; background: none; min-height: var(--target-min);
   color: var(--muted); font: inherit; font-size: var(--t-caption); text-align: left; cursor: pointer;
   max-width: 60ch; white-space: pre-wrap;
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden;
@@ -1284,7 +1284,7 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
    whether or not a note is clamped beside it. */
 .rrate {
   display: flex; gap: var(--space-2); align-items: center; width: fit-content;
-  margin-top: var(--space-1); padding: var(--space-1) 0; border: 0; background: none;
+  margin-top: var(--space-1); padding: var(--space-1) 0; border: 0; background: none; min-height: var(--target-min);
   color: var(--muted); font: inherit; font-size: var(--t-caption); cursor: pointer;
 }
 .rrate:hover { color: var(--text); }

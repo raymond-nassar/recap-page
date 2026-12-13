@@ -1032,3 +1032,13 @@ test('the file input has a minimum height of at least 24 pixels', () => {
 test('the checkbox row has a minimum height of at least 24 pixels', () => {
   assert.ok(declaredPixelMinHeight('\\.checkbox') >= 24);
 });
+
+// The note and rating controls in every reading row measured 23px tall and passed 2.5.8 only on
+// the spacing exception, so one pixel of drift would have failed it.
+test('the reading row note and rating controls meet the minimum target by themselves', () => {
+  for (const selector of ['.rnote', '.rrate']) {
+    const body = new RegExp(`\\n\\${selector} \\{([^}]*)\\}`).exec(css)?.[1];
+    assert.ok(body, `${selector} has its own rule`);
+    assert.match(body, /min-height: var\(--target-min\);/, `${selector} is at least the minimum target`);
+  }
+});
