@@ -2129,7 +2129,7 @@ export function validatePacketProposal(packet, {
     url: packet.sourceUrl,
     sourceSection: packet.sourceSection,
     catalogIds: [packet.proposedManifest.id],
-  }], existingRecords);
+  }], existingRecords, [], { sectionedListsAdmitWholePage: true });
   return true;
 }
 
@@ -2227,20 +2227,24 @@ export function sourceIdentityForRecord(record) {
   };
 }
 
-function rememberSource(identity, seen) {
+// A published list that names its own section of a page reads only that part, so a whole-page
+// packet may still be prepared beside it: Modern Timeline lead-ups name their event page's road
+// section. Only callers comparing against published lists opt in; inventory registrations and
+// records in the same batch stay strict.
+function rememberSource(identity, seen, { sectionedListsAdmitWholePage = false } = {}) {
   if (!identity) return;
-  seen.urls.add(identity.sourceUrl);
+  if (!(sectionedListsAdmitWholePage && identity.sourceSection)) seen.urls.add(identity.sourceUrl);
   if (identity.sourceSection) seen.sections.add(identity.key);
   else seen.wholePages.add(identity.sourceUrl);
 }
 
-export function validateSourceIdentities(batchRecords = [], existingRecords = []) {
+export function validateSourceIdentities(batchRecords = [], existingRecords = [], options = {}) {
   const seen = {
     urls: new Set(),
     wholePages: new Set(),
     sections: new Set(),
   };
-  for (const record of existingRecords) rememberSource(sourceIdentityForRecord(record), seen);
+  for (const record of existingRecords) rememberSource(sourceIdentityForRecord(record), seen, options);
 
   for (const record of batchRecords) {
     const identity = sourceIdentityForRecord(record);
@@ -2318,7 +2322,7 @@ function childSourcesForRecord(record) {
   return record.childSources;
 }
 
-export function validateBatchNoDuplicates(batchRecords = [], existingRecords = [], peerRecords = []) {
+export function validateBatchNoDuplicates(batchRecords = [], existingRecords = [], peerRecords = [], options = {}) {
   const seenIds = new Set();
   const seenIssueSequences = new Set();
   const seenCatalogIds = new Set();
@@ -2354,7 +2358,7 @@ export function validateBatchNoDuplicates(batchRecords = [], existingRecords = [
   }
 
   const candidateRecords = [...batchRecords, ...peerRecords];
-  validateSourceIdentities(candidateRecords, existingRecords);
+  validateSourceIdentities(candidateRecords, existingRecords, options);
   for (const record of candidateRecords) {
     const keys = keysFor(record);
     if (!keys) continue;
