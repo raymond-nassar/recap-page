@@ -1042,3 +1042,10 @@ test('the reading row note and rating controls meet the minimum target by themse
     assert.match(body, /min-height: var\(--target-min\);/, `${selector} is at least the minimum target`);
   }
 });
+
+// On a phone the wordmark sat above a notice and the hero; owner-approved S3 makes it smaller there.
+test('the Home wordmark is smaller on a phone than anywhere else', () => {
+  const phone = /@media \(max-width: 600px\) \{\s*#view-home \.home-brand \{ width: min\(100%, (\d+)px\); \}/.exec(css);
+  assert.ok(phone, 'the phone rule sizes the wordmark');
+  assert.ok(Number(phone[1]) <= 160, `phone wordmark is ${phone[1]}px wide`);
+});

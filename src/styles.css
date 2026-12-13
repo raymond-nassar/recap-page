@@ -2151,7 +2151,7 @@ progress { accent-color: var(--accent); height: 6px; }
   .home-updates-list { flex-wrap: wrap; }
 }
 @media (max-width: 600px) {
-  #view-home .home-brand { width: min(100%, 200px); }
+  #view-home .home-brand { width: min(100%, 160px); }
   .home-lockup { padding: var(--space-2) 0; }
   #view-home > .head { gap: var(--space-4); }
 }
