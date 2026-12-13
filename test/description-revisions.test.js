@@ -147,6 +147,8 @@ const CREATOR_LISTS = new Set([
   'captain-america-by-ed-brubaker',
   'thor-by-walt-simonson', 'new-avengers-2013-by-jonathan-hickman', 'silver-surfer-by-dan-slott',
   'hawkeye-by-matt-fraction', 'new-x-men-by-grant-morrison', 'daredevil-by-brian-michael-bendis',
+  // The owner approved copy naming the writer whose Avengers run these two lead-ups read, on 2026-12-12.
+  'avengers-before-infinity', 'avengers-time-runs-out',
 ]);
 // Named in descriptions before #1715 but credited in no list's writers field.
 const UNCREDITED_CREATORS = ['Walt Simonson', 'Kelly Thompson', 'Marv Wolfman', 'Tom Taylor', 'Mariko Tamaki',

@@ -1343,6 +1343,21 @@ final class PresentationUITests: XCTestCase {
             }
             XCTAssertTrue(closeVisible, "the More sheet is presented")
             XCTAssertTrue(link.waitForExistence(timeout: 30), "\(linkName) is shown in More")
+            // Explore's eight sections come before App in More, so on a short phone such as the SE
+            // Backup & settings starts below the sheet's fold and the sheet scrolls to it. The drag
+            // starts from a fixed screen point: Close scrolls with the sheet, so a start measured from
+            // it again after the first drag left the sheet, and at the largest text size on the newest
+            // iPhone Backup & settings stayed below the fold (iOS run 49086318758). Measured in Edge at
+            // 440x956 and at the SE's 375x667 at that text size, it starts 331 and 759 points below the
+            // sheet's fold, so eight 240-point drags cover both with room to spare.
+            let closeFrame = close.frame
+            let start = app.coordinate(withNormalizedOffset: .zero)
+                .withOffset(CGVector(dx: closeFrame.midX, dy: closeFrame.midY + 300))
+            var drags = 0
+            while !link.isHittable && drags < 8 {
+                start.press(forDuration: 0.05, thenDragTo: start.withOffset(CGVector(dx: 0, dy: -240)))
+                drags += 1
+            }
         }
     }
 
@@ -1474,7 +1489,9 @@ final class PresentationUITests: XCTestCase {
             XCTAssertEqual(item["safe"] as? Bool, true, "the exact DOM node and ancestry remain passive: \(item)")
             let containerLabel = try XCTUnwrap(item["containerLabel"] as? String)
             let domLabel = try XCTUnwrap(item["label"] as? String)
-            let label = key.hasPrefix("sidebar-") ? domLabel.uppercased() : domLabel
+            // The rail's group headings are sentence case since the owner-approved polish dropped
+            // their uppercase transform, so WebKit exposes them exactly as the DOM writes them.
+            let label = domLabel
             let container = app.webViews.firstMatch.otherElements.matching(
                 NSPredicate(format: "label == %@ OR label == %@ OR label == %@",
                             containerLabel, "\(containerLabel), navigation", "\(containerLabel), region"))
@@ -2287,8 +2304,13 @@ final class PresentationUITests: XCTestCase {
             // the first step onto the Modern Timeline category tile, marked "Marvel Knights to Present Day",
             // and left global Search to the bottom bar (docs/UX_IMPROVEMENT_PLAN.md). These are the
             // two targets a first-time reader is offered, so both are checked as one native target.
+            // The rail's Explore heading and list carry the same name on iPad, so Home's section is
+            // the Explore container holding the recommended tile.
+            let prefix = "Marvel Knights to Present Day. Modern Timeline. "
             let firstRun = app.webViews.firstMatch.otherElements.matching(
-                NSPredicate(format: "label == %@ OR label == %@", "Explore", "Explore, region")).firstMatch
+                NSPredicate(format: "label == %@ OR label == %@", "Explore", "Explore, region"))
+                .containing(NSPredicate(format: "elementType == %lu AND label BEGINSWITH %@",
+                                        XCUIElement.ElementType.link.rawValue, prefix)).firstMatch
             var exposedPieces: [String] = []
             for (key, destination) in [("modern-timeline", "Modern Timeline"), ("search", "Search")] {
                 XCTAssertTrue(firstRun.waitForExistence(timeout: 30), "the empty-Home Explore section is visible")
@@ -2302,7 +2324,6 @@ final class PresentationUITests: XCTestCase {
                     XCTAssertEqual(link.label, "Search", "Search keeps its full native label")
                     assertNoSeparateTextTarget(["Search"], in: app.webViews.firstMatch, within: link, for: key)
                 } else {
-                    let prefix = "Marvel Knights to Present Day. Modern Timeline. "
                     link = firstRun.links.matching(NSPredicate(format: "label BEGINSWITH %@", prefix)).firstMatch
                     XCTAssertTrue(link.waitForExistence(timeout: 30), "the recommended tile is one native link target")
                     revealNativeTarget(link, in: app, precise: true)
@@ -3072,7 +3093,10 @@ final class PresentationUITests: XCTestCase {
             XCTAssertEqual(document, viewport, "Search with scopes has no sideways overflow")
             let sources = app.webViews.firstMatch.links.matching(
                 NSPredicate(format: "label BEGINSWITH %@", "Source of "))
-            XCTAssertEqual(sources.count, 3, "the three Top Reading Lists retain their source links")
+            // Of the three Top Reading Lists for "Secret", Captain America (2025) Vol. 1 is Recap
+            // Page's own, and the owner decided on 2026-12-12 at 23:08 to "hide all "Source: Recap
+            // Page" credits." on these cards. The two from outside sites keep theirs.
+            XCTAssertEqual(sources.count, 2, "the two Top Reading Lists from outside sites retain their source links")
             for source in sources.allElementsBoundByIndex {
                 revealNativeTarget(source, in: app)
                 XCTAssertEqual(app.staticTexts.matching(NSPredicate(format: "label == %@", source.label)).count, 0,

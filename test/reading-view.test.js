@@ -1432,9 +1432,12 @@ test('UX-13 row commands come in named groups and keep Remove apart and last', (
     assert.deepEqual(groups.map((group) => [group.role ?? null, group.getAttribute('aria-label') ?? null, acts(group)]), [
       ['group', 'Open', ['open', 'info']],
       ['group', 'Order', ['up', 'down']],
+      [null, null, ['rate']],
       [null, null, ['defer']],
       [null, null, ['remove']],
     ], 'the retired Marvel Unlimited group is gone');
+    // S1: the empty note and rating prompts sit in their own group, which the stylesheet shows on phones only.
+    assert.ok(groups[2].className.split(' ').includes('ract-prompts'));
     assert.ok(groups.every((group) => group.className.split(' ')[0] === 'ract-group'));
     let remove;
     walk(panel(2), (child) => { if (child.dataset?.act === 'remove') remove = child; });
@@ -1442,7 +1445,7 @@ test('UX-13 row commands come in named groups and keep Remove apart and last', (
 
     // A read row offers no Defer, so its groups close up rather than leaving an empty one. The stub
     // keeps the null child the app's el() skips, so it is filtered here.
-    assert.deepEqual(panel(1).childNodes.filter(Boolean).map(acts), [['open', 'info'], ['up', 'down'], ['remove']]);
+    assert.deepEqual(panel(1).childNodes.filter(Boolean).map(acts), [['open', 'info'], ['up', 'down'], ['note', 'rate'], ['remove']]);
   } finally { h.restore(); }
 });
 

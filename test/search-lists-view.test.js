@@ -120,7 +120,7 @@ test('universe hints name the universe number rather than an Earth designation',
   assert.equal(h.nodes.count.textContent, 'No universes match. Try another name or universe number.');
   h.view.setScope('top');
   h.comicStatus('complete', 'zzqx', 0);
-  assert.equal(h.nodes.empty.children[0]?.text, 'No local results match. Try another name or universe number.');
+  assert.equal(h.nodes.empty.children[0]?.text, 'No matches. Try another name or universe number.');
 });
 
 test('empty local scopes offer optional names once and an online Top choice stays local with input focus', async () => {

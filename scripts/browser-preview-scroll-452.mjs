@@ -157,7 +157,7 @@ export const previewScroll452 = {
       t.check(`${cfg.name}: independent case exposes the exact unsaved main Add button`,
         await page.evaluate((key) => {
           const add = document.querySelector('#preview-add button[data-act="main"]');
-          return add?.dataset.key === key && add.textContent.trim() === '+ Add to library'
+          return add?.dataset.key === key && add.textContent.trim() === 'Add to library'
             && !document.querySelector('#preview-add a[data-act="main"]');
         }, selectedId));
       t.check(`${cfg.name}: the named card opens only its own Preview without variant radios`,

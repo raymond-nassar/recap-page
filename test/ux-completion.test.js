@@ -66,11 +66,13 @@ function between(source, startText, endText) {
   return source.slice(start, end);
 }
 
-test('the rail groups Reading and App while Library and Search own their child pages', () => {
+test('the rail groups Reading, Explore and App while Library and Search own their child pages', () => {
   const rail = between(html, '<nav id="sidebar-nav"', '</nav>');
   assert.match(rail, /<h2 id="rail-reading" class="rail-h">Reading<\/h2>/);
   assert.match(rail, /id="list-nav"/, 'the conditional Continue reading slot left the rail');
-  assert.deepEqual([...rail.matchAll(/class="rail-h">([^<]+)<\/h2>/g)].map(([, name]) => name), ['Reading', 'App']);
+  assert.deepEqual([...rail.matchAll(/class="rail-h">([^<]+)<\/h2>/g)].map(([, name]) => name), ['Reading', 'Explore', 'App']);
+  // Explore's rows are built from Home's own category list, so none is written into the markup.
+  assert.match(rail, /<ul id="explore-nav" class="rail-list" aria-labelledby="rail-explore"><\/ul>/);
   assert.match(between(rail, 'id="rail-reading"', 'class="nav-group nav-foot"'), /data-view="library"[\s\S]*data-view="add"/,
     'Search no longer sits in Reading beside Library');
   assert.doesNotMatch(rail, /data-view="browse"/, 'Browse returned to the rail');

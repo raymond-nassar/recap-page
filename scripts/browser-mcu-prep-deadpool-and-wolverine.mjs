@@ -139,6 +139,7 @@ export const deadpoolWolverineActualData = {
         viewport: innerWidth,
         scrollWidth: document.documentElement.scrollWidth,
         source: document.querySelector(`${target} a[href*="issues/680"]`)?.href,
+        credit: Boolean(document.querySelector(`${target} .result-source`)),
         addLabel: document.querySelector(`${target} [data-act="import"]`)?.getAttribute('aria-label') ?? null,
       }), selector);
       const route = parseRoute(facts.hash);
@@ -146,8 +147,10 @@ export const deadpoolWolverineActualData = {
         route?.view === 'marvel-on-screen' && route.listId === facts.activeListId && facts.count === 1
           && JSON.stringify([...facts.titles].sort()) === JSON.stringify([...expectedTitles].sort()),
         JSON.stringify(facts));
-      t.check(`${label} the card links the owner intake, not a CBH guide`,
-        facts.source === source.sourceUrl, JSON.stringify(facts));
+      // Owner, 2026-12-12 23:08: "hide all "Source: Recap Page" credits." The card carries no credit, and the
+      // owner intake stays linked from the guide's Preview.
+      t.check(`${label} the card carries no Recap Page credit and links no CBH guide`,
+        facts.source === undefined && !facts.credit, JSON.stringify(facts));
       t.check(`${label} cards do not overflow and narrow cards use one column`,
         facts.scrollWidth <= facts.viewport && (viewport.width !== 390 || facts.columns === 1),
         JSON.stringify(facts));
@@ -164,6 +167,9 @@ export const deadpoolWolverineActualData = {
         JSON.stringify(preview.groups) === JSON.stringify(expectedGroups), JSON.stringify(preview.groups));
       t.check(`${label} Preview credits the owner's selection`,
         await page.$eval('#preview', (node, credit) => node.textContent.includes(credit), payload.sourceOrigin));
+      const previewLink = await page.$eval('#preview', (node) => node.querySelector('#preview-source a')?.href);
+      t.check(`${label} Preview links the owner intake, not a CBH guide`,
+        previewLink === source.sourceUrl, JSON.stringify({ previewLink }));
       if ((await stored(page)).matches === 0) {
         await click(page, '#preview-add [data-act="main"]');
         await page.waitForFunction(() => document.querySelector('#preview-add [data-act="main"]')

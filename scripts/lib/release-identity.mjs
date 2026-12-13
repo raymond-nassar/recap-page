@@ -10,7 +10,7 @@ export const DEVELOPMENT_ANDROID_CODE = 3000002;
 // Every iOS build made without a reservation carries this number, as every unreserved Android build
 // carries DEVELOPMENT_ANDROID_CODE, so a development build can never pass for a reserved one.
 export const DEVELOPMENT_IOS_BUILD = 1;
-export const ABOUT_BUILD = 'Source checkout; revision not embedded.';
+export const ABOUT_BUILD = "Running from source files, so the exact version isn't recorded.";
 const SHA = /^[0-9a-f]{40}$/;
 const HASH = /^[0-9a-f]{64}$/;
 const VERSION = /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/;

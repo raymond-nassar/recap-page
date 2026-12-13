@@ -416,18 +416,18 @@ orders: **null means nobody granted anything for this file, not that the file is
 
 ### Reading orders, pinned
 
-There are 481 pinned reading-order payloads under
-[`src/data/`](../src/data): 475 active visible catalog files, two active internal parents,
+There are 488 pinned reading-order payloads under
+[`src/data/`](../src/data): 485 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
-discovery but stay readable for saved lists and offline copies. The 477 active files hold
-40,872 issue records covering 21,876 distinct tracked identities. The visible files hold 39,482 of those records;
+discovery but stay readable for saved lists and offline copies. The 487 active files hold
+41,101 issue records covering 21,918 distinct tracked identities. The visible files hold 39,711 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 477 active payloads, 33,571
-records carry a cover URL and 31,408 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 487 active payloads, 33,800
+records carry a cover URL and 31,637 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -1033,7 +1033,7 @@ The first is that displaying a description and shipping a copy of one are differ
 those terms rather than two degrees of one act. Using Content inside an App is what the licence is
 for, on a condition the attribution page states plainly: "You must attribute Marvel as the source
 of data whenever you display any results from the Marvel Comics API". The app now names both the
-Marvel origin and its actual route in About at `src/index.html:1474-1478`. Redistributing Content outside an App, and sublicensing it onward, are the
+Marvel origin and its actual route in About at `src/index.html:1481-1485`. Redistributing Content outside an App, and sublicensing it onward, are the
 two things sections 4 and 5 name. An MIT grant is a sublicence to everyone who receives a copy, and
 offers them "sublicense, and/or sell".
 
@@ -1205,10 +1205,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:14404-14455`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:14829-14880`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:23835-23972`.
+`src/data/catalog.json:24364-24501`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -4645,6 +4645,119 @@ its first issue in 2027, and the Ultimate Universe stays out by the owner's choi
 Each list is compared with the whole existing library, and the owner decides how overlapping lists
 relate. Comic image bytes and narrative prose are excluded, availability stays unknown, and existing
 saved data is unchanged.
+
+## Modern Timeline lead-ups to Infinity and Secret Wars
+
+The owner asked on 2026-12-12 for reading that builds up to the Modern Timeline's major events,
+naming Hickman's Avengers before Infinity and Time Runs Out before Secret Wars. On the same day the
+owner approved three lists, adding the stretch between the two events, with their titles, contents,
+placement and descriptions. All three follow the
+curated reading-order route and take their issue order from
+[Comic Book Herald's Secret Wars guide, section VI](https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/secret-wars-reading-order/#secretwars6),
+retrieved on 2026-12-12. Comic Book Herald's own Infinity guide also tells readers to read the earlier
+Avengers and New Avengers issues before that event.
+
+Section VI holds 86 issue-bearing entries, numbered here in its order. Each list's checklist keeps the
+section's number for every comic it publishes, so nothing is renumbered.
+
+| Positions | Entries | Where they are read |
+|---|---|---|
+| 1 to 20 | New Avengers (2013) #1 to #7 and Avengers (2012) #1 to #13 | [Avengers by Jonathan Hickman: Before Infinity](../src/data/orders/avengers-before-infinity.md), 20 comics |
+| 21 to 41 | Avengers (2012) #14 to #23, Infinity (2013) #1 to #6, New Avengers (2013) #8 to #12 | the existing Infinity list, which already reads all 21 |
+| 42 to 59 | Avengers (2012) #24 to #28, New Avengers (2013) #14 to #23, New Avengers Annual #1, Captain America #21 and #22 | [Avengers: The Road to Time Runs Out](../src/data/orders/avengers-road-to-time-runs-out.md), 16 comics; positions 58 and 59 are left out |
+| 60 to 86 | Avengers World (2014) #17 to #21, Avengers (2012) #34.1 to #44, New Avengers (2013) #24 to #33 | [Avengers: Time Runs Out](../src/data/orders/avengers-time-runs-out.md), 27 comics |
+
+Section VI also points to other guides without listing their comics, for Original Sin, which already
+reads Avengers (2012) #29 to #34 on the timeline, for AXIS, and for the Ultimate Universe background it
+suggests before Avengers #41. Those pointers are not rows of either list. New Avengers (2013) #13 is
+not in section VI's order; the Infinity list reads it.
+
+Each list is placed directly before an event, in that event's year, the way Dark Reign sits before
+Siege: before Infinity in 2013, before Original Sin in 2014, and before Secret Wars in 2015. None
+repeats a comic another Modern Timeline list reads. The 63 published comics resolved exactly by
+issue id against [the metadata provider](https://marvel.emreparker.com/v1), retrieved on 2026-12-12.
+
+Section VI names position 45 only as "New Avengers Annual #1". The provider holds more than one comic
+by that name, so the position was first held open as a gap in
+[#1813](https://github.com/raymond-nassar/recap-page/issues/1813). The owner then chose New Avengers
+Annual (2014) #1, issue 50583, on sale on 2014-06-25 while this run was being published, and the
+checklist reads it at position 45. The
+Captain America #21 and #22 detour at positions 58 and 59 is optional in the source and was left out
+of the contents the owner approved. The five Avengers World issues, which the source calls optional,
+were kept by the owner's choice.
+
+Every comic in these lists was already in the Complete Hickman Saga to Secret Wars list except five
+of Time Runs Out; that list stays off the timeline unchanged. The lists also share comics with two
+of the owner's earlier guides, Namor and Shang-Chi. The owner chose to keep those comics in both, and
+each list's factual ledger, for example
+[the Before Infinity ledger](../scripts/data/curated-source-ledgers/avengers-before-infinity.json),
+records that decision as the reciprocal review those guides require. Comic image bytes and source commentary are
+excluded, availability stays unknown, and existing saved data is unchanged.
+
+## Modern Timeline lead-ups to other events
+
+On 2026-12-12 the owner approved seven more lead-ups to Modern Timeline events, with their contents,
+placement and overlaps, and delegated their titles and descriptions to the coordinator's copy review,
+which approved them the same day. Each follows the curated reading-order route: its checklist is
+authored in this repository under `src/data/orders`, names the Comic Book Herald section it takes
+its order from, retrieved on 2026-12-12, and keeps that section's position number for every comic it
+publishes. Every comic resolved exactly by issue id against
+[the metadata provider](https://marvel.emreparker.com/v1), retrieved on 2026-12-12.
+
+| List | Placed directly before | Source positions kept | Published |
+|---|---|---|---|
+| [Thor before War of the Realms](../src/data/orders/thor-before-war-of-the-realms.md) | Venom before Absolute Carnage, then War of the Realms | 1 to 51 | 51 |
+| [Venom before Absolute Carnage](../src/data/orders/venom-before-absolute-carnage.md) | War of the Realms | 1 to 18 | 18 |
+| [Eternals before Judgment Day](../src/data/orders/eternals-before-judgment-day.md) | Judgment Day | 7 to 17 and 21 | 12 |
+| [Venom before King in Black](../src/data/orders/venom-before-king-in-black.md) | King in Black | 1, 2 and 4 to 26 | 25 |
+| [Uncanny Avengers before AXIS](../src/data/orders/uncanny-avengers-before-axis.md) | AXIS | 1 to 23 | 23 |
+| [Hercules before Chaos War](../src/data/orders/hercules-before-chaos-war.md) | Chaos War | 13 to 44, with 38 open | 31 |
+| [Skrulls before Empyre](../src/data/orders/skrulls-before-empyre.md) | Empyre | 44 to 49 | 6 |
+
+The seven lists publish 166 exact comics, and one source position is an open gap. Each list sits
+in its event's year and repeats no comic another Modern Timeline list reads, so positions an event
+or an earlier list already covers are left out and named in that checklist's introduction. Thor's
+lead-up comes before the Venom one because Venom (2018) #13 to #15 are read inside War of the Realms.
+
+Where a section prints a series without its year, the checklist names what fixes it. For Thor, the
+collection each range is listed under fixes Thor (2014), Avengers (2018) and Thor (2018). The King in
+Black road links Thor by Donny Cates Vol. 1: The Devourer King, ISBN 1302920863, which collects Thor
+(2020) #1 to #6; earlier research for this list read #1 to #5, and the collection's contents correct
+it to six issues. For Uncanny Avengers, the 2012 series is the only one published before AXIS, and
+Uncanny Avengers (2012) #8.5 is left out because it is not inside the printed #1 to #23 range.
+
+The Venom lead-up to King in Black combines two sources: the King in Black road, and the Comic Book
+Herald Venom guide's section VIII that the road points to. The Venom positions after Absolute Carnage
+are numbered 1 to 15 in the Venom guide's order. Venom: The End, an alternate-future story at
+position 3, is left out by the owner's choice of contents.
+
+Venom (2018) #16 and Web of Venom: Funeral Pyre #1, positions 19 and 20 of the Absolute Carnage road,
+are not in the Venom lead-up. The owner approved adding them to the start of the Absolute Carnage
+list, and Venom (2018) #31 to #35 to King in Black. Both event changes are tracked in
+[#1815](https://github.com/raymond-nassar/recap-page/issues/1815). They are held there for their
+independent reviews and, for Venom #35, for a source placement: neither the King in Black checklist
+nor section VIII of the Venom guide places that issue.
+
+Position 38 of the Hercules section is printed as "Siege Of Olympus Prologue". The metadata provider
+has no comic by that name. An authorized Grand Comics Database lookup on 2026-12-12 found no series by
+that name, and its only near match is the Assault on New Olympus Prologue (2010) #1 one-shot,
+[record 690447](https://www.comics.org/issue/690447/). These facts come from the Grand Comics Database
+under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The position is kept as an explicit gap, and
+[#1814](https://github.com/raymond-nassar/recap-page/issues/1814), assigned to the owner, records the
+failed lookups and asks which comic it means. Incredible Hercules (2008) #116, position 12, is read
+in the After World War Hulk storyline and is not repeated.
+
+Uncanny Avengers #1 to #23 are also all in the owner's Age of Apocalypse guide. The owner chose to
+keep them in both, and
+[the Uncanny Avengers ledger](../scripts/data/curated-source-ledgers/uncanny-avengers-before-axis.json)
+records that decision as the reciprocal review the guide requires. Eternals (2021) #1 to #6 are also
+in the owner's MCU Prep: Eternals guide. Both lists keep them, and
+[the Eternals ledger](../scripts/data/curated-source-ledgers/eternals-before-judgment-day.json)
+records the reciprocal review that guide requires. Each of the seven lists has a factual ledger in the
+same folder that records its source positions, the positions it leaves out, any gap and its
+comparison with the whole library, with a decision for every list it shares comics with.
+Comic image bytes and source commentary are excluded, availability stays unknown, and existing saved
+data is unchanged.
 
 ## Owner-selected Critic's Picks additions
 

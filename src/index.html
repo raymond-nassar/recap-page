@@ -75,6 +75,10 @@
                   </a></li>
                 </ul>
               </div>
+              <div class="nav-group">
+                <h2 id="rail-explore" class="rail-h">Explore</h2>
+                <ul id="explore-nav" class="rail-list" aria-labelledby="rail-explore"></ul>
+              </div>
             </div>
 
             <!-- Pinned to the bottom of the rail rather than left to the end of a scrolling column.
@@ -98,7 +102,7 @@
           </nav>
 
           <div class="rail-foot">
-            <span id="api-status" class="pill pill-muted">Checking API…</span>
+            <span id="api-status" class="pill pill-muted">Checking comic search</span>
             <span id="queue-status" class="pill pill-muted" hidden></span>
           </div>
         </div>
@@ -250,7 +254,7 @@
             <section class="sec" id="home-new-reader" aria-labelledby="home-new-reader-h">
               <div class="card card-static guide-copy">
                 <h2 id="home-new-reader-h">New to comics?</h2>
-                <p><a href="#/new-to-comics" class="btn primary btn-lg" data-view="new-to-comics">Find a starting point
+                <p><a href="#/new-to-comics" class="btn primary" data-view="new-to-comics">Find a starting point
                   <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#arrow-right"/></svg>
                 </a>
                 <a href="#/critics-picks" class="btn btn-g home-picks-link" data-view="critics-picks">Critic's Picks</a></p>
@@ -452,7 +456,7 @@
                         <div class="cta">
                           <button type="button" class="btn btn-g" id="btn-hero-defer">Defer for later</button>
                           <a class="btn btn-link" id="btn-hero-info" target="_blank" rel="noopener noreferrer">
-                            Comic page ↗
+                            Comic page <svg class="gi list-visit-glyph" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#external"/></svg>
                           </a>
                           <a class="btn btn-link" id="btn-hero-summary" target="_blank" rel="noopener noreferrer" hidden>
                             Story Summary
@@ -634,7 +638,7 @@
                   <p class="issue-focus-note" id="issue-focus-note" hidden></p>
                   <div class="cta">
                     <a class="btn btn-link" id="btn-issue-info" target="_blank" rel="noopener noreferrer">
-                      Comic page ↗
+                      Comic page <svg class="gi list-visit-glyph" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#external"/></svg>
                     </a>
                     <a class="btn btn-link" id="btn-issue-summary" target="_blank" rel="noopener noreferrer" hidden>
                       Story Summary
@@ -887,7 +891,6 @@
           <section id="view-catalog" class="view" hidden aria-labelledby="catalog-h">
             <div class="head"><div class="head-left"><h1 id="catalog-h">Modern Timeline</h1></div></div>
             <div id="catalog-report" class="report"></div>
-            <div class="timeline-sections" id="catalog-sections" hidden></div>
             <div class="timeline-follow" id="catalog-follow" hidden>
               <p class="timeline-follow-name" id="catalog-path-name"></p>
               <button type="button" class="btn btn-g" id="catalog-path-whole">Show full timeline</button>
@@ -903,10 +906,14 @@
                 <input type="search" id="catalog-q" placeholder="e.g. Secret Wars, Black Panther" autocomplete="off" />
               </div>
             </form>
-            <fieldset class="filters" id="catalog-filters" hidden>
-              <legend class="visually-hidden">Filter the catalog by category</legend>
-            </fieldset>
-            <div id="catalog-links" class="link-filter"></div>
+            <details class="field-disclosure action-disclosure timeline-filter-panel" id="catalog-filter-panel" hidden>
+              <summary>Filters</summary>
+              <div class="timeline-sections" id="catalog-sections" hidden></div>
+              <fieldset class="filters" id="catalog-filters" hidden>
+                <legend class="visually-hidden">Filter the catalog by category</legend>
+              </fieldset>
+              <div id="catalog-links" class="link-filter"></div>
+            </details>
             <div id="catalog-results" class="results"></div>
           </section>
 
@@ -1399,12 +1406,12 @@
               <summary><h2>Advanced</h2></summary>
               <div class="card card-static">
                 <details class="field-disclosure action-disclosure" id="metadata-settings">
-                  <summary><h3>Metadata source</h3></summary>
+                  <summary><h3>Comic search source</h3></summary>
                   <div class="stack">
                     <form id="form-settings" class="stack">
-                      <label for="api-base">Metadata API base URL</label>
+                      <label for="api-base">Comic search address</label>
                       <input type="url" id="api-base" />
-                      <button type="submit" class="btn btn-g">Save API URL</button>
+                      <button type="submit" class="btn btn-g">Save address</button>
                     </form>
                     <details class="setting-more">
                       <summary>Why this can be changed</summary>
@@ -1556,7 +1563,7 @@
               </details>
 
               <h3>This build</h3>
-              <p id="about-build" class="rail-hint">Source checkout; revision not embedded.</p>
+              <p id="about-build" class="rail-hint">Running from source files, so the exact version isn't recorded.</p>
               <p class="rail-hint">
                 <!-- Filled in by js/main.js from lib/version.js. It is here so a bug report can name
                      a build; without it every report is about an unidentifiable copy of the app. -->

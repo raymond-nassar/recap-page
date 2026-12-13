@@ -13,11 +13,13 @@ import {
   storyYear,
   updatedLabel,
 } from '../../lib/catalog.js';
-const CATALOG_ADD = '+ Add to library';
+const CATALOG_ADD = 'Add to library';
 const CRITIC_LABEL = "Critic's pick";
+const OWN_SITE = 'Recap Page';
 
 export function createCatalogPresentation({
   el,
+  createIcon = null,
   elements,
   hueOf,
   isInLibrary,
@@ -69,7 +71,7 @@ export function createCatalogPresentation({
       'aria-label': labelledName(CATALOG_ADD, list.name),
       dataset: { key: list.id, act: 'import' },
       onclick: (event) => onAdd(list, event.currentTarget, reportTarget),
-    }, CATALOG_ADD);
+    }, addContent(CATALOG_ADD, createIcon));
   }
 
   // Readers want the description and how many comics a guide covers. The gap and hand-check counts
@@ -150,6 +152,7 @@ export function createCatalogPresentation({
     const updated = compact ? null : updatedLabel(list);
     const credits = Array.isArray(list.sourceCredits) ? list.sourceCredits : null;
     if (!label && !section && !updated && !credits) return null;
+    if (compact && creditsOnlyOwnSite(list)) return null;
 
     const parts = [];
     if (credits) {
@@ -252,7 +255,7 @@ export function createCatalogPresentation({
             class: 'catalog-card-links',
             text: linkText(story),
           })] : []),
-          el('div', { class: 'result-source' }, source ? [source] : []),
+          ...(source ? [el('div', { class: 'result-source' }, [source])] : []),
         ]),
       ]),
       el('div', { class: 'catalog-card-actions' }, primaryButton(list, reportTarget)),
@@ -701,6 +704,12 @@ export function visitButton(el, list, createIcon = null) {
   return (list && sourceButton(el, list, createIcon)) || homeButton(el, createIcon);
 }
 
+// The plus is the sprite's, drawn before the label; the label alone names the button.
+export function addContent(label, createIcon) {
+  const glyph = createIcon?.('plus', 'gi catalog-add-glyph');
+  return glyph ? [glyph, label] : label;
+}
+
 // The glyph marks the one button that leaves the app. It is decorative: the accessible name already
 // says the link opens in your browser.
 function visitContent(label, createIcon) {
@@ -720,11 +729,24 @@ const SITE_NAMES = new Map([
   ['github.com', 'GitHub'],
 ]);
 
+// A card whose only credit is this app's own repository said "Source: Recap Page" on dozens of
+// cards at once and told the reader nothing, so compact cards leave it out, including the 155 that
+// link an owner intake Issue (owner, 2026-12-12 23:08: "hide all "Source: Recap Page" credits.");
+// the guide page still names it. Exported so the Android card proof expects exactly the cards that
+// drop the line.
+export function creditsOnlyOwnSite(list) {
+  const href = sourceLink(list);
+  const label = href ? sourceSiteName(href) : sourceLabel(list);
+  if (label !== OWN_SITE || Array.isArray(list.sourceCredits) || picksLink(list)) return false;
+  return !(href && typeof list.sourceOrigin === 'string'
+    && list.sourceOrigin.includes('with owner-selected additions'));
+}
+
 function sourceSiteName(href) {
   const url = new URL(href);
   const host = url.hostname.replace(/^www\./, '');
   if (host === 'github.com'
-    && url.pathname.split('/').slice(1, 3).join('/') === 'raymond-nassar/recap-page') return 'Recap Page';
+    && url.pathname.split('/').slice(1, 3).join('/') === 'raymond-nassar/recap-page') return OWN_SITE;
   const site = SITE_NAMES.get(host) || SITE_NAMES.get(host.replace(/^[a-z]{2,3}\.(?=wikipedia\.org$)/, ''));
   return site || host;
 }

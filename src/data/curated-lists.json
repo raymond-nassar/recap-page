@@ -460,6 +460,49 @@
       "coverIssueId": 47565
     },
     {
+      "id": "avengers-before-infinity",
+      "name": "Avengers by Jonathan Hickman: Before Infinity",
+      "description": "Begin Jonathan Hickman's Avengers and New Avengers before Infinity. The Avengers expand their team while a secret group of heroes tries to stop universes from colliding.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "avengers-before-infinity.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/secret-wars-reading-order/#secretwars6",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Secret Wars guide",
+      "sourceLicense": null,
+      "out": "avengers_before_infinity.json",
+      "characters": [
+        "Avengers",
+        "New Avengers",
+        "Illuminati",
+        "Captain America",
+        "Iron Man",
+        "Black Panther"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Avengers",
+        "New Avengers",
+        "Illuminati",
+        "Incursions",
+        "Infinity",
+        "Marvel NOW!"
+      ],
+      "expect": 20,
+      "timeline": 2013,
+      "coverIssueId": 43528
+    },
+    {
       "id": "infinity",
       "name": "Infinity",
       "description": "Thanos attacks Earth while the Avengers face a cosmic threat.",
@@ -592,6 +635,50 @@
       "expect": 6,
       "timeline": 2014,
       "coverIssueId": 43487
+    },
+    {
+      "id": "avengers-time-runs-out",
+      "name": "Avengers: Time Runs Out",
+      "description": "Eight months later, the Avengers are divided and the remaining universes are colliding. Finish Jonathan Hickman's Avengers and New Avengers before Secret Wars.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "science-fiction",
+        "war"
+      ],
+      "tones": [
+        "epic",
+        "dark"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "avengers-time-runs-out.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/secret-wars-reading-order/#secretwars6",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Secret Wars guide",
+      "sourceLicense": null,
+      "out": "avengers_time_runs_out.json",
+      "characters": [
+        "Avengers",
+        "New Avengers",
+        "Illuminati",
+        "Doctor Doom",
+        "Captain America",
+        "Iron Man"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Time Runs Out",
+        "Avengers",
+        "New Avengers",
+        "Avengers World",
+        "Incursions",
+        "Secret Wars"
+      ],
+      "expect": 27,
+      "timeline": 2015,
+      "coverIssueId": 48389
     },
     {
       "id": "secret-wars-2015-event-tie-ins",
@@ -1164,6 +1251,88 @@
       "expect": 32,
       "timeline": 2019,
       "coverIssueId": 72932
+    },
+    {
+      "id": "thor-before-war-of-the-realms",
+      "name": "Thor before War of the Realms",
+      "description": "Follow Thor, Jane Foster and the Avengers as Malekith prepares for war across the realms. These selected stories lead into War of the Realms.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "myth-fantasy",
+        "war"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "thor-before-war-of-the-realms.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/war-of-the-realms-reading-order/",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's War of the Realms guide",
+      "sourceLicense": null,
+      "out": "thor_before_war_of_the_realms.json",
+      "characters": [
+        "Thor",
+        "Jane Foster",
+        "Malekith",
+        "Gorr",
+        "Loki",
+        "Avengers"
+      ],
+      "keywords": [
+        "Jason Aaron",
+        "Thor",
+        "God of Thunder",
+        "Mighty Thor",
+        "Malekith",
+        "War of the Realms"
+      ],
+      "expect": 51,
+      "timeline": 2019,
+      "coverIssueId": 44198
+    },
+    {
+      "id": "venom-before-absolute-carnage",
+      "name": "Venom before Absolute Carnage",
+      "description": "Eddie Brock uncovers the symbiotes' past as a Carnage cult begins to gather. Follow the early part of his story before Absolute Carnage.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "horror",
+        "science-fiction"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "venom-before-absolute-carnage.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/absolute-carnage-reading-order/",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Absolute Carnage guide",
+      "sourceLicense": null,
+      "out": "venom_before_absolute_carnage.json",
+      "characters": [
+        "Venom",
+        "Eddie Brock",
+        "Carnage",
+        "Knull"
+      ],
+      "keywords": [
+        "Donny Cates",
+        "Venom",
+        "Carnage",
+        "Knull",
+        "Absolute Carnage",
+        "Symbiotes"
+      ],
+      "expect": 18,
+      "timeline": 2019,
+      "coverIssueId": 67577
     },
     {
       "id": "war-of-the-realms",
@@ -1968,6 +2137,48 @@
       "expect": 18,
       "timeline": 2022,
       "coverIssueId": 96265
+    },
+    {
+      "id": "eternals-before-judgment-day",
+      "name": "Eternals before Judgment Day",
+      "description": "The Eternals confront the cost of immortality as Thanos returns. Follow their story before Judgment Day brings them into conflict with mutantkind.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "myth-fantasy",
+        "science-fiction"
+      ],
+      "tones": [
+        "epic",
+        "dark"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "eternals-before-judgment-day.md",
+      "sourcePage": "https://www.comicbookherald.com/marvels-eternals-reading-order/",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Eternals guide",
+      "sourceLicense": null,
+      "out": "eternals_before_judgment_day.json",
+      "characters": [
+        "Eternals",
+        "Thanos",
+        "Ikaris",
+        "Sersi",
+        "Druig"
+      ],
+      "keywords": [
+        "Kieron Gillen",
+        "Eternals",
+        "Thanos",
+        "Celestials",
+        "Judgment Day",
+        "A.X.E."
+      ],
+      "expect": 12,
+      "timeline": 2022,
+      "coverIssueId": 85560
     },
     {
       "id": "judgment-day",
@@ -3920,6 +4131,46 @@
       "timeline": 2008
     },
     {
+      "id": "skrulls-before-empyre",
+      "name": "Skrulls before Empyre",
+      "description": "Meet a family of Skrull agents living undercover on Earth, then follow the murder mystery in Incoming! that sets up Empyre.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "science-fiction",
+        "espionage"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "skrulls-before-empyre.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/empyre-reading-order/",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Empyre guide",
+      "sourceLicense": null,
+      "out": "skrulls_before_empyre.json",
+      "characters": [
+        "Skrulls",
+        "Kree",
+        "Hulkling",
+        "Avengers"
+      ],
+      "keywords": [
+        "Robbie Thompson",
+        "Al Ewing",
+        "Meet the Skrulls",
+        "Incoming!",
+        "Empyre",
+        "Skrulls"
+      ],
+      "expect": 6,
+      "timeline": 2020,
+      "coverIssueId": 74557
+    },
+    {
       "id": "empyre",
       "name": "Empyre",
       "description": "The Kree and the Skrulls have made peace, and their warships are headed for Earth together. Their new emperor is Teddy Altman, the young hero called Hulkling. The Fantastic Four hear his side of the story. On the Moon, the Avengers hear a very different account of why he's come.",
@@ -3986,6 +4237,49 @@
       "expect": 25,
       "timeline": 2020,
       "coverIssueId": 85662
+    },
+    {
+      "id": "venom-before-king-in-black",
+      "name": "Venom before King in Black",
+      "description": "Eddie Brock tries to protect his son after Absolute Carnage. Follow the lead-up to King in Black, including Silver Surfer: Black and Thor (2020).",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "horror",
+        "science-fiction"
+      ],
+      "tones": [
+        "dark",
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "venom-before-king-in-black.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/king-in-black/",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's King in Black and Venom guides",
+      "sourceLicense": null,
+      "out": "venom_before_king_in_black.json",
+      "characters": [
+        "Venom",
+        "Eddie Brock",
+        "Dylan Brock",
+        "Knull",
+        "Silver Surfer",
+        "Thor"
+      ],
+      "keywords": [
+        "Donny Cates",
+        "Venom",
+        "Knull",
+        "Silver Surfer: Black",
+        "King in Black",
+        "Symbiotes"
+      ],
+      "expect": 25,
+      "timeline": 2020,
+      "coverIssueId": 77219
     },
     {
       "id": "king-in-black",
@@ -12688,6 +12982,50 @@
       "coverIssueId": 30224
     },
     {
+      "id": "hercules-before-chaos-war",
+      "name": "Hercules before Chaos War",
+      "description": "Hercules and Amadeus Cho face rival gods on the road to Chaos War, ending with Prince of Power. The guide's \"Siege of Olympus Prologue\" is left out until we can confirm which comic it means.",
+      "type": "event",
+      "depth": "partial",
+      "storyTypes": [
+        "myth-fantasy",
+        "adventure",
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted",
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "hercules-before-chaos-war.md",
+      "sourcePage": "https://www.comicbookherald.com/hercules-marvel-reading-order/",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Hercules guide",
+      "sourceLicense": null,
+      "out": "hercules_before_chaos_war.json",
+      "characters": [
+        "Hercules",
+        "Amadeus Cho",
+        "Athena",
+        "Ares",
+        "Zeus",
+        "Hera"
+      ],
+      "keywords": [
+        "Greg Pak",
+        "Fred Van Lente",
+        "Incredible Hercules",
+        "Amadeus Cho",
+        "Prince of Power",
+        "Chaos War"
+      ],
+      "expect": 31,
+      "timeline": 2010,
+      "coverIssueId": 21175
+    },
+    {
       "id": "chaos-war",
       "name": "Chaos War",
       "description": "The Chaos War spreads across the worlds of Hercules, Thor, the Hulk, Alpha Flight and the X-Men. The main event anchors the journey, with stories from Thor, Chaos King, Dead Avengers, God Squad, Ares, Alpha Flight, X-Men and Incredible Hulks.",
@@ -12726,6 +13064,50 @@
       "coverIssueId": 34517
     },
     {
+      "id": "avengers-road-to-time-runs-out",
+      "name": "Avengers: The Road to Time Runs Out",
+      "description": "Continue Avengers and New Avengers between Infinity and Time Runs Out, as the heroes search for a way to stop the collisions between universes.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic",
+        "dark"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "avengers-road-to-time-runs-out.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/secret-wars-reading-order/#secretwars6",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Secret Wars guide",
+      "sourceLicense": null,
+      "out": "avengers_road_to_time_runs_out.json",
+      "characters": [
+        "Avengers",
+        "New Avengers",
+        "Illuminati",
+        "Captain America",
+        "Iron Man",
+        "Black Panther"
+      ],
+      "keywords": [
+        "Jonathan Hickman",
+        "Avengers",
+        "New Avengers",
+        "Illuminati",
+        "Incursions",
+        "Time Runs Out",
+        "Marvel NOW!"
+      ],
+      "expect": 16,
+      "timeline": 2014,
+      "coverIssueId": 46931
+    },
+    {
       "id": "original-sin",
       "name": "Original Sin",
       "description": "The Watcher's murder exposes secrets across the Marvel Universe.",
@@ -12750,6 +13132,49 @@
       "expect": 56,
       "timeline": 2014,
       "sourceFile": "original-sin.md"
+    },
+    {
+      "id": "uncanny-avengers-before-axis",
+      "name": "Uncanny Avengers before AXIS",
+      "description": "Captain America brings Avengers and X-Men together on one team. Follow their battles with the Red Skull and the Apocalypse Twins before AXIS.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "adventure",
+        "science-fiction"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "uncanny-avengers-before-axis.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/axis-reading-order/",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's AXIS guide",
+      "sourceLicense": null,
+      "out": "uncanny_avengers_before_axis.json",
+      "characters": [
+        "Uncanny Avengers",
+        "Captain America",
+        "Havok",
+        "Rogue",
+        "Scarlet Witch",
+        "Red Skull",
+        "Apocalypse Twins"
+      ],
+      "keywords": [
+        "Rick Remender",
+        "Uncanny Avengers",
+        "Red Skull",
+        "Apocalypse Twins",
+        "AXIS",
+        "Avengers Unity Squad"
+      ],
+      "expect": 23,
+      "timeline": 2014,
+      "coverIssueId": 43339
     },
     {
       "id": "axis",

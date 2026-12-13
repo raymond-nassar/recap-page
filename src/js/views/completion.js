@@ -397,8 +397,8 @@ export function createCompletionView({
     const nodes = elements();
     const state = getState();
     const counts = history.counts(state);
+    // Completed lists belong in the Library, not on Home (owner, 2026-12-12), so only Library gets one.
     for (const [name, parent, before] of [
-      ['home', nodes.home, nodes.homeYours],
       ['library', nodes.library, nodes.libraryYours],
     ]) {
       let gateway = gateways.get(name);

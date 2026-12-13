@@ -1,4 +1,4 @@
-import { normalizeIssue } from './model.js';
+import { normalizeIssue, releaseDateLabel } from './model.js';
 import { detailUrl, isLaunchable } from '../reader.js';
 import { ApiError } from '../api.js';
 
@@ -52,7 +52,7 @@ export function issuePresentation(issue, { description = '' } = {}) {
   // leave the comic page. The saved date and override stay in saved data; only the display is gone.
   const facts = [...byRole];
   if (issue.pageCount) facts.push({ key: 'Pages', value: String(issue.pageCount), className: '' });
-  if (issueDate(issue.onSale)) facts.push({ key: 'Released', value: issueDate(issue.onSale), className: '' });
+  if (issueDate(issue.onSale)) facts.push({ key: 'Released', value: releaseDateLabel(issue.onSale), className: '' });
   return {
     title: issue.title,
     seriesName: issue.seriesName ?? '',

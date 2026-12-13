@@ -117,16 +117,17 @@ test('creator display credits correct the approved spelling without changing pro
   assert.deepEqual(source.writers, ['Jed Mackay', 'Other Writer']);
 });
 
-test('the current gateway offers four Explore modes, MCU Prep among them, and four secondary gateways', () => {
+test('the current gateway offers four Explore modes, Marvel Ages and MCU Prep among them, and four secondary gateways', () => {
   const categories = availableHomeCategories(stories, HOME_CATEGORIES);
+  // Marvel Ages and Genres traded places on 2026-12-12, at the owner's request.
   assert.deepEqual(
     categories.map(({ key }) => key),
     [
       'timeline',
-      'genres',
+      'marvel-ages',
       'character-spotlights',
       'marvel-on-screen',
-      'marvel-ages', 'young-readers', 'universes', 'creators',
+      'genres', 'young-readers', 'universes', 'creators',
     ],
   );
   assert.deepEqual(
@@ -147,8 +148,10 @@ test('the current gateway offers four Explore modes, MCU Prep among them, and fo
   // and Siege lists add three dated lists (#1626), and each of the owner's Modern Timeline additions
   // adds one more (#1685 to #1708). Two dated Comic Book Herald best-of pages add two more, and the six
   // owner-selected Critic's Picks runs from #1760 add six. The 5.3.0 batch adds six dated events and
-  // seven dated guides; its creator runs and Age of Apocalypse selections are undated.
-  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 283 + installmentStorylineIds.length);
+  // seven dated guides; its creator runs and Age of Apocalypse selections are undated. The two Hickman
+  // Avengers lead-ups to Infinity and Secret Wars, and the stretch between them, add three more, and the
+  // seven lead-ups to later events add seven.
+  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 293 + installmentStorylineIds.length);
   assert.equal(categories.find(({ key }) => key === 'marvel-on-screen').count, currentReadingCensus.mcu);
   assert.equal(categories.find(({ key }) => key === 'young-readers').count, 15);
 });

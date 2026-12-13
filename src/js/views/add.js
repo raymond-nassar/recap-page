@@ -5,6 +5,7 @@ import {
   MAX_NAME,
   mergeIssueMetadata,
   normalizeIssue,
+  releaseDateLabel,
   setActive,
 } from '../lib/model.js';
 import {
@@ -276,7 +277,6 @@ export function createAddView({
   updateState,
   warmNameIndex,
   withSaveEducation,
-  ymd,
   comicThumb = null,
   onComicStatus = () => {},
   canReportComicStatus = () => true,
@@ -526,6 +526,35 @@ export function createAddView({
   }
 
   const reportable = (config, status) => config.kind !== 'issue' || canReportComicStatus(status);
+  // What was kept comes before the reason, and the spoken form keeps that much.
+  function partialNotice(status, loaded) {
+    if (status.phase === 'cancelled') {
+      const partial = status.total != null ? `${comics(loaded)} of ${count(status.total)}` : comics(loaded);
+      const text = `Stopped loading. ${partial} loaded. Nothing was added to your lists.`;
+      return { text, spoken: text };
+    }
+    const reason = friendly(status.error);
+    if (!loaded) {
+      const lead = `Couldn't load the comics. ${reason}`;
+      return { text: `${lead} Search again to try once more.`, spoken: lead };
+    }
+    const showing = status.total != null ? `Showing ${count(loaded)} of ${count(status.total)}.` : `Showing ${comics(loaded)}.`;
+    const lead = `Couldn't load all the comics. ${showing}`;
+    return { text: `${lead} ${reason} Search again to load the rest, or choose from the comics below.`, spoken: lead };
+  }
+  // The plain reason replaces the raw error inline, so the raw error is kept one click away rather
+  // than dropped. It is not announced.
+  function errorDetails(err) {
+    const lines = [
+      err?.status != null ? `HTTP ${err.status}` : null,
+      err?.name || err?.message ? [err?.name, err?.message].filter(Boolean).join(': ') : null,
+    ].filter(Boolean);
+    if (!lines.length) return null;
+    return el('details', { class: 'field-disclosure' }, [
+      el('summary', { text: 'Show details' }),
+      ...lines.map((line) => el('p', { class: 'rail-hint', text: line })),
+    ]);
+  }
   function resultNotice(config, status, message, kind, action) {
     if (reportable(config, status)) notify(config.results, message, kind, config.results, action);
     else $(config.results).replaceChildren(noticeEl({ msg: message, kind, action }));
@@ -542,19 +571,11 @@ export function createAddView({
     box.append(resultHeading);
     if (config.kind === 'series') box.append(...seriesUniverseLines(status.item.id));
     if (status.phase !== 'complete') {
-      const partial = status.total != null
-        ? `${comics(items.length)} of ${count(status.total)}`
-        : comics(items.length);
-      const message = status.phase === 'cancelled'
-        ? `Stopped loading. ${partial} loaded. Nothing was added to your lists.`
-        : `Could not load all the comics. ${partial} loaded. ${friendly(status.error)}`;
-      box.append(el('p', {
-        class: `notice notice-${status.phase === 'failed' ? 'error' : 'warn'}`,
-        text: items.length
-          ? `${message} Search again to load the rest, or choose from the comics below.`
-          : `${message} Search again to try once more.`,
-      }));
-      if (reportable(config, status)) announce(message);
+      const notice = partialNotice(status, items.length);
+      box.append(el('p', { class: `notice notice-${status.phase === 'failed' ? 'error' : 'warn'}`, text: notice.text }));
+      const details = status.phase === 'cancelled' ? null : errorDetails(status.error);
+      if (details) box.append(details);
+      if (reportable(config, status)) announce(notice.spoken);
     }
     if (!items.length) {
       if (status.phase === 'complete') {
@@ -629,7 +650,7 @@ export function createAddView({
         });
         const metadata = [
           item.seriesName && !item.title.includes(item.seriesName) ? item.seriesName : null,
-          item.onSale ? `Released ${ymd(item.onSale)}` : null,
+          item.onSale ? `Released ${releaseDateLabel(item.onSale)}` : null,
         ].filter(Boolean).join(' · ');
         const metadataId = `${config.prefix}-comic-meta-${item.issueId}`;
         const title = issueFocusAnchor(item, {
@@ -990,7 +1011,7 @@ export function createAddView({
         el('div', { class: 'result-title', text: candidate.title }),
         el('div', {
           class: 'result-meta',
-          text: `${candidate.seriesName ?? ''}${candidate.onSale ? ` · ${ymd(candidate.onSale)}` : ''}`,
+          text: `${candidate.seriesName ?? ''}${candidate.onSale ? ` · ${releaseDateLabel(candidate.onSale)}` : ''}`,
         }),
       ]),
       el('button', {
@@ -1386,7 +1407,7 @@ export function createAddView({
   function factsSummary(facts) {
     const credits = facts.creators?.length ?? 0;
     return [
-      facts.onSale ? `released ${ymd(facts.onSale)}` : null,
+      facts.onSale ? `released ${releaseDateLabel(facts.onSale)}` : null,
       facts.pageCount ? `${facts.pageCount} pages` : null,
       credits ? `${credits} credit${credits === 1 ? '' : 's'}` : null,
     ].filter(Boolean).join(', ');

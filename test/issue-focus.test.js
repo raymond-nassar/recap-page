@@ -1,3 +1,4 @@
+import { releaseDateLabel } from '../src/js/lib/model.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -200,7 +201,7 @@ test('presentation derives shared facts without up-next or progress actions', ()
     ['Writer', 'Writer One'],
     ['Penciler', 'Artist One'],
     ['Pages', '24'],
-    ['Released', '2026-08-26'],
+    ['Released', releaseDateLabel('2026-08-26')],
   ], '#1061: no cover credit and no Position, by the owner\'s 2026-11-02 decisions');
   assert.equal(shown.launchable, true);
   assert.equal(shown.detailUrl, 'https://www.marvel.com/comics/issue/42/test');
