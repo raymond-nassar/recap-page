@@ -1326,11 +1326,26 @@ function wireMobileNavigation() {
 }
 
 let tooltips;
+// A key hint only helps a reader with a keyboard to hand. A phone has no fine pointer, and a tap or
+// pen stroke on a touch laptop says the reader is not at the keys just now, so neither is shown one
+// (E3). The shortcut stays on the control as aria-keyshortcuts either way.
+let lastPointerType = null;
+const keyHintsWanted = () => window.matchMedia('(any-pointer: fine)').matches
+  && lastPointerType !== 'touch' && lastPointerType !== 'pen';
 function wireAppTooltips() {
+  // A touch fires pointerover before pointerdown, so a hint can open under a finger before the tap
+  // is known to be one; refreshing here withdraws it at once.
+  window.addEventListener('pointerdown', (event) => {
+    lastPointerType = event.pointerType;
+    tooltips?.refresh();
+  }, { capture: true, passive: true });
   tooltips = wireTooltips({
     resolve(node) {
       const action = node.closest('.has-tooltip[data-tooltip]');
-      if (action) return { trigger: action, tip: $('#action-tip'), text: action.dataset.tooltip };
+      if (action) {
+        if (action.dataset.tooltip.startsWith('Keyboard shortcut:') && !keyHintsWanted()) return null;
+        return { trigger: action, tip: $('#action-tip'), text: action.dataset.tooltip };
+      }
       const trigger = node.closest('.ri, .brand, .pill, .rail-toggle');
       if (!trigger?.closest('#sidebar') || isNarrow || (!railed && !trigger.matches('.rail-toggle'))) return null;
       const text = (trigger.dataset.tip || trigger.querySelector('.lbl')?.textContent || trigger.textContent || '').trim();

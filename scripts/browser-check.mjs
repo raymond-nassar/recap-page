@@ -24017,6 +24017,11 @@ async function withStack(fn, { port = 0, onCleanupFailure = null } = {}) {
         '--no-default-browser-check',
         '--no-proxy-server',
         '--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1',
+        // A desktop with a mouse, whatever the host's hardware: measured on this machine, headless
+        // Edge reported (any-pointer: fine) false and (any-pointer: coarse) true, which would hide
+        // the keyboard shortcut hints (E3) in every scenario. A check that needs a device with no
+        // fine pointer tells its page so itself.
+        '--blink-settings=availablePointerTypes=4,primaryPointerType=4,availableHoverTypes=2,primaryHoverType=2',
         ...(process.argv.includes('--forced-colors') ? ['--force-high-contrast'] : []),
       ],
     });

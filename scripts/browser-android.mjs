@@ -3964,11 +3964,13 @@ async function doneHintGeometry(page, label) {
   await page.evaluate(() => { location.hash = '#/read/hint'; });
   await page.waitForSelector('#view-read:not([hidden]) #btn-hero-done');
   await settle();
-  // #1243: Reading List options sit below the comic card, so near the top Done's hint has room beneath it.
+  // #1243: Reading List options sit below the comic card. E3: a phone has no fine pointer, so Done's
+  // keyboard shortcut hint is not shown at all, and aria-keyshortcuts still carries the shortcut.
   const clear = await focusAtTop();
+  const keys = await page.$eval('#btn-hero-done', (done) => done.getAttribute('aria-keyshortcuts'));
   check(clear.result === null && clear.done?.top <= 20 && !clear.optionsCovered
-    && clear.tips.some((tip) => tip.id === 'action-tip' && tip.side === 'bottom'),
-  `${label}: at the top Done's hint shows below it, clear of Reading List options ${JSON.stringify(clear)}`);
+    && !clear.tips.some((tip) => tip.id === 'action-tip') && keys === 'd',
+  `${label}: at the top Done shows no keyboard hint on a phone and keeps its shortcut, clear of Reading List options ${JSON.stringify({ ...clear, keys })}`);
   await page.$eval('#android-list-options', (node) => node.scrollIntoView({ block: 'center' }));
   await settle();
   const below = await look();
@@ -4103,9 +4105,9 @@ async function doneHintGeometry(page, label) {
   const onDone = await tapBeside('#btn-hero-done', '#btn-hero-read');
   const marked = await page.$eval('#hero-title', (node) => node.textContent) !== before;
   const afterDone = await pair('#btn-hero-done', '#btn-hero-read');
-  check(shown !== 'none' && launched && onRead.under !== 'action-tip' && !afterRead.covers
+  check(shown === 'none' && launched && onRead.under !== 'action-tip' && !afterRead.covers
     && marked && onDone.under !== 'action-tip' && !afterDone.covers,
-  `${label}: a tap on Read's edge beside Done's hint opens the reader, a tap on Done's edge beside Read marks the comic, and neither tap leaves a hint over the other button ${JSON.stringify({ shown, onRead, launched, afterRead, onDone, marked, afterDone })}`);
+  `${label}: with no keyboard hint shown on a phone, a tap on Read's edge opens the reader, a tap on Done's edge marks the comic, and neither tap leaves a hint over the other button ${JSON.stringify({ shown, onRead, launched, afterRead, onDone, marked, afterDone })}`);
   console.log(`CHECKED ${label}: Read and Done hints ${JSON.stringify(pairRows.map((row) => [row.step, row.side]))}`);
 }
 

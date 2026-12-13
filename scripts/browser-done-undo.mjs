@@ -658,6 +658,68 @@ async function heroHints(page, t, width) {
   }
 }
 
+// E3: a key hint helps only a reader at the keys. With no fine pointer, or after a touch or pen
+// tap, Read's and Done's shortcut hints stay hidden, while a mouse brings them back. A touch that
+// lands on Done raises its hint on pointerover, before the press is known to be a touch, so the
+// check holds the finger down and reads the hint there; the touch is then cancelled, so Done is
+// never pressed and the list is unchanged.
+async function keyHintPointers(page, t) {
+  const cdp = await page.createCDPSession();
+  const shown = () => page.$eval('#action-tip', (tip) => !tip.hidden && tip.textContent.startsWith('Keyboard shortcut:'));
+  const hovered = async (selector) => {
+    await raise(page, selector, 'pointer');
+    return shown();
+  };
+  const tapAt = async (x, y, end = 'touchEnd') => {
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x, y }] });
+    await settle(page);
+    const during = await shown();
+    await cdp.send('Input.dispatchTouchEvent', { type: end, touchPoints: [] });
+    await settle(page);
+    return during;
+  };
+  await heroIs(page, 1);
+  await wait(500);
+  await page.evaluate(() => scrollTo(0, 0));
+  await settle(page);
+  const mouse = { read: await hovered(READ), done: await hovered(DONE) };
+  const done = await page.$eval(DONE, (node) => {
+    const box = node.getBoundingClientRect();
+    return { x: box.left + box.width / 2, y: box.top + box.height / 2 };
+  });
+  await page.mouse.move(1, 1);
+  const underFinger = await tapAt(done.x, done.y, 'touchCancel');
+  const afterTouch = { read: await hovered(READ), done: await hovered(DONE) };
+  await page.evaluate(() => document.activeElement?.blur());
+  await page.focus(DONE);
+  await settle(page);
+  const focusAfterTouch = await shown();
+  const title = await page.$eval('#hero', (node) => {
+    const box = node.getBoundingClientRect();
+    const x = box.right - 6;
+    const y = box.top + 6;
+    return { x, y, inert: !document.elementFromPoint(x, y)?.closest('a, button, summary, input, label') };
+  });
+  await page.mouse.click(title.x, title.y);
+  title.stayed = await page.evaluate(() => location.hash === '#/read/undo');
+  const mouseAgain = await hovered(DONE);
+  // The protocol's media emulation left (any-pointer: fine) true here, measured with the launch's
+  // blink settings in place, so the page is told directly what a phone would report.
+  await page.evaluate(() => {
+    const real = window.matchMedia.bind(window);
+    window.__realMatchMedia = real;
+    window.matchMedia = (query) => (query === '(any-pointer: fine)' ? { ...real(query), matches: false } : real(query));
+  });
+  const coarse = { read: await hovered(READ), done: await hovered(DONE) };
+  await page.evaluate(() => { window.matchMedia = window.__realMatchMedia; });
+  const keys = await page.$$eval([READ, DONE].join(','), (nodes) => nodes.map((node) => node.getAttribute('aria-keyshortcuts')));
+  const state = { mouse, underFinger, afterTouch, focusAfterTouch, mouseAgain, coarse, keys, title };
+  t.check('1280px: Read\'s and Done\'s key hints show to a mouse, give way under a touch and after one, stay hidden with no fine pointer, and keep aria-keyshortcuts',
+    title.inert && title.stayed && mouse.read && mouse.done && !underFinger && !afterTouch.read && !afterTouch.done && !focusAfterTouch
+    && mouseAgain && !coarse.read && !coarse.done && keys.join() === 'Enter,d', JSON.stringify(state));
+  await cdp.detach();
+}
+
 export const doneHint = {
   id: 'done-hint',
   title: 'No visual hint covers Done\'s result, in the reading view or on Home, wide or narrow',
@@ -665,6 +727,7 @@ export const doneHint = {
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
     await setup(page, 1280);
+    await keyHintPointers(page, t);
     await heroHints(page, t, 1280);
     await page.setViewport({ width: 390, height: 900 });
     await page.reload({ waitUntil: 'load' });
@@ -707,6 +770,11 @@ export const doneHintMutations = [
     id: 'done-hint-unmarked', breaks: 'done-hint',
     why: 'without the marker the result is not kept clear, so hints take their usual spot over it',
     rewriteReading: (source) => source.replace("dataset: { keepUncovered: '' },", ''),
+  },
+  {
+    id: 'key-hint-touch-ignored', breaks: 'done-hint',
+    why: 'without the pointer check a tap leaves the key hints showing to a reader who is not at the keys',
+    rewriteMain: (source) => source.replace("&& lastPointerType !== 'touch' && lastPointerType !== 'pen'", ''),
   },
 ];
 
