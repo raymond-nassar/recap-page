@@ -58,7 +58,10 @@ test('notice marks drawn by the stylesheet trace the sprite symbol of the same m
     assert.ok(rule, `${selector} sets its mark`);
     return /d='([^']+)'/.exec(decodeURIComponent(rule[1]))?.[1];
   };
-  for (const [selector, id] of [['.notice-ok', 'check'], ['.notice-warn', 'warning'], ['.notice-error', 'close']]) {
+  for (const [selector, id] of [
+    ['.notice-ok', 'check'], ['.notice-warn', 'warning'], ['.notice-error', 'close'],
+    ['.star-mark', 'star'], ['.rrate.is-rated .star-mark', 'star'],
+  ]) {
     assert.ok(symbolPath(id), `the sprite draws ${id}`);
     assert.equal(markPath(selector), symbolPath(id), `${selector} traces ${id}`);
   }

@@ -1333,7 +1333,6 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
   text-align: left;
 }
 .row-actions .mini-label { display: inline; }
-.ract-prompts .gi { width: 1em; flex: none; }
 @media (max-width: 620px) {
   .ract-group { grid-template-columns: minmax(0, 1fr); }
   .row-info > .rnote:not(.has-note), .row-info > .rrate:not(.is-rated) { display: none; }
@@ -3280,8 +3279,20 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 }
 .btn:is(.list-source-link, .list-home-link):hover { background: color-mix(in srgb, var(--blue) 18%, transparent); filter: none; }
 .list-visit-glyph { width: 1em; flex: none; }
-.rrate .gi, .catalog-add-glyph { width: 1em; flex: none; }
-.rrate.is-rated .gi { fill: currentColor; }
+.catalog-add-glyph { width: 1em; flex: none; }
+/* A row's star is a mask traced from the sprite's star rather than a sprite reference. Measured in
+   Edge on 2026-12-13, one reference per Rate control took a 2,144-comic Reading List from 0.78 to 96
+   seconds to expand, because each reference builds its own copy of the symbol. */
+.star-mark { --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m12 2.5 2.94 5.96 6.58.96-4.76 4.64 1.12 6.56L12 17.52l-5.88 3.1 1.12-6.56L2.48 9.42l6.58-.96Z'/%3E%3C/svg%3E"); }
+.rrate.is-rated .star-mark { --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='currentColor' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m12 2.5 2.94 5.96 6.58.96-4.76 4.64 1.12 6.56L12 17.52l-5.88 3.1 1.12-6.56L2.48 9.42l6.58-.96Z'/%3E%3C/svg%3E"); }
+.star-mark {
+  font-size: var(--icon); inline-size: 1em; block-size: 1em; flex: none; display: inline-block; vertical-align: middle;
+  background-color: currentColor; mask: var(--mark) center / 100% 100% no-repeat;
+}
+@media (forced-colors: active) {
+  .star-mark { forced-color-adjust: none; background-color: ButtonText; }
+  :disabled > .star-mark { background-color: GrayText; }
+}
 
 /* An inset edge adds held-input feedback without moving a target or replacing its focus ring.
    Keep native tap highlights and selection. */

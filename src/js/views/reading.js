@@ -1343,7 +1343,7 @@ export function createReadingView({
           dataset: { key: item.issueId, act: 'rate' },
           disabled: isStateBlocked(),
           onclick: () => rateIssue(item, { focusTarget: () => shownRateControl(item) }),
-        }, [createIcon('star', 'gi'), 'Rate this comic']) : null,
+        }, [el('span', { class: 'star-mark', 'aria-hidden': 'true' }), 'Rate this comic']) : null,
       ], { class: 'ract-group ract-prompts' }) : null,
       !item.read || item.deferred ? group(null, [el('button', {
         type: 'button',
@@ -1436,7 +1436,7 @@ export function createReadingView({
       // reading data cannot be read.
       disabled: isStateBlocked(),
       onclick: () => rateIssue(item, { focusTarget: control }),
-    }, [createIcon('star', 'gi'), label]);
+    }, [el('span', { class: 'star-mark', 'aria-hidden': 'true' }), label]);
   }
 
   async function editIssueNote(item, isCurrent = () => true) {
