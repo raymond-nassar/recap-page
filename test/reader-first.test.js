@@ -205,14 +205,14 @@ test('shared reader handoff visibly distinguishes conditional intent and exact r
   measure('iOS website announcement avoids browser tab wording', ['open', website], events.splice(0));
   opened = { ok: true, target: 'app', window: null };
   context.open(issue, click(dom.controls.hero), 'saved');
-  measure('iOS app retry names Read', [1, 'If nothing opens, choose Read again.'], shown());
+  measure('iOS app retry names Open in Marvel app', [1, 'If nothing opens, choose Open in Marvel app again.'], shown());
   opened = { ok: true, target: 'comics', window: null };
   context.open(issue, click(dom.controls.hero), 'saved');
   measure('iOS website retry names Find', [1, 'If nothing opens, choose Find on Marvel Comics again.'], shown());
   context.iosApp = false;
   opened = { ok: true, target: 'app', window: null };
   context.open(issue, click(dom.controls.hero), 'saved');
-  measure('browser app retry names Read', [1, 'If nothing opens, allow pop-ups for this site and choose Read again.'], shown());
+  measure('browser app retry names Open in Marvel app', [1, 'If nothing opens, allow pop-ups for this site and choose Open in Marvel app again.'], shown());
   measure('saved bytes unchanged', before, JSON.stringify(state));
   assert.ok(rows.every(Boolean), 'Every conditional/refusal branch must visibly retain its exact outcome');
 });
@@ -250,9 +250,9 @@ test('reading groups Read and Done together, with comic details and infrequent a
   const primary = reading.match(/<div class="cta" id="hero-primary-actions"[^>]*>[\s\S]*?<\/div>/)?.[0];
   assert.ok(primary, 'The primary reading group is missing');
   for (const id of ['btn-chero-read', 'btn-hero-read', 'btn-issue-read']) {
-    assert.match(html, new RegExp(`<button\\b[^>]*id="${id}"[^>]*>\\s*Read\\s*<\\/button>`), id);
+    assert.match(html, new RegExp(`<button\\b[^>]*id="${id}"[^>]*>\\s*Open in Marvel app\\s*<\\/button>`), id);
   }
-  assert.match(primary, /id="btn-hero-done"[^>]*>\s*Done\s*<\/button>/);
+  assert.match(primary, /id="btn-hero-done"[^>]*>\s*Mark read and go next\s*<\/button>/);
   assert.match(primary, /data-tooltip="Mark as read and continue\. Keyboard shortcut: D"/);
   assert.match(primary, /aria-keyshortcuts="d"/);
   assert.doesNotMatch(reading, /hero-reader-temporary|Temporary reader link/i);

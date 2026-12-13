@@ -32,7 +32,7 @@ test('the README walkthrough shows a real cross-series transition with synthetic
   assert.match(copy, /first six comics/);
   assert.ok(copy.includes(guide.items[6].title), 'README must identify the next unread issue');
   assert.ok(copy.includes(guide.items[7].title), 'README must show the cross-series next issue');
-  assert.match(copy, /choose \**Done\**\s*\./, 'README must name the Done button');
+  assert.match(copy, /choose \**Mark read and go next\**\s*\./, 'README must name the Done button by its label');
   assert.doesNotMatch(copy, /Done, next/, "README must use Done's own label");
   assert.match(copy, /resume/i);
 });

@@ -227,11 +227,11 @@ test('reading shortcuts stay discoverable without permanent keycap clutter', () 
 // on 2026-10-24 and approved an accessible description instead. The element is hidden rather than
 // visually hidden: a description element directly referenced by aria-describedby still describes
 // when hidden, and hidden keeps it out of the reading order, so browse mode does not read it twice.
-test('UX-05 Done keeps its short label and is described for assistive technology only', () => {
+test('UX-05 Done keeps its visible label and is described for assistive technology only', () => {
   const cta = html.match(/<div class="cta" id="hero-primary-actions"[^>]*>[\s\S]*?<\/div>/)[0];
   const done = cta.match(/(<button[^>]*id="btn-hero-done"[^>]*>)([\s\S]*?)<\/button>/);
   assert.ok(done, 'Done is gone from the hero command group');
-  assert.equal(done[2].trim(), 'Done', 'the visible label changed');
+  assert.equal(done[2].trim(), 'Mark read and go next', 'the visible label changed');
   assert.match(done[1], /\baria-describedby="hero-done-help"/, 'Done is not connected to its description');
   const help = [...html.matchAll(/<(\w+)([^>]*)\bid="hero-done-help"([^>]*)>([^<]*)<\/\1>/g)];
   assert.equal(help.length, 1, 'the description must exist exactly once');

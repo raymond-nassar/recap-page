@@ -5004,8 +5004,8 @@ async function readingActionWrapCheck(page) {
       });
       const [read, done] = measured.buttons;
       const words = [...read.words, ...done.words];
-      check(read.text === expected && read.name?.includes(expected) && done.text === 'Done'
-        && words.length === expected.split(' ').length + 1
+      check(read.text === expected && read.name?.includes(expected) && done.text === 'Mark read and go next'
+        && words.length === expected.split(' ').length + 'Mark read and go next'.split(' ').length
         && words.every((word) => word.lines === 1 && word.inside)
         && measured.buttons.every(({ box }) => box.width >= 48 && box.height >= 48
           && box.left >= -1 && box.right <= profile.width + 1)

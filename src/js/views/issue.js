@@ -118,10 +118,7 @@ export function createIssueView({
     nodes.info.hidden = !presentation.detailUrl;
     if (presentation.detailUrl) {
       nodes.info.href = presentation.detailUrl;
-      nodes.info.setAttribute('aria-label', labelledName(
-        nodes.info.textContent,
-        `${issue.title} on marvel.com`,
-      ));
+      nodes.info.setAttribute('aria-label', `View on marvel.com: ${issue.title}`);
     } else {
       nodes.info.removeAttribute('href');
       nodes.info.removeAttribute('aria-label');
@@ -210,7 +207,7 @@ export function createIssueView({
     const actionFocused = [nodes.markRead, nodes.editNote].includes(nodes.markRead.ownerDocument?.activeElement)
       && !nodes.savedActions.hidden;
     nodes.savedActions.hidden = !saved;
-    nodes.markRead.textContent = saved && isRead(getState(), saved.issueId) ? 'Mark as unread' : 'Mark as read';
+    nodes.markRead.textContent = saved && isRead(getState(), saved.issueId) ? 'Mark as unread' : 'Mark read';
     nodes.editNote.textContent = saved && getState().notes[saved.issueId] ? 'Edit note' : 'Add note';
     for (const button of [nodes.markRead, nodes.editNote]) {
       button.setAttribute('aria-label', labelledName(button.textContent, currentResult.issue.title));

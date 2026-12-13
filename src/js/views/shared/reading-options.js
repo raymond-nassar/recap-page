@@ -1,13 +1,14 @@
 import { labelledName } from '../../lib/accname.js';
 import { editionRelations } from '../../lib/collectedEditions.js';
-import { readerName } from '../../lib/readerDestination.js';
 
-export function readingChoices(issue, catalogId, { launchable, app, now = new Date() }) {
+export function readingChoices(issue, catalogId, { launchable, app }) {
   if (!issue) return [];
   const choices = [];
   if (launchable && app) {
+    // Named from its own label rather than by readerName, whose name begins with the reader
+    // button's label, which this choice does not show.
     choices.push({
-      key: 'app', text: 'Marvel Comics app', name: readerName(issue.title, now, { app: true }),
+      key: 'app', text: 'Marvel Comics app', name: labelledName('Marvel Comics app', issue.title),
       read: { app: true },
     });
   }

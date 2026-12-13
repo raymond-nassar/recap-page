@@ -293,10 +293,11 @@ export const doneUndo = {
 // must leave it in place. Its element is hidden rather than visually hidden: a hidden node that
 // aria-describedby names directly still describes, and browse mode then reads it only once.
 const DESCRIPTION = 'Mark as read and continue.';
+const DONE_LABEL = 'Mark read and go next';
 
 export const doneDescription = {
   id: 'done-description',
-  title: 'Done keeps its short label and describes what it does to assistive technology, with D on or off',
+  title: 'Mark read and go next keeps its visible label as its name and describes what it does to assistive technology, with D on or off',
   async run(page, t) {
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
@@ -318,8 +319,8 @@ export const doneDescription = {
       };
     };
     const wide = await exposed();
-    t.check('Done keeps the visible label Done and is described as marking the comic read and showing the next one',
-      wide.role === 'button' && wide.name === 'Done' && wide.label === 'Done' && wide.keys === 'd'
+    t.check('Done keeps the visible label Mark read and go next as its name and is described as marking the comic read and showing the next one',
+      wide.role === 'button' && wide.name === DONE_LABEL && wide.label === DONE_LABEL && wide.keys === 'd'
       && wide.description === DESCRIPTION, JSON.stringify(wide));
 
     await click(page, '.ri[data-view="data"]');
@@ -329,7 +330,7 @@ export const doneDescription = {
     await page.waitForSelector('#view-read:not([hidden])');
     const off = await exposed();
     t.check('turning D off removes the shortcut but keeps the description',
-      off.keys === null && off.name === 'Done' && off.description === DESCRIPTION, JSON.stringify(off));
+      off.keys === null && off.name === DONE_LABEL && off.description === DESCRIPTION, JSON.stringify(off));
 
     await page.setViewport({ width: 390, height: 844 });
     const narrow = await exposed();
@@ -422,7 +423,7 @@ export const doneHome = {
     t.check('Done sits beside Read as a secondary command, named and described as on the hero',
       ready && commands[0]?.join() === 'btn-chero-read,btn' && commands[1]?.join() === 'btn-chero-done,btn btn-g'
       && commands.length === 2
-      && ax?.name === 'Done' && ax.description === DESCRIPTION && !ax.keyshortcuts
+      && ax?.name === DONE_LABEL && ax.description === DESCRIPTION && !ax.keyshortcuts
       && start.done?.height === start.read?.height, JSON.stringify({ commands, ax, start }));
     if (!ready) {
       await other.close();

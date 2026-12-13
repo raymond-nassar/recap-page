@@ -330,17 +330,17 @@ reader when a direct link is available; otherwise it opens the issue's official 
 
 ### Comic details and reading actions
 
-Reading keeps **Read** and **Done** together. After **Done**, a message beneath it names the comic it
+Reading keeps **Open in Marvel app** and **Mark read and go next** together. After **Mark read and go next**, a message beneath it names the comic it
 marked read and offers **Undo** for ten seconds, or for as long as you point at it or keep keyboard
-focus in it. **Continue reading** on Home has **Done** beside **Read** too, for the comic it names; its
+focus in it. **Continue reading** on Home has **Mark read and go next** beside **Open in Marvel app** too, for the comic it names; its
 message and **Undo** appear under the card's buttons and end when you leave Home. **About this comic**
 opens its details without marking it read. **More comic actions** contains **Defer for later** and
 the external issue-page link. A completed list offers **Browse Reading Lists**; deferred comics retain
 their separate review and resume actions.
 
-Comic details put **Read** near the title. Creator information, dates and any saved note remain
+Comic details put **Open in Marvel app** or **Find on Marvel Comics** near the title. Creator information, dates and any saved note remain
 in the main view. **Trouble opening this comic?** contains the full Unlimited availability status,
-temporary-link editor and optional correction-report tools. A temporary-link warning stays visible near Read even when help
+temporary-link editor and optional correction-report tools. A temporary-link warning stays visible near that button even when help
 is closed. A reader link still does not establish availability or subscription access.
 
 Search has one box. Reading Lists, universes, series and creators match as you type, and Enter looks up

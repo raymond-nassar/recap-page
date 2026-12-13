@@ -299,9 +299,9 @@ async function singlePlaceReadingOptions(page, t, { listId, unlinkedId }) {
   const before = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
   t.check('a comic with only its app link shows Read and no Reading options in the hero',
     await page.evaluate(() => document.querySelector('#hero-reading-options').hidden
-      && document.querySelector('#btn-hero-read').textContent === 'Read'
+      && document.querySelector('#btn-hero-read').textContent === 'Open in Marvel app'
       && document.querySelector('#btn-hero-read').getAttribute('aria-label')
-        === 'Read Linked browser fixture in the Marvel Comics app'));
+        === 'Open in Marvel app: Linked browser fixture'));
   await page.$eval('#btn-hero-read', (node) => node.click());
   t.check('hero Read opens the bundled viewer in a fresh window',
     await page.evaluate(() => {
@@ -354,7 +354,7 @@ async function listReadingOptions(page, t, { listId, unlinkedId }) {
   await page.keyboard.press('Tab');
   t.check('hero Tab reaches the named Marvel Comics app choice',
     await page.evaluate((title) => document.activeElement?.dataset.readingOption === 'app'
-      && document.activeElement.getAttribute('aria-label') === `Read ${title} in the Marvel Comics app`, title));
+      && document.activeElement.getAttribute('aria-label') === `Marvel Comics app: ${title}`, title));
   await page.keyboard.press('Enter');
   t.check('hero app choice opens the bundled viewer in a fresh window',
     await page.evaluate(() => {
@@ -427,7 +427,7 @@ async function listReadingOptions(page, t, { listId, unlinkedId }) {
   await page.keyboard.press('Tab');
   t.check('row Tab reaches the comic-specific app choice',
     await page.evaluate((title) => document.activeElement?.dataset.readingOption === 'app'
-      && document.activeElement.getAttribute('aria-label') === `Read ${title} in the Marvel Comics app`, title));
+      && document.activeElement.getAttribute('aria-label') === `Marvel Comics app: ${title}`, title));
   await page.evaluate(() => {
     window.__marvelClock = new Date(2026, 11, 5, 12).getTime();
     dispatchEvent(new Event('focus'));
@@ -541,7 +541,7 @@ export async function linkedReadingOptions(page, t, { listId, sourceIssueId }) {
   await page.keyboard.press('Tab');
   t.check('Tab reaches the first option with a comic-specific accessible name',
     await page.evaluate(() => document.activeElement?.dataset.readingOption === 'app'
-      && document.activeElement.getAttribute('aria-label') === 'Read Asgardians fixture in the Marvel Comics app'));
+      && document.activeElement.getAttribute('aria-label') === 'Marvel Comics app: Asgardians fixture'));
   await page.keyboard.press('Escape');
   t.check('Escape closes Reading options and returns focus to its button',
     await page.evaluate(() => document.querySelector('#issue-reading-options-list').hidden

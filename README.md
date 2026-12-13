@@ -25,12 +25,12 @@ An example with made-up progress:
 1. On **Home**, open **Modern Timeline** and add **Civil War: The Avengers Side** from
    [Comic Book Herald's guide](https://www.comicbookherald.com/where-do-i-start-with-avengers-trade-collections/).
 2. With the first six comics marked read, **Civil War (2006) #7** is next.
-3. Choose Read. When a comic has a Marvel Comics app link, Read opens that link in the Marvel Comics
+3. Choose **Open in Marvel app**. When a comic has a Marvel Comics app link, it opens that link in the Marvel Comics
    app or in your browser.
    For other comics, before December 7, 2026, the Marvel Unlimited web reader opens in a separate
    tab when a link is recorded, with a comic details page as the fallback. From that date, Read opens
    the general Marvel Comics website for those comics, not a link to a single comic.
-4. Return and choose **Done**. **New Avengers (2004) #21** is next.
+4. Return and choose **Mark read and go next**. **New Avengers (2004) #21** is next.
    Reading isn't detected automatically.
 5. Reopen the list in the same browser profile to resume.
 
@@ -207,7 +207,7 @@ Some features make direct requests:
   order can hint at your reading progress.
 - Cover images load from Marvel's own image servers, or for a few newer comics from Penguin Random
   House, unless cover art is switched off in **Backup & settings**.
-- When a comic has a Marvel Comics app link, **Read** opens that link in the Marvel Comics app or in
+- When a comic has a Marvel Comics app link, **Open in Marvel app** opens that link in the Marvel Comics app or in
   your browser. For a comic without one, before December 7, 2026, **Read** opens Marvel's web reader when its direct reader
   link is known. Otherwise it looks up the missing link or opens the recorded comic details page.
   From the start of December 7 on the device's local clock, **Read** opens the general Marvel Comics

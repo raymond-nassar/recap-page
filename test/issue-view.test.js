@@ -39,7 +39,7 @@ function harness({
     fallback: node(),
     heading: node(),
     image: node(),
-    info: node('Info'),
+    info: node('View on marvel.com'),
     note: node(),
     number: node(),
     read: node(),
@@ -170,7 +170,7 @@ test('UX05 saved Issue actions bind to the actual saved comic and refresh shared
   h.view.wire();
   await h.view.render({ issueId: 42 });
   assert.equal(h.nodes.savedActions.hidden, false);
-  assert.equal(h.nodes.markRead.textContent, 'Mark as read');
+  assert.equal(h.nodes.markRead.textContent, 'Mark read');
   await h.nodes.markRead.listeners.click();
   h.view.refreshReader();
   assert.equal(h.nodes.markRead.textContent, 'Mark as unread');
@@ -283,7 +283,7 @@ test('Issue view owns loading, resolved paint, current result, and local control
   assert.equal(h.nodes.card.hidden, false);
   assert.equal(h.nodes.read.hidden, false);
   assert.equal(h.nodes.info.hidden, false);
-  assert.equal(h.nodes.info.attributes['aria-label'], 'Info: Issue title on marvel.com');
+  assert.equal(h.nodes.info.attributes['aria-label'], 'View on marvel.com: Issue title');
   assert.equal(h.calls.covers, 1);
   assert.equal(h.calls.breadcrumbs, 1);
 
@@ -643,8 +643,8 @@ test('950 Reading options offers the app beside library links and never Marvel U
   const h = harness({ state });
   h.view.wire();
   await h.view.render({ issueId: 4216, context: { kind: 'list', id: 'sample' } });
-  assert.equal(h.nodes.read.textContent, 'Read');
-  assert.equal(h.nodes.read.attributes['aria-label'], 'Read Issue title in the Marvel Comics app');
+  assert.equal(h.nodes.read.textContent, 'Open in Marvel app');
+  assert.equal(h.nodes.read.attributes['aria-label'], 'Open in Marvel app: Issue title');
   assert.equal(h.nodes.readingOptions.hidden, false);
   assert.equal(h.nodes.readingOptionsList.hidden, true);
   assert.equal(h.nodes.readingOptionsToggle.attributes['aria-label'], 'Reading options for Issue title');
@@ -709,7 +709,7 @@ test('950 Reading options stays hidden when there is only one place to read, bef
     t.mock.timers.setTime(day.getTime());
     const linked = harness({ state: savedComic(12459) });
     await linked.view.render({ issueId: 12459 });
-    assert.equal(linked.nodes.read.attributes['aria-label'], 'Read Issue title in the Marvel Comics app');
+    assert.equal(linked.nodes.read.attributes['aria-label'], 'Open in Marvel app: Issue title');
     assert.equal(linked.nodes.readingOptions.hidden, true);
     assert.equal(linked.nodes.readingOptionsList.hidden, true);
   }

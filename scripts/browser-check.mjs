@@ -18226,7 +18226,7 @@ SCENARIOS.push({
       await page.keyboard.press('Tab');
       order.push(await page.evaluate(() => document.activeElement?.id));
     }
-    t.check('Tab moves from Find on Marvel Comics to Mark as read, Add note, then Rate',
+    t.check('Tab moves from Find on Marvel Comics to Mark read, Add note, then Rate',
       JSON.stringify(order) === JSON.stringify(['btn-issue-read', 'btn-issue-mark-read', 'btn-issue-note', 'issue-rating-trigger']),
       JSON.stringify(order));
 
@@ -18236,7 +18236,7 @@ SCENARIOS.push({
     const id = String(first.issueId);
     await page.$eval('#btn-issue-mark-read', (node) => node.click());
     await settle(id, true);
-    t.check('after the reload, Mark as read saves the comic as read and offers Mark as unread',
+    t.check('after the reload, Mark read saves the comic as read and offers Mark as unread',
       await isRead(id) && await page.$eval('#btn-issue-mark-read', (node) => node.checkVisibility() && node.textContent === 'Mark as unread'));
 
     // Another tab writes the same comic back in new objects. A static file on this origin shares its
@@ -18255,7 +18255,7 @@ SCENARIOS.push({
     await settle(id, !before);
     t.check('after another tab\'s write, the same comic keeps live actions and pressing one still saves',
       await isRead(id) === !before && await page.$eval('#btn-issue-mark-read', (node, read) => node.checkVisibility()
-        && node.textContent === (read ? 'Mark as unread' : 'Mark as read'), !before), JSON.stringify({ before }));
+        && node.textContent === (read ? 'Mark as unread' : 'Mark read'), !before), JSON.stringify({ before }));
 
     await page.setViewport({ width: 390, height: 844 });
     const narrow = await measure();
@@ -18269,7 +18269,7 @@ SCENARIOS.push({
       && document.querySelector('#issue-rating-trigger')?.checkVisibility(), { timeout: 15000 }, last.title);
     const unsaved = await page.evaluate(() => Object.fromEntries(['btn-issue-mark-read', 'btn-issue-note', 'issue-rating-trigger']
       .map((control) => [control, document.getElementById(control).checkVisibility()])));
-    t.check('a comic that is not saved shows no Mark as read or Add note, which could not act on it',
+    t.check('a comic that is not saved shows no Mark read or Add note, which could not act on it',
       JSON.stringify(unsaved) === JSON.stringify({ 'btn-issue-mark-read': false, 'btn-issue-note': false, 'issue-rating-trigger': true }),
       JSON.stringify(unsaved));
     t.check('the action row raises no page errors', errors.length === 0, errors.join('; '));

@@ -798,7 +798,7 @@ export function createReadingView({
     info.hidden = !infoHref;
     if (infoHref) {
       info.href = infoHref;
-      info.setAttribute('aria-label', labelledName(info.textContent, `${issue.title} on marvel.com`));
+      info.setAttribute('aria-label', `View on marvel.com: ${issue.title}`);
     } else {
       info.removeAttribute('href');
     }
@@ -1108,7 +1108,7 @@ export function createReadingView({
             dataset: {
               key: item.issueId,
               act: 'read',
-              tooltip: item.read ? 'Mark as unread' : 'Mark as read',
+              tooltip: item.read ? 'Mark as unread' : 'Mark read',
             },
             onclick: () => {
               toggleSavedRead(savedReaderIssue(getState(), item.issueId));
@@ -1145,10 +1145,10 @@ export function createReadingView({
               class: `rnote${item.note ? ' has-note' : ''}`,
               'aria-label': item.note
                 ? `Edit your note on ${item.title}. It says: ${item.note}`
-                : `Add a note on ${item.title}`,
+                : `Add note: ${item.title}`,
               dataset: { key: item.issueId, act: 'note' },
               onclick: () => editIssueNote(item),
-            }, item.note ? item.note : 'Add a note'),
+            }, item.note ? item.note : 'Add note'),
             rateButton(item, rating),
           ]),
           issueRowActions(item, id, expanded, optionsExpanded),
@@ -1300,9 +1300,9 @@ export function createReadingView({
             href: detailUrl(item),
             target: '_blank',
             rel: 'noopener noreferrer',
-            'aria-label': labelledName('Info', `${item.title} on marvel.com`),
+            'aria-label': `View on marvel.com: ${item.title}`,
             dataset: { key: item.issueId, act: 'info', tooltip: 'Open comic page on marvel.com' },
-          }, 'Info')
+          }, 'View on marvel.com')
           : null,
       ], { hidden: !reader.launchable && !detailUrl(item) && !optionsRoot }),
       group('Order', [
@@ -1333,7 +1333,7 @@ export function createReadingView({
       !item.note || rating === null ? group(null, [
         item.note ? null : el('button', {
           type: 'button', class: 'mini',
-          'aria-label': `Add a note on ${item.title}`,
+          'aria-label': `Add note: ${item.title}`,
           dataset: { key: item.issueId, act: 'note' },
           // Opening the dialog closes More, so the dialog's own return lands on a button that is no
           // longer drawn and focus falls to the page. It goes to this comic's shown control instead.
@@ -1344,7 +1344,7 @@ export function createReadingView({
               visibleRowControl(item, 'note')?.focus();
             }
           },
-        }, 'Add a note'),
+        }, 'Add note'),
         rating === null ? el('button', {
           type: 'button', class: 'mini',
           'aria-label': labelledName('Rate this comic', item.title),

@@ -440,7 +440,7 @@ function harness(overrides = {}) {
     heroBy: node({ id: 'hero-by' }),
     heroDesc: node({ id: 'hero-desc' }),
     heroFacts: node({ id: 'hero-facts' }),
-    btnHeroInfo: node({ id: 'btn-hero-info', text: 'Info', tag: 'a' }),
+    btnHeroInfo: node({ id: 'btn-hero-info', text: 'View on marvel.com', tag: 'a' }),
     btnHeroSummary: node({ id: 'btn-hero-summary', text: 'Story Summary', tag: 'a', hidden: true }),
     btnHeroRead: node({ id: 'btn-hero-read', tag: 'button' }),
     heroReadingOptions: node({ id: 'hero-reading-options', hidden: true }),

@@ -1978,7 +1978,7 @@ final class PresentationUITests: XCTestCase {
             ])
             capture(app, named: "t03-comic-tree-\(category.rawValue)")
 
-            let markReadName = "Mark as read: \(title)"
+            let markReadName = "Mark read: \(title)"
             let markUnreadName = "Mark as unread: \(title)"
             let unsavedMarkRead = app.webViews.firstMatch.buttons.matching(
                 NSPredicate(format: "label == %@", markReadName)).firstMatch

@@ -1912,8 +1912,8 @@ test('iOS Back, Continue and Preview actions expose their named parent and track
   };
   const controls = [
     makeControl('back', 'Back'),
-    makeControl('btn-chero-read', 'Read', true),
-    makeControl('btn-chero-done', 'Done', true),
+    makeControl('btn-chero-read', 'Open in Marvel app', true),
+    makeControl('btn-chero-done', 'Mark read and go next', true),
     makeControl('btn-chero-open', 'Open the list: fixture'),
     makeControl('btn-chero-deferred', 'Deferred comics', true),
     makeControl('preview-copy', 'Use updated copy', true),

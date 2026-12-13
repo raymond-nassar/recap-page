@@ -55,13 +55,13 @@ apart and first while comics are queued and **Remove from library** apart and la
 tap. Choosing an action closes the sheet before opening its editor or confirmation. **Close**,
 Android Back, Escape or a tap outside dismisses the sheet without taking action.
 
-Read and **Done** stay together. **About this comic** opens the comic's own page, which leads with
+**Open in Marvel app** and **Mark read and go next** stay together. **About this comic** opens the comic's own page, which leads with
 its cover: centered above the title on an upright screen, and in a column beside the title and
-everything under it on a screen turned on its side or a wide one. **Read** follows the title, then
+everything under it on a screen turned on its side or a wide one. **Open in Marvel app** follows the title, then
 useful comic information, creators credited by role where the metadata records it, and any story
 summary loaded in this session, shown in full. With cover art off, the
 cover's stand-in takes the same place and size. A short split-screen window keeps the details card
-with **Read** first.
+with **Open in Marvel app** first.
 **More comic actions** contains deferral and the external comic page.
 **Trouble opening this comic?** contains the full Unlimited status and reader-link help. The
 Marvel Unlimited record and the comic's position in the list appear in its details, not on the
@@ -118,7 +118,7 @@ destination never try the app.
 
 Recap Page does not sign in to Marvel, embed comic pages or verify what the external site displays.
 Opening the browser or issue page does not prove the comic loaded. Record progress manually with
-**Done**. Desktop uses the same validated issue-page fallback without a redundant metadata
+**Mark read and go next**. Desktop uses the same validated issue-page fallback without a redundant metadata
 lookup.
 
 Recap Page does not send lists, notes or progress to external reading services.

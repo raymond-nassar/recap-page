@@ -67,9 +67,9 @@ test('notice marks drawn by the stylesheet trace the sprite symbol of the same m
   }
 });
 
-test('Add, Rate and Comic page draw sprite symbols rather than text characters a screen reader would speak', () => {
-  assert.doesNotMatch(html, /Comic page \u2197/);
-  assert.equal([...html.matchAll(/Comic page <svg class="gi list-visit-glyph" aria-hidden="true" focusable="false"><use href="\.\/icons\/ui\.svg#external"\/><\/svg>/g)].length, 2);
+test('Add, Rate and View on marvel.com draw sprite symbols rather than text characters a screen reader would speak', () => {
+  assert.doesNotMatch(html, /View on marvel\.com \u2197/);
+  assert.equal([...html.matchAll(/View on marvel\.com <svg class="gi list-visit-glyph" aria-hidden="true" focusable="false"><use href="\.\/icons\/ui\.svg#external"\/><\/svg>/g)].length, 2);
   const views = ['../src/js/views/shared/catalog-presentation.js', '../src/js/views/preview.js', '../src/js/views/reading.js'].map(read).join('\n');
   assert.doesNotMatch(views, /'\+ Add to library'|[\u2606\u2605]/);
   assert.doesNotMatch(css, /content: "[\u2713\u25B2\u00D7\u2026]/);
