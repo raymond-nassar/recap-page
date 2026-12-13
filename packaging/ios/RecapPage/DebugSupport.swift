@@ -12,7 +12,7 @@ enum DebugSupport {
     static let restoreTestSeedKey = "RECAP_IOS_RESTORE_TEST_SEED"
     static let presentationTestSeedKey = "RECAP_IOS_PRESENTATION_TEST_SEED"
     static let readHandoffTestKey = "RECAP_IOS_READ_HANDOFF_TEST"
-    static let readSheetConditionKey = "RECAP_IOS27_READ_SHEET_CONDITION"
+    static let readSheetBlankBackgroundKey = "RECAP_IOS_READ_SHEET_BLANK_BACKGROUND"
     static let recordHandOffsKey = "RECAP_IOS_RECORD_HANDOFFS"
     static let marvelComicsAppOpensKey = "RECAP_IOS_MARVEL_APP_OPENS"
     static let liveCorsCheckKey = "RECAP_IOS_LIVE_CORS_CHECK"
@@ -77,84 +77,67 @@ enum DebugSupport {
         environment[readHandoffTestKey] == "1"
     }
 
-    /// Temporary, for the #1446 iPad Read sheet investigation only: hides the app drawn behind the
-    /// sheet, the sheet's decorative mark, or both, so one run can tell which one Apple's
-    /// "Potentially inaccessible text" finding needs. Remove it once that run's evidence is kept.
-    /// The condition the test asked for, including the baseline, so every condition is checked.
-    static var readSheetCondition: String? {
-        guard let condition = environment[readSheetConditionKey],
-              ["baseline", "background", "mark", "both"].contains(condition) else { return nil }
-        return condition
+    static var recordsHandOffs: Bool {
+        environment[recordHandOffsKey] == "1"
     }
 
-    static var readSheetConditionScript: String? {
-        guard let condition = readSheetCondition, condition != "baseline" else { return nil }
-        return readSheetConditionTemplate.replacingOccurrences(of: "__CONDITION__", with: condition)
+    /// Whether a recorded Marvel Comics app address counts as opened; otherwise Read falls back.
+    static var marvelComicsAppOpens: Bool {
+        environment[marvelComicsAppOpensKey] == "1"
+    }
+
+    static var readSheetStyleProbeEnabled: Bool {
+        readHandoffTestEnabled && recordsHandOffs
+    }
+
+    /// Blanks the app drawn around the inset Read sheet before the sheet's accessibility audit. On an
+    /// iPad that dimmed text is hidden from accessibility while the sheet is modal, as it should be, yet
+    /// Apple's element-detection audit reported it as "Potentially inaccessible text" with no element.
+    /// Run 49069519384 (iOS 27.2, iPad Pro 13-inch) found it at baseline and with the sheet's mark
+    /// hidden, and not with this background blanked or with both, so the sheet's own content is still
+    /// audited in full (#1446).
+    static var blanksReadSheetBackground: Bool {
+        readSheetStyleProbeEnabled && environment[readSheetBlankBackgroundKey] == "1"
     }
 
     // The bundled pages are served with style-src 'self', which refuses an injected <style>, so the
     // rule goes into the page's own same-origin stylesheet through the CSSOM, which that policy
-    // allows. At document start no sheet has loaded yet, so it retries until one has.
-    private static let readSheetConditionTemplate = #"""
+    // allows. It is added only when the Read test button is pressed, so the layout probe measures the
+    // page as usual, and never on the sheet's own page.
+    static let readSheetBlankBackgroundScript = #"""
     (() => {
-      const condition = '__CONDITION__';
-      const state = (window.__recapIos27Condition = { condition, applied: [], errors: [] });
+      if (location.pathname === '/open.html') return;
+      const state = (window.__recapReadSheetBackground = { applied: [], errors: [] });
       const ownSheet = () => Array.from(document.styleSheets).find((sheet) => {
         if (!sheet.href || !sheet.href.startsWith(location.origin + '/')) return false;
         try { return Boolean(sheet.cssRules); } catch { return false; }
       });
-      const pending = [];
-      const flush = () => {
-        const sheet = ownSheet();
-        if (!sheet) return false;
-        for (const css of pending.splice(0)) {
-          try {
-            sheet.insertRule(css, sheet.cssRules.length);
-            state.applied.push({ css, sheet: sheet.href });
-          } catch (error) {
-            state.errors.push(`${css}: ${error.name}: ${error.message}`);
-          }
-        }
-        return true;
-      };
-      // A link's load event reaches a capturing document listener before the window's load, so the
-      // rule is in place before the page reports it has finished; the timer is the backstop.
-      document.addEventListener('load', () => { if (pending.length) flush(); }, true);
-      const insert = (css) => {
-        pending.push(css);
-        const deadline = Date.now() + 15000;
-        const retry = () => {
-          if (!pending.length || flush()) return;
-          if (Date.now() > deadline) {
-            state.errors.push(`${pending.splice(0).join(' ')}: no same-origin stylesheet loaded`);
-            return;
-          }
-          setTimeout(retry, 50);
-        };
-        retry();
-      };
-      if (location.pathname === '/open.html') {
-        if (condition === 'mark' || condition === 'both') insert('.mark { visibility: hidden !important; }');
-        return;
-      }
-      if (condition !== 'background' && condition !== 'both') return;
-      // Only once the Read test button is pressed, so the layout probe measures the page as usual.
       document.addEventListener('click', (event) => {
         if (!event.target?.closest?.('#recap-ios-read-test')) return;
-        insert('body, body * { visibility: hidden !important; }');
+        const css = 'body, body * { visibility: hidden !important; }';
+        const sheet = ownSheet();
+        if (!sheet) {
+          state.errors.push(`${css}: no same-origin stylesheet loaded`);
+          return;
+        }
+        try {
+          sheet.insertRule(css, sheet.cssRules.length);
+          state.applied.push({ css, sheet: sheet.href });
+        } catch (error) {
+          state.errors.push(`${css}: ${error.name}: ${error.message}`);
+        }
       }, true);
     })();
     """#
 
-    /// Reads back, in either page, whether the requested condition took effect and what it must leave
-    /// alone, so the test can refuse to audit a condition that did not apply.
-    static let readSheetConditionCheckScript = #"""
+    /// Reads back, in either page, whether the background was blanked and that the sheet was not, so
+    /// the test refuses to audit if the blanking did not take effect or reached the sheet.
+    static let readSheetBackgroundCheckScript = #"""
     (() => {
       const visibility = (element) => element ? getComputedStyle(element).visibility : 'missing';
-      const state = window.__recapIos27Condition || null;
       if (location.pathname === '/open.html') {
         return JSON.stringify({
-          page: 'sheet', state,
+          page: 'sheet',
           mark: visibility(document.querySelector('.mark')),
           untouched: Object.fromEntries(['h', 'p', 'fallback', 'return']
             .map((id) => [id, visibility(document.getElementById(id))])),
@@ -168,26 +151,14 @@ enum DebugSupport {
           return rect.width > 0 && rect.height > 0;
         });
       return JSON.stringify({
-        page: 'main', state,
+        page: 'main',
+        state: window.__recapReadSheetBackground || null,
         body: visibility(document.body),
         drawnTexts: drawnText.length,
         visibleTexts: drawnText.filter((element) => visibility(element) === 'visible').length,
       });
     })()
     """#
-
-    static var recordsHandOffs: Bool {
-        environment[recordHandOffsKey] == "1"
-    }
-
-    /// Whether a recorded Marvel Comics app address counts as opened; otherwise Read falls back.
-    static var marvelComicsAppOpens: Bool {
-        environment[marvelComicsAppOpensKey] == "1"
-    }
-
-    static var readSheetStyleProbeEnabled: Bool {
-        readHandoffTestEnabled && recordsHandOffs
-    }
 
     static var resetsDataLossState: Bool {
         environment[dataLossStateResetKey] == "1"
@@ -671,7 +642,7 @@ enum DebugSupport {
     @MainActor private static var recordedHandOffs: [String] = []
     @MainActor private static var readSheetCloseEvents: [String] = []
     @MainActor private static var readSheetStyleProbe: [String: Any]?
-    @MainActor private static var readSheetConditionChecks: [String: Any] = [:]
+    @MainActor private static var readSheetBackgroundChecks: [String: Any] = [:]
     @MainActor private static var handOffRecorder: UILabel?
 
     @MainActor
@@ -682,7 +653,7 @@ enum DebugSupport {
         recordedHandOffs = []
         readSheetCloseEvents = []
         readSheetStyleProbe = nil
-        readSheetConditionChecks = [:]
+        readSheetBackgroundChecks = [:]
         let label = UILabel(frame: CGRect(x: 0, y: 0, width: 1, height: 1))
         label.accessibilityIdentifier = handOffRecorderIdentifier
         label.isAccessibilityElement = true
@@ -720,20 +691,20 @@ enum DebugSupport {
         updateHandOffRecorder()
     }
 
-    /// Temporary (#1446 investigation): one page's condition check, keyed main or sheet.
+    /// One page's background check, keyed main or sheet, for the Read sheet audit's readback.
     @MainActor
-    static func checkReadSheetCondition(in webView: WKWebView, page: String) {
-        guard readSheetCondition != nil, recordsHandOffs else { return }
-        webView.evaluateJavaScript(readSheetConditionCheckScript) { value, error in
+    static func checkReadSheetBackground(in webView: WKWebView, page: String) {
+        guard blanksReadSheetBackground else { return }
+        webView.evaluateJavaScript(readSheetBackgroundCheckScript) { value, error in
             Task { @MainActor in
                 if let error {
-                    readSheetConditionChecks[page] = ["error": Self.debugDescription(of: error)]
+                    readSheetBackgroundChecks[page] = ["error": Self.debugDescription(of: error)]
                 } else if let value = value as? String,
                           let data = value.data(using: .utf8),
                           let object = try? JSONSerialization.jsonObject(with: data) {
-                    readSheetConditionChecks[page] = object
+                    readSheetBackgroundChecks[page] = object
                 } else {
-                    readSheetConditionChecks[page] = ["error": "The condition check returned no JSON result."]
+                    readSheetBackgroundChecks[page] = ["error": "The background check returned no JSON result."]
                 }
                 updateHandOffRecorder()
             }
@@ -769,8 +740,8 @@ enum DebugSupport {
             if let readSheetStyleProbe {
                 record["readSheetStyleProbe"] = readSheetStyleProbe
             }
-            if !readSheetConditionChecks.isEmpty {
-                record["readSheetConditionChecks"] = readSheetConditionChecks
+            if !readSheetBackgroundChecks.isEmpty {
+                record["readSheetBackgroundChecks"] = readSheetBackgroundChecks
             }
             let data = try JSONSerialization.data(withJSONObject: record, options: [.sortedKeys])
             handOffRecorder.accessibilityLabel = String(decoding: data, as: UTF8.self)

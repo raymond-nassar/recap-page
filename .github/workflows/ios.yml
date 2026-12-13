@@ -30,15 +30,6 @@ on:
         required: false
         type: boolean
         default: false
-      ios27_evidence:
-        description: Record iOS 27 evidence instead of the newest tests, on the iPhone and iPad (both) or only the iPad Read sheet conditions (ipad)
-        required: false
-        type: choice
-        options:
-          - none
-          - both
-          - ipad
-        default: none
 
 # The workflow only reads the repository. It signs nothing, uploads nothing to Apple and uses no
 # secret: these are unsigned Simulator builds.
@@ -47,7 +38,7 @@ permissions:
 
 # Captures must not cancel a ref's test run, or be cancelled by its next push.
 concurrency:
-  group: ios-${{ github.ref }}${{ inputs.app_store_screenshots && '-app-store-screenshots' || inputs.minimum_only && '-minimum-only' || inputs.ios27_evidence == 'both' && '-ios27-evidence' || inputs.ios27_evidence == 'ipad' && '-ios27-evidence-ipad' || '' }}
+  group: ios-${{ github.ref }}${{ inputs.app_store_screenshots && '-app-store-screenshots' || inputs.minimum_only && '-minimum-only' || '' }}
   cancel-in-progress: true
 
 jobs:
@@ -75,14 +66,13 @@ jobs:
   newest:
     name: iOS app on the newest runtime
     needs: docs_check
-    # A screenshot capture is a separate errand; it does not need the test jobs' macOS runners. Nor
-    # does an iPad-only evidence dispatch (#1446).
-    if: ${{ !inputs.app_store_screenshots && !inputs.minimum_only && inputs.ios27_evidence != 'ipad' && (github.event_name != 'pull_request' || needs.docs_check.outputs.docs_only != 'true') }}
+    # A screenshot capture is a separate errand; it does not need the test jobs' macOS runners.
+    if: ${{ !inputs.app_store_screenshots && !inputs.minimum_only && (github.event_name != 'pull_request' || needs.docs_check.outputs.docs_only != 'true') }}
     runs-on: xcode-27
-    # The backstop for time outside any step. The steps below declare 207 minutes between them, and
+    # The backstop for time outside any step. The steps below declare 162 minutes between them, and
     # as in CI the step deadline is the one that should fire, so an overrun reports failure on the
     # step that ran long rather than cancelled on the job.
-    timeout-minutes: 210
+    timeout-minutes: 165
     env:
       # Selected by path rather than by the image's default, which moves when the image does. 27.2
       # rather than the image's default 27.1, because "latest" picks the highest runtime the image
@@ -90,9 +80,6 @@ jobs:
       DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
       SIMULATOR_NAME: iPhone 18 Pro Max
       SIMULATOR_RUNTIME: latest
-      # The test steps skip inside their scripts rather than by an if, so a normal run's steps are
-      # unchanged; only an evidence dispatch sets this (#1446).
-      RECAP_IOS27_EVIDENCE_RUN: ${{ inputs.ios27_evidence == 'both' || inputs.ios27_evidence == 'ipad' }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         timeout-minutes: 3
@@ -157,10 +144,6 @@ jobs:
       - name: Run the unit tests
         timeout-minutes: 12
         run: |
-          if [ "$RECAP_IOS27_EVIDENCE_RUN" = true ]; then
-            echo 'Skipped: this run records iOS 27 evidence only.'
-            exit 0
-          fi
           set -o pipefail
           xcodebuild test-without-building \
             -project packaging/ios/RecapPage.xcodeproj -scheme RecapPage \
@@ -174,10 +157,6 @@ jobs:
       - name: Run the UI tests
         timeout-minutes: 65
         run: |
-          if [ "$RECAP_IOS27_EVIDENCE_RUN" = true ]; then
-            echo 'Skipped: this run records iOS 27 evidence only.'
-            exit 0
-          fi
           set -o pipefail
           # Each alternative is a whole line XCTest writes for a runner fault, taken from real runner
           # logs, so an assertion message that quotes one of these phrases still refuses the retry (#1031).
@@ -225,32 +204,6 @@ jobs:
             fi
             echo "::warning::XCTest UI-test infrastructure failure on attempt $attempt; retrying $scope once on the same Simulator. Matched: $matched"
           done
-
-      # The evidence class asserts nothing about what it finds, so this step fails only when it records
-      # nothing: a skipped class must not look like evidence (#1446). About 19 launches, each waiting at
-      # most 4 minutes for the layout probe.
-      - name: Record iOS 27 evidence on the iPhone
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.ios27_evidence == 'both' }}
-        timeout-minutes: 45
-        env:
-          TEST_RUNNER_RECAP_IOS27_EVIDENCE: '1'
-        run: |
-          set +e
-          set -o pipefail
-          log="$RUNNER_TEMP/ui-evidence.log"
-          echo "RECAP_IOS27_HARDWARE_KEYBOARD $(defaults read com.apple.iphonesimulator ConnectHardwareKeyboard 2>&1)" | tee "$log"
-          xcodebuild test-without-building \
-            -project packaging/ios/RecapPage.xcodeproj -scheme RecapPage \
-            -destination "$DESTINATION" -derivedDataPath "$RUNNER_TEMP/DerivedData" \
-            -only-testing:RecapPageUITests/IOS27EvidenceUITests \
-            -resultBundlePath "$RUNNER_TEMP/RecapPage-newest-evidence.xcresult" \
-            CODE_SIGNING_ALLOWED=NO 2>&1 | tee -a "$log"
-          status=$?
-          if ! grep -q 'RECAP_PROBE_RESULT ios27-evidence ' "$log"; then
-            echo "::error::The iOS 27 evidence test recorded nothing."
-            exit 1
-          fi
-          exit "$status"
 
       - name: Prove the interrupted-restore test rejects the done row
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.prove_journal_fault_disabled }}
@@ -347,12 +300,11 @@ jobs:
     needs: docs_check
     if: ${{ !inputs.app_store_screenshots && !inputs.minimum_only && (github.event_name != 'pull_request' || needs.docs_check.outputs.docs_only != 'true') }}
     runs-on: xcode-27
-    # These steps declare 178 minutes; leave the deadline to the individual step that overruns.
-    timeout-minutes: 181
+    # These steps declare 133 minutes; leave the deadline to the individual step that overruns.
+    timeout-minutes: 136
     env:
       DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
       SIMULATOR_RUNTIME: latest
-      RECAP_IOS27_EVIDENCE_RUN: ${{ inputs.ios27_evidence == 'both' || inputs.ios27_evidence == 'ipad' }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         timeout-minutes: 3
@@ -412,10 +364,6 @@ jobs:
         # One attempt took 47.3m to 53.1m at 7da04023 and 9aed01c6; 70m leaves 16.9m to retry failed tests.
         timeout-minutes: 70
         run: |
-          if [ "$RECAP_IOS27_EVIDENCE_RUN" = true ]; then
-            echo 'Skipped: this run records iOS 27 evidence only.'
-            exit 0
-          fi
           set -o pipefail
           # Each alternative is a whole line XCTest writes for a runner fault, taken from real runner
           # logs, so an assertion message that quotes one of these phrases still refuses the retry (#1031).
@@ -467,10 +415,6 @@ jobs:
       - name: Measure restore capacity on iPad
         timeout-minutes: 15
         run: |
-          if [ "$RECAP_IOS27_EVIDENCE_RUN" = true ]; then
-            echo 'Skipped: this run records iOS 27 evidence only.'
-            exit 0
-          fi
           set -o pipefail
           # Each alternative is a whole line XCTest writes for a runner fault, taken from real runner
           # logs, so an assertion message that quotes one of these phrases still refuses the retry (#1031).
@@ -505,32 +449,6 @@ jobs:
             echo "::warning::XCTest iPad restore capacity infrastructure failure on attempt $attempt; retrying the capacity test once on the same Simulator. Matched: $matched"
           done
 
-      # As on the iPhone, this fails only when the evidence class records nothing (#1446).
-      - name: Record iOS 27 evidence on iPad
-        if: ${{ github.event_name == 'workflow_dispatch' && (inputs.ios27_evidence == 'both' || inputs.ios27_evidence == 'ipad') }}
-        timeout-minutes: 45
-        env:
-          TEST_RUNNER_RECAP_IOS27_EVIDENCE: '1'
-          # The ipad mode records only the Read sheet under its four conditions (#1446).
-          TEST_RUNNER_RECAP_IOS27_SECTIONS: ${{ inputs.ios27_evidence == 'ipad' && 'read-sheet-conditions' || 'all' }}
-        run: |
-          set +e
-          set -o pipefail
-          log="$RUNNER_TEMP/ui-ipad-evidence.log"
-          echo "RECAP_IOS27_HARDWARE_KEYBOARD $(defaults read com.apple.iphonesimulator ConnectHardwareKeyboard 2>&1)" | tee "$log"
-          xcodebuild test-without-building \
-            -project packaging/ios/RecapPage.xcodeproj -scheme RecapPage \
-            -destination "$IPAD_DESTINATION" -derivedDataPath "$RUNNER_TEMP/DerivedData" \
-            -only-testing:RecapPageUITests/IOS27EvidenceUITests \
-            -resultBundlePath "$RUNNER_TEMP/RecapPage-ipad-evidence.xcresult" \
-            CODE_SIGNING_ALLOWED=NO 2>&1 | tee -a "$log"
-          status=$?
-          if ! grep -q 'RECAP_PROBE_RESULT ios27-evidence ' "$log"; then
-            echo "::error::The iOS 27 evidence test recorded nothing."
-            exit 1
-          fi
-          exit "$status"
-
       - name: Summarize the probe results
         if: ${{ !cancelled() }}
         timeout-minutes: 2
@@ -560,9 +478,8 @@ jobs:
     # carries 18.5 beside Xcode 26.3. Runs 47004114250 and 47042185795 showed Xcode 27.2 refusing to
     # download an iOS 18 runtime onto the Xcode 27 image (#1446), so this job stays on Xcode 26.3
     # while the newest and iPad jobs build with 27.2. Each job builds its own copy, so only a 26.3
-    # build is shown to run on iOS 18. An evidence dispatch records the newest runtime only, and
-    # minimum_only still wins over it, as its concurrency suffix does, so no dispatch runs nothing.
-    if: ${{ !inputs.app_store_screenshots && (inputs.minimum_only || (inputs.ios27_evidence != 'both' && inputs.ios27_evidence != 'ipad')) && (github.event_name != 'pull_request' || needs.docs_check.outputs.docs_only != 'true') }}
+    # build is shown to run on iOS 18.
+    if: ${{ !inputs.app_store_screenshots && (github.event_name != 'pull_request' || needs.docs_check.outputs.docs_only != 'true') }}
     runs-on: macos-15
     # Separate launch/presentation groups declare 222 step minutes; one additional minute keeps
     # the job backstop outside every step deadline.

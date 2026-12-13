@@ -153,9 +153,9 @@ final class WebViewController: UIViewController, WKUIDelegate {
                 injectionTime: .atDocumentStart,
                 forMainFrameOnly: true))
         }
-        if let condition = DebugSupport.readSheetConditionScript {
+        if DebugSupport.blanksReadSheetBackground {
             controller.addUserScript(WKUserScript(
-                source: condition,
+                source: DebugSupport.readSheetBlankBackgroundScript,
                 injectionTime: .atDocumentStart,
                 forMainFrameOnly: true))
         }
@@ -406,11 +406,11 @@ final class WebViewController: UIViewController, WKUIDelegate {
         if DebugSupport.recordsHandOffs {
             DebugSupport.recordLauncherOpened(child)
         }
-        // Temporary (#1446): read the main page back once the click's rule has had time to apply.
-        if DebugSupport.readSheetCondition != nil {
+        // The click's rule is in place by now; read the main page back once it has painted.
+        if DebugSupport.blanksReadSheetBackground {
             DispatchQueue.main.asyncAfter(deadline: .now() + 1) { [weak self] in
                 guard let main = self?.webView else { return }
-                DebugSupport.checkReadSheetCondition(in: main, page: "main")
+                DebugSupport.checkReadSheetBackground(in: main, page: "main")
             }
         }
         #endif

@@ -163,6 +163,7 @@ final class PresentationUITests: XCTestCase {
         appearance: String = "Light",
         route: String = "home",
         readHandoffTest: Bool = false,
+        blankReadSheetBackground: Bool = false,
         emptyHomeTest: Bool = false,
         positionsDataAudit: Bool = false
     ) -> XCUIApplication {
@@ -185,11 +186,14 @@ final class PresentationUITests: XCTestCase {
             app.launchEnvironment["RECAP_IOS_READ_HANDOFF_TEST"] = "1"
             app.launchEnvironment["RECAP_IOS_RECORD_HANDOFFS"] = "1"
         }
+        if blankReadSheetBackground {
+            app.launchEnvironment["RECAP_IOS_READ_SHEET_BLANK_BACKGROUND"] = "1"
+        }
         app.launch()
         return app
     }
 
-    static func layoutProbe(route: String, positionsDataAudit: Bool) -> String {
+    private static func layoutProbe(route: String, positionsDataAudit: Bool) -> String {
         let routeScript: String
         if route == "history" {
             // The presentation seed sets an active list, so the app may start on the list rather than
@@ -3264,7 +3268,7 @@ final class PresentationUITests: XCTestCase {
 
     func testReadSheetPassesAccessibilityAuditAtDefaultAndLargestTextSizes() throws {
         for category in [UIContentSizeCategory.large, .accessibilityExtraExtraExtraLarge] {
-            let app = launch(category: category, readHandoffTest: true)
+            let app = launch(category: category, readHandoffTest: true, blankReadSheetBackground: true)
             _ = try probeResult(of: app)
             let openRead = app.buttons["Open Read test"]
             XCTAssertTrue(openRead.waitForExistence(timeout: 30), "the Debug-only Read opener is visible")
@@ -3313,6 +3317,7 @@ final class PresentationUITests: XCTestCase {
                     matchingRules.contains { ($0["href"] as? String)?.hasSuffix("/ios/launcher.css") == true },
                     "#\(id) matches an iOS launcher rule")
             }
+            try assertReadSheetBackgroundBlanked(in: app)
             try performAccessibilityAudit(of: app)
             try record("t03-accessibility-\(category.rawValue)-read-sheet", ["audit": "passed", "category": category.rawValue])
             capture(app, named: "t03-read-sheet-\(category.rawValue)")
@@ -3413,6 +3418,41 @@ final class PresentationUITests: XCTestCase {
         let probe = try XCTUnwrap(record["readSheetStyleProbe"] as? [String: Any])
         XCTAssertNil(probe["error"], String(describing: probe))
         return probe
+    }
+
+    // The app drawn around the inset iPad sheet is blanked for this audit (see
+    // DebugSupport.blanksReadSheetBackground). Refuse to audit unless the blanking took effect, hid
+    // every drawn text behind the sheet, and left the sheet's mark and content visible, so the sheet
+    // is audited exactly as a reader sees it.
+    private func assertReadSheetBackgroundBlanked(in app: XCUIApplication) throws {
+        let recorder = app.staticTexts["ios-handoff-recorder"]
+        let checks: (XCUIElement) -> [String: Any]? = { element in
+            guard let data = element.label.data(using: .utf8),
+                  let record = try? JSONSerialization.jsonObject(with: data) as? [String: Any] else { return nil }
+            return record["readSheetBackgroundChecks"] as? [String: Any]
+        }
+        let ready = XCTNSPredicateExpectation(predicate: NSPredicate { object, _ in
+            guard let element = object as? XCUIElement, let value = checks(element) else { return false }
+            return value["main"] != nil && value["sheet"] != nil
+        }, object: recorder)
+        XCTAssertEqual(XCTWaiter.wait(for: [ready], timeout: 30), .completed,
+                       "both pages reported the background check; recorder: \(recorder.label)")
+        let value = try XCTUnwrap(checks(recorder))
+        try record("t03-read-sheet-background", value)
+        let main = try XCTUnwrap(value["main"] as? [String: Any], "main page check: \(value)")
+        let sheet = try XCTUnwrap(value["sheet"] as? [String: Any], "sheet page check: \(value)")
+        XCTAssertNil(main["error"], "main page check: \(main)")
+        XCTAssertNil(sheet["error"], "sheet page check: \(sheet)")
+        let state = try XCTUnwrap(main["state"] as? [String: Any], "the blanking script ran: \(main)")
+        XCTAssertEqual((state["errors"] as? [String])?.isEmpty, true, "the blanking rule applied: \(state)")
+        XCTAssertEqual(main["body"] as? String, "hidden", "the app behind the sheet is blanked: \(main)")
+        XCTAssertGreaterThan(main["drawnTexts"] as? Int ?? 0, 0, "the main page had text to blank: \(main)")
+        XCTAssertEqual(main["visibleTexts"] as? Int, 0, "no text behind the sheet stays visible: \(main)")
+        XCTAssertEqual(sheet["mark"] as? String, "visible", "the sheet's mark is untouched: \(sheet)")
+        let untouched = try XCTUnwrap(sheet["untouched"] as? [String: String], "sheet content check: \(sheet)")
+        for id in ["h", "p", "fallback", "return"] {
+            XCTAssertEqual(untouched[id], "visible", "the sheet's #\(id) is untouched: \(sheet)")
+        }
     }
 
     private func waitForReadSheetPresentation(_ app: XCUIApplication) {
