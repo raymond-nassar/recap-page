@@ -1994,9 +1994,10 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
 /* These links sit in running text, where an inline box is only one line tall; the same target
    rule as collected editions keeps each one tappable on a phone. */
 .universe-target { display: inline-flex; align-items: center; min-height: var(--target); }
-/* One action, sized to its words: Add as a secondary button, or a saved list's primary Open. */
+/* One prominent action, sized to its words: Add as a secondary button, or a saved list's primary
+   Open, then Preview beside it (E4.9). Wrapping keeps both whole on a card narrower than the pair. */
 .catalog-card-actions {
-  display: flex; gap: var(--space-4);
+  display: flex; flex-wrap: wrap; gap: var(--space-4);
   margin-top: auto; padding: 0 var(--space-5) var(--space-5);
 }
 .catalog-card-actions .btn { justify-content: center; min-height: var(--target); }

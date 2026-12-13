@@ -958,9 +958,10 @@ export async function catalogCardReadability({
     const source = item.parts.find((part) => part.className === 'result-source');
     const name = `${prefix} ${list.id}`;
     // The title is the card's Preview (UX-11, #830), named by the title it shows and then by what it
-    // does, and Add is its one other action.
+    // does. Add is its first other action and a visible Preview (E4.9) its second.
     const previewName = shownName([title], 'Preview');
-    check(item.card.width > 0 && item.art.width > 0 && item.actions.length === 1
+    check(item.card.width > 0 && item.art.width > 0 && item.actions.length === 2
+      && item.actions[1].act === 'preview' && item.actions[1].key === item.story
       && item.preview?.key === item.story && item.preview.name === previewName, `${name}: real complete card exists`);
     check(item.android === !profile.desktop && item.body === (profile.desktop ? 14 : 16 * scale)
       && item.theme === profile.theme, `${name}: actual entry, theme and text-token scale`);

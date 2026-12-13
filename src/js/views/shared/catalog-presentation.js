@@ -235,6 +235,16 @@ export function createCatalogPresentation({
         ? { href: previewHref, dataset: { ...previewData, previewId: list.id } }
         : { type: 'button', dataset: previewData, onclick: () => onPreview(list) }),
     }, el('span', { id: titleId, text: title }));
+    // The title alone did not read as a control to readers scanning for buttons (E4.9), so the card
+    // also offers Preview beside its Add or Open. It previews exactly what the title does, through the
+    // same route or handler, and keeps the title's data-act so a Back to this stop still finds a Preview.
+    const previewAction = el(previewHref ? 'a' : 'button', {
+      class: 'btn btn-g catalog-card-preview-action',
+      'aria-label': `Preview ${title}`,
+      ...(previewHref
+        ? { href: previewHref, dataset: { ...previewData, previewId: list.id } }
+        : { type: 'button', dataset: previewData, onclick: () => onPreview(list) }),
+    }, 'Preview');
     return el('article', {
       class: 'catalog-card',
       dataset: { story: story.key, year: year ?? '' },
@@ -258,7 +268,7 @@ export function createCatalogPresentation({
           ...(source ? [el('div', { class: 'result-source' }, [source])] : []),
         ]),
       ]),
-      el('div', { class: 'catalog-card-actions' }, primaryButton(list, reportTarget)),
+      el('div', { class: 'catalog-card-actions' }, [primaryButton(list, reportTarget), previewAction]),
     ]);
   }
 

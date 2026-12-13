@@ -103,6 +103,44 @@ export const previewRows = {
       t.check(`${width}px: Back reopens the preview with focus on the comic's link`, true);
     }
 
+    // The card's visible Preview (E4.9) is a second way to the same preview the title opens, for a
+    // reader who does not guess that a heading is a button.
+    const visible = '#modern-timeline-feature [data-story="list:setup-to-modern-timeline"] .catalog-card-preview-action';
+    for (const [width, height] of [[1280, 900], [390, 844]]) {
+      await page.setViewport({ width, height });
+      const response = await page.goto(`${page.__origin}/?rows=on&visit=${visit += 1}#/catalog`, { waitUntil: 'load' });
+      if (!response?.ok()) throw new Error('Visible Preview page did not load');
+      await page.waitForSelector(visible, { visible: true });
+      const button = await page.$eval(visible, (node) => {
+        const rect = node.getBoundingClientRect();
+        return {
+          text: node.textContent.trim(), name: node.getAttribute('aria-label'), height: rect.height,
+          left: rect.left, right: rect.right, viewport: innerWidth, page: document.documentElement.scrollWidth,
+        };
+      });
+      t.check(`${width}px: the setup card shows a visible Preview named for its list, whole and full size`,
+        button.text === 'Preview' && button.name === 'Preview Setup to Modern Timeline' && button.height >= 44
+        && button.left >= 0 && button.right <= button.viewport && button.page <= button.viewport,
+        JSON.stringify(button));
+      // A real press focuses the button first; a scripted click alone would not.
+      await page.$eval(visible, (node) => { node.focus(); node.click(); });
+      await page.waitForFunction(() => document.querySelector('#preview')?.open
+        && document.querySelector('#preview-body .preview-issue-link'));
+      const opened = await page.evaluate(() => ({
+        heading: document.querySelector('#preview-h')?.textContent.trim(),
+        first: document.querySelector('#preview-body .preview-issue-link')?.getAttribute('href'),
+      }));
+      await page.$eval('#preview-close', (node) => node.click());
+      await page.waitForFunction(() => !document.querySelector('#preview')?.open);
+      const returned = await page.evaluate((selector) => ({
+        same: document.activeElement === document.querySelector(selector),
+        active: document.activeElement?.outerHTML.slice(0, 160),
+      }), visible);
+      t.check(`${width}px: the visible Preview opens the Setup preview and Close returns focus to it`,
+        opened.heading === 'Setup to Modern Timeline' && opened.first === firstHref && returned.same,
+        JSON.stringify({ opened, returned }));
+    }
+
     await page.setViewport({ width: 1280, height: 900 });
     coverRequests.length = 0;
     await openPreview(page, false);

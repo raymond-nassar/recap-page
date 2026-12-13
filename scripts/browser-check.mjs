@@ -1532,6 +1532,15 @@ const MUTATIONS = [
     ),
   },
   {
+    id: 'catalog-card-preview-hidden',
+    breaks: 'preview-rows',
+    why: 'the visible Preview is dropped from the card actions, leaving the title as the only way to preview',
+    rewriteCatalogPresentation: (source) => source.replace(
+      '[primaryButton(list, reportTarget), previewAction]',
+      '[primaryButton(list, reportTarget)]',
+    ),
+  },
+  {
     id: 'modern-timeline-position-foreign-refresh-off',
     breaks: 'modern-timeline-position',
     why: 'foreign progress is adopted but the retained timeline marker is never repainted',
@@ -6326,6 +6335,11 @@ const SCENARIOS = [
             name: 'Add to library: Setup to Modern Timeline',
             act: 'import',
           },
+          {
+            text: 'Preview',
+            name: 'Preview Setup to Modern Timeline',
+            act: 'preview',
+          },
         ])
         && timeline.featureImageSrc === null
         && timeline.featureImageHidden === true
@@ -6769,6 +6783,11 @@ const SCENARIOS = [
             name: 'Open: Setup to Modern Timeline',
             act: 'open',
           },
+          {
+            text: 'Preview',
+            name: 'Preview Setup to Modern Timeline',
+            act: 'preview',
+          },
         ])
         && ageFeature.imageSrc === null
         && ageFeature.imageHidden === true
@@ -6809,14 +6828,15 @@ const SCENARIOS = [
           };
         },
       );
-      // The title is the Preview control now (UX-11, #830), so the actions row holds the one Open,
-      // at the full target, and the title keeps at least the 24px minimum on a desktop window.
+      // The title is the Preview control now (UX-11, #830), so the actions row holds Open and the
+      // visible Preview (E4.9) at the full target, and the title keeps at least the 24px minimum on a
+      // desktop window.
       t.check('the age-page setup card stays one column, unclipped, and operable at 320 pixels',
         ageNarrow.documentWidth <= ageNarrow.viewport
         && ageNarrow.left >= 0
         && ageNarrow.right <= ageNarrow.viewport
         && ageNarrow.cardColumns === 1
-        && JSON.stringify(ageNarrow.actions) === '["open"]'
+        && JSON.stringify(ageNarrow.actions) === '["open","preview"]'
         && ageNarrow.actionHeight >= 44
         && ageNarrow.previewHeight >= 24,
         JSON.stringify(ageNarrow));
@@ -7665,7 +7685,8 @@ const SCENARIOS = [
       t.check('the timeline and setup card reflow without horizontal clipping at 320 pixels',
         narrow.documentWidth <= narrow.viewport
         && narrow.cardLeft >= 0 && narrow.cardRight <= narrow.viewport
-        && narrow.actionCount === 1 && narrow.actionTargets && narrow.previewHeight >= 24,
+        // The primary action and the visible Preview (E4.9).
+        && narrow.actionCount === 2 && narrow.actionTargets && narrow.previewHeight >= 24,
         JSON.stringify(narrow));
 
       await page.setViewport({ width: 1280, height: 900 });
@@ -14164,7 +14185,8 @@ const SCENARIOS = [
           }),
         }));
         t.check(`${theme} narrow stop actions wrap without overflow and retain labelled 44px targets`,
-          layout.width === layout.viewport && layout.controls.length === 12
+          // Twelve stops, each with its primary action and the visible Preview (E4.9).
+          layout.width === layout.viewport && layout.controls.length === 24
           && layout.controls.every((control) => control.left >= 0 && control.right <= layout.viewport
             && control.height >= 44 && control.fits && control.name.startsWith(control.text)
             && control.color !== control.background), JSON.stringify(layout.controls));
@@ -20147,6 +20169,7 @@ async function preparePage(page, origin, mutation, scenarioId = null) {
     ['/js/views/library.js', mutation?.rewriteLibrary],
     ['/js/views/shared/collection-navigation.js', mutation?.rewriteCollectionNavigation],
     ['/js/views/shared/saved-lists.js', mutation?.rewriteSavedLists],
+    ['/js/views/shared/catalog-presentation.js', mutation?.rewriteCatalogPresentation],
     ['/js/cache.js', mutation?.rewriteCache],
     ['/js/api.js', mutation?.rewriteApi],
     ['/js/lib/catalog.js', mutation?.rewriteCatalog],
@@ -21197,7 +21220,7 @@ async function responsiveCard(page) {
     title: 'Avengers/Defenders War',
     description: firstSentence(RESPONSIVE_TITLE.description),
     credit: 'Source: Comic Book Reading Orders',
-    options: ['Add to library'],
+    options: ['Add to library', 'Preview'],
   };
   const qualified = title.text === expected.title
     && anatomy.display.description === expected.description
@@ -21427,7 +21450,7 @@ SCENARIOS.push(responsiveOwner({
     const expected = {
       description: firstSentence(RESPONSIVE_TITLE.description),
       credit: 'Source: Comic Book Reading Orders',
-      options: ['Add to library'],
+      options: ['Add to library', 'Preview'],
     };
     const qualified = title.text === 'Avengers/Defenders War'
       && JSON.stringify(display) === JSON.stringify(expected);
