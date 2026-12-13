@@ -9242,6 +9242,49 @@ const SCENARIOS = [
     },
   },
   {
+    id: 'rail-largest-text-reach',
+    title: 'at the largest iOS text size the iPad rail keeps every link where a tap reaches it',
+    async run(page, t) {
+      // iOS run 49086318758: on iPad at the largest text size, offline, in Library with a Reading
+      // List in the rail, a tap on Search landed on the pinned App group and Library stayed open.
+      await page.setViewport({ width: 1032, height: 1344 });
+      await seedFixtureState(page);
+      await page.evaluate((css) => {
+        const sheet = new CSSStyleSheet();
+        sheet.replaceSync(css);
+        document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet];
+      }, readFileSync(new URL('../packaging/ios/web/ios.css', import.meta.url), 'utf8'));
+      await page.$eval('#sidebar-nav a[data-view="library"]', (link) => link.click());
+      await page.waitForFunction(() => !document.getElementById('view-library').hidden);
+      const measure = (scale) => page.evaluate(async (value) => {
+        document.documentElement.style.setProperty('--ios-text-scale', String(value));
+        document.documentElement.dataset.iosLargestText = String(value !== 1);
+        const pill = document.querySelector('#api-status');
+        pill.hidden = false;
+        pill.className = 'pill pill-warn';
+        pill.textContent = 'Comic search is offline. Your lists and progress still work.';
+        await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+        const panel = document.getElementById('sidebar-panel');
+        const links = ['add', 'data', 'about'].map((view) => {
+          const link = document.querySelector(`#sidebar-nav a[data-view="${view}"]`);
+          const r = link.getBoundingClientRect();
+          const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+          return { view, top: Math.round(r.top), bottom: Math.round(r.bottom), reached: Boolean(hit && link.contains(hit)) };
+        });
+        return { links, readingRows: document.querySelectorAll('#list-nav .ri').length,
+          panelScrolls: panel.scrollHeight > panel.clientHeight };
+      }, scale);
+      const largest = await measure(53 / 17);
+      t.check('the rail holds a Reading List row above Search, as the iPad fixture did',
+        largest.readingRows > 0, JSON.stringify(largest));
+      t.check('and Search, Backup & settings and About this app are each reached by a tap at their center',
+        largest.links.every((link) => link.reached), JSON.stringify(largest.links));
+      const ordinary = await measure(1);
+      t.check('while at the ordinary text size every link is reached and the panel does not scroll',
+        ordinary.links.every((link) => link.reached) && !ordinary.panelScrolls, JSON.stringify(ordinary));
+    },
+  },
+  {
     id: 'local-server-recovery',
     title: 'a stopped local app connection explains recovery and retries the interrupted work',
     async run(page, t) {

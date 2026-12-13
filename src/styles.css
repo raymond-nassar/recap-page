@@ -530,6 +530,17 @@ a { color: var(--blue); }
 #sidebar-nav { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
 .nav-scroll { flex: 1 1 auto; min-height: 0; overflow-y: auto; }
 .nav-foot { flex: 0 0 auto; }
+/* The pinned part can grow until little of the scrolling part is left. At the largest iOS text size
+   on iPad, offline, the longer status sentence left the scrolling part 250px tall where it had been
+   370px (measured in Edge at 1032x1344), and Search sat below it in Library: VoiceOver still listed
+   it, but a tap there landed on the pinned group (iOS run 49086318758). So the scrolling part keeps
+   40% of the window, and past that the whole panel scrolls. At ordinary sizes this never binds:
+   at 1032x1344 and 1280x900 every rail position measured the same with and without it. */
+@media (min-width: 881px) {
+  #sidebar-panel { overflow-y: auto; }
+  #sidebar-nav { flex-shrink: 0; min-height: auto; }
+  .nav-scroll { flex: 1 0 40vh; min-height: 0; }
+}
 .railed .rail { padding-left: calc(var(--space-1) / 2); padding-right: calc(var(--space-1) / 2); }
 .railed .nav-scroll {
   /* Keep wheel, touch and keyboard scrolling without spending nearly half of the compact rail on
