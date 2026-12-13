@@ -13,6 +13,7 @@ import {
 import { createEmptyState } from '../src/js/lib/model.js';
 import { KEY } from '../src/js/storage.js';
 import { modernTimelinePosition } from '../src/js/views/catalog.js';
+import { creditsOnlyOwnSite } from '../src/js/views/shared/catalog-presentation.js';
 import { ROOT, sourceIdentity } from './lib/release-identity.mjs';
 
 const AMAZING = 'amazing-spider-man-reading-order-modern-marvel-era';
@@ -624,7 +625,7 @@ async function catalogPlaceholderAccessibility({ page, profile, catalog, rawCata
           ['StaticText', `${entry.position.completed} of ${entry.position.total} ${entry.position.total === 1 ? 'timeline stop' : 'timeline stops'} complete`],
         ] : []),
         ['heading', preview], ['button', preview], ['StaticText', description], ['StaticText', metadata],
-        [entry.compactSource ? 'link' : 'StaticText', sourceName],
+        ...(creditsOnlyOwnSite(entry.list) ? [] : [[entry.compactSource ? 'link' : 'StaticText', sourceName]]),
         ['button', labelledName('+ Add to library', entry.list.name)],
       ];
       const positions = expected.map(([role, text]) => meaningful.findIndex((node) => node.role === role
@@ -637,8 +638,8 @@ async function catalogPlaceholderAccessibility({ page, profile, catalog, rawCata
       check(meaningful.filter((node) => node.role === 'heading' && node.name === preview).length === 1
         && !meaningful.some((node) => node.role === 'image'),
       `${label}: one real heading and decorative image semantics`);
-      check(item.source === sourceLink(entry.list)
-        && !item.parts.find((part) => part.className === 'result-source').text.includes('Snapshot taken'),
+      check(item.source === (creditsOnlyOwnSite(entry.list) ? null : sourceLink(entry.list))
+        && !item.parts.find((part) => part.className === 'result-source')?.text.includes('Snapshot taken'),
       `${label}: exact source destination retained, with the snapshot left to Preview`);
       check(item.appearance.current === (entry.position ? 'step' : null),
         `${label}: current-position semantics retained`);
@@ -969,7 +970,7 @@ export async function catalogCardReadability({
     if (list.id === 'fall-of-the-hulks') {
       check(desc.text.includes('MODOK one-shot is not included'), `${name}: omitted comic is disclosed before Add`);
     }
-    check(item.source === sourceLink(list) && !source.text.includes('Snapshot taken'),
+    check(item.source === (creditsOnlyOwnSite(list) ? null : sourceLink(list)) && !source?.text.includes('Snapshot taken'),
       `${name}: source destination retained, with the snapshot date left to Preview`);
     check(!item.overflow, `${name}: no document overflow`);
     for (const part of item.parts.filter((entry) => !entry.hidden && entry.bounds.width)) {
@@ -1015,9 +1016,9 @@ export async function catalogCardReadability({
       ax.findIndex((node) => node.role === 'button' && node.name === previewName),
       ax.findIndex((node) => node.role === 'StaticText' && node.name === desc.text),
       ax.findIndex((node) => node.role === 'StaticText' && node.name === meta.text),
-      ax.findIndex((node) => item.source
+      ...(creditsOnlyOwnSite(list) ? [] : [ax.findIndex((node) => item.source
         ? node.role === 'link' && node.name.startsWith(`Source of ${list.name}:`)
-        : node.role === 'StaticText' && node.name === sourceLabel(list)),
+        : node.role === 'StaticText' && node.name === sourceLabel(list))]),
       ...item.actions.map((action) => ax.findIndex((node) => node.role === 'button' && node.name.startsWith(labelWords(action.text)))),
     ];
     check(ordered.every((index, at) => index >= 0 && (!at || index > ordered[at - 1]))

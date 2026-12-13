@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { createCatalogPresentation, PROJECT_HOME, sourceButton, visitButton } from '../src/js/views/shared/catalog-presentation.js';
+import { createCatalogPresentation, creditsOnlyOwnSite, PROJECT_HOME, sourceButton, visitButton } from '../src/js/views/shared/catalog-presentation.js';
 import {
   catalogEntries, eraSections, groupCatalog, modernTimelineEventBadge, modernTimelineLists,
   parseCatalog, shelfKey, timelineCheckpointTargets, timelineDrawOrder, updatedLabel,
@@ -559,7 +559,6 @@ test('compact source names credit the site in plain words, never a web address',
     ['https://comicbookreadingorders.com/marvel/events/guide/', 'Comic Book Reading Orders'],
     ['https://www.comicbookreadingorders.com/guide/', 'Comic Book Reading Orders'],
     ['https://github.com/emreparker/marvel-comics/blob/main/data/hickman_full.md', 'GitHub'],
-    ['https://github.com/raymond-nassar/recap-page/issues/303', 'Recap Page'],
     ['https://www.reddit.com/r/xmen/comments/abc/nightcrawler/', 'Reddit'],
     ['https://www.overdrive.com/collections/marvel', 'OverDrive'],
     ['https://en.wikipedia.org/wiki/House_of_M', 'Wikipedia'],
@@ -571,6 +570,26 @@ test('compact source names credit the site in plain words, never a web address',
     assert.equal(text(line), `Source: ${label}`);
     assert.equal(descendants(line).find((node) => node.tag === 'a').href, source);
   }
+});
+
+// The app's own repository is not an outside source, so a card drops a line that credits only it; the
+// guide's Preview and list page still name it, and any outside credit or picks site keeps the line.
+test('a card leaves out a source line that credits only Recap Page itself', () => {
+  const own = 'https://github.com/raymond-nassar/recap-page/issues/303';
+  assert.equal(presentation.attributionLine({ source: own }, { compact: true }), null);
+  assert.equal(text(presentation.attributionLine({ source: own, sourceOrigin: 'Selected by the Recap Page team' })),
+    'Source: Selected by the Recap Page team');
+  const card = presentation.catalogCard({ key: 'own', lists: [{ ...list, source: own }] });
+  assert.deepEqual(controls(card).map((node) => node.dataset.act), ['preview', 'import']);
+  assert.equal(descendants(card).some((node) => node.class === 'result-meta result-source'), false);
+  assert.equal(descendants(card).some((node) => node.class === 'result-source'), false, 'no empty holder keeps its margin');
+  assert.equal(creditsOnlyOwnSite({ source: own }), true);
+  const additions = { source: own, sourceOrigin: 'Compiled for this project with owner-selected additions' };
+  assert.equal(text(presentation.attributionLine(additions, { compact: true })),
+    'Source: Recap Page, with owner-selected additions');
+  const credited = { source: own, sourceCredits: [{ name: 'Recap Page', url: own }] };
+  assert.equal(text(presentation.attributionLine(credited, { compact: true })), 'Sources: Recap Page');
+  assert.deepEqual([additions, credited, { source: 'https://www.comicbookherald.com/x/' }].map(creditsOnlyOwnSite), [false, false, false]);
 });
 
 // Owner direction on 2026-11-16: readers see a site's everyday name. A source added to the catalog
@@ -681,7 +700,11 @@ test('expanded MCU guides render the team credit without changing source links o
     assert.ok(text(full).includes(`Snapshot taken ${updatedLabel(card)}`), id);
     const renderedCard = presentation.catalogCard({ key: `list:${id}`, lists: [card] });
     const compact = descendants(renderedCard).find((node) => node.class === 'result-meta result-source');
-    assert.equal(text(compact), `Source: ${href === herald ? 'Comic Book Herald' : 'Recap Page'}`, id);
+    if (href !== herald) {
+      assert.equal(compact, undefined, `${id} card credits only Recap Page, so it carries no source line`);
+      continue;
+    }
+    assert.equal(text(compact), 'Source: Comic Book Herald', id);
     assert.equal(descendants(compact).find((node) => node.tag === 'a').href, href, id);
   }
 });

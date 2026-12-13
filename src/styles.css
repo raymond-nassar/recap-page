@@ -1919,7 +1919,7 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
 
 .catalog-grid {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
-  gap: var(--space-5); grid-auto-rows: 1fr;
+  gap: var(--space-5); grid-auto-rows: auto;
 }
 .catalog-card {
   scroll-margin-top: 1rem; display: flex; flex-direction: column; min-width: 0;
@@ -1947,9 +1947,9 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
 .timeline-position-complete {
   position: relative; z-index: 1; grid-column: 1 / -1; margin-top: var(--space-2);
 }
-.catalog-card-title { margin: 0 0 var(--space-2); font-size: var(--t-body); line-height: 1.3; overflow-wrap: anywhere; }
-/* The title opens Preview (UX-11, #830). It reads as the title, with a quiet underline as the cue
-   that it can be pressed. Its 24px minimum target sits on the class alone, because one line of
+.catalog-card-title { margin: 0 0 var(--space-2); font-size: var(--t-body); font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
+/* The title opens Preview (UX-11, #830). It reads as the title, and its underline appears on hover
+   and keyboard focus as the cue that it can be pressed. Its 24px minimum target sits on the class alone, because one line of
    card title is 18.2px tall, and a selector this light lets the Android overlay's 48px touch target
    replace it. It inherits the heading's wrapping, because that overlay gives every button
    `overflow-wrap: anywhere`, which would let a long title split beside the art again at 200 per
@@ -1958,9 +1958,9 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
 .catalog-card-title .catalog-card-preview {
   display: inline-block; max-width: 100%; padding: var(--space-1) 0; border: 0; background: none;
   color: inherit; font: inherit; text-align: inherit; overflow-wrap: inherit; cursor: pointer;
-  text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 3px;
+  text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px;
 }
-.catalog-card-title .catalog-card-preview:hover { text-decoration-color: currentColor; }
+.catalog-card-title .catalog-card-preview:is(:hover, :focus-visible) { text-decoration-color: currentColor; }
 .catalog-card-desc { margin: 0 0 var(--space-3); color: var(--dim); font-size: var(--t-body); line-height: 1.45; overflow-wrap: anywhere; }
 .catalog-card-meta { margin: 0; color: var(--muted); font-size: var(--t-caption); }
 .universe-grid { margin-top: var(--space-5); }
@@ -2336,7 +2336,6 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 .creator-run-cards > li { display: flex; min-width: 0; }
 .creator-run-card { width: 100%; color: var(--text); text-decoration: none; }
 .creator-run-card:hover { border-color: var(--accent-text); background: var(--card-2); }
-.creator-run-card .catalog-card-title { text-decoration: underline; text-underline-offset: 3px; }
 /* In the Home and Browse gateways the icon is the card's emblem, large and at the top right (#873).
    The card's text joins the card's own grid so the eyebrow and title run the full width beneath the
    icon's row, which is what keeps their words whole at 200% text on a 320px phone; the count sits

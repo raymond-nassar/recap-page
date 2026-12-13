@@ -16,7 +16,7 @@ import {
   catalogEntries, parseCatalog, pathPlacements, resolveReadingPaths, shelfKey, sourceLink,
 } from '../src/js/lib/catalog.js';
 import { formatRoute, parseRoute } from '../src/js/lib/route.js';
-import { createCatalogPresentation } from '../src/js/views/shared/catalog-presentation.js';
+import { createCatalogPresentation, creditsOnlyOwnSite } from '../src/js/views/shared/catalog-presentation.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const catalog = parseCatalog(JSON.parse(readFileSync(join(ROOT, 'src', 'data', 'catalog.json'), 'utf8')));
@@ -55,7 +55,8 @@ test('no path stop\'s card draws a path line or links anywhere but its source', 
     assert.equal(nodes.some((node) => node.tag === 'details'), false, `${name} carries a disclosure`);
     assert.doesNotMatch(text(card), /Start here|Step \d+|Next: |Last stop/, `${name} draws its path step`);
     const links = nodes.filter((node) => node.tag === 'a');
-    const source = sourceLink(story.lists[0]);
+    // A list credited only to this project's own repository shows no source line at all.
+    const source = creditsOnlyOwnSite(story.lists[0]) ? null : sourceLink(story.lists[0]);
     assert.deepEqual(links.map((link) => link.href), source ? [source] : [], `${name} links past its credit`);
   }
 });
