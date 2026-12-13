@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:58:56.415Z",
+  "generatedAt": "2026-12-13T13:20:19.732Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -2203,7 +2203,7 @@
       "writers": [
         "Donny Cates"
       ],
-      "count": 31,
+      "count": 33,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
@@ -2233,7 +2233,7 @@
       "sourceSection": "Absolute Carnage Comics Checklist",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-08-23T04:19:47.637Z"
+      "updatedAt": "2026-12-13T13:20:19.732Z"
     },
     {
       "id": "captain-marvel-re-entry",

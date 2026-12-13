@@ -765,3 +765,19 @@ test('an event carries its scale once, on its own card, and ordinary stops carry
   assert.ok(!labels.has('Family event'));
   assert.ok([...labels].every((label) => label === 'Major event' || / event$/.test(label)));
 });
+
+test('re-authoring Absolute Carnage keeps its published tags and its place before Captain Marvel: Re-Entry', () => {
+  // The generic packet author route rebuilds an entry without storyTypes or tones and inserts it
+  // at the packet's anchor, which put this guide after Captain Marvel: Re-Entry and out of Genres.
+  const manifest = JSON.parse(readFileSync(join(ROOT, 'src', 'data', 'curated-lists.json'), 'utf8')).lists;
+  const at = manifest.findIndex((entry) => entry.id === 'absolute-carnage');
+  const entry = manifest[at];
+  assert.equal(manifest[at + 1].id, 'captain-marvel-re-entry');
+  assert.deepEqual(entry.storyTypes, ['horror', 'science-fiction']);
+  assert.deepEqual(entry.tones, ['dark']);
+  const keys = Object.keys(entry);
+  assert.deepEqual(keys.slice(keys.indexOf('depth'), keys.indexOf('depth') + 3), ['depth', 'storyTypes', 'tones']);
+  const published = catalog.lists.find((list) => list.id === 'absolute-carnage');
+  assert.deepEqual(published.storyTypes, ['horror', 'science-fiction']);
+  assert.deepEqual(published.tones, ['dark']);
+});

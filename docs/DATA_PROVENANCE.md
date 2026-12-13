@@ -647,12 +647,12 @@ selection here is not editorial, because it is simply all of them.
 [`src/data/rated-guide-index.json`](../src/data/rated-guide-index.json) is derived, not collected.
 `npm run vendor` builds it from the catalog already in this repository: each guide's `id`, `name`
 and editorial `characters` labels, and the `issueId` of every item in that guide's payload. It holds
-441 guides and 21,696 issue IDs. No new source, metadata field or artwork enters with it, and its
+496 guides and 21,951 issue IDs. No new source, metadata field or artwork enters with it, and its
 character labels say which guide an issue belongs to, not who appears in the issue.
 
 ### Order checklists
 
-The 335 Markdown files retained in [`src/data/orders/`](../src/data/orders) contain 331 active
+The 390 Markdown files retained in [`src/data/orders/`](../src/data/orders) contain 386 active
 local source files and four retired checklists: No Way Home, Marvel Multiverse and the two
 earlier X-Men orders. Every active source order now has a local checklist. The fast-track
 checklist serves two independent Reading Lists, so local-file and source-order counts differ.
@@ -1205,10 +1205,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:14829-14880`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:15270-15321`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:24364-24501`.
+`src/data/catalog.json:24929-25066`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -3160,7 +3160,7 @@ The vendored item copies exactly those fields and adds `metadataSourceKind:
 owner-confirmed evidence kind, so the app still treats the comic as having no provider metadata and
 its availability stays unknown (constraints 6 and 7). The delivery contract holds every supplemented
 item to exactly what its mapping row records and every other owner-confirmed item to the old empty
-shape (`test/helpers/owner-delivery-contract.mjs:141-169`).
+shape (`test/helpers/owner-delivery-contract.mjs:146-174`).
 
 The app carries only the optional `identityEvidenceKind` marker in the existing normalized issue
 record so the reading view can distinguish an owner-confirmed identity from an ordinary missing
@@ -4733,8 +4733,10 @@ position 3, is left out by the owner's choice of contents.
 
 Venom (2018) #16 and Web of Venom: Funeral Pyre #1, positions 19 and 20 of the Absolute Carnage road,
 are not in the Venom lead-up. The owner approved adding them to the start of the Absolute Carnage
-list, tracked in [#1815](https://github.com/raymond-nassar/recap-page/issues/1815) and held there for
-its independent review. Venom (2018) #31 to #34 are in King in Black, each beside the main-series
+list, tracked in [#1815](https://github.com/raymond-nassar/recap-page/issues/1815). They now open that
+checklist, which reads 33 comics. An independent stronger-model review on 2026-12-13 approved the
+packet that adds them and the comparison of the list with the whole library, and
+[its mapping](../scripts/data/cbh-mappings/absolute-carnage.json) records both. Venom (2018) #31 to #34 are in King in Black, each beside the main-series
 issue the King in Black checklist reads it with. Neither that checklist nor section VIII of the Venom
 guide places Venom #35, so it comes last, where
 [Comic Book Reading Orders' King in Black order](https://comicbookreadingorders.com/marvel/events/king-in-black-reading-order/),
@@ -4760,6 +4762,59 @@ same folder that records its source positions, the positions it leaves out, any 
 comparison with the whole library, with a decision for every list it shares comics with.
 Comic image bytes and source commentary are excluded, availability stays unknown, and existing saved
 data is unchanged.
+
+## Modern Timeline lead-ups to 2020s events
+
+On 2026-12-12 the owner asked for lead-ups to the 2020s Modern Timeline events that had none, and
+delegated each list's contents, titles and descriptions to the coordinator, who approved eleven lists
+that day under the rules the owner set for the seven above. Each follows the curated reading-order
+route: its checklist under `src/data/orders` names the Comic Book Herald page and section it takes its
+order from, and keeps that section's position number for every comic it publishes. Section names were
+checked on the live pages on 2026-12-13 and are written as the pages print them, with the repository's
+straight apostrophe. Every comic resolved exactly by issue id against
+[the metadata provider](https://marvel.emreparker.com/v1), retrieved on 2026-12-12.
+
+| List | Placed directly before | Source positions kept | Published |
+|---|---|---|---|
+| [Krakoa before X of Swords](../src/data/orders/krakoa-before-x-of-swords.md) | X-Men: X of Swords | 1 to 7 and 9 to 16 | 15 |
+| [Krakoa before Inferno](../src/data/orders/krakoa-before-inferno.md) | X-Men: Inferno | 1 to 6 and 8 | 7 |
+| [Krakoa before Fall of the House of X](../src/data/orders/krakoa-before-fall-of-the-house-of-x.md) | Fall of the House of X & Rise of the Powers of X | 27 positions from 1 to 146, with 21 and 22 open | 27 |
+| [Daredevil before Devil's Reign](../src/data/orders/daredevil-before-devils-reign.md) | Devil's Reign | 14 to 50 | 37 |
+| [Avengers before Heroes Reborn](../src/data/orders/avengers-before-heroes-reborn.md) | Heroes Reborn | 7 to 12 and 21 to 45 | 31 |
+| [Doctor Strange before The Death of Doctor Strange](../src/data/orders/doctor-strange-before-the-death-of-doctor-strange.md) | The Death of Doctor Strange | 18 to 27 | 10 |
+| [Guardians of the Galaxy before The Last Annihilation](../src/data/orders/guardians-of-the-galaxy-before-the-last-annihilation.md) | The Last Annihilation | 1 to 5 and 7 to 14 | 13 |
+| [Spider-Man and Madelyne Pryor before Dark Web](../src/data/orders/spider-man-and-madelyne-pryor-before-dark-web.md) | Dark Web | 1 to 24, 27 to 34, 36 to 46 and 48 to 52 | 48 |
+| [Spider-Man before Gang War](../src/data/orders/spider-man-before-gang-war.md) | Gang War | 11 to 20 | 10 |
+| [Blade and Moon Knight before Blood Hunt](../src/data/orders/blade-and-moon-knight-before-blood-hunt.md) | Blood Hunt | 8 to 34, 36 to 39 and 45 | 32 |
+| [Doctor Doom before One World Under Doom](../src/data/orders/doctor-doom-before-one-world-under-doom.md) | One World Under Doom | 1 to 3 and 5 | 4 |
+
+The eleven lists publish 234 exact comics, and two source positions are open gaps. Each sits in its
+event's year and repeats no comic another Modern Timeline list reads; the positions an event or an
+earlier list already covers are left out and named in that checklist's introduction. Where two events
+share one run, each takes the part that leads into it: Hellions (2020) #15 is read before Inferno, and
+Avengers (2018) #32 and #45 before Heroes Reborn rather than Blood Hunt.
+
+The Death of Doctor Strange page gives no road to the event. Its lead-up is a contextual catch-up from
+section VIII of the Comic Book Herald Doctor Strange guide: Doctor Strange (2018) #18 to #20, the
+2019 Annual and Dr. Strange (2019) #1 to #6. It is not a recommended build-up. The Fall of X lead-up is a trim of the page's
+much larger checklist. Its positions 21 and 22, the two Hellfire Gala 2023 entries, have no single
+exact metadata record and are kept as explicit gaps in
+[#1821](https://github.com/raymond-nassar/recap-page/issues/1821), which also points to
+[#563](https://github.com/raymond-nassar/recap-page/issues/563). Dark Web follows the page's road in
+the order it reads, so its positions are not ascending, and leaves out the four Amazing Spider-Man
+(2018) .BEY specials. Blood Hunt names its page's road section, and five of its 32 comics, Doctor Strange (2023) #11 to #14 and Avengers (2023)
+#13, come from the same
+page's graphic novel reading order; its ledger records each row's own section.
+
+Three lists share comics with the owner's own guides: Krakoa before X of Swords and Avengers before
+Heroes Reborn with the Namor guide, and the Guardians of the Galaxy lead-up with MCU Prep: Guardians
+of the Galaxy. All three are
+kept in both, and an independent stronger-model review on 2026-12-13 approved each decision, which
+the lead-up's ledger records as the reciprocal review the guide requires.
+Each of the eleven lists has a factual ledger in
+[the curated source ledger folder](../scripts/data/curated-source-ledgers/) that records its source
+positions, the positions it leaves out with the reason, any gap, and its comparison with the whole
+library, with a decision for every list it shares comics with.
 
 ## Owner-selected Critic's Picks additions
 

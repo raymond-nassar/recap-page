@@ -119,11 +119,11 @@
   ],
   "ledgerDigest": "a78cfcc15d28e94120f180d307b52e5b2df59b262f948139b9d55f3256b9425b",
   "relationshipReview": {
-    "status": "pending",
-    "reviewer": null,
-    "authorityType": null,
-    "authorityIdentity": null,
-    "reviewedAt": null,
+    "status": "approved",
+    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "reviewedAt": "2026-12-13T12:46:28Z",
     "report": {
       "candidateId": "krakoa-before-inferno",
       "ledgerDigest": "a78cfcc15d28e94120f180d307b52e5b2df59b262f948139b9d55f3256b9425b",
@@ -3152,12 +3152,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Emma Frost is a separate list that also reads 4 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Emma Frost is a separate list that also reads 4 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "hickman-x-men",
@@ -3171,12 +3171,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Jonathan Hickman's X-Men is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Jonathan Hickman's X-Men is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "hope-summers-reading-order",
@@ -3189,12 +3189,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Hope Summers is a separate list that also reads 2 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Hope Summers is a separate list that also reads 2 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "krakoa-dawn-of-x",
@@ -3206,12 +3206,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Krakoa Era: Dawn of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Krakoa Era: Dawn of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "krakoa-reign-of-x",
@@ -3224,12 +3224,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Krakoa Era: Reign of X is a separate list that also reads 2 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Krakoa Era: Reign of X is a separate list that also reads 2 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "magneto-reading-order",
@@ -3243,12 +3243,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Magneto is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Magneto is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "x-23-reading-order",
@@ -3260,15 +3260,137 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. X-23 (Laura Kinney) is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. X-23 (Laura Kinney) is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       }
     ],
-    "dispositions": [],
-    "approvalDigest": null
+    "dispositions": [
+      {
+        "orderId": "emma-frost-reading-order",
+        "relationship": "partial",
+        "sharedCount": 4,
+        "sharedIds": [
+          "90089",
+          "90138",
+          "90151",
+          "91416"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Emma Frost is a separate list that also reads 4 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "a78cfcc15d28e94120f180d307b52e5b2df59b262f948139b9d55f3256b9425b",
+        "reportDigest": "d4e628a6b97d69adbff87216ca3d8e7b3fe4d0b39b49241112779a42129f6758"
+      },
+      {
+        "orderId": "hickman-x-men",
+        "relationship": "partial",
+        "sharedCount": 3,
+        "sharedIds": [
+          "79944",
+          "90150",
+          "90151"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Jonathan Hickman's X-Men is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "a78cfcc15d28e94120f180d307b52e5b2df59b262f948139b9d55f3256b9425b",
+        "reportDigest": "d4e628a6b97d69adbff87216ca3d8e7b3fe4d0b39b49241112779a42129f6758"
+      },
+      {
+        "orderId": "hope-summers-reading-order",
+        "relationship": "partial",
+        "sharedCount": 2,
+        "sharedIds": [
+          "90151",
+          "91416"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Hope Summers is a separate list that also reads 2 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "a78cfcc15d28e94120f180d307b52e5b2df59b262f948139b9d55f3256b9425b",
+        "reportDigest": "d4e628a6b97d69adbff87216ca3d8e7b3fe4d0b39b49241112779a42129f6758"
+      },
+      {
+        "orderId": "krakoa-dawn-of-x",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "79944"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Krakoa Era: Dawn of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "a78cfcc15d28e94120f180d307b52e5b2df59b262f948139b9d55f3256b9425b",
+        "reportDigest": "d4e628a6b97d69adbff87216ca3d8e7b3fe4d0b39b49241112779a42129f6758"
+      },
+      {
+        "orderId": "krakoa-reign-of-x",
+        "relationship": "partial",
+        "sharedCount": 2,
+        "sharedIds": [
+          "90150",
+          "93043"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Krakoa Era: Reign of X is a separate list that also reads 2 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "a78cfcc15d28e94120f180d307b52e5b2df59b262f948139b9d55f3256b9425b",
+        "reportDigest": "d4e628a6b97d69adbff87216ca3d8e7b3fe4d0b39b49241112779a42129f6758"
+      },
+      {
+        "orderId": "magneto-reading-order",
+        "relationship": "partial",
+        "sharedCount": 3,
+        "sharedIds": [
+          "79944",
+          "90150",
+          "90151"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. Magneto is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "a78cfcc15d28e94120f180d307b52e5b2df59b262f948139b9d55f3256b9425b",
+        "reportDigest": "d4e628a6b97d69adbff87216ca3d8e7b3fe4d0b39b49241112779a42129f6758"
+      },
+      {
+        "orderId": "x-23-reading-order",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "90150"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Krakoa before Inferno is a focused Modern Timeline stop leading into X-Men: Inferno. X-23 (Laura Kinney) is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "a78cfcc15d28e94120f180d307b52e5b2df59b262f948139b9d55f3256b9425b",
+        "reportDigest": "d4e628a6b97d69adbff87216ca3d8e7b3fe4d0b39b49241112779a42129f6758"
+      }
+    ],
+    "approvalDigest": "b25a80d15754152588e18cdaee4be6456f3a09f6c97baaf88183c2f1e81f9cb3"
   }
 }

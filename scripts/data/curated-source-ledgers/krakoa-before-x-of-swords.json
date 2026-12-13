@@ -235,11 +235,11 @@
   ],
   "ledgerDigest": "fc82a68bd0c0a8f46fd154ba2f1446db2ae49b8d205f5c85f6595fd35f8c3772",
   "relationshipReview": {
-    "status": "pending",
-    "reviewer": null,
-    "authorityType": null,
-    "authorityIdentity": null,
-    "reviewedAt": null,
+    "status": "approved",
+    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "reviewedAt": "2026-12-13T12:46:28Z",
     "report": {
       "candidateId": "krakoa-before-x-of-swords",
       "ledgerDigest": "fc82a68bd0c0a8f46fd154ba2f1446db2ae49b8d205f5c85f6595fd35f8c3772",
@@ -3306,12 +3306,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Emma Frost is a separate list that also reads 5 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Emma Frost is a separate list that also reads 5 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "hickman-x-men",
@@ -3335,12 +3335,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Jonathan Hickman's X-Men is a separate list that also reads 13 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Jonathan Hickman's X-Men is a separate list that also reads 13 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "hope-summers-reading-order",
@@ -3354,12 +3354,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Hope Summers is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Hope Summers is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "krakoa-dawn-of-x",
@@ -3373,12 +3373,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Krakoa Era: Dawn of X is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Krakoa Era: Dawn of X is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "krakoa-house-of-x-powers-of-x",
@@ -3401,12 +3401,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the shorter list stays a standalone read outside the timeline.",
         "proposedRationale": "Every comic in Krakoa Era: House of X and Powers of X is also in Krakoa before X of Swords, which adds the stories that lead into X-Men: X of Swords. Krakoa Era: House of X and Powers of X stays unchanged as a shorter standalone read off the Modern Timeline. Progress is saved per comic, so a reader who finishes one finds the shared 12 comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Every comic in Krakoa Era: House of X and Powers of X is also in Krakoa before X of Swords, which adds the stories that lead into X-Men: X of Swords. Krakoa Era: House of X and Powers of X stays unchanged as a shorter standalone read off the Modern Timeline. Progress is saved per comic, so a reader who finishes one finds the shared 12 comics already marked in the other. This independent review checked all 12 shared ids against both current payloads. The lead-up reads them in the source page's House of X and Powers of X checklist order, which puts Powers of X #3 before House of X #3, while the standalone list keeps its own order. Keep both: the standalone list is the self-contained entry to the Krakoa era, and the lead-up is the Timeline stop that continues into X of Swords.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "magneto-best-of",
@@ -3429,12 +3429,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. The Best of Magneto is a separate list that also reads 12 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. The Best of Magneto is a separate list that also reads 12 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "magneto-reading-order",
@@ -3446,12 +3446,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Magneto is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Magneto is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "namor-sub-mariner-reading-order",
@@ -3463,12 +3463,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Namor (Sub-Mariner) is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. Namor (Sub-Mariner) is one of the owner's own guides, so this needs the independent keep-both review.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Namor (Sub-Mariner) is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comic is Powers of X (2019) #5. Namor (Sub-Mariner) is one of the owner's own guides. This independent review checked the shared id against both current payloads and approves keep-both: Powers of X #5 is one of the twelve House of X and Powers of X issues the lead-up exists to read, and the Namor guide holds it for its own character reading, so removing it from either list would leave a gap in that list. No earlier owner approval exists for this pairing. This is stronger-model authority from the independent review, not the owner's approval.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "wandavision",
@@ -3480,15 +3480,202 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. WandaVision is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. WandaVision is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       }
     ],
-    "dispositions": [],
-    "approvalDigest": null
+    "dispositions": [
+      {
+        "orderId": "emma-frost-reading-order",
+        "relationship": "partial",
+        "sharedCount": 5,
+        "sharedIds": [
+          "72986",
+          "72988",
+          "72995",
+          "72989",
+          "72996"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Emma Frost is a separate list that also reads 5 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "fc82a68bd0c0a8f46fd154ba2f1446db2ae49b8d205f5c85f6595fd35f8c3772",
+        "reportDigest": "ef74e154f95438fba967bb2d82a6f376c846dc83c6ba4b4baa219be66201a7e8"
+      },
+      {
+        "orderId": "hickman-x-men",
+        "relationship": "partial",
+        "sharedCount": 13,
+        "sharedIds": [
+          "72984",
+          "72991",
+          "72985",
+          "72992",
+          "72993",
+          "72986",
+          "72987",
+          "72994",
+          "72988",
+          "72995",
+          "72989",
+          "72996",
+          "76804"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Jonathan Hickman's X-Men is a separate list that also reads 13 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "fc82a68bd0c0a8f46fd154ba2f1446db2ae49b8d205f5c85f6595fd35f8c3772",
+        "reportDigest": "ef74e154f95438fba967bb2d82a6f376c846dc83c6ba4b4baa219be66201a7e8"
+      },
+      {
+        "orderId": "hope-summers-reading-order",
+        "relationship": "partial",
+        "sharedCount": 3,
+        "sharedIds": [
+          "72988",
+          "72989",
+          "72996"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Hope Summers is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "fc82a68bd0c0a8f46fd154ba2f1446db2ae49b8d205f5c85f6595fd35f8c3772",
+        "reportDigest": "ef74e154f95438fba967bb2d82a6f376c846dc83c6ba4b4baa219be66201a7e8"
+      },
+      {
+        "orderId": "krakoa-dawn-of-x",
+        "relationship": "partial",
+        "sharedCount": 3,
+        "sharedIds": [
+          "76804",
+          "78390",
+          "78653"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Krakoa Era: Dawn of X is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "fc82a68bd0c0a8f46fd154ba2f1446db2ae49b8d205f5c85f6595fd35f8c3772",
+        "reportDigest": "ef74e154f95438fba967bb2d82a6f376c846dc83c6ba4b4baa219be66201a7e8"
+      },
+      {
+        "orderId": "krakoa-house-of-x-powers-of-x",
+        "relationship": "existing-subset",
+        "sharedCount": 12,
+        "sharedIds": [
+          "72984",
+          "72991",
+          "72985",
+          "72992",
+          "72993",
+          "72986",
+          "72987",
+          "72994",
+          "72988",
+          "72995",
+          "72989",
+          "72996"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Every comic in Krakoa Era: House of X and Powers of X is also in Krakoa before X of Swords, which adds the stories that lead into X-Men: X of Swords. Krakoa Era: House of X and Powers of X stays unchanged as a shorter standalone read off the Modern Timeline. Progress is saved per comic, so a reader who finishes one finds the shared 12 comics already marked in the other. This independent review checked all 12 shared ids against both current payloads. The lead-up reads them in the source page's House of X and Powers of X checklist order, which puts Powers of X #3 before House of X #3, while the standalone list keeps its own order. Keep both: the standalone list is the self-contained entry to the Krakoa era, and the lead-up is the Timeline stop that continues into X of Swords.",
+        "ledgerDigest": "fc82a68bd0c0a8f46fd154ba2f1446db2ae49b8d205f5c85f6595fd35f8c3772",
+        "reportDigest": "ef74e154f95438fba967bb2d82a6f376c846dc83c6ba4b4baa219be66201a7e8"
+      },
+      {
+        "orderId": "magneto-best-of",
+        "relationship": "partial",
+        "sharedCount": 12,
+        "sharedIds": [
+          "72984",
+          "72991",
+          "72985",
+          "72992",
+          "72993",
+          "72986",
+          "72987",
+          "72994",
+          "72988",
+          "72995",
+          "72989",
+          "72996"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. The Best of Magneto is a separate list that also reads 12 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "fc82a68bd0c0a8f46fd154ba2f1446db2ae49b8d205f5c85f6595fd35f8c3772",
+        "reportDigest": "ef74e154f95438fba967bb2d82a6f376c846dc83c6ba4b4baa219be66201a7e8"
+      },
+      {
+        "orderId": "magneto-reading-order",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "76804"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Magneto is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "fc82a68bd0c0a8f46fd154ba2f1446db2ae49b8d205f5c85f6595fd35f8c3772",
+        "reportDigest": "ef74e154f95438fba967bb2d82a6f376c846dc83c6ba4b4baa219be66201a7e8"
+      },
+      {
+        "orderId": "namor-sub-mariner-reading-order",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "72995"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. Namor (Sub-Mariner) is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comic is Powers of X (2019) #5. Namor (Sub-Mariner) is one of the owner's own guides. This independent review checked the shared id against both current payloads and approves keep-both: Powers of X #5 is one of the twelve House of X and Powers of X issues the lead-up exists to read, and the Namor guide holds it for its own character reading, so removing it from either list would leave a gap in that list. No earlier owner approval exists for this pairing. This is stronger-model authority from the independent review, not the owner's approval.",
+        "ledgerDigest": "fc82a68bd0c0a8f46fd154ba2f1446db2ae49b8d205f5c85f6595fd35f8c3772",
+        "reportDigest": "ef74e154f95438fba967bb2d82a6f376c846dc83c6ba4b4baa219be66201a7e8"
+      },
+      {
+        "orderId": "wandavision",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "72984"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Krakoa before X of Swords is a focused Modern Timeline stop leading into X-Men: X of Swords. WandaVision is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "fc82a68bd0c0a8f46fd154ba2f1446db2ae49b8d205f5c85f6595fd35f8c3772",
+        "reportDigest": "ef74e154f95438fba967bb2d82a6f376c846dc83c6ba4b4baa219be66201a7e8"
+      }
+    ],
+    "approvalDigest": "cc37e0c6a63dc8c4abe2a2e3cd381eac9cbb3bd820d2777527c050a66766bce3"
   }
 }

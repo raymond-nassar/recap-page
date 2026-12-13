@@ -92,12 +92,12 @@ test('all 5746 source, visible-child and peer relationships retain the actual in
     spotlightDescriptionLayer.undoManifest(retiredServiceDescriptionLayer.undoManifest(library.manifest)));
   const digest = libraryDigestExcludingOrders(library, [...ids, ...laterCuratedAdditions]);
   assert.equal(digest, '1e901cda12e03ccc6df6d85d8de0404e1378deec37cc6f0639882ee15eea7c85');
-  const allOrders = await Promise.all([
+  const allOrders = beforeVenomChaptersOrders(await Promise.all([
     ...catalog.lists.map((entry) => ({ id: entry.id, file: entry.file })),
     ...manifest.lists.filter((entry) => entry.catalog === false).map((entry) => ({ id: entry.id, file: entry.out })),
   ].filter((entry) => !laterCuratedAdditions.includes(entry.id)).map(async (entry) => ({
     orderId: entry.id, issueIds: (await json(`src/data/${entry.file}`)).items.map(({ issueId }) => String(issueId)),
-  })));
+  }))));
   assert.equal(new Set(allOrders.map((order) => order.orderId)).size, 443);
   const totals = {};
   for (const [index, packet] of packets.entries()) {

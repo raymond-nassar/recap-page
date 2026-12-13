@@ -83,11 +83,11 @@
   ],
   "ledgerDigest": "4a43ed11c6c1267314d48c735abf80723d6cdd440dddce3c4cfd91df6624f785",
   "relationshipReview": {
-    "status": "pending",
-    "reviewer": null,
-    "authorityType": null,
-    "authorityIdentity": null,
-    "reviewedAt": null,
+    "status": "approved",
+    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "reviewedAt": "2026-12-13T12:46:28Z",
     "report": {
       "candidateId": "doctor-doom-before-one-world-under-doom",
       "ledgerDigest": "4a43ed11c6c1267314d48c735abf80723d6cdd440dddce3c4cfd91df6624f785",
@@ -3102,12 +3102,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four by Ryan North is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four by Ryan North is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "fantastic-four-reading-order",
@@ -3121,12 +3121,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "jed-mackay-reading-list",
@@ -3138,15 +3138,68 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       }
     ],
-    "dispositions": [],
-    "approvalDigest": null
+    "dispositions": [
+      {
+        "orderId": "fantastic-four-by-ryan-north",
+        "relationship": "partial",
+        "sharedCount": 3,
+        "sharedIds": [
+          "98730",
+          "110797",
+          "110798"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four by Ryan North is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "4a43ed11c6c1267314d48c735abf80723d6cdd440dddce3c4cfd91df6624f785",
+        "reportDigest": "8af4dde8833a459d4cdd49c35ac160271a83eb6e8cfabe24816f6731356818b0"
+      },
+      {
+        "orderId": "fantastic-four-reading-order",
+        "relationship": "partial",
+        "sharedCount": 3,
+        "sharedIds": [
+          "98730",
+          "110797",
+          "110798"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "4a43ed11c6c1267314d48c735abf80723d6cdd440dddce3c4cfd91df6624f785",
+        "reportDigest": "8af4dde8833a459d4cdd49c35ac160271a83eb6e8cfabe24816f6731356818b0"
+      },
+      {
+        "orderId": "jed-mackay-reading-list",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "119368"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "4a43ed11c6c1267314d48c735abf80723d6cdd440dddce3c4cfd91df6624f785",
+        "reportDigest": "8af4dde8833a459d4cdd49c35ac160271a83eb6e8cfabe24816f6731356818b0"
+      }
+    ],
+    "approvalDigest": "327f1d0e396efa96a7ffedc0bb37498d52889171c83638fb0acc99aff5f9e40c"
   }
 }

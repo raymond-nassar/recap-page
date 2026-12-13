@@ -211,11 +211,11 @@
   ],
   "ledgerDigest": "9384bf6c462350bb19781130642d63d7afa1fb2db25fca2d4987fb7f12883ccc",
   "relationshipReview": {
-    "status": "pending",
-    "reviewer": null,
-    "authorityType": null,
-    "authorityIdentity": null,
-    "reviewedAt": null,
+    "status": "approved",
+    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "reviewedAt": "2026-12-13T12:46:28Z",
     "report": {
       "candidateId": "guardians-of-the-galaxy-before-the-last-annihilation",
       "ledgerDigest": "9384bf6c462350bb19781130642d63d7afa1fb2db25fca2d4987fb7f12883ccc",
@@ -3278,12 +3278,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lead-up is a short timeline stop inside a longer guide.",
         "proposedRationale": "Every comic in Guardians of the Galaxy before The Last Annihilation is also in Al Ewing Reading List, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before The Last Annihilation. Progress is saved per comic, so a reader who finishes one finds the shared 13 comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Every comic in Guardians of the Galaxy before The Last Annihilation is also in Al Ewing Reading List, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before The Last Annihilation. Progress is saved per comic, so a reader who finishes one finds the shared 13 comics already marked in the other. This independent review checked that all 13 lead-up ids are in the current Al Ewing Reading List payload of 222 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "guardians-of-the-galaxy-reading-order",
@@ -3307,12 +3307,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lead-up is a short timeline stop inside a longer guide.",
         "proposedRationale": "Every comic in Guardians of the Galaxy before The Last Annihilation is also in Guardians of the Galaxy, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before The Last Annihilation. Progress is saved per comic, so a reader who finishes one finds the shared 13 comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Every comic in Guardians of the Galaxy before The Last Annihilation is also in Guardians of the Galaxy, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before The Last Annihilation. Progress is saved per comic, so a reader who finishes one finds the shared 13 comics already marked in the other. This independent review checked that all 13 lead-up ids are in the current Guardians of the Galaxy payload of 312 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "mcu-prep-guardians-of-the-galaxy",
@@ -3328,12 +3328,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Guardians of the Galaxy before The Last Annihilation is a focused Modern Timeline stop leading into The Last Annihilation. MCU Prep: Guardians of the Galaxy is a separate list that also reads 5 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. MCU Prep: Guardians of the Galaxy is one of the owner's own guides, so this needs the independent keep-both review.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Guardians of the Galaxy before The Last Annihilation is a focused Modern Timeline stop leading into The Last Annihilation. MCU Prep: Guardians of the Galaxy is a separate list that also reads 5 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics are Guardians of the Galaxy (2020) #1 to #5. MCU Prep: Guardians of the Galaxy is one of the owner's own guides. This independent review checked the 5 shared ids against both current payloads and approves keep-both, so the 13-comic lead-up stands as published and the decisions record's fallback to #7 to #14 is not used: the lead-up reads the 2020 series from its first issue up to the event, and the MCU Prep guide holds the same opening issues for its own screen-companion purpose. No earlier owner approval exists for this pairing. This is stronger-model authority from the independent review, not the owner's approval.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "nova-reading-order",
@@ -3357,15 +3357,120 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lead-up is a short timeline stop inside a longer guide.",
         "proposedRationale": "Every comic in Guardians of the Galaxy before The Last Annihilation is also in Nova, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before The Last Annihilation. Progress is saved per comic, so a reader who finishes one finds the shared 13 comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Every comic in Guardians of the Galaxy before The Last Annihilation is also in Nova, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before The Last Annihilation. Progress is saved per comic, so a reader who finishes one finds the shared 13 comics already marked in the other. This independent review checked that all 13 lead-up ids are in the current Nova payload of 371 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       }
     ],
-    "dispositions": [],
-    "approvalDigest": null
+    "dispositions": [
+      {
+        "orderId": "al-ewing-reading-list",
+        "relationship": "candidate-subset",
+        "sharedCount": 13,
+        "sharedIds": [
+          "78683",
+          "78684",
+          "78685",
+          "78686",
+          "78687",
+          "78689",
+          "78690",
+          "78691",
+          "78692",
+          "78693",
+          "78694",
+          "92234",
+          "92235"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Every comic in Guardians of the Galaxy before The Last Annihilation is also in Al Ewing Reading List, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before The Last Annihilation. Progress is saved per comic, so a reader who finishes one finds the shared 13 comics already marked in the other. This independent review checked that all 13 lead-up ids are in the current Al Ewing Reading List payload of 222 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
+        "ledgerDigest": "9384bf6c462350bb19781130642d63d7afa1fb2db25fca2d4987fb7f12883ccc",
+        "reportDigest": "6f42ebc21680394ad7229ecf6d0d72ae5ffadcf0dbeec0d01cf6bdd7193615bc"
+      },
+      {
+        "orderId": "guardians-of-the-galaxy-reading-order",
+        "relationship": "candidate-subset",
+        "sharedCount": 13,
+        "sharedIds": [
+          "78683",
+          "78684",
+          "78685",
+          "78686",
+          "78687",
+          "78689",
+          "78690",
+          "78691",
+          "78692",
+          "78693",
+          "78694",
+          "92234",
+          "92235"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Every comic in Guardians of the Galaxy before The Last Annihilation is also in Guardians of the Galaxy, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before The Last Annihilation. Progress is saved per comic, so a reader who finishes one finds the shared 13 comics already marked in the other. This independent review checked that all 13 lead-up ids are in the current Guardians of the Galaxy payload of 312 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
+        "ledgerDigest": "9384bf6c462350bb19781130642d63d7afa1fb2db25fca2d4987fb7f12883ccc",
+        "reportDigest": "6f42ebc21680394ad7229ecf6d0d72ae5ffadcf0dbeec0d01cf6bdd7193615bc"
+      },
+      {
+        "orderId": "mcu-prep-guardians-of-the-galaxy",
+        "relationship": "partial",
+        "sharedCount": 5,
+        "sharedIds": [
+          "78683",
+          "78684",
+          "78685",
+          "78686",
+          "78687"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Guardians of the Galaxy before The Last Annihilation is a focused Modern Timeline stop leading into The Last Annihilation. MCU Prep: Guardians of the Galaxy is a separate list that also reads 5 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics are Guardians of the Galaxy (2020) #1 to #5. MCU Prep: Guardians of the Galaxy is one of the owner's own guides. This independent review checked the 5 shared ids against both current payloads and approves keep-both, so the 13-comic lead-up stands as published and the decisions record's fallback to #7 to #14 is not used: the lead-up reads the 2020 series from its first issue up to the event, and the MCU Prep guide holds the same opening issues for its own screen-companion purpose. No earlier owner approval exists for this pairing. This is stronger-model authority from the independent review, not the owner's approval.",
+        "ledgerDigest": "9384bf6c462350bb19781130642d63d7afa1fb2db25fca2d4987fb7f12883ccc",
+        "reportDigest": "6f42ebc21680394ad7229ecf6d0d72ae5ffadcf0dbeec0d01cf6bdd7193615bc"
+      },
+      {
+        "orderId": "nova-reading-order",
+        "relationship": "candidate-subset",
+        "sharedCount": 13,
+        "sharedIds": [
+          "78683",
+          "78684",
+          "78685",
+          "78686",
+          "78687",
+          "78689",
+          "78690",
+          "78691",
+          "78692",
+          "78693",
+          "78694",
+          "92234",
+          "92235"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Every comic in Guardians of the Galaxy before The Last Annihilation is also in Nova, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before The Last Annihilation. Progress is saved per comic, so a reader who finishes one finds the shared 13 comics already marked in the other. This independent review checked that all 13 lead-up ids are in the current Nova payload of 371 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
+        "ledgerDigest": "9384bf6c462350bb19781130642d63d7afa1fb2db25fca2d4987fb7f12883ccc",
+        "reportDigest": "6f42ebc21680394ad7229ecf6d0d72ae5ffadcf0dbeec0d01cf6bdd7193615bc"
+      }
+    ],
+    "approvalDigest": "17d682c8c4ac1568b901abc320941b1e2986ac41973a6800d53f57dd6e4c836d"
   }
 }

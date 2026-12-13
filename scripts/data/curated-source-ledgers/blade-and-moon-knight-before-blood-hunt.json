@@ -439,11 +439,11 @@
   ],
   "ledgerDigest": "c37a6b9139ba64cc208fde7c8c4e8b21c1fe10e7ee351ce63af15ea6387210a5",
   "relationshipReview": {
-    "status": "pending",
-    "reviewer": null,
-    "authorityType": null,
-    "authorityIdentity": null,
-    "reviewedAt": null,
+    "status": "approved",
+    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "reviewedAt": "2026-12-13T12:46:28Z",
     "report": {
       "candidateId": "blade-and-moon-knight-before-blood-hunt",
       "ledgerDigest": "c37a6b9139ba64cc208fde7c8c4e8b21c1fe10e7ee351ce63af15ea6387210a5",
@@ -3488,12 +3488,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 16 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 16 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "krakoa-fall-of-x",
@@ -3505,12 +3505,12 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       },
       {
         "orderId": "moon-knight-reading-order",
@@ -3528,15 +3528,85 @@
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "decision": "pending",
-        "reviewer": null,
-        "authorityType": null,
-        "authorityIdentity": null,
-        "rationale": null,
-        "reviewedAt": null
+        "decision": "approved",
+        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-13T12:46:28Z"
       }
     ],
-    "dispositions": [],
-    "approvalDigest": null
+    "dispositions": [
+      {
+        "orderId": "jed-mackay-reading-list",
+        "relationship": "partial",
+        "sharedCount": 16,
+        "sharedIds": [
+          "101498",
+          "101499",
+          "101500",
+          "101501",
+          "101502",
+          "101503",
+          "101175",
+          "113016",
+          "113017",
+          "113018",
+          "113019",
+          "109697",
+          "109698",
+          "109699",
+          "109700",
+          "113839"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 16 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "c37a6b9139ba64cc208fde7c8c4e8b21c1fe10e7ee351ce63af15ea6387210a5",
+        "reportDigest": "bf49f122abe8112a8444f436690fefcd0630c13addce4843240c65a83133076b"
+      },
+      {
+        "orderId": "krakoa-fall-of-x",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "113839"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "c37a6b9139ba64cc208fde7c8c4e8b21c1fe10e7ee351ce63af15ea6387210a5",
+        "reportDigest": "bf49f122abe8112a8444f436690fefcd0630c13addce4843240c65a83133076b"
+      },
+      {
+        "orderId": "moon-knight-reading-order",
+        "relationship": "partial",
+        "sharedCount": 7,
+        "sharedIds": [
+          "101498",
+          "101499",
+          "101500",
+          "101501",
+          "101502",
+          "101503",
+          "101175"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewedAt": "2026-12-13T12:46:28Z",
+        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "c37a6b9139ba64cc208fde7c8c4e8b21c1fe10e7ee351ce63af15ea6387210a5",
+        "reportDigest": "bf49f122abe8112a8444f436690fefcd0630c13addce4843240c65a83133076b"
+      }
+    ],
+    "approvalDigest": "c654a368e34dfa0f2d92b47f1f12f33f3b8e6cff915db4a5ffcee43c0dcb77c4"
   }
 }
